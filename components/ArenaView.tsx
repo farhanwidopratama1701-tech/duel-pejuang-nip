@@ -119,6 +119,7 @@ export default function ArenaView({
 
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const answeredRef = useRef(false);
+  const answeredQIndexRef = useRef(-1);
   const gameOverRef = useRef(false);
   const botTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const statsRef = useRef<DuelStats>({
@@ -130,6 +131,7 @@ export default function ArenaView({
   const [ultimateFlash, setUltimateFlash] = useState(false);
   const [answerFlash, setAnswerFlash] = useState<'correct' | 'wrong' | null>(null);
   const [showQuitModal, setShowQuitModal] = useState(false);
+  const [isQuestionLocked, setIsQuestionLocked] = useState(false);
 
   const currentQuestion = questions[questionOrder[state.currentQIndex]];
   const totalQuestions = questionOrder.length;
@@ -161,6 +163,7 @@ export default function ArenaView({
     (myHp: number, oppHp: number, nextIdx: number) => {
       if (gameOverRef.current) return;
       answeredRef.current = false;
+      setIsQuestionLocked(false);
       checkGameOver(myHp, oppHp, nextIdx);
       if (!gameOverRef.current) {
         dispatch({ type: 'NEXT_QUESTION' });
@@ -215,8 +218,17 @@ export default function ArenaView({
 
   const handleAnswer = useCallback(
     (option: string) => {
-      if (answeredRef.current || state.gameOver || isStunned) return;
+      if (
+        answeredRef.current ||
+        answeredQIndexRef.current === state.currentQIndex ||
+        state.gameOver ||
+        isStunned
+      ) {
+        return;
+      }
       answeredRef.current = true;
+      answeredQIndexRef.current = state.currentQIndex;
+      setIsQuestionLocked(true);
       if (timerRef.current) clearInterval(timerRef.current);
 
       const result = calculateDamage(
@@ -307,10 +319,20 @@ export default function ArenaView({
   }, [state.myEnergy, broadcastEvent]);
 
   const handleUltimate = useCallback(() => {
-    if (state.myEnergy < 4 || !currentQuestion || state.gameOver) return;
+    if (
+      state.myEnergy < 4 ||
+      !currentQuestion ||
+      state.gameOver ||
+      answeredRef.current ||
+      answeredQIndexRef.current === state.currentQIndex
+    ) {
+      return;
+    }
     dispatch({ type: 'USE_ENERGY', amount: 4 });
     if (timerRef.current) clearInterval(timerRef.current);
     answeredRef.current = true;
+    answeredQIndexRef.current = state.currentQIndex;
+    setIsQuestionLocked(true);
 
     // Ultimate flash — kilat kuning
     setUltimateFlash(true);
@@ -410,6 +432,7 @@ export default function ArenaView({
           stunSecondsLeft={stunSecondsLeft}
           isSabotaged={isSabotaged}
           onSabotageCleared={onSabotageCleared}
+          isLocked={isQuestionLocked || state.gameOver}
         />
       </div>
 

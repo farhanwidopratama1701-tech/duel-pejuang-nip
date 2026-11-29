@@ -15,6 +15,7 @@ interface QuestionCardProps {
   stunSecondsLeft: number;
   isSabotaged: boolean;
   onSabotageCleared: () => void;
+  isLocked?: boolean;
 }
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
@@ -44,6 +45,7 @@ export default function QuestionCard({
   stunSecondsLeft,
   isSabotaged,
   onSabotageCleared,
+  isLocked = false,
 }: QuestionCardProps) {
   const timerPct = (timeLeft / 20) * 100;
   const timerColor =
@@ -117,16 +119,16 @@ export default function QuestionCard({
         </p>
 
         {/* Options */}
-        <div className="flex flex-col gap-2">
+        <div className={`flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
           ).map((key, idx) => (
             <motion.button
               key={key}
-              onClick={() => !isStunned && !isSabotaged && onAnswer(key)}
-              disabled={isStunned || isSabotaged}
+              onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
+              disabled={isLocked || isStunned || isSabotaged}
               className={`flex items-start gap-3 w-full text-left px-4 py-3 rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] font-semibold text-sm text-slate-900 transition-all disabled:opacity-50 disabled:cursor-not-allowed active:translate-y-1 active:shadow-none ${OPTION_BG[idx]}`}
-              whileTap={{ scale: 0.97 }}
+              whileTap={!isLocked && !isStunned && !isSabotaged ? { scale: 0.97 } : undefined}
             >
               <span className="font-black text-slate-700 flex-shrink-0 w-5">{key}.</span>
               <span>{question.pilihan[key]}</span>
