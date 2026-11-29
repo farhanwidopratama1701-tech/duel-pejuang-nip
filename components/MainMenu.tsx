@@ -87,17 +87,17 @@ const MENU_ITEMS = [
 const containerVariants: Variants = {
   hidden: {},
   visible: {
-    transition: { staggerChildren: 0.1, delayChildren: 0.6 },
+    transition: { staggerChildren: 0.05, delayChildren: 0.08 },
   },
 };
 
 const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 32, scale: 0.92 },
+  hidden: { opacity: 0, y: 18, scale: 0.95 },
   visible: {
     opacity: 1,
     y: 0,
     scale: 1,
-    transition: { type: 'spring' as const, stiffness: 260, damping: 22 },
+    transition: { type: 'spring' as const, stiffness: 400, damping: 25 },
   },
 };
 
@@ -118,7 +118,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
   };
 
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-slate-950 flex flex-col items-center justify-between py-6 px-4 gap-4">
+    <div className="relative min-h-screen md:min-h-[calc(100vh-3rem)] md:rounded-3xl overflow-hidden bg-slate-950 flex flex-col items-center justify-between py-6 px-4 gap-4 shadow-2xl">
 
       {/* ── Animated gradient background ── */}
       <motion.div
@@ -270,8 +270,9 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
               key={item.id}
               variants={itemVariants}
               onClick={() => handleClick(item.id)}
-              className={`relative w-full flex items-center gap-4 px-5 py-4 rounded-2xl border-2 border-slate-900 bg-gradient-to-r ${item.bg} text-white ${item.shadow} ${item.activeShadow} font-black transition-all active:translate-y-1 overflow-hidden`}
-              whileTap={{ y: 4 }}
+              className={`relative w-full flex items-center gap-4 px-5 py-3.5 rounded-2xl border-2 border-white/20 border-b-[5px] border-b-black/45 bg-gradient-to-r ${item.bg} text-white shadow-lg font-black transition-all duration-100 active:border-b-2 active:translate-y-[3px] overflow-hidden cursor-pointer`}
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.985 }}
             >
               {/* Shine sweep */}
               <motion.div

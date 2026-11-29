@@ -26,12 +26,20 @@ const KATEGORI_COLORS: Record<string, string> = {
   TKP: 'bg-emerald-500 text-white',
 };
 
-const OPTION_BG = [
-  'bg-pink-100 hover:bg-pink-200',
-  'bg-sky-100 hover:bg-sky-200',
-  'bg-lime-100 hover:bg-lime-200',
-  'bg-yellow-100 hover:bg-yellow-200',
-  'bg-purple-100 hover:bg-purple-200',
+const OPTION_STYLES = [
+  'bg-white hover:bg-indigo-50 border-slate-200 border-b-slate-300',
+  'bg-white hover:bg-sky-50 border-slate-200 border-b-slate-300',
+  'bg-white hover:bg-emerald-50 border-slate-200 border-b-slate-300',
+  'bg-white hover:bg-amber-50 border-slate-200 border-b-slate-300',
+  'bg-white hover:bg-purple-50 border-slate-200 border-b-slate-300',
+];
+
+const KEY_BADGE_STYLES = [
+  'bg-indigo-100 text-indigo-700 border-indigo-300',
+  'bg-sky-100 text-sky-700 border-sky-300',
+  'bg-emerald-100 text-emerald-700 border-emerald-300',
+  'bg-amber-100 text-amber-700 border-amber-300',
+  'bg-purple-100 text-purple-700 border-purple-300',
 ];
 
 export default function QuestionCard({
@@ -55,11 +63,11 @@ export default function QuestionCard({
     <AnimatePresence mode="wait">
       <motion.div
         key={question.id}
-        className="relative bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 w-full"
-        initial={{ scale: 0.85, opacity: 0, y: 20 }}
+        className="relative bg-white rounded-2xl border-2 border-slate-200 border-b-4 border-b-slate-300 shadow-xl p-4 w-full"
+        initial={{ scale: 0.96, opacity: 0, y: 14 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
-        exit={{ scale: 0.85, opacity: 0, y: -20 }}
-        transition={{ type: 'spring', stiffness: 320, damping: 24 }}
+        exit={{ scale: 0.96, opacity: 0, y: -12 }}
+        transition={{ type: 'spring', stiffness: 420, damping: 28 }}
       >
         {/* Sabotage overlay */}
         {isSabotaged && <SabotageModal onDismiss={onSabotageCleared} />}
@@ -118,7 +126,7 @@ export default function QuestionCard({
           {question.pertanyaan}
         </p>
 
-        {/* Options */}
+        {/* Options — Tactile 3D push buttons */}
         <div className={`flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
@@ -127,11 +135,14 @@ export default function QuestionCard({
               key={key}
               onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
               disabled={isLocked || isStunned || isSabotaged}
-              className={`flex items-start gap-3 w-full text-left px-4 py-3 rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] font-semibold text-sm text-slate-900 transition-all disabled:opacity-50 disabled:cursor-not-allowed active:translate-y-1 active:shadow-none ${OPTION_BG[idx]}`}
-              whileTap={!isLocked && !isStunned && !isSabotaged ? { scale: 0.97 } : undefined}
+              className={`group flex items-center gap-3 w-full text-left px-3.5 py-2.5 rounded-xl border-2 border-b-4 font-semibold text-sm text-slate-800 transition-all duration-100 disabled:opacity-50 disabled:cursor-not-allowed active:border-b-2 active:translate-y-[2px] ${OPTION_STYLES[idx]}`}
+              whileHover={!isLocked && !isStunned && !isSabotaged ? { scale: 1.01 } : undefined}
+              whileTap={!isLocked && !isStunned && !isSabotaged ? { scale: 0.985 } : undefined}
             >
-              <span className="font-black text-slate-700 flex-shrink-0 w-5">{key}.</span>
-              <span>{question.pilihan[key]}</span>
+              <span className={`w-7 h-7 rounded-lg border flex items-center justify-center font-black text-xs flex-shrink-0 transition-transform group-hover:scale-105 ${KEY_BADGE_STYLES[idx]}`}>
+                {key}
+              </span>
+              <span className="leading-snug">{question.pilihan[key]}</span>
             </motion.button>
           ))}
         </div>

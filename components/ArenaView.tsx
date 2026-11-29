@@ -13,6 +13,7 @@ import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
 import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
+import BattleStage, { type BattleEvent, type BattleEventType } from './BattleStage';
 
 export interface DuelStats {
   correctCount: number;
@@ -43,6 +44,7 @@ interface ArenaLocalState {
   hiddenOptions: string[];
   timeLeft: number;
   gameOver: boolean;
+  combo: number;
 }
 
 type ArenaAction =
@@ -54,6 +56,8 @@ type ArenaAction =
   | { type: 'SET_STUN'; until: number }
   | { type: 'CLEAR_STUN' }
   | { type: 'SET_HIDDEN'; options: string[] }
+  | { type: 'INCREMENT_COMBO' }
+  | { type: 'RESET_COMBO' }
   | { type: 'NEXT_QUESTION' }
   | { type: 'TICK' }
   | { type: 'RESET_TIMER' }
@@ -77,6 +81,10 @@ function arenaReducer(state: ArenaLocalState, action: ArenaAction): ArenaLocalSt
       return { ...state, myStunnedUntil: 0 };
     case 'SET_HIDDEN':
       return { ...state, hiddenOptions: action.options };
+    case 'INCREMENT_COMBO':
+      return { ...state, combo: state.combo + 1 };
+    case 'RESET_COMBO':
+      return { ...state, combo: 0 };
     case 'NEXT_QUESTION':
       return {
         ...state,
@@ -116,6 +124,7 @@ export default function ArenaView({
     hiddenOptions: [],
     timeLeft: 20,
     gameOver: false,
+    combo: 0,
   });
 
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -134,6 +143,25 @@ export default function ArenaView({
   const [showQuitModal, setShowQuitModal] = useState(false);
   const [isQuestionLocked, setIsQuestionLocked] = useState(false);
   const [muted, setMuted] = useState(false);
+  const [battleEvent, setBattleEvent] = useState<BattleEvent | null>(null);
+  const [screenShake, setScreenShake] = useState(false);
+  const battleEventIdRef = useRef(0);
+
+  const triggerBattleEvent = useCallback(
+    (type: BattleEventType, value?: number, label?: string, shake = false) => {
+      battleEventIdRef.current += 1;
+      const id = battleEventIdRef.current;
+      setBattleEvent({ id, type, value, label });
+      if (shake) {
+        setScreenShake(true);
+        setTimeout(() => setScreenShake(false), 320);
+      }
+      setTimeout(() => {
+        setBattleEvent((curr) => (curr?.id === id ? null : curr));
+      }, 950);
+    },
+    []
+  );
 
   useEffect(() => {
     setMuted(isSoundMuted());
@@ -199,6 +227,7 @@ export default function ArenaView({
   useEffect(() => {
     if (state.timeLeft === 0 && !answeredRef.current && !state.gameOver) {
       answeredRef.current = true;
+      dispatch({ type: 'RESET_COMBO' });
       nextQuestion(state.myHp, state.opponentHp, state.currentQIndex + 1);
     }
   }, [state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, nextQuestion]);
@@ -219,6 +248,7 @@ export default function ArenaView({
       );
       if (result.damage > 0) {
         dispatch({ type: 'DAMAGE_ME', amount: result.damage });
+        triggerBattleEvent('enemy_attack', result.damage, '🤖 Bot Menyerang!', true);
         const newMyHp = Math.max(0, state.myHp - result.damage);
         checkGameOver(newMyHp, state.opponentHp, state.currentQIndex);
       }
@@ -243,19 +273,23 @@ export default function ArenaView({
       setIsQuestionLocked(true);
       if (timerRef.current) clearInterval(timerRef.current);
 
+      const nextCombo = state.combo + 1;
       const result = calculateDamage(
         currentQuestion,
         option,
         myState.profile.selectedFormasi,
-        state.timeLeft
+        state.timeLeft,
+        state.combo
       );
 
       // Catat statistik duel
       if (result.isCorrect) {
         statsRef.current.correctCount += 1;
+        dispatch({ type: 'INCREMENT_COMBO' });
       } else {
         statsRef.current.wrongCount += 1;
         statsRef.current.wrongAnswers.push({ question: currentQuestion, chosen: option });
+        dispatch({ type: 'RESET_COMBO' });
       }
       statsRef.current.totalDamage += result.damage;
 
@@ -277,6 +311,18 @@ export default function ArenaView({
       }
 
       if (result.damage > 0) {
+        const tag =
+          result.speedBonus > 0
+            ? `⚡ CEPAT!${nextCombo >= 2 ? ` · 🔥 ${nextCombo}x` : ''}`
+            : nextCombo >= 2
+            ? `🔥 COMBO ${nextCombo}x`
+            : undefined;
+        triggerBattleEvent(
+          result.isCritical ? 'player_crit' : 'player_attack',
+          result.damage,
+          tag,
+          result.isCritical
+        );
         dispatch({ type: 'DAMAGE_OPPONENT', amount: result.damage });
         broadcastEvent?.('hp_update', {
           opponentHp: Math.max(0, state.opponentHp - result.damage),
@@ -363,6 +409,7 @@ export default function ArenaView({
 
     const ultimateDamage = 40;
     statsRef.current.totalDamage += ultimateDamage;
+    triggerBattleEvent('ultimate', ultimateDamage, '💥 ULTIMATE +15 HP!', true);
     dispatch({ type: 'DAMAGE_OPPONENT', amount: ultimateDamage });
     dispatch({ type: 'HEAL_ME', amount: 15 });
     broadcastEvent?.('ultimate', { damage: ultimateDamage });
@@ -377,7 +424,11 @@ export default function ArenaView({
   if (!currentQuestion) return null;
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-900 to-indigo-950 flex flex-col p-3 gap-3 max-w-sm mx-auto">
+    <motion.div
+      animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
+      transition={{ duration: 0.3, ease: 'easeOut' }}
+      className="min-h-screen bg-gradient-to-b from-slate-900 to-indigo-950 flex flex-col p-3 gap-2.5 w-full max-w-md mx-auto md:rounded-3xl md:my-2 md:shadow-2xl"
+    >
 
       {/* ── Ultimate flash overlay ── */}
       <AnimatePresence>
@@ -453,6 +504,18 @@ export default function ArenaView({
         />
       </div>
 
+      {/* Battle Stage (Karakter Duel + Combo + Floating Impact) */}
+      <BattleStage
+        myName={myState.profile.nickname || 'Kamu'}
+        myFormasi={myState.profile.selectedFormasi}
+        oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
+        oppFormasi={opponentState.profile.selectedFormasi}
+        isBot={isBot}
+        combo={state.combo}
+        isStunned={isStunned}
+        event={battleEvent}
+      />
+
       {/* Question Card */}
       <div className="flex-1">
         <QuestionCard
@@ -515,6 +578,6 @@ export default function ArenaView({
           </motion.div>
         </div>
       )}
-    </div>
+    </motion.div>
   );
 }

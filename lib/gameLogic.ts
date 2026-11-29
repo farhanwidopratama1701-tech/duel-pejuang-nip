@@ -28,31 +28,41 @@ export interface DamageResult {
   isCorrect: boolean;
   tkpScore: number;
   isCritical: boolean;
+  speedBonus: number;
+  comboMultiplier: number;
 }
 
 export function calculateDamage(
   question: Question,
   chosenOption: string,
   formasi: Formasi,
-  timeLeft: number
+  timeLeft: number,
+  combo = 0
 ): DamageResult {
+  const comboMultiplier = combo >= 4 ? 1.5 : combo >= 2 ? 1.25 : 1;
+  const isFast = timeLeft >= 15; // jawab < 5 detik dari 20s
+
   if (question.kategori === 'TKP' && question.tkpScores) {
     const score = question.tkpScores[chosenOption as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 1;
-    let damage = 5;
-    let isCritical = false;
-    if (score === 5) { damage = 25; isCritical = true; }
-    else if (score >= 3) { damage = 15; }
-    else { damage = 5; }
-    return { damage, isCorrect: score >= 4, tkpScore: score, isCritical };
+    let base = 5;
+    if (score === 5) base = 25;
+    else if (score >= 3) base = 15;
+    const speedBonus = score >= 4 && isFast ? 3 : 0;
+    const damage = Math.round((base + speedBonus) * comboMultiplier);
+    const isCritical = score === 5 || combo >= 2;
+    return { damage, isCorrect: score >= 4, tkpScore: score, isCritical, speedBonus, comboMultiplier };
   }
 
   const isCorrect = chosenOption === question.jawaban;
-  if (!isCorrect) return { damage: 0, isCorrect: false, tkpScore: 0, isCritical: false };
+  if (!isCorrect) {
+    return { damage: 0, isCorrect: false, tkpScore: 0, isCritical: false, speedBonus: 0, comboMultiplier: 1 };
+  }
 
-  let damage = 20;
-  // cumlaude bonus: jawab dalam < 5 detik berarti timeLeft > 15 (dari 20)
-  if (formasi === 'cumlaude' && timeLeft > 15) damage += 5;
-  return { damage, isCorrect: true, tkpScore: 0, isCritical: false };
+  const base = 20;
+  const speedBonus = isFast ? (formasi === 'cumlaude' ? 8 : 5) : 0;
+  const damage = Math.round((base + speedBonus) * comboMultiplier);
+  const isCritical = combo >= 2 || (formasi === 'cumlaude' && isFast);
+  return { damage, isCorrect: true, tkpScore: 0, isCritical, speedBonus, comboMultiplier };
 }
 
 export function calculateRankPointsChange(won: boolean, winStreak: number): number {
