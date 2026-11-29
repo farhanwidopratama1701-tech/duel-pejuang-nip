@@ -1,12 +1,17 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Crown, Trophy } from 'lucide-react';
 import { PlayerProfile } from '@/lib/types';
-import { getTierRank } from '@/lib/gameLogic';
+import { getTierRank, getOrCreateUserId } from '@/lib/gameLogic';
 import { TIER_RANKS } from '@/lib/types';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
+import {
+  fetchArenaLeaderboard,
+  fetchTryoutTopScores,
+  type TryoutTopRow,
+} from '@/lib/leaderboardSupabase';
 import RankBadge from './RankBadge';
 
 interface LeaderboardViewProps {
@@ -15,20 +20,12 @@ interface LeaderboardViewProps {
 }
 
 interface LeaderboardEntry {
+  userId?: string;
   nickname: string;
   rankPoints: number;
   winStreak: number;
   selectedFormasi: string;
   isBot?: boolean;
-}
-
-interface TryoutTopEntry {
-  nickname: string;
-  skor_total: number;
-  skor_twk: number;
-  skor_tiu: number;
-  skor_tkp: number;
-  lulus_semua: boolean;
 }
 
 const RIVAL_BOTS: LeaderboardEntry[] = [
@@ -48,61 +45,83 @@ const RANK_MEDALS = ['🥇', '🥈', '🥉'];
 
 export default function LeaderboardView({ currentProfile, onBack }: LeaderboardViewProps) {
   const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
-  const [tryoutTop, setTryoutTop] = useState<TryoutTopEntry[]>([]);
+  const [tryoutTop, setTryoutTop] = useState<TryoutTopRow[]>([]);
   const [tab, setTab] = useState<'arena' | 'tryout'>('arena');
   const [loadingTryout, setLoadingTryout] = useState(false);
+  const [isLive, setIsLive] = useState(false);
   const [mounted, setMounted] = useState(false);
 
-  useEffect(() => {
-    setMounted(true);
+  const loadArena = useCallback(async () => {
+    const myUid = getOrCreateUserId();
     const all: LeaderboardEntry[] = [...RIVAL_BOTS];
+    const remoteRows = await fetchArenaLeaderboard(30);
 
-    // Tambahkan current player jika punya nickname
-    if (currentProfile.nickname?.trim()) {
+    for (const r of remoteRows) {
       all.push({
+        userId: r.user_id,
+        nickname: r.nickname,
+        rankPoints: r.rank_points,
+        winStreak: r.win_streak,
+        selectedFormasi: r.selected_formasi,
+      });
+    }
+
+    // Pastikan current player selalu tampil (merge/override jika belum tersync)
+    if (currentProfile.nickname?.trim()) {
+      const idx = all.findIndex((e) => e.userId === myUid);
+      const localEntry: LeaderboardEntry = {
+        userId: myUid,
         nickname: currentProfile.nickname,
         rankPoints: currentProfile.rankPoints,
         winStreak: currentProfile.winStreak,
         selectedFormasi: currentProfile.selectedFormasi,
-      });
+      };
+      if (idx >= 0) {
+        if (currentProfile.rankPoints >= all[idx].rankPoints) {
+          all[idx] = localEntry;
+        }
+      } else {
+        all.push(localEntry);
+      }
     }
 
-    // Cek apakah ada profile tersimpan di localStorage
-    try {
-      const saved = localStorage.getItem('dpn_profile');
-      if (saved) {
-        const p = JSON.parse(saved) as PlayerProfile;
-        if (p.nickname?.trim() && !all.find(e => e.nickname === p.nickname)) {
-          all.push({
-            nickname: p.nickname,
-            rankPoints: p.rankPoints,
-            winStreak: p.winStreak,
-            selectedFormasi: p.selectedFormasi,
-          });
-        }
-      }
-    } catch { /* ignore */ }
-
-    const sorted = all.sort((a, b) => b.rankPoints - a.rankPoints);
-    setEntries(sorted);
+    setEntries(all.sort((a, b) => b.rankPoints - a.rankPoints));
   }, [currentProfile]);
 
-  useEffect(() => {
-    if (tab !== 'tryout' || !isSupabaseConfigured || !supabase) return;
+  const loadTryout = useCallback(async () => {
+    if (!isSupabaseConfigured) return;
     setLoadingTryout(true);
-    supabase
-      .from('tryout_sessions')
-      .select('nickname, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
-      .order('skor_total', { ascending: false })
-      .limit(10)
-      .then(({ data }) => {
-        if (data) setTryoutTop(data as TryoutTopEntry[]);
-        setLoadingTryout(false);
-      });
-  }, [tab]);
+    const rows = await fetchTryoutTopScores(15);
+    setTryoutTop(rows);
+    setLoadingTryout(false);
+  }, []);
 
+  useEffect(() => {
+    setMounted(true);
+    loadArena();
+    loadTryout();
+
+    if (!isSupabaseConfigured || !supabase) return;
+    const channel = supabase
+      .channel('leaderboard-realtime')
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'arena_leaderboard' }, () => {
+        loadArena();
+      })
+      .on('postgres_changes', { event: '*', schema: 'public', table: 'tryout_sessions' }, () => {
+        loadTryout();
+      })
+      .subscribe((status) => {
+        setIsLive(status === 'SUBSCRIBED');
+      });
+
+    return () => {
+      channel.unsubscribe();
+    };
+  }, [loadArena, loadTryout]);
+
+  const myUid = mounted ? getOrCreateUserId() : '';
   const myRank = entries.findIndex(
-    (e) => e.nickname === currentProfile.nickname
+    (e) => (e.userId && e.userId === myUid) || e.nickname === currentProfile.nickname
   ) + 1;
 
   if (!mounted) return null;
@@ -120,9 +139,15 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
           >
             <ArrowLeft className="w-5 h-5 text-slate-900" />
           </motion.button>
-          <h1 className="font-black text-slate-900 text-xl flex items-center gap-2" style={{ fontFamily: 'var(--font-syne)' }}>
+          <h1 className="font-black text-slate-900 text-xl flex items-center gap-2 flex-1" style={{ fontFamily: 'var(--font-syne)' }}>
             🏆 Leaderboard
           </h1>
+          {isLive && (
+            <span className="inline-flex items-center gap-1 text-[11px] font-black text-emerald-700 bg-emerald-100 border border-emerald-300 px-2 py-0.5 rounded-full">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              Live
+            </span>
+          )}
         </div>
       </div>
 

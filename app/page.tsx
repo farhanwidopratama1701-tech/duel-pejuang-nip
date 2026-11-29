@@ -17,6 +17,7 @@ import questionsData from '@/data/questions.json';
 import type { TryoutQuestion, TryoutResult } from '@/lib/tryoutTypes';
 import { selectQuestionsLocal, saveSesiToLocal, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
 import { selectQuestionsFromDB, saveSesiToDB, loadSesiFromDB } from '@/lib/tryoutSupabase';
+import { upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
 import { getOrCreateUserId } from '@/lib/gameLogic';
 
 import LobbyView from '@/components/LobbyView';
@@ -339,20 +340,23 @@ export default function Home() {
   // Game end handler
   const handleGameEnd = useCallback((won: boolean, myHp: number, opponentHp: number, stats?: DuelStats) => {
     const profile = profileRef.current ?? gameState.profile;
-    const pointsChange = gameState.isBot ? 0 : calculateRankPointsChange(won, profile.winStreak);
+    const pointsChange = gameState.isBot
+      ? (won ? 10 : 0)
+      : calculateRankPointsChange(won, profile.winStreak);
     const newRankPoints = Math.max(0, profile.rankPoints + pointsChange);
-    const newWinStreak = won ? profile.winStreak + 1 : 0;
+    const newWinStreak = gameState.isBot
+      ? profile.winStreak
+      : (won ? profile.winStreak + 1 : 0);
 
-    if (!gameState.isBot) {
-      const updated: PlayerProfile = {
-        ...profile,
-        rankPoints: newRankPoints,
-        winStreak: newWinStreak,
-      };
-      profileRef.current = updated;
-      saveProfile(updated);
-      dispatch({ type: 'SET_PROFILE', profile: updated });
-    }
+    const updated: PlayerProfile = {
+      ...profile,
+      rankPoints: newRankPoints,
+      winStreak: newWinStreak,
+    };
+    profileRef.current = updated;
+    saveProfile(updated);
+    dispatch({ type: 'SET_PROFILE', profile: updated });
+    upsertArenaLeaderboard(updated);
 
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, pointsChange, newRankPoints, stats });
   }, [gameState.profile, gameState.isBot]);
