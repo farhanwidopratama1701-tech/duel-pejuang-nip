@@ -14,3 +14,9 @@ CREATE POLICY "Public upload photobooth"
 ON storage.objects FOR INSERT
 TO anon, authenticated
 WITH CHECK (bucket_id = 'photobooth');
+
+-- Izinkan client (anon & authenticated) menghapus foto di bucket photobooth
+CREATE POLICY "Public delete photobooth"
+ON storage.objects FOR DELETE
+TO anon, authenticated
+USING (bucket_id = 'photobooth');

@@ -7,13 +7,15 @@
 import { useEffect, useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
-import { Camera, RefreshCw } from 'lucide-react';
+import { Camera, RefreshCw, Trash2 } from 'lucide-react';
 import {
   getGallery,
   subscribeGallery,
   addReaction,
+  deletePhotoEntry,
   type PhotoboothEntry,
 } from '@/lib/photoboothSupabase';
+import { getOrCreateUserId } from '@/lib/gameLogic';
 
 const REACTION_EMOJIS = ['🔥', '💪', '⭐', '🏆', '❤️'];
 
@@ -37,6 +39,9 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
   const [photos, setPhotos] = useState<PhotoboothEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [reacting, setReacting] = useState<string | null>(null);
+  const [myUserId, setMyUserId] = useState('');
+  const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
+  const [deletingId, setDeletingId] = useState<string | null>(null);
 
   const fetchPhotos = useCallback(async () => {
     setLoading(true);
@@ -46,10 +51,24 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
   }, []);
 
   useEffect(() => {
+    setMyUserId(getOrCreateUserId());
     fetchPhotos();
     const unsub = subscribeGallery(setPhotos);
     return () => { unsub?.(); };
   }, [fetchPhotos]);
+
+  const handleDelete = async (photo: PhotoboothEntry) => {
+    if (!myUserId || deletingId) return;
+    setDeletingId(photo.id);
+    setConfirmDeleteId(null);
+    const prev = photos;
+    setPhotos((list) => list.filter((p) => p.id !== photo.id));
+    const ok = await deletePhotoEntry(photo, myUserId);
+    if (!ok) {
+      setPhotos(prev);
+    }
+    setDeletingId(null);
+  };
 
   const handleReaction = async (photo: PhotoboothEntry, emoji: string) => {
     if (reacting) return;
@@ -135,6 +154,37 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
                     className="object-cover"
                     sizes="(max-width: 768px) 50vw, 33vw"
                   />
+                  {/* Tombol hapus khusus pemilik foto */}
+                  {myUserId && photo.user_id === myUserId && (
+                    <div className="absolute top-2 right-2 z-10">
+                      {confirmDeleteId === photo.id ? (
+                        <div className="flex items-center gap-1 bg-white/95 border-2 border-slate-900 rounded-lg px-1.5 py-1 shadow-[2px_2px_0px_0px_#0f172a]">
+                          <button
+                            onClick={() => handleDelete(photo)}
+                            disabled={deletingId === photo.id}
+                            className="px-1.5 py-0.5 text-[10px] font-black bg-red-500 text-white rounded hover:bg-red-600"
+                          >
+                            Hapus
+                          </button>
+                          <button
+                            onClick={() => setConfirmDeleteId(null)}
+                            className="px-1.5 py-0.5 text-[10px] font-bold bg-slate-200 text-slate-700 rounded hover:bg-slate-300"
+                          >
+                            Batal
+                          </button>
+                        </div>
+                      ) : (
+                        <button
+                          onClick={() => setConfirmDeleteId(photo.id)}
+                          aria-label="Hapus foto"
+                          title="Hapus foto"
+                          className="p-1.5 bg-white/90 hover:bg-red-500 hover:text-white text-slate-700 rounded-lg border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a] transition-colors"
+                        >
+                          <Trash2 size={13} />
+                        </button>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 {/* Info */}

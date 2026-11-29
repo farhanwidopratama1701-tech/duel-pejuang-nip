@@ -85,6 +85,33 @@ export async function savePhotoEntry(
   return data as PhotoboothEntry;
 }
 
+/** Hapus foto dari tabel photobooth_gallery dan Storage bucket */
+export async function deletePhotoEntry(photo: PhotoboothEntry, userId: string): Promise<boolean> {
+  if (!isSupabaseConfigured || !supabase || photo.user_id !== userId) return false;
+
+  // Hapus file di Storage jika URL berasal dari bucket photobooth
+  const marker = '/photobooth/';
+  const idx = photo.image_url.indexOf(marker);
+  if (idx !== -1) {
+    const filename = decodeURIComponent(photo.image_url.slice(idx + marker.length).split('?')[0]);
+    if (filename) {
+      await supabase.storage.from('photobooth').remove([filename]);
+    }
+  }
+
+  const { error } = await supabase
+    .from('photobooth_gallery')
+    .delete()
+    .eq('id', photo.id)
+    .eq('user_id', userId);
+
+  if (error) {
+    console.error('Hapus foto gagal:', error);
+    return false;
+  }
+  return true;
+}
+
 /** Tambah/toggle reaksi emoji pada foto */
 export async function addReaction(
   photoId: string,
