@@ -9,6 +9,7 @@ import {
   createPlayerState,
   shuffleQuestions,
   calculateRankPointsChange,
+  getInitialHp,
 } from '@/lib/gameLogic';
 import {
   PlayerProfile,
@@ -17,6 +18,10 @@ import {
   BotDifficulty,
   BOT_DIFFICULTY_INFO,
   OpponentBattleEvent,
+  BattleMode,
+  BATTLE_MODE_INFO,
+  RoomMember,
+  TeamId,
 } from '@/lib/types';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
@@ -61,6 +66,11 @@ interface GameState {
   opponentState: PlayerState;
   isBot: boolean;
   botDifficulty: BotDifficulty;
+  battleMode: BattleMode;
+  myTeam: TeamId;
+  myUserId: string;
+  isRoomHost: boolean;
+  roomMembers: RoomMember[];
   roomCode: string;
   isSabotaged: boolean;
   resultData: {
@@ -82,10 +92,10 @@ interface GameState {
 
 type GameAction =
   | { type: 'SET_PROFILE'; profile: PlayerProfile }
-  | { type: 'START_BOT'; myState: PlayerState; opponentState: PlayerState; questionOrder: number[]; difficulty: BotDifficulty }
-  | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState }
-  | { type: 'OPPONENT_JOINED'; opponentState: PlayerState; questionOrder: number[] }
-  | { type: 'JOIN_ROOM'; roomCode: string; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
+  | { type: 'START_BOT'; myState: PlayerState; opponentState: PlayerState; questionOrder: number[]; difficulty: BotDifficulty; battleMode: BattleMode; members: RoomMember[]; myUserId: string }
+  | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState; battleMode: BattleMode; members: RoomMember[]; myUserId: string }
+  | { type: 'SYNC_ROOM'; roomCode: string; battleMode: BattleMode; members: RoomMember[]; myState?: PlayerState; myUserId: string }
+  | { type: 'START_ROOM_ARENA'; battleMode: BattleMode; members: RoomMember[]; myTeam: TeamId; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
   | { type: 'GAME_END'; won: boolean; myHp: number; opponentHp: number; pointsChange: number; newRankPoints: number; stats?: DuelStats }
   | { type: 'SET_SABOTAGED'; value: boolean }
   | { type: 'BACK_TO_LOBBY' }
@@ -110,6 +120,11 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         questionOrder: action.questionOrder,
         isBot: true,
         botDifficulty: action.difficulty,
+        battleMode: action.battleMode,
+        myTeam: 'A',
+        myUserId: action.myUserId,
+        isRoomHost: true,
+        roomMembers: action.members,
         isSabotaged: false,
       };
     case 'CREATE_ROOM':
@@ -119,20 +134,33 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         roomCode: action.roomCode,
         myState: action.myState,
         isBot: false,
+        battleMode: action.battleMode,
+        myTeam: 'A',
+        myUserId: action.myUserId,
+        isRoomHost: true,
+        roomMembers: action.members,
       };
-    case 'OPPONENT_JOINED':
+    case 'SYNC_ROOM': {
+      const me = action.members.find((m) => m.userId === action.myUserId);
       return {
         ...state,
-        view: 'arena',
-        opponentState: action.opponentState,
-        questionOrder: action.questionOrder,
-        isSabotaged: false,
-      };
-    case 'JOIN_ROOM':
-      return {
-        ...state,
-        view: 'arena',
+        view: 'waiting',
         roomCode: action.roomCode,
+        battleMode: action.battleMode,
+        roomMembers: action.members,
+        myTeam: me?.team ?? state.myTeam,
+        myUserId: action.myUserId,
+        isBot: false,
+        myState: action.myState ?? state.myState,
+      };
+    }
+    case 'START_ROOM_ARENA':
+      return {
+        ...state,
+        view: 'arena',
+        battleMode: action.battleMode,
+        roomMembers: action.members,
+        myTeam: action.myTeam,
         myState: action.myState,
         opponentState: action.opponentState,
         questionOrder: action.questionOrder,
@@ -214,6 +242,11 @@ export default function Home() {
       opponentState: createPlayerState('opponent', BOT_PROFILE),
       isBot: true,
       botDifficulty: 'pns',
+      battleMode: '1v1',
+      myTeam: 'A',
+      myUserId: 'me',
+      isRoomHost: true,
+      roomMembers: [],
       roomCode: '',
       isSabotaged: false,
       resultData: null,
@@ -231,10 +264,66 @@ export default function Home() {
   const channelRef = useRef<RealtimeChannel | null>(null);
   const joinTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const opponentSeqRef = useRef(0);
+  const roomMembersRef = useRef<RoomMember[]>([]);
+  const battleModeRef = useRef<BattleMode>('1v1');
+  const myTeamRef = useRef<TeamId>('A');
+  const myUserIdRef = useRef<string>('me');
   const [opponentEvent, setOpponentEvent] = useState<OpponentBattleEvent | null>(null);
   const [isJoiningRoom, setIsJoiningRoom] = useState(false);
   const [joinRoomError, setJoinRoomError] = useState('');
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
+
+  useEffect(() => {
+    roomMembersRef.current = gameState.roomMembers;
+    battleModeRef.current = gameState.battleMode;
+    myTeamRef.current = gameState.myTeam;
+    myUserIdRef.current = gameState.myUserId;
+  }, [gameState.roomMembers, gameState.battleMode, gameState.myTeam, gameState.myUserId]);
+
+  const buildFilledMembers = useCallback(
+    (baseMembers: RoomMember[], mode: BattleMode, difficulty: BotDifficulty, fillEmpty: boolean): RoomMember[] => {
+      if (!fillEmpty) return baseMembers;
+      const teamSize = BATTLE_MODE_INFO[mode].teamSize;
+      const botCfg = BOT_DIFFICULTY_INFO[difficulty];
+      const next = [...baseMembers];
+
+      const allyFormasis: ('cumlaude' | 'umum' | 'daerah')[] = ['daerah', 'cumlaude', 'umum'];
+      let aCount = next.filter((m) => m.team === 'A').length;
+      let bCount = next.filter((m) => m.team === 'B').length;
+
+      let allyIdx = 1;
+      while (aCount < teamSize) {
+        const f = allyFormasis[(allyIdx - 1) % allyFormasis.length];
+        next.push({
+          userId: `bot-ally-A-${allyIdx}`,
+          nickname: `Rekan Bot ${allyIdx}`,
+          formasi: f,
+          team: 'A',
+          maxHp: getInitialHp(f),
+          isBot: true,
+        });
+        aCount += 1;
+        allyIdx += 1;
+      }
+
+      let enemyIdx = 1;
+      while (bCount < teamSize) {
+        next.push({
+          userId: `bot-enemy-B-${enemyIdx}`,
+          nickname: mode === '1v1' ? botCfg.label : `${botCfg.label} ${enemyIdx}`,
+          formasi: botCfg.formasi,
+          team: 'B',
+          maxHp: getInitialHp(botCfg.formasi),
+          isBot: true,
+        });
+        bCount += 1;
+        enemyIdx += 1;
+      }
+
+      return next;
+    },
+    []
+  );
 
   const attachCombatListeners = useCallback((channel: RealtimeChannel) => {
     const pushOpponentEvent = (ev: Omit<OpponentBattleEvent, 'seq'>) => {
@@ -242,7 +331,8 @@ export default function Home() {
       setOpponentEvent({ ...ev, seq: opponentSeqRef.current });
     };
     channel
-      .on('broadcast', { event: 'sabotage' }, () => {
+      .on('broadcast', { event: 'sabotage' }, ({ payload }) => {
+        if (payload?.senderTeam && payload.senderTeam === myTeamRef.current) return;
         dispatch({ type: 'SET_SABOTAGED', value: true });
       })
       .on('broadcast', { event: 'attack' }, ({ payload }) => {
@@ -251,6 +341,9 @@ export default function Home() {
           pushOpponentEvent({
             type: 'damage',
             amount,
+            senderTeam: (payload?.senderTeam as TeamId | undefined) ?? undefined,
+            senderUserId: typeof payload?.senderUserId === 'string' ? payload.senderUserId : undefined,
+            attackerName: typeof payload?.attackerName === 'string' ? payload.attackerName : undefined,
             isCritical: Boolean(payload?.isCritical),
             label: typeof payload?.label === 'string' ? payload.label : undefined,
           });
@@ -258,14 +351,32 @@ export default function Home() {
       })
       .on('broadcast', { event: 'ultimate' }, ({ payload }) => {
         const amount = Number(payload?.damage ?? 40);
-        pushOpponentEvent({ type: 'ultimate', amount });
+        pushOpponentEvent({
+          type: 'ultimate',
+          amount,
+          senderTeam: (payload?.senderTeam as TeamId | undefined) ?? undefined,
+          senderUserId: typeof payload?.senderUserId === 'string' ? payload.senderUserId : undefined,
+          attackerName: typeof payload?.attackerName === 'string' ? payload.attackerName : undefined,
+        });
       })
       .on('broadcast', { event: 'opponent_heal' }, ({ payload }) => {
         const amount = Number(payload?.amount ?? 0);
-        if (amount > 0) pushOpponentEvent({ type: 'heal', amount });
+        if (amount > 0) {
+          pushOpponentEvent({
+            type: 'heal',
+            amount,
+            senderTeam: (payload?.senderTeam as TeamId | undefined) ?? undefined,
+            senderUserId: typeof payload?.senderUserId === 'string' ? payload.senderUserId : undefined,
+          });
+        }
       })
-      .on('broadcast', { event: 'opponent_quit' }, () => {
-        pushOpponentEvent({ type: 'quit', amount: 0 });
+      .on('broadcast', { event: 'opponent_quit' }, ({ payload }) => {
+        pushOpponentEvent({
+          type: 'quit',
+          amount: 0,
+          senderTeam: (payload?.senderTeam as TeamId | undefined) ?? undefined,
+          attackerName: typeof payload?.attackerName === 'string' ? payload.attackerName : undefined,
+        });
       });
   }, []);
 
@@ -296,109 +407,359 @@ export default function Home() {
     dispatch({ type: 'SET_PROFILE', profile: p });
   }, []);
 
-  // Start vs Bot
-  const handleStartBot = useCallback((difficulty: BotDifficulty = gameState.botDifficulty) => {
-    const profile = profileRef.current ?? gameState.profile;
-    const myState = { ...createPlayerState('me', profile), deviceType: detectDevice() };
-    const botMeta = BOT_DIFFICULTY_INFO[difficulty];
-    const botProfile: PlayerProfile = {
-      nickname: botMeta.label,
-      rankPoints: difficulty === 'eselon' ? 850 : difficulty === 'pns' ? 350 : 80,
-      winStreak: 0,
-      selectedFormasi: botMeta.formasi,
-    };
-    const botState = createPlayerState('bot', botProfile);
-    const order = shuffleQuestions(questions);
-    setOpponentEvent(null);
-    dispatch({ type: 'START_BOT', myState, opponentState: botState, questionOrder: order, difficulty });
-  }, [gameState.profile, gameState.botDifficulty]);
+  // Start vs Bot (supports 1v1, Duo 2v2, Trio 3v3)
+  const handleStartBot = useCallback(
+    (difficulty: BotDifficulty = gameState.botDifficulty, mode: BattleMode = gameState.battleMode) => {
+      const profile = profileRef.current ?? gameState.profile;
+      const myUid = getOrCreateUserId();
+      const myDevice = detectDevice();
+      const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
+      const botMeta = BOT_DIFFICULTY_INFO[difficulty];
+      const botProfile: PlayerProfile = {
+        nickname: botMeta.label,
+        rankPoints: difficulty === 'eselon' ? 850 : difficulty === 'pns' ? 350 : 80,
+        winStreak: 0,
+        selectedFormasi: botMeta.formasi,
+      };
+      const botState = createPlayerState('bot', botProfile);
+      const myMember: RoomMember = {
+        userId: myUid,
+        nickname: profile.nickname || 'Kamu',
+        formasi: profile.selectedFormasi,
+        team: 'A',
+        maxHp: myState.maxHp,
+        deviceType: myDevice,
+      };
+      const members = buildFilledMembers([myMember], mode, difficulty, true);
+      const order = shuffleQuestions(questions);
+      myTeamRef.current = 'A';
+      myUserIdRef.current = myUid;
+      battleModeRef.current = mode;
+      roomMembersRef.current = members;
+      setOpponentEvent(null);
+      dispatch({
+        type: 'START_BOT',
+        myState,
+        opponentState: botState,
+        questionOrder: order,
+        difficulty,
+        battleMode: mode,
+        members,
+        myUserId: myUid,
+      });
+    },
+    [gameState.profile, gameState.botDifficulty, gameState.battleMode, buildFilledMembers]
+  );
 
-  // Create room
-  const handleCreateRoom = useCallback((code: string) => {
-    if (!supabase || !isSupabaseConfigured) return;
-    const profile = profileRef.current ?? gameState.profile;
-    const myDevice = detectDevice();
-    const myState = { ...createPlayerState('host', profile), deviceType: myDevice };
-    setOpponentEvent(null);
-    dispatch({ type: 'CREATE_ROOM', roomCode: code, myState });
+  // Create Mabar Room (1v1 / 2v2 / 3v3)
+  const handleCreateRoom = useCallback(
+    (code: string, mode: BattleMode) => {
+      if (!supabase || !isSupabaseConfigured) return;
+      if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+      channelRef.current?.unsubscribe();
 
-    const channel = supabase!.channel(`room-${code}`, {
-      config: { presence: { key: 'host' } },
-    });
-    channelRef.current = channel;
+      const profile = profileRef.current ?? gameState.profile;
+      const myUid = getOrCreateUserId();
+      const myDevice = detectDevice();
+      const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
+      const hostMember: RoomMember = {
+        userId: myUid,
+        nickname: profile.nickname || 'Host',
+        formasi: profile.selectedFormasi,
+        team: 'A',
+        maxHp: myState.maxHp,
+        deviceType: myDevice,
+      };
 
-    attachCombatListeners(channel);
-    channel
-      .on('broadcast', { event: 'guest_join' }, ({ payload }) => {
-        const guestProfile = payload.profile as PlayerProfile;
-        const guestDevice = (payload.deviceType as 'mobile' | 'desktop' | undefined) ?? 'desktop';
-        const guestState = { ...createPlayerState('guest', guestProfile), deviceType: guestDevice };
-        const order = shuffleQuestions(questions);
-        dispatch({ type: 'OPPONENT_JOINED', opponentState: guestState, questionOrder: order });
-        // Send back question order and game start
+      const initialMembers = [hostMember];
+      roomMembersRef.current = initialMembers;
+      battleModeRef.current = mode;
+      myTeamRef.current = 'A';
+      myUserIdRef.current = myUid;
+
+      setOpponentEvent(null);
+      dispatch({
+        type: 'CREATE_ROOM',
+        roomCode: code,
+        myState,
+        battleMode: mode,
+        members: initialMembers,
+        myUserId: myUid,
+      });
+
+      const channel = supabase!.channel(`room-${code}`, {
+        config: { presence: { key: myUid } },
+      });
+      channelRef.current = channel;
+
+      const broadcastRoomState = (nextMembers: RoomMember[]) => {
+        roomMembersRef.current = nextMembers;
+        dispatch({
+          type: 'SYNC_ROOM',
+          roomCode: code,
+          battleMode: mode,
+          members: nextMembers,
+          myUserId: myUid,
+        });
         channel.send({
           type: 'broadcast',
-          event: 'game_start',
-          payload: { questionOrder: order, hostProfile: profile, hostDeviceType: myDevice },
+          event: 'room_state',
+          payload: { mode, members: nextMembers },
         });
-      })
-      .subscribe();
-  }, [gameState.profile, attachCombatListeners]);
+      };
 
-  // Join room
-  const handleJoinRoom = useCallback((code: string) => {
-    if (!supabase || !isSupabaseConfigured) return;
-    if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-    channelRef.current?.unsubscribe();
+      attachCombatListeners(channel);
+      channel
+        .on('broadcast', { event: 'guest_join' }, ({ payload }) => {
+          const guestUid = String(payload?.userId ?? `guest-${Date.now()}`);
+          const guestProfile = payload.profile as PlayerProfile;
+          const guestDevice = (payload.deviceType as 'mobile' | 'desktop' | undefined) ?? 'desktop';
+          const curr = roomMembersRef.current;
+          const teamSize = BATTLE_MODE_INFO[mode].teamSize;
+          const existingIdx = curr.findIndex((m) => m.userId === guestUid);
 
-    setIsJoiningRoom(true);
-    setJoinRoomError('');
-    setOpponentEvent(null);
+          if (existingIdx >= 0) {
+            const next = [...curr];
+            next[existingIdx] = {
+              ...next[existingIdx],
+              nickname: guestProfile.nickname || 'Pejuang',
+              formasi: guestProfile.selectedFormasi,
+              maxHp: getInitialHp(guestProfile.selectedFormasi),
+              deviceType: guestDevice,
+            };
+            broadcastRoomState(next);
+            return;
+          }
 
-    const profile = profileRef.current ?? gameState.profile;
-    const myDevice = detectDevice();
-    const myState = { ...createPlayerState('guest', profile), deviceType: myDevice };
+          const countA = curr.filter((m) => m.team === 'A').length;
+          const countB = curr.filter((m) => m.team === 'B').length;
+          if (countA >= teamSize && countB >= teamSize) {
+            channel.send({
+              type: 'broadcast',
+              event: 'room_full',
+              payload: { targetUserId: guestUid },
+            });
+            return;
+          }
 
-    const channel = supabase!.channel(`room-${code}`);
-    channelRef.current = channel;
+          const targetTeam: TeamId = countB <= countA && countB < teamSize ? 'B' : 'A';
+          const newMember: RoomMember = {
+            userId: guestUid,
+            nickname: guestProfile.nickname || 'Pejuang',
+            formasi: guestProfile.selectedFormasi,
+            team: targetTeam,
+            maxHp: getInitialHp(guestProfile.selectedFormasi),
+            deviceType: guestDevice,
+          };
+          broadcastRoomState([...curr, newMember]);
+        })
+        .on('broadcast', { event: 'switch_team' }, ({ payload }) => {
+          const targetUid = String(payload?.userId ?? '');
+          const targetTeam = payload?.targetTeam as TeamId;
+          const curr = roomMembersRef.current;
+          const teamSize = BATTLE_MODE_INFO[mode].teamSize;
+          if (curr.filter((m) => m.team === targetTeam).length >= teamSize) return;
+          const next = curr.map((m) => (m.userId === targetUid ? { ...m, team: targetTeam } : m));
+          broadcastRoomState(next);
+        })
+        .on('broadcast', { event: 'leave_room' }, ({ payload }) => {
+          const leftUid = String(payload?.userId ?? '');
+          const next = roomMembersRef.current.filter((m) => m.userId !== leftUid);
+          broadcastRoomState(next);
+        })
+        .subscribe();
+    },
+    [gameState.profile, attachCombatListeners]
+  );
 
-    let joined = false;
-    joinTimeoutRef.current = setTimeout(() => {
-      if (!joined) {
-        channel.unsubscribe();
-        channelRef.current = null;
-        setIsJoiningRoom(false);
-        setJoinRoomError(`Room "${code}" tidak ditemukan atau host belum siap. Cek kembali kode room.`);
+  // Host switches own team or launches the Mabar match (optionally filling empty slots with Bots)
+  const handleSwitchTeam = useCallback(
+    (targetTeam: TeamId) => {
+      const uid = myUserIdRef.current;
+      if (gameState.isRoomHost) {
+        const mode = battleModeRef.current;
+        const teamSize = BATTLE_MODE_INFO[mode].teamSize;
+        const curr = roomMembersRef.current;
+        if (curr.filter((m) => m.team === targetTeam).length >= teamSize) return;
+        const next = curr.map((m) => (m.userId === uid ? { ...m, team: targetTeam } : m));
+        roomMembersRef.current = next;
+        myTeamRef.current = targetTeam;
+        dispatch({
+          type: 'SYNC_ROOM',
+          roomCode: gameState.roomCode,
+          battleMode: mode,
+          members: next,
+          myUserId: uid,
+        });
+        channelRef.current?.send({
+          type: 'broadcast',
+          event: 'room_state',
+          payload: { mode, members: next },
+        });
+      } else {
+        channelRef.current?.send({
+          type: 'broadcast',
+          event: 'switch_team',
+          payload: { userId: uid, targetTeam },
+        });
       }
-    }, 6000);
+    },
+    [gameState.isRoomHost, gameState.roomCode]
+  );
 
-    attachCombatListeners(channel);
-    channel
-      .on('broadcast', { event: 'game_start' }, ({ payload }) => {
-        joined = true;
-        if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-        setIsJoiningRoom(false);
-        setJoinRoomError('');
-        const hostProfile = payload.hostProfile as PlayerProfile;
-        const hostDevice = (payload.hostDeviceType as 'mobile' | 'desktop' | undefined) ?? 'desktop';
-        const hostState = { ...createPlayerState('host', hostProfile), deviceType: hostDevice };
-        const order = payload.questionOrder as number[];
-        dispatch({ type: 'JOIN_ROOM', roomCode: code, myState, opponentState: hostState, questionOrder: order });
-      })
-      .subscribe((status) => {
-        if (status === 'SUBSCRIBED') {
-          channel.send({
-            type: 'broadcast',
-            event: 'guest_join',
-            payload: { profile, deviceType: myDevice },
-          });
-        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+  const handleStartRoomMatch = useCallback(
+    (fillWithBots: boolean) => {
+      const mode = battleModeRef.current;
+      const finalMembers = buildFilledMembers(roomMembersRef.current, mode, gameState.botDifficulty, fillWithBots);
+      const order = shuffleQuestions(questions);
+      const uid = myUserIdRef.current;
+      const me = finalMembers.find((m) => m.userId === uid);
+      const myTeam: TeamId = me?.team ?? 'A';
+      const firstEnemy = finalMembers.find((m) => m.team !== myTeam) ?? finalMembers[0];
+
+      const oppProfile: PlayerProfile = {
+        nickname: firstEnemy?.nickname ?? 'Lawan',
+        rankPoints: 0,
+        winStreak: 0,
+        selectedFormasi: firstEnemy?.formasi ?? 'umum',
+      };
+      const oppState = {
+        ...createPlayerState(firstEnemy?.userId ?? 'opp', oppProfile),
+        deviceType: firstEnemy?.deviceType,
+      };
+
+      myTeamRef.current = myTeam;
+      roomMembersRef.current = finalMembers;
+      channelRef.current?.send({
+        type: 'broadcast',
+        event: 'game_start',
+        payload: { mode, members: finalMembers, questionOrder: order },
+      });
+
+      dispatch({
+        type: 'START_ROOM_ARENA',
+        battleMode: mode,
+        members: finalMembers,
+        myTeam,
+        myState: gameState.myState,
+        opponentState: oppState,
+        questionOrder: order,
+      });
+    },
+    [buildFilledMembers, gameState.botDifficulty, gameState.myState]
+  );
+
+  // Join Mabar Room (auto-detects 1v1 / 2v2 / 3v3 from Host)
+  const handleJoinRoom = useCallback(
+    (code: string) => {
+      if (!supabase || !isSupabaseConfigured) return;
+      if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+      channelRef.current?.unsubscribe();
+
+      setIsJoiningRoom(true);
+      setJoinRoomError('');
+      setOpponentEvent(null);
+
+      const profile = profileRef.current ?? gameState.profile;
+      const myUid = getOrCreateUserId();
+      const myDevice = detectDevice();
+      const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
+      myUserIdRef.current = myUid;
+
+      const channel = supabase!.channel(`room-${code}`);
+      channelRef.current = channel;
+
+      let joined = false;
+      joinTimeoutRef.current = setTimeout(() => {
+        if (!joined) {
+          channel.unsubscribe();
+          channelRef.current = null;
+          setIsJoiningRoom(false);
+          setJoinRoomError(`Room "${code}" tidak ditemukan atau host belum siap. Cek kembali kode room.`);
+        }
+      }, 6000);
+
+      attachCombatListeners(channel);
+      channel
+        .on('broadcast', { event: 'room_full' }, ({ payload }) => {
+          if (payload?.targetUserId === myUid) {
+            if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+            channel.unsubscribe();
+            channelRef.current = null;
+            setIsJoiningRoom(false);
+            setJoinRoomError(`Room "${code}" sudah penuh!`);
+          }
+        })
+        .on('broadcast', { event: 'room_state' }, ({ payload }) => {
+          joined = true;
           if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
           setIsJoiningRoom(false);
-          setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
-        }
-      });
-  }, [gameState.profile, attachCombatListeners]);
+          setJoinRoomError('');
+          const mode = (payload.mode as BattleMode) ?? '1v1';
+          const members = (payload.members as RoomMember[]) ?? [];
+          const me = members.find((m) => m.userId === myUid);
+          if (me) myTeamRef.current = me.team;
+          roomMembersRef.current = members;
+          battleModeRef.current = mode;
+          dispatch({
+            type: 'SYNC_ROOM',
+            roomCode: code,
+            battleMode: mode,
+            members,
+            myState,
+            myUserId: myUid,
+          });
+        })
+        .on('broadcast', { event: 'game_start' }, ({ payload }) => {
+          joined = true;
+          if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+          setIsJoiningRoom(false);
+          setJoinRoomError('');
+          const mode = (payload.mode as BattleMode) ?? '1v1';
+          const members = (payload.members as RoomMember[]) ?? [];
+          const order = payload.questionOrder as number[];
+          const me = members.find((m) => m.userId === myUid);
+          const myTeam: TeamId = me?.team ?? 'B';
+          const firstEnemy = members.find((m) => m.team !== myTeam) ?? members[0];
+          const oppProfile: PlayerProfile = {
+            nickname: firstEnemy?.nickname ?? 'Lawan',
+            rankPoints: 0,
+            winStreak: 0,
+            selectedFormasi: firstEnemy?.formasi ?? 'umum',
+          };
+          const oppState = {
+            ...createPlayerState(firstEnemy?.userId ?? 'opp', oppProfile),
+            deviceType: firstEnemy?.deviceType,
+          };
+          myTeamRef.current = myTeam;
+          roomMembersRef.current = members;
+          battleModeRef.current = mode;
+          dispatch({
+            type: 'START_ROOM_ARENA',
+            battleMode: mode,
+            members,
+            myTeam,
+            myState,
+            opponentState: oppState,
+            questionOrder: order,
+          });
+        })
+        .subscribe((status) => {
+          if (status === 'SUBSCRIBED') {
+            channel.send({
+              type: 'broadcast',
+              event: 'guest_join',
+              payload: { userId: myUid, profile, deviceType: myDevice },
+            });
+          } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+            if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+            setIsJoiningRoom(false);
+            setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
+          }
+        });
+    },
+    [gameState.profile, attachCombatListeners]
+  );
 
   // Broadcast from arena
   const handleBroadcast = useCallback((type: string, payload: Record<string, unknown>) => {
@@ -485,6 +846,7 @@ export default function Home() {
 
   const {
     view, profile, questionOrder, myState, opponentState, isBot, botDifficulty,
+    battleMode, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
     tryoutQuestions, tryoutResult,
     tryoutRoomChannel, tryoutRoomCode, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants,
@@ -665,6 +1027,7 @@ export default function Home() {
             joinRoomError={joinRoomError}
             onClearJoinError={() => setJoinRoomError('')}
             initialBotDifficulty={botDifficulty}
+            initialBattleMode={battleMode}
           />
         </PageTransition>
       );
@@ -675,9 +1038,21 @@ export default function Home() {
         <PageTransition key="waiting">
           <WaitingRoom
             roomCode={roomCode}
+            battleMode={battleMode}
+            members={roomMembers}
+            myUserId={myUserId}
+            isHost={isRoomHost}
+            onSwitchTeam={handleSwitchTeam}
+            onStartMatch={handleStartRoomMatch}
             onCancel={() => {
+              channelRef.current?.send({
+                type: 'broadcast',
+                event: 'leave_room',
+                payload: { userId: myUserId },
+              });
               channelRef.current?.unsubscribe();
-              dispatch({ type: 'GOTO', view: 'menu' });
+              channelRef.current = null;
+              dispatch({ type: 'GOTO', view: 'lobby' });
             }}
           />
         </PageTransition>
@@ -685,6 +1060,8 @@ export default function Home() {
     }
 
     if (view === 'arena') {
+      const myTeamMembers = roomMembers.filter((m) => m.team === myTeam);
+      const oppTeamMembers = roomMembers.filter((m) => m.team !== myTeam);
       return (
         <PageTransition key="arena">
           <ArenaView
@@ -694,11 +1071,21 @@ export default function Home() {
             opponentState={opponentState}
             isBot={isBot}
             botDifficulty={botDifficulty}
+            battleMode={battleMode}
+            myTeam={myTeam}
+            myUserId={myUserId}
+            isHost={isRoomHost}
+            myTeamMembers={myTeamMembers}
+            oppTeamMembers={oppTeamMembers}
             opponentEvent={opponentEvent}
             onGameEnd={handleGameEnd}
             onQuit={() => {
               if (!isBot && channelRef.current) {
-                channelRef.current.send({ type: 'broadcast', event: 'opponent_quit', payload: {} });
+                channelRef.current.send({
+                  type: 'broadcast',
+                  event: 'opponent_quit',
+                  payload: { senderTeam: myTeam, attackerName: profile.nickname || 'Pemain' },
+                });
               }
               channelRef.current?.unsubscribe();
               channelRef.current = null;
@@ -722,7 +1109,7 @@ export default function Home() {
             pointsChange={resultData.pointsChange}
             newRankPoints={resultData.newRankPoints}
             stats={resultData.stats}
-            onPlayAgain={() => (isBot ? handleStartBot(botDifficulty) : dispatch({ type: 'BACK_TO_LOBBY' }))}
+            onPlayAgain={() => (isBot ? handleStartBot(botDifficulty, battleMode) : dispatch({ type: 'BACK_TO_LOBBY' }))}
             onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}
           />
         </PageTransition>

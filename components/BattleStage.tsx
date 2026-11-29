@@ -1,11 +1,11 @@
 'use client';
 
 // components/BattleStage.tsx
-// Arena pertarungan visual 1v1 dengan karakter Chibi ber-rigging & efek serangan
+// Arena pertarungan visual 1v1, 2v2 Duo, & 3v3 Trio dengan karakter Chibi ber-rigging
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { Flame } from 'lucide-react';
-import type { BotDifficulty, Formasi } from '@/lib/types';
+import type { BattleMode, BotDifficulty, Formasi, RoomMember } from '@/lib/types';
 import RiggedFighter, { type FighterPose, type FighterVariant } from './RiggedFighter';
 
 export type BattleEventType =
@@ -22,6 +22,7 @@ export interface BattleEvent {
   type: BattleEventType;
   value?: number;
   label?: string;
+  attackerId?: string;
 }
 
 interface BattleStageProps {
@@ -31,6 +32,10 @@ interface BattleStageProps {
   oppFormasi: Formasi;
   isBot: boolean;
   botDifficulty?: BotDifficulty;
+  battleMode?: BattleMode;
+  myUserId?: string;
+  myTeamMembers?: RoomMember[];
+  oppTeamMembers?: RoomMember[];
   combo: number;
   isStunned: boolean;
   isFinalClash?: boolean;
@@ -44,6 +49,13 @@ const BOT_VARIANT: Record<BotDifficulty, FighterVariant> = {
   eselon: 'bot_eselon',
 };
 
+function resolveVariant(member: RoomMember, botDifficulty: BotDifficulty): FighterVariant {
+  if (member.isBot) {
+    return member.userId.includes('ally') ? member.formasi : BOT_VARIANT[botDifficulty];
+  }
+  return member.formasi;
+}
+
 export default function BattleStage({
   myName,
   myFormasi,
@@ -51,41 +63,54 @@ export default function BattleStage({
   oppFormasi,
   isBot,
   botDifficulty = 'pns',
+  battleMode = '1v1',
+  myUserId = 'me',
+  myTeamMembers,
+  oppTeamMembers,
   combo,
   isStunned,
   isFinalClash = false,
   isSuddenDeath = false,
   event,
 }: BattleStageProps) {
-  const myVariant: FighterVariant = myFormasi;
-  const oppVariant: FighterVariant = isBot ? BOT_VARIANT[botDifficulty] : oppFormasi;
-
-  const isPlayerAttacking = event?.type === 'player_attack' || event?.type === 'player_crit';
-  const isEnemyAttacking = event?.type === 'enemy_attack';
+  const isPlayerSideAttack =
+    event?.type === 'player_attack' || event?.type === 'player_crit' || event?.type === 'ultimate';
+  const isEnemySideAttack = event?.type === 'enemy_attack';
   const isCrit = event?.type === 'player_crit';
   const isMiss = event?.type === 'player_miss';
   const isHeal = event?.type === 'player_heal';
   const isUlt = event?.type === 'ultimate';
 
-  const myPose: FighterPose = isUlt
-    ? 'ultimate'
-    : isCrit
-    ? 'crit'
-    : event?.type === 'player_attack'
-    ? 'attack'
-    : isHeal
-    ? 'heal'
-    : isEnemyAttacking
-    ? 'hit'
-    : isStunned
-    ? 'stun'
-    : 'idle';
+  const leftTeam: RoomMember[] =
+    myTeamMembers && myTeamMembers.length > 0
+      ? myTeamMembers
+      : [{ userId: myUserId, nickname: myName || 'Kamu', formasi: myFormasi, team: 'A', maxHp: 100 }];
 
-  const oppPose: FighterPose = isEnemyAttacking
-    ? 'attack'
-    : isPlayerAttacking || isUlt
-    ? 'hit'
-    : 'idle';
+  const rightTeam: RoomMember[] =
+    oppTeamMembers && oppTeamMembers.length > 0
+      ? oppTeamMembers
+      : [{ userId: 'opp', nickname: oppName, formasi: oppFormasi, team: 'B', maxHp: 100, isBot }];
+
+  const squadSize = Math.max(leftTeam.length, rightTeam.length);
+  const fighterSize = squadSize >= 3 ? 48 : squadSize === 2 ? 58 : 76;
+
+  const getLeftPose = (member: RoomMember): FighterPose => {
+    if (isPlayerSideAttack && (!event?.attackerId || event.attackerId === member.userId)) {
+      return isUlt ? 'ultimate' : isCrit ? 'crit' : 'attack';
+    }
+    if (isHeal && (!event?.attackerId || event.attackerId === member.userId)) return 'heal';
+    if (isEnemySideAttack) return 'hit';
+    if (isStunned && member.userId === myUserId) return 'stun';
+    return 'idle';
+  };
+
+  const getRightPose = (member: RoomMember): FighterPose => {
+    if (isEnemySideAttack && (!event?.attackerId || event.attackerId === member.userId)) {
+      return 'attack';
+    }
+    if (isPlayerSideAttack) return 'hit';
+    return 'idle';
+  };
 
   return (
     <div
@@ -130,33 +155,44 @@ export default function BattleStage({
             </motion.div>
           ) : !isFinalClash && !isSuddenDeath ? (
             <span className="text-[10px] font-display font-bold uppercase tracking-widest text-slate-400">
-              Pertarungan SKD
+              {battleMode === '3v3' ? 'Mabar Trio 3v3' : battleMode === '2v2' ? 'Mabar Duo 2v2' : 'Arena Mabar 1v1'}
             </span>
           ) : null}
         </AnimatePresence>
       </div>
 
       {/* Fighters Row */}
-      <div className="relative z-10 flex items-end justify-between px-1">
-        {/* Player Rigged Character */}
-        <div className="flex flex-col items-center">
-          <RiggedFighter variant={myVariant} pose={myPose} facing="right" size={76} />
-          <span className="text-[10px] font-extrabold text-slate-200 max-w-[82px] truncate -mt-1">
-            {myName || 'Kamu'}
-          </span>
+      <div className="relative z-10 flex items-end justify-between gap-1">
+        {/* Left Squad (Your Team) */}
+        <div className="flex items-end justify-start">
+          {leftTeam.map((m, idx) => (
+            <div
+              key={m.userId}
+              className={`flex flex-col items-center ${idx > 0 ? '-ml-2' : ''}`}
+            >
+              <RiggedFighter
+                variant={resolveVariant(m, botDifficulty)}
+                pose={getLeftPose(m)}
+                facing="right"
+                size={fighterSize}
+              />
+              <span className="text-[9px] font-extrabold text-slate-200 max-w-[52px] truncate -mt-1">
+                {m.nickname}
+              </span>
+            </div>
+          ))}
         </div>
 
         {/* Center Slash / VFX / Damage Callout */}
-        <div className="relative flex-1 flex items-center justify-center h-20">
-          {/* Slash SVG burst on attack/crit/ult */}
+        <div className="relative flex-1 flex items-center justify-center h-20 min-w-[78px]">
           <AnimatePresence>
-            {(isPlayerAttacking || isUlt) && (
+            {(isPlayerSideAttack || isUlt) && (
               <motion.svg
                 key={`slash-${event?.id}`}
                 viewBox="0 0 80 60"
-                className="absolute w-16 h-12 pointer-events-none"
-                initial={{ opacity: 0, scale: 0.5, x: -12 }}
-                animate={{ opacity: [0.95, 0], scale: 1.25, x: 16 }}
+                className="absolute w-14 h-10 pointer-events-none"
+                initial={{ opacity: 0, scale: 0.5, x: -10 }}
+                animate={{ opacity: [0.95, 0], scale: 1.2, x: 14 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.36, ease: 'easeOut' }}
               >
@@ -179,12 +215,12 @@ export default function BattleStage({
                 className="relative z-10 flex flex-col items-center text-center pointer-events-none"
               >
                 <span
-                  className={`font-display font-black text-lg leading-none drop-shadow ${
+                  className={`font-display font-black text-base leading-none drop-shadow whitespace-nowrap ${
                     isCrit || isUlt
                       ? 'text-amber-400'
                       : isHeal
                       ? 'text-emerald-400'
-                      : isMiss || isEnemyAttacking
+                      : isMiss || isEnemySideAttack
                       ? 'text-rose-400'
                       : 'text-sky-300'
                   }`}
@@ -192,11 +228,11 @@ export default function BattleStage({
                   {isCrit && 'CRIT '}
                   {isMiss && 'MISS!'}
                   {isHeal && '+'}
-                  {isUlt && 'ULTIMATE! '}
-                  {!isUlt && !isMiss && event.value !== undefined && `${isHeal ? '' : '-'}${event.value} HP`}
+                  {isUlt && 'ULT! '}
+                  {!isMiss && event.value !== undefined && `${isHeal ? '' : '-'}${event.value} HP`}
                 </span>
                 {event.label && (
-                  <span className="mt-1 text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-slate-900/95 text-amber-300 border border-slate-700 whitespace-nowrap">
+                  <span className="mt-1 text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-slate-900/95 text-amber-300 border border-slate-700 whitespace-nowrap max-w-[125px] truncate">
                     {event.label}
                   </span>
                 )}
@@ -205,12 +241,24 @@ export default function BattleStage({
           </AnimatePresence>
         </div>
 
-        {/* Opponent Rigged Character */}
-        <div className="flex flex-col items-center">
-          <RiggedFighter variant={oppVariant} pose={oppPose} facing="left" size={76} />
-          <span className="text-[10px] font-extrabold text-slate-200 max-w-[82px] truncate -mt-1">
-            {oppName}
-          </span>
+        {/* Right Squad (Enemy Team) */}
+        <div className="flex items-end justify-end">
+          {rightTeam.map((m, idx) => (
+            <div
+              key={m.userId}
+              className={`flex flex-col items-center ${idx > 0 ? '-ml-2' : ''}`}
+            >
+              <RiggedFighter
+                variant={resolveVariant(m, botDifficulty)}
+                pose={getRightPose(m)}
+                facing="left"
+                size={fighterSize}
+              />
+              <span className="text-[9px] font-extrabold text-slate-200 max-w-[52px] truncate -mt-1">
+                {m.nickname}
+              </span>
+            </div>
+          ))}
         </div>
       </div>
     </div>

@@ -2,13 +2,27 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Bot, Users, Zap, Shield, Heart, AlertTriangle, Loader2, Swords, Plus, LogIn } from 'lucide-react';
+import {
+  ArrowLeft,
+  Bot,
+  Users,
+  Zap,
+  Shield,
+  Heart,
+  AlertTriangle,
+  Loader2,
+  Swords,
+  Plus,
+  LogIn,
+} from 'lucide-react';
 import {
   PlayerProfile,
   Formasi,
   FORMASI_INFO,
   BotDifficulty,
   BOT_DIFFICULTY_INFO,
+  BattleMode,
+  BATTLE_MODE_INFO,
 } from '@/lib/types';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { generateRoomCode } from '@/lib/gameLogic';
@@ -18,14 +32,15 @@ import RankBadge from './RankBadge';
 interface LobbyViewProps {
   profile: PlayerProfile;
   onProfileChange: (p: PlayerProfile) => void;
-  onStartBot: (difficulty: BotDifficulty) => void;
-  onCreateRoom: (code: string) => void;
+  onStartBot: (difficulty: BotDifficulty, mode: BattleMode) => void;
+  onCreateRoom: (code: string, mode: BattleMode) => void;
   onJoinRoom: (code: string) => void;
   onBack: () => void;
   isJoiningRoom?: boolean;
   joinRoomError?: string;
   onClearJoinError?: () => void;
   initialBotDifficulty?: BotDifficulty;
+  initialBattleMode?: BattleMode;
 }
 
 const ROLE_UI: Record<Formasi, { tag: string; color: string; activeBg: string; icon: typeof Zap }> = {
@@ -60,8 +75,10 @@ export default function LobbyView({
   joinRoomError = '',
   onClearJoinError,
   initialBotDifficulty = 'pns',
+  initialBattleMode = '1v1',
 }: LobbyViewProps) {
-  const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('bot');
+  const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('pvp');
+  const [battleMode, setBattleMode] = useState<BattleMode>(initialBattleMode);
   const [joinCode, setJoinCode] = useState('');
   const [nicknameInput, setNicknameInput] = useState(profile.nickname);
   const [nicknameError, setNicknameError] = useState('');
@@ -107,7 +124,7 @@ export default function LobbyView({
   const handleCreateRoom = () => {
     playSound('click');
     if (!validateNicknameForRoom('membuat room')) return;
-    onCreateRoom(generateRoomCode());
+    onCreateRoom(generateRoomCode(), battleMode);
   };
 
   const handleJoinRoom = () => {
@@ -126,7 +143,7 @@ export default function LobbyView({
   const selectedRoleInfo = FORMASI_INFO[profile.selectedFormasi];
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-3.5 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* ── Header ── */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
@@ -141,8 +158,8 @@ export default function LobbyView({
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div>
-            <h1 className="font-display font-black text-lg text-white leading-none">Lobby Duel</h1>
-            <p className="text-[11px] font-bold text-slate-400 mt-0.5">Siapkan role & lawanmu</p>
+            <h1 className="font-display font-black text-lg text-white leading-none">Arena Mabar</h1>
+            <p className="text-[11px] font-bold text-slate-400 mt-0.5">Pilih role, ukuran tim & room</p>
           </div>
         </div>
         <RankBadge points={profile.rankPoints} size="sm" />
@@ -164,16 +181,16 @@ export default function LobbyView({
           onBlur={handleNicknameBlur}
           placeholder="Tulis nickname kamu..."
           maxLength={20}
-          className={`w-full px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-bold text-sm border focus:outline-none transition-colors ${
+          className={`w-full px-3.5 py-2 rounded-xl bg-[#0b1120] text-white font-bold text-sm border focus:outline-none transition-colors ${
             nicknameError ? 'border-red-500' : 'border-slate-700 focus:border-sky-400'
           }`}
         />
         {nicknameError && <p className="text-xs font-bold text-red-400 mt-1.5">{nicknameError}</p>}
       </div>
 
-      {/* ── Formasi / Role Picker (3 compact hero cards, ZERO overlap) ── */}
+      {/* ── Formasi / Role Picker ── */}
       <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
-        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5">
+        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
           Pilih Formasi (Role)
         </p>
         <div className="grid grid-cols-3 gap-2">
@@ -187,7 +204,7 @@ export default function LobbyView({
                 type="button"
                 onClick={() => handleFormasiSelect(key)}
                 whileTap={{ scale: 0.96 }}
-                className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1.5 ${
+                className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1 ${
                   isSelected
                     ? ui.activeBg
                     : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
@@ -204,29 +221,51 @@ export default function LobbyView({
             );
           })}
         </div>
-        {/* Clean single-line perk readout */}
-        <p className="text-xs font-semibold text-slate-300 mt-2.5 px-1 leading-snug">
+        <p className="text-xs font-semibold text-slate-300 mt-2 px-1 leading-snug">
           <span className="font-extrabold text-white">{selectedRoleInfo.label}:</span>{' '}
           {selectedRoleInfo.detailDesc}
         </p>
       </div>
 
-      {/* ── Mode Segmented Tabs (Bot vs 1v1) ── */}
-      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-3.5">
+      {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) ── */}
+      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
+          Mode Pertandingan
+        </p>
+        <div className="grid grid-cols-3 gap-2">
+          {(['1v1', '2v2', '3v3'] as BattleMode[]).map((m) => {
+            const info = BATTLE_MODE_INFO[m];
+            const active = battleMode === m;
+            return (
+              <button
+                key={m}
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  setBattleMode(m);
+                }}
+                className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer ${
+                  active
+                    ? 'bg-sky-500/15 border-sky-400'
+                    : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
+                }`}
+              >
+                <p className={`font-display font-black text-sm ${active ? 'text-sky-400' : 'text-white'}`}>
+                  {info.short}
+                </p>
+                <p className="text-[11px] font-bold text-slate-300 leading-tight mt-0.5">
+                  {info.label.replace(`${info.short} `, '').replace(` ${info.short}`, '')}
+                </p>
+                <p className="text-[10px] text-slate-400 mt-0.5">{info.desc}</p>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* ── Tab Switcher: Mabar Room vs Lawan Bot ── */}
+      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-3">
         <div className="grid grid-cols-2 gap-1.5 bg-[#0b1120] p-1 rounded-xl border border-slate-800">
-          <button
-            type="button"
-            onClick={() => {
-              playSound('click');
-              setModeTab('bot');
-            }}
-            className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer ${
-              modeTab === 'bot' ? 'bg-emerald-500 text-white shadow-sm' : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <Bot className="w-4 h-4" />
-            Lawan Bot
-          </button>
           <button
             type="button"
             onClick={() => {
@@ -238,11 +277,75 @@ export default function LobbyView({
             }`}
           >
             <Users className="w-4 h-4" />
-            Duel 1v1
+            Mabar Room
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              setModeTab('bot');
+            }}
+            className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer ${
+              modeTab === 'bot' ? 'bg-emerald-500 text-white shadow-sm' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            <Bot className="w-4 h-4" />
+            Latihan Bot
           </button>
         </div>
 
-        {modeTab === 'bot' ? (
+        {modeTab === 'pvp' ? (
+          <div className="flex flex-col gap-2.5">
+            {!isSupabaseConfigured && (
+              <div className="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs">
+                <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
+                <span>Mabar Room butuh konfigurasi Supabase. Gunakan tab Latihan Bot untuk main {battleMode} langsung!</span>
+              </div>
+            )}
+
+            <motion.button
+              type="button"
+              onClick={handleCreateRoom}
+              disabled={!isSupabaseConfigured}
+              whileTap={isSupabaseConfigured ? { y: 4 } : undefined}
+              className="w-full py-3.5 px-4 bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 rounded-2xl flex items-center justify-center gap-2 text-white font-display font-black text-sm cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+            >
+              <Plus className="w-4 h-4" />
+              BUAT ROOM {BATTLE_MODE_INFO[battleMode].label.toUpperCase()}
+            </motion.button>
+
+            <div className="flex gap-2">
+              <input
+                value={joinCode}
+                onChange={(e) => {
+                  setJoinCode(e.target.value.toUpperCase());
+                  setJoinError('');
+                  onClearJoinError?.();
+                }}
+                placeholder="KODE ROOM (MIS: NIP8)"
+                maxLength={6}
+                disabled={isJoiningRoom || !isSupabaseConfigured}
+                className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-display font-extrabold text-sm uppercase tracking-widest border border-slate-700 focus:outline-none focus:border-amber-400 disabled:opacity-50"
+              />
+              <motion.button
+                type="button"
+                onClick={handleJoinRoom}
+                disabled={isJoiningRoom || !isSupabaseConfigured}
+                whileTap={isSupabaseConfigured ? { y: 3 } : undefined}
+                className="px-4 bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-xl text-slate-950 font-display font-black text-sm flex items-center gap-1.5 cursor-pointer disabled:opacity-40"
+              >
+                {isJoiningRoom ? <Loader2 className="w-4 h-4 animate-spin" /> : <LogIn className="w-4 h-4" />}
+                {isJoiningRoom ? 'Cek...' : 'Gabung'}
+              </motion.button>
+            </div>
+
+            {(joinError || joinRoomError) && (
+              <p className="text-xs font-bold text-red-400 bg-red-500/10 border border-red-500/30 rounded-xl px-3 py-2">
+                {joinError || joinRoomError}
+              </p>
+            )}
+          </div>
+        ) : (
           <div className="flex flex-col gap-3">
             <div className="grid grid-cols-3 gap-2">
               {(['magang', 'pns', 'eselon'] as BotDifficulty[]).map((lvl) => {
@@ -282,65 +385,14 @@ export default function LobbyView({
                 if (nick && nick !== profile.nickname) {
                   onProfileChange({ ...profile, nickname: nick });
                 }
-                onStartBot(botDifficulty);
+                onStartBot(botDifficulty, battleMode);
               }}
               whileTap={{ y: 4 }}
-              className="w-full py-3.5 px-4 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl flex items-center justify-center gap-2.5 text-white font-display font-black text-base cursor-pointer"
+              className="w-full py-3.5 px-4 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl flex items-center justify-center gap-2.5 text-white font-display font-black text-sm cursor-pointer"
             >
               <Swords className="w-5 h-5" />
-              MULAI VS {BOT_DIFFICULTY_INFO[botDifficulty].label.toUpperCase()}
+              MULAI {BATTLE_MODE_INFO[battleMode].short} VS {BOT_DIFFICULTY_INFO[botDifficulty].label.toUpperCase()}
             </motion.button>
-          </div>
-        ) : (
-          <div className="flex flex-col gap-3">
-            {!isSupabaseConfigured && (
-              <div className="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs">
-                <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
-                <span>Multiplayer 1v1 butuh konfigurasi Supabase. Gunakan tab Lawan Bot untuk main langsung.</span>
-              </div>
-            )}
-
-            <motion.button
-              type="button"
-              onClick={handleCreateRoom}
-              disabled={!isSupabaseConfigured}
-              whileTap={isSupabaseConfigured ? { y: 4 } : undefined}
-              className="w-full py-3.5 px-4 bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 rounded-2xl flex items-center justify-center gap-2 text-white font-display font-black text-sm cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
-            >
-              <Plus className="w-4 h-4" />
-              BUAT ROOM 1V1
-            </motion.button>
-
-            <div className="flex gap-2">
-              <input
-                value={joinCode}
-                onChange={(e) => {
-                  setJoinCode(e.target.value.toUpperCase());
-                  setJoinError('');
-                  onClearJoinError?.();
-                }}
-                placeholder="KODE ROOM (MIS: NIP8)"
-                maxLength={6}
-                disabled={isJoiningRoom || !isSupabaseConfigured}
-                className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-display font-extrabold text-sm uppercase tracking-widest border border-slate-700 focus:outline-none focus:border-amber-400 disabled:opacity-50"
-              />
-              <motion.button
-                type="button"
-                onClick={handleJoinRoom}
-                disabled={isJoiningRoom || !isSupabaseConfigured}
-                whileTap={isSupabaseConfigured ? { y: 3 } : undefined}
-                className="px-4 bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-xl text-slate-950 font-display font-black text-sm flex items-center gap-1.5 cursor-pointer disabled:opacity-40"
-              >
-                {isJoiningRoom ? <Loader2 className="w-4 h-4 animate-spin" /> : <LogIn className="w-4 h-4" />}
-                {isJoiningRoom ? 'Cek...' : 'Gabung'}
-              </motion.button>
-            </div>
-
-            {(joinError || joinRoomError) && (
-              <p className="text-xs font-bold text-red-400 bg-red-500/10 border border-red-500/30 rounded-xl px-3 py-2">
-                {joinError || joinRoomError}
-              </p>
-            )}
           </div>
         )}
       </div>

@@ -1,41 +1,58 @@
 'use client';
 
-import { motion, AnimatePresence } from 'framer-motion';
-import { Copy, Check, Swords } from 'lucide-react';
-import { useState, useEffect, useRef } from 'react';
+import { motion } from 'framer-motion';
+import { Copy, Check, Swords, ArrowLeftRight, Bot, Users } from 'lucide-react';
+import { useState, useEffect } from 'react';
 import { playSound } from '@/lib/soundEffects';
+import {
+  BattleMode,
+  BATTLE_MODE_INFO,
+  FORMASI_INFO,
+  RoomMember,
+  TeamId,
+} from '@/lib/types';
 
 interface WaitingRoomProps {
   roomCode: string;
+  battleMode: BattleMode;
+  members: RoomMember[];
+  myUserId: string;
+  isHost: boolean;
+  onSwitchTeam: (targetTeam: TeamId) => void;
+  onStartMatch: (fillWithBots: boolean) => void;
   onCancel: () => void;
 }
 
-const WAITING_NOTES = [
-  'Siapkan fokus untuk soal hitungan cepat TIU!',
-  'Jawab dalam < 5 detik untuk bonus Speed Damage.',
-  'Gunakan skill 50:50 kalau ragu di soal TWK.',
-  'Pertahankan Combo 4x untuk +50% ekstra damage.',
-];
-
-export default function WaitingRoom({ roomCode, onCancel }: WaitingRoomProps) {
+export default function WaitingRoom({
+  roomCode,
+  battleMode,
+  members,
+  myUserId,
+  isHost,
+  onSwitchTeam,
+  onStartMatch,
+  onCancel,
+}: WaitingRoomProps) {
   const [copied, setCopied] = useState(false);
-  const [noteIdx, setNoteIdx] = useState(0);
-  const [elapsed, setElapsed] = useState(0);
-  const startRef = useRef(Date.now());
-
-  useEffect(() => {
-    const t = setInterval(() => setNoteIdx((i) => (i + 1) % WAITING_NOTES.length), 3200);
-    return () => clearInterval(t);
-  }, []);
-
-  useEffect(() => {
-    const t = setInterval(() => setElapsed(Math.floor((Date.now() - startRef.current) / 1000)), 1000);
-    return () => clearInterval(t);
-  }, []);
 
   useEffect(() => {
     playSound('click');
   }, []);
+
+  const modeInfo = BATTLE_MODE_INFO[battleMode];
+  const teamSize = modeInfo.teamSize;
+  const teamA = members.filter((m) => m.team === 'A');
+  const teamB = members.filter((m) => m.team === 'B');
+  const me = members.find((m) => m.userId === myUserId);
+  const myTeam: TeamId = me?.team ?? 'A';
+  const otherTeam: TeamId = myTeam === 'A' ? 'B' : 'A';
+  const otherTeamCount = otherTeam === 'A' ? teamA.length : teamB.length;
+  const canSwitchTeam = otherTeamCount < teamSize;
+
+  const totalHuman = members.length;
+  const totalSlots = teamSize * 2;
+  const isFull = totalHuman >= totalSlots && teamA.length === teamSize && teamB.length === teamSize;
+  const emptySlots = Math.max(0, totalSlots - totalHuman);
 
   const handleCopy = () => {
     navigator.clipboard.writeText(roomCode).then(() => {
@@ -45,73 +62,176 @@ export default function WaitingRoom({ roomCode, onCancel }: WaitingRoomProps) {
     });
   };
 
-  const mins = Math.floor(elapsed / 60);
-  const secs = elapsed % 60;
+  const renderTeamColumn = (teamId: TeamId, list: RoomMember[], accent: 'sky' | 'rose') => (
+    <div className="bg-[#0b1120] border border-slate-800 rounded-2xl p-2.5 flex flex-col gap-2">
+      <div className="flex items-center justify-between px-1">
+        <span
+          className={`font-display font-black text-xs uppercase tracking-wider ${
+            accent === 'sky' ? 'text-sky-400' : 'text-rose-400'
+          }`}
+        >
+          Tim {teamId}
+        </span>
+        <span className="text-[10px] font-bold text-slate-400">
+          {list.length}/{teamSize}
+        </span>
+      </div>
 
-  return (
-    <div className="min-h-screen flex flex-col items-center justify-center p-5 bg-[#0b1120]">
-      <motion.div
-        initial={{ opacity: 0, scale: 0.94 }}
-        animate={{ opacity: 1, scale: 1 }}
-        className="w-full max-w-sm bg-[#131c31] border border-slate-700/80 rounded-3xl p-6 text-center"
-      >
-        {/* Radar Ring */}
-        <div className="relative w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-          <motion.span
-            className="absolute inset-0 rounded-full border-2 border-sky-400/50"
-            animate={{ scale: [1, 1.45], opacity: [0.7, 0] }}
-            transition={{ duration: 1.5, repeat: Infinity }}
-          />
-          <div className="w-14 h-14 rounded-2xl bg-sky-500 border-b-4 border-sky-700 flex items-center justify-center text-white">
-            <Swords className="w-7 h-7" />
-          </div>
-        </div>
-
-        <p className="text-xs font-extrabold uppercase tracking-wider text-sky-400">Matchmaking 1v1</p>
-        <h2 className="font-display font-black text-2xl text-white mt-0.5">Menunggu Lawan…</h2>
-        <p className="text-xs font-bold text-slate-400 mt-1 tabular-nums">
-          Waktu tunggu: {mins > 0 ? `${mins}m ` : ''}{secs.toString().padStart(2, '0')}s
-        </p>
-
-        {/* Room Code Box */}
-        <div className="mt-5 p-4 rounded-2xl bg-[#0b1120] border border-slate-800">
-          <p className="text-[11px] font-extrabold uppercase tracking-widest text-amber-400 mb-1">
-            Kode Room
-          </p>
-          <p className="font-display font-black text-4xl tracking-[0.22em] text-white select-all">
-            {roomCode}
-          </p>
-        </div>
-
-        {/* Tip */}
-        <div className="mt-4 min-h-[40px] flex items-center justify-center px-2">
-          <AnimatePresence mode="wait">
-            <motion.p
-              key={noteIdx}
-              initial={{ opacity: 0, y: 4 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -4 }}
-              className="text-xs font-semibold text-slate-400"
+      {Array.from({ length: teamSize }).map((_, idx) => {
+        const m = list[idx];
+        if (!m) {
+          return (
+            <div
+              key={`empty-${teamId}-${idx}`}
+              className="h-11 rounded-xl border border-dashed border-slate-700/80 flex items-center justify-center text-[11px] font-bold text-slate-500"
             >
-              {WAITING_NOTES[noteIdx]}
-            </motion.p>
-          </AnimatePresence>
-        </div>
-
-        {/* Actions */}
-        <div className="mt-5 flex flex-col gap-2.5">
-          <motion.button
-            onClick={handleCopy}
-            whileTap={{ y: 4 }}
-            className={`w-full py-3.5 rounded-2xl font-display font-black text-sm flex items-center justify-center gap-2 text-white border-b-4 active:border-b-0 cursor-pointer ${
-              copied
-                ? 'bg-emerald-500 border-emerald-700'
-                : 'bg-sky-500 hover:bg-sky-400 border-sky-700'
+              Menunggu…
+            </div>
+          );
+        }
+        const isMe = m.userId === myUserId;
+        return (
+          <div
+            key={m.userId}
+            className={`h-11 rounded-xl px-2.5 flex items-center gap-2 border ${
+              isMe
+                ? 'bg-sky-500/15 border-sky-400/60'
+                : 'bg-[#131c31] border-slate-800'
             }`}
           >
-            {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
-            {copied ? 'Kode Tersalin!' : 'Salin Kode Room'}
-          </motion.button>
+            <div
+              className={`w-7 h-7 rounded-lg flex items-center justify-center font-display font-black text-[10px] flex-shrink-0 ${
+                accent === 'sky' ? 'bg-sky-500 text-white' : 'bg-rose-500 text-white'
+              }`}
+            >
+              {m.nickname.slice(0, 2).toUpperCase()}
+            </div>
+            <div className="min-w-0 flex-1">
+              <p className="font-display font-extrabold text-xs text-white truncate">
+                {m.nickname}
+                {isMe ? ' (kamu)' : ''}
+              </p>
+              <p className="text-[10px] font-semibold text-slate-400 truncate">
+                {FORMASI_INFO[m.formasi].label}
+              </p>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-[#0b1120]">
+      <motion.div
+        initial={{ opacity: 0, scale: 0.96 }}
+        animate={{ opacity: 1, scale: 1 }}
+        className="w-full max-w-sm bg-[#131c31] border border-slate-800 rounded-3xl p-5 flex flex-col gap-4"
+      >
+        {/* Header + Room Code */}
+        <div className="flex items-center justify-between gap-2">
+          <div>
+            <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">
+              <Users className="w-3 h-3" />
+              Room {modeInfo.label}
+            </span>
+            <h2 className="font-display font-black text-xl text-white mt-1">
+              Lobi Mabar ({totalHuman}/{totalSlots})
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onClick={handleCopy}
+            className={`px-3 py-2 rounded-xl border-b-4 active:border-b-0 flex items-center gap-1.5 font-display font-black text-xs cursor-pointer ${
+              copied
+                ? 'bg-emerald-500 border-emerald-700 text-white'
+                : 'bg-[#18233d] border-slate-900 text-amber-400 hover:bg-slate-800'
+            }`}
+          >
+            {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+            <span>{copied ? 'Disalin' : roomCode}</span>
+          </button>
+        </div>
+
+        {/* Team A vs Team B Roster */}
+        <div className="grid grid-cols-2 gap-2.5">
+          {renderTeamColumn('A', teamA, 'sky')}
+          {renderTeamColumn('B', teamB, 'rose')}
+        </div>
+
+        {/* Switch Team Button */}
+        {battleMode !== '1v1' && (
+          <button
+            type="button"
+            disabled={!canSwitchTeam}
+            onClick={() => {
+              playSound('click');
+              onSwitchTeam(otherTeam);
+            }}
+            className="w-full py-2.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-xs font-display font-extrabold text-slate-200 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+          >
+            <ArrowLeftRight className="w-3.5 h-3.5 text-sky-400" />
+            Pindah ke Tim {otherTeam}
+          </button>
+        )}
+
+        {/* Host Start Controls vs Guest Status */}
+        <div className="flex flex-col gap-2">
+          {isHost ? (
+            <>
+              {isFull ? (
+                <motion.button
+                  whileTap={{ y: 4 }}
+                  onClick={() => {
+                    playSound('click');
+                    onStartMatch(false);
+                  }}
+                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-white flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <Swords className="w-4 h-4" />
+                  MULAI PERTANDINGAN
+                </motion.button>
+              ) : (
+                <>
+                  {teamA.length > 0 && teamB.length > 0 && (
+                    <motion.button
+                      whileTap={{ y: 4 }}
+                      onClick={() => {
+                        playSound('click');
+                        onStartMatch(false);
+                      }}
+                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-white flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                      <Swords className="w-4 h-4" />
+                      MULAI SEKARANG ({teamA.length}v{teamB.length})
+                    </motion.button>
+                  )}
+
+                  <motion.button
+                    whileTap={{ y: 4 }}
+                    onClick={() => {
+                      playSound('click');
+                      onStartMatch(true);
+                    }}
+                    className="w-full py-3.5 bg-amber-500 hover:bg-amber-400 border-b-[5px] border-amber-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-slate-950 flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    <Bot className="w-4 h-4" />
+                    MULAI + ISI BOT ({emptySlots} SLOT KOSONG)
+                  </motion.button>
+                </>
+              )}
+            </>
+          ) : (
+            <div className="py-3 px-4 rounded-2xl bg-[#0b1120] border border-slate-800 text-center">
+              <p className="font-display font-extrabold text-xs text-sky-400">
+                Menunggu Host memulai mabar…
+              </p>
+              <p className="text-[11px] text-slate-400 mt-0.5">
+                Kamu bisa pindah tim selama slot masih tersedia
+              </p>
+            </div>
+          )}
 
           <button
             onClick={() => {
@@ -120,7 +240,7 @@ export default function WaitingRoom({ roomCode, onCancel }: WaitingRoomProps) {
             }}
             className="w-full py-2.5 rounded-xl text-xs font-bold text-slate-400 hover:text-white hover:bg-slate-800/70 transition-colors cursor-pointer"
           >
-            Batalkan
+            Keluar Room
           </button>
         </div>
       </motion.div>

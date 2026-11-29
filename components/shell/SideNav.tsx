@@ -23,7 +23,7 @@ interface SideNavProps {
 
 const NAV_ITEMS = [
   { view: 'menu' as View, icon: Home, label: 'Beranda' },
-  { view: 'lobby' as View, icon: Swords, label: 'Arena Duel' },
+  { view: 'lobby' as View, icon: Swords, label: 'Arena Mabar' },
   { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout SKD' },
   { view: 'leaderboard' as View, icon: Trophy, label: 'Leaderboard' },
   { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall Pejuang' },

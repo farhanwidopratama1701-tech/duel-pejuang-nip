@@ -20,7 +20,7 @@ interface BottomNavProps {
 
 const NAV_ITEMS = [
   { view: 'menu' as View, icon: Home, label: 'Beranda' },
-  { view: 'lobby' as View, icon: Swords, label: 'Duel' },
+  { view: 'lobby' as View, icon: Swords, label: 'Mabar' },
   { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout' },
   { view: 'leaderboard' as View, icon: Trophy, label: 'Rank' },
   { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall' },

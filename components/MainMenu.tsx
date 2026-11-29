@@ -147,9 +147,9 @@ export default function MainMenu({
           <Swords className="w-6 h-6" strokeWidth={2.5} />
         </div>
         <div className="flex-1 min-w-0">
-          <p className="font-display font-black text-lg leading-tight">MULAI DUEL</p>
+          <p className="font-display font-black text-lg leading-tight">MULAI MABAR</p>
           <p className="text-xs font-bold text-emerald-50/90 mt-0.5">
-            Lawan Bot BKN atau Duel 1v1 Real-time
+            Duel 1v1, Duo 2v2, Trio 3v3, atau Lawan Bot
           </p>
         </div>
         <ChevronRight className="w-6 h-6 opacity-80 flex-shrink-0" />

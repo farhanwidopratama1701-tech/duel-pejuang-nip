@@ -2,14 +2,40 @@ export type Kategori = 'TWK' | 'TIU' | 'TKP';
 export type Formasi = 'cumlaude' | 'umum' | 'daerah';
 export type TierRank = 'honorer' | 'cpns' | 'pelaksana' | 'analis' | 'kasi' | 'eselon';
 export type BotDifficulty = 'magang' | 'pns' | 'eselon';
+export type BattleMode = '1v1' | '2v2' | '3v3';
+export type TeamId = 'A' | 'B';
+
+export interface RoomMember {
+  userId: string;
+  nickname: string;
+  formasi: Formasi;
+  team: TeamId;
+  maxHp: number;
+  deviceType?: 'mobile' | 'desktop';
+  isBot?: boolean;
+}
 
 export interface OpponentBattleEvent {
   seq: number;
   type: 'damage' | 'heal' | 'ultimate' | 'quit';
   amount: number;
+  senderTeam?: TeamId;
+  senderUserId?: string;
+  attackerName?: string;
   isCritical?: boolean;
   label?: string;
 }
+
+export const BATTLE_MODE_INFO: Record<BattleMode, {
+  label: string;
+  short: string;
+  teamSize: number;
+  desc: string;
+}> = {
+  '1v1': { label: 'Duel 1v1', short: '1v1', teamSize: 1, desc: '1 lawan 1' },
+  '2v2': { label: 'Duo 2v2', short: '2v2', teamSize: 2, desc: '2 lawan 2' },
+  '3v3': { label: 'Trio 3v3', short: '3v3', teamSize: 3, desc: '3 lawan 3' },
+};
 
 export interface Question {
   id: string;

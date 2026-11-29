@@ -9,6 +9,10 @@ import {
   BotDifficulty,
   BOT_DIFFICULTY_INFO,
   OpponentBattleEvent,
+  BattleMode,
+  BATTLE_MODE_INFO,
+  TeamId,
+  RoomMember,
 } from '@/lib/types';
 import {
   calculateDamage,
@@ -37,6 +41,12 @@ interface ArenaViewProps {
   opponentState: PlayerState;
   isBot: boolean;
   botDifficulty?: BotDifficulty;
+  battleMode?: BattleMode;
+  myTeam?: TeamId;
+  myUserId?: string;
+  isHost?: boolean;
+  myTeamMembers?: RoomMember[];
+  oppTeamMembers?: RoomMember[];
   opponentEvent?: OpponentBattleEvent | null;
   onGameEnd: (won: boolean, myFinalHp: number, opponentFinalHp: number, stats: DuelStats) => void;
   onQuit: () => void;
@@ -123,6 +133,12 @@ export default function ArenaView({
   opponentState,
   isBot,
   botDifficulty = 'pns',
+  battleMode = '1v1',
+  myTeam = 'A',
+  myUserId = 'me',
+  isHost = true,
+  myTeamMembers,
+  oppTeamMembers,
   opponentEvent = null,
   onGameEnd,
   onQuit,
@@ -130,9 +146,18 @@ export default function ArenaView({
   isSabotaged,
   onSabotageCleared,
 }: ArenaViewProps) {
+  const myTeamMaxHp =
+    myTeamMembers && myTeamMembers.length > 0
+      ? myTeamMembers.reduce((sum, m) => sum + m.maxHp, 0)
+      : myState.maxHp;
+  const oppTeamMaxHp =
+    oppTeamMembers && oppTeamMembers.length > 0
+      ? oppTeamMembers.reduce((sum, m) => sum + m.maxHp, 0)
+      : opponentState.maxHp;
+
   const [state, dispatch] = useReducer(arenaReducer, {
-    myHp: myState.hp,
-    opponentHp: opponentState.hp,
+    myHp: myTeamMaxHp,
+    opponentHp: oppTeamMaxHp,
     myEnergy: 0,
     myStunnedUntil: 0,
     currentQIndex: 0,
@@ -146,9 +171,9 @@ export default function ArenaView({
   const answeredRef = useRef(false);
   const answeredQIndexRef = useRef(-1);
   const gameOverRef = useRef(false);
-  const botTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const botTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
   const botSabotagedUntilRef = useRef(0);
-  const botComboRef = useRef(0);
+  const botComboMapRef = useRef<Record<string, number>>({});
   const lastHandledSeqRef = useRef(0);
 
   const statsRef = useRef<DuelStats>({
@@ -170,7 +195,7 @@ export default function ArenaView({
 
   const totalQuestions = questionOrder.length;
   const currentQuestion = questions[questionOrder[state.currentQIndex]];
-  const isFinalClash = state.myHp <= myState.maxHp * 0.3 || state.opponentHp <= opponentState.maxHp * 0.3;
+  const isFinalClash = state.myHp <= myTeamMaxHp * 0.3 || state.opponentHp <= oppTeamMaxHp * 0.3;
   const isSuddenDeath = state.currentQIndex >= NORMAL_ROUND_COUNT;
   const isTimerPanic =
     introPhase === 'done' &&
@@ -179,7 +204,7 @@ export default function ArenaView({
     !isQuestionLocked &&
     !state.gameOver;
 
-  // Live refs to avoid stale closures in async Bot loop & 1v1 listeners
+  // Live refs to avoid stale closures in async Bot loop & 1v1/Mabar listeners
   const myHpRef = useRef(state.myHp);
   const oppHpRef = useRef(state.opponentHp);
   const qIndexRef = useRef(state.currentQIndex);
@@ -195,10 +220,10 @@ export default function ArenaView({
   }, [state.myHp, state.opponentHp, state.currentQIndex, currentQuestion, isFinalClash]);
 
   const triggerBattleEvent = useCallback(
-    (type: BattleEventType, value?: number, label?: string, shake = false) => {
+    (type: BattleEventType, value?: number, label?: string, shake = false, attackerId?: string) => {
       battleEventIdRef.current += 1;
       const id = battleEventIdRef.current;
-      setBattleEvent({ id, type, value, label });
+      setBattleEvent({ id, type, value, label, attackerId });
       if (shake) {
         setTimeout(() => {
           setScreenShake(true);
@@ -315,108 +340,221 @@ export default function ArenaView({
     }
   }, [introPhase, state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, nextQuestion]);
 
-  // Real-time 1v1 incoming opponent events
+  // Real-time Mabar incoming events (handles both teammates and enemies!)
   useEffect(() => {
     if (!opponentEvent || opponentEvent.seq === lastHandledSeqRef.current) return;
     if (gameOverRef.current) return;
     lastHandledSeqRef.current = opponentEvent.seq;
 
+    if (opponentEvent.senderUserId && opponentEvent.senderUserId === myUserId) {
+      return;
+    }
+
+    const fromMyTeam = Boolean(opponentEvent.senderTeam && opponentEvent.senderTeam === myTeam);
+    const actorName = opponentEvent.attackerName || (fromMyTeam ? 'Rekan' : 'Lawan');
+
     if (opponentEvent.type === 'damage' || opponentEvent.type === 'ultimate') {
       const dmg = opponentEvent.amount;
-      const nextMyHp = Math.max(0, myHpRef.current - dmg);
-      dispatch({ type: 'DAMAGE_ME', amount: dmg });
-      playSound(opponentEvent.type === 'ultimate' ? 'ultimate' : 'wrong');
-      triggerBattleEvent(
-        'enemy_attack',
-        dmg,
-        opponentEvent.type === 'ultimate'
-          ? 'LAWAN ULTIMATE!'
-          : opponentEvent.label || (opponentEvent.isCritical ? 'CRIT LAWAN!' : 'Serangan Lawan!'),
-        true
-      );
-      checkGameOver(nextMyHp, oppHpRef.current, qIndexRef.current);
+      if (fromMyTeam) {
+        // Teammate or host-simulated ally bot attacked enemy team
+        const nextOppHp = Math.max(0, oppHpRef.current - dmg);
+        dispatch({ type: 'DAMAGE_OPPONENT', amount: dmg });
+        triggerBattleEvent(
+          opponentEvent.type === 'ultimate' ? 'ultimate' : opponentEvent.isCritical ? 'player_crit' : 'player_attack',
+          dmg,
+          `${actorName}${opponentEvent.label ? ` · ${opponentEvent.label}` : ''}`,
+          opponentEvent.type === 'ultimate',
+          opponentEvent.senderUserId
+        );
+        checkGameOver(myHpRef.current, nextOppHp, qIndexRef.current);
+      } else {
+        // Enemy attacked my team
+        const nextMyHp = Math.max(0, myHpRef.current - dmg);
+        dispatch({ type: 'DAMAGE_ME', amount: dmg });
+        playSound(opponentEvent.type === 'ultimate' ? 'ultimate' : 'wrong');
+        triggerBattleEvent(
+          'enemy_attack',
+          dmg,
+          opponentEvent.type === 'ultimate'
+            ? `${actorName} ULTIMATE!`
+            : `${actorName}${opponentEvent.isCritical ? ' CRIT!' : ''}`,
+          true,
+          opponentEvent.senderUserId
+        );
+        checkGameOver(nextMyHp, oppHpRef.current, qIndexRef.current);
+      }
     } else if (opponentEvent.type === 'heal') {
-      dispatch({ type: 'HEAL_OPPONENT', amount: opponentEvent.amount, maxHp: opponentState.maxHp });
+      if (fromMyTeam) {
+        dispatch({ type: 'HEAL_ME', amount: opponentEvent.amount, maxHp: myTeamMaxHp });
+      } else {
+        dispatch({ type: 'HEAL_OPPONENT', amount: opponentEvent.amount, maxHp: oppTeamMaxHp });
+      }
     } else if (opponentEvent.type === 'quit') {
-      triggerBattleEvent('player_crit', 0, 'LAWAN MENYERAH!', false);
-      checkGameOver(myHpRef.current, 0, qIndexRef.current);
+      if (battleMode === '1v1' && !fromMyTeam) {
+        triggerBattleEvent('player_crit', 0, 'LAWAN MENYERAH!', false);
+        checkGameOver(myHpRef.current, 0, qIndexRef.current);
+      } else {
+        triggerBattleEvent(
+          fromMyTeam ? 'enemy_attack' : 'player_attack',
+          0,
+          `${actorName} keluar`,
+          false
+        );
+      }
     }
-  }, [opponentEvent, opponentState.maxHp, triggerBattleEvent, checkGameOver]);
+  }, [opponentEvent, myUserId, myTeam, battleMode, myTeamMaxHp, oppTeamMaxHp, triggerBattleEvent, checkGameOver]);
 
-  // Independent Bot AI loop (does NOT reset when player answers quickly)
+  // Independent Bot AI loops (for solo Bot 1v1/2v2/3v3 AND Room Mabar with Bot fillers run by Host)
   useEffect(() => {
-    if (!isBot || introPhase !== 'done' || state.gameOver) return;
+    if ((!isBot && !isHost) || introPhase !== 'done' || state.gameOver) return;
 
     const botCfg = BOT_DIFFICULTY_INFO[botDifficulty];
+    const allBots: RoomMember[] = [
+      ...(myTeamMembers ?? []).filter((m) => m.isBot),
+      ...(oppTeamMembers ?? []).filter((m) => m.isBot),
+    ];
+    // Backward-compat fallback when 1v1 vs Bot without member lists
+    if (isBot && allBots.length === 0) {
+      allBots.push({
+        userId: 'bot',
+        nickname: opponentState.profile.nickname || botCfg.label,
+        formasi: opponentState.profile.selectedFormasi,
+        team: myTeam === 'A' ? 'B' : 'A',
+        maxHp: opponentState.maxHp,
+        isBot: true,
+      });
+    }
+    if (allBots.length === 0) return;
+
     let cancelled = false;
+    botTimersRef.current.forEach(clearTimeout);
+    botTimersRef.current = [];
 
-    const scheduleNextAttack = (customDelay?: number) => {
-      if (cancelled || gameOverRef.current) return;
-      const delay =
-        customDelay ??
-        botCfg.minDelayMs + Math.random() * (botCfg.maxDelayMs - botCfg.minDelayMs);
-
-      botTimeoutRef.current = setTimeout(() => {
+    const runBotLoop = (bot: RoomMember, initialJitterMs: number) => {
+      const isAllyBot = bot.team === myTeam;
+      const scheduleNext = (customDelay?: number) => {
         if (cancelled || gameOverRef.current) return;
+        const baseDelay = botCfg.minDelayMs + Math.random() * (botCfg.maxDelayMs - botCfg.minDelayMs);
+        const delay = customDelay ?? baseDelay;
 
-        // If player sabotaged Bot with "Server Sibuk", stall Bot's attack!
-        const now = Date.now();
-        if (now < botSabotagedUntilRef.current) {
-          scheduleNextAttack(botSabotagedUntilRef.current - now + 300);
-          return;
-        }
+        const timer = setTimeout(() => {
+          if (cancelled || gameOverRef.current) return;
 
-        const q = currentQuestionRef.current;
-        if (q) {
-          const pick = pickBotOption(q, botCfg.accuracy);
-          const result = calculateDamage(
-            q,
-            pick,
-            opponentState.profile.selectedFormasi,
-            13,
-            botComboRef.current,
-            isFinalClashRef.current
-          );
-
-          if (result.isCorrect) {
-            botComboRef.current += 1;
-          } else {
-            botComboRef.current = 0;
+          if (!isAllyBot) {
+            const now = Date.now();
+            if (now < botSabotagedUntilRef.current) {
+              scheduleNext(botSabotagedUntilRef.current - now + 300);
+              return;
+            }
           }
 
-          // Bot Daerah regen on TKP 5
-          if (
-            opponentState.profile.selectedFormasi === 'daerah' &&
-            q.kategori === 'TKP' &&
-            result.tkpScore === 5
-          ) {
-            dispatch({ type: 'HEAL_OPPONENT', amount: 8, maxHp: opponentState.maxHp });
-          }
-
-          if (result.damage > 0) {
-            const nextMyHp = Math.max(0, myHpRef.current - result.damage);
-            dispatch({ type: 'DAMAGE_ME', amount: result.damage });
-            triggerBattleEvent(
-              'enemy_attack',
-              result.damage,
-              result.isCritical ? `${botCfg.label} CRIT!` : `${botCfg.label} Menyerang!`,
-              true
+          const q = currentQuestionRef.current;
+          if (q) {
+            const pick = pickBotOption(q, botCfg.accuracy);
+            const prevCombo = botComboMapRef.current[bot.userId] ?? 0;
+            const result = calculateDamage(
+              q,
+              pick,
+              bot.formasi,
+              13,
+              prevCombo,
+              isFinalClashRef.current
             );
-            checkGameOver(nextMyHp, oppHpRef.current, qIndexRef.current);
-          }
-        }
+            botComboMapRef.current[bot.userId] = result.isCorrect ? prevCombo + 1 : 0;
 
-        scheduleNextAttack();
-      }, delay);
+            if (bot.formasi === 'daerah' && q.kategori === 'TKP' && result.tkpScore === 5) {
+              if (isAllyBot) {
+                dispatch({ type: 'HEAL_ME', amount: 8, maxHp: myTeamMaxHp });
+              } else {
+                dispatch({ type: 'HEAL_OPPONENT', amount: 8, maxHp: oppTeamMaxHp });
+              }
+              if (!isBot) {
+                broadcastEvent?.('opponent_heal', { amount: 8, senderTeam: bot.team, senderUserId: bot.userId });
+              }
+            }
+
+            if (result.damage > 0) {
+              if (isAllyBot) {
+                const nextOppHp = Math.max(0, oppHpRef.current - result.damage);
+                dispatch({ type: 'DAMAGE_OPPONENT', amount: result.damage });
+                triggerBattleEvent(
+                  result.isCritical ? 'player_crit' : 'player_attack',
+                  result.damage,
+                  `${bot.nickname}`,
+                  false,
+                  bot.userId
+                );
+                if (!isBot) {
+                  broadcastEvent?.('attack', {
+                    damage: result.damage,
+                    isCritical: result.isCritical,
+                    senderTeam: bot.team,
+                    senderUserId: bot.userId,
+                    attackerName: bot.nickname,
+                  });
+                }
+                checkGameOver(myHpRef.current, nextOppHp, qIndexRef.current);
+              } else {
+                const nextMyHp = Math.max(0, myHpRef.current - result.damage);
+                dispatch({ type: 'DAMAGE_ME', amount: result.damage });
+                triggerBattleEvent(
+                  'enemy_attack',
+                  result.damage,
+                  `${bot.nickname}${result.isCritical ? ' CRIT!' : ''}`,
+                  true,
+                  bot.userId
+                );
+                if (!isBot) {
+                  broadcastEvent?.('attack', {
+                    damage: result.damage,
+                    isCritical: result.isCritical,
+                    senderTeam: bot.team,
+                    senderUserId: bot.userId,
+                    attackerName: bot.nickname,
+                  });
+                }
+                checkGameOver(nextMyHp, oppHpRef.current, qIndexRef.current);
+              }
+            }
+          }
+
+          scheduleNext();
+        }, delay);
+
+        botTimersRef.current.push(timer);
+      };
+
+      scheduleNext(initialJitterMs);
     };
 
-    scheduleNextAttack();
+    allBots.forEach((bot, idx) => {
+      const jitter = 2200 + idx * 1400 + Math.random() * 2000;
+      runBotLoop(bot, jitter);
+    });
 
     return () => {
       cancelled = true;
-      if (botTimeoutRef.current) clearTimeout(botTimeoutRef.current);
+      botTimersRef.current.forEach(clearTimeout);
+      botTimersRef.current = [];
     };
-  }, [isBot, introPhase, state.gameOver, botDifficulty, opponentState.profile.selectedFormasi, opponentState.maxHp, triggerBattleEvent, checkGameOver]);
+  }, [
+    isBot,
+    isHost,
+    introPhase,
+    state.gameOver,
+    botDifficulty,
+    myTeam,
+    myTeamMembers,
+    oppTeamMembers,
+    myTeamMaxHp,
+    oppTeamMaxHp,
+    opponentState.profile.nickname,
+    opponentState.profile.selectedFormasi,
+    opponentState.maxHp,
+    broadcastEvent,
+    triggerBattleEvent,
+    checkGameOver,
+  ]);
 
   const handleAnswer = useCallback(
     (option: string) => {
@@ -486,16 +624,20 @@ export default function ArenaView({
           result.isCritical ? 'player_crit' : 'player_attack',
           result.damage,
           tag,
-          result.isCritical
+          result.isCritical,
+          myUserId
         );
         dispatch({ type: 'DAMAGE_OPPONENT', amount: result.damage });
         broadcastEvent?.('attack', {
           damage: result.damage,
           isCritical: result.isCritical,
           label: tag,
+          senderTeam: myTeam,
+          senderUserId: myUserId,
+          attackerName: myState.profile.nickname || 'Kamu',
         });
       } else if (!result.isCorrect) {
-        triggerBattleEvent('player_miss', undefined, 'MELENCENG');
+        triggerBattleEvent('player_miss', undefined, 'MELENCENG', false, myUserId);
       }
 
       if (result.isCorrect || result.tkpScore >= 4) {
@@ -510,8 +652,12 @@ export default function ArenaView({
         result.tkpScore === 5
       ) {
         healGain = 8;
-        dispatch({ type: 'HEAL_ME', amount: healGain, maxHp: myState.maxHp });
-        broadcastEvent?.('opponent_heal', { amount: healGain });
+        dispatch({ type: 'HEAL_ME', amount: healGain, maxHp: myTeamMaxHp });
+        broadcastEvent?.('opponent_heal', {
+          amount: healGain,
+          senderTeam: myTeam,
+          senderUserId: myUserId,
+        });
       }
 
       // Stun on wrong answer (TWK/TIU only)
@@ -522,7 +668,7 @@ export default function ArenaView({
         setTimeout(() => dispatch({ type: 'CLEAR_STUN' }), stunMs);
       }
 
-      const newMyHp = Math.min(myState.maxHp, state.myHp + healGain);
+      const newMyHp = Math.min(myTeamMaxHp, state.myHp + healGain);
       const newOppHp = Math.max(0, state.opponentHp - (result.damage > 0 ? result.damage : 0));
 
       // Pause briefly so player sees green/red feedback or TKP score before advancing
@@ -571,13 +717,14 @@ export default function ArenaView({
     if (introPhase !== 'done' || state.myEnergy < 2 || state.gameOver) return;
     dispatch({ type: 'USE_ENERGY', amount: 2 });
     playSound('skill');
+    botSabotagedUntilRef.current = Date.now() + 4500;
     if (isBot) {
-      botSabotagedUntilRef.current = Date.now() + 4500;
-      triggerBattleEvent('player_attack', 0, 'BOT KENA LAG! (+4.5s)', false);
+      triggerBattleEvent('player_attack', 0, 'BOT KENA LAG! (+4.5s)', false, myUserId);
     } else {
-      broadcastEvent?.('sabotage', {});
+      broadcastEvent?.('sabotage', { senderTeam: myTeam });
+      triggerBattleEvent('player_attack', 0, 'SABOTASE TIM LAWAN!', false, myUserId);
     }
-  }, [introPhase, state.myEnergy, state.gameOver, isBot, broadcastEvent, triggerBattleEvent]);
+  }, [introPhase, state.myEnergy, state.gameOver, isBot, myTeam, myUserId, broadcastEvent, triggerBattleEvent]);
 
   const handleUltimate = useCallback(() => {
     if (
@@ -602,19 +749,41 @@ export default function ArenaView({
 
     const ultimateDamage = isFinalClash ? 55 : 40;
     statsRef.current.totalDamage += ultimateDamage;
-    triggerBattleEvent('ultimate', ultimateDamage, `ULTIMATE -${ultimateDamage} · +15 HP`, true);
+    triggerBattleEvent('ultimate', ultimateDamage, `ULTIMATE -${ultimateDamage} · +15 HP`, true, myUserId);
     dispatch({ type: 'DAMAGE_OPPONENT', amount: ultimateDamage });
-    dispatch({ type: 'HEAL_ME', amount: 15, maxHp: myState.maxHp });
-    broadcastEvent?.('ultimate', { damage: ultimateDamage });
-    broadcastEvent?.('opponent_heal', { amount: 15 });
+    dispatch({ type: 'HEAL_ME', amount: 15, maxHp: myTeamMaxHp });
+    broadcastEvent?.('ultimate', {
+      damage: ultimateDamage,
+      senderTeam: myTeam,
+      senderUserId: myUserId,
+      attackerName: myState.profile.nickname || 'Kamu',
+    });
+    broadcastEvent?.('opponent_heal', {
+      amount: 15,
+      senderTeam: myTeam,
+      senderUserId: myUserId,
+    });
 
-    const newMyHp = Math.min(myState.maxHp, state.myHp + 15);
+    const newMyHp = Math.min(myTeamMaxHp, state.myHp + 15);
     const newOppHp = Math.max(0, state.opponentHp - ultimateDamage);
     checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
     if (!gameOverRef.current) {
       setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 1000);
     }
-  }, [introPhase, state, currentQuestion, myState.maxHp, isFinalClash, broadcastEvent, checkGameOver, nextQuestion, triggerBattleEvent]);
+  }, [
+    introPhase,
+    state,
+    currentQuestion,
+    myTeamMaxHp,
+    myTeam,
+    myUserId,
+    myState.profile.nickname,
+    isFinalClash,
+    broadcastEvent,
+    checkGameOver,
+    nextQuestion,
+    triggerBattleEvent,
+  ]);
 
   if (!currentQuestion) return null;
 
@@ -705,7 +874,9 @@ export default function ArenaView({
         </button>
         <div className="flex items-center gap-2">
           <span className="text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-xl bg-[#131c31] border border-slate-700 text-amber-400">
-            {isBot ? BOT_DIFFICULTY_INFO[botDifficulty].label : 'Duel 1v1'}
+            {isBot
+              ? `${BATTLE_MODE_INFO[battleMode].short} · ${BOT_DIFFICULTY_INFO[botDifficulty].label}`
+              : BATTLE_MODE_INFO[battleMode].label}
           </span>
           <button
             onClick={toggleMute}
@@ -721,8 +892,8 @@ export default function ArenaView({
       <div className="flex gap-3 items-start">
         <HpBar
           hp={state.myHp}
-          maxHp={myState.maxHp}
-          label={myState.profile.nickname || 'Kamu'}
+          maxHp={myTeamMaxHp}
+          label={battleMode === '1v1' ? (myState.profile.nickname || 'Kamu') : `Tim ${myTeam} (Kamu)`}
           formasi={myState.profile.selectedFormasi}
           deviceType={myState.deviceType}
         />
@@ -733,11 +904,15 @@ export default function ArenaView({
         </div>
         <HpBar
           hp={state.opponentHp}
-          maxHp={opponentState.maxHp}
-          label={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
+          maxHp={oppTeamMaxHp}
+          label={
+            battleMode === '1v1'
+              ? (opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan'))
+              : `Tim ${myTeam === 'A' ? 'B' : 'A'} Lawan`
+          }
           formasi={opponentState.profile.selectedFormasi}
           isEnemy
-          deviceType={opponentState.deviceType}
+          deviceType={battleMode === '1v1' ? opponentState.deviceType : undefined}
         />
       </div>
 
@@ -749,6 +924,10 @@ export default function ArenaView({
         oppFormasi={opponentState.profile.selectedFormasi}
         isBot={isBot}
         botDifficulty={botDifficulty}
+        battleMode={battleMode}
+        myUserId={myUserId}
+        myTeamMembers={myTeamMembers}
+        oppTeamMembers={oppTeamMembers}
         combo={state.combo}
         isStunned={isStunned}
         isFinalClash={isFinalClash}

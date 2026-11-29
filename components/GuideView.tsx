@@ -54,11 +54,12 @@ const SECTIONS = [
   {
     icon: Trophy,
     color: 'text-violet-400',
-    title: 'Mode Bot & Rank Poin',
+    title: 'Mode Mabar (1v1, 2v2, 3v3) & Rank',
     items: [
-      'Pilih level Bot: Magang (+10 RP), PNS (+18 RP), atau Eselon (+30 RP).',
-      'Duel 1v1 Online: Menang +25 RP (Win Streak ≥ 3 → +50 RP), Kalah -15 RP.',
-      'Buat Room dapat kode 4 huruf (mis: NIP8) untuk duel real-time bersama teman.',
+      'Pilih mode 1v1 (Duel), 2v2 (Duo), atau 3v3 (Trio) — bisa buat Room Mabar atau latihan bareng Bot!',
+      'Di Room Mabar, pemain bisa pindah tim (Tim A vs Tim B), dan Host bisa isi slot kosong pakai Bot.',
+      'Bot BKN: Magang (+10 RP), PNS (+18 RP), atau Eselon (+30 RP).',
+      'Mabar Online: Menang +25 RP (Win Streak ≥ 3 → +50 RP), Kalah -15 RP.',
     ],
   },
 ];
