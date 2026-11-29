@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
+import { detectDevice } from '@/lib/presenceSupabase';
 import type { TryoutParticipant, TryoutQuestion } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 
@@ -53,6 +54,7 @@ export default function TryoutRoomLobby({
       isReady: false,
       isSubmitted: false,
       answeredCount: 0,
+      deviceType: detectDevice(),
     };
     setParticipants([me]);
 
@@ -103,6 +105,7 @@ export default function TryoutRoomLobby({
       isReady: false,
       isSubmitted: false,
       answeredCount: 0,
+      deviceType: detectDevice(),
     };
 
     const channel = supabase.channel(`tryout-room-${code}`);
@@ -350,6 +353,16 @@ export default function TryoutRoomLobby({
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5">
                     <span className="font-bold text-slate-900 text-sm truncate">{p.nickname}</span>
+                    {p.deviceType && (
+                      <span
+                        title={p.deviceType === 'mobile' ? 'HP (Mobile)' : 'Web Desktop'}
+                        className={`text-[10px] font-bold px-1.5 py-0.5 rounded border border-slate-200 ${
+                          p.deviceType === 'mobile' ? 'bg-rose-50 text-rose-600' : 'bg-indigo-50 text-indigo-600'
+                        }`}
+                      >
+                        {p.deviceType === 'mobile' ? '📱' : '💻'}
+                      </span>
+                    )}
                     {i === 0 && <Crown className="w-3.5 h-3.5 text-yellow-500 fill-yellow-400 flex-shrink-0" />}
                     {p.userId === userIdRef.current && <span className="text-xs text-slate-400">(kamu)</span>}
                   </div>

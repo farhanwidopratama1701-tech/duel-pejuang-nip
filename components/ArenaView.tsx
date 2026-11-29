@@ -437,6 +437,7 @@ export default function ArenaView({
           maxHp={myState.maxHp}
           label={myState.profile.nickname || 'Kamu'}
           formasi={myState.profile.selectedFormasi}
+          deviceType={myState.deviceType}
         />
         <div className="flex flex-col items-center pt-2 flex-shrink-0">
           <span className="text-white font-black text-lg">⚔️</span>
@@ -448,6 +449,7 @@ export default function ArenaView({
           label={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
           formasi={opponentState.profile.selectedFormasi}
           isEnemy
+          deviceType={opponentState.deviceType}
         />
       </div>
 

@@ -17,9 +17,10 @@ interface HpBarProps {
   label: string;
   formasi: Formasi;
   isEnemy?: boolean;
+  deviceType?: 'mobile' | 'desktop';
 }
 
-export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false }: HpBarProps) {
+export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, deviceType }: HpBarProps) {
   const [floats, setFloats]     = useState<DamageFloat[]>([]);
   const [isShaking, setIsShaking] = useState(false);
   const prevHp  = useRef(hp);
@@ -69,7 +70,19 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false }: Hp
         </div>
 
         <div className={`flex flex-col ${isEnemy ? 'items-end' : 'items-start'}`}>
-          <span className="font-black text-slate-900 text-sm leading-tight truncate max-w-24">{label}</span>
+          <div className={`flex items-center gap-1 ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
+            <span className="font-black text-slate-900 text-sm leading-tight truncate max-w-24">{label}</span>
+            {deviceType && (
+              <span
+                title={deviceType === 'mobile' ? 'Bermain dari HP' : 'Bermain dari Web Desktop'}
+                className={`text-[10px] font-bold px-1.5 py-0.5 rounded border border-slate-300 ${
+                  deviceType === 'mobile' ? 'bg-rose-50 text-rose-600' : 'bg-indigo-50 text-indigo-600'
+                }`}
+              >
+                {deviceType === 'mobile' ? '📱' : '💻'}
+              </span>
+            )}
+          </div>
           <span className="text-xs font-semibold text-slate-600">{formasiInfo.icon} {formasiInfo.desc}</span>
         </div>
       </div>

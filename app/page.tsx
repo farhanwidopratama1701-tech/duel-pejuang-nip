@@ -254,7 +254,7 @@ export default function Home() {
   // Start vs Bot
   const handleStartBot = useCallback(() => {
     const profile = profileRef.current ?? gameState.profile;
-    const myState = createPlayerState('me', profile);
+    const myState = { ...createPlayerState('me', profile), deviceType: detectDevice() };
     const botState = createPlayerState('bot', BOT_PROFILE);
     const order = shuffleQuestions(questions);
     dispatch({ type: 'START_BOT', myState, opponentState: botState, questionOrder: order });
@@ -264,7 +264,8 @@ export default function Home() {
   const handleCreateRoom = useCallback((code: string) => {
     if (!supabase || !isSupabaseConfigured) return;
     const profile = profileRef.current ?? gameState.profile;
-    const myState = createPlayerState('host', profile);
+    const myDevice = detectDevice();
+    const myState = { ...createPlayerState('host', profile), deviceType: myDevice };
     dispatch({ type: 'CREATE_ROOM', roomCode: code, myState });
 
     const channel = supabase!.channel(`room-${code}`, {
@@ -275,14 +276,15 @@ export default function Home() {
     channel
       .on('broadcast', { event: 'guest_join' }, ({ payload }) => {
         const guestProfile = payload.profile as PlayerProfile;
-        const guestState = createPlayerState('guest', guestProfile);
+        const guestDevice = (payload.deviceType as 'mobile' | 'desktop' | undefined) ?? 'desktop';
+        const guestState = { ...createPlayerState('guest', guestProfile), deviceType: guestDevice };
         const order = shuffleQuestions(questions);
         dispatch({ type: 'OPPONENT_JOINED', opponentState: guestState, questionOrder: order });
         // Send back question order and game start
         channel.send({
           type: 'broadcast',
           event: 'game_start',
-          payload: { questionOrder: order, hostProfile: profile },
+          payload: { questionOrder: order, hostProfile: profile, hostDeviceType: myDevice },
         });
       })
       .on('broadcast', { event: 'sabotage' }, () => {
@@ -301,7 +303,8 @@ export default function Home() {
     setJoinRoomError('');
 
     const profile = profileRef.current ?? gameState.profile;
-    const myState = createPlayerState('guest', profile);
+    const myDevice = detectDevice();
+    const myState = { ...createPlayerState('guest', profile), deviceType: myDevice };
 
     const channel = supabase!.channel(`room-${code}`);
     channelRef.current = channel;
@@ -323,7 +326,8 @@ export default function Home() {
         setIsJoiningRoom(false);
         setJoinRoomError('');
         const hostProfile = payload.hostProfile as PlayerProfile;
-        const hostState = createPlayerState('host', hostProfile);
+        const hostDevice = (payload.hostDeviceType as 'mobile' | 'desktop' | undefined) ?? 'desktop';
+        const hostState = { ...createPlayerState('host', hostProfile), deviceType: hostDevice };
         const order = payload.questionOrder as number[];
         dispatch({ type: 'JOIN_ROOM', roomCode: code, myState, opponentState: hostState, questionOrder: order });
       })
@@ -335,7 +339,7 @@ export default function Home() {
           channel.send({
             type: 'broadcast',
             event: 'guest_join',
-            payload: { profile },
+            payload: { profile, deviceType: myDevice },
           });
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
           if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);

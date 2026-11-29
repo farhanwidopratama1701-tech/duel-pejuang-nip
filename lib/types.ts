@@ -28,6 +28,7 @@ export interface PlayerState {
   energy: number;
   isStunned: boolean;
   stunUntil: number;
+  deviceType?: 'mobile' | 'desktop';
 }
 
 export interface BroadcastEvent {

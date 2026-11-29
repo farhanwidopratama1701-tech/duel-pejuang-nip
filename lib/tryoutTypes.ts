@@ -58,6 +58,7 @@ export interface TryoutParticipant {
   nickname: string;
   isReady: boolean;
   isSubmitted: boolean;
+  deviceType?: 'mobile' | 'desktop';
   answeredCount: number;
   result?: TryoutResult;
 }
