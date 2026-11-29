@@ -146,6 +146,8 @@ export default function ArenaView({
   const [battleEvent, setBattleEvent] = useState<BattleEvent | null>(null);
   const [screenShake, setScreenShake] = useState(false);
   const battleEventIdRef = useRef(0);
+  // Timer panic: triggers red pulsing + tick sound when ≤5s
+  const isTimerPanic = state.timeLeft <= 5 && state.timeLeft > 0 && !isQuestionLocked && !state.gameOver;
 
   const triggerBattleEvent = useCallback(
     (type: BattleEventType, value?: number, label?: string, shake = false) => {
@@ -166,6 +168,16 @@ export default function ArenaView({
   useEffect(() => {
     setMuted(isSoundMuted());
   }, []);
+
+  // Tick sound when timer is active
+  useEffect(() => {
+    if (state.gameOver || isQuestionLocked || state.timeLeft <= 0) return;
+    if (state.timeLeft <= 5) {
+      playSound('tick_urgent');
+    } else if (state.timeLeft <= 10) {
+      playSound('tick');
+    }
+  }, [state.timeLeft, state.gameOver, isQuestionLocked]);
 
   const toggleMute = () => {
     const next = !muted;
@@ -403,7 +415,7 @@ export default function ArenaView({
     setIsQuestionLocked(true);
 
     // Ultimate flash — kilat kuning
-    playSound('critical');
+    playSound('ultimate');
     setUltimateFlash(true);
     setTimeout(() => setUltimateFlash(false), 220);
 

@@ -56,19 +56,36 @@ export default function QuestionCard({
   isLocked = false,
 }: QuestionCardProps) {
   const timerPct = (timeLeft / 20) * 100;
-  const timerColor =
-    timeLeft <= 5 ? 'bg-red-500' : timeLeft <= 10 ? 'bg-yellow-500' : 'bg-emerald-500';
+  const isPanic = timeLeft <= 5 && timeLeft > 0;
+  const isWarn = timeLeft <= 10 && !isPanic;
+  const timerColor = isPanic ? 'bg-red-500' : isWarn ? 'bg-yellow-500' : 'bg-emerald-500';
 
   return (
     <AnimatePresence mode="wait">
       <motion.div
         key={question.id}
-        className="relative bg-white rounded-2xl border-2 border-slate-200 border-b-4 border-b-slate-300 shadow-xl p-4 w-full"
+        className="relative bg-white rounded-2xl border-2 border-slate-200 border-b-4 border-b-slate-300 shadow-xl p-4 w-full overflow-hidden"
         initial={{ scale: 0.96, opacity: 0, y: 14 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
         exit={{ scale: 0.96, opacity: 0, y: -12 }}
         transition={{ type: 'spring', stiffness: 420, damping: 28 }}
       >
+        {/* Panic red vignette overlay */}
+        <AnimatePresence>
+          {isPanic && (
+            <motion.div
+              className="absolute inset-0 rounded-2xl pointer-events-none z-10"
+              style={{
+                boxShadow: 'inset 0 0 30px 10px rgba(239,68,68,0.35)',
+              }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: [0.5, 1, 0.5] }}
+              exit={{ opacity: 0 }}
+              transition={{ repeat: Infinity, duration: 0.7 }}
+            />
+          )}
+        </AnimatePresence>
+
         {/* Sabotage overlay */}
         {isSabotaged && <SabotageModal onDismiss={onSabotageCleared} />}
 
@@ -100,17 +117,25 @@ export default function QuestionCard({
           </span>
         </div>
 
-        {/* Timer */}
-        <div className="mb-3">
-          <div className="flex justify-between text-xs font-bold text-slate-600 mb-1">
-            <span>⏱ Waktu</span>
-            <motion.span
-              className={timeLeft <= 5 ? 'text-red-600' : ''}
-              animate={timeLeft <= 5 ? { scale: [1, 1.2, 1] } : { scale: 1 }}
-              transition={{ repeat: timeLeft <= 5 ? Infinity : 0, duration: 0.5 }}
-            >
-              {timeLeft}s
-            </motion.span>
+        {/* Timer — dramatic panic display */}
+        <div className="mb-3 relative z-10">
+          <div className="flex justify-between items-center mb-1">
+            <span className="text-xs font-bold text-slate-500">⏱ Waktu</span>
+            {/* Big panic number */}
+            <AnimatePresence mode="popLayout">
+              <motion.span
+                key={timeLeft}
+                className={`font-black tabular-nums transition-colors ${
+                  isPanic ? 'text-red-600 text-2xl' : isWarn ? 'text-yellow-600 text-base' : 'text-slate-700 text-sm'
+                }`}
+                initial={isPanic ? { scale: 1.4, opacity: 0.6 } : { scale: 1 }}
+                animate={{ scale: 1, opacity: 1 }}
+                exit={{ scale: 0.8, opacity: 0 }}
+                transition={{ duration: 0.15 }}
+              >
+                {timeLeft}s
+              </motion.span>
+            </AnimatePresence>
           </div>
           <div className="w-full h-2.5 bg-slate-200 rounded-full border border-slate-300 overflow-hidden">
             <motion.div
@@ -122,12 +147,12 @@ export default function QuestionCard({
         </div>
 
         {/* Question text */}
-        <p className="font-bold text-slate-900 text-sm leading-relaxed mb-4">
+        <p className="relative z-10 font-bold text-slate-900 text-sm leading-relaxed mb-4">
           {question.pertanyaan}
         </p>
 
         {/* Options — Tactile 3D push buttons */}
-        <div className={`flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
+        <div className={`relative z-10 flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
           ).map((key, idx) => (
