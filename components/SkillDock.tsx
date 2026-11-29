@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { THEME as T } from '@/lib/theme';
+import { Scissors, WifiOff, Crown, Zap } from 'lucide-react';
 
 interface SkillDockProps {
   energy: number;
@@ -26,91 +26,85 @@ export default function SkillDock({
   const canSkill2 = energy >= 2 && !disabled;
   const canUltimate = energy >= 4 && !disabled;
 
-  const skills = [
-    {
-      key: 's1',
-      ready: canSkill1,
-      onClick: onSkill1,
-      glyph: '½',
-      name: 'Coret',
-      cost: '1',
-      color: T.teal,
-      ring: T.tealDark,
-    },
-    {
-      key: 's2',
-      ready: canSkill2,
-      onClick: onSkill2,
-      glyph: '↯',
-      name: 'Lag',
-      cost: '2',
-      color: T.red,
-      ring: T.redDark,
-    },
-    {
-      key: 'ult',
-      ready: canUltimate,
-      onClick: onUltimate,
-      glyph: '✦',
-      name: 'Ult',
-      cost: '4',
-      color: T.amber,
-      ring: T.amberDark,
-    },
-  ];
-
   return (
-    <div className="flex items-center justify-between gap-3 px-1 py-1">
-      <div className="flex flex-col gap-1">
-        <span className="text-[10px] font-black uppercase tracking-[0.16em]" style={{ color: T.amber, fontFamily: 'var(--font-syne)' }}>
-          Energi
+    <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3">
+      {/* Energy orbs */}
+      <div className="flex items-center justify-between mb-2.5 px-1">
+        <span className="inline-flex items-center gap-1 font-display font-extrabold text-[11px] uppercase tracking-wider text-amber-400">
+          <Zap className="w-3.5 h-3.5 fill-amber-400" />
+          Energi Skill
         </span>
-        <div className="flex gap-1">
+        <div className="flex gap-1.5">
           {Array.from({ length: MAX_ENERGY }).map((_, i) => (
             <motion.div
               key={i}
-              className="w-3.5 h-3.5 rounded-full"
-              style={{
-                backgroundColor: i < energy ? T.amber : '#1a2d5c',
-                boxShadow: i < energy ? `0 0 8px ${T.amber}` : 'inset 0 0 0 1px rgba(255,255,255,0.16)',
-              }}
-              animate={i < energy ? { scale: [1, 1.15, 1] } : { scale: 1 }}
-              transition={i < energy ? { repeat: Infinity, duration: 1.4, delay: i * 0.12 } : {}}
+              className={`w-4 h-4 rounded-full border-2 ${
+                i < energy
+                  ? 'bg-amber-400 border-amber-200'
+                  : 'bg-slate-900 border-slate-700'
+              }`}
+              animate={i < energy ? { scale: [1, 1.12, 1] } : { scale: 1 }}
+              transition={
+                i < energy
+                  ? { repeat: Infinity, duration: 1.4, ease: 'easeInOut', delay: i * 0.12 }
+                  : {}
+              }
             />
           ))}
         </div>
       </div>
 
-      <div className="flex items-end gap-2">
-        {skills.map((skill) => (
-          <button
-            key={skill.key}
-            type="button"
-            onClick={() => { if (skill.ready) skill.onClick(); }}
-            disabled={!skill.ready}
-            aria-label={`${skill.name}, ${skill.cost} energi`}
-            className="flex flex-col items-center gap-1 disabled:cursor-not-allowed cursor-pointer"
-          >
-            <motion.span
-              className="w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center font-black text-lg"
-              style={{
-                backgroundColor: skill.ready ? skill.color : '#1a2d5c',
-                color: skill.ready && skill.key === 'ult' ? T.ink : '#ffffff',
-                boxShadow: skill.ready ? `0 0 0 3px ${skill.ring}, 0 8px 16px rgba(0,0,0,0.35)` : 'inset 0 0 0 2px rgba(255,255,255,0.08)',
-                opacity: skill.ready ? 1 : 0.45,
-                fontFamily: 'var(--font-syne)',
-              }}
-              animate={skill.ready && skill.key === 'ult' ? { scale: [1, 1.06, 1] } : { scale: 1 }}
-              transition={skill.ready && skill.key === 'ult' ? { repeat: Infinity, duration: 1.2 } : {}}
-              whileTap={skill.ready ? { scale: 0.92 } : {}}
-            >
-              {skill.glyph}
-            </motion.span>
-            <span className="text-[10px] font-black leading-none" style={{ color: '#d9d3c8', fontFamily: 'var(--font-syne)' }}>
-              {skill.name} · {skill.cost}
-            </span>
-          </button>
-        ))}
+      {/* 3 Tactile Skill Buttons */}
+      <div className="grid grid-cols-3 gap-2">
+        <motion.button
+          onClick={() => { if (canSkill1) onSkill1(); }}
+          disabled={!canSkill1}
+          aria-disabled={!canSkill1}
+          whileTap={canSkill1 ? { y: 3 } : undefined}
+          className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
+            canSkill1
+              ? 'bg-sky-500 hover:bg-sky-400 border-sky-700 text-white cursor-pointer active:border-b-0'
+              : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
+          }`}
+        >
+          <Scissors className="w-4 h-4" />
+          <span>Coret 2</span>
+          <span className="text-[10px] font-bold opacity-85">1 Energi</span>
+        </motion.button>
+
+        <motion.button
+          onClick={() => { if (canSkill2) onSkill2(); }}
+          disabled={!canSkill2}
+          aria-disabled={!canSkill2}
+          whileTap={canSkill2 ? { y: 3 } : undefined}
+          className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
+            canSkill2
+              ? 'bg-rose-500 hover:bg-rose-400 border-rose-700 text-white cursor-pointer active:border-b-0'
+              : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
+          }`}
+        >
+          <WifiOff className="w-4 h-4" />
+          <span>Server Lag</span>
+          <span className="text-[10px] font-bold opacity-85">2 Energi</span>
+        </motion.button>
+
+        <motion.button
+          onClick={() => { if (canUltimate) onUltimate(); }}
+          disabled={!canUltimate}
+          aria-disabled={!canUltimate}
+          whileTap={canUltimate ? { y: 3 } : undefined}
+          animate={canUltimate ? { scale: [1, 1.03, 1] } : { scale: 1 }}
+          transition={canUltimate ? { repeat: Infinity, duration: 1.5, ease: 'easeInOut' } : {}}
+          className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
+            canUltimate
+              ? 'bg-amber-400 hover:bg-amber-300 border-amber-600 text-slate-950 cursor-pointer active:border-b-0'
+              : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
+          }`}
+        >
+          <Crown className="w-4 h-4" />
+          <span>Jalur Dalam</span>
+          <span className="text-[10px] font-bold opacity-85">4 Energi</span>
+        </motion.button>
       </div>
     </div>
   );

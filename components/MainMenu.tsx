@@ -2,13 +2,11 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { PlayerProfile } from '@/lib/types';
-import { TIER_RANKS } from '@/lib/types';
+import { Swords, Target, Trophy, BookOpen, Camera, Volume2, VolumeX, Flame, ChevronRight } from 'lucide-react';
+import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
+import RankBadge from './RankBadge';
 import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
-import { THEME as C } from '@/lib/theme';
-import { Volume2, VolumeX } from 'lucide-react';
-import FighterSprite from './FighterSprite';
 
 interface MainMenuProps {
   profile: PlayerProfile;
@@ -19,15 +17,6 @@ interface MainMenuProps {
   onPhotobooth?: () => void;
 }
 
-const EMBERS = [
-  { left: '12%', delay: 0, duration: 4.2 },
-  { left: '22%', delay: 1.1, duration: 5 },
-  { left: '38%', delay: 0.4, duration: 3.8 },
-  { left: '54%', delay: 1.8, duration: 4.6 },
-  { left: '68%', delay: 0.7, duration: 5.2 },
-  { left: '80%', delay: 1.4, duration: 4 },
-];
-
 export default function MainMenu({
   profile,
   onPlay,
@@ -36,7 +25,6 @@ export default function MainMenu({
   onTryout,
   onPhotobooth,
 }: MainMenuProps) {
-  const hasNickname = Boolean(profile.nickname.trim());
   const [mounted, setMounted] = useState(false);
   const [muted, setMuted] = useState(false);
 
@@ -45,14 +33,15 @@ export default function MainMenu({
     setMuted(isSoundMuted());
   }, []);
 
-  const handleClick = (id: string) => {
-    playSound('click');
-    if (id === 'play') onPlay();
-    else if (id === 'guide') onGuide();
-    else if (id === 'leaderboard') onLeaderboard();
-    else if (id === 'tryout') onTryout();
-    else if (id === 'photobooth') onPhotobooth?.();
-  };
+  const hasNickname = Boolean(profile.nickname.trim());
+  const points = mounted ? profile.rankPoints : 0;
+  const tier = getTierRank(points);
+  const tierInfo = TIER_RANKS[tier];
+  const nextTierTarget = tierInfo.max === Infinity ? points : tierInfo.max + 1;
+  const progressPct =
+    tierInfo.max === Infinity
+      ? 100
+      : Math.min(100, Math.max(6, Math.round(((points - tierInfo.min) / (nextTierTarget - tierInfo.min)) * 100)));
 
   const toggleMute = () => {
     const next = !muted;
@@ -61,128 +50,179 @@ export default function MainMenu({
     if (!next) playSound('click');
   };
 
-  const nickname = mounted && hasNickname ? profile.nickname : 'Pejuang';
-  const points = mounted ? profile.rankPoints : 0;
-  const tier = TIER_RANKS[getTierRank(points)];
-  const formasi = profile.selectedFormasi || 'umum';
-
   return (
-    <div className="relative h-[100dvh] overflow-hidden text-white" style={{ backgroundColor: '#1a2d5c' }}>
-      <div
-        className="absolute inset-0"
-        style={{ background: 'linear-gradient(180deg, #6d86d6 0%, #3d569c 38%, #1a2d5c 100%)' }}
-      />
-      <motion.div
-        className="absolute -left-16 top-10 h-64 w-64 rounded-full"
-        style={{ background: 'rgba(160,186,255,0.45)', filter: 'blur(40px)' }}
-        animate={{ x: [0, 28, 0], y: [0, 12, 0] }}
-        transition={{ repeat: Infinity, duration: 14, ease: 'easeInOut' }}
-      />
-      <motion.div
-        className="absolute right-0 top-1/4 h-72 w-72 rounded-full"
-        style={{ background: 'rgba(245,166,35,0.38)', filter: 'blur(48px)' }}
-        animate={{ x: [0, -24, 0] }}
-        transition={{ repeat: Infinity, duration: 16, ease: 'easeInOut' }}
-      />
-
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-[42vh] md:bottom-0 md:right-[400px] md:h-auto">
-        <motion.div
-          className="absolute bottom-[8%] left-1/2 h-20 w-[78%] -translate-x-1/2 rounded-[100%] border border-amber-100/50"
-          style={{ background: 'rgba(245,166,35,0.45)' }}
-          animate={{ scaleX: [1, 1.05, 1], opacity: [0.7, 1, 0.7] }}
-          transition={{ repeat: Infinity, duration: 3.4, ease: 'easeInOut' }}
-        />
-        <motion.div
-          className="absolute bottom-[14%] left-[8%] w-36 sm:w-48 md:w-60"
-          animate={{ y: [0, -8, 0] }}
-          transition={{ repeat: Infinity, duration: 2.6, ease: 'easeInOut' }}
-        >
-          <FighterSprite role={formasi} facing="right" className="h-auto w-full drop-shadow-[0_18px_18px_rgba(0,0,0,0.5)]" />
-        </motion.div>
-        <motion.div
-          className="absolute bottom-[14%] right-[6%] w-36 sm:w-48 md:w-60"
-          animate={{ y: [0, -8, 0] }}
-          transition={{ repeat: Infinity, duration: 2.8, ease: 'easeInOut', delay: 0.4 }}
-        >
-          <FighterSprite role="bot" facing="left" className="h-auto w-full drop-shadow-[0_18px_18px_rgba(0,0,0,0.5)]" />
-        </motion.div>
-        <div className="absolute left-1/2 top-[28%] -translate-x-1/2 font-black text-4xl sm:text-5xl" style={{ color: C.amber, fontFamily: 'var(--font-syne)', textShadow: '0 4px 0 #000' }}>
-          VS
+    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      {/* ── Top Bar ── */}
+      <div className="flex items-center justify-between">
+        <div className="flex items-center gap-2.5">
+          <div className="w-9 h-9 rounded-xl bg-emerald-500 border-b-4 border-emerald-700 flex items-center justify-center text-white">
+            <Swords className="w-5 h-5" strokeWidth={2.5} />
+          </div>
+          <div>
+            <h1 className="font-display font-black text-lg text-white leading-none tracking-tight">
+              Duel Pejuang NIP
+            </h1>
+            <p className="text-[11px] font-bold text-slate-400 mt-0.5">SKD CPNS Battle Arena</p>
+          </div>
         </div>
-        {EMBERS.map((ember) => (
-          <motion.span
-            key={ember.left}
-            className="absolute bottom-[18%] h-1.5 w-1.5 rounded-full"
-            style={{ left: ember.left, backgroundColor: C.amber }}
-            animate={{ y: [0, -140], opacity: [0, 0.9, 0] }}
-            transition={{ repeat: Infinity, duration: ember.duration, delay: ember.delay, ease: 'easeOut' }}
-          />
-        ))}
+
+        <button
+          onClick={toggleMute}
+          aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
+          className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white transition-colors cursor-pointer"
+        >
+          {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
+        </button>
       </div>
 
-      <div className="relative z-10 flex h-full min-h-0 flex-col">
-        <header className="flex items-center justify-between gap-3 p-4 sm:p-6">
-          <div className="flex items-center gap-3 rounded-full border border-white/10 bg-black/40 px-3 py-2 backdrop-blur-md">
-            <div
-              className="flex h-10 w-10 items-center justify-center rounded-full text-sm font-black"
-              style={{ backgroundColor: '#1b2438', border: `2px solid ${C.amber}`, fontFamily: 'var(--font-syne)' }}
-            >
-              {nickname.slice(0, 1).toUpperCase()}
+      {/* ── Hero Player Rank Card (MLBB × Duolingo Progress) ── */}
+      <motion.button
+        type="button"
+        onClick={() => {
+          playSound('click');
+          onPlay();
+        }}
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="w-full text-left bg-[#131c31] hover:bg-[#17223b] border border-slate-700/80 rounded-2xl p-4 transition-colors cursor-pointer"
+      >
+        <div className="flex items-center gap-3.5">
+          {/* Shield Avatar */}
+          <div className="relative flex-shrink-0">
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-b from-amber-400 to-amber-500 border-b-4 border-amber-700 flex items-center justify-center font-display font-black text-slate-950 text-xl">
+              {mounted && hasNickname ? profile.nickname.slice(0, 2).toUpperCase() : '??'}
             </div>
-            <div className="min-w-0">
-              <p className="truncate text-sm font-black" style={{ fontFamily: 'var(--font-syne)' }}>{nickname}</p>
-              <p className="text-[11px] font-bold" style={{ color: C.amber }}>
-                {tier.emoji} {tier.label} · {points} RP
+            <span className="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-emerald-400 border-2 border-[#131c31]" />
+          </div>
+
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center justify-between gap-2">
+              <p className="font-display font-black text-base text-white truncate">
+                {mounted && hasNickname ? profile.nickname : 'Atur Nickname'}
               </p>
+              {mounted && profile.winStreak >= 2 && (
+                <span className="inline-flex items-center gap-1 text-[11px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded-full flex-shrink-0">
+                  <Flame className="w-3 h-3" />
+                  {profile.winStreak}
+                </span>
+              )}
+            </div>
+
+            <div className="flex items-center gap-2 mt-1.5 flex-wrap">
+              <RankBadge points={points} size="sm" />
+              <span className="text-xs font-extrabold text-amber-400 tabular-nums">{points} RP</span>
             </div>
           </div>
-          <button
-            onClick={toggleMute}
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-black/40"
-            aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
-          >
-            {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
-          </button>
-        </header>
-
-        <div className="min-h-0 flex-1 md:hidden" />
-
-        <div className="mt-auto flex max-h-[62vh] flex-col gap-2.5 overflow-y-auto rounded-t-3xl bg-[#24386a]/95 px-4 pb-6 pt-5 shadow-[0_-12px_40px_rgba(10,20,50,0.35)] sm:px-6 md:absolute md:right-8 md:top-1/2 md:mt-0 md:max-h-[90vh] md:w-[340px] md:-translate-y-1/2 md:rounded-3xl md:p-5">
-          <p className="text-[11px] font-black uppercase tracking-[0.28em]" style={{ color: C.amber, fontFamily: 'var(--font-syne)' }}>
-            Pejuang NIP · SKD 2026
-          </p>
-          <button
-            onClick={() => handleClick('play')}
-            className="rounded-2xl px-5 py-4 text-left cursor-pointer"
-            style={{
-              background: 'linear-gradient(180deg, #ffe08a 0%, #e0a322 100%)',
-              color: '#1a1204',
-              boxShadow: '0 10px 28px rgba(224,163,34,0.35)',
-            }}
-          >
-            <span className="block text-lg font-black" style={{ fontFamily: 'var(--font-syne)' }}>Mulai Bertanding</span>
-            <span className="text-xs font-bold opacity-70">Duel 1v1 atau lawan Bot BKN</span>
-          </button>
-          {[
-            { id: 'tryout', label: 'Tryout SKD', sub: '110 soal · 100 menit' },
-            { id: 'leaderboard', label: 'Leaderboard', sub: 'Ranking para pejuang' },
-            { id: 'guide', label: 'Panduan', sub: 'Cara main dan formasi' },
-            { id: 'photobooth', label: 'Wall Pejuang', sub: 'Foto dan komunitas' },
-          ].map((item) => (
-            <button
-              key={item.id}
-              onClick={() => handleClick(item.id)}
-              className="rounded-2xl px-5 py-3 text-left cursor-pointer"
-              style={{ backgroundColor: '#314984', boxShadow: 'inset 0 0 0 1px rgba(255,255,255,0.22)' }}
-            >
-              <span className="block text-sm font-black" style={{ fontFamily: 'var(--font-syne)' }}>{item.label}</span>
-              <span className="text-[11px] font-semibold" style={{ color: '#b7b3c9' }}>{item.sub}</span>
-            </button>
-          ))}
-          {mounted && profile.winStreak >= 2 && (
-            <p className="text-xs font-black" style={{ color: C.amber }}>Streak menang {profile.winStreak}x</p>
-          )}
         </div>
+
+        {/* Tier Progress Bar (Duolingo XP bar vibe) */}
+        <div className="mt-3.5">
+          <div className="flex justify-between text-[11px] font-bold text-slate-400 mb-1">
+            <span>Progress Rank</span>
+            <span className="tabular-nums">
+              {tierInfo.max === Infinity ? 'Rank Maksimal!' : `${points} / ${nextTierTarget} RP`}
+            </span>
+          </div>
+          <div className="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden">
+            <motion.div
+              className="h-full bg-gradient-to-r from-amber-400 to-emerald-400 rounded-full"
+              initial={{ width: 0 }}
+              animate={{ width: `${progressPct}%` }}
+              transition={{ duration: 0.6, ease: 'easeOut' }}
+            />
+          </div>
+        </div>
+      </motion.button>
+
+      {/* ── Primary Play CTA (Duolingo 3D Push Button) ── */}
+      <motion.button
+        onClick={() => {
+          playSound('click');
+          onPlay();
+        }}
+        whileTap={{ y: 4 }}
+        className="w-full bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl p-4 flex items-center gap-4 text-left text-white transition-colors cursor-pointer"
+      >
+        <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
+          <Swords className="w-6 h-6" strokeWidth={2.5} />
+        </div>
+        <div className="flex-1 min-w-0">
+          <p className="font-display font-black text-lg leading-tight">MULAI DUEL</p>
+          <p className="text-xs font-bold text-emerald-50/90 mt-0.5">
+            Lawan Bot BKN atau Duel 1v1 Real-time
+          </p>
+        </div>
+        <ChevronRight className="w-6 h-6 opacity-80 flex-shrink-0" />
+      </motion.button>
+
+      {/* ── Secondary 2-Column Tiles ── */}
+      <div className="grid grid-cols-2 gap-3">
+        <motion.button
+          onClick={() => {
+            playSound('click');
+            onTryout();
+          }}
+          whileTap={{ y: 3 }}
+          className="bg-sky-500 hover:bg-sky-400 border-b-4 border-sky-700 active:border-b-0 rounded-2xl p-4 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px]"
+        >
+          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center">
+            <Target className="w-5 h-5" strokeWidth={2.5} />
+          </div>
+          <div className="mt-3">
+            <p className="font-display font-black text-base leading-tight">Tryout CAT</p>
+            <p className="text-[11px] font-bold text-sky-50/85 mt-0.5">110 soal · 100 mnt</p>
+          </div>
+        </motion.button>
+
+        <motion.button
+          onClick={() => {
+            playSound('click');
+            onLeaderboard();
+          }}
+          whileTap={{ y: 3 }}
+          className="bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-2xl p-4 text-left text-slate-950 transition-colors cursor-pointer flex flex-col justify-between min-h-[112px]"
+        >
+          <div className="w-10 h-10 rounded-xl bg-black/15 flex items-center justify-center">
+            <Trophy className="w-5 h-5" strokeWidth={2.5} />
+          </div>
+          <div className="mt-3">
+            <p className="font-display font-black text-base leading-tight">Leaderboard</p>
+            <p className="text-[11px] font-extrabold text-slate-900/75 mt-0.5">Ranking Pejuang</p>
+          </div>
+        </motion.button>
+      </div>
+
+      {/* ── Utility Row ── */}
+      <div className="grid grid-cols-2 gap-3">
+        <motion.button
+          onClick={() => {
+            playSound('click');
+            onGuide();
+          }}
+          whileTap={{ y: 2 }}
+          className="bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700 border-b-4 border-b-slate-900 active:border-b rounded-2xl px-3.5 py-3 flex items-center gap-2.5 text-left text-slate-100 cursor-pointer"
+        >
+          <BookOpen className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-sm leading-tight truncate">Panduan</p>
+            <p className="text-[10px] font-semibold text-slate-400 truncate">Skill & Role</p>
+          </div>
+        </motion.button>
+
+        <motion.button
+          onClick={() => {
+            playSound('click');
+            onPhotobooth?.();
+          }}
+          whileTap={{ y: 2 }}
+          className="bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700 border-b-4 border-b-slate-900 active:border-b rounded-2xl px-3.5 py-3 flex items-center gap-2.5 text-left text-slate-100 cursor-pointer"
+        >
+          <Camera className="w-4 h-4 text-violet-400 flex-shrink-0" />
+          <div className="min-w-0">
+            <p className="font-display font-extrabold text-sm leading-tight truncate">Wall Foto</p>
+            <p className="text-[10px] font-semibold text-slate-400 truncate">Galeri Pejuang</p>
+          </div>
+        </motion.button>
       </div>
     </div>
   );

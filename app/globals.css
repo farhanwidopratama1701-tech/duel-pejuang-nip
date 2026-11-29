@@ -2,12 +2,12 @@
 
 :root {
   --font-nunito: 'Nunito', sans-serif;
-  --font-syne: 'Syne', sans-serif;
-  --color-brand: #1e1b4b;       /* deep indigo — game identity */
-  --color-accent: #f59e0b;      /* amber — energy, warning */
-  --color-surface: #f8fafc;
-  --color-text: #0f172a;        /* slate-900 — 17.1:1 on surface */
-  --color-muted: #475569;       /* slate-600 — 7.2:1 on surface ✅ WCAG AA */
+  --font-syne: 'Outfit', sans-serif;
+  --color-brand: #0b1120;
+  --color-accent: #f59e0b;
+  --color-surface: #131c31;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
 }
 
 * { box-sizing: border-box; }
@@ -18,18 +18,19 @@ body {
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   color: var(--color-text);
+  background-color: #0b1120;
 }
 
-/* Display headings — Syne for brand identity */
-h1, h2, .font-display {
+/* Display headings — Outfit for crisp game typography */
+h1, h2, .font-display, .font-syne {
   font-family: var(--font-syne), var(--font-nunito), system-ui, sans-serif;
 }
 
 /* Custom scrollbar */
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #f1f5f9; }
-::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #64748b; }
+::-webkit-scrollbar-track { background: #0b1120; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
 
 /* Neo-brutalism button base */
 .btn-brutal {

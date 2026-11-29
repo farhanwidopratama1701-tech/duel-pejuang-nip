@@ -3,11 +3,10 @@
 import { useEffect, useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp } from 'lucide-react';
+import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp, Trophy, Skull } from 'lucide-react';
 import RankBadge from './RankBadge';
 import type { DuelStats } from './ArenaView';
 import { playSound } from '@/lib/soundEffects';
-import { THEME as T } from '@/lib/theme';
 
 interface ResultViewProps {
   won: boolean;
@@ -20,19 +19,15 @@ interface ResultViewProps {
   onBackToLobby: () => void;
 }
 
-function AnimatedBar({ value, max, color }: { value: number; max: number; color: string }) {
+function AnimatedBar({ value, max, colorClass }: { value: number; max: number; colorClass: string }) {
   const pct = max > 0 ? Math.round((value / max) * 100) : 0;
   return (
-    <div
-      className="w-full h-3 rounded-full overflow-hidden"
-      style={{ backgroundColor: T.line, border: `1.5px solid ${T.ink}` }}
-    >
+    <div className="w-full h-3 rounded-full bg-slate-800 overflow-hidden">
       <motion.div
-        className="h-full"
-        style={{ backgroundColor: color }}
+        className={`h-full rounded-full ${colorClass}`}
         initial={{ width: 0 }}
         animate={{ width: `${pct}%` }}
-        transition={{ delay: 0.45, duration: 0.7, ease: 'easeOut' }}
+        transition={{ delay: 0.35, duration: 0.65, ease: 'easeOut' }}
       />
     </div>
   );
@@ -57,7 +52,7 @@ export default function ResultView({
     const t1 = setTimeout(() => {
       setBannerPhase('done');
       setShowContent(true);
-    }, 1050);
+    }, 950);
 
     const tSound = setTimeout(() => {
       playSound(won ? 'win' : 'lose');
@@ -70,14 +65,14 @@ export default function ResultView({
           particleCount: 90,
           spread: 70,
           origin: { y: 0.6 },
-          colors: [T.red, T.amber, T.teal, T.ink],
+          colors: ['#22c55e', '#f59e0b', '#0ea5e9', '#ffffff'],
         });
       };
-      const tC1 = setTimeout(fire, 350);
+      const tC1 = setTimeout(fire, 320);
       const tC2 = setTimeout(() => {
-        confetti({ particleCount: 50, angle: 60, spread: 55, origin: { x: 0 }, colors: [T.teal, T.amber] });
-        confetti({ particleCount: 50, angle: 120, spread: 55, origin: { x: 1 }, colors: [T.red, T.ink] });
-      }, 950);
+        confetti({ particleCount: 50, angle: 60, spread: 55, origin: { x: 0 }, colors: ['#22c55e', '#f59e0b'] });
+        confetti({ particleCount: 50, angle: 120, spread: 55, origin: { x: 1 }, colors: ['#0ea5e9', '#f59e0b'] });
+      }, 900);
       return () => {
         clearTimeout(t1);
         clearTimeout(tSound);
@@ -97,47 +92,35 @@ export default function ResultView({
     stats && stats.correctCount + stats.wrongCount > 0
       ? Math.round((stats.correctCount / (stats.correctCount + stats.wrongCount)) * 100)
       : 0;
-  const accent = won ? T.teal : T.red;
-  const accentDark = won ? T.tealDark : T.redDark;
 
   return (
-    <div className="min-h-full flex flex-col items-center justify-start relative rounded-3xl overflow-hidden" style={{ backgroundColor: T.paper }}>
-      {/* Dramatic full-screen editorial splash */}
+    <div className="min-h-screen flex flex-col items-center justify-start bg-[#0b1120]">
+      {/* Victory / Defeat Splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (
           <motion.div
-            className="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center"
-            style={{ backgroundColor: accent }}
+            className={`fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center ${
+              won ? 'bg-emerald-500' : 'bg-rose-600'
+            }`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.25 }}
+            transition={{ duration: 0.22 }}
           >
-            <motion.p
-              className="text-xs font-black uppercase tracking-[0.28em] text-white/80 mb-2"
-              style={{ fontFamily: 'var(--font-syne)' }}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-            >
-              HASIL PERTANDINGAN
-            </motion.p>
-            <motion.h1
-              className="font-black text-6xl tracking-tight text-white leading-none"
-              style={{ fontFamily: 'var(--font-syne)' }}
-              initial={{ scale: 0.75, opacity: 0 }}
+            <motion.div
+              initial={{ scale: 0.6, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ type: 'spring', stiffness: 360, damping: 20 }}
+              className="w-20 h-20 rounded-3xl bg-white/20 flex items-center justify-center mb-4 text-white"
             >
-              {won ? 'MENANG!' : 'KALAH'}
-            </motion.h1>
-            <motion.p
-              className="text-white/90 font-bold text-sm mt-3"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.3 }}
-            >
-              {won ? 'Jalurmu terbuka, Pejuang.' : 'Evaluasi salahnya, hajar lagi!'}
-            </motion.p>
+              {won ? <Trophy className="w-10 h-10" /> : <Skull className="w-10 h-10" />}
+            </motion.div>
+            <h1 className="font-display font-black text-5xl text-white tracking-tight">
+              {won ? 'VICTORY!' : 'DEFEAT'}
+            </h1>
+            <p className="text-white/90 font-bold text-sm mt-2">
+              {won ? 'Jalurmu terbuka, Pejuang!' : 'Evaluasi salahnya, balas di match berikutnya!'}
+            </p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -146,144 +129,92 @@ export default function ResultView({
       <AnimatePresence>
         {showContent && (
           <motion.div
-            className="w-full max-w-xl mx-auto px-4 pt-6 pb-8 flex flex-col gap-3.5"
-            initial={{ opacity: 0, y: 18 }}
+            className="w-full max-w-sm mx-auto px-4 pt-6 pb-8 flex flex-col gap-3.5"
+            initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35 }}
           >
-            {/* Editorial Result Header Poster */}
+            {/* Header Result Card */}
             <div
-              className="p-5 text-white relative overflow-hidden"
-              style={{
-                backgroundColor: accent,
-                border: `2px solid ${T.ink}`,
-                borderRadius: '20px',
-                boxShadow: `4px 4px 0 0 ${T.ink}`,
-              }}
+              className={`rounded-3xl p-5 border-b-4 text-white ${
+                won ? 'bg-emerald-500 border-emerald-700' : 'bg-rose-500 border-rose-700'
+              }`}
             >
               <div className="flex items-start justify-between">
                 <div>
-                  <p
-                    className="text-[11px] font-black uppercase tracking-[0.2em] opacity-80"
-                    style={{ fontFamily: 'var(--font-syne)' }}
-                  >
-                    {won ? 'VICTORY' : 'DEFEAT'}
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-white/80">
+                    {won ? 'Duel Selesai · Menang' : 'Duel Selesai · Kalah'}
                   </p>
-                  <h1
-                    className="text-4xl font-black leading-none mt-1"
-                    style={{ fontFamily: 'var(--font-syne)', letterSpacing: '-0.03em' }}
-                  >
-                    {won ? 'MENANG!' : 'KALAH'}
+                  <h1 className="font-display font-black text-3xl leading-none mt-1">
+                    {won ? 'VICTORY!' : 'DEFEAT'}
                   </h1>
                 </div>
                 <div className="text-right">
-                  <p className="text-[10px] font-bold uppercase tracking-wider opacity-80">SKOR RP</p>
-                  <p
-                    className="text-3xl font-black leading-none tabular-nums mt-0.5"
-                    style={{ fontFamily: 'var(--font-syne)' }}
-                  >
+                  <p className="text-[10px] font-bold uppercase text-white/80">Rank Points</p>
+                  <p className="font-display font-black text-3xl leading-none tabular-nums mt-0.5">
                     {pointsChange >= 0 ? '+' : ''}{pointsChange}
                   </p>
                 </div>
               </div>
 
-              <div className="mt-4 flex items-center justify-between pt-3" style={{ borderTop: '1px solid rgba(255,255,255,0.22)' }}>
-                <span className="text-xs font-bold opacity-90">
-                  {pointsChange >= 50 ? 'Win Streak Bonus x2 aktif' : won ? 'Pertahankan konsistensi!' : 'Coba duel ulang sekarang'}
+              <div className="mt-4 pt-3 border-t border-white/20 flex items-center justify-between gap-2">
+                <span className="text-xs font-bold text-white/90">
+                  {pointsChange >= 50 ? 'Win Streak Bonus x2!' : won ? 'Mantap, lanjutkan!' : 'Tetap semangat!'}
                 </span>
                 <RankBadge points={newRankPoints} size="sm" />
               </div>
             </div>
 
-            {/* HP Comparison Card */}
-            <div
-              className="bg-white p-4"
-              style={{
-                border: `2px solid ${T.ink}`,
-                borderRadius: '14px',
-                boxShadow: `3px 3px 0 0 ${T.ink}`,
-              }}
-            >
-              <p
-                className="text-[11px] font-black uppercase tracking-[0.16em] mb-3"
-                style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
-              >
+            {/* HP Comparison */}
+            <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-4">
+              <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
                 Perbandingan HP Akhir
               </p>
-
               <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
                 <div>
-                  <div className="flex items-baseline justify-between mb-1">
-                    <span className="text-xs font-bold" style={{ color: T.muted }}>Kamu</span>
-                    <span
-                      className="text-2xl font-black tabular-nums"
-                      style={{ color: myHp > 0 ? T.teal : T.red, fontFamily: 'var(--font-syne)' }}
-                    >
+                  <div className="flex items-baseline justify-between mb-1.5">
+                    <span className="text-xs font-bold text-slate-300">Kamu</span>
+                    <span className={`font-display text-xl font-black tabular-nums ${myHp > 0 ? 'text-emerald-400' : 'text-red-400'}`}>
                       {myHp}
                     </span>
                   </div>
-                  <AnimatedBar value={myHp} max={maxHp} color={myHp > 0 ? T.teal : T.red} />
+                  <AnimatedBar value={myHp} max={maxHp} colorClass={myHp > 0 ? 'bg-emerald-500' : 'bg-red-500'} />
                 </div>
 
-                <span
-                  className="text-[10px] font-black px-1.5 py-0.5 rounded"
-                  style={{ backgroundColor: T.paper, color: T.ink, fontFamily: 'var(--font-syne)' }}
-                >
+                <span className="font-display text-[10px] font-black px-2 py-1 rounded-lg bg-slate-800 text-slate-400">
                   VS
                 </span>
 
                 <div>
-                  <div className="flex items-baseline justify-between mb-1">
-                    <span className="text-xs font-bold" style={{ color: T.muted }}>Lawan</span>
-                    <span
-                      className="text-2xl font-black tabular-nums"
-                      style={{ color: opponentHp > 0 ? T.amberDark : T.red, fontFamily: 'var(--font-syne)' }}
-                    >
+                  <div className="flex items-baseline justify-between mb-1.5">
+                    <span className="text-xs font-bold text-slate-300">Lawan</span>
+                    <span className={`font-display text-xl font-black tabular-nums ${opponentHp > 0 ? 'text-amber-400' : 'text-red-400'}`}>
                       {opponentHp}
                     </span>
                   </div>
-                  <AnimatedBar value={opponentHp} max={maxHp} color={opponentHp > 0 ? T.amber : T.red} />
+                  <AnimatedBar value={opponentHp} max={maxHp} colorClass={opponentHp > 0 ? 'bg-amber-500' : 'bg-red-500'} />
                 </div>
               </div>
             </div>
 
-            {/* 4-column Duel Stats */}
+            {/* Stats */}
             {stats && (
-              <div
-                className="bg-white p-4"
-                style={{
-                  border: `2px solid ${T.ink}`,
-                  borderRadius: '14px',
-                  boxShadow: `3px 3px 0 0 ${T.ink}`,
-                }}
-              >
-                <p
-                  className="text-[11px] font-black uppercase tracking-[0.16em] mb-3"
-                  style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
-                >
-                  Statistik Pertandingan
+              <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-4">
+                <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
+                  Statistik Duel
                 </p>
                 <div className="grid grid-cols-4 gap-2 text-center">
                   {[
-                    { label: 'BENAR', value: stats.correctCount, color: T.teal },
-                    { label: 'SALAH', value: stats.wrongCount, color: T.red },
-                    { label: 'AKURASI', value: `${accuracy}%`, color: T.ink },
-                    { label: 'DAMAGE', value: stats.totalDamage, color: T.amberDark },
+                    { label: 'Benar', value: stats.correctCount, color: 'text-emerald-400' },
+                    { label: 'Salah', value: stats.wrongCount, color: 'text-rose-400' },
+                    { label: 'Akurasi', value: `${accuracy}%`, color: 'text-sky-400' },
+                    { label: 'Damage', value: stats.totalDamage, color: 'text-amber-400' },
                   ].map((s) => (
-                    <div
-                      key={s.label}
-                      className="py-2 px-1 rounded-xl"
-                      style={{ backgroundColor: T.paper, border: `1.5px solid ${T.line}` }}
-                    >
-                      <p
-                        className="text-lg font-black tabular-nums leading-tight"
-                        style={{ color: s.color, fontFamily: 'var(--font-syne)' }}
-                      >
+                    <div key={s.label} className="bg-[#18233d] border border-slate-800 rounded-xl py-2.5 px-1">
+                      <p className={`font-display text-lg font-black tabular-nums leading-tight ${s.color}`}>
                         {s.value}
                       </p>
-                      <p className="text-[9px] font-black tracking-wider mt-0.5" style={{ color: T.muted }}>
-                        {s.label}
-                      </p>
+                      <p className="text-[10px] font-bold text-slate-400 mt-0.5">{s.label}</p>
                     </div>
                   ))}
                 </div>
@@ -298,20 +229,13 @@ export default function ResultView({
                     playSound('click');
                     setShowReview((v) => !v);
                   }}
-                  className="w-full flex items-center justify-between px-4 py-3 bg-white font-black text-sm cursor-pointer"
-                  style={{
-                    color: T.ink,
-                    border: `2px solid ${T.ink}`,
-                    borderRadius: '12px',
-                    boxShadow: `2px 2px 0 0 ${T.ink}`,
-                    fontFamily: 'var(--font-syne)',
-                  }}
+                  className="w-full flex items-center justify-between px-4 py-3 bg-[#131c31] border border-slate-800 rounded-2xl font-display font-extrabold text-sm text-white hover:border-slate-700 cursor-pointer"
                 >
                   <span className="flex items-center gap-2">
-                    <BookOpen className="w-4 h-4" style={{ color: T.red }} />
+                    <BookOpen className="w-4 h-4 text-amber-400" />
                     Pembahasan Soal Salah ({stats.wrongAnswers.length})
                   </span>
-                  {showReview ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+                  {showReview ? <ChevronUp className="w-4 h-4 text-slate-400" /> : <ChevronDown className="w-4 h-4 text-slate-400" />}
                 </button>
 
                 {showReview && (
@@ -319,32 +243,20 @@ export default function ResultView({
                     {stats.wrongAnswers.map((item, idx) => (
                       <div
                         key={item.question.id + '-' + idx}
-                        className="bg-white p-3 text-left"
-                        style={{
-                          border: `2px solid ${T.ink}`,
-                          borderRadius: '12px',
-                        }}
+                        className="bg-[#131c31] border border-slate-800 rounded-2xl p-3 text-left"
                       >
                         <div className="flex items-center justify-between mb-1">
-                          <span
-                            className="text-[10px] font-black px-2 py-0.5 rounded text-white"
-                            style={{ backgroundColor: T.ink, fontFamily: 'var(--font-syne)' }}
-                          >
+                          <span className="font-display text-[10px] font-black px-2 py-0.5 rounded bg-sky-500/20 text-sky-300">
                             {item.question.kategori}
                           </span>
-                          <span className="text-[11px] font-bold" style={{ color: T.red }}>
+                          <span className="text-[11px] font-bold text-rose-400">
                             Kamu: {item.chosen}
                             {item.question.jawaban ? ` · Kunci: ${item.question.jawaban}` : ''}
                           </span>
                         </div>
-                        <p className="text-xs font-bold mb-1.5" style={{ color: T.ink }}>
-                          {item.question.pertanyaan}
-                        </p>
+                        <p className="text-xs font-bold text-white mb-1.5">{item.question.pertanyaan}</p>
                         {item.question.pembahasan && (
-                          <p
-                            className="text-xs rounded-lg p-2"
-                            style={{ backgroundColor: T.paper, color: T.muted, border: `1px solid ${T.line}` }}
-                          >
+                          <p className="text-xs text-slate-300 bg-[#0b1120] border border-slate-800 rounded-xl p-2.5">
                             {item.question.pembahasan}
                           </p>
                         )}
@@ -362,15 +274,8 @@ export default function ResultView({
                   playSound('click');
                   onPlayAgain();
                 }}
-                className="flex items-center justify-center gap-2.5 w-full py-4 text-white font-black text-base cursor-pointer"
-                style={{
-                  backgroundColor: accent,
-                  border: `2px solid ${accentDark}`,
-                  borderRadius: '20px',
-                  boxShadow: `4px 4px 0 0 ${accentDark}`,
-                  fontFamily: 'var(--font-syne)',
-                }}
-                whileTap={{ x: 4, y: 4, boxShadow: '0 0 0 0' }}
+                whileTap={{ y: 4 }}
+                className="flex items-center justify-center gap-2.5 w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl text-white font-display font-black text-base cursor-pointer"
               >
                 <RotateCcw className="w-5 h-5" />
                 MAIN LAGI
@@ -381,18 +286,11 @@ export default function ResultView({
                   playSound('click');
                   onBackToLobby();
                 }}
-                className="flex items-center justify-center gap-2.5 w-full py-3 bg-white font-black text-sm cursor-pointer"
-                style={{
-                  color: T.ink,
-                  border: `2px solid ${T.ink}`,
-                  borderRadius: '12px',
-                  boxShadow: `2px 2px 0 0 ${T.ink}`,
-                  fontFamily: 'var(--font-syne)',
-                }}
-                whileTap={{ x: 2, y: 2, boxShadow: '0 0 0 0' }}
+                whileTap={{ y: 2 }}
+                className="flex items-center justify-center gap-2 w-full py-3 bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 border-b-4 border-b-slate-900 active:border-b rounded-2xl text-slate-200 font-display font-extrabold text-sm cursor-pointer"
               >
                 <Home className="w-4 h-4" />
-                Kembali ke Lobby
+                Kembali ke Beranda
               </motion.button>
             </div>
           </motion.div>

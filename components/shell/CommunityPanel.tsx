@@ -1,8 +1,7 @@
 'use client';
 
 // components/shell/CommunityPanel.tsx
-// Panel komunitas real-time di kanan (Desktop ≥768px)
-// Menampilkan: online presence, mini leaderboard, foto terbaru photobooth
+// Panel komunitas real-time di kanan (Desktop ≥768px) — Duolingo × MLBB dark theme
 
 import { useEffect, useState } from 'react';
 import { Monitor, Smartphone, Users } from 'lucide-react';
@@ -12,16 +11,16 @@ import { getGallery, type PhotoboothEntry } from '@/lib/photoboothSupabase';
 import Image from 'next/image';
 
 const VIEW_LABEL: Record<string, string> = {
-  menu: 'Menu',
+  menu: 'Beranda',
   lobby: 'Lobby',
-  waiting: 'Nunggu lawan',
-  arena: '⚔️ Duel',
-  result: 'Result',
-  leaderboard: 'Leaderboard',
-  'tryout-menu': 'Tryout Menu',
-  'tryout-exam': '📝 Tryout',
-  'tryout-room-exam': '📝 Tryout Room',
-  photobooth: '📸 Photobooth',
+  waiting: 'Matchmaking',
+  arena: 'Duel',
+  result: 'Hasil',
+  leaderboard: 'Rank',
+  'tryout-menu': 'Tryout',
+  'tryout-exam': 'Ujian CAT',
+  'tryout-room-exam': 'Tryout Bareng',
+  photobooth: 'Kamera',
   'photobooth-wall': 'Wall Galeri',
   guide: 'Panduan',
 };
@@ -53,7 +52,6 @@ export default function CommunityPanel() {
     }
 
     init();
-    // Refresh every 60s
     const interval = setInterval(async () => {
       const p = await getActivePresence();
       setPresence(p);
@@ -66,33 +64,35 @@ export default function CommunityPanel() {
   }, []);
 
   return (
-    <aside className="hidden md:flex flex-col w-64 min-h-screen bg-white border-l-2 border-slate-900 shadow-[-4px_0px_0px_0px_#0f172a] flex-shrink-0 overflow-y-auto">
+    <aside className="hidden md:flex flex-col w-64 min-h-screen bg-[#11192c] border-l border-slate-800 flex-shrink-0 overflow-y-auto">
       {/* Online Users */}
-      <section className="p-3 border-b-2 border-slate-200">
-        <h3 className="font-black text-xs text-slate-700 uppercase tracking-wider flex items-center gap-1.5 mb-2">
+      <section className="p-4 border-b border-slate-800">
+        <h3 className="font-display font-extrabold text-xs text-slate-300 uppercase tracking-wider flex items-center gap-2 mb-3">
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500" />
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
           </span>
-          Online ({presence.length})
+          Pejuang Online ({presence.length})
         </h3>
         {loading ? (
-          <p className="text-xs text-slate-400">Memuat…</p>
+          <p className="text-xs text-slate-500">Memuat…</p>
         ) : presence.length === 0 ? (
-          <p className="text-xs text-slate-400 italic">Belum ada yang online</p>
+          <p className="text-xs text-slate-500">Belum ada yang online</p>
         ) : (
-          <ul className="space-y-1.5 max-h-40 overflow-y-auto">
+          <ul className="space-y-2 max-h-40 overflow-y-auto">
             {presence.map((u) => (
               <li key={u.user_id} className="flex items-center gap-2 text-xs">
-                <span className="text-slate-500">
+                <span>
                   {u.device_type === 'mobile' ? (
-                    <Smartphone size={12} className="text-rose-500" />
+                    <Smartphone size={12} className="text-amber-400" />
                   ) : (
-                    <Monitor size={12} className="text-indigo-500" />
+                    <Monitor size={12} className="text-sky-400" />
                   )}
                 </span>
-                <span className="font-bold text-slate-800 truncate max-w-[80px]">{u.nickname}</span>
-                <span className="text-slate-400 truncate">{VIEW_LABEL[u.current_view] ?? u.current_view}</span>
+                <span className="font-bold text-slate-200 truncate max-w-[90px]">{u.nickname}</span>
+                <span className="text-slate-500 truncate ml-auto text-[11px]">
+                  {VIEW_LABEL[u.current_view] ?? u.current_view}
+                </span>
               </li>
             ))}
           </ul>
@@ -100,19 +100,21 @@ export default function CommunityPanel() {
       </section>
 
       {/* Mini Leaderboard */}
-      <section className="p-3 border-b-2 border-slate-200">
-        <h3 className="font-black text-xs text-slate-700 uppercase tracking-wider flex items-center gap-1.5 mb-2">
-          🏆 Top 5 Arena
+      <section className="p-4 border-b border-slate-800">
+        <h3 className="font-display font-extrabold text-xs text-slate-300 uppercase tracking-wider mb-3">
+          Top 5 Arena
         </h3>
         {topPlayers.length === 0 ? (
-          <p className="text-xs text-slate-400 italic">Belum ada data</p>
+          <p className="text-xs text-slate-500">Belum ada data</p>
         ) : (
-          <ol className="space-y-1.5">
+          <ol className="space-y-2">
             {topPlayers.map((p, i) => (
               <li key={p.user_id} className="flex items-center gap-2 text-xs">
-                <span className="font-black text-slate-400 w-4">{i + 1}</span>
-                <span className="font-bold text-slate-800 truncate flex-1">{p.nickname}</span>
-                <span className="font-black text-indigo-600">{p.rank_points}</span>
+                <span className={`font-black w-4 ${i === 0 ? 'text-amber-400' : 'text-slate-500'}`}>
+                  {i + 1}
+                </span>
+                <span className="font-bold text-slate-200 truncate flex-1">{p.nickname}</span>
+                <span className="font-black text-amber-400 tabular-nums">{p.rank_points}</span>
               </li>
             ))}
           </ol>
@@ -121,13 +123,16 @@ export default function CommunityPanel() {
 
       {/* Latest Photobooth */}
       {latestPhotos.length > 0 && (
-        <section className="p-3">
-          <h3 className="font-black text-xs text-slate-700 uppercase tracking-wider flex items-center gap-1.5 mb-2">
-            📸 Foto Terbaru
+        <section className="p-4">
+          <h3 className="font-display font-extrabold text-xs text-slate-300 uppercase tracking-wider mb-3">
+            Wall Terbaru
           </h3>
-          <div className="grid grid-cols-2 gap-1.5">
+          <div className="grid grid-cols-2 gap-2">
             {latestPhotos.map((photo) => (
-              <div key={photo.id} className="relative aspect-square rounded-md overflow-hidden border-2 border-slate-900">
+              <div
+                key={photo.id}
+                className="relative aspect-square rounded-xl overflow-hidden border border-slate-700"
+              >
                 <Image
                   src={photo.image_url}
                   alt={`Foto ${photo.nickname}`}
@@ -142,9 +147,13 @@ export default function CommunityPanel() {
       )}
 
       {latestPhotos.length === 0 && !loading && (
-        <section className="p-3 flex-1 flex flex-col items-center justify-center text-center">
-          <Users size={32} className="text-slate-200 mb-2" />
-          <p className="text-xs text-slate-400 italic">Belum ada foto di Wall.<br />Jadilah yang pertama!</p>
+        <section className="p-4 flex-1 flex flex-col items-center justify-center text-center">
+          <Users size={28} className="text-slate-700 mb-2" />
+          <p className="text-xs text-slate-500">
+            Belum ada foto di Wall.
+            <br />
+            Jadilah yang pertama!
+          </p>
         </section>
       )}
     </aside>

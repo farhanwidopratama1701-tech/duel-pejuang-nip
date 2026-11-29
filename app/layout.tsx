@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Nunito, Syne } from 'next/font/google';
+import { Nunito, Outfit } from 'next/font/google';
 import './globals.css';
 import PwaRegister from '@/components/PwaRegister';
 
@@ -10,16 +10,16 @@ const nunito = Nunito({
   display: 'swap',
 });
 
-// Display face — Syne: geometric, bold, distinctive. Tidak bisa ditukar dengan Inter.
-const syne = Syne({
+// Display face — Outfit: crisp geometric game headings at every size.
+const outfit = Outfit({
   subsets: ['latin'],
-  weight: ['400', '600', '700', '800'],
+  weight: ['600', '700', '800', '900'],
   variable: '--font-syne',
   display: 'swap',
 });
 
 export const viewport: Viewport = {
-  themeColor: '#4f46e5',
+  themeColor: '#0b1120',
   width: 'device-width',
   initialScale: 1,
 };
@@ -57,8 +57,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="id" className={`${nunito.variable} ${syne.variable}`}>
-      <body className="font-nunito antialiased bg-slate-100">
+    <html lang="id" className={`${nunito.variable} ${outfit.variable}`}>
+      <body className="font-nunito antialiased bg-[#0b1120] text-slate-100">
         <PwaRegister />
         {children}
       </body>

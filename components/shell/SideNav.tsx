@@ -1,13 +1,12 @@
 'use client';
 
 // components/shell/SideNav.tsx
-// Sidebar navigasi untuk Desktop (≥768px)
+// Sidebar navigasi untuk Desktop (≥768px) — Duolingo × MLBB style
 
 import { motion } from 'framer-motion';
 import { Swords, BookOpen, Trophy, Camera, Home, Shield } from 'lucide-react';
-import { PlayerProfile } from '@/lib/types';
+import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
-import { THEME as T } from '@/lib/theme';
 import { playSound } from '@/lib/soundEffects';
 
 type View =
@@ -23,60 +22,46 @@ interface SideNavProps {
 }
 
 const NAV_ITEMS = [
-  { view: 'menu' as View, icon: Home, label: 'Menu Utama', tag: 'HOME' },
-  { view: 'lobby' as View, icon: Swords, label: 'Duel Arena', tag: '1V1' },
-  { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout SKD', tag: '110' },
-  { view: 'leaderboard' as View, icon: Trophy, label: 'Leaderboard', tag: 'TOP' },
-  { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall Pejuang', tag: 'CAM' },
+  { view: 'menu' as View, icon: Home, label: 'Beranda' },
+  { view: 'lobby' as View, icon: Swords, label: 'Arena Duel' },
+  { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout SKD' },
+  { view: 'leaderboard' as View, icon: Trophy, label: 'Leaderboard' },
+  { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall Pejuang' },
 ];
 
 export default function SideNav({ currentView, profile, onNavigate }: SideNavProps) {
   const tier = getTierRank(profile.rankPoints);
+  const tierInfo = TIER_RANKS[tier];
 
   return (
-    <aside
-      className="hidden md:flex flex-col w-56 min-h-screen bg-white flex-shrink-0"
-      style={{
-        borderRight: `2px solid ${T.ink}`,
-        boxShadow: `3px 0 0 0 ${T.ink}`,
-      }}
-    >
+    <aside className="hidden md:flex flex-col w-60 min-h-screen bg-[#11192c] border-r border-slate-800 flex-shrink-0">
       {/* Logo */}
-      <div className="p-4" style={{ borderBottom: `1.5px solid ${T.line}` }}>
-        <p
-          className="text-[10px] font-black uppercase tracking-[0.2em]"
-          style={{ color: T.red, fontFamily: 'var(--font-syne)' }}
-        >
-          SKD CPNS 2026
-        </p>
-        <p
-          className="font-black text-base leading-tight"
-          style={{ color: T.ink, fontFamily: 'var(--font-syne)' }}
-        >
-          PEJUANG NIP
-        </p>
+      <div className="px-5 py-5 border-b border-slate-800/80">
+        <div className="flex items-center gap-2.5">
+          <div className="w-9 h-9 rounded-xl bg-emerald-500 border-b-4 border-emerald-700 flex items-center justify-center text-white shadow-sm">
+            <Swords size={18} strokeWidth={2.5} />
+          </div>
+          <div>
+            <p className="font-display font-black text-base text-white tracking-tight leading-none">
+              PEJUANG NIP
+            </p>
+            <p className="text-[11px] font-bold text-amber-400 mt-1">SKD ARENA 2026</p>
+          </div>
+        </div>
       </div>
 
-      {/* Profile mini */}
+      {/* Mini Profile */}
       {profile.nickname && (
-        <div className="p-3.5" style={{ backgroundColor: T.paper, borderBottom: `1.5px solid ${T.line}` }}>
+        <div className="mx-3 mt-3 p-3 rounded-2xl bg-[#18233d] border border-slate-700/70">
           <div className="flex items-center gap-2.5">
-            <div
-              className="w-8 h-8 rounded-lg flex items-center justify-center text-xs font-black text-white flex-shrink-0"
-              style={{
-                backgroundColor: T.ink,
-                fontFamily: 'var(--font-syne)',
-              }}
-            >
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-b from-amber-400 to-amber-500 border-b-2 border-amber-700 flex items-center justify-center text-sm font-black text-slate-950 flex-shrink-0">
               {profile.nickname.charAt(0).toUpperCase()}
             </div>
             <div className="flex-1 min-w-0">
-              <p className="font-black text-xs truncate" style={{ color: T.ink }}>
-                {profile.nickname}
-              </p>
-              <p className="text-[10px] font-bold flex items-center gap-1 uppercase" style={{ color: T.teal }}>
-                <Shield size={9} />
-                {tier} · {profile.rankPoints} RP
+              <p className="font-extrabold text-xs text-white truncate">{profile.nickname}</p>
+              <p className="text-[11px] text-amber-400 font-bold flex items-center gap-1 mt-0.5 truncate">
+                <Shield size={10} />
+                {tierInfo.label} · {profile.rankPoints}
               </p>
             </div>
           </div>
@@ -84,7 +69,7 @@ export default function SideNav({ currentView, profile, onNavigate }: SideNavPro
       )}
 
       {/* Nav items */}
-      <nav className="flex-1 py-3 px-2.5 space-y-1.5">
+      <nav className="flex-1 py-4 px-3 space-y-1.5">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
@@ -95,35 +80,28 @@ export default function SideNav({ currentView, profile, onNavigate }: SideNavPro
           return (
             <motion.button
               key={view}
-              whileHover={{ x: 2 }}
               whileTap={{ scale: 0.98 }}
               onClick={() => {
                 playSound('click');
                 onNavigate(view);
               }}
-              className="w-full flex items-center gap-3 px-3 py-2.5 font-black text-sm transition-colors cursor-pointer"
-              style={{
-                backgroundColor: isActive ? T.red : 'transparent',
-                color: isActive ? '#ffffff' : T.ink,
-                border: `2px solid ${isActive ? T.redDark : 'transparent'}`,
-                borderRadius: isActive ? '12px' : '8px',
-                boxShadow: isActive ? `2px 2px 0 0 ${T.redDark}` : 'none',
-                fontFamily: isActive ? 'var(--font-syne)' : undefined,
-              }}
+              className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-extrabold text-sm transition-all cursor-pointer ${
+                isActive
+                  ? 'bg-sky-500 text-white border-b-4 border-sky-700'
+                  : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-100 border-b-4 border-transparent'
+              }`}
               aria-current={isActive ? 'page' : undefined}
             >
-              <Icon size={16} strokeWidth={2.2} />
-              <span>{label}</span>
+              <Icon size={18} strokeWidth={2.3} />
+              <span className="font-display">{label}</span>
             </motion.button>
           );
         })}
       </nav>
 
-      {/* Footer version */}
-      <div className="p-3" style={{ borderTop: `1.5px solid ${T.line}` }}>
-        <p className="text-[10px] text-center font-bold" style={{ color: T.muted }}>
-          v1.1 · 1.584 Soal SKD
-        </p>
+      {/* Footer */}
+      <div className="p-4 border-t border-slate-800/80">
+        <p className="text-[11px] text-slate-500 text-center font-bold">1.584 Soal SKD · Live</p>
       </div>
     </aside>
   );

@@ -2,7 +2,6 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { Question } from '@/lib/types';
-import { THEME as T } from '@/lib/theme';
 import SabotageModal from './SabotageModal';
 
 interface QuestionCardProps {
@@ -23,10 +22,10 @@ interface QuestionCardProps {
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
 
-const KATEGORI_TAG: Record<string, { bg: string; fg: string }> = {
-  TWK: { bg: T.teal, fg: '#ffffff' },
-  TIU: { bg: T.red, fg: '#ffffff' },
-  TKP: { bg: T.amber, fg: T.ink },
+const KATEGORI_BADGE: Record<string, string> = {
+  TWK: 'bg-sky-500 text-white',
+  TIU: 'bg-amber-500 text-slate-950',
+  TKP: 'bg-emerald-500 text-white',
 };
 
 export default function QuestionCard({
@@ -47,21 +46,15 @@ export default function QuestionCard({
   const timerPct = (timeLeft / 20) * 100;
   const isPanic = timeLeft <= 5 && timeLeft > 0 && !selectedOption;
   const isWarn = timeLeft <= 10 && !isPanic;
-  const timerColor = isPanic ? T.red : isWarn ? T.amber : T.teal;
-  const katStyle = KATEGORI_TAG[question.kategori] ?? { bg: T.ink, fg: '#ffffff' };
+  const timerBarColor = isPanic ? 'bg-red-500' : isWarn ? 'bg-amber-500' : 'bg-emerald-500';
 
   return (
     <AnimatePresence mode="wait">
       <motion.div
         key={question.id}
-        className="relative p-3 w-full overflow-hidden"
-        style={{
-          backgroundColor: '#2c4278',
-          borderRadius: '18px',
-          boxShadow: isPanic || isSuddenDeath
-            ? `inset 0 0 0 2px ${T.red}`
-            : 'inset 0 0 0 1px rgba(255,255,255,0.08)',
-        }}
+        className={`relative bg-white rounded-2xl border-2 border-b-4 p-4 w-full overflow-hidden shadow-xl ${
+          isPanic || isSuddenDeath ? 'border-red-400 border-b-red-600' : 'border-slate-200 border-b-slate-300'
+        }`}
         initial={{ scale: 0.97, opacity: 0, y: 10 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
         exit={{ scale: 0.97, opacity: 0, y: -10 }}
@@ -71,11 +64,8 @@ export default function QuestionCard({
         <AnimatePresence>
           {isPanic && (
             <motion.div
-              className="absolute inset-0 pointer-events-none z-10"
-              style={{
-                borderRadius: '16px',
-                boxShadow: 'inset 0 0 24px 6px rgba(230,51,41,0.28)',
-              }}
+              className="absolute inset-0 pointer-events-none z-10 rounded-2xl"
+              style={{ boxShadow: 'inset 0 0 24px 6px rgba(239,68,68,0.22)' }}
               initial={{ opacity: 0 }}
               animate={{ opacity: [0.4, 1, 0.4] }}
               exit={{ opacity: 0 }}
@@ -89,47 +79,30 @@ export default function QuestionCard({
 
         {/* Stun overlay */}
         {isStunned && (
-          <div
-            className="absolute inset-0 z-40 flex flex-col items-center justify-center rounded-2xl"
-            style={{ backgroundColor: 'rgba(230,51,41,0.92)' }}
-          >
-            <p
-              className="text-white font-black text-3xl tracking-wider"
-              style={{ fontFamily: 'var(--font-syne)' }}
-            >
-              STUNNED!
-            </p>
-            <p className="text-white/90 text-lg font-black mt-1" style={{ fontFamily: 'var(--font-syne)' }}>
-              {stunSecondsLeft}s
-            </p>
+          <div className="absolute inset-0 z-40 flex flex-col items-center justify-center bg-red-600/95 rounded-2xl">
+            <p className="font-display font-black text-white text-3xl tracking-tight">TERKENA STUN!</p>
+            <p className="font-display font-black text-red-100 text-lg mt-1">{stunSecondsLeft}s</p>
           </div>
         )}
 
         {/* Header */}
-        <div className="relative z-10 flex items-center justify-between mb-2.5">
-          <div className="flex items-center gap-2">
+        <div className="relative z-10 flex items-center justify-between mb-2.5 gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <span
-              className="text-[11px] font-black px-2 py-0.5 rounded-md uppercase"
-              style={{ backgroundColor: katStyle.bg, color: katStyle.fg, fontFamily: 'var(--font-syne)' }}
+              className={`font-display text-[11px] font-black px-2 py-0.5 rounded-lg flex-shrink-0 ${
+                KATEGORI_BADGE[question.kategori] ?? 'bg-slate-800 text-white'
+              }`}
             >
               {question.kategori}
             </span>
             {isSuddenDeath && (
-              <span
-                className="text-[10px] font-black px-2 py-0.5 rounded-md uppercase text-white"
-                style={{ backgroundColor: T.red, fontFamily: 'var(--font-syne)' }}
-              >
+              <span className="font-display text-[10px] font-black px-2 py-0.5 rounded-lg bg-red-500 text-white flex-shrink-0">
                 SUDDEN DEATH
               </span>
             )}
-            <span className="text-xs font-bold truncate max-w-[140px]" style={{ color: '#b7b3c9' }}>
-              {question.subkategori}
-            </span>
+            <span className="text-xs font-bold text-slate-500 truncate">{question.subkategori}</span>
           </div>
-          <span
-            className="text-xs font-black tabular-nums"
-            style={{ color: '#f4efe6', fontFamily: 'var(--font-syne)' }}
-          >
+          <span className="font-display text-xs font-black text-slate-700 tabular-nums flex-shrink-0">
             {questionNumber}/{totalQuestions}
           </span>
         </div>
@@ -137,19 +110,14 @@ export default function QuestionCard({
         {/* Timer */}
         <div className="mb-3 relative z-10">
           <div className="flex justify-between items-baseline mb-1">
-            <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: '#b7b3c9' }}>
-              Sisa Waktu
-            </span>
+            <span className="text-[11px] font-bold text-slate-500">Sisa Waktu</span>
             <AnimatePresence mode="popLayout">
               <motion.span
                 key={timeLeft}
-                className="font-black tabular-nums leading-none"
-                style={{
-                  fontFamily: 'var(--font-syne)',
-                  color: timerColor,
-                  fontSize: isPanic ? '24px' : '15px',
-                }}
-                initial={isPanic ? { scale: 1.35, opacity: 0.6 } : { scale: 1 }}
+                className={`font-display font-black tabular-nums leading-none ${
+                  isPanic ? 'text-red-600 text-xl' : isWarn ? 'text-amber-600 text-sm' : 'text-emerald-600 text-sm'
+                }`}
+                initial={isPanic ? { scale: 1.3, opacity: 0.6 } : { scale: 1 }}
                 animate={{ scale: 1, opacity: 1 }}
                 exit={{ scale: 0.85, opacity: 0 }}
                 transition={{ duration: 0.14 }}
@@ -158,13 +126,9 @@ export default function QuestionCard({
               </motion.span>
             </AnimatePresence>
           </div>
-          <div
-            className="w-full h-2.5 rounded-full overflow-hidden"
-            style={{ backgroundColor: '#0c0e16' }}
-          >
+          <div className="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
             <motion.div
-              className="h-full"
-              style={{ backgroundColor: timerColor }}
+              className={`h-full rounded-full transition-colors duration-300 ${timerBarColor}`}
               animate={{ width: `${timerPct}%` }}
               transition={{ duration: 0.9, ease: 'linear' }}
             />
@@ -172,12 +136,12 @@ export default function QuestionCard({
         </div>
 
         {/* Question text */}
-        <p className="relative z-10 font-bold text-sm leading-snug mb-2.5" style={{ color: '#f4efe6' }}>
+        <p className="relative z-10 font-bold text-slate-900 text-sm leading-relaxed mb-3.5">
           {question.pertanyaan}
         </p>
 
-        {/* Options — Tactile solid push buttons + instant answer reveal */}
-        <div className={`relative z-10 flex flex-col gap-1.5 ${isLocked ? 'pointer-events-none' : ''}`}>
+        {/* Options — Duolingo tactile 3D buttons + instant reveal */}
+        <div className={`relative z-10 flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
           ).map((key) => {
@@ -187,44 +151,32 @@ export default function QuestionCard({
             const tkpVal = isTkp ? question.tkpScores![key] : 0;
             const isCorrectKey = !isTkp && question.jawaban === key;
 
-            let bgColor = '#3a4f86';
-            let textColor = '#f4efe6';
-            let borderColor = 'rgba(255,255,255,0.12)';
-            let badgeBg = 'rgba(255,255,255,0.08)';
-            let badgeText = '#f4efe6';
+            let btnStyle = 'bg-white hover:bg-sky-50 border-slate-200 border-b-slate-300 text-slate-800';
+            let keyStyle = 'bg-slate-100 text-slate-700 border-slate-200';
             let statusTag: string | null = null;
-            let dim = false;
 
             if (isRevealed) {
               if (isTkp) {
                 if (isChosen) {
-                  bgColor = tkpVal >= 4 ? T.teal : T.amber;
-                  textColor = tkpVal >= 4 ? '#ffffff' : T.ink;
-                  borderColor = tkpVal >= 4 ? T.tealDark : T.amberDark;
-                  badgeBg = 'rgba(0,0,0,0.16)';
-                  badgeText = textColor;
+                  btnStyle =
+                    tkpVal >= 4
+                      ? 'bg-emerald-500 border-emerald-700 text-white'
+                      : 'bg-amber-400 border-amber-600 text-slate-950';
+                  keyStyle = 'bg-black/15 border-transparent text-current';
                   statusTag = `${tkpVal}/5`;
                 } else {
-                  dim = true;
+                  btnStyle = 'bg-slate-50 border-slate-200 text-slate-400 opacity-55';
                 }
+              } else if (isCorrectKey) {
+                btnStyle = 'bg-emerald-500 border-emerald-700 text-white';
+                keyStyle = 'bg-white/20 border-transparent text-white';
+                statusTag = 'BENAR';
+              } else if (isChosen) {
+                btnStyle = 'bg-red-500 border-red-700 text-white';
+                keyStyle = 'bg-white/20 border-transparent text-white';
+                statusTag = 'SALAH';
               } else {
-                if (isCorrectKey) {
-                  bgColor = T.teal;
-                  textColor = '#ffffff';
-                  borderColor = T.tealDark;
-                  badgeBg = 'rgba(255,255,255,0.22)';
-                  badgeText = '#ffffff';
-                  statusTag = 'BENAR';
-                } else if (isChosen) {
-                  bgColor = T.red;
-                  textColor = '#ffffff';
-                  borderColor = T.redDark;
-                  badgeBg = 'rgba(255,255,255,0.22)';
-                  badgeText = '#ffffff';
-                  statusTag = 'SALAH';
-                } else {
-                  dim = true;
-                }
+                btnStyle = 'bg-slate-50 border-slate-200 text-slate-400 opacity-55';
               }
             }
 
@@ -233,38 +185,17 @@ export default function QuestionCard({
                 key={key}
                 onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
                 disabled={isLocked || isStunned || isSabotaged}
-                className={`group flex items-center gap-3 w-full text-left px-3.5 py-2.5 font-semibold text-sm transition-colors cursor-pointer ${
-                  dim ? 'opacity-45' : ''
-                }`}
-                style={{
-                  backgroundColor: bgColor,
-                  color: textColor,
-                  borderRadius: '12px',
-                  boxShadow: `inset 0 0 0 1px ${borderColor}`,
-                }}
-                whileTap={!isLocked && !isStunned && !isSabotaged ? { scale: 0.98 } : undefined}
+                whileTap={!isLocked && !isStunned && !isSabotaged ? { y: 2 } : undefined}
+                className={`flex items-center gap-3 w-full text-left px-3.5 py-2.5 rounded-xl border-2 border-b-4 font-bold text-sm transition-all cursor-pointer active:border-b-2 ${btnStyle}`}
               >
                 <span
-                  className="w-7 h-7 rounded-lg flex items-center justify-center font-black text-xs flex-shrink-0"
-                  style={{
-                    backgroundColor: badgeBg,
-                    color: badgeText,
-                    border: `1.5px solid ${isRevealed && (isChosen || isCorrectKey) ? 'transparent' : 'rgba(255,255,255,0.16)'}`,
-                    fontFamily: 'var(--font-syne)',
-                  }}
+                  className={`w-7 h-7 rounded-lg border flex items-center justify-center font-display font-black text-xs flex-shrink-0 ${keyStyle}`}
                 >
                   {key}
                 </span>
                 <span className="leading-snug flex-1">{question.pilihan[key]}</span>
                 {statusTag && (
-                  <span
-                    className="text-[10px] font-black px-2 py-0.5 rounded uppercase flex-shrink-0"
-                    style={{
-                      backgroundColor: 'rgba(0,0,0,0.2)',
-                      color: textColor,
-                      fontFamily: 'var(--font-syne)',
-                    }}
-                  >
+                  <span className="font-display text-[10px] font-black px-2 py-0.5 rounded-md bg-black/20 flex-shrink-0">
                     {statusTag}
                   </span>
                 )}

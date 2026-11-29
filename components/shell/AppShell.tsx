@@ -1,8 +1,13 @@
 'use client';
 
+// components/shell/AppShell.tsx
+// Wrapper responsif: Mobile = BottomNav, Desktop = SideNav + main + CommunityPanel
+
 import { ReactNode } from 'react';
 import { PlayerProfile } from '@/lib/types';
 import BottomNav from './BottomNav';
+import SideNav from './SideNav';
+import CommunityPanel from './CommunityPanel';
 
 type View =
   | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -10,7 +15,8 @@ type View =
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
   | 'photobooth' | 'photobooth-wall';
 
-const BARE_VIEWS: View[] = ['menu', 'arena', 'waiting', 'tryout-exam', 'tryout-room-exam'];
+// View full-screen game — sembunyikan panel komunitas
+const FULLSCREEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
 
 interface AppShellProps {
   currentView: View;
@@ -20,25 +26,18 @@ interface AppShellProps {
 }
 
 export default function AppShell({ currentView, profile, onNavigate, children }: AppShellProps) {
-  const bare = BARE_VIEWS.includes(currentView);
-
-  if (bare) {
-    return (
-      <div className="min-h-screen w-full" style={{ backgroundColor: '#1a2d5c' }}>
-        {children}
-      </div>
-    );
-  }
+  const isFullscreen = FULLSCREEN_VIEWS.includes(currentView);
 
   return (
-    <div className="min-h-screen" style={{ backgroundColor: '#e7eef8' }}>
-      <BottomNav currentView={currentView} onNavigate={onNavigate} placement="top" nickname={profile.nickname || 'Pejuang'} />
-      <main className="pb-24 md:pb-10">
-        <div className="mx-auto w-full max-w-3xl px-3 py-4 md:px-6 md:py-8">
+    <div className="min-h-screen flex flex-col md:flex-row bg-[#0b1120] text-slate-100">
+      <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
+      <main className="flex-1 min-h-screen overflow-y-auto pb-20 md:pb-0">
+        <div className="max-w-md md:max-w-xl mx-auto md:py-5 md:px-4">
           {children}
         </div>
       </main>
-      <BottomNav currentView={currentView} onNavigate={onNavigate} placement="bottom" />
+      {!isFullscreen && <CommunityPanel />}
+      <BottomNav currentView={currentView} onNavigate={onNavigate} />
     </div>
   );
 }

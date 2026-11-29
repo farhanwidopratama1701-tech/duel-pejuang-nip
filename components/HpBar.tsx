@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import type { Formasi } from '@/lib/types';
 import { FORMASI_INFO } from '@/lib/types';
-import { THEME as T } from '@/lib/theme';
 
 interface DamageFloat {
   id: number;
@@ -29,10 +28,9 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
 
   const pct = Math.max(0, Math.min(100, (hp / maxHp) * 100));
   const isCritical = pct <= 25;
-  const hpColor = pct > 55 ? T.teal : pct > 25 ? T.amber : T.red;
+  const hpColor = pct > 55 ? 'bg-emerald-500' : pct > 25 ? 'bg-amber-500' : 'bg-red-500';
   const formasiInfo = FORMASI_INFO[formasi];
   const initials = label.slice(0, 2).toUpperCase();
-  const rim = isEnemy ? T.red : formasi === 'cumlaude' ? T.amber : formasi === 'daerah' ? T.teal : '#8ea0c8';
 
   useEffect(() => {
     if (prevHp.current === hp) return;
@@ -52,92 +50,65 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
   }, [hp]);
 
   return (
-    <div className={`flex flex-col gap-1.5 flex-1 ${isEnemy ? 'items-end' : 'items-start'}`}>
-      {/* Player info row — crisp light text on dark arena */}
-      <div className={`flex items-center gap-2 ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
+    <div className={`flex flex-col gap-1.5 flex-1 min-w-0 ${isEnemy ? 'items-end' : 'items-start'}`}>
+      {/* Player info */}
+      <div className={`flex items-center gap-2 w-full ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
         <div
-          className="w-9 h-9 rounded-full flex items-center justify-center font-black text-[11px] text-white flex-shrink-0"
-          style={{
-            backgroundColor: isEnemy ? '#3a1218' : '#1b2438',
-            border: `2px solid ${rim}`,
-            boxShadow: `0 0 10px ${rim}`,
-            fontFamily: 'var(--font-syne)',
-          }}
+          className={`w-8 h-8 rounded-xl border-b-2 flex items-center justify-center font-display font-black text-xs text-white flex-shrink-0 ${
+            isEnemy ? 'bg-rose-500 border-rose-700' : 'bg-sky-500 border-sky-700'
+          }`}
         >
           {initials}
         </div>
 
-        <div className={`flex flex-col ${isEnemy ? 'items-end' : 'items-start'}`}>
+        <div className={`flex flex-col min-w-0 ${isEnemy ? 'items-end' : 'items-start'}`}>
           <div className={`flex items-center gap-1.5 ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
-            <span
-              className="font-black text-sm leading-tight truncate max-w-24"
-              style={{ color: T.paper, fontFamily: 'var(--font-syne)' }}
-            >
+            <span className="font-display font-extrabold text-white text-xs leading-tight truncate max-w-[96px]">
               {label}
             </span>
             {deviceType && (
-              <span
-                title={deviceType === 'mobile' ? 'Bermain dari HP' : 'Bermain dari Web Desktop'}
-                className="text-[9px] font-black px-1.5 py-0.5 rounded uppercase"
-                style={{
-                  backgroundColor: T.arenaCard,
-                  color: T.arenaMuted,
-                  border: `1px solid ${T.arenaLine}`,
-                }}
-              >
-                {deviceType === 'mobile' ? 'HP' : 'WEB'}
+              <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700">
+                {deviceType === 'mobile' ? 'HP' : 'PC'}
               </span>
             )}
           </div>
-          <span className="text-[11px] font-semibold" style={{ color: T.arenaMuted }}>
-            {formasiInfo.label}
-          </span>
+          <span className="text-[10px] font-bold text-slate-400 truncate">{formasiInfo.label}</span>
         </div>
       </div>
 
-      {/* Tactile solid HP bar */}
+      {/* HP Bar */}
       <motion.div
         className="relative w-full"
-        animate={isShaking ? { x: [-6, 6, -5, 5, -3, 3, 0] } : { x: 0 }}
-        transition={{ duration: 0.32, ease: 'easeOut' }}
+        animate={isShaking ? { x: [-5, 5, -4, 4, -2, 2, 0] } : { x: 0 }}
+        transition={{ duration: 0.3, ease: 'easeOut' }}
       >
         <div
-          className="w-full h-3.5 rounded-full overflow-hidden relative"
-          style={{
-            backgroundColor: '#0c0e16',
-            boxShadow: isCritical ? `0 0 0 1px ${T.red}` : 'inset 0 0 0 1px rgba(255,255,255,0.12)',
-          }}
+          className={`w-full h-5 bg-slate-900 rounded-full border overflow-hidden relative ${
+            isCritical ? 'border-red-500' : 'border-slate-700'
+          }`}
         >
           <motion.div
-            className="h-full"
-            style={{ backgroundColor: hpColor }}
+            className={`h-full rounded-full ${hpColor}`}
             initial={false}
             animate={{ width: `${pct}%` }}
             transition={{ type: 'spring', stiffness: 180, damping: 22 }}
           />
-          <span
-            className="absolute inset-0 flex items-center justify-center text-[11px] font-black tabular-nums select-none text-white drop-shadow-[0_1px_1px_rgba(0,0,0,0.9)]"
-            style={{ fontFamily: 'var(--font-syne)' }}
-          >
+          <span className="absolute inset-0 flex items-center justify-center font-display font-black text-[11px] tabular-nums text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.85)] select-none">
             {hp} / {maxHp}
           </span>
         </div>
 
-        {/* Floating damage/heal numbers */}
         <AnimatePresence>
           {floats.map((f) => (
             <motion.div
               key={f.id}
-              className="absolute top-0 left-1/2 font-black text-lg pointer-events-none z-10"
-              style={{
-                color: f.isHeal ? '#34d399' : T.red,
-                fontFamily: 'var(--font-syne)',
-                textShadow: '0 2px 0 #000',
-              }}
+              className={`absolute top-0 left-1/2 font-display font-black text-lg pointer-events-none z-10 ${
+                f.isHeal ? 'text-emerald-400' : 'text-red-400'
+              }`}
               initial={{ opacity: 1, y: 0, x: '-50%', scale: 1.2 }}
-              animate={{ opacity: 0, y: -36, scale: 0.9 }}
+              animate={{ opacity: 0, y: -32, scale: 0.9 }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.95, ease: [0.33, 1, 0.68, 1] }}
+              transition={{ duration: 0.9, ease: [0.33, 1, 0.68, 1] }}
             >
               {f.isHeal ? '+' : '-'}{f.value}
             </motion.div>

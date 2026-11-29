@@ -18,7 +18,6 @@ import {
   NORMAL_ROUND_COUNT,
 } from '@/lib/gameLogic';
 import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
-import { THEME as T } from '@/lib/theme';
 import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
@@ -616,18 +615,17 @@ export default function ArenaView({
     <motion.div
       animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
       transition={{ duration: 0.3, ease: 'easeOut' }}
-      className="relative h-[100dvh] flex flex-col p-3 gap-2 w-full overflow-hidden transition-colors"
-      style={{
-        backgroundColor: T.arenaBg,
-        boxShadow: isTimerPanic || isSuddenDeath ? `inset 0 0 0 2px ${T.red}` : undefined,
-      }}
+      className={`relative min-h-screen flex flex-col p-3 gap-2.5 w-full max-w-md mx-auto md:rounded-3xl md:my-2 md:border bg-[#0b1120] transition-colors ${
+        isTimerPanic || isSuddenDeath ? 'border-red-500' : 'border-slate-800'
+      }`}
     >
       {/* ── VS Intro Matchup Overlay ── */}
       <AnimatePresence>
         {introPhase !== 'done' && (
           <motion.div
-            className="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center"
-            style={{ backgroundColor: introPhase === 'fight' ? T.red : T.arenaBg }}
+            className={`fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center ${
+              introPhase === 'fight' ? 'bg-emerald-500' : 'bg-[#0b1120]'
+            }`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -639,28 +637,22 @@ export default function ArenaView({
                 animate={{ scale: 1, opacity: 1 }}
                 className="w-full max-w-xs"
               >
-                <p
-                  className="text-[11px] font-black uppercase tracking-[0.26em] mb-4"
-                  style={{ color: T.amber, fontFamily: 'var(--font-syne)' }}
-                >
-                  PERTANDINGAN DIMULAI
+                <p className="font-display text-xs font-extrabold uppercase tracking-[0.2em] text-amber-400 mb-4">
+                  Pertandingan Dimulai
                 </p>
-                <div className="flex items-center justify-between gap-3 bg-white/5 border-2 border-white/15 rounded-2xl p-4">
+                <div className="flex items-center justify-between gap-3 bg-[#131c31] border border-slate-700 rounded-2xl p-4">
                   <div className="text-left min-w-0 flex-1">
-                    <p className="text-[10px] font-bold uppercase" style={{ color: T.teal }}>KAMU</p>
-                    <p className="font-black text-white text-base truncate" style={{ fontFamily: 'var(--font-syne)' }}>
+                    <p className="text-[10px] font-black uppercase text-sky-400">Kamu</p>
+                    <p className="font-display font-black text-white text-base truncate">
                       {myState.profile.nickname || 'Pejuang'}
                     </p>
                   </div>
-                  <span
-                    className="px-2.5 py-1 rounded-lg font-black text-sm text-white flex-shrink-0"
-                    style={{ backgroundColor: T.red, fontFamily: 'var(--font-syne)' }}
-                  >
+                  <span className="px-2.5 py-1 rounded-xl font-display font-black text-sm text-white bg-red-500 border-b-2 border-red-700 flex-shrink-0">
                     VS
                   </span>
                   <div className="text-right min-w-0 flex-1">
-                    <p className="text-[10px] font-bold uppercase" style={{ color: T.red }}>LAWAN</p>
-                    <p className="font-black text-white text-base truncate" style={{ fontFamily: 'var(--font-syne)' }}>
+                    <p className="text-[10px] font-black uppercase text-rose-400">Lawan</p>
+                    <p className="font-display font-black text-white text-base truncate">
                       {opponentState.profile.nickname || 'Lawan'}
                     </p>
                   </div>
@@ -670,8 +662,7 @@ export default function ArenaView({
               <motion.h2
                 initial={{ scale: 0.6, opacity: 0 }}
                 animate={{ scale: 1.1, opacity: 1 }}
-                className="text-6xl font-black text-white tracking-tight"
-                style={{ fontFamily: 'var(--font-syne)' }}
+                className="font-display text-6xl font-black text-white tracking-tight"
               >
                 DUEL!
               </motion.h2>
@@ -684,9 +675,8 @@ export default function ArenaView({
       <AnimatePresence>
         {ultimateFlash && (
           <motion.div
-            className="fixed inset-0 pointer-events-none z-50"
-            style={{ backgroundColor: T.amber }}
-            initial={{ opacity: 0.9 }}
+            className="fixed inset-0 pointer-events-none z-50 bg-amber-400"
+            initial={{ opacity: 0.85 }}
             animate={{ opacity: 0 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.22, ease: 'easeOut' }}
@@ -701,38 +691,21 @@ export default function ArenaView({
             playSound('click');
             setShowQuitModal(true);
           }}
-          className="inline-flex items-center gap-1.5 text-xs font-black px-2.5 py-1.5 rounded-lg transition-opacity hover:opacity-80 cursor-pointer"
-          style={{
-            backgroundColor: T.arenaCard,
-            color: T.paper,
-            border: `1.5px solid ${T.arenaLine}`,
-            fontFamily: 'var(--font-syne)',
-          }}
+          className="inline-flex items-center gap-1.5 text-xs font-display font-bold px-3 py-1.5 rounded-xl bg-[#131c31] border border-slate-700 text-slate-300 hover:text-white cursor-pointer"
         >
           <LogOut className="w-3.5 h-3.5" />
           Menyerah
         </button>
         <div className="flex items-center gap-2">
-          <span
-            className="text-[11px] font-black uppercase tracking-wider px-2 py-0.5 rounded"
-            style={{
-              backgroundColor: T.arenaCard,
-              color: T.arenaMuted,
-              border: `1px solid ${T.arenaLine}`,
-              fontFamily: 'var(--font-syne)',
-            }}
-          >
-            {isBot ? BOT_DIFFICULTY_INFO[botDifficulty].label : 'DUEL 1V1'}
+          <span className="text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-xl bg-[#131c31] border border-slate-700 text-amber-400">
+            {isBot ? BOT_DIFFICULTY_INFO[botDifficulty].label : 'Duel 1v1'}
           </span>
           <button
             onClick={toggleMute}
             aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
-            className="w-8 h-8 rounded-lg flex items-center justify-center transition-opacity hover:opacity-80 cursor-pointer"
-            style={{ backgroundColor: T.arenaCard, border: `1.5px solid ${T.arenaLine}` }}
+            className="w-8 h-8 rounded-xl bg-[#131c31] border border-slate-700 flex items-center justify-center cursor-pointer"
           >
-            {muted
-              ? <VolumeX className="w-4 h-4" style={{ color: T.red }} />
-              : <Volume2 className="w-4 h-4" style={{ color: T.teal }} />}
+            {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
           </button>
         </div>
       </div>
@@ -747,10 +720,7 @@ export default function ArenaView({
           deviceType={myState.deviceType}
         />
         <div className="flex flex-col items-center pt-2 flex-shrink-0">
-          <span
-            className="font-black text-xs px-1.5 py-0.5 rounded"
-            style={{ backgroundColor: T.red, color: '#ffffff', fontFamily: 'var(--font-syne)' }}
-          >
+          <span className="font-display font-black text-[11px] px-2 py-0.5 rounded-lg bg-red-500 text-white">
             VS
           </span>
         </div>
@@ -764,71 +734,62 @@ export default function ArenaView({
         />
       </div>
 
-      <div className="flex-1 min-h-0 grid grid-cols-1 grid-rows-[minmax(0,30vh)_minmax(0,1fr)] lg:grid-cols-[1.15fr_0.85fr] lg:grid-rows-1 gap-2.5">
-        <BattleStage
-          myName={myState.profile.nickname || 'Kamu'}
-          myFormasi={myState.profile.selectedFormasi}
-          oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
-          oppFormasi={opponentState.profile.selectedFormasi}
-          isBot={isBot}
-          combo={state.combo}
-          isStunned={isStunned}
-          isFinalClash={isFinalClash}
-          isSuddenDeath={isSuddenDeath}
-          event={battleEvent}
-        />
+      {/* Battle Stage */}
+      <BattleStage
+        myName={myState.profile.nickname || 'Kamu'}
+        myFormasi={myState.profile.selectedFormasi}
+        oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
+        oppFormasi={opponentState.profile.selectedFormasi}
+        isBot={isBot}
+        combo={state.combo}
+        isStunned={isStunned}
+        isFinalClash={isFinalClash}
+        isSuddenDeath={isSuddenDeath}
+        event={battleEvent}
+      />
 
-        <div className="flex min-h-0 flex-col gap-2.5 overflow-y-auto">
-          <QuestionCard
-            question={currentQuestion}
-            timeLeft={state.timeLeft}
-            questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
-            totalQuestions={NORMAL_ROUND_COUNT}
-            onAnswer={handleAnswer}
-            hiddenOptions={state.hiddenOptions}
-            isStunned={isStunned}
-            stunSecondsLeft={stunSecondsLeft}
-            isSabotaged={isSabotaged}
-            onSabotageCleared={onSabotageCleared}
-            isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
-            selectedOption={selectedOption}
-            isSuddenDeath={isSuddenDeath}
-          />
-          <SkillDock
-            energy={state.myEnergy}
-            onSkill1={handleSkill1}
-            onSkill2={handleSkill2}
-            onUltimate={handleUltimate}
-            disabled={state.gameOver || isStunned || introPhase !== 'done'}
-            alreadyHidden={state.hiddenOptions.length > 0}
-          />
-        </div>
+      {/* Question Card */}
+      <div className="flex-1">
+        <QuestionCard
+          question={currentQuestion}
+          timeLeft={state.timeLeft}
+          questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
+          totalQuestions={NORMAL_ROUND_COUNT}
+          onAnswer={handleAnswer}
+          hiddenOptions={state.hiddenOptions}
+          isStunned={isStunned}
+          stunSecondsLeft={stunSecondsLeft}
+          isSabotaged={isSabotaged}
+          onSabotageCleared={onSabotageCleared}
+          isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
+          selectedOption={selectedOption}
+          isSuddenDeath={isSuddenDeath}
+        />
       </div>
+
+      {/* Skill Dock */}
+      <SkillDock
+        energy={state.myEnergy}
+        onSkill1={handleSkill1}
+        onSkill2={handleSkill2}
+        onUltimate={handleUltimate}
+        disabled={state.gameOver || isStunned || introPhase !== 'done'}
+        alreadyHidden={state.hiddenOptions.length > 0}
+      />
 
       {/* Quit confirmation modal */}
       {showQuitModal && (
-        <div className="fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
           <motion.div
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            className="w-full max-w-xs p-5 text-center"
-            style={{
-              backgroundColor: T.paper,
-              border: `2px solid ${T.ink}`,
-              borderRadius: '18px',
-              boxShadow: '5px 5px 0 0 #000000',
-            }}
+            className="w-full max-w-xs bg-[#131c31] border border-slate-700 rounded-2xl p-5 text-center shadow-2xl"
           >
-            <p
-              className="text-xs font-black uppercase tracking-[0.2em] mb-1"
-              style={{ color: T.red, fontFamily: 'var(--font-syne)' }}
-            >
-              KONFIRMASI
+            <p className="font-display text-xs font-extrabold uppercase tracking-wider text-red-400 mb-1">
+              Konfirmasi
             </p>
-            <h3 className="font-black text-lg mb-1" style={{ color: T.ink, fontFamily: 'var(--font-syne)' }}>
-              Keluar dari Duel?
-            </h3>
-            <p className="text-xs mb-4" style={{ color: T.muted }}>
+            <h3 className="font-display font-black text-white text-lg mb-1">Keluar dari Duel?</h3>
+            <p className="text-xs text-slate-400 mb-4">
               {isBot
                 ? 'Progres latihan saat ini akan hilang dan kamu kembali ke lobby.'
                 : 'Keluar di tengah duel akan membatalkan pertandingan ini.'}
@@ -836,25 +797,18 @@ export default function ArenaView({
             <div className="flex gap-2">
               <button
                 onClick={() => setShowQuitModal(false)}
-                className="flex-1 py-2.5 bg-white font-black text-sm rounded-xl cursor-pointer"
-                style={{ color: T.ink, border: `2px solid ${T.ink}`, fontFamily: 'var(--font-syne)' }}
+                className="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-display font-bold text-sm rounded-xl cursor-pointer"
               >
-                Lanjut Duel
+                Lanjut
               </button>
               <button
                 onClick={() => {
                   setShowQuitModal(false);
                   onQuit();
                 }}
-                className="flex-1 py-2.5 text-white font-black text-sm rounded-xl cursor-pointer"
-                style={{
-                  backgroundColor: T.red,
-                  border: `2px solid ${T.redDark}`,
-                  boxShadow: `2px 2px 0 0 ${T.redDark}`,
-                  fontFamily: 'var(--font-syne)',
-                }}
+                className="flex-1 py-2.5 bg-red-500 hover:bg-red-400 text-white font-display font-black text-sm rounded-xl border-b-4 border-red-700 active:border-b-0 cursor-pointer"
               >
-                Ya, Keluar
+                Keluar
               </button>
             </div>
           </motion.div>

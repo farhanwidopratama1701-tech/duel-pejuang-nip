@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { getTierRank } from '@/lib/gameLogic';
-import { TIER_RANKS } from '@/lib/types';
+import { TIER_RANKS, type TierRank } from '@/lib/types';
 
 interface RankBadgeProps {
   points: number;
@@ -10,38 +10,38 @@ interface RankBadgeProps {
   showPoints?: boolean;
 }
 
+const TIER_PALETTE: Record<TierRank, { bg: string; border: string; text: string }> = {
+  honorer:   { bg: 'bg-slate-800',   border: 'border-slate-600',  text: 'text-slate-200' },
+  cpns:      { bg: 'bg-amber-950/90', border: 'border-amber-600/70', text: 'text-amber-300' },
+  pelaksana: { bg: 'bg-sky-950/90',   border: 'border-sky-500/70', text: 'text-sky-300' },
+  analis:    { bg: 'bg-cyan-950/90',  border: 'border-cyan-400/70', text: 'text-cyan-200' },
+  kasi:      { bg: 'bg-violet-950/90',border: 'border-violet-400/70', text: 'text-violet-200' },
+  eselon:    { bg: 'bg-amber-500/20', border: 'border-amber-400',  text: 'text-amber-300' },
+};
+
 export default function RankBadge({ points, size = 'md', showPoints = false }: RankBadgeProps) {
   const tier = getTierRank(points);
   const info = TIER_RANKS[tier];
+  const pal = TIER_PALETTE[tier];
 
   const sizeClasses = {
-    sm: 'text-xs px-2 py-0.5 gap-1',
-    md: 'text-sm px-3 py-1 gap-1.5',
-    lg: 'text-base px-4 py-2 gap-2',
+    sm: 'text-[11px] px-2.5 py-1 gap-1.5',
+    md: 'text-xs px-3 py-1.5 gap-1.5',
+    lg: 'text-sm px-4 py-2 gap-2',
   };
 
   const isEselon = tier === 'eselon';
 
   return (
     <motion.div
-      className={`inline-flex items-center font-bold rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] ${info.bgColor} ${info.color} ${sizeClasses[size]}`}
-      animate={
-        isEselon
-          ? {
-              boxShadow: [
-                '3px 3px 0px 0px #0f172a',
-                '3px 3px 8px 2px #eab308',
-                '3px 3px 0px 0px #0f172a',
-              ],
-            }
-          : {}
-      }
-      transition={isEselon ? { repeat: Infinity, duration: 2, ease: 'easeInOut' } : {}}
+      className={`inline-flex items-center font-extrabold rounded-full border ${pal.bg} ${pal.border} ${pal.text} ${sizeClasses[size]} whitespace-nowrap`}
+      animate={isEselon ? { scale: [1, 1.03, 1] } : undefined}
+      transition={isEselon ? { repeat: Infinity, duration: 2.2, ease: 'easeInOut' } : undefined}
     >
-      <span>{info.emoji}</span>
-      <span>{info.label}</span>
+      <span className="leading-none">{info.emoji}</span>
+      <span className="font-display tracking-tight leading-none">{info.label}</span>
       {showPoints && (
-        <span className="ml-1 opacity-70 font-normal">({points} poin)</span>
+        <span className="opacity-75 font-bold leading-none">· {points} RP</span>
       )}
     </motion.div>
   );

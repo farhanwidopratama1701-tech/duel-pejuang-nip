@@ -2,12 +2,17 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, AlertTriangle, Loader2 } from 'lucide-react';
-import { PlayerProfile, Formasi, FORMASI_INFO, BotDifficulty, BOT_DIFFICULTY_INFO } from '@/lib/types';
+import { ArrowLeft, Bot, Users, Zap, Shield, Heart, AlertTriangle, Loader2, Swords, Plus, LogIn } from 'lucide-react';
+import {
+  PlayerProfile,
+  Formasi,
+  FORMASI_INFO,
+  BotDifficulty,
+  BOT_DIFFICULTY_INFO,
+} from '@/lib/types';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { generateRoomCode } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
-import { THEME as T } from '@/lib/theme';
 import RankBadge from './RankBadge';
 
 interface LobbyViewProps {
@@ -23,10 +28,25 @@ interface LobbyViewProps {
   initialBotDifficulty?: BotDifficulty;
 }
 
-const FORMASI_TAGS: Record<Formasi, { tag: string; color: string }> = {
-  cumlaude: { tag: 'ATK+', color: T.red },
-  umum: { tag: 'BAL', color: T.ink },
-  daerah: { tag: 'HEAL', color: T.teal },
+const ROLE_UI: Record<Formasi, { tag: string; color: string; activeBg: string; icon: typeof Zap }> = {
+  cumlaude: {
+    tag: 'Burst',
+    color: 'text-amber-400',
+    activeBg: 'bg-amber-500/15 border-amber-400',
+    icon: Zap,
+  },
+  umum: {
+    tag: 'Tank',
+    color: 'text-sky-400',
+    activeBg: 'bg-sky-500/15 border-sky-400',
+    icon: Shield,
+  },
+  daerah: {
+    tag: 'Support',
+    color: 'text-emerald-400',
+    activeBg: 'bg-emerald-500/15 border-emerald-400',
+    icon: Heart,
+  },
 };
 
 export default function LobbyView({
@@ -41,8 +61,8 @@ export default function LobbyView({
   onClearJoinError,
   initialBotDifficulty = 'pns',
 }: LobbyViewProps) {
+  const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('bot');
   const [joinCode, setJoinCode] = useState('');
-  const [showJoinInput, setShowJoinInput] = useState(false);
   const [nicknameInput, setNicknameInput] = useState(profile.nickname);
   const [nicknameError, setNicknameError] = useState('');
   const [joinError, setJoinError] = useState('');
@@ -53,7 +73,6 @@ export default function LobbyView({
     setNicknameInput(profile.nickname);
   }, [profile.nickname]);
 
-  // Simpan nickname langsung saat mengetik
   const handleNicknameChange = (val: string) => {
     setNicknameInput(val);
     if (nicknameError && val.trim()) setNicknameError('');
@@ -74,7 +93,7 @@ export default function LobbyView({
   const validateNicknameForRoom = (actionLabel: string): string | null => {
     const nick = nicknameInput.trim();
     if (!nick) {
-      setNicknameError(`Masukkan nickname dulu sebelum ${actionLabel}!`);
+      setNicknameError(`Isi nickname dulu sebelum ${actionLabel}!`);
       nicknameInputRef.current?.focus();
       return null;
     }
@@ -88,16 +107,15 @@ export default function LobbyView({
   const handleCreateRoom = () => {
     playSound('click');
     if (!validateNicknameForRoom('membuat room')) return;
-    const code = generateRoomCode();
-    onCreateRoom(code);
+    onCreateRoom(generateRoomCode());
   };
 
   const handleJoinRoom = () => {
     playSound('click');
-    if (!validateNicknameForRoom('bergabung ke room')) return;
+    if (!validateNicknameForRoom('gabung room')) return;
     const code = joinCode.trim().toUpperCase();
     if (!code || code.length < 3) {
-      setJoinError('Masukkan kode room yang valid (minimal 3 karakter)');
+      setJoinError('Kode room minimal 3 karakter');
       return;
     }
     setJoinError('');
@@ -105,76 +123,39 @@ export default function LobbyView({
     onJoinRoom(code);
   };
 
+  const selectedRoleInfo = FORMASI_INFO[profile.selectedFormasi];
+
   return (
-    <div
-      className="rounded-3xl p-5 flex flex-col items-center"
-      style={{ backgroundColor: T.paper }}
-    >
-      {/* ── Editorial Top Header ── */}
-      <div
-        className="w-full max-w-xl flex items-center justify-between pb-4 mb-5"
-        style={{ borderBottom: `1.5px solid ${T.line}` }}
-      >
+    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      {/* ── Header ── */}
+      <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <motion.button
+          <button
             onClick={() => {
               playSound('click');
               onBack();
             }}
             aria-label="Kembali"
-            className="w-9 h-9 rounded-xl border-2 bg-white flex items-center justify-center transition-transform cursor-pointer"
-            style={{
-              borderColor: T.ink,
-              boxShadow: `2px 2px 0 0 ${T.ink}`,
-            }}
-            whileTap={{ x: 2, y: 2, boxShadow: '0 0 0 0' }}
+            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
           >
-            <ArrowLeft className="w-4 h-4" style={{ color: T.ink }} />
-          </motion.button>
+            <ArrowLeft className="w-4 h-4" />
+          </button>
           <div>
-            <p
-              className="text-[11px] font-bold uppercase tracking-[0.18em]"
-              style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
-            >
-              Persiapan Duel
-            </p>
-            <h1
-              className="text-xl font-black leading-none"
-              style={{ color: T.ink, fontFamily: 'var(--font-syne)', letterSpacing: '-0.02em' }}
-            >
-              ARENA SKD
-            </h1>
+            <h1 className="font-display font-black text-lg text-white leading-none">Lobby Duel</h1>
+            <p className="text-[11px] font-bold text-slate-400 mt-0.5">Siapkan role & lawanmu</p>
           </div>
         </div>
-
         <RankBadge points={profile.rankPoints} size="sm" />
       </div>
 
-      {/* ── Profile Card (sharp-ish card with subtle offset) ── */}
-      <motion.div
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.25 }}
-        className="w-full max-w-xl bg-white p-4 mb-4"
-        style={{
-          border: `2px solid ${T.ink}`,
-          borderRadius: '16px',
-          boxShadow: `3px 3px 0 0 ${T.ink}`,
-        }}
-      >
-        <div className="flex items-center justify-between mb-2">
-          <label
-            htmlFor="lobby-nickname"
-            className="text-[11px] font-black uppercase tracking-[0.16em]"
-            style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
-          >
-            01 · Identitas Pejuang
+      {/* ── Compact Player Input Strip ── */}
+      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+        <div className="flex items-center justify-between mb-1.5">
+          <label htmlFor="lobby-nickname" className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+            Nickname Pejuang
           </label>
-          <span className="text-xs font-bold" style={{ color: T.muted }}>
-            {profile.rankPoints} pts
-          </span>
+          <span className="text-xs font-black text-amber-400 tabular-nums">{profile.rankPoints} RP</span>
         </div>
-
         <input
           id="lobby-nickname"
           ref={nicknameInputRef}
@@ -183,273 +164,153 @@ export default function LobbyView({
           onBlur={handleNicknameBlur}
           placeholder="Tulis nickname kamu..."
           maxLength={20}
-          className="w-full px-3.5 py-2.5 font-extrabold text-base focus:outline-none transition-colors"
-          style={{
-            backgroundColor: T.paper,
-            color: T.ink,
-            border: `2px solid ${nicknameError ? T.red : T.line}`,
-            borderRadius: '10px',
-          }}
+          className={`w-full px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-bold text-sm border focus:outline-none transition-colors ${
+            nicknameError ? 'border-red-500' : 'border-slate-700 focus:border-sky-400'
+          }`}
         />
-        {nicknameError && (
-          <p className="text-xs font-bold mt-1.5" style={{ color: T.red }}>
-            {nicknameError}
-          </p>
-        )}
-      </motion.div>
+        {nicknameError && <p className="text-xs font-bold text-red-400 mt-1.5">{nicknameError}</p>}
+      </div>
 
-      {/* ── Formasi Selection ── */}
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.06, duration: 0.25 }}
-        className="w-full max-w-xl bg-white p-4 mb-5"
-        style={{
-          border: `2px solid ${T.ink}`,
-          borderRadius: '14px',
-          boxShadow: `3px 3px 0 0 ${T.ink}`,
-        }}
-      >
-        <p
-          className="text-[11px] font-black uppercase tracking-[0.16em] mb-3"
-          style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
-        >
-          02 · Pilih Formasi
+      {/* ── Formasi / Role Picker (3 compact hero cards, ZERO overlap) ── */}
+      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5">
+          Pilih Formasi (Role)
         </p>
-
-        <div className="flex flex-col gap-2">
+        <div className="grid grid-cols-3 gap-2">
           {(Object.entries(FORMASI_INFO) as [Formasi, typeof FORMASI_INFO[Formasi]][]).map(([key, info]) => {
             const isSelected = profile.selectedFormasi === key;
-            const meta = FORMASI_TAGS[key];
+            const ui = ROLE_UI[key];
+            const Icon = ui.icon;
             return (
               <motion.button
                 key={key}
+                type="button"
                 onClick={() => handleFormasiSelect(key)}
-                className="flex items-center gap-3 p-3 text-left transition-all cursor-pointer"
-                style={{
-                  backgroundColor: isSelected ? T.paper : T.card,
-                  border: `2px solid ${isSelected ? meta.color : T.line}`,
-                  borderRadius: isSelected ? '14px' : '10px',
-                  boxShadow: isSelected ? `3px 3px 0 0 ${meta.color}` : 'none',
-                }}
-                whileTap={{ scale: 0.985 }}
+                whileTap={{ scale: 0.96 }}
+                className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1.5 ${
+                  isSelected
+                    ? ui.activeBg
+                    : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
+                }`}
               >
-                <span
-                  className="w-10 h-10 rounded-xl flex items-center justify-center font-black text-[11px] flex-shrink-0"
-                  style={{
-                    backgroundColor: isSelected ? meta.color : T.paper,
-                    color: isSelected ? '#ffffff' : T.ink,
-                    border: `1.5px solid ${isSelected ? meta.color : T.line}`,
-                    fontFamily: 'var(--font-syne)',
-                  }}
-                >
-                  {meta.tag}
-                </span>
-
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span
-                      className="font-black text-sm"
-                      style={{ color: T.ink, fontFamily: 'var(--font-syne)' }}
-                    >
-                      {info.label}
-                    </span>
-                    <span
-                      className="text-[10px] font-bold px-1.5 py-0.5 rounded"
-                      style={{ backgroundColor: T.line, color: T.ink }}
-                    >
-                      {info.desc}
-                    </span>
-                  </div>
-                  <p className="text-xs mt-0.5 leading-snug" style={{ color: T.muted }}>
-                    {info.detailDesc}
-                  </p>
+                <div className="flex items-center justify-between">
+                  <Icon className={`w-4 h-4 ${ui.color}`} strokeWidth={2.5} />
+                  <span className={`text-[10px] font-black uppercase ${ui.color}`}>{ui.tag}</span>
                 </div>
-
-                <span
-                  className="w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-black flex-shrink-0"
-                  style={{
-                    backgroundColor: isSelected ? meta.color : 'transparent',
-                    color: '#ffffff',
-                    border: isSelected ? 'none' : `1.5px solid ${T.line}`,
-                  }}
-                >
-                  {isSelected ? '✓' : ''}
-                </span>
+                <p className="font-display font-extrabold text-xs text-white leading-tight truncate">
+                  {key === 'daerah' ? 'Daerah' : info.label}
+                </p>
               </motion.button>
             );
           })}
         </div>
-      </motion.div>
-
-      {/* ── Supabase Warning ── */}
-      {!isSupabaseConfigured && (
-        <div
-          className="w-full max-w-xl p-3.5 mb-4"
-          style={{
-            backgroundColor: '#fef6e6',
-            border: `2px solid ${T.amber}`,
-            borderRadius: '12px',
-          }}
-        >
-          <div className="flex items-start gap-2.5">
-            <AlertTriangle className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: T.amberDark }} />
-            <div>
-              <p className="font-black text-xs" style={{ color: T.ink }}>
-                Multiplayer Belum Aktif
-              </p>
-              <p className="text-xs mt-0.5 leading-snug" style={{ color: T.muted }}>
-                Latihan vs Bot BKN tetap aktif dan full gameplay.
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* ── Level Lawan Bot ── */}
-      <div
-        className="w-full max-w-xl bg-white p-3.5 mb-4"
-        style={{
-          border: `2px solid ${T.ink}`,
-          borderRadius: '14px',
-          boxShadow: `3px 3px 0 0 ${T.ink}`,
-        }}
-      >
-        <p
-          className="text-[11px] font-black uppercase tracking-[0.16em] mb-2"
-          style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
-        >
-          03 · Level Bot BKN
+        {/* Clean single-line perk readout */}
+        <p className="text-xs font-semibold text-slate-300 mt-2.5 px-1 leading-snug">
+          <span className="font-extrabold text-white">{selectedRoleInfo.label}:</span>{' '}
+          {selectedRoleInfo.detailDesc}
         </p>
-        <div className="grid grid-cols-3 gap-2">
-          {(['magang', 'pns', 'eselon'] as BotDifficulty[]).map((lvl) => {
-            const info = BOT_DIFFICULTY_INFO[lvl];
-            const active = botDifficulty === lvl;
-            return (
-              <button
-                key={lvl}
-                type="button"
-                onClick={() => {
-                  playSound('click');
-                  setBotDifficulty(lvl);
-                }}
-                className="p-2 text-left transition-all cursor-pointer"
-                style={{
-                  backgroundColor: active ? T.ink : T.paper,
-                  color: active ? '#ffffff' : T.ink,
-                  border: `2px solid ${active ? T.ink : T.line}`,
-                  borderRadius: '10px',
-                }}
-              >
-                <p className="text-[9px] font-black tracking-wider opacity-75" style={{ fontFamily: 'var(--font-syne)' }}>
-                  {info.tag}
-                </p>
-                <p className="text-xs font-black leading-tight mt-0.5" style={{ fontFamily: 'var(--font-syne)' }}>
-                  {info.label.replace('Bot ', '')}
-                </p>
-                <p className="text-[10px] opacity-75 mt-0.5">+{info.rewardRp} RP</p>
-              </button>
-            );
-          })}
-        </div>
       </div>
 
-      {/* ── Action Buttons (varied weight, radius, shadow) ── */}
-      <div className="w-full max-w-xl flex flex-col gap-2.5">
-        {/* Primary CTA: vs Bot */}
-        <motion.button
-          onClick={() => {
-            playSound('click');
-            const nick = nicknameInput.trim();
-            if (nick && nick !== profile.nickname) {
-              onProfileChange({ ...profile, nickname: nick });
-            }
-            onStartBot(botDifficulty);
-          }}
-          className="w-full flex items-center gap-4 px-5 py-4 text-left text-white font-black cursor-pointer"
-          style={{
-            backgroundColor: T.red,
-            border: `2px solid ${T.redDark}`,
-            borderRadius: '20px',
-            boxShadow: `4px 4px 0 0 ${T.redDark}`,
-          }}
-          whileTap={{ x: 4, y: 4, boxShadow: '0 0 0 0' }}
-        >
-          <span
-            className="w-9 h-9 rounded-full flex items-center justify-center text-xs font-black flex-shrink-0"
-            style={{ backgroundColor: 'rgba(255,255,255,0.18)', fontFamily: 'var(--font-syne)' }}
-          >
-            BOT
-          </span>
-          <div className="flex-1">
-            <p className="text-base leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
-              Lawan {BOT_DIFFICULTY_INFO[botDifficulty].label}
-            </p>
-            <p className="text-xs font-semibold opacity-80">
-              {BOT_DIFFICULTY_INFO[botDifficulty].desc} · Akurasi {Math.round(BOT_DIFFICULTY_INFO[botDifficulty].accuracy * 100)}%
-            </p>
-          </div>
-          <span className="text-lg opacity-60" style={{ fontFamily: 'var(--font-syne)' }}>→</span>
-        </motion.button>
-
-        {/* Secondary 1v1 Multiplayer */}
-        <div className="grid grid-cols-2 gap-2.5">
-          <motion.button
-            onClick={handleCreateRoom}
-            disabled={!isSupabaseConfigured}
-            className="flex flex-col items-start p-3.5 text-white font-black cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
-            style={{
-              backgroundColor: T.ink,
-              border: '2px solid #000000',
-              borderRadius: '14px',
-              boxShadow: '3px 3px 0 0 #000000',
-            }}
-            whileTap={isSupabaseConfigured ? { x: 3, y: 3, boxShadow: '0 0 0 0' } : undefined}
-          >
-            <span className="text-[10px] uppercase tracking-widest opacity-60 mb-1" style={{ fontFamily: 'var(--font-syne)' }}>
-              1v1 · Host
-            </span>
-            <span className="text-sm leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
-              Buat Room →
-            </span>
-          </motion.button>
-
-          <motion.button
+      {/* ── Mode Segmented Tabs (Bot vs 1v1) ── */}
+      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-3.5">
+        <div className="grid grid-cols-2 gap-1.5 bg-[#0b1120] p-1 rounded-xl border border-slate-800">
+          <button
+            type="button"
             onClick={() => {
               playSound('click');
-              setShowJoinInput(!showJoinInput);
+              setModeTab('bot');
             }}
-            disabled={!isSupabaseConfigured}
-            className="flex flex-col items-start p-3.5 text-white font-black cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
-            style={{
-              backgroundColor: T.teal,
-              border: `2px solid ${T.tealDark}`,
-              borderRadius: '14px',
-              boxShadow: `3px 3px 0 0 ${T.tealDark}`,
-            }}
-            whileTap={isSupabaseConfigured ? { x: 3, y: 3, boxShadow: '0 0 0 0' } : undefined}
+            className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer ${
+              modeTab === 'bot' ? 'bg-emerald-500 text-white shadow-sm' : 'text-slate-400 hover:text-white'
+            }`}
           >
-            <span className="text-[10px] uppercase tracking-widest opacity-75 mb-1" style={{ fontFamily: 'var(--font-syne)' }}>
-              1v1 · Tamu
-            </span>
-            <span className="text-sm leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
-              Gabung Room →
-            </span>
-          </motion.button>
+            <Bot className="w-4 h-4" />
+            Lawan Bot
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              setModeTab('pvp');
+            }}
+            className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer ${
+              modeTab === 'pvp' ? 'bg-sky-500 text-white shadow-sm' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            <Users className="w-4 h-4" />
+            Duel 1v1
+          </button>
         </div>
 
-        {/* Join room drawer */}
-        {showJoinInput && isSupabaseConfigured && (
-          <motion.div
-            initial={{ opacity: 0, y: -6 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="bg-white p-3 flex flex-col gap-2"
-            style={{
-              border: `2px solid ${T.ink}`,
-              borderRadius: '12px',
-              boxShadow: `2px 2px 0 0 ${T.ink}`,
-            }}
-          >
+        {modeTab === 'bot' ? (
+          <div className="flex flex-col gap-3">
+            <div className="grid grid-cols-3 gap-2">
+              {(['magang', 'pns', 'eselon'] as BotDifficulty[]).map((lvl) => {
+                const info = BOT_DIFFICULTY_INFO[lvl];
+                const active = botDifficulty === lvl;
+                return (
+                  <button
+                    key={lvl}
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      setBotDifficulty(lvl);
+                    }}
+                    className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer ${
+                      active
+                        ? 'bg-amber-500/15 border-amber-400'
+                        : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
+                    }`}
+                  >
+                    <p className={`text-[10px] font-black ${active ? 'text-amber-400' : 'text-slate-400'}`}>
+                      {info.tag}
+                    </p>
+                    <p className="font-display font-extrabold text-xs text-white mt-0.5">
+                      {info.label.replace('Bot ', '')}
+                    </p>
+                    <p className="text-[11px] font-bold text-emerald-400 mt-0.5">+{info.rewardRp} RP</p>
+                  </button>
+                );
+              })}
+            </div>
+
+            <motion.button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                const nick = nicknameInput.trim();
+                if (nick && nick !== profile.nickname) {
+                  onProfileChange({ ...profile, nickname: nick });
+                }
+                onStartBot(botDifficulty);
+              }}
+              whileTap={{ y: 4 }}
+              className="w-full py-3.5 px-4 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl flex items-center justify-center gap-2.5 text-white font-display font-black text-base cursor-pointer"
+            >
+              <Swords className="w-5 h-5" />
+              MULAI VS {BOT_DIFFICULTY_INFO[botDifficulty].label.toUpperCase()}
+            </motion.button>
+          </div>
+        ) : (
+          <div className="flex flex-col gap-3">
+            {!isSupabaseConfigured && (
+              <div className="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs">
+                <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
+                <span>Multiplayer 1v1 butuh konfigurasi Supabase. Gunakan tab Lawan Bot untuk main langsung.</span>
+              </div>
+            )}
+
+            <motion.button
+              type="button"
+              onClick={handleCreateRoom}
+              disabled={!isSupabaseConfigured}
+              whileTap={isSupabaseConfigured ? { y: 4 } : undefined}
+              className="w-full py-3.5 px-4 bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 rounded-2xl flex items-center justify-center gap-2 text-white font-display font-black text-sm cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+            >
+              <Plus className="w-4 h-4" />
+              BUAT ROOM 1V1
+            </motion.button>
+
             <div className="flex gap-2">
               <input
                 value={joinCode}
@@ -458,44 +319,31 @@ export default function LobbyView({
                   setJoinError('');
                   onClearJoinError?.();
                 }}
-                placeholder="KODE (MIS: NIP8)"
+                placeholder="KODE ROOM (MIS: NIP8)"
                 maxLength={6}
-                disabled={isJoiningRoom}
-                className="flex-1 px-3 py-2.5 font-black uppercase tracking-widest focus:outline-none disabled:opacity-60"
-                style={{
-                  backgroundColor: T.paper,
-                  color: T.ink,
-                  border: `2px solid ${T.line}`,
-                  borderRadius: '10px',
-                  fontFamily: 'var(--font-syne)',
-                }}
+                disabled={isJoiningRoom || !isSupabaseConfigured}
+                className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-display font-extrabold text-sm uppercase tracking-widest border border-slate-700 focus:outline-none focus:border-amber-400 disabled:opacity-50"
               />
-              <button
+              <motion.button
+                type="button"
                 onClick={handleJoinRoom}
-                disabled={isJoiningRoom}
-                className="px-4 font-black text-sm text-white flex items-center gap-1.5 cursor-pointer disabled:opacity-60"
-                style={{
-                  backgroundColor: T.ink,
-                  borderRadius: '10px',
-                  fontFamily: 'var(--font-syne)',
-                }}
+                disabled={isJoiningRoom || !isSupabaseConfigured}
+                whileTap={isSupabaseConfigured ? { y: 3 } : undefined}
+                className="px-4 bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-xl text-slate-950 font-display font-black text-sm flex items-center gap-1.5 cursor-pointer disabled:opacity-40"
               >
-                {isJoiningRoom ? <><Loader2 className="w-4 h-4 animate-spin" /> Cek</> : 'Masuk'}
-              </button>
+                {isJoiningRoom ? <Loader2 className="w-4 h-4 animate-spin" /> : <LogIn className="w-4 h-4" />}
+                {isJoiningRoom ? 'Cek...' : 'Gabung'}
+              </motion.button>
             </div>
+
             {(joinError || joinRoomError) && (
-              <p className="text-xs font-bold px-2 py-1 rounded" style={{ color: T.red, backgroundColor: '#fdecec' }}>
+              <p className="text-xs font-bold text-red-400 bg-red-500/10 border border-red-500/30 rounded-xl px-3 py-2">
                 {joinError || joinRoomError}
               </p>
             )}
-          </motion.div>
+          </div>
         )}
       </div>
-
-      {/* Footer note */}
-      <p className="mt-auto pt-5 text-xs font-semibold text-center" style={{ color: T.muted }}>
-        Jawab cepat, kumpulkan energi, habisi HP lawan.
-      </p>
     </div>
   );
 }

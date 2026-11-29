@@ -1,11 +1,10 @@
 'use client';
 
 // components/shell/BottomNav.tsx
-// Navigasi bawah untuk tampilan Mobile (<768px)
+// Navigasi bawah untuk tampilan Mobile (<768px) — Duolingo × MLBB style
 
 import { motion } from 'framer-motion';
 import { Swords, BookOpen, Trophy, Camera, Home } from 'lucide-react';
-import { THEME as T } from '@/lib/theme';
 import { playSound } from '@/lib/soundEffects';
 
 type View =
@@ -17,39 +16,31 @@ type View =
 interface BottomNavProps {
   currentView: View;
   onNavigate: (view: View) => void;
-  placement?: 'top' | 'bottom';
-  nickname?: string;
 }
 
 const NAV_ITEMS = [
-  { view: 'menu' as View, icon: Home, label: 'Menu' },
+  { view: 'menu' as View, icon: Home, label: 'Beranda' },
   { view: 'lobby' as View, icon: Swords, label: 'Duel' },
   { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout' },
-  { view: 'leaderboard' as View, icon: Trophy, label: 'Ranking' },
+  { view: 'leaderboard' as View, icon: Trophy, label: 'Rank' },
   { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall' },
 ];
 
 // View yang menyembunyikan BottomNav (layar penuh game)
 const HIDDEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
 
-export default function BottomNav({ currentView, onNavigate, placement = 'bottom', nickname }: BottomNavProps) {
+export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   if (HIDDEN_VIEWS.includes(currentView)) return null;
 
-  const isTop = placement === 'top';
-
   return (
-    <nav
-      className={isTop
-        ? 'sticky top-0 z-40 hidden border-b border-white/10 md:block'
-        : 'fixed bottom-0 left-0 right-0 z-50 border-t border-white/10 md:hidden'}
-      style={{ backgroundColor: '#1a2d5c' }}
-    >
-      <div className={`mx-auto flex items-stretch ${isTop ? 'h-14 max-w-3xl px-2' : 'h-16'}`}>
+    <nav className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-[#11192c]/95 backdrop-blur-md border-t border-slate-800">
+      <div className="flex items-stretch h-16 max-w-md mx-auto">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
             (view === 'tryout-menu' && currentView.startsWith('tryout')) ||
-            (view === 'lobby' && ['lobby', 'waiting', 'arena', 'result'].includes(currentView));
+            (view === 'lobby' && ['lobby', 'waiting', 'arena', 'result'].includes(currentView)) ||
+            (view === 'photobooth-wall' && currentView === 'photobooth');
 
           return (
             <button
@@ -64,33 +55,23 @@ export default function BottomNav({ currentView, onNavigate, placement = 'bottom
             >
               {isActive && (
                 <motion.div
-                  layoutId={`nav-indicator-${placement}`}
-                  className="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-[3px]"
-                  style={{ backgroundColor: T.amber }}
+                  layoutId="bottom-nav-indicator"
+                  className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-1 bg-amber-400 rounded-b-full"
                   transition={{ type: 'spring', stiffness: 500, damping: 40 }}
                 />
               )}
               <motion.div
                 whileTap={{ scale: 0.85 }}
-                className={`flex items-center gap-0.5 ${isTop ? 'flex-row gap-2' : 'flex-col'}`}
-                style={{ color: isActive ? T.amber : '#d5dced' }}
+                className={`flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl transition-colors ${
+                  isActive ? 'text-amber-400' : 'text-slate-400'
+                }`}
               >
-                <Icon size={19} strokeWidth={isActive ? 2.5 : 1.8} />
-                <span
-                  className={isTop ? 'text-xs font-black' : 'text-[10px] font-black'}
-                  style={{ fontFamily: 'var(--font-syne)' }}
-                >
-                  {label}
-                </span>
+                <Icon size={20} strokeWidth={isActive ? 2.5 : 1.9} />
+                <span className="text-[10px] font-extrabold font-display">{label}</span>
               </motion.div>
             </button>
           );
         })}
-        {isTop && nickname && (
-          <div className="ml-auto flex items-center px-3 text-xs font-black text-white" style={{ fontFamily: 'var(--font-syne)' }}>
-            {nickname}
-          </div>
-        )}
       </div>
     </nav>
   );
