@@ -114,8 +114,10 @@ export async function getGallery(): Promise<PhotoboothEntry[]> {
 /** Subscribe realtime perubahan galeri */
 export function subscribeGallery(callback: (rows: PhotoboothEntry[]) => void) {
   if (!isSupabaseConfigured || !supabase) return null;
-  const channel = supabase
-    .channel('photobooth-gallery')
+  const client = supabase;
+  const channelName = `photobooth-gallery-${Math.random().toString(36).slice(2, 8)}`;
+  const channel = client
+    .channel(channelName)
     .on(
       'postgres_changes',
       { event: '*', schema: 'public', table: 'photobooth_gallery' },
@@ -125,5 +127,7 @@ export function subscribeGallery(callback: (rows: PhotoboothEntry[]) => void) {
       }
     )
     .subscribe();
-  return channel;
+  return () => {
+    client.removeChannel(channel);
+  };
 }

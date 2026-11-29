@@ -102,8 +102,10 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
     loadTryout();
 
     if (!isSupabaseConfigured || !supabase) return;
-    const channel = supabase
-      .channel('leaderboard-realtime')
+    const client = supabase;
+    const channelName = `leaderboard-realtime-${Math.random().toString(36).slice(2, 8)}`;
+    const channel = client
+      .channel(channelName)
       .on('postgres_changes', { event: '*', schema: 'public', table: 'arena_leaderboard' }, () => {
         loadArena();
       })
@@ -115,7 +117,7 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
       });
 
     return () => {
-      channel.unsubscribe();
+      client.removeChannel(channel);
     };
   }, [loadArena, loadTryout]);
 

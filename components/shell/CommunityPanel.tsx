@@ -46,9 +46,9 @@ export default function CommunityPanel() {
       setLatestPhotos(photos.slice(0, 4));
       setLoading(false);
 
-      const channel = subscribePresence(setPresence);
-      if (channel) {
-        unsub = () => { channel.unsubscribe(); };
+      const unsubFn = subscribePresence(setPresence);
+      if (unsubFn) {
+        unsub = unsubFn;
       }
     }
 

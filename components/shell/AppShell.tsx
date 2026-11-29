@@ -29,27 +29,15 @@ export default function AppShell({ currentView, profile, onNavigate, children }:
   const isFullscreen = FULLSCREEN_VIEWS.includes(currentView);
 
   return (
-    <>
-      {/* Desktop layout */}
-      <div className="hidden md:flex min-h-screen">
-        <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
-        <main className="flex-1 min-h-screen overflow-y-auto bg-slate-100">
-          <div className="max-w-2xl mx-auto py-6 px-4">
-            {children}
-          </div>
-        </main>
-        {!isFullscreen && <CommunityPanel />}
-      </div>
-
-      {/* Mobile layout */}
-      <div className="md:hidden min-h-screen flex flex-col bg-slate-100">
-        <main className="flex-1 overflow-y-auto pb-16">
-          <div className="max-w-sm mx-auto">
-            {children}
-          </div>
-        </main>
-        <BottomNav currentView={currentView} onNavigate={onNavigate} />
-      </div>
-    </>
+    <div className="min-h-screen flex flex-col md:flex-row bg-slate-100">
+      <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
+      <main className="flex-1 min-h-screen overflow-y-auto pb-16 md:pb-0">
+        <div className="max-w-sm md:max-w-2xl mx-auto md:py-6 md:px-4">
+          {children}
+        </div>
+      </main>
+      {!isFullscreen && <CommunityPanel />}
+      <BottomNav currentView={currentView} onNavigate={onNavigate} />
+    </div>
   );
 }

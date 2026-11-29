@@ -47,8 +47,8 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
 
   useEffect(() => {
     fetchPhotos();
-    const channel = subscribeGallery(setPhotos);
-    return () => { channel?.unsubscribe(); };
+    const unsub = subscribeGallery(setPhotos);
+    return () => { unsub?.(); };
   }, [fetchPhotos]);
 
   const handleReaction = async (photo: PhotoboothEntry, emoji: string) => {

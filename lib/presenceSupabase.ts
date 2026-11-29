@@ -61,9 +61,11 @@ export async function getActivePresence(): Promise<UserPresence[]> {
 /** Subscribe realtime perubahan presence */
 export function subscribePresence(callback: (rows: UserPresence[]) => void) {
   if (!isSupabaseConfigured || !supabase) return null;
+  const client = supabase;
+  const channelName = `presence-global-${Math.random().toString(36).slice(2, 8)}`;
 
-  const channel = supabase
-    .channel('presence-global')
+  const channel = client
+    .channel(channelName)
     .on(
       'postgres_changes',
       { event: '*', schema: 'public', table: 'user_presence' },
@@ -74,5 +76,7 @@ export function subscribePresence(callback: (rows: UserPresence[]) => void) {
     )
     .subscribe();
 
-  return channel;
+  return () => {
+    client.removeChannel(channel);
+  };
 }
