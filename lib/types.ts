@@ -1,0 +1,80 @@
+export type Kategori = 'TWK' | 'TIU' | 'TKP';
+export type Formasi = 'cumlaude' | 'umum' | 'daerah';
+export type TierRank = 'honorer' | 'cpns' | 'pelaksana' | 'analis' | 'kasi' | 'eselon';
+
+export interface Question {
+  id: string;
+  kategori: Kategori;
+  subkategori: string;
+  pertanyaan: string;
+  pilihan: { A: string; B: string; C: string; D: string; E: string };
+  jawaban: string | null;
+  pembahasan: string;
+  tkpScores: { A: number; B: number; C: number; D: number; E: number } | null;
+}
+
+export interface PlayerProfile {
+  nickname: string;
+  rankPoints: number;
+  winStreak: number;
+  selectedFormasi: Formasi;
+}
+
+export interface PlayerState {
+  id: string;
+  profile: PlayerProfile;
+  hp: number;
+  maxHp: number;
+  energy: number;
+  isStunned: boolean;
+  stunUntil: number;
+}
+
+export interface BroadcastEvent {
+  type: 'answer' | 'skill1' | 'skill2' | 'ultimate' | 'sabotage' | 'game_start' | 'game_end' | 'hp_update' | 'ready';
+  payload: Record<string, unknown>;
+  senderId: string;
+}
+
+export const TIER_RANKS: Record<TierRank, {
+  label: string;
+  min: number;
+  max: number;
+  color: string;
+  bgColor: string;
+  borderColor: string;
+  emoji: string;
+}> = {
+  honorer:   { label: 'Honorer K2',         min: 0,    max: 99,       color: 'text-slate-700',  bgColor: 'bg-slate-200',  borderColor: 'border-slate-400', emoji: '🪨' },
+  cpns:      { label: 'CPNS Magang',         min: 100,  max: 249,      color: 'text-amber-800',  bgColor: 'bg-amber-200',  borderColor: 'border-amber-500', emoji: '🥉' },
+  pelaksana: { label: 'Pelaksana Terampil',  min: 250,  max: 449,      color: 'text-slate-600',  bgColor: 'bg-slate-300',  borderColor: 'border-slate-500', emoji: '🥈' },
+  analis:    { label: 'Analis Pertama',      min: 450,  max: 699,      color: 'text-blue-700',   bgColor: 'bg-blue-100',   borderColor: 'border-blue-500',  emoji: '💎' },
+  kasi:      { label: 'Kepala Seksi',        min: 700,  max: 999,      color: 'text-purple-700', bgColor: 'bg-purple-100', borderColor: 'border-purple-500',emoji: '💜' },
+  eselon:    { label: 'Pejabat Eselon I',   min: 1000, max: Infinity,  color: 'text-yellow-700', bgColor: 'bg-yellow-100', borderColor: 'border-yellow-500',emoji: '🏆' },
+};
+
+export const FORMASI_INFO: Record<Formasi, {
+  label: string;
+  desc: string;
+  icon: string;
+  detailDesc: string;
+}> = {
+  cumlaude: {
+    label: 'Cumlaude',
+    desc: 'Burst Damage',
+    icon: '⚡',
+    detailDesc: '+5 ekstra damage jika jawab benar dalam < 5 detik',
+  },
+  umum: {
+    label: 'Umum',
+    desc: 'Tank / Ketahanan',
+    icon: '🛡️',
+    detailDesc: 'HP awal 120 (lebih tebal), efek stun hanya 1.5 detik',
+  },
+  daerah: {
+    label: 'Putra/Putri Daerah',
+    desc: 'Support / Regen',
+    icon: '💚',
+    detailDesc: '+8 HP setiap jawab TKP dengan skor maksimal (poin 5)',
+  },
+};

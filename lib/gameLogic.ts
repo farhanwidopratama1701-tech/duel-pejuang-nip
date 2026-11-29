@@ -1,0 +1,153 @@
+import {
+  PlayerProfile,
+  PlayerState,
+  Question,
+  Formasi,
+  TierRank,
+  TIER_RANKS,
+} from './types';
+
+export function getTierRank(points: number): TierRank {
+  const entries = Object.entries(TIER_RANKS) as [TierRank, (typeof TIER_RANKS)[TierRank]][];
+  for (const [key, val] of entries) {
+    if (points >= val.min && points <= val.max) return key;
+  }
+  return 'eselon';
+}
+
+export function getInitialHp(formasi: Formasi): number {
+  return formasi === 'umum' ? 120 : 100;
+}
+
+export function getStunDuration(formasi: Formasi): number {
+  return formasi === 'umum' ? 1500 : 3000;
+}
+
+export interface DamageResult {
+  damage: number;
+  isCorrect: boolean;
+  tkpScore: number;
+  isCritical: boolean;
+}
+
+export function calculateDamage(
+  question: Question,
+  chosenOption: string,
+  formasi: Formasi,
+  timeLeft: number
+): DamageResult {
+  if (question.kategori === 'TKP' && question.tkpScores) {
+    const score = question.tkpScores[chosenOption as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 1;
+    let damage = 5;
+    let isCritical = false;
+    if (score === 5) { damage = 25; isCritical = true; }
+    else if (score >= 3) { damage = 15; }
+    else { damage = 5; }
+    return { damage, isCorrect: score >= 4, tkpScore: score, isCritical };
+  }
+
+  const isCorrect = chosenOption === question.jawaban;
+  if (!isCorrect) return { damage: 0, isCorrect: false, tkpScore: 0, isCritical: false };
+
+  let damage = 20;
+  // cumlaude bonus: jawab dalam < 5 detik berarti timeLeft > 15 (dari 20)
+  if (formasi === 'cumlaude' && timeLeft > 15) damage += 5;
+  return { damage, isCorrect: true, tkpScore: 0, isCritical: false };
+}
+
+export function calculateRankPointsChange(won: boolean, winStreak: number): number {
+  if (won) {
+    const base = 25;
+    return winStreak >= 3 ? base * 2 : base;
+  }
+  return -15;
+}
+
+export function shuffleQuestions(questions: Question[]): number[] {
+  const indices = questions.map((_, i) => i);
+  for (let i = indices.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [indices[i], indices[j]] = [indices[j], indices[i]];
+  }
+  return indices.slice(0, Math.min(20, indices.length));
+}
+
+export function generateRoomCode(): string {
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const suffix = Array.from({ length: 1 }, () =>
+    chars[Math.floor(Math.random() * chars.length)]
+  ).join('');
+  return 'NIP' + suffix;
+}
+
+export function createPlayerState(id: string, profile: PlayerProfile): PlayerState {
+  const hp = getInitialHp(profile.selectedFormasi);
+  return {
+    id,
+    profile,
+    hp,
+    maxHp: hp,
+    energy: 0,
+    isStunned: false,
+    stunUntil: 0,
+  };
+}
+
+export function loadProfile(): PlayerProfile {
+  if (typeof window === 'undefined') {
+    return { nickname: '', rankPoints: 0, winStreak: 0, selectedFormasi: 'umum' };
+  }
+  try {
+    const saved = localStorage.getItem('dpn_profile');
+    if (saved) {
+      const parsed = JSON.parse(saved) as PlayerProfile;
+      return parsed;
+    }
+  } catch {
+    // ignore
+  }
+  return { nickname: '', rankPoints: 0, winStreak: 0, selectedFormasi: 'umum' };
+}
+
+export function saveProfile(profile: PlayerProfile): void {
+  if (typeof window === 'undefined') return;
+  localStorage.setItem('dpn_profile', JSON.stringify(profile));
+}
+
+/**
+ * Ambil atau buat userId unik per device/browser.
+ * Ini yang dipakai sebagai identifier di Supabase, bukan nickname.
+ * Nickname bisa sama antar user, userId tidak.
+ */
+export function getOrCreateUserId(): string {
+  if (typeof window === 'undefined') return 'ssr-guest';
+  try {
+    const existing = localStorage.getItem('dpn_user_id');
+    if (existing) return existing;
+    // Generate UUID v4 sederhana
+    const uid = 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
+      const r = (Math.random() * 16) | 0;
+      const v = c === 'x' ? r : (r & 0x3) | 0x8;
+      return v.toString(16);
+    });
+    localStorage.setItem('dpn_user_id', uid);
+    return uid;
+  } catch {
+    return `guest-${Date.now()}`;
+  }
+}
+
+/** Dua opsi terburuk untuk TKP atau 2 opsi yang salah untuk TWK/TIU */
+export function getOptionsToHide(question: Question, correctAnswer: string): string[] {
+  const allOptions: ('A' | 'B' | 'C' | 'D' | 'E')[] = ['A', 'B', 'C', 'D', 'E'];
+
+  if (question.kategori === 'TKP' && question.tkpScores) {
+    const sorted = allOptions.sort(
+      (a, b) => (question.tkpScores![a] ?? 0) - (question.tkpScores![b] ?? 0)
+    );
+    return sorted.slice(0, 2);
+  }
+
+  const wrong = allOptions.filter((o) => o !== correctAnswer);
+  return wrong.slice(0, 2);
+}

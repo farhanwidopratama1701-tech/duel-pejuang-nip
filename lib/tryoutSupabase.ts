@@ -1,0 +1,168 @@
+/**
+ * Fungsi yang butuh Supabase:
+ * - selectQuestionsFromDB : ambil soal, hindari yang sudah pernah keluar per userId
+ * - saveSesiToDB           : simpan hasil sesi ke tryout_sessions
+ * - loadSesiFromDB         : ambil riwayat sesi dari Supabase
+ *
+ * userId = UUID unik per device (dari getOrCreateUserId), BUKAN nickname.
+ * Ini mencegah collision ketika 2 orang pakai nickname yang sama.
+ */
+
+import { supabase } from './supabase';
+import type { TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
+import { SOAL_COMPOSITION } from './tryoutTypes';
+import { saveSesiToLocal, loadSesiFromLocal } from './tryoutLogic';
+import { getOrCreateUserId } from './gameLogic';
+
+// ── Konversi row DB → TryoutQuestion ──────────────────────
+function rowToQuestion(row: Record<string, unknown>): TryoutQuestion {
+  return {
+    id: row.id as string,
+    kategori: row.kategori as 'TWK' | 'TIU' | 'TKP',
+    subkategori: (row.subkategori as string) ?? '',
+    pertanyaan: row.pertanyaan as string,
+    pilihan: {
+      A: row.pilihan_a as string,
+      B: row.pilihan_b as string,
+      C: row.pilihan_c as string,
+      D: row.pilihan_d as string,
+      E: row.pilihan_e as string,
+    },
+    jawaban: (row.jawaban as string | null) ?? null,
+    pembahasan: (row.pembahasan as string) ?? '',
+    tkpScores:
+      row.tkp_a != null
+        ? {
+            A: row.tkp_a as number,
+            B: row.tkp_b as number,
+            C: row.tkp_c as number,
+            D: row.tkp_d as number,
+            E: row.tkp_e as number,
+          }
+        : null,
+  };
+}
+
+// ── Ambil soal dari Supabase, hindari histori user ─────────────────────
+export async function selectQuestionsFromDB(): Promise<TryoutQuestion[] | null> {
+  if (!supabase) return null;
+
+  // Pakai userId unik per device — bukan nickname
+  const uid = getOrCreateUserId();
+
+  try {
+    // Ambil soal yang sudah pernah keluar untuk user ini
+    const { data: history } = await supabase
+      .from('user_question_history')
+      .select('question_id')
+      .eq('user_id', uid);
+
+    const usedIds = (history ?? []).map((h: { question_id: string }) => h.question_id);
+
+    async function pickPilar(kat: string, count: number): Promise<TryoutQuestion[]> {
+      let query = supabase!.from('questions').select('*').eq('kategori', kat);
+      if (usedIds.length > 0) {
+        query = query.not('id', 'in', `(${usedIds.join(',')})`);
+      }
+      query = query.limit(count * 3);
+      const { data, error } = await query;
+      if (error || !data) return [];
+      return (data as Record<string, unknown>[])
+        .sort(() => Math.random() - 0.5)
+        .slice(0, count)
+        .map(rowToQuestion);
+    }
+
+    let twk = await pickPilar('TWK', SOAL_COMPOSITION.TWK);
+    let tiu = await pickPilar('TIU', SOAL_COMPOSITION.TIU);
+    let tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP);
+
+    // Reset histori per pilar jika pool habis
+    async function resetPilar(kat: string) {
+      const ids = (await supabase!.from('questions').select('id').eq('kategori', kat))
+        .data?.map((r: { id: string }) => r.id) ?? [];
+      await supabase!.from('user_question_history').delete().eq('user_id', uid).in('question_id', ids);
+    }
+
+    if (twk.length < SOAL_COMPOSITION.TWK) {
+      await resetPilar('TWK');
+      twk = await pickPilar('TWK', SOAL_COMPOSITION.TWK);
+    }
+    if (tiu.length < SOAL_COMPOSITION.TIU) {
+      await resetPilar('TIU');
+      tiu = await pickPilar('TIU', SOAL_COMPOSITION.TIU);
+    }
+    if (tkp.length < SOAL_COMPOSITION.TKP) {
+      await resetPilar('TKP');
+      tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP);
+    }
+
+    const selected = [...twk, ...tiu, ...tkp];
+    if (selected.length === 0) return null;
+
+    // Simpan ke histori user
+    await supabase
+      .from('user_question_history')
+      .upsert(
+        selected.map((q) => ({ user_id: uid, question_id: q.id })),
+        { onConflict: 'user_id,question_id', ignoreDuplicates: true }
+      );
+
+    return selected;
+  } catch {
+    return null;
+  }
+}
+
+// ── Simpan hasil sesi ke Supabase ──────────────────────────────────────
+export async function saveSesiToDB(result: TryoutResult): Promise<void> {
+  saveSesiToLocal(result); // selalu backup ke localStorage
+
+  if (!supabase) return;
+
+  const uid = getOrCreateUserId();
+
+  try {
+    await supabase.from('tryout_sessions').insert({
+      user_id:      uid,              // UUID unik per device
+      nickname:     result.nickname,  // nama display
+      skor_twk:     result.skorTWK,
+      skor_tiu:     result.skorTIU,
+      skor_tkp:     result.skorTKP,
+      skor_total:   result.skorTotal,
+      lulus_semua:  result.lulusSemua,
+      durasi_detik: result.durasiDetik,
+      question_ids: result.questions.map((q) => q.id),
+      answers:      result.answers,
+    });
+  } catch { /* ignore, localStorage sudah disimpan */ }
+}
+
+// ── Load riwayat sesi dari Supabase ───────────────────────────────────
+export async function loadSesiFromDB(nickname: string): Promise<TryoutSesiRingkas[]> {
+  if (!supabase) return loadSesiFromLocal(nickname);
+
+  const uid = getOrCreateUserId();
+
+  try {
+    const { data, error } = await supabase
+      .from('tryout_sessions')
+      .select('tanggal, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
+      .eq('user_id', uid)           // pakai uid, bukan nickname
+      .order('tanggal', { ascending: false })
+      .limit(10);
+
+    if (error || !data) return loadSesiFromLocal(nickname);
+
+    return (data as Record<string, unknown>[]).map((r) => ({
+      tanggal:    r.tanggal as string,
+      skorTotal:  r.skor_total as number,
+      skorTWK:    r.skor_twk as number,
+      skorTIU:    r.skor_tiu as number,
+      skorTKP:    r.skor_tkp as number,
+      lulusSemua: r.lulus_semua as boolean,
+    }));
+  } catch {
+    return loadSesiFromLocal(nickname);
+  }
+}
