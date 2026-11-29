@@ -17,6 +17,8 @@ interface QuestionCardProps {
   isSabotaged: boolean;
   onSabotageCleared: () => void;
   isLocked?: boolean;
+  selectedOption?: string | null;
+  isSuddenDeath?: boolean;
 }
 
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
@@ -39,9 +41,11 @@ export default function QuestionCard({
   isSabotaged,
   onSabotageCleared,
   isLocked = false,
+  selectedOption = null,
+  isSuddenDeath = false,
 }: QuestionCardProps) {
   const timerPct = (timeLeft / 20) * 100;
-  const isPanic = timeLeft <= 5 && timeLeft > 0;
+  const isPanic = timeLeft <= 5 && timeLeft > 0 && !selectedOption;
   const isWarn = timeLeft <= 10 && !isPanic;
   const timerColor = isPanic ? T.red : isWarn ? T.amber : T.teal;
   const katStyle = KATEGORI_TAG[question.kategori] ?? { bg: T.ink, fg: '#ffffff' };
@@ -53,9 +57,9 @@ export default function QuestionCard({
         className="relative p-4 w-full overflow-hidden"
         style={{
           backgroundColor: T.paper,
-          border: `2px solid ${isPanic ? T.red : T.ink}`,
+          border: `2px solid ${isPanic || isSuddenDeath ? T.red : T.ink}`,
           borderRadius: '18px',
-          boxShadow: `4px 4px 0 0 ${isPanic ? T.red : '#000000'}`,
+          boxShadow: `4px 4px 0 0 ${isPanic || isSuddenDeath ? T.red : '#000000'}`,
         }}
         initial={{ scale: 0.97, opacity: 0, y: 10 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
@@ -109,7 +113,15 @@ export default function QuestionCard({
             >
               {question.kategori}
             </span>
-            <span className="text-xs font-bold truncate max-w-[165px]" style={{ color: T.muted }}>
+            {isSuddenDeath && (
+              <span
+                className="text-[10px] font-black px-2 py-0.5 rounded-md uppercase text-white"
+                style={{ backgroundColor: T.red, fontFamily: 'var(--font-syne)' }}
+              >
+                SUDDEN DEATH
+              </span>
+            )}
+            <span className="text-xs font-bold truncate max-w-[140px]" style={{ color: T.muted }}>
               {question.subkategori}
             </span>
           </div>
@@ -121,7 +133,7 @@ export default function QuestionCard({
           </span>
         </div>
 
-        {/* Timer — dramatic panic display */}
+        {/* Timer */}
         <div className="mb-3 relative z-10">
           <div className="flex justify-between items-baseline mb-1">
             <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: T.muted }}>
@@ -163,37 +175,104 @@ export default function QuestionCard({
           {question.pertanyaan}
         </p>
 
-        {/* Options — Tactile solid push buttons */}
+        {/* Options — Tactile solid push buttons + instant answer reveal */}
         <div className={`relative z-10 flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
-          ).map((key) => (
-            <motion.button
-              key={key}
-              onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
-              disabled={isLocked || isStunned || isSabotaged}
-              className="group flex items-center gap-3 w-full text-left px-3.5 py-2.5 bg-white font-semibold text-sm transition-colors hover:bg-[#efebe4] disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
-              style={{
-                color: T.ink,
-                border: `2px solid ${T.ink}`,
-                borderRadius: '12px',
-                boxShadow: `2px 2px 0 0 ${T.ink}`,
-              }}
-              whileTap={!isLocked && !isStunned && !isSabotaged ? { x: 2, y: 2, boxShadow: '0 0 0 0' } : undefined}
-            >
-              <span
-                className="w-7 h-7 rounded-lg flex items-center justify-center font-black text-xs flex-shrink-0 transition-colors group-hover:text-white"
+          ).map((key) => {
+            const isRevealed = Boolean(selectedOption);
+            const isChosen = selectedOption === key;
+            const isTkp = question.kategori === 'TKP' && question.tkpScores;
+            const tkpVal = isTkp ? question.tkpScores![key] : 0;
+            const isCorrectKey = !isTkp && question.jawaban === key;
+
+            let bgColor = '#ffffff';
+            let textColor: string = T.ink;
+            let borderColor: string = T.ink;
+            let badgeBg: string = T.paper;
+            let badgeText: string = T.ink;
+            let statusTag: string | null = null;
+            let dim = false;
+
+            if (isRevealed) {
+              if (isTkp) {
+                if (isChosen) {
+                  bgColor = tkpVal >= 4 ? T.teal : T.amber;
+                  textColor = tkpVal >= 4 ? '#ffffff' : T.ink;
+                  borderColor = tkpVal >= 4 ? T.tealDark : T.amberDark;
+                  badgeBg = 'rgba(0,0,0,0.16)';
+                  badgeText = textColor;
+                  statusTag = `${tkpVal}/5`;
+                } else {
+                  dim = true;
+                }
+              } else {
+                if (isCorrectKey) {
+                  bgColor = T.teal;
+                  textColor = '#ffffff';
+                  borderColor = T.tealDark;
+                  badgeBg = 'rgba(255,255,255,0.22)';
+                  badgeText = '#ffffff';
+                  statusTag = 'BENAR';
+                } else if (isChosen) {
+                  bgColor = T.red;
+                  textColor = '#ffffff';
+                  borderColor = T.redDark;
+                  badgeBg = 'rgba(255,255,255,0.22)';
+                  badgeText = '#ffffff';
+                  statusTag = 'SALAH';
+                } else {
+                  dim = true;
+                }
+              }
+            }
+
+            return (
+              <motion.button
+                key={key}
+                onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
+                disabled={isLocked || isStunned || isSabotaged}
+                className={`group flex items-center gap-3 w-full text-left px-3.5 py-2.5 font-semibold text-sm transition-colors cursor-pointer ${
+                  dim ? 'opacity-45' : ''
+                }`}
                 style={{
-                  backgroundColor: T.paper,
-                  border: `1.5px solid ${T.ink}`,
-                  fontFamily: 'var(--font-syne)',
+                  backgroundColor: bgColor,
+                  color: textColor,
+                  border: `2px solid ${borderColor}`,
+                  borderRadius: '12px',
+                  boxShadow: isRevealed && (isChosen || isCorrectKey)
+                    ? `0 0 0 0 ${borderColor}`
+                    : `2px 2px 0 0 ${borderColor}`,
                 }}
+                whileTap={!isLocked && !isStunned && !isSabotaged ? { x: 2, y: 2, boxShadow: '0 0 0 0' } : undefined}
               >
-                {key}
-              </span>
-              <span className="leading-snug">{question.pilihan[key]}</span>
-            </motion.button>
-          ))}
+                <span
+                  className="w-7 h-7 rounded-lg flex items-center justify-center font-black text-xs flex-shrink-0"
+                  style={{
+                    backgroundColor: badgeBg,
+                    color: badgeText,
+                    border: `1.5px solid ${isRevealed && (isChosen || isCorrectKey) ? 'transparent' : T.ink}`,
+                    fontFamily: 'var(--font-syne)',
+                  }}
+                >
+                  {key}
+                </span>
+                <span className="leading-snug flex-1">{question.pilihan[key]}</span>
+                {statusTag && (
+                  <span
+                    className="text-[10px] font-black px-2 py-0.5 rounded uppercase flex-shrink-0"
+                    style={{
+                      backgroundColor: 'rgba(0,0,0,0.2)',
+                      color: textColor,
+                      fontFamily: 'var(--font-syne)',
+                    }}
+                  >
+                    {statusTag}
+                  </span>
+                )}
+              </motion.button>
+            );
+          })}
         </div>
       </motion.div>
     </AnimatePresence>

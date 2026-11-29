@@ -10,7 +10,14 @@ import {
   shuffleQuestions,
   calculateRankPointsChange,
 } from '@/lib/gameLogic';
-import { PlayerProfile, PlayerState, Question } from '@/lib/types';
+import {
+  PlayerProfile,
+  PlayerState,
+  Question,
+  BotDifficulty,
+  BOT_DIFFICULTY_INFO,
+  OpponentBattleEvent,
+} from '@/lib/types';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import questionsData from '@/data/questions.json';
@@ -53,6 +60,7 @@ interface GameState {
   myState: PlayerState;
   opponentState: PlayerState;
   isBot: boolean;
+  botDifficulty: BotDifficulty;
   roomCode: string;
   isSabotaged: boolean;
   resultData: {
@@ -74,7 +82,7 @@ interface GameState {
 
 type GameAction =
   | { type: 'SET_PROFILE'; profile: PlayerProfile }
-  | { type: 'START_BOT'; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
+  | { type: 'START_BOT'; myState: PlayerState; opponentState: PlayerState; questionOrder: number[]; difficulty: BotDifficulty }
   | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState }
   | { type: 'OPPONENT_JOINED'; opponentState: PlayerState; questionOrder: number[] }
   | { type: 'JOIN_ROOM'; roomCode: string; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
@@ -101,6 +109,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         opponentState: action.opponentState,
         questionOrder: action.questionOrder,
         isBot: true,
+        botDifficulty: action.difficulty,
         isSabotaged: false,
       };
     case 'CREATE_ROOM':
@@ -204,6 +213,7 @@ export default function Home() {
       myState: createPlayerState('me', DEFAULT_PROFILE),
       opponentState: createPlayerState('opponent', BOT_PROFILE),
       isBot: true,
+      botDifficulty: 'pns',
       roomCode: '',
       isSabotaged: false,
       resultData: null,
@@ -220,9 +230,44 @@ export default function Home() {
   const [gameState, dispatch] = useReducer(gameReducer, undefined, getInitialState);
   const channelRef = useRef<RealtimeChannel | null>(null);
   const joinTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const opponentSeqRef = useRef(0);
+  const [opponentEvent, setOpponentEvent] = useState<OpponentBattleEvent | null>(null);
   const [isJoiningRoom, setIsJoiningRoom] = useState(false);
   const [joinRoomError, setJoinRoomError] = useState('');
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
+
+  const attachCombatListeners = useCallback((channel: RealtimeChannel) => {
+    const pushOpponentEvent = (ev: Omit<OpponentBattleEvent, 'seq'>) => {
+      opponentSeqRef.current += 1;
+      setOpponentEvent({ ...ev, seq: opponentSeqRef.current });
+    };
+    channel
+      .on('broadcast', { event: 'sabotage' }, () => {
+        dispatch({ type: 'SET_SABOTAGED', value: true });
+      })
+      .on('broadcast', { event: 'attack' }, ({ payload }) => {
+        const amount = Number(payload?.damage ?? 0);
+        if (amount > 0) {
+          pushOpponentEvent({
+            type: 'damage',
+            amount,
+            isCritical: Boolean(payload?.isCritical),
+            label: typeof payload?.label === 'string' ? payload.label : undefined,
+          });
+        }
+      })
+      .on('broadcast', { event: 'ultimate' }, ({ payload }) => {
+        const amount = Number(payload?.damage ?? 40);
+        pushOpponentEvent({ type: 'ultimate', amount });
+      })
+      .on('broadcast', { event: 'opponent_heal' }, ({ payload }) => {
+        const amount = Number(payload?.amount ?? 0);
+        if (amount > 0) pushOpponentEvent({ type: 'heal', amount });
+      })
+      .on('broadcast', { event: 'opponent_quit' }, () => {
+        pushOpponentEvent({ type: 'quit', amount: 0 });
+      });
+  }, []);
 
   // Load saved profile on client mount (avoids SSR hydration mismatch)
   useEffect(() => {
@@ -252,13 +297,21 @@ export default function Home() {
   }, []);
 
   // Start vs Bot
-  const handleStartBot = useCallback(() => {
+  const handleStartBot = useCallback((difficulty: BotDifficulty = gameState.botDifficulty) => {
     const profile = profileRef.current ?? gameState.profile;
     const myState = { ...createPlayerState('me', profile), deviceType: detectDevice() };
-    const botState = createPlayerState('bot', BOT_PROFILE);
+    const botMeta = BOT_DIFFICULTY_INFO[difficulty];
+    const botProfile: PlayerProfile = {
+      nickname: botMeta.label,
+      rankPoints: difficulty === 'eselon' ? 850 : difficulty === 'pns' ? 350 : 80,
+      winStreak: 0,
+      selectedFormasi: botMeta.formasi,
+    };
+    const botState = createPlayerState('bot', botProfile);
     const order = shuffleQuestions(questions);
-    dispatch({ type: 'START_BOT', myState, opponentState: botState, questionOrder: order });
-  }, [gameState.profile]);
+    setOpponentEvent(null);
+    dispatch({ type: 'START_BOT', myState, opponentState: botState, questionOrder: order, difficulty });
+  }, [gameState.profile, gameState.botDifficulty]);
 
   // Create room
   const handleCreateRoom = useCallback((code: string) => {
@@ -266,6 +319,7 @@ export default function Home() {
     const profile = profileRef.current ?? gameState.profile;
     const myDevice = detectDevice();
     const myState = { ...createPlayerState('host', profile), deviceType: myDevice };
+    setOpponentEvent(null);
     dispatch({ type: 'CREATE_ROOM', roomCode: code, myState });
 
     const channel = supabase!.channel(`room-${code}`, {
@@ -273,6 +327,7 @@ export default function Home() {
     });
     channelRef.current = channel;
 
+    attachCombatListeners(channel);
     channel
       .on('broadcast', { event: 'guest_join' }, ({ payload }) => {
         const guestProfile = payload.profile as PlayerProfile;
@@ -287,11 +342,8 @@ export default function Home() {
           payload: { questionOrder: order, hostProfile: profile, hostDeviceType: myDevice },
         });
       })
-      .on('broadcast', { event: 'sabotage' }, () => {
-        dispatch({ type: 'SET_SABOTAGED', value: true });
-      })
       .subscribe();
-  }, [gameState.profile]);
+  }, [gameState.profile, attachCombatListeners]);
 
   // Join room
   const handleJoinRoom = useCallback((code: string) => {
@@ -301,6 +353,7 @@ export default function Home() {
 
     setIsJoiningRoom(true);
     setJoinRoomError('');
+    setOpponentEvent(null);
 
     const profile = profileRef.current ?? gameState.profile;
     const myDevice = detectDevice();
@@ -319,6 +372,7 @@ export default function Home() {
       }
     }, 6000);
 
+    attachCombatListeners(channel);
     channel
       .on('broadcast', { event: 'game_start' }, ({ payload }) => {
         joined = true;
@@ -330,9 +384,6 @@ export default function Home() {
         const hostState = { ...createPlayerState('host', hostProfile), deviceType: hostDevice };
         const order = payload.questionOrder as number[];
         dispatch({ type: 'JOIN_ROOM', roomCode: code, myState, opponentState: hostState, questionOrder: order });
-      })
-      .on('broadcast', { event: 'sabotage' }, () => {
-        dispatch({ type: 'SET_SABOTAGED', value: true });
       })
       .subscribe((status) => {
         if (status === 'SUBSCRIBED') {
@@ -347,7 +398,7 @@ export default function Home() {
           setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
         }
       });
-  }, [gameState.profile]);
+  }, [gameState.profile, attachCombatListeners]);
 
   // Broadcast from arena
   const handleBroadcast = useCallback((type: string, payload: Record<string, unknown>) => {
@@ -362,8 +413,9 @@ export default function Home() {
   // Game end handler
   const handleGameEnd = useCallback((won: boolean, myHp: number, opponentHp: number, stats?: DuelStats) => {
     const profile = profileRef.current ?? gameState.profile;
+    const botReward = BOT_DIFFICULTY_INFO[gameState.botDifficulty].rewardRp;
     const pointsChange = gameState.isBot
-      ? (won ? 10 : 0)
+      ? (won ? botReward : 0)
       : calculateRankPointsChange(won, profile.winStreak);
     const newRankPoints = Math.max(0, profile.rankPoints + pointsChange);
     const newWinStreak = gameState.isBot
@@ -381,7 +433,7 @@ export default function Home() {
     upsertArenaLeaderboard(updated);
 
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, pointsChange, newRankPoints, stats });
-  }, [gameState.profile, gameState.isBot]);
+  }, [gameState.profile, gameState.isBot, gameState.botDifficulty]);
 
   // Cleanup channel on unmount
   useEffect(() => {
@@ -432,7 +484,7 @@ export default function Home() {
   }, []); // eslint-disable-line
 
   const {
-    view, profile, questionOrder, myState, opponentState, isBot,
+    view, profile, questionOrder, myState, opponentState, isBot, botDifficulty,
     roomCode, isSabotaged, resultData,
     tryoutQuestions, tryoutResult,
     tryoutRoomChannel, tryoutRoomCode, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants,
@@ -612,6 +664,7 @@ export default function Home() {
             isJoiningRoom={isJoiningRoom}
             joinRoomError={joinRoomError}
             onClearJoinError={() => setJoinRoomError('')}
+            initialBotDifficulty={botDifficulty}
           />
         </PageTransition>
       );
@@ -640,8 +693,13 @@ export default function Home() {
             myState={myState}
             opponentState={opponentState}
             isBot={isBot}
+            botDifficulty={botDifficulty}
+            opponentEvent={opponentEvent}
             onGameEnd={handleGameEnd}
             onQuit={() => {
+              if (!isBot && channelRef.current) {
+                channelRef.current.send({ type: 'broadcast', event: 'opponent_quit', payload: {} });
+              }
               channelRef.current?.unsubscribe();
               channelRef.current = null;
               dispatch({ type: 'BACK_TO_LOBBY' });
@@ -664,7 +722,7 @@ export default function Home() {
             pointsChange={resultData.pointsChange}
             newRankPoints={resultData.newRankPoints}
             stats={resultData.stats}
-            onPlayAgain={handleStartBot}
+            onPlayAgain={() => (isBot ? handleStartBot(botDifficulty) : dispatch({ type: 'BACK_TO_LOBBY' }))}
             onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}
           />
         </PageTransition>

@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, AlertTriangle, Loader2 } from 'lucide-react';
-import { PlayerProfile, Formasi, FORMASI_INFO } from '@/lib/types';
+import { PlayerProfile, Formasi, FORMASI_INFO, BotDifficulty, BOT_DIFFICULTY_INFO } from '@/lib/types';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { generateRoomCode } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
@@ -13,13 +13,14 @@ import RankBadge from './RankBadge';
 interface LobbyViewProps {
   profile: PlayerProfile;
   onProfileChange: (p: PlayerProfile) => void;
-  onStartBot: () => void;
+  onStartBot: (difficulty: BotDifficulty) => void;
   onCreateRoom: (code: string) => void;
   onJoinRoom: (code: string) => void;
   onBack: () => void;
   isJoiningRoom?: boolean;
   joinRoomError?: string;
   onClearJoinError?: () => void;
+  initialBotDifficulty?: BotDifficulty;
 }
 
 const FORMASI_TAGS: Record<Formasi, { tag: string; color: string }> = {
@@ -38,12 +39,14 @@ export default function LobbyView({
   isJoiningRoom = false,
   joinRoomError = '',
   onClearJoinError,
+  initialBotDifficulty = 'pns',
 }: LobbyViewProps) {
   const [joinCode, setJoinCode] = useState('');
   const [showJoinInput, setShowJoinInput] = useState(false);
   const [nicknameInput, setNicknameInput] = useState(profile.nickname);
   const [nicknameError, setNicknameError] = useState('');
   const [joinError, setJoinError] = useState('');
+  const [botDifficulty, setBotDifficulty] = useState<BotDifficulty>(initialBotDifficulty);
   const nicknameInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -303,6 +306,54 @@ export default function LobbyView({
         </div>
       )}
 
+      {/* ── Level Lawan Bot ── */}
+      <div
+        className="w-full max-w-sm bg-white p-3.5 mb-4"
+        style={{
+          border: `2px solid ${T.ink}`,
+          borderRadius: '14px',
+          boxShadow: `3px 3px 0 0 ${T.ink}`,
+        }}
+      >
+        <p
+          className="text-[11px] font-black uppercase tracking-[0.16em] mb-2"
+          style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
+        >
+          03 · Level Bot BKN
+        </p>
+        <div className="grid grid-cols-3 gap-2">
+          {(['magang', 'pns', 'eselon'] as BotDifficulty[]).map((lvl) => {
+            const info = BOT_DIFFICULTY_INFO[lvl];
+            const active = botDifficulty === lvl;
+            return (
+              <button
+                key={lvl}
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  setBotDifficulty(lvl);
+                }}
+                className="p-2 text-left transition-all cursor-pointer"
+                style={{
+                  backgroundColor: active ? T.ink : T.paper,
+                  color: active ? '#ffffff' : T.ink,
+                  border: `2px solid ${active ? T.ink : T.line}`,
+                  borderRadius: '10px',
+                }}
+              >
+                <p className="text-[9px] font-black tracking-wider opacity-75" style={{ fontFamily: 'var(--font-syne)' }}>
+                  {info.tag}
+                </p>
+                <p className="text-xs font-black leading-tight mt-0.5" style={{ fontFamily: 'var(--font-syne)' }}>
+                  {info.label.replace('Bot ', '')}
+                </p>
+                <p className="text-[10px] opacity-75 mt-0.5">+{info.rewardRp} RP</p>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       {/* ── Action Buttons (varied weight, radius, shadow) ── */}
       <div className="w-full max-w-sm flex flex-col gap-2.5">
         {/* Primary CTA: vs Bot */}
@@ -313,7 +364,7 @@ export default function LobbyView({
             if (nick && nick !== profile.nickname) {
               onProfileChange({ ...profile, nickname: nick });
             }
-            onStartBot();
+            onStartBot(botDifficulty);
           }}
           className="w-full flex items-center gap-4 px-5 py-4 text-left text-white font-black cursor-pointer"
           style={{
@@ -332,9 +383,11 @@ export default function LobbyView({
           </span>
           <div className="flex-1">
             <p className="text-base leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
-              Latihan vs Bot BKN
+              Lawan {BOT_DIFFICULTY_INFO[botDifficulty].label}
             </p>
-            <p className="text-xs font-semibold opacity-80">Langsung duel tanpa tunggu</p>
+            <p className="text-xs font-semibold opacity-80">
+              {BOT_DIFFICULTY_INFO[botDifficulty].desc} · Akurasi {Math.round(BOT_DIFFICULTY_INFO[botDifficulty].accuracy * 100)}%
+            </p>
           </div>
           <span className="text-lg opacity-60" style={{ fontFamily: 'var(--font-syne)' }}>→</span>
         </motion.button>

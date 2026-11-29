@@ -1,6 +1,15 @@
 export type Kategori = 'TWK' | 'TIU' | 'TKP';
 export type Formasi = 'cumlaude' | 'umum' | 'daerah';
 export type TierRank = 'honorer' | 'cpns' | 'pelaksana' | 'analis' | 'kasi' | 'eselon';
+export type BotDifficulty = 'magang' | 'pns' | 'eselon';
+
+export interface OpponentBattleEvent {
+  seq: number;
+  type: 'damage' | 'heal' | 'ultimate' | 'quit';
+  amount: number;
+  isCritical?: boolean;
+  label?: string;
+}
 
 export interface Question {
   id: string;
@@ -77,5 +86,47 @@ export const FORMASI_INFO: Record<Formasi, {
     desc: 'Support / Regen',
     icon: '💚',
     detailDesc: '+8 HP setiap jawab TKP dengan skor maksimal (poin 5)',
+  },
+};
+
+export const BOT_DIFFICULTY_INFO: Record<BotDifficulty, {
+  label: string;
+  tag: string;
+  desc: string;
+  accuracy: number;
+  minDelayMs: number;
+  maxDelayMs: number;
+  rewardRp: number;
+  formasi: Formasi;
+}> = {
+  magang: {
+    label: 'Bot Magang',
+    tag: 'MUDAH',
+    desc: 'Santai · +10 RP',
+    accuracy: 0.45,
+    minDelayMs: 6500,
+    maxDelayMs: 10000,
+    rewardRp: 10,
+    formasi: 'umum',
+  },
+  pns: {
+    label: 'Bot PNS',
+    tag: 'SEDANG',
+    desc: 'Seimbang · +18 RP',
+    accuracy: 0.68,
+    minDelayMs: 4500,
+    maxDelayMs: 7500,
+    rewardRp: 18,
+    formasi: 'daerah',
+  },
+  eselon: {
+    label: 'Bot Eselon',
+    tag: 'SULIT',
+    desc: 'Agresif · +30 RP',
+    accuracy: 0.85,
+    minDelayMs: 3200,
+    maxDelayMs: 5600,
+    rewardRp: 30,
+    formasi: 'cumlaude',
   },
 };

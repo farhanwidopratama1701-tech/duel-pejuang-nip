@@ -30,16 +30,21 @@ export interface DamageResult {
   isCritical: boolean;
   speedBonus: number;
   comboMultiplier: number;
+  isFinalClash: boolean;
 }
+
+export const NORMAL_ROUND_COUNT = 20;
 
 export function calculateDamage(
   question: Question,
   chosenOption: string,
   formasi: Formasi,
   timeLeft: number,
-  combo = 0
+  combo = 0,
+  isFinalClash = false
 ): DamageResult {
   const comboMultiplier = combo >= 4 ? 1.5 : combo >= 2 ? 1.25 : 1;
+  const clashMultiplier = isFinalClash ? 1.5 : 1;
   const isFast = timeLeft >= 15; // jawab < 5 detik dari 20s
 
   if (question.kategori === 'TKP' && question.tkpScores) {
@@ -48,21 +53,21 @@ export function calculateDamage(
     if (score === 5) base = 25;
     else if (score >= 3) base = 15;
     const speedBonus = score >= 4 && isFast ? 3 : 0;
-    const damage = Math.round((base + speedBonus) * comboMultiplier);
-    const isCritical = score === 5 || combo >= 2;
-    return { damage, isCorrect: score >= 4, tkpScore: score, isCritical, speedBonus, comboMultiplier };
+    const damage = Math.round((base + speedBonus) * comboMultiplier * clashMultiplier);
+    const isCritical = score === 5 || combo >= 2 || isFinalClash;
+    return { damage, isCorrect: score >= 4, tkpScore: score, isCritical, speedBonus, comboMultiplier, isFinalClash };
   }
 
   const isCorrect = chosenOption === question.jawaban;
   if (!isCorrect) {
-    return { damage: 0, isCorrect: false, tkpScore: 0, isCritical: false, speedBonus: 0, comboMultiplier: 1 };
+    return { damage: 0, isCorrect: false, tkpScore: 0, isCritical: false, speedBonus: 0, comboMultiplier: 1, isFinalClash };
   }
 
   const base = 20;
   const speedBonus = isFast ? (formasi === 'cumlaude' ? 8 : 5) : 0;
-  const damage = Math.round((base + speedBonus) * comboMultiplier);
-  const isCritical = combo >= 2 || (formasi === 'cumlaude' && isFast);
-  return { damage, isCorrect: true, tkpScore: 0, isCritical, speedBonus, comboMultiplier };
+  const damage = Math.round((base + speedBonus) * comboMultiplier * clashMultiplier);
+  const isCritical = combo >= 2 || (formasi === 'cumlaude' && isFast) || isFinalClash;
+  return { damage, isCorrect: true, tkpScore: 0, isCritical, speedBonus, comboMultiplier, isFinalClash };
 }
 
 export function calculateRankPointsChange(won: boolean, winStreak: number): number {
@@ -79,7 +84,8 @@ export function shuffleQuestions(questions: Question[]): number[] {
     const j = Math.floor(Math.random() * (i + 1));
     [indices[i], indices[j]] = [indices[j], indices[i]];
   }
-  return indices.slice(0, Math.min(20, indices.length));
+  // 20 normal rounds + up to 5 sudden-death tiebreakers
+  return indices.slice(0, Math.min(25, indices.length));
 }
 
 export function generateRoomCode(): string {
@@ -147,17 +153,44 @@ export function getOrCreateUserId(): string {
   }
 }
 
-/** Dua opsi terburuk untuk TKP atau 2 opsi yang salah untuk TWK/TIU */
+/** Dua opsi terburuk untuk TKP atau 2 opsi acak yang salah untuk TWK/TIU */
 export function getOptionsToHide(question: Question, correctAnswer: string): string[] {
   const allOptions: ('A' | 'B' | 'C' | 'D' | 'E')[] = ['A', 'B', 'C', 'D', 'E'];
 
   if (question.kategori === 'TKP' && question.tkpScores) {
-    const sorted = allOptions.sort(
+    const sorted = [...allOptions].sort(
       (a, b) => (question.tkpScores![a] ?? 0) - (question.tkpScores![b] ?? 0)
     );
     return sorted.slice(0, 2);
   }
 
   const wrong = allOptions.filter((o) => o !== correctAnswer);
+  for (let i = wrong.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [wrong[i], wrong[j]] = [wrong[j], wrong[i]];
+  }
   return wrong.slice(0, 2);
+}
+
+/** Pilih jawaban bot berdasarkan tingkat akurasi (TWK/TIU & TKP) */
+export function pickBotOption(
+  question: Question,
+  accuracy: number
+): 'A' | 'B' | 'C' | 'D' | 'E' {
+  const opts: ('A' | 'B' | 'C' | 'D' | 'E')[] = ['A', 'B', 'C', 'D', 'E'];
+
+  if (question.kategori === 'TKP' && question.tkpScores) {
+    const sorted = [...opts].sort(
+      (a, b) => (question.tkpScores![b] ?? 0) - (question.tkpScores![a] ?? 0)
+    );
+    if (Math.random() < accuracy) {
+      return Math.random() < 0.7 ? sorted[0] : sorted[1];
+    }
+    return sorted[2 + Math.floor(Math.random() * 3)];
+  }
+
+  const correct = (question.jawaban as 'A' | 'B' | 'C' | 'D' | 'E') || 'A';
+  if (Math.random() < accuracy) return correct;
+  const wrong = opts.filter((o) => o !== correct);
+  return wrong[Math.floor(Math.random() * wrong.length)];
 }

@@ -3,11 +3,19 @@
 import { useEffect, useRef, useCallback, useReducer, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { LogOut, Volume2, VolumeX } from 'lucide-react';
-import { Question, PlayerState } from '@/lib/types';
+import {
+  Question,
+  PlayerState,
+  BotDifficulty,
+  BOT_DIFFICULTY_INFO,
+  OpponentBattleEvent,
+} from '@/lib/types';
 import {
   calculateDamage,
   getStunDuration,
   getOptionsToHide,
+  pickBotOption,
+  NORMAL_ROUND_COUNT,
 } from '@/lib/gameLogic';
 import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
 import { THEME as T } from '@/lib/theme';
@@ -29,6 +37,8 @@ interface ArenaViewProps {
   myState: PlayerState;
   opponentState: PlayerState;
   isBot: boolean;
+  botDifficulty?: BotDifficulty;
+  opponentEvent?: OpponentBattleEvent | null;
   onGameEnd: (won: boolean, myFinalHp: number, opponentFinalHp: number, stats: DuelStats) => void;
   onQuit: () => void;
   broadcastEvent?: (type: string, payload: Record<string, unknown>) => void;
@@ -51,7 +61,8 @@ interface ArenaLocalState {
 type ArenaAction =
   | { type: 'DAMAGE_OPPONENT'; amount: number }
   | { type: 'DAMAGE_ME'; amount: number }
-  | { type: 'HEAL_ME'; amount: number }
+  | { type: 'HEAL_ME'; amount: number; maxHp: number }
+  | { type: 'HEAL_OPPONENT'; amount: number; maxHp: number }
   | { type: 'ADD_ENERGY'; amount: number }
   | { type: 'USE_ENERGY'; amount: number }
   | { type: 'SET_STUN'; until: number }
@@ -71,7 +82,9 @@ function arenaReducer(state: ArenaLocalState, action: ArenaAction): ArenaLocalSt
     case 'DAMAGE_ME':
       return { ...state, myHp: Math.max(0, state.myHp - action.amount) };
     case 'HEAL_ME':
-      return { ...state, myHp: Math.min(state.myHp + action.amount, 999) };
+      return { ...state, myHp: Math.min(state.myHp + action.amount, action.maxHp) };
+    case 'HEAL_OPPONENT':
+      return { ...state, opponentHp: Math.min(state.opponentHp + action.amount, action.maxHp) };
     case 'ADD_ENERGY':
       return { ...state, myEnergy: Math.min(4, state.myEnergy + action.amount) };
     case 'USE_ENERGY':
@@ -110,6 +123,8 @@ export default function ArenaView({
   myState,
   opponentState,
   isBot,
+  botDifficulty = 'pns',
+  opponentEvent = null,
   onGameEnd,
   onQuit,
   broadcastEvent,
@@ -133,12 +148,19 @@ export default function ArenaView({
   const answeredQIndexRef = useRef(-1);
   const gameOverRef = useRef(false);
   const botTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const botSabotagedUntilRef = useRef(0);
+  const botComboRef = useRef(0);
+  const lastHandledSeqRef = useRef(0);
+
   const statsRef = useRef<DuelStats>({
     correctCount: 0,
     wrongCount: 0,
     totalDamage: 0,
     wrongAnswers: [],
   });
+
+  const [introPhase, setIntroPhase] = useState<'vs' | 'fight' | 'done'>('vs');
+  const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [ultimateFlash, setUltimateFlash] = useState(false);
   const [answerFlash, setAnswerFlash] = useState<'correct' | 'wrong' | null>(null);
   const [showQuitModal, setShowQuitModal] = useState(false);
@@ -147,8 +169,32 @@ export default function ArenaView({
   const [battleEvent, setBattleEvent] = useState<BattleEvent | null>(null);
   const [screenShake, setScreenShake] = useState(false);
   const battleEventIdRef = useRef(0);
-  // Timer panic: triggers red pulsing + tick sound when ≤5s
-  const isTimerPanic = state.timeLeft <= 5 && state.timeLeft > 0 && !isQuestionLocked && !state.gameOver;
+
+  const totalQuestions = questionOrder.length;
+  const currentQuestion = questions[questionOrder[state.currentQIndex]];
+  const isFinalClash = state.myHp <= myState.maxHp * 0.3 || state.opponentHp <= opponentState.maxHp * 0.3;
+  const isSuddenDeath = state.currentQIndex >= NORMAL_ROUND_COUNT;
+  const isTimerPanic =
+    introPhase === 'done' &&
+    state.timeLeft <= 5 &&
+    state.timeLeft > 0 &&
+    !isQuestionLocked &&
+    !state.gameOver;
+
+  // Live refs to avoid stale closures in async Bot loop & 1v1 listeners
+  const myHpRef = useRef(state.myHp);
+  const oppHpRef = useRef(state.opponentHp);
+  const qIndexRef = useRef(state.currentQIndex);
+  const currentQuestionRef = useRef(currentQuestion);
+  const isFinalClashRef = useRef(isFinalClash);
+
+  useEffect(() => {
+    myHpRef.current = state.myHp;
+    oppHpRef.current = state.opponentHp;
+    qIndexRef.current = state.currentQIndex;
+    currentQuestionRef.current = currentQuestion;
+    isFinalClashRef.current = isFinalClash;
+  }, [state.myHp, state.opponentHp, state.currentQIndex, currentQuestion, isFinalClash]);
 
   const triggerBattleEvent = useCallback(
     (type: BattleEventType, value?: number, label?: string, shake = false) => {
@@ -166,19 +212,32 @@ export default function ArenaView({
     []
   );
 
+  // Intro splash sequence (VS -> DUEL! -> Start)
   useEffect(() => {
     setMuted(isSoundMuted());
+    playSound('found_opponent');
+    const t1 = setTimeout(() => {
+      setIntroPhase('fight');
+      playSound('countdown');
+    }, 1100);
+    const t2 = setTimeout(() => {
+      setIntroPhase('done');
+    }, 1550);
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+    };
   }, []);
 
   // Tick sound when timer is active
   useEffect(() => {
-    if (state.gameOver || isQuestionLocked || state.timeLeft <= 0) return;
+    if (introPhase !== 'done' || state.gameOver || isQuestionLocked || state.timeLeft <= 0) return;
     if (state.timeLeft <= 5) {
       playSound('tick_urgent');
     } else if (state.timeLeft <= 10) {
       playSound('tick');
     }
-  }, [state.timeLeft, state.gameOver, isQuestionLocked]);
+  }, [introPhase, state.timeLeft, state.gameOver, isQuestionLocked]);
 
   const toggleMute = () => {
     const next = !muted;
@@ -186,21 +245,31 @@ export default function ArenaView({
     setSoundMuted(next);
   };
 
-  const currentQuestion = questions[questionOrder[state.currentQIndex]];
-  const totalQuestions = questionOrder.length;
   const isStunned = Date.now() < state.myStunnedUntil;
   const stunSecondsLeft = isStunned
     ? Math.ceil((state.myStunnedUntil - Date.now()) / 1000)
     : 0;
 
-  // Check win condition
+  // Check win condition (handles Final Clash, Sudden Death tiebreakers, & fair draw tiebreak)
   const checkGameOver = useCallback(
-    (myHp: number, oppHp: number, qIndex: number) => {
+    (myHp: number, oppHp: number, nextQIndex: number) => {
       if (gameOverRef.current) return;
-      if (myHp <= 0 || oppHp <= 0 || qIndex >= totalQuestions) {
+
+      const someoneKO = myHp <= 0 || oppHp <= 0;
+      const normalFinishedWithLead = nextQIndex >= NORMAL_ROUND_COUNT && myHp !== oppHp;
+      const allQuestionsExhausted = nextQIndex >= totalQuestions;
+
+      if (someoneKO || normalFinishedWithLead || allQuestionsExhausted) {
         gameOverRef.current = true;
         dispatch({ type: 'GAME_OVER' });
-        const won = myHp > oppHp && myHp > 0;
+
+        let won = myHp > oppHp;
+        if (myHp === oppHp && myHp > 0) {
+          // Tiebreaker after Sudden Death exhaustion: higher damage / positive accuracy wins
+          won = statsRef.current.correctCount >= statsRef.current.wrongCount && statsRef.current.totalDamage > 0;
+        }
+        if (myHp <= 0 && oppHp > 0) won = false;
+
         const snapshot = {
           ...statsRef.current,
           wrongAnswers: [...statsRef.current.wrongAnswers],
@@ -216,6 +285,7 @@ export default function ArenaView({
     (myHp: number, oppHp: number, nextIdx: number) => {
       if (gameOverRef.current) return;
       answeredRef.current = false;
+      setSelectedOption(null);
       setIsQuestionLocked(false);
       checkGameOver(myHp, oppHp, nextIdx);
       if (!gameOverRef.current) {
@@ -225,64 +295,144 @@ export default function ArenaView({
     [checkGameOver]
   );
 
-  // Timer tick
+  // Question countdown timer (only runs after intro finishes)
   useEffect(() => {
-    if (state.gameOver) return;
+    if (introPhase !== 'done' || state.gameOver) return;
     timerRef.current = setInterval(() => {
       dispatch({ type: 'TICK' });
     }, 1000);
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
     };
-  }, [state.currentQIndex, state.gameOver]);
+  }, [introPhase, state.currentQIndex, state.gameOver]);
 
-  // Timer expired → auto advance
+  // Timer expired -> auto advance
   useEffect(() => {
-    if (state.timeLeft === 0 && !answeredRef.current && !state.gameOver) {
+    if (introPhase === 'done' && state.timeLeft === 0 && !answeredRef.current && !state.gameOver) {
       answeredRef.current = true;
       dispatch({ type: 'RESET_COMBO' });
       nextQuestion(state.myHp, state.opponentHp, state.currentQIndex + 1);
     }
-  }, [state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, nextQuestion]);
+  }, [introPhase, state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, nextQuestion]);
 
-  // Bot logic
+  // Real-time 1v1 incoming opponent events
   useEffect(() => {
-    if (!isBot || state.gameOver || !currentQuestion) return;
-    const delay = 6000 + Math.random() * 8000;
-    botTimeoutRef.current = setTimeout(() => {
-      if (gameOverRef.current) return;
-      const opts = ['A', 'B', 'C', 'D', 'E'] as const;
-      const pick = opts[Math.floor(Math.random() * opts.length)];
-      const result = calculateDamage(
-        currentQuestion,
-        pick,
-        opponentState.profile.selectedFormasi,
-        state.timeLeft
+    if (!opponentEvent || opponentEvent.seq === lastHandledSeqRef.current) return;
+    if (gameOverRef.current) return;
+    lastHandledSeqRef.current = opponentEvent.seq;
+
+    if (opponentEvent.type === 'damage' || opponentEvent.type === 'ultimate') {
+      const dmg = opponentEvent.amount;
+      const nextMyHp = Math.max(0, myHpRef.current - dmg);
+      dispatch({ type: 'DAMAGE_ME', amount: dmg });
+      playSound(opponentEvent.type === 'ultimate' ? 'ultimate' : 'wrong');
+      triggerBattleEvent(
+        'enemy_attack',
+        dmg,
+        opponentEvent.type === 'ultimate'
+          ? 'LAWAN ULTIMATE!'
+          : opponentEvent.label || (opponentEvent.isCritical ? 'CRIT LAWAN!' : 'Serangan Lawan!'),
+        true
       );
-      if (result.damage > 0) {
-        dispatch({ type: 'DAMAGE_ME', amount: result.damage });
-        triggerBattleEvent('enemy_attack', result.damage, '🤖 Bot Menyerang!', true);
-        const newMyHp = Math.max(0, state.myHp - result.damage);
-        checkGameOver(newMyHp, state.opponentHp, state.currentQIndex);
-      }
-    }, delay);
+      checkGameOver(nextMyHp, oppHpRef.current, qIndexRef.current);
+    } else if (opponentEvent.type === 'heal') {
+      dispatch({ type: 'HEAL_OPPONENT', amount: opponentEvent.amount, maxHp: opponentState.maxHp });
+    } else if (opponentEvent.type === 'quit') {
+      triggerBattleEvent('player_crit', 0, 'LAWAN MENYERAH!', false);
+      checkGameOver(myHpRef.current, 0, qIndexRef.current);
+    }
+  }, [opponentEvent, opponentState.maxHp, triggerBattleEvent, checkGameOver]);
+
+  // Independent Bot AI loop (does NOT reset when player answers quickly)
+  useEffect(() => {
+    if (!isBot || introPhase !== 'done' || state.gameOver) return;
+
+    const botCfg = BOT_DIFFICULTY_INFO[botDifficulty];
+    let cancelled = false;
+
+    const scheduleNextAttack = (customDelay?: number) => {
+      if (cancelled || gameOverRef.current) return;
+      const delay =
+        customDelay ??
+        botCfg.minDelayMs + Math.random() * (botCfg.maxDelayMs - botCfg.minDelayMs);
+
+      botTimeoutRef.current = setTimeout(() => {
+        if (cancelled || gameOverRef.current) return;
+
+        // If player sabotaged Bot with "Server Sibuk", stall Bot's attack!
+        const now = Date.now();
+        if (now < botSabotagedUntilRef.current) {
+          scheduleNextAttack(botSabotagedUntilRef.current - now + 300);
+          return;
+        }
+
+        const q = currentQuestionRef.current;
+        if (q) {
+          const pick = pickBotOption(q, botCfg.accuracy);
+          const result = calculateDamage(
+            q,
+            pick,
+            opponentState.profile.selectedFormasi,
+            13,
+            botComboRef.current,
+            isFinalClashRef.current
+          );
+
+          if (result.isCorrect) {
+            botComboRef.current += 1;
+          } else {
+            botComboRef.current = 0;
+          }
+
+          // Bot Daerah regen on TKP 5
+          if (
+            opponentState.profile.selectedFormasi === 'daerah' &&
+            q.kategori === 'TKP' &&
+            result.tkpScore === 5
+          ) {
+            dispatch({ type: 'HEAL_OPPONENT', amount: 8, maxHp: opponentState.maxHp });
+          }
+
+          if (result.damage > 0) {
+            const nextMyHp = Math.max(0, myHpRef.current - result.damage);
+            dispatch({ type: 'DAMAGE_ME', amount: result.damage });
+            triggerBattleEvent(
+              'enemy_attack',
+              result.damage,
+              result.isCritical ? `${botCfg.label} CRIT!` : `${botCfg.label} Menyerang!`,
+              true
+            );
+            checkGameOver(nextMyHp, oppHpRef.current, qIndexRef.current);
+          }
+        }
+
+        scheduleNextAttack();
+      }, delay);
+    };
+
+    scheduleNextAttack();
+
     return () => {
+      cancelled = true;
       if (botTimeoutRef.current) clearTimeout(botTimeoutRef.current);
     };
-  }, [state.currentQIndex, isBot, state.gameOver]); // eslint-disable-line
+  }, [isBot, introPhase, state.gameOver, botDifficulty, opponentState.profile.selectedFormasi, opponentState.maxHp, triggerBattleEvent, checkGameOver]);
 
   const handleAnswer = useCallback(
     (option: string) => {
       if (
+        introPhase !== 'done' ||
         answeredRef.current ||
         answeredQIndexRef.current === state.currentQIndex ||
         state.gameOver ||
-        isStunned
+        isStunned ||
+        !currentQuestion
       ) {
         return;
       }
       answeredRef.current = true;
       answeredQIndexRef.current = state.currentQIndex;
+      setSelectedOption(option);
       setIsQuestionLocked(true);
       if (timerRef.current) clearInterval(timerRef.current);
 
@@ -292,7 +442,8 @@ export default function ArenaView({
         option,
         myState.profile.selectedFormasi,
         state.timeLeft,
-        state.combo
+        state.combo,
+        isFinalClash
       );
 
       // Catat statistik duel
@@ -307,7 +458,9 @@ export default function ArenaView({
       statsRef.current.totalDamage += result.damage;
 
       // Answer flash & sound feedback
-      if (result.isCritical) {
+      if (result.isCorrect && (nextCombo === 2 || nextCombo === 4)) {
+        playSound('combo');
+      } else if (result.isCritical) {
         playSound('critical');
       } else if (result.isCorrect || result.tkpScore >= 4) {
         playSound('correct');
@@ -324,12 +477,12 @@ export default function ArenaView({
       }
 
       if (result.damage > 0) {
-        const tag =
-          result.speedBonus > 0
-            ? `⚡ CEPAT!${nextCombo >= 2 ? ` · 🔥 ${nextCombo}x` : ''}`
-            : nextCombo >= 2
-            ? `🔥 COMBO ${nextCombo}x`
-            : undefined;
+        const parts: string[] = [];
+        if (result.speedBonus > 0) parts.push('CEPAT');
+        if (nextCombo >= 2) parts.push(`${nextCombo}X COMBO`);
+        if (result.isFinalClash) parts.push('CLASH');
+        const tag = parts.length > 0 ? parts.join(' · ') : undefined;
+
         triggerBattleEvent(
           result.isCritical ? 'player_crit' : 'player_attack',
           result.damage,
@@ -337,8 +490,10 @@ export default function ArenaView({
           result.isCritical
         );
         dispatch({ type: 'DAMAGE_OPPONENT', amount: result.damage });
-        broadcastEvent?.('hp_update', {
-          opponentHp: Math.max(0, state.opponentHp - result.damage),
+        broadcastEvent?.('attack', {
+          damage: result.damage,
+          isCritical: result.isCritical,
+          label: tag,
         });
       }
 
@@ -347,12 +502,15 @@ export default function ArenaView({
       }
 
       // Formasi daerah: +8 HP on TKP score 5
+      let healGain = 0;
       if (
         myState.profile.selectedFormasi === 'daerah' &&
         currentQuestion.kategori === 'TKP' &&
         result.tkpScore === 5
       ) {
-        dispatch({ type: 'HEAL_ME', amount: 8 });
+        healGain = 8;
+        dispatch({ type: 'HEAL_ME', amount: healGain, maxHp: myState.maxHp });
+        broadcastEvent?.('opponent_heal', { amount: healGain });
       }
 
       // Stun on wrong answer (TWK/TIU only)
@@ -363,20 +521,36 @@ export default function ArenaView({
         setTimeout(() => dispatch({ type: 'CLEAR_STUN' }), stunMs);
       }
 
+      const newMyHp = Math.min(myState.maxHp, state.myHp + healGain);
       const newOppHp = Math.max(0, state.opponentHp - (result.damage > 0 ? result.damage : 0));
-      checkGameOver(state.myHp, newOppHp, state.currentQIndex + 1);
+
+      // Pause briefly so player sees green/red feedback or TKP score before advancing
+      const revealMs = result.isCorrect ? 750 : 900;
+      checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
       if (!gameOverRef.current) {
         setTimeout(
-          () => nextQuestion(state.myHp, newOppHp, state.currentQIndex + 1),
-          result.damage > 0 ? 600 : 300
+          () => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1),
+          revealMs
         );
       }
     },
-    [state, currentQuestion, myState, isStunned, broadcastEvent, checkGameOver, nextQuestion]
+    [
+      introPhase,
+      state,
+      currentQuestion,
+      myState,
+      isStunned,
+      isFinalClash,
+      broadcastEvent,
+      checkGameOver,
+      nextQuestion,
+      triggerBattleEvent,
+    ]
   );
 
   const handleSkill1 = useCallback(() => {
     if (
+      introPhase !== 'done' ||
       state.myEnergy < 1 ||
       !currentQuestion ||
       state.gameOver ||
@@ -390,17 +564,23 @@ export default function ArenaView({
     playSound('skill');
     const toHide = getOptionsToHide(currentQuestion, currentQuestion.jawaban ?? 'A');
     dispatch({ type: 'SET_HIDDEN', options: toHide });
-  }, [state.myEnergy, state.gameOver, state.hiddenOptions.length, currentQuestion, isStunned]);
+  }, [introPhase, state.myEnergy, state.gameOver, state.hiddenOptions.length, currentQuestion, isStunned]);
 
   const handleSkill2 = useCallback(() => {
-    if (state.myEnergy < 2) return;
+    if (introPhase !== 'done' || state.myEnergy < 2 || state.gameOver) return;
     dispatch({ type: 'USE_ENERGY', amount: 2 });
     playSound('skill');
-    broadcastEvent?.('sabotage', {});
-  }, [state.myEnergy, broadcastEvent]);
+    if (isBot) {
+      botSabotagedUntilRef.current = Date.now() + 4500;
+      triggerBattleEvent('player_attack', 0, 'BOT KENA LAG! (+4.5s)', false);
+    } else {
+      broadcastEvent?.('sabotage', {});
+    }
+  }, [introPhase, state.myEnergy, state.gameOver, isBot, broadcastEvent, triggerBattleEvent]);
 
   const handleUltimate = useCallback(() => {
     if (
+      introPhase !== 'done' ||
       state.myEnergy < 4 ||
       !currentQuestion ||
       state.gameOver ||
@@ -415,24 +595,25 @@ export default function ArenaView({
     answeredQIndexRef.current = state.currentQIndex;
     setIsQuestionLocked(true);
 
-    // Ultimate flash — kilat kuning
     playSound('ultimate');
     setUltimateFlash(true);
     setTimeout(() => setUltimateFlash(false), 220);
 
-    const ultimateDamage = 40;
+    const ultimateDamage = isFinalClash ? 55 : 40;
     statsRef.current.totalDamage += ultimateDamage;
-    triggerBattleEvent('ultimate', ultimateDamage, '💥 ULTIMATE +15 HP!', true);
+    triggerBattleEvent('ultimate', ultimateDamage, `ULTIMATE -${ultimateDamage} · +15 HP`, true);
     dispatch({ type: 'DAMAGE_OPPONENT', amount: ultimateDamage });
-    dispatch({ type: 'HEAL_ME', amount: 15 });
+    dispatch({ type: 'HEAL_ME', amount: 15, maxHp: myState.maxHp });
     broadcastEvent?.('ultimate', { damage: ultimateDamage });
+    broadcastEvent?.('opponent_heal', { amount: 15 });
 
+    const newMyHp = Math.min(myState.maxHp, state.myHp + 15);
     const newOppHp = Math.max(0, state.opponentHp - ultimateDamage);
-    checkGameOver(state.myHp + 15, newOppHp, state.currentQIndex + 1);
+    checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
     if (!gameOverRef.current) {
-      setTimeout(() => nextQuestion(state.myHp + 15, newOppHp, state.currentQIndex + 1), 500);
+      setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 650);
     }
-  }, [state, currentQuestion, broadcastEvent, checkGameOver, nextQuestion]);
+  }, [introPhase, state, currentQuestion, myState.maxHp, isFinalClash, broadcastEvent, checkGameOver, nextQuestion, triggerBattleEvent]);
 
   if (!currentQuestion) return null;
 
@@ -440,12 +621,69 @@ export default function ArenaView({
     <motion.div
       animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
       transition={{ duration: 0.3, ease: 'easeOut' }}
-      className="min-h-screen flex flex-col p-3 gap-2.5 w-full max-w-md mx-auto md:rounded-3xl md:my-2 md:shadow-2xl transition-colors"
+      className="relative min-h-screen flex flex-col p-3 gap-2.5 w-full max-w-md mx-auto md:rounded-3xl md:my-2 md:shadow-2xl transition-colors"
       style={{
         backgroundColor: T.arenaBg,
-        border: isTimerPanic ? `2px solid ${T.red}` : `2px solid ${T.ink}`,
+        border: isTimerPanic || isSuddenDeath ? `2px solid ${T.red}` : `2px solid ${T.ink}`,
       }}
     >
+      {/* ── VS Intro Matchup Overlay ── */}
+      <AnimatePresence>
+        {introPhase !== 'done' && (
+          <motion.div
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center"
+            style={{ backgroundColor: introPhase === 'fight' ? T.red : T.arenaBg }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.22 }}
+          >
+            {introPhase === 'vs' ? (
+              <motion.div
+                initial={{ scale: 0.85, opacity: 0 }}
+                animate={{ scale: 1, opacity: 1 }}
+                className="w-full max-w-xs"
+              >
+                <p
+                  className="text-[11px] font-black uppercase tracking-[0.26em] mb-4"
+                  style={{ color: T.amber, fontFamily: 'var(--font-syne)' }}
+                >
+                  PERTANDINGAN DIMULAI
+                </p>
+                <div className="flex items-center justify-between gap-3 bg-white/5 border-2 border-white/15 rounded-2xl p-4">
+                  <div className="text-left min-w-0 flex-1">
+                    <p className="text-[10px] font-bold uppercase" style={{ color: T.teal }}>KAMU</p>
+                    <p className="font-black text-white text-base truncate" style={{ fontFamily: 'var(--font-syne)' }}>
+                      {myState.profile.nickname || 'Pejuang'}
+                    </p>
+                  </div>
+                  <span
+                    className="px-2.5 py-1 rounded-lg font-black text-sm text-white flex-shrink-0"
+                    style={{ backgroundColor: T.red, fontFamily: 'var(--font-syne)' }}
+                  >
+                    VS
+                  </span>
+                  <div className="text-right min-w-0 flex-1">
+                    <p className="text-[10px] font-bold uppercase" style={{ color: T.red }}>LAWAN</p>
+                    <p className="font-black text-white text-base truncate" style={{ fontFamily: 'var(--font-syne)' }}>
+                      {opponentState.profile.nickname || 'Lawan'}
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            ) : (
+              <motion.h2
+                initial={{ scale: 0.6, opacity: 0 }}
+                animate={{ scale: 1.1, opacity: 1 }}
+                className="text-6xl font-black text-white tracking-tight"
+                style={{ fontFamily: 'var(--font-syne)' }}
+              >
+                DUEL!
+              </motion.h2>
+            )}
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* ── Ultimate flash overlay ── */}
       <AnimatePresence>
@@ -467,10 +705,10 @@ export default function ArenaView({
           <motion.div
             className="fixed inset-0 pointer-events-none z-40"
             style={{ backgroundColor: answerFlash === 'correct' ? T.teal : T.red }}
-            initial={{ opacity: 0.32 }}
+            initial={{ opacity: 0.28 }}
             animate={{ opacity: 0 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.3, ease: 'easeOut' }}
+            transition={{ duration: 0.28, ease: 'easeOut' }}
           />
         )}
       </AnimatePresence>
@@ -503,7 +741,7 @@ export default function ArenaView({
               fontFamily: 'var(--font-syne)',
             }}
           >
-            {isBot ? 'VS BOT BKN' : 'DUEL 1V1'}
+            {isBot ? BOT_DIFFICULTY_INFO[botDifficulty].label : 'DUEL 1V1'}
           </span>
           <button
             onClick={toggleMute}
@@ -545,7 +783,7 @@ export default function ArenaView({
         />
       </div>
 
-      {/* Battle Stage (Karakter Duel + Combo + Floating Impact) */}
+      {/* Battle Stage (Karakter Duel + Combo + Final Clash + Floating Impact) */}
       <BattleStage
         myName={myState.profile.nickname || 'Kamu'}
         myFormasi={myState.profile.selectedFormasi}
@@ -554,6 +792,8 @@ export default function ArenaView({
         isBot={isBot}
         combo={state.combo}
         isStunned={isStunned}
+        isFinalClash={isFinalClash}
+        isSuddenDeath={isSuddenDeath}
         event={battleEvent}
       />
 
@@ -562,15 +802,17 @@ export default function ArenaView({
         <QuestionCard
           question={currentQuestion}
           timeLeft={state.timeLeft}
-          questionNumber={state.currentQIndex + 1}
-          totalQuestions={totalQuestions}
+          questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
+          totalQuestions={NORMAL_ROUND_COUNT}
           onAnswer={handleAnswer}
           hiddenOptions={state.hiddenOptions}
           isStunned={isStunned}
           stunSecondsLeft={stunSecondsLeft}
           isSabotaged={isSabotaged}
           onSabotageCleared={onSabotageCleared}
-          isLocked={isQuestionLocked || state.gameOver}
+          isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
+          selectedOption={selectedOption}
+          isSuddenDeath={isSuddenDeath}
         />
       </div>
 
@@ -580,7 +822,7 @@ export default function ArenaView({
         onSkill1={handleSkill1}
         onSkill2={handleSkill2}
         onUltimate={handleUltimate}
-        disabled={state.gameOver || isStunned}
+        disabled={state.gameOver || isStunned || introPhase !== 'done'}
         alreadyHidden={state.hiddenOptions.length > 0}
       />
 
@@ -595,7 +837,7 @@ export default function ArenaView({
               backgroundColor: T.paper,
               border: `2px solid ${T.ink}`,
               borderRadius: '18px',
-              boxShadow: `5px 5px 0 0 #000000`,
+              boxShadow: '5px 5px 0 0 #000000',
             }}
           >
             <p
