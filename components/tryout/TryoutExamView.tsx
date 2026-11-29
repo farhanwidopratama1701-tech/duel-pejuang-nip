@@ -8,7 +8,13 @@ import {
   AnswerStatus,
   EXAM_DURATION_SECONDS,
 } from '@/lib/tryoutTypes';
-import { hitungHasilSesi, generateSessionId } from '@/lib/tryoutLogic';
+import {
+  hitungHasilSesi,
+  generateSessionId,
+  saveTryoutAutosave,
+  clearTryoutAutosave,
+  type TryoutAutosave,
+} from '@/lib/tryoutLogic';
 import type { TryoutResult } from '@/lib/tryoutTypes';
 
 import TryoutTimerBar from './TryoutTimerBar';
@@ -19,6 +25,7 @@ import TryoutSubmitModal from './TryoutSubmitModal';
 interface TryoutExamViewProps {
   questions: TryoutQuestion[];
   nickname: string;
+  initialAutosave?: TryoutAutosave | null;
   onFinish: (result: TryoutResult) => void;
   onExit: () => void;
 }
@@ -81,20 +88,22 @@ function examReducer(state: LocalExamState, action: ExamAction): LocalExamState 
 export default function TryoutExamView({
   questions,
   nickname,
+  initialAutosave,
   onFinish,
   onExit,
 }: TryoutExamViewProps) {
   const [state, dispatch] = useReducer(examReducer, {
-    answers: initAnswers(questions),
-    currentIndex: 0,
+    answers: initialAutosave?.answers ?? initAnswers(questions),
+    currentIndex: initialAutosave?.currentIndex ?? 0,
     isSubmitted: false,
     startedAt: Date.now(),
   });
 
   // Timer via useRef — tidak menyebabkan re-render komponen besar
+  const initialTime = initialAutosave?.timeLeftSeconds ?? EXAM_DURATION_SECONDS;
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const timeLeftRef = useRef(EXAM_DURATION_SECONDS);
-  const [timeLeftDisplay, setTimeLeftDisplay] = useState(EXAM_DURATION_SECONDS);
+  const timeLeftRef = useRef(initialTime);
+  const [timeLeftDisplay, setTimeLeftDisplay] = useState(initialTime);
   const [showNavPanel, setShowNavPanel] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showExitModal, setShowExitModal] = useState(false);
@@ -141,9 +150,37 @@ export default function TryoutExamView({
     setShowSubmitModal(false);
   }, []);
 
-  // Ketika submitted → hitung hasil
+  // Auto-save progres setiap ada perubahan jawaban/halaman atau tiap 5 detik
+  useEffect(() => {
+    if (finishedRef.current || state.isSubmitted) return;
+    saveTryoutAutosave({
+      questions,
+      answers: state.answers,
+      currentIndex: state.currentIndex,
+      timeLeftSeconds: timeLeftRef.current,
+      savedAt: new Date().toISOString(),
+    });
+  }, [questions, state.answers, state.currentIndex, state.isSubmitted]);
+
+  useEffect(() => {
+    const autoSaveTimer = setInterval(() => {
+      if (!finishedRef.current && !state.isSubmitted) {
+        saveTryoutAutosave({
+          questions,
+          answers: state.answers,
+          currentIndex: state.currentIndex,
+          timeLeftSeconds: timeLeftRef.current,
+          savedAt: new Date().toISOString(),
+        });
+      }
+    }, 5000);
+    return () => clearInterval(autoSaveTimer);
+  }, [questions, state.answers, state.currentIndex, state.isSubmitted]);
+
+  // Ketika submitted → hitung hasil & hapus autosave
   useEffect(() => {
     if (!state.isSubmitted) return;
+    clearTryoutAutosave();
     const durasiDetik = EXAM_DURATION_SECONDS - timeLeftRef.current;
     const result = hitungHasilSesi(
       questions,
@@ -275,6 +312,7 @@ export default function TryoutExamView({
               <button
                 onClick={() => {
                   finishedRef.current = true;
+                  clearTryoutAutosave();
                   setShowExitModal(false);
                   onExit();
                 }}

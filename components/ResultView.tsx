@@ -6,6 +6,7 @@ import confetti from 'canvas-confetti';
 import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp } from 'lucide-react';
 import RankBadge from './RankBadge';
 import type { DuelStats } from './ArenaView';
+import { playSound } from '@/lib/soundEffects';
 
 interface ResultViewProps {
   won: boolean;
@@ -30,6 +31,7 @@ export default function ResultView({
 }: ResultViewProps) {
   const [showReview, setShowReview] = useState(false);
   useEffect(() => {
+    playSound(won ? 'win' : 'lose');
     if (won) {
       const fire = () => {
         confetti({

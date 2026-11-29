@@ -15,7 +15,7 @@ import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import questionsData from '@/data/questions.json';
 import type { TryoutQuestion, TryoutResult } from '@/lib/tryoutTypes';
-import { selectQuestionsLocal, saveSesiToLocal } from '@/lib/tryoutLogic';
+import { selectQuestionsLocal, saveSesiToLocal, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
 import { selectQuestionsFromDB, saveSesiToDB, loadSesiFromDB } from '@/lib/tryoutSupabase';
 import { getOrCreateUserId } from '@/lib/gameLogic';
 
@@ -216,6 +216,7 @@ export default function Home() {
   const joinTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [isJoiningRoom, setIsJoiningRoom] = useState(false);
   const [joinRoomError, setJoinRoomError] = useState('');
+  const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
 
   // Load saved profile on client mount (avoids SSR hydration mismatch)
   useEffect(() => {
@@ -366,6 +367,8 @@ export default function Home() {
 
   // ── Tryout handlers ──
   const handleStartTryout = useCallback(async () => {
+    clearTryoutAutosave();
+    setActiveTryoutAutosave(null);
     // Gunakan userId unik per device — bukan nickname
     const userId = getOrCreateUserId();
 
@@ -376,6 +379,11 @@ export default function Home() {
     }
     dispatch({ type: 'START_TRYOUT', questions: selected });
   }, []); // eslint-disable-line
+
+  const handleResumeTryout = useCallback((autosave: TryoutAutosave) => {
+    setActiveTryoutAutosave(autosave);
+    dispatch({ type: 'START_TRYOUT', questions: autosave.questions });
+  }, []);
 
   const handleTryoutFinish = useCallback((result: TryoutResult) => {
     saveSesiToDB(result); // simpan ke Supabase + localStorage
@@ -438,6 +446,7 @@ export default function Home() {
         <TryoutMenuView
           profile={profile}
           onStartSolo={handleStartTryout}
+          onResumeSolo={handleResumeTryout}
           onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
           onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
         />
@@ -498,8 +507,12 @@ export default function Home() {
         <TryoutExamView
           questions={tryoutQuestions}
           nickname={profile.nickname || 'Pejuang'}
+          initialAutosave={activeTryoutAutosave}
           onFinish={handleTryoutFinish}
-          onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+          onExit={() => {
+            setActiveTryoutAutosave(null);
+            dispatch({ type: 'GOTO', view: 'tryout-menu' });
+          }}
         />
       </PageTransition>
     );

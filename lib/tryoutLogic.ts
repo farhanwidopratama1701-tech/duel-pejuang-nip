@@ -197,3 +197,46 @@ export function generateTryoutRoomCode(): string {
 export function hitungPersentase(skor: number, max: number): number {
   return Math.round((skor / max) * 100);
 }
+
+// ── Auto-save progres tryout ───────────────────────────
+const AUTOSAVE_KEY = 'dpn_tryout_autosave';
+
+export interface TryoutAutosave {
+  questions: TryoutQuestion[];
+  answers: AnswerSlot[];
+  currentIndex: number;
+  timeLeftSeconds: number;
+  savedAt: string;
+}
+
+export function saveTryoutAutosave(data: TryoutAutosave): void {
+  if (typeof window === 'undefined') return;
+  try {
+    localStorage.setItem(AUTOSAVE_KEY, JSON.stringify(data));
+  } catch {
+    // ignore quota errors
+  }
+}
+
+export function loadTryoutAutosave(): TryoutAutosave | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = localStorage.getItem(AUTOSAVE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as TryoutAutosave;
+    if (!Array.isArray(parsed.questions) || parsed.questions.length === 0) return null;
+    if (parsed.timeLeftSeconds <= 0) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+export function clearTryoutAutosave(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    localStorage.removeItem(AUTOSAVE_KEY);
+  } catch {
+    // ignore
+  }
+}

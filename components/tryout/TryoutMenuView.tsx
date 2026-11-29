@@ -2,15 +2,17 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp } from 'lucide-react';
+import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2 } from 'lucide-react';
 import { PlayerProfile } from '@/lib/types';
 import { TryoutSesiRingkas, PASSING_GRADE } from '@/lib/tryoutTypes';
 import { loadSesiFromDB } from '@/lib/tryoutSupabase';
+import { loadTryoutAutosave, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
 import { isSupabaseConfigured } from '@/lib/supabase';
 
 interface TryoutMenuViewProps {
   profile: PlayerProfile;
   onStartSolo: () => void;
+  onResumeSolo?: (autosave: TryoutAutosave) => void;
   onStartRoom: () => void;
   onBack: () => void;
 }
@@ -18,12 +20,15 @@ interface TryoutMenuViewProps {
 export default function TryoutMenuView({
   profile,
   onStartSolo,
+  onResumeSolo,
   onStartRoom,
   onBack,
 }: TryoutMenuViewProps) {
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
+  const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
 
   useEffect(() => {
+    setAutosave(loadTryoutAutosave());
     if (profile.nickname) {
       loadSesiFromDB(profile.nickname).then(setRiwayat);
     }
@@ -55,6 +60,44 @@ export default function TryoutMenuView({
       </div>
 
       <div className="max-w-sm mx-auto px-4 py-5 flex flex-col gap-4">
+
+        {/* Resume autosave card */}
+        {autosave && onResumeSolo && (
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="bg-amber-50 rounded-2xl border-2 border-amber-500 shadow-[4px_4px_0px_0px_#b45309] p-4"
+          >
+            <div className="flex items-start justify-between gap-2 mb-2">
+              <div>
+                <p className="font-black text-amber-900 text-sm">⏳ Sesi Tryout Tersimpan</p>
+                <p className="text-xs text-amber-800 mt-0.5">
+                  {autosave.answers.filter((a) => a.answer !== null).length}/{autosave.questions.length} terjawab · sisa{' '}
+                  {Math.max(1, Math.ceil(autosave.timeLeftSeconds / 60))} menit
+                </p>
+              </div>
+              <button
+                type="button"
+                aria-label="Hapus sesi tersimpan"
+                onClick={() => {
+                  clearTryoutAutosave();
+                  setAutosave(null);
+                }}
+                className="p-1.5 rounded-lg text-amber-700 hover:bg-amber-200/70 transition-colors"
+              >
+                <Trash2 className="w-4 h-4" />
+              </button>
+            </div>
+            <button
+              type="button"
+              onClick={() => onResumeSolo(autosave)}
+              className="w-full py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-black text-sm rounded-xl border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a] flex items-center justify-center gap-2 active:translate-y-0.5 active:shadow-none transition-all"
+            >
+              <RotateCcw className="w-4 h-4" />
+              Lanjutkan Tryout Terakhir
+            </button>
+          </motion.div>
+        )}
 
         {/* Info simulasi */}
         <motion.div

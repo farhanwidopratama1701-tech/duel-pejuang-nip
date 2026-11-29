@@ -6,6 +6,7 @@ import { ArrowLeft, Crown, Trophy } from 'lucide-react';
 import { PlayerProfile } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { TIER_RANKS } from '@/lib/types';
+import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import RankBadge from './RankBadge';
 
 interface LeaderboardViewProps {
@@ -18,7 +19,24 @@ interface LeaderboardEntry {
   rankPoints: number;
   winStreak: number;
   selectedFormasi: string;
+  isBot?: boolean;
 }
+
+interface TryoutTopEntry {
+  nickname: string;
+  skor_total: number;
+  skor_twk: number;
+  skor_tiu: number;
+  skor_tkp: number;
+  lulus_semua: boolean;
+}
+
+const RIVAL_BOTS: LeaderboardEntry[] = [
+  { nickname: 'Bot Garuda NIP', rankPoints: 850, winStreak: 5, selectedFormasi: 'cumlaude', isBot: true },
+  { nickname: 'Bot BKN Pro', rankPoints: 520, winStreak: 3, selectedFormasi: 'umum', isBot: true },
+  { nickname: 'Bot Pejuang SKD', rankPoints: 300, winStreak: 1, selectedFormasi: 'umum', isBot: true },
+  { nickname: 'Bot CPNS Pemula', rankPoints: 120, winStreak: 0, selectedFormasi: 'daerah', isBot: true },
+];
 
 const FORMASI_ICONS: Record<string, string> = {
   cumlaude: '⚡',
@@ -30,14 +48,16 @@ const RANK_MEDALS = ['🥇', '🥈', '🥉'];
 
 export default function LeaderboardView({ currentProfile, onBack }: LeaderboardViewProps) {
   const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
+  const [tryoutTop, setTryoutTop] = useState<TryoutTopEntry[]>([]);
+  const [tab, setTab] = useState<'arena' | 'tryout'>('arena');
+  const [loadingTryout, setLoadingTryout] = useState(false);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
     setMounted(true);
-    // Hanya tampilkan user yang pernah main (dari localStorage)
-    const all: LeaderboardEntry[] = [];
+    const all: LeaderboardEntry[] = [...RIVAL_BOTS];
 
-    // Tambahkan current player jika punya nickname dan poin
+    // Tambahkan current player jika punya nickname
     if (currentProfile.nickname?.trim()) {
       all.push({
         nickname: currentProfile.nickname,
@@ -47,7 +67,7 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
       });
     }
 
-    // Cek apakah ada profile lain tersimpan di localStorage (multi-device/guest)
+    // Cek apakah ada profile tersimpan di localStorage
     try {
       const saved = localStorage.getItem('dpn_profile');
       if (saved) {
@@ -66,6 +86,20 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
     const sorted = all.sort((a, b) => b.rankPoints - a.rankPoints);
     setEntries(sorted);
   }, [currentProfile]);
+
+  useEffect(() => {
+    if (tab !== 'tryout' || !isSupabaseConfigured || !supabase) return;
+    setLoadingTryout(true);
+    supabase
+      .from('tryout_sessions')
+      .select('nickname, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
+      .order('skor_total', { ascending: false })
+      .limit(10)
+      .then(({ data }) => {
+        if (data) setTryoutTop(data as TryoutTopEntry[]);
+        setLoadingTryout(false);
+      });
+  }, [tab]);
 
   const myRank = entries.findIndex(
     (e) => e.nickname === currentProfile.nickname
@@ -92,10 +126,73 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
         </div>
       </div>
 
-      <div className="max-w-sm mx-auto px-4 py-6 flex flex-col items-center gap-4">
+      <div className="max-w-sm mx-auto px-4 py-5 flex flex-col items-center gap-4">
 
-        {/* Kosong state */}
-        {entries.length === 0 && (
+        {/* Tabs */}
+        <div className="w-full grid grid-cols-2 gap-2 bg-slate-200/80 p-1 rounded-2xl border-2 border-slate-900">
+          <button
+            type="button"
+            onClick={() => setTab('arena')}
+            className={`py-2 rounded-xl font-black text-xs transition-all ${
+              tab === 'arena'
+                ? 'bg-indigo-600 text-white shadow-[2px_2px_0px_0px_#0f172a]'
+                : 'text-slate-700 hover:bg-white/60'
+            }`}
+          >
+            ⚔️ Arena Rank
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab('tryout')}
+            className={`py-2 rounded-xl font-black text-xs transition-all ${
+              tab === 'tryout'
+                ? 'bg-rose-500 text-white shadow-[2px_2px_0px_0px_#0f172a]'
+                : 'text-slate-700 hover:bg-white/60'
+            }`}
+          >
+            🎯 Top Skor Tryout
+          </button>
+        </div>
+
+        {tab === 'tryout' && (
+          <div className="w-full flex flex-col gap-2">
+            {loadingTryout ? (
+              <p className="text-center text-sm font-bold text-slate-500 py-8">Memuat top skor...</p>
+            ) : tryoutTop.length === 0 ? (
+              <div className="text-center py-12 bg-white rounded-2xl border-2 border-slate-200 p-5">
+                <div className="text-4xl mb-2">🎯</div>
+                <p className="font-black text-slate-800 text-sm">Belum ada skor tryout global</p>
+                <p className="text-xs text-slate-500 mt-1">Selesaikan Tryout SKD untuk mencatat rekormu!</p>
+              </div>
+            ) : (
+              tryoutTop.map((row, idx) => (
+                <div
+                  key={`${row.nickname}-${idx}`}
+                  className="flex items-center gap-3 p-3 rounded-2xl border-2 border-slate-200 bg-white shadow-[2px_2px_0px_0px_#cbd5e1]"
+                >
+                  <div className="w-8 text-center flex-shrink-0">
+                    {idx < 3 ? <span className="text-xl">{RANK_MEDALS[idx]}</span> : <span className="font-black text-slate-600 text-sm">#{idx + 1}</span>}
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <p className="font-black text-slate-900 text-sm truncate">
+                      {row.nickname} {row.lulus_semua && <span className="text-xs text-emerald-600">✅</span>}
+                    </p>
+                    <p className="text-[11px] text-slate-500 font-semibold">
+                      TWK {row.skor_twk} · TIU {row.skor_tiu} · TKP {row.skor_tkp}
+                    </p>
+                  </div>
+                  <div className="text-right flex-shrink-0">
+                    <p className="text-lg font-black text-indigo-600">{row.skor_total}</p>
+                    <p className="text-[10px] font-bold text-slate-400">/550</p>
+                  </div>
+                </div>
+              ))
+            )}
+          </div>
+        )}
+
+        {/* Arena Tab */}
+        {tab === 'arena' && entries.length === 0 && (
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -131,7 +228,7 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
         )}
 
         {/* Leaderboard penuh */}
-        {entries.length > 1 && (
+        {tab === 'arena' && entries.length > 1 && (
           <>
             {/* My rank banner */}
             {myRank > 0 && (

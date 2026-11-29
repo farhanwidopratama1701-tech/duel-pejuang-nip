@@ -2,13 +2,14 @@
 
 import { useEffect, useRef, useCallback, useReducer, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { LogOut } from 'lucide-react';
+import { LogOut, Volume2, VolumeX } from 'lucide-react';
 import { Question, PlayerState } from '@/lib/types';
 import {
   calculateDamage,
   getStunDuration,
   getOptionsToHide,
 } from '@/lib/gameLogic';
+import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
 import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
@@ -132,6 +133,17 @@ export default function ArenaView({
   const [answerFlash, setAnswerFlash] = useState<'correct' | 'wrong' | null>(null);
   const [showQuitModal, setShowQuitModal] = useState(false);
   const [isQuestionLocked, setIsQuestionLocked] = useState(false);
+  const [muted, setMuted] = useState(false);
+
+  useEffect(() => {
+    setMuted(isSoundMuted());
+  }, []);
+
+  const toggleMute = () => {
+    const next = !muted;
+    setMuted(next);
+    setSoundMuted(next);
+  };
 
   const currentQuestion = questions[questionOrder[state.currentQIndex]];
   const totalQuestions = questionOrder.length;
@@ -247,7 +259,15 @@ export default function ArenaView({
       }
       statsRef.current.totalDamage += result.damage;
 
-      // Answer flash feedback
+      // Answer flash & sound feedback
+      if (result.isCritical) {
+        playSound('critical');
+      } else if (result.isCorrect || result.tkpScore >= 4) {
+        playSound('correct');
+      } else {
+        playSound('wrong');
+      }
+
       if (currentQuestion.kategori !== 'TKP') {
         setAnswerFlash(result.isCorrect ? 'correct' : 'wrong');
         setTimeout(() => setAnswerFlash(null), 350);
@@ -308,6 +328,7 @@ export default function ArenaView({
       return;
     }
     dispatch({ type: 'USE_ENERGY', amount: 1 });
+    playSound('skill');
     const toHide = getOptionsToHide(currentQuestion, currentQuestion.jawaban ?? 'A');
     dispatch({ type: 'SET_HIDDEN', options: toHide });
   }, [state.myEnergy, state.gameOver, state.hiddenOptions.length, currentQuestion, isStunned]);
@@ -315,6 +336,7 @@ export default function ArenaView({
   const handleSkill2 = useCallback(() => {
     if (state.myEnergy < 2) return;
     dispatch({ type: 'USE_ENERGY', amount: 2 });
+    playSound('skill');
     broadcastEvent?.('sabotage', {});
   }, [state.myEnergy, broadcastEvent]);
 
@@ -335,6 +357,7 @@ export default function ArenaView({
     setIsQuestionLocked(true);
 
     // Ultimate flash — kilat kuning
+    playSound('critical');
     setUltimateFlash(true);
     setTimeout(() => setUltimateFlash(false), 220);
 
@@ -384,7 +407,7 @@ export default function ArenaView({
         )}
       </AnimatePresence>
 
-      {/* Top bar: Quit button */}
+      {/* Top bar: Quit & Mute */}
       <div className="flex items-center justify-between pt-1">
         <button
           onClick={() => setShowQuitModal(true)}
@@ -393,9 +416,18 @@ export default function ArenaView({
           <LogOut className="w-3.5 h-3.5" />
           Menyerah
         </button>
-        <span className="text-xs font-bold text-slate-400">
-          {isBot ? '🤖 Mode Latihan' : '⚔️ Duel 1v1'}
-        </span>
+        <div className="flex items-center gap-2">
+          <span className="text-xs font-bold text-slate-400">
+            {isBot ? '🤖 Mode Latihan' : '⚔️ Duel 1v1'}
+          </span>
+          <button
+            onClick={toggleMute}
+            aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
+            className="w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-slate-200 transition-colors"
+          >
+            {muted ? <VolumeX className="w-4 h-4 text-red-300" /> : <Volume2 className="w-4 h-4 text-emerald-300" />}
+          </button>
+        </div>
       </div>
 
       {/* HP Bars */}
