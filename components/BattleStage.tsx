@@ -116,7 +116,8 @@ export default function BattleStage({
       : [{ userId: 'opp', nickname: oppName, formasi: oppFormasi, team: 'B', maxHp: 100, isBot }];
 
   const squadSize = Math.max(leftTeam.length, rightTeam.length);
-  const fighterSize = squadSize >= 3 ? 48 : squadSize === 2 ? 58 : 76;
+  const isTrio = squadSize >= 3;
+  const fighterSize = isTrio ? 40 : squadSize === 2 ? 58 : 76;
 
   const getLeftPose = (member: RoomMember): FighterPose => {
     if (event?.type === 'player_defeat') return 'defeat';
@@ -212,13 +213,13 @@ export default function BattleStage({
           attackerId={event?.attackerId}
           onReady={() => setSceneReady(true)}
         />
-        <div className="relative z-10 flex h-full items-end justify-between gap-1">
+        <div className={`relative z-10 flex h-full items-end justify-between ${isTrio ? 'gap-0' : 'gap-1'}`}>
         {/* Left Squad (Your Team) */}
-        <div className="flex items-end justify-start">
+        <div className={isTrio ? 'grid w-[42%] min-w-0 grid-cols-3 items-end gap-0.5' : 'flex items-end justify-start'}>
           {leftTeam.map((m, idx) => (
             <div
               key={m.userId}
-              className={`flex flex-col items-center ${idx > 0 ? '-ml-2' : ''}`}
+              className={`flex min-w-0 flex-col items-center ${!isTrio && idx > 0 ? '-ml-2' : ''}`}
             >
               <div className={sceneReady ? 'invisible' : undefined}>
                 <RiggedFighter
@@ -228,7 +229,7 @@ export default function BattleStage({
                   size={fighterSize}
                 />
               </div>
-              <span className="text-[9px] font-extrabold text-slate-200 max-w-[52px] truncate -mt-1">
+              <span className={`-mt-1 max-w-full truncate text-center font-extrabold text-slate-200 ${isTrio ? 'text-[8px] leading-[9px]' : 'text-[9px] max-w-[52px]'}`}>
                 {m.nickname}
               </span>
             </div>
@@ -236,7 +237,7 @@ export default function BattleStage({
         </div>
 
         {/* Center Slash / VFX / Damage Callout */}
-        <div className="relative flex-1 flex items-center justify-center h-20 min-w-[78px]">
+        <div className={`relative flex h-20 min-w-0 flex-1 items-center justify-center ${isTrio ? 'w-[16%] px-0.5' : 'min-w-[78px]'}`}>
           <AnimatePresence>
             {(isPlayerSideAttack || isUlt) && (
               <motion.svg
@@ -294,11 +295,11 @@ export default function BattleStage({
         </div>
 
         {/* Right Squad (Enemy Team) */}
-        <div className="flex items-end justify-end">
+        <div className={isTrio ? 'grid w-[42%] min-w-0 grid-cols-3 items-end gap-0.5' : 'flex items-end justify-end'}>
           {rightTeam.map((m, idx) => (
             <div
               key={m.userId}
-              className={`flex flex-col items-center ${idx > 0 ? '-ml-2' : ''}`}
+              className={`flex min-w-0 flex-col items-center ${!isTrio && idx > 0 ? '-ml-2' : ''}`}
             >
               <div className={sceneReady ? 'invisible' : undefined}>
                 <RiggedFighter
@@ -308,7 +309,7 @@ export default function BattleStage({
                   size={fighterSize}
                 />
               </div>
-              <span className="text-[9px] font-extrabold text-slate-200 max-w-[52px] truncate -mt-1">
+              <span className={`-mt-1 max-w-full truncate text-center font-extrabold text-slate-200 ${isTrio ? 'text-[8px] leading-[9px]' : 'text-[9px] max-w-[52px]'}`}>
                 {m.nickname}
               </span>
             </div>
