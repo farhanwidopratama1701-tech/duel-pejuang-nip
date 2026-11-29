@@ -1,11 +1,12 @@
 'use client';
 
 // components/BattleStage.tsx
-// Arena pertarungan visual 1v1: karakter bereaksi (serang, kena hit, crit, heal, combo, Final Clash)
+// Arena pertarungan visual 1v1 dengan karakter Chibi ber-rigging & efek serangan
 
 import { motion, AnimatePresence } from 'framer-motion';
-import { Zap, Shield, Heart, Bot, Flame } from 'lucide-react';
-import type { Formasi } from '@/lib/types';
+import { Flame } from 'lucide-react';
+import type { BotDifficulty, Formasi } from '@/lib/types';
+import RiggedFighter, { type FighterPose, type FighterVariant } from './RiggedFighter';
 
 export type BattleEventType =
   | 'idle'
@@ -29,6 +30,7 @@ interface BattleStageProps {
   oppName: string;
   oppFormasi: Formasi;
   isBot: boolean;
+  botDifficulty?: BotDifficulty;
   combo: number;
   isStunned: boolean;
   isFinalClash?: boolean;
@@ -36,10 +38,10 @@ interface BattleStageProps {
   event: BattleEvent | null;
 }
 
-const FORMASI_BADGE: Record<Formasi, { icon: typeof Zap; bg: string; lip: string }> = {
-  cumlaude: { icon: Zap, bg: 'bg-amber-400 text-slate-950', lip: 'border-amber-600' },
-  umum: { icon: Shield, bg: 'bg-sky-500 text-white', lip: 'border-sky-700' },
-  daerah: { icon: Heart, bg: 'bg-emerald-500 text-white', lip: 'border-emerald-700' },
+const BOT_VARIANT: Record<BotDifficulty, FighterVariant> = {
+  magang: 'bot_magang',
+  pns: 'bot_pns',
+  eselon: 'bot_eselon',
 };
 
 export default function BattleStage({
@@ -48,19 +50,15 @@ export default function BattleStage({
   oppName,
   oppFormasi,
   isBot,
+  botDifficulty = 'pns',
   combo,
   isStunned,
   isFinalClash = false,
   isSuddenDeath = false,
   event,
 }: BattleStageProps) {
-  const myUi = FORMASI_BADGE[myFormasi];
-  const oppUi = isBot
-    ? { icon: Bot, bg: 'bg-rose-500 text-white', lip: 'border-rose-700' }
-    : FORMASI_BADGE[oppFormasi];
-
-  const MyIcon = myUi.icon;
-  const OppIcon = oppUi.icon;
+  const myVariant: FighterVariant = myFormasi;
+  const oppVariant: FighterVariant = isBot ? BOT_VARIANT[botDifficulty] : oppFormasi;
 
   const isPlayerAttacking = event?.type === 'player_attack' || event?.type === 'player_crit';
   const isEnemyAttacking = event?.type === 'enemy_attack';
@@ -69,14 +67,37 @@ export default function BattleStage({
   const isHeal = event?.type === 'player_heal';
   const isUlt = event?.type === 'ultimate';
 
+  const myPose: FighterPose = isUlt
+    ? 'ultimate'
+    : isCrit
+    ? 'crit'
+    : event?.type === 'player_attack'
+    ? 'attack'
+    : isHeal
+    ? 'heal'
+    : isEnemyAttacking
+    ? 'hit'
+    : isStunned
+    ? 'stun'
+    : 'idle';
+
+  const oppPose: FighterPose = isEnemyAttacking
+    ? 'attack'
+    : isPlayerAttacking || isUlt
+    ? 'hit'
+    : 'idle';
+
   return (
     <div
-      className={`relative overflow-hidden rounded-2xl bg-[#131c31] border px-4 py-3 transition-colors ${
+      className={`relative overflow-hidden rounded-2xl bg-[#131c31] border px-3 py-2 transition-colors ${
         isSuddenDeath || isFinalClash ? 'border-red-500/80' : 'border-slate-800'
       }`}
     >
+      {/* Subtle arena floor strip */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-5 bg-slate-950/45 border-t border-slate-800/60" />
+
       {/* Status Strip */}
-      <div className="flex items-center justify-center gap-2 min-h-[24px] mb-1.5 flex-wrap">
+      <div className="relative z-10 flex items-center justify-center gap-2 min-h-[20px] mb-0.5 flex-wrap">
         {isSuddenDeath && (
           <span className="px-2.5 py-0.5 rounded-full text-[10px] font-display font-black uppercase tracking-wider bg-red-500 text-white">
             Sudden Death
@@ -115,49 +136,47 @@ export default function BattleStage({
         </AnimatePresence>
       </div>
 
-      {/* Fighters row */}
-      <div className="relative flex items-center justify-between px-2 py-1">
-        {/* Player Token */}
-        <motion.div
-          className="relative flex flex-col items-center"
-          animate={
-            isPlayerAttacking
-              ? { x: [0, 34, 0], scale: [1, 1.12, 1] }
-              : isEnemyAttacking
-              ? { x: [0, -10, 6, -4, 0], rotate: [0, -8, 4, 0] }
-              : isStunned
-              ? { x: [-3, 3, -3, 3, 0] }
-              : { y: [0, -2, 0] }
-          }
-          transition={
-            isPlayerAttacking || isEnemyAttacking
-              ? { duration: 0.35, ease: 'easeOut' }
-              : { repeat: Infinity, duration: isStunned ? 0.35 : 2.2, ease: 'easeInOut' }
-          }
-        >
-          <div
-            className={`w-12 h-12 rounded-2xl border-b-4 flex items-center justify-center shadow-md ${
-              isStunned ? 'bg-red-500 border-red-700 text-white' : `${myUi.bg} ${myUi.lip}`
-            }`}
-          >
-            {isStunned ? <Zap className="w-6 h-6" /> : <MyIcon className="w-6 h-6" strokeWidth={2.5} />}
-          </div>
-          <span className="mt-1 text-[10px] font-bold text-slate-300 max-w-[76px] truncate">
+      {/* Fighters Row */}
+      <div className="relative z-10 flex items-end justify-between px-1">
+        {/* Player Rigged Character */}
+        <div className="flex flex-col items-center">
+          <RiggedFighter variant={myVariant} pose={myPose} facing="right" size={76} />
+          <span className="text-[10px] font-extrabold text-slate-200 max-w-[82px] truncate -mt-1">
             {myName || 'Kamu'}
           </span>
-        </motion.div>
+        </div>
 
-        {/* Center Floating Impact */}
-        <div className="relative flex-1 flex items-center justify-center h-14">
+        {/* Center Slash / VFX / Damage Callout */}
+        <div className="relative flex-1 flex items-center justify-center h-20">
+          {/* Slash SVG burst on attack/crit/ult */}
+          <AnimatePresence>
+            {(isPlayerAttacking || isUlt) && (
+              <motion.svg
+                key={`slash-${event?.id}`}
+                viewBox="0 0 80 60"
+                className="absolute w-16 h-12 pointer-events-none"
+                initial={{ opacity: 0, scale: 0.5, x: -12 }}
+                animate={{ opacity: [0.95, 0], scale: 1.25, x: 16 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.36, ease: 'easeOut' }}
+              >
+                <path
+                  d="M10 46 Q42 12 72 18 Q44 26 16 52 Z"
+                  fill={isCrit || isUlt ? '#fbbf24' : '#38bdf8'}
+                />
+              </motion.svg>
+            )}
+          </AnimatePresence>
+
           <AnimatePresence mode="popLayout">
             {event && event.type !== 'idle' && (
               <motion.div
                 key={event.id}
                 initial={{ scale: 0.5, opacity: 0, y: 8 }}
-                animate={{ scale: isCrit || isUlt ? 1.12 : 1, opacity: 1, y: -2 }}
-                exit={{ scale: 0.75, opacity: 0, y: -12 }}
+                animate={{ scale: isCrit || isUlt ? 1.12 : 1, opacity: 1, y: -4 }}
+                exit={{ scale: 0.75, opacity: 0, y: -14 }}
                 transition={{ type: 'spring', stiffness: 460, damping: 22 }}
-                className="flex flex-col items-center text-center pointer-events-none"
+                className="relative z-10 flex flex-col items-center text-center pointer-events-none"
               >
                 <span
                   className={`font-display font-black text-lg leading-none drop-shadow ${
@@ -177,7 +196,7 @@ export default function BattleStage({
                   {!isUlt && !isMiss && event.value !== undefined && `${isHeal ? '' : '-'}${event.value} HP`}
                 </span>
                 {event.label && (
-                  <span className="mt-1 text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-slate-900/90 text-amber-300 border border-slate-700">
+                  <span className="mt-1 text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-slate-900/95 text-amber-300 border border-slate-700 whitespace-nowrap">
                     {event.label}
                   </span>
                 )}
@@ -186,29 +205,13 @@ export default function BattleStage({
           </AnimatePresence>
         </div>
 
-        {/* Opponent Token */}
-        <motion.div
-          className="relative flex flex-col items-center"
-          animate={
-            isEnemyAttacking
-              ? { x: [0, -34, 0], scale: [1, 1.12, 1] }
-              : isPlayerAttacking || isUlt
-              ? { x: [0, 12, -6, 4, 0], rotate: [0, 10, -5, 0] }
-              : { y: [0, -2, 0] }
-          }
-          transition={
-            isEnemyAttacking || isPlayerAttacking || isUlt
-              ? { duration: 0.35, ease: 'easeOut' }
-              : { repeat: Infinity, duration: 2.5, ease: 'easeInOut', delay: 0.3 }
-          }
-        >
-          <div className={`w-12 h-12 rounded-2xl border-b-4 flex items-center justify-center shadow-md ${oppUi.bg} ${oppUi.lip}`}>
-            <OppIcon className="w-6 h-6" strokeWidth={2.5} />
-          </div>
-          <span className="mt-1 text-[10px] font-bold text-slate-300 max-w-[76px] truncate">
+        {/* Opponent Rigged Character */}
+        <div className="flex flex-col items-center">
+          <RiggedFighter variant={oppVariant} pose={oppPose} facing="left" size={76} />
+          <span className="text-[10px] font-extrabold text-slate-200 max-w-[82px] truncate -mt-1">
             {oppName}
           </span>
-        </motion.div>
+        </div>
       </div>
     </div>
   );

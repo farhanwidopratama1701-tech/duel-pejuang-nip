@@ -473,6 +473,13 @@ export default function ArenaView({
         if (result.speedBonus > 0) parts.push('CEPAT');
         if (nextCombo >= 2) parts.push(`${nextCombo}X COMBO`);
         if (result.isFinalClash) parts.push('CLASH');
+        if (
+          myState.profile.selectedFormasi === 'daerah' &&
+          currentQuestion.kategori === 'TKP' &&
+          result.tkpScore === 5
+        ) {
+          parts.push('+8 HP');
+        }
         const tag = parts.length > 0 ? parts.join(' · ') : undefined;
 
         triggerBattleEvent(
@@ -615,7 +622,7 @@ export default function ArenaView({
     <motion.div
       animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
       transition={{ duration: 0.3, ease: 'easeOut' }}
-      className={`relative min-h-screen flex flex-col p-3 gap-2.5 w-full max-w-md mx-auto md:rounded-3xl md:my-2 md:border bg-[#0b1120] transition-colors ${
+      className={`relative min-h-screen md:min-h-0 flex flex-col p-2.5 gap-2 w-full max-w-md mx-auto md:rounded-3xl md:border bg-[#0b1120] transition-colors ${
         isTimerPanic || isSuddenDeath ? 'border-red-500' : 'border-slate-800'
       }`}
     >
@@ -741,6 +748,7 @@ export default function ArenaView({
         oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
         oppFormasi={opponentState.profile.selectedFormasi}
         isBot={isBot}
+        botDifficulty={botDifficulty}
         combo={state.combo}
         isStunned={isStunned}
         isFinalClash={isFinalClash}
