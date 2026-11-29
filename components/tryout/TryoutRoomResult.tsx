@@ -41,7 +41,7 @@ export default function TryoutRoomResult({
   }, [myRank]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-900 to-indigo-950">
+    <div className="rounded-3xl bg-gradient-to-b from-slate-900 to-indigo-950 overflow-hidden">
       {/* Header */}
       <div className="pt-10 pb-6 px-4 text-center">
         <motion.div
@@ -88,7 +88,7 @@ export default function TryoutRoomResult({
         )}
       </div>
 
-      <div className="max-w-sm mx-auto px-4 pb-8 flex flex-col gap-4">
+      <div className="max-w-xl mx-auto px-4 pb-8 flex flex-col gap-4">
 
         {/* Leaderboard */}
         <div className="bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] overflow-hidden">

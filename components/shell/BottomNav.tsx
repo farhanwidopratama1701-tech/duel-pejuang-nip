@@ -17,6 +17,8 @@ type View =
 interface BottomNavProps {
   currentView: View;
   onNavigate: (view: View) => void;
+  placement?: 'top' | 'bottom';
+  nickname?: string;
 }
 
 const NAV_ITEMS = [
@@ -30,15 +32,19 @@ const NAV_ITEMS = [
 // View yang menyembunyikan BottomNav (layar penuh game)
 const HIDDEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
 
-export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
+export default function BottomNav({ currentView, onNavigate, placement = 'bottom', nickname }: BottomNavProps) {
   if (HIDDEN_VIEWS.includes(currentView)) return null;
+
+  const isTop = placement === 'top';
 
   return (
     <nav
-      className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white"
-      style={{ borderTop: `2px solid ${T.ink}` }}
+      className={isTop
+        ? 'sticky top-0 z-40 hidden border-b border-white/10 md:block'
+        : 'fixed bottom-0 left-0 right-0 z-50 border-t border-white/10 md:hidden'}
+      style={{ backgroundColor: '#1a2d5c' }}
     >
-      <div className="flex items-stretch h-16">
+      <div className={`mx-auto flex items-stretch ${isTop ? 'h-14 max-w-3xl px-2' : 'h-16'}`}>
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
@@ -58,21 +64,21 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
             >
               {isActive && (
                 <motion.div
-                  layoutId="bottom-nav-indicator"
+                  layoutId={`nav-indicator-${placement}`}
                   className="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-[3px]"
-                  style={{ backgroundColor: T.red }}
+                  style={{ backgroundColor: T.amber }}
                   transition={{ type: 'spring', stiffness: 500, damping: 40 }}
                 />
               )}
               <motion.div
                 whileTap={{ scale: 0.85 }}
-                className="flex flex-col items-center gap-0.5"
-                style={{ color: isActive ? T.red : T.muted }}
+                className={`flex items-center gap-0.5 ${isTop ? 'flex-row gap-2' : 'flex-col'}`}
+                style={{ color: isActive ? T.amber : '#d5dced' }}
               >
                 <Icon size={19} strokeWidth={isActive ? 2.5 : 1.8} />
                 <span
-                  className="text-[10px] font-black"
-                  style={{ fontFamily: isActive ? 'var(--font-syne)' : undefined }}
+                  className={isTop ? 'text-xs font-black' : 'text-[10px] font-black'}
+                  style={{ fontFamily: 'var(--font-syne)' }}
                 >
                   {label}
                 </span>
@@ -80,6 +86,11 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
             </button>
           );
         })}
+        {isTop && nickname && (
+          <div className="ml-auto flex items-center px-3 text-xs font-black text-white" style={{ fontFamily: 'var(--font-syne)' }}>
+            {nickname}
+          </div>
+        )}
       </div>
     </nav>
   );

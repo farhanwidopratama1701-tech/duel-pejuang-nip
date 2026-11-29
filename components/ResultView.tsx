@@ -101,7 +101,7 @@ export default function ResultView({
   const accentDark = won ? T.tealDark : T.redDark;
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-start relative" style={{ backgroundColor: T.paper }}>
+    <div className="min-h-full flex flex-col items-center justify-start relative rounded-3xl overflow-hidden" style={{ backgroundColor: T.paper }}>
       {/* Dramatic full-screen editorial splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (
@@ -146,7 +146,7 @@ export default function ResultView({
       <AnimatePresence>
         {showContent && (
           <motion.div
-            className="w-full max-w-sm mx-auto px-4 pt-6 pb-8 flex flex-col gap-3.5"
+            className="w-full max-w-xl mx-auto px-4 pt-6 pb-8 flex flex-col gap-3.5"
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35 }}

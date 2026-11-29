@@ -107,12 +107,12 @@ export default function LobbyView({
 
   return (
     <div
-      className="min-h-screen md:min-h-[calc(100vh-3rem)] md:rounded-3xl p-5 flex flex-col items-center"
+      className="rounded-3xl p-5 flex flex-col items-center"
       style={{ backgroundColor: T.paper }}
     >
       {/* ── Editorial Top Header ── */}
       <div
-        className="w-full max-w-sm flex items-center justify-between pb-4 mb-5"
+        className="w-full max-w-xl flex items-center justify-between pb-4 mb-5"
         style={{ borderBottom: `1.5px solid ${T.line}` }}
       >
         <div className="flex items-center gap-3">
@@ -155,7 +155,7 @@ export default function LobbyView({
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.25 }}
-        className="w-full max-w-sm bg-white p-4 mb-4"
+        className="w-full max-w-xl bg-white p-4 mb-4"
         style={{
           border: `2px solid ${T.ink}`,
           borderRadius: '16px',
@@ -203,7 +203,7 @@ export default function LobbyView({
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.06, duration: 0.25 }}
-        className="w-full max-w-sm bg-white p-4 mb-5"
+        className="w-full max-w-xl bg-white p-4 mb-5"
         style={{
           border: `2px solid ${T.ink}`,
           borderRadius: '14px',
@@ -285,7 +285,7 @@ export default function LobbyView({
       {/* ── Supabase Warning ── */}
       {!isSupabaseConfigured && (
         <div
-          className="w-full max-w-sm p-3.5 mb-4"
+          className="w-full max-w-xl p-3.5 mb-4"
           style={{
             backgroundColor: '#fef6e6',
             border: `2px solid ${T.amber}`,
@@ -308,7 +308,7 @@ export default function LobbyView({
 
       {/* ── Level Lawan Bot ── */}
       <div
-        className="w-full max-w-sm bg-white p-3.5 mb-4"
+        className="w-full max-w-xl bg-white p-3.5 mb-4"
         style={{
           border: `2px solid ${T.ink}`,
           borderRadius: '14px',
@@ -355,7 +355,7 @@ export default function LobbyView({
       </div>
 
       {/* ── Action Buttons (varied weight, radius, shadow) ── */}
-      <div className="w-full max-w-sm flex flex-col gap-2.5">
+      <div className="w-full max-w-xl flex flex-col gap-2.5">
         {/* Primary CTA: vs Bot */}
         <motion.button
           onClick={() => {

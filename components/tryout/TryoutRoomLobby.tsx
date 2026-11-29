@@ -219,9 +219,9 @@ export default function TryoutRoomLobby({
   // ── View: Pilih mode ────────────────────────────────────
   if (mode === 'choose') {
     return (
-      <div className="min-h-screen bg-gradient-to-b from-emerald-50 to-teal-50">
+      <div className="min-h-full rounded-3xl overflow-hidden bg-gradient-to-b from-emerald-50 to-teal-50">
         <div className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-3">
-          <div className="flex items-center gap-3 max-w-sm mx-auto">
+          <div className="flex items-center gap-3 max-w-xl mx-auto">
             <motion.button onClick={onBack} aria-label="Kembali" className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all" whileTap={{ scale: 0.9 }}>
               <ArrowLeft className="w-5 h-5" />
             </motion.button>
@@ -232,7 +232,7 @@ export default function TryoutRoomLobby({
           </div>
         </div>
 
-        <div className="max-w-sm mx-auto px-4 py-6 flex flex-col gap-4">
+        <div className="max-w-xl mx-auto px-4 py-6 flex flex-col gap-4">
           {error && (
             <div className="bg-red-50 border-2 border-red-300 rounded-2xl p-3 text-sm font-bold text-red-700">
               ⚠️ {error}
@@ -289,10 +289,10 @@ export default function TryoutRoomLobby({
 
   // ── View: Ruang Tunggu ──────────────────────────────────
   return (
-    <div className="min-h-screen bg-gradient-to-b from-emerald-50 to-teal-50">
+    <div className="min-h-full rounded-3xl overflow-hidden bg-gradient-to-b from-emerald-50 to-teal-50">
       {/* Header */}
       <div className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-3">
-        <div className="flex items-center gap-3 max-w-sm mx-auto">
+        <div className="flex items-center gap-3 max-w-xl mx-auto">
           <motion.button
             onClick={() => {
               channelRef.current?.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: userIdRef.current } });
@@ -317,7 +317,7 @@ export default function TryoutRoomLobby({
         </div>
       </div>
 
-      <div className="max-w-sm mx-auto px-4 py-4 flex flex-col gap-4">
+      <div className="max-w-xl mx-auto px-4 py-4 flex flex-col gap-4">
 
         {/* Kode room */}
         <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="bg-emerald-600 rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 text-center">

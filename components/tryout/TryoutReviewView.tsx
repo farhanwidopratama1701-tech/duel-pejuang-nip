@@ -155,10 +155,10 @@ export default function TryoutReviewView({ result, onBack }: TryoutReviewViewPro
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="rounded-3xl bg-slate-50 overflow-hidden">
       {/* Header sticky */}
       <div className="sticky top-0 z-20 bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a]">
-        <div className="flex items-center gap-3 px-4 py-3 max-w-sm mx-auto">
+        <div className="flex items-center gap-3 px-4 py-3 max-w-xl mx-auto">
           <motion.button
             onClick={onBack}
             aria-label="Kembali"
@@ -171,7 +171,7 @@ export default function TryoutReviewView({ result, onBack }: TryoutReviewViewPro
         </div>
 
         {/* Filter tabs */}
-        <div className="flex gap-2 px-4 pb-3 overflow-x-auto max-w-sm mx-auto">
+        <div className="flex gap-2 px-4 pb-3 overflow-x-auto max-w-xl mx-auto">
           {filters.map(({ key, label }) => (
             <button
               key={key}
@@ -189,7 +189,7 @@ export default function TryoutReviewView({ result, onBack }: TryoutReviewViewPro
       </div>
 
       {/* List soal */}
-      <div className="max-w-sm mx-auto px-4 py-4 flex flex-col gap-3">
+      <div className="max-w-xl mx-auto px-4 py-4 flex flex-col gap-3">
         {filteredPairs.length === 0 ? (
           <div className="text-center py-16 text-slate-400">
             <p className="text-4xl mb-2">🎯</p>

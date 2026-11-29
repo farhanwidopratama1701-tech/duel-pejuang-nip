@@ -67,12 +67,12 @@ const SECTIONS = [
 export default function GuideView({ onBack }: GuideViewProps) {
   return (
     <div
-      className="min-h-screen md:min-h-[calc(100vh-3rem)] md:rounded-3xl p-5 flex flex-col items-center"
+      className="rounded-3xl p-5 flex flex-col items-center"
       style={{ backgroundColor: T.paper }}
     >
       {/* Header */}
       <div
-        className="w-full max-w-sm flex items-center gap-3 pb-4 mb-5"
+        className="w-full max-w-xl flex items-center gap-3 pb-4 mb-5"
         style={{ borderBottom: `1.5px solid ${T.line}` }}
       >
         <motion.button
@@ -104,7 +104,7 @@ export default function GuideView({ onBack }: GuideViewProps) {
       </div>
 
       {/* Sections */}
-      <div className="w-full max-w-sm flex flex-col gap-3">
+      <div className="w-full max-w-xl flex flex-col gap-3">
         {SECTIONS.map((sec, si) => (
           <motion.div
             key={sec.num}

@@ -204,7 +204,7 @@ export default function TryoutExamView({
   if (!currentQ) return null;
 
   return (
-    <div className="min-h-screen bg-slate-100 flex flex-col max-w-sm mx-auto">
+    <div className="min-h-screen w-full max-w-3xl mx-auto bg-slate-100 flex flex-col">
 
       {/* Timer bar */}
       <TryoutTimerBar

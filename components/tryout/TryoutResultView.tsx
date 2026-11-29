@@ -111,7 +111,7 @@ export default function TryoutResultView({
   const totalPct = hitungPersentase(result.skorTotal, MAX_SKOR.TOTAL);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-50 to-indigo-50">
+    <div className="rounded-3xl bg-gradient-to-b from-slate-50 to-indigo-50 overflow-hidden">
       {/* Header */}
       <div className={`py-8 px-4 text-center ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-500 to-teal-600' : 'bg-gradient-to-b from-slate-700 to-slate-900'}`}>
         <motion.div
@@ -156,7 +156,7 @@ export default function TryoutResultView({
         </motion.div>
       </div>
 
-      <div className="max-w-sm mx-auto px-4 py-5 flex flex-col gap-4">
+      <div className="max-w-xl mx-auto px-4 py-5 flex flex-col gap-4">
         {/* Stats ringkas */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}

@@ -40,10 +40,10 @@ export default function TryoutMenuView({
     : null;
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-indigo-50 to-sky-50">
+    <div className="rounded-3xl bg-gradient-to-b from-indigo-50 to-sky-50 overflow-hidden">
       {/* Header */}
       <div className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-3">
-        <div className="flex items-center gap-3 max-w-sm mx-auto">
+        <div className="flex items-center gap-3 max-w-xl mx-auto">
           <motion.button
             onClick={onBack}
             aria-label="Kembali"
@@ -59,7 +59,7 @@ export default function TryoutMenuView({
         </div>
       </div>
 
-      <div className="max-w-sm mx-auto px-4 py-5 flex flex-col gap-4">
+      <div className="max-w-xl mx-auto px-4 py-5 flex flex-col gap-4">
 
         {/* Resume autosave card */}
         {autosave && onResumeSolo && (

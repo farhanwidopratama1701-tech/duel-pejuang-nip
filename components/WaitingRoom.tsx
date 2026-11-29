@@ -57,13 +57,13 @@ export default function WaitingRoom({ roomCode, onCancel }: WaitingRoomProps) {
   return (
     <div
       className="min-h-screen flex flex-col items-center justify-center p-5 relative"
-      style={{ backgroundColor: T.paper }}
+      style={{ backgroundColor: '#1a2d5c' }}
     >
       <motion.div
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ type: 'spring', stiffness: 320, damping: 26 }}
-        className="w-full max-w-sm bg-white p-6"
+        className="w-full max-w-xl bg-white p-6"
         style={{
           border: `2px solid ${T.ink}`,
           borderRadius: '20px',
