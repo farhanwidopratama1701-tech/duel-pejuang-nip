@@ -19,8 +19,8 @@ const standardClips: Record<HeroAnimationState, string> = {
 };
 
 /**
- * Kontrak lokasi model untuk renderer 3D yang akan ditambahkan.
- * File GLB belum disertakan; BattleStage saat ini tetap menggunakan SVG.
+ * Kontrak lokasi model untuk renderer 3D berikutnya.
+ * Model Umum sudah di-rig, tetapi BattleStage masih memakai SVG dan belum ada clip animasi.
  */
 export const HERO_ASSETS: Record<Formasi, HeroAssetDefinition> = {
   cumlaude: {
@@ -29,7 +29,7 @@ export const HERO_ASSETS: Record<Formasi, HeroAssetDefinition> = {
     clips: { ...standardClips },
   },
   umum: {
-    modelUrl: '/models/heroes/umum/umum.glb',
+    modelUrl: '/models/heroes/umum/umum-rigged.glb',
     weaponUrl: '/models/weapons/tameng-pegawai.glb',
     clips: { ...standardClips },
   },

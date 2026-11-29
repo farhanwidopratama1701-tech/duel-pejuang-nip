@@ -12,4 +12,4 @@ heroes/
   bot-eselon/bot-eselon.glb
 ```
 
-Model dasar pertama sudah tersedia di `umum/umum.glb`. Hasil assessment: `riggable=true`, rekomendasi `biped`; belum di-rig atau dianimasikan. Path model target dan nama clip untuk tiga role pemain tercatat di `lib/combat/heroAssets.ts`.
+Hero Umum tersedia sebagai `umum/umum.glb` (model sumber) dan `umum/umum-rigged.glb` (hasil rig biped dengan 41 joint). Belum ada clip animasi. URL model target dan nama clip yang diharapkan untuk tiga role pemain tercatat di `lib/combat/heroAssets.ts`.

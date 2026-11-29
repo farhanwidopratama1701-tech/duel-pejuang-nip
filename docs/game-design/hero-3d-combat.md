@@ -1,6 +1,6 @@
 # Fondasi Hero 3D dan Combat — Duel Pejuang NIP
 
-Dokumen ini menghubungkan loop kuis yang sudah ada dengan rencana hero 3D. Source arena masih memakai `RiggedFighter` berbasis SVG. Model dasar GLB Umum/Tank sudah ada dan hasil penilaian riggability menyatakan `riggable=true`, `rig_type=biped`; model itu belum di-rig atau dianimasikan, dan renderer 3D belum ditambahkan.
+Dokumen ini menghubungkan loop kuis yang sudah ada dengan rencana hero 3D. Source arena masih memakai `RiggedFighter` berbasis SVG. Hero Umum/Tank sudah memiliki model dasar dan GLB hasil rig biped dengan 41 joint; file rigged belum memiliki clip animasi, dan renderer 3D belum ditambahkan.
 
 ## Struktur folder
 
@@ -32,7 +32,7 @@ docs/
 6. **Ekspor dan optimalkan.** Simpan satu `.glb` per hero di `public/models/heroes/<role>/`. Gunakan material dan tekstur sederhana; mulai dari tekstur 512–1024 px dan kurangi mesh/tekstur yang tidak terlihat dari kamera arena. Senjata disimpan terpisah di `public/models/weapons/`.
 7. **Periksa pose dan transisi.** Uji idle berulang tanpa drift, serangan dari dua arah, kontak kaki dengan lantai, posisi genggaman senjata, serta transisi hit/stun/heal ke idle. Pakai origin/root yang sama untuk semua clip.
 
-`public/models/heroes/umum/umum.glb` adalah model dasar pertama, masih unrigged. `lib/combat/heroAssets.ts` menetapkan URL model dan nama clip target; nama clip tersebut belum terkandung dalam model dasar. Integrasi rendering berikutnya dapat memakai Three.js/React Three Fiber dengan `GLTFLoader` dan `AnimationMixer`; dependency dan komponen Canvas 3D belum ditambahkan pada tahap ini.
+`public/models/heroes/umum/umum.glb` adalah model sumber; `public/models/heroes/umum/umum-rigged.glb` adalah hasil rig biped dengan 41 joint. `lib/combat/heroAssets.ts` menunjuk ke model rigged dan menetapkan nama clip target, tetapi file rigged belum memiliki animasi. Integrasi rendering berikutnya dapat memakai Three.js/React Three Fiber dengan `GLTFLoader` dan `AnimationMixer`; dependency dan komponen Canvas 3D belum ditambahkan pada tahap ini.
 
 ## Loop pertarungan: soal → aksi → feedback
 
