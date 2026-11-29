@@ -42,4 +42,4 @@ docs/game-design/             # rancangan rig, animasi, dan mekanisme combat
 
 ## Status hero 3D
 
-Arena saat ini masih memakai `components/RiggedFighter.tsx` berbasis SVG. Fondasi untuk berpindah bertahap ke GLB ada di `lib/combat/` dan `components/arena3d/`, tetapi **model GLB, rig, clip animasi, dan renderer Three.js belum ditambahkan**. Lihat [`docs/game-design/hero-3d-combat.md`](docs/game-design/hero-3d-combat.md) untuk spesifikasi desain hero, rig sederhana, mapping efek serang/kena serang/stun/heal, dan alur combat.
+Arena saat ini masih memakai `components/RiggedFighter.tsx` berbasis SVG. Satu model GLB dasar Umum/Tank sudah ditambahkan di `public/models/heroes/umum/umum.glb` dan lolos penilaian riggability sebagai biped, tetapi belum di-rig atau diberi clip animasi. Renderer Three.js juga belum ditambahkan. Lihat [`docs/game-design/hero-3d-combat.md`](docs/game-design/hero-3d-combat.md) untuk spesifikasi desain hero, rig sederhana, mapping efek serang/kena serang/stun/heal, dan alur combat.

@@ -1,3 +1,5 @@
 # Umum — Tank Tameng
 
-Simpan model akhir sebagai `umum.glb`. T-pose netral dengan slot tangan untuk tameng rigid terpisah; clip `Hit` dapat menampilkan pose menahan serangan. Jangan gabungkan tameng ke skin badan.
+Model dasar `umum.glb` sudah tersedia. Penilaian gratis menyatakan model riggable dengan tipe `biped`. Model belum di-rig atau dianimasikan.
+
+Model dibuat dalam T-pose netral dengan tangan kosong agar siap untuk rigging. Tameng sebaiknya dibuat sebagai mesh rigid terpisah dan ditempel ke tulang tangan di runtime; clip `Hit` nantinya dapat menampilkan pose menahan serangan.

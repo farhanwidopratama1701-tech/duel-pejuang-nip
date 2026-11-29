@@ -12,4 +12,4 @@ heroes/
   bot-eselon/bot-eselon.glb
 ```
 
-**Belum ada model GLB di repo.** Path dan clip untuk tiga role pemain tercatat di `lib/combat/heroAssets.ts`.
+Model dasar pertama sudah tersedia di `umum/umum.glb`. Hasil assessment: `riggable=true`, rekomendasi `biped`; belum di-rig atau dianimasikan. Path model target dan nama clip untuk tiga role pemain tercatat di `lib/combat/heroAssets.ts`.
