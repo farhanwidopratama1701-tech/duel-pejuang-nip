@@ -295,14 +295,16 @@ export default function ArenaView({
         }
         if (myHp <= 0 && oppHp > 0) won = false;
 
+        triggerBattleEvent(won ? 'enemy_defeat' : 'player_defeat', undefined, won ? 'MENANG!' : 'KALAH!', false);
+
         const snapshot = {
           ...statsRef.current,
           wrongAnswers: [...statsRef.current.wrongAnswers],
         };
-        setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot), 800);
+        setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot), 1200);
       }
     },
-    [onGameEnd, totalQuestions]
+    [onGameEnd, totalQuestions, triggerBattleEvent]
   );
 
   // Advance to next question
@@ -386,8 +388,10 @@ export default function ArenaView({
     } else if (opponentEvent.type === 'heal') {
       if (fromMyTeam) {
         dispatch({ type: 'HEAL_ME', amount: opponentEvent.amount, maxHp: myTeamMaxHp });
+        triggerBattleEvent('player_heal', opponentEvent.amount, `${actorName} memulihkan HP`, false, opponentEvent.senderUserId);
       } else {
         dispatch({ type: 'HEAL_OPPONENT', amount: opponentEvent.amount, maxHp: oppTeamMaxHp });
+        triggerBattleEvent('enemy_heal', opponentEvent.amount, `${actorName} memulihkan HP`, false, opponentEvent.senderUserId);
       }
     } else if (opponentEvent.type === 'quit') {
       if (battleMode === '1v1' && !fromMyTeam) {
@@ -465,8 +469,10 @@ export default function ArenaView({
             if (bot.formasi === 'daerah' && q.kategori === 'TKP' && result.tkpScore === 5) {
               if (isAllyBot) {
                 dispatch({ type: 'HEAL_ME', amount: 8, maxHp: myTeamMaxHp });
+                triggerBattleEvent('player_heal', 8, bot.nickname, false, bot.userId);
               } else {
                 dispatch({ type: 'HEAL_OPPONENT', amount: 8, maxHp: oppTeamMaxHp });
+                triggerBattleEvent('enemy_heal', 8, bot.nickname, false, bot.userId);
               }
               if (!isBot) {
                 broadcastEvent?.('opponent_heal', { amount: 8, senderTeam: bot.team, senderUserId: bot.userId });
@@ -653,6 +659,7 @@ export default function ArenaView({
       ) {
         healGain = 8;
         dispatch({ type: 'HEAL_ME', amount: healGain, maxHp: myTeamMaxHp });
+        triggerBattleEvent('player_heal', healGain, '+8 HP', false, myUserId);
         broadcastEvent?.('opponent_heal', {
           amount: healGain,
           senderTeam: myTeam,

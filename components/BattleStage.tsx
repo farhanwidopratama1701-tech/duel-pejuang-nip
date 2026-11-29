@@ -2,11 +2,12 @@
 
 // components/BattleStage.tsx
 // Arena pertarungan visual 1v1, 2v2 Duo, & 3v3 Trio dengan karakter Chibi ber-rigging
-
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Flame } from 'lucide-react';
 import type { BattleMode, BotDifficulty, Formasi, RoomMember } from '@/lib/types';
 import RiggedFighter, { type FighterPose, type FighterVariant } from './RiggedFighter';
+import BattleScene, { type HeroRole, type SceneFighter } from './BattleScene';
 
 export type BattleEventType =
   | 'idle'
@@ -15,7 +16,10 @@ export type BattleEventType =
   | 'player_miss'
   | 'enemy_attack'
   | 'player_heal'
-  | 'ultimate';
+  | 'enemy_heal'
+  | 'ultimate'
+  | 'player_defeat'
+  | 'enemy_defeat';
 
 export interface BattleEvent {
   id: number;
@@ -43,16 +47,33 @@ interface BattleStageProps {
   event: BattleEvent | null;
 }
 
+const FORMATION_ROLE: Record<Formasi, HeroRole> = {
+  cumlaude: 'assassin',
+  umum: 'tank',
+  daerah: 'healer',
+};
+
+const BOT_ROLE: Record<BotDifficulty, HeroRole> = {
+  magang: 'tank',
+  pns: 'healer',
+  eselon: 'assassin',
+};
+
+function resolveRole(member: RoomMember, botDifficulty: BotDifficulty): HeroRole {
+  if (member.isBot) {
+    return member.userId.includes('ally') ? FORMATION_ROLE[member.formasi] : BOT_ROLE[botDifficulty];
+  }
+  return FORMATION_ROLE[member.formasi];
+}
+
 const BOT_VARIANT: Record<BotDifficulty, FighterVariant> = {
   magang: 'bot_magang',
   pns: 'bot_pns',
   eselon: 'bot_eselon',
 };
 
-function resolveVariant(member: RoomMember, botDifficulty: BotDifficulty): FighterVariant {
-  if (member.isBot) {
-    return member.userId.includes('ally') ? member.formasi : BOT_VARIANT[botDifficulty];
-  }
+function resolveFallbackVariant(member: RoomMember, botDifficulty: BotDifficulty): FighterVariant {
+  if (member.isBot) return member.userId.includes('ally') ? member.formasi : BOT_VARIANT[botDifficulty];
   return member.formasi;
 }
 
@@ -78,8 +99,11 @@ export default function BattleStage({
   const isEnemySideAttack = event?.type === 'enemy_attack';
   const isCrit = event?.type === 'player_crit';
   const isMiss = event?.type === 'player_miss';
-  const isHeal = event?.type === 'player_heal';
+  const isPlayerHeal = event?.type === 'player_heal';
+  const isEnemyHeal = event?.type === 'enemy_heal';
+  const isHeal = isPlayerHeal || isEnemyHeal;
   const isUlt = event?.type === 'ultimate';
+  const [sceneReady, setSceneReady] = useState(false);
 
   const leftTeam: RoomMember[] =
     myTeamMembers && myTeamMembers.length > 0
@@ -95,22 +119,39 @@ export default function BattleStage({
   const fighterSize = squadSize >= 3 ? 48 : squadSize === 2 ? 58 : 76;
 
   const getLeftPose = (member: RoomMember): FighterPose => {
+    if (event?.type === 'player_defeat') return 'defeat';
     if (isPlayerSideAttack && (!event?.attackerId || event.attackerId === member.userId)) {
       return isUlt ? 'ultimate' : isCrit ? 'crit' : 'attack';
     }
-    if (isHeal && (!event?.attackerId || event.attackerId === member.userId)) return 'heal';
+    if (isPlayerHeal && (!event?.attackerId || event.attackerId === member.userId)) return 'heal';
     if (isEnemySideAttack) return 'hit';
     if (isStunned && member.userId === myUserId) return 'stun';
     return 'idle';
   };
 
   const getRightPose = (member: RoomMember): FighterPose => {
+    if (event?.type === 'enemy_defeat') return 'defeat';
+    if (isEnemyHeal && (!event?.attackerId || event.attackerId === member.userId)) return 'heal';
     if (isEnemySideAttack && (!event?.attackerId || event.attackerId === member.userId)) {
       return 'attack';
     }
     if (isPlayerSideAttack) return 'hit';
     return 'idle';
   };
+  const sceneFighters: SceneFighter[] = [
+    ...leftTeam.map((member) => ({
+      id: member.userId,
+      role: resolveRole(member, botDifficulty),
+      side: 'left' as const,
+      pose: getLeftPose(member),
+    })),
+    ...rightTeam.map((member) => ({
+      id: member.userId,
+      role: resolveRole(member, botDifficulty),
+      side: 'right' as const,
+      pose: getRightPose(member),
+    })),
+  ];
 
   return (
     <div
@@ -162,7 +203,16 @@ export default function BattleStage({
       </div>
 
       {/* Fighters Row */}
-      <div className="relative z-10 flex items-end justify-between gap-1">
+      <div className="relative z-10 h-[124px]">
+        <BattleScene
+          className="z-0"
+          fighters={sceneFighters}
+          eventId={event?.id}
+          eventType={event?.type}
+          attackerId={event?.attackerId}
+          onReady={() => setSceneReady(true)}
+        />
+        <div className="relative z-10 flex h-full items-end justify-between gap-1">
         {/* Left Squad (Your Team) */}
         <div className="flex items-end justify-start">
           {leftTeam.map((m, idx) => (
@@ -170,12 +220,14 @@ export default function BattleStage({
               key={m.userId}
               className={`flex flex-col items-center ${idx > 0 ? '-ml-2' : ''}`}
             >
-              <RiggedFighter
-                variant={resolveVariant(m, botDifficulty)}
-                pose={getLeftPose(m)}
-                facing="right"
-                size={fighterSize}
-              />
+              <div className={sceneReady ? 'invisible' : undefined}>
+                <RiggedFighter
+                  variant={resolveFallbackVariant(m, botDifficulty)}
+                  pose={getLeftPose(m)}
+                  facing="right"
+                  size={fighterSize}
+                />
+              </div>
               <span className="text-[9px] font-extrabold text-slate-200 max-w-[52px] truncate -mt-1">
                 {m.nickname}
               </span>
@@ -248,18 +300,21 @@ export default function BattleStage({
               key={m.userId}
               className={`flex flex-col items-center ${idx > 0 ? '-ml-2' : ''}`}
             >
-              <RiggedFighter
-                variant={resolveVariant(m, botDifficulty)}
-                pose={getRightPose(m)}
-                facing="left"
-                size={fighterSize}
-              />
+              <div className={sceneReady ? 'invisible' : undefined}>
+                <RiggedFighter
+                  variant={resolveFallbackVariant(m, botDifficulty)}
+                  pose={getRightPose(m)}
+                  facing="left"
+                  size={fighterSize}
+                />
+              </div>
               <span className="text-[9px] font-extrabold text-slate-200 max-w-[52px] truncate -mt-1">
                 {m.nickname}
               </span>
             </div>
           ))}
         </div>
+      </div>
       </div>
     </div>
   );

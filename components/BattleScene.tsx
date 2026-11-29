@@ -1,0 +1,493 @@
+'use client';
+
+import { useEffect, useRef } from 'react';
+import type {
+  AnimationAction,
+  AnimationClip,
+  AnimationMixer,
+  Group,
+  Object3D,
+  PerspectiveCamera,
+  Scene,
+  WebGLRenderer,
+} from 'three';
+import type { FighterPose } from './RiggedFighter';
+
+export type HeroRole = 'assassin' | 'healer' | 'tank';
+export type SceneSide = 'left' | 'right';
+export type SceneEventType =
+  | 'idle'
+  | 'player_attack'
+  | 'player_crit'
+  | 'player_miss'
+  | 'enemy_attack'
+  | 'player_heal'
+  | 'enemy_heal'
+  | 'ultimate'
+  | 'player_defeat'
+  | 'enemy_defeat';
+
+export interface SceneFighter {
+  id: string;
+  role: HeroRole;
+  side: SceneSide;
+  pose: FighterPose;
+}
+
+interface BattleSceneProps {
+  fighters: SceneFighter[];
+  eventId?: number;
+  eventType?: SceneEventType;
+  attackerId?: string;
+  className?: string;
+  onReady?: () => void;
+}
+
+interface HeroPrototype {
+  scene: Object3D;
+  animations: AnimationClip[];
+}
+
+interface Actor {
+  id: string;
+  role: HeroRole;
+  side: SceneSide;
+  pose: FighterPose;
+  root: Group;
+  visual: Object3D;
+  mixer: AnimationMixer;
+  actions: Map<string, AnimationAction>;
+  currentAction: AnimationAction | null;
+  shadow: Object3D;
+}
+
+interface Runtime {
+  sync: (fighters: SceneFighter[]) => void;
+  trigger: (eventId: number, eventType: SceneEventType, attackerId?: string) => void;
+}
+
+const HERO_URLS: Record<HeroRole, string> = {
+  assassin: '/models/heroes/assassin-animated.glb',
+  healer: '/models/heroes/healer-animated.glb',
+  tank: '/models/heroes/tank-animated.glb',
+};
+
+function actionNameFor(pose: FighterPose, role: HeroRole): string {
+  if (pose === 'idle') return 'idle';
+  if (pose === 'attack' || pose === 'crit') return 'slash';
+  if (pose === 'hit' || pose === 'stun') return 'hurt';
+  if (pose === 'defeat') return 'defeat_02';
+  if (pose === 'heal' || pose === 'ultimate') return role === 'healer' ? 'cast_a_spell' : 'slash';
+  return 'idle';
+}
+
+function findClipName(clips: AnimationClip[], target: string): string | undefined {
+  const normalized = (value: string) => value.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const wanted = normalized(target);
+  return clips.find((clip) => normalized(clip.name).includes(wanted))?.name;
+}
+
+export default function BattleScene({
+  fighters,
+  eventId = 0,
+  eventType = 'idle',
+  attackerId,
+  className = '',
+  onReady,
+}: BattleSceneProps) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const runtimeRef = useRef<Runtime | null>(null);
+  const fightersRef = useRef(fighters);
+  const readyRef = useRef(onReady);
+  const eventRef = useRef({ eventId, eventType, attackerId });
+
+  useEffect(() => {
+    fightersRef.current = fighters;
+    readyRef.current = onReady;
+  }, [fighters, onReady]);
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    let cancelled = false;
+    let frame = 0;
+    let renderer: WebGLRenderer | null = null;
+    let scene: Scene | null = null;
+    let camera: PerspectiveCamera | null = null;
+    let resizeObserver: ResizeObserver | null = null;
+    let runtime: Runtime | null = null;
+    let lastTriggeredEventId = 0;
+    let actorsReady = false;
+    const actors = new Map<string, Actor>();
+    const effects: {
+      root: Object3D;
+      startedAt: number;
+      duration: number;
+      update: (progress: number) => void;
+    }[] = [];
+
+    const disposeEffect = (effect: (typeof effects)[number]) => {
+      effect.root.traverse((object) => {
+        const mesh = object as Object3D & { geometry?: { dispose: () => void }; material?: unknown };
+        mesh.geometry?.dispose();
+        const material = mesh.material;
+        if (Array.isArray(material)) material.forEach((item) => (item as { dispose?: () => void }).dispose?.());
+        else (material as { dispose?: () => void } | undefined)?.dispose?.();
+      });
+    };
+
+    const initialize = async () => {
+      try {
+        const [THREE, { GLTFLoader }, { clone: cloneSkinned }] = await Promise.all([
+          import('three'),
+          import('three/addons/loaders/GLTFLoader.js'),
+          import('three/addons/utils/SkeletonUtils.js'),
+        ]);
+        if (cancelled || !containerRef.current) return;
+
+        scene = new THREE.Scene();
+        scene.add(new THREE.HemisphereLight(0xe2edff, 0x121827, 2.2));
+        const keyLight = new THREE.DirectionalLight(0xfff1d6, 3.2);
+        keyLight.position.set(-3, 6, 5);
+        scene.add(keyLight);
+        const rimLight = new THREE.DirectionalLight(0x55b9ff, 2.1);
+        rimLight.position.set(4, 3, -3);
+        scene.add(rimLight);
+
+        const ground = new THREE.Mesh(
+          new THREE.PlaneGeometry(12, 8),
+          new THREE.MeshBasicMaterial({ color: 0x111a2c, transparent: true, opacity: 0.26, depthWrite: false })
+        );
+        ground.rotation.x = -Math.PI / 2;
+        ground.position.y = -0.025;
+        scene.add(ground);
+
+        const width = Math.max(container.clientWidth, 1);
+        const height = Math.max(container.clientHeight, 1);
+        camera = new THREE.PerspectiveCamera(24, width / height, 0.1, 40);
+        camera.position.set(0, 2.1, 6.2);
+        camera.lookAt(0, 0.84, 0);
+
+        renderer = new THREE.WebGLRenderer({
+          alpha: true,
+          antialias: true,
+          powerPreference: 'low-power',
+          premultipliedAlpha: false,
+        });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.4));
+        renderer.setSize(width, height, false);
+        renderer.setClearColor(0x000000, 0);
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.15;
+        renderer.domElement.className = 'block h-full w-full';
+        renderer.domElement.setAttribute('aria-hidden', 'true');
+        container.appendChild(renderer.domElement);
+
+        const loader = new GLTFLoader();
+        const prototypes = new Map<HeroRole, HeroPrototype>();
+        const modelPromises = new Map<HeroRole, Promise<HeroPrototype>>();
+        const loadHero = (role: HeroRole) => {
+          const existing = prototypes.get(role);
+          if (existing) return Promise.resolve(existing);
+          const pending = modelPromises.get(role);
+          if (pending) return pending;
+          const request = loader.loadAsync(HERO_URLS[role]).then((gltf) => {
+            const prototype = { scene: gltf.scene, animations: gltf.animations };
+            prototypes.set(role, prototype);
+            return prototype;
+          });
+          modelPromises.set(role, request);
+          return request;
+        };
+
+        const setPose = (actor: Actor, pose: FighterPose) => {
+          const clipName = findClipName(prototypes.get(actor.role)?.animations ?? [], actionNameFor(pose, actor.role));
+          const next = clipName ? actor.actions.get(clipName) : undefined;
+          actor.pose = pose;
+          if (!next || actor.currentAction === next) return;
+          const isLoop = pose === 'idle';
+          next.reset();
+          next.setLoop(isLoop ? THREE.LoopRepeat : THREE.LoopOnce, isLoop ? Infinity : 1);
+          next.clampWhenFinished = !isLoop;
+          next.fadeIn(0.12).play();
+          actor.currentAction?.fadeOut(0.1);
+          actor.currentAction = next;
+        };
+
+        const createActor = async (fighter: SceneFighter): Promise<Actor | null> => {
+          const prototype = await loadHero(fighter.role);
+          if (cancelled || !scene) return null;
+          const model = cloneSkinned(prototype.scene) as Object3D;
+          const box = new THREE.Box3().setFromObject(model);
+          const dimensions = box.getSize(new THREE.Vector3());
+          const fitScale = dimensions.y > 0 ? 1.68 / dimensions.y : 1;
+          model.scale.setScalar(fitScale);
+          model.position.y = -box.min.y * fitScale;
+          model.traverse((object) => {
+            const mesh = object as Object3D & { isMesh?: boolean; castShadow?: boolean; receiveShadow?: boolean };
+            if (mesh.isMesh) {
+              mesh.castShadow = false;
+              mesh.receiveShadow = false;
+            }
+          });
+
+          const root = new THREE.Group();
+          root.add(model);
+          const shadow = new THREE.Mesh(
+            new THREE.CircleGeometry(0.39, 24),
+            new THREE.MeshBasicMaterial({ color: 0x020617, transparent: true, opacity: 0.58, depthWrite: false })
+          );
+          shadow.rotation.x = -Math.PI / 2;
+          shadow.position.y = 0.005;
+          root.add(shadow);
+          scene.add(root);
+
+          const mixer = new THREE.AnimationMixer(model);
+          const actions = new Map<string, AnimationAction>();
+          for (const clip of prototype.animations) actions.set(clip.name, mixer.clipAction(clip));
+          const actor: Actor = {
+            id: fighter.id,
+            role: fighter.role,
+            side: fighter.side,
+            pose: 'idle',
+            root,
+            visual: model,
+            mixer,
+            actions,
+            currentAction: null,
+            shadow,
+          };
+          mixer.addEventListener('finished', (event) => {
+            if (event.action === actor.currentAction && actor.pose !== 'idle' && actor.pose !== 'defeat') {
+              setPose(actor, 'idle');
+            }
+          });
+          setPose(actor, fighter.pose);
+          return actor;
+        };
+
+        const sideSlots = (count: number) => {
+          if (count <= 1) return [0.235];
+          if (count === 2) return [0.15, 0.315];
+          return [0.105, 0.215, 0.325];
+        };
+
+        const syncActors = async (nextFighters: SceneFighter[]) => {
+          if (!scene || cancelled) return;
+          const counts = {
+            left: nextFighters.filter((fighter) => fighter.side === 'left').length,
+            right: nextFighters.filter((fighter) => fighter.side === 'right').length,
+          };
+          const desiredIds = new Set(nextFighters.map((fighter) => fighter.id));
+          for (const [id, actor] of actors) {
+            if (!desiredIds.has(id)) {
+              scene.remove(actor.root);
+              actor.mixer.stopAllAction();
+              actors.delete(id);
+            }
+          }
+
+          await Promise.all(
+            nextFighters.map(async (fighter) => {
+              let actor = actors.get(fighter.id);
+              if (actor && actor.role !== fighter.role) {
+                scene?.remove(actor.root);
+                actor.mixer.stopAllAction();
+                actors.delete(fighter.id);
+                actor = undefined;
+              }
+              if (!actor) {
+                actor = await createActor(fighter) ?? undefined;
+                if (actor) actors.set(fighter.id, actor);
+              }
+              if (!actor || cancelled) return;
+
+              actor.side = fighter.side;
+              const sideIndex = nextFighters.filter((entry) => entry.side === fighter.side).findIndex((entry) => entry.id === fighter.id);
+              const count = Math.max(1, counts[fighter.side]);
+              const slots = sideSlots(count);
+              const normalizedX = fighter.side === 'left' ? slots[sideIndex] : 1 - slots[sideIndex];
+              const aspect = Math.max((container.clientWidth || 1) / Math.max(container.clientHeight || 1, 1), 1);
+              const viewHeight = 2 * camera!.position.z * Math.tan(THREE.MathUtils.degToRad(camera!.fov / 2));
+              const viewWidth = viewHeight * aspect;
+              actor.root.position.set((normalizedX - 0.5) * viewWidth, 0, -Math.abs(sideIndex - (count - 1) / 2) * 0.035);
+              actor.root.rotation.y = fighter.side === 'left' ? Math.PI / 4 : -Math.PI / 4;
+              const squadScale = count >= 3 ? 0.85 : count === 2 ? 0.93 : 1;
+              actor.root.scale.setScalar(squadScale);
+              if (actor.pose !== fighter.pose) setPose(actor, fighter.pose);
+            })
+          );
+        };
+
+        const addEffect = (
+          root: Object3D,
+          duration: number,
+          update: (progress: number) => void
+        ) => {
+          scene?.add(root);
+          effects.push({ root, startedAt: performance.now() / 1000, duration, update });
+        };
+
+        const triggerEffect = (id: number, type: SceneEventType, sourceId?: string) => {
+          if (id <= lastTriggeredEventId || !scene || !actorsReady) return;
+          lastTriggeredEventId = id;
+          const sourceSide = type === 'enemy_attack' || type === 'enemy_heal' ? 'right' : 'left';
+          const source = (sourceId ? actors.get(sourceId) : undefined) ?? [...actors.values()].find((actor) => actor.side === sourceSide);
+          const targetSide: SceneSide = type === 'enemy_attack' ? 'left' : 'right';
+          const target = [...actors.values()].find((actor) => actor.side === targetSide);
+          if (type === 'player_attack' || type === 'player_crit' || type === 'enemy_attack' || type === 'ultimate') {
+            const color = type === 'player_crit' || type === 'ultimate' ? 0xffcf5b : type === 'enemy_attack' ? 0xfb7185 : 0x62d6ff;
+            const from = source?.root.position.x ?? (type === 'enemy_attack' ? 1.2 : -1.2);
+            const to = target?.root.position.x ?? -from;
+            const slash = new THREE.Mesh(
+              new THREE.TorusGeometry(type === 'ultimate' ? 0.75 : 0.58, type === 'ultimate' ? 0.11 : 0.075, 8, 28, Math.PI * 1.35),
+              new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.94, depthWrite: false, side: THREE.DoubleSide })
+            );
+            slash.position.set((from + to) / 2, 0.95, 0.7);
+            slash.rotation.z = -0.45;
+            addEffect(slash, 0.42, (progress) => {
+              slash.position.x = (from + to) / 2 + (type === 'enemy_attack' ? -1 : 1) * progress * 0.45;
+              slash.scale.setScalar(0.55 + progress * 0.72);
+              (slash.material as { opacity: number }).opacity = 0.94 * (1 - progress);
+            });
+          }
+
+          if (type === 'player_heal' || type === 'enemy_heal') {
+            const origin = source?.root.position ?? new THREE.Vector3(-1.15, 0, 0);
+            const particles = new THREE.Group();
+            for (let index = 0; index < 10; index += 1) {
+              const bead = new THREE.Mesh(
+                new THREE.SphereGeometry(0.045 + (index % 3) * 0.012, 8, 8),
+                new THREE.MeshBasicMaterial({ color: index % 2 ? 0x6ee7b7 : 0xa7f3d0, transparent: true, opacity: 0.95 })
+              );
+              bead.position.set(((index % 5) - 2) * 0.14, Math.floor(index / 5) * 0.22, 0.18);
+              particles.add(bead);
+            }
+            particles.position.copy(origin);
+            addEffect(particles, 0.9, (progress) => {
+              particles.position.y = (source?.root.position.y ?? 0) + progress * 0.72;
+              particles.children.forEach((child, index) => {
+                const material = (child as Object3D & { material: { opacity: number } }).material;
+                material.opacity = 0.95 * (1 - progress);
+                child.position.x += Math.sin(progress * Math.PI + index) * 0.0015;
+              });
+            });
+          }
+
+          const shouldShield = type === 'enemy_attack' || type === 'player_attack' || type === 'player_crit' || type === 'ultimate';
+          if (shouldShield) {
+            const shieldTargets = [...actors.values()].filter((actor) => actor.side === targetSide && actor.role === 'tank');
+            for (const tank of shieldTargets) {
+              const shield = new THREE.Mesh(
+                new THREE.SphereGeometry(0.74, 16, 12),
+                new THREE.MeshBasicMaterial({ color: 0x75cfff, wireframe: true, transparent: true, opacity: 0.56, depthWrite: false })
+              );
+              shield.position.copy(tank.root.position);
+              shield.position.y += 0.84;
+              addEffect(shield, 0.68, (progress) => {
+                const pulse = 0.76 + Math.sin(progress * Math.PI) * 0.2;
+                shield.scale.setScalar(pulse);
+                (shield.material as { opacity: number }).opacity = 0.56 * (1 - progress);
+              });
+            }
+          }
+        };
+
+        runtime = {
+          sync: (nextFighters) => void syncActors(nextFighters),
+          trigger: triggerEffect,
+        };
+        runtimeRef.current = runtime;
+
+        const resize = () => {
+          if (!containerRef.current || !renderer || !camera) return;
+          const nextWidth = Math.max(containerRef.current.clientWidth, 1);
+          const nextHeight = Math.max(containerRef.current.clientHeight, 1);
+          renderer.setSize(nextWidth, nextHeight, false);
+          camera.aspect = nextWidth / nextHeight;
+          camera.updateProjectionMatrix();
+        };
+        resizeObserver = new ResizeObserver(resize);
+        resizeObserver.observe(container);
+        resize();
+
+        await syncActors(fightersRef.current);
+        if (cancelled) return;
+        actorsReady = true;
+        const pendingEvent = eventRef.current;
+        if (pendingEvent.eventId > 0) {
+          runtime.trigger(pendingEvent.eventId, pendingEvent.eventType ?? 'idle', pendingEvent.attackerId);
+        }
+        readyRef.current?.();
+
+        let previous = performance.now() / 1000;
+        const render = (timestamp: number) => {
+          if (cancelled || !renderer || !scene || !camera) return;
+          const now = timestamp / 1000;
+          const delta = Math.min(now - previous, 0.05);
+          previous = now;
+          actors.forEach((actor) => {
+            actor.mixer.update(delta);
+            if (actor.pose === 'idle') {
+              actor.root.position.y = Math.sin(now * 2.2 + actor.id.length) * 0.018;
+              actor.shadow.scale.setScalar(1 - actor.root.position.y * 1.4);
+            } else {
+              actor.root.position.y = 0;
+              actor.shadow.scale.setScalar(1);
+            }
+          });
+          const elapsed = performance.now() / 1000;
+          for (let index = effects.length - 1; index >= 0; index -= 1) {
+            const effect = effects[index];
+            const progress = Math.min((elapsed - effect.startedAt) / effect.duration, 1);
+            effect.update(progress);
+            if (progress >= 1) {
+              scene.remove(effect.root);
+              disposeEffect(effect);
+              effects.splice(index, 1);
+            }
+          }
+          renderer.render(scene, camera);
+          frame = requestAnimationFrame(render);
+        };
+        frame = requestAnimationFrame(render);
+      } catch (error) {
+        console.error('Failed to initialize the 3D battle scene:', error);
+      }
+    };
+
+    void initialize();
+    return () => {
+      cancelled = true;
+      runtimeRef.current = null;
+      cancelAnimationFrame(frame);
+      resizeObserver?.disconnect();
+      actors.forEach((actor) => {
+        actor.mixer.stopAllAction();
+        scene?.remove(actor.root);
+      });
+      effects.forEach(disposeEffect);
+      renderer?.dispose();
+      renderer?.domElement.remove();
+    };
+  }, []);
+
+  useEffect(() => {
+    runtimeRef.current?.sync(fighters);
+  }, [fighters]);
+
+  useEffect(() => {
+    eventRef.current = { eventId, eventType, attackerId };
+    if (eventId > 0) runtimeRef.current?.trigger(eventId, eventType, attackerId);
+  }, [eventId, eventType, attackerId]);
+
+  return (
+    <div
+      ref={containerRef}
+      className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`}
+      aria-hidden="true"
+    />
+  );
+}

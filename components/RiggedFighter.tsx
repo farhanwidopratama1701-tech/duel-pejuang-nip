@@ -21,7 +21,8 @@ export type FighterPose =
   | 'hit'
   | 'stun'
   | 'heal'
-  | 'ultimate';
+  | 'ultimate'
+  | 'defeat';
 
 interface RiggedFighterProps {
   variant: FighterVariant;
