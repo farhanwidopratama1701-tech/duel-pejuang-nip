@@ -54,12 +54,13 @@ export default function QuestionCard({
     <AnimatePresence mode="wait">
       <motion.div
         key={question.id}
-        className="relative p-4 w-full overflow-hidden"
+        className="relative p-3 w-full overflow-hidden"
         style={{
-          backgroundColor: T.paper,
-          border: `2px solid ${isPanic || isSuddenDeath ? T.red : T.ink}`,
+          backgroundColor: '#2c4278',
           borderRadius: '18px',
-          boxShadow: `4px 4px 0 0 ${isPanic || isSuddenDeath ? T.red : '#000000'}`,
+          boxShadow: isPanic || isSuddenDeath
+            ? `inset 0 0 0 2px ${T.red}`
+            : 'inset 0 0 0 1px rgba(255,255,255,0.08)',
         }}
         initial={{ scale: 0.97, opacity: 0, y: 10 }}
         animate={{ scale: 1, opacity: 1, y: 0 }}
@@ -121,13 +122,13 @@ export default function QuestionCard({
                 SUDDEN DEATH
               </span>
             )}
-            <span className="text-xs font-bold truncate max-w-[140px]" style={{ color: T.muted }}>
+            <span className="text-xs font-bold truncate max-w-[140px]" style={{ color: '#b7b3c9' }}>
               {question.subkategori}
             </span>
           </div>
           <span
             className="text-xs font-black tabular-nums"
-            style={{ color: T.ink, fontFamily: 'var(--font-syne)' }}
+            style={{ color: '#f4efe6', fontFamily: 'var(--font-syne)' }}
           >
             {questionNumber}/{totalQuestions}
           </span>
@@ -136,7 +137,7 @@ export default function QuestionCard({
         {/* Timer */}
         <div className="mb-3 relative z-10">
           <div className="flex justify-between items-baseline mb-1">
-            <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: T.muted }}>
+            <span className="text-[11px] font-bold uppercase tracking-wider" style={{ color: '#b7b3c9' }}>
               Sisa Waktu
             </span>
             <AnimatePresence mode="popLayout">
@@ -159,7 +160,7 @@ export default function QuestionCard({
           </div>
           <div
             className="w-full h-2.5 rounded-full overflow-hidden"
-            style={{ backgroundColor: T.line, border: `1.5px solid ${T.ink}` }}
+            style={{ backgroundColor: '#0c0e16' }}
           >
             <motion.div
               className="h-full"
@@ -171,12 +172,12 @@ export default function QuestionCard({
         </div>
 
         {/* Question text */}
-        <p className="relative z-10 font-bold text-sm leading-relaxed mb-3.5" style={{ color: T.ink }}>
+        <p className="relative z-10 font-bold text-sm leading-snug mb-2.5" style={{ color: '#f4efe6' }}>
           {question.pertanyaan}
         </p>
 
         {/* Options — Tactile solid push buttons + instant answer reveal */}
-        <div className={`relative z-10 flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
+        <div className={`relative z-10 flex flex-col gap-1.5 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
           ).map((key) => {
@@ -186,11 +187,11 @@ export default function QuestionCard({
             const tkpVal = isTkp ? question.tkpScores![key] : 0;
             const isCorrectKey = !isTkp && question.jawaban === key;
 
-            let bgColor = '#ffffff';
-            let textColor: string = T.ink;
-            let borderColor: string = T.ink;
-            let badgeBg: string = T.paper;
-            let badgeText: string = T.ink;
+            let bgColor = '#3a4f86';
+            let textColor = '#f4efe6';
+            let borderColor = 'rgba(255,255,255,0.12)';
+            let badgeBg = 'rgba(255,255,255,0.08)';
+            let badgeText = '#f4efe6';
             let statusTag: string | null = null;
             let dim = false;
 
@@ -238,20 +239,17 @@ export default function QuestionCard({
                 style={{
                   backgroundColor: bgColor,
                   color: textColor,
-                  border: `2px solid ${borderColor}`,
                   borderRadius: '12px',
-                  boxShadow: isRevealed && (isChosen || isCorrectKey)
-                    ? `0 0 0 0 ${borderColor}`
-                    : `2px 2px 0 0 ${borderColor}`,
+                  boxShadow: `inset 0 0 0 1px ${borderColor}`,
                 }}
-                whileTap={!isLocked && !isStunned && !isSabotaged ? { x: 2, y: 2, boxShadow: '0 0 0 0' } : undefined}
+                whileTap={!isLocked && !isStunned && !isSabotaged ? { scale: 0.98 } : undefined}
               >
                 <span
                   className="w-7 h-7 rounded-lg flex items-center justify-center font-black text-xs flex-shrink-0"
                   style={{
                     backgroundColor: badgeBg,
                     color: badgeText,
-                    border: `1.5px solid ${isRevealed && (isChosen || isCorrectKey) ? 'transparent' : T.ink}`,
+                    border: `1.5px solid ${isRevealed && (isChosen || isCorrectKey) ? 'transparent' : 'rgba(255,255,255,0.16)'}`,
                     fontFamily: 'var(--font-syne)',
                   }}
                 >

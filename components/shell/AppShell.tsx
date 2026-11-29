@@ -16,8 +16,8 @@ type View =
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
   | 'photobooth' | 'photobooth-wall';
 
-// View full-screen game — sembunyikan panel komunitas
-const FULLSCREEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
+// Layar yang tidak boleh dijepit sidebar / bottom nav
+const BARE_VIEWS: View[] = ['menu', 'arena', 'waiting', 'tryout-exam', 'tryout-room-exam'];
 
 interface AppShellProps {
   currentView: View;
@@ -27,18 +27,22 @@ interface AppShellProps {
 }
 
 export default function AppShell({ currentView, profile, onNavigate, children }: AppShellProps) {
-  const isFullscreen = FULLSCREEN_VIEWS.includes(currentView);
+  const bare = BARE_VIEWS.includes(currentView);
+  const stage = currentView === 'menu' || currentView === 'arena' || currentView === 'waiting';
 
   return (
-    <div className="min-h-screen flex flex-col md:flex-row" style={{ backgroundColor: T.paper }}>
-      <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
-      <main className="flex-1 min-h-screen overflow-y-auto pb-16 md:pb-0">
-        <div className="max-w-sm md:max-w-2xl mx-auto md:py-6 md:px-4">
+    <div
+      className="min-h-screen flex flex-col md:flex-row"
+      style={{ backgroundColor: stage ? '#1a2d5c' : T.paper }}
+    >
+      {!bare && <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />}
+      <main className={bare ? 'flex-1 min-h-screen w-full overflow-x-hidden' : 'flex-1 min-h-screen overflow-y-auto pb-16 md:pb-0'}>
+        <div className={bare ? 'w-full min-h-screen' : 'max-w-sm md:max-w-2xl mx-auto md:py-6 md:px-4'}>
           {children}
         </div>
       </main>
-      {!isFullscreen && <CommunityPanel />}
-      <BottomNav currentView={currentView} onNavigate={onNavigate} />
+      {!bare && <CommunityPanel />}
+      {!bare && <BottomNav currentView={currentView} onNavigate={onNavigate} />}
     </div>
   );
 }

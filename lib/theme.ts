@@ -3,9 +3,9 @@
 
 export const THEME = {
   ink: '#0d0d14',        // near-black with subtle blue cast
-  arenaBg: '#14141f',    // deep charcoal stage for live battle
-  arenaCard: '#1d1d2b',  // elevated dark panel inside arena
-  arenaLine: '#2d2d40',  // crisp hairline inside arena
+  arenaBg: '#1a2d5c',    // night-blue stage, still dark but not a black void
+  arenaCard: '#24386a',  // elevated panel inside arena
+  arenaLine: '#3d528c',  // hairline that stays visible on the blue stage
   paper: '#f7f4ef',      // warm off-white canvas
   card: '#ffffff',       // crisp paper card
   red: '#e63329',        // bold red — primary action / attack / danger

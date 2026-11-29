@@ -32,6 +32,7 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
   const hpColor = pct > 55 ? T.teal : pct > 25 ? T.amber : T.red;
   const formasiInfo = FORMASI_INFO[formasi];
   const initials = label.slice(0, 2).toUpperCase();
+  const rim = isEnemy ? T.red : formasi === 'cumlaude' ? T.amber : formasi === 'daerah' ? T.teal : '#8ea0c8';
 
   useEffect(() => {
     if (prevHp.current === hp) return;
@@ -55,10 +56,11 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
       {/* Player info row — crisp light text on dark arena */}
       <div className={`flex items-center gap-2 ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
         <div
-          className="w-8 h-8 rounded-lg flex items-center justify-center font-black text-xs text-white flex-shrink-0"
+          className="w-9 h-9 rounded-full flex items-center justify-center font-black text-[11px] text-white flex-shrink-0"
           style={{
-            backgroundColor: isEnemy ? T.red : T.teal,
-            border: '2px solid #000000',
+            backgroundColor: isEnemy ? '#3a1218' : '#1b2438',
+            border: `2px solid ${rim}`,
+            boxShadow: `0 0 10px ${rim}`,
             fontFamily: 'var(--font-syne)',
           }}
         >
@@ -100,10 +102,10 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
         transition={{ duration: 0.32, ease: 'easeOut' }}
       >
         <div
-          className="w-full h-5 rounded-lg overflow-hidden relative"
+          className="w-full h-3.5 rounded-full overflow-hidden relative"
           style={{
-            backgroundColor: T.arenaCard,
-            border: `2px solid ${isCritical ? T.red : '#000000'}`,
+            backgroundColor: '#0c0e16',
+            boxShadow: isCritical ? `0 0 0 1px ${T.red}` : 'inset 0 0 0 1px rgba(255,255,255,0.12)',
           }}
         >
           <motion.div

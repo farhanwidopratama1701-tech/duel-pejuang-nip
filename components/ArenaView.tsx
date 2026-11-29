@@ -162,7 +162,6 @@ export default function ArenaView({
   const [introPhase, setIntroPhase] = useState<'vs' | 'fight' | 'done'>('vs');
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [ultimateFlash, setUltimateFlash] = useState(false);
-  const [answerFlash, setAnswerFlash] = useState<'correct' | 'wrong' | null>(null);
   const [showQuitModal, setShowQuitModal] = useState(false);
   const [isQuestionLocked, setIsQuestionLocked] = useState(false);
   const [muted, setMuted] = useState(false);
@@ -202,12 +201,14 @@ export default function ArenaView({
       const id = battleEventIdRef.current;
       setBattleEvent({ id, type, value, label });
       if (shake) {
-        setScreenShake(true);
-        setTimeout(() => setScreenShake(false), 320);
+        setTimeout(() => {
+          setScreenShake(true);
+          setTimeout(() => setScreenShake(false), 280);
+        }, 260);
       }
       setTimeout(() => {
         setBattleEvent((curr) => (curr?.id === id ? null : curr));
-      }, 950);
+      }, 1100);
     },
     []
   );
@@ -468,14 +469,6 @@ export default function ArenaView({
         playSound('wrong');
       }
 
-      if (currentQuestion.kategori !== 'TKP') {
-        setAnswerFlash(result.isCorrect ? 'correct' : 'wrong');
-        setTimeout(() => setAnswerFlash(null), 350);
-      } else if (result.tkpScore >= 4) {
-        setAnswerFlash('correct');
-        setTimeout(() => setAnswerFlash(null), 350);
-      }
-
       if (result.damage > 0) {
         const parts: string[] = [];
         if (result.speedBonus > 0) parts.push('CEPAT');
@@ -495,6 +488,8 @@ export default function ArenaView({
           isCritical: result.isCritical,
           label: tag,
         });
+      } else if (!result.isCorrect) {
+        triggerBattleEvent('player_miss', undefined, 'MELENCENG');
       }
 
       if (result.isCorrect || result.tkpScore >= 4) {
@@ -525,7 +520,7 @@ export default function ArenaView({
       const newOppHp = Math.max(0, state.opponentHp - (result.damage > 0 ? result.damage : 0));
 
       // Pause briefly so player sees green/red feedback or TKP score before advancing
-      const revealMs = result.isCorrect ? 750 : 900;
+      const revealMs = result.isCorrect ? 1000 : 1100;
       checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
       if (!gameOverRef.current) {
         setTimeout(
@@ -611,7 +606,7 @@ export default function ArenaView({
     const newOppHp = Math.max(0, state.opponentHp - ultimateDamage);
     checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
     if (!gameOverRef.current) {
-      setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 650);
+      setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 1000);
     }
   }, [introPhase, state, currentQuestion, myState.maxHp, isFinalClash, broadcastEvent, checkGameOver, nextQuestion, triggerBattleEvent]);
 
@@ -621,10 +616,10 @@ export default function ArenaView({
     <motion.div
       animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
       transition={{ duration: 0.3, ease: 'easeOut' }}
-      className="relative min-h-screen flex flex-col p-3 gap-2.5 w-full max-w-md mx-auto md:rounded-3xl md:my-2 md:shadow-2xl transition-colors"
+      className="relative h-[100dvh] flex flex-col p-3 gap-2 w-full overflow-hidden transition-colors"
       style={{
         backgroundColor: T.arenaBg,
-        border: isTimerPanic || isSuddenDeath ? `2px solid ${T.red}` : `2px solid ${T.ink}`,
+        boxShadow: isTimerPanic || isSuddenDeath ? `inset 0 0 0 2px ${T.red}` : undefined,
       }}
     >
       {/* ── VS Intro Matchup Overlay ── */}
@@ -699,20 +694,6 @@ export default function ArenaView({
         )}
       </AnimatePresence>
 
-      {/* ── Answer flash overlay (teal correct / red wrong) ── */}
-      <AnimatePresence>
-        {answerFlash && (
-          <motion.div
-            className="fixed inset-0 pointer-events-none z-40"
-            style={{ backgroundColor: answerFlash === 'correct' ? T.teal : T.red }}
-            initial={{ opacity: 0.28 }}
-            animate={{ opacity: 0 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.28, ease: 'easeOut' }}
-          />
-        )}
-      </AnimatePresence>
-
       {/* Top bar: Quit & Mute */}
       <div className="flex items-center justify-between pt-1">
         <button
@@ -783,48 +764,46 @@ export default function ArenaView({
         />
       </div>
 
-      {/* Battle Stage (Karakter Duel + Combo + Final Clash + Floating Impact) */}
-      <BattleStage
-        myName={myState.profile.nickname || 'Kamu'}
-        myFormasi={myState.profile.selectedFormasi}
-        oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
-        oppFormasi={opponentState.profile.selectedFormasi}
-        isBot={isBot}
-        combo={state.combo}
-        isStunned={isStunned}
-        isFinalClash={isFinalClash}
-        isSuddenDeath={isSuddenDeath}
-        event={battleEvent}
-      />
-
-      {/* Question Card */}
-      <div className="flex-1">
-        <QuestionCard
-          question={currentQuestion}
-          timeLeft={state.timeLeft}
-          questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
-          totalQuestions={NORMAL_ROUND_COUNT}
-          onAnswer={handleAnswer}
-          hiddenOptions={state.hiddenOptions}
+      <div className="flex-1 min-h-0 grid grid-cols-1 grid-rows-[minmax(0,30vh)_minmax(0,1fr)] lg:grid-cols-[1.15fr_0.85fr] lg:grid-rows-1 gap-2.5">
+        <BattleStage
+          myName={myState.profile.nickname || 'Kamu'}
+          myFormasi={myState.profile.selectedFormasi}
+          oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
+          oppFormasi={opponentState.profile.selectedFormasi}
+          isBot={isBot}
+          combo={state.combo}
           isStunned={isStunned}
-          stunSecondsLeft={stunSecondsLeft}
-          isSabotaged={isSabotaged}
-          onSabotageCleared={onSabotageCleared}
-          isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
-          selectedOption={selectedOption}
+          isFinalClash={isFinalClash}
           isSuddenDeath={isSuddenDeath}
+          event={battleEvent}
         />
-      </div>
 
-      {/* Skill Dock */}
-      <SkillDock
-        energy={state.myEnergy}
-        onSkill1={handleSkill1}
-        onSkill2={handleSkill2}
-        onUltimate={handleUltimate}
-        disabled={state.gameOver || isStunned || introPhase !== 'done'}
-        alreadyHidden={state.hiddenOptions.length > 0}
-      />
+        <div className="flex min-h-0 flex-col gap-2.5 overflow-y-auto">
+          <QuestionCard
+            question={currentQuestion}
+            timeLeft={state.timeLeft}
+            questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
+            totalQuestions={NORMAL_ROUND_COUNT}
+            onAnswer={handleAnswer}
+            hiddenOptions={state.hiddenOptions}
+            isStunned={isStunned}
+            stunSecondsLeft={stunSecondsLeft}
+            isSabotaged={isSabotaged}
+            onSabotageCleared={onSabotageCleared}
+            isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
+            selectedOption={selectedOption}
+            isSuddenDeath={isSuddenDeath}
+          />
+          <SkillDock
+            energy={state.myEnergy}
+            onSkill1={handleSkill1}
+            onSkill2={handleSkill2}
+            onUltimate={handleUltimate}
+            disabled={state.gameOver || isStunned || introPhase !== 'done'}
+            alreadyHidden={state.hiddenOptions.length > 0}
+          />
+        </div>
+      </div>
 
       {/* Quit confirmation modal */}
       {showQuitModal && (
