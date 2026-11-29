@@ -156,7 +156,7 @@ export default function BattleStage({
 
   return (
     <div
-      className={`relative overflow-hidden rounded-2xl bg-[#131c31] border px-3 py-2 transition-colors ${
+      className={`relative w-full min-w-0 overflow-hidden rounded-2xl bg-[#131c31] border px-3 py-2 transition-colors ${
         isSuddenDeath || isFinalClash ? 'border-red-500/80' : 'border-slate-800'
       }`}
     >
@@ -213,9 +213,9 @@ export default function BattleStage({
           attackerId={event?.attackerId}
           onReady={() => setSceneReady(true)}
         />
-        <div className={`relative z-10 flex h-full items-end justify-between ${isTrio ? 'gap-0' : 'gap-1'}`}>
+        <div className={`relative z-10 flex h-full min-w-0 items-end justify-between ${isTrio ? 'gap-0' : 'gap-1'}`}>
         {/* Left Squad (Your Team) */}
-        <div className={isTrio ? 'grid w-[42%] min-w-0 grid-cols-3 items-end gap-0.5' : 'flex items-end justify-start'}>
+        <div className={isTrio ? 'grid w-[42%] min-w-0 flex-none grid-cols-3 items-end gap-0.5' : 'flex items-end justify-start'}>
           {leftTeam.map((m, idx) => (
             <div
               key={m.userId}
@@ -237,7 +237,7 @@ export default function BattleStage({
         </div>
 
         {/* Center Slash / VFX / Damage Callout */}
-        <div className={`relative flex h-20 min-w-0 flex-1 items-center justify-center ${isTrio ? 'w-[16%] px-0.5' : 'min-w-[78px]'}`}>
+        <div className={`relative flex h-20 min-w-0 items-center justify-center ${isTrio ? 'w-[16%] flex-none px-0.5' : 'min-w-[78px] flex-1'}`}>
           <AnimatePresence>
             {(isPlayerSideAttack || isUlt) && (
               <motion.svg
@@ -295,7 +295,7 @@ export default function BattleStage({
         </div>
 
         {/* Right Squad (Enemy Team) */}
-        <div className={isTrio ? 'grid w-[42%] min-w-0 grid-cols-3 items-end gap-0.5' : 'flex items-end justify-end'}>
+        <div className={isTrio ? 'grid w-[42%] min-w-0 flex-none grid-cols-3 items-end gap-0.5' : 'flex items-end justify-end'}>
           {rightTeam.map((m, idx) => (
             <div
               key={m.userId}
