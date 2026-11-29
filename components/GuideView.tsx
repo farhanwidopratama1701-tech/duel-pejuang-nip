@@ -2,108 +2,140 @@
 
 import { motion } from 'framer-motion';
 import { ArrowLeft } from 'lucide-react';
+import { THEME as T } from '@/lib/theme';
+import { playSound } from '@/lib/soundEffects';
 
 interface GuideViewProps {
   onBack: () => void;
 }
 
-const sections = [
+const SECTIONS = [
   {
-    title: '🎮 Cara Main',
-    color: 'bg-indigo-50 border-indigo-200',
+    num: '01',
+    title: 'Cara Main & Aturan Duel',
+    accent: T.ink,
     items: [
-      'Jawab soal SKD (TWK, TIU, TKP) untuk memberikan damage ke HP lawan.',
-      'Setiap soal diberi waktu 20 detik — jika habis, soal dilewati otomatis.',
-      'Pemain dengan HP tersisa terbanyak di akhir memenangkan duel.',
-      'HP lawan menyentuh 0 → kamu langsung menang!',
+      'Jawab 20 soal SKD (TWK, TIU, TKP) untuk menguras HP lawan.',
+      'Waktu tiap soal 20 detik — jika habis, combo reset dan soal dilewati.',
+      'HP lawan 0 duluan → langsung menang! Jika seri di soal ke-20, masuk Sudden Death (hingga 5 soal penentuan).',
     ],
   },
   {
-    title: '💥 Sistem Damage',
-    color: 'bg-orange-50 border-orange-200',
+    num: '02',
+    title: 'Damage, Speed & Final Clash',
+    accent: T.red,
     items: [
-      'TWK & TIU benar → 20 damage ke lawan.',
-      'TWK & TIU salah → kamu kena Stun 3 detik (tidak bisa jawab).',
-      'TKP skor 5 → Critical Hit! 25 damage.',
-      'TKP skor 3–4 → 15 damage.',
-      'TKP skor 1–2 → 5 damage.',
+      'TWK/TIU benar → 20 base damage (+5/+8 bonus jika jawab dalam < 5 detik). Salah → kena Stun!',
+      'TKP skor 5 → 25 damage (Critical), skor 3–4 → 15, skor 1–2 → 5.',
+      'Combo 2x (+25% DMG) dan Combo 4x+ (+50% DMG).',
+      'Final Clash aktif otomatis saat HP salah satu ≤ 30% → semua serangan +50% damage!',
     ],
   },
   {
-    title: '🎖️ Formasi (Role)',
-    color: 'bg-emerald-50 border-emerald-200',
+    num: '03',
+    title: 'Formasi (Role)',
+    accent: T.teal,
     items: [
-      '⚡ Cumlaude (Burst) — +5 damage ekstra jika jawab benar < 5 detik.',
-      '🛡️ Umum (Tank) — HP awal 120, durasi stun hanya 1.5 detik.',
-      '💚 Putra/Putri Daerah (Support) — +8 HP tiap jawab TKP skor 5.',
+      'Cumlaude (ATK+) — +8 speed bonus jika jawab benar < 5 detik.',
+      'Umum (BAL) — HP awal 120, durasi stun salah cuma 1.5 detik.',
+      'Putra/Putri Daerah (HEAL) — +8 HP tiap jawab TKP skor 5.',
     ],
   },
   {
-    title: '⚡ Sistem Skill & Energi',
-    color: 'bg-yellow-50 border-yellow-200',
+    num: '04',
+    title: 'Skill & Energi',
+    accent: T.amberDark,
     items: [
-      'Jawab benar (atau TKP skor ≥ 4) → dapat +1 Energi (maks 4).',
-      '✂️ Skill 1 "Coret 2 Opsi" (1⚡) — Sembunyikan 2 pilihan terburuk.',
-      '🌐 Skill 2 "Server Sibuk" (2⚡) — Lawan kena popup Error BKN, harus klik Refresh 3×.',
-      '⭐ Ultimate "Jalur Orang Dalam" (4⚡) — Auto jawab benar, 2× damage, +15 HP, skip soal.',
+      'Jawab benar / TKP skor ≥ 4 → +1 Energi (maks 4).',
+      '50:50 Coret 2 (1 EN) — Hilangkan 2 opsi terburuk secara acak.',
+      'LAG Server Sibuk (2 EN) — Di 1v1 bikin lawan harus klik Refresh 3x; di mode Bot menunda serangan Bot +4.5 detik.',
+      'ULT Jalur Dalam (4 EN) — Instant 40 damage (55 saat Final Clash) + 15 HP + skip soal.',
     ],
   },
   {
-    title: '🏆 Sistem Rank',
-    color: 'bg-purple-50 border-purple-200',
+    num: '05',
+    title: 'Mode Bot & Rank Poin',
+    accent: T.ink,
     items: [
-      'Menang → +25 Poin SKD.',
-      'Win Streak ≥ 3 → Bonus x2 menjadi +50 Poin SKD! 🔥',
-      'Kalah → -15 Poin SKD (minimal 0, tidak minus).',
-      'Mode Latihan vs Bot tidak mengubah poin rank.',
-      '🪨 Honorer K2 (0–99) → 🥉 CPNS Magang → 🥈 Pelaksana → 💎 Analis → 💜 Kasi → 🏆 Eselon I',
-    ],
-  },
-  {
-    title: '🌐 Mode Multiplayer',
-    color: 'bg-sky-50 border-sky-200',
-    items: [
-      '"Buat Room" → Kamu dapat kode 4 karakter (mis: NIP8), bagikan ke teman.',
-      '"Gabung Room" → Masukkan kode teman untuk masuk duel.',
-      'Butuh konfigurasi Supabase di .env.local untuk mode online.',
-      'Mode Latihan vs Bot selalu tersedia tanpa Supabase.',
+      'Pilih level Bot: Magang (+10 RP), PNS (+18 RP), atau Eselon (+30 RP).',
+      'Duel 1v1 Online: Menang +25 RP (Win Streak ≥ 3 → +50 RP), Kalah -15 RP.',
+      'Buat Room dapat kode 4 huruf (mis: NIP8) untuk duel real-time bersama teman.',
     ],
   },
 ];
 
 export default function GuideView({ onBack }: GuideViewProps) {
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div
+      className="min-h-screen md:min-h-[calc(100vh-3rem)] md:rounded-3xl p-5 flex flex-col items-center"
+      style={{ backgroundColor: T.paper }}
+    >
       {/* Header */}
-      <div className="sticky top-0 z-20 bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a]">
-        <div className="flex items-center gap-3 px-4 py-3 max-w-sm mx-auto">
-          <motion.button
-            onClick={onBack}
-            aria-label="Kembali"
-            className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all"
-            whileTap={{ scale: 0.9 }}
+      <div
+        className="w-full max-w-sm flex items-center gap-3 pb-4 mb-5"
+        style={{ borderBottom: `1.5px solid ${T.line}` }}
+      >
+        <motion.button
+          onClick={() => {
+            playSound('click');
+            onBack();
+          }}
+          aria-label="Kembali"
+          className="w-9 h-9 rounded-xl border-2 bg-white flex items-center justify-center cursor-pointer"
+          style={{ borderColor: T.ink, boxShadow: `2px 2px 0 0 ${T.ink}` }}
+          whileTap={{ x: 2, y: 2, boxShadow: '0 0 0 0' }}
+        >
+          <ArrowLeft className="w-4 h-4" style={{ color: T.ink }} />
+        </motion.button>
+        <div>
+          <p
+            className="text-[11px] font-bold uppercase tracking-[0.18em]"
+            style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
           >
-            <ArrowLeft className="w-5 h-5 text-slate-900" />
-          </motion.button>
-          <h1 className="font-black text-slate-900 text-xl" style={{ fontFamily: 'var(--font-syne)' }}>📖 Panduan Main</h1>
+            Manual Pertempuran
+          </p>
+          <h1
+            className="text-xl font-black leading-none"
+            style={{ color: T.ink, fontFamily: 'var(--font-syne)', letterSpacing: '-0.02em' }}
+          >
+            PANDUAN MAIN
+          </h1>
         </div>
       </div>
 
-      {/* Content */}
-      <div className="max-w-sm mx-auto px-4 py-5 flex flex-col gap-4">
-        {sections.map((sec, si) => (
+      {/* Sections */}
+      <div className="w-full max-w-sm flex flex-col gap-3">
+        {SECTIONS.map((sec, si) => (
           <motion.div
-            key={si}
-            initial={{ opacity: 0, y: 24 }}
+            key={sec.num}
+            initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: si * 0.07, type: 'spring', stiffness: 240, damping: 22 }}
-            className={`rounded-2xl border-2 border-slate-200 p-4 ${sec.color}`}
+            transition={{ delay: si * 0.05, duration: 0.25 }}
+            className="bg-white p-4"
+            style={{
+              border: `2px solid ${T.ink}`,
+              borderRadius: '14px',
+              boxShadow: `3px 3px 0 0 ${T.ink}`,
+            }}
           >
-            <h2 className="font-black text-slate-900 text-base mb-3">{sec.title}</h2>
-            <ul className="flex flex-col gap-2">
+            <div className="flex items-center gap-2 mb-2.5">
+              <span
+                className="text-[10px] font-black px-2 py-0.5 rounded text-white"
+                style={{ backgroundColor: sec.accent, fontFamily: 'var(--font-syne)' }}
+              >
+                {sec.num}
+              </span>
+              <h2
+                className="font-black text-sm"
+                style={{ color: T.ink, fontFamily: 'var(--font-syne)' }}
+              >
+                {sec.title}
+              </h2>
+            </div>
+            <ul className="flex flex-col gap-1.5">
               {sec.items.map((item, ii) => (
-                <li key={ii} className="flex items-start gap-2 text-sm text-slate-700 font-semibold">
-                  <span className="text-slate-400 font-black mt-0.5 flex-shrink-0">▸</span>
+                <li key={ii} className="flex items-start gap-2 text-xs font-semibold leading-relaxed" style={{ color: T.muted }}>
+                  <span className="font-black mt-0.5 flex-shrink-0" style={{ color: sec.accent }}>—</span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -113,14 +145,21 @@ export default function GuideView({ onBack }: GuideViewProps) {
 
         {/* CTA */}
         <motion.button
-          onClick={onBack}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5 }}
-          className="w-full py-4 bg-indigo-500 hover:bg-indigo-600 text-white font-black text-lg rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all mt-2"
-          whileTap={{ y: 4 }}
+          onClick={() => {
+            playSound('click');
+            onBack();
+          }}
+          className="w-full py-4 text-white font-black text-base mt-2 cursor-pointer"
+          style={{
+            backgroundColor: T.red,
+            border: `2px solid ${T.redDark}`,
+            borderRadius: '20px',
+            boxShadow: `4px 4px 0 0 ${T.redDark}`,
+            fontFamily: 'var(--font-syne)',
+          }}
+          whileTap={{ x: 4, y: 4, boxShadow: '0 0 0 0' }}
         >
-          Siap Bertanding! ⚔️
+          SIAP BERTANDING →
         </motion.button>
       </div>
     </div>
