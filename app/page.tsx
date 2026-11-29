@@ -20,7 +20,7 @@ import { selectQuestionsFromDB, saveSesiToDB, loadSesiFromDB } from '@/lib/tryou
 import { getOrCreateUserId } from '@/lib/gameLogic';
 
 import LobbyView from '@/components/LobbyView';
-import ArenaView from '@/components/ArenaView';
+import ArenaView, { type DuelStats } from '@/components/ArenaView';
 import ResultView from '@/components/ResultView';
 import WaitingRoom from '@/components/WaitingRoom';
 import MainMenu from '@/components/MainMenu';
@@ -55,6 +55,7 @@ interface GameState {
     opponentHp: number;
     pointsChange: number;
     newRankPoints: number;
+    stats?: DuelStats | null;
   } | null;
   tryoutQuestions: TryoutQuestion[];
   tryoutResult: TryoutResult | null;
@@ -71,7 +72,7 @@ type GameAction =
   | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState }
   | { type: 'OPPONENT_JOINED'; opponentState: PlayerState; questionOrder: number[] }
   | { type: 'JOIN_ROOM'; roomCode: string; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
-  | { type: 'GAME_END'; won: boolean; myHp: number; opponentHp: number; pointsChange: number; newRankPoints: number }
+  | { type: 'GAME_END'; won: boolean; myHp: number; opponentHp: number; pointsChange: number; newRankPoints: number; stats?: DuelStats }
   | { type: 'SET_SABOTAGED'; value: boolean }
   | { type: 'BACK_TO_LOBBY' }
   | { type: 'GOTO'; view: View }
@@ -133,6 +134,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
           opponentHp: action.opponentHp,
           pointsChange: action.pointsChange,
           newRankPoints: action.newRankPoints,
+          stats: action.stats ?? null,
         },
       };
     case 'SET_SABOTAGED':
@@ -176,18 +178,24 @@ const BOT_PROFILE: PlayerProfile = {
   selectedFormasi: 'umum',
 };
 
+const DEFAULT_PROFILE: PlayerProfile = {
+  nickname: '',
+  rankPoints: 0,
+  winStreak: 0,
+  selectedFormasi: 'umum',
+};
+
 export default function Home() {
   const profileRef = useRef<PlayerProfile | null>(null);
 
   const getInitialState = (): GameState => {
-    const profile = loadProfile();
-    profileRef.current = profile;
+    profileRef.current = DEFAULT_PROFILE;
     return {
       view: 'menu',
-      profile,
+      profile: DEFAULT_PROFILE,
       questions,
       questionOrder: [],
-      myState: createPlayerState('me', profile),
+      myState: createPlayerState('me', DEFAULT_PROFILE),
       opponentState: createPlayerState('opponent', BOT_PROFILE),
       isBot: true,
       roomCode: '',
@@ -205,6 +213,16 @@ export default function Home() {
 
   const [gameState, dispatch] = useReducer(gameReducer, undefined, getInitialState);
   const channelRef = useRef<RealtimeChannel | null>(null);
+  const joinTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [isJoiningRoom, setIsJoiningRoom] = useState(false);
+  const [joinRoomError, setJoinRoomError] = useState('');
+
+  // Load saved profile on client mount (avoids SSR hydration mismatch)
+  useEffect(() => {
+    const loaded = loadProfile();
+    profileRef.current = loaded;
+    dispatch({ type: 'SET_PROFILE', profile: loaded });
+  }, []);
 
   // Profile change handler
   const handleProfileChange = useCallback((p: PlayerProfile) => {
@@ -256,14 +274,34 @@ export default function Home() {
   // Join room
   const handleJoinRoom = useCallback((code: string) => {
     if (!supabase || !isSupabaseConfigured) return;
+    if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+    channelRef.current?.unsubscribe();
+
+    setIsJoiningRoom(true);
+    setJoinRoomError('');
+
     const profile = profileRef.current ?? gameState.profile;
     const myState = createPlayerState('guest', profile);
 
     const channel = supabase!.channel(`room-${code}`);
     channelRef.current = channel;
 
+    let joined = false;
+    joinTimeoutRef.current = setTimeout(() => {
+      if (!joined) {
+        channel.unsubscribe();
+        channelRef.current = null;
+        setIsJoiningRoom(false);
+        setJoinRoomError(`Room "${code}" tidak ditemukan atau host belum siap. Cek kembali kode room.`);
+      }
+    }, 6000);
+
     channel
       .on('broadcast', { event: 'game_start' }, ({ payload }) => {
+        joined = true;
+        if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+        setIsJoiningRoom(false);
+        setJoinRoomError('');
         const hostProfile = payload.hostProfile as PlayerProfile;
         const hostState = createPlayerState('host', hostProfile);
         const order = payload.questionOrder as number[];
@@ -272,12 +310,18 @@ export default function Home() {
       .on('broadcast', { event: 'sabotage' }, () => {
         dispatch({ type: 'SET_SABOTAGED', value: true });
       })
-      .subscribe(() => {
-        channel.send({
-          type: 'broadcast',
-          event: 'guest_join',
-          payload: { profile },
-        });
+      .subscribe((status) => {
+        if (status === 'SUBSCRIBED') {
+          channel.send({
+            type: 'broadcast',
+            event: 'guest_join',
+            payload: { profile },
+          });
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+          if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+          setIsJoiningRoom(false);
+          setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
+        }
       });
   }, [gameState.profile]);
 
@@ -292,7 +336,7 @@ export default function Home() {
   }, []);
 
   // Game end handler
-  const handleGameEnd = useCallback((won: boolean, myHp: number, opponentHp: number) => {
+  const handleGameEnd = useCallback((won: boolean, myHp: number, opponentHp: number, stats?: DuelStats) => {
     const profile = profileRef.current ?? gameState.profile;
     const pointsChange = gameState.isBot ? 0 : calculateRankPointsChange(won, profile.winStreak);
     const newRankPoints = Math.max(0, profile.rankPoints + pointsChange);
@@ -309,12 +353,13 @@ export default function Home() {
       dispatch({ type: 'SET_PROFILE', profile: updated });
     }
 
-    dispatch({ type: 'GAME_END', won, myHp, opponentHp, pointsChange, newRankPoints });
+    dispatch({ type: 'GAME_END', won, myHp, opponentHp, pointsChange, newRankPoints, stats });
   }, [gameState.profile, gameState.isBot]);
 
   // Cleanup channel on unmount
   useEffect(() => {
     return () => {
+      if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
       channelRef.current?.unsubscribe();
     };
   }, []);
@@ -517,6 +562,9 @@ export default function Home() {
           onCreateRoom={handleCreateRoom}
           onJoinRoom={handleJoinRoom}
           onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+          isJoiningRoom={isJoiningRoom}
+          joinRoomError={joinRoomError}
+          onClearJoinError={() => setJoinRoomError('')}
         />
       </PageTransition>
     );
@@ -546,6 +594,11 @@ export default function Home() {
           opponentState={opponentState}
           isBot={isBot}
           onGameEnd={handleGameEnd}
+          onQuit={() => {
+            channelRef.current?.unsubscribe();
+            channelRef.current = null;
+            dispatch({ type: 'BACK_TO_LOBBY' });
+          }}
           broadcastEvent={handleBroadcast}
           isSabotaged={isSabotaged}
           onSabotageCleared={() => dispatch({ type: 'SET_SABOTAGED', value: false })}
@@ -563,6 +616,7 @@ export default function Home() {
           opponentHp={resultData.opponentHp}
           pointsChange={resultData.pointsChange}
           newRankPoints={resultData.newRankPoints}
+          stats={resultData.stats}
           onPlayAgain={handleStartBot}
           onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}
         />

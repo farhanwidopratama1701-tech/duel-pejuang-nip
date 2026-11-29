@@ -106,7 +106,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
   };
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-slate-950 flex flex-col items-center justify-between py-8 px-4">
+    <div className="relative min-h-screen overflow-x-hidden bg-slate-950 flex flex-col items-center justify-between py-6 px-4 gap-4">
 
       {/* ── Animated gradient background ── */}
       <motion.div
@@ -119,13 +119,14 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
         }}
       />
 
-      {/* ── Floating emojis ── */}
+      {/* ── Floating ornamental emojis ── */}
       {SHAPES.map((s, i) => (
         <motion.div
           key={i}
-          className="absolute select-none pointer-events-none"
+          aria-hidden="true"
+          className="absolute select-none pointer-events-none blur-[0.5px]"
           style={{ left: `${s.x}%`, top: `${s.y}%`, fontSize: s.size }}
-          animate={{ y: [0, -16, 0], rotate: [0, 6, -6, 0], opacity: [0.4, 0.65, 0.4] }}
+          animate={{ y: [0, -14, 0], rotate: [0, 5, -5, 0], opacity: [0.1, 0.2, 0.1] }}
           transition={{ duration: s.duration, delay: s.delay, repeat: Infinity, ease: 'easeInOut' }}
         >
           {s.emoji}
@@ -133,7 +134,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
       ))}
 
       {/* ── TOP: Logo + tagline ── */}
-      <div className="relative z-10 flex flex-col items-center mt-6">
+      <div className="relative z-10 flex flex-col items-center mt-2">
 
         {/* Crown + pulse ring */}
         <motion.div
@@ -152,7 +153,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
 
         {/* Title — Syne display font, game identity */}
         <motion.h1
-          className="text-4xl font-black text-center leading-tight"
+          className="text-4xl font-black text-center leading-snug py-1"
           style={{ fontFamily: 'var(--font-syne)' }}
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -190,14 +191,19 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
         />
       </div>
 
-      {/* ── MIDDLE: Player card ── */}
+      {/* ── MIDDLE: Player card (clickable to edit profile) ── */}
       <motion.div
         className="relative z-10 w-full max-w-sm"
         initial={{ opacity: 0, scale: 0.88 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.5, type: 'spring', stiffness: 220, damping: 20 }}
       >
-        <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-4 flex items-center gap-4">
+        <button
+          type="button"
+          onClick={onPlay}
+          aria-label="Ubah profil dan nickname"
+          className="w-full text-left bg-white/10 hover:bg-white/15 active:scale-[0.99] backdrop-blur-sm border border-white/20 rounded-2xl p-4 flex items-center gap-4 transition-all cursor-pointer"
+        >
           {/* Avatar */}
           <div className="relative flex-shrink-0">
             <div className="w-14 h-14 rounded-2xl border-2 border-indigo-400 bg-indigo-600 flex items-center justify-center font-black text-white text-xl shadow-[3px_3px_0px_0px_#3730a3]">
@@ -208,9 +214,12 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
           </div>
 
           <div className="flex-1 min-w-0">
-            <p className="text-white font-black text-base truncate">
-              {mounted && hasNickname ? profile.nickname : 'Belum ada nama'}
-            </p>
+            <div className="flex items-center gap-1.5">
+              <p className="text-white font-black text-base truncate">
+                {mounted && hasNickname ? profile.nickname : 'Belum ada nama'}
+              </p>
+              <span className="text-xs opacity-80" aria-hidden="true">✏️</span>
+            </div>
             <div className="flex items-center gap-2 mt-1 flex-wrap">
               <RankBadge points={mounted ? profile.rankPoints : 0} size="sm" />
               {mounted && profile.winStreak >= 2 && (
@@ -222,7 +231,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
           </div>
 
           <div className="flex flex-col items-end flex-shrink-0">
-            <span className="text-xs text-slate-600 font-semibold">POIN</span>
+            <span className="text-xs text-slate-300 font-semibold">POIN</span>
             <motion.span
               className="text-2xl font-black text-yellow-400"
               key={profile.rankPoints}
@@ -233,7 +242,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
               {mounted ? profile.rankPoints : 0}
             </motion.span>
           </div>
-        </div>
+        </button>
       </motion.div>
 
       {/* ── BOTTOM: Menu buttons ── */}

@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useCallback, useReducer, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { LogOut } from 'lucide-react';
 import { Question, PlayerState } from '@/lib/types';
 import {
   calculateDamage,
@@ -12,13 +13,21 @@ import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
 
+export interface DuelStats {
+  correctCount: number;
+  wrongCount: number;
+  totalDamage: number;
+  wrongAnswers: { question: Question; chosen: string }[];
+}
+
 interface ArenaViewProps {
   questions: Question[];
   questionOrder: number[];
   myState: PlayerState;
   opponentState: PlayerState;
   isBot: boolean;
-  onGameEnd: (won: boolean, myFinalHp: number, opponentFinalHp: number) => void;
+  onGameEnd: (won: boolean, myFinalHp: number, opponentFinalHp: number, stats: DuelStats) => void;
+  onQuit: () => void;
   broadcastEvent?: (type: string, payload: Record<string, unknown>) => void;
   isSabotaged: boolean;
   onSabotageCleared: () => void;
@@ -92,6 +101,7 @@ export default function ArenaView({
   opponentState,
   isBot,
   onGameEnd,
+  onQuit,
   broadcastEvent,
   isSabotaged,
   onSabotageCleared,
@@ -111,8 +121,15 @@ export default function ArenaView({
   const answeredRef = useRef(false);
   const gameOverRef = useRef(false);
   const botTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const statsRef = useRef<DuelStats>({
+    correctCount: 0,
+    wrongCount: 0,
+    totalDamage: 0,
+    wrongAnswers: [],
+  });
   const [ultimateFlash, setUltimateFlash] = useState(false);
   const [answerFlash, setAnswerFlash] = useState<'correct' | 'wrong' | null>(null);
+  const [showQuitModal, setShowQuitModal] = useState(false);
 
   const currentQuestion = questions[questionOrder[state.currentQIndex]];
   const totalQuestions = questionOrder.length;
@@ -129,7 +146,11 @@ export default function ArenaView({
         gameOverRef.current = true;
         dispatch({ type: 'GAME_OVER' });
         const won = myHp > oppHp && myHp > 0;
-        setTimeout(() => onGameEnd(won, myHp, oppHp), 800);
+        const snapshot = {
+          ...statsRef.current,
+          wrongAnswers: [...statsRef.current.wrongAnswers],
+        };
+        setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot), 800);
       }
     },
     [onGameEnd, totalQuestions]
@@ -205,6 +226,15 @@ export default function ArenaView({
         state.timeLeft
       );
 
+      // Catat statistik duel
+      if (result.isCorrect) {
+        statsRef.current.correctCount += 1;
+      } else {
+        statsRef.current.wrongCount += 1;
+        statsRef.current.wrongAnswers.push({ question: currentQuestion, chosen: option });
+      }
+      statsRef.current.totalDamage += result.damage;
+
       // Answer flash feedback
       if (currentQuestion.kategori !== 'TKP') {
         setAnswerFlash(result.isCorrect ? 'correct' : 'wrong');
@@ -255,11 +285,20 @@ export default function ArenaView({
   );
 
   const handleSkill1 = useCallback(() => {
-    if (state.myEnergy < 1 || !currentQuestion) return;
+    if (
+      state.myEnergy < 1 ||
+      !currentQuestion ||
+      state.gameOver ||
+      state.hiddenOptions.length > 0 ||
+      answeredRef.current ||
+      isStunned
+    ) {
+      return;
+    }
     dispatch({ type: 'USE_ENERGY', amount: 1 });
     const toHide = getOptionsToHide(currentQuestion, currentQuestion.jawaban ?? 'A');
     dispatch({ type: 'SET_HIDDEN', options: toHide });
-  }, [state.myEnergy, currentQuestion]);
+  }, [state.myEnergy, state.gameOver, state.hiddenOptions.length, currentQuestion, isStunned]);
 
   const handleSkill2 = useCallback(() => {
     if (state.myEnergy < 2) return;
@@ -278,6 +317,7 @@ export default function ArenaView({
     setTimeout(() => setUltimateFlash(false), 220);
 
     const ultimateDamage = 40;
+    statsRef.current.totalDamage += ultimateDamage;
     dispatch({ type: 'DAMAGE_OPPONENT', amount: ultimateDamage });
     dispatch({ type: 'HEAL_ME', amount: 15 });
     broadcastEvent?.('ultimate', { damage: ultimateDamage });
@@ -322,8 +362,22 @@ export default function ArenaView({
         )}
       </AnimatePresence>
 
+      {/* Top bar: Quit button */}
+      <div className="flex items-center justify-between pt-1">
+        <button
+          onClick={() => setShowQuitModal(true)}
+          className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-300 hover:text-red-300 bg-white/10 hover:bg-red-500/20 border border-white/15 px-2.5 py-1.5 rounded-xl transition-colors"
+        >
+          <LogOut className="w-3.5 h-3.5" />
+          Menyerah
+        </button>
+        <span className="text-xs font-bold text-slate-400">
+          {isBot ? '🤖 Mode Latihan' : '⚔️ Duel 1v1'}
+        </span>
+      </div>
+
       {/* HP Bars */}
-      <div className="flex gap-3 items-start pt-2">
+      <div className="flex gap-3 items-start">
         <HpBar
           hp={state.myHp}
           maxHp={myState.maxHp}
@@ -365,8 +419,45 @@ export default function ArenaView({
         onSkill1={handleSkill1}
         onSkill2={handleSkill2}
         onUltimate={handleUltimate}
-        disabled={state.gameOver}
+        disabled={state.gameOver || isStunned}
+        alreadyHidden={state.hiddenOptions.length > 0}
       />
+
+      {/* Quit confirmation modal */}
+      {showQuitModal && (
+        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <motion.div
+            initial={{ scale: 0.9, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            className="w-full max-w-xs bg-white rounded-2xl border-2 border-slate-900 shadow-[6px_6px_0px_0px_#0f172a] p-5 text-center"
+          >
+            <div className="text-4xl mb-2">🏳️</div>
+            <h3 className="font-black text-slate-900 text-lg mb-1">Keluar dari Duel?</h3>
+            <p className="text-xs text-slate-600 mb-4">
+              {isBot
+                ? 'Progres latihan saat ini akan hilang dan kamu kembali ke lobby.'
+                : 'Keluar di tengah duel akan membatalkan pertandingan ini.'}
+            </p>
+            <div className="flex gap-2">
+              <button
+                onClick={() => setShowQuitModal(false)}
+                className="flex-1 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-black text-sm rounded-xl border-2 border-slate-900"
+              >
+                Lanjut Duel
+              </button>
+              <button
+                onClick={() => {
+                  setShowQuitModal(false);
+                  onQuit();
+                }}
+                className="flex-1 py-2.5 bg-red-500 hover:bg-red-600 text-white font-black text-sm rounded-xl border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a]"
+              >
+                Ya, Keluar
+              </button>
+            </div>
+          </motion.div>
+        </div>
+      )}
     </div>
   );
 }

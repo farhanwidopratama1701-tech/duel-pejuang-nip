@@ -1,8 +1,8 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { Users, Bot, LogIn, Home, AlertTriangle, Info, ArrowLeft } from 'lucide-react';
+import { Bot, LogIn, Home, AlertTriangle, Info, ArrowLeft, Loader2 } from 'lucide-react';
 import { PlayerProfile, Formasi, FORMASI_INFO } from '@/lib/types';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { generateRoomCode } from '@/lib/gameLogic';
@@ -15,6 +15,9 @@ interface LobbyViewProps {
   onCreateRoom: (code: string) => void;
   onJoinRoom: (code: string) => void;
   onBack: () => void;
+  isJoiningRoom?: boolean;
+  joinRoomError?: string;
+  onClearJoinError?: () => void;
 }
 
 export default function LobbyView({
@@ -24,29 +27,68 @@ export default function LobbyView({
   onCreateRoom,
   onJoinRoom,
   onBack,
+  isJoiningRoom = false,
+  joinRoomError = '',
+  onClearJoinError,
 }: LobbyViewProps) {
   const [joinCode, setJoinCode] = useState('');
   const [showJoinInput, setShowJoinInput] = useState(false);
   const [nicknameInput, setNicknameInput] = useState(profile.nickname);
+  const [nicknameError, setNicknameError] = useState('');
+  const [joinError, setJoinError] = useState('');
+  const nicknameInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    setNicknameInput(profile.nickname);
+  }, [profile.nickname]);
+
+  // Simpan nickname langsung saat mengetik
+  const handleNicknameChange = (val: string) => {
+    setNicknameInput(val);
+    if (nicknameError && val.trim()) setNicknameError('');
+    onProfileChange({ ...profile, nickname: val.trim() });
+  };
 
   const handleNicknameBlur = () => {
-    if (nicknameInput.trim()) {
-      onProfileChange({ ...profile, nickname: nicknameInput.trim() });
-    }
+    const trimmed = nicknameInput.trim();
+    setNicknameInput(trimmed);
+    onProfileChange({ ...profile, nickname: trimmed });
   };
 
   const handleFormasiSelect = (f: Formasi) => {
     onProfileChange({ ...profile, selectedFormasi: f });
   };
 
+  const validateNicknameForRoom = (actionLabel: string): string | null => {
+    const nick = nicknameInput.trim();
+    if (!nick) {
+      setNicknameError(`Masukkan nickname dulu sebelum ${actionLabel}!`);
+      nicknameInputRef.current?.focus();
+      return null;
+    }
+    setNicknameError('');
+    if (nick !== profile.nickname) {
+      onProfileChange({ ...profile, nickname: nick });
+    }
+    return nick;
+  };
+
   const handleCreateRoom = () => {
+    if (!validateNicknameForRoom('membuat room')) return;
     const code = generateRoomCode();
     onCreateRoom(code);
   };
 
   const handleJoinRoom = () => {
+    if (!validateNicknameForRoom('bergabung ke room')) return;
     const code = joinCode.trim().toUpperCase();
-    if (code.length >= 3) onJoinRoom(code);
+    if (!code || code.length < 3) {
+      setJoinError('Masukkan kode room yang valid (minimal 3 karakter)');
+      return;
+    }
+    setJoinError('');
+    onClearJoinError?.();
+    onJoinRoom(code);
   };
 
   return (
@@ -55,6 +97,7 @@ export default function LobbyView({
       <div className="w-full max-w-sm flex items-center gap-3 mb-4 mt-2">
         <motion.button
           onClick={onBack}
+          aria-label="Kembali"
           className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-white flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all"
           whileTap={{ scale: 0.9 }}
         >
@@ -77,15 +120,22 @@ export default function LobbyView({
       >
         <h2 className="font-black text-slate-900 mb-3">👤 Profil Pejuang</h2>
         <div className="mb-3">
-          <label className="text-xs font-bold text-slate-600 mb-1 block">NICKNAME</label>
+          <label htmlFor="lobby-nickname" className="text-xs font-bold text-slate-600 mb-1 block">NICKNAME</label>
           <input
+            id="lobby-nickname"
+            ref={nicknameInputRef}
             value={nicknameInput}
-            onChange={(e) => setNicknameInput(e.target.value)}
+            onChange={(e) => handleNicknameChange(e.target.value)}
             onBlur={handleNicknameBlur}
             placeholder="Masukkan nickname..."
             maxLength={20}
-            className="w-full border-2 border-slate-900 rounded-xl px-3 py-2 font-bold text-slate-900 focus:outline-none focus:border-indigo-500 bg-slate-50"
+            className={`w-full border-2 rounded-xl px-3 py-2 font-bold text-slate-900 focus:outline-none bg-slate-50 ${
+              nicknameError ? 'border-red-500 focus:border-red-500' : 'border-slate-900 focus:border-indigo-500'
+            }`}
           />
+          {nicknameError && (
+            <p className="text-xs font-bold text-red-600 mt-1.5">⚠️ {nicknameError}</p>
+          )}
         </div>
         <div className="flex items-center gap-2">
           <span className="text-xs font-bold text-slate-600">RANK:</span>
@@ -100,7 +150,7 @@ export default function LobbyView({
         transition={{ delay: 0.2 }}
         className="w-full max-w-sm bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 mb-4"
       >
-        <h2 className="font-black text-slate-900 mb-3">🏳️ Pilih Formasi</h2>
+        <h2 className="font-black text-slate-900 mb-3">🎖️ Pilih Formasi</h2>
         <div className="flex flex-col gap-2">
           {(Object.entries(FORMASI_INFO) as [Formasi, typeof FORMASI_INFO[Formasi]][]).map(([key, info]) => {
             const isSelected = profile.selectedFormasi === key;
@@ -158,8 +208,9 @@ export default function LobbyView({
         {/* Bot mode */}
         <motion.button
           onClick={() => {
-            if (!profile.nickname.trim()) {
-              onProfileChange({ ...profile, nickname: 'Pejuang' });
+            const nick = nicknameInput.trim();
+            if (nick && nick !== profile.nickname) {
+              onProfileChange({ ...profile, nickname: nick });
             }
             onStartBot();
           }}
@@ -206,21 +257,34 @@ export default function LobbyView({
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
-            className="flex gap-2"
+            className="flex flex-col gap-2"
           >
-            <input
-              value={joinCode}
-              onChange={(e) => setJoinCode(e.target.value.toUpperCase())}
-              placeholder="Kode Room (mis: NIP8)"
-              maxLength={6}
-              className="flex-1 border-2 border-slate-900 rounded-xl px-3 py-3 font-bold text-slate-900 focus:outline-none focus:border-pink-500 uppercase tracking-widest"
-            />
-            <button
-              onClick={handleJoinRoom}
-              className="bg-pink-500 text-white font-black px-4 rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none"
-            >
-              Masuk
-            </button>
+            <div className="flex gap-2">
+              <input
+                value={joinCode}
+                onChange={(e) => {
+                  setJoinCode(e.target.value.toUpperCase());
+                  setJoinError('');
+                  onClearJoinError?.();
+                }}
+                placeholder="Kode Room (mis: NIP8)"
+                maxLength={6}
+                disabled={isJoiningRoom}
+                className="flex-1 border-2 border-slate-900 rounded-xl px-3 py-3 font-bold text-slate-900 focus:outline-none focus:border-pink-500 uppercase tracking-widest disabled:opacity-60"
+              />
+              <button
+                onClick={handleJoinRoom}
+                disabled={isJoiningRoom}
+                className="bg-pink-500 text-white font-black px-4 rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none disabled:opacity-60 flex items-center gap-1.5"
+              >
+                {isJoiningRoom ? <><Loader2 className="w-4 h-4 animate-spin" /> Cek...</> : 'Masuk'}
+              </button>
+            </div>
+            {(joinError || joinRoomError) && (
+              <p className="text-xs font-bold text-red-600 bg-red-50 border border-red-200 rounded-lg px-3 py-2">
+                ⚠️ {joinError || joinRoomError}
+              </p>
+            )}
           </motion.div>
         )}
       </div>

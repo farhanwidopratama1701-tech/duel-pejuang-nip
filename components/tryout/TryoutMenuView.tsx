@@ -41,6 +41,7 @@ export default function TryoutMenuView({
         <div className="flex items-center gap-3 max-w-sm mx-auto">
           <motion.button
             onClick={onBack}
+            aria-label="Kembali"
             className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all"
             whileTap={{ scale: 0.9 }}
           >

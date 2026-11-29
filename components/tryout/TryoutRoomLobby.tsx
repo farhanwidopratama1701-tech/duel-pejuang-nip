@@ -219,7 +219,7 @@ export default function TryoutRoomLobby({
       <div className="min-h-screen bg-gradient-to-b from-emerald-50 to-teal-50">
         <div className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-3">
           <div className="flex items-center gap-3 max-w-sm mx-auto">
-            <motion.button onClick={onBack} className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all" whileTap={{ scale: 0.9 }}>
+            <motion.button onClick={onBack} aria-label="Kembali" className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all" whileTap={{ scale: 0.9 }}>
               <ArrowLeft className="w-5 h-5" />
             </motion.button>
             <div>
@@ -297,6 +297,7 @@ export default function TryoutRoomLobby({
               setMode('choose');
               setParticipants([]);
             }}
+            aria-label="Kembali"
             className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 transition-all"
             whileTap={{ scale: 0.9 }}
           >

@@ -18,9 +18,22 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: 'Duel Pejuang NIP',
-  description: 'Game duel multiplayer berbasis soal SKD CPNS. Jawab soal, kuras HP lawan, lolos NIP!',
+  metadataBase: new URL('https://duel-pejuang-nip.vercel.app'),
+  title: 'Duel Pejuang NIP — Game Duel SKD CPNS & Tryout CAT BKN',
+  description: 'Game duel multiplayer berbasis soal SKD CPNS & simulasi Tryout CAT BKN 110 soal. Jawab soal, kuras HP lawan, lolos NIP!',
   icons: { icon: '/favicon.ico' },
+  openGraph: {
+    title: 'Duel Pejuang NIP — Duel SKD CPNS & Tryout CAT BKN',
+    description: 'Tantang temanmu duel 1v1 soal SKD CPNS atau latihan Tryout CAT BKN 110 soal lengkap dengan pembahasan!',
+    type: 'website',
+    locale: 'id_ID',
+    siteName: 'Duel Pejuang NIP',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Duel Pejuang NIP — Duel SKD CPNS & Tryout CAT BKN',
+    description: 'Tantang temanmu duel 1v1 soal SKD CPNS atau latihan Tryout CAT BKN 110 soal lengkap dengan pembahasan!',
+  },
 };
 
 export default function RootLayout({

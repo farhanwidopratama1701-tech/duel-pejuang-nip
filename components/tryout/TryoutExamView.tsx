@@ -97,9 +97,22 @@ export default function TryoutExamView({
   const [timeLeftDisplay, setTimeLeftDisplay] = useState(EXAM_DURATION_SECONDS);
   const [showNavPanel, setShowNavPanel] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
+  const [showExitModal, setShowExitModal] = useState(false);
   const [slideDirection, setSlideDirection] = useState<'left' | 'right'>('right');
   const sessionIdRef = useRef(generateSessionId());
   const finishedRef = useRef(false);
+
+  // Warn before accidental browser close/refresh during tryout
+  useEffect(() => {
+    const handleBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (!finishedRef.current) {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => window.removeEventListener('beforeunload', handleBeforeUnload);
+  }, []);
 
   // Start timer
   useEffect(() => {
@@ -166,7 +179,7 @@ export default function TryoutExamView({
       {/* Top bar */}
       <div className="bg-white border-b border-slate-200 px-4 py-2 flex items-center justify-between">
         <button
-          onClick={onExit}
+          onClick={() => setShowExitModal(true)}
           className="flex items-center gap-1 text-slate-500 hover:text-red-500 font-bold text-sm transition-colors"
         >
           <LogOut className="w-4 h-4" /> Keluar
@@ -241,6 +254,37 @@ export default function TryoutExamView({
           onConfirm={handleManualSubmit}
           onCancel={() => setShowSubmitModal(false)}
         />
+      )}
+
+      {/* Exit confirmation modal */}
+      {showExitModal && (
+        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="w-full max-w-xs bg-white rounded-2xl border-2 border-slate-900 shadow-[6px_6px_0px_0px_#0f172a] p-5 text-center">
+            <div className="text-4xl mb-2">⚠️</div>
+            <h3 className="font-black text-slate-900 text-lg mb-1">Keluar dari Tryout?</h3>
+            <p className="text-xs text-slate-600 mb-4">
+              Semua jawaban yang sudah kamu isi ({answered}/{questions.length} soal) tidak akan disimpan.
+            </p>
+            <div className="flex gap-2">
+              <button
+                onClick={() => setShowExitModal(false)}
+                className="flex-1 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-black text-sm rounded-xl border-2 border-slate-900"
+              >
+                Lanjut Ujian
+              </button>
+              <button
+                onClick={() => {
+                  finishedRef.current = true;
+                  setShowExitModal(false);
+                  onExit();
+                }}
+                className="flex-1 py-2.5 bg-red-500 hover:bg-red-600 text-white font-black text-sm rounded-xl border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a]"
+              >
+                Ya, Keluar
+              </button>
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );

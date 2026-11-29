@@ -9,12 +9,20 @@ interface SkillDockProps {
   onSkill2: () => void;
   onUltimate: () => void;
   disabled: boolean;
+  alreadyHidden?: boolean;
 }
 
 const MAX_ENERGY = 4;
 
-export default function SkillDock({ energy, onSkill1, onSkill2, onUltimate, disabled }: SkillDockProps) {
-  const canSkill1 = energy >= 1 && !disabled;
+export default function SkillDock({
+  energy,
+  onSkill1,
+  onSkill2,
+  onUltimate,
+  disabled,
+  alreadyHidden = false,
+}: SkillDockProps) {
+  const canSkill1 = energy >= 1 && !disabled && !alreadyHidden;
   const canSkill2 = energy >= 2 && !disabled;
   const canUltimate = energy >= 4 && !disabled;
 
@@ -45,8 +53,9 @@ export default function SkillDock({ energy, onSkill1, onSkill2, onUltimate, disa
       <div className="grid grid-cols-3 gap-2">
         {/* Skill 1 */}
         <motion.button
-          onClick={onSkill1}
+          onClick={() => { if (canSkill1) onSkill1(); }}
           disabled={!canSkill1}
+          aria-disabled={!canSkill1}
           className={`flex flex-col items-center gap-1 py-3 px-2 rounded-xl border-2 border-slate-900 font-black text-xs transition-all active:translate-y-1 active:shadow-none ${
             canSkill1
               ? 'bg-orange-400 hover:bg-orange-500 text-white shadow-[3px_3px_0px_0px_#0f172a] cursor-pointer'
@@ -63,8 +72,9 @@ export default function SkillDock({ energy, onSkill1, onSkill2, onUltimate, disa
 
         {/* Skill 2 */}
         <motion.button
-          onClick={onSkill2}
+          onClick={() => { if (canSkill2) onSkill2(); }}
           disabled={!canSkill2}
+          aria-disabled={!canSkill2}
           className={`flex flex-col items-center gap-1 py-3 px-2 rounded-xl border-2 border-slate-900 font-black text-xs transition-all active:translate-y-1 active:shadow-none ${
             canSkill2
               ? 'bg-blue-500 hover:bg-blue-600 text-white shadow-[3px_3px_0px_0px_#0f172a] cursor-pointer'
@@ -82,8 +92,9 @@ export default function SkillDock({ energy, onSkill1, onSkill2, onUltimate, disa
 
         {/* Ultimate */}
         <motion.button
-          onClick={onUltimate}
+          onClick={() => { if (canUltimate) onUltimate(); }}
           disabled={!canUltimate}
+          aria-disabled={!canUltimate}
           className={`flex flex-col items-center gap-1 py-3 px-2 rounded-xl border-2 border-slate-900 font-black text-xs transition-all active:translate-y-1 active:shadow-none ${
             canUltimate
               ? 'bg-gradient-to-b from-yellow-400 to-orange-500 text-white shadow-[3px_3px_0px_0px_#0f172a] cursor-pointer'

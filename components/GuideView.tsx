@@ -30,7 +30,7 @@ const sections = [
     ],
   },
   {
-    title: '🏳️ Formasi (Role)',
+    title: '🎖️ Formasi (Role)',
     color: 'bg-emerald-50 border-emerald-200',
     items: [
       '⚡ Cumlaude (Burst) — +5 damage ekstra jika jawab benar < 5 detik.',
@@ -79,6 +79,7 @@ export default function GuideView({ onBack }: GuideViewProps) {
         <div className="flex items-center gap-3 px-4 py-3 max-w-sm mx-auto">
           <motion.button
             onClick={onBack}
+            aria-label="Kembali"
             className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all"
             whileTap={{ scale: 0.9 }}
           >

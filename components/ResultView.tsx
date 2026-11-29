@@ -1,10 +1,11 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Home } from 'lucide-react';
+import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp } from 'lucide-react';
 import RankBadge from './RankBadge';
+import type { DuelStats } from './ArenaView';
 
 interface ResultViewProps {
   won: boolean;
@@ -12,6 +13,7 @@ interface ResultViewProps {
   opponentHp: number;
   pointsChange: number;
   newRankPoints: number;
+  stats?: DuelStats | null;
   onPlayAgain: () => void;
   onBackToLobby: () => void;
 }
@@ -22,9 +24,11 @@ export default function ResultView({
   opponentHp,
   pointsChange,
   newRankPoints,
+  stats,
   onPlayAgain,
   onBackToLobby,
 }: ResultViewProps) {
+  const [showReview, setShowReview] = useState(false);
   useEffect(() => {
     if (won) {
       const fire = () => {
@@ -112,7 +116,77 @@ export default function ResultView({
             <RankBadge points={newRankPoints} size="lg" showPoints />
           </div>
         </div>
+
+        {/* Duel statistics */}
+        {stats && (
+          <div className="mt-4 pt-4 border-t-2 border-slate-100">
+            <div className="grid grid-cols-3 gap-2 text-center">
+              <div className="bg-emerald-50 rounded-xl p-2 border border-emerald-200">
+                <p className="text-[11px] font-bold text-emerald-700">Benar</p>
+                <p className="text-lg font-black text-emerald-600">{stats.correctCount}</p>
+              </div>
+              <div className="bg-red-50 rounded-xl p-2 border border-red-200">
+                <p className="text-[11px] font-bold text-red-700">Salah</p>
+                <p className="text-lg font-black text-red-500">{stats.wrongCount}</p>
+              </div>
+              <div className="bg-indigo-50 rounded-xl p-2 border border-indigo-200">
+                <p className="text-[11px] font-bold text-indigo-700">Akurasi</p>
+                <p className="text-lg font-black text-indigo-600">
+                  {stats.correctCount + stats.wrongCount > 0
+                    ? Math.round((stats.correctCount / (stats.correctCount + stats.wrongCount)) * 100)
+                    : 0}%
+                </p>
+              </div>
+            </div>
+            <p className="text-center text-xs font-bold text-slate-500 mt-2">
+              💥 Total Damage Diberikan: <span className="text-slate-800 font-black">{stats.totalDamage}</span>
+            </p>
+          </div>
+        )}
       </motion.div>
+
+      {/* Review soal yang salah */}
+      {stats && stats.wrongAnswers.length > 0 && (
+        <div className="w-full max-w-sm mb-6">
+          <button
+            onClick={() => setShowReview((v) => !v)}
+            className="w-full flex items-center justify-between px-4 py-3 bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] font-black text-sm text-slate-900"
+          >
+            <span className="flex items-center gap-2">
+              <BookOpen className="w-4 h-4 text-indigo-600" />
+              Pembahasan Soal Salah ({stats.wrongAnswers.length})
+            </span>
+            {showReview ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+          </button>
+
+          {showReview && (
+            <div className="mt-2 flex flex-col gap-2 max-h-72 overflow-y-auto pr-1">
+              {stats.wrongAnswers.map((item, idx) => (
+                <div
+                  key={item.question.id + '-' + idx}
+                  className="bg-white rounded-xl border-2 border-slate-900 p-3 text-left shadow-[2px_2px_0px_0px_#0f172a]"
+                >
+                  <div className="flex items-center justify-between mb-1">
+                    <span className="text-[10px] font-black px-2 py-0.5 rounded bg-indigo-100 text-indigo-700">
+                      {item.question.kategori}
+                    </span>
+                    <span className="text-[11px] font-bold text-red-500">
+                      Jawabanmu: {item.chosen}
+                      {item.question.jawaban ? ` · Kunci: ${item.question.jawaban}` : ''}
+                    </span>
+                  </div>
+                  <p className="text-xs font-bold text-slate-900 mb-1.5">{item.question.pertanyaan}</p>
+                  {item.question.pembahasan && (
+                    <p className="text-xs text-slate-600 bg-slate-50 rounded-lg p-2 border border-slate-200">
+                      💡 {item.question.pembahasan}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Action buttons */}
       <div className="w-full max-w-sm flex flex-col gap-3">

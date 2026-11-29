@@ -15,16 +15,25 @@ interface TryoutResultViewProps {
 }
 
 function CountUp({ target, duration = 1200 }: { target: number; duration?: number }) {
-  const [val, setVal] = useState(0);
+  const [val, setVal] = useState(target);
   useEffect(() => {
-    const start = Date.now();
-    const tick = () => {
-      const elapsed = Date.now() - start;
+    if (target <= 0) { setVal(0); return; }
+    setVal(0);
+    const start = performance.now();
+    let rafId = 0;
+    const tick = (now: number) => {
+      const elapsed = now - start;
       const progress = Math.min(elapsed / duration, 1);
-      setVal(Math.floor(progress * target));
-      if (progress < 1) requestAnimationFrame(tick);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      if (progress < 1) {
+        setVal(Math.round(eased * target));
+        rafId = requestAnimationFrame(tick);
+      } else {
+        setVal(target);
+      }
     };
-    requestAnimationFrame(tick);
+    rafId = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafId);
   }, [target, duration]);
   return <>{val}</>;
 }
