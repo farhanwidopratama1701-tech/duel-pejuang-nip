@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Duel Pejuang NIP
 
-## Getting Started
+Game belajar CAT SKD BKN dengan rasa arena MOBA: jawaban kuis menjadi serangan, combo, heal, dan ultimate. Dibangun dengan Next.js App Router, React, TypeScript, Framer Motion, serta Supabase untuk fitur online opsional.
 
-First, run the development server:
+## Fitur yang ada
+
+- Arena 1v1, Duo 2v2, Trio 3v3, dan lawan bot.
+- Role Cumlaude, Umum, dan Daerah dengan bonus gameplay yang berbeda.
+- Combo, rank, skill, ultimate, hasil duel, dan leaderboard.
+- Tryout CAT BKN solo/room, pembahasan, serta skor TWK/TIU/TKP.
+- UI mobile-friendly dan PWA.
+
+## Menjalankan secara lokal
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka <http://localhost:3000>. Untuk pemeriksaan proyek:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Fitur yang memakai Supabase memerlukan environment variables Supabase yang sesuai. Tanpa konfigurasi backend, sebagian fitur memakai fallback lokal atau tidak menampilkan data online.
 
-## Learn More
+## Struktur penting
 
-To learn more about Next.js, take a look at the following resources:
+```text
+app/                         # entry point dan konfigurasi Next.js
+components/                  # UI arena, tryout, menu, dan karakter saat ini
+components/arena3d/          # kontrak renderer hero 3D berikutnya
+lib/gameLogic.ts              # aturan duel dan damage yang sudah dipakai arena
+lib/combat/                   # resolver jawaban → combat/VFX dan manifest hero
+public/models/heroes/         # lokasi model GLB hero per role/bot
+public/models/weapons/         # lokasi GLB senjata/tameng terpisah
+public/fx/                    # lokasi aset efek visual jika dibutuhkan
+docs/game-design/             # rancangan rig, animasi, dan mekanisme combat
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Status hero 3D
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Arena saat ini masih memakai `components/RiggedFighter.tsx` berbasis SVG. Fondasi untuk berpindah bertahap ke GLB ada di `lib/combat/` dan `components/arena3d/`, tetapi **model GLB, rig, clip animasi, dan renderer Three.js belum ditambahkan**. Lihat [`docs/game-design/hero-3d-combat.md`](docs/game-design/hero-3d-combat.md) untuk spesifikasi desain hero, rig sederhana, mapping efek serang/kena serang/stun/heal, dan alur combat.

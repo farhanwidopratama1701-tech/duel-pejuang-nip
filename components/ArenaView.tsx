@@ -16,11 +16,11 @@ import {
 } from '@/lib/types';
 import {
   calculateDamage,
-  getStunDuration,
   getOptionsToHide,
   pickBotOption,
   NORMAL_ROUND_COUNT,
 } from '@/lib/gameLogic';
+import { resolveQuizTurn } from '@/lib/combat/resolveQuizTurn';
 import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
 import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
@@ -575,14 +575,15 @@ export default function ArenaView({
       if (timerRef.current) clearInterval(timerRef.current);
 
       const nextCombo = state.combo + 1;
-      const result = calculateDamage(
-        currentQuestion,
-        option,
-        myState.profile.selectedFormasi,
-        state.timeLeft,
-        state.combo,
-        isFinalClash
-      );
+      const result = resolveQuizTurn({
+        question: currentQuestion,
+        selectedOption: option,
+        formasi: myState.profile.selectedFormasi,
+        targetFormasi: opponentState.profile.selectedFormasi,
+        timeLeft: state.timeLeft,
+        combo: state.combo,
+        isFinalClash,
+      });
 
       // Catat statistik duel
       if (result.isCorrect) {
@@ -621,7 +622,7 @@ export default function ArenaView({
         const tag = parts.length > 0 ? parts.join(' · ') : undefined;
 
         triggerBattleEvent(
-          result.isCritical ? 'player_crit' : 'player_attack',
+          result.animationState === 'crit' ? 'player_crit' : 'player_attack',
           result.damage,
           tag,
           result.isCritical,
@@ -645,13 +646,8 @@ export default function ArenaView({
       }
 
       // Formasi daerah: +8 HP on TKP score 5
-      let healGain = 0;
-      if (
-        myState.profile.selectedFormasi === 'daerah' &&
-        currentQuestion.kategori === 'TKP' &&
-        result.tkpScore === 5
-      ) {
-        healGain = 8;
+      const healGain = result.selfHeal;
+      if (healGain > 0) {
         dispatch({ type: 'HEAL_ME', amount: healGain, maxHp: myTeamMaxHp });
         broadcastEvent?.('opponent_heal', {
           amount: healGain,
@@ -661,11 +657,10 @@ export default function ArenaView({
       }
 
       // Stun on wrong answer (TWK/TIU only)
-      if (!result.isCorrect && currentQuestion.kategori !== 'TKP') {
-        const stunMs = getStunDuration(myState.profile.selectedFormasi);
-        const until = Date.now() + stunMs;
+      if (result.attackerStunMs > 0) {
+        const until = Date.now() + result.attackerStunMs;
         dispatch({ type: 'SET_STUN', until });
-        setTimeout(() => dispatch({ type: 'CLEAR_STUN' }), stunMs);
+        setTimeout(() => dispatch({ type: 'CLEAR_STUN' }), result.attackerStunMs);
       }
 
       const newMyHp = Math.min(myTeamMaxHp, state.myHp + healGain);
@@ -692,6 +687,10 @@ export default function ArenaView({
       checkGameOver,
       nextQuestion,
       triggerBattleEvent,
+      myTeam,
+      myTeamMaxHp,
+      myUserId,
+      opponentState,
     ]
   );
 
