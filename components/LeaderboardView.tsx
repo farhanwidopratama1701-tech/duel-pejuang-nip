@@ -139,8 +139,9 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
           >
             <ArrowLeft className="w-5 h-5 text-slate-900" />
           </motion.button>
-          <h1 className="font-black text-slate-900 text-xl flex items-center gap-2 flex-1" style={{ fontFamily: 'var(--font-syne)' }}>
-            🏆 Leaderboard
+          <h1 className="font-black text-slate-900 text-lg flex items-center gap-1.5 flex-1 whitespace-nowrap" style={{ fontFamily: 'var(--font-syne)' }}>
+            <span>🏆</span>
+            <span>Leaderboard</span>
           </h1>
           {isLive && (
             <span className="inline-flex items-center gap-1 text-[11px] font-black text-emerald-700 bg-emerald-100 border border-emerald-300 px-2 py-0.5 rounded-full">
@@ -337,8 +338,9 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
             </div>
 
             <p className="text-center text-xs text-slate-600 pb-4 font-semibold">
-              Leaderboard menampilkan pemain yang pernah bermain di perangkat ini.<br/>
-              Koneksi ke Supabase akan menyatukan semua pemain.
+              {isLive
+                ? 'Terhubung ke server global secara realtime — mainkan Duel atau Tryout untuk naik peringkat!'
+                : 'Leaderboard menampilkan pemain yang pernah bermain di perangkat ini.'}
             </p>
           </>
         )}
