@@ -14,6 +14,7 @@ interface MainMenuProps {
   onGuide: () => void;
   onLeaderboard: () => void;
   onTryout: () => void;
+  onPhotobooth?: () => void;
 }
 
 /* ─── Floating particle shapes (pure CSS, no lib) ─── */
@@ -71,6 +72,16 @@ const MENU_ITEMS = [
     activeShadow: 'active:shadow-[2px_2px_0px_0px_#065f46]',
     primary: false,
   },
+  {
+    id: 'photobooth',
+    label: 'WALL PEJUANG NIP',
+    sub: 'Foto & galeri komunitas',
+    emoji: '📸',
+    bg: 'from-pink-500 to-fuchsia-500',
+    shadow: 'shadow-[5px_5px_0px_0px_#86198f]',
+    activeShadow: 'active:shadow-[2px_2px_0px_0px_#86198f]',
+    primary: false,
+  },
 ];
 
 const containerVariants: Variants = {
@@ -90,7 +101,7 @@ const itemVariants: Variants = {
   },
 };
 
-export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTryout }: MainMenuProps) {
+export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTryout, onPhotobooth }: MainMenuProps) {
   const tier = getTierRank(profile.rankPoints);
   const tierInfo = TIER_RANKS[tier];
   const hasNickname = Boolean(profile.nickname.trim());
@@ -103,6 +114,7 @@ export default function MainMenu({ profile, onPlay, onGuide, onLeaderboard, onTr
     else if (id === 'guide') onGuide();
     else if (id === 'leaderboard') onLeaderboard();
     else if (id === 'tryout') onTryout();
+    else if (id === 'photobooth') onPhotobooth?.();
   };
 
   return (

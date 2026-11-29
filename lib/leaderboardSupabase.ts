@@ -10,6 +10,14 @@ export interface GlobalLeaderboardRow {
   selected_formasi: string;
 }
 
+// Alias untuk CommunityPanel
+export type ArenaLeaderboardEntry = GlobalLeaderboardRow;
+
+/** Ambil top N pemain arena untuk CommunityPanel */
+export async function getTopArenaLeaderboard(limit = 5): Promise<ArenaLeaderboardEntry[]> {
+  return fetchArenaLeaderboard(limit);
+}
+
 export interface TryoutTopRow {
   nickname: string;
   skor_total: number;

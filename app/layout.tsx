@@ -60,9 +60,7 @@ export default function RootLayout({
     <html lang="id" className={`${nunito.variable} ${syne.variable}`}>
       <body className="font-nunito antialiased bg-slate-100">
         <PwaRegister />
-        <main className="max-w-sm mx-auto min-h-screen">
-          {children}
-        </main>
+        {children}
       </body>
     </html>
   );

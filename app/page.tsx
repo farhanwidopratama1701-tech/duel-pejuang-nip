@@ -19,6 +19,7 @@ import { selectQuestionsLocal, saveSesiToLocal, clearTryoutAutosave, type Tryout
 import { selectQuestionsFromDB, saveSesiToDB, loadSesiFromDB } from '@/lib/tryoutSupabase';
 import { upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
 import { getOrCreateUserId } from '@/lib/gameLogic';
+import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
 
 import LobbyView from '@/components/LobbyView';
 import ArenaView, { type DuelStats } from '@/components/ArenaView';
@@ -34,11 +35,15 @@ import TryoutReviewView from '@/components/tryout/TryoutReviewView';
 import TryoutRoomLobby from '@/components/tryout/TryoutRoomLobby';
 import TryoutRoomExamView from '@/components/tryout/TryoutRoomExamView';
 import TryoutRoomResult from '@/components/tryout/TryoutRoomResult';
+import AppShell from '@/components/shell/AppShell';
+import PhotoboothView from '@/components/photobooth/PhotoboothView';
+import PhotoboothWall from '@/components/photobooth/PhotoboothWall';
 
 type View =
   | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
-  | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result';
+  | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
+  | 'photobooth' | 'photobooth-wall';
 
 interface GameState {
   view: View;
@@ -225,6 +230,19 @@ export default function Home() {
     profileRef.current = loaded;
     dispatch({ type: 'SET_PROFILE', profile: loaded });
   }, []);
+
+  // ── Presence: upsert saat mount & saat view berubah ──────────
+  useEffect(() => {
+    const profile = profileRef.current ?? gameState.profile;
+    if (!profile.nickname) return;
+    const userId = getOrCreateUserId();
+    const device = detectDevice();
+    upsertPresence(userId, profile.nickname, device, gameState.view);
+    // Cleanup saat user tutup tab
+    const handleUnload = () => removePresence(userId);
+    window.addEventListener('beforeunload', handleUnload);
+    return () => window.removeEventListener('beforeunload', handleUnload);
+  }, [gameState.view, gameState.profile]);
 
   // Profile change handler
   const handleProfileChange = useCallback((p: PlayerProfile) => {
@@ -428,220 +446,265 @@ export default function Home() {
     tkpScores: q.tkpScores,
   }));
 
-  // ── Main Menu ──
-  if (view === 'menu') {
-    return (
-      <PageTransition key="menu">
-        <MainMenu
-          profile={profile}
-          onPlay={() => dispatch({ type: 'GOTO', view: 'lobby' })}
-          onGuide={() => dispatch({ type: 'GOTO', view: 'guide' })}
-          onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
-          onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-        />
-      </PageTransition>
-    );
+  /** Navigate dari shell nav */
+  const handleShellNavigate = (target: View) => {
+    dispatch({ type: 'GOTO', view: target });
+  };
+
+  /** Konten utama berdasarkan view aktif */
+  function renderContent() {
+    // ── Main Menu ──
+    if (view === 'menu') {
+      return (
+        <PageTransition key="menu">
+          <MainMenu
+            profile={profile}
+            onPlay={() => dispatch({ type: 'GOTO', view: 'lobby' })}
+            onGuide={() => dispatch({ type: 'GOTO', view: 'guide' })}
+            onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
+            onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            onPhotobooth={() => dispatch({ type: 'GOTO', view: 'photobooth-wall' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Menu ──
+    if (view === 'tryout-menu') {
+      return (
+        <PageTransition key="tryout-menu">
+          <TryoutMenuView
+            profile={profile}
+            onStartSolo={handleStartTryout}
+            onResumeSolo={handleResumeTryout}
+            onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Room Lobby ──
+    if (view === 'tryout-room') {
+      return (
+        <PageTransition key="tryout-room">
+          <TryoutRoomLobby
+            nickname={profile.nickname || 'Pejuang'}
+            allQuestions={allTryoutQuestions}
+            onStartExam={handleStartRoomExam}
+            onBack={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Room Exam ──
+    if (view === 'tryout-room-exam' && tryoutQuestions.length > 0 && tryoutRoomChannel) {
+      return (
+        <PageTransition key="tryout-room-exam">
+          <TryoutRoomExamView
+            questions={tryoutQuestions}
+            nickname={profile.nickname || 'Pejuang'}
+            userId={tryoutRoomUserId}
+            isHost={tryoutRoomIsHost}
+            channel={tryoutRoomChannel}
+            onFinish={handleRoomFinish}
+            onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Room Result ──
+    if (view === 'tryout-room-result' && tryoutResult) {
+      return (
+        <PageTransition key="tryout-room-result">
+          <TryoutRoomResult
+            participants={tryoutRoomParticipants}
+            myUserId={tryoutRoomUserId}
+            onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            onViewMyReview={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
+            onPlayAgain={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Exam ──
+    if (view === 'tryout-exam' && tryoutQuestions.length > 0) {
+      return (
+        <PageTransition key="tryout-exam">
+          <TryoutExamView
+            questions={tryoutQuestions}
+            nickname={profile.nickname || 'Pejuang'}
+            initialAutosave={activeTryoutAutosave}
+            onFinish={handleTryoutFinish}
+            onExit={() => {
+              setActiveTryoutAutosave(null);
+              dispatch({ type: 'GOTO', view: 'tryout-menu' });
+            }}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Result ──
+    if (view === 'tryout-result' && tryoutResult) {
+      return (
+        <PageTransition key="tryout-result">
+          <TryoutResultView
+            result={tryoutResult}
+            onUlang={handleStartTryout}
+            onPembahasan={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
+            onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Tryout Review ──
+    if (view === 'tryout-review' && tryoutResult) {
+      return (
+        <PageTransition key="tryout-review">
+          <TryoutReviewView
+            result={tryoutResult}
+            onBack={() => dispatch({ type: 'GOTO', view: 'tryout-result' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Guide ──
+    if (view === 'guide') {
+      return (
+        <PageTransition key="guide">
+          <GuideView onBack={() => dispatch({ type: 'GOTO', view: 'menu' })} />
+        </PageTransition>
+      );
+    }
+
+    // ── Leaderboard ──
+    if (view === 'leaderboard') {
+      return (
+        <PageTransition key="leaderboard">
+          <LeaderboardView
+            currentProfile={profile}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    if (view === 'lobby') {
+      return (
+        <PageTransition key="lobby">
+          <LobbyView
+            profile={profile}
+            onProfileChange={handleProfileChange}
+            onStartBot={handleStartBot}
+            onCreateRoom={handleCreateRoom}
+            onJoinRoom={handleJoinRoom}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            isJoiningRoom={isJoiningRoom}
+            joinRoomError={joinRoomError}
+            onClearJoinError={() => setJoinRoomError('')}
+          />
+        </PageTransition>
+      );
+    }
+
+    if (view === 'waiting') {
+      return (
+        <PageTransition key="waiting">
+          <WaitingRoom
+            roomCode={roomCode}
+            onCancel={() => {
+              channelRef.current?.unsubscribe();
+              dispatch({ type: 'GOTO', view: 'menu' });
+            }}
+          />
+        </PageTransition>
+      );
+    }
+
+    if (view === 'arena') {
+      return (
+        <PageTransition key="arena">
+          <ArenaView
+            questions={questions}
+            questionOrder={questionOrder}
+            myState={myState}
+            opponentState={opponentState}
+            isBot={isBot}
+            onGameEnd={handleGameEnd}
+            onQuit={() => {
+              channelRef.current?.unsubscribe();
+              channelRef.current = null;
+              dispatch({ type: 'BACK_TO_LOBBY' });
+            }}
+            broadcastEvent={handleBroadcast}
+            isSabotaged={isSabotaged}
+            onSabotageCleared={() => dispatch({ type: 'SET_SABOTAGED', value: false })}
+          />
+        </PageTransition>
+      );
+    }
+
+    if (view === 'result' && resultData) {
+      return (
+        <PageTransition key="result">
+          <ResultView
+            won={resultData.won}
+            myHp={resultData.myHp}
+            opponentHp={resultData.opponentHp}
+            pointsChange={resultData.pointsChange}
+            newRankPoints={resultData.newRankPoints}
+            stats={resultData.stats}
+            onPlayAgain={handleStartBot}
+            onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Photobooth Camera ──
+    if (view === 'photobooth') {
+      return (
+        <PageTransition key="photobooth">
+          <PhotoboothView
+            nickname={profile.nickname || 'Pejuang'}
+            onGoWall={() => dispatch({ type: 'GOTO', view: 'photobooth-wall' })}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Photobooth Wall ──
+    if (view === 'photobooth-wall') {
+      return (
+        <PageTransition key="photobooth-wall">
+          <PhotoboothWall
+            nickname={profile.nickname || 'Pejuang'}
+            onGoPhotobooth={() => dispatch({ type: 'GOTO', view: 'photobooth' })}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+          />
+        </PageTransition>
+      );
+    }
+
+    return null;
   }
 
-  // ── Tryout Menu ──
-  if (view === 'tryout-menu') {
-    return (
-      <PageTransition key="tryout-menu">
-        <TryoutMenuView
-          profile={profile}
-          onStartSolo={handleStartTryout}
-          onResumeSolo={handleResumeTryout}
-          onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
-          onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Tryout Room Lobby ──
-  if (view === 'tryout-room') {
-    return (
-      <PageTransition key="tryout-room">
-        <TryoutRoomLobby
-          nickname={profile.nickname || 'Pejuang'}
-          allQuestions={allTryoutQuestions}
-          onStartExam={handleStartRoomExam}
-          onBack={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Tryout Room Exam ──
-  if (view === 'tryout-room-exam' && tryoutQuestions.length > 0 && tryoutRoomChannel) {
-    return (
-      <PageTransition key="tryout-room-exam">
-        <TryoutRoomExamView
-          questions={tryoutQuestions}
-          nickname={profile.nickname || 'Pejuang'}
-          userId={tryoutRoomUserId}
-          isHost={tryoutRoomIsHost}
-          channel={tryoutRoomChannel}
-          onFinish={handleRoomFinish}
-          onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Tryout Room Result ──
-  if (view === 'tryout-room-result' && tryoutResult) {
-    return (
-      <PageTransition key="tryout-room-result">
-        <TryoutRoomResult
-          participants={tryoutRoomParticipants}
-          myUserId={tryoutRoomUserId}
-          onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-          onViewMyReview={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
-          onPlayAgain={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Tryout Exam ──
-  if (view === 'tryout-exam' && tryoutQuestions.length > 0) {
-    return (
-      <PageTransition key="tryout-exam">
-        <TryoutExamView
-          questions={tryoutQuestions}
-          nickname={profile.nickname || 'Pejuang'}
-          initialAutosave={activeTryoutAutosave}
-          onFinish={handleTryoutFinish}
-          onExit={() => {
-            setActiveTryoutAutosave(null);
-            dispatch({ type: 'GOTO', view: 'tryout-menu' });
-          }}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Tryout Result ──
-  if (view === 'tryout-result' && tryoutResult) {
-    return (
-      <PageTransition key="tryout-result">
-        <TryoutResultView
-          result={tryoutResult}
-          onUlang={handleStartTryout}
-          onPembahasan={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
-          onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Tryout Review ──
-  if (view === 'tryout-review' && tryoutResult) {
-    return (
-      <PageTransition key="tryout-review">
-        <TryoutReviewView
-          result={tryoutResult}
-          onBack={() => dispatch({ type: 'GOTO', view: 'tryout-result' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  // ── Guide ──
-  if (view === 'guide') {
-    return (
-      <PageTransition key="guide">
-        <GuideView onBack={() => dispatch({ type: 'GOTO', view: 'menu' })} />
-      </PageTransition>
-    );
-  }
-
-  // ── Leaderboard ──
-  if (view === 'leaderboard') {
-    return (
-      <PageTransition key="leaderboard">
-        <LeaderboardView
-          currentProfile={profile}
-          onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  if (view === 'lobby') {
-    return (
-      <PageTransition key="lobby">
-        <LobbyView
-          profile={profile}
-          onProfileChange={handleProfileChange}
-          onStartBot={handleStartBot}
-          onCreateRoom={handleCreateRoom}
-          onJoinRoom={handleJoinRoom}
-          onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
-          isJoiningRoom={isJoiningRoom}
-          joinRoomError={joinRoomError}
-          onClearJoinError={() => setJoinRoomError('')}
-        />
-      </PageTransition>
-    );
-  }
-
-  if (view === 'waiting') {
-    return (
-      <PageTransition key="waiting">
-        <WaitingRoom
-          roomCode={roomCode}
-          onCancel={() => {
-            channelRef.current?.unsubscribe();
-            dispatch({ type: 'GOTO', view: 'menu' });
-          }}
-        />
-      </PageTransition>
-    );
-  }
-
-  if (view === 'arena') {
-    return (
-      <PageTransition key="arena">
-        <ArenaView
-          questions={questions}
-          questionOrder={questionOrder}
-          myState={myState}
-          opponentState={opponentState}
-          isBot={isBot}
-          onGameEnd={handleGameEnd}
-          onQuit={() => {
-            channelRef.current?.unsubscribe();
-            channelRef.current = null;
-            dispatch({ type: 'BACK_TO_LOBBY' });
-          }}
-          broadcastEvent={handleBroadcast}
-          isSabotaged={isSabotaged}
-          onSabotageCleared={() => dispatch({ type: 'SET_SABOTAGED', value: false })}
-        />
-      </PageTransition>
-    );
-  }
-
-  if (view === 'result' && resultData) {
-    return (
-      <PageTransition key="result">
-        <ResultView
-          won={resultData.won}
-          myHp={resultData.myHp}
-          opponentHp={resultData.opponentHp}
-          pointsChange={resultData.pointsChange}
-          newRankPoints={resultData.newRankPoints}
-          stats={resultData.stats}
-          onPlayAgain={handleStartBot}
-          onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}
-        />
-      </PageTransition>
-    );
-  }
-
-  return null;
+  return (
+    <AppShell
+      currentView={view}
+      profile={profile}
+      onNavigate={handleShellNavigate}
+    >
+      {renderContent()}
+    </AppShell>
+  );
 }
 
 /* ── Reusable page fade/slide transition wrapper ── */
