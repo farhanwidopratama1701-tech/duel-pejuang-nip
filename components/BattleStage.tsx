@@ -5,6 +5,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import type { Formasi } from '@/lib/types';
+import { THEME as T } from '@/lib/theme';
 
 export type BattleEventType =
   | 'idle'
@@ -32,10 +33,10 @@ interface BattleStageProps {
   event: BattleEvent | null;
 }
 
-const FORMASI_AVATAR: Record<Formasi, { emoji: string; bg: string }> = {
-  cumlaude: { emoji: '⚡', bg: 'from-amber-400 to-orange-500' },
-  umum: { emoji: '🛡️', bg: 'from-indigo-500 to-blue-600' },
-  daerah: { emoji: '💚', bg: 'from-emerald-400 to-teal-600' },
+const FORMASI_STYLE: Record<Formasi, { tag: string; bg: string }> = {
+  cumlaude: { tag: 'ATK+', bg: T.amber },
+  umum: { tag: 'BAL', bg: T.teal },
+  daerah: { tag: 'HEAL', bg: '#15803d' },
 };
 
 export default function BattleStage({
@@ -48,8 +49,8 @@ export default function BattleStage({
   isStunned,
   event,
 }: BattleStageProps) {
-  const myAv = FORMASI_AVATAR[myFormasi];
-  const oppAv = isBot ? { emoji: '🤖', bg: 'from-rose-500 to-red-600' } : FORMASI_AVATAR[oppFormasi];
+  const myStyle = FORMASI_STYLE[myFormasi];
+  const oppStyle = isBot ? { tag: 'BOT', bg: T.red } : FORMASI_STYLE[oppFormasi];
 
   const isPlayerAttacking = event?.type === 'player_attack' || event?.type === 'player_crit';
   const isEnemyAttacking = event?.type === 'enemy_attack';
@@ -58,110 +59,120 @@ export default function BattleStage({
   const isUlt = event?.type === 'ultimate';
 
   return (
-    <div className="relative overflow-hidden rounded-2xl border-2 border-white/15 bg-gradient-to-b from-slate-800/90 via-indigo-950/90 to-slate-900/95 px-4 py-3 shadow-inner">
-      {/* Arena floor glow */}
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-indigo-500/20 to-transparent" />
-
-      {/* Combo Pill */}
-      <div className="flex items-center justify-center min-h-[22px] mb-1">
+    <div
+      className="relative overflow-hidden px-4 py-3"
+      style={{
+        backgroundColor: T.arenaCard,
+        border: `2px solid ${T.arenaLine}`,
+        borderRadius: '14px',
+      }}
+    >
+      {/* Combo / Stage Header */}
+      <div className="flex items-center justify-center min-h-[24px] mb-1.5">
         <AnimatePresence mode="wait">
           {combo >= 2 ? (
             <motion.div
               key={`combo-${combo}`}
-              initial={{ scale: 0.6, opacity: 0, y: -6 }}
+              initial={{ scale: 0.7, opacity: 0, y: -4 }}
               animate={{ scale: 1, opacity: 1, y: 0 }}
-              exit={{ scale: 0.6, opacity: 0 }}
-              transition={{ type: 'spring', stiffness: 500, damping: 20 }}
-              className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-black tracking-wide border ${
-                combo >= 4
-                  ? 'bg-gradient-to-r from-orange-500 to-rose-500 text-white border-yellow-300 shadow-[0_0_14px_rgba(249,115,22,0.7)]'
-                  : 'bg-amber-400 text-slate-950 border-amber-200 shadow-[0_0_10px_rgba(251,191,36,0.5)]'
-              }`}
+              exit={{ scale: 0.7, opacity: 0 }}
+              transition={{ type: 'spring', stiffness: 500, damping: 22 }}
+              className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-md text-[11px] font-black tracking-wide"
+              style={{
+                backgroundColor: combo >= 4 ? T.red : T.amber,
+                color: combo >= 4 ? '#ffffff' : T.ink,
+                fontFamily: 'var(--font-syne)',
+              }}
             >
-              <span>{combo >= 4 ? '🔥🔥' : '🔥'}</span>
-              <span>COMBO {combo}x</span>
-              <span className="opacity-85">({combo >= 4 ? '+50%' : '+25%'} DMG)</span>
+              <span>COMBO {combo}X</span>
+              <span className="opacity-80">({combo >= 4 ? '+50%' : '+25%'} DMG)</span>
             </motion.div>
           ) : (
-            <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">
-              ⚔️ Arena Pejuang NIP
+            <span
+              className="text-[10px] font-bold uppercase tracking-[0.2em]"
+              style={{ color: T.arenaMuted, fontFamily: 'var(--font-syne)' }}
+            >
+              ARENA DUEL 1V1
             </span>
           )}
         </AnimatePresence>
       </div>
 
       {/* Fighters row */}
-      <div className="relative flex items-center justify-between px-3 py-1">
-        {/* Player Avatar (Left) */}
+      <div className="relative flex items-center justify-between px-2 py-1">
+        {/* Player Token (Left) */}
         <motion.div
           className="relative flex flex-col items-center"
           animate={
             isPlayerAttacking
-              ? { x: [0, 36, 0], scale: [1, 1.15, 1] }
+              ? { x: [0, 36, 0], scale: [1, 1.12, 1] }
               : isEnemyAttacking
               ? { x: [0, -10, 6, -4, 0], rotate: [0, -8, 4, 0] }
               : isStunned
               ? { x: [-3, 3, -3, 3, 0] }
-              : { y: [0, -3, 0] }
+              : { y: [0, -2, 0] }
           }
           transition={
             isPlayerAttacking || isEnemyAttacking
-              ? { duration: 0.38, ease: 'easeOut' }
-              : { repeat: Infinity, duration: isStunned ? 0.4 : 2.4, ease: 'easeInOut' }
+              ? { duration: 0.35, ease: 'easeOut' }
+              : { repeat: Infinity, duration: isStunned ? 0.35 : 2.2, ease: 'easeInOut' }
           }
         >
-          {/* Combo / Heal aura */}
-          {(combo >= 2 || isHeal) && (
-            <motion.div
-              className={`absolute -inset-1.5 rounded-2xl blur-md ${
-                isHeal ? 'bg-emerald-400/50' : 'bg-amber-400/40'
-              }`}
-              animate={{ opacity: [0.4, 0.85, 0.4], scale: [0.95, 1.06, 0.95] }}
-              transition={{ repeat: Infinity, duration: 1.4 }}
-            />
-          )}
           <div
-            className={`relative w-12 h-12 rounded-2xl bg-gradient-to-br ${myAv.bg} border-2 border-white/80 shadow-lg flex items-center justify-center text-2xl`}
+            className="w-12 h-12 rounded-xl flex items-center justify-center font-black text-xs tracking-tight text-white"
+            style={{
+              backgroundColor: isStunned ? T.red : myStyle.bg,
+              border: '2px solid #000000',
+              boxShadow: '2px 2px 0 0 #000000',
+              fontFamily: 'var(--font-syne)',
+              color: myFormasi === 'cumlaude' && !isStunned ? T.ink : '#ffffff',
+            }}
           >
-            {isStunned ? '💫' : myAv.emoji}
+            {isStunned ? 'STUN' : (myName || 'KM').slice(0, 2).toUpperCase()}
           </div>
-          <span className="mt-1 text-[10px] font-extrabold text-slate-200 max-w-[76px] truncate">
+          <span className="mt-1 text-[10px] font-bold max-w-[76px] truncate" style={{ color: T.paper }}>
             {myName || 'Kamu'}
           </span>
         </motion.div>
 
-        {/* Center impact / Floating battle text */}
+        {/* Center Impact / Floating Event */}
         <div className="relative flex-1 flex items-center justify-center h-14">
           <AnimatePresence mode="popLayout">
             {event && event.type !== 'idle' && (
               <motion.div
                 key={event.id}
-                initial={{ scale: 0.4, opacity: 0, y: 10 }}
-                animate={{ scale: isCrit || isUlt ? 1.18 : 1, opacity: 1, y: -4 }}
-                exit={{ scale: 0.7, opacity: 0, y: -16 }}
-                transition={{ type: 'spring', stiffness: 460, damping: 20 }}
+                initial={{ scale: 0.5, opacity: 0, y: 8 }}
+                animate={{ scale: isCrit || isUlt ? 1.15 : 1, opacity: 1, y: -2 }}
+                exit={{ scale: 0.75, opacity: 0, y: -14 }}
+                transition={{ type: 'spring', stiffness: 460, damping: 22 }}
                 className="flex flex-col items-center text-center pointer-events-none"
               >
                 <span
-                  className={`font-black text-base drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)] ${
-                    isCrit
-                      ? 'text-yellow-300'
+                  className="font-black text-lg leading-none"
+                  style={{
+                    fontFamily: 'var(--font-syne)',
+                    color: isCrit
+                      ? T.amber
                       : isHeal
-                      ? 'text-emerald-300'
+                      ? '#34d399'
                       : isUlt
-                      ? 'text-purple-300'
+                      ? T.amber
                       : isEnemyAttacking
-                      ? 'text-rose-400'
-                      : 'text-sky-300'
-                  }`}
+                      ? T.red
+                      : '#ffffff',
+                    textShadow: '0 2px 0 #000000',
+                  }}
                 >
-                  {isCrit && '💥 CRIT '}
-                  {isHeal && '💚 +'}
-                  {isUlt && '⚡ SABOTAGE!'}
+                  {isCrit && 'CRIT '}
+                  {isHeal && '+'}
+                  {isUlt && 'ULTIMATE! '}
                   {!isUlt && event.value !== undefined && `${isHeal ? '' : '-'}${event.value} HP`}
                 </span>
                 {event.label && (
-                  <span className="text-[10px] font-black text-amber-200 bg-black/40 px-2 py-0.5 rounded-full">
+                  <span
+                    className="mt-1 text-[10px] font-black px-2 py-0.5 rounded"
+                    style={{ backgroundColor: '#000000', color: T.amber }}
+                  >
                     {event.label}
                   </span>
                 )}
@@ -170,28 +181,34 @@ export default function BattleStage({
           </AnimatePresence>
         </div>
 
-        {/* Opponent Avatar (Right) */}
+        {/* Opponent Token (Right) */}
         <motion.div
           className="relative flex flex-col items-center"
           animate={
             isEnemyAttacking
-              ? { x: [0, -36, 0], scale: [1, 1.15, 1] }
+              ? { x: [0, -36, 0], scale: [1, 1.12, 1] }
               : isPlayerAttacking || isUlt
               ? { x: [0, 12, -6, 4, 0], rotate: [0, 10, -5, 0] }
-              : { y: [0, -3, 0] }
+              : { y: [0, -2, 0] }
           }
           transition={
             isEnemyAttacking || isPlayerAttacking || isUlt
-              ? { duration: 0.38, ease: 'easeOut' }
-              : { repeat: Infinity, duration: 2.6, ease: 'easeInOut', delay: 0.3 }
+              ? { duration: 0.35, ease: 'easeOut' }
+              : { repeat: Infinity, duration: 2.5, ease: 'easeInOut', delay: 0.3 }
           }
         >
           <div
-            className={`relative w-12 h-12 rounded-2xl bg-gradient-to-br ${oppAv.bg} border-2 border-white/80 shadow-lg flex items-center justify-center text-2xl`}
+            className="w-12 h-12 rounded-xl flex items-center justify-center font-black text-xs tracking-tight text-white"
+            style={{
+              backgroundColor: oppStyle.bg,
+              border: '2px solid #000000',
+              boxShadow: '2px 2px 0 0 #000000',
+              fontFamily: 'var(--font-syne)',
+            }}
           >
-            {oppAv.emoji}
+            {isBot ? 'BKN' : oppName.slice(0, 2).toUpperCase()}
           </div>
-          <span className="mt-1 text-[10px] font-extrabold text-slate-200 max-w-[76px] truncate">
+          <span className="mt-1 text-[10px] font-bold max-w-[76px] truncate" style={{ color: T.paper }}>
             {oppName}
           </span>
         </motion.div>

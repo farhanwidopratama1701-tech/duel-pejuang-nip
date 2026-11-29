@@ -2,10 +2,12 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
-import { Bot, LogIn, Home, AlertTriangle, Info, ArrowLeft, Loader2 } from 'lucide-react';
+import { ArrowLeft, AlertTriangle, Loader2 } from 'lucide-react';
 import { PlayerProfile, Formasi, FORMASI_INFO } from '@/lib/types';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { generateRoomCode } from '@/lib/gameLogic';
+import { playSound } from '@/lib/soundEffects';
+import { THEME as T } from '@/lib/theme';
 import RankBadge from './RankBadge';
 
 interface LobbyViewProps {
@@ -19,6 +21,12 @@ interface LobbyViewProps {
   joinRoomError?: string;
   onClearJoinError?: () => void;
 }
+
+const FORMASI_TAGS: Record<Formasi, { tag: string; color: string }> = {
+  cumlaude: { tag: 'ATK+', color: T.red },
+  umum: { tag: 'BAL', color: T.ink },
+  daerah: { tag: 'HEAL', color: T.teal },
+};
 
 export default function LobbyView({
   profile,
@@ -56,6 +64,7 @@ export default function LobbyView({
   };
 
   const handleFormasiSelect = (f: Formasi) => {
+    playSound('click');
     onProfileChange({ ...profile, selectedFormasi: f });
   };
 
@@ -74,12 +83,14 @@ export default function LobbyView({
   };
 
   const handleCreateRoom = () => {
+    playSound('click');
     if (!validateNicknameForRoom('membuat room')) return;
     const code = generateRoomCode();
     onCreateRoom(code);
   };
 
   const handleJoinRoom = () => {
+    playSound('click');
     if (!validateNicknameForRoom('bergabung ke room')) return;
     const code = joinCode.trim().toUpperCase();
     if (!code || code.length < 3) {
@@ -92,172 +103,299 @@ export default function LobbyView({
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-indigo-100 to-sky-100 p-4 flex flex-col items-center">
-      {/* Header dengan back button */}
-      <div className="w-full max-w-sm flex items-center gap-3 mb-4 mt-2">
-        <motion.button
-          onClick={onBack}
-          aria-label="Kembali"
-          className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-white flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all"
-          whileTap={{ scale: 0.9 }}
-        >
-          <ArrowLeft className="w-5 h-5 text-slate-900" />
-        </motion.button>
-        <div>
-          <h1 className="text-xl font-black text-slate-900 leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
-            ⚔️ Duel Pejuang NIP
-          </h1>
-          <p className="text-slate-600 font-semibold text-xs">Buktikan kamu layak lolos SKD!</p>
+    <div
+      className="min-h-screen md:min-h-[calc(100vh-3rem)] md:rounded-3xl p-5 flex flex-col items-center"
+      style={{ backgroundColor: T.paper }}
+    >
+      {/* ── Editorial Top Header ── */}
+      <div
+        className="w-full max-w-sm flex items-center justify-between pb-4 mb-5"
+        style={{ borderBottom: `1.5px solid ${T.line}` }}
+      >
+        <div className="flex items-center gap-3">
+          <motion.button
+            onClick={() => {
+              playSound('click');
+              onBack();
+            }}
+            aria-label="Kembali"
+            className="w-9 h-9 rounded-xl border-2 bg-white flex items-center justify-center transition-transform cursor-pointer"
+            style={{
+              borderColor: T.ink,
+              boxShadow: `2px 2px 0 0 ${T.ink}`,
+            }}
+            whileTap={{ x: 2, y: 2, boxShadow: '0 0 0 0' }}
+          >
+            <ArrowLeft className="w-4 h-4" style={{ color: T.ink }} />
+          </motion.button>
+          <div>
+            <p
+              className="text-[11px] font-bold uppercase tracking-[0.18em]"
+              style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
+            >
+              Persiapan Duel
+            </p>
+            <h1
+              className="text-xl font-black leading-none"
+              style={{ color: T.ink, fontFamily: 'var(--font-syne)', letterSpacing: '-0.02em' }}
+            >
+              ARENA SKD
+            </h1>
+          </div>
         </div>
+
+        <RankBadge points={profile.rankPoints} size="sm" />
       </div>
 
-      {/* Profile card */}
+      {/* ── Profile Card (sharp-ish card with subtle offset) ── */}
       <motion.div
-        initial={{ scale: 0.9, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 0.1 }}
-        className="w-full max-w-sm bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 mb-4"
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.25 }}
+        className="w-full max-w-sm bg-white p-4 mb-4"
+        style={{
+          border: `2px solid ${T.ink}`,
+          borderRadius: '16px',
+          boxShadow: `3px 3px 0 0 ${T.ink}`,
+        }}
       >
-        <h2 className="font-black text-slate-900 mb-3">👤 Profil Pejuang</h2>
-        <div className="mb-3">
-          <label htmlFor="lobby-nickname" className="text-xs font-bold text-slate-600 mb-1 block">NICKNAME</label>
-          <input
-            id="lobby-nickname"
-            ref={nicknameInputRef}
-            value={nicknameInput}
-            onChange={(e) => handleNicknameChange(e.target.value)}
-            onBlur={handleNicknameBlur}
-            placeholder="Masukkan nickname..."
-            maxLength={20}
-            className={`w-full border-2 rounded-xl px-3 py-2 font-bold text-slate-900 focus:outline-none bg-slate-50 ${
-              nicknameError ? 'border-red-500 focus:border-red-500' : 'border-slate-900 focus:border-indigo-500'
-            }`}
-          />
-          {nicknameError && (
-            <p className="text-xs font-bold text-red-600 mt-1.5">⚠️ {nicknameError}</p>
-          )}
+        <div className="flex items-center justify-between mb-2">
+          <label
+            htmlFor="lobby-nickname"
+            className="text-[11px] font-black uppercase tracking-[0.16em]"
+            style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
+          >
+            01 · Identitas Pejuang
+          </label>
+          <span className="text-xs font-bold" style={{ color: T.muted }}>
+            {profile.rankPoints} pts
+          </span>
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-xs font-bold text-slate-600">RANK:</span>
-          <RankBadge points={profile.rankPoints} size="sm" showPoints />
-        </div>
+
+        <input
+          id="lobby-nickname"
+          ref={nicknameInputRef}
+          value={nicknameInput}
+          onChange={(e) => handleNicknameChange(e.target.value)}
+          onBlur={handleNicknameBlur}
+          placeholder="Tulis nickname kamu..."
+          maxLength={20}
+          className="w-full px-3.5 py-2.5 font-extrabold text-base focus:outline-none transition-colors"
+          style={{
+            backgroundColor: T.paper,
+            color: T.ink,
+            border: `2px solid ${nicknameError ? T.red : T.line}`,
+            borderRadius: '10px',
+          }}
+        />
+        {nicknameError && (
+          <p className="text-xs font-bold mt-1.5" style={{ color: T.red }}>
+            {nicknameError}
+          </p>
+        )}
       </motion.div>
 
-      {/* Formasi selection */}
+      {/* ── Formasi Selection ── */}
       <motion.div
-        initial={{ scale: 0.9, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ delay: 0.2 }}
-        className="w-full max-w-sm bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 mb-4"
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.06, duration: 0.25 }}
+        className="w-full max-w-sm bg-white p-4 mb-5"
+        style={{
+          border: `2px solid ${T.ink}`,
+          borderRadius: '14px',
+          boxShadow: `3px 3px 0 0 ${T.ink}`,
+        }}
       >
-        <h2 className="font-black text-slate-900 mb-3">🎖️ Pilih Formasi</h2>
+        <p
+          className="text-[11px] font-black uppercase tracking-[0.16em] mb-3"
+          style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
+        >
+          02 · Pilih Formasi
+        </p>
+
         <div className="flex flex-col gap-2">
           {(Object.entries(FORMASI_INFO) as [Formasi, typeof FORMASI_INFO[Formasi]][]).map(([key, info]) => {
             const isSelected = profile.selectedFormasi === key;
+            const meta = FORMASI_TAGS[key];
             return (
               <motion.button
                 key={key}
                 onClick={() => handleFormasiSelect(key)}
-                className={`flex items-center gap-3 p-3 rounded-xl border-2 text-left transition-all active:translate-y-0.5 ${
-                  isSelected
-                    ? 'border-indigo-500 bg-indigo-50 shadow-[3px_3px_0px_0px_#6366f1]'
-                    : 'border-slate-900 bg-slate-50 shadow-[2px_2px_0px_0px_#0f172a] hover:bg-slate-100'
-                }`}
-                whileTap={{ y: 2 }}
+                className="flex items-center gap-3 p-3 text-left transition-all cursor-pointer"
+                style={{
+                  backgroundColor: isSelected ? T.paper : T.card,
+                  border: `2px solid ${isSelected ? meta.color : T.line}`,
+                  borderRadius: isSelected ? '14px' : '10px',
+                  boxShadow: isSelected ? `3px 3px 0 0 ${meta.color}` : 'none',
+                }}
+                whileTap={{ scale: 0.985 }}
               >
-                <span className="text-2xl flex-shrink-0">{info.icon}</span>
-                <div className="flex-1">
+                <span
+                  className="w-10 h-10 rounded-xl flex items-center justify-center font-black text-[11px] flex-shrink-0"
+                  style={{
+                    backgroundColor: isSelected ? meta.color : T.paper,
+                    color: isSelected ? '#ffffff' : T.ink,
+                    border: `1.5px solid ${isSelected ? meta.color : T.line}`,
+                    fontFamily: 'var(--font-syne)',
+                  }}
+                >
+                  {meta.tag}
+                </span>
+
+                <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">
-                    <span className="font-black text-slate-900 text-sm">{info.label}</span>
-                    <span className="text-xs bg-slate-200 text-slate-600 px-1.5 py-0.5 rounded font-semibold">{info.desc}</span>
+                    <span
+                      className="font-black text-sm"
+                      style={{ color: T.ink, fontFamily: 'var(--font-syne)' }}
+                    >
+                      {info.label}
+                    </span>
+                    <span
+                      className="text-[10px] font-bold px-1.5 py-0.5 rounded"
+                      style={{ backgroundColor: T.line, color: T.ink }}
+                    >
+                      {info.desc}
+                    </span>
                   </div>
-                  <p className="text-xs text-slate-600 mt-0.5">{info.detailDesc}</p>
+                  <p className="text-xs mt-0.5 leading-snug" style={{ color: T.muted }}>
+                    {info.detailDesc}
+                  </p>
                 </div>
-                {isSelected && (
-                  <span className="text-indigo-600 font-black text-lg flex-shrink-0">✓</span>
-                )}
+
+                <span
+                  className="w-5 h-5 rounded-full flex items-center justify-center text-[11px] font-black flex-shrink-0"
+                  style={{
+                    backgroundColor: isSelected ? meta.color : 'transparent',
+                    color: '#ffffff',
+                    border: isSelected ? 'none' : `1.5px solid ${T.line}`,
+                  }}
+                >
+                  {isSelected ? '✓' : ''}
+                </span>
               </motion.button>
             );
           })}
         </div>
       </motion.div>
 
-      {/* Supabase warning */}
+      {/* ── Supabase Warning ── */}
       {!isSupabaseConfigured && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.3 }}
-          className="w-full max-w-sm bg-yellow-50 rounded-2xl border-2 border-yellow-400 shadow-[3px_3px_0px_0px_#ca8a04] p-4 mb-4"
+        <div
+          className="w-full max-w-sm p-3.5 mb-4"
+          style={{
+            backgroundColor: '#fef6e6',
+            border: `2px solid ${T.amber}`,
+            borderRadius: '12px',
+          }}
         >
-          <div className="flex items-start gap-2">
-            <AlertTriangle className="text-yellow-600 w-5 h-5 flex-shrink-0 mt-0.5" />
+          <div className="flex items-start gap-2.5">
+            <AlertTriangle className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: T.amberDark }} />
             <div>
-              <p className="font-black text-yellow-800 text-sm">Mode Multiplayer Tidak Aktif</p>
-              <p className="text-yellow-700 text-xs mt-1">
-                Tambahkan <code className="bg-yellow-200 px-1 rounded">NEXT_PUBLIC_SUPABASE_URL</code> dan <code className="bg-yellow-200 px-1 rounded">NEXT_PUBLIC_SUPABASE_ANON_KEY</code> di file <code className="bg-yellow-200 px-1 rounded">.env.local</code> untuk mengaktifkan Duel 1v1.
+              <p className="font-black text-xs" style={{ color: T.ink }}>
+                Multiplayer Belum Aktif
               </p>
-              <p className="text-yellow-600 text-xs mt-1">Mode Latihan vs Bot tetap bisa dimainkan. 🤖</p>
+              <p className="text-xs mt-0.5 leading-snug" style={{ color: T.muted }}>
+                Latihan vs Bot BKN tetap aktif dan full gameplay.
+              </p>
             </div>
           </div>
-        </motion.div>
+        </div>
       )}
 
-      {/* Action buttons */}
-      <div className="w-full max-w-sm flex flex-col gap-3">
-        {/* Bot mode */}
+      {/* ── Action Buttons (varied weight, radius, shadow) ── */}
+      <div className="w-full max-w-sm flex flex-col gap-2.5">
+        {/* Primary CTA: vs Bot */}
         <motion.button
           onClick={() => {
+            playSound('click');
             const nick = nicknameInput.trim();
             if (nick && nick !== profile.nickname) {
               onProfileChange({ ...profile, nickname: nick });
             }
             onStartBot();
           }}
-          className="flex items-center justify-center gap-3 w-full py-4 bg-emerald-400 hover:bg-emerald-500 text-white font-black text-lg rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all"
-          whileTap={{ y: 4 }}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.35 }}
+          className="w-full flex items-center gap-4 px-5 py-4 text-left text-white font-black cursor-pointer"
+          style={{
+            backgroundColor: T.red,
+            border: `2px solid ${T.redDark}`,
+            borderRadius: '20px',
+            boxShadow: `4px 4px 0 0 ${T.redDark}`,
+          }}
+          whileTap={{ x: 4, y: 4, boxShadow: '0 0 0 0' }}
         >
-          <Bot className="w-6 h-6" />
-          Latihan vs Bot BKN
+          <span
+            className="w-9 h-9 rounded-full flex items-center justify-center text-xs font-black flex-shrink-0"
+            style={{ backgroundColor: 'rgba(255,255,255,0.18)', fontFamily: 'var(--font-syne)' }}
+          >
+            BOT
+          </span>
+          <div className="flex-1">
+            <p className="text-base leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
+              Latihan vs Bot BKN
+            </p>
+            <p className="text-xs font-semibold opacity-80">Langsung duel tanpa tunggu</p>
+          </div>
+          <span className="text-lg opacity-60" style={{ fontFamily: 'var(--font-syne)' }}>→</span>
         </motion.button>
 
-        {/* Multiplayer buttons */}
-        <div className="grid grid-cols-2 gap-3">
+        {/* Secondary 1v1 Multiplayer */}
+        <div className="grid grid-cols-2 gap-2.5">
           <motion.button
             onClick={handleCreateRoom}
             disabled={!isSupabaseConfigured}
-            className="flex items-center justify-center gap-2 py-4 bg-indigo-500 hover:bg-indigo-600 text-white font-black rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all disabled:opacity-40 disabled:cursor-not-allowed disabled:active:translate-y-0 disabled:shadow-[4px_4px_0px_0px_#0f172a]"
-            whileTap={isSupabaseConfigured ? { y: 4 } : {}}
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4 }}
+            className="flex flex-col items-start p-3.5 text-white font-black cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+            style={{
+              backgroundColor: T.ink,
+              border: '2px solid #000000',
+              borderRadius: '14px',
+              boxShadow: '3px 3px 0 0 #000000',
+            }}
+            whileTap={isSupabaseConfigured ? { x: 3, y: 3, boxShadow: '0 0 0 0' } : undefined}
           >
-            <Home className="w-5 h-5" />
-            Buat Room
+            <span className="text-[10px] uppercase tracking-widest opacity-60 mb-1" style={{ fontFamily: 'var(--font-syne)' }}>
+              1v1 · Host
+            </span>
+            <span className="text-sm leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
+              Buat Room →
+            </span>
           </motion.button>
 
           <motion.button
-            onClick={() => setShowJoinInput(!showJoinInput)}
+            onClick={() => {
+              playSound('click');
+              setShowJoinInput(!showJoinInput);
+            }}
             disabled={!isSupabaseConfigured}
-            className="flex items-center justify-center gap-2 py-4 bg-pink-500 hover:bg-pink-600 text-white font-black rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all disabled:opacity-40 disabled:cursor-not-allowed disabled:active:translate-y-0 disabled:shadow-[4px_4px_0px_0px_#0f172a]"
-            whileTap={isSupabaseConfigured ? { y: 4 } : {}}
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.45 }}
+            className="flex flex-col items-start p-3.5 text-white font-black cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
+            style={{
+              backgroundColor: T.teal,
+              border: `2px solid ${T.tealDark}`,
+              borderRadius: '14px',
+              boxShadow: `3px 3px 0 0 ${T.tealDark}`,
+            }}
+            whileTap={isSupabaseConfigured ? { x: 3, y: 3, boxShadow: '0 0 0 0' } : undefined}
           >
-            <LogIn className="w-5 h-5" />
-            Gabung Room
+            <span className="text-[10px] uppercase tracking-widest opacity-75 mb-1" style={{ fontFamily: 'var(--font-syne)' }}>
+              1v1 · Tamu
+            </span>
+            <span className="text-sm leading-tight" style={{ fontFamily: 'var(--font-syne)' }}>
+              Gabung Room →
+            </span>
           </motion.button>
         </div>
 
+        {/* Join room drawer */}
         {showJoinInput && isSupabaseConfigured && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            className="flex flex-col gap-2"
+            initial={{ opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="bg-white p-3 flex flex-col gap-2"
+            style={{
+              border: `2px solid ${T.ink}`,
+              borderRadius: '12px',
+              boxShadow: `2px 2px 0 0 ${T.ink}`,
+            }}
           >
             <div className="flex gap-2">
               <input
@@ -267,33 +405,44 @@ export default function LobbyView({
                   setJoinError('');
                   onClearJoinError?.();
                 }}
-                placeholder="Kode Room (mis: NIP8)"
+                placeholder="KODE (MIS: NIP8)"
                 maxLength={6}
                 disabled={isJoiningRoom}
-                className="flex-1 border-2 border-slate-900 rounded-xl px-3 py-3 font-bold text-slate-900 focus:outline-none focus:border-pink-500 uppercase tracking-widest disabled:opacity-60"
+                className="flex-1 px-3 py-2.5 font-black uppercase tracking-widest focus:outline-none disabled:opacity-60"
+                style={{
+                  backgroundColor: T.paper,
+                  color: T.ink,
+                  border: `2px solid ${T.line}`,
+                  borderRadius: '10px',
+                  fontFamily: 'var(--font-syne)',
+                }}
               />
               <button
                 onClick={handleJoinRoom}
                 disabled={isJoiningRoom}
-                className="bg-pink-500 text-white font-black px-4 rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none disabled:opacity-60 flex items-center gap-1.5"
+                className="px-4 font-black text-sm text-white flex items-center gap-1.5 cursor-pointer disabled:opacity-60"
+                style={{
+                  backgroundColor: T.ink,
+                  borderRadius: '10px',
+                  fontFamily: 'var(--font-syne)',
+                }}
               >
-                {isJoiningRoom ? <><Loader2 className="w-4 h-4 animate-spin" /> Cek...</> : 'Masuk'}
+                {isJoiningRoom ? <><Loader2 className="w-4 h-4 animate-spin" /> Cek</> : 'Masuk'}
               </button>
             </div>
             {(joinError || joinRoomError) && (
-              <p className="text-xs font-bold text-red-600 bg-red-50 border border-red-200 rounded-lg px-3 py-2">
-                ⚠️ {joinError || joinRoomError}
+              <p className="text-xs font-bold px-2 py-1 rounded" style={{ color: T.red, backgroundColor: '#fdecec' }}>
+                {joinError || joinRoomError}
               </p>
             )}
           </motion.div>
         )}
       </div>
 
-      {/* Footer */}
-      <div className="mt-6 text-center text-xs text-slate-600 flex items-center gap-1">
-        <Info className="w-3 h-3" />
-        <span>Jawab soal SKD, kuras HP lawan, menangkan duel!</span>
-      </div>
+      {/* Footer note */}
+      <p className="mt-auto pt-5 text-xs font-semibold text-center" style={{ color: T.muted }}>
+        Jawab cepat, kumpulkan energi, habisi HP lawan.
+      </p>
     </div>
   );
 }

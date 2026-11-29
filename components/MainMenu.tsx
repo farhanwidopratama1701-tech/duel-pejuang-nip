@@ -3,10 +3,9 @@
 import { useEffect, useState } from 'react';
 import { motion, type Variants } from 'framer-motion';
 import { PlayerProfile } from '@/lib/types';
-import { getTierRank } from '@/lib/gameLogic';
-import { TIER_RANKS } from '@/lib/types';
 import RankBadge from './RankBadge';
 import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
+import { THEME as C } from '@/lib/theme';
 import { Volume2, VolumeX } from 'lucide-react';
 
 interface MainMenuProps {
@@ -24,20 +23,9 @@ interface MainMenuProps {
   - Two-font system: Syne (display, identity) + Nunito (body, friendly)
   - Asymmetric layout — primary CTA is visually heavier
   - Different border radii per element — not uniform
-  - Custom hex values, not Tailwind palette defaults
+  - Custom hex values via shared THEME tokens, not Tailwind defaults
   - White space as a design tool
 */
-
-// Custom brand colors — not Tailwind defaults
-const C = {
-  ink:    '#0d0d14',  // near-black with blue cast
-  paper:  '#f7f4ef',  // warm off-white — not pure white
-  red:    '#e63329',  // bold red — primary action
-  amber:  '#f5a623',  // warm amber — secondary
-  teal:   '#0d7377',  // deep teal — calm action
-  muted:  '#8b8ba7',  // muted purple-grey
-  line:   '#e2ddd8',  // warm rule line
-};
 
 // Each menu item has its own visual weight
 const MENU_ITEMS = [
@@ -111,7 +99,6 @@ export default function MainMenu({
   onTryout,
   onPhotobooth,
 }: MainMenuProps) {
-  const tier = getTierRank(profile.rankPoints);
   const hasNickname = Boolean(profile.nickname.trim());
   const [mounted, setMounted] = useState(false);
   const [muted, setMuted] = useState(false);

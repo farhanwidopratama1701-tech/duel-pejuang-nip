@@ -5,6 +5,7 @@
 
 import { ReactNode } from 'react';
 import { PlayerProfile } from '@/lib/types';
+import { THEME as T } from '@/lib/theme';
 import BottomNav from './BottomNav';
 import SideNav from './SideNav';
 import CommunityPanel from './CommunityPanel';
@@ -29,7 +30,7 @@ export default function AppShell({ currentView, profile, onNavigate, children }:
   const isFullscreen = FULLSCREEN_VIEWS.includes(currentView);
 
   return (
-    <div className="min-h-screen flex flex-col md:flex-row bg-slate-100">
+    <div className="min-h-screen flex flex-col md:flex-row" style={{ backgroundColor: T.paper }}>
       <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
       <main className="flex-1 min-h-screen overflow-y-auto pb-16 md:pb-0">
         <div className="max-w-sm md:max-w-2xl mx-auto md:py-6 md:px-4">

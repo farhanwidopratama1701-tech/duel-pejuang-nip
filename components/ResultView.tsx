@@ -3,10 +3,11 @@
 import { useEffect, useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp, Zap } from 'lucide-react';
+import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp } from 'lucide-react';
 import RankBadge from './RankBadge';
 import type { DuelStats } from './ArenaView';
 import { playSound } from '@/lib/soundEffects';
+import { THEME as T } from '@/lib/theme';
 
 interface ResultViewProps {
   won: boolean;
@@ -19,16 +20,19 @@ interface ResultViewProps {
   onBackToLobby: () => void;
 }
 
-// Pixel-art damage bar animation
 function AnimatedBar({ value, max, color }: { value: number; max: number; color: string }) {
   const pct = max > 0 ? Math.round((value / max) * 100) : 0;
   return (
-    <div className="w-full h-3 bg-slate-700 rounded-full border border-slate-600 overflow-hidden">
+    <div
+      className="w-full h-3 rounded-full overflow-hidden"
+      style={{ backgroundColor: T.line, border: `1.5px solid ${T.ink}` }}
+    >
       <motion.div
-        className={`h-full rounded-full ${color}`}
+        className="h-full"
+        style={{ backgroundColor: color }}
         initial={{ width: 0 }}
         animate={{ width: `${pct}%` }}
-        transition={{ delay: 0.6, duration: 0.8, ease: 'easeOut' }}
+        transition={{ delay: 0.45, duration: 0.7, ease: 'easeOut' }}
       />
     </div>
   );
@@ -46,269 +50,265 @@ export default function ResultView({
 }: ResultViewProps) {
   const [showReview, setShowReview] = useState(false);
   const [showContent, setShowContent] = useState(false);
-  const [bannerPhase, setBannerPhase] = useState<'hidden' | 'title' | 'done'>('hidden');
+  const [bannerPhase, setBannerPhase] = useState<'title' | 'done'>('title');
   const fireRef = useRef(false);
 
   useEffect(() => {
-    // Phase 1: big dramatic banner
-    const t1 = setTimeout(() => setBannerPhase('title'), 100);
-    // Phase 2: show rest of content
-    const t2 = setTimeout(() => {
+    const t1 = setTimeout(() => {
       setBannerPhase('done');
       setShowContent(true);
-    }, 1200);
+    }, 1050);
 
-    // Sounds
     const tSound = setTimeout(() => {
       playSound(won ? 'win' : 'lose');
-    }, 200);
+    }, 150);
 
-    // Confetti for win
     if (won && !fireRef.current) {
       fireRef.current = true;
       const fire = () => {
         confetti({
-          particleCount: 100,
+          particleCount: 90,
           spread: 70,
           origin: { y: 0.6 },
-          colors: ['#6366f1', '#f59e0b', '#10b981', '#ef4444', '#ec4899', '#a5f3fc'],
+          colors: [T.red, T.amber, T.teal, T.ink],
         });
       };
-      const tC1 = setTimeout(fire, 400);
-      const tC2 = setTimeout(fire, 900);
-      const tC3 = setTimeout(() => {
-        // Side bursts
-        confetti({ particleCount: 60, angle: 60, spread: 55, origin: { x: 0 }, colors: ['#6366f1', '#ec4899'] });
-        confetti({ particleCount: 60, angle: 120, spread: 55, origin: { x: 1 }, colors: ['#f59e0b', '#10b981'] });
-      }, 1300);
+      const tC1 = setTimeout(fire, 350);
+      const tC2 = setTimeout(() => {
+        confetti({ particleCount: 50, angle: 60, spread: 55, origin: { x: 0 }, colors: [T.teal, T.amber] });
+        confetti({ particleCount: 50, angle: 120, spread: 55, origin: { x: 1 }, colors: [T.red, T.ink] });
+      }, 950);
       return () => {
-        clearTimeout(t1); clearTimeout(t2); clearTimeout(tSound);
-        clearTimeout(tC1); clearTimeout(tC2); clearTimeout(tC3);
+        clearTimeout(t1);
+        clearTimeout(tSound);
+        clearTimeout(tC1);
+        clearTimeout(tC2);
       };
     }
-    return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(tSound); };
+
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(tSound);
+    };
   }, [won]);
 
   const maxHp = Math.max(myHp, opponentHp, 1);
-  const accuracy = stats && (stats.correctCount + stats.wrongCount) > 0
-    ? Math.round((stats.correctCount / (stats.correctCount + stats.wrongCount)) * 100)
-    : 0;
+  const accuracy =
+    stats && stats.correctCount + stats.wrongCount > 0
+      ? Math.round((stats.correctCount / (stats.correctCount + stats.wrongCount)) * 100)
+      : 0;
+  const accent = won ? T.teal : T.red;
+  const accentDark = won ? T.tealDark : T.redDark;
 
   return (
-    <div className={`min-h-screen flex flex-col items-center justify-start relative overflow-hidden ${
-      won ? 'bg-slate-950' : 'bg-slate-950'
-    }`}>
-
-      {/* Pixel grid bg */}
-      <div
-        className="absolute inset-0 opacity-10 pointer-events-none"
-        style={{
-          backgroundImage:
-            'linear-gradient(rgba(99,102,241,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(99,102,241,0.3) 1px, transparent 1px)',
-          backgroundSize: '32px 32px',
-        }}
-      />
-
-      {/* Win: gold glow / Lose: red glow */}
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{
-          background: won
-            ? 'radial-gradient(ellipse at 50% 0%, rgba(251,191,36,0.15) 0%, transparent 60%)'
-            : 'radial-gradient(ellipse at 50% 0%, rgba(239,68,68,0.12) 0%, transparent 60%)',
-        }}
-      />
-
-      {/* ── DRAMATIC BANNER ── */}
+    <div className="min-h-screen flex flex-col items-center justify-start relative" style={{ backgroundColor: T.paper }}>
+      {/* Dramatic full-screen editorial splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (
           <motion.div
-            className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black/90"
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center"
+            style={{ backgroundColor: accent }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.3 }}
+            transition={{ duration: 0.25 }}
           >
-            {won ? (
-              <>
-                <motion.div
-                  className="text-9xl mb-4"
-                  initial={{ scale: 0, rotate: -30 }}
-                  animate={{ scale: [0, 1.3, 1], rotate: [0, 15, 0] }}
-                  transition={{ type: 'spring', stiffness: 300, damping: 15 }}
-                >
-                  🏆
-                </motion.div>
-                <motion.p
-                  className="font-black text-7xl tracking-widest"
-                  style={{
-                    color: '#fbbf24',
-                    textShadow: '0 0 20px rgba(251,191,36,0.8), 0 4px 0 #92400e',
-                    fontFamily: 'monospace',
-                  }}
-                  initial={{ y: 40, opacity: 0 }}
-                  animate={{ y: 0, opacity: 1 }}
-                  transition={{ delay: 0.2, type: 'spring' }}
-                >
-                  MENANG!
-                </motion.p>
-                <motion.p
-                  className="text-yellow-300 font-bold text-lg mt-3"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ delay: 0.6 }}
-                >
-                  Jalurmu terbuka, Pejuang! ⚡
-                </motion.p>
-              </>
-            ) : (
-              <>
-                <motion.div
-                  className="text-9xl mb-4"
-                  initial={{ scale: 1.5, opacity: 0 }}
-                  animate={{ scale: 1, opacity: 1 }}
-                  transition={{ type: 'spring', stiffness: 200, damping: 18 }}
-                >
-                  💀
-                </motion.div>
-                <motion.p
-                  className="font-black text-7xl tracking-widest"
-                  style={{
-                    color: '#ef4444',
-                    textShadow: '0 0 20px rgba(239,68,68,0.6), 0 4px 0 #7f1d1d',
-                    fontFamily: 'monospace',
-                  }}
-                  initial={{ y: 40, opacity: 0 }}
-                  animate={{ y: 0, opacity: 1 }}
-                  transition={{ delay: 0.2, type: 'spring' }}
-                >
-                  KALAH
-                </motion.p>
-                <motion.p
-                  className="text-red-300 font-bold text-lg mt-3"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ delay: 0.6 }}
-                >
-                  Latih lagi, pejuang! 💪
-                </motion.p>
-              </>
-            )}
+            <motion.p
+              className="text-xs font-black uppercase tracking-[0.28em] text-white/80 mb-2"
+              style={{ fontFamily: 'var(--font-syne)' }}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+            >
+              HASIL PERTANDINGAN
+            </motion.p>
+            <motion.h1
+              className="font-black text-6xl tracking-tight text-white leading-none"
+              style={{ fontFamily: 'var(--font-syne)' }}
+              initial={{ scale: 0.75, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ type: 'spring', stiffness: 360, damping: 20 }}
+            >
+              {won ? 'MENANG!' : 'KALAH'}
+            </motion.h1>
+            <motion.p
+              className="text-white/90 font-bold text-sm mt-3"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.3 }}
+            >
+              {won ? 'Jalurmu terbuka, Pejuang.' : 'Evaluasi salahnya, hajar lagi!'}
+            </motion.p>
           </motion.div>
         )}
       </AnimatePresence>
 
-      {/* ── MAIN CONTENT ── */}
+      {/* Main Content */}
       <AnimatePresence>
         {showContent && (
           <motion.div
-            className="relative z-10 w-full max-w-sm mx-auto px-4 pt-8 pb-6 flex flex-col gap-4"
-            initial={{ opacity: 0, y: 24 }}
+            className="w-full max-w-sm mx-auto px-4 pt-6 pb-8 flex flex-col gap-3.5"
+            initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
+            transition={{ duration: 0.35 }}
           >
-            {/* Result header */}
-            <div className="text-center">
-              <div className="text-6xl mb-2">{won ? '🏆' : '💀'}</div>
-              <h1 className="font-black text-4xl tracking-widest" style={{ fontFamily: 'monospace', color: won ? '#fbbf24' : '#ef4444', textShadow: won ? '0 2px 0 #92400e' : '0 2px 0 #7f1d1d' }}>
-                {won ? 'MENANG!' : 'KALAH'}
-              </h1>
-              <p className="text-slate-400 font-bold text-sm mt-1">
-                {won ? 'Jalurmu terbuka, Pejuang! ⚡' : 'Latih lagi, kamu pasti bisa! 💪'}
-              </p>
-            </div>
-
-            {/* HP comparison — retro style */}
-            <div className="bg-slate-900 border-2 border-slate-700 rounded-2xl p-4">
-              <p className="text-slate-400 text-xs font-black tracking-widest text-center mb-3 uppercase">⚔ Hasil Pertempuran</p>
-              <div className="flex justify-around items-center mb-3">
-                <div className="text-center">
-                  <p className="text-slate-400 text-xs font-bold mb-1">HP KAMU</p>
-                  <p className={`text-4xl font-black tabular-nums ${myHp > 0 ? 'text-emerald-400' : 'text-red-500'}`} style={{ fontFamily: 'monospace', textShadow: myHp > 0 ? '0 0 8px rgba(52,211,153,0.5)' : '0 0 8px rgba(239,68,68,0.5)' }}>
-                    {myHp}
+            {/* Editorial Result Header Poster */}
+            <div
+              className="p-5 text-white relative overflow-hidden"
+              style={{
+                backgroundColor: accent,
+                border: `2px solid ${T.ink}`,
+                borderRadius: '20px',
+                boxShadow: `4px 4px 0 0 ${T.ink}`,
+              }}
+            >
+              <div className="flex items-start justify-between">
+                <div>
+                  <p
+                    className="text-[11px] font-black uppercase tracking-[0.2em] opacity-80"
+                    style={{ fontFamily: 'var(--font-syne)' }}
+                  >
+                    {won ? 'VICTORY' : 'DEFEAT'}
                   </p>
+                  <h1
+                    className="text-4xl font-black leading-none mt-1"
+                    style={{ fontFamily: 'var(--font-syne)', letterSpacing: '-0.03em' }}
+                  >
+                    {won ? 'MENANG!' : 'KALAH'}
+                  </h1>
                 </div>
-                <div className="text-3xl animate-pulse">⚔️</div>
-                <div className="text-center">
-                  <p className="text-slate-400 text-xs font-bold mb-1">HP LAWAN</p>
-                  <p className={`text-4xl font-black tabular-nums ${opponentHp > 0 ? 'text-orange-400' : 'text-red-500'}`} style={{ fontFamily: 'monospace' }}>
-                    {opponentHp}
+                <div className="text-right">
+                  <p className="text-[10px] font-bold uppercase tracking-wider opacity-80">SKOR RP</p>
+                  <p
+                    className="text-3xl font-black leading-none tabular-nums mt-0.5"
+                    style={{ fontFamily: 'var(--font-syne)' }}
+                  >
+                    {pointsChange >= 0 ? '+' : ''}{pointsChange}
                   </p>
                 </div>
               </div>
-              <div className="flex gap-3 items-center">
-                <div className="flex-1">
-                  <AnimatedBar value={myHp} max={maxHp} color="bg-emerald-500" />
-                </div>
-                <div className="w-4 flex-shrink-0" />
-                <div className="flex-1">
-                  <AnimatedBar value={opponentHp} max={maxHp} color="bg-orange-500" />
-                </div>
+
+              <div className="mt-4 flex items-center justify-between pt-3" style={{ borderTop: '1px solid rgba(255,255,255,0.22)' }}>
+                <span className="text-xs font-bold opacity-90">
+                  {pointsChange >= 50 ? 'Win Streak Bonus x2 aktif' : won ? 'Pertahankan konsistensi!' : 'Coba duel ulang sekarang'}
+                </span>
+                <RankBadge points={newRankPoints} size="sm" />
               </div>
             </div>
 
-            {/* Points change */}
-            <div className="bg-slate-900 border-2 border-slate-700 rounded-2xl p-4 text-center">
-              <p className="text-slate-400 text-xs font-black tracking-widest uppercase mb-2">📊 Perubahan Poin SKD</p>
-              <motion.div
-                className="flex items-center justify-center gap-2"
-                initial={{ scale: 0 }}
-                animate={{ scale: 1 }}
-                transition={{ delay: 0.3, type: 'spring', stiffness: 300 }}
+            {/* HP Comparison Card */}
+            <div
+              className="bg-white p-4"
+              style={{
+                border: `2px solid ${T.ink}`,
+                borderRadius: '14px',
+                boxShadow: `3px 3px 0 0 ${T.ink}`,
+              }}
+            >
+              <p
+                className="text-[11px] font-black uppercase tracking-[0.16em] mb-3"
+                style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
               >
-                {pointsChange !== 0 && (
-                  <Zap className={`w-6 h-6 ${pointsChange > 0 ? 'text-yellow-400' : 'text-red-400'}`} />
-                )}
-                <p
-                  className={`text-5xl font-black tabular-nums ${pointsChange >= 0 ? 'text-emerald-400' : 'text-red-400'}`}
-                  style={{ fontFamily: 'monospace', textShadow: pointsChange >= 0 ? '0 0 10px rgba(52,211,153,0.5)' : '0 0 10px rgba(239,68,68,0.4)' }}
+                Perbandingan HP Akhir
+              </p>
+
+              <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
+                <div>
+                  <div className="flex items-baseline justify-between mb-1">
+                    <span className="text-xs font-bold" style={{ color: T.muted }}>Kamu</span>
+                    <span
+                      className="text-2xl font-black tabular-nums"
+                      style={{ color: myHp > 0 ? T.teal : T.red, fontFamily: 'var(--font-syne)' }}
+                    >
+                      {myHp}
+                    </span>
+                  </div>
+                  <AnimatedBar value={myHp} max={maxHp} color={myHp > 0 ? T.teal : T.red} />
+                </div>
+
+                <span
+                  className="text-[10px] font-black px-1.5 py-0.5 rounded"
+                  style={{ backgroundColor: T.paper, color: T.ink, fontFamily: 'var(--font-syne)' }}
                 >
-                  {pointsChange >= 0 ? '+' : ''}{pointsChange}
-                </p>
-              </motion.div>
-              {pointsChange >= 50 && (
-                <p className="text-xs text-yellow-400 font-bold mt-1 animate-pulse">🔥 Win Streak Bonus x2!</p>
-              )}
-              <div className="mt-3 flex justify-center">
-                <RankBadge points={newRankPoints} size="lg" showPoints />
+                  VS
+                </span>
+
+                <div>
+                  <div className="flex items-baseline justify-between mb-1">
+                    <span className="text-xs font-bold" style={{ color: T.muted }}>Lawan</span>
+                    <span
+                      className="text-2xl font-black tabular-nums"
+                      style={{ color: opponentHp > 0 ? T.amberDark : T.red, fontFamily: 'var(--font-syne)' }}
+                    >
+                      {opponentHp}
+                    </span>
+                  </div>
+                  <AnimatedBar value={opponentHp} max={maxHp} color={opponentHp > 0 ? T.amber : T.red} />
+                </div>
               </div>
             </div>
 
-            {/* Stats grid */}
+            {/* 4-column Duel Stats */}
             {stats && (
-              <div className="bg-slate-900 border-2 border-slate-700 rounded-2xl p-4">
-                <p className="text-slate-400 text-xs font-black tracking-widest uppercase text-center mb-3">📈 Statistik Duel</p>
+              <div
+                className="bg-white p-4"
+                style={{
+                  border: `2px solid ${T.ink}`,
+                  borderRadius: '14px',
+                  boxShadow: `3px 3px 0 0 ${T.ink}`,
+                }}
+              >
+                <p
+                  className="text-[11px] font-black uppercase tracking-[0.16em] mb-3"
+                  style={{ color: T.muted, fontFamily: 'var(--font-syne)' }}
+                >
+                  Statistik Pertandingan
+                </p>
                 <div className="grid grid-cols-4 gap-2 text-center">
                   {[
-                    { label: 'BENAR', value: stats.correctCount, color: 'text-emerald-400', bg: 'bg-emerald-900/40 border-emerald-700' },
-                    { label: 'SALAH', value: stats.wrongCount, color: 'text-red-400', bg: 'bg-red-900/40 border-red-700' },
-                    { label: 'AKURASI', value: `${accuracy}%`, color: 'text-indigo-400', bg: 'bg-indigo-900/40 border-indigo-700' },
-                    { label: 'DAMAGE', value: stats.totalDamage, color: 'text-orange-400', bg: 'bg-orange-900/40 border-orange-700' },
+                    { label: 'BENAR', value: stats.correctCount, color: T.teal },
+                    { label: 'SALAH', value: stats.wrongCount, color: T.red },
+                    { label: 'AKURASI', value: `${accuracy}%`, color: T.ink },
+                    { label: 'DAMAGE', value: stats.totalDamage, color: T.amberDark },
                   ].map((s) => (
-                    <motion.div
+                    <div
                       key={s.label}
-                      className={`rounded-xl border p-2 ${s.bg}`}
-                      initial={{ scale: 0.7, opacity: 0 }}
-                      animate={{ scale: 1, opacity: 1 }}
-                      transition={{ delay: 0.5, type: 'spring' }}
+                      className="py-2 px-1 rounded-xl"
+                      style={{ backgroundColor: T.paper, border: `1.5px solid ${T.line}` }}
                     >
-                      <p className={`text-lg font-black tabular-nums ${s.color}`} style={{ fontFamily: 'monospace' }}>{s.value}</p>
-                      <p className="text-slate-500 text-[9px] font-black">{s.label}</p>
-                    </motion.div>
+                      <p
+                        className="text-lg font-black tabular-nums leading-tight"
+                        style={{ color: s.color, fontFamily: 'var(--font-syne)' }}
+                      >
+                        {s.value}
+                      </p>
+                      <p className="text-[9px] font-black tracking-wider mt-0.5" style={{ color: T.muted }}>
+                        {s.label}
+                      </p>
+                    </div>
                   ))}
                 </div>
               </div>
             )}
 
-            {/* Review soal yang salah */}
+            {/* Wrong Answers Review */}
             {stats && stats.wrongAnswers.length > 0 && (
-              <div className="w-full">
+              <div>
                 <button
-                  onClick={() => setShowReview((v) => !v)}
-                  className="w-full flex items-center justify-between px-4 py-3 bg-slate-900 rounded-2xl border-2 border-slate-700 font-black text-sm text-slate-200 hover:border-indigo-500 transition-colors"
+                  onClick={() => {
+                    playSound('click');
+                    setShowReview((v) => !v);
+                  }}
+                  className="w-full flex items-center justify-between px-4 py-3 bg-white font-black text-sm cursor-pointer"
+                  style={{
+                    color: T.ink,
+                    border: `2px solid ${T.ink}`,
+                    borderRadius: '12px',
+                    boxShadow: `2px 2px 0 0 ${T.ink}`,
+                    fontFamily: 'var(--font-syne)',
+                  }}
                 >
                   <span className="flex items-center gap-2">
-                    <BookOpen className="w-4 h-4 text-indigo-400" />
+                    <BookOpen className="w-4 h-4" style={{ color: T.red }} />
                     Pembahasan Soal Salah ({stats.wrongAnswers.length})
                   </span>
                   {showReview ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
@@ -319,21 +319,33 @@ export default function ResultView({
                     {stats.wrongAnswers.map((item, idx) => (
                       <div
                         key={item.question.id + '-' + idx}
-                        className="bg-slate-900 rounded-xl border-2 border-slate-700 p-3 text-left"
+                        className="bg-white p-3 text-left"
+                        style={{
+                          border: `2px solid ${T.ink}`,
+                          borderRadius: '12px',
+                        }}
                       >
                         <div className="flex items-center justify-between mb-1">
-                          <span className="text-[10px] font-black px-2 py-0.5 rounded bg-indigo-900 text-indigo-300 border border-indigo-700">
+                          <span
+                            className="text-[10px] font-black px-2 py-0.5 rounded text-white"
+                            style={{ backgroundColor: T.ink, fontFamily: 'var(--font-syne)' }}
+                          >
                             {item.question.kategori}
                           </span>
-                          <span className="text-[11px] font-bold text-red-400">
-                            Jawabanmu: {item.chosen}
+                          <span className="text-[11px] font-bold" style={{ color: T.red }}>
+                            Kamu: {item.chosen}
                             {item.question.jawaban ? ` · Kunci: ${item.question.jawaban}` : ''}
                           </span>
                         </div>
-                        <p className="text-xs font-bold text-slate-200 mb-1.5">{item.question.pertanyaan}</p>
+                        <p className="text-xs font-bold mb-1.5" style={{ color: T.ink }}>
+                          {item.question.pertanyaan}
+                        </p>
                         {item.question.pembahasan && (
-                          <p className="text-xs text-slate-400 bg-slate-800 rounded-lg p-2 border border-slate-700">
-                            💡 {item.question.pembahasan}
+                          <p
+                            className="text-xs rounded-lg p-2"
+                            style={{ backgroundColor: T.paper, color: T.muted, border: `1px solid ${T.line}` }}
+                          >
+                            {item.question.pembahasan}
                           </p>
                         )}
                       </div>
@@ -343,31 +355,43 @@ export default function ResultView({
               </div>
             )}
 
-            {/* Action buttons */}
-            <div className="flex flex-col gap-3 mt-1">
+            {/* Action Buttons */}
+            <div className="flex flex-col gap-2.5 mt-1">
               <motion.button
-                onClick={onPlayAgain}
-                className="flex items-center justify-center gap-3 w-full py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-black text-lg rounded-2xl border-2 border-indigo-400 transition-all"
-                style={{ boxShadow: '0 6px 0 0 #3730a3' }}
-                whileTap={{ y: 6, boxShadow: '0 0 0 0 #3730a3' }}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4 }}
+                onClick={() => {
+                  playSound('click');
+                  onPlayAgain();
+                }}
+                className="flex items-center justify-center gap-2.5 w-full py-4 text-white font-black text-base cursor-pointer"
+                style={{
+                  backgroundColor: accent,
+                  border: `2px solid ${accentDark}`,
+                  borderRadius: '20px',
+                  boxShadow: `4px 4px 0 0 ${accentDark}`,
+                  fontFamily: 'var(--font-syne)',
+                }}
+                whileTap={{ x: 4, y: 4, boxShadow: '0 0 0 0' }}
               >
                 <RotateCcw className="w-5 h-5" />
                 MAIN LAGI
               </motion.button>
 
               <motion.button
-                onClick={onBackToLobby}
-                className="flex items-center justify-center gap-3 w-full py-3.5 bg-slate-800 hover:bg-slate-700 text-slate-200 font-black text-base rounded-2xl border-2 border-slate-600 transition-all"
-                style={{ boxShadow: '0 4px 0 0 #1e293b' }}
-                whileTap={{ y: 4, boxShadow: '0 0 0 0 #1e293b' }}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.5 }}
+                onClick={() => {
+                  playSound('click');
+                  onBackToLobby();
+                }}
+                className="flex items-center justify-center gap-2.5 w-full py-3 bg-white font-black text-sm cursor-pointer"
+                style={{
+                  color: T.ink,
+                  border: `2px solid ${T.ink}`,
+                  borderRadius: '12px',
+                  boxShadow: `2px 2px 0 0 ${T.ink}`,
+                  fontFamily: 'var(--font-syne)',
+                }}
+                whileTap={{ x: 2, y: 2, boxShadow: '0 0 0 0' }}
               >
-                <Home className="w-5 h-5" />
+                <Home className="w-4 h-4" />
                 Kembali ke Lobby
               </motion.button>
             </div>

@@ -5,6 +5,8 @@
 
 import { motion } from 'framer-motion';
 import { Swords, BookOpen, Trophy, Camera, Home } from 'lucide-react';
+import { THEME as T } from '@/lib/theme';
+import { playSound } from '@/lib/soundEffects';
 
 type View =
   | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -32,7 +34,10 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   if (HIDDEN_VIEWS.includes(currentView)) return null;
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white border-t-2 border-slate-900 shadow-[0px_-4px_0px_0px_#0f172a]">
+    <nav
+      className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white"
+      style={{ borderTop: `2px solid ${T.ink}` }}
+    >
       <div className="flex items-stretch h-16">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
@@ -43,24 +48,32 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
           return (
             <button
               key={view}
-              onClick={() => onNavigate(view)}
-              className="flex-1 flex flex-col items-center justify-center gap-0.5 relative"
+              onClick={() => {
+                playSound('click');
+                onNavigate(view);
+              }}
+              className="flex-1 flex flex-col items-center justify-center gap-0.5 relative cursor-pointer"
               aria-label={label}
               aria-current={isActive ? 'page' : undefined}
             >
               {isActive && (
                 <motion.div
                   layoutId="bottom-nav-indicator"
-                  className="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-0.5 bg-indigo-600 rounded-full"
+                  className="absolute top-0 left-1/2 -translate-x-1/2 w-10 h-[3px]"
+                  style={{ backgroundColor: T.red }}
                   transition={{ type: 'spring', stiffness: 500, damping: 40 }}
                 />
               )}
               <motion.div
                 whileTap={{ scale: 0.85 }}
-                className={`flex flex-col items-center gap-0.5 ${isActive ? 'text-indigo-600' : 'text-slate-400'}`}
+                className="flex flex-col items-center gap-0.5"
+                style={{ color: isActive ? T.red : T.muted }}
               >
-                <Icon size={20} strokeWidth={isActive ? 2.5 : 1.8} />
-                <span className={`text-[10px] font-bold ${isActive ? 'text-indigo-600' : 'text-slate-400'}`}>
+                <Icon size={19} strokeWidth={isActive ? 2.5 : 1.8} />
+                <span
+                  className="text-[10px] font-black"
+                  style={{ fontFamily: isActive ? 'var(--font-syne)' : undefined }}
+                >
                   {label}
                 </span>
               </motion.div>
