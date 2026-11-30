@@ -59,6 +59,9 @@ interface Actor {
   actions: Map<string, AnimationAction>;
   currentAction: AnimationAction | null;
   shadow: Object3D;
+  roleRing: Object3D;
+  homeX: number;
+  actionStartedAt: number;
 }
 
 interface Runtime {
@@ -67,10 +70,23 @@ interface Runtime {
 }
 
 const HERO_URLS: Record<HeroRole, string> = {
-  assassin: '/models/heroes/assassin-animated.glb',
-  healer: '/models/heroes/healer-animated.glb',
-  tank: '/models/heroes/tank-animated.glb',
+  assassin: '/models/heroes/mobile/assassin-animated.glb',
+  healer: '/models/heroes/mobile/healer-animated.glb',
+  tank: '/models/heroes/mobile/tank-animated.glb',
 };
+
+const ROLE_COLORS: Record<HeroRole, number> = {
+  assassin: 0xfbbf24,
+  healer: 0x34d399,
+  tank: 0x38bdf8,
+};
+
+function actionSpeedFor(pose: FighterPose, role: HeroRole): number {
+  if (pose === 'idle') return role === 'tank' ? 0.78 : role === 'assassin' ? 1.08 : 0.94;
+  if (pose === 'attack' || pose === 'crit') return role === 'assassin' ? 1.28 : role === 'tank' ? 0.78 : 1;
+  if (pose === 'heal' || pose === 'ultimate') return role === 'healer' ? 1.04 : role === 'tank' ? 0.84 : 1.12;
+  return role === 'tank' ? 0.86 : 1;
+}
 
 function actionNameFor(pose: FighterPose, role: HeroRole): string {
   if (pose === 'idle') return 'idle';
@@ -163,9 +179,37 @@ export default function BattleScene({
         ground.position.y = -0.025;
         scene.add(ground);
 
+        const platform = new THREE.Mesh(
+          new THREE.CircleGeometry(3.55, 64),
+          new THREE.MeshBasicMaterial({ color: 0x0b1220, transparent: true, opacity: 0.46, depthWrite: false })
+        );
+        platform.rotation.x = -Math.PI / 2;
+        platform.position.y = -0.018;
+        scene.add(platform);
+        const arenaRim = new THREE.Mesh(
+          new THREE.TorusGeometry(3.48, 0.026, 8, 80),
+          new THREE.MeshBasicMaterial({ color: 0x10b981, transparent: true, opacity: 0.72, depthWrite: false })
+        );
+        arenaRim.rotation.x = Math.PI / 2;
+        arenaRim.position.y = 0.008;
+        scene.add(arenaRim);
+        const innerRim = new THREE.Mesh(
+          new THREE.TorusGeometry(1.65, 0.012, 6, 64),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.34, depthWrite: false })
+        );
+        innerRim.rotation.x = Math.PI / 2;
+        innerRim.position.y = 0.006;
+        scene.add(innerRim);
+        const arenaHalo = new THREE.Mesh(
+          new THREE.RingGeometry(1.05, 1.09, 64),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.13, depthWrite: false, side: THREE.DoubleSide })
+        );
+        arenaHalo.position.set(0, 1.22, -1.1);
+        scene.add(arenaHalo);
+
         const width = Math.max(container.clientWidth, 1);
         const height = Math.max(container.clientHeight, 1);
-        camera = new THREE.PerspectiveCamera(24, width / height, 0.1, 40);
+        camera = new THREE.PerspectiveCamera(22, width / height, 0.1, 40);
         camera.position.set(0, 2.1, 6.2);
         camera.lookAt(0, 0.84, 0);
 
@@ -206,9 +250,11 @@ export default function BattleScene({
           const clipName = findClipName(prototypes.get(actor.role)?.animations ?? [], actionNameFor(pose, actor.role));
           const next = clipName ? actor.actions.get(clipName) : undefined;
           actor.pose = pose;
+          actor.actionStartedAt = performance.now() / 1000;
           if (!next || actor.currentAction === next) return;
           const isLoop = pose === 'idle';
           next.reset();
+          next.setEffectiveTimeScale(actionSpeedFor(pose, actor.role));
           next.setLoop(isLoop ? THREE.LoopRepeat : THREE.LoopOnce, isLoop ? Infinity : 1);
           next.clampWhenFinished = !isLoop;
           next.fadeIn(0.12).play();
@@ -242,6 +288,13 @@ export default function BattleScene({
           shadow.rotation.x = -Math.PI / 2;
           shadow.position.y = 0.005;
           root.add(shadow);
+          const roleRing = new THREE.Mesh(
+            new THREE.TorusGeometry(0.43, 0.018, 6, 32),
+            new THREE.MeshBasicMaterial({ color: ROLE_COLORS[fighter.role], transparent: true, opacity: 0.68, depthWrite: false })
+          );
+          roleRing.rotation.x = Math.PI / 2;
+          roleRing.position.y = 0.014;
+          root.add(roleRing);
           scene.add(root);
 
           const mixer = new THREE.AnimationMixer(model);
@@ -258,6 +311,9 @@ export default function BattleScene({
             actions,
             currentAction: null,
             shadow,
+            roleRing,
+            homeX: 0,
+            actionStartedAt: performance.now() / 1000,
           };
           mixer.addEventListener('finished', (event) => {
             if (event.action === actor.currentAction && actor.pose !== 'idle' && actor.pose !== 'defeat') {
@@ -313,6 +369,7 @@ export default function BattleScene({
               const viewHeight = 2 * camera!.position.z * Math.tan(THREE.MathUtils.degToRad(camera!.fov / 2));
               const viewWidth = viewHeight * aspect;
               actor.root.position.set((normalizedX - 0.5) * viewWidth, 0, -Math.abs(sideIndex - (count - 1) / 2) * 0.035);
+              actor.homeX = actor.root.position.x;
               actor.root.rotation.y = fighter.side === 'left' ? Math.PI / 4 : -Math.PI / 4;
               const squadScale = count >= 3 ? 0.85 : count === 2 ? 0.93 : 1;
               actor.root.scale.setScalar(squadScale);
@@ -431,11 +488,20 @@ export default function BattleScene({
           actors.forEach((actor) => {
             actor.mixer.update(delta);
             if (actor.pose === 'idle') {
+              actor.root.position.x = actor.homeX;
               actor.root.position.y = Math.sin(now * 2.2 + actor.id.length) * 0.018;
               actor.shadow.scale.setScalar(1 - actor.root.position.y * 1.4);
+              actor.roleRing.scale.setScalar(1 + Math.sin(now * 2 + actor.id.length) * 0.035);
             } else {
+              const lungeDuration = actor.role === 'assassin' ? 0.42 : actor.role === 'tank' ? 0.58 : 0.48;
+              const progress = Math.min((now - actor.actionStartedAt) / lungeDuration, 1);
+              const isAttack = actor.pose === 'attack' || actor.pose === 'crit' || actor.pose === 'ultimate';
+              const distance = actor.role === 'assassin' ? 0.3 : actor.role === 'tank' ? 0.15 : 0.21;
+              const direction = actor.side === 'left' ? 1 : -1;
+              actor.root.position.x = actor.homeX + (isAttack ? Math.sin(progress * Math.PI) * distance * direction : 0);
               actor.root.position.y = 0;
               actor.shadow.scale.setScalar(1);
+              actor.roleRing.scale.setScalar(1);
             }
           });
           const elapsed = performance.now() / 1000;
