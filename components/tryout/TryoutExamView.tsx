@@ -295,8 +295,8 @@ export default function TryoutExamView({
 
       {/* Exit confirmation modal */}
       {showExitModal && (
-        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="w-full max-w-xs bg-white rounded-2xl border-2 border-slate-900 shadow-[6px_6px_0px_0px_#0f172a] p-5 text-center">
+        <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-black/60 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm">
+          <div className="w-full max-h-[calc(100dvh-2rem)] max-w-xs overflow-y-auto rounded-2xl border-2 border-slate-900 bg-white p-5 text-center shadow-[6px_6px_0px_0px_#0f172a]">
             <div className="text-4xl mb-2">⚠️</div>
             <h3 className="font-black text-slate-900 text-lg mb-1">Keluar dari Tryout?</h3>
             <p className="text-xs text-slate-600 mb-4">

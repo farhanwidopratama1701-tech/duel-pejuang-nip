@@ -33,8 +33,8 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   if (HIDDEN_VIEWS.includes(currentView)) return null;
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-[#11192c]/95 backdrop-blur-md border-t border-slate-800">
-      <div className="flex items-stretch h-16 max-w-md mx-auto">
+    <nav className="fixed bottom-0 left-0 right-0 z-50 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 md:hidden">
+      <div className="mx-auto flex h-16 max-w-md items-stretch">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
@@ -49,7 +49,7 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
                 playSound('click');
                 onNavigate(view);
               }}
-              className="flex-1 flex flex-col items-center justify-center gap-0.5 relative cursor-pointer"
+              className="relative flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5"
               aria-label={label}
               aria-current={isActive ? 'page' : undefined}
             >
@@ -62,12 +62,12 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
               )}
               <motion.div
                 whileTap={{ scale: 0.85 }}
-                className={`flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl transition-colors ${
+                className={`flex min-w-0 flex-col items-center gap-0.5 rounded-xl px-1.5 py-1 transition-colors sm:px-3 ${
                   isActive ? 'text-amber-400' : 'text-slate-400'
                 }`}
               >
                 <Icon size={20} strokeWidth={isActive ? 2.5 : 1.9} />
-                <span className="text-[10px] font-extrabold font-display">{label}</span>
+                <span className="max-w-full truncate text-[9px] font-extrabold font-display sm:text-[10px]">{label}</span>
               </motion.div>
             </button>
           );

@@ -52,7 +52,7 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
   return (
     <div className={`flex flex-col gap-1.5 flex-1 min-w-0 ${isEnemy ? 'items-end' : 'items-start'}`}>
       {/* Player info */}
-      <div className={`flex items-center gap-2 w-full ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
+        <div className={`flex min-w-0 items-center gap-1.5 sm:gap-2 w-full ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
         <div
           className={`w-8 h-8 rounded-xl border-b-2 flex items-center justify-center font-display font-black text-xs text-white flex-shrink-0 ${
             isEnemy ? 'bg-rose-500 border-rose-700' : 'bg-sky-500 border-sky-700'
@@ -61,9 +61,9 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
           {initials}
         </div>
 
-        <div className={`flex flex-col min-w-0 ${isEnemy ? 'items-end' : 'items-start'}`}>
+        <div className={`flex min-w-0 flex-1 flex-col ${isEnemy ? 'items-end' : 'items-start'}`}>
           <div className={`flex items-center gap-1.5 ${isEnemy ? 'flex-row-reverse' : 'flex-row'}`}>
-            <span className="font-display font-extrabold text-white text-xs leading-tight truncate max-w-[96px]">
+            <span title={label} className="min-w-0 max-w-[96px] truncate font-display font-extrabold text-white text-xs leading-tight sm:max-w-[140px]">
               {label}
             </span>
             {deviceType && (
@@ -72,7 +72,7 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
               </span>
             )}
           </div>
-          <span className="text-[10px] font-bold text-slate-400 truncate">{formasiInfo.label}</span>
+          <span title={formasiInfo.label} className="max-w-full truncate text-[10px] font-bold text-slate-400">{formasiInfo.label}</span>
         </div>
       </div>
 

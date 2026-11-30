@@ -896,7 +896,7 @@ export default function ArenaView({
       </div>
 
       {/* HP Bars */}
-      <div className="flex gap-3 items-start">
+      <div className="flex min-w-0 gap-2 sm:gap-3 items-start">
         <HpBar
           hp={state.myHp}
           maxHp={myTeamMaxHp}
@@ -904,8 +904,8 @@ export default function ArenaView({
           formasi={myState.profile.selectedFormasi}
           deviceType={myState.deviceType}
         />
-        <div className="flex flex-col items-center pt-2 flex-shrink-0">
-          <span className="font-display font-black text-[11px] px-2 py-0.5 rounded-lg bg-red-500 text-white">
+        <div className="flex flex-shrink-0 flex-col items-center pt-2">
+          <span className="font-display font-black text-[10px] sm:text-[11px] px-1.5 sm:px-2 py-0.5 rounded-lg bg-red-500 text-white">
             VS
           </span>
         </div>

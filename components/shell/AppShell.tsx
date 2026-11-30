@@ -31,7 +31,7 @@ export default function AppShell({ currentView, profile, onNavigate, children }:
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-[#0b1120] text-slate-100">
       <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
-      <main className="flex-1 min-h-screen overflow-y-auto pb-20 md:pb-0">
+      <main className="min-h-screen flex-1 overflow-y-auto pb-[calc(5rem+env(safe-area-inset-bottom))] md:pb-0">
         <div className="max-w-md md:max-w-xl mx-auto md:py-5 md:px-4">
           {children}
         </div>

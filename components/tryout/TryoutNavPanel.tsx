@@ -56,7 +56,7 @@ export default function TryoutNavPanel({
 
           {/* Panel slide up */}
           <motion.div
-            className="fixed bottom-0 left-0 right-0 z-50 bg-white rounded-t-3xl border-t-2 border-slate-900 shadow-[0_-4px_0px_0px_#0f172a] max-h-[80vh] overflow-hidden flex flex-col"
+            className="fixed bottom-0 left-0 right-0 z-50 flex max-h-[min(80vh,calc(100dvh-1rem))] flex-col overflow-hidden rounded-t-3xl border-t-2 border-slate-900 bg-white pb-[env(safe-area-inset-bottom)] shadow-[0_-4px_0px_0px_#0f172a]"
             initial={{ y: '100%' }}
             animate={{ y: 0 }}
             exit={{ y: '100%' }}
