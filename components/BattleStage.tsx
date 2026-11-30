@@ -105,15 +105,19 @@ export default function BattleStage({
   const isUlt = event?.type === 'ultimate';
   const [sceneReady, setSceneReady] = useState(false);
 
-  const leftTeam: RoomMember[] =
+  const rawLeftTeam: RoomMember[] =
     myTeamMembers && myTeamMembers.length > 0
       ? myTeamMembers
       : [{ userId: myUserId, nickname: myName || 'Kamu', formasi: myFormasi, team: 'A', maxHp: 100 }];
 
-  const rightTeam: RoomMember[] =
+  const rawRightTeam: RoomMember[] =
     oppTeamMembers && oppTeamMembers.length > 0
       ? oppTeamMembers
       : [{ userId: 'opp', nickname: oppName, formasi: oppFormasi, team: 'B', maxHp: 100, isBot }];
+
+  // 1v1 must stay one fighter per side even if stale squad data arrives.
+  const leftTeam = battleMode === '1v1' ? rawLeftTeam.slice(0, 1) : rawLeftTeam;
+  const rightTeam = battleMode === '1v1' ? rawRightTeam.slice(0, 1) : rawRightTeam;
 
   const squadSize = Math.max(leftTeam.length, rightTeam.length);
   const isTrio = squadSize >= 3;
