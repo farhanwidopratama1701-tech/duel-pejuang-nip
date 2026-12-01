@@ -1,10 +1,12 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Scissors, WifiOff, Crown, Zap } from 'lucide-react';
+import { Scissors, WifiOff, Shield, HeartHandshake, Crown, Zap } from 'lucide-react';
+import type { Formasi } from '@/lib/types';
 
 interface SkillDockProps {
   energy: number;
+  formasi?: Formasi;
   onSkill1: () => void;
   onSkill2: () => void;
   onUltimate: () => void;
@@ -12,10 +14,35 @@ interface SkillDockProps {
   alreadyHidden?: boolean;
 }
 
+const ROLE_SKILL2_UI: Record<
+  Formasi,
+  { label: string; hint: string; bgClass: string; Icon: typeof WifiOff }
+> = {
+  cumlaude: {
+    label: 'Serang Lag',
+    hint: '2 En · +15 DMG',
+    bgClass: 'bg-rose-500 hover:bg-rose-400 border-rose-700 text-white',
+    Icon: WifiOff,
+  },
+  umum: {
+    label: 'Perisai BKN',
+    hint: '2 En · +18 HP',
+    bgClass: 'bg-indigo-500 hover:bg-indigo-400 border-indigo-700 text-white',
+    Icon: Shield,
+  },
+  daerah: {
+    label: 'Harmoni Tim',
+    hint: '2 En · +22 HP',
+    bgClass: 'bg-emerald-500 hover:bg-emerald-400 border-emerald-700 text-white',
+    Icon: HeartHandshake,
+  },
+};
+
 const MAX_ENERGY = 4;
 
 export default function SkillDock({
   energy,
+  formasi = 'umum',
   onSkill1,
   onSkill2,
   onUltimate,
@@ -25,6 +52,8 @@ export default function SkillDock({
   const canSkill1 = energy >= 1 && !disabled && !alreadyHidden;
   const canSkill2 = energy >= 2 && !disabled;
   const canUltimate = energy >= 4 && !disabled;
+  const skill2Meta = ROLE_SKILL2_UI[formasi];
+  const Skill2Icon = skill2Meta.Icon;
 
   return (
     <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3">
@@ -79,13 +108,13 @@ export default function SkillDock({
           whileTap={canSkill2 ? { y: 3 } : undefined}
           className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
             canSkill2
-              ? 'bg-rose-500 hover:bg-rose-400 border-rose-700 text-white cursor-pointer active:border-b-0'
+              ? `${skill2Meta.bgClass} cursor-pointer active:border-b-0`
               : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
           }`}
         >
-          <WifiOff className="w-4 h-4" />
-          <span>Server Lag</span>
-          <span className="text-[10px] font-bold opacity-85">2 Energi</span>
+          <Skill2Icon className="w-4 h-4" />
+          <span>{skill2Meta.label}</span>
+          <span className="text-[10px] font-bold opacity-85">{skill2Meta.hint}</span>
         </motion.button>
 
         <motion.button

@@ -15,6 +15,7 @@ import {
   HERO_MODEL_URLS,
   HERO_ROLE_COLORS,
   HERO_ROLE_META,
+  applySceneEnvironment,
   findClipName,
   type HeroRole,
 } from '@/lib/heroModels';
@@ -47,6 +48,7 @@ export default function HeroShowcaseScene({
     let scene: Scene | null = null;
     let camera: PerspectiveCamera | null = null;
     let resizeObserver: ResizeObserver | null = null;
+    let disposeEnv: (() => void) | null = null;
     let mixer: AnimationMixer | null = null;
     let introTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -170,6 +172,11 @@ export default function HeroShowcaseScene({
         renderer.domElement.className = 'block h-full w-full';
         renderer.domElement.setAttribute('aria-hidden', 'true');
         container.appendChild(renderer.domElement);
+        disposeEnv = await applySceneEnvironment(THREE, renderer, scene, mode === 'cutscene' ? 0.92 : 0.78);
+        if (cancelled) {
+          disposeEnv();
+          return;
+        }
 
         const gltf = await new GLTFLoader().loadAsync(HERO_MODEL_URLS[role]);
         if (cancelled || !scene) return;
@@ -292,6 +299,7 @@ export default function HeroShowcaseScene({
           else (mat as { dispose?: () => void } | undefined)?.dispose?.();
         });
       }
+      disposeEnv?.();
       if (renderer) {
         renderer.dispose();
         renderer.domElement.remove();

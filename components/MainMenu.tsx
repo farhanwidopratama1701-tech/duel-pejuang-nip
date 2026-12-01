@@ -2,10 +2,18 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
+import {
+  DAILY_MISSIONS,
+  loadDailyMissions,
+  getMissionProgress,
+  claimDailyMissionReward,
+  type DailyMissionId,
+  type DailyMissionState,
+} from '@/lib/dailyMissions';
 import RankBadge from './RankBadge';
 import HeroShowcaseScene from './HeroShowcaseScene';
 import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from '@/lib/soundEffects';
@@ -17,6 +25,7 @@ interface MainMenuProps {
   onLeaderboard: () => void;
   onTryout: () => void;
   onPhotobooth?: () => void;
+  onClaimMission?: (rewardRp: number) => void;
 }
 
 export default function MainMenu({
@@ -26,15 +35,18 @@ export default function MainMenu({
   onLeaderboard,
   onTryout,
   onPhotobooth,
+  onClaimMission,
 }: MainMenuProps) {
   const [mounted, setMounted] = useState(false);
   const [muted, setMuted] = useState(false);
   const [bgmMuted, setBgmMutedState] = useState(false);
+  const [dailyState, setDailyState] = useState<DailyMissionState | null>(null);
 
   useEffect(() => {
     setMounted(true);
     setMuted(isSoundMuted());
     setBgmMutedState(isBgmMuted());
+    setDailyState(loadDailyMissions());
   }, []);
 
   const hasNickname = Boolean(profile.nickname.trim());
@@ -273,6 +285,77 @@ export default function MainMenu({
           </div>
         </motion.button>
       </div>
+
+      {/* ── Misi SKD Harian (Retention Loop) ── */}
+      {mounted && dailyState && (
+        <div className="bg-[#131c31]/90 border border-slate-800 rounded-2xl p-3">
+          <div className="flex items-center justify-between mb-2">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-amber-300">
+              <Gift className="w-3.5 h-3.5 text-amber-400" />
+              Misi SKD Harian
+            </span>
+            <span className="text-[10px] font-bold text-slate-400">Reset tiap hari</span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            {DAILY_MISSIONS.map((m) => {
+              const prog = Math.min(getMissionProgress(dailyState, m.id), m.target);
+              const done = prog >= m.target;
+              const isClaimed = dailyState.claimed[m.id];
+              const pct = Math.round((prog / m.target) * 100);
+              return (
+                <div
+                  key={m.id}
+                  className={`rounded-xl border p-2.5 flex flex-col justify-between gap-1.5 ${
+                    isClaimed
+                      ? 'bg-emerald-500/10 border-emerald-500/30'
+                      : done
+                        ? 'bg-amber-500/10 border-amber-400/50'
+                        : 'bg-[#0b1120]/70 border-slate-800'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-1">
+                    <p className="text-[11px] font-extrabold text-white leading-tight truncate">{m.label}</p>
+                    <span className="text-[10px] font-black text-slate-400 tabular-nums flex-shrink-0">
+                      {prog}/{m.target}
+                    </span>
+                  </div>
+                  <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                    <div
+                      className={`h-full rounded-full transition-all ${
+                        isClaimed ? 'bg-emerald-400' : done ? 'bg-amber-400' : 'bg-sky-400'
+                      }`}
+                      style={{ width: `${pct}%` }}
+                    />
+                  </div>
+                  {isClaimed ? (
+                    <span className="inline-flex items-center gap-1 text-[10px] font-black text-emerald-400">
+                      <CheckCircle2 className="w-3 h-3" />
+                      Diklaim (+{m.rewardRp} RP)
+                    </span>
+                  ) : done ? (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const res = claimDailyMissionReward(m.id as DailyMissionId);
+                        if (res.rewardRp > 0) {
+                          playSound('win');
+                          setDailyState(res.state);
+                          onClaimMission?.(res.rewardRp);
+                        }
+                      }}
+                      className="w-full py-1 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-display font-black text-[10px] cursor-pointer"
+                    >
+                      Klaim +{m.rewardRp} RP
+                    </button>
+                  ) : (
+                    <span className="text-[10px] font-bold text-amber-300/80">Hadiah +{m.rewardRp} RP</span>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

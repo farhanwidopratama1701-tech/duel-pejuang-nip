@@ -43,6 +43,7 @@ interface LobbyViewProps {
   onClearJoinError?: () => void;
   initialBotDifficulty?: BotDifficulty;
   initialBattleMode?: BattleMode;
+  initialJoinCode?: string;
 }
 
 const ROLE_UI: Record<Formasi, { tag: string; color: string; activeBg: string; icon: typeof Zap }> = {
@@ -78,15 +79,23 @@ export default function LobbyView({
   onClearJoinError,
   initialBotDifficulty = 'pns',
   initialBattleMode = '1v1',
+  initialJoinCode = '',
 }: LobbyViewProps) {
   const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('pvp');
   const [battleMode, setBattleMode] = useState<BattleMode>(initialBattleMode);
-  const [joinCode, setJoinCode] = useState('');
+  const [joinCode, setJoinCode] = useState(initialJoinCode);
   const [nicknameInput, setNicknameInput] = useState(profile.nickname);
   const [nicknameError, setNicknameError] = useState('');
   const [joinError, setJoinError] = useState('');
   const [botDifficulty, setBotDifficulty] = useState<BotDifficulty>(initialBotDifficulty);
   const nicknameInputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (initialJoinCode) {
+      setJoinCode(initialJoinCode.toUpperCase());
+      setModeTab('pvp');
+    }
+  }, [initialJoinCode]);
 
   useEffect(() => {
     setNicknameInput(profile.nickname);
@@ -366,6 +375,12 @@ export default function LobbyView({
                 {isJoiningRoom ? 'Cek...' : 'Gabung'}
               </motion.button>
             </div>
+
+            {initialJoinCode && (
+              <p className="text-[11px] font-bold text-sky-300 bg-sky-500/10 border border-sky-500/30 rounded-xl px-3 py-2">
+                Undangan Room <span className="font-black text-amber-300">{initialJoinCode}</span> siap — isi nickname lalu tekan Gabung!
+              </p>
+            )}
 
             {(joinError || joinRoomError) && (
               <p className="text-xs font-bold text-red-400 bg-red-500/10 border border-red-500/30 rounded-xl px-3 py-2">

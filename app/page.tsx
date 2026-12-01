@@ -33,6 +33,7 @@ import { upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
 import { getOrCreateUserId } from '@/lib/gameLogic';
 import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
 import { setBgmTrack } from '@/lib/soundEffects';
+import { recordDailyMatch, recordDailyTryout } from '@/lib/dailyMissions';
 
 import LobbyView from '@/components/LobbyView';
 import ArenaView, { type DuelStats } from '@/components/ArenaView';
@@ -276,6 +277,7 @@ export default function Home() {
   const [opponentEvent, setOpponentEvent] = useState<OpponentBattleEvent | null>(null);
   const [isJoiningRoom, setIsJoiningRoom] = useState(false);
   const [joinRoomError, setJoinRoomError] = useState('');
+  const [invitedRoomCode, setInvitedRoomCode] = useState('');
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
 
   useEffect(() => {
@@ -393,11 +395,26 @@ export default function Home() {
       });
   }, []);
 
-  // Load saved profile on client mount (avoids SSR hydration mismatch)
+  // Load saved profile & detect ?room= invite link on client mount
   useEffect(() => {
     const loaded = loadProfile();
     profileRef.current = loaded;
     dispatch({ type: 'SET_PROFILE', profile: loaded });
+
+    if (typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      const roomParam = params.get('room')?.trim().toUpperCase();
+      if (roomParam) {
+        setInvitedRoomCode(roomParam);
+        window.history.replaceState({}, '', window.location.pathname);
+        if (loaded.nickname?.trim() && isSupabaseConfigured) {
+          handleJoinRoom(roomParam);
+        } else {
+          dispatch({ type: 'GOTO', view: 'lobby' });
+        }
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // ── Presence: upsert saat mount & saat view berubah ──────────
@@ -812,6 +829,7 @@ export default function Home() {
     saveProfile(updated);
     dispatch({ type: 'SET_PROFILE', profile: updated });
     upsertArenaLeaderboard(updated);
+    recordDailyMatch({ won, correctCount: stats?.correctCount ?? 0 });
 
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, myMaxHp, opponentMaxHp, pointsChange, newRankPoints, stats });
   }, [gameState.profile, gameState.isBot, gameState.botDifficulty]);
@@ -862,6 +880,7 @@ export default function Home() {
 
   const handleTryoutFinish = useCallback((result: TryoutResult) => {
     saveSesiToDB(result); // simpan ke Supabase + localStorage
+    recordDailyTryout({ correctCount: result.totalBenar });
     dispatch({ type: 'TRYOUT_FINISH', result });
   }, []); // eslint-disable-line
 
@@ -877,6 +896,7 @@ export default function Home() {
 
   const handleRoomFinish = useCallback((result: TryoutResult, participants: import('@/lib/tryoutTypes').TryoutParticipant[]) => {
     saveSesiToDB(result);
+    recordDailyTryout({ correctCount: result.totalBenar });
     dispatch({ type: 'TRYOUT_ROOM_FINISH', result, participants });
   }, []); // eslint-disable-line
 
@@ -918,6 +938,14 @@ export default function Home() {
             onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
             onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
             onPhotobooth={() => dispatch({ type: 'GOTO', view: 'photobooth-wall' })}
+            onClaimMission={(rewardRp) => {
+              const current = profileRef.current ?? gameState.profile;
+              const updated = { ...current, rankPoints: current.rankPoints + rewardRp };
+              profileRef.current = updated;
+              saveProfile(updated);
+              dispatch({ type: 'SET_PROFILE', profile: updated });
+              upsertArenaLeaderboard(updated);
+            }}
           />
         </PageTransition>
       );
@@ -1064,6 +1092,7 @@ export default function Home() {
             onClearJoinError={() => setJoinRoomError('')}
             initialBotDifficulty={botDifficulty}
             initialBattleMode={battleMode}
+            initialJoinCode={invitedRoomCode}
           />
         </PageTransition>
       );
@@ -1146,6 +1175,7 @@ export default function Home() {
             opponentMaxHp={resultData.opponentMaxHp}
             pointsChange={resultData.pointsChange}
             newRankPoints={resultData.newRankPoints}
+            nickname={profile.nickname || 'Pejuang'}
             stats={resultData.stats}
             onPlayAgain={() => (isBot ? handleStartBot(botDifficulty, battleMode) : dispatch({ type: 'BACK_TO_LOBBY' }))}
             onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}

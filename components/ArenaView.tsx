@@ -812,16 +812,77 @@ export default function ArenaView({
   const handleSkill2 = useCallback(() => {
     if (introPhase !== 'done' || state.myEnergy < 2 || state.gameOver) return;
     const sabotageMs = getBotModeTuning(battleMode).sabotageMs;
+    const myFormasi = myState.profile.selectedFormasi;
+    const actorName = myState.profile.nickname || 'Kamu';
     dispatch({ type: 'USE_ENERGY', amount: 2 });
     playSound('sabotage');
     botSabotagedUntilRef.current = Date.now() + sabotageMs;
-    if (isBot) {
-      triggerBattleEvent('player_attack', 0, `BOT KENA LAG! (+${(sabotageMs / 1000).toFixed(1)}s)`, false, myUserId);
-    } else {
+
+    if (!isBot) {
       broadcastEvent?.('sabotage', { senderTeam: myTeam });
-      triggerBattleEvent('player_attack', 0, 'SABOTASE TIM LAWAN!', false, myUserId);
     }
-  }, [introPhase, state.myEnergy, state.gameOver, battleMode, isBot, myTeam, myUserId, broadcastEvent, triggerBattleEvent]);
+
+    if (myFormasi === 'cumlaude') {
+      const bonusDmg = 15;
+      const nextOppHp = Math.max(0, state.opponentHp - bonusDmg);
+      statsRef.current.totalDamage += bonusDmg;
+      dispatch({ type: 'DAMAGE_OPPONENT', amount: bonusDmg });
+      triggerBattleEvent(
+        'player_crit',
+        bonusDmg,
+        isBot ? `SERANG LAG -${bonusDmg}` : `SABOTASE -${bonusDmg}`,
+        true,
+        myUserId
+      );
+      if (!isBot) {
+        broadcastEvent?.('attack', {
+          damage: bonusDmg,
+          isCritical: true,
+          label: 'SERANG LAG',
+          senderTeam: myTeam,
+          senderUserId: myUserId,
+          attackerName: actorName,
+        });
+      }
+      checkGameOver(state.myHp, nextOppHp, state.currentQIndex);
+      return;
+    }
+
+    const healAmt = myFormasi === 'daerah' ? 22 : 18;
+    dispatch({ type: 'HEAL_ME', amount: healAmt, maxHp: myTeamMaxHp });
+    playSound('heal');
+    triggerBattleEvent(
+      'player_heal',
+      healAmt,
+      myFormasi === 'daerah' ? `HARMONI TIM +${healAmt} HP` : `PERISAI BKN +${healAmt} HP`,
+      false,
+      myUserId
+    );
+    if (!isBot) {
+      broadcastEvent?.('opponent_heal', {
+        amount: healAmt,
+        senderTeam: myTeam,
+        senderUserId: myUserId,
+      });
+    }
+  }, [
+    introPhase,
+    state.myEnergy,
+    state.gameOver,
+    state.opponentHp,
+    state.myHp,
+    state.currentQIndex,
+    battleMode,
+    myState.profile.selectedFormasi,
+    myState.profile.nickname,
+    myTeamMaxHp,
+    isBot,
+    myTeam,
+    myUserId,
+    broadcastEvent,
+    checkGameOver,
+    triggerBattleEvent,
+  ]);
 
   const handleUltimate = useCallback(() => {
     if (
@@ -1109,6 +1170,7 @@ export default function ArenaView({
           {/* Skill Dock */}
           <SkillDock
             energy={state.myEnergy}
+            formasi={myState.profile.selectedFormasi}
             onSkill1={handleSkill1}
             onSkill2={handleSkill2}
             onUltimate={handleUltimate}

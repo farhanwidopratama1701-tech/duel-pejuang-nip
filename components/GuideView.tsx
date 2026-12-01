@@ -47,7 +47,7 @@ const SECTIONS = [
     items: [
       'Jawab benar / TKP skor ≥ 4 → +1 Energi (maks 4).',
       'Coret 2 (1 Energi) — Hilangkan 2 opsi terburuk secara acak.',
-      'Server Lag (2 Energi) — Di 1v1 bikin lawan klik Refresh 3x; di mode Bot menunda serangan Bot +4.5 detik.',
+      'Skill 2 Unik Role (2 Energi) — Sabotase lawan sekaligus efek role: Cumlaude (+15 DMG instan), Umum (+18 HP), Daerah (+22 HP tim).',
       'Jalur Dalam (4 Energi) — Instant 40 damage (55 saat Final Clash) + 15 HP + skip soal.',
     ],
   },

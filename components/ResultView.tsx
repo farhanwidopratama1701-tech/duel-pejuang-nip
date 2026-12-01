@@ -3,10 +3,11 @@
 import { useEffect, useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp, Trophy, Skull } from 'lucide-react';
+import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp, Trophy, Skull, Share2, Check } from 'lucide-react';
 import RankBadge from './RankBadge';
 import type { DuelStats } from './ArenaView';
-import { getBestTkpOption } from '@/lib/gameLogic';
+import { getBestTkpOption, getTierRank } from '@/lib/gameLogic';
+import { TIER_RANKS } from '@/lib/types';
 import { playSound } from '@/lib/soundEffects';
 
 interface ResultViewProps {
@@ -17,6 +18,7 @@ interface ResultViewProps {
   opponentMaxHp?: number;
   pointsChange: number;
   newRankPoints: number;
+  nickname?: string;
   stats?: DuelStats | null;
   onPlayAgain: () => void;
   onBackToLobby: () => void;
@@ -44,6 +46,7 @@ export default function ResultView({
   opponentMaxHp,
   pointsChange,
   newRankPoints,
+  nickname = 'Pejuang',
   stats,
   onPlayAgain,
   onBackToLobby,
@@ -51,6 +54,7 @@ export default function ResultView({
   const [showReview, setShowReview] = useState(false);
   const [showContent, setShowContent] = useState(false);
   const [bannerPhase, setBannerPhase] = useState<'title' | 'done'>('title');
+  const [shareState, setShareState] = useState<'idle' | 'shared'>('idle');
   const fireRef = useRef(false);
 
   useEffect(() => {
@@ -99,6 +103,94 @@ export default function ResultView({
     stats && stats.correctCount + stats.wrongCount > 0
       ? Math.round((stats.correctCount / (stats.correctCount + stats.wrongCount)) * 100)
       : 0;
+
+  const handleShareResult = async () => {
+    playSound('click');
+    const tierLabel = TIER_RANKS[getTierRank(newRankPoints)].label;
+    const shareText = `${won ? '🏆 VICTORY' : '⚔️ DUEL SKD'} di Duel Pejuang NIP!\nPejuang: ${nickname} (${tierLabel} · ${newRankPoints} RP)\nHP Akhir: ${myHp} vs ${opponentHp}${stats ? ` · Akurasi ${accuracy}% · ${stats.totalDamage} DMG` : ''}\nAyo adu cepat SKD CPNS di ${typeof window !== 'undefined' ? window.location.origin : ''}`;
+
+    try {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1080;
+      canvas.height = 1080;
+      const ctx = canvas.getContext('2d');
+      if (ctx) {
+        const bg = ctx.createLinearGradient(0, 0, 1080, 1080);
+        bg.addColorStop(0, '#0b1120');
+        bg.addColorStop(1, won ? '#064e3b' : '#4c0519');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, 1080, 1080);
+
+        ctx.strokeStyle = won ? '#10b981' : '#f43f5e';
+        ctx.lineWidth = 10;
+        ctx.strokeRect(42, 42, 996, 996);
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = 'bold 34px sans-serif';
+        ctx.fillText('DUEL PEJUANG NIP · SKD CPNS ARENA', 96, 136);
+
+        ctx.fillStyle = won ? '#34d399' : '#fb7185';
+        ctx.font = '900 108px sans-serif';
+        ctx.fillText(won ? 'VICTORY!' : 'GOOD GAME!', 96, 280);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 54px sans-serif';
+        ctx.fillText(nickname, 96, 388);
+
+        ctx.fillStyle = '#fbbf24';
+        ctx.font = 'bold 38px sans-serif';
+        ctx.fillText(`${tierLabel} · ${newRankPoints} RP (${pointsChange >= 0 ? `+${pointsChange}` : pointsChange})`, 96, 452);
+
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.78)';
+        ctx.fillRect(96, 520, 888, 280);
+
+        ctx.fillStyle = '#e2e8f0';
+        ctx.font = 'bold 40px sans-serif';
+        ctx.fillText(`HP Akhir Tim: ${myHp} vs ${opponentHp}`, 140, 610);
+        if (stats) {
+          ctx.fillStyle = '#38bdf8';
+          ctx.fillText(`Akurasi: ${accuracy}%   ·   Damage: ${stats.totalDamage}`, 140, 690);
+          ctx.fillStyle = '#34d399';
+          ctx.fillText(`Benar: ${stats.correctCount}   ·   Salah: ${stats.wrongCount}`, 140, 760);
+        }
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = 'bold 30px sans-serif';
+        ctx.fillText('duel-pejuang-nip.vercel.app', 96, 956);
+
+        const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
+        if (blob && typeof File !== 'undefined' && navigator.share) {
+          const file = new File([blob], 'hasil-duel-nip.png', { type: 'image/png' });
+          if (navigator.canShare?.({ files: [file] })) {
+            await navigator.share({ title: 'Hasil Duel Pejuang NIP', text: shareText, files: [file] });
+            setShareState('shared');
+            setTimeout(() => setShareState('idle'), 2500);
+            return;
+          }
+        }
+        if (blob) {
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'hasil-duel-nip.png';
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        }
+      }
+      await navigator.clipboard?.writeText(shareText);
+      playSound('correct');
+      setShareState('shared');
+      setTimeout(() => setShareState('idle'), 2500);
+    } catch {
+      try {
+        await navigator.clipboard?.writeText(shareText);
+        setShareState('shared');
+        setTimeout(() => setShareState('idle'), 2500);
+      } catch {
+        // ignore clipboard failure
+      }
+    }
+  };
 
   return (
     <div className="min-h-screen md:min-h-0 flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
@@ -313,6 +405,20 @@ export default function ResultView({
                 Kembali ke Beranda
               </motion.button>
             </div>
+
+            <motion.button
+              type="button"
+              onClick={handleShareResult}
+              whileTap={{ y: 2 }}
+              className={`flex items-center justify-center gap-2 w-full py-2.5 rounded-2xl border font-display font-extrabold text-xs cursor-pointer transition-colors ${
+                shareState === 'shared'
+                  ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                  : 'bg-[#131c31] hover:bg-[#18233d] border-sky-500/40 text-sky-300'
+              }`}
+            >
+              {shareState === 'shared' ? <Check className="w-4 h-4" /> : <Share2 className="w-4 h-4" />}
+              {shareState === 'shared' ? 'Kartu Hasil Diunduh & Teks Disalin!' : 'Bagikan Kartu Kemenangan'}
+            </motion.button>
           </motion.div>
         )}
       </AnimatePresence>

@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Copy, Check, Swords, ArrowLeftRight, Bot, Users } from 'lucide-react';
+import { Copy, Check, Swords, ArrowLeftRight, Bot, Users, Link2 } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { playSound } from '@/lib/soundEffects';
 import {
@@ -34,6 +34,7 @@ export default function WaitingRoom({
   onCancel,
 }: WaitingRoomProps) {
   const [copied, setCopied] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
 
   useEffect(() => {
     playSound('click');
@@ -60,6 +61,29 @@ export default function WaitingRoom({
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     });
+  };
+
+  const handleCopyInviteLink = async () => {
+    const inviteUrl = `${window.location.origin}/?room=${encodeURIComponent(roomCode)}`;
+    playSound('click');
+    try {
+      await navigator.clipboard.writeText(inviteUrl);
+      playSound('correct');
+      setLinkCopied(true);
+      setTimeout(() => setLinkCopied(false), 2200);
+    } catch {
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Mabar Duel Pejuang NIP',
+            text: `Gabung Room ${modeInfo.label} (${roomCode}) di Duel Pejuang NIP!`,
+            url: inviteUrl,
+          });
+        } catch {
+          // user cancelled share sheet
+        }
+      }
+    }
   };
 
   const renderTeamColumn = (teamId: TeamId, list: RoomMember[], accent: 'sky' | 'rose') => (
@@ -140,18 +164,33 @@ export default function WaitingRoom({
             </h2>
           </div>
 
-          <button
-            type="button"
-            onClick={handleCopy}
-            className={`px-3 py-2 rounded-xl border-b-4 active:border-b-0 flex items-center gap-1.5 font-display font-black text-xs cursor-pointer ${
-              copied
-                ? 'bg-emerald-500 border-emerald-700 text-white'
-                : 'bg-[#18233d] border-slate-900 text-amber-400 hover:bg-slate-800'
-            }`}
-          >
-            {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-            <span>{copied ? 'Disalin' : roomCode}</span>
-          </button>
+          <div className="flex flex-col items-end gap-1.5">
+            <button
+              type="button"
+              onClick={handleCopy}
+              className={`px-3 py-2 rounded-xl border-b-4 active:border-b-0 flex items-center gap-1.5 font-display font-black text-xs cursor-pointer ${
+                copied
+                  ? 'bg-emerald-500 border-emerald-700 text-white'
+                  : 'bg-[#18233d] border-slate-900 text-amber-400 hover:bg-slate-800'
+              }`}
+            >
+              {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+              <span>{copied ? 'Disalin' : roomCode}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handleCopyInviteLink}
+              className={`px-2.5 py-1 rounded-lg border text-[10px] font-display font-extrabold flex items-center gap-1 cursor-pointer transition-colors ${
+                linkCopied
+                  ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                  : 'bg-[#0b1120] border-slate-700 text-sky-300 hover:border-sky-400/60'
+              }`}
+            >
+              {linkCopied ? <Check className="w-3 h-3" /> : <Link2 className="w-3 h-3" />}
+              <span>{linkCopied ? 'Link Disalin!' : 'Salin Link Mabar'}</span>
+            </button>
+          </div>
         </div>
 
         {/* Team A vs Team B Roster */}

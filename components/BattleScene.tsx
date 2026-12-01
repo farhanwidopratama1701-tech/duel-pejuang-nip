@@ -15,6 +15,7 @@ import type { FighterPose } from './RiggedFighter';
 import {
   HERO_MODEL_URLS,
   HERO_ROLE_COLORS,
+  applySceneEnvironment,
   findClipName,
   type HeroRole,
 } from '@/lib/heroModels';
@@ -122,6 +123,7 @@ export default function BattleScene({
     let scene: Scene | null = null;
     let camera: PerspectiveCamera | null = null;
     let resizeObserver: ResizeObserver | null = null;
+    let disposeEnv: (() => void) | null = null;
     let runtime: Runtime | null = null;
     let lastTriggeredEventId = 0;
     let actorsReady = false;
@@ -251,6 +253,11 @@ export default function BattleScene({
         renderer.domElement.className = 'block h-full w-full';
         renderer.domElement.setAttribute('aria-hidden', 'true');
         container.appendChild(renderer.domElement);
+        disposeEnv = await applySceneEnvironment(THREE, renderer, scene, 0.72);
+        if (cancelled) {
+          disposeEnv();
+          return;
+        }
 
         const loader = new GLTFLoader();
         const prototypes = new Map<HeroRole, HeroPrototype>();
@@ -667,6 +674,7 @@ export default function BattleScene({
         if (Array.isArray(material)) material.forEach((item) => (item as { dispose?: () => void }).dispose?.());
         else (material as { dispose?: () => void } | undefined)?.dispose?.();
       });
+      disposeEnv?.();
       renderer?.dispose();
       renderer?.domElement.remove();
     };

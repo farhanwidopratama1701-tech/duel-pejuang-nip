@@ -1,4 +1,4 @@
-import type { AnimationClip } from 'three';
+import type { AnimationClip, Scene, WebGLRenderer } from 'three';
 import type { Formasi } from './types';
 
 export type HeroRole = 'assassin' | 'healer' | 'tank';
@@ -70,4 +70,32 @@ export function findClipName(clips: AnimationClip[], target: string): string | u
   const normalized = (value: string) => value.toLowerCase().replace(/[^a-z0-9]/g, '');
   const wanted = normalized(target);
   return clips.find((clip) => normalized(clip.name).includes(wanted))?.name;
+}
+
+/**
+ * Image-Based Lighting (PMREM + RoomEnvironment) agar material PBR metalik/kulit
+ * pada model .glb punya pantulan realistis dan tidak terlihat seperti plastik matte.
+ */
+export async function applySceneEnvironment(
+  THREE: typeof import('three'),
+  renderer: WebGLRenderer,
+  scene: Scene,
+  intensity = 0.72
+): Promise<() => void> {
+  try {
+    const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    const envScene = new RoomEnvironment();
+    const envTarget = pmrem.fromScene(envScene, 0.04);
+    envScene.dispose();
+    scene.environment = envTarget.texture;
+    scene.environmentIntensity = intensity;
+    return () => {
+      scene.environment = null;
+      envTarget.dispose();
+      pmrem.dispose();
+    };
+  } catch {
+    return () => {};
+  }
 }
