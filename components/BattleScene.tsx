@@ -19,6 +19,16 @@ import {
   findClipName,
   type HeroRole,
 } from '@/lib/heroModels';
+import {
+  configureTripoActionPlayback,
+  disposeHeroRig,
+  getWeaponTipWorldPosition,
+  setupHeroRig,
+  triggerRigFlash,
+  updateHeroRigProceduralLayer,
+  type RigPose,
+  type TripoRigHandles,
+} from '@/lib/heroRigController';
 
 export type { HeroRole };
 export type SceneSide = 'left' | 'right';
@@ -67,6 +77,7 @@ interface Actor {
   currentAction: AnimationAction | null;
   shadow: Object3D;
   roleRing: Object3D;
+  rig: TripoRigHandles;
   homeX: number;
   homeZ: number;
   actionStartedAt: number;
@@ -76,13 +87,6 @@ interface Actor {
 interface Runtime {
   sync: (fighters: SceneFighter[]) => void;
   trigger: (eventId: number, eventType: SceneEventType, attackerId?: string) => void;
-}
-
-function actionSpeedFor(pose: FighterPose, role: HeroRole): number {
-  if (pose === 'idle') return role === 'tank' ? 0.78 : role === 'assassin' ? 1.08 : 0.94;
-  if (pose === 'attack' || pose === 'crit') return role === 'assassin' ? 1.28 : role === 'tank' ? 0.78 : 1;
-  if (pose === 'heal' || pose === 'ultimate') return role === 'healer' ? 1.04 : role === 'tank' ? 0.84 : 1.12;
-  return role === 'tank' ? 0.86 : 1;
 }
 
 function actionNameFor(pose: FighterPose, role: HeroRole): string {
@@ -282,13 +286,13 @@ export default function BattleScene({
           actor.pose = pose;
           actor.actionStartedAt = performance.now() / 1000;
           if (!next || actor.currentAction === next) return;
-          const isLoop = pose === 'idle';
+          const isLoop = pose === 'idle' || (pose as RigPose) === 'victory';
           next.reset();
-          next.setEffectiveTimeScale(actionSpeedFor(pose, actor.role));
+          configureTripoActionPlayback(next, clipName ?? 'idle', pose as RigPose, actor.role);
           next.setLoop(isLoop ? THREE.LoopRepeat : THREE.LoopOnce, isLoop ? Infinity : 1);
           next.clampWhenFinished = !isLoop;
-          next.fadeIn(0.12).play();
-          actor.currentAction?.fadeOut(0.1);
+          next.fadeIn(0.1).play();
+          actor.currentAction?.fadeOut(0.08);
           actor.currentAction = next;
         };
 
@@ -308,6 +312,13 @@ export default function BattleScene({
               mesh.receiveShadow = false;
             }
           });
+          const rig = await setupHeroRig(model, fighter.role, THREE, {
+            facingSign: fighter.side === 'left' ? 1 : -1,
+          });
+          if (cancelled || !scene) {
+            disposeHeroRig(rig);
+            return null;
+          }
 
           const root = new THREE.Group();
           root.add(model);
@@ -355,6 +366,7 @@ export default function BattleScene({
             currentAction: null,
             shadow,
             roleRing,
+            rig,
             homeX: 0,
             homeZ: 0,
             actionStartedAt: performance.now() / 1000,
@@ -426,6 +438,7 @@ export default function BattleScene({
               if (actor && actor.role !== fighter.role) {
                 scene?.remove(actor.root);
                 actor.mixer.stopAllAction();
+                disposeHeroRig(actor.rig);
                 actors.delete(fighter.id);
                 actor = undefined;
               }
@@ -463,48 +476,71 @@ export default function BattleScene({
             const from = source?.root.position.x ?? (type === 'enemy_attack' ? 1.2 : -1.2);
             const to = target?.root.position.x ?? -from;
 
-            // Per-actor hit-stop + camera trauma on heavy hits (GameFeel pattern)
+            // Per-actor hit-stop + camera trauma + emissive armor pulse (GameFeel pattern)
             const isHeavy = type === 'player_crit' || type === 'ultimate' || type === 'enemy_attack';
             cameraTrauma = Math.min(1, cameraTrauma + (type === 'ultimate' ? 0.85 : isHeavy ? 0.55 : 0.25));
+            if (source) {
+              triggerRigFlash(source.rig, color, type === 'ultimate' ? 0.45 : 0.25);
+            }
+            if (target) {
+              triggerRigFlash(target.rig, type === 'enemy_attack' ? 0xf43f5e : 0xffffff, 0.3);
+            }
             if (isHeavy) {
               const freezeDur = type === 'ultimate' ? 0.1 : 0.07;
               if (source) source.hitStopUntil = nowSec + freezeDur;
               if (target) target.hitStopUntil = nowSec + freezeDur;
             }
 
-            // Slash crescent arc
+            // Weapon tip emission point from real R_Hand bone socket
+            const tipPos = source ? getWeaponTipWorldPosition(source.rig, source.root, THREE) : new THREE.Vector3(from, 0.95, 0.2);
+
+            // Additive stretched slash crescent emitted along strike path
             const slash = new THREE.Mesh(
-              new THREE.TorusGeometry(type === 'ultimate' ? 0.78 : 0.58, type === 'ultimate' ? 0.11 : 0.075, 8, 28, Math.PI * 1.35),
-              new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.94, depthWrite: false, side: THREE.DoubleSide })
+              new THREE.TorusGeometry(type === 'ultimate' ? 0.82 : 0.58, type === 'ultimate' ? 0.11 : 0.075, 8, 28, Math.PI * 1.35),
+              new THREE.MeshBasicMaterial({
+                color,
+                transparent: true,
+                opacity: 0.94,
+                blending: THREE.AdditiveBlending,
+                depthWrite: false,
+                side: THREE.DoubleSide,
+              })
             );
-            slash.position.set((from + to) / 2, 0.95, 0.7);
+            slash.position.set(tipPos.x, Math.max(0.75, tipPos.y), Math.max(0.45, tipPos.z));
             slash.rotation.z = -0.45;
             addEffect(slash, 0.42, (progress) => {
-              slash.position.x = (from + to) / 2 + (type === 'enemy_attack' ? -1 : 1) * progress * 0.45;
-              slash.scale.setScalar(0.55 + progress * 0.72);
+              slash.position.x = tipPos.x + (to - tipPos.x) * Math.min(1, progress * 1.25);
+              slash.scale.setScalar(0.55 + progress * 0.78);
               (slash.material as { opacity: number }).opacity = 0.94 * (1 - progress);
             });
 
-            // Impact burst sparks at struck target
-            const sparkCount = type === 'ultimate' ? 14 : isHeavy ? 10 : 6;
+            // Additive velocity-stretched impact sparks (VfxKit pattern)
+            const sparkCount = type === 'ultimate' ? 16 : isHeavy ? 12 : 7;
             const burst = new THREE.Group();
             const velocities: { vx: number; vy: number; vz: number }[] = [];
             for (let s = 0; s < sparkCount; s += 1) {
               const angle = (s / sparkCount) * Math.PI * 2 + (s % 2) * 0.25;
-              const speed = (isHeavy ? 1.1 : 0.75) + (s % 3) * 0.22;
+              const speed = (isHeavy ? 1.25 : 0.85) + (s % 3) * 0.25;
               const spark = new THREE.Mesh(
-                new THREE.SphereGeometry(type === 'ultimate' ? 0.055 : 0.04, 6, 6),
-                new THREE.MeshBasicMaterial({ color: s % 2 === 0 ? color : 0xffffff, transparent: true, opacity: 0.95 })
+                new THREE.CapsuleGeometry(0.018, type === 'ultimate' ? 0.12 : 0.075, 4, 6),
+                new THREE.MeshBasicMaterial({
+                  color: s % 2 === 0 ? color : 0xffffff,
+                  transparent: true,
+                  opacity: 0.95,
+                  blending: THREE.AdditiveBlending,
+                  depthWrite: false,
+                })
               );
+              spark.rotation.z = angle - Math.PI / 2;
               burst.add(spark);
-              velocities.push({ vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed * 0.75 + 0.25, vz: 0.15 });
+              velocities.push({ vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed * 0.75 + 0.25, vz: 0.18 });
             }
             burst.position.set(to, 0.88, 0.45);
             addEffect(burst, 0.46, (progress) => {
               burst.children.forEach((child, idx) => {
                 const v = velocities[idx];
                 child.position.set(v.vx * progress, v.vy * progress - 0.55 * progress * progress, v.vz * progress);
-                child.scale.setScalar(Math.max(0.1, 1 - progress * 0.85));
+                child.scale.set(1, Math.max(0.25, 1.3 - progress), 1);
                 ((child as Object3D & { material: { opacity: number } }).material).opacity = 0.95 * (1 - progress);
               });
             });
@@ -525,17 +561,28 @@ export default function BattleScene({
           }
 
           if (type === 'player_heal' || type === 'enemy_heal') {
-            const origin = source?.root.position ?? new THREE.Vector3(-1.15, 0, 0);
+            if (source) {
+              triggerRigFlash(source.rig, 0x34d399, 0.36);
+            }
+            const origin = source
+              ? getWeaponTipWorldPosition(source.rig, source.root, THREE)
+              : new THREE.Vector3(-1.15, 0.9, 0);
             const particles = new THREE.Group();
             for (let index = 0; index < 10; index += 1) {
               const bead = new THREE.Mesh(
                 new THREE.SphereGeometry(0.045 + (index % 3) * 0.012, 8, 8),
-                new THREE.MeshBasicMaterial({ color: index % 2 ? 0x6ee7b7 : 0xa7f3d0, transparent: true, opacity: 0.95 })
+                new THREE.MeshBasicMaterial({
+                  color: index % 2 ? 0x6ee7b7 : 0xa7f3d0,
+                  transparent: true,
+                  opacity: 0.95,
+                  blending: THREE.AdditiveBlending,
+                  depthWrite: false,
+                })
               );
-              bead.position.set(((index % 5) - 2) * 0.14, Math.floor(index / 5) * 0.22, 0.18);
+              bead.position.set(((index % 5) - 2) * 0.14, Math.floor(index / 5) * 0.2, 0.18);
               particles.add(bead);
             }
-            particles.position.copy(origin);
+            particles.position.set(origin.x, origin.y * 0.45, origin.z);
             addEffect(particles, 0.9, (progress) => {
               particles.position.y = (source?.root.position.y ?? 0) + progress * 0.72;
               particles.children.forEach((child, index) => {
@@ -616,24 +663,33 @@ export default function BattleScene({
           }
 
           actors.forEach((actor) => {
+            const lungeDuration = actor.role === 'assassin' ? 0.56 : actor.role === 'tank' ? 0.72 : 0.62;
             if (now >= actor.hitStopUntil) {
               actor.mixer.update(delta);
             }
+            const curve = updateHeroRigProceduralLayer(
+              actor.rig,
+              actor.pose as RigPose,
+              now,
+              actor.actionStartedAt,
+              lungeDuration,
+              actor.id.length,
+              THREE
+            );
             if (actor.pose === 'idle') {
               actor.root.position.x = actor.homeX;
               actor.root.position.y = Math.sin(now * 2.2 + actor.id.length) * 0.018;
               actor.shadow.scale.setScalar(1 - actor.root.position.y * 1.4);
               actor.roleRing.scale.setScalar(1 + Math.sin(now * 2 + actor.id.length) * 0.035);
             } else {
-              const lungeDuration = actor.role === 'assassin' ? 0.42 : actor.role === 'tank' ? 0.58 : 0.48;
-              const progress = Math.min((now - actor.actionStartedAt) / lungeDuration, 1);
               const isAttack = actor.pose === 'attack' || actor.pose === 'crit' || actor.pose === 'ultimate';
-              const distance = actor.role === 'assassin' ? 0.3 : actor.role === 'tank' ? 0.15 : 0.21;
+              const distance = actor.role === 'assassin' ? 0.36 : actor.role === 'tank' ? 0.2 : 0.26;
               const direction = actor.side === 'left' ? 1 : -1;
-              actor.root.position.x = actor.homeX + (isAttack ? Math.sin(progress * Math.PI) * distance * direction : 0);
-              actor.root.position.y = 0;
+              const lungeFactor = curve ? curve.lunge : 0;
+              actor.root.position.x = actor.homeX + (isAttack ? lungeFactor * distance * direction : 0);
+              actor.root.position.y = isAttack ? Math.max(0, lungeFactor) * 0.05 : 0;
               actor.shadow.scale.setScalar(1);
-              actor.roleRing.scale.setScalar(1);
+              actor.roleRing.scale.setScalar(1 + Math.max(0, lungeFactor) * 0.15);
             }
           });
           const elapsed = performance.now() / 1000;
@@ -664,6 +720,7 @@ export default function BattleScene({
       resizeObserver?.disconnect();
       actors.forEach((actor) => {
         actor.mixer.stopAllAction();
+        disposeHeroRig(actor.rig);
         scene?.remove(actor.root);
       });
       effects.forEach(disposeEffect);

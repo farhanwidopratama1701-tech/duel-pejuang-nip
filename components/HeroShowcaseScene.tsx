@@ -19,6 +19,15 @@ import {
   findClipName,
   type HeroRole,
 } from '@/lib/heroModels';
+import {
+  configureTripoActionPlayback,
+  disposeHeroRig,
+  setupHeroRig,
+  triggerRigFlash,
+  updateHeroRigProceduralLayer,
+  type RigPose,
+  type TripoRigHandles,
+} from '@/lib/heroRigController';
 
 interface HeroShowcaseSceneProps {
   formasi: Formasi;
@@ -49,6 +58,7 @@ export default function HeroShowcaseScene({
     let camera: PerspectiveCamera | null = null;
     let resizeObserver: ResizeObserver | null = null;
     let disposeEnv: (() => void) | null = null;
+    let rigHandles: TripoRigHandles | null = null;
     let mixer: AnimationMixer | null = null;
     let introTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -195,6 +205,16 @@ export default function HeroShowcaseScene({
         root.rotation.y = 0.25;
         scene.add(root);
 
+        rigHandles = await setupHeroRig(visual, role, THREE, { facingSign: 1 });
+        if (cancelled) {
+          disposeHeroRig(rigHandles);
+          rigHandles = null;
+          return;
+        }
+        if (mode === 'cutscene') {
+          triggerRigFlash(rigHandles, HERO_ROLE_COLORS[role], 0.55);
+        }
+
         mixer = new THREE.AnimationMixer(visual);
         const idleName = findClipName(gltf.animations, 'idle') ?? gltf.animations[0]?.name;
         const burstName =
@@ -207,23 +227,28 @@ export default function HeroShowcaseScene({
 
         const idleAction = idleName ? actions.get(idleName) : undefined;
         const burstAction = burstName ? actions.get(burstName) : undefined;
+        let currentRigPose: RigPose = 'idle';
+        let burstStartSec = performance.now() / 1000;
 
         if (burstAction && burstAction !== idleAction && !reducedMotion) {
+          currentRigPose = mode === 'cutscene' ? 'ultimate' : 'attack';
+          burstStartSec = performance.now() / 1000;
           burstAction.reset();
           burstAction.setLoop(THREE.LoopOnce, 1);
           burstAction.clampWhenFinished = true;
-          burstAction.timeScale = role === 'tank' ? 0.9 : 1.1;
+          configureTripoActionPlayback(burstAction, burstName ?? 'slash', currentRigPose, role);
           burstAction.play();
 
           introTimer = setTimeout(() => {
             if (cancelled || !idleAction) return;
+            currentRigPose = mode === 'cutscene' ? 'victory' : 'idle';
             idleAction.reset().setEffectiveWeight(1).play();
-            idleAction.timeScale = role === 'tank' ? 0.85 : role === 'assassin' ? 1.05 : 0.95;
-            burstAction.crossFadeTo(idleAction, 0.35, false);
-          }, 950);
+            configureTripoActionPlayback(idleAction, idleName ?? 'idle', currentRigPose, role);
+            burstAction.crossFadeTo(idleAction, 0.25, false);
+          }, mode === 'cutscene' ? 880 : 720);
         } else if (idleAction) {
           idleAction.reset().play();
-          idleAction.timeScale = 0.95;
+          configureTripoActionPlayback(idleAction, idleName ?? 'idle', 'idle', role);
         }
 
         setLoaded(true);
@@ -250,6 +275,17 @@ export default function HeroShowcaseScene({
 
           if (!reducedMotion) {
             mixer?.update(dt);
+            if (rigHandles) {
+              updateHeroRigProceduralLayer(
+                rigHandles,
+                currentRigPose,
+                t,
+                burstStartSec,
+                mode === 'cutscene' ? 0.78 : 0.65,
+                role.length,
+                THREE
+              );
+            }
             if (mode === 'cutscene') {
               const zoomT = Math.min(elapsed / 1.1, 1);
               const easedZoom = 1 - Math.pow(1 - zoomT, 3);
@@ -290,6 +326,10 @@ export default function HeroShowcaseScene({
       if (frame) cancelAnimationFrame(frame);
       resizeObserver?.disconnect();
       mixer?.stopAllAction();
+      if (rigHandles) {
+        disposeHeroRig(rigHandles);
+        rigHandles = null;
+      }
       if (scene) {
         scene.traverse((obj) => {
           const mesh = obj as Object3D & { geometry?: { dispose: () => void }; material?: unknown };

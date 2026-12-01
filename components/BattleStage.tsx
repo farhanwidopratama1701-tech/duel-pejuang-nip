@@ -135,6 +135,7 @@ export default function BattleStage({
 
   const getLeftPose = (member: RoomMember): FighterPose => {
     if (event?.type === 'player_defeat') return 'defeat';
+    if (event?.type === 'enemy_defeat') return 'victory';
     if (isPlayerSideAttack && (!event?.attackerId || event.attackerId === member.userId)) {
       return isUlt ? 'ultimate' : isCrit ? 'crit' : 'attack';
     }
@@ -146,6 +147,7 @@ export default function BattleStage({
 
   const getRightPose = (member: RoomMember): FighterPose => {
     if (event?.type === 'enemy_defeat') return 'defeat';
+    if (event?.type === 'player_defeat') return 'victory';
     if (isEnemyHeal && (!event?.attackerId || event.attackerId === member.userId)) return 'heal';
     if (isEnemySideAttack && (!event?.attackerId || event.attackerId === member.userId)) {
       return 'attack';
