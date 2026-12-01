@@ -18,9 +18,10 @@ interface HpBarProps {
   formasi: Formasi;
   isEnemy?: boolean;
   deviceType?: 'mobile' | 'desktop';
+  avatarLabel?: string;
 }
 
-export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, deviceType }: HpBarProps) {
+export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, deviceType, avatarLabel }: HpBarProps) {
   const [floats, setFloats] = useState<DamageFloat[]>([]);
   const [isShaking, setIsShaking] = useState(false);
   const prevHp = useRef(hp);
@@ -30,7 +31,7 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
   const isCritical = pct <= 25;
   const hpColor = pct > 55 ? 'bg-emerald-500' : pct > 25 ? 'bg-amber-500' : 'bg-red-500';
   const formasiInfo = FORMASI_INFO[formasi];
-  const initials = label.slice(0, 2).toUpperCase();
+  const initials = (avatarLabel ?? label.slice(0, 2)).toUpperCase();
 
   useEffect(() => {
     if (prevHp.current === hp) return;
@@ -102,13 +103,13 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
           {floats.map((f) => (
             <motion.div
               key={f.id}
-              className={`absolute top-0 left-1/2 font-display font-black text-lg pointer-events-none z-10 ${
+              className={`absolute -top-3 left-1/2 font-display font-black text-base pointer-events-none z-20 drop-shadow ${
                 f.isHeal ? 'text-emerald-400' : 'text-red-400'
               }`}
-              initial={{ opacity: 1, y: 0, x: '-50%', scale: 1.2 }}
-              animate={{ opacity: 0, y: -32, scale: 0.9 }}
+              initial={{ opacity: 1, y: 0, x: '-50%', scale: 1.15 }}
+              animate={{ opacity: 0, y: -22, scale: 0.9 }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.9, ease: [0.33, 1, 0.68, 1] }}
+              transition={{ duration: 0.85, ease: [0.33, 1, 0.68, 1] }}
             >
               {f.isHeal ? '+' : '-'}{f.value}
             </motion.div>

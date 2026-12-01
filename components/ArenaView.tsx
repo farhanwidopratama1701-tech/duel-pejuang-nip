@@ -48,7 +48,14 @@ interface ArenaViewProps {
   myTeamMembers?: RoomMember[];
   oppTeamMembers?: RoomMember[];
   opponentEvent?: OpponentBattleEvent | null;
-  onGameEnd: (won: boolean, myFinalHp: number, opponentFinalHp: number, stats: DuelStats) => void;
+  onGameEnd: (
+    won: boolean,
+    myFinalHp: number,
+    opponentFinalHp: number,
+    stats: DuelStats,
+    myMaxHp?: number,
+    opponentMaxHp?: number
+  ) => void;
   onQuit: () => void;
   broadcastEvent?: (type: string, payload: Record<string, unknown>) => void;
   isSabotaged: boolean;
@@ -301,10 +308,10 @@ export default function ArenaView({
           ...statsRef.current,
           wrongAnswers: [...statsRef.current.wrongAnswers],
         };
-        setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot), 1200);
+        setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot, myTeamMaxHp, oppTeamMaxHp), 1200);
       }
     },
-    [onGameEnd, totalQuestions, triggerBattleEvent]
+    [myTeamMaxHp, onGameEnd, oppTeamMaxHp, totalQuestions, triggerBattleEvent]
   );
 
   // Advance to next question
@@ -798,7 +805,7 @@ export default function ArenaView({
     <motion.div
       animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
       transition={{ duration: 0.3, ease: 'easeOut' }}
-      className={`relative min-h-screen md:min-h-0 flex flex-col p-2.5 gap-2 w-full max-w-md mx-auto md:rounded-3xl md:border bg-[#0b1120] transition-colors ${
+      className={`relative min-h-screen md:min-h-0 flex flex-col p-2.5 lg:p-4 gap-2 w-full max-w-md lg:max-w-5xl mx-auto md:rounded-3xl md:border bg-[#0b1120] transition-colors ${
         isTimerPanic || isSuddenDeath ? 'border-red-500' : 'border-slate-800'
       }`}
     >
@@ -867,109 +874,117 @@ export default function ArenaView({
         )}
       </AnimatePresence>
 
-      {/* Top bar: Quit & Mute */}
-      <div className="flex items-center justify-between pt-1">
-        <button
-          onClick={() => {
-            playSound('click');
-            setShowQuitModal(true);
-          }}
-          className="inline-flex items-center gap-1.5 text-xs font-display font-bold px-3 py-1.5 rounded-xl bg-[#131c31] border border-slate-700 text-slate-300 hover:text-white cursor-pointer"
-        >
-          <LogOut className="w-3.5 h-3.5" />
-          Menyerah
-        </button>
-        <div className="flex items-center gap-2">
-          <span className="text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-xl bg-[#131c31] border border-slate-700 text-amber-400">
-            {isBot
-              ? `${BATTLE_MODE_INFO[battleMode].short} · ${BOT_DIFFICULTY_INFO[botDifficulty].label}`
-              : BATTLE_MODE_INFO[battleMode].label}
-          </span>
-          <button
-            onClick={toggleMute}
-            aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
-            className="w-8 h-8 rounded-xl bg-[#131c31] border border-slate-700 flex items-center justify-center cursor-pointer"
-          >
-            {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
-          </button>
+      <div className="flex flex-col gap-2 lg:grid lg:grid-cols-[1.08fr_0.92fr] lg:gap-4 lg:items-start">
+        <div className="flex flex-col gap-2 min-w-0">
+          {/* Top bar: Quit & Mute */}
+          <div className="flex items-center justify-between pt-1 lg:pt-0">
+            <button
+              onClick={() => {
+                playSound('click');
+                setShowQuitModal(true);
+              }}
+              className="inline-flex items-center gap-1.5 text-xs font-display font-bold px-3 py-1.5 rounded-xl bg-[#131c31] border border-slate-700 text-slate-300 hover:text-white cursor-pointer"
+            >
+              <LogOut className="w-3.5 h-3.5" />
+              Menyerah
+            </button>
+            <div className="flex items-center gap-2">
+              <span className="text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-xl bg-[#131c31] border border-slate-700 text-amber-400">
+                {isBot
+                  ? `${BATTLE_MODE_INFO[battleMode].short} · ${BOT_DIFFICULTY_INFO[botDifficulty].label}`
+                  : BATTLE_MODE_INFO[battleMode].label}
+              </span>
+              <button
+                onClick={toggleMute}
+                aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
+                className="w-8 h-8 rounded-xl bg-[#131c31] border border-slate-700 flex items-center justify-center cursor-pointer"
+              >
+                {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
+              </button>
+            </div>
+          </div>
+
+          {/* HP Bars */}
+          <div className="flex min-w-0 gap-2 sm:gap-3 items-start">
+            <HpBar
+              hp={state.myHp}
+              maxHp={myTeamMaxHp}
+              label={battleMode === '1v1' ? (myState.profile.nickname || 'Kamu') : `Tim ${myTeam} (Kamu)`}
+              avatarLabel={battleMode === '1v1' ? undefined : myTeam}
+              formasi={myState.profile.selectedFormasi}
+              deviceType={myState.deviceType}
+            />
+            <div className="flex flex-shrink-0 flex-col items-center pt-2">
+              <span className="font-display font-black text-[10px] sm:text-[11px] px-1.5 sm:px-2 py-0.5 rounded-lg bg-red-500 text-white">
+                VS
+              </span>
+            </div>
+            <HpBar
+              hp={state.opponentHp}
+              maxHp={oppTeamMaxHp}
+              label={
+                battleMode === '1v1'
+                  ? (opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan'))
+                  : `Tim ${myTeam === 'A' ? 'B' : 'A'} Lawan`
+              }
+              avatarLabel={battleMode === '1v1' ? undefined : (myTeam === 'A' ? 'B' : 'A')}
+              formasi={opponentState.profile.selectedFormasi}
+              isEnemy
+              deviceType={battleMode === '1v1' ? opponentState.deviceType : undefined}
+            />
+          </div>
+
+          {/* Battle Stage */}
+          <BattleStage
+            myName={myState.profile.nickname || 'Kamu'}
+            myFormasi={myState.profile.selectedFormasi}
+            oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
+            oppFormasi={opponentState.profile.selectedFormasi}
+            isBot={isBot}
+            botDifficulty={botDifficulty}
+            battleMode={battleMode}
+            myUserId={myUserId}
+            myTeamMembers={myTeamMembers}
+            oppTeamMembers={oppTeamMembers}
+            combo={state.combo}
+            isStunned={isStunned}
+            isFinalClash={isFinalClash}
+            isSuddenDeath={isSuddenDeath}
+            event={battleEvent}
+          />
+        </div>
+
+        <div className="flex flex-col gap-2 min-w-0">
+          {/* Question Card */}
+          <div className="flex-1">
+            <QuestionCard
+              question={currentQuestion}
+              timeLeft={state.timeLeft}
+              questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
+              totalQuestions={NORMAL_ROUND_COUNT}
+              onAnswer={handleAnswer}
+              hiddenOptions={state.hiddenOptions}
+              isStunned={isStunned}
+              stunSecondsLeft={stunSecondsLeft}
+              isSabotaged={isSabotaged}
+              onSabotageCleared={onSabotageCleared}
+              isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
+              selectedOption={selectedOption}
+              isSuddenDeath={isSuddenDeath}
+            />
+          </div>
+
+          {/* Skill Dock */}
+          <SkillDock
+            energy={state.myEnergy}
+            onSkill1={handleSkill1}
+            onSkill2={handleSkill2}
+            onUltimate={handleUltimate}
+            disabled={state.gameOver || isStunned || introPhase !== 'done'}
+            alreadyHidden={state.hiddenOptions.length > 0}
+          />
         </div>
       </div>
-
-      {/* HP Bars */}
-      <div className="flex min-w-0 gap-2 sm:gap-3 items-start">
-        <HpBar
-          hp={state.myHp}
-          maxHp={myTeamMaxHp}
-          label={battleMode === '1v1' ? (myState.profile.nickname || 'Kamu') : `Tim ${myTeam} (Kamu)`}
-          formasi={myState.profile.selectedFormasi}
-          deviceType={myState.deviceType}
-        />
-        <div className="flex flex-shrink-0 flex-col items-center pt-2">
-          <span className="font-display font-black text-[10px] sm:text-[11px] px-1.5 sm:px-2 py-0.5 rounded-lg bg-red-500 text-white">
-            VS
-          </span>
-        </div>
-        <HpBar
-          hp={state.opponentHp}
-          maxHp={oppTeamMaxHp}
-          label={
-            battleMode === '1v1'
-              ? (opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan'))
-              : `Tim ${myTeam === 'A' ? 'B' : 'A'} Lawan`
-          }
-          formasi={opponentState.profile.selectedFormasi}
-          isEnemy
-          deviceType={battleMode === '1v1' ? opponentState.deviceType : undefined}
-        />
-      </div>
-
-      {/* Battle Stage */}
-      <BattleStage
-        myName={myState.profile.nickname || 'Kamu'}
-        myFormasi={myState.profile.selectedFormasi}
-        oppName={opponentState.profile.nickname || (isBot ? 'Bot BKN' : 'Lawan')}
-        oppFormasi={opponentState.profile.selectedFormasi}
-        isBot={isBot}
-        botDifficulty={botDifficulty}
-        battleMode={battleMode}
-        myUserId={myUserId}
-        myTeamMembers={myTeamMembers}
-        oppTeamMembers={oppTeamMembers}
-        combo={state.combo}
-        isStunned={isStunned}
-        isFinalClash={isFinalClash}
-        isSuddenDeath={isSuddenDeath}
-        event={battleEvent}
-      />
-
-      {/* Question Card */}
-      <div className="flex-1">
-        <QuestionCard
-          question={currentQuestion}
-          timeLeft={state.timeLeft}
-          questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
-          totalQuestions={NORMAL_ROUND_COUNT}
-          onAnswer={handleAnswer}
-          hiddenOptions={state.hiddenOptions}
-          isStunned={isStunned}
-          stunSecondsLeft={stunSecondsLeft}
-          isSabotaged={isSabotaged}
-          onSabotageCleared={onSabotageCleared}
-          isLocked={isQuestionLocked || state.gameOver || introPhase !== 'done'}
-          selectedOption={selectedOption}
-          isSuddenDeath={isSuddenDeath}
-        />
-      </div>
-
-      {/* Skill Dock */}
-      <SkillDock
-        energy={state.myEnergy}
-        onSkill1={handleSkill1}
-        onSkill2={handleSkill2}
-        onUltimate={handleUltimate}
-        disabled={state.gameOver || isStunned || introPhase !== 'done'}
-        alreadyHidden={state.hiddenOptions.length > 0}
-      />
 
       {/* Quit confirmation modal */}
       {showQuitModal && (

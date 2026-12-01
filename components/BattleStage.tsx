@@ -59,11 +59,21 @@ const BOT_ROLE: Record<BotDifficulty, HeroRole> = {
   eselon: 'assassin',
 };
 
-function resolveRole(member: RoomMember, botDifficulty: BotDifficulty): HeroRole {
+const MIXED_ROLES: HeroRole[] = ['tank', 'healer', 'assassin'];
+
+function resolveRole(member: RoomMember, botDifficulty: BotDifficulty, index = 0, squadSize = 1): HeroRole {
   if (member.isBot) {
-    return member.userId.includes('ally') ? FORMATION_ROLE[member.formasi] : BOT_ROLE[botDifficulty];
+    if (member.userId.includes('ally')) return FORMATION_ROLE[member.formasi];
+    if (squadSize <= 1) return BOT_ROLE[botDifficulty];
+    const baseIdx = MIXED_ROLES.indexOf(BOT_ROLE[botDifficulty]);
+    return MIXED_ROLES[(baseIdx + index) % MIXED_ROLES.length];
   }
   return FORMATION_ROLE[member.formasi];
+}
+
+function formatStageName(name: string, compact: boolean): string {
+  if (!compact) return name;
+  return name.replace(/^Rekan Bot\s+/i, 'Rekan ').replace(/^Bot\s+/i, '');
 }
 
 const BOT_VARIANT: Record<BotDifficulty, FighterVariant> = {
@@ -144,15 +154,15 @@ export default function BattleStage({
     return 'idle';
   };
   const sceneFighters: SceneFighter[] = [
-    ...leftTeam.map((member) => ({
+    ...leftTeam.map((member, idx) => ({
       id: member.userId,
-      role: resolveRole(member, botDifficulty),
+      role: resolveRole(member, botDifficulty, idx, leftTeam.length),
       side: 'left' as const,
       pose: getLeftPose(member),
     })),
-    ...rightTeam.map((member) => ({
+    ...rightTeam.map((member, idx) => ({
       id: member.userId,
-      role: resolveRole(member, botDifficulty),
+      role: resolveRole(member, botDifficulty, idx, rightTeam.length),
       side: 'right' as const,
       pose: getRightPose(member),
     })),
@@ -208,7 +218,7 @@ export default function BattleStage({
       </div>
 
       {/* Fighters Row */}
-      <div className="relative z-10 h-[124px]">
+      <div className="relative z-10 h-[124px] lg:h-[300px]">
         <BattleScene
           className="z-0"
           fighters={sceneFighters}
@@ -233,8 +243,8 @@ export default function BattleStage({
                   size={fighterSize}
                 />
               </div>
-              <span className={`-mt-1 max-w-full truncate text-center font-extrabold text-slate-200 ${isTrio ? 'text-[8px] leading-[9px]' : 'text-[9px] max-w-[52px]'}`}>
-                {m.nickname}
+              <span className={`-mt-1 max-w-full truncate text-center font-extrabold text-slate-200 ${isTrio ? 'text-[8px] leading-[10px]' : 'text-[9px] max-w-[52px]'}`}>
+                {formatStageName(m.nickname, isTrio)}
               </span>
             </div>
           ))}
@@ -313,8 +323,8 @@ export default function BattleStage({
                   size={fighterSize}
                 />
               </div>
-              <span className={`-mt-1 max-w-full truncate text-center font-extrabold text-slate-200 ${isTrio ? 'text-[8px] leading-[9px]' : 'text-[9px] max-w-[52px]'}`}>
-                {m.nickname}
+              <span className={`-mt-1 max-w-full truncate text-center font-extrabold text-slate-200 ${isTrio ? 'text-[8px] leading-[10px]' : 'text-[9px] max-w-[52px]'}`}>
+                {formatStageName(m.nickname, isTrio)}
               </span>
             </div>
           ))}

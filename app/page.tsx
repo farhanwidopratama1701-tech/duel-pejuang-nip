@@ -77,6 +77,8 @@ interface GameState {
     won: boolean;
     myHp: number;
     opponentHp: number;
+    myMaxHp?: number;
+    opponentMaxHp?: number;
     pointsChange: number;
     newRankPoints: number;
     stats?: DuelStats | null;
@@ -96,7 +98,7 @@ type GameAction =
   | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState; battleMode: BattleMode; members: RoomMember[]; myUserId: string }
   | { type: 'SYNC_ROOM'; roomCode: string; battleMode: BattleMode; members: RoomMember[]; myState?: PlayerState; myUserId: string }
   | { type: 'START_ROOM_ARENA'; battleMode: BattleMode; members: RoomMember[]; myTeam: TeamId; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
-  | { type: 'GAME_END'; won: boolean; myHp: number; opponentHp: number; pointsChange: number; newRankPoints: number; stats?: DuelStats }
+  | { type: 'GAME_END'; won: boolean; myHp: number; opponentHp: number; myMaxHp?: number; opponentMaxHp?: number; pointsChange: number; newRankPoints: number; stats?: DuelStats }
   | { type: 'SET_SABOTAGED'; value: boolean }
   | { type: 'BACK_TO_LOBBY' }
   | { type: 'GOTO'; view: View }
@@ -175,6 +177,8 @@ function gameReducer(state: GameState, action: GameAction): GameState {
           won: action.won,
           myHp: action.myHp,
           opponentHp: action.opponentHp,
+          myMaxHp: action.myMaxHp,
+          opponentMaxHp: action.opponentMaxHp,
           pointsChange: action.pointsChange,
           newRankPoints: action.newRankPoints,
           stats: action.stats ?? null,
@@ -306,14 +310,22 @@ export default function Home() {
         allyIdx += 1;
       }
 
+      const enemyFormasis: ('cumlaude' | 'umum' | 'daerah')[] =
+        botCfg.formasi === 'umum'
+          ? ['umum', 'daerah', 'cumlaude']
+          : botCfg.formasi === 'daerah'
+            ? ['daerah', 'umum', 'cumlaude']
+            : ['cumlaude', 'umum', 'daerah'];
+
       let enemyIdx = 1;
       while (bCount < teamSize) {
+        const f = mode === '1v1' ? botCfg.formasi : enemyFormasis[(enemyIdx - 1) % enemyFormasis.length];
         next.push({
           userId: `bot-enemy-B-${enemyIdx}`,
           nickname: mode === '1v1' ? botCfg.label : `${botCfg.label} ${enemyIdx}`,
-          formasi: botCfg.formasi,
+          formasi: f,
           team: 'B',
-          maxHp: getInitialHp(botCfg.formasi),
+          maxHp: getInitialHp(f),
           isBot: true,
         });
         bCount += 1;
@@ -772,7 +784,14 @@ export default function Home() {
   }, []);
 
   // Game end handler
-  const handleGameEnd = useCallback((won: boolean, myHp: number, opponentHp: number, stats?: DuelStats) => {
+  const handleGameEnd = useCallback((
+    won: boolean,
+    myHp: number,
+    opponentHp: number,
+    stats?: DuelStats,
+    myMaxHp?: number,
+    opponentMaxHp?: number
+  ) => {
     const profile = profileRef.current ?? gameState.profile;
     const botReward = BOT_DIFFICULTY_INFO[gameState.botDifficulty].rewardRp;
     const pointsChange = gameState.isBot
@@ -793,7 +812,7 @@ export default function Home() {
     dispatch({ type: 'SET_PROFILE', profile: updated });
     upsertArenaLeaderboard(updated);
 
-    dispatch({ type: 'GAME_END', won, myHp, opponentHp, pointsChange, newRankPoints, stats });
+    dispatch({ type: 'GAME_END', won, myHp, opponentHp, myMaxHp, opponentMaxHp, pointsChange, newRankPoints, stats });
   }, [gameState.profile, gameState.isBot, gameState.botDifficulty]);
 
   // Cleanup channel on unmount
@@ -1106,6 +1125,8 @@ export default function Home() {
             won={resultData.won}
             myHp={resultData.myHp}
             opponentHp={resultData.opponentHp}
+            myMaxHp={resultData.myMaxHp}
+            opponentMaxHp={resultData.opponentMaxHp}
             pointsChange={resultData.pointsChange}
             newRankPoints={resultData.newRankPoints}
             stats={resultData.stats}

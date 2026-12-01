@@ -61,7 +61,9 @@ interface Actor {
   shadow: Object3D;
   roleRing: Object3D;
   homeX: number;
+  homeZ: number;
   actionStartedAt: number;
+  hitStopUntil: number;
 }
 
 interface Runtime {
@@ -135,6 +137,8 @@ export default function BattleScene({
     let runtime: Runtime | null = null;
     let lastTriggeredEventId = 0;
     let actorsReady = false;
+    let cameraTrauma = 0;
+    let baseCameraZ = 6.2;
     const actors = new Map<string, Actor>();
     const effects: {
       root: Object3D;
@@ -163,13 +167,20 @@ export default function BattleScene({
         if (cancelled || !containerRef.current) return;
 
         scene = new THREE.Scene();
-        scene.add(new THREE.HemisphereLight(0xe2edff, 0x121827, 2.2));
-        const keyLight = new THREE.DirectionalLight(0xfff1d6, 3.2);
-        keyLight.position.set(-3, 6, 5);
+        scene.add(new THREE.HemisphereLight(0xf1f5ff, 0x1e293b, 2.5));
+        const frontFill = new THREE.DirectionalLight(0xffffff, 1.35);
+        frontFill.position.set(0, 3.2, 6);
+        scene.add(frontFill);
+        const keyLight = new THREE.DirectionalLight(0xfff1d6, 2.8);
+        keyLight.position.set(-2.5, 6, 4.5);
         scene.add(keyLight);
-        const rimLight = new THREE.DirectionalLight(0x55b9ff, 2.1);
-        rimLight.position.set(4, 3, -3);
-        scene.add(rimLight);
+        // Team-colored rim lights so dark hero armor pops out cleanly on navy canvas
+        const leftRim = new THREE.DirectionalLight(0x38bdf8, 2.6);
+        leftRim.position.set(-4.5, 2.8, -2.5);
+        scene.add(leftRim);
+        const rightRim = new THREE.DirectionalLight(0xfb7185, 2.6);
+        rightRim.position.set(4.5, 2.8, -2.5);
+        scene.add(rightRim);
 
         const ground = new THREE.Mesh(
           new THREE.PlaneGeometry(12, 8),
@@ -289,12 +300,25 @@ export default function BattleScene({
           shadow.position.y = 0.005;
           root.add(shadow);
           const roleRing = new THREE.Mesh(
-            new THREE.TorusGeometry(0.43, 0.018, 6, 32),
-            new THREE.MeshBasicMaterial({ color: ROLE_COLORS[fighter.role], transparent: true, opacity: 0.68, depthWrite: false })
+            new THREE.TorusGeometry(0.43, 0.02, 6, 32),
+            new THREE.MeshBasicMaterial({ color: ROLE_COLORS[fighter.role], transparent: true, opacity: 0.78, depthWrite: false })
           );
           roleRing.rotation.x = Math.PI / 2;
           roleRing.position.y = 0.014;
           root.add(roleRing);
+          const teamAuraRing = new THREE.Mesh(
+            new THREE.RingGeometry(0.47, 0.52, 32),
+            new THREE.MeshBasicMaterial({
+              color: fighter.side === 'left' ? 0x38bdf8 : 0xfb7185,
+              transparent: true,
+              opacity: 0.35,
+              depthWrite: false,
+              side: THREE.DoubleSide,
+            })
+          );
+          teamAuraRing.rotation.x = -Math.PI / 2;
+          teamAuraRing.position.y = 0.01;
+          root.add(teamAuraRing);
           scene.add(root);
 
           const mixer = new THREE.AnimationMixer(model);
@@ -313,7 +337,9 @@ export default function BattleScene({
             shadow,
             roleRing,
             homeX: 0,
+            homeZ: 0,
             actionStartedAt: performance.now() / 1000,
+            hitStopUntil: 0,
           };
           mixer.addEventListener('finished', (event) => {
             if (event.action === actor.currentAction && actor.pose !== 'idle' && actor.pose !== 'defeat') {
@@ -330,12 +356,42 @@ export default function BattleScene({
           return [0.105, 0.215, 0.325];
         };
 
-        const syncActors = async (nextFighters: SceneFighter[]) => {
-          if (!scene || cancelled) return;
+        const layoutActorTransforms = (nextFighters: SceneFighter[]) => {
+          if (!camera || !containerRef.current) return;
           const counts = {
             left: nextFighters.filter((fighter) => fighter.side === 'left').length,
             right: nextFighters.filter((fighter) => fighter.side === 'right').length,
           };
+          const aspect = Math.max((containerRef.current.clientWidth || 1) / Math.max(containerRef.current.clientHeight || 1, 1), 1);
+          baseCameraZ = Math.min(11, Math.max(6.2, 15.5 / Math.max(aspect, 1.1)));
+          camera.position.z = baseCameraZ;
+          const viewHeight = 2 * baseCameraZ * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+          const viewWidth = viewHeight * aspect;
+
+          for (const fighter of nextFighters) {
+            const actor = actors.get(fighter.id);
+            if (!actor) continue;
+            actor.side = fighter.side;
+            const sideIndex = nextFighters
+              .filter((entry) => entry.side === fighter.side)
+              .findIndex((entry) => entry.id === fighter.id);
+            const count = Math.max(1, counts[fighter.side]);
+            const slots = sideSlots(count);
+            const normalizedX = fighter.side === 'left' ? slots[sideIndex] : 1 - slots[sideIndex];
+            const homeX = (normalizedX - 0.5) * viewWidth;
+            const homeZ = -Math.abs(sideIndex - (count - 1) / 2) * 0.04;
+            actor.root.position.set(homeX, 0, homeZ);
+            actor.homeX = homeX;
+            actor.homeZ = homeZ;
+            // Mobile GLBs face local -Z; mirror yaw so both teams face the arena center.
+            actor.root.rotation.y = fighter.side === 'left' ? -Math.PI / 4 : Math.PI / 4;
+            const squadScale = count >= 3 ? 0.85 : count === 2 ? 0.93 : 1;
+            actor.root.scale.setScalar(squadScale);
+          }
+        };
+
+        const syncActors = async (nextFighters: SceneFighter[]) => {
+          if (!scene || cancelled) return;
           const desiredIds = new Set(nextFighters.map((fighter) => fighter.id));
           for (const [id, actor] of actors) {
             if (!desiredIds.has(id)) {
@@ -355,27 +411,14 @@ export default function BattleScene({
                 actor = undefined;
               }
               if (!actor) {
-                actor = await createActor(fighter) ?? undefined;
+                actor = (await createActor(fighter)) ?? undefined;
                 if (actor) actors.set(fighter.id, actor);
               }
               if (!actor || cancelled) return;
-
-              actor.side = fighter.side;
-              const sideIndex = nextFighters.filter((entry) => entry.side === fighter.side).findIndex((entry) => entry.id === fighter.id);
-              const count = Math.max(1, counts[fighter.side]);
-              const slots = sideSlots(count);
-              const normalizedX = fighter.side === 'left' ? slots[sideIndex] : 1 - slots[sideIndex];
-              const aspect = Math.max((container.clientWidth || 1) / Math.max(container.clientHeight || 1, 1), 1);
-              const viewHeight = 2 * camera!.position.z * Math.tan(THREE.MathUtils.degToRad(camera!.fov / 2));
-              const viewWidth = viewHeight * aspect;
-              actor.root.position.set((normalizedX - 0.5) * viewWidth, 0, -Math.abs(sideIndex - (count - 1) / 2) * 0.035);
-              actor.homeX = actor.root.position.x;
-              actor.root.rotation.y = fighter.side === 'left' ? Math.PI / 4 : -Math.PI / 4;
-              const squadScale = count >= 3 ? 0.85 : count === 2 ? 0.93 : 1;
-              actor.root.scale.setScalar(squadScale);
               if (actor.pose !== fighter.pose) setPose(actor, fighter.pose);
             })
           );
+          if (!cancelled) layoutActorTransforms(nextFighters);
         };
 
         const addEffect = (
@@ -390,16 +433,29 @@ export default function BattleScene({
         const triggerEffect = (id: number, type: SceneEventType, sourceId?: string) => {
           if (id <= lastTriggeredEventId || !scene || !actorsReady) return;
           lastTriggeredEventId = id;
+          const nowSec = performance.now() / 1000;
           const sourceSide = type === 'enemy_attack' || type === 'enemy_heal' ? 'right' : 'left';
           const source = (sourceId ? actors.get(sourceId) : undefined) ?? [...actors.values()].find((actor) => actor.side === sourceSide);
           const targetSide: SceneSide = type === 'enemy_attack' ? 'left' : 'right';
           const target = [...actors.values()].find((actor) => actor.side === targetSide);
+
           if (type === 'player_attack' || type === 'player_crit' || type === 'enemy_attack' || type === 'ultimate') {
             const color = type === 'player_crit' || type === 'ultimate' ? 0xffcf5b : type === 'enemy_attack' ? 0xfb7185 : 0x62d6ff;
             const from = source?.root.position.x ?? (type === 'enemy_attack' ? 1.2 : -1.2);
             const to = target?.root.position.x ?? -from;
+
+            // Per-actor hit-stop + camera trauma on heavy hits (GameFeel pattern)
+            const isHeavy = type === 'player_crit' || type === 'ultimate' || type === 'enemy_attack';
+            cameraTrauma = Math.min(1, cameraTrauma + (type === 'ultimate' ? 0.85 : isHeavy ? 0.55 : 0.25));
+            if (isHeavy) {
+              const freezeDur = type === 'ultimate' ? 0.1 : 0.07;
+              if (source) source.hitStopUntil = nowSec + freezeDur;
+              if (target) target.hitStopUntil = nowSec + freezeDur;
+            }
+
+            // Slash crescent arc
             const slash = new THREE.Mesh(
-              new THREE.TorusGeometry(type === 'ultimate' ? 0.75 : 0.58, type === 'ultimate' ? 0.11 : 0.075, 8, 28, Math.PI * 1.35),
+              new THREE.TorusGeometry(type === 'ultimate' ? 0.78 : 0.58, type === 'ultimate' ? 0.11 : 0.075, 8, 28, Math.PI * 1.35),
               new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 0.94, depthWrite: false, side: THREE.DoubleSide })
             );
             slash.position.set((from + to) / 2, 0.95, 0.7);
@@ -409,6 +465,44 @@ export default function BattleScene({
               slash.scale.setScalar(0.55 + progress * 0.72);
               (slash.material as { opacity: number }).opacity = 0.94 * (1 - progress);
             });
+
+            // Impact burst sparks at struck target
+            const sparkCount = type === 'ultimate' ? 14 : isHeavy ? 10 : 6;
+            const burst = new THREE.Group();
+            const velocities: { vx: number; vy: number; vz: number }[] = [];
+            for (let s = 0; s < sparkCount; s += 1) {
+              const angle = (s / sparkCount) * Math.PI * 2 + (s % 2) * 0.25;
+              const speed = (isHeavy ? 1.1 : 0.75) + (s % 3) * 0.22;
+              const spark = new THREE.Mesh(
+                new THREE.SphereGeometry(type === 'ultimate' ? 0.055 : 0.04, 6, 6),
+                new THREE.MeshBasicMaterial({ color: s % 2 === 0 ? color : 0xffffff, transparent: true, opacity: 0.95 })
+              );
+              burst.add(spark);
+              velocities.push({ vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed * 0.75 + 0.25, vz: 0.15 });
+            }
+            burst.position.set(to, 0.88, 0.45);
+            addEffect(burst, 0.46, (progress) => {
+              burst.children.forEach((child, idx) => {
+                const v = velocities[idx];
+                child.position.set(v.vx * progress, v.vy * progress - 0.55 * progress * progress, v.vz * progress);
+                child.scale.setScalar(Math.max(0.1, 1 - progress * 0.85));
+                ((child as Object3D & { material: { opacity: number } }).material).opacity = 0.95 * (1 - progress);
+              });
+            });
+
+            // Ultimate ground shockwave ring
+            if (type === 'ultimate') {
+              const wave = new THREE.Mesh(
+                new THREE.RingGeometry(0.25, 0.42, 32),
+                new THREE.MeshBasicMaterial({ color: 0xfbbf24, transparent: true, opacity: 0.9, depthWrite: false, side: THREE.DoubleSide })
+              );
+              wave.rotation.x = -Math.PI / 2;
+              wave.position.set(to, 0.04, 0.1);
+              addEffect(wave, 0.55, (progress) => {
+                wave.scale.setScalar(1 + progress * 3.4);
+                (wave.material as { opacity: number }).opacity = 0.9 * (1 - progress);
+              });
+            }
           }
 
           if (type === 'player_heal' || type === 'enemy_heal') {
@@ -465,6 +559,7 @@ export default function BattleScene({
           renderer.setSize(nextWidth, nextHeight, false);
           camera.aspect = nextWidth / nextHeight;
           camera.updateProjectionMatrix();
+          layoutActorTransforms(fightersRef.current);
         };
         resizeObserver = new ResizeObserver(resize);
         resizeObserver.observe(container);
@@ -485,8 +580,22 @@ export default function BattleScene({
           const now = timestamp / 1000;
           const delta = Math.min(now - previous, 0.05);
           previous = now;
+
+          // Camera trauma decay (GameFeel.js damped impulse)
+          if (cameraTrauma > 0.001) {
+            cameraTrauma = Math.max(0, cameraTrauma - delta * 3.8);
+            const shakeAmt = cameraTrauma * cameraTrauma * 0.09;
+            camera.position.x = (Math.random() * 2 - 1) * shakeAmt;
+            camera.position.y = 2.1 + (Math.random() * 2 - 1) * shakeAmt * 0.6;
+            camera.position.z = baseCameraZ;
+          } else {
+            camera.position.set(0, 2.1, baseCameraZ);
+          }
+
           actors.forEach((actor) => {
-            actor.mixer.update(delta);
+            if (now >= actor.hitStopUntil) {
+              actor.mixer.update(delta);
+            }
             if (actor.pose === 'idle') {
               actor.root.position.x = actor.homeX;
               actor.root.position.y = Math.sin(now * 2.2 + actor.id.length) * 0.018;

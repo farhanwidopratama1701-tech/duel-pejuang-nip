@@ -12,6 +12,8 @@ interface ResultViewProps {
   won: boolean;
   myHp: number;
   opponentHp: number;
+  myMaxHp?: number;
+  opponentMaxHp?: number;
   pointsChange: number;
   newRankPoints: number;
   stats?: DuelStats | null;
@@ -37,6 +39,8 @@ export default function ResultView({
   won,
   myHp,
   opponentHp,
+  myMaxHp,
+  opponentMaxHp,
   pointsChange,
   newRankPoints,
   stats,
@@ -87,7 +91,9 @@ export default function ResultView({
     };
   }, [won]);
 
-  const maxHp = Math.max(myHp, opponentHp, 1);
+  const fallbackMaxHp = Math.max(myHp, opponentHp, 1);
+  const myBarMax = Math.max(myMaxHp ?? fallbackMaxHp, myHp, 1);
+  const oppBarMax = Math.max(opponentMaxHp ?? fallbackMaxHp, opponentHp, 1);
   const accuracy =
     stats && stats.correctCount + stats.wrongCount > 0
       ? Math.round((stats.correctCount / (stats.correctCount + stats.wrongCount)) * 100)
@@ -176,9 +182,12 @@ export default function ResultView({
                     <span className="text-xs font-bold text-slate-300">Kamu</span>
                     <span className={`font-display text-xl font-black tabular-nums ${myHp > 0 ? 'text-emerald-400' : 'text-red-400'}`}>
                       {myHp}
+                      {myMaxHp ? (
+                        <span className="text-[11px] font-bold text-slate-500 ml-0.5">/{myMaxHp}</span>
+                      ) : null}
                     </span>
                   </div>
-                  <AnimatedBar value={myHp} max={maxHp} colorClass={myHp > 0 ? 'bg-emerald-500' : 'bg-red-500'} />
+                  <AnimatedBar value={myHp} max={myBarMax} colorClass={myHp > 0 ? 'bg-emerald-500' : 'bg-red-500'} />
                 </div>
 
                 <span className="font-display text-[10px] font-black px-2 py-1 rounded-lg bg-slate-800 text-slate-400">
@@ -190,9 +199,12 @@ export default function ResultView({
                     <span className="text-xs font-bold text-slate-300">Lawan</span>
                     <span className={`font-display text-xl font-black tabular-nums ${opponentHp > 0 ? 'text-amber-400' : 'text-red-400'}`}>
                       {opponentHp}
+                      {opponentMaxHp ? (
+                        <span className="text-[11px] font-bold text-slate-500 ml-0.5">/{opponentMaxHp}</span>
+                      ) : null}
                     </span>
                   </div>
-                  <AnimatedBar value={opponentHp} max={maxHp} colorClass={opponentHp > 0 ? 'bg-amber-500' : 'bg-red-500'} />
+                  <AnimatedBar value={opponentHp} max={oppBarMax} colorClass={opponentHp > 0 ? 'bg-amber-500' : 'bg-red-500'} />
                 </div>
               </div>
             </div>
