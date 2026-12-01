@@ -1,0 +1,295 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import type {
+  AnimationAction,
+  AnimationMixer,
+  Object3D,
+  PerspectiveCamera,
+  Scene,
+  WebGLRenderer,
+} from 'three';
+import type { Formasi } from '@/lib/types';
+import {
+  FORMASI_TO_ROLE,
+  HERO_MODEL_URLS,
+  HERO_ROLE_COLORS,
+  HERO_ROLE_META,
+  findClipName,
+  type HeroRole,
+} from '@/lib/heroModels';
+
+interface HeroShowcaseSceneProps {
+  formasi: Formasi;
+  className?: string;
+  compact?: boolean;
+}
+
+export default function HeroShowcaseScene({
+  formasi,
+  className = '',
+  compact = false,
+}: HeroShowcaseSceneProps) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const role: HeroRole = FORMASI_TO_ROLE[formasi];
+  const meta = HERO_ROLE_META[role];
+  const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    let cancelled = false;
+    let frame = 0;
+    let renderer: WebGLRenderer | null = null;
+    let scene: Scene | null = null;
+    let camera: PerspectiveCamera | null = null;
+    let resizeObserver: ResizeObserver | null = null;
+    let mixer: AnimationMixer | null = null;
+    let introTimer: ReturnType<typeof setTimeout> | null = null;
+
+    setLoaded(false);
+
+    const reducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+    const initialize = async () => {
+      try {
+        const [THREE, { GLTFLoader }, { clone: cloneSkinned }] = await Promise.all([
+          import('three'),
+          import('three/addons/loaders/GLTFLoader.js'),
+          import('three/addons/utils/SkeletonUtils.js'),
+        ]);
+        if (cancelled || !containerRef.current) return;
+
+        const accentHex = HERO_ROLE_COLORS[role];
+
+        scene = new THREE.Scene();
+        scene.add(new THREE.HemisphereLight(0xf1f5ff, 0x0f172a, 2.3));
+
+        const frontFill = new THREE.DirectionalLight(0xffffff, 1.4);
+        frontFill.position.set(0.6, 2.6, 5.2);
+        scene.add(frontFill);
+
+        const keyLight = new THREE.DirectionalLight(0xfff4de, 2.4);
+        keyLight.position.set(-2.2, 5.2, 3.8);
+        scene.add(keyLight);
+
+        const rimLight = new THREE.DirectionalLight(accentHex, 3.2);
+        rimLight.position.set(2.4, 2.4, -2.4);
+        scene.add(rimLight);
+
+        // Glowing holographic pedestal rings
+        const outerRing = new THREE.Mesh(
+          new THREE.TorusGeometry(0.92, 0.022, 8, 64),
+          new THREE.MeshBasicMaterial({
+            color: accentHex,
+            transparent: true,
+            opacity: 0.72,
+            depthWrite: false,
+          })
+        );
+        outerRing.rotation.x = Math.PI / 2;
+        outerRing.position.y = 0.015;
+        scene.add(outerRing);
+
+        const innerRing = new THREE.Mesh(
+          new THREE.RingGeometry(0.42, 0.56, 48),
+          new THREE.MeshBasicMaterial({
+            color: accentHex,
+            transparent: true,
+            opacity: 0.24,
+            depthWrite: false,
+            side: THREE.DoubleSide,
+          })
+        );
+        innerRing.rotation.x = -Math.PI / 2;
+        innerRing.position.y = 0.008;
+        scene.add(innerRing);
+
+        const baseDisc = new THREE.Mesh(
+          new THREE.CircleGeometry(0.88, 48),
+          new THREE.MeshBasicMaterial({
+            color: 0x0b1220,
+            transparent: true,
+            opacity: 0.58,
+            depthWrite: false,
+          })
+        );
+        baseDisc.rotation.x = -Math.PI / 2;
+        baseDisc.position.y = 0.004;
+        scene.add(baseDisc);
+
+        // Drifting energy motes around hero
+        const moteCount = 24;
+        const motePositions = new Float32Array(moteCount * 3);
+        for (let i = 0; i < moteCount; i++) {
+          const angle = (i / moteCount) * Math.PI * 2;
+          const radius = 0.65 + (i % 4) * 0.26;
+          motePositions[i * 3] = Math.cos(angle) * radius;
+          motePositions[i * 3 + 1] = 0.15 + ((i * 0.19) % 1.45);
+          motePositions[i * 3 + 2] = Math.sin(angle) * radius;
+        }
+        const moteGeo = new THREE.BufferGeometry();
+        moteGeo.setAttribute('position', new THREE.BufferAttribute(motePositions, 3));
+        const moteMat = new THREE.PointsMaterial({
+          color: accentHex,
+          size: 0.045,
+          transparent: true,
+          opacity: 0.72,
+          depthWrite: false,
+        });
+        const motes = new THREE.Points(moteGeo, moteMat);
+        scene.add(motes);
+
+        const width = Math.max(container.clientWidth, 1);
+        const height = Math.max(container.clientHeight, 1);
+        camera = new THREE.PerspectiveCamera(26, width / height, 0.1, 25);
+        camera.position.set(0, compact ? 1.18 : 1.24, compact ? 3.55 : 3.4);
+        camera.lookAt(0, 0.76, 0);
+
+        renderer = new THREE.WebGLRenderer({
+          alpha: true,
+          antialias: true,
+          powerPreference: 'low-power',
+          premultipliedAlpha: false,
+        });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.4));
+        renderer.setSize(width, height, false);
+        renderer.setClearColor(0x000000, 0);
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.18;
+        renderer.domElement.className = 'block h-full w-full';
+        renderer.domElement.setAttribute('aria-hidden', 'true');
+        container.appendChild(renderer.domElement);
+
+        const gltf = await new GLTFLoader().loadAsync(HERO_MODEL_URLS[role]);
+        if (cancelled || !scene) return;
+
+        const root = new THREE.Group();
+        const visual: Object3D = cloneSkinned(gltf.scene);
+        const rawBox = new THREE.Box3().setFromObject(visual);
+        const rawSize = rawBox.getSize(new THREE.Vector3());
+        const scale = (role === 'tank' ? 1.42 : 1.38) / Math.max(rawSize.y, 0.01);
+        visual.scale.setScalar(scale);
+
+        const scaledBox = new THREE.Box3().setFromObject(visual);
+        const scaledCenter = scaledBox.getCenter(new THREE.Vector3());
+        visual.position.set(-scaledCenter.x, -scaledBox.min.y, -scaledCenter.z);
+        root.add(visual);
+        root.rotation.y = 0.25;
+        scene.add(root);
+
+        mixer = new THREE.AnimationMixer(visual);
+        const idleName = findClipName(gltf.animations, 'idle') ?? gltf.animations[0]?.name;
+        const burstName =
+          findClipName(gltf.animations, role === 'healer' ? 'cast_a_spell' : 'slash') ?? idleName;
+
+        const actions = new Map<string, AnimationAction>();
+        gltf.animations.forEach((clip) => {
+          actions.set(clip.name, mixer!.clipAction(clip));
+        });
+
+        const idleAction = idleName ? actions.get(idleName) : undefined;
+        const burstAction = burstName ? actions.get(burstName) : undefined;
+
+        if (burstAction && burstAction !== idleAction && !reducedMotion) {
+          burstAction.reset();
+          burstAction.setLoop(THREE.LoopOnce, 1);
+          burstAction.clampWhenFinished = true;
+          burstAction.timeScale = role === 'tank' ? 0.9 : 1.1;
+          burstAction.play();
+
+          introTimer = setTimeout(() => {
+            if (cancelled || !idleAction) return;
+            idleAction.reset().setEffectiveWeight(1).play();
+            idleAction.timeScale = role === 'tank' ? 0.85 : role === 'assassin' ? 1.05 : 0.95;
+            burstAction.crossFadeTo(idleAction, 0.35, false);
+          }, 950);
+        } else if (idleAction) {
+          idleAction.reset().play();
+          idleAction.timeScale = 0.95;
+        }
+
+        setLoaded(true);
+
+        resizeObserver = new ResizeObserver((entries) => {
+          const entry = entries[0];
+          if (!entry || !renderer || !camera) return;
+          const w = Math.max(entry.contentRect.width, 1);
+          const h = Math.max(entry.contentRect.height, 1);
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h, false);
+        });
+        resizeObserver.observe(container);
+
+        let lastTime = performance.now();
+        const animate = (now: number) => {
+          if (cancelled || !renderer || !scene || !camera) return;
+          const dt = Math.min((now - lastTime) / 1000, 0.05);
+          lastTime = now;
+          const t = now * 0.001;
+
+          if (!reducedMotion) {
+            mixer?.update(dt);
+            root.rotation.y = 0.22 + Math.sin(t * 0.85) * 0.28;
+            outerRing.rotation.z = t * 0.45;
+            innerRing.rotation.z = -t * 0.32;
+            motes.rotation.y = t * 0.35;
+            motes.position.y = Math.sin(t * 1.4) * 0.05;
+          }
+
+          renderer.render(scene, camera);
+          frame = requestAnimationFrame(animate);
+        };
+        frame = requestAnimationFrame(animate);
+      } catch {
+        setLoaded(false);
+      }
+    };
+
+    initialize();
+
+    return () => {
+      cancelled = true;
+      if (introTimer) clearTimeout(introTimer);
+      if (frame) cancelAnimationFrame(frame);
+      resizeObserver?.disconnect();
+      mixer?.stopAllAction();
+      if (scene) {
+        scene.traverse((obj) => {
+          const mesh = obj as Object3D & { geometry?: { dispose: () => void }; material?: unknown };
+          mesh.geometry?.dispose();
+          const mat = mesh.material;
+          if (Array.isArray(mat)) mat.forEach((m) => (m as { dispose?: () => void }).dispose?.());
+          else (mat as { dispose?: () => void } | undefined)?.dispose?.();
+        });
+      }
+      if (renderer) {
+        renderer.dispose();
+        renderer.domElement.remove();
+      }
+    };
+  }, [role, compact]);
+
+  return (
+    <div className={`relative overflow-hidden ${className}`}>
+      <div
+        className={`pointer-events-none absolute inset-0 bg-gradient-to-t ${meta.glowClass}`}
+        aria-hidden="true"
+      />
+      <div ref={containerRef} className="relative h-full w-full" />
+      {!loaded && (
+        <div
+          className="pointer-events-none absolute inset-0 flex items-center justify-center"
+          aria-hidden="true"
+        >
+          <div className="h-10 w-10 animate-pulse rounded-full bg-slate-700/40 border border-slate-600/40" />
+        </div>
+      )}
+    </div>
+  );
+}

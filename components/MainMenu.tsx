@@ -3,9 +3,11 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight } from 'lucide-react';
-import { PlayerProfile, TIER_RANKS } from '@/lib/types';
+import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
+import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
 import RankBadge from './RankBadge';
+import HeroShowcaseScene from './HeroShowcaseScene';
 import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from '@/lib/soundEffects';
 
 interface MainMenuProps {
@@ -36,6 +38,8 @@ export default function MainMenu({
   }, []);
 
   const hasNickname = Boolean(profile.nickname.trim());
+  const activeFormasi = mounted ? profile.selectedFormasi : 'umum';
+  const activeRoleMeta = HERO_ROLE_META[FORMASI_TO_ROLE[activeFormasi]];
   const points = mounted ? profile.rankPoints : 0;
   const tier = getTierRank(points);
   const tierInfo = TIER_RANKS[tier];
@@ -96,7 +100,7 @@ export default function MainMenu({
         </div>
       </div>
 
-      {/* ── Hero Player Rank Card (MLBB × Duolingo Progress) ── */}
+      {/* ── Hero Player Rank Card + Live 3D Showcase ── */}
       <motion.button
         type="button"
         onClick={() => {
@@ -105,52 +109,76 @@ export default function MainMenu({
         }}
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
-        className="w-full text-left bg-[#131c31] hover:bg-[#17223b] border border-slate-700/80 rounded-2xl p-4 transition-colors cursor-pointer"
+        className="relative overflow-hidden w-full text-left bg-gradient-to-br from-[#131c31] via-[#152039] to-[#0f172a] hover:from-[#17223b] hover:to-[#131c31] border border-slate-700/80 rounded-2xl p-3.5 transition-colors cursor-pointer"
       >
-        <div className="flex items-center gap-3.5">
-          {/* Shield Avatar */}
-          <div className="relative flex-shrink-0">
-            <div className="w-14 h-14 rounded-2xl bg-gradient-to-b from-amber-400 to-amber-500 border-b-4 border-amber-700 flex items-center justify-center font-display font-black text-slate-950 text-xl">
-              {mounted && hasNickname ? profile.nickname.slice(0, 2).toUpperCase() : '??'}
-            </div>
-            <span className="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-emerald-400 border-2 border-[#131c31]" />
-          </div>
+        <div className="flex items-stretch gap-3">
+          <div className="flex-1 min-w-0 flex flex-col justify-between gap-2.5">
+            <div className="flex items-center gap-2.5">
+              {/* Shield Avatar */}
+              <div className="relative flex-shrink-0">
+                <div className="w-11 h-11 rounded-xl bg-gradient-to-b from-amber-400 to-amber-500 border-b-[3px] border-amber-700 flex items-center justify-center font-display font-black text-slate-950 text-base">
+                  {mounted && hasNickname ? profile.nickname.slice(0, 2).toUpperCase() : '??'}
+                </div>
+                <span className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-[#131c31]" />
+              </div>
 
-          <div className="flex-1 min-w-0">
-            <div className="flex items-center justify-between gap-2">
-              <p className="font-display font-black text-base text-white truncate">
-                {mounted && hasNickname ? profile.nickname : 'Atur Nickname'}
-              </p>
-              {mounted && profile.winStreak >= 2 && (
-                <span className="inline-flex items-center gap-1 text-[11px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded-full flex-shrink-0">
-                  <Flame className="w-3 h-3" />
-                  {profile.winStreak}
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center gap-1.5">
+                  <p className="font-display font-black text-sm sm:text-base text-white truncate">
+                    {mounted && hasNickname ? profile.nickname : 'Atur Nickname'}
+                  </p>
+                  {mounted && profile.winStreak >= 2 && (
+                    <span className="inline-flex items-center gap-0.5 text-[10px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40 px-1.5 py-0.5 rounded-full flex-shrink-0">
+                      <Flame className="w-3 h-3" />
+                      {profile.winStreak}
+                    </span>
+                  )}
+                </div>
+
+                <div className="flex items-center gap-1.5 mt-1 flex-wrap">
+                  <RankBadge points={points} size="sm" />
+                  <span className="text-[11px] font-extrabold text-amber-400 tabular-nums">{points} RP</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-1.5 flex-wrap">
+              <span className={`inline-flex items-center gap-1 text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${activeRoleMeta.badgeClass}`}>
+                {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
+              </span>
+            </div>
+
+            {/* Tier Progress Bar */}
+            <div>
+              <div className="flex justify-between text-[10px] font-bold text-slate-400 mb-1">
+                <span>Progress Rank</span>
+                <span className="tabular-nums">
+                  {tierInfo.max === Infinity ? 'Maksimal!' : `${points} / ${nextTierTarget} RP`}
                 </span>
-              )}
-            </div>
-
-            <div className="flex items-center gap-2 mt-1.5 flex-wrap">
-              <RankBadge points={points} size="sm" />
-              <span className="text-xs font-extrabold text-amber-400 tabular-nums">{points} RP</span>
+              </div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                <motion.div
+                  className="h-full bg-gradient-to-r from-amber-400 to-emerald-400 rounded-full"
+                  initial={{ width: 0 }}
+                  animate={{ width: `${progressPct}%` }}
+                  transition={{ duration: 0.6, ease: 'easeOut' }}
+                />
+              </div>
             </div>
           </div>
-        </div>
 
-        {/* Tier Progress Bar (Duolingo XP bar vibe) */}
-        <div className="mt-3.5">
-          <div className="flex justify-between text-[11px] font-bold text-slate-400 mb-1">
-            <span>Progress Rank</span>
-            <span className="tabular-nums">
-              {tierInfo.max === Infinity ? 'Rank Maksimal!' : `${points} / ${nextTierTarget} RP`}
+          {/* Looping 3D Hero Preview */}
+          <div className="w-[96px] sm:w-[114px] h-[112px] sm:h-[120px] flex-shrink-0 rounded-xl bg-[#0b1120]/80 border border-slate-700/70 relative overflow-hidden">
+            {mounted && (
+              <HeroShowcaseScene
+                formasi={activeFormasi}
+                compact
+                className="w-full h-full"
+              />
+            )}
+            <span className="pointer-events-none absolute bottom-1 inset-x-1 text-center text-[9px] font-display font-black uppercase tracking-wider text-slate-300/90 truncate">
+              {activeRoleMeta.specialty}
             </span>
-          </div>
-          <div className="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden">
-            <motion.div
-              className="h-full bg-gradient-to-r from-amber-400 to-emerald-400 rounded-full"
-              initial={{ width: 0 }}
-              animate={{ width: `${progressPct}%` }}
-              transition={{ duration: 0.6, ease: 'easeOut' }}
-            />
           </div>
         </div>
       </motion.button>

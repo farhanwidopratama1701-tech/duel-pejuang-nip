@@ -25,9 +25,11 @@ import {
   BATTLE_MODE_INFO,
 } from '@/lib/types';
 import { isSupabaseConfigured } from '@/lib/supabase';
-import { generateRoomCode } from '@/lib/gameLogic';
+import { generateRoomCode, getInitialHp } from '@/lib/gameLogic';
+import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
 import { playSound } from '@/lib/soundEffects';
 import RankBadge from './RankBadge';
+import HeroShowcaseScene from './HeroShowcaseScene';
 
 interface LobbyViewProps {
   profile: PlayerProfile;
@@ -141,6 +143,8 @@ export default function LobbyView({
   };
 
   const selectedRoleInfo = FORMASI_INFO[profile.selectedFormasi];
+  const selectedRoleMeta = HERO_ROLE_META[FORMASI_TO_ROLE[profile.selectedFormasi]];
+  const selectedInitialHp = getInitialHp(profile.selectedFormasi);
 
   return (
     <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-3.5 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
@@ -221,10 +225,29 @@ export default function LobbyView({
             );
           })}
         </div>
-        <p className="text-xs font-semibold text-slate-300 mt-2 px-1 leading-snug">
-          <span className="font-extrabold text-white">{selectedRoleInfo.label}:</span>{' '}
-          {selectedRoleInfo.detailDesc}
-        </p>
+        <div className="mt-2.5 flex items-center gap-3 rounded-xl bg-[#0b1120]/80 border border-slate-800 p-2.5">
+          <HeroShowcaseScene
+            formasi={profile.selectedFormasi}
+            compact
+            className="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-[#111a2e] border border-slate-700/70 flex-shrink-0"
+          />
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center gap-1.5 flex-wrap mb-1">
+              <span className={`text-[10px] font-black uppercase px-2 py-0.5 rounded-md border ${selectedRoleMeta.badgeClass}`}>
+                {selectedRoleMeta.codename}
+              </span>
+              <span className="text-[10px] font-extrabold text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded-md tabular-nums">
+                {selectedInitialHp} HP
+              </span>
+            </div>
+            <p className="font-display font-extrabold text-xs text-white leading-tight">
+              {selectedRoleInfo.label}
+            </p>
+            <p className="text-[11px] font-semibold text-slate-300 mt-0.5 leading-snug">
+              {selectedRoleInfo.detailDesc}
+            </p>
+          </div>
+        </div>
       </div>
 
       {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) ── */}

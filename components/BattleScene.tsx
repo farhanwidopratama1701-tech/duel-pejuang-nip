@@ -12,8 +12,14 @@ import type {
   WebGLRenderer,
 } from 'three';
 import type { FighterPose } from './RiggedFighter';
+import {
+  HERO_MODEL_URLS,
+  HERO_ROLE_COLORS,
+  findClipName,
+  type HeroRole,
+} from '@/lib/heroModels';
 
-export type HeroRole = 'assassin' | 'healer' | 'tank';
+export type { HeroRole };
 export type SceneSide = 'left' | 'right';
 export type SceneEventType =
   | 'idle'
@@ -71,18 +77,6 @@ interface Runtime {
   trigger: (eventId: number, eventType: SceneEventType, attackerId?: string) => void;
 }
 
-const HERO_URLS: Record<HeroRole, string> = {
-  assassin: '/models/heroes/mobile/assassin-animated.glb',
-  healer: '/models/heroes/mobile/healer-animated.glb',
-  tank: '/models/heroes/mobile/tank-animated.glb',
-};
-
-const ROLE_COLORS: Record<HeroRole, number> = {
-  assassin: 0xfbbf24,
-  healer: 0x34d399,
-  tank: 0x38bdf8,
-};
-
 function actionSpeedFor(pose: FighterPose, role: HeroRole): number {
   if (pose === 'idle') return role === 'tank' ? 0.78 : role === 'assassin' ? 1.08 : 0.94;
   if (pose === 'attack' || pose === 'crit') return role === 'assassin' ? 1.28 : role === 'tank' ? 0.78 : 1;
@@ -97,12 +91,6 @@ function actionNameFor(pose: FighterPose, role: HeroRole): string {
   if (pose === 'defeat') return 'defeat_02';
   if (pose === 'heal' || pose === 'ultimate') return role === 'healer' ? 'cast_a_spell' : 'slash';
   return 'idle';
-}
-
-function findClipName(clips: AnimationClip[], target: string): string | undefined {
-  const normalized = (value: string) => value.toLowerCase().replace(/[^a-z0-9]/g, '');
-  const wanted = normalized(target);
-  return clips.find((clip) => normalized(clip.name).includes(wanted))?.name;
 }
 
 export default function BattleScene({
@@ -218,6 +206,30 @@ export default function BattleScene({
         arenaHalo.position.set(0, 1.22, -1.1);
         scene.add(arenaHalo);
 
+        // Ambient energy motes floating across the arena floor
+        const ambientCount = 34;
+        const ambientPositions = new Float32Array(ambientCount * 3);
+        for (let i = 0; i < ambientCount; i += 1) {
+          const angle = (i / ambientCount) * Math.PI * 2;
+          const radius = 1.2 + (i % 5) * 0.45;
+          ambientPositions[i * 3] = Math.cos(angle) * radius;
+          ambientPositions[i * 3 + 1] = 0.08 + ((i * 0.23) % 1.65);
+          ambientPositions[i * 3 + 2] = Math.sin(angle) * (radius * 0.55);
+        }
+        const ambientGeo = new THREE.BufferGeometry();
+        ambientGeo.setAttribute('position', new THREE.BufferAttribute(ambientPositions, 3));
+        const ambientMotes = new THREE.Points(
+          ambientGeo,
+          new THREE.PointsMaterial({
+            color: 0x38bdf8,
+            size: 0.042,
+            transparent: true,
+            opacity: 0.48,
+            depthWrite: false,
+          })
+        );
+        scene.add(ambientMotes);
+
         const width = Math.max(container.clientWidth, 1);
         const height = Math.max(container.clientHeight, 1);
         camera = new THREE.PerspectiveCamera(22, width / height, 0.1, 40);
@@ -248,7 +260,7 @@ export default function BattleScene({
           if (existing) return Promise.resolve(existing);
           const pending = modelPromises.get(role);
           if (pending) return pending;
-          const request = loader.loadAsync(HERO_URLS[role]).then((gltf) => {
+          const request = loader.loadAsync(HERO_MODEL_URLS[role]).then((gltf) => {
             const prototype = { scene: gltf.scene, animations: gltf.animations };
             prototypes.set(role, prototype);
             return prototype;
@@ -301,7 +313,7 @@ export default function BattleScene({
           root.add(shadow);
           const roleRing = new THREE.Mesh(
             new THREE.TorusGeometry(0.43, 0.02, 6, 32),
-            new THREE.MeshBasicMaterial({ color: ROLE_COLORS[fighter.role], transparent: true, opacity: 0.78, depthWrite: false })
+            new THREE.MeshBasicMaterial({ color: HERO_ROLE_COLORS[fighter.role], transparent: true, opacity: 0.78, depthWrite: false })
           );
           roleRing.rotation.x = Math.PI / 2;
           roleRing.position.y = 0.014;
@@ -581,6 +593,10 @@ export default function BattleScene({
           const delta = Math.min(now - previous, 0.05);
           previous = now;
 
+          ambientMotes.rotation.y = now * 0.14;
+          ambientMotes.position.y = Math.sin(now * 1.1) * 0.05;
+          arenaHalo.scale.setScalar(1 + Math.sin(now * 1.4) * 0.025);
+
           // Camera trauma decay (GameFeel.js damped impulse)
           if (cameraTrauma > 0.001) {
             cameraTrauma = Math.max(0, cameraTrauma - delta * 3.8);
@@ -644,6 +660,13 @@ export default function BattleScene({
         scene?.remove(actor.root);
       });
       effects.forEach(disposeEffect);
+      scene?.traverse((object) => {
+        const mesh = object as Object3D & { geometry?: { dispose: () => void }; material?: unknown };
+        mesh.geometry?.dispose();
+        const material = mesh.material;
+        if (Array.isArray(material)) material.forEach((item) => (item as { dispose?: () => void }).dispose?.());
+        else (material as { dispose?: () => void } | undefined)?.dispose?.();
+      });
       renderer?.dispose();
       renderer?.domElement.remove();
     };
