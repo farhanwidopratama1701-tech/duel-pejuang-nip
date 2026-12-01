@@ -23,12 +23,14 @@ interface HeroShowcaseSceneProps {
   formasi: Formasi;
   className?: string;
   compact?: boolean;
+  mode?: 'showcase' | 'cutscene';
 }
 
 export default function HeroShowcaseScene({
   formasi,
   className = '',
   compact = false,
+  mode = 'showcase',
 }: HeroShowcaseSceneProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const role: HeroRole = FORMASI_TO_ROLE[formasi];
@@ -145,9 +147,13 @@ export default function HeroShowcaseScene({
 
         const width = Math.max(container.clientWidth, 1);
         const height = Math.max(container.clientHeight, 1);
-        camera = new THREE.PerspectiveCamera(26, width / height, 0.1, 25);
-        camera.position.set(0, compact ? 1.18 : 1.24, compact ? 3.55 : 3.4);
-        camera.lookAt(0, 0.76, 0);
+        camera = new THREE.PerspectiveCamera(mode === 'cutscene' ? 30 : 26, width / height, 0.1, 25);
+        camera.position.set(
+          mode === 'cutscene' ? -0.35 : 0,
+          mode === 'cutscene' ? 0.96 : compact ? 1.18 : 1.24,
+          mode === 'cutscene' ? 2.7 : compact ? 3.55 : 3.4
+        );
+        camera.lookAt(0, mode === 'cutscene' ? 0.88 : 0.76, 0);
 
         renderer = new THREE.WebGLRenderer({
           alpha: true,
@@ -227,19 +233,37 @@ export default function HeroShowcaseScene({
         resizeObserver.observe(container);
 
         let lastTime = performance.now();
+        const startedAt = lastTime;
         const animate = (now: number) => {
           if (cancelled || !renderer || !scene || !camera) return;
           const dt = Math.min((now - lastTime) / 1000, 0.05);
           lastTime = now;
           const t = now * 0.001;
+          const elapsed = (now - startedAt) * 0.001;
 
           if (!reducedMotion) {
             mixer?.update(dt);
-            root.rotation.y = 0.22 + Math.sin(t * 0.85) * 0.28;
-            outerRing.rotation.z = t * 0.45;
-            innerRing.rotation.z = -t * 0.32;
-            motes.rotation.y = t * 0.35;
-            motes.position.y = Math.sin(t * 1.4) * 0.05;
+            if (mode === 'cutscene') {
+              const zoomT = Math.min(elapsed / 1.1, 1);
+              const easedZoom = 1 - Math.pow(1 - zoomT, 3);
+              camera.position.set(
+                -0.35 + easedZoom * 0.48,
+                0.96 + easedZoom * 0.14,
+                2.75 - easedZoom * 0.65
+              );
+              camera.lookAt(0, 0.88, 0);
+              root.rotation.y = 0.25 - easedZoom * 0.22;
+              outerRing.rotation.z = t * 1.9;
+              outerRing.scale.setScalar(1 + Math.sin(elapsed * 8) * 0.08);
+              innerRing.rotation.z = -t * 1.4;
+              motes.rotation.y = t * 1.5;
+            } else {
+              root.rotation.y = 0.22 + Math.sin(t * 0.85) * 0.28;
+              outerRing.rotation.z = t * 0.45;
+              innerRing.rotation.z = -t * 0.32;
+              motes.rotation.y = t * 0.35;
+              motes.position.y = Math.sin(t * 1.4) * 0.05;
+            }
           }
 
           renderer.render(scene, camera);
@@ -273,7 +297,7 @@ export default function HeroShowcaseScene({
         renderer.domElement.remove();
       }
     };
-  }, [role, compact]);
+  }, [role, compact, mode]);
 
   return (
     <div className={`relative overflow-hidden ${className}`}>

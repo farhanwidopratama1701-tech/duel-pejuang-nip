@@ -29,6 +29,9 @@ export const HERO_ROLE_META: Record<
     accentText: string;
     badgeClass: string;
     glowClass: string;
+    ultTitle: string;
+    ultSubtitle: string;
+    ultColorHex: string;
   }
 > = {
   assassin: {
@@ -37,6 +40,9 @@ export const HERO_ROLE_META: Record<
     accentText: 'text-amber-300',
     badgeClass: 'bg-amber-500/15 border-amber-400/40 text-amber-300',
     glowClass: 'from-amber-500/20 via-amber-400/5 to-transparent',
+    ultTitle: 'CUMLAUDE OVERDRIVE',
+    ultSubtitle: 'Tebasan Kilat Skor Maksimal',
+    ultColorHex: '#fbbf24',
   },
   tank: {
     codename: 'Vanguard',
@@ -44,6 +50,9 @@ export const HERO_ROLE_META: Record<
     accentText: 'text-sky-300',
     badgeClass: 'bg-sky-500/15 border-sky-400/40 text-sky-300',
     glowClass: 'from-sky-500/20 via-sky-400/5 to-transparent',
+    ultTitle: 'PERISAI ABDI NEGARA',
+    ultSubtitle: 'Hantaman Benteng Ketahanan',
+    ultColorHex: '#38bdf8',
   },
   healer: {
     codename: 'Tactician',
@@ -51,6 +60,9 @@ export const HERO_ROLE_META: Record<
     accentText: 'text-emerald-300',
     badgeClass: 'bg-emerald-500/15 border-emerald-400/40 text-emerald-300',
     glowClass: 'from-emerald-500/20 via-emerald-400/5 to-transparent',
+    ultTitle: 'RESTORASI NUSANTARA',
+    ultSubtitle: 'Gelombang Pemulihan Nusantara',
+    ultColorHex: '#34d399',
   },
 };
 

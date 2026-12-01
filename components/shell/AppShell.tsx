@@ -8,6 +8,7 @@ import { PlayerProfile } from '@/lib/types';
 import BottomNav from './BottomNav';
 import SideNav from './SideNav';
 import CommunityPanel from './CommunityPanel';
+import AmbientArenaBackdrop, { type BackdropMood } from '../AmbientArenaBackdrop';
 
 type View =
   | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -27,21 +28,30 @@ interface AppShellProps {
 
 export default function AppShell({ currentView, profile, onNavigate, children }: AppShellProps) {
   const isFullscreen = FULLSCREEN_VIEWS.includes(currentView);
+  const backdropMood: BackdropMood =
+    currentView === 'tryout-exam' || currentView === 'tryout-room-exam'
+      ? 'calm'
+      : currentView === 'arena'
+        ? 'arena'
+        : 'lobby';
 
   return (
-    <div className="min-h-screen flex flex-col md:flex-row bg-[#0b1120] text-slate-100">
-      <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
-      <main className="min-h-screen flex-1 overflow-y-auto pb-[calc(5rem+env(safe-area-inset-bottom))] md:pb-0">
-        <div
-          className={`mx-auto md:py-4 md:px-4 ${
-            currentView === 'arena' ? 'max-w-md lg:max-w-5xl' : 'max-w-md md:max-w-xl'
-          }`}
-        >
-          {children}
-        </div>
-      </main>
-      {!isFullscreen && <CommunityPanel />}
-      <BottomNav currentView={currentView} onNavigate={onNavigate} />
+    <div className="relative min-h-screen flex flex-col md:flex-row bg-[#0b1120] text-slate-100">
+      <AmbientArenaBackdrop mood={backdropMood} />
+      <div className="relative z-10 flex w-full flex-col md:flex-row">
+        <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} />
+        <main className="min-h-screen flex-1 overflow-y-auto pb-[calc(5rem+env(safe-area-inset-bottom))] md:pb-0">
+          <div
+            className={`mx-auto md:py-4 md:px-4 ${
+              currentView === 'arena' ? 'max-w-md lg:max-w-5xl' : 'max-w-md md:max-w-xl'
+            }`}
+          >
+            {children}
+          </div>
+        </main>
+        {!isFullscreen && <CommunityPanel />}
+        <BottomNav currentView={currentView} onNavigate={onNavigate} />
+      </div>
     </div>
   );
 }

@@ -13,7 +13,10 @@ import {
   BATTLE_MODE_INFO,
   TeamId,
   RoomMember,
+  Formasi,
+  FORMASI_INFO,
 } from '@/lib/types';
+import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
 import {
   calculateDamage,
   getStunDuration,
@@ -34,6 +37,7 @@ import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
 import BattleStage, { type BattleEvent, type BattleEventType } from './BattleStage';
+import UltimateCutsceneOverlay, { type ActiveUltimateCutscene } from './UltimateCutsceneOverlay';
 
 export interface DuelStats {
   correctCount: number;
@@ -201,6 +205,7 @@ export default function ArenaView({
   const [introPhase, setIntroPhase] = useState<'vs' | 'fight' | 'done'>('vs');
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [ultimateFlash, setUltimateFlash] = useState(false);
+  const [ultimateCutscene, setUltimateCutscene] = useState<ActiveUltimateCutscene | null>(null);
   const [showQuitModal, setShowQuitModal] = useState(false);
   const [isQuestionLocked, setIsQuestionLocked] = useState(false);
   const [muted, setMuted] = useState(false);
@@ -208,7 +213,20 @@ export default function ArenaView({
   const [battleEvent, setBattleEvent] = useState<BattleEvent | null>(null);
   const [screenShake, setScreenShake] = useState(false);
   const battleEventIdRef = useRef(0);
+  const cutsceneIdRef = useRef(0);
   const suddenDeathCuePlayedRef = useRef(false);
+
+  const launchUltimateCutscene = useCallback(
+    (formasi: Formasi, casterName: string, isEnemy: boolean, damage: number, heal?: number) => {
+      cutsceneIdRef.current += 1;
+      const cid = cutsceneIdRef.current;
+      setUltimateCutscene({ id: cid, formasi, casterName, isEnemy, damage, heal });
+      setTimeout(() => {
+        setUltimateCutscene((curr) => (curr?.id === cid ? null : curr));
+      }, 1250);
+    },
+    []
+  );
 
   const totalQuestions = questionOrder.length;
   const currentQuestion = questions[questionOrder[state.currentQIndex]];
@@ -403,6 +421,15 @@ export default function ArenaView({
 
     if (opponentEvent.type === 'damage' || opponentEvent.type === 'ultimate') {
       const dmg = opponentEvent.amount;
+      if (opponentEvent.type === 'ultimate') {
+        const memberMatch = [...(myTeamMembers ?? []), ...(oppTeamMembers ?? [])].find(
+          (m) => m.userId === opponentEvent.senderUserId
+        );
+        const casterFormasi =
+          memberMatch?.formasi ??
+          (fromMyTeam ? myState.profile.selectedFormasi : opponentState.profile.selectedFormasi);
+        launchUltimateCutscene(casterFormasi, actorName, !fromMyTeam, dmg, 15);
+      }
       if (fromMyTeam) {
         // Teammate or host-simulated ally bot attacked enemy team
         const nextOppHp = Math.max(0, oppHpRef.current - dmg);
@@ -818,6 +845,13 @@ export default function ArenaView({
     setTimeout(() => setUltimateFlash(false), 220);
 
     const ultimateDamage = isFinalClash ? 55 : 40;
+    launchUltimateCutscene(
+      myState.profile.selectedFormasi,
+      myState.profile.nickname || 'Kamu',
+      false,
+      ultimateDamage,
+      15
+    );
     statsRef.current.totalDamage += ultimateDamage;
     triggerBattleEvent('ultimate', ultimateDamage, `ULTIMATE -${ultimateDamage} · +15 HP`, true, myUserId);
     dispatch({ type: 'DAMAGE_OPPONENT', amount: ultimateDamage });
@@ -838,7 +872,7 @@ export default function ArenaView({
     const newOppHp = Math.max(0, state.opponentHp - ultimateDamage);
     checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
     if (!gameOverRef.current) {
-      setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 1000);
+      setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 1350);
     }
   }, [
     introPhase,
@@ -848,7 +882,9 @@ export default function ArenaView({
     myTeam,
     myUserId,
     myState.profile.nickname,
+    myState.profile.selectedFormasi,
     isFinalClash,
+    launchUltimateCutscene,
     broadcastEvent,
     checkGameOver,
     nextQuestion,
@@ -865,12 +901,12 @@ export default function ArenaView({
         isTimerPanic || isSuddenDeath ? 'border-red-500' : 'border-slate-800'
       }`}
     >
-      {/* ── VS Intro Matchup Overlay ── */}
+      {/* ── VS Intro Matchup Cutscene Overlay ── */}
       <AnimatePresence>
         {introPhase !== 'done' && (
           <motion.div
-            className={`fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center ${
-              introPhase === 'fight' ? 'bg-emerald-500' : 'bg-[#0b1120]'
+            className={`fixed inset-0 z-50 flex flex-col items-center justify-center overflow-hidden px-6 text-center ${
+              introPhase === 'fight' ? 'bg-emerald-500' : 'bg-[#070b16]/96 backdrop-blur-md'
             }`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -881,39 +917,63 @@ export default function ArenaView({
               <motion.div
                 initial={{ scale: 0.85, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
-                className="w-full max-w-xs"
+                className="relative w-full max-w-sm"
               >
-                <p className="font-display text-xs font-extrabold uppercase tracking-[0.2em] text-amber-400 mb-4">
-                  Pertandingan Dimulai
-                </p>
-                <div className="flex items-center justify-between gap-3 bg-[#131c31] border border-slate-700 rounded-2xl p-4">
+                <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-amber-400/35 bg-amber-500/10 px-3 py-1">
+                  <span className="h-1.5 w-1.5 rounded-full bg-amber-400 animate-ping" />
+                  <span className="font-display text-[11px] font-extrabold uppercase tracking-[0.2em] text-amber-300">
+                    {BATTLE_MODE_INFO[battleMode].label} · Siap Tempur
+                  </span>
+                </div>
+                <div className="relative overflow-hidden flex items-center justify-between gap-3 bg-gradient-to-r from-sky-950/80 via-[#131c31] to-rose-950/80 border border-slate-700 rounded-2xl p-4 shadow-2xl">
                   <div className="text-left min-w-0 flex-1">
-                    <p className="text-[10px] font-black uppercase text-sky-400">Kamu</p>
+                    <p className="text-[10px] font-black uppercase text-sky-400">
+                      {battleMode === '1v1' ? 'Kamu' : `Tim ${myTeam}`}
+                    </p>
                     <p className="font-display font-black text-white text-base truncate">
                       {myState.profile.nickname || 'Pejuang'}
                     </p>
+                    <span className="inline-block mt-1 text-[10px] font-bold text-sky-200 bg-sky-500/15 border border-sky-400/30 px-1.5 py-0.5 rounded">
+                      {HERO_ROLE_META[FORMASI_TO_ROLE[myState.profile.selectedFormasi]].codename} · {FORMASI_INFO[myState.profile.selectedFormasi].label}
+                    </span>
                   </div>
-                  <span className="px-2.5 py-1 rounded-xl font-display font-black text-sm text-white bg-red-500 border-b-2 border-red-700 flex-shrink-0">
+                  <motion.span
+                    animate={{ scale: [1, 1.12, 1] }}
+                    transition={{ repeat: Infinity, duration: 0.9 }}
+                    className="px-3 py-1.5 rounded-xl font-display font-black text-sm text-white bg-gradient-to-b from-red-500 to-rose-600 border-b-2 border-red-800 shadow-lg flex-shrink-0"
+                  >
                     VS
-                  </span>
+                  </motion.span>
                   <div className="text-right min-w-0 flex-1">
-                    <p className="text-[10px] font-black uppercase text-rose-400">Lawan</p>
+                    <p className="text-[10px] font-black uppercase text-rose-400">
+                      {battleMode === '1v1' ? 'Lawan' : `Tim ${myTeam === 'A' ? 'B' : 'A'}`}
+                    </p>
                     <p className="font-display font-black text-white text-base truncate">
                       {opponentState.profile.nickname || 'Lawan'}
                     </p>
+                    <span className="inline-block mt-1 text-[10px] font-bold text-rose-200 bg-rose-500/15 border border-rose-400/30 px-1.5 py-0.5 rounded">
+                      {HERO_ROLE_META[FORMASI_TO_ROLE[opponentState.profile.selectedFormasi]].codename} · {FORMASI_INFO[opponentState.profile.selectedFormasi].label}
+                    </span>
                   </div>
                 </div>
               </motion.div>
             ) : (
               <motion.h2
                 initial={{ scale: 0.6, opacity: 0 }}
-                animate={{ scale: 1.1, opacity: 1 }}
-                className="font-display text-6xl font-black text-white tracking-tight"
+                animate={{ scale: 1.12, opacity: 1 }}
+                className="font-display text-6xl font-black text-white tracking-tight drop-shadow-[0_6px_24px_rgba(0,0,0,0.4)]"
               >
                 DUEL!
               </motion.h2>
             )}
           </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* ── 3D Cinematic Ultimate Cutscene ── */}
+      <AnimatePresence>
+        {ultimateCutscene && (
+          <UltimateCutsceneOverlay key={ultimateCutscene.id} cutscene={ultimateCutscene} />
         )}
       </AnimatePresence>
 
