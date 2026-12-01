@@ -101,7 +101,7 @@ export default function SideNav({ currentView, profile, onNavigate }: SideNavPro
 
       {/* Footer */}
       <div className="p-4 border-t border-slate-800/80">
-        <p className="text-[11px] text-slate-500 text-center font-bold">1.584 Soal SKD · Live</p>
+        <p className="text-[11px] text-slate-500 text-center font-bold">1.134 Soal Aktif · Live</p>
       </div>
     </aside>
   );

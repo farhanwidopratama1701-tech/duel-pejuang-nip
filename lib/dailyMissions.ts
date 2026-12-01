@@ -16,9 +16,9 @@ export interface DailyMissionState {
 }
 
 export const DAILY_MISSIONS: DailyMissionDef[] = [
-  { id: 'play_1', label: 'Main 1 Duel / Tryout', target: 1, rewardRp: 15 },
-  { id: 'correct_10', label: 'Jawab 10 Soal Benar', target: 10, rewardRp: 20 },
-  { id: 'win_2', label: 'Menang 2 Pertandingan', target: 2, rewardRp: 30 },
+  { id: 'play_1', label: '1 Duel / Tryout', target: 1, rewardRp: 15 },
+  { id: 'correct_10', label: '10 Soal Benar', target: 10, rewardRp: 20 },
+  { id: 'win_2', label: 'Menang 2 Duel', target: 2, rewardRp: 30 },
 ];
 
 const STORAGE_PREFIX = 'dpn_daily_missions_';

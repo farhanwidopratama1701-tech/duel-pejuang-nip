@@ -362,14 +362,14 @@ export default function LobbyView({
                 placeholder="KODE ROOM (MIS: NIP8)"
                 maxLength={6}
                 disabled={isJoiningRoom || !isSupabaseConfigured}
-                className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-display font-extrabold text-sm uppercase tracking-widest border border-slate-700 focus:outline-none focus:border-amber-400 disabled:opacity-50"
+                className="min-w-0 flex-1 px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-display font-extrabold text-sm uppercase tracking-widest border border-slate-700 focus:outline-none focus:border-amber-400 disabled:opacity-50"
               />
               <motion.button
                 type="button"
                 onClick={handleJoinRoom}
                 disabled={isJoiningRoom || !isSupabaseConfigured}
                 whileTap={isSupabaseConfigured ? { y: 3 } : undefined}
-                className="px-4 bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-xl text-slate-950 font-display font-black text-sm flex items-center gap-1.5 cursor-pointer disabled:opacity-40"
+                className="flex-shrink-0 px-4 bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-xl text-slate-950 font-display font-black text-sm flex items-center gap-1.5 cursor-pointer disabled:opacity-40"
               >
                 {isJoiningRoom ? <Loader2 className="w-4 h-4 animate-spin" /> : <LogIn className="w-4 h-4" />}
                 {isJoiningRoom ? 'Cek...' : 'Gabung'}

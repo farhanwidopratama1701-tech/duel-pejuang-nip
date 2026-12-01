@@ -313,8 +313,8 @@ export default function MainMenu({
                         : 'bg-[#0b1120]/70 border-slate-800'
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-1">
-                    <p className="text-[11px] font-extrabold text-white leading-tight truncate">{m.label}</p>
+                  <div className="flex items-start justify-between gap-1.5">
+                    <p className="text-[11px] font-extrabold text-white leading-snug">{m.label}</p>
                     <span className="text-[10px] font-black text-slate-400 tabular-nums flex-shrink-0">
                       {prog}/{m.target}
                     </span>
