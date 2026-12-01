@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useCallback, useReducer, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { LogOut, Volume2, VolumeX } from 'lucide-react';
+import { LogOut, Music, Volume2, VolumeX } from 'lucide-react';
 import {
   Question,
   PlayerState,
@@ -19,9 +19,17 @@ import {
   getStunDuration,
   getOptionsToHide,
   pickBotOption,
+  getBotModeTuning,
   NORMAL_ROUND_COUNT,
 } from '@/lib/gameLogic';
-import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
+import {
+  playSound,
+  isSoundMuted,
+  setSoundMuted,
+  isBgmMuted,
+  setBgmMuted,
+  setBgmTrack,
+} from '@/lib/soundEffects';
 import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
@@ -196,9 +204,11 @@ export default function ArenaView({
   const [showQuitModal, setShowQuitModal] = useState(false);
   const [isQuestionLocked, setIsQuestionLocked] = useState(false);
   const [muted, setMuted] = useState(false);
+  const [bgmMuted, setBgmMutedState] = useState(false);
   const [battleEvent, setBattleEvent] = useState<BattleEvent | null>(null);
   const [screenShake, setScreenShake] = useState(false);
   const battleEventIdRef = useRef(0);
+  const suddenDeathCuePlayedRef = useRef(false);
 
   const totalQuestions = questionOrder.length;
   const currentQuestion = questions[questionOrder[state.currentQIndex]];
@@ -247,6 +257,7 @@ export default function ArenaView({
   // Intro splash sequence (VS -> DUEL! -> Start)
   useEffect(() => {
     setMuted(isSoundMuted());
+    setBgmMutedState(isBgmMuted());
     playSound('found_opponent');
     const t1 = setTimeout(() => {
       setIntroPhase('fight');
@@ -258,8 +269,29 @@ export default function ArenaView({
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
+      setBgmTrack('none');
     };
   }, []);
+
+  // Arena dynamic BGM controller (speeds up on Final Clash / Sudden Death)
+  useEffect(() => {
+    if (state.gameOver) {
+      setBgmTrack('none');
+      return;
+    }
+    if (introPhase !== 'done') {
+      return;
+    }
+    setBgmTrack(isFinalClash || isSuddenDeath ? 'intense' : 'arena');
+  }, [introPhase, isFinalClash, isSuddenDeath, state.gameOver]);
+
+  // Play Sudden Death siren once upon crossing round 20
+  useEffect(() => {
+    if (isSuddenDeath && !suddenDeathCuePlayedRef.current && !state.gameOver) {
+      suddenDeathCuePlayedRef.current = true;
+      playSound('sudden_death');
+    }
+  }, [isSuddenDeath, state.gameOver]);
 
   // Tick sound when timer is active
   useEffect(() => {
@@ -275,6 +307,13 @@ export default function ArenaView({
     const next = !muted;
     setMuted(next);
     setSoundMuted(next);
+  };
+
+  const toggleBgm = () => {
+    const next = !bgmMuted;
+    setBgmMutedState(next);
+    setBgmMuted(next);
+    if (!next && !muted) playSound('click');
   };
 
   const isStunned = Date.now() < state.myStunnedUntil;
@@ -420,6 +459,7 @@ export default function ArenaView({
     if ((!isBot && !isHost) || introPhase !== 'done' || state.gameOver) return;
 
     const botCfg = BOT_DIFFICULTY_INFO[botDifficulty];
+    const modeTuning = getBotModeTuning(battleMode);
     const allBots: RoomMember[] = [
       ...(myTeamMembers ?? []).filter((m) => m.isBot),
       ...(oppTeamMembers ?? []).filter((m) => m.isBot),
@@ -445,8 +485,8 @@ export default function ArenaView({
       const isAllyBot = bot.team === myTeam;
       const scheduleNext = (customDelay?: number) => {
         if (cancelled || gameOverRef.current) return;
-        const baseDelay = botCfg.minDelayMs + Math.random() * (botCfg.maxDelayMs - botCfg.minDelayMs);
-        const delay = customDelay ?? baseDelay;
+        const rawDelay = botCfg.minDelayMs + Math.random() * (botCfg.maxDelayMs - botCfg.minDelayMs);
+        const delay = customDelay ?? Math.round(rawDelay * modeTuning.delayMultiplier);
 
         const timer = setTimeout(() => {
           if (cancelled || gameOverRef.current) return;
@@ -462,44 +502,55 @@ export default function ArenaView({
           const q = currentQuestionRef.current;
           if (q) {
             const pick = pickBotOption(q, botCfg.accuracy);
-            const prevCombo = botComboMapRef.current[bot.userId] ?? 0;
+            const rawCombo = botComboMapRef.current[bot.userId] ?? 0;
+            const cappedCombo = Math.min(rawCombo, modeTuning.maxBotCombo);
             const result = calculateDamage(
               q,
               pick,
               bot.formasi,
               13,
-              prevCombo,
+              cappedCombo,
               isFinalClashRef.current
             );
-            botComboMapRef.current[bot.userId] = result.isCorrect ? prevCombo + 1 : 0;
+            botComboMapRef.current[bot.userId] = result.isCorrect
+              ? Math.min(rawCombo + 1, modeTuning.maxBotCombo)
+              : 0;
+
+            const scaledDamage =
+              result.damage > 0
+                ? Math.max(4, Math.round(result.damage * modeTuning.damageMultiplier))
+                : 0;
+            const scaledHeal = Math.max(4, Math.round(8 * modeTuning.healMultiplier));
 
             if (bot.formasi === 'daerah' && q.kategori === 'TKP' && result.tkpScore === 5) {
               if (isAllyBot) {
-                dispatch({ type: 'HEAL_ME', amount: 8, maxHp: myTeamMaxHp });
-                triggerBattleEvent('player_heal', 8, bot.nickname, false, bot.userId);
+                dispatch({ type: 'HEAL_ME', amount: scaledHeal, maxHp: myTeamMaxHp });
+                triggerBattleEvent('player_heal', scaledHeal, bot.nickname, false, bot.userId);
+                playSound('heal');
               } else {
-                dispatch({ type: 'HEAL_OPPONENT', amount: 8, maxHp: oppTeamMaxHp });
-                triggerBattleEvent('enemy_heal', 8, bot.nickname, false, bot.userId);
+                dispatch({ type: 'HEAL_OPPONENT', amount: scaledHeal, maxHp: oppTeamMaxHp });
+                triggerBattleEvent('enemy_heal', scaledHeal, bot.nickname, false, bot.userId);
               }
               if (!isBot) {
-                broadcastEvent?.('opponent_heal', { amount: 8, senderTeam: bot.team, senderUserId: bot.userId });
+                broadcastEvent?.('opponent_heal', { amount: scaledHeal, senderTeam: bot.team, senderUserId: bot.userId });
               }
             }
 
-            if (result.damage > 0) {
+            if (scaledDamage > 0) {
               if (isAllyBot) {
-                const nextOppHp = Math.max(0, oppHpRef.current - result.damage);
-                dispatch({ type: 'DAMAGE_OPPONENT', amount: result.damage });
+                const nextOppHp = Math.max(0, oppHpRef.current - scaledDamage);
+                dispatch({ type: 'DAMAGE_OPPONENT', amount: scaledDamage });
+                playSound('bot_hit');
                 triggerBattleEvent(
                   result.isCritical ? 'player_crit' : 'player_attack',
-                  result.damage,
+                  scaledDamage,
                   `${bot.nickname}`,
                   false,
                   bot.userId
                 );
                 if (!isBot) {
                   broadcastEvent?.('attack', {
-                    damage: result.damage,
+                    damage: scaledDamage,
                     isCritical: result.isCritical,
                     senderTeam: bot.team,
                     senderUserId: bot.userId,
@@ -508,18 +559,19 @@ export default function ArenaView({
                 }
                 checkGameOver(myHpRef.current, nextOppHp, qIndexRef.current);
               } else {
-                const nextMyHp = Math.max(0, myHpRef.current - result.damage);
-                dispatch({ type: 'DAMAGE_ME', amount: result.damage });
+                const nextMyHp = Math.max(0, myHpRef.current - scaledDamage);
+                dispatch({ type: 'DAMAGE_ME', amount: scaledDamage });
+                playSound('enemy_hit');
                 triggerBattleEvent(
                   'enemy_attack',
-                  result.damage,
+                  scaledDamage,
                   `${bot.nickname}${result.isCritical ? ' CRIT!' : ''}`,
                   true,
                   bot.userId
                 );
                 if (!isBot) {
                   broadcastEvent?.('attack', {
-                    damage: result.damage,
+                    damage: scaledDamage,
                     isCritical: result.isCritical,
                     senderTeam: bot.team,
                     senderUserId: bot.userId,
@@ -541,7 +593,7 @@ export default function ArenaView({
     };
 
     allBots.forEach((bot, idx) => {
-      const jitter = 2200 + idx * 1400 + Math.random() * 2000;
+      const jitter = 2200 + idx * modeTuning.staggerStepMs + Math.random() * 1400;
       runBotLoop(bot, jitter);
     });
 
@@ -556,6 +608,7 @@ export default function ArenaView({
     introPhase,
     state.gameOver,
     botDifficulty,
+    battleMode,
     myTeam,
     myTeamMembers,
     oppTeamMembers,
@@ -608,13 +661,13 @@ export default function ArenaView({
       }
       statsRef.current.totalDamage += result.damage;
 
-      // Answer flash & sound feedback
+      // Answer flash & sound feedback (escalates pitch on combo streak)
       if (result.isCorrect && (nextCombo === 2 || nextCombo === 4)) {
-        playSound('combo');
+        playSound('combo', { combo: nextCombo });
       } else if (result.isCritical) {
-        playSound('critical');
+        playSound('critical', { combo: nextCombo });
       } else if (result.isCorrect || result.tkpScore >= 4) {
-        playSound('correct');
+        playSound('correct', { combo: nextCombo });
       } else {
         playSound('wrong');
       }
@@ -666,6 +719,7 @@ export default function ArenaView({
       ) {
         healGain = 8;
         dispatch({ type: 'HEAL_ME', amount: healGain, maxHp: myTeamMaxHp });
+        playSound('heal');
         triggerBattleEvent('player_heal', healGain, '+8 HP', false, myUserId);
         broadcastEvent?.('opponent_heal', {
           amount: healGain,
@@ -678,6 +732,7 @@ export default function ArenaView({
       if (!result.isCorrect && currentQuestion.kategori !== 'TKP') {
         const stunMs = getStunDuration(myState.profile.selectedFormasi);
         const until = Date.now() + stunMs;
+        playSound('stun');
         dispatch({ type: 'SET_STUN', until });
         setTimeout(() => dispatch({ type: 'CLEAR_STUN' }), stunMs);
       }
@@ -729,16 +784,17 @@ export default function ArenaView({
 
   const handleSkill2 = useCallback(() => {
     if (introPhase !== 'done' || state.myEnergy < 2 || state.gameOver) return;
+    const sabotageMs = getBotModeTuning(battleMode).sabotageMs;
     dispatch({ type: 'USE_ENERGY', amount: 2 });
-    playSound('skill');
-    botSabotagedUntilRef.current = Date.now() + 4500;
+    playSound('sabotage');
+    botSabotagedUntilRef.current = Date.now() + sabotageMs;
     if (isBot) {
-      triggerBattleEvent('player_attack', 0, 'BOT KENA LAG! (+4.5s)', false, myUserId);
+      triggerBattleEvent('player_attack', 0, `BOT KENA LAG! (+${(sabotageMs / 1000).toFixed(1)}s)`, false, myUserId);
     } else {
       broadcastEvent?.('sabotage', { senderTeam: myTeam });
       triggerBattleEvent('player_attack', 0, 'SABOTASE TIM LAWAN!', false, myUserId);
     }
-  }, [introPhase, state.myEnergy, state.gameOver, isBot, myTeam, myUserId, broadcastEvent, triggerBattleEvent]);
+  }, [introPhase, state.myEnergy, state.gameOver, battleMode, isBot, myTeam, myUserId, broadcastEvent, triggerBattleEvent]);
 
   const handleUltimate = useCallback(() => {
     if (
@@ -894,6 +950,16 @@ export default function ArenaView({
                   ? `${BATTLE_MODE_INFO[battleMode].short} · ${BOT_DIFFICULTY_INFO[botDifficulty].label}`
                   : BATTLE_MODE_INFO[battleMode].label}
               </span>
+              <button
+                onClick={toggleBgm}
+                aria-label={bgmMuted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
+                title={bgmMuted ? 'BGM Nonaktif' : 'BGM Aktif'}
+                className={`w-8 h-8 rounded-xl bg-[#131c31] border flex items-center justify-center cursor-pointer transition-colors ${
+                  bgmMuted || muted ? 'border-slate-700 text-slate-500' : 'border-sky-500/40 text-sky-400'
+                }`}
+              >
+                <Music className="w-3.5 h-3.5" />
+              </button>
               <button
                 onClick={toggleMute}
                 aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}

@@ -5,6 +5,7 @@ import {
   Formasi,
   TierRank,
   TIER_RANKS,
+  BattleMode,
 } from './types';
 
 export function getTierRank(points: number): TierRank {
@@ -31,6 +32,52 @@ export interface DamageResult {
   speedBonus: number;
   comboMultiplier: number;
   isFinalClash: boolean;
+}
+
+export interface BotModeTuning {
+  delayMultiplier: number;
+  damageMultiplier: number;
+  healMultiplier: number;
+  maxBotCombo: number;
+  sabotageMs: number;
+  staggerStepMs: number;
+}
+
+/**
+ * Skala tempo & damage bot per mode supaya di 2v2 / 3v3 tempo tetap enak dibaca
+ * dan jawaban pemain manusia tetap menjadi penentu utama kemenangan tim.
+ */
+export function getBotModeTuning(mode: BattleMode): BotModeTuning {
+  switch (mode) {
+    case '3v3':
+      return {
+        delayMultiplier: 1.75,
+        damageMultiplier: 0.62,
+        healMultiplier: 0.75,
+        maxBotCombo: 2,
+        sabotageMs: 5500,
+        staggerStepMs: 2200,
+      };
+    case '2v2':
+      return {
+        delayMultiplier: 1.38,
+        damageMultiplier: 0.78,
+        healMultiplier: 0.85,
+        maxBotCombo: 2,
+        sabotageMs: 5000,
+        staggerStepMs: 1850,
+      };
+    case '1v1':
+    default:
+      return {
+        delayMultiplier: 1.0,
+        damageMultiplier: 1.0,
+        healMultiplier: 1.0,
+        maxBotCombo: 4,
+        sabotageMs: 4500,
+        staggerStepMs: 1400,
+      };
+  }
 }
 
 export const NORMAL_ROUND_COUNT = 20;

@@ -32,6 +32,7 @@ import { selectQuestionsFromDB, saveSesiToDB, loadSesiFromDB } from '@/lib/tryou
 import { upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
 import { getOrCreateUserId } from '@/lib/gameLogic';
 import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
+import { setBgmTrack } from '@/lib/soundEffects';
 
 import LobbyView from '@/components/LobbyView';
 import ArenaView, { type DuelStats } from '@/components/ArenaView';
@@ -815,11 +816,27 @@ export default function Home() {
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, myMaxHp, opponentMaxHp, pointsChange, newRankPoints, stats });
   }, [gameState.profile, gameState.isBot, gameState.botDifficulty]);
 
+  // BGM track synchronization across menus vs quiet exam views (Arena manages its own combat/intense track)
+  useEffect(() => {
+    if (gameState.view === 'arena') return;
+    const lobbyViews: View[] = [
+      'menu',
+      'lobby',
+      'waiting',
+      'guide',
+      'leaderboard',
+      'tryout-menu',
+      'tryout-room',
+    ];
+    setBgmTrack(lobbyViews.includes(gameState.view) ? 'lobby' : 'none');
+  }, [gameState.view]);
+
   // Cleanup channel on unmount
   useEffect(() => {
     return () => {
       if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
       channelRef.current?.unsubscribe();
+      setBgmTrack('none');
     };
   }, []);
 

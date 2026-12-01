@@ -2,11 +2,11 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Volume2, VolumeX, Flame, ChevronRight } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import RankBadge from './RankBadge';
-import { playSound, isSoundMuted, setSoundMuted } from '@/lib/soundEffects';
+import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from '@/lib/soundEffects';
 
 interface MainMenuProps {
   profile: PlayerProfile;
@@ -27,10 +27,12 @@ export default function MainMenu({
 }: MainMenuProps) {
   const [mounted, setMounted] = useState(false);
   const [muted, setMuted] = useState(false);
+  const [bgmMuted, setBgmMutedState] = useState(false);
 
   useEffect(() => {
     setMounted(true);
     setMuted(isSoundMuted());
+    setBgmMutedState(isBgmMuted());
   }, []);
 
   const hasNickname = Boolean(profile.nickname.trim());
@@ -50,6 +52,13 @@ export default function MainMenu({
     if (!next) playSound('click');
   };
 
+  const toggleBgm = () => {
+    const next = !bgmMuted;
+    setBgmMutedState(next);
+    setBgmMuted(next);
+    if (!next && !muted) playSound('click');
+  };
+
   return (
     <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* ── Top Bar ── */}
@@ -66,13 +75,25 @@ export default function MainMenu({
           </div>
         </div>
 
-        <button
-          onClick={toggleMute}
-          aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
-          className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white transition-colors cursor-pointer"
-        >
-          {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
-        </button>
+        <div className="flex items-center gap-1.5">
+          <button
+            onClick={toggleBgm}
+            aria-label={bgmMuted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
+            title={bgmMuted ? 'BGM Nonaktif' : 'BGM Aktif'}
+            className={`w-9 h-9 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
+              bgmMuted || muted ? 'border-slate-700 text-slate-500' : 'border-sky-500/40 text-sky-400 hover:text-sky-300'
+            }`}
+          >
+            <Music className="w-4 h-4" />
+          </button>
+          <button
+            onClick={toggleMute}
+            aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
+            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white transition-colors cursor-pointer"
+          >
+            {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
+          </button>
+        </div>
       </div>
 
       {/* ── Hero Player Rank Card (MLBB × Duolingo Progress) ── */}
