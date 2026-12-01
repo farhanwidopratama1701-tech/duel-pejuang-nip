@@ -103,11 +103,11 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
           {floats.map((f) => (
             <motion.div
               key={f.id}
-              className={`absolute -top-3 left-1/2 font-display font-black text-base pointer-events-none z-20 drop-shadow ${
+              className={`absolute -top-6 left-1/2 font-display font-black text-base pointer-events-none z-20 drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] ${
                 f.isHeal ? 'text-emerald-400' : 'text-red-400'
               }`}
-              initial={{ opacity: 1, y: 0, x: '-50%', scale: 1.15 }}
-              animate={{ opacity: 0, y: -22, scale: 0.9 }}
+              initial={{ opacity: 1, y: 0, x: '-50%', scale: 1.12 }}
+              animate={{ opacity: 0, y: -20, scale: 0.92 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.85, ease: [0.33, 1, 0.68, 1] }}
             >

@@ -8,6 +8,7 @@ import {
   EXAM_DURATION_SECONDS,
   TryoutSesiRingkas,
 } from './tryoutTypes';
+import { isPlayableQuestion } from './gameLogic';
 
 // ── Hitung skor satu soal ──────────────────────────────
 export function hitungSkorSoal(
@@ -97,9 +98,10 @@ export function selectQuestionsLocal(
     if (saved) history = JSON.parse(saved) as string[];
   } catch { history = []; }
 
-  const twkPool = allQuestions.filter((q) => q.kategori === 'TWK');
-  const tiuPool = allQuestions.filter((q) => q.kategori === 'TIU');
-  const tkpPool = allQuestions.filter((q) => q.kategori === 'TKP');
+  const playable = allQuestions.filter(isPlayableQuestion);
+  const twkPool = playable.filter((q) => q.kategori === 'TWK');
+  const tiuPool = playable.filter((q) => q.kategori === 'TIU');
+  const tkpPool = playable.filter((q) => q.kategori === 'TKP');
 
   function pickFrom(pool: TryoutQuestion[], count: number): TryoutQuestion[] {
     // Belum pernah keluar

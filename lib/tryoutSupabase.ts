@@ -12,7 +12,7 @@ import { supabase } from './supabase';
 import type { TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
 import { SOAL_COMPOSITION } from './tryoutTypes';
 import { saveSesiToLocal, loadSesiFromLocal } from './tryoutLogic';
-import { getOrCreateUserId } from './gameLogic';
+import { getOrCreateUserId, isPlayableQuestion } from './gameLogic';
 
 // ── Konversi row DB → TryoutQuestion ──────────────────────
 function rowToQuestion(row: Record<string, unknown>): TryoutQuestion {
@@ -68,9 +68,10 @@ export async function selectQuestionsFromDB(): Promise<TryoutQuestion[] | null> 
       const { data, error } = await query;
       if (error || !data) return [];
       return (data as Record<string, unknown>[])
+        .map(rowToQuestion)
+        .filter(isPlayableQuestion)
         .sort(() => Math.random() - 0.5)
-        .slice(0, count)
-        .map(rowToQuestion);
+        .slice(0, count);
     }
 
     let twk = await pickPilar('TWK', SOAL_COMPOSITION.TWK);

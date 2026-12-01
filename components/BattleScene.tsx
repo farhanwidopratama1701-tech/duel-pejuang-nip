@@ -365,7 +365,7 @@ export default function BattleScene({
         const sideSlots = (count: number) => {
           if (count <= 1) return [0.235];
           if (count === 2) return [0.15, 0.315];
-          return [0.105, 0.215, 0.325];
+          return [0.095, 0.23, 0.365];
         };
 
         const layoutActorTransforms = (nextFighters: SceneFighter[]) => {
@@ -391,7 +391,7 @@ export default function BattleScene({
             const slots = sideSlots(count);
             const normalizedX = fighter.side === 'left' ? slots[sideIndex] : 1 - slots[sideIndex];
             const homeX = (normalizedX - 0.5) * viewWidth;
-            const homeZ = -Math.abs(sideIndex - (count - 1) / 2) * 0.04;
+            const homeZ = count >= 3 ? (sideIndex - 1) * 0.16 : -Math.abs(sideIndex - (count - 1) / 2) * 0.04;
             actor.root.position.set(homeX, 0, homeZ);
             actor.homeX = homeX;
             actor.homeZ = homeZ;

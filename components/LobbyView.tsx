@@ -169,8 +169,11 @@ export default function LobbyView({
         <RankBadge points={profile.rankPoints} size="sm" />
       </div>
 
-      {/* ── Compact Player Input Strip ── */}
-      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+      {/* ── 2-Column Desktop Anti-Scroll Grid ── */}
+      <div className="flex flex-col gap-3.5 lg:grid lg:grid-cols-2 lg:gap-4 lg:items-start">
+        <div className="flex flex-col gap-3.5 min-w-0">
+          {/* ── Compact Player Input Strip ── */}
+          <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
         <div className="flex items-center justify-between mb-1.5">
           <label htmlFor="lobby-nickname" className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
             Nickname Pejuang
@@ -247,11 +250,13 @@ export default function LobbyView({
               {selectedRoleInfo.detailDesc}
             </p>
           </div>
+          </div>
         </div>
       </div>
 
-      {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) ── */}
-      <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+      <div className="flex flex-col gap-3.5 min-w-0">
+        {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) ── */}
+        <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
         <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
           Mode Pertandingan
         </p>
@@ -418,7 +423,9 @@ export default function LobbyView({
             </motion.button>
           </div>
         )}
+        </div>
       </div>
+    </div>
     </div>
   );
 }

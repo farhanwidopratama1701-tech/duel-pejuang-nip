@@ -280,10 +280,10 @@ export default function ArenaView({
     const t1 = setTimeout(() => {
       setIntroPhase('fight');
       playSound('countdown');
-    }, 1100);
+    }, 1350);
     const t2 = setTimeout(() => {
       setIntroPhase('done');
-    }, 1550);
+    }, 1800);
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
@@ -933,8 +933,11 @@ export default function ArenaView({
                     <p className="font-display font-black text-white text-base truncate">
                       {myState.profile.nickname || 'Pejuang'}
                     </p>
-                    <span className="inline-block mt-1 text-[10px] font-bold text-sky-200 bg-sky-500/15 border border-sky-400/30 px-1.5 py-0.5 rounded">
-                      {HERO_ROLE_META[FORMASI_TO_ROLE[myState.profile.selectedFormasi]].codename} · {FORMASI_INFO[myState.profile.selectedFormasi].label}
+                    <span className="inline-block mt-1 text-[10px] font-bold text-sky-200 bg-sky-500/15 border border-sky-400/30 px-1.5 py-0.5 rounded whitespace-nowrap">
+                      {HERO_ROLE_META[FORMASI_TO_ROLE[myState.profile.selectedFormasi]].codename} ·{' '}
+                      {myState.profile.selectedFormasi === 'daerah'
+                        ? 'Daerah'
+                        : FORMASI_INFO[myState.profile.selectedFormasi].label}
                     </span>
                   </div>
                   <motion.span
@@ -951,8 +954,11 @@ export default function ArenaView({
                     <p className="font-display font-black text-white text-base truncate">
                       {opponentState.profile.nickname || 'Lawan'}
                     </p>
-                    <span className="inline-block mt-1 text-[10px] font-bold text-rose-200 bg-rose-500/15 border border-rose-400/30 px-1.5 py-0.5 rounded">
-                      {HERO_ROLE_META[FORMASI_TO_ROLE[opponentState.profile.selectedFormasi]].codename} · {FORMASI_INFO[opponentState.profile.selectedFormasi].label}
+                    <span className="inline-block mt-1 text-[10px] font-bold text-rose-200 bg-rose-500/15 border border-rose-400/30 px-1.5 py-0.5 rounded whitespace-nowrap">
+                      {HERO_ROLE_META[FORMASI_TO_ROLE[opponentState.profile.selectedFormasi]].codename} ·{' '}
+                      {opponentState.profile.selectedFormasi === 'daerah'
+                        ? 'Daerah'
+                        : FORMASI_INFO[opponentState.profile.selectedFormasi].label}
                     </span>
                   </div>
                 </div>

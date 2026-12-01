@@ -6,6 +6,7 @@ import confetti from 'canvas-confetti';
 import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp, Trophy, Skull } from 'lucide-react';
 import RankBadge from './RankBadge';
 import type { DuelStats } from './ArenaView';
+import { getBestTkpOption } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
 
 interface ResultViewProps {
@@ -100,7 +101,7 @@ export default function ResultView({
       : 0;
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-start bg-[#0b1120]">
+    <div className="min-h-screen md:min-h-0 flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
       {/* Victory / Defeat Splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (
@@ -251,45 +252,52 @@ export default function ResultView({
                 </button>
 
                 {showReview && (
-                  <div className="mt-2 flex flex-col gap-2 max-h-72 overflow-y-auto pr-1">
-                    {stats.wrongAnswers.map((item, idx) => (
-                      <div
-                        key={item.question.id + '-' + idx}
-                        className="bg-[#131c31] border border-slate-800 rounded-2xl p-3 text-left"
-                      >
-                        <div className="flex items-center justify-between mb-1">
-                          <span className="font-display text-[10px] font-black px-2 py-0.5 rounded bg-sky-500/20 text-sky-300">
-                            {item.question.kategori}
-                          </span>
-                          <span className="text-[11px] font-bold text-rose-400">
-                            Kamu: {item.chosen}
-                            {item.question.jawaban ? ` · Kunci: ${item.question.jawaban}` : ''}
-                          </span>
+                  <div className="mt-2 flex flex-col gap-2 max-h-44 overflow-y-auto pr-1">
+                    {stats.wrongAnswers.map((item, idx) => {
+                      const bestKey = item.question.jawaban ?? getBestTkpOption(item.question);
+                      return (
+                        <div
+                          key={item.question.id + '-' + idx}
+                          className="bg-[#131c31] border border-slate-800 rounded-2xl p-3 text-left"
+                        >
+                          <div className="flex items-center justify-between mb-1">
+                            <span className="font-display text-[10px] font-black px-2 py-0.5 rounded bg-sky-500/20 text-sky-300">
+                              {item.question.kategori}
+                            </span>
+                            <span className="text-[11px] font-bold text-rose-400">
+                              Kamu: {item.chosen}
+                              {bestKey
+                                ? item.question.kategori === 'TKP'
+                                  ? ` · Terbaik (5): ${bestKey}`
+                                  : ` · Kunci: ${bestKey}`
+                                : ''}
+                            </span>
+                          </div>
+                          <p className="text-xs font-bold text-white mb-1.5">{item.question.pertanyaan}</p>
+                          {item.question.pembahasan && (
+                            <p className="text-xs text-slate-300 bg-[#0b1120] border border-slate-800 rounded-xl p-2.5">
+                              {item.question.pembahasan}
+                            </p>
+                          )}
                         </div>
-                        <p className="text-xs font-bold text-white mb-1.5">{item.question.pertanyaan}</p>
-                        {item.question.pembahasan && (
-                          <p className="text-xs text-slate-300 bg-[#0b1120] border border-slate-800 rounded-xl p-2.5">
-                            {item.question.pembahasan}
-                          </p>
-                        )}
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
                 )}
               </div>
             )}
 
             {/* Action Buttons */}
-            <div className="flex flex-col gap-2.5 mt-1">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-1">
               <motion.button
                 onClick={() => {
                   playSound('click');
                   onPlayAgain();
                 }}
                 whileTap={{ y: 4 }}
-                className="flex items-center justify-center gap-2.5 w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl text-white font-display font-black text-base cursor-pointer"
+                className="flex items-center justify-center gap-2 w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl text-white font-display font-black text-sm sm:text-base cursor-pointer"
               >
-                <RotateCcw className="w-5 h-5" />
+                <RotateCcw className="w-4 h-4" />
                 MAIN LAGI
               </motion.button>
 

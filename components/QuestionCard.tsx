@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { Question } from '@/lib/types';
+import { formatSubkategori } from '@/lib/gameLogic';
 import SabotageModal from './SabotageModal';
 
 interface QuestionCardProps {
@@ -49,17 +50,15 @@ export default function QuestionCard({
   const timerBarColor = isPanic ? 'bg-red-500' : isWarn ? 'bg-amber-500' : 'bg-emerald-500';
 
   return (
-    <AnimatePresence mode="wait">
-      <motion.div
-        key={question.id}
-        className={`relative bg-white rounded-2xl border-2 border-b-4 p-4 w-full overflow-hidden shadow-xl ${
-          isPanic || isSuddenDeath ? 'border-red-400 border-b-red-600' : 'border-slate-200 border-b-slate-300'
-        }`}
-        initial={{ scale: 0.97, opacity: 0, y: 10 }}
-        animate={{ scale: 1, opacity: 1, y: 0 }}
-        exit={{ scale: 0.97, opacity: 0, y: -10 }}
-        transition={{ type: 'spring', stiffness: 420, damping: 28 }}
-      >
+    <motion.div
+      key={question.id}
+      className={`relative bg-white rounded-2xl border-2 border-b-4 p-3.5 w-full overflow-hidden shadow-xl ${
+        isPanic || isSuddenDeath ? 'border-red-400 border-b-red-600' : 'border-slate-200 border-b-slate-300'
+      }`}
+      initial={{ opacity: 0.72, y: 6 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.16, ease: 'easeOut' }}
+    >
         {/* Panic red vignette overlay */}
         <AnimatePresence>
           {isPanic && (
@@ -100,7 +99,9 @@ export default function QuestionCard({
                 SUDDEN DEATH
               </span>
             )}
-            <span className="text-xs font-bold text-slate-500 truncate">{question.subkategori}</span>
+            <span className="text-xs font-bold text-slate-500 truncate">
+              {formatSubkategori(question.subkategori)}
+            </span>
           </div>
           <span className="font-display text-xs font-black text-slate-700 tabular-nums flex-shrink-0">
             {questionNumber}/{totalQuestions}
@@ -136,12 +137,12 @@ export default function QuestionCard({
         </div>
 
         {/* Question text */}
-        <p className="relative z-10 font-bold text-slate-900 text-sm leading-relaxed mb-3.5">
+        <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-3">
           {question.pertanyaan}
         </p>
 
         {/* Options — Duolingo tactile 3D buttons + instant reveal */}
-        <div className={`relative z-10 flex flex-col gap-2 ${isLocked ? 'pointer-events-none' : ''}`}>
+        <div className={`relative z-10 flex flex-col gap-1.5 ${isLocked ? 'pointer-events-none' : ''}`}>
           {OPTION_KEYS.filter((k) =>
             question.pilihan[k] !== undefined && !hiddenOptions.includes(k)
           ).map((key) => {
@@ -186,7 +187,7 @@ export default function QuestionCard({
                 onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
                 disabled={isLocked || isStunned || isSabotaged}
                 whileTap={!isLocked && !isStunned && !isSabotaged ? { y: 2 } : undefined}
-                className={`flex items-center gap-3 w-full text-left px-3.5 py-2.5 rounded-xl border-2 border-b-4 font-bold text-sm transition-all cursor-pointer active:border-b-2 ${btnStyle}`}
+                className={`flex items-center gap-2.5 w-full text-left px-3 py-2 rounded-xl border-2 border-b-4 font-bold text-[13px] sm:text-sm transition-all cursor-pointer active:border-b-2 ${btnStyle}`}
               >
                 <span
                   className={`w-7 h-7 rounded-lg border flex items-center justify-center font-display font-black text-xs flex-shrink-0 ${keyStyle}`}
@@ -204,6 +205,5 @@ export default function QuestionCard({
           })}
         </div>
       </motion.div>
-    </AnimatePresence>
   );
 }

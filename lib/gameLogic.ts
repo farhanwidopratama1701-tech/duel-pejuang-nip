@@ -125,8 +125,44 @@ export function calculateRankPointsChange(won: boolean, winStreak: number): numb
   return -15;
 }
 
+export function isPlayableQuestion(
+  question: Pick<Question, 'kategori' | 'jawaban' | 'tkpScores'>
+): boolean {
+  if (question.kategori === 'TKP') {
+    return Boolean(question.tkpScores || question.jawaban);
+  }
+  return Boolean(question.jawaban);
+}
+
+export function formatSubkategori(sub: string): string {
+  if (!sub) return '';
+  return sub
+    .replace(/_/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(' ')
+    .map((word) => {
+      const upper = word.toUpperCase();
+      if (upper === 'UUD' || upper === 'NKRI' || upper === 'TIK' || upper === 'ASN') {
+        return upper;
+      }
+      return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+    })
+    .join(' ');
+}
+
+export function getBestTkpOption(question: Question): string | null {
+  if (question.kategori !== 'TKP' || !question.tkpScores) return null;
+  const entries = Object.entries(question.tkpScores) as [string, number][];
+  if (entries.length === 0) return null;
+  entries.sort((a, b) => b[1] - a[1]);
+  return entries[0][0];
+}
+
 export function shuffleQuestions(questions: Question[]): number[] {
-  const indices = questions.map((_, i) => i);
+  const indices = questions
+    .map((q, i) => (isPlayableQuestion(q) ? i : -1))
+    .filter((i) => i >= 0);
   for (let i = indices.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [indices[i], indices[j]] = [indices[j], indices[i]];
