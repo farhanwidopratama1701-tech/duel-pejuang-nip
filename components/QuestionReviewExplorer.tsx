@@ -1,0 +1,706 @@
+'use client';
+
+import { useMemo, useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import {
+  ArrowLeft,
+  Bookmark,
+  BookOpen,
+  CheckCircle,
+  ChevronDown,
+  ChevronUp,
+  Clock,
+  Flag,
+  Lightbulb,
+  RotateCcw,
+  Search,
+  Target,
+  XCircle,
+  Zap,
+} from 'lucide-react';
+import type { Kategori } from '@/lib/types';
+import { formatSubkategori } from '@/lib/gameLogic';
+import {
+  OPTION_KEYS,
+  type ReviewEntry,
+  type ReviewStatus,
+  computeTopicBreakdown,
+  evaluateReviewEntry,
+  loadBookmarkedQuestionIds,
+  parseExplanationSections,
+  toggleBookmarkedQuestionId,
+} from '@/lib/studyReview';
+import { playSound } from '@/lib/soundEffects';
+
+export type ReviewStatusFilter = 'all' | 'needs_review' | 'perfect' | 'flagged' | 'bookmarked';
+
+interface QuestionReviewExplorerProps {
+  title: string;
+  subtitle?: string;
+  entries: ReviewEntry[];
+  onBack: () => void;
+  backLabel?: string;
+  initialFilter?: ReviewStatusFilter;
+  onPracticeQuestions?: (questionIds: string[]) => void;
+  practiceLabel?: string;
+  showFlagFilter?: boolean;
+}
+
+const KATEGORI_BADGE: Record<Kategori, string> = {
+  TWK: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
+  TIU: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
+  TKP: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+};
+
+const STATUS_BADGE: Record<ReviewStatus, { label: string; badgeClass: string; pillClass: string }> = {
+  perfect: {
+    label: 'Tepat',
+    badgeClass: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+    pillClass: 'bg-emerald-500/20 border-emerald-500/50 text-emerald-200 hover:bg-emerald-500/30',
+  },
+  suboptimal: {
+    label: 'Belum Maks',
+    badgeClass: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
+    pillClass: 'bg-amber-500/20 border-amber-500/50 text-amber-200 hover:bg-amber-500/30',
+  },
+  wrong: {
+    label: 'Salah',
+    badgeClass: 'bg-rose-500/20 border-rose-400/40 text-rose-300',
+    pillClass: 'bg-rose-500/20 border-rose-500/50 text-rose-200 hover:bg-rose-500/30',
+  },
+  unanswered: {
+    label: 'Kosong',
+    badgeClass: 'bg-slate-700/60 border-slate-500/50 text-slate-300',
+    pillClass: 'bg-slate-800 border-slate-600 text-slate-300 hover:bg-slate-700',
+  },
+};
+
+function QuestionStudyCard({
+  entry,
+  expanded,
+  isBookmarked,
+  onToggleExpand,
+  onToggleBookmark,
+}: {
+  entry: ReviewEntry;
+  expanded: boolean;
+  isBookmarked: boolean;
+  onToggleExpand: () => void;
+  onToggleBookmark: () => void;
+}) {
+  const { question, chosen, number, isFlagged, timeSpentSec, damage, isTimeout } = entry;
+  const ev = useMemo(() => evaluateReviewEntry(entry), [entry]);
+  const sections = useMemo(() => parseExplanationSections(question.pembahasan), [question.pembahasan]);
+  const subLabel = formatSubkategori(question.subkategori) || question.kategori;
+
+  const statusText = (() => {
+    if (ev.status === 'perfect') {
+      return question.kategori === 'TKP' ? `Skor Maks (${ev.tkpScore}/${ev.bestTkpScore})` : 'Benar';
+    }
+    if (ev.status === 'suboptimal') {
+      return `TKP ${ev.tkpScore}/${ev.bestTkpScore}`;
+    }
+    if (ev.status === 'unanswered') {
+      return isTimeout ? 'Waktu Habis' : 'Tidak Dijawab';
+    }
+    return `Salah (${chosen})`;
+  })();
+
+  const statusMeta = STATUS_BADGE[ev.status];
+
+  return (
+    <div
+      id={`review-q-${number}`}
+      className={`rounded-2xl border bg-[#131c31] overflow-hidden transition-colors ${
+        ev.status === 'perfect'
+          ? 'border-emerald-500/30'
+          : ev.status === 'suboptimal'
+          ? 'border-amber-500/35'
+          : ev.status === 'wrong'
+          ? 'border-rose-500/35'
+          : 'border-slate-700'
+      }`}
+    >
+      {/* Card Header */}
+      <div className="flex items-start gap-2.5 p-3.5 sm:p-4">
+        <button
+          type="button"
+          onClick={onToggleExpand}
+          className="flex-1 flex items-start gap-3 text-left min-w-0 cursor-pointer"
+        >
+          <div className="flex-shrink-0 mt-0.5">
+            {ev.status === 'perfect' ? (
+              <CheckCircle className="w-5 h-5 text-emerald-400" />
+            ) : ev.status === 'suboptimal' ? (
+              <Target className="w-5 h-5 text-amber-400" />
+            ) : ev.status === 'unanswered' ? (
+              <Clock className="w-5 h-5 text-slate-400" />
+            ) : (
+              <XCircle className="w-5 h-5 text-rose-400" />
+            )}
+          </div>
+
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center gap-1.5 flex-wrap mb-1.5">
+              <span className="font-display font-black text-xs text-slate-200">No. {number}</span>
+              <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[question.kategori]}`}>
+                {question.kategori}
+              </span>
+              <span className="text-[11px] font-bold text-slate-400 truncate max-w-[180px]">
+                {subLabel}
+              </span>
+              <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${statusMeta.badgeClass}`}>
+                {statusText}
+              </span>
+              {isFlagged && (
+                <span className="inline-flex items-center gap-1 text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-amber-500/15 text-amber-300 border border-amber-400/30">
+                  <Flag className="w-3 h-3" /> Ragu
+                </span>
+              )}
+              {typeof timeSpentSec === 'number' && (
+                <span className="inline-flex items-center gap-1 text-[10px] font-bold text-slate-400">
+                  <Clock className="w-3 h-3" /> {timeSpentSec} dtk
+                </span>
+              )}
+              {typeof damage === 'number' && damage > 0 && (
+                <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-300">
+                  <Zap className="w-3 h-3" /> {damage} DMG
+                </span>
+              )}
+            </div>
+
+            <p className={`text-sm font-semibold text-slate-100 leading-snug ${expanded ? '' : 'line-clamp-2'}`}>
+              {question.pertanyaan}
+            </p>
+          </div>
+
+          <span className="flex-shrink-0 text-slate-400 mt-1">
+            {expanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+          </span>
+        </button>
+
+        <button
+          type="button"
+          onClick={onToggleBookmark}
+          aria-label={isBookmarked ? 'Hapus bookmark soal' : 'Simpan soal sulit'}
+          title={isBookmarked ? 'Tersimpan di Soal Sulit' : 'Simpan Soal Sulit'}
+          className={`flex-shrink-0 p-2 rounded-xl border transition-colors cursor-pointer ${
+            isBookmarked
+              ? 'bg-amber-500/20 border-amber-400/50 text-amber-300'
+              : 'bg-[#18233d] border-slate-700 text-slate-400 hover:text-amber-300 hover:border-slate-600'
+          }`}
+        >
+          <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400' : ''}`} />
+        </button>
+      </div>
+
+      {/* Expanded Full Options + Detailed Explanation */}
+      <AnimatePresence initial={false}>
+        {expanded && (
+          <motion.div
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.18 }}
+            className="overflow-hidden"
+          >
+            <div className="px-3.5 sm:px-4 pb-4 pt-2 border-t border-slate-800/90 bg-[#0d1527] flex flex-col gap-3">
+              {/* Pilihan Jawaban A-E */}
+              <div className="flex flex-col gap-1.5">
+                {OPTION_KEYS.filter((k) => Boolean(question.pilihan[k])).map((k) => {
+                  const isBest = k === ev.bestKey;
+                  const isUserPick = k === chosen;
+                  const tkpVal = question.kategori === 'TKP' ? (question.tkpScores?.[k] ?? 0) : null;
+
+                  let rowClass = 'border-slate-800 bg-[#131c31] text-slate-300';
+                  if (isBest) {
+                    rowClass = 'border-emerald-500/60 bg-emerald-500/12 text-emerald-100';
+                  } else if (isUserPick && ev.status === 'suboptimal') {
+                    rowClass = 'border-amber-500/60 bg-amber-500/12 text-amber-100';
+                  } else if (isUserPick) {
+                    rowClass = 'border-rose-500/60 bg-rose-500/12 text-rose-100';
+                  }
+
+                  return (
+                    <div
+                      key={k}
+                      className={`flex items-start gap-2.5 px-3 py-2 rounded-xl border text-xs sm:text-sm ${rowClass}`}
+                    >
+                      <span className="font-display font-black flex-shrink-0 w-5">{k}.</span>
+                      <span className="flex-1 leading-relaxed">{question.pilihan[k]}</span>
+                      <div className="flex items-center gap-1.5 flex-shrink-0 flex-wrap justify-end">
+                        {tkpVal !== null && (
+                          <span
+                            className={`text-[10px] font-black px-1.5 py-0.5 rounded border ${
+                              isBest
+                                ? 'bg-emerald-500/25 border-emerald-400/50 text-emerald-200'
+                                : tkpVal >= 4
+                                ? 'bg-sky-500/20 border-sky-400/40 text-sky-200'
+                                : 'bg-slate-800 border-slate-700 text-slate-300'
+                            }`}
+                          >
+                            {tkpVal} poin
+                          </span>
+                        )}
+                        {isBest && (
+                          <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-emerald-500 text-slate-950">
+                            {question.kategori === 'TKP' ? 'Terbaik' : 'Kunci'}
+                          </span>
+                        )}
+                        {isUserPick && !isBest && (
+                          <span
+                            className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded ${
+                              ev.status === 'suboptimal'
+                                ? 'bg-amber-400 text-slate-950'
+                                : 'bg-rose-500 text-white'
+                            }`}
+                          >
+                            Pilihanmu
+                          </span>
+                        )}
+                        {isUserPick && isBest && (
+                          <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-sky-400 text-slate-950">
+                            Pilihanmu
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Ringkasan Jawaban & Kunci + TKP Ranking */}
+              <div className="rounded-xl border border-indigo-500/30 bg-indigo-950/35 p-3 flex flex-col gap-2.5">
+                <div className="flex items-center justify-between flex-wrap gap-2">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-display font-extrabold text-indigo-300">
+                    <Lightbulb className="w-4 h-4 text-amber-400" />
+                    Pembahasan Lengkap
+                  </span>
+                  <span className="text-[11px] font-bold text-slate-300">
+                    {chosen ? `Kamu pilih ${chosen}` : 'Tidak dijawab'}
+                    {ev.bestKey
+                      ? question.kategori === 'TKP'
+                        ? ` · Opsi terbaik ${ev.bestKey} (${ev.bestTkpScore} poin)`
+                        : ` · Kunci ${ev.bestKey}`
+                      : ''}
+                  </span>
+                </div>
+
+                {ev.status === 'suboptimal' && ev.tkpScore !== null && (
+                  <p className="text-xs font-semibold text-amber-200 bg-amber-500/10 border border-amber-500/30 rounded-lg px-2.5 py-1.5">
+                    Skor kamu {ev.tkpScore}/{ev.bestTkpScore} ({ev.bestTkpScore - ev.tkpScore} poin lagi untuk skor maksimal di TKP).
+                  </p>
+                )}
+
+                {sections.length > 0 ? (
+                  <div className="flex flex-col gap-2">
+                    {sections.map((sec, idx) => (
+                      <div
+                        key={idx}
+                        className="rounded-lg bg-[#0b1120]/80 border border-slate-800 px-3 py-2"
+                      >
+                        <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300 mb-0.5">
+                          {sec.title}
+                        </p>
+                        <p className="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">
+                          {sec.body}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-xs text-slate-300 bg-[#0b1120]/80 border border-slate-800 rounded-lg px-3 py-2 leading-relaxed">
+                    Penjelasan detail untuk soal ini sedang dilengkapi pada pembaruan bank soal berikutnya. Untuk sementara, bandingkan opsi pilihan dengan{' '}
+                    <span className="font-bold text-emerald-300">
+                      {question.kategori === 'TKP'
+                        ? `opsi skor tertinggi (${ev.bestKey}: ${ev.bestTkpScore} poin)`
+                        : `kunci jawaban ${ev.bestKey ?? '-'}`}
+                    </span>
+                    .
+                  </p>
+                )}
+
+                {ev.rankedTkpOptions.length > 0 && (
+                  <div className="pt-1 border-t border-indigo-500/20">
+                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">
+                      Urutan Bobot Poin TKP (Tertinggi → Terendah)
+                    </p>
+                    <div className="flex items-center gap-1.5 flex-wrap">
+                      {ev.rankedTkpOptions.map((item) => (
+                        <span
+                          key={item.key}
+                          className={`text-[11px] font-extrabold px-2 py-0.5 rounded-md border ${
+                            item.score === ev.bestTkpScore
+                              ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-200'
+                              : item.key === chosen
+                              ? 'bg-amber-500/20 border-amber-400/50 text-amber-200'
+                              : 'bg-slate-900 border-slate-700 text-slate-400'
+                          }`}
+                        >
+                          {item.key}: {item.score}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
+
+export default function QuestionReviewExplorer({
+  title,
+  subtitle,
+  entries,
+  onBack,
+  backLabel = 'Kembali',
+  initialFilter = 'all',
+  onPracticeQuestions,
+  practiceLabel,
+  showFlagFilter = false,
+}: QuestionReviewExplorerProps) {
+  const [statusFilter, setStatusFilter] = useState<ReviewStatusFilter>(initialFilter);
+  const [kategoriFilter, setKategoriFilter] = useState<'ALL' | Kategori>('ALL');
+  const [topicFilter, setTopicFilter] = useState<string>('ALL');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
+  const [expandedMap, setExpandedMap] = useState<Record<string, boolean>>({});
+  const [expandAll, setExpandAll] = useState(entries.length <= 25);
+
+  const evaluatedList = useMemo(
+    () =>
+      entries.map((entry) => ({
+        entry,
+        evalResult: evaluateReviewEntry(entry),
+      })),
+    [entries]
+  );
+
+  const topicBreakdown = useMemo(() => computeTopicBreakdown(entries), [entries]);
+
+  const counts = useMemo(() => {
+    let perfect = 0;
+    let needsReview = 0;
+    let flagged = 0;
+    let bookmarked = 0;
+    for (const item of evaluatedList) {
+      if (item.evalResult.status === 'perfect') perfect += 1;
+      if (item.evalResult.needsReview) needsReview += 1;
+      if (item.entry.isFlagged) flagged += 1;
+      if (bookmarkedIds.includes(item.entry.question.id)) bookmarked += 1;
+    }
+    return {
+      all: evaluatedList.length,
+      perfect,
+      needs_review: needsReview,
+      flagged,
+      bookmarked,
+    };
+  }, [evaluatedList, bookmarkedIds]);
+
+  const needsReviewQuestionIds = useMemo(() => {
+    const ids = evaluatedList
+      .filter((item) => item.evalResult.needsReview)
+      .map((item) => item.entry.question.id);
+    return Array.from(new Set(ids));
+  }, [evaluatedList]);
+
+  const filteredItems = useMemo(() => {
+    const qLower = searchQuery.trim().toLowerCase();
+    return evaluatedList.filter(({ entry, evalResult }) => {
+      if (statusFilter === 'needs_review' && !evalResult.needsReview) return false;
+      if (statusFilter === 'perfect' && evalResult.status !== 'perfect') return false;
+      if (statusFilter === 'flagged' && !entry.isFlagged) return false;
+      if (statusFilter === 'bookmarked' && !bookmarkedIds.includes(entry.question.id)) return false;
+
+      if (kategoriFilter !== 'ALL' && entry.question.kategori !== kategoriFilter) return false;
+
+      if (topicFilter !== 'ALL') {
+        const key = `${entry.question.kategori}::${formatSubkategori(entry.question.subkategori) || entry.question.kategori}`;
+        if (key !== topicFilter) return false;
+      }
+
+      if (qLower) {
+        const hay = `${entry.question.pertanyaan} ${entry.question.subkategori} ${entry.question.pembahasan}`.toLowerCase();
+        if (!hay.includes(qLower)) return false;
+      }
+      return true;
+    });
+  }, [evaluatedList, statusFilter, kategoriFilter, topicFilter, searchQuery, bookmarkedIds]);
+
+  const isExpanded = (uid: string) => {
+    if (uid in expandedMap) return expandedMap[uid];
+    return expandAll;
+  };
+
+  const toggleExpand = (uid: string) => {
+    playSound('click');
+    setExpandedMap((prev) => ({ ...prev, [uid]: !isExpanded(uid) }));
+  };
+
+  const handleToggleAll = () => {
+    playSound('click');
+    const next = !expandAll;
+    setExpandAll(next);
+    setExpandedMap({});
+  };
+
+  const handleToggleBookmark = (questionId: string) => {
+    playSound('click');
+    setBookmarkedIds(toggleBookmarkedQuestionId(questionId));
+  };
+
+  const jumpToQuestion = (number: number, uid: string) => {
+    playSound('click');
+    setExpandedMap((prev) => ({ ...prev, [uid]: true }));
+    const el = document.getElementById(`review-q-${number}`);
+    el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  const statusTabs: { key: ReviewStatusFilter; label: string; count: number }[] = [
+    { key: 'all', label: 'Semua', count: counts.all },
+    { key: 'needs_review', label: 'Perlu Evaluasi', count: counts.needs_review },
+    { key: 'perfect', label: 'Tepat / Maks', count: counts.perfect },
+    ...(showFlagFilter ? [{ key: 'flagged' as const, label: 'Ragu', count: counts.flagged }] : []),
+    { key: 'bookmarked', label: 'Tersimpan ★', count: counts.bookmarked },
+  ];
+
+  const weakTopics = topicBreakdown.filter((t) => t.needsReviewCount > 0).slice(0, 4);
+
+  return (
+    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-hidden">
+      {/* Sticky Header */}
+      <div className="sticky top-0 z-20 bg-[#0d1527]/95 backdrop-blur-md border-b border-slate-800 px-4 py-3">
+        <div className="flex items-center justify-between gap-2 max-w-3xl mx-auto">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                onBack();
+              }}
+              aria-label={backLabel}
+              className="flex-shrink-0 w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+            >
+              <ArrowLeft className="w-4 h-4" />
+            </button>
+            <div className="min-w-0">
+              <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate">
+                {title}
+              </h1>
+              {subtitle && (
+                <p className="text-[11px] font-bold text-slate-400 truncate">{subtitle}</p>
+              )}
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={handleToggleAll}
+            className="flex-shrink-0 px-3 py-1.5 rounded-xl bg-[#18233d] border border-slate-700 hover:border-slate-600 text-[11px] font-display font-extrabold text-slate-200 cursor-pointer"
+          >
+            {expandAll ? 'Ringkas Semua' : 'Buka Semua'}
+          </button>
+        </div>
+      </div>
+
+      {/* Body */}
+      <div className="max-w-3xl w-full mx-auto px-4 py-4 flex flex-col gap-3.5">
+        {/* Ringkasan & Rapor Kelemahan Topik */}
+        <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5 flex flex-col gap-3">
+          <div className="grid grid-cols-4 gap-2 text-center">
+            {[
+              { label: 'Total Soal', value: counts.all, cls: 'text-white' },
+              { label: 'Tepat / Max', value: counts.perfect, cls: 'text-emerald-400' },
+              { label: 'Evaluasi', value: counts.needs_review, cls: 'text-amber-400' },
+              { label: 'Tersimpan', value: counts.bookmarked, cls: 'text-sky-400' },
+            ].map((s) => (
+              <div key={s.label} className="rounded-xl bg-[#18233d] border border-slate-800 py-2 px-1">
+                <p className={`font-display font-black text-base sm:text-lg tabular-nums leading-tight ${s.cls}`}>
+                  {s.value}
+                </p>
+                <p className="text-[10px] font-bold text-slate-400">{s.label}</p>
+              </div>
+            ))}
+          </div>
+
+          {weakTopics.length > 0 && (
+            <div>
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                  Topik Perlu Dikuatkan (klik untuk filter)
+                </p>
+                {topicFilter !== 'ALL' && (
+                  <button
+                    type="button"
+                    onClick={() => setTopicFilter('ALL')}
+                    className="text-[10px] font-bold text-sky-300 hover:underline cursor-pointer"
+                  >
+                    Reset topik
+                  </button>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {weakTopics.map((topic) => {
+                  const active = topicFilter === topic.key;
+                  return (
+                    <button
+                      key={topic.key}
+                      type="button"
+                      onClick={() => {
+                        playSound('click');
+                        setTopicFilter((prev) => (prev === topic.key ? 'ALL' : topic.key));
+                      }}
+                      className={`text-[11px] font-bold px-2.5 py-1 rounded-xl border transition-colors cursor-pointer ${
+                        active
+                          ? 'bg-sky-500/20 border-sky-400 text-sky-200'
+                          : 'bg-[#18233d] border-slate-700 text-slate-300 hover:border-slate-600'
+                      }`}
+                    >
+                      <span className="font-extrabold text-amber-300 mr-1">{topic.kategori}</span>
+                      {topic.label} · {topic.perfectCount}/{topic.total} ({topic.accuracyPct}%)
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {onPracticeQuestions && needsReviewQuestionIds.length > 0 && (
+            <motion.button
+              type="button"
+              whileTap={{ y: 2 }}
+              onClick={() => {
+                playSound('click');
+                onPracticeQuestions(needsReviewQuestionIds);
+              }}
+              className="flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 border-b-4 border-amber-600 active:border-b-0 text-slate-950 font-display font-black text-xs sm:text-sm cursor-pointer"
+            >
+              <RotateCcw className="w-4 h-4" />
+              {practiceLabel ?? `Latih Ulang ${needsReviewQuestionIds.length} Soal Salah / Belum Maks`}
+            </motion.button>
+          )}
+        </div>
+
+        {/* Multi-Axis Filters */}
+        <div className="flex flex-col gap-2">
+          <div className="flex flex-wrap gap-1.5">
+            {statusTabs.map((tab) => {
+              const active = statusFilter === tab.key;
+              return (
+                <button
+                  key={tab.key}
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    setStatusFilter(tab.key);
+                  }}
+                  className={`flex-shrink-0 px-3 py-1.5 rounded-xl border text-xs font-display font-extrabold transition-colors cursor-pointer ${
+                    active
+                      ? 'bg-sky-500/20 border-sky-400 text-sky-200'
+                      : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
+                  }`}
+                >
+                  {tab.label} ({tab.count})
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex flex-col sm:flex-row gap-2">
+            <div className="flex gap-1.5 flex-shrink-0">
+              {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
+                <button
+                  key={kat}
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    setKategoriFilter(kat);
+                  }}
+                  className={`px-2.5 py-1.5 rounded-xl border text-[11px] font-display font-black cursor-pointer transition-colors ${
+                    kategoriFilter === kat
+                      ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
+                      : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
+                  }`}
+                >
+                  {kat === 'ALL' ? 'Semua Pilar' : kat}
+                </button>
+              ))}
+            </div>
+
+            <div className="relative flex-1">
+              <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Cari kata kunci soal atau topik..."
+                className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[#131c31] border border-slate-800 focus:border-sky-400 focus:outline-none text-xs text-slate-200 placeholder:text-slate-500"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Number Jump Strip */}
+        {filteredItems.length > 1 && (
+          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-2.5">
+            <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5 px-0.5">
+              Loncat Cepat ({filteredItems.length} soal ditampilkan)
+            </p>
+            <div className="flex flex-wrap gap-1.5 max-h-24 overflow-y-auto">
+              {filteredItems.map(({ entry, evalResult }) => (
+                <button
+                  key={entry.uid}
+                  type="button"
+                  onClick={() => jumpToQuestion(entry.number, entry.uid)}
+                  className={`min-w-7 h-7 px-1.5 rounded-lg border text-[11px] font-display font-black tabular-nums cursor-pointer transition-colors ${STATUS_BADGE[evalResult.status].pillClass}`}
+                >
+                  {entry.number}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Question Study Cards */}
+        {filteredItems.length === 0 ? (
+          <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-12 px-4 text-center">
+            <BookOpen className="w-8 h-8 text-slate-500 mx-auto mb-2" />
+            <p className="font-display font-extrabold text-sm text-slate-200">
+              Tidak ada soal yang cocok dengan filter ini
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                setStatusFilter('all');
+                setKategoriFilter('ALL');
+                setTopicFilter('ALL');
+                setSearchQuery('');
+              }}
+              className="mt-3 px-4 py-1.5 rounded-xl bg-[#18233d] border border-slate-700 text-xs font-bold text-sky-300 hover:border-sky-400 cursor-pointer"
+            >
+              Reset Semua Filter
+            </button>
+          </div>
+        ) : (
+          <div className="flex flex-col gap-3">
+            {filteredItems.map(({ entry }) => (
+              <QuestionStudyCard
+                key={entry.uid}
+                entry={entry}
+                expanded={isExpanded(entry.uid)}
+                isBookmarked={bookmarkedIds.includes(entry.question.id)}
+                onToggleExpand={() => toggleExpand(entry.uid)}
+                onToggleBookmark={() => handleToggleBookmark(entry.question.id)}
+              />
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

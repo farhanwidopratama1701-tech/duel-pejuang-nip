@@ -159,16 +159,35 @@ export function getBestTkpOption(question: Question): string | null {
   return entries[0][0];
 }
 
-export function shuffleQuestions(questions: Question[]): number[] {
-  const indices = questions
+export function shuffleQuestions(questions: Question[], priorityIds?: string[]): number[] {
+  const playableIndices = questions
     .map((q, i) => (isPlayableQuestion(q) ? i : -1))
     .filter((i) => i >= 0);
-  for (let i = indices.length - 1; i > 0; i--) {
+
+  const priorityIndexSet = new Set<number>();
+  const prioritized: number[] = [];
+  if (priorityIds && priorityIds.length > 0) {
+    const idToIndex = new Map<string, number>();
+    playableIndices.forEach((idx) => idToIndex.set(questions[idx].id, idx));
+    for (const id of priorityIds) {
+      const match = idToIndex.get(id);
+      if (match !== undefined && !priorityIndexSet.has(match)) {
+        priorityIndexSet.add(match);
+        prioritized.push(match);
+      }
+    }
+  }
+
+  const remaining = prioritized.length > 0
+    ? playableIndices.filter((i) => !priorityIndexSet.has(i))
+    : playableIndices;
+
+  for (let i = remaining.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [indices[i], indices[j]] = [indices[j], indices[i]];
+    [remaining[i], remaining[j]] = [remaining[j], remaining[i]];
   }
   // 20 normal rounds + up to 5 sudden-death tiebreakers
-  return indices.slice(0, Math.min(25, indices.length));
+  return [...prioritized, ...remaining].slice(0, Math.min(25, playableIndices.length));
 }
 
 export function generateRoomCode(): string {

@@ -1,12 +1,14 @@
 'use client';
 
-import { useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, Home, BookOpen, ChevronDown, ChevronUp, Trophy, Skull, Share2, Check } from 'lucide-react';
+import { RotateCcw, Home, BookOpen, ChevronRight, Trophy, Skull, Share2, Check } from 'lucide-react';
 import RankBadge from './RankBadge';
 import type { DuelStats } from './ArenaView';
-import { getBestTkpOption, getTierRank } from '@/lib/gameLogic';
+import QuestionReviewExplorer from './QuestionReviewExplorer';
+import { getTierRank } from '@/lib/gameLogic';
+import { buildDuelReviewEntries, computeTopicBreakdown, evaluateReviewEntry } from '@/lib/studyReview';
 import { TIER_RANKS } from '@/lib/types';
 import { playSound } from '@/lib/soundEffects';
 
@@ -21,6 +23,7 @@ interface ResultViewProps {
   nickname?: string;
   stats?: DuelStats | null;
   onPlayAgain: () => void;
+  onPracticeQuestions?: (questionIds: string[]) => void;
   onBackToLobby: () => void;
 }
 
@@ -49,6 +52,7 @@ export default function ResultView({
   nickname = 'Pejuang',
   stats,
   onPlayAgain,
+  onPracticeQuestions,
   onBackToLobby,
 }: ResultViewProps) {
   const [showReview, setShowReview] = useState(false);
@@ -56,6 +60,20 @@ export default function ResultView({
   const [bannerPhase, setBannerPhase] = useState<'title' | 'done'>('title');
   const [shareState, setShareState] = useState<'idle' | 'shared'>('idle');
   const fireRef = useRef(false);
+
+  const reviewEntries = useMemo(() => buildDuelReviewEntries(stats), [stats]);
+  const topicBreakdown = useMemo(() => computeTopicBreakdown(reviewEntries), [reviewEntries]);
+  const weakQuestionIds = useMemo(
+    () =>
+      Array.from(
+        new Set(
+          reviewEntries
+            .filter((entry) => evaluateReviewEntry(entry).needsReview)
+            .map((entry) => entry.question.id)
+        )
+      ),
+    [reviewEntries]
+  );
 
   useEffect(() => {
     const t1 = setTimeout(() => {
@@ -209,6 +227,21 @@ export default function ResultView({
     }
   };
 
+  if (showReview && reviewEntries.length > 0) {
+    return (
+      <QuestionReviewExplorer
+        title="Bedah Soal Duel"
+        subtitle={`${reviewEntries.length} soal tercatat · Akurasi ${accuracy}% · ${weakQuestionIds.length} perlu evaluasi`}
+        entries={reviewEntries}
+        onBack={() => setShowReview(false)}
+        backLabel="Kembali ke Ringkasan Duel"
+        initialFilter="all"
+        onPracticeQuestions={onPracticeQuestions}
+        practiceLabel={`Latih Ulang ${weakQuestionIds.length} Soal Salah / Belum Maks`}
+      />
+    );
+  }
+
   return (
     <div className="min-h-screen md:min-h-0 flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
       {/* Victory / Defeat Splash */}
@@ -343,55 +376,57 @@ export default function ResultView({
               </div>
             )}
 
-            {/* Wrong Answers Review */}
-            {stats && stats.wrongAnswers.length > 0 && (
-              <div>
+            {/* Full Study Review CTA & Weak Topic Preview */}
+            {reviewEntries.length > 0 && (
+              <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-2.5">
                 <button
+                  type="button"
                   onClick={() => {
                     playSound('click');
-                    setShowReview((v) => !v);
+                    setShowReview(true);
                   }}
-                  className="w-full flex items-center justify-between px-4 py-3 bg-[#131c31] border border-slate-800 rounded-2xl font-display font-extrabold text-sm text-white hover:border-slate-700 cursor-pointer"
+                  className="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 bg-[#18233d] hover:bg-[#1f2d4f] border border-sky-500/40 rounded-xl text-left cursor-pointer transition-colors"
                 >
-                  <span className="flex items-center gap-2">
-                    <BookOpen className="w-4 h-4 text-amber-400" />
-                    Pembahasan Soal Salah ({stats.wrongAnswers.length})
-                  </span>
-                  {showReview ? <ChevronUp className="w-4 h-4 text-slate-400" /> : <ChevronDown className="w-4 h-4 text-slate-400" />}
+                  <div className="min-w-0">
+                    <span className="flex items-center gap-2 font-display font-extrabold text-sm text-white">
+                      <BookOpen className="w-4 h-4 text-amber-400 flex-shrink-0" />
+                      Bedah Semua Soal &amp; Pembahasan
+                    </span>
+                    <p className="text-[11px] text-slate-400 mt-0.5">
+                      {reviewEntries.length} soal terjawab · {weakQuestionIds.length > 0 ? `${weakQuestionIds.length} perlu evaluasi` : 'Semua tepat/maksimal!'}
+                    </p>
+                  </div>
+                  <ChevronRight className="w-4 h-4 text-sky-300 flex-shrink-0" />
                 </button>
 
-                {showReview && (
-                  <div className="mt-2 flex flex-col gap-2 max-h-44 overflow-y-auto pr-1">
-                    {stats.wrongAnswers.map((item, idx) => {
-                      const bestKey = item.question.jawaban ?? getBestTkpOption(item.question);
-                      return (
-                        <div
-                          key={item.question.id + '-' + idx}
-                          className="bg-[#131c31] border border-slate-800 rounded-2xl p-3 text-left"
+                {topicBreakdown.some((t) => t.needsReviewCount > 0) && (
+                  <div className="flex flex-wrap gap-1.5">
+                    {topicBreakdown
+                      .filter((t) => t.needsReviewCount > 0)
+                      .slice(0, 3)
+                      .map((topic) => (
+                        <span
+                          key={topic.key}
+                          className="text-[10px] font-bold px-2 py-0.5 rounded-lg bg-[#0b1120] border border-slate-800 text-slate-300"
                         >
-                          <div className="flex items-center justify-between mb-1">
-                            <span className="font-display text-[10px] font-black px-2 py-0.5 rounded bg-sky-500/20 text-sky-300">
-                              {item.question.kategori}
-                            </span>
-                            <span className="text-[11px] font-bold text-rose-400">
-                              Kamu: {item.chosen}
-                              {bestKey
-                                ? item.question.kategori === 'TKP'
-                                  ? ` · Terbaik (5): ${bestKey}`
-                                  : ` · Kunci: ${bestKey}`
-                                : ''}
-                            </span>
-                          </div>
-                          <p className="text-xs font-bold text-white mb-1.5">{item.question.pertanyaan}</p>
-                          {item.question.pembahasan && (
-                            <p className="text-xs text-slate-300 bg-[#0b1120] border border-slate-800 rounded-xl p-2.5">
-                              {item.question.pembahasan}
-                            </p>
-                          )}
-                        </div>
-                      );
-                    })}
+                          <span className="text-amber-300 font-extrabold mr-1">{topic.kategori}</span>
+                          {topic.label}: {topic.perfectCount}/{topic.total}
+                        </span>
+                      ))}
                   </div>
+                )}
+
+                {weakQuestionIds.length > 0 && onPracticeQuestions && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      onPracticeQuestions(weakQuestionIds);
+                    }}
+                    className="w-full py-2 px-3 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-amber-300 font-display font-extrabold text-xs cursor-pointer transition-colors"
+                  >
+                    Latih Ulang {weakQuestionIds.length} Soal yang Perlu Evaluasi →
+                  </button>
                 )}
               </div>
             )}

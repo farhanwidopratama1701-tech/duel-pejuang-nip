@@ -87,6 +87,7 @@ interface GameState {
   } | null;
   tryoutQuestions: TryoutQuestion[];
   tryoutResult: TryoutResult | null;
+  tryoutReviewReturnView: 'tryout-result' | 'tryout-room-result';
   tryoutRoomChannel: RealtimeChannel | null;
   tryoutRoomCode: string;
   tryoutRoomUserId: string;
@@ -110,6 +111,18 @@ type GameAction =
   | { type: 'TRYOUT_ROOM_FINISH'; result: TryoutResult; participants: import('@/lib/tryoutTypes').TryoutParticipant[] };
 
 const questions = questionsData as Question[];
+
+// Konversi questions duel → TryoutQuestion sekali di module scope
+const allTryoutQuestions: TryoutQuestion[] = questions.map((q) => ({
+  id: q.id,
+  kategori: q.kategori as TryoutQuestion['kategori'],
+  subkategori: q.subkategori,
+  pertanyaan: q.pertanyaan,
+  pilihan: q.pilihan,
+  jawaban: q.jawaban,
+  pembahasan: q.pembahasan,
+  tkpScores: q.tkpScores,
+}));
 
 function gameReducer(state: GameState, action: GameAction): GameState {
   switch (action.type) {
@@ -195,7 +208,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
     case 'START_TRYOUT':
       return { ...state, view: 'tryout-exam', tryoutQuestions: action.questions, tryoutResult: null };
     case 'TRYOUT_FINISH':
-      return { ...state, view: 'tryout-result', tryoutResult: action.result };
+      return { ...state, view: 'tryout-result', tryoutResult: action.result, tryoutReviewReturnView: 'tryout-result' };
     case 'START_TRYOUT_ROOM_EXAM':
       return {
         ...state,
@@ -213,6 +226,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         ...state,
         view: 'tryout-room-result',
         tryoutResult: action.result,
+        tryoutReviewReturnView: 'tryout-room-result',
         tryoutRoomParticipants: action.participants,
       };
     default:
@@ -258,6 +272,7 @@ export default function Home() {
       resultData: null,
       tryoutQuestions: [],
       tryoutResult: null,
+      tryoutReviewReturnView: 'tryout-result',
       tryoutRoomChannel: null,
       tryoutRoomCode: '',
       tryoutRoomUserId: '',
@@ -437,9 +452,13 @@ export default function Home() {
     dispatch({ type: 'SET_PROFILE', profile: p });
   }, []);
 
-  // Start vs Bot (supports 1v1, Duo 2v2, Trio 3v3)
+  // Start vs Bot (supports 1v1, Duo 2v2, Trio 3v3 & targeted wrong-question drills)
   const handleStartBot = useCallback(
-    (difficulty: BotDifficulty = gameState.botDifficulty, mode: BattleMode = gameState.battleMode) => {
+    (
+      difficulty: BotDifficulty = gameState.botDifficulty,
+      mode: BattleMode = gameState.battleMode,
+      priorityQuestionIds?: string[]
+    ) => {
       const profile = profileRef.current ?? gameState.profile;
       const myUid = getOrCreateUserId();
       const myDevice = detectDevice();
@@ -461,7 +480,7 @@ export default function Home() {
         deviceType: myDevice,
       };
       const members = buildFilledMembers([myMember], mode, difficulty, true);
-      const order = shuffleQuestions(questions);
+      const order = shuffleQuestions(questions, priorityQuestionIds);
       myTeamRef.current = 'A';
       myUserIdRef.current = myUid;
       battleModeRef.current = mode;
@@ -865,8 +884,8 @@ export default function Home() {
     // Gunakan userId unik per device — bukan nickname
     const userId = getOrCreateUserId();
 
-    // Coba ambil dari Supabase (soal tidak terulang per device), fallback ke lokal
-    let selected = await selectQuestionsFromDB();
+    // Coba ambil dari Supabase (soal tidak terulang per device), fallback & top-up ke lokal jika ada pilar kurang
+    let selected = await selectQuestionsFromDB(allTryoutQuestions);
     if (!selected || selected.length === 0) {
       selected = selectQuestionsLocal(allTryoutQuestions, userId);
     }
@@ -904,21 +923,9 @@ export default function Home() {
     view, profile, questionOrder, myState, opponentState, isBot, botDifficulty,
     battleMode, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
-    tryoutQuestions, tryoutResult,
+    tryoutQuestions, tryoutResult, tryoutReviewReturnView,
     tryoutRoomChannel, tryoutRoomCode, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants,
   } = gameState;
-
-  // Konversi questions duel → TryoutQuestion sekali
-  const allTryoutQuestions: TryoutQuestion[] = (questionsData as Question[]).map((q) => ({
-    id: q.id,
-    kategori: q.kategori as TryoutQuestion['kategori'],
-    subkategori: q.subkategori,
-    pertanyaan: q.pertanyaan,
-    pilihan: q.pilihan,
-    jawaban: q.jawaban,
-    pembahasan: q.pembahasan,
-    tkpScores: q.tkpScores,
-  }));
 
   /** Navigate dari shell nav */
   const handleShellNavigate = (target: View) => {
@@ -1050,7 +1057,8 @@ export default function Home() {
         <PageTransition key="tryout-review">
           <TryoutReviewView
             result={tryoutResult}
-            onBack={() => dispatch({ type: 'GOTO', view: 'tryout-result' })}
+            onBack={() => dispatch({ type: 'GOTO', view: tryoutReviewReturnView })}
+            onPracticeQuestions={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
           />
         </PageTransition>
       );
@@ -1178,6 +1186,7 @@ export default function Home() {
             nickname={profile.nickname || 'Pejuang'}
             stats={resultData.stats}
             onPlayAgain={() => (isBot ? handleStartBot(botDifficulty, battleMode) : dispatch({ type: 'BACK_TO_LOBBY' }))}
+            onPracticeQuestions={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
             onBackToLobby={() => dispatch({ type: 'GOTO', view: 'menu' })}
           />
         </PageTransition>

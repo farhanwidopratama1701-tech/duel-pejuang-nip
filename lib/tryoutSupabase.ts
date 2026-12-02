@@ -44,7 +44,9 @@ function rowToQuestion(row: Record<string, unknown>): TryoutQuestion {
 }
 
 // ── Ambil soal dari Supabase, hindari histori user ─────────────────────
-export async function selectQuestionsFromDB(): Promise<TryoutQuestion[] | null> {
+export async function selectQuestionsFromDB(
+  fallbackQuestions?: TryoutQuestion[]
+): Promise<TryoutQuestion[] | null> {
   if (!supabase) return null;
 
   // Pakai userId unik per device — bukan nickname
@@ -59,12 +61,17 @@ export async function selectQuestionsFromDB(): Promise<TryoutQuestion[] | null> 
 
     const usedIds = (history ?? []).map((h: { question_id: string }) => h.question_id);
 
-    async function pickPilar(kat: string, count: number): Promise<TryoutQuestion[]> {
+    async function pickPilar(kat: 'TWK' | 'TIU' | 'TKP', count: number): Promise<TryoutQuestion[]> {
       let query = supabase!.from('questions').select('*').eq('kategori', kat);
+      if (kat === 'TKP') {
+        query = query.or('tkp_a.not.is.null,jawaban.not.is.null');
+      } else {
+        query = query.not('jawaban', 'is', null);
+      }
       if (usedIds.length > 0) {
         query = query.not('id', 'in', `(${usedIds.join(',')})`);
       }
-      query = query.limit(count * 3);
+      query = query.limit(Math.max(count * 5, 250));
       const { data, error } = await query;
       if (error || !data) return [];
       return (data as Record<string, unknown>[])
@@ -79,10 +86,12 @@ export async function selectQuestionsFromDB(): Promise<TryoutQuestion[] | null> 
     let tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP);
 
     // Reset histori per pilar jika pool habis
-    async function resetPilar(kat: string) {
+    async function resetPilar(kat: 'TWK' | 'TIU' | 'TKP') {
       const ids = (await supabase!.from('questions').select('id').eq('kategori', kat))
         .data?.map((r: { id: string }) => r.id) ?? [];
-      await supabase!.from('user_question_history').delete().eq('user_id', uid).in('question_id', ids);
+      if (ids.length > 0) {
+        await supabase!.from('user_question_history').delete().eq('user_id', uid).in('question_id', ids);
+      }
     }
 
     if (twk.length < SOAL_COMPOSITION.TWK) {
@@ -97,6 +106,24 @@ export async function selectQuestionsFromDB(): Promise<TryoutQuestion[] | null> 
       await resetPilar('TKP');
       tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP);
     }
+
+    // Top up dari pool lokal bila ada pilar DB yang kurang dari kuota resmi (mis. TKP < 40)
+    const topUpFromFallback = (
+      current: TryoutQuestion[],
+      kat: 'TWK' | 'TIU' | 'TKP',
+      targetCount: number
+    ): TryoutQuestion[] => {
+      if (current.length >= targetCount || !fallbackQuestions?.length) return current;
+      const pickedIds = new Set(current.map((q) => q.id));
+      const candidates = fallbackQuestions
+        .filter((q) => q.kategori === kat && isPlayableQuestion(q) && !pickedIds.has(q.id))
+        .sort(() => Math.random() - 0.5);
+      return [...current, ...candidates.slice(0, targetCount - current.length)];
+    };
+
+    twk = topUpFromFallback(twk, 'TWK', SOAL_COMPOSITION.TWK);
+    tiu = topUpFromFallback(tiu, 'TIU', SOAL_COMPOSITION.TIU);
+    tkp = topUpFromFallback(tkp, 'TKP', SOAL_COMPOSITION.TKP);
 
     const selected = [...twk, ...tiu, ...tkp];
     if (selected.length === 0) return null;

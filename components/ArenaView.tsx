@@ -39,11 +39,24 @@ import SkillDock from './SkillDock';
 import BattleStage, { type BattleEvent, type BattleEventType } from './BattleStage';
 import UltimateCutsceneOverlay, { type ActiveUltimateCutscene } from './UltimateCutsceneOverlay';
 
+export interface DuelAnswerRecord {
+  questionNumber: number;
+  question: Question;
+  chosen: string | null;
+  isCorrect: boolean;
+  tkpScore: number;
+  damage: number;
+  timeSpentSec: number;
+  isTimeout: boolean;
+}
+
 export interface DuelStats {
   correctCount: number;
   wrongCount: number;
+  timeoutCount?: number;
   totalDamage: number;
   wrongAnswers: { question: Question; chosen: string }[];
+  answerHistory?: DuelAnswerRecord[];
 }
 
 interface ArenaViewProps {
@@ -198,8 +211,10 @@ export default function ArenaView({
   const statsRef = useRef<DuelStats>({
     correctCount: 0,
     wrongCount: 0,
+    timeoutCount: 0,
     totalDamage: 0,
     wrongAnswers: [],
+    answerHistory: [],
   });
 
   const [introPhase, setIntroPhase] = useState<'vs' | 'fight' | 'done'>('vs');
@@ -361,9 +376,10 @@ export default function ArenaView({
 
         triggerBattleEvent(won ? 'enemy_defeat' : 'player_defeat', undefined, won ? 'MENANG!' : 'KALAH!', false);
 
-        const snapshot = {
+        const snapshot: DuelStats = {
           ...statsRef.current,
           wrongAnswers: [...statsRef.current.wrongAnswers],
+          answerHistory: [...(statsRef.current.answerHistory ?? [])],
         };
         setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot, myTeamMaxHp, oppTeamMaxHp), 1200);
       }
@@ -397,14 +413,30 @@ export default function ArenaView({
     };
   }, [introPhase, state.currentQIndex, state.gameOver]);
 
-  // Timer expired -> auto advance
+  // Timer expired -> auto advance & record timeout in history
   useEffect(() => {
     if (introPhase === 'done' && state.timeLeft === 0 && !answeredRef.current && !state.gameOver) {
       answeredRef.current = true;
+      if (answeredQIndexRef.current !== state.currentQIndex && currentQuestion) {
+        answeredQIndexRef.current = state.currentQIndex;
+        statsRef.current.wrongCount += 1;
+        statsRef.current.timeoutCount = (statsRef.current.timeoutCount ?? 0) + 1;
+        statsRef.current.answerHistory = statsRef.current.answerHistory ?? [];
+        statsRef.current.answerHistory.push({
+          questionNumber: state.currentQIndex + 1,
+          question: currentQuestion,
+          chosen: null,
+          isCorrect: false,
+          tkpScore: 0,
+          damage: 0,
+          timeSpentSec: 20,
+          isTimeout: true,
+        });
+      }
       dispatch({ type: 'RESET_COMBO' });
       nextQuestion(state.myHp, state.opponentHp, state.currentQIndex + 1);
     }
-  }, [introPhase, state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, nextQuestion]);
+  }, [introPhase, state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, currentQuestion, nextQuestion]);
 
   // Real-time Mabar incoming events (handles both teammates and enemies!)
   useEffect(() => {
@@ -677,7 +709,8 @@ export default function ArenaView({
         isFinalClash
       );
 
-      // Catat statistik duel
+      // Catat statistik & riwayat lengkap jawaban duel
+      const timeSpentSec = Math.max(1, 20 - state.timeLeft);
       if (result.isCorrect) {
         statsRef.current.correctCount += 1;
         dispatch({ type: 'INCREMENT_COMBO' });
@@ -687,6 +720,17 @@ export default function ArenaView({
         dispatch({ type: 'RESET_COMBO' });
       }
       statsRef.current.totalDamage += result.damage;
+      statsRef.current.answerHistory = statsRef.current.answerHistory ?? [];
+      statsRef.current.answerHistory.push({
+        questionNumber: state.currentQIndex + 1,
+        question: currentQuestion,
+        chosen: option,
+        isCorrect: result.isCorrect,
+        tkpScore: result.tkpScore,
+        damage: result.damage,
+        timeSpentSec,
+        isTimeout: false,
+      });
 
       // Answer flash & sound feedback (escalates pitch on combo streak)
       if (result.isCorrect && (nextCombo === 2 || nextCombo === 4)) {

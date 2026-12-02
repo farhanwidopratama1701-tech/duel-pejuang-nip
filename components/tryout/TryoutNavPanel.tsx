@@ -13,11 +13,11 @@ interface TryoutNavPanelProps {
   onNavigate: (index: number) => void;
 }
 
-const PILAR_RANGES = [
-  { label: 'TWK', start: 0, end: 34, color: 'bg-blue-500' },
-  { label: 'TIU', start: 35, end: 69, color: 'bg-orange-500' },
-  { label: 'TKP', start: 70, end: 109, color: 'bg-emerald-500' },
-];
+const PILAR_STYLE: Record<'TWK' | 'TIU' | 'TKP', string> = {
+  TWK: 'bg-blue-500',
+  TIU: 'bg-orange-500',
+  TKP: 'bg-emerald-500',
+};
 
 export default function TryoutNavPanel({
   isOpen,
@@ -31,11 +31,22 @@ export default function TryoutNavPanel({
   const flagged = answers.filter((a) => a.status === 'flagged').length;
   const unanswered = answers.filter((a) => a.answer === null && a.status !== 'flagged').length;
 
+  const pilarSections = (['TWK', 'TIU', 'TKP'] as const)
+    .map((label) => ({
+      label,
+      color: PILAR_STYLE[label],
+      indices: questions
+        .map((q, idx) => (q.kategori === label && idx < answers.length ? idx : -1))
+        .filter((idx) => idx >= 0),
+    }))
+    .filter((section) => section.indices.length > 0);
+
   function getButtonStyle(index: number): string {
     const slot = answers[index];
     const isCurrent = index === currentIndex;
 
     if (isCurrent) return 'bg-indigo-600 text-white border-indigo-700 shadow-[2px_2px_0px_0px_#3730a3]';
+    if (!slot) return 'bg-white text-slate-700 border-slate-300 shadow-[1px_1px_0px_0px_#cbd5e1]';
     if (slot.status === 'flagged') return 'bg-yellow-400 text-slate-900 border-yellow-600 shadow-[2px_2px_0px_0px_#92400e]';
     if (slot.answer !== null) return 'bg-emerald-400 text-white border-emerald-600 shadow-[2px_2px_0px_0px_#065f46]';
     return 'bg-white text-slate-700 border-slate-300 shadow-[1px_1px_0px_0px_#cbd5e1]';
@@ -91,32 +102,33 @@ export default function TryoutNavPanel({
 
             {/* Grid nomor soal per pilar */}
             <div className="overflow-y-auto flex-1 px-4 py-3 space-y-4">
-              {PILAR_RANGES.map((pilar) => (
-                <div key={pilar.label}>
-                  <div className="flex items-center gap-2 mb-2">
-                    <span className={`text-xs font-black px-2 py-0.5 rounded-lg text-white ${pilar.color}`}>
-                      {pilar.label}
-                    </span>
-                    <span className="text-xs text-slate-600 font-bold">
-                      Soal {pilar.start + 1}–{pilar.end + 1}
-                    </span>
+              {pilarSections.map((pilar) => {
+                const firstNum = pilar.indices[0] + 1;
+                const lastNum = pilar.indices[pilar.indices.length - 1] + 1;
+                return (
+                  <div key={pilar.label}>
+                    <div className="flex items-center gap-2 mb-2">
+                      <span className={`text-xs font-black px-2 py-0.5 rounded-lg text-white ${pilar.color}`}>
+                        {pilar.label}
+                      </span>
+                      <span className="text-xs text-slate-600 font-bold">
+                        Soal {firstNum}–{lastNum} ({pilar.indices.length})
+                      </span>
+                    </div>
+                    <div className="grid grid-cols-7 gap-1.5">
+                      {pilar.indices.map((idx) => (
+                        <button
+                          key={idx}
+                          onClick={() => { onNavigate(idx); onClose(); }}
+                          className={`w-full aspect-square rounded-lg border-2 font-black text-xs transition-all active:scale-95 ${getButtonStyle(idx)}`}
+                        >
+                          {idx + 1}
+                        </button>
+                      ))}
+                    </div>
                   </div>
-                  <div className="grid grid-cols-7 gap-1.5">
-                    {Array.from(
-                      { length: pilar.end - pilar.start + 1 },
-                      (_, i) => pilar.start + i
-                    ).map((idx) => (
-                      <button
-                        key={idx}
-                        onClick={() => { onNavigate(idx); onClose(); }}
-                        className={`w-full aspect-square rounded-lg border-2 font-black text-xs transition-all active:scale-95 ${getButtonStyle(idx)}`}
-                      >
-                        {idx + 1}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </motion.div>
         </>

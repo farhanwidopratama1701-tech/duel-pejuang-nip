@@ -1,0 +1,221 @@
+import type { Kategori, Question } from './types';
+import type { TryoutResult } from './tryoutTypes';
+import type { DuelStats } from '@/components/ArenaView';
+import { formatSubkategori, getBestTkpOption } from './gameLogic';
+
+export const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
+export type OptionKey = (typeof OPTION_KEYS)[number];
+
+export type ReviewStatus = 'perfect' | 'suboptimal' | 'wrong' | 'unanswered';
+
+export interface ReviewEntry {
+  uid: string;
+  number: number;
+  question: Question;
+  chosen: string | null;
+  isFlagged?: boolean;
+  timeSpentSec?: number;
+  damage?: number;
+  isTimeout?: boolean;
+}
+
+export interface EvaluatedReviewEntry {
+  bestKey: string | null;
+  bestTkpScore: number;
+  tkpScore: number | null;
+  status: ReviewStatus;
+  needsReview: boolean;
+  rankedTkpOptions: { key: OptionKey; score: number; text: string }[];
+}
+
+export interface TopicBreakdownItem {
+  key: string;
+  kategori: Kategori;
+  label: string;
+  total: number;
+  perfectCount: number;
+  needsReviewCount: number;
+  accuracyPct: number;
+}
+
+export interface ExplanationSection {
+  title: string;
+  body: string;
+}
+
+const BOOKMARK_STORAGE_KEY = 'dpn_bookmarked_questions';
+
+export function loadBookmarkedQuestionIds(): string[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = localStorage.getItem(BOOKMARK_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function toggleBookmarkedQuestionId(questionId: string): string[] {
+  const current = loadBookmarkedQuestionIds();
+  const exists = current.includes(questionId);
+  const next = exists ? current.filter((id) => id !== questionId) : [...current, questionId];
+  if (typeof window !== 'undefined') {
+    try {
+      localStorage.setItem(BOOKMARK_STORAGE_KEY, JSON.stringify(next));
+    } catch {
+      // ignore storage quota errors
+    }
+  }
+  return next;
+}
+
+export function buildDuelReviewEntries(stats?: DuelStats | null): ReviewEntry[] {
+  if (!stats) return [];
+  if (stats.answerHistory && stats.answerHistory.length > 0) {
+    return stats.answerHistory.map((item, idx) => ({
+      uid: `${item.question.id}-${item.questionNumber}-${idx}`,
+      number: item.questionNumber || idx + 1,
+      question: item.question,
+      chosen: item.chosen,
+      timeSpentSec: item.timeSpentSec,
+      damage: item.damage,
+      isTimeout: item.isTimeout,
+    }));
+  }
+  return (stats.wrongAnswers ?? []).map((item, idx) => ({
+    uid: `${item.question.id}-wrong-${idx}`,
+    number: idx + 1,
+    question: item.question,
+    chosen: item.chosen,
+  }));
+}
+
+export function buildTryoutReviewEntries(result: TryoutResult): ReviewEntry[] {
+  return result.questions.map((q, idx) => {
+    const slot = result.answers[idx];
+    return {
+      uid: `${q.id}-to-${idx}`,
+      number: idx + 1,
+      question: {
+        id: q.id,
+        kategori: q.kategori,
+        subkategori: q.subkategori,
+        pertanyaan: q.pertanyaan,
+        pilihan: q.pilihan,
+        jawaban: q.jawaban,
+        pembahasan: q.pembahasan,
+        tkpScores: q.tkpScores,
+      },
+      chosen: slot?.answer ?? null,
+      isFlagged: slot?.status === 'flagged',
+    };
+  });
+}
+
+export function evaluateReviewEntry(entry: ReviewEntry): EvaluatedReviewEntry {
+  const { question, chosen } = entry;
+  const bestKey = question.kategori === 'TKP' ? getBestTkpOption(question) : question.jawaban;
+
+  const rankedTkpOptions =
+    question.kategori === 'TKP' && question.tkpScores
+      ? OPTION_KEYS.filter((k) => Boolean(question.pilihan[k]))
+          .map((k) => ({
+            key: k,
+            score: question.tkpScores?.[k] ?? 0,
+            text: question.pilihan[k],
+          }))
+          .sort((a, b) => b.score - a.score)
+      : [];
+
+  const bestTkpScore = rankedTkpOptions[0]?.score ?? 5;
+  const tkpScore =
+    question.kategori === 'TKP' && question.tkpScores && chosen
+      ? (question.tkpScores[chosen as OptionKey] ?? 0)
+      : null;
+
+  let status: ReviewStatus;
+  if (!chosen) {
+    status = 'unanswered';
+  } else if (question.kategori === 'TKP' && question.tkpScores) {
+    status = (tkpScore ?? 0) >= bestTkpScore ? 'perfect' : 'suboptimal';
+  } else {
+    status = chosen === question.jawaban ? 'perfect' : 'wrong';
+  }
+
+  return {
+    bestKey,
+    bestTkpScore,
+    tkpScore,
+    status,
+    needsReview: status !== 'perfect',
+    rankedTkpOptions,
+  };
+}
+
+export function computeTopicBreakdown(entries: ReviewEntry[]): TopicBreakdownItem[] {
+  const map = new Map<string, TopicBreakdownItem>();
+
+  for (const entry of entries) {
+    const ev = evaluateReviewEntry(entry);
+    const label = formatSubkategori(entry.question.subkategori) || entry.question.kategori;
+    const key = `${entry.question.kategori}::${label}`;
+    const prev = map.get(key) ?? {
+      key,
+      kategori: entry.question.kategori,
+      label,
+      total: 0,
+      perfectCount: 0,
+      needsReviewCount: 0,
+      accuracyPct: 0,
+    };
+
+    prev.total += 1;
+    if (ev.status === 'perfect') prev.perfectCount += 1;
+    else prev.needsReviewCount += 1;
+    prev.accuracyPct = prev.total > 0 ? Math.round((prev.perfectCount / prev.total) * 100) : 0;
+    map.set(key, prev);
+  }
+
+  return Array.from(map.values()).sort((a, b) => {
+    if (a.accuracyPct !== b.accuracyPct) return a.accuracyPct - b.accuracyPct;
+    if (b.needsReviewCount !== a.needsReviewCount) return b.needsReviewCount - a.needsReviewCount;
+    return b.total - a.total;
+  });
+}
+
+export function parseExplanationSections(raw: string): ExplanationSection[] {
+  const text = (raw ?? '').trim();
+  if (!text) return [];
+
+  // Mendukung format terstruktur berlabel (untuk Tahap 2 nanti) maupun paragraf standar saat ini.
+  const structuredPattern = /(?:^|\n)\s*\*{0,2}(Konsep(?:\s+Kunci)?|Langkah(?:\s+Cepat)?|Trik\s+Cepat|Analisis\s+Opsi|Prinsip\s+ASN|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
+  const matches = [...text.matchAll(structuredPattern)];
+
+  if (matches.length >= 2) {
+    const sections: ExplanationSection[] = [];
+    for (let i = 0; i < matches.length; i++) {
+      const m = matches[i];
+      const start = (m.index ?? 0) + m[0].length;
+      const end = i + 1 < matches.length ? (matches[i + 1].index ?? text.length) : text.length;
+      const body = text.slice(start, end).trim();
+      if (body) sections.push({ title: m[1].trim(), body });
+    }
+    if (sections.length > 0) return sections;
+  }
+
+  const paragraphs = text
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+
+  if (paragraphs.length > 1) {
+    return paragraphs.map((p, idx) => ({
+      title: idx === 0 ? 'Penjelasan Inti' : idx === 1 ? 'Analisis Pengecoh / Detail' : `Catatan ${idx + 1}`,
+      body: p,
+    }));
+  }
+
+  return [{ title: 'Penjelasan & Alasan Jawaban', body: text }];
+}
