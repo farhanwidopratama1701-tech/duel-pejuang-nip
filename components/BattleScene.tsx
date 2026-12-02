@@ -86,6 +86,7 @@ interface Actor {
   homeZ: number;
   dashTargetX: number;
   actionStartedAt: number;
+  hitStopStart: number;
   hitStopUntil: number;
 }
 
@@ -476,6 +477,7 @@ export default function BattleScene({
             homeZ: 0,
             dashTargetX: 0,
             actionStartedAt: performance.now() / 1000,
+            hitStopStart: 0,
             hitStopUntil: 0,
           };
           mixer.addEventListener('finished', (event) => {
@@ -627,46 +629,57 @@ export default function BattleScene({
               source.dashTargetX = to + strikeMargin;
             }
 
-            // Per-actor hit-stop + camera trauma + emissive armor pulse (GameFeel pattern)
+            // Per-actor hit-stop tepat di momen kontak melee (~0.18s setelah mulai dash) + emissive pulse
             const isHeavy = type === 'player_crit' || type === 'ultimate' || type === 'enemy_attack';
             cameraTrauma = Math.min(1, cameraTrauma + (type === 'ultimate' ? 0.85 : isHeavy ? 0.55 : 0.25));
+            const impactDelay = 0.18;
             if (source) {
-              triggerRigFlash(source.rig, color, type === 'ultimate' ? 0.45 : 0.28);
+              triggerRigFlash(source.rig, color, type === 'ultimate' ? 0.48 : 0.3);
             }
             if (target) {
-              triggerRigFlash(target.rig, type === 'enemy_attack' ? 0xf43f5e : 0xffffff, 0.34);
+              triggerRigFlash(target.rig, type === 'enemy_attack' ? 0xf43f5e : 0xffffff, 0.36);
             }
             if (isHeavy) {
               const freezeDur = type === 'ultimate' ? 0.11 : 0.08;
-              if (source) source.hitStopUntil = nowSec + freezeDur;
-              if (target) target.hitStopUntil = nowSec + freezeDur;
+              if (source) {
+                source.hitStopStart = nowSec + impactDelay;
+                source.hitStopUntil = nowSec + impactDelay + freezeDur;
+              }
+              if (target) {
+                target.hitStopStart = nowSec + impactDelay;
+                target.hitStopUntil = nowSec + impactDelay + freezeDur;
+              }
             }
 
-            // Weapon tip emission point from real R_Hand bone socket
+            // Crescent slash & sparks muncul tepat di area kontak melee target saat attacker tiba
             const tipPos = source ? getWeaponTipWorldPosition(source.rig, source.root, THREE) : new THREE.Vector3(from, 0.95, 0.2);
-            const strikeStartX = source ? (source.homeX + to) * 0.5 : from;
+            const meleeStartX = to + (type === 'enemy_attack' ? 0.55 : -0.55);
 
-            // Additive stretched slash crescent emitted along strike path
             const slash = new THREE.Mesh(
-              new THREE.TorusGeometry(type === 'ultimate' ? 0.82 : 0.58, type === 'ultimate' ? 0.11 : 0.075, 8, 28, Math.PI * 1.35),
+              new THREE.TorusGeometry(type === 'ultimate' ? 0.84 : 0.62, type === 'ultimate' ? 0.11 : 0.078, 8, 28, Math.PI * 1.35),
               new THREE.MeshBasicMaterial({
                 color,
                 transparent: true,
-                opacity: 0.94,
+                opacity: 0,
                 blending: THREE.AdditiveBlending,
                 depthWrite: false,
                 side: THREE.DoubleSide,
               })
             );
-            slash.position.set(strikeStartX, Math.max(0.75, tipPos.y), Math.max(0.45, tipPos.z));
-            slash.rotation.z = type === 'enemy_attack' ? 0.45 : -0.45;
-            addEffect(slash, 0.44, (progress) => {
-              slash.position.x = strikeStartX + (to - strikeStartX) * Math.min(1, progress * 1.15);
-              slash.scale.setScalar(0.62 + progress * 0.85);
-              (slash.material as { opacity: number }).opacity = 0.94 * (1 - progress);
+            slash.position.set(meleeStartX, Math.max(0.78, tipPos.y), Math.max(0.42, tipPos.z));
+            slash.rotation.z = type === 'enemy_attack' ? 0.48 : -0.48;
+            addEffect(slash, 0.56, (progress) => {
+              if (progress < 0.26) {
+                (slash.material as { opacity: number }).opacity = 0;
+                return;
+              }
+              const sub = (progress - 0.26) / 0.74;
+              slash.position.x = meleeStartX + (to - meleeStartX) * Math.min(1, sub * 1.15);
+              slash.scale.setScalar(0.68 + sub * 0.82);
+              (slash.material as { opacity: number }).opacity = 0.96 * (1 - sub);
             });
 
-            // Additive velocity-stretched impact sparks (VfxKit pattern)
+            // Additive velocity-stretched impact sparks (meledak tepat saat bilah mengenai musuh)
             const sparkCount = type === 'ultimate' ? 16 : isHeavy ? 12 : 7;
             const burst = new THREE.Group();
             const velocities: { vx: number; vy: number; vz: number }[] = [];
@@ -678,7 +691,7 @@ export default function BattleScene({
                 new THREE.MeshBasicMaterial({
                   color: s % 2 === 0 ? color : 0xffffff,
                   transparent: true,
-                  opacity: 0.95,
+                  opacity: 0,
                   blending: THREE.AdditiveBlending,
                   depthWrite: false,
                 })
@@ -688,12 +701,19 @@ export default function BattleScene({
               velocities.push({ vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed * 0.75 + 0.25, vz: 0.18 });
             }
             burst.position.set(to, 0.88, 0.45);
-            addEffect(burst, 0.46, (progress) => {
+            addEffect(burst, 0.62, (progress) => {
+              if (progress < 0.28) {
+                burst.children.forEach((child) => {
+                  ((child as Object3D & { material: { opacity: number } }).material).opacity = 0;
+                });
+                return;
+              }
+              const sub = (progress - 0.28) / 0.72;
               burst.children.forEach((child, idx) => {
                 const v = velocities[idx];
-                child.position.set(v.vx * progress, v.vy * progress - 0.55 * progress * progress, v.vz * progress);
-                child.scale.set(1, Math.max(0.25, 1.3 - progress), 1);
-                ((child as Object3D & { material: { opacity: number } }).material).opacity = 0.95 * (1 - progress);
+                child.position.set(v.vx * sub, v.vy * sub - 0.55 * sub * sub, v.vz * sub);
+                child.scale.set(1, Math.max(0.25, 1.3 - sub), 1);
+                ((child as Object3D & { material: { opacity: number } }).material).opacity = 0.96 * (1 - sub);
               });
             });
 
@@ -823,7 +843,8 @@ export default function BattleScene({
 
           actors.forEach((actor) => {
             const lungeDuration = actor.role === 'assassin' ? 0.66 : actor.role === 'tank' ? 0.78 : 0.72;
-            if (now >= actor.hitStopUntil) {
+            const inHitStop = now >= actor.hitStopStart && now < actor.hitStopUntil;
+            if (!inHitStop) {
               actor.mixer.update(delta);
             }
             const curve = updateHeroRigProceduralLayer(

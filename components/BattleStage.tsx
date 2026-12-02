@@ -157,7 +157,7 @@ export default function BattleStage({
   };
   const LEFT_TINTS = [undefined, 0x38bdf8, 0x818cf8];
   const RIGHT_TINTS = [0xfb7185, 0xf97316, 0xc084fc];
-  const botTintStrength = botDifficulty === 'eselon' ? 0.3 : botDifficulty === 'pns' ? 0.24 : 0.18;
+  const botTintStrength = botDifficulty === 'eselon' ? 0.65 : botDifficulty === 'pns' ? 0.56 : 0.46;
 
   const sceneFighters: SceneFighter[] = [
     ...leftTeam.map((member, idx) => ({
@@ -166,7 +166,7 @@ export default function BattleStage({
       side: 'left' as const,
       pose: getLeftPose(member),
       tintHex: member.userId === myUserId ? undefined : LEFT_TINTS[idx % LEFT_TINTS.length],
-      tintStrength: 0.24,
+      tintStrength: 0.56,
     })),
     ...rightTeam.map((member, idx) => ({
       id: member.userId,
