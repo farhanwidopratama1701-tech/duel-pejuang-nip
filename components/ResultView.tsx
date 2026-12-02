@@ -137,9 +137,26 @@ export default function ResultView({
         ctx.font = 'bold 54px sans-serif';
         ctx.fillText(nickname, 96, 388);
 
+        // Shield emblem vector kecil di Share Card
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(124, 420);
+        ctx.lineTo(150, 428);
+        ctx.lineTo(150, 446);
+        ctx.quadraticCurveTo(150, 464, 124, 474);
+        ctx.quadraticCurveTo(98, 464, 98, 446);
+        ctx.lineTo(98, 428);
+        ctx.closePath();
+        ctx.fillStyle = '#fbbf24';
+        ctx.fill();
+        ctx.strokeStyle = '#fef08a';
+        ctx.lineWidth = 3;
+        ctx.stroke();
+        ctx.restore();
+
         ctx.fillStyle = '#fbbf24';
         ctx.font = 'bold 38px sans-serif';
-        ctx.fillText(`${tierLabel} · ${newRankPoints} RP (${pointsChange >= 0 ? `+${pointsChange}` : pointsChange})`, 96, 452);
+        ctx.fillText(`${tierLabel} · ${newRankPoints} RP (${pointsChange >= 0 ? `+${pointsChange}` : pointsChange})`, 170, 456);
 
         ctx.fillStyle = 'rgba(15, 23, 42, 0.78)';
         ctx.fillRect(96, 520, 888, 280);

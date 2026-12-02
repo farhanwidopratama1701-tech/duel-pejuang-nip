@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { getTierRank } from '@/lib/gameLogic';
 import { TIER_RANKS, type TierRank } from '@/lib/types';
+import RankEmblem from './RankEmblem';
 
 interface RankBadgeProps {
   points: number;
@@ -38,7 +39,7 @@ export default function RankBadge({ points, size = 'md', showPoints = false }: R
       animate={isEselon ? { scale: [1, 1.03, 1] } : undefined}
       transition={isEselon ? { repeat: Infinity, duration: 2.2, ease: 'easeInOut' } : undefined}
     >
-      <span className="leading-none">{info.emoji}</span>
+      <RankEmblem tier={tier} size={size === 'lg' ? 20 : size === 'md' ? 17 : 15} />
       <span className="font-display tracking-tight leading-none">{info.label}</span>
       {showPoints && (
         <span className="opacity-75 font-bold leading-none">· {points} RP</span>

@@ -90,15 +90,17 @@ export default function SkillDock({
           disabled={!canSkill1}
           aria-disabled={!canSkill1}
           whileTap={canSkill1 ? { y: 3 } : undefined}
-          className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
+          className={`relative overflow-hidden flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
             canSkill1
-              ? 'bg-sky-500 hover:bg-sky-400 border-sky-700 text-white cursor-pointer active:border-b-0'
+              ? 'bg-gradient-to-b from-sky-400 to-sky-600 hover:from-sky-300 hover:to-sky-500 border-sky-800 text-white shadow-[0_0_14px_rgba(56,189,248,0.28)] cursor-pointer active:border-b-0'
               : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
           }`}
         >
-          <Scissors className="w-4 h-4" />
+          <span className="w-7 h-7 rounded-lg bg-black/20 border border-white/15 flex items-center justify-center mb-0.5">
+            <Scissors className="w-4 h-4" />
+          </span>
           <span>Coret 2</span>
-          <span className="text-[10px] font-bold opacity-85">1 Energi</span>
+          <span className="text-[10px] font-bold opacity-90">1 Energi</span>
         </motion.button>
 
         <motion.button
@@ -106,15 +108,17 @@ export default function SkillDock({
           disabled={!canSkill2}
           aria-disabled={!canSkill2}
           whileTap={canSkill2 ? { y: 3 } : undefined}
-          className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
+          className={`relative overflow-hidden flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
             canSkill2
-              ? `${skill2Meta.bgClass} cursor-pointer active:border-b-0`
+              ? `${skill2Meta.bgClass} shadow-md cursor-pointer active:border-b-0`
               : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
           }`}
         >
-          <Skill2Icon className="w-4 h-4" />
+          <span className="w-7 h-7 rounded-lg bg-black/20 border border-white/15 flex items-center justify-center mb-0.5">
+            <Skill2Icon className="w-4 h-4" />
+          </span>
           <span>{skill2Meta.label}</span>
-          <span className="text-[10px] font-bold opacity-85">{skill2Meta.hint}</span>
+          <span className="text-[10px] font-bold opacity-90">{skill2Meta.hint}</span>
         </motion.button>
 
         <motion.button
@@ -124,15 +128,17 @@ export default function SkillDock({
           whileTap={canUltimate ? { y: 3 } : undefined}
           animate={canUltimate ? { scale: [1, 1.03, 1] } : { scale: 1 }}
           transition={canUltimate ? { repeat: Infinity, duration: 1.5, ease: 'easeInOut' } : {}}
-          className={`flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
+          className={`relative overflow-hidden flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
             canUltimate
-              ? 'bg-amber-400 hover:bg-amber-300 border-amber-600 text-slate-950 cursor-pointer active:border-b-0'
+              ? 'bg-gradient-to-b from-amber-300 to-amber-500 hover:from-amber-200 hover:to-amber-400 border-amber-700 text-slate-950 shadow-[0_0_18px_rgba(251,191,36,0.45)] cursor-pointer active:border-b-0'
               : 'bg-slate-800/70 border-slate-900 text-slate-500 opacity-50 cursor-not-allowed'
           }`}
         >
-          <Crown className="w-4 h-4" />
+          <span className="w-7 h-7 rounded-lg bg-black/15 border border-black/15 flex items-center justify-center mb-0.5">
+            <Crown className="w-4 h-4" />
+          </span>
           <span>Jalur Dalam</span>
-          <span className="text-[10px] font-bold opacity-85">4 Energi</span>
+          <span className="text-[10px] font-bold opacity-90">4 Energi</span>
         </motion.button>
       </div>
     </div>

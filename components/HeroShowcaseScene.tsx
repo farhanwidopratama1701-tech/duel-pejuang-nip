@@ -202,10 +202,15 @@ export default function HeroShowcaseScene({
         const scaledCenter = scaledBox.getCenter(new THREE.Vector3());
         visual.position.set(-scaledCenter.x, -scaledBox.min.y, -scaledCenter.z);
         root.add(visual);
-        root.rotation.y = 0.25;
+        // Tripo GLB menghadap +X saat rot.y = 0 -> rotasi -1.32 rad agar menghadap langsung ke kamera!
+        root.rotation.y = -1.32;
         scene.add(root);
 
-        rigHandles = await setupHeroRig(visual, role, THREE, { facingSign: 1 });
+        const idleName = findClipName(gltf.animations, 'idle') ?? gltf.animations[0]?.name;
+        const baseIdleClip = idleName
+          ? gltf.animations.find((c) => c.name === idleName)
+          : undefined;
+        rigHandles = await setupHeroRig(visual, role, THREE, { facingSign: 1, baseIdleClip });
         if (cancelled) {
           disposeHeroRig(rigHandles);
           rigHandles = null;
@@ -216,17 +221,20 @@ export default function HeroShowcaseScene({
         }
 
         mixer = new THREE.AnimationMixer(visual);
-        const idleName = findClipName(gltf.animations, 'idle') ?? gltf.animations[0]?.name;
-        const burstName =
-          findClipName(gltf.animations, role === 'healer' ? 'cast_a_spell' : 'slash') ?? idleName;
-
         const actions = new Map<string, AnimationAction>();
         gltf.animations.forEach((clip) => {
           actions.set(clip.name, mixer!.clipAction(clip));
         });
+        rigHandles.customClips.forEach((clip) => {
+          actions.set(clip.name, mixer!.clipAction(clip));
+        });
 
+        const burstName =
+          role === 'healer'
+            ? (findClipName(gltf.animations, 'cast_a_spell') ?? 'dash_strike')
+            : 'dash_strike';
         const idleAction = idleName ? actions.get(idleName) : undefined;
-        const burstAction = burstName ? actions.get(burstName) : undefined;
+        const burstAction = actions.get(burstName);
         let currentRigPose: RigPose = 'idle';
         let burstStartSec = performance.now() / 1000;
 
@@ -236,16 +244,18 @@ export default function HeroShowcaseScene({
           burstAction.reset();
           burstAction.setLoop(THREE.LoopOnce, 1);
           burstAction.clampWhenFinished = true;
-          configureTripoActionPlayback(burstAction, burstName ?? 'slash', currentRigPose, role);
+          configureTripoActionPlayback(burstAction, burstName, currentRigPose, role);
           burstAction.play();
 
           introTimer = setTimeout(() => {
             if (cancelled || !idleAction) return;
             currentRigPose = mode === 'cutscene' ? 'victory' : 'idle';
-            idleAction.reset().setEffectiveWeight(1).play();
-            configureTripoActionPlayback(idleAction, idleName ?? 'idle', currentRigPose, role);
-            burstAction.crossFadeTo(idleAction, 0.25, false);
-          }, mode === 'cutscene' ? 880 : 720);
+            const postName = mode === 'cutscene' ? 'cheer_victory' : (idleName ?? 'idle');
+            const postAction = actions.get(postName) ?? idleAction;
+            postAction.reset().setEffectiveWeight(1).play();
+            configureTripoActionPlayback(postAction, postName, currentRigPose, role);
+            burstAction.crossFadeTo(postAction, 0.25, false);
+          }, mode === 'cutscene' ? 760 : 720);
         } else if (idleAction) {
           idleAction.reset().play();
           configureTripoActionPlayback(idleAction, idleName ?? 'idle', 'idle', role);
@@ -295,13 +305,13 @@ export default function HeroShowcaseScene({
                 2.75 - easedZoom * 0.65
               );
               camera.lookAt(0, 0.88, 0);
-              root.rotation.y = 0.25 - easedZoom * 0.22;
+              root.rotation.y = -1.25 - easedZoom * 0.25;
               outerRing.rotation.z = t * 1.9;
               outerRing.scale.setScalar(1 + Math.sin(elapsed * 8) * 0.08);
               innerRing.rotation.z = -t * 1.4;
               motes.rotation.y = t * 1.5;
             } else {
-              root.rotation.y = 0.22 + Math.sin(t * 0.85) * 0.28;
+              root.rotation.y = -1.32 + Math.sin(t * 0.85) * 0.28;
               outerRing.rotation.z = t * 0.45;
               innerRing.rotation.z = -t * 0.32;
               motes.rotation.y = t * 0.35;

@@ -13,6 +13,7 @@ import {
 } from '@/lib/leaderboardSupabase';
 import { playSound } from '@/lib/soundEffects';
 import RankBadge from './RankBadge';
+import RankEmblem from './RankEmblem';
 
 interface LeaderboardViewProps {
   currentProfile: PlayerProfile;
@@ -295,7 +296,8 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
                       {entry.nickname}
                       {isMe ? ' (kamu)' : ''}
                     </p>
-                    <div className="flex items-center gap-2 mt-0.5">
+                    <div className="flex items-center gap-1.5 mt-0.5">
+                      <RankEmblem tier={tier} size={14} />
                       <span className="text-[11px] font-bold text-slate-400">{tierInfo.label}</span>
                       {entry.winStreak >= 2 && (
                         <span className="inline-flex items-center gap-0.5 text-[10px] font-black text-amber-400">

@@ -49,6 +49,8 @@ export interface SceneFighter {
   role: HeroRole;
   side: SceneSide;
   pose: FighterPose;
+  tintHex?: number;
+  tintStrength?: number;
 }
 
 interface BattleSceneProps {
@@ -56,6 +58,7 @@ interface BattleSceneProps {
   eventId?: number;
   eventType?: SceneEventType;
   attackerId?: string;
+  isClash?: boolean;
   className?: string;
   onReady?: () => void;
 }
@@ -69,6 +72,7 @@ interface Actor {
   id: string;
   role: HeroRole;
   side: SceneSide;
+  tintHex?: number;
   pose: FighterPose;
   root: Group;
   visual: Object3D;
@@ -80,6 +84,7 @@ interface Actor {
   rig: TripoRigHandles;
   homeX: number;
   homeZ: number;
+  dashTargetX: number;
   actionStartedAt: number;
   hitStopUntil: number;
 }
@@ -91,10 +96,13 @@ interface Runtime {
 
 function actionNameFor(pose: FighterPose, role: HeroRole): string {
   if (pose === 'idle') return 'idle';
-  if (pose === 'attack' || pose === 'crit') return 'slash';
-  if (pose === 'hit' || pose === 'stun') return 'hurt';
+  if (pose === 'attack' || pose === 'crit') return 'dash_strike';
+  if (pose === 'hit') return role === 'tank' ? 'block_guard' : 'hurt';
+  if (pose === 'stun') return 'hurt';
   if (pose === 'defeat') return 'defeat_02';
-  if (pose === 'heal' || pose === 'ultimate') return role === 'healer' ? 'cast_a_spell' : 'slash';
+  if (pose === 'victory') return 'cheer_victory';
+  if (pose === 'heal') return role === 'healer' ? 'cast_a_spell' : 'cheer_victory';
+  if (pose === 'ultimate') return role === 'healer' ? 'cast_a_spell' : 'dash_strike';
   return 'idle';
 }
 
@@ -103,6 +111,7 @@ export default function BattleScene({
   eventId = 0,
   eventType = 'idle',
   attackerId,
+  isClash = false,
   className = '',
   onReady,
 }: BattleSceneProps) {
@@ -110,12 +119,14 @@ export default function BattleScene({
   const runtimeRef = useRef<Runtime | null>(null);
   const fightersRef = useRef(fighters);
   const readyRef = useRef(onReady);
+  const isClashRef = useRef(isClash);
   const eventRef = useRef({ eventId, eventType, attackerId });
 
   useEffect(() => {
     fightersRef.current = fighters;
     readyRef.current = onReady;
-  }, [fighters, onReady]);
+    isClashRef.current = isClash;
+  }, [fighters, onReady, isClash]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -176,41 +187,111 @@ export default function BattleScene({
         rightRim.position.set(4.5, 2.8, -2.5);
         scene.add(rightRim);
 
+        // Panggung 3D Garuda Cyber Coliseum (Gelombang A)
+        const stageGroup = new THREE.Group();
+        scene.add(stageGroup);
+
         const ground = new THREE.Mesh(
-          new THREE.PlaneGeometry(12, 8),
-          new THREE.MeshBasicMaterial({ color: 0x111a2c, transparent: true, opacity: 0.26, depthWrite: false })
+          new THREE.PlaneGeometry(14, 10),
+          new THREE.MeshBasicMaterial({ color: 0x090f1d, transparent: true, opacity: 0.34, depthWrite: false })
         );
         ground.rotation.x = -Math.PI / 2;
-        ground.position.y = -0.025;
-        scene.add(ground);
+        ground.position.y = -0.14;
+        stageGroup.add(ground);
+
+        const hexDais = new THREE.Mesh(
+          new THREE.CylinderGeometry(3.62, 3.92, 0.13, 6),
+          new THREE.MeshStandardMaterial({
+            color: 0x0f172a,
+            metalness: 0.82,
+            roughness: 0.32,
+          })
+        );
+        hexDais.position.y = -0.075;
+        stageGroup.add(hexDais);
+
+        const daisBevel = new THREE.Mesh(
+          new THREE.TorusGeometry(3.62, 0.032, 6, 6),
+          new THREE.MeshBasicMaterial({ color: 0x10b981, transparent: true, opacity: 0.78, depthWrite: false })
+        );
+        daisBevel.rotation.x = Math.PI / 2;
+        daisBevel.rotation.z = Math.PI / 6;
+        daisBevel.position.y = -0.005;
+        stageGroup.add(daisBevel);
 
         const platform = new THREE.Mesh(
-          new THREE.CircleGeometry(3.55, 64),
-          new THREE.MeshBasicMaterial({ color: 0x0b1220, transparent: true, opacity: 0.46, depthWrite: false })
+          new THREE.CircleGeometry(3.3, 64),
+          new THREE.MeshBasicMaterial({ color: 0x070d19, transparent: true, opacity: 0.56, depthWrite: false })
         );
         platform.rotation.x = -Math.PI / 2;
-        platform.position.y = -0.018;
-        scene.add(platform);
-        const arenaRim = new THREE.Mesh(
-          new THREE.TorusGeometry(3.48, 0.026, 8, 80),
-          new THREE.MeshBasicMaterial({ color: 0x10b981, transparent: true, opacity: 0.72, depthWrite: false })
+        platform.position.y = -0.004;
+        stageGroup.add(platform);
+
+        const centerCoreRing = new THREE.Mesh(
+          new THREE.RingGeometry(0.75, 0.86, 6),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.38, depthWrite: false, side: THREE.DoubleSide })
         );
-        arenaRim.rotation.x = Math.PI / 2;
-        arenaRim.position.y = 0.008;
-        scene.add(arenaRim);
+        centerCoreRing.rotation.x = -Math.PI / 2;
+        centerCoreRing.position.y = 0.004;
+        stageGroup.add(centerCoreRing);
+
         const innerRim = new THREE.Mesh(
-          new THREE.TorusGeometry(1.65, 0.012, 6, 64),
-          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.34, depthWrite: false })
+          new THREE.TorusGeometry(1.58, 0.013, 6, 64),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.36, depthWrite: false })
         );
         innerRim.rotation.x = Math.PI / 2;
         innerRim.position.y = 0.006;
-        scene.add(innerRim);
+        stageGroup.add(innerRim);
+
         const arenaHalo = new THREE.Mesh(
-          new THREE.RingGeometry(1.05, 1.09, 64),
-          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.13, depthWrite: false, side: THREE.DoubleSide })
+          new THREE.RingGeometry(1.08, 1.13, 64),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.14, depthWrite: false, side: THREE.DoubleSide })
         );
-        arenaHalo.position.set(0, 1.22, -1.1);
-        scene.add(arenaHalo);
+        arenaHalo.position.set(0, 1.24, -1.25);
+        stageGroup.add(arenaHalo);
+
+        // 4 Pilar Energi Coliseum kiri (biru) vs kanan (rose) membingkai duel
+        const coliseumCrystals: { crystal: Object3D; side: SceneSide; baseMat: { emissiveIntensity: number } }[] = [];
+        const pillarSpecs: { x: number; z: number; side: SceneSide }[] = [
+          { x: -3.25, z: -1.15, side: 'left' },
+          { x: -2.45, z: -1.45, side: 'left' },
+          { x: 3.25, z: -1.15, side: 'right' },
+          { x: 2.45, z: -1.45, side: 'right' },
+        ];
+        pillarSpecs.forEach((spec) => {
+          const teamColor = spec.side === 'left' ? 0x38bdf8 : 0xfb7185;
+          const pylon = new THREE.Group();
+          pylon.position.set(spec.x, 0, spec.z);
+
+          const base = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.14, 0.19, 1.15, 6),
+            new THREE.MeshStandardMaterial({ color: 0x111a2e, metalness: 0.88, roughness: 0.28 })
+          );
+          base.position.y = 0.56;
+          pylon.add(base);
+
+          const crystalMat = new THREE.MeshStandardMaterial({
+            color: teamColor,
+            metalness: 0.4,
+            roughness: 0.2,
+            emissive: teamColor,
+            emissiveIntensity: 0.75,
+          });
+          const crystal = new THREE.Mesh(new THREE.OctahedronGeometry(0.13, 0), crystalMat);
+          crystal.position.y = 1.32;
+          pylon.add(crystal);
+
+          const pylonRing = new THREE.Mesh(
+            new THREE.TorusGeometry(0.18, 0.012, 6, 24),
+            new THREE.MeshBasicMaterial({ color: teamColor, transparent: true, opacity: 0.7, depthWrite: false })
+          );
+          pylonRing.rotation.x = Math.PI / 2;
+          pylonRing.position.y = 1.16;
+          pylon.add(pylonRing);
+
+          stageGroup.add(pylon);
+          coliseumCrystals.push({ crystal, side: spec.side, baseMat: crystalMat });
+        });
 
         // Ambient energy motes floating across the arena floor
         const ambientCount = 34;
@@ -281,18 +362,27 @@ export default function BattleScene({
         };
 
         const setPose = (actor: Actor, pose: FighterPose) => {
-          const clipName = findClipName(prototypes.get(actor.role)?.animations ?? [], actionNameFor(pose, actor.role));
+          const wanted = actionNameFor(pose, actor.role);
+          const customClipMatch = actor.actions.has(wanted) ? wanted : undefined;
+          const fallbackName = findClipName(
+            prototypes.get(actor.role)?.animations ?? [],
+            pose === 'attack' || pose === 'crit' ? 'slash' : pose === 'victory' ? 'idle' : wanted
+          );
+          const clipName = customClipMatch ?? fallbackName;
           const next = clipName ? actor.actions.get(clipName) : undefined;
           actor.pose = pose;
           actor.actionStartedAt = performance.now() / 1000;
-          if (!next || actor.currentAction === next) return;
-          const isLoop = pose === 'idle' || (pose as RigPose) === 'victory';
+          if (!next) return;
+          if (actor.currentAction === next && (pose === 'idle' || pose === 'victory')) return;
+          const isLoop = pose === 'idle' || pose === 'victory';
           next.reset();
           configureTripoActionPlayback(next, clipName ?? 'idle', pose as RigPose, actor.role);
           next.setLoop(isLoop ? THREE.LoopRepeat : THREE.LoopOnce, isLoop ? Infinity : 1);
           next.clampWhenFinished = !isLoop;
           next.fadeIn(0.1).play();
-          actor.currentAction?.fadeOut(0.08);
+          if (actor.currentAction && actor.currentAction !== next) {
+            actor.currentAction.fadeOut(0.08);
+          }
           actor.currentAction = next;
         };
 
@@ -312,8 +402,15 @@ export default function BattleScene({
               mesh.receiveShadow = false;
             }
           });
+          const idleClipName = findClipName(prototype.animations, 'idle') ?? prototype.animations[0]?.name;
+          const baseIdleClip = idleClipName
+            ? prototype.animations.find((c) => c.name === idleClipName)
+            : undefined;
           const rig = await setupHeroRig(model, fighter.role, THREE, {
             facingSign: fighter.side === 'left' ? 1 : -1,
+            tintHex: fighter.tintHex,
+            tintStrength: fighter.tintStrength,
+            baseIdleClip,
           });
           if (cancelled || !scene) {
             disposeHeroRig(rig);
@@ -331,7 +428,12 @@ export default function BattleScene({
           root.add(shadow);
           const roleRing = new THREE.Mesh(
             new THREE.TorusGeometry(0.43, 0.02, 6, 32),
-            new THREE.MeshBasicMaterial({ color: HERO_ROLE_COLORS[fighter.role], transparent: true, opacity: 0.78, depthWrite: false })
+            new THREE.MeshBasicMaterial({
+              color: fighter.tintHex ?? HERO_ROLE_COLORS[fighter.role],
+              transparent: true,
+              opacity: 0.78,
+              depthWrite: false,
+            })
           );
           roleRing.rotation.x = Math.PI / 2;
           roleRing.position.y = 0.014;
@@ -341,7 +443,7 @@ export default function BattleScene({
             new THREE.MeshBasicMaterial({
               color: fighter.side === 'left' ? 0x38bdf8 : 0xfb7185,
               transparent: true,
-              opacity: 0.35,
+              opacity: 0.38,
               depthWrite: false,
               side: THREE.DoubleSide,
             })
@@ -349,15 +451,18 @@ export default function BattleScene({
           teamAuraRing.rotation.x = -Math.PI / 2;
           teamAuraRing.position.y = 0.01;
           root.add(teamAuraRing);
-          scene.add(root);
 
+          // Jangan masukkan root ke scene sebelum commit sinkron di syncActors agar zero orphan at (0,0,0)!
           const mixer = new THREE.AnimationMixer(model);
           const actions = new Map<string, AnimationAction>();
           for (const clip of prototype.animations) actions.set(clip.name, mixer.clipAction(clip));
+          for (const customClip of rig.customClips) actions.set(customClip.name, mixer.clipAction(customClip));
+
           const actor: Actor = {
             id: fighter.id,
             role: fighter.role,
             side: fighter.side,
+            tintHex: fighter.tintHex,
             pose: 'idle',
             root,
             visual: model,
@@ -369,11 +474,12 @@ export default function BattleScene({
             rig,
             homeX: 0,
             homeZ: 0,
+            dashTargetX: 0,
             actionStartedAt: performance.now() / 1000,
             hitStopUntil: 0,
           };
           mixer.addEventListener('finished', (event) => {
-            if (event.action === actor.currentAction && actor.pose !== 'idle' && actor.pose !== 'defeat') {
+            if (event.action === actor.currentAction && actor.pose !== 'idle' && actor.pose !== 'defeat' && actor.pose !== 'victory') {
               setPose(actor, 'idle');
             }
           });
@@ -414,43 +520,82 @@ export default function BattleScene({
             actor.root.position.set(homeX, 0, homeZ);
             actor.homeX = homeX;
             actor.homeZ = homeZ;
-            // Mobile GLBs face local -Z; mirror yaw so both teams face the arena center.
-            actor.root.rotation.y = fighter.side === 'left' ? -Math.PI / 4 : Math.PI / 4;
+            // Semua Tripo mobile GLB menghadap +X saat rot.y = 0:
+            // Kiri hadap kanan (+X) + miring 21° ke kamera; Kanan berbalik 180° hadap kiri (-X) + miring 21° ke kamera!
+            actor.root.rotation.y = fighter.side === 'left' ? -0.36 : -Math.PI + 0.36;
             const squadScale = count >= 3 ? 0.85 : count === 2 ? 0.93 : 1;
             actor.root.scale.setScalar(squadScale);
           }
         };
 
-        const syncActors = async (nextFighters: SceneFighter[]) => {
-          if (!scene || cancelled) return;
+        let syncChain: Promise<void> = Promise.resolve();
+        let syncEpoch = 0;
+
+        const runSerializedSync = async (nextFighters: SceneFighter[], epoch: number) => {
+          if (!scene || cancelled || epoch !== syncEpoch) return;
           const desiredIds = new Set(nextFighters.map((fighter) => fighter.id));
           for (const [id, actor] of actors) {
             if (!desiredIds.has(id)) {
               scene.remove(actor.root);
               actor.mixer.stopAllAction();
+              disposeHeroRig(actor.rig);
               actors.delete(id);
             }
           }
 
-          await Promise.all(
-            nextFighters.map(async (fighter) => {
-              let actor = actors.get(fighter.id);
-              if (actor && actor.role !== fighter.role) {
-                scene?.remove(actor.root);
+          const toCreate: SceneFighter[] = [];
+          for (const fighter of nextFighters) {
+            const existing = actors.get(fighter.id);
+            if (existing && (existing.role !== fighter.role || existing.tintHex !== fighter.tintHex)) {
+              scene.remove(existing.root);
+              existing.mixer.stopAllAction();
+              disposeHeroRig(existing.rig);
+              actors.delete(fighter.id);
+              toCreate.push(fighter);
+            } else if (!existing) {
+              toCreate.push(fighter);
+            }
+          }
+
+          const createdPairs = await Promise.all(
+            toCreate.map(async (fighter) => ({ fighter, actor: await createActor(fighter) }))
+          );
+
+          if (cancelled || epoch !== syncEpoch || !scene) {
+            for (const { actor } of createdPairs) {
+              if (actor) {
                 actor.mixer.stopAllAction();
                 disposeHeroRig(actor.rig);
-                actors.delete(fighter.id);
-                actor = undefined;
               }
-              if (!actor) {
-                actor = (await createActor(fighter)) ?? undefined;
-                if (actor) actors.set(fighter.id, actor);
-              }
-              if (!actor || cancelled) return;
-              if (actor.pose !== fighter.pose) setPose(actor, fighter.pose);
-            })
-          );
-          if (!cancelled) layoutActorTransforms(nextFighters);
+            }
+            return;
+          }
+
+          for (const { fighter, actor } of createdPairs) {
+            if (!actor) continue;
+            if (actors.has(fighter.id)) {
+              actor.mixer.stopAllAction();
+              disposeHeroRig(actor.rig);
+              continue;
+            }
+            actors.set(fighter.id, actor);
+            scene.add(actor.root);
+          }
+
+          for (const fighter of nextFighters) {
+            const actor = actors.get(fighter.id);
+            if (actor && actor.pose !== fighter.pose) {
+              setPose(actor, fighter.pose);
+            }
+          }
+          layoutActorTransforms(nextFighters);
+        };
+
+        const syncActors = (nextFighters: SceneFighter[]) => {
+          syncEpoch += 1;
+          const epoch = syncEpoch;
+          syncChain = syncChain.then(() => runSerializedSync(nextFighters, epoch));
+          return syncChain;
         };
 
         const addEffect = (
@@ -473,26 +618,33 @@ export default function BattleScene({
 
           if (type === 'player_attack' || type === 'player_crit' || type === 'enemy_attack' || type === 'ultimate') {
             const color = type === 'player_crit' || type === 'ultimate' ? 0xffcf5b : type === 'enemy_attack' ? 0xfb7185 : 0x62d6ff;
-            const from = source?.root.position.x ?? (type === 'enemy_attack' ? 1.2 : -1.2);
-            const to = target?.root.position.x ?? -from;
+            const from = source?.homeX ?? (type === 'enemy_attack' ? 1.2 : -1.2);
+            const to = target?.homeX ?? -from;
+
+            // Dash penyerang mendekati posisi musuh lalu kembali mulus mengikuti kurva 3-beat
+            if (source) {
+              const strikeMargin = source.side === 'left' ? -0.95 : 0.95;
+              source.dashTargetX = to + strikeMargin;
+            }
 
             // Per-actor hit-stop + camera trauma + emissive armor pulse (GameFeel pattern)
             const isHeavy = type === 'player_crit' || type === 'ultimate' || type === 'enemy_attack';
             cameraTrauma = Math.min(1, cameraTrauma + (type === 'ultimate' ? 0.85 : isHeavy ? 0.55 : 0.25));
             if (source) {
-              triggerRigFlash(source.rig, color, type === 'ultimate' ? 0.45 : 0.25);
+              triggerRigFlash(source.rig, color, type === 'ultimate' ? 0.45 : 0.28);
             }
             if (target) {
-              triggerRigFlash(target.rig, type === 'enemy_attack' ? 0xf43f5e : 0xffffff, 0.3);
+              triggerRigFlash(target.rig, type === 'enemy_attack' ? 0xf43f5e : 0xffffff, 0.34);
             }
             if (isHeavy) {
-              const freezeDur = type === 'ultimate' ? 0.1 : 0.07;
+              const freezeDur = type === 'ultimate' ? 0.11 : 0.08;
               if (source) source.hitStopUntil = nowSec + freezeDur;
               if (target) target.hitStopUntil = nowSec + freezeDur;
             }
 
             // Weapon tip emission point from real R_Hand bone socket
             const tipPos = source ? getWeaponTipWorldPosition(source.rig, source.root, THREE) : new THREE.Vector3(from, 0.95, 0.2);
+            const strikeStartX = source ? (source.homeX + to) * 0.5 : from;
 
             // Additive stretched slash crescent emitted along strike path
             const slash = new THREE.Mesh(
@@ -506,11 +658,11 @@ export default function BattleScene({
                 side: THREE.DoubleSide,
               })
             );
-            slash.position.set(tipPos.x, Math.max(0.75, tipPos.y), Math.max(0.45, tipPos.z));
-            slash.rotation.z = -0.45;
-            addEffect(slash, 0.42, (progress) => {
-              slash.position.x = tipPos.x + (to - tipPos.x) * Math.min(1, progress * 1.25);
-              slash.scale.setScalar(0.55 + progress * 0.78);
+            slash.position.set(strikeStartX, Math.max(0.75, tipPos.y), Math.max(0.45, tipPos.z));
+            slash.rotation.z = type === 'enemy_attack' ? 0.45 : -0.45;
+            addEffect(slash, 0.44, (progress) => {
+              slash.position.x = strikeStartX + (to - strikeStartX) * Math.min(1, progress * 1.15);
+              slash.scale.setScalar(0.62 + progress * 0.85);
               (slash.material as { opacity: number }).opacity = 0.94 * (1 - progress);
             });
 
@@ -650,6 +802,13 @@ export default function BattleScene({
           ambientMotes.rotation.y = now * 0.14;
           ambientMotes.position.y = Math.sin(now * 1.1) * 0.05;
           arenaHalo.scale.setScalar(1 + Math.sin(now * 1.4) * 0.025);
+          centerCoreRing.rotation.z = -now * 0.35;
+          daisBevel.material.opacity = isClashRef.current ? 0.75 + Math.sin(now * 6) * 0.2 : 0.72;
+          coliseumCrystals.forEach((item, idx) => {
+            item.crystal.rotation.y = now * 1.2 + idx;
+            item.crystal.position.y = 1.32 + Math.sin(now * 2.2 + idx) * 0.04;
+            item.baseMat.emissiveIntensity = isClashRef.current ? 1.15 + Math.sin(now * 7) * 0.35 : 0.75;
+          });
 
           // Camera trauma decay (GameFeel.js damped impulse)
           if (cameraTrauma > 0.001) {
@@ -663,7 +822,7 @@ export default function BattleScene({
           }
 
           actors.forEach((actor) => {
-            const lungeDuration = actor.role === 'assassin' ? 0.56 : actor.role === 'tank' ? 0.72 : 0.62;
+            const lungeDuration = actor.role === 'assassin' ? 0.66 : actor.role === 'tank' ? 0.78 : 0.72;
             if (now >= actor.hitStopUntil) {
               actor.mixer.update(delta);
             }
@@ -683,13 +842,19 @@ export default function BattleScene({
               actor.roleRing.scale.setScalar(1 + Math.sin(now * 2 + actor.id.length) * 0.035);
             } else {
               const isAttack = actor.pose === 'attack' || actor.pose === 'crit' || actor.pose === 'ultimate';
-              const distance = actor.role === 'assassin' ? 0.36 : actor.role === 'tank' ? 0.2 : 0.26;
-              const direction = actor.side === 'left' ? 1 : -1;
               const lungeFactor = curve ? curve.lunge : 0;
-              actor.root.position.x = actor.homeX + (isAttack ? lungeFactor * distance * direction : 0);
-              actor.root.position.y = isAttack ? Math.max(0, lungeFactor) * 0.05 : 0;
+              if (isAttack && actor.dashTargetX !== 0) {
+                const span = actor.dashTargetX - actor.homeX;
+                actor.root.position.x = actor.homeX + lungeFactor * span;
+                actor.root.position.y = Math.max(0, lungeFactor) * 0.08;
+              } else {
+                const flinch = actor.pose === 'hit' ? -0.18 * Math.sin(Math.min((now - actor.actionStartedAt) / 0.45, 1) * Math.PI) : 0;
+                const dir = actor.side === 'left' ? 1 : -1;
+                actor.root.position.x = actor.homeX + flinch * dir;
+                actor.root.position.y = 0;
+              }
               actor.shadow.scale.setScalar(1);
-              actor.roleRing.scale.setScalar(1 + Math.max(0, lungeFactor) * 0.15);
+              actor.roleRing.scale.setScalar(1 + Math.max(0, lungeFactor) * 0.18);
             }
           });
           const elapsed = performance.now() / 1000;

@@ -155,18 +155,26 @@ export default function BattleStage({
     if (isPlayerSideAttack) return 'hit';
     return 'idle';
   };
+  const LEFT_TINTS = [undefined, 0x38bdf8, 0x818cf8];
+  const RIGHT_TINTS = [0xfb7185, 0xf97316, 0xc084fc];
+  const botTintStrength = botDifficulty === 'eselon' ? 0.3 : botDifficulty === 'pns' ? 0.24 : 0.18;
+
   const sceneFighters: SceneFighter[] = [
     ...leftTeam.map((member, idx) => ({
       id: member.userId,
       role: resolveRole(member, botDifficulty, idx, leftTeam.length),
       side: 'left' as const,
       pose: getLeftPose(member),
+      tintHex: member.userId === myUserId ? undefined : LEFT_TINTS[idx % LEFT_TINTS.length],
+      tintStrength: 0.24,
     })),
     ...rightTeam.map((member, idx) => ({
       id: member.userId,
       role: resolveRole(member, botDifficulty, idx, rightTeam.length),
       side: 'right' as const,
       pose: getRightPose(member),
+      tintHex: RIGHT_TINTS[idx % RIGHT_TINTS.length],
+      tintStrength: botTintStrength,
     })),
   ];
 
@@ -227,6 +235,7 @@ export default function BattleStage({
           eventId={event?.id}
           eventType={event?.type}
           attackerId={event?.attackerId}
+          isClash={isFinalClash || isSuddenDeath}
           onReady={() => setSceneReady(true)}
         />
         <div className={`relative z-10 flex h-full min-w-0 items-end justify-between ${isTrio ? 'gap-0' : 'gap-1'}`}>

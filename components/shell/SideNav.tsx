@@ -4,10 +4,11 @@
 // Sidebar navigasi untuk Desktop (≥768px) — Duolingo × MLBB style
 
 import { motion } from 'framer-motion';
-import { Swords, BookOpen, Trophy, Camera, Home, Shield } from 'lucide-react';
+import { Swords, BookOpen, Trophy, Camera, Home } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
+import RankEmblem from '../RankEmblem';
 
 type View =
   | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -59,8 +60,8 @@ export default function SideNav({ currentView, profile, onNavigate }: SideNavPro
             </div>
             <div className="flex-1 min-w-0">
               <p className="font-extrabold text-xs text-white truncate">{profile.nickname}</p>
-              <p className="text-[11px] text-amber-400 font-bold flex items-center gap-1 mt-0.5 truncate">
-                <Shield size={10} />
+              <p className="text-[11px] text-amber-400 font-bold flex items-center gap-1.5 mt-0.5 truncate">
+                <RankEmblem tier={tier} size={14} />
                 {tierInfo.label} · {profile.rankPoints}
               </p>
             </div>
