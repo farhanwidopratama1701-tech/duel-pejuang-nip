@@ -726,6 +726,51 @@ export function getWeaponTipWorldPosition(
   return out;
 }
 
+/**
+ * Menyejajarkan titik tengah kedua kaki pada frame awal animasi `idle`
+ * tepat ke pusat lokal (0, 0) milik `root` agar karakter berdiri persis di tengah cincin.
+ */
+export function centerVisualOnIdleStance(
+  visual: Object3D,
+  root: Object3D,
+  handles: TripoRigHandles,
+  idleClip: AnimationClip | undefined,
+  THREE: typeof import('three')
+): void {
+  const { L_Foot, R_Foot, Hip } = handles.bones;
+  const boneA = L_Foot ?? Hip;
+  const boneB = R_Foot ?? Hip;
+  if (!boneA || !boneB) return;
+
+  interface TempMixer {
+    clipAction: (c: AnimationClip) => { play: () => void };
+    update: (dt: number) => void;
+    stopAllAction: () => void;
+    uncacheRoot: (r: Object3D) => void;
+  }
+
+  let tmpMixer: TempMixer | null = null;
+  if (idleClip) {
+    tmpMixer = new THREE.AnimationMixer(visual) as unknown as TempMixer;
+    tmpMixer.clipAction(idleClip).play();
+    tmpMixer.update(0);
+  }
+  root.updateMatrixWorld(true);
+
+  const posA = boneA.getWorldPosition(new THREE.Vector3());
+  const posB = boneB.getWorldPosition(new THREE.Vector3());
+  const midLocal = root.worldToLocal(posA.add(posB).multiplyScalar(0.5));
+
+  visual.position.x -= midLocal.x;
+  visual.position.z -= midLocal.z;
+  root.updateMatrixWorld(true);
+
+  if (tmpMixer) {
+    tmpMixer.stopAllAction();
+    tmpMixer.uncacheRoot(visual);
+  }
+}
+
 export function configureTripoActionPlayback(
   action: AnimationAction,
   clipName: string,

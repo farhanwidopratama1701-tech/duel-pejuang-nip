@@ -20,6 +20,7 @@ import {
   type HeroRole,
 } from '@/lib/heroModels';
 import {
+  centerVisualOnIdleStance,
   configureTripoActionPlayback,
   disposeHeroRig,
   setupHeroRig,
@@ -216,6 +217,7 @@ export default function HeroShowcaseScene({
           rigHandles = null;
           return;
         }
+        centerVisualOnIdleStance(visual, root, rigHandles, baseIdleClip, THREE);
         if (mode === 'cutscene') {
           triggerRigFlash(rigHandles, HERO_ROLE_COLORS[role], 0.55);
         }

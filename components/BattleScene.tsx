@@ -20,6 +20,7 @@ import {
   type HeroRole,
 } from '@/lib/heroModels';
 import {
+  centerVisualOnIdleStance,
   configureTripoActionPlayback,
   disposeHeroRig,
   getWeaponTipWorldPosition,
@@ -452,6 +453,7 @@ export default function BattleScene({
           teamAuraRing.rotation.x = -Math.PI / 2;
           teamAuraRing.position.y = 0.01;
           root.add(teamAuraRing);
+          centerVisualOnIdleStance(model, root, rig, baseIdleClip, THREE);
 
           // Jangan masukkan root ke scene sebelum commit sinkron di syncActors agar zero orphan at (0,0,0)!
           const mixer = new THREE.AnimationMixer(model);
