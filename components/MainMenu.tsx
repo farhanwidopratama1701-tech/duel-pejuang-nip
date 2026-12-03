@@ -26,7 +26,7 @@ interface MainMenuProps {
   onLeaderboard: () => void;
   onTryout: () => void;
   onPhotobooth?: () => void;
-  onClaimMission?: (rewardRp: number) => void;
+  onClaimMission?: (missionId: DailyMissionId, rewardRp: number) => void;
 }
 
 const emptySubscribe = () => () => {};
@@ -373,7 +373,7 @@ export default function MainMenu({
                         if (res.rewardRp > 0) {
                           playSound('win');
                           setDailyState(res.state);
-                          onClaimMission?.(res.rewardRp);
+                          onClaimMission?.(m.id as DailyMissionId, res.rewardRp);
                         }
                       }}
                       className="w-full py-1 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-display font-black text-[10px] cursor-pointer"

@@ -19,30 +19,49 @@ export function detectDevice(): DeviceType {
   return window.innerWidth < 768 ? 'mobile' : 'desktop';
 }
 
-/** Upsert presence user ke Supabase */
+/** Upsert presence user ke Supabase via RPC aman (fallback jika pre-migration) */
 export async function upsertPresence(
   userId: string,
   nickname: string,
   deviceType: DeviceType,
   currentView: string
 ): Promise<void> {
-  if (!isSupabaseConfigured || !supabase || !userId || !nickname) return;
-  await supabase.from('user_presence').upsert(
-    {
-      user_id: userId,
-      nickname,
-      device_type: deviceType,
-      current_view: currentView,
-      last_seen: new Date().toISOString(),
-    },
-    { onConflict: 'user_id' }
-  );
+  if (!isSupabaseConfigured || !supabase || !userId || !nickname.trim()) return;
+  try {
+    const { error } = await supabase.rpc('upsert_user_presence', {
+      p_user_id: userId,
+      p_nickname: nickname.trim().slice(0, 24),
+      p_device_type: deviceType,
+      p_current_view: currentView.slice(0, 32),
+    });
+    if (error && (error.code === 'PGRST202' || error.code === '42883')) {
+      await supabase.from('user_presence').upsert(
+        {
+          user_id: userId,
+          nickname: nickname.trim().slice(0, 24),
+          device_type: deviceType,
+          current_view: currentView.slice(0, 32),
+          last_seen: new Date().toISOString(),
+        },
+        { onConflict: 'user_id' }
+      );
+    }
+  } catch {
+    // ignore transient network failure
+  }
 }
 
 /** Hapus presence saat user leave */
 export async function removePresence(userId: string): Promise<void> {
   if (!isSupabaseConfigured || !supabase || !userId) return;
-  await supabase.from('user_presence').delete().eq('user_id', userId);
+  try {
+    const { error } = await supabase.rpc('remove_user_presence', { p_user_id: userId });
+    if (error && (error.code === 'PGRST202' || error.code === '42883')) {
+      await supabase.from('user_presence').delete().eq('user_id', userId);
+    }
+  } catch {
+    // ignore transient network failure
+  }
 }
 
 /** Ambil list presence yang aktif (last_seen dalam 2 menit terakhir) */

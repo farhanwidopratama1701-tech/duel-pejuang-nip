@@ -90,7 +90,12 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
           : p
       )
     );
-    await addReaction(photo.id, emoji, photo.reactions);
+    const updatedReactions = await addReaction(photo.id, emoji);
+    if (updatedReactions) {
+      setPhotos((prev) =>
+        prev.map((p) => (p.id === photo.id ? { ...p, reactions: updatedReactions } : p))
+      );
+    }
     setReacting(null);
   };
 

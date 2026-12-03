@@ -31,7 +31,7 @@ import questionsData from '@/data/questions.json';
 import type { TryoutParticipant, TryoutQuestion, TryoutResult } from '@/lib/tryoutTypes';
 import { selectQuestionsLocal, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
 import { selectQuestionsFromDB, saveSesiToDB } from '@/lib/tryoutSupabase';
-import { upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
+import { upsertArenaLeaderboard, recordArenaMatchServer, claimDailyMissionServer } from '@/lib/leaderboardSupabase';
 import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
 import { setBgmTrack } from '@/lib/soundEffects';
 import { recordDailyMatch, recordDailyTryout } from '@/lib/dailyMissions';
@@ -864,12 +864,47 @@ export default function Home() {
     profileRef.current = updated;
     saveProfile(updated);
     dispatch({ type: 'SET_PROFILE', profile: updated });
-    upsertArenaLeaderboard(updated);
     recordDailyMatch({ won, correctCount: stats?.correctCount ?? 0 });
     recordReviewEntriesToHistory(buildDuelReviewEntries(stats));
 
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, myMaxHp, opponentMaxHp, pointsChange, newRankPoints, stats });
-  }, [gameState.profile, gameState.isBot, gameState.botDifficulty]);
+
+    // Sinkronkan ke server API secara otoritatif
+    if (updated.nickname.trim()) {
+      const answerProof = stats?.answerHistory?.map((h) => ({
+        questionId: h.question.id,
+        chosen: h.chosen,
+      }));
+      void recordArenaMatchServer({
+        nickname: updated.nickname,
+        selectedFormasi: updated.selectedFormasi,
+        isBot: gameState.isBot,
+        botDifficulty: gameState.botDifficulty,
+        battleMode: gameState.battleMode,
+        won,
+        answerProof,
+      }).then((serverRes) => {
+        if (
+          serverRes?.persisted &&
+          serverRes.applied &&
+          typeof serverRes.rankPoints === 'number' &&
+          typeof serverRes.winStreak === 'number'
+        ) {
+          const base = profileRef.current ?? updated;
+          if (base.rankPoints !== serverRes.rankPoints || base.winStreak !== serverRes.winStreak) {
+            const synced: PlayerProfile = {
+              ...base,
+              rankPoints: serverRes.rankPoints,
+              winStreak: serverRes.winStreak,
+            };
+            profileRef.current = synced;
+            saveProfile(synced);
+            dispatch({ type: 'SET_PROFILE', profile: synced });
+          }
+        }
+      });
+    }
+  }, [gameState.profile, gameState.isBot, gameState.botDifficulty, gameState.battleMode]);
 
   // BGM track synchronization across menus vs quiet exam views (Arena manages its own combat/intense track)
   useEffect(() => {
@@ -978,13 +1013,31 @@ export default function Home() {
             onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
             onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
             onPhotobooth={() => dispatch({ type: 'GOTO', view: 'photobooth-wall' })}
-            onClaimMission={(rewardRp) => {
+            onClaimMission={(missionId, rewardRp) => {
               const current = profileRef.current ?? gameState.profile;
               const updated = { ...current, rankPoints: current.rankPoints + rewardRp };
               profileRef.current = updated;
               saveProfile(updated);
               dispatch({ type: 'SET_PROFILE', profile: updated });
-              upsertArenaLeaderboard(updated);
+              if (updated.nickname.trim()) {
+                void claimDailyMissionServer({
+                  nickname: updated.nickname,
+                  selectedFormasi: updated.selectedFormasi,
+                  missionId,
+                }).then((serverRes) => {
+                  if (serverRes?.persisted && typeof serverRes.rankPoints === 'number') {
+                    const base = profileRef.current ?? updated;
+                    if (base.rankPoints !== serverRes.rankPoints) {
+                      const synced = { ...base, rankPoints: serverRes.rankPoints };
+                      profileRef.current = synced;
+                      saveProfile(synced);
+                      dispatch({ type: 'SET_PROFILE', profile: synced });
+                    }
+                  }
+                });
+              } else {
+                upsertArenaLeaderboard(updated);
+              }
             }}
           />
         </PageTransition>

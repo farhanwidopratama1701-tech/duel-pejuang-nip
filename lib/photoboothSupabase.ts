@@ -1,5 +1,5 @@
 // lib/photoboothSupabase.ts
-// Upload foto ke Supabase Storage & kelola reaksi galeri photobooth
+// Upload foto ke Supabase Storage & kelola galeri photobooth via server API / RPC aman
 
 import { supabase, isSupabaseConfigured } from './supabase';
 
@@ -11,6 +11,8 @@ export interface PhotoboothEntry {
   reactions: Record<string, number>;
   created_at: string;
 }
+
+const MAX_UPLOAD_BYTES = 1024 * 1024; // 1 MB hard cap
 
 /** Kompres Blob/File gambar ke maksimal maxKB KB via Canvas */
 export async function compressImage(blob: Blob, maxKB = 400): Promise<Blob> {
@@ -60,7 +62,12 @@ export async function compressImage(blob: Blob, maxKB = 400): Promise<Blob> {
 export async function uploadPhoto(blob: Blob, userId: string): Promise<string | null> {
   if (!isSupabaseConfigured || !supabase) return null;
   const compressed = await compressImage(blob);
-  const filename = `${userId}_${Date.now()}.jpg`;
+  if (compressed.size > MAX_UPLOAD_BYTES) {
+    console.error('Ukuran foto melebihi batas 1 MB setelah kompresi.');
+    return null;
+  }
+  const safeUid = userId.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64) || 'guest';
+  const filename = `${safeUid}_${Date.now()}.jpg`;
   const { error } = await supabase.storage
     .from('photobooth')
     .upload(filename, compressed, { contentType: 'image/jpeg', upsert: false });
@@ -69,62 +76,67 @@ export async function uploadPhoto(blob: Blob, userId: string): Promise<string | 
   return data.publicUrl;
 }
 
-/** Simpan entry foto ke tabel photobooth_gallery */
+/** Simpan entry foto ke tabel photobooth_gallery via Server API tervalidasi */
 export async function savePhotoEntry(
   userId: string,
   nickname: string,
   imageUrl: string
 ): Promise<PhotoboothEntry | null> {
   if (!isSupabaseConfigured || !supabase) return null;
-  const { data, error } = await supabase
-    .from('photobooth_gallery')
-    .insert({ user_id: userId, nickname, image_url: imageUrl, reactions: {} })
-    .select()
-    .single();
-  if (error) { console.error('Simpan entry gagal:', error); return null; }
-  return data as PhotoboothEntry;
+  try {
+    const res = await fetch('/api/photobooth/entry', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ userId, nickname, imageUrl }),
+    });
+    if (!res.ok) return null;
+    const json = (await res.json()) as { ok: boolean; entry?: PhotoboothEntry | null };
+    return json.entry ?? null;
+  } catch (error) {
+    console.error('Simpan entry gagal:', error);
+    return null;
+  }
 }
 
-/** Hapus foto dari tabel photobooth_gallery dan Storage bucket */
+/** Hapus foto milik sendiri melalui endpoint server tervalidasi */
 export async function deletePhotoEntry(photo: PhotoboothEntry, userId: string): Promise<boolean> {
   if (!isSupabaseConfigured || !supabase || photo.user_id !== userId) return false;
 
-  // Hapus file di Storage jika URL berasal dari bucket photobooth
-  const marker = '/photobooth/';
-  const idx = photo.image_url.indexOf(marker);
-  if (idx !== -1) {
-    const filename = decodeURIComponent(photo.image_url.slice(idx + marker.length).split('?')[0]);
-    if (filename) {
-      await supabase.storage.from('photobooth').remove([filename]);
-    }
-  }
-
-  const { error } = await supabase
-    .from('photobooth_gallery')
-    .delete()
-    .eq('id', photo.id)
-    .eq('user_id', userId);
-
-  if (error) {
+  try {
+    const res = await fetch('/api/photobooth/delete', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ photoId: photo.id, userId }),
+    });
+    if (!res.ok) return false;
+    const json = (await res.json()) as { ok?: boolean };
+    return Boolean(json.ok);
+  } catch (error) {
     console.error('Hapus foto gagal:', error);
     return false;
   }
-  return true;
 }
 
-/** Tambah/toggle reaksi emoji pada foto */
+/** Tambah reaksi emoji secara atomik via Server API / RPC (bebas race condition) */
 export async function addReaction(
   photoId: string,
   emoji: string,
-  currentReactions: Record<string, number>
-): Promise<void> {
-  if (!isSupabaseConfigured || !supabase) return;
-  const updated = { ...currentReactions };
-  updated[emoji] = (updated[emoji] ?? 0) + 1;
-  await supabase
-    .from('photobooth_gallery')
-    .update({ reactions: updated })
-    .eq('id', photoId);
+  _currentReactions?: Record<string, number>
+): Promise<Record<string, number> | null> {
+  void _currentReactions;
+  if (!isSupabaseConfigured || !supabase) return null;
+  try {
+    const res = await fetch('/api/photobooth/react', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ photoId, emoji }),
+    });
+    if (!res.ok) return null;
+    const json = (await res.json()) as { ok?: boolean; reactions?: Record<string, number> };
+    return json.reactions ?? null;
+  } catch {
+    return null;
+  }
 }
 
 /** Ambil 30 foto terbaru */
