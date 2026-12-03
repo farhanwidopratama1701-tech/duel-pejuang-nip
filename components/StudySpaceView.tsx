@@ -30,6 +30,7 @@ import {
 import {
   OPTION_KEYS,
   type ReviewEntry,
+  buildSmartDrillSelection,
   evaluateReviewEntry,
   loadBookmarkedQuestionIds,
   loadTopicMastery,
@@ -370,6 +371,16 @@ export default function StudySpaceView({
     return map;
   }, [playableQuestions]);
 
+  const smartDrill = useMemo(
+    () =>
+      buildSmartDrillSelection(playableQuestions, {
+        wrongIds,
+        mastery: masteryList,
+        limit: 10,
+      }),
+    [playableQuestions, wrongIds, masteryList]
+  );
+
   const refreshSavedState = () => {
     setBookmarkedIds(loadBookmarkedQuestionIds());
     setWrongIds(loadWrongHistoryIds());
@@ -633,6 +644,51 @@ export default function StudySpaceView({
       {/* TAB 1: MATERI & TOPIK */}
       {activeTab === 'materi' && (
         <div className="flex flex-col gap-3">
+          {/* Smart Drill Adaptif */}
+          {smartDrill.questions.length > 0 && (
+            <div className="rounded-2xl border border-indigo-500/40 bg-gradient-to-br from-indigo-950/70 via-[#131c31] to-sky-950/40 p-3.5 flex flex-col gap-2.5">
+              <div className="flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider text-amber-300">
+                    <Target className="w-3.5 h-3.5 text-amber-400" />
+                    Smart Drill Adaptif
+                  </span>
+                  <p className="font-display font-black text-sm text-white mt-0.5 truncate">
+                    {smartDrill.title}
+                  </p>
+                  <p className="text-[11px] text-slate-300 leading-snug mt-0.5">
+                    {smartDrill.subtitle}
+                  </p>
+                </div>
+                <span className="flex-shrink-0 text-[10px] font-black px-2 py-1 rounded-lg bg-indigo-500/20 border border-indigo-400/40 text-indigo-200 tabular-nums">
+                  {smartDrill.questions.length} Soal
+                </span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    startPractice(smartDrill.title, smartDrill.questions, 'tabs');
+                  }}
+                  className="py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-[3px] border-emerald-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <Play className="w-3.5 h-3.5" /> Latihan Cerdas (Santai)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    onPracticeInDuel(smartDrill.questions.map((q) => q.id));
+                  }}
+                  className="py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <Swords className="w-3.5 h-3.5" /> Duel Bot Smart Drill
+                </button>
+              </div>
+            </div>
+          )}
+
           <div className="flex flex-wrap gap-1.5">
             {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
               <button

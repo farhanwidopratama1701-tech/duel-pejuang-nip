@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { Shield, Swords, Sparkles } from 'lucide-react';
 import type {
   AnimationAction,
   AnimationMixer,
@@ -10,6 +11,7 @@ import type {
   WebGLRenderer,
 } from 'three';
 import type { Formasi } from '@/lib/types';
+import { WebGLErrorBoundary, hasWebGLSupport } from './WebGLErrorBoundary';
 import {
   FORMASI_TO_ROLE,
   HERO_MODEL_URLS,
@@ -37,20 +39,46 @@ interface HeroShowcaseSceneProps {
   mode?: 'showcase' | 'cutscene';
 }
 
-export default function HeroShowcaseScene({
-  formasi,
+function HeroShowcaseFallback({ role, compact }: { role: HeroRole; compact: boolean }) {
+  const meta = HERO_ROLE_META[role];
+  const Icon = role === 'assassin' ? Swords : role === 'tank' ? Shield : Sparkles;
+  return (
+    <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-1 p-2 text-center">
+      <div className={`rounded-2xl border p-2.5 ${meta.badgeClass}`}>
+        <Icon className={compact ? 'h-5 w-5' : 'h-7 w-7'} strokeWidth={2.4} />
+      </div>
+      {!compact && (
+        <span className={`text-[10px] font-display font-black uppercase tracking-wider ${meta.accentText}`}>
+          {meta.codename}
+        </span>
+      )}
+    </div>
+  );
+}
+
+function HeroShowcaseCanvas({
+  role,
   className = '',
   compact = false,
   mode = 'showcase',
-}: HeroShowcaseSceneProps) {
+}: {
+  role: HeroRole;
+  className?: string;
+  compact?: boolean;
+  mode?: 'showcase' | 'cutscene';
+}) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const role: HeroRole = FORMASI_TO_ROLE[formasi];
   const meta = HERO_ROLE_META[role];
-  const [loaded, setLoaded] = useState(false);
+  const [status, setStatus] = useState<'loading' | 'ready' | 'fallback'>('loading');
 
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
+
+    if (!hasWebGLSupport()) {
+      const tid = setTimeout(() => setStatus('fallback'), 0);
+      return () => clearTimeout(tid);
+    }
 
     let cancelled = false;
     let frame = 0;
@@ -62,8 +90,7 @@ export default function HeroShowcaseScene({
     let rigHandles: TripoRigHandles | null = null;
     let mixer: AnimationMixer | null = null;
     let introTimer: ReturnType<typeof setTimeout> | null = null;
-
-    setLoaded(false);
+    let handleContextLost: ((e: Event) => void) | null = null;
 
     const reducedMotion =
       typeof window !== 'undefined' &&
@@ -182,6 +209,12 @@ export default function HeroShowcaseScene({
         renderer.toneMappingExposure = 1.18;
         renderer.domElement.className = 'block h-full w-full';
         renderer.domElement.setAttribute('aria-hidden', 'true');
+        handleContextLost = (e: Event) => {
+          e.preventDefault();
+          cancelled = true;
+          setStatus('fallback');
+        };
+        renderer.domElement.addEventListener('webglcontextlost', handleContextLost, false);
         container.appendChild(renderer.domElement);
         disposeEnv = await applySceneEnvironment(THREE, renderer, scene, mode === 'cutscene' ? 0.92 : 0.78);
         if (cancelled) {
@@ -263,7 +296,7 @@ export default function HeroShowcaseScene({
           configureTripoActionPlayback(idleAction, idleName ?? 'idle', 'idle', role);
         }
 
-        setLoaded(true);
+        setStatus('ready');
 
         resizeObserver = new ResizeObserver((entries) => {
           const entry = entries[0];
@@ -326,7 +359,7 @@ export default function HeroShowcaseScene({
         };
         frame = requestAnimationFrame(animate);
       } catch {
-        setLoaded(false);
+        if (!cancelled) setStatus('fallback');
       }
     };
 
@@ -353,6 +386,9 @@ export default function HeroShowcaseScene({
       }
       disposeEnv?.();
       if (renderer) {
+        if (handleContextLost) {
+          renderer.domElement.removeEventListener('webglcontextlost', handleContextLost);
+        }
         renderer.dispose();
         renderer.domElement.remove();
       }
@@ -366,7 +402,7 @@ export default function HeroShowcaseScene({
         aria-hidden="true"
       />
       <div ref={containerRef} className="relative h-full w-full" />
-      {!loaded && (
+      {status === 'loading' && (
         <div
           className="pointer-events-none absolute inset-0 flex items-center justify-center"
           aria-hidden="true"
@@ -374,6 +410,29 @@ export default function HeroShowcaseScene({
           <div className="h-10 w-10 animate-pulse rounded-full bg-slate-700/40 border border-slate-600/40" />
         </div>
       )}
+      {status === 'fallback' && <HeroShowcaseFallback role={role} compact={compact} />}
     </div>
+  );
+}
+
+export default function HeroShowcaseScene({
+  formasi,
+  className = '',
+  compact = false,
+  mode = 'showcase',
+}: HeroShowcaseSceneProps) {
+  const role: HeroRole = FORMASI_TO_ROLE[formasi];
+  const meta = HERO_ROLE_META[role];
+  const fallbackNode = (
+    <div className={`relative overflow-hidden ${className}`}>
+      <div className={`pointer-events-none absolute inset-0 bg-gradient-to-t ${meta.glowClass}`} aria-hidden="true" />
+      <HeroShowcaseFallback role={role} compact={compact} />
+    </div>
+  );
+
+  return (
+    <WebGLErrorBoundary fallback={fallbackNode}>
+      <HeroShowcaseCanvas key={`${role}-${mode}`} role={role} className={className} compact={compact} mode={mode} />
+    </WebGLErrorBoundary>
   );
 }

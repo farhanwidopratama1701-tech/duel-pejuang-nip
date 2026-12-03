@@ -43,6 +43,14 @@ export interface ExplanationSection {
   body: string;
 }
 
+export interface SmartDrillPlan {
+  title: string;
+  subtitle: string;
+  weakTopicLabel: string | null;
+  questions: Question[];
+  mode: 'remediation' | 'weak_topic' | 'balanced';
+}
+
 const BOOKMARK_STORAGE_KEY = 'dpn_bookmarked_questions';
 const WRONG_HISTORY_STORAGE_KEY = 'dpn_wrong_history';
 const TOPIC_MASTERY_STORAGE_KEY = 'dpn_topic_mastery';
@@ -310,4 +318,112 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
   }
 
   return [{ title: 'Penjelasan & Alasan Jawaban', body: text }];
+}
+
+/**
+ * Menyusun paket latihan adaptif ("Smart Drill") dari PR soal salah + topik terlemah,
+ * dengan fallback seimbang TWK/TIU/TKP jika histori pemain masih baru.
+ */
+export function buildSmartDrillSelection(
+  playableQuestions: Question[],
+  opts?: {
+    wrongIds?: string[];
+    mastery?: TopicBreakdownItem[];
+    limit?: number;
+  }
+): SmartDrillPlan {
+  const limit = Math.max(1, opts?.limit ?? 10);
+  const wrongIds = opts?.wrongIds ?? loadWrongHistoryIds();
+  const mastery = opts?.mastery ?? loadTopicMastery();
+
+  const picked: Question[] = [];
+  const pickedSet = new Set<string>();
+  const byId = new Map<string, Question>();
+  for (const q of playableQuestions) byId.set(q.id, q);
+
+  const pushUnique = (q: Question | undefined) => {
+    if (!q || pickedSet.has(q.id) || picked.length >= limit) return;
+    pickedSet.add(q.id);
+    picked.push(q);
+  };
+
+  let remediationCount = 0;
+  for (let i = wrongIds.length - 1; i >= 0 && picked.length < limit; i--) {
+    const q = byId.get(wrongIds[i]);
+    if (q) {
+      pushUnique(q);
+      remediationCount += 1;
+    }
+  }
+
+  const sortedWeak = [...mastery].sort((a, b) => a.accuracyPct - b.accuracyPct);
+  const primaryWeak = sortedWeak[0] ?? null;
+
+  for (const topic of sortedWeak) {
+    if (picked.length >= limit) break;
+    const candidates = playableQuestions.filter((q) => {
+      if (pickedSet.has(q.id) || q.kategori !== topic.kategori) return false;
+      const lbl = formatSubkategori(q.subkategori) || q.kategori;
+      return lbl.toLowerCase() === topic.label.toLowerCase();
+    });
+    for (const q of candidates) {
+      pushUnique(q);
+      if (picked.length >= limit) break;
+    }
+  }
+
+  if (picked.length < limit) {
+    const buckets: Record<Kategori, Question[]> = {
+      TWK: playableQuestions.filter((q) => q.kategori === 'TWK' && !pickedSet.has(q.id)),
+      TIU: playableQuestions.filter((q) => q.kategori === 'TIU' && !pickedSet.has(q.id)),
+      TKP: playableQuestions.filter((q) => q.kategori === 'TKP' && !pickedSet.has(q.id)),
+    };
+    const order: Kategori[] = ['TWK', 'TIU', 'TKP'];
+    let idx = 0;
+    while (picked.length < limit) {
+      const kat = order[idx % 3];
+      const next = buckets[kat].shift();
+      if (next) pushUnique(next);
+      idx += 1;
+      if (!next && buckets.TWK.length === 0 && buckets.TIU.length === 0 && buckets.TKP.length === 0) {
+        break;
+      }
+    }
+  }
+
+  if (remediationCount > 0 && primaryWeak) {
+    return {
+      title: `Smart Drill · ${primaryWeak.label}`,
+      subtitle: `${remediationCount} PR soal salah + penguatan ${primaryWeak.label} (${primaryWeak.accuracyPct}%)`,
+      weakTopicLabel: primaryWeak.label,
+      questions: picked,
+      mode: 'remediation',
+    };
+  }
+  if (remediationCount > 0) {
+    return {
+      title: 'Smart Drill · PR Soal Salah',
+      subtitle: `${remediationCount} soal yang sempat keliru siap ditaklukkan ulang`,
+      weakTopicLabel: null,
+      questions: picked,
+      mode: 'remediation',
+    };
+  }
+  if (primaryWeak) {
+    return {
+      title: `Smart Drill · ${primaryWeak.label}`,
+      subtitle: `Fokus naikkan akurasi topik terlemah (${primaryWeak.kategori} · ${primaryWeak.accuracyPct}%)`,
+      weakTopicLabel: primaryWeak.label,
+      questions: picked,
+      mode: 'weak_topic',
+    };
+  }
+
+  return {
+    title: 'Smart Drill · Campuran SKD',
+    subtitle: 'Set pemanasan adaptif seimbang TWK, TIU & TKP untuk memetakan kemampuan awalmu',
+    weakTopicLabel: null,
+    questions: picked,
+    mode: 'balanced',
+  };
 }

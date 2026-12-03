@@ -12,6 +12,7 @@ import type {
   WebGLRenderer,
 } from 'three';
 import type { FighterPose } from './RiggedFighter';
+import { WebGLErrorBoundary, hasWebGLSupport } from './WebGLErrorBoundary';
 import {
   HERO_MODEL_URLS,
   HERO_ROLE_COLORS,
@@ -108,7 +109,7 @@ function actionNameFor(pose: FighterPose, role: HeroRole): string {
   return 'idle';
 }
 
-export default function BattleScene({
+function BattleSceneCanvas({
   fighters,
   eventId = 0,
   eventType = 'idle',
@@ -133,6 +134,7 @@ export default function BattleScene({
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
+    if (!hasWebGLSupport()) return;
 
     let cancelled = false;
     let frame = 0;
@@ -940,5 +942,13 @@ export default function BattleScene({
       className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`}
       aria-hidden="true"
     />
+  );
+}
+
+export default function BattleScene(props: BattleSceneProps) {
+  return (
+    <WebGLErrorBoundary fallback={null}>
+      <BattleSceneCanvas {...props} />
+    </WebGLErrorBoundary>
   );
 }
