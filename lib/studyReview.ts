@@ -44,17 +44,23 @@ export interface ExplanationSection {
 }
 
 const BOOKMARK_STORAGE_KEY = 'dpn_bookmarked_questions';
+const WRONG_HISTORY_STORAGE_KEY = 'dpn_wrong_history';
+const TOPIC_MASTERY_STORAGE_KEY = 'dpn_topic_mastery';
 
-export function loadBookmarkedQuestionIds(): string[] {
+function readStringArray(key: string): string[] {
   if (typeof window === 'undefined') return [];
   try {
-    const raw = localStorage.getItem(BOOKMARK_STORAGE_KEY);
+    const raw = localStorage.getItem(key);
     if (!raw) return [];
     const parsed = JSON.parse(raw);
     return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
   } catch {
     return [];
   }
+}
+
+export function loadBookmarkedQuestionIds(): string[] {
+  return readStringArray(BOOKMARK_STORAGE_KEY);
 }
 
 export function toggleBookmarkedQuestionId(questionId: string): string[] {
@@ -69,6 +75,92 @@ export function toggleBookmarkedQuestionId(questionId: string): string[] {
     }
   }
   return next;
+}
+
+export function loadWrongHistoryIds(): string[] {
+  return readStringArray(WRONG_HISTORY_STORAGE_KEY);
+}
+
+export function loadTopicMastery(): TopicBreakdownItem[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = localStorage.getItem(TOPIC_MASTERY_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as Record<
+      string,
+      { kategori: Kategori; label: string; total: number; perfectCount: number }
+    >;
+    return Object.entries(parsed)
+      .map(([key, item]) => ({
+        key,
+        kategori: item.kategori,
+        label: item.label,
+        total: item.total,
+        perfectCount: item.perfectCount,
+        needsReviewCount: Math.max(0, item.total - item.perfectCount),
+        accuracyPct: item.total > 0 ? Math.round((item.perfectCount / item.total) * 100) : 0,
+      }))
+      .sort((a, b) => {
+        if (a.accuracyPct !== b.accuracyPct) return a.accuracyPct - b.accuracyPct;
+        if (b.needsReviewCount !== a.needsReviewCount) return b.needsReviewCount - a.needsReviewCount;
+        return b.total - a.total;
+      });
+  } catch {
+    return [];
+  }
+}
+
+export function recordStudyOutcomes(
+  outcomes: { question: Question; isPerfect: boolean }[]
+): void {
+  if (typeof window === 'undefined' || outcomes.length === 0) return;
+
+  const wrongSet = new Set(loadWrongHistoryIds());
+  let masteryMap: Record<string, { kategori: Kategori; label: string; total: number; perfectCount: number }> = {};
+  try {
+    const raw = localStorage.getItem(TOPIC_MASTERY_STORAGE_KEY);
+    if (raw) masteryMap = JSON.parse(raw);
+  } catch {
+    masteryMap = {};
+  }
+
+  for (const { question, isPerfect } of outcomes) {
+    if (isPerfect) {
+      wrongSet.delete(question.id);
+    } else {
+      wrongSet.add(question.id);
+    }
+
+    const label = formatSubkategori(question.subkategori) || question.kategori;
+    const key = `${question.kategori}::${label}`;
+    const prev = masteryMap[key] ?? {
+      kategori: question.kategori,
+      label,
+      total: 0,
+      perfectCount: 0,
+    };
+    prev.total += 1;
+    if (isPerfect) prev.perfectCount += 1;
+    masteryMap[key] = prev;
+  }
+
+  try {
+    const wrongArr = Array.from(wrongSet).slice(-200);
+    localStorage.setItem(WRONG_HISTORY_STORAGE_KEY, JSON.stringify(wrongArr));
+    localStorage.setItem(TOPIC_MASTERY_STORAGE_KEY, JSON.stringify(masteryMap));
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
+export function recordReviewEntriesToHistory(entries: ReviewEntry[]): void {
+  if (entries.length === 0) return;
+  recordStudyOutcomes(
+    entries.map((entry) => ({
+      question: entry.question,
+      isPerfect: evaluateReviewEntry(entry).status === 'perfect',
+    }))
+  );
 }
 
 export function buildDuelReviewEntries(stats?: DuelStats | null): ReviewEntry[] {

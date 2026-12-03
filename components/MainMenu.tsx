@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift, GraduationCap } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
@@ -21,6 +21,7 @@ import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from 
 interface MainMenuProps {
   profile: PlayerProfile;
   onPlay: () => void;
+  onStudy?: () => void;
   onGuide: () => void;
   onLeaderboard: () => void;
   onTryout: () => void;
@@ -31,6 +32,7 @@ interface MainMenuProps {
 export default function MainMenu({
   profile,
   onPlay,
+  onStudy,
   onGuide,
   onLeaderboard,
   onTryout,
@@ -215,6 +217,29 @@ export default function MainMenu({
         </div>
         <ChevronRight className="w-6 h-6 opacity-80 flex-shrink-0" />
       </motion.button>
+
+      {/* ── Ruang Belajar (Materi & Latihan Topik) ── */}
+      {onStudy && (
+        <motion.button
+          onClick={() => {
+            playSound('click');
+            onStudy();
+          }}
+          whileTap={{ y: 3 }}
+          className="w-full bg-indigo-500 hover:bg-indigo-400 border-b-4 border-indigo-700 active:border-b-0 rounded-2xl px-4 py-3 flex items-center gap-3 text-left text-white transition-colors cursor-pointer"
+        >
+          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
+            <GraduationCap className="w-5 h-5" strokeWidth={2.5} />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-display font-black text-base leading-tight">Ruang Belajar SKD</p>
+            <p className="text-[11px] font-bold text-indigo-50/90 mt-0.5">
+              Materi Ringkas, Latihan Santai per Topik, &amp; Bank Soal
+            </p>
+          </div>
+          <ChevronRight className="w-5 h-5 opacity-80 flex-shrink-0" />
+        </motion.button>
+      )}
 
       {/* ── Secondary 2-Column Tiles ── */}
       <div className="grid grid-cols-2 gap-3">

@@ -11,7 +11,7 @@ import CommunityPanel from './CommunityPanel';
 import AmbientArenaBackdrop, { type BackdropMood } from '../AmbientArenaBackdrop';
 
 type View =
-  | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
+  | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
   | 'photobooth' | 'photobooth-wall';
@@ -47,7 +47,9 @@ export default function AppShell({ currentView, profile, onNavigate, children }:
                 ? 'max-w-md lg:max-w-5xl'
                 : currentView === 'lobby'
                   ? 'max-w-md lg:max-w-4xl'
-                  : 'max-w-md md:max-w-xl'
+                  : currentView === 'study'
+                    ? 'max-w-md lg:max-w-3xl'
+                    : 'max-w-md md:max-w-xl'
             }`}
           >
             {children}

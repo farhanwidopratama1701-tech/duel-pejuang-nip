@@ -52,9 +52,15 @@ import TryoutRoomResult from '@/components/tryout/TryoutRoomResult';
 import AppShell from '@/components/shell/AppShell';
 import PhotoboothView from '@/components/photobooth/PhotoboothView';
 import PhotoboothWall from '@/components/photobooth/PhotoboothWall';
+import StudySpaceView from '@/components/StudySpaceView';
+import {
+  buildDuelReviewEntries,
+  buildTryoutReviewEntries,
+  recordReviewEntriesToHistory,
+} from '@/lib/studyReview';
 
 type View =
-  | 'menu' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
+  | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
   | 'photobooth' | 'photobooth-wall';
@@ -849,6 +855,7 @@ export default function Home() {
     dispatch({ type: 'SET_PROFILE', profile: updated });
     upsertArenaLeaderboard(updated);
     recordDailyMatch({ won, correctCount: stats?.correctCount ?? 0 });
+    recordReviewEntriesToHistory(buildDuelReviewEntries(stats));
 
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, myMaxHp, opponentMaxHp, pointsChange, newRankPoints, stats });
   }, [gameState.profile, gameState.isBot, gameState.botDifficulty]);
@@ -858,6 +865,7 @@ export default function Home() {
     if (gameState.view === 'arena') return;
     const lobbyViews: View[] = [
       'menu',
+      'study',
       'lobby',
       'waiting',
       'guide',
@@ -900,6 +908,7 @@ export default function Home() {
   const handleTryoutFinish = useCallback((result: TryoutResult) => {
     saveSesiToDB(result); // simpan ke Supabase + localStorage
     recordDailyTryout({ correctCount: result.totalBenar });
+    recordReviewEntriesToHistory(buildTryoutReviewEntries(result));
     dispatch({ type: 'TRYOUT_FINISH', result });
   }, []); // eslint-disable-line
 
@@ -916,6 +925,7 @@ export default function Home() {
   const handleRoomFinish = useCallback((result: TryoutResult, participants: import('@/lib/tryoutTypes').TryoutParticipant[]) => {
     saveSesiToDB(result);
     recordDailyTryout({ correctCount: result.totalBenar });
+    recordReviewEntriesToHistory(buildTryoutReviewEntries(result));
     dispatch({ type: 'TRYOUT_ROOM_FINISH', result, participants });
   }, []); // eslint-disable-line
 
@@ -941,6 +951,7 @@ export default function Home() {
           <MainMenu
             profile={profile}
             onPlay={() => dispatch({ type: 'GOTO', view: 'lobby' })}
+            onStudy={() => dispatch({ type: 'GOTO', view: 'study' })}
             onGuide={() => dispatch({ type: 'GOTO', view: 'guide' })}
             onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
             onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
@@ -953,6 +964,19 @@ export default function Home() {
               dispatch({ type: 'SET_PROFILE', profile: updated });
               upsertArenaLeaderboard(updated);
             }}
+          />
+        </PageTransition>
+      );
+    }
+
+    // ── Ruang Belajar SKD ──
+    if (view === 'study') {
+      return (
+        <PageTransition key="study">
+          <StudySpaceView
+            questions={questions}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            onPracticeInDuel={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
           />
         </PageTransition>
       );
