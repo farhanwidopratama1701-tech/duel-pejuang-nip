@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import type { Kategori, Question } from '@/lib/types';
 import { formatSubkategori, isPlayableQuestion } from '@/lib/gameLogic';
+import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import {
   STUDY_MATERIALS,
   matchModuleQuestions,
@@ -240,6 +241,7 @@ function StudyPracticeRunner({
         <p className="text-sm sm:text-base font-semibold text-white leading-relaxed whitespace-pre-line">
           {current.pertanyaan}
         </p>
+        <FiguralDiagram questionId={current.id} theme="dark" />
 
         <div className="flex flex-col gap-2">
           {OPTION_KEYS.filter((k) => Boolean(current.pilihan[k])).map((k) => {
@@ -267,7 +269,9 @@ function StudyPracticeRunner({
                 } ${cls}`}
               >
                 <span className="font-display font-black w-5 flex-shrink-0">{k}.</span>
-                <span className="flex-1 leading-relaxed">{current.pilihan[k]}</span>
+                <span className="flex-1 leading-relaxed">
+                  <FiguralOptionText text={current.pilihan[k]} subkategori={current.subkategori} theme="dark" />
+                </span>
                 {chosen && tkpScore !== null && (
                   <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-slate-900/80 text-slate-200 flex-shrink-0">
                     {tkpScore} poin

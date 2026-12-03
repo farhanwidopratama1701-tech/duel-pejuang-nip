@@ -11,6 +11,7 @@ import path from 'node:path';
 
 const STRICT = process.argv.includes('--strict');
 const DATA_PATH = path.resolve(process.cwd(), 'data', 'questions.json');
+const FIGURAL_SPEC_PATH = path.resolve(process.cwd(), 'lib', 'figuralSpec.ts');
 const OPTIONS = ['A', 'B', 'C', 'D', 'E'];
 const CATEGORIES = new Set(['TWK', 'TIU', 'TKP']);
 const BKN_MIN_QUOTA = { TWK: 30, TIU: 35, TKP: 45 };
@@ -168,6 +169,22 @@ function main() {
     else warnings.push(msg);
   }
 
+  // Validasi cakupan diagram SVG untuk soal Figural Serial & Figural Analogi
+  let figuralDiagramIds = new Set();
+  if (fs.existsSync(FIGURAL_SPEC_PATH)) {
+    const specSrc = fs.readFileSync(FIGURAL_SPEC_PATH, 'utf8');
+    const matches = specSrc.matchAll(/'([A-Z0-9-]+)':\s*\{\s*\n\s*kind:\s*'(?:sequence|analogy)'/g);
+    figuralDiagramIds = new Set(Array.from(matches, (m) => m[1]));
+  }
+  const missingDiagrams = figuralQuestions.filter(
+    (f) => /figural\s+(serial|analogi)/i.test(f.subkategori) && !figuralDiagramIds.has(f.id)
+  );
+  if (missingDiagrams.length > 0) {
+    errors.push(
+      `${missingDiagrams.length} soal Figural Serial/Analogi belum punya diagram di lib/figuralSpec.ts (${missingDiagrams.map((m) => m.id).join(', ')})`
+    );
+  }
+
   // Ringkasan laporan
   console.log('=== QA Bank Soal (data/questions.json) ===');
   console.log(`Total item        : ${questions.length}`);
@@ -177,7 +194,9 @@ function main() {
       `TIU=${playableByCat.TIU} (min ${BKN_MIN_QUOTA.TIU}), ` +
       `TKP=${playableByCat.TKP} (min ${BKN_MIN_QUOTA.TKP})`
   );
-  console.log(`Soal Figural TIU  : ${figuralQuestions.length}`);
+  console.log(
+    `Soal Figural TIU  : ${figuralQuestions.length} (diagram SVG terdaftar: ${figuralDiagramIds.size})`
+  );
 
   if (warnings.length > 0) {
     console.log(`\n[WARN] ${warnings.length} peringatan:`);

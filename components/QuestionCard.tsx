@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Question } from '@/lib/types';
 import { formatSubkategori } from '@/lib/gameLogic';
 import SabotageModal from './SabotageModal';
+import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 
 interface QuestionCardProps {
   question: Question;
@@ -136,10 +137,13 @@ export default function QuestionCard({
           </div>
         </div>
 
-        {/* Question text */}
+        {/* Question text & optional Figural SVG diagram */}
         <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-3 whitespace-pre-line">
           {question.pertanyaan}
         </p>
+        <div className="relative z-10 mb-3 empty:hidden">
+          <FiguralDiagram questionId={question.id} theme="light" />
+        </div>
 
         {/* Options — Duolingo tactile 3D buttons + instant reveal */}
         <div className={`relative z-10 flex flex-col gap-1.5 ${isLocked ? 'pointer-events-none' : ''}`}>
@@ -194,7 +198,9 @@ export default function QuestionCard({
                 >
                   {key}
                 </span>
-                <span className="leading-snug flex-1">{question.pilihan[key]}</span>
+                <span className="leading-snug flex-1">
+                  <FiguralOptionText text={question.pilihan[key]} subkategori={question.subkategori} theme="light" />
+                </span>
                 {statusTag && (
                   <span className="font-display text-[10px] font-black px-2 py-0.5 rounded-md bg-black/20 flex-shrink-0">
                     {statusTag}

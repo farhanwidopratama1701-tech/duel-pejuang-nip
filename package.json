@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "vitest run",
     "validate:questions": "node scripts/validate-questions.mjs",
     "optimize:mobile-heroes": "gltf-transform resize assets/models-src/assassin-animated.glb public/models/heroes/mobile/assassin-animated.glb --width 1024 --height 1024 && gltf-transform resize assets/models-src/healer-animated.glb public/models/heroes/mobile/healer-animated.glb --width 1024 --height 1024 && gltf-transform resize assets/models-src/tank-animated.glb public/models/heroes/mobile/tank-animated.glb --width 1024 --height 1024"
   },
@@ -28,13 +29,14 @@
     "@gltf-transform/cli": "^4.5.1",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/canvas-confetti": "^1.9.0",
-    "@types/node": "^20",
+    "@types/node": "^22.20.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/three": "^0.187.0",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^5.1.2"
   }
 }

@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Flag } from 'lucide-react';
 import { formatSubkategori } from '@/lib/gameLogic';
 import { TryoutQuestion, AnswerSlot } from '@/lib/tryoutTypes';
+import { FiguralDiagram, FiguralOptionText } from '../FiguralVisual';
 
 interface TryoutQuestionCardProps {
   question: TryoutQuestion;
@@ -53,10 +54,13 @@ export default function TryoutQuestionCard({
           <span className="text-xs font-bold text-slate-600">No. {questionNumber}</span>
         </div>
 
-        {/* Pertanyaan */}
-        <p className="font-semibold text-slate-900 text-sm leading-relaxed mb-5 whitespace-pre-wrap">
+        {/* Pertanyaan & Diagram Figural SVG */}
+        <p className="font-semibold text-slate-900 text-sm leading-relaxed mb-4 whitespace-pre-wrap">
           {question.pertanyaan}
         </p>
+        <div className="mb-4 empty:hidden">
+          <FiguralDiagram questionId={question.id} theme="light" />
+        </div>
 
         {/* Pilihan */}
         <div className="flex flex-col gap-2.5 mb-4">
@@ -80,7 +84,9 @@ export default function TryoutQuestionCard({
                   {isSelected && <div className="w-2 h-2 rounded-full bg-white" />}
                 </div>
                 <span className="font-black text-sm flex-shrink-0">{key}.</span>
-                <span className="flex-1 leading-relaxed">{question.pilihan[key]}</span>
+                <span className="flex-1 leading-relaxed">
+                  <FiguralOptionText text={question.pilihan[key]} subkategori={question.subkategori} theme="light" />
+                </span>
               </motion.button>
             );
           })}

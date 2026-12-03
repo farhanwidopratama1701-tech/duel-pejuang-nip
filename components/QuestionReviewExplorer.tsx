@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import type { Kategori } from '@/lib/types';
 import { formatSubkategori } from '@/lib/gameLogic';
+import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import {
   OPTION_KEYS,
   type ReviewEntry,
@@ -205,6 +206,7 @@ function QuestionStudyCard({
             className="overflow-hidden"
           >
             <div className="px-3.5 sm:px-4 pb-4 pt-2 border-t border-slate-800/90 bg-[#0d1527] flex flex-col gap-3">
+              <FiguralDiagram questionId={question.id} theme="dark" />
               {/* Pilihan Jawaban A-E */}
               <div className="flex flex-col gap-1.5">
                 {OPTION_KEYS.filter((k) => Boolean(question.pilihan[k])).map((k) => {
@@ -227,7 +229,9 @@ function QuestionStudyCard({
                       className={`flex items-start gap-2.5 px-3 py-2 rounded-xl border text-xs sm:text-sm ${rowClass}`}
                     >
                       <span className="font-display font-black flex-shrink-0 w-5">{k}.</span>
-                      <span className="flex-1 leading-relaxed">{question.pilihan[k]}</span>
+                      <span className="flex-1 leading-relaxed">
+                        <FiguralOptionText text={question.pilihan[k]} subkategori={question.subkategori} theme="dark" />
+                      </span>
                       <div className="flex items-center gap-1.5 flex-shrink-0 flex-wrap justify-end">
                         {tkpVal !== null && (
                           <span
