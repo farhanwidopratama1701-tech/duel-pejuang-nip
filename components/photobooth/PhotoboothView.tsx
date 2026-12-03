@@ -59,22 +59,6 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
     };
   }, []);
 
-  // Hitung mundur lalu foto
-  const startCountdown = useCallback(() => {
-    let n = 3;
-    setCountdown(n);
-    const interval = setInterval(() => {
-      n -= 1;
-      if (n === 0) {
-        clearInterval(interval);
-        setCountdown(null);
-        captureFrame();
-      } else {
-        setCountdown(n);
-      }
-    }, 1000);
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
-
   const captureFrame = useCallback(() => {
     const video = videoRef.current;
     const canvas = canvasRef.current;
@@ -123,6 +107,22 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
       setPhase('preview');
     }, 'image/jpeg', 0.9);
   }, [selectedSticker, nickname]);
+
+  // Hitung mundur lalu foto
+  const startCountdown = useCallback(() => {
+    let n = 3;
+    setCountdown(n);
+    const interval = setInterval(() => {
+      n -= 1;
+      if (n === 0) {
+        clearInterval(interval);
+        setCountdown(null);
+        captureFrame();
+      } else {
+        setCountdown(n);
+      }
+    }, 1000);
+  }, [captureFrame]);
 
   const retake = () => {
     if (capturedUrl) URL.revokeObjectURL(capturedUrl);

@@ -10,6 +10,8 @@ import {
   shuffleQuestions,
   calculateRankPointsChange,
   getInitialHp,
+  isPlayableQuestion,
+  getOrCreateUserId,
 } from '@/lib/gameLogic';
 import {
   PlayerProfile,
@@ -26,11 +28,10 @@ import {
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import questionsData from '@/data/questions.json';
-import type { TryoutQuestion, TryoutResult } from '@/lib/tryoutTypes';
-import { selectQuestionsLocal, saveSesiToLocal, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
-import { selectQuestionsFromDB, saveSesiToDB, loadSesiFromDB } from '@/lib/tryoutSupabase';
+import type { TryoutParticipant, TryoutQuestion, TryoutResult } from '@/lib/tryoutTypes';
+import { selectQuestionsLocal, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
+import { selectQuestionsFromDB, saveSesiToDB } from '@/lib/tryoutSupabase';
 import { upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
-import { getOrCreateUserId } from '@/lib/gameLogic';
 import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
 import { setBgmTrack } from '@/lib/soundEffects';
 import { recordDailyMatch, recordDailyTryout } from '@/lib/dailyMissions';
@@ -98,7 +99,8 @@ interface GameState {
   tryoutRoomCode: string;
   tryoutRoomUserId: string;
   tryoutRoomIsHost: boolean;
-  tryoutRoomParticipants: import('@/lib/tryoutTypes').TryoutParticipant[];
+  tryoutRoomParticipants: TryoutParticipant[];
+  tryoutRoomStartedAtMs?: number;
 }
 
 type GameAction =
@@ -113,22 +115,33 @@ type GameAction =
   | { type: 'GOTO'; view: View }
   | { type: 'START_TRYOUT'; questions: TryoutQuestion[] }
   | { type: 'TRYOUT_FINISH'; result: TryoutResult }
-  | { type: 'START_TRYOUT_ROOM_EXAM'; questions: TryoutQuestion[]; channel: RealtimeChannel; roomCode: string; userId: string; isHost: boolean }
-  | { type: 'TRYOUT_ROOM_FINISH'; result: TryoutResult; participants: import('@/lib/tryoutTypes').TryoutParticipant[] };
+  | {
+      type: 'START_TRYOUT_ROOM_EXAM';
+      questions: TryoutQuestion[];
+      channel: RealtimeChannel;
+      roomCode: string;
+      userId: string;
+      isHost: boolean;
+      participants: TryoutParticipant[];
+      startedAtMs?: number;
+    }
+  | { type: 'TRYOUT_ROOM_FINISH'; result: TryoutResult; participants: TryoutParticipant[] };
 
 const questions = questionsData as Question[];
 
-// Konversi questions duel → TryoutQuestion sekali di module scope
-const allTryoutQuestions: TryoutQuestion[] = questions.map((q) => ({
-  id: q.id,
-  kategori: q.kategori as TryoutQuestion['kategori'],
-  subkategori: q.subkategori,
-  pertanyaan: q.pertanyaan,
-  pilihan: q.pilihan,
-  jawaban: q.jawaban,
-  pembahasan: q.pembahasan,
-  tkpScores: q.tkpScores,
-}));
+// Konversi soal playable duel → TryoutQuestion sekali di module scope (exclude JAL-*-TKP tanpa bobot skor)
+const allTryoutQuestions: TryoutQuestion[] = questions
+  .filter(isPlayableQuestion)
+  .map((q) => ({
+    id: q.id,
+    kategori: q.kategori as TryoutQuestion['kategori'],
+    subkategori: q.subkategori,
+    pertanyaan: q.pertanyaan,
+    pilihan: q.pilihan,
+    jawaban: q.jawaban,
+    pembahasan: q.pembahasan,
+    tkpScores: q.tkpScores,
+  }));
 
 function gameReducer(state: GameState, action: GameAction): GameState {
   switch (action.type) {
@@ -225,7 +238,8 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         tryoutRoomCode: action.roomCode,
         tryoutRoomUserId: action.userId,
         tryoutRoomIsHost: action.isHost,
-        tryoutRoomParticipants: [],
+        tryoutRoomParticipants: action.participants,
+        tryoutRoomStartedAtMs: action.startedAtMs,
       };
     case 'TRYOUT_ROOM_FINISH':
       return {
@@ -254,40 +268,36 @@ const DEFAULT_PROFILE: PlayerProfile = {
   selectedFormasi: 'umum',
 };
 
+const INITIAL_GAME_STATE: GameState = {
+  view: 'menu',
+  profile: DEFAULT_PROFILE,
+  questions,
+  questionOrder: [],
+  myState: createPlayerState('me', DEFAULT_PROFILE),
+  opponentState: createPlayerState('opponent', BOT_PROFILE),
+  isBot: true,
+  botDifficulty: 'pns',
+  battleMode: '1v1',
+  myTeam: 'A',
+  myUserId: 'me',
+  isRoomHost: true,
+  roomMembers: [],
+  roomCode: '',
+  isSabotaged: false,
+  resultData: null,
+  tryoutQuestions: [],
+  tryoutResult: null,
+  tryoutReviewReturnView: 'tryout-result',
+  tryoutRoomChannel: null,
+  tryoutRoomCode: '',
+  tryoutRoomUserId: '',
+  tryoutRoomIsHost: false,
+  tryoutRoomParticipants: [],
+};
+
 export default function Home() {
-  const profileRef = useRef<PlayerProfile | null>(null);
-
-  const getInitialState = (): GameState => {
-    profileRef.current = DEFAULT_PROFILE;
-    return {
-      view: 'menu',
-      profile: DEFAULT_PROFILE,
-      questions,
-      questionOrder: [],
-      myState: createPlayerState('me', DEFAULT_PROFILE),
-      opponentState: createPlayerState('opponent', BOT_PROFILE),
-      isBot: true,
-      botDifficulty: 'pns',
-      battleMode: '1v1',
-      myTeam: 'A',
-      myUserId: 'me',
-      isRoomHost: true,
-      roomMembers: [],
-      roomCode: '',
-      isSabotaged: false,
-      resultData: null,
-      tryoutQuestions: [],
-      tryoutResult: null,
-      tryoutReviewReturnView: 'tryout-result',
-      tryoutRoomChannel: null,
-      tryoutRoomCode: '',
-      tryoutRoomUserId: '',
-      tryoutRoomIsHost: false,
-      tryoutRoomParticipants: [],
-    };
-  };
-
-  const [gameState, dispatch] = useReducer(gameReducer, undefined, getInitialState);
+  const profileRef = useRef<PlayerProfile | null>(DEFAULT_PROFILE);
+  const [gameState, dispatch] = useReducer(gameReducer, INITIAL_GAME_STATE);
   const channelRef = useRef<RealtimeChannel | null>(null);
   const joinTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const opponentSeqRef = useRef(0);
@@ -416,6 +426,118 @@ export default function Home() {
       });
   }, []);
 
+  // Join Mabar Room (auto-detects 1v1 / 2v2 / 3v3 from Host) — dideklarasikan sebelum effect invite link
+  const handleJoinRoom = useCallback(
+    (code: string) => {
+      if (!supabase || !isSupabaseConfigured) return;
+      if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+      channelRef.current?.unsubscribe();
+
+      setIsJoiningRoom(true);
+      setJoinRoomError('');
+      setOpponentEvent(null);
+
+      const profile = profileRef.current ?? DEFAULT_PROFILE;
+      const myUid = getOrCreateUserId();
+      const myDevice = detectDevice();
+      const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
+      myUserIdRef.current = myUid;
+
+      const channel = supabase!.channel(`room-${code}`);
+      channelRef.current = channel;
+
+      let joined = false;
+      joinTimeoutRef.current = setTimeout(() => {
+        if (!joined) {
+          channel.unsubscribe();
+          channelRef.current = null;
+          setIsJoiningRoom(false);
+          setJoinRoomError(`Room "${code}" tidak ditemukan atau host belum siap. Cek kembali kode room.`);
+        }
+      }, 6000);
+
+      attachCombatListeners(channel);
+      channel
+        .on('broadcast', { event: 'room_full' }, ({ payload }) => {
+          if (payload?.targetUserId === myUid) {
+            if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+            channel.unsubscribe();
+            channelRef.current = null;
+            setIsJoiningRoom(false);
+            setJoinRoomError(`Room "${code}" sudah penuh!`);
+          }
+        })
+        .on('broadcast', { event: 'room_state' }, ({ payload }) => {
+          joined = true;
+          if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+          setIsJoiningRoom(false);
+          setJoinRoomError('');
+          const mode = (payload.mode as BattleMode) ?? '1v1';
+          const members = (payload.members as RoomMember[]) ?? [];
+          const me = members.find((m) => m.userId === myUid);
+          if (me) myTeamRef.current = me.team;
+          roomMembersRef.current = members;
+          battleModeRef.current = mode;
+          dispatch({
+            type: 'SYNC_ROOM',
+            roomCode: code,
+            battleMode: mode,
+            members,
+            myState,
+            myUserId: myUid,
+          });
+        })
+        .on('broadcast', { event: 'game_start' }, ({ payload }) => {
+          joined = true;
+          if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+          setIsJoiningRoom(false);
+          setJoinRoomError('');
+          const mode = (payload.mode as BattleMode) ?? '1v1';
+          const members = (payload.members as RoomMember[]) ?? [];
+          const order = payload.questionOrder as number[];
+          const me = members.find((m) => m.userId === myUid);
+          const myTeam: TeamId = me?.team ?? 'B';
+          const firstEnemy = members.find((m) => m.team !== myTeam) ?? members[0];
+          const oppProfile: PlayerProfile = {
+            nickname: firstEnemy?.nickname ?? 'Lawan',
+            rankPoints: 0,
+            winStreak: 0,
+            selectedFormasi: firstEnemy?.formasi ?? 'umum',
+          };
+          const oppState = {
+            ...createPlayerState(firstEnemy?.userId ?? 'opp', oppProfile),
+            deviceType: firstEnemy?.deviceType,
+          };
+          myTeamRef.current = myTeam;
+          roomMembersRef.current = members;
+          battleModeRef.current = mode;
+          dispatch({
+            type: 'START_ROOM_ARENA',
+            battleMode: mode,
+            members,
+            myTeam,
+            myState,
+            opponentState: oppState,
+            questionOrder: order,
+          });
+        })
+        .subscribe((status) => {
+          if (status === 'SUBSCRIBED') {
+            channel.send({
+              type: 'broadcast',
+              event: 'guest_join',
+              payload: { userId: myUid, profile, deviceType: myDevice },
+            });
+          } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+            if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+            setIsJoiningRoom(false);
+            setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
+          }
+        });
+    },
+    [attachCombatListeners]
+  );
+
   // Load saved profile & detect ?room= invite link on client mount
   useEffect(() => {
     const loaded = loadProfile();
@@ -426,17 +548,18 @@ export default function Home() {
       const params = new URLSearchParams(window.location.search);
       const roomParam = params.get('room')?.trim().toUpperCase();
       if (roomParam) {
-        setInvitedRoomCode(roomParam);
         window.history.replaceState({}, '', window.location.pathname);
-        if (loaded.nickname?.trim() && isSupabaseConfigured) {
-          handleJoinRoom(roomParam);
-        } else {
-          dispatch({ type: 'GOTO', view: 'lobby' });
-        }
+        Promise.resolve().then(() => {
+          setInvitedRoomCode(roomParam);
+          if (loaded.nickname?.trim() && isSupabaseConfigured) {
+            handleJoinRoom(roomParam);
+          } else {
+            dispatch({ type: 'GOTO', view: 'lobby' });
+          }
+        });
       }
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [handleJoinRoom]);
 
   // ── Presence: upsert saat mount & saat view berubah ──────────
   useEffect(() => {
@@ -704,118 +827,6 @@ export default function Home() {
     [buildFilledMembers, gameState.botDifficulty, gameState.myState]
   );
 
-  // Join Mabar Room (auto-detects 1v1 / 2v2 / 3v3 from Host)
-  const handleJoinRoom = useCallback(
-    (code: string) => {
-      if (!supabase || !isSupabaseConfigured) return;
-      if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-      channelRef.current?.unsubscribe();
-
-      setIsJoiningRoom(true);
-      setJoinRoomError('');
-      setOpponentEvent(null);
-
-      const profile = profileRef.current ?? gameState.profile;
-      const myUid = getOrCreateUserId();
-      const myDevice = detectDevice();
-      const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
-      myUserIdRef.current = myUid;
-
-      const channel = supabase!.channel(`room-${code}`);
-      channelRef.current = channel;
-
-      let joined = false;
-      joinTimeoutRef.current = setTimeout(() => {
-        if (!joined) {
-          channel.unsubscribe();
-          channelRef.current = null;
-          setIsJoiningRoom(false);
-          setJoinRoomError(`Room "${code}" tidak ditemukan atau host belum siap. Cek kembali kode room.`);
-        }
-      }, 6000);
-
-      attachCombatListeners(channel);
-      channel
-        .on('broadcast', { event: 'room_full' }, ({ payload }) => {
-          if (payload?.targetUserId === myUid) {
-            if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-            channel.unsubscribe();
-            channelRef.current = null;
-            setIsJoiningRoom(false);
-            setJoinRoomError(`Room "${code}" sudah penuh!`);
-          }
-        })
-        .on('broadcast', { event: 'room_state' }, ({ payload }) => {
-          joined = true;
-          if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-          setIsJoiningRoom(false);
-          setJoinRoomError('');
-          const mode = (payload.mode as BattleMode) ?? '1v1';
-          const members = (payload.members as RoomMember[]) ?? [];
-          const me = members.find((m) => m.userId === myUid);
-          if (me) myTeamRef.current = me.team;
-          roomMembersRef.current = members;
-          battleModeRef.current = mode;
-          dispatch({
-            type: 'SYNC_ROOM',
-            roomCode: code,
-            battleMode: mode,
-            members,
-            myState,
-            myUserId: myUid,
-          });
-        })
-        .on('broadcast', { event: 'game_start' }, ({ payload }) => {
-          joined = true;
-          if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-          setIsJoiningRoom(false);
-          setJoinRoomError('');
-          const mode = (payload.mode as BattleMode) ?? '1v1';
-          const members = (payload.members as RoomMember[]) ?? [];
-          const order = payload.questionOrder as number[];
-          const me = members.find((m) => m.userId === myUid);
-          const myTeam: TeamId = me?.team ?? 'B';
-          const firstEnemy = members.find((m) => m.team !== myTeam) ?? members[0];
-          const oppProfile: PlayerProfile = {
-            nickname: firstEnemy?.nickname ?? 'Lawan',
-            rankPoints: 0,
-            winStreak: 0,
-            selectedFormasi: firstEnemy?.formasi ?? 'umum',
-          };
-          const oppState = {
-            ...createPlayerState(firstEnemy?.userId ?? 'opp', oppProfile),
-            deviceType: firstEnemy?.deviceType,
-          };
-          myTeamRef.current = myTeam;
-          roomMembersRef.current = members;
-          battleModeRef.current = mode;
-          dispatch({
-            type: 'START_ROOM_ARENA',
-            battleMode: mode,
-            members,
-            myTeam,
-            myState,
-            opponentState: oppState,
-            questionOrder: order,
-          });
-        })
-        .subscribe((status) => {
-          if (status === 'SUBSCRIBED') {
-            channel.send({
-              type: 'broadcast',
-              event: 'guest_join',
-              payload: { userId: myUid, profile, deviceType: myDevice },
-            });
-          } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-            if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
-            setIsJoiningRoom(false);
-            setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
-          }
-        });
-    },
-    [gameState.profile, attachCombatListeners]
-  );
-
   // Broadcast from arena
   const handleBroadcast = useCallback((type: string, payload: Record<string, unknown>) => {
     if (!channelRef.current) return;
@@ -898,7 +909,7 @@ export default function Home() {
       selected = selectQuestionsLocal(allTryoutQuestions, userId);
     }
     dispatch({ type: 'START_TRYOUT', questions: selected });
-  }, []); // eslint-disable-line
+  }, []);
 
   const handleResumeTryout = useCallback((autosave: TryoutAutosave) => {
     setActiveTryoutAutosave(autosave);
@@ -910,31 +921,42 @@ export default function Home() {
     recordDailyTryout({ correctCount: result.totalBenar });
     recordReviewEntriesToHistory(buildTryoutReviewEntries(result));
     dispatch({ type: 'TRYOUT_FINISH', result });
-  }, []); // eslint-disable-line
+  }, []);
 
   const handleStartRoomExam = useCallback((
     questions: TryoutQuestion[],
     code: string,
     channel: RealtimeChannel,
     userId: string,
-    isHost: boolean
+    isHost: boolean,
+    participants: TryoutParticipant[],
+    startedAtMs?: number
   ) => {
-    dispatch({ type: 'START_TRYOUT_ROOM_EXAM', questions, channel, roomCode: code, userId, isHost });
+    dispatch({
+      type: 'START_TRYOUT_ROOM_EXAM',
+      questions,
+      channel,
+      roomCode: code,
+      userId,
+      isHost,
+      participants,
+      startedAtMs,
+    });
   }, []);
 
-  const handleRoomFinish = useCallback((result: TryoutResult, participants: import('@/lib/tryoutTypes').TryoutParticipant[]) => {
+  const handleRoomFinish = useCallback((result: TryoutResult, participants: TryoutParticipant[]) => {
     saveSesiToDB(result);
     recordDailyTryout({ correctCount: result.totalBenar });
     recordReviewEntriesToHistory(buildTryoutReviewEntries(result));
     dispatch({ type: 'TRYOUT_ROOM_FINISH', result, participants });
-  }, []); // eslint-disable-line
+  }, []);
 
   const {
     view, profile, questionOrder, myState, opponentState, isBot, botDifficulty,
     battleMode, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
     tryoutQuestions, tryoutResult, tryoutReviewReturnView,
-    tryoutRoomChannel, tryoutRoomCode, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants,
+    tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs,
   } = gameState;
 
   /** Navigate dari shell nav */
@@ -1021,6 +1043,8 @@ export default function Home() {
             userId={tryoutRoomUserId}
             isHost={tryoutRoomIsHost}
             channel={tryoutRoomChannel}
+            initialParticipants={tryoutRoomParticipants}
+            startedAtMs={tryoutRoomStartedAtMs}
             onFinish={handleRoomFinish}
             onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
           />

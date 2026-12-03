@@ -137,7 +137,7 @@ export default function QuestionCard({
         </div>
 
         {/* Question text */}
-        <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-3">
+        <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-3 whitespace-pre-line">
           {question.pertanyaan}
         </p>
 

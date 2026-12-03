@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "optimize:mobile-heroes": "gltf-transform resize public/models/heroes/assassin-animated.glb public/models/heroes/mobile/assassin-animated.glb --width 1024 --height 1024 && gltf-transform resize public/models/heroes/healer-animated.glb public/models/heroes/mobile/healer-animated.glb --width 1024 --height 1024 && gltf-transform resize public/models/heroes/tank-animated.glb public/models/heroes/mobile/tank-animated.glb --width 1024 --height 1024"
+    "validate:questions": "node scripts/validate-questions.mjs",
+    "optimize:mobile-heroes": "gltf-transform resize assets/models-src/assassin-animated.glb public/models/heroes/mobile/assassin-animated.glb --width 1024 --height 1024 && gltf-transform resize assets/models-src/healer-animated.glb public/models/heroes/mobile/healer-animated.glb --width 1024 --height 1024 && gltf-transform resize assets/models-src/tank-animated.glb public/models/heroes/mobile/tank-animated.glb --width 1024 --height 1024"
   },
   "overrides": {
     "glob": "14.0.2",

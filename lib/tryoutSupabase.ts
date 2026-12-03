@@ -11,7 +11,7 @@
 import { supabase } from './supabase';
 import type { TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
 import { SOAL_COMPOSITION } from './tryoutTypes';
-import { saveSesiToLocal, loadSesiFromLocal } from './tryoutLogic';
+import { saveSesiToLocal, loadSesiFromLocal, shuffleArray } from './tryoutLogic';
 import { getOrCreateUserId, isPlayableQuestion } from './gameLogic';
 
 // ── Konversi row DB → TryoutQuestion ──────────────────────
@@ -74,11 +74,10 @@ export async function selectQuestionsFromDB(
       query = query.limit(Math.max(count * 5, 250));
       const { data, error } = await query;
       if (error || !data) return [];
-      return (data as Record<string, unknown>[])
+      const list = (data as Record<string, unknown>[])
         .map(rowToQuestion)
-        .filter(isPlayableQuestion)
-        .sort(() => Math.random() - 0.5)
-        .slice(0, count);
+        .filter(isPlayableQuestion);
+      return shuffleArray(list).slice(0, count);
     }
 
     let twk = await pickPilar('TWK', SOAL_COMPOSITION.TWK);
@@ -107,7 +106,7 @@ export async function selectQuestionsFromDB(
       tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP);
     }
 
-    // Top up dari pool lokal bila ada pilar DB yang kurang dari kuota resmi (mis. TKP < 40)
+    // Top up dari pool lokal bila ada pilar DB yang kurang dari kuota resmi (mis. TKP < 45)
     const topUpFromFallback = (
       current: TryoutQuestion[],
       kat: 'TWK' | 'TIU' | 'TKP',
@@ -115,9 +114,11 @@ export async function selectQuestionsFromDB(
     ): TryoutQuestion[] => {
       if (current.length >= targetCount || !fallbackQuestions?.length) return current;
       const pickedIds = new Set(current.map((q) => q.id));
-      const candidates = fallbackQuestions
-        .filter((q) => q.kategori === kat && isPlayableQuestion(q) && !pickedIds.has(q.id))
-        .sort(() => Math.random() - 0.5);
+      const candidates = shuffleArray(
+        fallbackQuestions.filter(
+          (q) => q.kategori === kat && isPlayableQuestion(q) && !pickedIds.has(q.id)
+        )
+      );
       return [...current, ...candidates.slice(0, targetCount - current.length)];
     };
 

@@ -4,14 +4,23 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
-import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
+import { generateTryoutRoomCode, shuffleArray } from '@/lib/tryoutLogic';
+import { isPlayableQuestion, getOrCreateUserId } from '@/lib/gameLogic';
 import { detectDevice } from '@/lib/presenceSupabase';
-import type { TryoutParticipant, TryoutQuestion } from '@/lib/tryoutTypes';
+import { SOAL_COMPOSITION, type TryoutParticipant, type TryoutQuestion } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 
 interface TryoutRoomLobbyProps {
   nickname: string;
-  onStartExam: (questions: TryoutQuestion[], roomCode: string, channel: RealtimeChannel, userId: string, isHost: boolean) => void;
+  onStartExam: (
+    questions: TryoutQuestion[],
+    roomCode: string,
+    channel: RealtimeChannel,
+    userId: string,
+    isHost: boolean,
+    participants: TryoutParticipant[],
+    startedAtMs?: number
+  ) => void;
   onBack: () => void;
   allQuestions: TryoutQuestion[];
 }
@@ -32,60 +41,121 @@ export default function TryoutRoomLobby({
   const [isHost, setIsHost] = useState(false);
   const [maxP, setMaxP] = useState(10);
   const [error, setError] = useState('');
+  const [myUserId, setMyUserId] = useState('');
   const channelRef = useRef<RealtimeChannel | null>(null);
-  const userIdRef = useRef(`${nickname}-${Math.random().toString(36).slice(2, 6)}`);
+  const participantsRef = useRef<TryoutParticipant[]>([]);
+  const maxPRef = useRef(maxP);
+  const handingOffChannelRef = useRef(false);
 
-  // Cleanup channel on unmount
   useEffect(() => {
-    return () => { channelRef.current?.unsubscribe(); };
+    participantsRef.current = participants;
+  }, [participants]);
+
+  useEffect(() => {
+    maxPRef.current = maxP;
+  }, [maxP]);
+
+  // Generate unique per-tab userId outside render to keep render pure
+  useEffect(() => {
+    let active = true;
+    Promise.resolve().then(() => {
+      if (!active) return;
+      const suffix = Math.random().toString(36).slice(2, 6);
+      setMyUserId(`${getOrCreateUserId()}-${suffix}`);
+    });
+    return () => {
+      active = false;
+    };
   }, []);
+
+  // Cleanup channel on unmount unless handed off to TryoutRoomExamView
+  useEffect(() => {
+    return () => {
+      if (!handingOffChannelRef.current) {
+        channelRef.current?.unsubscribe();
+      }
+    };
+  }, []);
+
+  const ensureClientUserId = () => {
+    if (myUserId) return myUserId;
+    const generated = `${getOrCreateUserId()}-${Math.random().toString(36).slice(2, 6)}`;
+    setMyUserId(generated);
+    return generated;
+  };
 
   // ── Buat Room ──────────────────────────────────────────
   const handleCreateRoom = () => {
     if (!supabase) return;
+    const uid = ensureClientUserId();
     const code = generateTryoutRoomCode();
+    handingOffChannelRef.current = false;
     setRoomCode(code);
     setIsHost(true);
+    setError('');
     setMode('waiting');
 
     const me: TryoutParticipant = {
-      userId: userIdRef.current,
+      userId: uid,
       nickname,
       isReady: false,
       isSubmitted: false,
       answeredCount: 0,
       deviceType: detectDevice(),
     };
+    participantsRef.current = [me];
     setParticipants([me]);
 
     const channel = supabase.channel(`tryout-room-${code}`, {
-      config: { presence: { key: userIdRef.current } },
+      config: { presence: { key: uid } },
     });
     channelRef.current = channel;
 
     channel
       .on('broadcast', { event: 'participant_join' }, ({ payload }) => {
         const p = payload as TryoutParticipant;
-        setParticipants((prev) => {
-          if (prev.find((x) => x.userId === p.userId)) return prev;
-          return [...prev, p];
-        });
-        // Kirim daftar peserta saat ini ke yang baru masuk
+        const curr = participantsRef.current;
+        const exists = curr.some((x) => x.userId === p.userId);
+        if (!exists && curr.length >= maxPRef.current) {
+          channel.send({
+            type: 'broadcast',
+            event: 'room_rejected',
+            payload: { userId: p.userId, reason: 'Room sudah penuh!' },
+          });
+          return;
+        }
+        const nextList = exists
+          ? curr.map((x) => (x.userId === p.userId ? { ...x, ...p } : x))
+          : [...curr, p];
+        participantsRef.current = nextList;
+        setParticipants(nextList);
+
+        // Kirim daftar peserta lengkap saat ini ke yang baru masuk
         channel.send({
           type: 'broadcast',
           event: 'room_state',
-          payload: { hostId: userIdRef.current, maxParticipants: maxP },
+          payload: {
+            hostId: uid,
+            maxParticipants: maxPRef.current,
+            participants: nextList,
+          },
         });
       })
       .on('broadcast', { event: 'participant_ready' }, ({ payload }) => {
         const { userId, isReady } = payload as { userId: string; isReady: boolean };
-        setParticipants((prev) =>
-          prev.map((p) => p.userId === userId ? { ...p, isReady } : p)
-        );
+        setParticipants((prev) => {
+          const next = prev.map((p) => (p.userId === userId ? { ...p, isReady } : p));
+          participantsRef.current = next;
+          return next;
+        });
       })
       .on('broadcast', { event: 'participant_leave' }, ({ payload }) => {
         const { userId } = payload as { userId: string };
-        setParticipants((prev) => prev.filter((p) => p.userId !== userId));
+        setParticipants((prev) => {
+          const next = prev.filter((p) => p.userId !== userId);
+          participantsRef.current = next;
+          return next;
+        });
       })
       .subscribe();
   };
@@ -93,62 +163,111 @@ export default function TryoutRoomLobby({
   // ── Gabung Room ────────────────────────────────────────
   const handleJoinRoom = () => {
     if (!supabase || !joinInput.trim()) return;
+    const uid = ensureClientUserId();
     const code = joinInput.trim().toUpperCase();
+    handingOffChannelRef.current = false;
     setRoomCode(code);
     setIsHost(false);
     setMode('waiting');
     setError('');
 
     const me: TryoutParticipant = {
-      userId: userIdRef.current,
+      userId: uid,
       nickname,
       isReady: false,
       isSubmitted: false,
       answeredCount: 0,
       deviceType: detectDevice(),
     };
+    participantsRef.current = [me];
 
     const channel = supabase.channel(`tryout-room-${code}`);
     channelRef.current = channel;
 
     channel
       .on('broadcast', { event: 'room_state' }, ({ payload }) => {
-        const { maxParticipants } = payload as { hostId: string; maxParticipants: number };
+        const { maxParticipants, participants: remoteList } = payload as {
+          hostId: string;
+          maxParticipants: number;
+          participants?: TryoutParticipant[];
+        };
         setMaxP(maxParticipants);
+        if (Array.isArray(remoteList) && remoteList.length > 0) {
+          const merged = remoteList.some((x) => x.userId === uid) ? remoteList : [...remoteList, me];
+          participantsRef.current = merged;
+          setParticipants(merged);
+        }
+      })
+      .on('broadcast', { event: 'room_rejected' }, ({ payload }) => {
+        const { userId, reason } = payload as { userId: string; reason: string };
+        if (userId === uid) {
+          channelRef.current?.unsubscribe();
+          channelRef.current = null;
+          setMode('choose');
+          setError(reason || 'Gagal bergabung ke room.');
+        }
       })
       .on('broadcast', { event: 'participant_join' }, ({ payload }) => {
         const p = payload as TryoutParticipant;
         setParticipants((prev) => {
           if (prev.find((x) => x.userId === p.userId)) return prev;
-          return [...prev, p];
+          const next = [...prev, p];
+          participantsRef.current = next;
+          return next;
         });
       })
       .on('broadcast', { event: 'participant_ready' }, ({ payload }) => {
         const { userId, isReady } = payload as { userId: string; isReady: boolean };
-        setParticipants((prev) =>
-          prev.map((p) => p.userId === userId ? { ...p, isReady } : p)
-        );
+        setParticipants((prev) => {
+          const next = prev.map((p) => (p.userId === userId ? { ...p, isReady } : p));
+          participantsRef.current = next;
+          return next;
+        });
       })
       .on('broadcast', { event: 'participant_leave' }, ({ payload }) => {
         const { userId } = payload as { userId: string };
-        setParticipants((prev) => prev.filter((p) => p.userId !== userId));
+        setParticipants((prev) => {
+          const next = prev.filter((p) => p.userId !== userId);
+          participantsRef.current = next;
+          return next;
+        });
       })
       .on('broadcast', { event: 'participant_kicked' }, ({ payload }) => {
         const { userId } = payload as { userId: string };
-        if (userId === userIdRef.current) {
+        if (userId === uid) {
           channelRef.current?.unsubscribe();
+          channelRef.current = null;
           setMode('choose');
           setError('Kamu dikeluarkan oleh host dari room ini.');
         } else {
-          setParticipants((prev) => prev.filter((p) => p.userId !== userId));
+          setParticipants((prev) => {
+            const next = prev.filter((p) => p.userId !== userId);
+            participantsRef.current = next;
+            return next;
+          });
         }
       })
       .on('broadcast', { event: 'exam_start' }, ({ payload }) => {
-        const { questionIds } = payload as { questionIds: string[] };
+        const { questionIds, participants: roster, startedAtMs } = payload as {
+          questionIds: string[];
+          participants?: TryoutParticipant[];
+          startedAtMs?: number;
+        };
+        const playablePool = allQuestions.filter(isPlayableQuestion);
+        const byId = new Map(playablePool.map((q) => [q.id, q]));
         const selected = questionIds
-          .map((id) => allQuestions.find((q) => q.id === id))
+          .map((id) => byId.get(id))
           .filter((q): q is TryoutQuestion => !!q);
-        onStartExam(selected, code, channel, userIdRef.current, false);
+        handingOffChannelRef.current = true;
+        onStartExam(
+          selected,
+          code,
+          channel,
+          uid,
+          false,
+          roster && roster.length > 0 ? roster : participantsRef.current,
+          startedAtMs
+        );
       })
       .subscribe(() => {
         // Umumkan ke semua bahwa kita join
@@ -163,37 +282,43 @@ export default function TryoutRoomLobby({
 
   // ── Toggle Siap ────────────────────────────────────────
   const handleToggleReady = () => {
-    const me = participants.find((p) => p.userId === userIdRef.current);
+    const uid = ensureClientUserId();
+    const me = participants.find((p) => p.userId === uid);
     if (!me) return;
     const newReady = !me.isReady;
-    setParticipants((prev) =>
-      prev.map((p) => p.userId === userIdRef.current ? { ...p, isReady: newReady } : p)
-    );
+    setParticipants((prev) => {
+      const next = prev.map((p) => (p.userId === uid ? { ...p, isReady: newReady } : p));
+      participantsRef.current = next;
+      return next;
+    });
     channelRef.current?.send({
       type: 'broadcast',
       event: 'participant_ready',
-      payload: { userId: userIdRef.current, isReady: newReady },
+      payload: { userId: uid, isReady: newReady },
     });
   };
 
   // ── Host Mulai ──────────────────────────────────────────
   const handleHostStart = () => {
     if (!channelRef.current) return;
-    // Ambil soal untuk sesi ini — shuffle dari pool, sama untuk semua
-    const shuffled = [...allQuestions].sort(() => Math.random() - 0.5);
-    const twk = shuffled.filter((q) => q.kategori === 'TWK').slice(0, 35);
-    const tiu = shuffled.filter((q) => q.kategori === 'TIU').slice(0, 35);
-    const tkp = shuffled.filter((q) => q.kategori === 'TKP').slice(0, 40);
+    const uid = ensureClientUserId();
+    const playable = allQuestions.filter(isPlayableQuestion);
+    const twk = shuffleArray(playable.filter((q) => q.kategori === 'TWK')).slice(0, SOAL_COMPOSITION.TWK);
+    const tiu = shuffleArray(playable.filter((q) => q.kategori === 'TIU')).slice(0, SOAL_COMPOSITION.TIU);
+    const tkp = shuffleArray(playable.filter((q) => q.kategori === 'TKP')).slice(0, SOAL_COMPOSITION.TKP);
     const selected = [...twk, ...tiu, ...tkp];
     const questionIds = selected.map((q) => q.id);
+    const startedAtMs = Date.now();
+    const roster = participantsRef.current.length > 0 ? participantsRef.current : participants;
 
     channelRef.current.send({
       type: 'broadcast',
       event: 'exam_start',
-      payload: { questionIds },
+      payload: { questionIds, participants: roster, startedAtMs },
     });
 
-    onStartExam(selected, roomCode, channelRef.current, userIdRef.current, true);
+    handingOffChannelRef.current = true;
+    onStartExam(selected, roomCode, channelRef.current, uid, true, roster, startedAtMs);
   };
 
   // ── Kick peserta (host only) ───────────────────────────
@@ -203,10 +328,14 @@ export default function TryoutRoomLobby({
       event: 'participant_kicked',
       payload: { userId },
     });
-    setParticipants((prev) => prev.filter((p) => p.userId !== userId));
+    setParticipants((prev) => {
+      const next = prev.filter((p) => p.userId !== userId);
+      participantsRef.current = next;
+      return next;
+    });
   };
 
-  const myState = participants.find((p) => p.userId === userIdRef.current);
+  const myState = participants.find((p) => p.userId === myUserId);
   const allReady = participants.length >= 2 && participants.every((p) => p.isReady);
 
   const handleCopy = () => {
@@ -295,7 +424,7 @@ export default function TryoutRoomLobby({
         <div className="flex items-center gap-3 max-w-xl mx-auto">
           <motion.button
             onClick={() => {
-              channelRef.current?.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: userIdRef.current } });
+              channelRef.current?.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: myUserId } });
               channelRef.current?.unsubscribe();
               setMode('choose');
               setParticipants([]);
@@ -347,7 +476,7 @@ export default function TryoutRoomLobby({
                 className="flex items-center gap-3 px-4 py-3 border-b border-slate-50 last:border-0"
               >
                 {/* Avatar */}
-                <div className={`w-9 h-9 rounded-xl border-2 border-slate-900 flex items-center justify-center font-black text-white text-sm flex-shrink-0 ${p.userId === userIdRef.current ? 'bg-indigo-500' : 'bg-slate-500'}`}>
+                <div className={`w-9 h-9 rounded-xl border-2 border-slate-900 flex items-center justify-center font-black text-white text-sm flex-shrink-0 ${p.userId === myUserId ? 'bg-indigo-500' : 'bg-slate-500'}`}>
                   {p.nickname.slice(0, 2).toUpperCase()}
                 </div>
                 <div className="flex-1 min-w-0">
@@ -364,7 +493,7 @@ export default function TryoutRoomLobby({
                       </span>
                     )}
                     {i === 0 && <Crown className="w-3.5 h-3.5 text-yellow-500 fill-yellow-400 flex-shrink-0" />}
-                    {p.userId === userIdRef.current && <span className="text-xs text-slate-400">(kamu)</span>}
+                    {p.userId === myUserId && <span className="text-xs text-slate-400">(kamu)</span>}
                   </div>
                 </div>
                 {/* Status ready */}
@@ -372,7 +501,7 @@ export default function TryoutRoomLobby({
                   {p.isReady ? '✅ Siap' : '⏳ Belum'}
                 </span>
                 {/* Kick button (host only, bukan diri sendiri) */}
-                {isHost && p.userId !== userIdRef.current && (
+                {isHost && p.userId !== myUserId && (
                   <button onClick={() => handleKick(p.userId)} className="w-7 h-7 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-red-400 hover:bg-red-100 transition-colors flex-shrink-0">
                     <X className="w-3.5 h-3.5" />
                   </button>

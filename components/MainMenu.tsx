@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { motion } from 'framer-motion';
 import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift, GraduationCap } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
@@ -29,6 +29,8 @@ interface MainMenuProps {
   onClaimMission?: (rewardRp: number) => void;
 }
 
+const emptySubscribe = () => () => {};
+
 export default function MainMenu({
   profile,
   onPlay,
@@ -39,16 +41,22 @@ export default function MainMenu({
   onPhotobooth,
   onClaimMission,
 }: MainMenuProps) {
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
   const [muted, setMuted] = useState(false);
   const [bgmMuted, setBgmMutedState] = useState(false);
   const [dailyState, setDailyState] = useState<DailyMissionState | null>(null);
 
   useEffect(() => {
-    setMounted(true);
-    setMuted(isSoundMuted());
-    setBgmMutedState(isBgmMuted());
-    setDailyState(loadDailyMissions());
+    let active = true;
+    Promise.resolve().then(() => {
+      if (!active) return;
+      setMuted(isSoundMuted());
+      setBgmMutedState(isBgmMuted());
+      setDailyState(loadDailyMissions());
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   const hasNickname = Boolean(profile.nickname.trim());

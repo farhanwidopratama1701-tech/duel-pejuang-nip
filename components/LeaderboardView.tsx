@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, useCallback } from 'react';
+import { useEffect, useState, useCallback, useSyncExternalStore } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Swords, Target, Trophy, Flame, CheckCircle2 } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS } from '@/lib/types';
@@ -38,13 +38,15 @@ const RIVAL_BOTS: LeaderboardEntry[] = [
 
 const RANK_MEDAL_COLOR = ['text-amber-400', 'text-slate-300', 'text-amber-600'];
 
+const emptySubscribe = () => () => {};
+
 export default function LeaderboardView({ currentProfile, onBack }: LeaderboardViewProps) {
+  const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
   const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
   const [tryoutTop, setTryoutTop] = useState<TryoutTopRow[]>([]);
   const [tab, setTab] = useState<'arena' | 'tryout'>('arena');
   const [loadingTryout, setLoadingTryout] = useState(false);
   const [isLive, setIsLive] = useState(false);
-  const [mounted, setMounted] = useState(false);
 
   const loadArena = useCallback(async () => {
     const myUid = getOrCreateUserId();
@@ -91,26 +93,34 @@ export default function LeaderboardView({ currentProfile, onBack }: LeaderboardV
   }, []);
 
   useEffect(() => {
-    setMounted(true);
-    loadArena();
-    loadTryout();
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      void loadArena();
+      void loadTryout();
+    });
 
-    if (!isSupabaseConfigured || !supabase) return;
+    if (!isSupabaseConfigured || !supabase) {
+      return () => {
+        cancelled = true;
+      };
+    }
     const client = supabase;
     const channelName = `leaderboard-realtime-${Math.random().toString(36).slice(2, 8)}`;
     const channel = client
       .channel(channelName)
       .on('postgres_changes', { event: '*', schema: 'public', table: 'arena_leaderboard' }, () => {
-        loadArena();
+        if (!cancelled) void loadArena();
       })
       .on('postgres_changes', { event: '*', schema: 'public', table: 'tryout_sessions' }, () => {
-        loadTryout();
+        if (!cancelled) void loadTryout();
       })
       .subscribe((status) => {
-        setIsLive(status === 'SUBSCRIBED');
+        if (!cancelled) setIsLive(status === 'SUBSCRIBED');
       });
 
     return () => {
+      cancelled = true;
       client.removeChannel(channel);
     };
   }, [loadArena, loadTryout]);

@@ -22,6 +22,8 @@ interface TryoutRoomExamViewProps {
   userId: string;
   isHost: boolean;
   channel: RealtimeChannel;
+  initialParticipants?: TryoutParticipant[];
+  startedAtMs?: number;
   onFinish: (result: TryoutResult, participants: TryoutParticipant[]) => void;
   onExit: () => void;
 }
@@ -32,7 +34,6 @@ interface LocalState {
   answers: AnswerSlot[];
   currentIndex: number;
   isSubmitted: boolean;
-  startedAt: number;
 }
 
 type Action =
@@ -78,6 +79,8 @@ export default function TryoutRoomExamView({
   userId,
   isHost,
   channel,
+  initialParticipants = [],
+  startedAtMs,
   onFinish,
   onExit,
 }: TryoutRoomExamViewProps) {
@@ -85,66 +88,171 @@ export default function TryoutRoomExamView({
     answers: initAnswers(questions),
     currentIndex: 0,
     isSubmitted: false,
-    startedAt: Date.now(),
   });
 
-  const timerRef         = useRef<ReturnType<typeof setInterval> | null>(null);
-  const timeLeftRef      = useRef(EXAM_DURATION_SECONDS);
-  const [timeLeft, setTimeLeft]         = useState(EXAM_DURATION_SECONDS);
+  const [participants, setParticipants] = useState<TryoutParticipant[]>(() => {
+    const base = [...initialParticipants];
+    if (!base.some((p) => p.userId === userId)) {
+      base.push({
+        userId,
+        nickname,
+        isReady: true,
+        isSubmitted: false,
+        answeredCount: 0,
+      });
+    }
+    return base;
+  });
+
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const deadlineMsRef = useRef<number>(0);
+  const timeLeftRef = useRef(EXAM_DURATION_SECONDS);
+  const [timeLeft, setTimeLeft] = useState(EXAM_DURATION_SECONDS);
   const [showNavPanel, setShowNavPanel] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showExitModal, setShowExitModal] = useState(false);
-  const [slideDir, setSlideDir]         = useState<'left' | 'right'>('right');
-  const [participants, setParticipants] = useState<TryoutParticipant[]>([]);
-  const finishedRef  = useRef(false);
-  const sessionId    = useRef(generateSessionId());
+  const [slideDir, setSlideDir] = useState<'left' | 'right'>('right');
+  const finishedRef = useRef(false);
+  const revealedRef = useRef(false);
+  const sessionIdRef = useRef('');
   const progressThrottle = useRef(0);
+  const answersRef = useRef(state.answers);
+  const onFinishRef = useRef(onFinish);
+
+  useEffect(() => {
+    answersRef.current = state.answers;
+    onFinishRef.current = onFinish;
+  }, [state.answers, onFinish]);
+
+  // ── Submit (dideklarasikan sebelum timer agar selalu terbaru) ──
+  const handleSubmit = useCallback(() => {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    if (timerRef.current) clearInterval(timerRef.current);
+    dispatch({ type: 'SUBMIT' });
+
+    const durasiDetik = Math.max(1, EXAM_DURATION_SECONDS - timeLeftRef.current);
+    const sid = sessionIdRef.current || generateSessionId();
+    const myResult = hitungHasilSesi(
+      questions, answersRef.current, nickname, durasiDetik, sid
+    );
+
+    // Broadcast ke semua bahwa kita submit
+    channel.send({
+      type: 'broadcast',
+      event: 'participant_submitted',
+      payload: { userId, nickname, result: myResult },
+    });
+
+    setParticipants((prev) => {
+      const exists = prev.some((p) => p.userId === userId);
+      if (!exists) {
+        return [...prev, { userId, nickname, isReady: true, isSubmitted: true, answeredCount: questions.length, result: myResult }];
+      }
+      return prev.map((p) => (p.userId === userId ? { ...p, isSubmitted: true, result: myResult } : p));
+    });
+    setShowSubmitModal(false);
+  }, [questions, nickname, userId, channel]);
 
   // ── Dengarkan event dari peserta lain ──────────────────
   useEffect(() => {
     channel
       .on('broadcast', { event: 'participant_progress' }, ({ payload }) => {
-        const { userId: uid, answeredCount } = payload as { userId: string; answeredCount: number };
-        setParticipants((prev) =>
-          prev.map((p) => p.userId === uid ? { ...p, answeredCount } : p)
-        );
+        const { userId: uid, nickname: remoteNick, answeredCount } = payload as {
+          userId: string;
+          nickname?: string;
+          answeredCount: number;
+        };
+        setParticipants((prev) => {
+          if (prev.some((p) => p.userId === uid)) {
+            return prev.map((p) => (p.userId === uid ? { ...p, answeredCount } : p));
+          }
+          return [
+            ...prev,
+            {
+              userId: uid,
+              nickname: remoteNick || 'Peserta',
+              isReady: true,
+              isSubmitted: false,
+              answeredCount,
+            },
+          ];
+        });
       })
       .on('broadcast', { event: 'participant_submitted' }, ({ payload }) => {
-        const { userId: uid, result } = payload as { userId: string; result: TryoutResult };
-        setParticipants((prev) =>
-          prev.map((p) =>
-            p.userId === uid
-              ? { ...p, isSubmitted: true, result }
-              : p
-          )
-        );
+        const { userId: uid, nickname: remoteNick, result } = payload as {
+          userId: string;
+          nickname?: string;
+          result: TryoutResult;
+        };
+        setParticipants((prev) => {
+          if (prev.some((p) => p.userId === uid)) {
+            return prev.map((p) =>
+              p.userId === uid ? { ...p, isSubmitted: true, result } : p
+            );
+          }
+          return [
+            ...prev,
+            {
+              userId: uid,
+              nickname: remoteNick || result?.nickname || 'Peserta',
+              isReady: true,
+              isSubmitted: true,
+              answeredCount: questions.length,
+              result,
+            },
+          ];
+        });
       })
       .on('broadcast', { event: 'result_reveal' }, ({ payload }) => {
+        if (revealedRef.current) return;
+        revealedRef.current = true;
+        finishedRef.current = true;
+        if (timerRef.current) clearInterval(timerRef.current);
+
         const { participants: all } = payload as { participants: TryoutParticipant[] };
-        // Pastikan result saya ada
+        const durasiDetik = Math.max(1, EXAM_DURATION_SECONDS - timeLeftRef.current);
+        const sid = sessionIdRef.current || generateSessionId();
         const myResult = hitungHasilSesi(
-          questions, state.answers, nickname,
-          EXAM_DURATION_SECONDS - timeLeftRef.current, sessionId.current
+          questions, answersRef.current, nickname, durasiDetik, sid
         );
         const merged = all.map((p) =>
           p.userId === userId ? { ...p, result: myResult, isSubmitted: true } : p
         );
-        onFinish(myResult, merged);
+        onFinishRef.current(myResult, merged);
       });
-  }, []); // eslint-disable-line
 
-  // ── Timer ──────────────────────────────────────────────
+    return () => {
+      channel.unsubscribe();
+    };
+  }, [channel, questions, nickname, userId]);
+
+  // ── Wall-clock Timer + visibilitychange ─────────────────
   useEffect(() => {
-    timerRef.current = setInterval(() => {
-      timeLeftRef.current -= 1;
-      setTimeLeft(timeLeftRef.current);
-      if (timeLeftRef.current <= 0) {
-        clearInterval(timerRef.current!);
+    if (!sessionIdRef.current) {
+      sessionIdRef.current = generateSessionId();
+    }
+    const baseStart = startedAtMs ?? Date.now();
+    deadlineMsRef.current = baseStart + EXAM_DURATION_SECONDS * 1000;
+
+    const syncClock = () => {
+      if (finishedRef.current) return;
+      const remaining = Math.max(0, Math.ceil((deadlineMsRef.current - Date.now()) / 1000));
+      timeLeftRef.current = remaining;
+      setTimeLeft(remaining);
+      if (remaining <= 0) {
+        if (timerRef.current) clearInterval(timerRef.current);
         handleSubmit();
       }
-    }, 1000);
-    return () => { if (timerRef.current) clearInterval(timerRef.current); };
-  }, []); // eslint-disable-line
+    };
+
+    timerRef.current = setInterval(syncClock, 1000);
+    document.addEventListener('visibilitychange', syncClock);
+    return () => {
+      if (timerRef.current) clearInterval(timerRef.current);
+      document.removeEventListener('visibilitychange', syncClock);
+    };
+  }, [startedAtMs, handleSubmit]);
 
   // ── Broadcast progress tiap 5 detik ───────────────────
   useEffect(() => {
@@ -155,47 +263,22 @@ export default function TryoutRoomExamView({
       channel.send({
         type: 'broadcast',
         event: 'participant_progress',
-        payload: { userId, answeredCount: answered },
+        payload: { userId, nickname, answeredCount: answered },
       });
     }
-  }, [state.answers]); // eslint-disable-line
+  }, [state.answers, channel, userId, nickname]);
 
-  // ── Submit ─────────────────────────────────────────────
-  const handleSubmit = useCallback(() => {
-    if (finishedRef.current) return;
-    finishedRef.current = true;
-    if (timerRef.current) clearInterval(timerRef.current);
-    dispatch({ type: 'SUBMIT' });
-
-    const durasiDetik = EXAM_DURATION_SECONDS - timeLeftRef.current;
-    const myResult = hitungHasilSesi(
-      questions, state.answers, nickname, durasiDetik, sessionId.current
-    );
-
-    // Broadcast ke semua bahwa kita submit
-    channel.send({
-      type: 'broadcast',
-      event: 'participant_submitted',
-      payload: { userId, result: myResult },
-    });
-
-    // Host yang trigger result_reveal setelah semua submit
-    // (dilakukan via useEffect di bawah)
-    setParticipants((prev) =>
-      prev.map((p) => p.userId === userId ? { ...p, isSubmitted: true, result: myResult } : p)
-    );
-    setShowSubmitModal(false);
-  }, [state.answers, questions, nickname, userId, channel]); // eslint-disable-line
-
-  // ── Host: trigger result reveal saat semua submit ─────
+  // ── Host: trigger result reveal saat semua submit atau grace timeout ──
   useEffect(() => {
-    if (!isHost) return;
-    const allSubmitted = participants.length >= 2 &&
-      participants.every((p) => p.isSubmitted || p.userId === userId);
-    if (allSubmitted && state.isSubmitted) {
+    if (!isHost || !state.isSubmitted || revealedRef.current) return;
+
+    const finalizeAndReveal = () => {
+      if (revealedRef.current) return;
+      revealedRef.current = true;
+      const durasiDetik = Math.max(1, EXAM_DURATION_SECONDS - timeLeftRef.current);
+      const sid = sessionIdRef.current || generateSessionId();
       const myResult = hitungHasilSesi(
-        questions, state.answers, nickname,
-        EXAM_DURATION_SECONDS - timeLeftRef.current, sessionId.current
+        questions, answersRef.current, nickname, durasiDetik, sid
       );
       const all: TryoutParticipant[] = participants.map((p) =>
         p.userId === userId ? { ...p, result: myResult, isSubmitted: true } : p
@@ -205,9 +288,24 @@ export default function TryoutRoomExamView({
         event: 'result_reveal',
         payload: { participants: all },
       });
-      onFinish(myResult, all);
+      onFinishRef.current(myResult, all);
+    };
+
+    const allSubmitted =
+      participants.length > 0 &&
+      participants.every((p) => p.isSubmitted || p.userId === userId);
+
+    if (allSubmitted) {
+      finalizeAndReveal();
+      return;
     }
-  }, [participants, state.isSubmitted]); // eslint-disable-line
+
+    // Jika waktu sudah habis tapi ada peserta terputus, tunggu max 4 detik sebelum force-reveal
+    if (timeLeft <= 0) {
+      const grace = setTimeout(finalizeAndReveal, 4000);
+      return () => clearTimeout(grace);
+    }
+  }, [isHost, participants, state.isSubmitted, timeLeft, questions, nickname, userId, channel]);
 
   const navigate = useCallback((newIdx: number) => {
     setSlideDir(newIdx > state.currentIndex ? 'right' : 'left');

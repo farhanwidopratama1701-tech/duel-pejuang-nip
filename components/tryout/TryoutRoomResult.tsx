@@ -31,7 +31,6 @@ export default function TryoutRoomResult({
 
   const myRank = ranked.findIndex((p) => p.userId === myUserId) + 1;
   const myResult = participants.find((p) => p.userId === myUserId)?.result;
-  const winner = ranked[0];
 
   useEffect(() => {
     if (myRank === 1) {
@@ -159,9 +158,9 @@ export default function TryoutRoomResult({
             <h3 className="font-black text-indigo-700 mb-3">📝 Skorku Detail</h3>
             <div className="grid grid-cols-3 gap-2">
               {[
-                { label: 'TWK', skor: myResult.skorTWK, max: MAX_SKOR.TWK, pg: PASSING_GRADE.TWK, lulus: myResult.lulusTWK, color: 'bg-blue-500' },
-                { label: 'TIU', skor: myResult.skorTIU, max: MAX_SKOR.TIU, pg: PASSING_GRADE.TIU, lulus: myResult.lulusTIU, color: 'bg-orange-500' },
-                { label: 'TKP', skor: myResult.skorTKP, max: MAX_SKOR.TKP, pg: PASSING_GRADE.TKP, lulus: myResult.lulusTKP, color: 'bg-emerald-500' },
+                { label: 'TWK', skor: myResult.skorTWK, max: myResult.maxTWK || MAX_SKOR.TWK, pg: PASSING_GRADE.TWK, lulus: myResult.lulusTWK, color: 'bg-blue-500' },
+                { label: 'TIU', skor: myResult.skorTIU, max: myResult.maxTIU || MAX_SKOR.TIU, pg: PASSING_GRADE.TIU, lulus: myResult.lulusTIU, color: 'bg-orange-500' },
+                { label: 'TKP', skor: myResult.skorTKP, max: myResult.maxTKP || MAX_SKOR.TKP, pg: PASSING_GRADE.TKP, lulus: myResult.lulusTKP, color: 'bg-emerald-500' },
               ].map((p) => (
                 <div key={p.label} className={`rounded-xl border-2 p-2.5 text-center ${p.lulus ? 'border-emerald-200 bg-emerald-50' : 'border-red-200 bg-red-50'}`}>
                   <span className={`text-xs font-black px-1.5 py-0.5 rounded text-white ${p.color}`}>{p.label}</span>

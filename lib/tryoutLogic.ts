@@ -5,10 +5,19 @@ import {
   PASSING_GRADE,
   SOAL_COMPOSITION,
   MAX_SKOR,
-  EXAM_DURATION_SECONDS,
   TryoutSesiRingkas,
 } from './tryoutTypes';
 import { isPlayableQuestion } from './gameLogic';
+
+/** Fisher-Yates unbiased shuffle */
+export function shuffleArray<T>(items: readonly T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
 
 // ── Hitung skor satu soal ──────────────────────────────
 export function hitungSkorSoal(
@@ -56,6 +65,9 @@ export function hitungHasilSesi(
   });
 
   const skorTotal = skorTWK + skorTIU + skorTKP;
+  const maxTWK = questions.filter((q) => q.kategori === 'TWK').length * 5 || MAX_SKOR.TWK;
+  const maxTIU = questions.filter((q) => q.kategori === 'TIU').length * 5 || MAX_SKOR.TIU;
+  const maxTKP = questions.filter((q) => q.kategori === 'TKP').length * 5 || MAX_SKOR.TKP;
 
   return {
     sessionId,
@@ -65,9 +77,9 @@ export function hitungHasilSesi(
     skorTIU,
     skorTKP,
     skorTotal,
-    maxTWK: MAX_SKOR.TWK,
-    maxTIU: MAX_SKOR.TIU,
-    maxTKP: MAX_SKOR.TKP,
+    maxTWK,
+    maxTIU,
+    maxTKP,
     lulusTWK: skorTWK >= PASSING_GRADE.TWK,
     lulusTIU: skorTIU >= PASSING_GRADE.TIU,
     lulusTKP: skorTKP >= PASSING_GRADE.TKP,
@@ -113,8 +125,7 @@ export function selectQuestionsLocal(
       available = pool;
     }
     // Shuffle dan ambil sejumlah count
-    const shuffled = [...available].sort(() => Math.random() - 0.5);
-    return shuffled.slice(0, count);
+    return shuffleArray(available).slice(0, count);
   }
 
   const selectedTWK = pickFrom(twkPool, Math.min(SOAL_COMPOSITION.TWK, twkPool.length));

@@ -91,16 +91,16 @@ export const PASSING_GRADE = {
 } as const;
 
 export const SOAL_COMPOSITION = {
-  TWK: 35,
+  TWK: 30,
   TIU: 35,
-  TKP: 40,
+  TKP: 45,
   TOTAL: 110,
 } as const;
 
 export const MAX_SKOR = {
-  TWK: 35 * 5,   // 175
+  TWK: 30 * 5,   // 150
   TIU: 35 * 5,   // 175
-  TKP: 40 * 5,   // 200
+  TKP: 45 * 5,   // 225
   TOTAL: 550,
 } as const;
 

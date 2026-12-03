@@ -230,17 +230,34 @@ export default function ArenaView({
   const battleEventIdRef = useRef(0);
   const cutsceneIdRef = useRef(0);
   const suddenDeathCuePlayedRef = useRef(false);
+  const pendingTimersRef = useRef<ReturnType<typeof setTimeout>[]>([]);
+
+  const scheduleTimeout = useCallback((fn: () => void, ms: number) => {
+    const tid = setTimeout(() => {
+      pendingTimersRef.current = pendingTimersRef.current.filter((t) => t !== tid);
+      fn();
+    }, ms);
+    pendingTimersRef.current.push(tid);
+    return tid;
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      pendingTimersRef.current.forEach(clearTimeout);
+      pendingTimersRef.current = [];
+    };
+  }, []);
 
   const launchUltimateCutscene = useCallback(
     (formasi: Formasi, casterName: string, isEnemy: boolean, damage: number, heal?: number) => {
       cutsceneIdRef.current += 1;
       const cid = cutsceneIdRef.current;
       setUltimateCutscene({ id: cid, formasi, casterName, isEnemy, damage, heal });
-      setTimeout(() => {
+      scheduleTimeout(() => {
         setUltimateCutscene((curr) => (curr?.id === cid ? null : curr));
       }, 1250);
     },
-    []
+    [scheduleTimeout]
   );
 
   const totalQuestions = questionOrder.length;
@@ -275,22 +292,26 @@ export default function ArenaView({
       const id = battleEventIdRef.current;
       setBattleEvent({ id, type, value, label, attackerId });
       if (shake) {
-        setTimeout(() => {
+        scheduleTimeout(() => {
           setScreenShake(true);
-          setTimeout(() => setScreenShake(false), 280);
+          scheduleTimeout(() => setScreenShake(false), 280);
         }, 260);
       }
-      setTimeout(() => {
+      scheduleTimeout(() => {
         setBattleEvent((curr) => (curr?.id === id ? null : curr));
       }, 1100);
     },
-    []
+    [scheduleTimeout]
   );
 
   // Intro splash sequence (VS -> DUEL! -> Start)
   useEffect(() => {
-    setMuted(isSoundMuted());
-    setBgmMutedState(isBgmMuted());
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      setMuted(isSoundMuted());
+      setBgmMutedState(isBgmMuted());
+    });
     playSound('found_opponent');
     const t1 = setTimeout(() => {
       setIntroPhase('fight');
@@ -300,6 +321,7 @@ export default function ArenaView({
       setIntroPhase('done');
     }, 1800);
     return () => {
+      cancelled = true;
       clearTimeout(t1);
       clearTimeout(t2);
       setBgmTrack('none');
@@ -349,10 +371,33 @@ export default function ArenaView({
     if (!next && !muted) playSound('click');
   };
 
-  const isStunned = Date.now() < state.myStunnedUntil;
-  const stunSecondsLeft = isStunned
-    ? Math.ceil((state.myStunnedUntil - Date.now()) / 1000)
-    : 0;
+  const [stunSecondsLeft, setStunSecondsLeft] = useState(0);
+
+  useEffect(() => {
+    if (state.myStunnedUntil <= 0) {
+      const resetId = setTimeout(() => setStunSecondsLeft(0), 0);
+      return () => clearTimeout(resetId);
+    }
+
+    const updateStun = () => {
+      const remainingMs = state.myStunnedUntil - Date.now();
+      if (remainingMs <= 0) {
+        setStunSecondsLeft(0);
+        dispatch({ type: 'CLEAR_STUN' });
+      } else {
+        setStunSecondsLeft(Math.ceil(remainingMs / 1000));
+      }
+    };
+
+    const initId = setTimeout(updateStun, 0);
+    const intervalId = setInterval(updateStun, 250);
+    return () => {
+      clearTimeout(initId);
+      clearInterval(intervalId);
+    };
+  }, [state.myStunnedUntil]);
+
+  const isStunned = stunSecondsLeft > 0;
 
   // Check win condition (handles Final Clash, Sudden Death tiebreakers, & fair draw tiebreak)
   const checkGameOver = useCallback(
@@ -381,10 +426,10 @@ export default function ArenaView({
           wrongAnswers: [...statsRef.current.wrongAnswers],
           answerHistory: [...(statsRef.current.answerHistory ?? [])],
         };
-        setTimeout(() => onGameEnd(won, myHp, oppHp, snapshot, myTeamMaxHp, oppTeamMaxHp), 1200);
+        scheduleTimeout(() => onGameEnd(won, myHp, oppHp, snapshot, myTeamMaxHp, oppTeamMaxHp), 1200);
       }
     },
-    [myTeamMaxHp, onGameEnd, oppTeamMaxHp, totalQuestions, triggerBattleEvent]
+    [myTeamMaxHp, onGameEnd, oppTeamMaxHp, scheduleTimeout, totalQuestions, triggerBattleEvent]
   );
 
   // Advance to next question
@@ -511,7 +556,21 @@ export default function ArenaView({
         );
       }
     }
-  }, [opponentEvent, myUserId, myTeam, battleMode, myTeamMaxHp, oppTeamMaxHp, triggerBattleEvent, checkGameOver]);
+  }, [
+    opponentEvent,
+    myUserId,
+    myTeam,
+    battleMode,
+    myTeamMaxHp,
+    oppTeamMaxHp,
+    myTeamMembers,
+    oppTeamMembers,
+    myState.profile.selectedFormasi,
+    opponentState.profile.selectedFormasi,
+    launchUltimateCutscene,
+    triggerBattleEvent,
+    checkGameOver,
+  ]);
 
   // Independent Bot AI loops (for solo Bot 1v1/2v2/3v3 AND Room Mabar with Bot fillers run by Host)
   useEffect(() => {
@@ -805,7 +864,7 @@ export default function ArenaView({
         const until = Date.now() + stunMs;
         playSound('stun');
         dispatch({ type: 'SET_STUN', until });
-        setTimeout(() => dispatch({ type: 'CLEAR_STUN' }), stunMs);
+        scheduleTimeout(() => dispatch({ type: 'CLEAR_STUN' }), stunMs);
       }
 
       const newMyHp = Math.min(myTeamMaxHp, state.myHp + healGain);
@@ -815,7 +874,7 @@ export default function ArenaView({
       const revealMs = result.isCorrect ? 1000 : 1100;
       checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
       if (!gameOverRef.current) {
-        setTimeout(
+        scheduleTimeout(
           () => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1),
           revealMs
         );
@@ -826,11 +885,15 @@ export default function ArenaView({
       state,
       currentQuestion,
       myState,
+      myTeamMaxHp,
+      myTeam,
+      myUserId,
       isStunned,
       isFinalClash,
       broadcastEvent,
       checkGameOver,
       nextQuestion,
+      scheduleTimeout,
       triggerBattleEvent,
     ]
   );
@@ -947,7 +1010,7 @@ export default function ArenaView({
 
     playSound('ultimate');
     setUltimateFlash(true);
-    setTimeout(() => setUltimateFlash(false), 220);
+    scheduleTimeout(() => setUltimateFlash(false), 220);
 
     const ultimateDamage = isFinalClash ? 55 : 40;
     launchUltimateCutscene(
@@ -977,7 +1040,7 @@ export default function ArenaView({
     const newOppHp = Math.max(0, state.opponentHp - ultimateDamage);
     checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
     if (!gameOverRef.current) {
-      setTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 1350);
+      scheduleTimeout(() => nextQuestion(newMyHp, newOppHp, state.currentQIndex + 1), 1350);
     }
   }, [
     introPhase,
@@ -993,6 +1056,7 @@ export default function ArenaView({
     broadcastEvent,
     checkGameOver,
     nextQuestion,
+    scheduleTimeout,
     triggerBattleEvent,
   ]);
 

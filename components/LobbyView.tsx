@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { motion } from 'framer-motion';
 import {
   ArrowLeft,
@@ -83,33 +83,25 @@ export default function LobbyView({
 }: LobbyViewProps) {
   const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('pvp');
   const [battleMode, setBattleMode] = useState<BattleMode>(initialBattleMode);
-  const [joinCode, setJoinCode] = useState(initialJoinCode);
-  const [nicknameInput, setNicknameInput] = useState(profile.nickname);
+  const [joinCodeDraft, setJoinCodeDraft] = useState<string | null>(null);
+  const [nicknameDraft, setNicknameDraft] = useState<string | null>(null);
   const [nicknameError, setNicknameError] = useState('');
   const [joinError, setJoinError] = useState('');
   const [botDifficulty, setBotDifficulty] = useState<BotDifficulty>(initialBotDifficulty);
   const nicknameInputRef = useRef<HTMLInputElement>(null);
 
-  useEffect(() => {
-    if (initialJoinCode) {
-      setJoinCode(initialJoinCode.toUpperCase());
-      setModeTab('pvp');
-    }
-  }, [initialJoinCode]);
-
-  useEffect(() => {
-    setNicknameInput(profile.nickname);
-  }, [profile.nickname]);
+  const joinCode = joinCodeDraft ?? initialJoinCode.toUpperCase();
+  const nicknameInput = nicknameDraft ?? profile.nickname;
 
   const handleNicknameChange = (val: string) => {
-    setNicknameInput(val);
+    setNicknameDraft(val);
     if (nicknameError && val.trim()) setNicknameError('');
     onProfileChange({ ...profile, nickname: val.trim() });
   };
 
   const handleNicknameBlur = () => {
     const trimmed = nicknameInput.trim();
-    setNicknameInput(trimmed);
+    setNicknameDraft(null);
     onProfileChange({ ...profile, nickname: trimmed });
   };
 
@@ -355,7 +347,7 @@ export default function LobbyView({
               <input
                 value={joinCode}
                 onChange={(e) => {
-                  setJoinCode(e.target.value.toUpperCase());
+                  setJoinCodeDraft(e.target.value.toUpperCase());
                   setJoinError('');
                   onClearJoinError?.();
                 }}

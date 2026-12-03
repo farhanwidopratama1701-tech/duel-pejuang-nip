@@ -17,11 +17,13 @@ interface TryoutResultViewProps {
 function CountUp({ target, duration = 1200 }: { target: number; duration?: number }) {
   const [val, setVal] = useState(target);
   useEffect(() => {
-    if (target <= 0) { setVal(0); return; }
-    setVal(0);
     const start = performance.now();
     let rafId = 0;
     const tick = (now: number) => {
+      if (target <= 0) {
+        setVal(0);
+        return;
+      }
       const elapsed = now - start;
       const progress = Math.min(elapsed / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
@@ -108,7 +110,11 @@ export default function TryoutResultView({
     }
   }, [result.lulusSemua]);
 
-  const totalPct = hitungPersentase(result.skorTotal, MAX_SKOR.TOTAL);
+  const totalMaxSkor =
+    (result.maxTWK || MAX_SKOR.TWK) +
+    (result.maxTIU || MAX_SKOR.TIU) +
+    (result.maxTKP || MAX_SKOR.TKP);
+  const totalPct = hitungPersentase(result.skorTotal, totalMaxSkor);
 
   return (
     <div className="rounded-3xl bg-gradient-to-b from-slate-50 to-indigo-50 overflow-hidden">
@@ -150,7 +156,7 @@ export default function TryoutResultView({
           <p className="text-white/70 text-sm font-bold">TOTAL SKOR</p>
           <p className="text-5xl font-black text-white tabular-nums">
             <CountUp target={result.skorTotal} />
-            <span className="text-2xl text-white/60">/{MAX_SKOR.TOTAL}</span>
+            <span className="text-2xl text-white/60">/{totalMaxSkor}</span>
           </p>
           <p className="text-white/80 text-sm font-bold mt-1">{totalPct}% dari skor maksimal</p>
         </motion.div>
@@ -177,9 +183,9 @@ export default function TryoutResultView({
         </motion.div>
 
         {/* Per pilar */}
-        <PilarBar label="TWK" skor={result.skorTWK} max={MAX_SKOR.TWK} passing={PASSING_GRADE.TWK} lulus={result.lulusTWK} color="bg-blue-500" delay={0.4} />
-        <PilarBar label="TIU" skor={result.skorTIU} max={MAX_SKOR.TIU} passing={PASSING_GRADE.TIU} lulus={result.lulusTIU} color="bg-orange-500" delay={0.5} />
-        <PilarBar label="TKP" skor={result.skorTKP} max={MAX_SKOR.TKP} passing={PASSING_GRADE.TKP} lulus={result.lulusTKP} color="bg-emerald-500" delay={0.6} />
+        <PilarBar label="TWK" skor={result.skorTWK} max={result.maxTWK || MAX_SKOR.TWK} passing={PASSING_GRADE.TWK} lulus={result.lulusTWK} color="bg-blue-500" delay={0.4} />
+        <PilarBar label="TIU" skor={result.skorTIU} max={result.maxTIU || MAX_SKOR.TIU} passing={PASSING_GRADE.TIU} lulus={result.lulusTIU} color="bg-orange-500" delay={0.5} />
+        <PilarBar label="TKP" skor={result.skorTKP} max={result.maxTKP || MAX_SKOR.TKP} passing={PASSING_GRADE.TKP} lulus={result.lulusTKP} color="bg-emerald-500" delay={0.6} />
 
         {/* Durasi */}
         <motion.p

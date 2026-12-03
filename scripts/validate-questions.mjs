@@ -1,0 +1,196 @@
+#!/usr/bin/env node
+/**
+ * QA validator for data/questions.json.
+ * Usage:
+ *   node scripts/validate-questions.mjs           # Fails on schema/ID/playable/pool-quota errors; warns on legacy TKP nulls & duplicates
+ *   node scripts/validate-questions.mjs --strict  # Also fails on legacy unplayable TKP rows or duplicate stems
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+const STRICT = process.argv.includes('--strict');
+const DATA_PATH = path.resolve(process.cwd(), 'data', 'questions.json');
+const OPTIONS = ['A', 'B', 'C', 'D', 'E'];
+const CATEGORIES = new Set(['TWK', 'TIU', 'TKP']);
+const BKN_MIN_QUOTA = { TWK: 30, TIU: 35, TKP: 45 };
+
+function normalizeStem(text) {
+  return String(text || '')
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, ' ');
+}
+
+function isPlayable(q) {
+  if (q.kategori === 'TKP') {
+    return Boolean(q.tkpScores || q.jawaban);
+  }
+  return Boolean(q.jawaban);
+}
+
+function main() {
+  if (!fs.existsSync(DATA_PATH)) {
+    console.error(`[ERROR] File tidak ditemukan: ${DATA_PATH}`);
+    process.exit(1);
+  }
+
+  let questions;
+  try {
+    questions = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
+  } catch (err) {
+    console.error('[ERROR] Gagal parse JSON data/questions.json:', err.message);
+    process.exit(1);
+  }
+
+  if (!Array.isArray(questions) || questions.length === 0) {
+    console.error('[ERROR] data/questions.json harus berupa array non-kosong.');
+    process.exit(1);
+  }
+
+  const errors = [];
+  const warnings = [];
+
+  const seenIds = new Set();
+  const seenStems = new Map();
+  const duplicateStems = [];
+  const unplayableTkpIds = [];
+  const figuralQuestions = [];
+
+  const totalByCat = { TWK: 0, TIU: 0, TKP: 0 };
+  const playableByCat = { TWK: 0, TIU: 0, TKP: 0 };
+
+  for (let i = 0; i < questions.length; i++) {
+    const q = questions[i];
+    const idLabel = q?.id || `index:${i}`;
+
+    if (!q || typeof q !== 'object') {
+      errors.push(`[${idLabel}] Item bukan object valid.`);
+      continue;
+    }
+
+    if (!q.id || typeof q.id !== 'string') {
+      errors.push(`[index:${i}] Field 'id' wajib string non-kosong.`);
+    } else if (seenIds.has(q.id)) {
+      errors.push(`[${q.id}] ID soal duplikat.`);
+    } else {
+      seenIds.add(q.id);
+    }
+
+    if (!CATEGORIES.has(q.kategori)) {
+      errors.push(`[${idLabel}] Kategori tidak valid: '${q.kategori}'.`);
+      continue;
+    }
+    totalByCat[q.kategori] += 1;
+
+    if (!q.subkategori || typeof q.subkategori !== 'string' || !q.subkategori.trim()) {
+      errors.push(`[${idLabel}] Subkategori kosong.`);
+    }
+
+    if (!q.pertanyaan || typeof q.pertanyaan !== 'string' || !q.pertanyaan.trim()) {
+      errors.push(`[${idLabel}] Pertanyaan kosong.`);
+    } else {
+      const stem = normalizeStem(q.pertanyaan);
+      const firstId = seenStems.get(stem);
+      if (firstId) {
+        duplicateStems.push({ id: idLabel, duplicateOf: firstId });
+      } else {
+        seenStems.set(stem, idLabel);
+      }
+    }
+
+    if (!q.pilihan || typeof q.pilihan !== 'object') {
+      errors.push(`[${idLabel}] Field 'pilihan' tidak ada.`);
+    } else {
+      for (const opt of OPTIONS) {
+        const text = q.pilihan[opt];
+        if (typeof text !== 'string' || !text.trim()) {
+          errors.push(`[${idLabel}] Pilihan ${opt} kosong.`);
+        }
+      }
+    }
+
+    if (typeof q.pembahasan !== 'string' || !q.pembahasan.trim()) {
+      warnings.push(`[${idLabel}] Pembahasan masih kosong.`);
+    }
+
+    if (q.kategori === 'TKP') {
+      if (q.tkpScores !== null && q.tkpScores !== undefined) {
+        if (typeof q.tkpScores !== 'object') {
+          errors.push(`[${idLabel}] tkpScores bukan object valid.`);
+        } else {
+          for (const opt of OPTIONS) {
+            const val = q.tkpScores[opt];
+            if (typeof val !== 'number' || !Number.isInteger(val) || val < 1 || val > 5) {
+              errors.push(`[${idLabel}] tkpScores.${opt} harus integer 1..5 (dapat: ${val}).`);
+            }
+          }
+        }
+      } else if (!q.jawaban) {
+        unplayableTkpIds.push(idLabel);
+      }
+    } else if (!OPTIONS.includes(String(q.jawaban || ''))) {
+      errors.push(`[${idLabel}] Soal ${q.kategori} tidak memiliki kunci jawaban A-E.`);
+    }
+
+    if (isPlayable(q)) {
+      playableByCat[q.kategori] += 1;
+    }
+
+    if (/figural/i.test(String(q.subkategori || ''))) {
+      figuralQuestions.push({ id: idLabel, subkategori: q.subkategori });
+    }
+  }
+
+  for (const cat of ['TWK', 'TIU', 'TKP']) {
+    if (playableByCat[cat] < BKN_MIN_QUOTA[cat]) {
+      errors.push(
+        `Pool playable ${cat} kurang dari kuota minimum BKN Tryout SKD (${playableByCat[cat]} < ${BKN_MIN_QUOTA[cat]}).`
+      );
+    }
+  }
+
+  if (unplayableTkpIds.length > 0) {
+    const msg =
+      `${unplayableTkpIds.length} soal TKP unplayable (tkpScores: null & jawaban: null, mis. ` +
+      `${unplayableTkpIds.slice(0, 3).join(', ')}) — otomatis difilter oleh isPlayableQuestion().`;
+    if (STRICT) errors.push(msg);
+    else warnings.push(msg);
+  }
+
+  if (duplicateStems.length > 0) {
+    const sample = duplicateStems
+      .slice(0, 3)
+      .map((d) => `${d.id}==${d.duplicateOf}`)
+      .join(', ');
+    const msg = `${duplicateStems.length} pasangan soal dengan teks pertanyaan identik (mis. ${sample}).`;
+    if (STRICT) errors.push(msg);
+    else warnings.push(msg);
+  }
+
+  // Ringkasan laporan
+  console.log('=== QA Bank Soal (data/questions.json) ===');
+  console.log(`Total item        : ${questions.length}`);
+  console.log(`Per kategori      : TWK=${totalByCat.TWK}, TIU=${totalByCat.TIU}, TKP=${totalByCat.TKP}`);
+  console.log(
+    `Playable pool     : TWK=${playableByCat.TWK} (min ${BKN_MIN_QUOTA.TWK}), ` +
+      `TIU=${playableByCat.TIU} (min ${BKN_MIN_QUOTA.TIU}), ` +
+      `TKP=${playableByCat.TKP} (min ${BKN_MIN_QUOTA.TKP})`
+  );
+  console.log(`Soal Figural TIU  : ${figuralQuestions.length}`);
+
+  if (warnings.length > 0) {
+    console.log(`\n[WARN] ${warnings.length} peringatan:`);
+    for (const w of warnings) console.log(`  - ${w}`);
+  }
+
+  if (errors.length > 0) {
+    console.error(`\n[FAIL] ${errors.length} error ditemukan:`);
+    for (const e of errors) console.error(`  - ${e}`);
+    process.exit(1);
+  }
+
+  console.log(`\n[PASS] Validasi bank soal selesai (${STRICT ? 'strict' : 'standard'} mode).`);
+}
+
+main();

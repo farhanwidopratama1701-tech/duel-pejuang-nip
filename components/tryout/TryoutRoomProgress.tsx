@@ -4,7 +4,6 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Users, ChevronDown, ChevronUp } from 'lucide-react';
 import { useState } from 'react';
 import type { TryoutParticipant } from '@/lib/tryoutTypes';
-import { SOAL_COMPOSITION } from '@/lib/tryoutTypes';
 
 interface TryoutRoomProgressProps {
   participants: TryoutParticipant[];

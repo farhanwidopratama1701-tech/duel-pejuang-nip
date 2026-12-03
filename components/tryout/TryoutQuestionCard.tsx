@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { Flag } from 'lucide-react';
+import { formatSubkategori } from '@/lib/gameLogic';
 import { TryoutQuestion, AnswerSlot } from '@/lib/tryoutTypes';
 
 interface TryoutQuestionCardProps {
@@ -47,7 +48,7 @@ export default function TryoutQuestionCard({
             <span className={`text-xs font-black px-2 py-0.5 rounded-lg ${KATEGORI_STYLE[question.kategori]}`}>
               {question.kategori}
             </span>
-            <span className="text-xs font-semibold text-slate-600">{question.subkategori}</span>
+            <span className="text-xs font-semibold text-slate-600">{formatSubkategori(question.subkategori)}</span>
           </div>
           <span className="text-xs font-bold text-slate-600">No. {questionNumber}</span>
         </div>

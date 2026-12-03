@@ -7,6 +7,7 @@ import {
   AnswerSlot,
   AnswerStatus,
   EXAM_DURATION_SECONDS,
+  type TryoutResult,
 } from '@/lib/tryoutTypes';
 import {
   hitungHasilSesi,
@@ -15,7 +16,6 @@ import {
   clearTryoutAutosave,
   type TryoutAutosave,
 } from '@/lib/tryoutLogic';
-import type { TryoutResult } from '@/lib/tryoutTypes';
 
 import TryoutTimerBar from './TryoutTimerBar';
 import TryoutQuestionCard from './TryoutQuestionCard';
@@ -36,7 +36,6 @@ interface LocalExamState {
   answers: AnswerSlot[];
   currentIndex: number;
   isSubmitted: boolean;
-  startedAt: number;
 }
 
 type ExamAction =
@@ -96,20 +95,51 @@ export default function TryoutExamView({
     answers: initialAutosave?.answers ?? initAnswers(questions),
     currentIndex: initialAutosave?.currentIndex ?? 0,
     isSubmitted: false,
-    startedAt: Date.now(),
   });
 
-  // Timer via useRef — tidak menyebabkan re-render komponen besar
-  const initialTime = initialAutosave?.timeLeftSeconds ?? EXAM_DURATION_SECONDS;
+  // Wall-clock deadline timer — tahan throttling tab di HP / browser background
+  const initialTime = Math.max(0, initialAutosave?.timeLeftSeconds ?? EXAM_DURATION_SECONDS);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const timeLeftRef = useRef(initialTime);
+  const deadlineMsRef = useRef<number>(0);
+  const timeLeftRef = useRef<number>(initialTime);
   const [timeLeftDisplay, setTimeLeftDisplay] = useState(initialTime);
   const [showNavPanel, setShowNavPanel] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showExitModal, setShowExitModal] = useState(false);
   const [slideDirection, setSlideDirection] = useState<'left' | 'right'>('right');
-  const sessionIdRef = useRef(generateSessionId());
+  const sessionIdRef = useRef<string>('');
   const finishedRef = useRef(false);
+  const finishTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const answersRef = useRef(state.answers);
+  const onFinishRef = useRef(onFinish);
+
+  useEffect(() => {
+    answersRef.current = state.answers;
+    onFinishRef.current = onFinish;
+  }, [state.answers, onFinish]);
+
+  useEffect(() => {
+    if (!sessionIdRef.current) {
+      sessionIdRef.current = generateSessionId();
+    }
+  }, []);
+
+  const handleAutoSubmit = useCallback(() => {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    dispatch({ type: 'SUBMIT' });
+  }, []);
+
+  const handleManualSubmit = useCallback(() => {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    if (timerRef.current) {
+      clearInterval(timerRef.current);
+      timerRef.current = null;
+    }
+    dispatch({ type: 'SUBMIT' });
+    setShowSubmitModal(false);
+  }, []);
 
   // Warn before accidental browser close/refresh during tryout
   useEffect(() => {
@@ -123,32 +153,40 @@ export default function TryoutExamView({
     return () => window.removeEventListener('beforeunload', handleBeforeUnload);
   }, []);
 
-  // Start timer
+  // Start wall-clock countdown & resync on visibilitychange
   useEffect(() => {
-    timerRef.current = setInterval(() => {
-      timeLeftRef.current -= 1;
-      setTimeLeftDisplay(timeLeftRef.current);
-      if (timeLeftRef.current <= 0) {
-        clearInterval(timerRef.current!);
+    if (finishedRef.current) return;
+    if (deadlineMsRef.current === 0) {
+      deadlineMsRef.current = Date.now() + timeLeftRef.current * 1000;
+    }
+
+    const syncClock = () => {
+      if (finishedRef.current) return;
+      const remaining = Math.max(0, Math.ceil((deadlineMsRef.current - Date.now()) / 1000));
+      timeLeftRef.current = remaining;
+      setTimeLeftDisplay(remaining);
+      if (remaining <= 0) {
+        if (timerRef.current) {
+          clearInterval(timerRef.current);
+          timerRef.current = null;
+        }
         handleAutoSubmit();
       }
-    }, 1000);
-    return () => { if (timerRef.current) clearInterval(timerRef.current); };
-  }, []); // eslint-disable-line
+    };
 
-  const handleAutoSubmit = useCallback(() => {
-    if (finishedRef.current) return;
-    finishedRef.current = true;
-    dispatch({ type: 'SUBMIT' });
-  }, []);
+    const initTimer = setTimeout(syncClock, 0);
+    timerRef.current = setInterval(syncClock, 1000);
+    document.addEventListener('visibilitychange', syncClock);
 
-  const handleManualSubmit = useCallback(() => {
-    if (finishedRef.current) return;
-    finishedRef.current = true;
-    if (timerRef.current) clearInterval(timerRef.current);
-    dispatch({ type: 'SUBMIT' });
-    setShowSubmitModal(false);
-  }, []);
+    return () => {
+      clearTimeout(initTimer);
+      if (timerRef.current) {
+        clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
+      document.removeEventListener('visibilitychange', syncClock);
+    };
+  }, [handleAutoSubmit]);
 
   // Auto-save progres setiap ada perubahan jawaban/halaman atau tiap 5 detik
   useEffect(() => {
@@ -181,16 +219,24 @@ export default function TryoutExamView({
   useEffect(() => {
     if (!state.isSubmitted) return;
     clearTryoutAutosave();
-    const durasiDetik = EXAM_DURATION_SECONDS - timeLeftRef.current;
+    const durasiDetik = Math.max(0, EXAM_DURATION_SECONDS - timeLeftRef.current);
+    const sid = sessionIdRef.current || generateSessionId();
+    sessionIdRef.current = sid;
     const result = hitungHasilSesi(
       questions,
-      state.answers,
+      answersRef.current,
       nickname,
       durasiDetik,
-      sessionIdRef.current
+      sid
     );
-    setTimeout(() => onFinish(result), 300);
-  }, [state.isSubmitted]); // eslint-disable-line
+    finishTimerRef.current = setTimeout(() => onFinishRef.current(result), 300);
+    return () => {
+      if (finishTimerRef.current) {
+        clearTimeout(finishTimerRef.current);
+        finishTimerRef.current = null;
+      }
+    };
+  }, [state.isSubmitted, questions, nickname]);
 
   const navigate = useCallback((newIndex: number) => {
     setSlideDirection(newIndex > state.currentIndex ? 'right' : 'left');

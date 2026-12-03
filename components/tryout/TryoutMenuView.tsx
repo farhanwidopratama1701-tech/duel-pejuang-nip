@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2 } from 'lucide-react';
 import { PlayerProfile } from '@/lib/types';
-import { TryoutSesiRingkas, PASSING_GRADE } from '@/lib/tryoutTypes';
+import { TryoutSesiRingkas, PASSING_GRADE, SOAL_COMPOSITION } from '@/lib/tryoutTypes';
 import { loadSesiFromDB } from '@/lib/tryoutSupabase';
 import { loadTryoutAutosave, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
 import { isSupabaseConfigured } from '@/lib/supabase';
@@ -29,10 +29,18 @@ export default function TryoutMenuView({
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
 
   useEffect(() => {
-    setAutosave(loadTryoutAutosave());
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (!cancelled) setAutosave(loadTryoutAutosave());
+    });
     if (profile.nickname) {
-      loadSesiFromDB(profile.nickname).then(setRiwayat);
+      loadSesiFromDB(profile.nickname).then((rows) => {
+        if (!cancelled) setRiwayat(rows);
+      });
     }
+    return () => {
+      cancelled = true;
+    };
   }, [profile.nickname]);
 
   const bestScore = riwayat.length > 0 ? Math.max(...riwayat.map((r) => r.skorTotal)) : null;
@@ -110,7 +118,12 @@ export default function TryoutMenuView({
         </p>
         <div className="grid grid-cols-2 gap-2.5">
           {[
-            { icon: BookOpen, color: 'text-sky-400', label: '110 Soal', sub: '35 TWK · 35 TIU · 40 TKP' },
+            {
+              icon: BookOpen,
+              color: 'text-sky-400',
+              label: `${SOAL_COMPOSITION.TOTAL} Soal`,
+              sub: `${SOAL_COMPOSITION.TWK} TWK · ${SOAL_COMPOSITION.TIU} TIU · ${SOAL_COMPOSITION.TKP} TKP`,
+            },
             { icon: Clock, color: 'text-amber-400', label: '100 Menit', sub: 'Timer satu sesi penuh' },
             { icon: TrendingUp, color: 'text-emerald-400', label: 'Navigasi Bebas', sub: 'Loncat soal kapan saja' },
             { icon: BookOpen, color: 'text-violet-400', label: 'Pembahasan', sub: 'Lengkap tiap nomor' },

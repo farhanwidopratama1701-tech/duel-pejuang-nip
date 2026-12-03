@@ -51,11 +51,21 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
   }, []);
 
   useEffect(() => {
-    setMyUserId(getOrCreateUserId());
-    fetchPhotos();
+    let active = true;
+    Promise.resolve().then(async () => {
+      if (!active) return;
+      setMyUserId(getOrCreateUserId());
+      const data = await getGallery();
+      if (!active) return;
+      setPhotos(data);
+      setLoading(false);
+    });
     const unsub = subscribeGallery(setPhotos);
-    return () => { unsub?.(); };
-  }, [fetchPhotos]);
+    return () => {
+      active = false;
+      unsub?.();
+    };
+  }, []);
 
   const handleDelete = async (photo: PhotoboothEntry) => {
     if (!myUserId || deletingId) return;
