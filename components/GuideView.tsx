@@ -66,7 +66,7 @@ const SECTIONS = [
 
 export default function GuideView({ onBack }: GuideViewProps) {
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-6 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -75,7 +75,7 @@ export default function GuideView({ onBack }: GuideViewProps) {
             onBack();
           }}
           aria-label="Kembali"
-          className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+          className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
         >
           <ArrowLeft className="w-4 h-4" />
         </button>

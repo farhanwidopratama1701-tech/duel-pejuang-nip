@@ -1,3 +1,4 @@
+import { formatSubkategori } from './gameLogic';
 import type { Kategori, Question } from './types';
 
 export interface StudyMaterialSection {
@@ -290,21 +291,21 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         points: [
           '12,5% = 1/8 | 25% = 1/4 | 37,5% = 3/8 | 50% = 1/2 | 62,5% = 5/8 | 75% = 3/4 | 87,5% = 7/8.',
           '1/3 ≈ 33,33% | 2/3 ≈ 66,67% | 1/5 = 20% | 1/6 ≈ 16,67%.',
-          'Pangkat sering keluar: 2^10 = 1.024 (lebih besar dari 10^3 = 1.000!), 3^4 = 81 > 4^3 = 64, 3^5 = 243 > 5^3 = 125.',
+          'Pangkat sering keluar: 2¹⁰ = 1.024 (lebih besar dari 10³ = 1.000!), 3⁴ = 81 > 4³ = 64, 3⁵ = 243 > 5³ = 125.',
         ],
       },
       {
         heading: 'Trik Hitung Tanpa Coretan Panjang',
         points: [
-          'Selisih Kuadrat: a^2 - b^2 = (a + b)(a - b). Contoh: 99 × 101 = (100-1)(100+1) = 10.000 - 1 = 9.999.',
+          'Selisih Kuadrat: a² − b² = (a + b)(a − b). Contoh: 99 × 101 = (100−1)(100+1) = 10.000 − 1 = 9.999.',
           'Perkalian 25: ganti × 25 menjadi (: 4) × 100. Contoh: 24 × 25 = 6 × 100 = 600.',
           'Hukum Simetri Persentase: a% × b = b% × a. Jadi 20% dari 150 PASTI sama dengan 15% dari 200 (keduanya 30)!',
-          'Faktorisasi Distributif: 45×12 - 45×8 = 45 × (12 - 8) = 180.',
+          'Faktorisasi Distributif: 45×12 − 45×8 = 45 × (12 − 8) = 180.',
         ],
       },
     ],
     trapWarning:
-      'Di soal aljabar seperti "Jika 4x + 9 = 2x + 27, nilai 3x = ...", baca baik-baik apakah yang ditanya x atau 3x / 5x - 4!',
+      'Di soal aljabar seperti "Jika 4x + 9 = 2x + 27, nilai 3x = ...", baca baik-baik apakah yang ditanya x atau 3x / 5x − 4!',
   },
   {
     id: 'tiu-soal-cerita-figural',
@@ -318,10 +319,10 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         heading: 'Rumus Wajib Soal Cerita SKD',
         points: [
           'Jarak & Kecepatan (s = v × t): berlawanan arah (menjauh/berpapasan) → kecepatan DIJUMLAH; searah (menyusul) → kecepatan DIKURANG. Ingat 30 menit = 0,5 jam (bukan 0,3 jam!).',
-          'Perbandingan Berbalik Nilai (Pekerja vs Hari): Pekerja_1 × Hari_1 = Pekerja_2 × Hari_2.',
-          'Kerja Bareng 2 Keran/Orang: t_gabungan = (t_1 × t_2) / (t_1 + t_2).',
+          'Perbandingan Berbalik Nilai (Pekerja vs Hari): Pekerja 1 × Hari 1 = Pekerja 2 × Hari 2.',
+          'Kerja Bareng 2 Keran/Orang: waktu gabungan = (t₁ × t₂) / (t₁ + t₂).',
           'Diskon Bertingkat (20% lalu 10%): kalikan berurutan × 0,8 × 0,9 = × 0,72 (diskon efektif 28%, BUKAN 30%!).',
-          'Harga Awal Sebelum Diskon: Harga_awal = Harga_bayar / (100% - %diskon).',
+          'Harga Awal Sebelum Diskon: Harga Awal = Harga Bayar / (100% − %Diskon).',
           'Skala Peta: 1 km = 100.000 cm → cukup coret 5 nol di penyebut skala untuk langsung jadi km!',
         ],
       },
@@ -407,7 +408,11 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
 
 export function matchModuleQuestions(mod: StudyMaterialModule, allQuestions: Question[]): Question[] {
   const subSet = new Set(mod.subcategories.map((s) => s.toLowerCase()));
-  return allQuestions.filter(
-    (q) => q.kategori === mod.kategori && subSet.has((q.subkategori || '').toLowerCase())
-  );
+  const normSet = new Set(mod.subcategories.map((s) => formatSubkategori(s).toLowerCase()));
+  return allQuestions.filter((q) => {
+    if (q.kategori !== mod.kategori) return false;
+    const raw = (q.subkategori || '').toLowerCase();
+    const norm = formatSubkategori(q.subkategori || '').toLowerCase();
+    return subSet.has(raw) || normSet.has(norm);
+  });
 }

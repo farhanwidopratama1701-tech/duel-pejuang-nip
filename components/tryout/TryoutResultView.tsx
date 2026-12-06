@@ -3,8 +3,12 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, BookOpen, Home, CheckCircle, XCircle } from 'lucide-react';
-import { TryoutResult, PASSING_GRADE, MAX_SKOR } from '@/lib/tryoutTypes';
+import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2 } from 'lucide-react';
+import {
+  TryoutResult,
+  TRYOUT_MODE_INFO,
+  FORMASI_PASSING_RULES,
+} from '@/lib/tryoutTypes';
 import { hitungPersentase } from '@/lib/tryoutLogic';
 
 interface TryoutResultViewProps {
@@ -12,6 +16,8 @@ interface TryoutResultViewProps {
   onUlang: () => void;
   onPembahasan: () => void;
   onBackToMenu: () => void;
+  isStartingSolo?: boolean;
+  startError?: string;
 }
 
 function CountUp({ target, duration = 1200 }: { target: number; duration?: number }) {
@@ -44,7 +50,7 @@ interface PilarBarProps {
   label: string;
   skor: number;
   max: number;
-  passing: number;
+  passing: number | null;
   lulus: boolean;
   color: string;
   delay: number;
@@ -52,46 +58,61 @@ interface PilarBarProps {
 
 function PilarBar({ label, skor, max, passing, lulus, color, delay }: PilarBarProps) {
   const pct = hitungPersentase(skor, max);
-  const passingPct = hitungPersentase(passing, max);
+  const passingPct = passing !== null ? hitungPersentase(passing, max) : null;
   return (
     <motion.div
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay, type: 'spring' }}
-      className="bg-white rounded-2xl border-2 border-slate-200 p-4 shadow-[2px_2px_0px_0px_#cbd5e1]"
+      className="bg-[#131c31] rounded-2xl border border-slate-800 p-4"
     >
       <div className="flex items-center justify-between mb-2">
         <div className="flex items-center gap-2">
           <span className={`text-xs font-black px-2 py-0.5 rounded-lg text-white ${color}`}>{label}</span>
-          {lulus
-            ? <CheckCircle className="w-4 h-4 text-emerald-500" />
-            : <XCircle className="w-4 h-4 text-red-500" />}
+          {passing !== null && (
+            lulus
+              ? <CheckCircle className="w-4 h-4 text-emerald-400" />
+              : <XCircle className="w-4 h-4 text-rose-400" />
+          )}
         </div>
-        <span className="font-black text-slate-900 text-lg">{skor}<span className="text-slate-400 text-sm font-semibold">/{max}</span></span>
+        <span className="font-display font-black text-white text-lg tabular-nums">
+          {skor}<span className="text-slate-400 text-sm font-semibold">/{max}</span>
+        </span>
       </div>
 
       {/* Bar */}
-      <div className="relative w-full h-4 bg-slate-100 rounded-full border border-slate-200 overflow-visible">
-        {/* Passing grade marker */}
-        <div
-          className="absolute top-0 bottom-0 w-0.5 bg-red-400 z-10"
-          style={{ left: `${passingPct}%` }}
-        >
-          <span className="absolute -top-5 left-1 text-xs font-bold text-red-500 whitespace-nowrap">
-            PG: {passing}
-          </span>
-        </div>
+      <div className="relative w-full h-4 bg-slate-800 rounded-full border border-slate-700 overflow-visible mt-4">
+        {passing !== null && passingPct !== null && (
+          <div
+            className="absolute top-0 bottom-0 w-0.5 bg-rose-400 z-10"
+            style={{ left: `${passingPct}%` }}
+          >
+            <span className="absolute -top-5 left-1 text-[11px] font-bold text-rose-300 whitespace-nowrap">
+              PG: {passing}
+            </span>
+          </div>
+        )}
         {/* Score bar */}
         <motion.div
-          className={`h-full rounded-full ${lulus ? 'bg-emerald-400' : 'bg-red-400'}`}
+          className={`h-full rounded-full ${
+            passing === null ? 'bg-sky-400' : lulus ? 'bg-emerald-400' : 'bg-rose-400'
+          }`}
           initial={{ width: 0 }}
           animate={{ width: `${pct}%` }}
           transition={{ delay: delay + 0.2, duration: 0.8, ease: 'easeOut' }}
         />
       </div>
 
-      <p className={`text-xs font-bold mt-2 ${lulus ? 'text-emerald-600' : 'text-red-500'}`}>
-        {lulus ? '✅ LULUS passing grade' : `❌ Kurang ${passing - skor} poin dari passing grade`}
+      <p
+        className={`text-xs font-bold mt-2 ${
+          passing === null ? 'text-slate-300' : lulus ? 'text-emerald-300' : 'text-rose-300'
+        }`}
+      >
+        {passing === null
+          ? 'Tanpa ambang pilar (masuk target total formasi)'
+          : lulus
+          ? '✅ LULUS ambang batas'
+          : `❌ Kurang ${passing - skor} poin dari ambang batas`}
       </p>
     </motion.div>
   );
@@ -102,6 +123,8 @@ export default function TryoutResultView({
   onUlang,
   onPembahasan,
   onBackToMenu,
+  isStartingSolo = false,
+  startError = '',
 }: TryoutResultViewProps) {
   useEffect(() => {
     if (result.lulusSemua) {
@@ -111,15 +134,21 @@ export default function TryoutResultView({
   }, [result.lulusSemua]);
 
   const totalMaxSkor =
-    (result.maxTWK || MAX_SKOR.TWK) +
-    (result.maxTIU || MAX_SKOR.TIU) +
-    (result.maxTKP || MAX_SKOR.TKP);
+    result.totalMaxSkor ?? result.maxTWK + result.maxTIU + result.maxTKP;
   const totalPct = hitungPersentase(result.skorTotal, totalMaxSkor);
+  const modeInfo = TRYOUT_MODE_INFO[result.mode ?? 'full'];
+  const formasiInfo = FORMASI_PASSING_RULES[result.formasi ?? 'umum'];
+  const passingTWK = result.passingGradeTWK !== undefined ? result.passingGradeTWK : 65;
+  const passingTIU = result.passingGradeTIU !== undefined ? result.passingGradeTIU : 80;
+  const passingTKP = result.passingGradeTKP !== undefined ? result.passingGradeTKP : 166;
+  const passingTotal = result.passingGradeTotal ?? null;
+  const totalQCount = Math.max(1, result.questions.length);
+  const avgSecPerQ = Math.round(result.durasiDetik / totalQCount);
 
   return (
-    <div className="rounded-3xl bg-gradient-to-b from-slate-50 to-indigo-50 overflow-hidden">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
       {/* Header */}
-      <div className={`py-8 px-4 text-center ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-500 to-teal-600' : 'bg-gradient-to-b from-slate-700 to-slate-900'}`}>
+      <div className={`py-8 px-4 text-center border-b border-slate-800 ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-950/90 to-[#11192c]' : 'bg-gradient-to-b from-slate-900 to-[#11192c]'}`}>
         <motion.div
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
@@ -128,12 +157,19 @@ export default function TryoutResultView({
         >
           {result.lulusSemua ? '🎉' : '📊'}
         </motion.div>
+        <div className="flex flex-wrap items-center justify-center gap-1.5 mb-2">
+          <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/35 text-sky-200">
+            {modeInfo.label}
+          </span>
+          <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/35 text-amber-200">
+            {formasiInfo.label}
+          </span>
+        </div>
         <motion.h1
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="text-3xl font-black text-white"
-          style={{ fontFamily: 'var(--font-syne)' }}
+          className="text-3xl font-display font-black text-white"
         >
           {result.lulusSemua ? 'SELAMAT! LULUS!' : 'Hasil Tryout'}
         </motion.h1>
@@ -141,7 +177,7 @@ export default function TryoutResultView({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.35 }}
-          className="text-white/80 font-semibold mt-1 text-sm"
+          className="text-slate-300 font-semibold mt-1 text-sm"
         >
           {result.nickname} · {new Date(result.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
         </motion.p>
@@ -151,18 +187,23 @@ export default function TryoutResultView({
           initial={{ scale: 0.7, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ delay: 0.4, type: 'spring' }}
-          className="mt-4 inline-block bg-white/20 backdrop-blur-sm border-2 border-white/40 rounded-2xl px-8 py-4"
+          className="mt-4 inline-block bg-[#131c31] border border-slate-700 rounded-2xl px-8 py-4 shadow-xl"
         >
-          <p className="text-white/70 text-sm font-bold">TOTAL SKOR</p>
-          <p className="text-5xl font-black text-white tabular-nums">
+          <p className="text-slate-400 text-xs uppercase tracking-wider font-bold">TOTAL SKOR</p>
+          <p className="text-5xl font-display font-black text-white tabular-nums mt-0.5">
             <CountUp target={result.skorTotal} />
-            <span className="text-2xl text-white/60">/{totalMaxSkor}</span>
+            <span className="text-2xl text-slate-400">/{totalMaxSkor}</span>
           </p>
-          <p className="text-white/80 text-sm font-bold mt-1">{totalPct}% dari skor maksimal</p>
+          <p className="text-sky-300 text-sm font-bold mt-1">{totalPct}% dari skor maksimal</p>
+          {passingTotal !== null && (
+            <p className={`text-xs font-extrabold mt-1 ${result.lulusTotal !== false ? 'text-emerald-300' : 'text-rose-300'}`}>
+              Target Total {formasiInfo.label}: ≥ {passingTotal}
+            </p>
+          )}
         </motion.div>
       </div>
 
-      <div className="max-w-xl mx-auto px-4 py-5 flex flex-col gap-4">
+      <div className="max-w-xl mx-auto px-4 py-5 flex flex-col gap-3.5">
         {/* Stats ringkas */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -171,61 +212,79 @@ export default function TryoutResultView({
           className="grid grid-cols-3 gap-2"
         >
           {[
-            { label: 'Benar', val: result.totalBenar, color: 'text-emerald-600', bg: 'bg-emerald-50 border-emerald-200' },
-            { label: 'Salah', val: result.totalSalah, color: 'text-red-600', bg: 'bg-red-50 border-red-200' },
-            { label: 'Kosong', val: result.totalKosong, color: 'text-slate-500', bg: 'bg-slate-50 border-slate-200' },
+            { label: 'Benar', val: result.totalBenar, color: 'text-emerald-300', bg: 'bg-emerald-500/15 border-emerald-500/35' },
+            { label: 'Salah', val: result.totalSalah, color: 'text-rose-300', bg: 'bg-rose-500/15 border-rose-500/35' },
+            { label: 'Kosong', val: result.totalKosong, color: 'text-slate-300', bg: 'bg-[#131c31] border-slate-800' },
           ].map((s) => (
-            <div key={s.label} className={`rounded-2xl border-2 p-3 text-center ${s.bg}`}>
-              <p className={`text-2xl font-black ${s.color}`}>{s.val}</p>
-              <p className="text-xs font-bold text-slate-500">{s.label}</p>
+            <div key={s.label} className={`rounded-2xl border p-3 text-center ${s.bg}`}>
+              <p className={`text-2xl font-display font-black tabular-nums ${s.color}`}>{s.val}</p>
+              <p className="text-xs font-bold text-slate-400">{s.label}</p>
             </div>
           ))}
         </motion.div>
 
-        {/* Per pilar */}
-        <PilarBar label="TWK" skor={result.skorTWK} max={result.maxTWK || MAX_SKOR.TWK} passing={PASSING_GRADE.TWK} lulus={result.lulusTWK} color="bg-blue-500" delay={0.4} />
-        <PilarBar label="TIU" skor={result.skorTIU} max={result.maxTIU || MAX_SKOR.TIU} passing={PASSING_GRADE.TIU} lulus={result.lulusTIU} color="bg-orange-500" delay={0.5} />
-        <PilarBar label="TKP" skor={result.skorTKP} max={result.maxTKP || MAX_SKOR.TKP} passing={PASSING_GRADE.TKP} lulus={result.lulusTKP} color="bg-emerald-500" delay={0.6} />
+        {/* Per pilar (hanya tampilkan pilar yang ada pada sesi) */}
+        {result.maxTWK > 0 && (
+          <PilarBar label="TWK" skor={result.skorTWK} max={result.maxTWK} passing={passingTWK} lulus={result.lulusTWK} color="bg-sky-500" delay={0.4} />
+        )}
+        {result.maxTIU > 0 && (
+          <PilarBar label="TIU" skor={result.skorTIU} max={result.maxTIU} passing={passingTIU} lulus={result.lulusTIU} color="bg-amber-500" delay={0.5} />
+        )}
+        {result.maxTKP > 0 && (
+          <PilarBar label="TKP" skor={result.skorTKP} max={result.maxTKP} passing={passingTKP} lulus={result.lulusTKP} color="bg-emerald-500" delay={0.6} />
+        )}
 
-        {/* Durasi */}
+        {/* Durasi & Pacing */}
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.7 }}
-          className="text-center text-sm text-slate-500 font-semibold"
+          className="text-center text-sm text-slate-400 font-semibold"
         >
-          ⏱ Waktu pengerjaan: {Math.floor(result.durasiDetik / 60)} menit {result.durasiDetik % 60} detik
+          ⏱ Waktu pengerjaan: {Math.floor(result.durasiDetik / 60)} menit {result.durasiDetik % 60} detik · rata-rata {avgSecPerQ} detik/soal
         </motion.p>
 
         {/* Tombol aksi */}
-        <div className="flex flex-col gap-2.5 mt-2">
+        <div className="flex flex-col gap-2.5 mt-1 pb-4">
+          {startError && (
+            <p role="alert" className="text-xs font-bold text-rose-200 bg-rose-500/15 border border-rose-500/40 rounded-xl px-3 py-2 text-center">
+              {startError}
+            </p>
+          )}
           <motion.button
+            type="button"
             onClick={onPembahasan}
+            disabled={isStartingSolo}
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.75 }}
-            className="flex items-center justify-center gap-2 w-full py-4 bg-indigo-500 hover:bg-indigo-600 text-white font-black text-base rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all"
-            whileTap={{ y: 4 }}
+            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-sky-500 hover:bg-sky-400 text-white font-display font-black text-base rounded-2xl border-b-4 border-sky-700 active:border-b-0 transition-all disabled:opacity-50 cursor-pointer"
+            whileTap={{ y: 3 }}
           >
-            <BookOpen className="w-5 h-5" /> Lihat Pembahasan
+            <BookOpen className="w-5 h-5" /> Bedah Soal &amp; Pembahasan
           </motion.button>
           <motion.button
+            type="button"
             onClick={onUlang}
+            disabled={isStartingSolo}
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.85 }}
-            className="flex items-center justify-center gap-2 w-full py-4 bg-emerald-400 hover:bg-emerald-500 text-white font-black text-base rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all"
-            whileTap={{ y: 4 }}
+            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-base rounded-2xl border-b-4 border-emerald-700 active:border-b-0 transition-all disabled:opacity-60 cursor-pointer"
+            whileTap={{ y: 3 }}
           >
-            <RotateCcw className="w-5 h-5" /> Tryout Lagi
+            {isStartingSolo ? <Loader2 className="w-5 h-5 animate-spin" /> : <RotateCcw className="w-5 h-5" />}
+            {isStartingSolo ? 'Menyiapkan tryout…' : 'Tryout Lagi'}
           </motion.button>
           <motion.button
+            type="button"
             onClick={onBackToMenu}
+            disabled={isStartingSolo}
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.95 }}
-            className="flex items-center justify-center gap-2 w-full py-4 bg-white hover:bg-slate-50 text-slate-900 font-black text-base rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all"
-            whileTap={{ y: 4 }}
+            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-base rounded-2xl border border-slate-700 transition-all disabled:opacity-50 cursor-pointer"
+            whileTap={{ y: 2 }}
           >
             <Home className="w-5 h-5" /> Kembali ke Menu
           </motion.button>

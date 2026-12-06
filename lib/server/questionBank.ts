@@ -1,15 +1,106 @@
 import questionsData from '@/data/questions.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
-import { PASSING_GRADE, MAX_SKOR } from '@/lib/tryoutTypes';
-import type { Question, BotDifficulty, Formasi } from '@/lib/types';
+import { evaluateTryoutPassingGrade, inferTryoutModeFromCounts } from '@/lib/tryoutLogic';
+import { TRYOUT_MODE_INFO, type TryoutMode, type TryoutQuestion } from '@/lib/tryoutTypes';
+import type { Question, BotDifficulty, Formasi, Kategori } from '@/lib/types';
 
 const VALID_OPTIONS = new Set(['A', 'B', 'C', 'D', 'E']);
 const VALID_FORMASI = new Set<Formasi>(['cumlaude', 'umum', 'daerah']);
 const VALID_BOT_DIFF = new Set<BotDifficulty>(['magang', 'pns', 'eselon']);
+const VALID_TRYOUT_MODE = new Set<TryoutMode>(['full', 'mini', 'twk', 'tiu', 'tkp']);
 
 const QUESTION_MAP = new Map<string, Question>();
+const PLAYABLE_QUESTIONS: Question[] = [];
 for (const q of questionsData as Question[]) {
   QUESTION_MAP.set(q.id, q);
+  if (isPlayableQuestion(q)) {
+    PLAYABLE_QUESTIONS.push(q);
+  }
+}
+
+export function getPlayableQuestionBank(): Question[] {
+  return PLAYABLE_QUESTIONS;
+}
+
+export function sanitizeQuestionForExam(q: Question): TryoutQuestion {
+  return {
+    id: q.id,
+    kategori: q.kategori as TryoutQuestion['kategori'],
+    subkategori: q.subkategori,
+    pertanyaan: q.pertanyaan,
+    pilihan: q.pilihan,
+    jawaban: null,
+    pembahasan: '',
+    tkpScores: null,
+  };
+}
+
+function shuffleInServer<T>(items: readonly T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+export interface ReviewAnswerKeyPayload {
+  jawaban: string | null;
+  pembahasan: string;
+  tkpScores: Question['tkpScores'];
+}
+
+export function isValidTryoutMode(value: unknown): value is TryoutMode {
+  return typeof value === 'string' && VALID_TRYOUT_MODE.has(value as TryoutMode);
+}
+
+export function selectExamQuestionsFromServer(
+  usedIds: Set<string> = new Set(),
+  mode: TryoutMode = 'full'
+): {
+  selected: TryoutQuestion[];
+  resetCategories: Kategori[];
+} {
+  const resetCategories: Kategori[] = [];
+  const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
+
+  const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
+    if (count <= 0) return [];
+    const pool = PLAYABLE_QUESTIONS.filter((q) => q.kategori === kat);
+    let available = pool.filter((q) => !usedIds.has(q.id));
+    if (available.length < count) {
+      resetCategories.push(kat);
+      available = pool;
+    }
+    return shuffleInServer(available)
+      .slice(0, Math.min(count, available.length))
+      .map(sanitizeQuestionForExam);
+  };
+
+  const twk = pickPilar('TWK', composition.TWK);
+  const tiu = pickPilar('TIU', composition.TIU);
+  const tkp = pickPilar('TKP', composition.TKP);
+
+  return {
+    selected: [...twk, ...tiu, ...tkp],
+    resetCategories,
+  };
+}
+
+export function getReviewKeysForQuestionIds(
+  questionIds: readonly string[]
+): Record<string, ReviewAnswerKeyPayload> {
+  const keys: Record<string, ReviewAnswerKeyPayload> = {};
+  for (const id of questionIds) {
+    const q = QUESTION_MAP.get(id);
+    if (!q) continue;
+    keys[id] = {
+      jawaban: q.jawaban,
+      pembahasan: q.pembahasan,
+      tkpScores: q.tkpScores,
+    };
+  }
+  return keys;
 }
 
 export function getServerQuestion(id: string): Question | undefined {
@@ -37,10 +128,18 @@ export interface AuthoritativeTryoutScore {
   maxTWK: number;
   maxTIU: number;
   maxTKP: number;
+  totalMaxSkor: number;
+  passingGradeTWK: number | null;
+  passingGradeTIU: number | null;
+  passingGradeTKP: number | null;
+  passingGradeTotal: number | null;
   lulusTWK: boolean;
   lulusTIU: boolean;
   lulusTKP: boolean;
+  lulusTotal: boolean;
   lulusSemua: boolean;
+  mode: TryoutMode;
+  formasi: Formasi;
   totalBenar: number;
   totalSalah: number;
   totalKosong: number;
@@ -49,7 +148,8 @@ export interface AuthoritativeTryoutScore {
 
 export function scoreTryoutAuthoritatively(
   questionIds: unknown,
-  rawAnswers: unknown
+  rawAnswers: unknown,
+  formasi: Formasi = 'umum'
 ): { ok: true; score: AuthoritativeTryoutScore } | { ok: false; error: string } {
   if (!Array.isArray(questionIds) || questionIds.length === 0 || questionIds.length > 150) {
     return { ok: false, error: 'Daftar ID soal tryout tidak valid.' };
@@ -122,13 +222,18 @@ export function scoreTryoutAuthoritatively(
     return { questionIndex: idx, answer: chosen };
   });
 
-  const maxTWK = countTWK * 5 || MAX_SKOR.TWK;
-  const maxTIU = countTIU * 5 || MAX_SKOR.TIU;
-  const maxTKP = countTKP * 5 || MAX_SKOR.TKP;
   const skorTotal = skorTWK + skorTIU + skorTKP;
-  const lulusTWK = skorTWK >= PASSING_GRADE.TWK;
-  const lulusTIU = skorTIU >= PASSING_GRADE.TIU;
-  const lulusTKP = skorTKP >= PASSING_GRADE.TKP;
+  const resolvedFormasi: Formasi = isValidFormasi(formasi) ? formasi : 'umum';
+  const mode = inferTryoutModeFromCounts(countTWK, countTIU, countTKP);
+  const evaluation = evaluateTryoutPassingGrade({
+    skorTWK,
+    skorTIU,
+    skorTKP,
+    countTWK,
+    countTIU,
+    countTKP,
+    formasi: resolvedFormasi,
+  });
 
   return {
     ok: true,
@@ -137,13 +242,21 @@ export function scoreTryoutAuthoritatively(
       skorTIU,
       skorTKP,
       skorTotal,
-      maxTWK,
-      maxTIU,
-      maxTKP,
-      lulusTWK,
-      lulusTIU,
-      lulusTKP,
-      lulusSemua: lulusTWK && lulusTIU && lulusTKP,
+      maxTWK: evaluation.maxTWK,
+      maxTIU: evaluation.maxTIU,
+      maxTKP: evaluation.maxTKP,
+      totalMaxSkor: evaluation.totalMaxSkor,
+      passingGradeTWK: evaluation.passingGradeTWK,
+      passingGradeTIU: evaluation.passingGradeTIU,
+      passingGradeTKP: evaluation.passingGradeTKP,
+      passingGradeTotal: evaluation.passingGradeTotal,
+      lulusTWK: evaluation.lulusTWK,
+      lulusTIU: evaluation.lulusTIU,
+      lulusTKP: evaluation.lulusTKP,
+      lulusTotal: evaluation.lulusTotal,
+      lulusSemua: evaluation.lulusSemua,
+      mode,
+      formasi: resolvedFormasi,
       totalBenar,
       totalSalah,
       totalKosong,

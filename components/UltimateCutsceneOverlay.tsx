@@ -37,7 +37,7 @@ export default function UltimateCutsceneOverlay({ cutscene }: UltimateCutsceneOv
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.16 }}
-      className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden bg-slate-950/92 backdrop-blur-sm select-none pointer-events-none"
+      className="fixed inset-0 z-[60] flex items-center justify-center overflow-hidden bg-slate-950/92 backdrop-blur-sm select-none pointer-events-none"
     >
       {/* Top & bottom cinematic 2.39:1 letterbox bars */}
       <motion.div

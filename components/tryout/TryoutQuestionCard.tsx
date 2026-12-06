@@ -18,9 +18,9 @@ interface TryoutQuestionCardProps {
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
 
 const KATEGORI_STYLE: Record<string, string> = {
-  TWK: 'bg-blue-500 text-white',
-  TIU: 'bg-orange-500 text-white',
-  TKP: 'bg-emerald-500 text-white',
+  TWK: 'bg-sky-500/20 border border-sky-400/40 text-sky-300',
+  TIU: 'bg-amber-500/20 border border-amber-400/40 text-amber-300',
+  TKP: 'bg-emerald-500/20 border border-emerald-400/40 text-emerald-300',
 };
 
 export default function TryoutQuestionCard({
@@ -41,25 +41,25 @@ export default function TryoutQuestionCard({
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: direction === 'right' ? -60 : 60 }}
         transition={{ type: 'spring', stiffness: 300, damping: 28 }}
-        className="bg-white rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 w-full"
+        className="bg-[#131c31] rounded-2xl border border-slate-800 p-4 w-full"
       >
         {/* Header */}
-        <div className="flex items-center justify-between mb-3">
+        <div className="flex items-center justify-between mb-3 gap-2">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className={`text-xs font-black px-2 py-0.5 rounded-lg ${KATEGORI_STYLE[question.kategori]}`}>
+            <span className={`text-[11px] font-black px-2 py-0.5 rounded-lg ${KATEGORI_STYLE[question.kategori]}`}>
               {question.kategori}
             </span>
-            <span className="text-xs font-semibold text-slate-600">{formatSubkategori(question.subkategori)}</span>
+            <span className="text-xs font-bold text-slate-300">{formatSubkategori(question.subkategori)}</span>
           </div>
-          <span className="text-xs font-bold text-slate-600">No. {questionNumber}</span>
+          <span className="text-xs font-extrabold text-slate-400 tabular-nums flex-shrink-0">No. {questionNumber}</span>
         </div>
 
         {/* Pertanyaan & Diagram Figural SVG */}
-        <p className="font-semibold text-slate-900 text-sm leading-relaxed mb-4 whitespace-pre-wrap">
+        <p className="font-semibold text-white text-sm sm:text-base leading-relaxed mb-4 whitespace-pre-wrap">
           {question.pertanyaan}
         </p>
         <div className="mb-4 empty:hidden">
-          <FiguralDiagram questionId={question.id} theme="light" />
+          <FiguralDiagram questionId={question.id} theme="dark" />
         </div>
 
         {/* Pilihan */}
@@ -69,23 +69,26 @@ export default function TryoutQuestionCard({
             return (
               <motion.button
                 key={key}
+                type="button"
                 onClick={() => onAnswer(key)}
-                className={`flex items-start gap-3 w-full text-left px-4 py-3 rounded-xl border-2 font-semibold text-sm transition-all active:translate-y-0.5 ${
+                className={`flex items-start gap-3 w-full min-h-[44px] text-left px-3.5 py-3 rounded-xl border font-semibold text-sm transition-all cursor-pointer ${
                   isSelected
-                    ? 'border-indigo-500 bg-indigo-50 shadow-[3px_3px_0px_0px_#6366f1] text-indigo-900'
-                    : 'border-slate-900 bg-slate-50 hover:bg-slate-100 shadow-[2px_2px_0px_0px_#0f172a] text-slate-900 active:shadow-none'
+                    ? 'border-sky-400 bg-sky-500/15 text-white shadow-[0_0_0_1px_rgba(56,189,248,0.4)]'
+                    : 'border-slate-700 bg-[#18233d] hover:border-slate-500 text-slate-100'
                 }`}
-                whileTap={{ scale: 0.98 }}
+                whileTap={{ scale: 0.99 }}
               >
                 {/* Radio indicator */}
                 <div className={`flex-shrink-0 mt-0.5 w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors ${
-                  isSelected ? 'border-indigo-500 bg-indigo-500' : 'border-slate-400 bg-white'
+                  isSelected ? 'border-sky-400 bg-sky-400' : 'border-slate-500 bg-[#0b1120]'
                 }`}>
-                  {isSelected && <div className="w-2 h-2 rounded-full bg-white" />}
+                  {isSelected && <div className="w-2 h-2 rounded-full bg-slate-950" />}
                 </div>
-                <span className="font-black text-sm flex-shrink-0">{key}.</span>
+                <span className={`font-display font-black text-sm flex-shrink-0 ${isSelected ? 'text-sky-300' : 'text-slate-300'}`}>
+                  {key}.
+                </span>
                 <span className="flex-1 leading-relaxed">
-                  <FiguralOptionText text={question.pilihan[key]} subkategori={question.subkategori} theme="light" />
+                  <FiguralOptionText text={question.pilihan[key]} subkategori={question.subkategori} theme="dark" />
                 </span>
               </motion.button>
             );
@@ -94,15 +97,16 @@ export default function TryoutQuestionCard({
 
         {/* Tombol Ragu-ragu */}
         <motion.button
+          type="button"
           onClick={onToggleFlag}
-          className={`flex items-center gap-2 px-4 py-2 rounded-xl border-2 font-bold text-sm transition-all active:translate-y-0.5 ${
+          className={`flex items-center gap-2 px-4 min-h-[44px] py-2 rounded-xl border font-display font-extrabold text-xs sm:text-sm transition-all cursor-pointer ${
             isFlagged
-              ? 'border-yellow-500 bg-yellow-50 text-yellow-700 shadow-[2px_2px_0px_0px_#ca8a04] active:shadow-none'
-              : 'border-slate-300 bg-white text-slate-500 hover:border-yellow-400 hover:text-yellow-600'
+              ? 'border-amber-400 bg-amber-500/15 text-amber-300'
+              : 'border-slate-700 bg-[#18233d] text-slate-300 hover:border-amber-400/60 hover:text-amber-200'
           }`}
-          whileTap={{ scale: 0.96 }}
+          whileTap={{ scale: 0.97 }}
         >
-          <Flag className={`w-4 h-4 ${isFlagged ? 'fill-yellow-500 text-yellow-500' : ''}`} />
+          <Flag className={`w-4 h-4 ${isFlagged ? 'fill-amber-400 text-amber-400' : ''}`} />
           {isFlagged ? 'Ditandai Ragu-ragu' : 'Tandai Ragu-ragu'}
         </motion.button>
       </motion.div>

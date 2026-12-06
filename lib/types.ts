@@ -99,7 +99,7 @@ export const FORMASI_INFO: Record<Formasi, {
     label: 'Cumlaude',
     desc: 'Burst Damage',
     icon: '⚡',
-    detailDesc: '+5 ekstra damage jika jawab benar dalam < 5 detik',
+    detailDesc: '+8 bonus speed damage jika jawab benar < 5 detik (role lain +5)',
   },
   umum: {
     label: 'Umum',

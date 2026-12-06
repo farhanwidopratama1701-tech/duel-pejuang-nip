@@ -6,7 +6,7 @@ import {
   isPlayableQuestion,
   shuffleQuestions,
 } from '@/lib/gameLogic';
-import type { Question } from '@/lib/types';
+import { FORMASI_INFO, type Question } from '@/lib/types';
 
 const sampleTwk: Question = {
   id: 'TWK-TEST-1',
@@ -97,5 +97,14 @@ describe('gameLogic', () => {
     expect(formatSubkategori('pilar_negara_nkri')).toBe('Pilar Negara NKRI');
     expect(formatSubkategori('jejaring_kerja_asn')).toBe('Jejaring Kerja ASN');
     expect(formatSubkategori('Figural Serial')).toBe('Figural Serial');
+  });
+
+  it('keeps Cumlaude copy aligned with +8 speed bonus damage rule', () => {
+    const cumlaude = calculateDamage(sampleTwk, 'A', 'cumlaude', 18, 0, false);
+    const umum = calculateDamage(sampleTwk, 'A', 'umum', 18, 0, false);
+    expect(cumlaude.speedBonus).toBe(8);
+    expect(umum.speedBonus).toBe(5);
+    expect(FORMASI_INFO.cumlaude.detailDesc).toContain('+8');
+    expect(FORMASI_INFO.cumlaude.detailDesc).not.toContain('+5 ekstra');
   });
 });

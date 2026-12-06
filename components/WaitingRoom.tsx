@@ -1,9 +1,11 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Copy, Check, Swords, ArrowLeftRight, Bot, Users, Link2 } from 'lucide-react';
-import { useState, useEffect } from 'react';
+import { Copy, Check, Swords, ArrowLeftRight, Bot, Users, Link2, Loader2, Globe, Lock } from 'lucide-react';
+import { useState, useEffect, useRef } from 'react';
+import { startOpenRoomPublisher } from '@/lib/openRoomsSupabase';
 import { playSound } from '@/lib/soundEffects';
+import PlayerAvatar from './PlayerAvatar';
 import {
   BattleMode,
   BATTLE_MODE_INFO,
@@ -35,6 +37,20 @@ export default function WaitingRoom({
 }: WaitingRoomProps) {
   const [copied, setCopied] = useState(false);
   const [linkCopied, setLinkCopied] = useState(false);
+  const [startingMode, setStartingMode] = useState<'none' | 'normal' | 'bots'>('none');
+  const [isPublicRoom, setIsPublicRoom] = useState(true);
+  const startLockRef = useRef(false);
+  const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
+
+  const triggerStart = (fillWithBots: boolean) => {
+    if (startLockRef.current) return;
+    startLockRef.current = true;
+    publisherRef.current?.stop();
+    publisherRef.current = null;
+    setStartingMode(fillWithBots ? 'bots' : 'normal');
+    playSound('click');
+    onStartMatch(fillWithBots);
+  };
 
   useEffect(() => {
     playSound('click');
@@ -54,6 +70,31 @@ export default function WaitingRoom({
   const totalSlots = teamSize * 2;
   const isFull = totalHuman >= totalSlots && teamA.length === teamSize && teamB.length === teamSize;
   const emptySlots = Math.max(0, totalSlots - totalHuman);
+  const hostName = me?.nickname || members[0]?.nickname || 'Host';
+
+  useEffect(() => {
+    if (!isHost || !isPublicRoom || startingMode !== 'none') {
+      publisherRef.current?.stop();
+      publisherRef.current = null;
+      return;
+    }
+    const pub = startOpenRoomPublisher({
+      kind: 'arena',
+      roomCode,
+      hostUserId: myUserId,
+      hostName,
+      battleMode,
+      playerCount: totalHuman,
+      maxPlayers: totalSlots,
+    });
+    publisherRef.current = pub;
+    return () => {
+      pub.stop();
+      if (publisherRef.current === pub) {
+        publisherRef.current = null;
+      }
+    };
+  }, [isHost, isPublicRoom, startingMode, roomCode, myUserId, hostName, battleMode, totalHuman, totalSlots]);
 
   const handleCopy = () => {
     navigator.clipboard.writeText(roomCode).then(() => {
@@ -123,13 +164,12 @@ export default function WaitingRoom({
                 : 'bg-[#131c31] border-slate-800'
             }`}
           >
-            <div
-              className={`w-7 h-7 rounded-lg flex items-center justify-center font-display font-black text-[10px] flex-shrink-0 ${
-                accent === 'sky' ? 'bg-sky-500 text-white' : 'bg-rose-500 text-white'
-              }`}
-            >
-              {m.nickname.slice(0, 2).toUpperCase()}
-            </div>
+            <PlayerAvatar
+              nickname={m.nickname}
+              isBot={m.isBot}
+              tone={accent === 'sky' ? 'sky' : 'rose'}
+              size="xs"
+            />
             <div className="min-w-0 flex-1">
               <p className="font-display font-extrabold text-xs text-white truncate">
                 {m.nickname}
@@ -146,7 +186,7 @@ export default function WaitingRoom({
   );
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center p-4 bg-[#0b1120]">
+    <div className="min-h-[100dvh] flex flex-col items-center justify-center p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] bg-[#0b1120]">
       <motion.div
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -193,6 +233,28 @@ export default function WaitingRoom({
           </div>
         </div>
 
+        {/* Public / Private Visibility Toggle (Host only) */}
+        {isHost && (
+          <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              setIsPublicRoom((v) => !v);
+            }}
+            className={`w-full min-h-[40px] px-3 py-2 rounded-xl border flex items-center justify-between text-xs font-display font-extrabold cursor-pointer transition-colors ${
+              isPublicRoom
+                ? 'bg-emerald-500/10 border-emerald-500/35 text-emerald-300'
+                : 'bg-[#0b1120] border-slate-700 text-slate-300'
+            }`}
+          >
+            <span className="flex items-center gap-1.5">
+              {isPublicRoom ? <Globe className="w-3.5 h-3.5" /> : <Lock className="w-3.5 h-3.5" />}
+              {isPublicRoom ? 'Room Terbuka (Tampil di Lobi)' : 'Room Privat (Khusus Kode/Link)'}
+            </span>
+            <span className="text-[10px] underline">{isPublicRoom ? 'Ubah Privat' : 'Buka ke Publik'}</span>
+          </button>
+        )}
+
         {/* Team A vs Team B Roster */}
         <div className="grid grid-cols-2 gap-2.5">
           {renderTeamColumn('A', teamA, 'sky')}
@@ -221,42 +283,36 @@ export default function WaitingRoom({
             <>
               {isFull ? (
                 <motion.button
-                  whileTap={{ y: 4 }}
-                  onClick={() => {
-                    playSound('click');
-                    onStartMatch(false);
-                  }}
-                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-white flex items-center justify-center gap-2 cursor-pointer"
+                  disabled={startingMode !== 'none'}
+                  whileTap={startingMode === 'none' ? { y: 4 } : undefined}
+                  onClick={() => triggerStart(false)}
+                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  <Swords className="w-4 h-4" />
-                  MULAI PERTANDINGAN
+                  {startingMode === 'normal' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Swords className="w-4 h-4" />}
+                  {startingMode === 'normal' ? 'MEMULAI PERTANDINGAN…' : 'MULAI PERTANDINGAN'}
                 </motion.button>
               ) : (
                 <>
                   {teamA.length > 0 && teamB.length > 0 && (
                     <motion.button
-                      whileTap={{ y: 4 }}
-                      onClick={() => {
-                        playSound('click');
-                        onStartMatch(false);
-                      }}
-                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-white flex items-center justify-center gap-2 cursor-pointer"
+                      disabled={startingMode !== 'none'}
+                      whileTap={startingMode === 'none' ? { y: 4 } : undefined}
+                      onClick={() => triggerStart(false)}
+                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                     >
-                      <Swords className="w-4 h-4" />
-                      MULAI SEKARANG ({teamA.length}v{teamB.length})
+                      {startingMode === 'normal' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Swords className="w-4 h-4" />}
+                      {startingMode === 'normal' ? 'MEMULAI DUEL…' : `MULAI SEKARANG (${teamA.length}v${teamB.length})`}
                     </motion.button>
                   )}
 
                   <motion.button
-                    whileTap={{ y: 4 }}
-                    onClick={() => {
-                      playSound('click');
-                      onStartMatch(true);
-                    }}
-                    className="w-full py-3.5 bg-amber-500 hover:bg-amber-400 border-b-[5px] border-amber-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-slate-950 flex items-center justify-center gap-2 cursor-pointer"
+                    disabled={startingMode !== 'none'}
+                    whileTap={startingMode === 'none' ? { y: 4 } : undefined}
+                    onClick={() => triggerStart(true)}
+                    className="w-full py-3.5 bg-amber-500 hover:bg-amber-400 border-b-[5px] border-amber-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-slate-950 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                   >
-                    <Bot className="w-4 h-4" />
-                    MULAI + ISI BOT ({emptySlots} SLOT KOSONG)
+                    {startingMode === 'bots' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Bot className="w-4 h-4" />}
+                    {startingMode === 'bots' ? 'MENYIAPKAN BOT & ARENA…' : `MULAI + ISI BOT (${emptySlots} SLOT KOSONG)`}
                   </motion.button>
                 </>
               )}

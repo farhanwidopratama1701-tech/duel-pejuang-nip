@@ -2,8 +2,7 @@ import { NextResponse } from 'next/server';
 import {
   getServerSupabase,
   isUuid,
-  checkMemoryRateLimit,
-  getClientRateKey,
+  checkPersistentRateLimit,
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
 
@@ -27,11 +26,11 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: 'Emoji reaksi tidak valid.' }, { status: 400 });
   }
 
-  if (!checkMemoryRateLimit(getClientRateKey(req, 'photobooth-react'), 40, 60_000)) {
+  const ctx = getServerSupabase();
+  if (!(await checkPersistentRateLimit(req, 'photobooth-react', 40, 60_000, undefined, ctx))) {
     return NextResponse.json({ ok: false, error: 'Terlalu cepat memberi reaksi.' }, { status: 429 });
   }
 
-  const ctx = getServerSupabase();
   if (!ctx) {
     return NextResponse.json({ ok: false, error: 'Supabase belum dikonfigurasi.' }, { status: 503 });
   }

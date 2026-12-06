@@ -2,46 +2,187 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2 } from 'lucide-react';
+import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2, Loader2, AlertCircle, FileSearch } from 'lucide-react';
 import { PlayerProfile } from '@/lib/types';
-import { TryoutSesiRingkas, PASSING_GRADE, SOAL_COMPOSITION } from '@/lib/tryoutTypes';
+import {
+  TryoutSesiRingkas,
+  TryoutMode,
+  TRYOUT_MODE_INFO,
+  FORMASI_PASSING_RULES,
+} from '@/lib/tryoutTypes';
 import { loadSesiFromDB } from '@/lib/tryoutSupabase';
-import { loadTryoutAutosave, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
+import {
+  evaluateTryoutPassingGrade,
+  loadTryoutAutosave,
+  clearTryoutAutosave,
+  type TryoutAutosave,
+} from '@/lib/tryoutLogic';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { playSound } from '@/lib/soundEffects';
 
 interface TryoutMenuViewProps {
   profile: PlayerProfile;
-  onStartSolo: () => void;
+  onStartSolo: (mode: TryoutMode) => void;
   onResumeSolo?: (autosave: TryoutAutosave) => void;
+  onOpenHistoryReview?: (sesi: TryoutSesiRingkas) => Promise<void> | void;
   onStartRoom: () => void;
   onBack: () => void;
+  isStartingSolo?: boolean;
+  startError?: string;
+  onClearStartError?: () => void;
+}
+
+const MODE_ORDER: TryoutMode[] = ['full', 'mini', 'twk', 'tiu', 'tkp'];
+
+function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
+  const chronological = [...sessions].slice(0, 10).reverse();
+  if (chronological.length === 0) return null;
+
+  const width = 320;
+  const height = 104;
+  const padX = 16;
+  const padY = 14;
+  const plotW = width - padX * 2;
+  const plotH = height - padY * 2;
+
+  const points = chronological.map((sesi, idx) => {
+    const maxScore = sesi.totalMaxSkor && sesi.totalMaxSkor > 0 ? sesi.totalMaxSkor : 550;
+    const pct = Math.max(0, Math.min(100, Math.round((sesi.skorTotal / maxScore) * 100)));
+    const x =
+      chronological.length === 1
+        ? width / 2
+        : padX + (idx / (chronological.length - 1)) * plotW;
+    const y = padY + ((100 - pct) / 100) * plotH;
+    return {
+      x,
+      y,
+      pct,
+      skor: sesi.skorTotal,
+      maxScore,
+      lulus: sesi.lulusSemua,
+      dateLabel: new Date(sesi.tanggal).toLocaleDateString('id-ID', {
+        day: 'numeric',
+        month: 'short',
+      }),
+    };
+  });
+
+  const polylinePts = points.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+  const areaPts =
+    points.length > 1
+      ? `${points[0].x.toFixed(1)},${height - padY} ${polylinePts} ${points[points.length - 1].x.toFixed(1)},${height - padY}`
+      : '';
+
+  return (
+    <div className="mb-3 rounded-xl border border-slate-800 bg-[#0b1120] p-3">
+      <div className="flex items-center justify-between text-[10px] font-bold text-slate-400 mb-1.5">
+        <span>Tren Persentase Skor ({chronological.length} sesi terakhir)</span>
+        <span className="text-sky-300">0% – 100%</span>
+      </div>
+      <svg
+        viewBox={`0 0 ${width} ${height}`}
+        className="w-full h-24 overflow-visible"
+        role="img"
+        aria-label="Grafik tren skor tryout dari waktu ke waktu"
+      >
+        <defs>
+          <linearGradient id="dpnTrendGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.35" />
+            <stop offset="100%" stopColor="#38bdf8" stopOpacity="0.02" />
+          </linearGradient>
+        </defs>
+        {/* Guide lines */}
+        {[0, 50, 100].map((val) => {
+          const y = padY + ((100 - val) / 100) * plotH;
+          return (
+            <line
+              key={val}
+              x1={padX}
+              x2={width - padX}
+              y1={y}
+              y2={y}
+              stroke="#1e293b"
+              strokeWidth="1"
+              strokeDasharray="3 3"
+            />
+          );
+        })}
+        {areaPts && <polygon points={areaPts} fill="url(#dpnTrendGrad)" />}
+        {points.length > 1 && (
+          <polyline
+            fill="none"
+            stroke="#38bdf8"
+            strokeWidth="2.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            points={polylinePts}
+          />
+        )}
+        {points.map((p, idx) => (
+          <g key={idx}>
+            <circle
+              cx={p.x}
+              cy={p.y}
+              r={4.5}
+              fill={p.lulus ? '#34d399' : '#fbbf24'}
+              stroke="#0b1120"
+              strokeWidth="2"
+            >
+              <title>{`${p.dateLabel}: ${p.skor}/${p.maxScore} (${p.pct}%)`}</title>
+            </circle>
+          </g>
+        ))}
+      </svg>
+      {points.length === 1 && (
+        <p className="text-[11px] text-slate-400 text-center mt-1">
+          Selesaikan 1 sesi lagi untuk menampilkan garis tren perkembangan.
+        </p>
+      )}
+    </div>
+  );
 }
 
 export default function TryoutMenuView({
   profile,
   onStartSolo,
   onResumeSolo,
+  onOpenHistoryReview,
   onStartRoom,
   onBack,
+  isStartingSolo = false,
+  startError = '',
+  onClearStartError,
 }: TryoutMenuViewProps) {
+  const [selectedMode, setSelectedMode] = useState<TryoutMode>('full');
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
+  const [openingHistoryIdx, setOpeningHistoryIdx] = useState<number | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     Promise.resolve().then(() => {
       if (!cancelled) setAutosave(loadTryoutAutosave());
     });
-    if (profile.nickname) {
-      loadSesiFromDB(profile.nickname).then((rows) => {
-        if (!cancelled) setRiwayat(rows);
-      });
-    }
+    loadSesiFromDB(profile.nickname || 'Pejuang').then((rows) => {
+      if (!cancelled) setRiwayat(rows);
+    });
     return () => {
       cancelled = true;
     };
   }, [profile.nickname]);
+
+  const activeModeCfg = TRYOUT_MODE_INFO[selectedMode];
+  const activeFormasi = profile.selectedFormasi ?? 'umum';
+  const formasiRule = FORMASI_PASSING_RULES[activeFormasi];
+  const scaledThresholds = evaluateTryoutPassingGrade({
+    skorTWK: 0,
+    skorTIU: 0,
+    skorTKP: 0,
+    countTWK: activeModeCfg.composition.TWK,
+    countTIU: activeModeCfg.composition.TIU,
+    countTKP: activeModeCfg.composition.TKP,
+    formasi: activeFormasi,
+  });
 
   const bestScore = riwayat.length > 0 ? Math.max(...riwayat.map((r) => r.skorTotal)) : null;
   const avgScore =
@@ -49,8 +190,17 @@ export default function TryoutMenuView({
       ? Math.round(riwayat.reduce((s, r) => s + r.skorTotal, 0) / riwayat.length)
       : null;
 
+  const durationMinutes = Math.round(activeModeCfg.durationSeconds / 60);
+  const compParts = [
+    activeModeCfg.composition.TWK > 0 ? `${activeModeCfg.composition.TWK} TWK` : null,
+    activeModeCfg.composition.TIU > 0 ? `${activeModeCfg.composition.TIU} TIU` : null,
+    activeModeCfg.composition.TKP > 0 ? `${activeModeCfg.composition.TKP} TKP` : null,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -59,13 +209,15 @@ export default function TryoutMenuView({
             onBack();
           }}
           aria-label="Kembali"
-          className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+          className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
         >
           <ArrowLeft className="w-4 h-4" />
         </button>
         <div>
           <h1 className="font-display font-black text-lg text-white leading-none">Tryout CAT BKN</h1>
-          <p className="text-[11px] font-bold text-amber-400 mt-0.5">Simulasi resmi 110 soal · 100 menit</p>
+          <p className="text-[11px] font-bold text-amber-400 mt-0.5">
+            {activeModeCfg.label} · {activeModeCfg.composition.TOTAL} soal · {durationMinutes} menit
+          </p>
         </div>
       </div>
 
@@ -98,18 +250,54 @@ export default function TryoutMenuView({
           </div>
           <motion.button
             type="button"
-            whileTap={{ y: 3 }}
+            disabled={isStartingSolo}
+            whileTap={!isStartingSolo ? { y: 3 } : undefined}
             onClick={() => {
               playSound('click');
               onResumeSolo(autosave);
             }}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 hover:bg-amber-300 border-b-4 border-amber-600 active:border-b-0 py-2.5 text-sm font-display font-black text-slate-950 cursor-pointer"
+            className="flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 hover:bg-amber-300 border-b-4 border-amber-600 active:border-b-0 py-2.5 text-sm font-display font-black text-slate-950 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <RotateCcw className="w-4 h-4" />
             Lanjutkan Tryout Terakhir
           </motion.button>
         </motion.div>
       )}
+
+      {/* Pemilih Mode Tryout */}
+      <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5">
+        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5">
+          Pilih Paket Tryout & Drill
+        </p>
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          {MODE_ORDER.map((modeKey) => {
+            const cfg = TRYOUT_MODE_INFO[modeKey];
+            const isActive = selectedMode === modeKey;
+            return (
+              <button
+                key={modeKey}
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  onClearStartError?.();
+                  setSelectedMode(modeKey);
+                }}
+                className={`min-h-[44px] rounded-xl border px-3 py-2 text-left transition-all cursor-pointer ${
+                  isActive
+                    ? 'border-sky-400 bg-sky-500/20 text-white shadow-sm'
+                    : 'border-slate-700/80 bg-[#18233d] text-slate-300 hover:bg-[#1e2c4c]'
+                }`}
+              >
+                <p className="font-display font-black text-xs leading-tight">{cfg.shortLabel}</p>
+                <p className="text-[10px] text-slate-400 mt-0.5">
+                  {Math.round(cfg.durationSeconds / 60)} menit
+                </p>
+              </button>
+            );
+          })}
+        </div>
+        <p className="text-[11px] text-slate-300 mt-2.5">{activeModeCfg.description}</p>
+      </div>
 
       {/* Info Simulasi */}
       <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4">
@@ -121,10 +309,15 @@ export default function TryoutMenuView({
             {
               icon: BookOpen,
               color: 'text-sky-400',
-              label: `${SOAL_COMPOSITION.TOTAL} Soal`,
-              sub: `${SOAL_COMPOSITION.TWK} TWK · ${SOAL_COMPOSITION.TIU} TIU · ${SOAL_COMPOSITION.TKP} TKP`,
+              label: `${activeModeCfg.composition.TOTAL} Soal`,
+              sub: compParts,
             },
-            { icon: Clock, color: 'text-amber-400', label: '100 Menit', sub: 'Timer satu sesi penuh' },
+            {
+              icon: Clock,
+              color: 'text-amber-400',
+              label: `${durationMinutes} Menit`,
+              sub: 'Timer sesi aktif',
+            },
             { icon: TrendingUp, color: 'text-emerald-400', label: 'Navigasi Bebas', sub: 'Loncat soal kapan saja' },
             { icon: BookOpen, color: 'text-violet-400', label: 'Pembahasan', sub: 'Lengkap tiap nomor' },
           ].map((item, i) => {
@@ -141,25 +334,40 @@ export default function TryoutMenuView({
           })}
         </div>
 
-        {/* Passing grade */}
+        {/* Dynamic Formasi-Aware Passing Grade */}
         <div className="mt-3 bg-[#0b1120] border border-slate-800 rounded-xl p-3">
-          <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mb-1">
-            Passing Grade SKD
-          </p>
-          <div className="flex justify-between text-xs font-display font-black text-white">
-            <span className="text-sky-400">TWK ≥ {PASSING_GRADE.TWK}</span>
-            <span className="text-amber-400">TIU ≥ {PASSING_GRADE.TIU}</span>
-            <span className="text-emerald-400">TKP ≥ {PASSING_GRADE.TKP}</span>
+          <div className="flex items-center justify-between gap-2 mb-1.5">
+            <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+              Ambang Batas ({formasiRule.label})
+            </p>
+            {selectedMode !== 'full' && (
+              <span className="text-[10px] font-bold text-amber-300">Skala proporsional</span>
+            )}
+          </div>
+          <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-display font-black text-white">
+            {scaledThresholds.passingGradeTWK !== null && (
+              <span className="text-sky-400">TWK ≥ {scaledThresholds.passingGradeTWK}</span>
+            )}
+            {scaledThresholds.passingGradeTIU !== null && (
+              <span className="text-amber-400">TIU ≥ {scaledThresholds.passingGradeTIU}</span>
+            )}
+            {scaledThresholds.passingGradeTKP !== null && (
+              <span className="text-emerald-400">TKP ≥ {scaledThresholds.passingGradeTKP}</span>
+            )}
+            {scaledThresholds.passingGradeTotal !== null && (
+              <span className="text-violet-300">Total ≥ {scaledThresholds.passingGradeTotal}</span>
+            )}
           </div>
         </div>
       </div>
 
-      {/* Statistik — fixed readable contrast */}
+      {/* Statistik + Tren + Bedah Soal */}
       {riwayat.length > 0 && (
         <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4">
           <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
             Riwayat & Statistik Kamu
           </p>
+          <ScoreTrendChart sessions={riwayat} />
           <div className="grid grid-cols-3 gap-2 mb-3">
             <div className="bg-[#18233d] rounded-xl p-2 text-center">
               <p className="font-display text-xl font-black text-sky-400">{riwayat.length}</p>
@@ -175,62 +383,134 @@ export default function TryoutMenuView({
             </div>
           </div>
 
-          <div className="flex flex-col gap-1.5">
-            {riwayat.slice(0, 5).map((sesi, i) => (
-              <div
-                key={i}
-                className="flex items-center justify-between py-2 border-b border-slate-800 last:border-0"
-              >
-                <div>
-                  <p className="text-xs text-slate-300 font-bold">
-                    {new Date(sesi.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}
-                  </p>
-                  <p className="text-[11px] text-slate-400">
-                    TWK {sesi.skorTWK} · TIU {sesi.skorTIU} · TKP {sesi.skorTKP}
-                  </p>
+          <div className="flex flex-col gap-2">
+            {riwayat.slice(0, 6).map((sesi, i) => {
+              const modeTag = sesi.mode ? TRYOUT_MODE_INFO[sesi.mode].shortLabel : 'Tryout';
+              const canReplay = Boolean(
+                onOpenHistoryReview && Array.isArray(sesi.questionIds) && sesi.questionIds.length > 0
+              );
+              const isOpening = openingHistoryIdx === i;
+              return (
+                <div
+                  key={sesi.id ?? `${sesi.tanggal}-${i}`}
+                  className="flex flex-wrap items-center justify-between gap-2 py-2 border-b border-slate-800 last:border-0"
+                >
+                  <div>
+                    <div className="flex items-center gap-1.5">
+                      <p className="text-xs text-slate-200 font-bold">
+                        {new Date(sesi.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}
+                      </p>
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">
+                        {modeTag}
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-slate-400 mt-0.5">
+                      TWK {sesi.skorTWK} · TIU {sesi.skorTIU} · TKP {sesi.skorTKP}
+                    </p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="font-display font-black text-white tabular-nums">{sesi.skorTotal}</span>
+                    <span
+                      className={`text-[10px] font-black px-2 py-0.5 rounded-md ${
+                        sesi.lulusSemua ? 'bg-emerald-500/20 text-emerald-300' : 'bg-rose-500/20 text-rose-300'
+                      }`}
+                    >
+                      {sesi.lulusSemua ? 'LULUS' : 'BELUM'}
+                    </span>
+                    {canReplay && (
+                      <button
+                        type="button"
+                        disabled={isOpening || openingHistoryIdx !== null}
+                        onClick={async () => {
+                          if (!onOpenHistoryReview) return;
+                          playSound('click');
+                          setOpeningHistoryIdx(i);
+                          try {
+                            await onOpenHistoryReview(sesi);
+                          } finally {
+                            setOpeningHistoryIdx(null);
+                          }
+                        }}
+                        className="inline-flex items-center gap-1 min-h-[36px] px-2.5 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/35 text-sky-300 text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
+                      >
+                        {isOpening ? (
+                          <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                        ) : (
+                          <FileSearch className="w-3.5 h-3.5" />
+                        )}
+                        Bedah Soal
+                      </button>
+                    )}
+                  </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="font-display font-black text-white">{sesi.skorTotal}</span>
-                  <span
-                    className={`text-[10px] font-black px-2 py-0.5 rounded-md ${
-                      sesi.lulusSemua ? 'bg-emerald-500/20 text-emerald-300' : 'bg-rose-500/20 text-rose-300'
-                    }`}
-                  >
-                    {sesi.lulusSemua ? 'LULUS' : 'BELUM'}
-                  </span>
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       )}
 
       {/* Primary Action Buttons */}
       <div className="flex flex-col gap-3">
+        {startError && (
+          <div
+            role="alert"
+            className="flex items-start justify-between gap-2.5 rounded-2xl bg-red-500/15 border border-red-500/40 px-4 py-3 text-xs font-bold text-red-200"
+          >
+            <div className="flex items-start gap-2">
+              <AlertCircle className="w-4 h-4 text-red-400 flex-shrink-0 mt-0.5" />
+              <span>{startError}</span>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                onClearStartError?.();
+                onStartSolo(selectedMode);
+              }}
+              className="px-2.5 py-1 rounded-lg bg-red-500/25 hover:bg-red-500/40 text-red-100 font-display font-black text-[11px] flex-shrink-0 cursor-pointer"
+            >
+              Coba Lagi
+            </button>
+          </div>
+        )}
+
         <motion.button
+          type="button"
+          disabled={isStartingSolo}
           onClick={() => {
+            if (isStartingSolo) return;
             playSound('click');
-            onStartSolo();
+            onStartSolo(selectedMode);
           }}
-          whileTap={{ y: 4 }}
-          className="flex w-full cursor-pointer items-center gap-4 rounded-2xl bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 px-5 py-4 text-left text-white"
+          whileTap={!isStartingSolo ? { y: 4 } : undefined}
+          className="flex w-full cursor-pointer items-center gap-4 rounded-2xl bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 px-5 py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"
         >
           <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
-            <Play className="w-5 h-5 fill-white" />
+            {isStartingSolo ? (
+              <Loader2 className="w-5 h-5 animate-spin" />
+            ) : (
+              <Play className="w-5 h-5 fill-white" />
+            )}
           </div>
           <div className="flex-1">
-            <p className="font-display font-black text-base leading-tight">MULAI TRYOUT SOLO</p>
-            <p className="text-xs font-bold text-sky-50/85 mt-0.5">110 soal · soal acak tidak terulang</p>
+            <p className="font-display font-black text-base leading-tight">
+              {isStartingSolo ? 'MENYIAPKAN TRYOUT…' : `MULAI ${activeModeCfg.label.toUpperCase()}`}
+            </p>
+            <p className="text-xs font-bold text-sky-50/85 mt-0.5">
+              {isStartingSolo
+                ? `Mengambil ${activeModeCfg.composition.TOTAL} soal & menyusun paket ujian`
+                : `${activeModeCfg.composition.TOTAL} soal · ${durationMinutes} menit · soal acak tidak terulang`}
+            </p>
           </div>
         </motion.button>
 
         <motion.button
+          type="button"
           onClick={() => {
             playSound('click');
             onStartRoom();
           }}
-          disabled={!isSupabaseConfigured}
-          whileTap={isSupabaseConfigured ? { y: 3 } : undefined}
+          disabled={!isSupabaseConfigured || isStartingSolo}
+          whileTap={isSupabaseConfigured && !isStartingSolo ? { y: 3 } : undefined}
           className="flex w-full cursor-pointer items-center gap-4 rounded-2xl bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700 border-b-4 border-b-slate-900 active:border-b px-5 py-3.5 text-left text-white disabled:cursor-not-allowed disabled:opacity-40"
         >
           <div className="w-10 h-10 rounded-xl bg-amber-400/15 flex items-center justify-center text-amber-400 flex-shrink-0">

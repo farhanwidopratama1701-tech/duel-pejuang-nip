@@ -2,7 +2,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { Question } from '@/lib/types';
-import { formatSubkategori } from '@/lib/gameLogic';
+import { formatSubkategori, getBestTkpOption } from '@/lib/gameLogic';
 import SabotageModal from './SabotageModal';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 
@@ -49,11 +49,16 @@ export default function QuestionCard({
   const isPanic = timeLeft <= 5 && timeLeft > 0 && !selectedOption;
   const isWarn = timeLeft <= 10 && !isPanic;
   const timerBarColor = isPanic ? 'bg-red-500' : isWarn ? 'bg-amber-500' : 'bg-emerald-500';
+  const bestTkpKey = question.kategori === 'TKP' ? getBestTkpOption(question) : null;
+  const chosenTkpVal =
+    selectedOption && question.kategori === 'TKP' && question.tkpScores
+      ? (question.tkpScores[selectedOption as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 0)
+      : null;
 
   return (
     <motion.div
       key={question.id}
-      className={`relative bg-white rounded-2xl border-2 border-b-4 p-3.5 w-full overflow-hidden shadow-xl ${
+      className={`relative bg-white rounded-2xl border-2 border-b-4 p-3 sm:p-3.5 w-full overflow-hidden shadow-xl ${
         isPanic || isSuddenDeath ? 'border-red-400 border-b-red-600' : 'border-slate-200 border-b-slate-300'
       }`}
       initial={{ opacity: 0.72, y: 6 }}
@@ -138,10 +143,10 @@ export default function QuestionCard({
         </div>
 
         {/* Question text & optional Figural SVG diagram */}
-        <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-3 whitespace-pre-line">
+        <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-2.5 whitespace-pre-line">
           {question.pertanyaan}
         </p>
-        <div className="relative z-10 mb-3 empty:hidden">
+        <div className="relative z-10 mb-2.5 empty:hidden">
           <FiguralDiagram questionId={question.id} theme="light" />
         </div>
 
@@ -191,7 +196,7 @@ export default function QuestionCard({
                 onClick={() => !isLocked && !isStunned && !isSabotaged && onAnswer(key)}
                 disabled={isLocked || isStunned || isSabotaged}
                 whileTap={!isLocked && !isStunned && !isSabotaged ? { y: 2 } : undefined}
-                className={`flex items-center gap-2.5 w-full text-left px-3 py-2 rounded-xl border-2 border-b-4 font-bold text-[13px] sm:text-sm transition-all cursor-pointer active:border-b-2 ${btnStyle}`}
+                className={`flex items-center gap-2.5 w-full text-left px-3 py-1.5 sm:py-2 rounded-xl border-2 border-b-4 font-bold text-[13px] sm:text-sm transition-all cursor-pointer active:border-b-2 ${btnStyle}`}
               >
                 <span
                   className={`w-7 h-7 rounded-lg border flex items-center justify-center font-display font-black text-xs flex-shrink-0 ${keyStyle}`}
@@ -210,6 +215,29 @@ export default function QuestionCard({
             );
           })}
         </div>
+
+        {/* 1-Line Instant Learning Feedback During Reveal */}
+        {selectedOption && (
+          <div
+            className={`relative z-10 mt-2.5 rounded-xl px-3 py-1.5 text-[11px] sm:text-xs font-extrabold border ${
+              question.kategori === 'TKP'
+                ? chosenTkpVal === 5
+                  ? 'bg-emerald-50 border-emerald-300 text-emerald-800'
+                  : 'bg-amber-50 border-amber-300 text-amber-900'
+                : selectedOption === question.jawaban
+                  ? 'bg-emerald-50 border-emerald-300 text-emerald-800'
+                  : 'bg-rose-50 border-rose-300 text-rose-800'
+            }`}
+          >
+            {question.kategori === 'TKP'
+              ? chosenTkpVal === 5
+                ? `Top! Kamu dapat skor maksimal 5/5 (Opsi ${selectedOption}).`
+                : `Skor kamu ${chosenTkpVal ?? 1}/5 · Pilihan terbaik poin 5 ada di Opsi ${bestTkpKey ?? '-'}.`
+              : selectedOption === question.jawaban
+                ? `Benar! Kunci jawaban ${question.jawaban}.`
+                : `Kurang tepat · Kunci benarnya ${question.jawaban} (pembahasan lengkap tersedia di Bedah Soal).`}
+          </div>
+        )}
       </motion.div>
   );
 }

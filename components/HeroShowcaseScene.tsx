@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Shield, Swords, Sparkles } from 'lucide-react';
 import type {
   AnimationAction,
   AnimationMixer,
@@ -12,6 +11,8 @@ import type {
 } from 'three';
 import type { Formasi } from '@/lib/types';
 import { WebGLErrorBoundary, hasWebGLSupport } from './WebGLErrorBoundary';
+import RiggedFighter from './RiggedFighter';
+import { useLite3dMode } from '@/lib/displayPrefs';
 import {
   FORMASI_TO_ROLE,
   HERO_MODEL_URLS,
@@ -39,19 +40,24 @@ interface HeroShowcaseSceneProps {
   mode?: 'showcase' | 'cutscene';
 }
 
+const ROLE_TO_FORMASI: Record<HeroRole, Formasi> = {
+  assassin: 'cumlaude',
+  tank: 'umum',
+  healer: 'daerah',
+};
+
 function HeroShowcaseFallback({ role, compact }: { role: HeroRole; compact: boolean }) {
-  const meta = HERO_ROLE_META[role];
-  const Icon = role === 'assassin' ? Swords : role === 'tank' ? Shield : Sparkles;
+  const formasi = ROLE_TO_FORMASI[role];
   return (
-    <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-1 p-2 text-center">
-      <div className={`rounded-2xl border p-2.5 ${meta.badgeClass}`}>
-        <Icon className={compact ? 'h-5 w-5' : 'h-7 w-7'} strokeWidth={2.4} />
+    <div className="pointer-events-none absolute inset-0 flex items-center justify-center p-1">
+      <div className="translate-y-1">
+        <RiggedFighter
+          variant={formasi}
+          pose="idle"
+          facing="right"
+          size={compact ? 78 : 112}
+        />
       </div>
-      {!compact && (
-        <span className={`text-[10px] font-display font-black uppercase tracking-wider ${meta.accentText}`}>
-          {meta.codename}
-        </span>
-      )}
     </div>
   );
 }
@@ -222,7 +228,11 @@ function HeroShowcaseCanvas({
           return;
         }
 
-        const gltf = await new GLTFLoader().loadAsync(HERO_MODEL_URLS[role]);
+        const modelPromise = new GLTFLoader().loadAsync(HERO_MODEL_URLS[role]);
+        const timeoutPromise = new Promise<never>((_, reject) => {
+          setTimeout(() => reject(new Error('GLB load timeout')), 12_000);
+        });
+        const gltf = await Promise.race([modelPromise, timeoutPromise]);
         if (cancelled || !scene) return;
 
         const root = new THREE.Group();
@@ -401,16 +411,11 @@ function HeroShowcaseCanvas({
         className={`pointer-events-none absolute inset-0 bg-gradient-to-t ${meta.glowClass}`}
         aria-hidden="true"
       />
-      <div ref={containerRef} className="relative h-full w-full" />
-      {status === 'loading' && (
-        <div
-          className="pointer-events-none absolute inset-0 flex items-center justify-center"
-          aria-hidden="true"
-        >
-          <div className="h-10 w-10 animate-pulse rounded-full bg-slate-700/40 border border-slate-600/40" />
-        </div>
-      )}
-      {status === 'fallback' && <HeroShowcaseFallback role={role} compact={compact} />}
+      <div
+        ref={containerRef}
+        className={`relative h-full w-full transition-opacity duration-300 ${status === 'ready' ? 'opacity-100' : 'opacity-0'}`}
+      />
+      {status !== 'ready' && <HeroShowcaseFallback role={role} compact={compact} />}
     </div>
   );
 }
@@ -421,6 +426,7 @@ export default function HeroShowcaseScene({
   compact = false,
   mode = 'showcase',
 }: HeroShowcaseSceneProps) {
+  const lite3d = useLite3dMode();
   const role: HeroRole = FORMASI_TO_ROLE[formasi];
   const meta = HERO_ROLE_META[role];
   const fallbackNode = (
@@ -429,6 +435,10 @@ export default function HeroShowcaseScene({
       <HeroShowcaseFallback role={role} compact={compact} />
     </div>
   );
+
+  if (lite3d && mode === 'showcase') {
+    return fallbackNode;
+  }
 
   return (
     <WebGLErrorBoundary fallback={fallbackNode}>

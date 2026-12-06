@@ -1,0 +1,96 @@
+import { NextResponse } from 'next/server';
+import {
+  getServerSupabase,
+  isValidUserId,
+  checkPersistentRateLimit,
+  isMissingRpcError,
+} from '@/lib/server/supabaseServer';
+import { isValidTryoutMode, selectExamQuestionsFromServer } from '@/lib/server/questionBank';
+
+export async function POST(req: Request) {
+  let body: Record<string, unknown>;
+  try {
+    body = (await req.json()) as Record<string, unknown>;
+  } catch {
+    body = {};
+  }
+
+  const userId = body.userId;
+  if (!isValidUserId(userId)) {
+    return NextResponse.json({ ok: false, error: 'userId tidak valid.' }, { status: 400 });
+  }
+
+  const ctx = getServerSupabase();
+  if (!(await checkPersistentRateLimit(req, 'tryout-start', 20, 60_000, userId, ctx))) {
+    return NextResponse.json(
+      { ok: false, error: 'Terlalu banyak permintaan memulai tryout. Coba sebentar lagi.' },
+      { status: 429 }
+    );
+  }
+
+  const usedSet = new Set<string>();
+  let rpcHistoryMissing = false;
+
+  if (ctx) {
+    try {
+      const { data: rpcIds, error: rpcErr } = await ctx.client.rpc('get_user_question_history', {
+        p_user_id: userId,
+      });
+      if (!rpcErr && Array.isArray(rpcIds)) {
+        for (const id of rpcIds) {
+          if (typeof id === 'string') usedSet.add(id);
+        }
+      } else if (isMissingRpcError(rpcErr)) {
+        rpcHistoryMissing = true;
+        const { data: rows } = await ctx.client
+          .from('user_question_history')
+          .select('question_id')
+          .eq('user_id', userId);
+        for (const row of rows ?? []) {
+          const qid = (row as { question_id?: unknown }).question_id;
+          if (typeof qid === 'string') usedSet.add(qid);
+        }
+      }
+    } catch {
+      // Tetap lanjut menyusun paket ujian dari bank soal server kanonik
+    }
+  }
+
+  const mode = isValidTryoutMode(body.mode) ? body.mode : 'full';
+  const { selected, resetCategories } = selectExamQuestionsFromServer(usedSet, mode);
+  const selectedIds = selected.map((q) => q.id);
+
+  if (ctx && selectedIds.length > 0) {
+    try {
+      if (!rpcHistoryMissing) {
+        for (const kat of resetCategories) {
+          await ctx.client.rpc('reset_user_question_history', {
+            p_user_id: userId,
+            p_kategori: kat,
+          });
+        }
+        const { error: recErr } = await ctx.client.rpc('record_user_question_history', {
+          p_user_id: userId,
+          p_question_ids: selectedIds,
+        });
+        if (isMissingRpcError(recErr)) {
+          rpcHistoryMissing = true;
+        }
+      }
+
+      if (rpcHistoryMissing) {
+        await ctx.client.from('user_question_history').upsert(
+          selectedIds.map((qid) => ({ user_id: userId, question_id: qid })),
+          { onConflict: 'user_id,question_id', ignoreDuplicates: true }
+        );
+      }
+    } catch {
+      // Abaikan kegagalan histori non-kritis agar paket soal tetap segera dikirim
+    }
+  }
+
+  return NextResponse.json(
+    { ok: true, mode, questions: selected },
+    { headers: { 'Cache-Control': 'no-store' } }
+  );
+}

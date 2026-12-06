@@ -3,11 +3,14 @@ import {
   getServerSupabase,
   isValidUserId,
   sanitizeNickname,
-  checkMemoryRateLimit,
-  getClientRateKey,
+  checkPersistentRateLimit,
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
-import { scoreTryoutAuthoritatively } from '@/lib/server/questionBank';
+import {
+  getReviewKeysForQuestionIds,
+  isValidFormasi,
+  scoreTryoutAuthoritatively,
+} from '@/lib/server/questionBank';
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -22,7 +25,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: 'userId tidak valid.' }, { status: 400 });
   }
 
-  if (!checkMemoryRateLimit(getClientRateKey(req, 'tryout-submit', userId), 10, 60_000)) {
+  const ctx = getServerSupabase();
+  if (!(await checkPersistentRateLimit(req, 'tryout-submit', 10, 60_000, userId, ctx))) {
     return NextResponse.json({ ok: false, error: 'Terlalu banyak permintaan. Coba sebentar lagi.' }, { status: 429 });
   }
 
@@ -32,17 +36,18 @@ export async function POST(req: Request) {
     ? Math.max(0, Math.min(7200, Math.round(rawDurasi)))
     : 0;
 
-  const scored = scoreTryoutAuthoritatively(body.questionIds, body.answers);
+  const formasi = isValidFormasi(body.formasi) ? body.formasi : 'umum';
+  const scored = scoreTryoutAuthoritatively(body.questionIds, body.answers, formasi);
   if (!scored.ok) {
     return NextResponse.json({ ok: false, error: scored.error }, { status: 400 });
   }
 
   const { score } = scored;
   const questionIds = body.questionIds as string[];
-  const ctx = getServerSupabase();
+  const reviewKeys = getReviewKeysForQuestionIds(questionIds);
 
   if (!ctx) {
-    return NextResponse.json({ ok: true, persisted: false, score });
+    return NextResponse.json({ ok: true, persisted: false, score, reviewKeys });
   }
 
   if (ctx.isAdmin) {
@@ -64,9 +69,9 @@ export async function POST(req: Request) {
       .single();
 
     if (error) {
-      return NextResponse.json({ ok: true, persisted: false, score });
+      return NextResponse.json({ ok: true, persisted: false, score, reviewKeys });
     }
-    return NextResponse.json({ ok: true, persisted: true, sessionRowId: data?.id ?? null, score });
+    return NextResponse.json({ ok: true, persisted: true, sessionRowId: data?.id ?? null, score, reviewKeys });
   }
 
   // Jalur anon server -> RPC SECURITY DEFINER
@@ -84,7 +89,7 @@ export async function POST(req: Request) {
   });
 
   if (!rpcErr) {
-    return NextResponse.json({ ok: true, persisted: true, sessionRowId: rpcId ?? null, score });
+    return NextResponse.json({ ok: true, persisted: true, sessionRowId: rpcId ?? null, score, reviewKeys });
   }
 
   // Graceful fallback bila migration 006 belum dijalankan di Supabase SQL Editor
@@ -107,9 +112,9 @@ export async function POST(req: Request) {
       .single();
 
     if (!error) {
-      return NextResponse.json({ ok: true, persisted: true, sessionRowId: data?.id ?? null, score });
+      return NextResponse.json({ ok: true, persisted: true, sessionRowId: data?.id ?? null, score, reviewKeys });
     }
   }
 
-  return NextResponse.json({ ok: true, persisted: false, score });
+  return NextResponse.json({ ok: true, persisted: false, score, reviewKeys });
 }

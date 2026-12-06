@@ -1,5 +1,5 @@
 import { supabase, isSupabaseConfigured } from './supabase';
-import { getOrCreateUserId } from './gameLogic';
+import { getOrCreateUserId, normalizeNickname } from './gameLogic';
 import type { BattleMode, BotDifficulty, Formasi, PlayerProfile } from './types';
 import type { DailyMissionId } from './dailyMissions';
 
@@ -10,6 +10,22 @@ export interface GlobalLeaderboardRow {
   win_streak: number;
   selected_formasi: string;
 }
+
+export interface SeededBotEntry {
+  userId: string;
+  nickname: string;
+  rankPoints: number;
+  winStreak: number;
+  selectedFormasi: Formasi;
+  isBot: true;
+}
+
+export const RIVAL_BOTS: SeededBotEntry[] = [
+  { userId: 'bot-garuda-nip', nickname: 'Bot Garuda NIP', rankPoints: 850, winStreak: 5, selectedFormasi: 'cumlaude', isBot: true },
+  { userId: 'bot-bkn-pro', nickname: 'Bot BKN Pro', rankPoints: 520, winStreak: 3, selectedFormasi: 'umum', isBot: true },
+  { userId: 'bot-pejuang-skd', nickname: 'Bot Pejuang SKD', rankPoints: 300, winStreak: 1, selectedFormasi: 'umum', isBot: true },
+  { userId: 'bot-cpns-pemula', nickname: 'Bot CPNS Pemula', rankPoints: 120, winStreak: 0, selectedFormasi: 'daerah', isBot: true },
+];
 
 // Alias untuk CommunityPanel
 export type ArenaLeaderboardEntry = GlobalLeaderboardRow;
@@ -29,6 +45,7 @@ export async function getTopArenaLeaderboard(limit = 5): Promise<ArenaLeaderboar
 }
 
 export interface TryoutTopRow {
+  user_id?: string;
   nickname: string;
   skor_total: number;
   skor_twk: number;
@@ -37,21 +54,78 @@ export interface TryoutTopRow {
   lulus_semua: boolean;
 }
 
+/** Ambil entri leaderboard khusus untuk userId sesi aktif ini (tanpa mencocokkan nama orang lain) */
+export async function fetchArenaProfileByUserId(userId: string): Promise<GlobalLeaderboardRow | null> {
+  if (!isSupabaseConfigured || !supabase || !userId) return null;
+  try {
+    const { data, error } = await supabase
+      .from('arena_leaderboard')
+      .select('user_id, nickname, rank_points, win_streak, selected_formasi')
+      .eq('user_id', userId)
+      .maybeSingle();
+
+    if (error || !data) return null;
+    return data as GlobalLeaderboardRow;
+  } catch {
+    return null;
+  }
+}
+
+/** Periksa apakah nickname sudah dipakai user_id lain di leaderboard (case-insensitive) */
+export async function checkNicknameAvailability(
+  nickname: string,
+  currentUserId: string
+): Promise<{ available: boolean; reason?: 'duplicate' | 'error' }> {
+  const normalized = normalizeNickname(nickname);
+  if (!normalized) return { available: false, reason: 'error' };
+  if (RIVAL_BOTS.some((b) => b.nickname.toLowerCase() === normalized.toLowerCase())) {
+    return { available: false, reason: 'duplicate' };
+  }
+  if (!isSupabaseConfigured || !supabase) {
+    return { available: true };
+  }
+
+  try {
+    const { data, error } = await supabase
+      .from('arena_leaderboard')
+      .select('user_id, nickname')
+      .ilike('nickname', normalized)
+      .neq('user_id', currentUserId)
+      .limit(1);
+
+    if (error) {
+      return { available: true, reason: 'error' };
+    }
+    if (Array.isArray(data) && data.length > 0) {
+      return { available: false, reason: 'duplicate' };
+    }
+    return { available: true };
+  } catch {
+    return { available: true, reason: 'error' };
+  }
+}
+
 /** Sinkronisasi profil ringan (nickname & formasi) tanpa memodifikasi RP/streak dari client */
-export async function upsertArenaLeaderboard(profile: PlayerProfile): Promise<void> {
-  if (!isSupabaseConfigured || !supabase) return;
-  const nick = profile.nickname.trim();
-  if (!nick) return;
+export async function upsertArenaLeaderboard(
+  profile: PlayerProfile
+): Promise<{ synced: boolean; skipped?: boolean; error?: string }> {
+  const nick = normalizeNickname(profile.nickname);
+  if (!nick) return { synced: false, skipped: true };
+  if (!isSupabaseConfigured || !supabase) return { synced: false, skipped: true };
 
   const userId = getOrCreateUserId();
   try {
-    await supabase.rpc('sync_arena_profile', {
+    const { error } = await supabase.rpc('sync_arena_profile', {
       p_user_id: userId,
       p_nickname: nick,
       p_selected_formasi: profile.selectedFormasi,
     });
+    if (error) {
+      return { synced: false, error: error.message || 'Gagal sinkronisasi ke server.' };
+    }
+    return { synced: true };
   } catch {
-    // ignore if table/RPC not migrated yet
+    return { synced: false, error: 'Koneksi ke server gagal.' };
   }
 }
 
@@ -140,7 +214,7 @@ export async function fetchTryoutTopScores(limit = 15): Promise<TryoutTopRow[]> 
   try {
     const { data, error } = await supabase
       .from('tryout_sessions')
-      .select('nickname, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
+      .select('user_id, nickname, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
       .order('skor_total', { ascending: false })
       .limit(limit);
 

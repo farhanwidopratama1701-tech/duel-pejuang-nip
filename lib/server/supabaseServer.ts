@@ -95,3 +95,42 @@ export function isMissingRpcError(error: { code?: string; message?: string } | n
     Boolean(error.message?.includes('Could not find the function'))
   );
 }
+
+/**
+ * Rate limiter persisten lintas cold-start / worker Vercel menggunakan PostgreSQL RPC
+ * (`check_api_rate_limit` pada migration 007), dengan fallback aman ke memori bila RPC belum terpasang.
+ */
+export async function checkPersistentRateLimit(
+  req: Request,
+  scope: string,
+  maxRequests: number,
+  windowMs: number,
+  userId?: string,
+  ctxOverride?: ServerSupabaseContext | null
+): Promise<boolean> {
+  const key = getClientRateKey(req, scope, userId);
+  if (!checkMemoryRateLimit(key, maxRequests, windowMs)) {
+    return false;
+  }
+
+  const ctx = ctxOverride === undefined ? getServerSupabase() : ctxOverride;
+  if (!ctx) return true;
+
+  const windowSeconds = Math.max(1, Math.min(3600, Math.ceil(windowMs / 1000)));
+  try {
+    const { data, error } = await ctx.client.rpc('check_api_rate_limit', {
+      p_key: key.slice(0, 180),
+      p_max_requests: maxRequests,
+      p_window_seconds: windowSeconds,
+    });
+    if (error) {
+      return true;
+    }
+    if (typeof data === 'boolean') {
+      return data;
+    }
+    return true;
+  } catch {
+    return true;
+  }
+}

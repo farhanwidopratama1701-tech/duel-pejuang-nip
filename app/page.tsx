@@ -1,16 +1,17 @@
 'use client';
 
-import { useReducer, useCallback, useRef, useEffect, useState } from 'react';
+import { useReducer, useCallback, useRef, useEffect, useState, useMemo } from 'react';
 import React from 'react';
 import { motion } from 'framer-motion';
+import { AlertCircle, CheckCircle2, Loader2 } from 'lucide-react';
 import {
   loadProfile,
   saveProfile,
+  reconcileRemoteProfile,
   createPlayerState,
   shuffleQuestions,
   calculateRankPointsChange,
   getInitialHp,
-  isPlayableQuestion,
   getOrCreateUserId,
 } from '@/lib/gameLogic';
 import {
@@ -24,14 +25,30 @@ import {
   BATTLE_MODE_INFO,
   RoomMember,
   TeamId,
+  Formasi,
 } from '@/lib/types';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
-import questionsData from '@/data/questions.json';
-import type { TryoutParticipant, TryoutQuestion, TryoutResult } from '@/lib/tryoutTypes';
-import { selectQuestionsLocal, clearTryoutAutosave, type TryoutAutosave } from '@/lib/tryoutLogic';
-import { selectQuestionsFromDB, saveSesiToDB } from '@/lib/tryoutSupabase';
-import { upsertArenaLeaderboard, recordArenaMatchServer, claimDailyMissionServer } from '@/lib/leaderboardSupabase';
+import type { TryoutMode, TryoutParticipant, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from '@/lib/tryoutTypes';
+import {
+  selectQuestionsLocal,
+  clearTryoutAutosave,
+  reconstructTryoutResultFromSesi,
+  type TryoutAutosave,
+} from '@/lib/tryoutLogic';
+import { startTryoutExamFromServer, saveSesiToDB } from '@/lib/tryoutSupabase';
+import { calibrateBotDifficultyByRp, findOpenArenaRoomForQuickMatch } from '@/lib/openRoomsSupabase';
+import {
+  getCachedQuestionBank,
+  loadQuestionBank,
+  toTryoutQuestions,
+} from '@/lib/questionBankClient';
+import {
+  upsertArenaLeaderboard,
+  fetchArenaProfileByUserId,
+  recordArenaMatchServer,
+  claimDailyMissionServer,
+} from '@/lib/leaderboardSupabase';
 import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
 import { setBgmTrack } from '@/lib/soundEffects';
 import { recordDailyMatch, recordDailyTryout } from '@/lib/dailyMissions';
@@ -43,6 +60,7 @@ import WaitingRoom from '@/components/WaitingRoom';
 import MainMenu from '@/components/MainMenu';
 import GuideView from '@/components/GuideView';
 import LeaderboardView from '@/components/LeaderboardView';
+import ProfileModal from '@/components/ProfileModal';
 import TryoutMenuView from '@/components/tryout/TryoutMenuView';
 import TryoutExamView from '@/components/tryout/TryoutExamView';
 import TryoutResultView from '@/components/tryout/TryoutResultView';
@@ -92,9 +110,10 @@ interface GameState {
     newRankPoints: number;
     stats?: DuelStats | null;
   } | null;
+  tryoutMode: TryoutMode;
   tryoutQuestions: TryoutQuestion[];
   tryoutResult: TryoutResult | null;
-  tryoutReviewReturnView: 'tryout-result' | 'tryout-room-result';
+  tryoutReviewReturnView: 'tryout-menu' | 'tryout-result' | 'tryout-room-result';
   tryoutRoomChannel: RealtimeChannel | null;
   tryoutRoomCode: string;
   tryoutRoomUserId: string;
@@ -113,8 +132,9 @@ type GameAction =
   | { type: 'SET_SABOTAGED'; value: boolean }
   | { type: 'BACK_TO_LOBBY' }
   | { type: 'GOTO'; view: View }
-  | { type: 'START_TRYOUT'; questions: TryoutQuestion[] }
+  | { type: 'START_TRYOUT'; questions: TryoutQuestion[]; mode?: TryoutMode }
   | { type: 'TRYOUT_FINISH'; result: TryoutResult }
+  | { type: 'OPEN_HISTORY_REVIEW'; result: TryoutResult }
   | {
       type: 'START_TRYOUT_ROOM_EXAM';
       questions: TryoutQuestion[];
@@ -126,22 +146,6 @@ type GameAction =
       startedAtMs?: number;
     }
   | { type: 'TRYOUT_ROOM_FINISH'; result: TryoutResult; participants: TryoutParticipant[] };
-
-const questions = questionsData as Question[];
-
-// Konversi soal playable duel → TryoutQuestion sekali di module scope (exclude JAL-*-TKP tanpa bobot skor)
-const allTryoutQuestions: TryoutQuestion[] = questions
-  .filter(isPlayableQuestion)
-  .map((q) => ({
-    id: q.id,
-    kategori: q.kategori as TryoutQuestion['kategori'],
-    subkategori: q.subkategori,
-    pertanyaan: q.pertanyaan,
-    pilihan: q.pilihan,
-    jawaban: q.jawaban,
-    pembahasan: q.pembahasan,
-    tkpScores: q.tkpScores,
-  }));
 
 function gameReducer(state: GameState, action: GameAction): GameState {
   switch (action.type) {
@@ -225,9 +229,17 @@ function gameReducer(state: GameState, action: GameAction): GameState {
     case 'GOTO':
       return { ...state, view: action.view, resultData: action.view === 'menu' ? null : state.resultData, isSabotaged: false };
     case 'START_TRYOUT':
-      return { ...state, view: 'tryout-exam', tryoutQuestions: action.questions, tryoutResult: null };
+      return {
+        ...state,
+        view: 'tryout-exam',
+        tryoutQuestions: action.questions,
+        tryoutMode: action.mode ?? state.tryoutMode,
+        tryoutResult: null,
+      };
     case 'TRYOUT_FINISH':
       return { ...state, view: 'tryout-result', tryoutResult: action.result, tryoutReviewReturnView: 'tryout-result' };
+    case 'OPEN_HISTORY_REVIEW':
+      return { ...state, view: 'tryout-review', tryoutResult: action.result, tryoutReviewReturnView: 'tryout-menu' };
     case 'START_TRYOUT_ROOM_EXAM':
       return {
         ...state,
@@ -271,7 +283,7 @@ const DEFAULT_PROFILE: PlayerProfile = {
 const INITIAL_GAME_STATE: GameState = {
   view: 'menu',
   profile: DEFAULT_PROFILE,
-  questions,
+  questions: [],
   questionOrder: [],
   myState: createPlayerState('me', DEFAULT_PROFILE),
   opponentState: createPlayerState('opponent', BOT_PROFILE),
@@ -285,6 +297,7 @@ const INITIAL_GAME_STATE: GameState = {
   roomCode: '',
   isSabotaged: false,
   resultData: null,
+  tryoutMode: 'full',
   tryoutQuestions: [],
   tryoutResult: null,
   tryoutReviewReturnView: 'tryout-result',
@@ -300,16 +313,71 @@ export default function Home() {
   const [gameState, dispatch] = useReducer(gameReducer, INITIAL_GAME_STATE);
   const channelRef = useRef<RealtimeChannel | null>(null);
   const joinTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const createTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const noticeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const opponentSeqRef = useRef(0);
   const roomMembersRef = useRef<RoomMember[]>([]);
   const battleModeRef = useRef<BattleMode>('1v1');
   const myTeamRef = useRef<TeamId>('A');
   const myUserIdRef = useRef<string>('me');
+  const joiningRoomRef = useRef(false);
+  const creatingRoomRef = useRef(false);
+  const startingBotRef = useRef(false);
+  const startingTryoutRef = useRef(false);
+  const quickMatchLockRef = useRef(false);
   const [opponentEvent, setOpponentEvent] = useState<OpponentBattleEvent | null>(null);
+  const [isCreatingRoom, setIsCreatingRoom] = useState(false);
+  const [createRoomError, setCreateRoomError] = useState('');
   const [isJoiningRoom, setIsJoiningRoom] = useState(false);
   const [joinRoomError, setJoinRoomError] = useState('');
+  const [isStartingBot, setIsStartingBot] = useState(false);
+  const [isQuickMatching, setIsQuickMatching] = useState(false);
+  const [isStartingTryout, setIsStartingTryout] = useState(false);
+  const [startTryoutError, setStartTryoutError] = useState('');
+  const [isProfileModalOpen, setIsProfileModalOpen] = useState(false);
+  const [profileNotice, setProfileNotice] = useState<{ text: string; tone: 'success' | 'info' } | null>(null);
   const [invitedRoomCode, setInvitedRoomCode] = useState('');
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
+  const questionBankRef = useRef<Question[]>([]);
+  const [questionBank, setQuestionBank] = useState<Question[]>([]);
+  const [isLoadingQuestions, setIsLoadingQuestions] = useState(false);
+  const [questionsLoadError, setQuestionsLoadError] = useState('');
+
+  const allTryoutQuestions = useMemo(() => toTryoutQuestions(questionBank), [questionBank]);
+
+  const ensureQuestionBank = useCallback(async (): Promise<Question[]> => {
+    if (questionBankRef.current.length > 0) {
+      return questionBankRef.current;
+    }
+    const cached = getCachedQuestionBank();
+    if (cached.length > 0) {
+      questionBankRef.current = cached;
+      setQuestionBank(cached);
+      return cached;
+    }
+    setIsLoadingQuestions(true);
+    setQuestionsLoadError('');
+    try {
+      const loaded = await loadQuestionBank();
+      questionBankRef.current = loaded;
+      setQuestionBank(loaded);
+      return loaded;
+    } catch {
+      setQuestionsLoadError('Gagal memuat bank soal SKD. Periksa koneksi lalu coba lagi.');
+      return [];
+    } finally {
+      setIsLoadingQuestions(false);
+    }
+  }, []);
+
+  const showProfileNotice = useCallback((text: string, tone: 'success' | 'info' = 'success') => {
+    if (noticeTimerRef.current) clearTimeout(noticeTimerRef.current);
+    setProfileNotice({ text, tone });
+    noticeTimerRef.current = setTimeout(() => {
+      setProfileNotice(null);
+      noticeTimerRef.current = null;
+    }, 4000);
+  }, []);
 
   useEffect(() => {
     roomMembersRef.current = gameState.roomMembers;
@@ -429,12 +497,19 @@ export default function Home() {
   // Join Mabar Room (auto-detects 1v1 / 2v2 / 3v3 from Host) — dideklarasikan sebelum effect invite link
   const handleJoinRoom = useCallback(
     (code: string) => {
-      if (!supabase || !isSupabaseConfigured) return;
+      if (joiningRoomRef.current) return;
+      if (!supabase || !isSupabaseConfigured) {
+        setJoinRoomError('Fitur Mabar Online memerlukan koneksi ke server Supabase.');
+        return;
+      }
+      joiningRoomRef.current = true;
       if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+      if (createTimeoutRef.current) clearTimeout(createTimeoutRef.current);
       channelRef.current?.unsubscribe();
 
       setIsJoiningRoom(true);
       setJoinRoomError('');
+      setCreateRoomError('');
       setOpponentEvent(null);
 
       const profile = profileRef.current ?? DEFAULT_PROFILE;
@@ -442,6 +517,9 @@ export default function Home() {
       const myDevice = detectDevice();
       const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
       myUserIdRef.current = myUid;
+
+      // Preload bank soal paralel saat guest bergabung agar ?room= cold-start tidak pernah kosong
+      void ensureQuestionBank();
 
       const channel = supabase!.channel(`room-${code}`);
       channelRef.current = channel;
@@ -451,6 +529,7 @@ export default function Home() {
         if (!joined) {
           channel.unsubscribe();
           channelRef.current = null;
+          joiningRoomRef.current = false;
           setIsJoiningRoom(false);
           setJoinRoomError(`Room "${code}" tidak ditemukan atau host belum siap. Cek kembali kode room.`);
         }
@@ -460,9 +539,11 @@ export default function Home() {
       channel
         .on('broadcast', { event: 'room_full' }, ({ payload }) => {
           if (payload?.targetUserId === myUid) {
+            joined = true;
             if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
             channel.unsubscribe();
             channelRef.current = null;
+            joiningRoomRef.current = false;
             setIsJoiningRoom(false);
             setJoinRoomError(`Room "${code}" sudah penuh!`);
           }
@@ -470,6 +551,7 @@ export default function Home() {
         .on('broadcast', { event: 'room_state' }, ({ payload }) => {
           joined = true;
           if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+          joiningRoomRef.current = false;
           setIsJoiningRoom(false);
           setJoinRoomError('');
           const mode = (payload.mode as BattleMode) ?? '1v1';
@@ -487,9 +569,11 @@ export default function Home() {
             myUserId: myUid,
           });
         })
-        .on('broadcast', { event: 'game_start' }, ({ payload }) => {
+        .on('broadcast', { event: 'game_start' }, async ({ payload }) => {
           joined = true;
           if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+          await ensureQuestionBank();
+          joiningRoomRef.current = false;
           setIsJoiningRoom(false);
           setJoinRoomError('');
           const mode = (payload.mode as BattleMode) ?? '1v1';
@@ -529,20 +613,39 @@ export default function Home() {
               payload: { userId: myUid, profile, deviceType: myDevice },
             });
           } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+            joined = true;
             if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+            channel.unsubscribe();
+            channelRef.current = null;
+            joiningRoomRef.current = false;
             setIsJoiningRoom(false);
             setJoinRoomError('Gagal terhubung ke server room. Coba lagi.');
           }
         });
     },
-    [attachCombatListeners]
+    [attachCombatListeners, ensureQuestionBank]
   );
 
-  // Load saved profile & detect ?room= invite link on client mount
+  // Load saved profile, sync safely by strict userId, & detect ?room= invite link on mount
   useEffect(() => {
+    let active = true;
     const loaded = loadProfile();
     profileRef.current = loaded;
     dispatch({ type: 'SET_PROFILE', profile: loaded });
+
+    if (isSupabaseConfigured) {
+      const myUid = getOrCreateUserId();
+      void fetchArenaProfileByUserId(myUid).then((serverRow) => {
+        if (!active || !serverRow) return;
+        const current = profileRef.current ?? loaded;
+        const reconciled = reconcileRemoteProfile(current, myUid, serverRow);
+        if (reconciled) {
+          profileRef.current = reconciled;
+          saveProfile(reconciled);
+          dispatch({ type: 'SET_PROFILE', profile: reconciled });
+        }
+      });
+    }
 
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
@@ -550,6 +653,7 @@ export default function Home() {
       if (roomParam) {
         window.history.replaceState({}, '', window.location.pathname);
         Promise.resolve().then(() => {
+          if (!active) return;
           setInvitedRoomCode(roomParam);
           if (loaded.nickname?.trim() && isSupabaseConfigured) {
             handleJoinRoom(roomParam);
@@ -559,6 +663,10 @@ export default function Home() {
         });
       }
     }
+
+    return () => {
+      active = false;
+    };
   }, [handleJoinRoom]);
 
   // ── Presence: upsert saat mount & saat view berubah ──────────
@@ -574,67 +682,156 @@ export default function Home() {
     return () => window.removeEventListener('beforeunload', handleUnload);
   }, [gameState.view, gameState.profile]);
 
-  // Profile change handler
+  // Profile change handler (inline lobby flow)
   const handleProfileChange = useCallback((p: PlayerProfile) => {
     profileRef.current = p;
     saveProfile(p);
     dispatch({ type: 'SET_PROFILE', profile: p });
+    if (p.nickname.trim()) {
+      void upsertArenaLeaderboard(p);
+    }
   }, []);
 
-  // Start vs Bot (supports 1v1, Duo 2v2, Trio 3v3 & targeted wrong-question drills)
+  // Dedicated ProfileModal save & backup-restore handlers
+  const handleProfileModalSave = useCallback(
+    (nextProfile: PlayerProfile, syncNotice?: string) => {
+      profileRef.current = nextProfile;
+      saveProfile(nextProfile);
+      dispatch({ type: 'SET_PROFILE', profile: nextProfile });
+      setIsProfileModalOpen(false);
+      if (syncNotice) {
+        showProfileNotice(syncNotice, 'success');
+      }
+    },
+    [showProfileNotice]
+  );
+
+  const handleProfileModalRestore = useCallback(
+    (nextProfile: PlayerProfile, syncNotice: string) => {
+      profileRef.current = nextProfile;
+      saveProfile(nextProfile);
+      dispatch({ type: 'SET_PROFILE', profile: nextProfile });
+      setIsProfileModalOpen(false);
+      showProfileNotice(syncNotice, 'success');
+    },
+    [showProfileNotice]
+  );
+
+  // Start vs Bot (supports 1v1, Duo 2v2, Trio 3v3, Ghost Rival & targeted wrong-question drills)
   const handleStartBot = useCallback(
-    (
+    async (
       difficulty: BotDifficulty = gameState.botDifficulty,
       mode: BattleMode = gameState.battleMode,
-      priorityQuestionIds?: string[]
+      priorityQuestionIds?: string[],
+      customOpponent?: { nickname: string; rankPoints: number; selectedFormasi: Formasi }
     ) => {
-      const profile = profileRef.current ?? gameState.profile;
-      const myUid = getOrCreateUserId();
-      const myDevice = detectDevice();
-      const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
-      const botMeta = BOT_DIFFICULTY_INFO[difficulty];
-      const botProfile: PlayerProfile = {
-        nickname: botMeta.label,
-        rankPoints: difficulty === 'eselon' ? 850 : difficulty === 'pns' ? 350 : 80,
-        winStreak: 0,
-        selectedFormasi: botMeta.formasi,
-      };
-      const botState = createPlayerState('bot', botProfile);
-      const myMember: RoomMember = {
-        userId: myUid,
-        nickname: profile.nickname || 'Kamu',
-        formasi: profile.selectedFormasi,
-        team: 'A',
-        maxHp: myState.maxHp,
-        deviceType: myDevice,
-      };
-      const members = buildFilledMembers([myMember], mode, difficulty, true);
-      const order = shuffleQuestions(questions, priorityQuestionIds);
-      myTeamRef.current = 'A';
-      myUserIdRef.current = myUid;
-      battleModeRef.current = mode;
-      roomMembersRef.current = members;
-      setOpponentEvent(null);
-      dispatch({
-        type: 'START_BOT',
-        myState,
-        opponentState: botState,
-        questionOrder: order,
-        difficulty,
-        battleMode: mode,
-        members,
-        myUserId: myUid,
+      if (startingBotRef.current) return;
+      startingBotRef.current = true;
+      setIsStartingBot(true);
+
+      try {
+        const bank = await ensureQuestionBank();
+        if (bank.length === 0) {
+          showProfileNotice('Gagal memuat bank soal untuk duel. Periksa koneksi lalu coba lagi.', 'info');
+          startingBotRef.current = false;
+          setIsStartingBot(false);
+          return;
+        }
+        const profile = profileRef.current ?? gameState.profile;
+        const myUid = getOrCreateUserId();
+        const myDevice = detectDevice();
+        const myState = { ...createPlayerState(myUid, profile), deviceType: myDevice };
+        const botMeta = BOT_DIFFICULTY_INFO[difficulty];
+        const botProfile: PlayerProfile = customOpponent
+          ? {
+              nickname: customOpponent.nickname,
+              rankPoints: customOpponent.rankPoints,
+              winStreak: 0,
+              selectedFormasi: customOpponent.selectedFormasi,
+            }
+          : {
+              nickname: botMeta.label,
+              rankPoints: difficulty === 'eselon' ? 850 : difficulty === 'pns' ? 350 : 80,
+              winStreak: 0,
+              selectedFormasi: botMeta.formasi,
+            };
+        const botState = createPlayerState('bot', botProfile);
+        const myMember: RoomMember = {
+          userId: myUid,
+          nickname: profile.nickname || 'Pejuang Tamu',
+          formasi: profile.selectedFormasi,
+          team: 'A',
+          maxHp: myState.maxHp,
+          deviceType: myDevice,
+        };
+        const rawMembers = buildFilledMembers([myMember], mode, difficulty, true);
+        const members = customOpponent
+          ? rawMembers.map((m) =>
+              m.team === 'B' && m.userId === 'bot-enemy-B-1'
+                ? {
+                    ...m,
+                    nickname: customOpponent.nickname,
+                    formasi: customOpponent.selectedFormasi,
+                    maxHp: getInitialHp(customOpponent.selectedFormasi),
+                  }
+                : m
+            )
+          : rawMembers;
+        const order = shuffleQuestions(bank, priorityQuestionIds);
+        myTeamRef.current = 'A';
+        myUserIdRef.current = myUid;
+        battleModeRef.current = mode;
+        roomMembersRef.current = members;
+        setOpponentEvent(null);
+        dispatch({
+          type: 'START_BOT',
+          myState,
+          opponentState: botState,
+          questionOrder: order,
+          difficulty,
+          battleMode: mode,
+          members,
+          myUserId: myUid,
+        });
+      } catch {
+        startingBotRef.current = false;
+        setIsStartingBot(false);
+      }
+    },
+    [gameState.profile, gameState.botDifficulty, gameState.battleMode, buildFilledMembers, ensureQuestionBank, showProfileNotice]
+  );
+
+  const handleChallengeGhost = useCallback(
+    (target: { userId: string; nickname: string; rankPoints: number; selectedFormasi: Formasi }) => {
+      const calibratedDiff = calibrateBotDifficultyByRp(target.rankPoints);
+      showProfileNotice(`Memasuki Arena vs ${target.nickname} (Ghost)`, 'info');
+      void handleStartBot(calibratedDiff, '1v1', undefined, {
+        nickname: `${target.nickname} (Ghost)`,
+        rankPoints: target.rankPoints,
+        selectedFormasi: target.selectedFormasi,
       });
     },
-    [gameState.profile, gameState.botDifficulty, gameState.battleMode, buildFilledMembers]
+    [handleStartBot, showProfileNotice]
   );
 
   // Create Mabar Room (1v1 / 2v2 / 3v3)
   const handleCreateRoom = useCallback(
     (code: string, mode: BattleMode) => {
-      if (!supabase || !isSupabaseConfigured) return;
+      if (creatingRoomRef.current) return;
+      if (!supabase || !isSupabaseConfigured) {
+        setCreateRoomError('Mode offline: fitur Mabar Online memerlukan koneksi ke server Supabase.');
+        return;
+      }
+
+      creatingRoomRef.current = true;
+      setIsCreatingRoom(true);
+      setCreateRoomError('');
+      setJoinRoomError('');
+
       if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+      if (createTimeoutRef.current) clearTimeout(createTimeoutRef.current);
       channelRef.current?.unsubscribe();
+      channelRef.current = null;
 
       const profile = profileRef.current ?? gameState.profile;
       const myUid = getOrCreateUserId();
@@ -654,21 +851,23 @@ export default function Home() {
       battleModeRef.current = mode;
       myTeamRef.current = 'A';
       myUserIdRef.current = myUid;
-
-      setOpponentEvent(null);
-      dispatch({
-        type: 'CREATE_ROOM',
-        roomCode: code,
-        myState,
-        battleMode: mode,
-        members: initialMembers,
-        myUserId: myUid,
-      });
+      void ensureQuestionBank();
 
       const channel = supabase!.channel(`room-${code}`, {
         config: { presence: { key: myUid } },
       });
       channelRef.current = channel;
+
+      let created = false;
+      createTimeoutRef.current = setTimeout(() => {
+        if (!created) {
+          channel.unsubscribe();
+          channelRef.current = null;
+          creatingRoomRef.current = false;
+          setIsCreatingRoom(false);
+          setCreateRoomError('Waktu koneksi habis saat membuat room. Periksa jaringan lalu coba lagi.');
+        }
+      }, 6000);
 
       const broadcastRoomState = (nextMembers: RoomMember[]) => {
         roomMembersRef.current = nextMembers;
@@ -745,9 +944,39 @@ export default function Home() {
           const next = roomMembersRef.current.filter((m) => m.userId !== leftUid);
           broadcastRoomState(next);
         })
-        .subscribe();
+        .subscribe((status) => {
+          if (status === 'SUBSCRIBED') {
+            created = true;
+            if (createTimeoutRef.current) {
+              clearTimeout(createTimeoutRef.current);
+              createTimeoutRef.current = null;
+            }
+            creatingRoomRef.current = false;
+            setIsCreatingRoom(false);
+            setOpponentEvent(null);
+            dispatch({
+              type: 'CREATE_ROOM',
+              roomCode: code,
+              myState,
+              battleMode: mode,
+              members: initialMembers,
+              myUserId: myUid,
+            });
+          } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+            created = true;
+            if (createTimeoutRef.current) {
+              clearTimeout(createTimeoutRef.current);
+              createTimeoutRef.current = null;
+            }
+            channel.unsubscribe();
+            channelRef.current = null;
+            creatingRoomRef.current = false;
+            setIsCreatingRoom(false);
+            setCreateRoomError('Gagal terhubung ke server room. Silakan coba lagi.');
+          }
+        });
     },
-    [gameState.profile, attachCombatListeners]
+    [gameState.profile, attachCombatListeners, ensureQuestionBank]
   );
 
   // Host switches own team or launches the Mabar match (optionally filling empty slots with Bots)
@@ -786,10 +1015,15 @@ export default function Home() {
   );
 
   const handleStartRoomMatch = useCallback(
-    (fillWithBots: boolean) => {
+    async (fillWithBots: boolean) => {
+      const bank = await ensureQuestionBank();
+      if (bank.length === 0) {
+        showProfileNotice('Gagal memuat bank soal untuk memulai duel.', 'info');
+        return;
+      }
       const mode = battleModeRef.current;
       const finalMembers = buildFilledMembers(roomMembersRef.current, mode, gameState.botDifficulty, fillWithBots);
-      const order = shuffleQuestions(questions);
+      const order = shuffleQuestions(bank);
       const uid = myUserIdRef.current;
       const me = finalMembers.find((m) => m.userId === uid);
       const myTeam: TeamId = me?.team ?? 'A';
@@ -824,7 +1058,7 @@ export default function Home() {
         questionOrder: order,
       });
     },
-    [buildFilledMembers, gameState.botDifficulty, gameState.myState]
+    [buildFilledMembers, ensureQuestionBank, gameState.botDifficulty, gameState.myState, showProfileNotice]
   );
 
   // Broadcast from arena
@@ -922,40 +1156,155 @@ export default function Home() {
     setBgmTrack(lobbyViews.includes(gameState.view) ? 'lobby' : 'none');
   }, [gameState.view]);
 
-  // Cleanup channel on unmount
+  // Preload question bank on demand when entering views that consume full soal pool
+  useEffect(() => {
+    if (
+      gameState.view !== 'study' &&
+      gameState.view !== 'lobby' &&
+      gameState.view !== 'tryout-room' &&
+      gameState.view !== 'arena'
+    ) {
+      return;
+    }
+    let active = true;
+    Promise.resolve().then(() => {
+      if (active) {
+        void ensureQuestionBank();
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [gameState.view, ensureQuestionBank]);
+
+  // Reset bot/quick-match starting locks once arena opens or view changes away from lobby
+  useEffect(() => {
+    if (gameState.view !== 'lobby') {
+      startingBotRef.current = false;
+      quickMatchLockRef.current = false;
+      Promise.resolve().then(() => {
+        setIsStartingBot(false);
+        setIsQuickMatching(false);
+      });
+    }
+  }, [gameState.view]);
+
+  // Cleanup channel and pending timers on unmount
   useEffect(() => {
     return () => {
       if (joinTimeoutRef.current) clearTimeout(joinTimeoutRef.current);
+      if (createTimeoutRef.current) clearTimeout(createTimeoutRef.current);
+      if (noticeTimerRef.current) clearTimeout(noticeTimerRef.current);
       channelRef.current?.unsubscribe();
       setBgmTrack('none');
     };
   }, []);
 
-  // ── Tryout handlers ──
-  const handleStartTryout = useCallback(async () => {
-    clearTryoutAutosave();
-    setActiveTryoutAutosave(null);
-    // Gunakan userId unik per device — bukan nickname
-    const userId = getOrCreateUserId();
+  // ── Quick Match (1-tap join open room or calibrated bot) ──
+  const handleQuickMatch = useCallback(
+    async (mode: BattleMode = '1v1') => {
+      if (quickMatchLockRef.current || startingBotRef.current || joiningRoomRef.current) return;
+      quickMatchLockRef.current = true;
+      setIsQuickMatching(true);
 
-    // Coba ambil dari Supabase (soal tidak terulang per device), fallback & top-up ke lokal jika ada pilar kurang
-    let selected = await selectQuestionsFromDB(allTryoutQuestions);
-    if (!selected || selected.length === 0) {
-      selected = selectQuestionsLocal(allTryoutQuestions, userId);
-    }
-    dispatch({ type: 'START_TRYOUT', questions: selected });
-  }, []);
+      try {
+        const currentProfile = profileRef.current ?? gameState.profile;
+        const myUid = getOrCreateUserId();
+        if (supabase && isSupabaseConfigured && currentProfile.nickname.trim()) {
+          const openRoom = await findOpenArenaRoomForQuickMatch(mode, myUid);
+          if (openRoom) {
+            setIsQuickMatching(false);
+            quickMatchLockRef.current = false;
+            handleJoinRoom(openRoom.roomCode);
+            return;
+          }
+        }
+        const calibratedDiff = calibrateBotDifficultyByRp(currentProfile.rankPoints);
+        showProfileNotice(
+          `Room kosong — langsung tanding vs ${BOT_DIFFICULTY_INFO[calibratedDiff].label}!`,
+          'info'
+        );
+        await handleStartBot(calibratedDiff, mode);
+      } finally {
+        quickMatchLockRef.current = false;
+        setIsQuickMatching(false);
+      }
+    },
+    [gameState.profile, handleJoinRoom, handleStartBot, showProfileNotice]
+  );
+
+  // ── Tryout handlers ──
+  const handleStartTryout = useCallback(
+    async (modeArg?: TryoutMode) => {
+      if (startingTryoutRef.current) return;
+      startingTryoutRef.current = true;
+      setIsStartingTryout(true);
+      setStartTryoutError('');
+      clearTryoutAutosave();
+      setActiveTryoutAutosave(null);
+
+      const targetMode: TryoutMode = modeArg ?? gameState.tryoutResult?.mode ?? gameState.tryoutMode ?? 'full';
+
+      try {
+        const userId = getOrCreateUserId();
+
+        // Ambil soal dari server API (tanpa membocorkan kunci/pembahasan selama ujian), fallback lokal jika offline
+        let selected = await startTryoutExamFromServer(userId, targetMode);
+        if (!selected || selected.length === 0) {
+          const bank = await ensureQuestionBank();
+          if (bank.length > 0) {
+            selected = selectQuestionsLocal(toTryoutQuestions(bank), userId, targetMode);
+          }
+        }
+        if (!selected || selected.length === 0) {
+          setStartTryoutError('Bank soal tryout belum tersedia. Silakan coba lagi.');
+          return;
+        }
+        dispatch({ type: 'START_TRYOUT', questions: selected, mode: targetMode });
+      } catch {
+        setStartTryoutError('Gagal menyiapkan tryout. Periksa koneksi lalu coba lagi.');
+      } finally {
+        startingTryoutRef.current = false;
+        setIsStartingTryout(false);
+      }
+    },
+    [ensureQuestionBank, gameState.tryoutMode, gameState.tryoutResult?.mode]
+  );
 
   const handleResumeTryout = useCallback((autosave: TryoutAutosave) => {
     setActiveTryoutAutosave(autosave);
-    dispatch({ type: 'START_TRYOUT', questions: autosave.questions });
+    dispatch({ type: 'START_TRYOUT', questions: autosave.questions, mode: autosave.mode ?? 'full' });
   }, []);
 
-  const handleTryoutFinish = useCallback((result: TryoutResult) => {
-    saveSesiToDB(result); // simpan ke Supabase + localStorage
-    recordDailyTryout({ correctCount: result.totalBenar });
-    recordReviewEntriesToHistory(buildTryoutReviewEntries(result));
-    dispatch({ type: 'TRYOUT_FINISH', result });
+  const handleOpenHistoryReview = useCallback(
+    async (sesi: TryoutSesiRingkas) => {
+      const bank = await ensureQuestionBank();
+      const currentProfile = profileRef.current ?? gameState.profile;
+      if (bank.length === 0) {
+        showProfileNotice('Gagal memuat bank soal untuk bedah riwayat tryout.', 'info');
+        return;
+      }
+      const rebuilt = reconstructTryoutResultFromSesi(
+        sesi,
+        toTryoutQuestions(bank),
+        currentProfile.nickname || 'Pejuang',
+        currentProfile.selectedFormasi
+      );
+      if (!rebuilt) {
+        showProfileNotice('Detail soal sesi ini belum tersedia untuk dibedah ulang.', 'info');
+        return;
+      }
+      dispatch({ type: 'OPEN_HISTORY_REVIEW', result: rebuilt });
+    },
+    [ensureQuestionBank, gameState.profile, showProfileNotice]
+  );
+
+  const handleTryoutFinish = useCallback(async (result: TryoutResult) => {
+    const activeFormasi = profileRef.current?.selectedFormasi ?? result.formasi ?? 'umum';
+    const finalized = await saveSesiToDB(result, activeFormasi); // skor otoritatif & pembahasan dihidrasi dari server
+    recordDailyTryout({ correctCount: finalized.totalBenar });
+    recordReviewEntriesToHistory(buildTryoutReviewEntries(finalized));
+    dispatch({ type: 'TRYOUT_FINISH', result: finalized });
   }, []);
 
   const handleStartRoomExam = useCallback((
@@ -979,23 +1328,42 @@ export default function Home() {
     });
   }, []);
 
-  const handleRoomFinish = useCallback((result: TryoutResult, participants: TryoutParticipant[]) => {
-    saveSesiToDB(result);
-    recordDailyTryout({ correctCount: result.totalBenar });
-    recordReviewEntriesToHistory(buildTryoutReviewEntries(result));
-    dispatch({ type: 'TRYOUT_ROOM_FINISH', result, participants });
+  const handleRoomFinish = useCallback(async (result: TryoutResult, participants: TryoutParticipant[]) => {
+    const activeFormasi = profileRef.current?.selectedFormasi ?? result.formasi ?? 'umum';
+    const finalized = await saveSesiToDB(result, activeFormasi);
+    recordDailyTryout({ correctCount: finalized.totalBenar });
+    recordReviewEntriesToHistory(buildTryoutReviewEntries(finalized));
+    const syncedParticipants = participants.map((p) =>
+      p.result?.sessionId === finalized.sessionId ? { ...p, result: finalized } : p
+    );
+    dispatch({ type: 'TRYOUT_ROOM_FINISH', result: finalized, participants: syncedParticipants });
   }, []);
 
   const {
     view, profile, questionOrder, myState, opponentState, isBot, botDifficulty,
     battleMode, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
-    tryoutQuestions, tryoutResult, tryoutReviewReturnView,
+    tryoutMode, tryoutQuestions, tryoutResult, tryoutReviewReturnView,
     tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs,
   } = gameState;
 
   /** Navigate dari shell nav */
   const handleShellNavigate = (target: View) => {
+    if (joinTimeoutRef.current) {
+      clearTimeout(joinTimeoutRef.current);
+      joinTimeoutRef.current = null;
+    }
+    if (createTimeoutRef.current) {
+      clearTimeout(createTimeoutRef.current);
+      createTimeoutRef.current = null;
+    }
+    joiningRoomRef.current = false;
+    creatingRoomRef.current = false;
+    setIsJoiningRoom(false);
+    setIsCreatingRoom(false);
+    setJoinRoomError('');
+    setCreateRoomError('');
+    setStartTryoutError('');
     dispatch({ type: 'GOTO', view: target });
   };
 
@@ -1008,6 +1376,7 @@ export default function Home() {
           <MainMenu
             profile={profile}
             onPlay={() => dispatch({ type: 'GOTO', view: 'lobby' })}
+            onOpenProfile={() => setIsProfileModalOpen(true)}
             onStudy={() => dispatch({ type: 'GOTO', view: 'study' })}
             onGuide={() => dispatch({ type: 'GOTO', view: 'guide' })}
             onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
@@ -1046,10 +1415,23 @@ export default function Home() {
 
     // ── Ruang Belajar SKD ──
     if (view === 'study') {
+      if (questionBank.length === 0) {
+        return (
+          <PageTransition key="study-loading">
+            <QuestionBankGate
+              isLoading={isLoadingQuestions}
+              error={questionsLoadError}
+              title="Menyiapkan Ruang Belajar SKD…"
+              onRetry={() => void ensureQuestionBank()}
+              onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            />
+          </PageTransition>
+        );
+      }
       return (
         <PageTransition key="study">
           <StudySpaceView
-            questions={questions}
+            questions={questionBank}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
             onPracticeInDuel={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
           />
@@ -1063,10 +1445,14 @@ export default function Home() {
         <PageTransition key="tryout-menu">
           <TryoutMenuView
             profile={profile}
-            onStartSolo={handleStartTryout}
+            onStartSolo={(mode) => handleStartTryout(mode)}
             onResumeSolo={handleResumeTryout}
+            onOpenHistoryReview={handleOpenHistoryReview}
             onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            isStartingSolo={isStartingTryout}
+            startError={startTryoutError}
+            onClearStartError={() => setStartTryoutError('')}
           />
         </PageTransition>
       );
@@ -1074,6 +1460,19 @@ export default function Home() {
 
     // ── Tryout Room Lobby ──
     if (view === 'tryout-room') {
+      if (allTryoutQuestions.length === 0) {
+        return (
+          <PageTransition key="tryout-room-loading">
+            <QuestionBankGate
+              isLoading={isLoadingQuestions}
+              error={questionsLoadError}
+              title="Menyiapkan Bank Soal Tryout Bareng…"
+              onRetry={() => void ensureQuestionBank()}
+              onBack={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            />
+          </PageTransition>
+        );
+      }
       return (
         <PageTransition key="tryout-room">
           <TryoutRoomLobby
@@ -1127,6 +1526,8 @@ export default function Home() {
           <TryoutExamView
             questions={tryoutQuestions}
             nickname={profile.nickname || 'Pejuang'}
+            mode={tryoutMode}
+            formasi={profile.selectedFormasi}
             initialAutosave={activeTryoutAutosave}
             onFinish={handleTryoutFinish}
             onExit={() => {
@@ -1144,9 +1545,11 @@ export default function Home() {
         <PageTransition key="tryout-result">
           <TryoutResultView
             result={tryoutResult}
-            onUlang={handleStartTryout}
+            onUlang={() => handleStartTryout(tryoutResult.mode ?? tryoutMode)}
             onPembahasan={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
             onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            isStartingSolo={isStartingTryout}
+            startError={startTryoutError}
           />
         </PageTransition>
       );
@@ -1180,6 +1583,8 @@ export default function Home() {
         <PageTransition key="leaderboard">
           <LeaderboardView
             currentProfile={profile}
+            onOpenProfile={() => setIsProfileModalOpen(true)}
+            onChallengeGhost={handleChallengeGhost}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
           />
         </PageTransition>
@@ -1192,13 +1597,20 @@ export default function Home() {
           <LobbyView
             profile={profile}
             onProfileChange={handleProfileChange}
+            onOpenProfile={() => setIsProfileModalOpen(true)}
             onStartBot={handleStartBot}
             onCreateRoom={handleCreateRoom}
             onJoinRoom={handleJoinRoom}
+            onQuickMatch={handleQuickMatch}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            isCreatingRoom={isCreatingRoom}
+            createRoomError={createRoomError}
+            onClearCreateError={() => setCreateRoomError('')}
             isJoiningRoom={isJoiningRoom}
             joinRoomError={joinRoomError}
             onClearJoinError={() => setJoinRoomError('')}
+            isStartingBot={isStartingBot}
+            isQuickMatching={isQuickMatching}
             initialBotDifficulty={botDifficulty}
             initialBattleMode={battleMode}
             initialJoinCode={invitedRoomCode}
@@ -1234,12 +1646,25 @@ export default function Home() {
     }
 
     if (view === 'arena') {
+      if (questionBank.length === 0) {
+        return (
+          <PageTransition key="arena-loading">
+            <QuestionBankGate
+              isLoading={isLoadingQuestions}
+              error={questionsLoadError}
+              title="Menyiapkan Soal Arena Duel…"
+              onRetry={() => void ensureQuestionBank()}
+              onBack={() => dispatch({ type: 'BACK_TO_LOBBY' })}
+            />
+          </PageTransition>
+        );
+      }
       const myTeamMembers = roomMembers.filter((m) => m.team === myTeam);
       const oppTeamMembers = roomMembers.filter((m) => m.team !== myTeam);
       return (
         <PageTransition key="arena">
           <ArenaView
-            questions={questions}
+            questions={questionBank}
             questionOrder={questionOrder}
             myState={myState}
             opponentState={opponentState}
@@ -1328,8 +1753,27 @@ export default function Home() {
       currentView={view}
       profile={profile}
       onNavigate={handleShellNavigate}
+      onOpenProfile={() => setIsProfileModalOpen(true)}
     >
+      {profileNotice && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="fixed top-3 left-1/2 -translate-x-1/2 z-[60] w-[min(92vw,26rem)] rounded-2xl border border-emerald-500/40 bg-[#131c31]/95 px-4 py-2.5 text-xs font-bold text-emerald-200 shadow-2xl backdrop-blur-md flex items-center gap-2"
+        >
+          <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+          <span className="flex-1">{profileNotice.text}</span>
+        </div>
+      )}
       {renderContent()}
+      {isProfileModalOpen && (
+        <ProfileModal
+          profile={profile}
+          onSave={handleProfileModalSave}
+          onRestoreProfile={handleProfileModalRestore}
+          onClose={() => setIsProfileModalOpen(false)}
+        />
+      )}
     </AppShell>
   );
 }
@@ -1345,5 +1789,53 @@ function PageTransition({ children }: { children: React.ReactNode }) {
     >
       {children}
     </motion.div>
+  );
+}
+
+function QuestionBankGate({
+  isLoading,
+  error,
+  title,
+  onRetry,
+  onBack,
+}: {
+  isLoading: boolean;
+  error: string;
+  title: string;
+  onRetry: () => void;
+  onBack: () => void;
+}) {
+  return (
+    <div className="min-h-[60dvh] rounded-3xl bg-[#11192c] border border-slate-800 p-6 flex flex-col items-center justify-center text-center gap-3">
+      {error && !isLoading ? (
+        <>
+          <AlertCircle className="w-8 h-8 text-rose-400" />
+          <p className="font-display font-black text-base text-white">Gagal Memuat Soal</p>
+          <p className="text-xs text-slate-400 max-w-xs">{error}</p>
+          <div className="flex items-center gap-2 mt-1">
+            <button
+              type="button"
+              onClick={onBack}
+              className="px-4 py-2 rounded-xl bg-[#18233d] border border-slate-700 text-slate-200 font-display font-extrabold text-xs cursor-pointer"
+            >
+              Kembali
+            </button>
+            <button
+              type="button"
+              onClick={onRetry}
+              className="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs cursor-pointer"
+            >
+              Coba Lagi
+            </button>
+          </div>
+        </>
+      ) : (
+        <>
+          <Loader2 className="w-8 h-8 text-sky-400 animate-spin" />
+          <p className="font-display font-black text-sm text-white">{title}</p>
+          <p className="text-xs text-slate-400">Mengunduh paket bank soal SKD (sekali muat per sesi)…</p>
+        </>
+      )}
+    </div>
   );
 }

@@ -3,8 +3,7 @@ import {
   getServerSupabase,
   isValidUserId,
   sanitizeNickname,
-  checkMemoryRateLimit,
-  getClientRateKey,
+  checkPersistentRateLimit,
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
 
@@ -41,12 +40,12 @@ export async function POST(req: Request) {
     }
   }
 
-  if (!checkMemoryRateLimit(getClientRateKey(req, 'photobooth-entry', userId), 6, 60_000)) {
+  const ctx = getServerSupabase();
+  if (!(await checkPersistentRateLimit(req, 'photobooth-entry', 6, 60_000, userId, ctx))) {
     return NextResponse.json({ ok: false, error: 'Terlalu sering mengupload foto. Tunggu sebentar.' }, { status: 429 });
   }
 
   const nickname = sanitizeNickname(body.nickname, 'Pejuang');
-  const ctx = getServerSupabase();
   if (!ctx) {
     return NextResponse.json({ ok: false, error: 'Supabase belum dikonfigurasi.' }, { status: 503 });
   }

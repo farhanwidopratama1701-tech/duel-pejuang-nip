@@ -2,10 +2,11 @@
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift, GraduationCap } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
+import { useLite3dMode, setLite3dMode } from '@/lib/displayPrefs';
 import {
   DAILY_MISSIONS,
   loadDailyMissions,
@@ -16,11 +17,13 @@ import {
 } from '@/lib/dailyMissions';
 import RankBadge from './RankBadge';
 import HeroShowcaseScene from './HeroShowcaseScene';
+import PlayerAvatar from './PlayerAvatar';
 import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from '@/lib/soundEffects';
 
 interface MainMenuProps {
   profile: PlayerProfile;
   onPlay: () => void;
+  onOpenProfile: () => void;
   onStudy?: () => void;
   onGuide: () => void;
   onLeaderboard: () => void;
@@ -34,6 +37,7 @@ const emptySubscribe = () => () => {};
 export default function MainMenu({
   profile,
   onPlay,
+  onOpenProfile,
   onStudy,
   onGuide,
   onLeaderboard,
@@ -42,6 +46,7 @@ export default function MainMenu({
   onClaimMission,
 }: MainMenuProps) {
   const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
+  const lite3d = useLite3dMode();
   const [muted, setMuted] = useState(false);
   const [bgmMuted, setBgmMutedState] = useState(false);
   const [dailyState, setDailyState] = useState<DailyMissionState | null>(null);
@@ -69,7 +74,9 @@ export default function MainMenu({
   const progressPct =
     tierInfo.max === Infinity
       ? 100
-      : Math.min(100, Math.max(6, Math.round(((points - tierInfo.min) / (nextTierTarget - tierInfo.min)) * 100)));
+      : points <= tierInfo.min
+        ? 0
+        : Math.min(100, Math.max(4, Math.round(((points - tierInfo.min) / (nextTierTarget - tierInfo.min)) * 100)));
 
   const toggleMute = () => {
     const next = !muted;
@@ -86,7 +93,7 @@ export default function MainMenu({
   };
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
       {/* ── Top Bar ── */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2.5">
@@ -103,32 +110,62 @@ export default function MainMenu({
 
         <div className="flex items-center gap-1.5">
           <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              setLite3dMode(!lite3d);
+            }}
+            aria-label={lite3d ? 'Aktifkan tampilan Hero 3D' : 'Aktifkan mode hemat kuota 2D'}
+            aria-pressed={!lite3d}
+            title={lite3d ? 'Mode 2D Hemat Kuota (klik untuk aktifkan 3D)' : 'Mode 3D Aktif (klik untuk Hemat Kuota 2D)'}
+            className={`w-11 h-11 rounded-xl bg-[#18233d] border flex flex-col items-center justify-center transition-colors cursor-pointer ${
+              lite3d ? 'border-slate-700 text-slate-400 hover:text-slate-200' : 'border-violet-500/40 text-violet-300 hover:text-violet-200'
+            }`}
+          >
+            <Box className="w-3.5 h-3.5" />
+            <span className="text-[9px] font-display font-black leading-none mt-0.5">{lite3d ? '2D' : '3D'}</span>
+          </button>
+          <button
+            type="button"
             onClick={toggleBgm}
-            aria-label={bgmMuted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
-            title={bgmMuted ? 'BGM Nonaktif' : 'BGM Aktif'}
-            className={`w-9 h-9 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
+            aria-label={bgmMuted || muted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
+            aria-pressed={!bgmMuted && !muted}
+            title={bgmMuted || muted ? 'Musik BGM: Nonaktif' : 'Musik BGM: Aktif'}
+            className={`relative w-11 h-11 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
               bgmMuted || muted ? 'border-slate-700 text-slate-500' : 'border-sky-500/40 text-sky-400 hover:text-sky-300'
             }`}
           >
             <Music className="w-4 h-4" />
+            {(bgmMuted || muted) && (
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute w-5 h-0.5 bg-red-400 rotate-45 rounded-full"
+              />
+            )}
           </button>
           <button
+            type="button"
             onClick={toggleMute}
-            aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
-            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white transition-colors cursor-pointer"
+            aria-label={muted ? 'Aktifkan suara efek' : 'Bisukan suara efek'}
+            aria-pressed={!muted}
+            title={muted ? 'Efek Suara: Nonaktif' : 'Efek Suara: Aktif'}
+            className={`w-11 h-11 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
+              muted ? 'border-red-500/40 text-red-400' : 'border-emerald-500/40 text-emerald-400 hover:text-emerald-300'
+            }`}
           >
-            {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
+            {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
           </button>
         </div>
       </div>
 
-      {/* ── Hero Player Rank Card + Live 3D Showcase ── */}
+      {/* ── Hero Player Rank Card + Live 3D Showcase (opens Profile settings, NOT Mabar) ── */}
       <motion.button
         type="button"
         onClick={() => {
           playSound('click');
-          onPlay();
+          onOpenProfile();
         }}
+        aria-label={mounted && hasNickname ? `Atur profil ${profile.nickname}` : 'Atur Nickname dan Role'}
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         className="relative overflow-hidden w-full text-left bg-gradient-to-br from-[#131c31] via-[#152039] to-[#0f172a] hover:from-[#17223b] hover:to-[#131c31] border border-slate-700/80 rounded-2xl p-3.5 transition-colors cursor-pointer"
@@ -138,16 +175,18 @@ export default function MainMenu({
             <div className="flex items-center gap-2.5">
               {/* Shield Avatar */}
               <div className="relative flex-shrink-0">
-                <div className="w-11 h-11 rounded-xl bg-gradient-to-b from-amber-400 to-amber-500 border-b-[3px] border-amber-700 flex items-center justify-center font-display font-black text-slate-950 text-base">
-                  {mounted && hasNickname ? profile.nickname.slice(0, 2).toUpperCase() : '??'}
-                </div>
-                <span className="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-[#131c31]" />
+                <PlayerAvatar nickname={mounted ? profile.nickname : ''} size="md" />
+                <span
+                  className={`absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full border-2 border-[#131c31] ${
+                    mounted && hasNickname ? 'bg-emerald-400' : 'bg-slate-400'
+                  }`}
+                />
               </div>
 
               <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-1.5 flex-wrap">
                   <p className="font-display font-black text-sm sm:text-base text-white truncate">
-                    {mounted && hasNickname ? profile.nickname : 'Atur Nickname'}
+                    {mounted && hasNickname ? profile.nickname : 'Pejuang Tamu'}
                   </p>
                   {mounted && profile.winStreak >= 2 && (
                     <span className="inline-flex items-center gap-0.5 text-[10px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40 px-1.5 py-0.5 rounded-full flex-shrink-0">
@@ -165,8 +204,21 @@ export default function MainMenu({
             </div>
 
             <div className="flex items-center gap-1.5 flex-wrap">
+              <span
+                className={`inline-flex items-center gap-1 text-[11px] font-display font-extrabold px-2.5 py-0.5 rounded-lg border ${
+                  mounted && hasNickname
+                    ? 'bg-[#18233d] border-slate-600 text-sky-300'
+                    : 'bg-amber-400 border-amber-500 text-slate-950'
+                }`}
+              >
+                <Pencil className="w-3 h-3" />
+                {mounted && hasNickname ? 'Ubah Profil' : 'Atur Nickname'}
+              </span>
               <span className={`inline-flex items-center gap-1 text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${activeRoleMeta.badgeClass}`}>
                 {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
+              </span>
+              <span className="text-[10px] font-bold text-slate-400">
+                {mounted && hasNickname ? 'Profil aktif' : 'Sesi tamu lokal'}
               </span>
             </div>
 

@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   AlertTriangle,
@@ -9,16 +9,21 @@ import {
   Bookmark,
   BookOpen,
   CheckCircle,
+  ChevronLeft,
   ChevronRight,
   Clock,
+  Download,
   GraduationCap,
   Lightbulb,
+  Loader2,
   Play,
   RotateCcw,
   Swords,
   Target,
+  Wifi,
   XCircle,
 } from 'lucide-react';
+import { loadQuestionBank } from '@/lib/questionBankClient';
 import type { Kategori, Question } from '@/lib/types';
 import { formatSubkategori, isPlayableQuestion } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
@@ -40,6 +45,7 @@ import {
   toggleBookmarkedQuestionId,
 } from '@/lib/studyReview';
 import QuestionReviewExplorer from './QuestionReviewExplorer';
+import StudyBankBrowser from './StudyBankBrowser';
 import { playSound } from '@/lib/soundEffects';
 
 interface StudySpaceViewProps {
@@ -90,6 +96,14 @@ function StudyPracticeRunner({
   const [idx, setIdx] = useState(0);
   const [chosenMap, setChosenMap] = useState<Record<number, string>>({});
   const [finished, setFinished] = useState(false);
+  const topRef = useRef<HTMLDivElement>(null);
+
+  const goToIdx = (nextIdx: number) => {
+    setIdx(nextIdx);
+    topRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const scroller = topRef.current?.closest('main');
+    if (scroller) scroller.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   const current = sessionQuestions[idx];
   const chosen = chosenMap[idx] ?? null;
@@ -112,12 +126,13 @@ function StudyPracticeRunner({
     const pct = total > 0 ? Math.round((perfectCount / total) * 100) : 0;
 
     return (
-      <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-6 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
         <div className="flex items-center gap-2.5">
           <button
             type="button"
             onClick={onBack}
-            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+            aria-label="Kembali"
+            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
@@ -189,14 +204,15 @@ function StudyPracticeRunner({
   };
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-3.5 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div ref={topRef} className="scroll-mt-4 min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-3.5 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2.5 min-w-0">
           <button
             type="button"
             onClick={onBack}
-            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            aria-label="Kembali"
+            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
@@ -330,22 +346,51 @@ function StudyPracticeRunner({
             ))}
           </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              playSound('click');
-              if (idx + 1 < sessionQuestions.length) {
-                setIdx((v) => v + 1);
-              } else {
-                setFinished(true);
-              }
-            }}
-            className="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-1.5 cursor-pointer mt-1"
-          >
-            {idx + 1 < sessionQuestions.length ? 'Lanjut Soal Berikutnya' : 'Lihat Ringkasan Latihan'}
-            <ChevronRight className="w-4 h-4" />
-          </button>
+          <div className="flex gap-2 mt-1">
+            {idx > 0 && (
+              <button
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  goToIdx(idx - 1);
+                }}
+                className="px-3.5 py-3 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-200 font-display font-bold text-xs sm:text-sm flex items-center justify-center gap-1 cursor-pointer flex-shrink-0"
+              >
+                <ChevronLeft className="w-4 h-4" />
+                Sebelumnya
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                if (idx + 1 < sessionQuestions.length) {
+                  goToIdx(idx + 1);
+                } else {
+                  setFinished(true);
+                }
+              }}
+              className="flex-1 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-1.5 cursor-pointer"
+            >
+              {idx + 1 < sessionQuestions.length ? 'Lanjut Soal Berikutnya' : 'Lihat Ringkasan Latihan'}
+              <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
         </motion.div>
+      )}
+
+      {!chosen && idx > 0 && (
+        <button
+          type="button"
+          onClick={() => {
+            playSound('click');
+            goToIdx(idx - 1);
+          }}
+          className="self-start px-3.5 py-2 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-300 font-display font-bold text-xs flex items-center gap-1.5 cursor-pointer"
+        >
+          <ChevronLeft className="w-4 h-4" />
+          Kembali ke Soal No. {idx}
+        </button>
       )}
     </div>
   );
@@ -363,6 +408,61 @@ export default function StudySpaceView({
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());
   const [masteryList, setMasteryList] = useState(() => loadTopicMastery());
+  const [offlinePackState, setOfflinePackState] = useState<'idle' | 'saving' | 'ready' | 'error'>('idle');
+  const [offlineSavedAt, setOfflineSavedAt] = useState<string | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    const checkCached = async () => {
+      try {
+        const savedMeta = typeof window !== 'undefined' ? localStorage.getItem('dpn_offline_pack_at') : null;
+        if (typeof caches !== 'undefined') {
+          const matched = await caches.match('/api/questions');
+          if (active && matched) {
+            setOfflinePackState('ready');
+            setOfflineSavedAt(savedMeta);
+            return;
+          }
+        }
+        if (active && savedMeta) {
+          setOfflinePackState('ready');
+          setOfflineSavedAt(savedMeta);
+        }
+      } catch {
+        // ignore cache check failure
+      }
+    };
+    Promise.resolve().then(checkCached);
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const handleSaveOfflinePack = async () => {
+    if (offlinePackState === 'saving') return;
+    playSound('click');
+    setOfflinePackState('saving');
+    try {
+      await loadQuestionBank();
+      if (typeof caches !== 'undefined') {
+        const cache = await caches.open('pejuang-nip-v4');
+        await cache.add('/api/questions');
+      }
+      if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
+        const reg = await navigator.serviceWorker.ready.catch(() => null);
+        reg?.active?.postMessage({ type: 'CACHE_OFFLINE_PACK' });
+      }
+      const nowIso = new Date().toISOString();
+      if (typeof window !== 'undefined') {
+        localStorage.setItem('dpn_offline_pack_at', nowIso);
+      }
+      playSound('correct');
+      setOfflineSavedAt(nowIso);
+      setOfflinePackState('ready');
+    } catch {
+      setOfflinePackState('error');
+    }
+  };
 
   const playableQuestions = useMemo(() => questions.filter(isPlayableQuestion), [questions]);
   const questionById = useMemo(() => {
@@ -478,7 +578,7 @@ export default function StudySpaceView({
     const modIds = modQuestions.map((q) => q.id);
 
     return (
-      <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
         <div className="flex items-center gap-2.5">
           <button
             type="button"
@@ -486,7 +586,8 @@ export default function StudySpaceView({
               playSound('click');
               setSubView({ kind: 'tabs' });
             }}
-            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            aria-label="Kembali ke daftar materi"
+            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
@@ -589,7 +690,7 @@ export default function StudySpaceView({
   });
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -599,7 +700,7 @@ export default function StudySpaceView({
             onBack();
           }}
           aria-label="Kembali ke Beranda"
-          className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+          className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
         >
           <ArrowLeft className="w-4 h-4" />
         </button>
@@ -614,12 +715,64 @@ export default function StudySpaceView({
         </div>
       </div>
 
+      {/* Paket Belajar Offline PWA */}
+      <div className="rounded-2xl border border-slate-800 bg-[#131c31] px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2.5 min-w-0">
+          <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${
+            offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/15 text-sky-300'
+          }`}>
+            {offlinePackState === 'ready' ? <Wifi className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+          </div>
+          <div className="min-w-0">
+            <p className="text-xs font-display font-extrabold text-white">
+              {offlinePackState === 'ready' ? 'Paket Soal Tersimpan Offline' : 'Simpan Paket Soal Offline'}
+            </p>
+            <p className="text-[10px] text-slate-400 truncate">
+              {offlinePackState === 'ready'
+                ? offlineSavedAt
+                  ? `${playableQuestions.length} soal siap tanpa kuota · disimpan ${new Date(offlineSavedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}`
+                  : `${playableQuestions.length} soal sudah ter-cache & siap diakses offline`
+                : offlinePackState === 'error'
+                  ? 'Gagal menyimpan cache — periksa koneksi lalu coba lagi'
+                  : `Unduh ${playableQuestions.length} soal agar tetap bisa belajar saat offline`}
+            </p>
+          </div>
+        </div>
+        <button
+          type="button"
+          disabled={offlinePackState === 'saving'}
+          onClick={handleSaveOfflinePack}
+          className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-[11px] font-display font-black flex items-center gap-1.5 flex-shrink-0 cursor-pointer disabled:opacity-60 ${
+            offlinePackState === 'ready'
+              ? 'bg-[#18233d] hover:bg-[#1f2d4f] border-slate-700 text-emerald-300'
+              : 'bg-sky-500 hover:bg-sky-400 border-sky-400/50 text-white'
+          }`}
+        >
+          {offlinePackState === 'saving' ? (
+            <>
+              <Loader2 className="w-3.5 h-3.5 animate-spin" />
+              Menyimpan…
+            </>
+          ) : offlinePackState === 'ready' ? (
+            <>
+              <CheckCircle className="w-3.5 h-3.5" />
+              Perbarui Cache
+            </>
+          ) : (
+            <>
+              <Download className="w-3.5 h-3.5" />
+              Simpan Offline
+            </>
+          )}
+        </button>
+      </div>
+
       {/* Tabs */}
-      <div className="grid grid-cols-3 gap-2 bg-[#0d1527] p-1.5 rounded-2xl border border-slate-800">
+      <div className="grid grid-cols-3 gap-1.5 bg-[#0d1527] p-1.5 rounded-2xl border border-slate-800">
         {[
-          { key: 'materi' as const, label: 'Materi & Topik', icon: BookOpen },
-          { key: 'bank' as const, label: `Bank (${wrongQuestions.length + bookmarkedQuestions.length})`, icon: Bookmark },
-          { key: 'rapor' as const, label: 'Rapor Topik', icon: BarChart3 },
+          { key: 'materi' as const, label: 'Materi', icon: BookOpen },
+          { key: 'bank' as const, label: `Bank (${playableQuestions.length})`, icon: Bookmark },
+          { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
         ].map(({ key, label, icon: Icon }) => (
           <button
             key={key}
@@ -842,6 +995,14 @@ export default function StudySpaceView({
               </p>
             )}
           </div>
+
+          {/* Jelajahi Semua Bank Soal & Pembahasan */}
+          <StudyBankBrowser
+            questions={playableQuestions}
+            bookmarkedIds={bookmarkedIds}
+            onToggleBookmark={handleToggleBookmark}
+            onStartFilteredPractice={(title, pool) => startPractice(title, pool, 'tabs')}
+          />
         </div>
       )}
 

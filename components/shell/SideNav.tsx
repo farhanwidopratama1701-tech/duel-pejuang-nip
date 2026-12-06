@@ -4,11 +4,12 @@
 // Sidebar navigasi untuk Desktop (≥768px) — Duolingo × MLBB style
 
 import { motion } from 'framer-motion';
-import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap } from 'lucide-react';
+import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap, Pencil } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
 import RankEmblem from '../RankEmblem';
+import PlayerAvatar from '../PlayerAvatar';
 
 type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -20,6 +21,7 @@ interface SideNavProps {
   currentView: View;
   profile: PlayerProfile;
   onNavigate: (view: View) => void;
+  onOpenProfile?: () => void;
 }
 
 const NAV_ITEMS = [
@@ -31,9 +33,10 @@ const NAV_ITEMS = [
   { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall Pejuang' },
 ];
 
-export default function SideNav({ currentView, profile, onNavigate }: SideNavProps) {
+export default function SideNav({ currentView, profile, onNavigate, onOpenProfile }: SideNavProps) {
   const tier = getTierRank(profile.rankPoints);
   const tierInfo = TIER_RANKS[tier];
+  const hasNickname = Boolean(profile.nickname.trim());
 
   return (
     <aside className="hidden md:flex flex-col w-60 min-h-screen bg-[#11192c] border-r border-slate-800 flex-shrink-0">
@@ -52,23 +55,34 @@ export default function SideNav({ currentView, profile, onNavigate }: SideNavPro
         </div>
       </div>
 
-      {/* Mini Profile */}
-      {profile.nickname && (
-        <div className="mx-3 mt-3 p-3 rounded-2xl bg-[#18233d] border border-slate-700/70">
-          <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-b from-amber-400 to-amber-500 border-b-2 border-amber-700 flex items-center justify-center text-sm font-black text-slate-950 flex-shrink-0">
-              {profile.nickname.charAt(0).toUpperCase()}
-            </div>
-            <div className="flex-1 min-w-0">
-              <p className="font-extrabold text-xs text-white truncate">{profile.nickname}</p>
-              <p className="text-[11px] text-amber-400 font-bold flex items-center gap-1.5 mt-0.5 truncate">
-                <RankEmblem tier={tier} size={14} />
-                {tierInfo.label} · {profile.rankPoints}
+      {/* Mini Profile (selalu tampil: klik untuk atur profil/nickname) */}
+      <button
+        type="button"
+        onClick={() => {
+          playSound('click');
+          onOpenProfile?.();
+        }}
+        className="mx-3 mt-3 p-3 rounded-2xl bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700/70 text-left transition-colors cursor-pointer"
+      >
+        <div className="flex items-center gap-2.5">
+          <PlayerAvatar nickname={profile.nickname} size="sm" />
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center justify-between gap-1">
+              <p className="font-extrabold text-xs text-white truncate">
+                {hasNickname ? profile.nickname : 'Pejuang Tamu'}
               </p>
+              <Pencil className="w-3 h-3 text-slate-400 flex-shrink-0" />
             </div>
+            <p className="text-[11px] text-amber-400 font-bold flex items-center gap-1.5 mt-0.5 truncate">
+              <RankEmblem tier={tier} size={14} />
+              {tierInfo.label} · {profile.rankPoints} RP
+            </p>
+            {!hasNickname && (
+              <p className="text-[10px] font-bold text-sky-300 mt-0.5">Klik untuk atur nickname</p>
+            )}
           </div>
         </div>
-      )}
+      </button>
 
       {/* Nav items */}
       <nav className="flex-1 py-4 px-3 space-y-1.5">
@@ -103,7 +117,7 @@ export default function SideNav({ currentView, profile, onNavigate }: SideNavPro
 
       {/* Footer */}
       <div className="p-4 border-t border-slate-800/80">
-        <p className="text-[11px] text-slate-500 text-center font-bold">1.134 Soal Aktif · Live</p>
+        <p className="text-[11px] text-slate-500 text-center font-bold">1.584 Soal Aktif · Live</p>
       </div>
     </aside>
   );

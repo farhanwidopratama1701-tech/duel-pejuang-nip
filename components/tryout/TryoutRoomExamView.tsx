@@ -12,7 +12,7 @@ import { hitungHasilSesi, generateSessionId } from '@/lib/tryoutLogic';
 
 import TryoutTimerBar from './TryoutTimerBar';
 import TryoutQuestionCard from './TryoutQuestionCard';
-import TryoutNavPanel from './TryoutNavPanel';
+import TryoutNavPanel, { TryoutNavPanelGrid } from './TryoutNavPanel';
 import TryoutSubmitModal from './TryoutSubmitModal';
 import TryoutRoomProgress from './TryoutRoomProgress';
 
@@ -118,6 +118,7 @@ export default function TryoutRoomExamView({
   const progressThrottle = useRef(0);
   const answersRef = useRef(state.answers);
   const onFinishRef = useRef(onFinish);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     answersRef.current = state.answers;
@@ -310,6 +311,9 @@ export default function TryoutRoomExamView({
   const navigate = useCallback((newIdx: number) => {
     setSlideDir(newIdx > state.currentIndex ? 'right' : 'left');
     dispatch({ type: 'NAVIGATE', index: newIdx });
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTo({ top: 0, behavior: 'auto' });
+    }
   }, [state.currentIndex]);
 
   const answered = state.answers.filter((a) => a.answer !== null).length;
@@ -319,7 +323,7 @@ export default function TryoutRoomExamView({
   if (!currentQ) return null;
 
   return (
-    <div className="min-h-screen w-full max-w-3xl mx-auto bg-slate-100 flex flex-col">
+    <div className="h-[100dvh] md:h-[calc(100dvh-2rem)] w-full max-w-5xl mx-auto bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 md:overflow-hidden flex flex-col">
       {/* Timer */}
       <TryoutTimerBar
         timeLeftSeconds={timeLeft}
@@ -337,48 +341,98 @@ export default function TryoutRoomExamView({
       )}
 
       {/* Top bar */}
-      <div className="bg-white border-b border-slate-200 px-4 py-2 flex items-center justify-between">
-        <button onClick={() => setShowExitModal(true)} className="flex items-center gap-1 text-slate-500 hover:text-red-500 font-bold text-sm transition-colors">
+      <div className="bg-[#0d1527] border-b border-slate-800 px-3 sm:px-4 py-1.5 flex items-center justify-between gap-2 flex-shrink-0">
+        <button
+          type="button"
+          onClick={() => setShowExitModal(true)}
+          className="flex items-center gap-1.5 min-h-[40px] px-2 -ml-1 text-slate-300 hover:text-rose-400 font-display font-bold text-xs sm:text-sm transition-colors cursor-pointer"
+        >
           <LogOut className="w-4 h-4" /> Keluar
         </button>
-        <span className="font-black text-slate-900 text-sm">Tryout Bareng</span>
-        <button
-          onClick={() => setShowNavPanel(true)}
-          className="flex items-center gap-1.5 bg-indigo-50 border border-indigo-200 text-indigo-700 font-bold text-xs px-2.5 py-1.5 rounded-xl hover:bg-indigo-100 transition-colors"
-        >
-          <Grid3x3 className="w-3.5 h-3.5" /> Panel
-        </button>
-      </div>
-
-      {/* Soal */}
-      <div className="flex-1 overflow-y-auto px-4 py-4">
-        <TryoutQuestionCard
-          question={currentQ}
-          questionNumber={state.currentIndex + 1}
-          slot={currentSlot}
-          onAnswer={(opt) => dispatch({ type: 'ANSWER', index: state.currentIndex, option: opt })}
-          onToggleFlag={() => dispatch({ type: 'TOGGLE_FLAG', index: state.currentIndex })}
-          direction={slideDir}
-        />
-      </div>
-
-      {/* Footer */}
-      <div className="bg-white border-t-2 border-slate-900 shadow-[0_-3px_0px_0px_#0f172a] px-4 py-3 flex flex-col gap-2">
-        <div className="flex gap-2">
-          <button onClick={() => navigate(Math.max(0, state.currentIndex - 1))} disabled={state.currentIndex === 0} className="flex items-center gap-1.5 flex-1 justify-center py-3 bg-slate-100 disabled:opacity-40 font-bold text-slate-700 rounded-xl border-2 border-slate-300 transition-all active:translate-y-0.5 text-sm">
-            <ChevronLeft className="w-4 h-4" /> Prev
+        <span className="font-display font-black text-white text-xs sm:text-sm truncate">Tryout Bareng</span>
+        <div className="flex items-center gap-1.5 flex-shrink-0">
+          <button
+            type="button"
+            onClick={() => setShowNavPanel(true)}
+            className="lg:hidden flex items-center gap-1 min-h-[40px] bg-sky-500/15 border border-sky-400/40 text-sky-300 font-display font-extrabold text-xs px-2.5 py-1.5 rounded-xl hover:bg-sky-500/25 transition-colors cursor-pointer"
+          >
+            <Grid3x3 className="w-3.5 h-3.5" /> Panel
           </button>
-          <button onClick={() => navigate(Math.min(questions.length - 1, state.currentIndex + 1))} disabled={state.currentIndex === questions.length - 1} className="flex items-center gap-1.5 flex-1 justify-center py-3 bg-slate-100 disabled:opacity-40 font-bold text-slate-700 rounded-xl border-2 border-slate-300 transition-all active:translate-y-0.5 text-sm">
-            Next <ChevronRight className="w-4 h-4" />
+          <button
+            type="button"
+            onClick={() => setShowSubmitModal(true)}
+            disabled={state.isSubmitted}
+            className="lg:hidden flex items-center gap-1 min-h-[40px] bg-emerald-500 hover:bg-emerald-400 disabled:bg-slate-800 disabled:text-slate-400 text-white font-display font-black text-xs px-3 py-1.5 rounded-xl border-b-2 border-emerald-700 cursor-pointer"
+          >
+            {state.isSubmitted ? 'Terkirim' : 'Selesai'}
           </button>
         </div>
-        <button
-          onClick={() => setShowSubmitModal(true)}
-          disabled={state.isSubmitted}
-          className="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:text-slate-500 text-white font-black text-base rounded-2xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all"
-        >
-          {state.isSubmitted ? '✅ Jawaban Terkirim — Menunggu peserta lain...' : '✅ Selesai & Kirim'}
-        </button>
+      </div>
+
+      {/* Body 2-kolom desktop, 1-kolom mobile */}
+      <div className="flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-[1fr_300px]">
+        <div className="flex-1 min-h-0 flex flex-col">
+          {/* Soal */}
+          <div ref={scrollContainerRef} className="flex-1 min-h-0 overflow-y-auto px-3 sm:px-4 py-3 sm:py-4">
+            <TryoutQuestionCard
+              question={currentQ}
+              questionNumber={state.currentIndex + 1}
+              slot={currentSlot}
+              onAnswer={(opt) => dispatch({ type: 'ANSWER', index: state.currentIndex, option: opt })}
+              onToggleFlag={() => dispatch({ type: 'TOGGLE_FLAG', index: state.currentIndex })}
+              direction={slideDir}
+            />
+          </div>
+
+          {/* Slim Footer */}
+          <div className="flex-shrink-0 bg-[#11192c] border-t border-slate-800 px-3 sm:px-4 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] flex gap-2">
+            <button
+              type="button"
+              onClick={() => navigate(Math.max(0, state.currentIndex - 1))}
+              disabled={state.currentIndex === 0}
+              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-[#18233d] hover:bg-[#1f2d4f] disabled:opacity-40 font-display font-bold text-slate-200 rounded-xl border border-slate-700 transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
+            >
+              <ChevronLeft className="w-4 h-4" /> Sebelumnya
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate(Math.min(questions.length - 1, state.currentIndex + 1))}
+              disabled={state.currentIndex === questions.length - 1}
+              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-[#18233d] hover:bg-[#1f2d4f] disabled:opacity-40 font-display font-bold text-slate-200 rounded-xl border border-slate-700 transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
+            >
+              Selanjutnya <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+
+        {/* Desktop Permanent Right Panel */}
+        <aside className="hidden lg:flex flex-col border-l border-slate-800 bg-[#0d1527]/80 min-h-0">
+          <div className="px-4 py-2.5 border-b border-slate-800 flex items-center justify-between flex-shrink-0">
+            <span className="font-display font-black text-white text-xs uppercase tracking-wider">
+              Panel Nomor Soal
+            </span>
+            <span className="text-[11px] font-extrabold text-sky-300 tabular-nums">
+              {answered}/{questions.length} terjawab
+            </span>
+          </div>
+          <TryoutNavPanelGrid
+            answers={state.answers}
+            questions={questions}
+            currentIndex={state.currentIndex}
+            onSelect={navigate}
+            columnsClass="grid-cols-6"
+          />
+          <div className="p-3 border-t border-slate-800 bg-[#11192c] flex-shrink-0">
+            <button
+              type="button"
+              onClick={() => setShowSubmitModal(true)}
+              disabled={state.isSubmitted}
+              className="w-full min-h-[44px] py-2.5 bg-emerald-500 hover:bg-emerald-400 disabled:bg-slate-800 disabled:text-slate-400 text-white font-display font-black text-sm rounded-2xl border-b-4 border-emerald-700 disabled:border-slate-700 active:border-b-0 transition-all cursor-pointer"
+            >
+              {state.isSubmitted ? '✅ Jawaban Terkirim — Menunggu peserta lain...' : '✅ Selesai & Kirim'}
+            </button>
+          </div>
+        </aside>
       </div>
 
       <TryoutNavPanel isOpen={showNavPanel} onClose={() => setShowNavPanel(false)} answers={state.answers} questions={questions} currentIndex={state.currentIndex} onNavigate={navigate} />
@@ -386,27 +440,36 @@ export default function TryoutRoomExamView({
         <TryoutSubmitModal answers={state.answers} timeLeftSeconds={timeLeft} onConfirm={handleSubmit} onCancel={() => setShowSubmitModal(false)} />
       )}
       {showExitModal && (
-        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="w-full max-w-xs bg-white rounded-2xl border-2 border-slate-900 shadow-[6px_6px_0px_0px_#0f172a] p-5 text-center">
+        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-[60] flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="tryout-room-exit-title"
+            className="w-full max-w-xs max-h-[calc(100dvh-2rem)] overflow-y-auto bg-[#131c31] rounded-2xl border border-slate-700 shadow-2xl p-5 text-center"
+          >
             <div className="text-4xl mb-2">⚠️</div>
-            <h3 className="font-black text-slate-900 text-lg mb-1">Keluar dari Tryout?</h3>
-            <p className="text-xs text-slate-600 mb-4">
+            <h3 id="tryout-room-exit-title" className="font-display font-black text-white text-lg mb-1">
+              Keluar dari Tryout?
+            </h3>
+            <p className="text-xs text-slate-400 mb-4">
               Semua jawaban yang sudah kamu isi tidak akan disimpan dan kamu akan keluar dari room.
             </p>
             <div className="flex gap-2">
               <button
+                type="button"
                 onClick={() => setShowExitModal(false)}
-                className="flex-1 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-black text-sm rounded-xl border-2 border-slate-900"
+                className="flex-1 min-h-[44px] py-2.5 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-sm rounded-xl border border-slate-700 cursor-pointer"
               >
                 Lanjut Ujian
               </button>
               <button
+                type="button"
                 onClick={() => {
                   finishedRef.current = true;
                   setShowExitModal(false);
                   onExit();
                 }}
-                className="flex-1 py-2.5 bg-red-500 hover:bg-red-600 text-white font-black text-sm rounded-xl border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a]"
+                className="flex-1 min-h-[44px] py-2.5 bg-rose-500 hover:bg-rose-400 text-white font-display font-black text-sm rounded-xl border-b-4 border-rose-700 active:border-b-0 cursor-pointer"
               >
                 Ya, Keluar
               </button>

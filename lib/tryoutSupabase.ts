@@ -6,10 +6,12 @@
  */
 
 import { supabase } from './supabase';
-import type { TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
-import { SOAL_COMPOSITION } from './tryoutTypes';
-import { saveSesiToLocal, loadSesiFromLocal, shuffleArray } from './tryoutLogic';
+import type { AnswerSlot, TryoutMode, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
+import { TRYOUT_MODE_INFO } from './tryoutTypes';
+import type { Formasi } from './types';
+import { saveSesiToLocal, loadSesiFromLocal, shuffleArray, hitungHasilSesi } from './tryoutLogic';
 import { getOrCreateUserId, isPlayableQuestion } from './gameLogic';
+import { loadQuestionBank } from './questionBankClient';
 
 // ── Konversi row DB → TryoutQuestion ──────────────────────
 function rowToQuestion(row: Record<string, unknown>): TryoutQuestion {
@@ -59,16 +61,19 @@ async function fetchUsedQuestionIds(uid: string): Promise<Set<string>> {
 
 // ── Ambil soal dari Supabase, hindari histori user ─────────────────────
 export async function selectQuestionsFromDB(
-  fallbackQuestions?: TryoutQuestion[]
+  fallbackQuestions?: TryoutQuestion[],
+  mode: TryoutMode = 'full'
 ): Promise<TryoutQuestion[] | null> {
   if (!supabase) return null;
 
   const uid = getOrCreateUserId();
+  const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
 
   try {
     let usedSet = await fetchUsedQuestionIds(uid);
 
     async function pickPilar(kat: 'TWK' | 'TIU' | 'TKP', count: number, excludeIds: Set<string>): Promise<TryoutQuestion[]> {
+      if (count <= 0) return [];
       let query = supabase!.from('questions').select('*').eq('kategori', kat);
       if (kat === 'TKP') {
         query = query.or('tkp_a.not.is.null,jawaban.not.is.null');
@@ -85,9 +90,9 @@ export async function selectQuestionsFromDB(
       return shuffleArray(list).slice(0, count);
     }
 
-    let twk = await pickPilar('TWK', SOAL_COMPOSITION.TWK, usedSet);
-    let tiu = await pickPilar('TIU', SOAL_COMPOSITION.TIU, usedSet);
-    let tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP, usedSet);
+    let twk = await pickPilar('TWK', composition.TWK, usedSet);
+    let tiu = await pickPilar('TIU', composition.TIU, usedSet);
+    let tkp = await pickPilar('TKP', composition.TKP, usedSet);
 
     // Reset histori per pilar jika pool habis
     async function resetPilar(kat: 'TWK' | 'TIU' | 'TKP') {
@@ -106,29 +111,29 @@ export async function selectQuestionsFromDB(
       }
     }
 
-    if (twk.length < SOAL_COMPOSITION.TWK) {
+    if (composition.TWK > 0 && twk.length < composition.TWK) {
       await resetPilar('TWK');
       usedSet = await fetchUsedQuestionIds(uid);
-      twk = await pickPilar('TWK', SOAL_COMPOSITION.TWK, usedSet);
+      twk = await pickPilar('TWK', composition.TWK, usedSet);
     }
-    if (tiu.length < SOAL_COMPOSITION.TIU) {
+    if (composition.TIU > 0 && tiu.length < composition.TIU) {
       await resetPilar('TIU');
       usedSet = await fetchUsedQuestionIds(uid);
-      tiu = await pickPilar('TIU', SOAL_COMPOSITION.TIU, usedSet);
+      tiu = await pickPilar('TIU', composition.TIU, usedSet);
     }
-    if (tkp.length < SOAL_COMPOSITION.TKP) {
+    if (composition.TKP > 0 && tkp.length < composition.TKP) {
       await resetPilar('TKP');
       usedSet = await fetchUsedQuestionIds(uid);
-      tkp = await pickPilar('TKP', SOAL_COMPOSITION.TKP, usedSet);
+      tkp = await pickPilar('TKP', composition.TKP, usedSet);
     }
 
-    // Top up dari pool lokal bila ada pilar DB yang kurang dari kuota resmi (mis. TKP < 45)
+    // Top up dari pool lokal bila ada pilar DB yang kurang dari kuota
     const topUpFromFallback = (
       current: TryoutQuestion[],
       kat: 'TWK' | 'TIU' | 'TKP',
       targetCount: number
     ): TryoutQuestion[] => {
-      if (current.length >= targetCount || !fallbackQuestions?.length) return current;
+      if (targetCount <= 0 || current.length >= targetCount || !fallbackQuestions?.length) return current;
       const pickedIds = new Set(current.map((q) => q.id));
       const candidates = shuffleArray(
         fallbackQuestions.filter(
@@ -138,9 +143,9 @@ export async function selectQuestionsFromDB(
       return [...current, ...candidates.slice(0, targetCount - current.length)];
     };
 
-    twk = topUpFromFallback(twk, 'TWK', SOAL_COMPOSITION.TWK);
-    tiu = topUpFromFallback(tiu, 'TIU', SOAL_COMPOSITION.TIU);
-    tkp = topUpFromFallback(tkp, 'TKP', SOAL_COMPOSITION.TKP);
+    twk = topUpFromFallback(twk, 'TWK', composition.TWK);
+    tiu = topUpFromFallback(tiu, 'TIU', composition.TIU);
+    tkp = topUpFromFallback(tkp, 'TKP', composition.TKP);
 
     const selected = [...twk, ...tiu, ...tkp];
     if (selected.length === 0) return null;
@@ -166,21 +171,122 @@ export async function selectQuestionsFromDB(
   }
 }
 
-// ── Simpan hasil sesi via Server API (skor dihitung ulang di server) ─────
-export async function saveSesiToDB(result: TryoutResult): Promise<void> {
-  saveSesiToLocal(result); // selalu backup ke localStorage
+export interface TryoutServerReviewKey {
+  jawaban: string | null;
+  pembahasan: string;
+  tkpScores: TryoutQuestion['tkpScores'];
+}
 
-  if (!supabase) return;
+export interface TryoutServerScoreSummary {
+  skorTWK: number;
+  skorTIU: number;
+  skorTKP: number;
+  skorTotal: number;
+  maxTWK: number;
+  maxTIU: number;
+  maxTKP: number;
+  totalMaxSkor?: number;
+  passingGradeTWK?: number | null;
+  passingGradeTIU?: number | null;
+  passingGradeTKP?: number | null;
+  passingGradeTotal?: number | null;
+  lulusTWK: boolean;
+  lulusTIU: boolean;
+  lulusTKP: boolean;
+  lulusTotal?: boolean;
+  lulusSemua: boolean;
+  mode?: TryoutMode;
+  formasi?: Formasi;
+  totalBenar: number;
+  totalSalah: number;
+  totalKosong: number;
+}
 
+export function hydrateTryoutResultWithKeys(
+  result: TryoutResult,
+  reviewKeys?: Record<string, TryoutServerReviewKey>,
+  serverScore?: TryoutServerScoreSummary,
+  formasi: Formasi = 'umum'
+): TryoutResult {
+  const hydratedQuestions = reviewKeys
+    ? result.questions.map((q) => {
+        const key = reviewKeys[q.id];
+        if (!key) return q;
+        return {
+          ...q,
+          jawaban: key.jawaban,
+          pembahasan: key.pembahasan,
+          tkpScores: key.tkpScores,
+        };
+      })
+    : result.questions;
+
+  if (serverScore) {
+    return {
+      ...result,
+      ...serverScore,
+      questions: hydratedQuestions,
+    };
+  }
+
+  return hitungHasilSesi(
+    hydratedQuestions,
+    result.answers,
+    result.nickname,
+    result.durasiDetik,
+    result.sessionId,
+    { mode: result.mode, formasi: result.formasi ?? formasi }
+  );
+}
+
+/**
+ * Ambil paket soal Tryout Solo sesuai mode dari endpoint server (tanpa membocorkan kunci saat ujian).
+ */
+export async function startTryoutExamFromServer(
+  userId: string,
+  mode: TryoutMode = 'full'
+): Promise<TryoutQuestion[] | null> {
+  if (!userId) return null;
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 7000);
+  try {
+    const res = await fetch('/api/tryout/start', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ userId, mode }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return null;
+    const json = (await res.json()) as { ok?: boolean; questions?: TryoutQuestion[] };
+    if (!json?.ok || !Array.isArray(json.questions) || json.questions.length === 0) {
+      return null;
+    }
+    return json.questions;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timeoutId);
+  }
+}
+
+// ── Simpan hasil sesi via Server API (skor & pembahasan dihidrasi otoritatif di server) ─
+export async function saveSesiToDB(
+  result: TryoutResult,
+  formasi: Formasi = 'umum'
+): Promise<TryoutResult> {
   const uid = getOrCreateUserId();
+  const effectiveFormasi = result.formasi ?? formasi;
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 7000);
 
   try {
-    await fetch('/api/tryout/submit', {
+    const res = await fetch('/api/tryout/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         userId: uid,
         nickname: result.nickname,
+        formasi: effectiveFormasi,
         durasiDetik: result.durasiDetik,
         questionIds: result.questions.map((q) => q.id),
         answers: result.answers.map((a) => ({
@@ -188,37 +294,146 @@ export async function saveSesiToDB(result: TryoutResult): Promise<void> {
           answer: a.answer,
         })),
       }),
+      signal: controller.signal,
     });
+
+    if (res.ok) {
+      const json = (await res.json()) as {
+        ok?: boolean;
+        score?: TryoutServerScoreSummary;
+        reviewKeys?: Record<string, TryoutServerReviewKey>;
+      };
+      if (json?.ok && (json.score || json.reviewKeys)) {
+        const hydrated = hydrateTryoutResultWithKeys(result, json.reviewKeys, json.score, effectiveFormasi);
+        saveSesiToLocal(hydrated);
+        return hydrated;
+      }
+    }
   } catch {
-    // ignore network error; localStorage sudah disimpan
+    // Fallback offline / timeout di bawah
+  } finally {
+    clearTimeout(timeoutId);
   }
+
+  // Jika soal sebelumnya di-strip kuncinya saat mulai & kini offline saat submit, coba hidrasi dari cache lokal
+  const hasPlayableKeys = result.questions.some(isPlayableQuestion);
+  if (!hasPlayableKeys) {
+    try {
+      const bank = await loadQuestionBank();
+      const map: Record<string, TryoutServerReviewKey> = {};
+      for (const q of bank) {
+        map[q.id] = {
+          jawaban: q.jawaban,
+          pembahasan: q.pembahasan,
+          tkpScores: q.tkpScores,
+        };
+      }
+      const hydrated = hydrateTryoutResultWithKeys(result, map, undefined, effectiveFormasi);
+      saveSesiToLocal(hydrated);
+      return hydrated;
+    } catch {
+      // ignore offline cache miss
+    }
+  }
+
+  saveSesiToLocal(result);
+  return result;
 }
 
-// ── Load riwayat sesi dari Supabase ───────────────────────────────────
+function normalizeDbAnswers(raw: unknown): AnswerSlot[] | undefined {
+  if (!Array.isArray(raw)) return undefined;
+  return raw
+    .filter((item): item is { questionIndex: number; answer?: string | null } =>
+      Boolean(item && typeof item === 'object' && typeof (item as { questionIndex?: unknown }).questionIndex === 'number')
+    )
+    .map((item) => {
+      const ans = typeof item.answer === 'string' ? item.answer : null;
+      return {
+        questionIndex: item.questionIndex,
+        answer: ans,
+        status: ans ? ('answered' as const) : ('unanswered' as const),
+      };
+    });
+}
+
+// ── Load riwayat sesi dari Supabase + merge detail replay lokal ─────────
 export async function loadSesiFromDB(nickname: string): Promise<TryoutSesiRingkas[]> {
-  if (!supabase) return loadSesiFromLocal(nickname);
+  const localSessions = loadSesiFromLocal(nickname);
+  if (!supabase) return localSessions;
 
   const uid = getOrCreateUserId();
 
   try {
     const { data, error } = await supabase
       .from('tryout_sessions')
-      .select('tanggal, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
+      .select('id, tanggal, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua, durasi_detik, question_ids, answers')
       .eq('user_id', uid)
       .order('tanggal', { ascending: false })
-      .limit(10);
+      .limit(15);
 
-    if (error || !data) return loadSesiFromLocal(nickname);
+    if (error || !data) return localSessions;
 
-    return (data as Record<string, unknown>[]).map((r) => ({
-      tanggal:    r.tanggal as string,
-      skorTotal:  r.skor_total as number,
-      skorTWK:    r.skor_twk as number,
-      skorTIU:    r.skor_tiu as number,
-      skorTKP:    r.skor_tkp as number,
-      lulusSemua: r.lulus_semua as boolean,
-    }));
+    const matchedLocalIndices = new Set<number>();
+    const dbRows: TryoutSesiRingkas[] = (data as Record<string, unknown>[]).map((r) => {
+      const dbId = typeof r.id === 'string' ? r.id : undefined;
+      const tanggal = r.tanggal as string;
+      const skorTotal = r.skor_total as number;
+      const skorTWK = r.skor_twk as number;
+      const skorTIU = r.skor_tiu as number;
+      const skorTKP = r.skor_tkp as number;
+      const questionIds = Array.isArray(r.question_ids)
+        ? (r.question_ids as unknown[]).filter((q): q is string => typeof q === 'string')
+        : undefined;
+      const answers = normalizeDbAnswers(r.answers);
+      const durasiDetik = typeof r.durasi_detik === 'number' ? r.durasi_detik : undefined;
+
+      const dbTime = Date.parse(tanggal);
+      const localIdx = localSessions.findIndex((loc, idx) => {
+        if (matchedLocalIndices.has(idx)) return false;
+        if (dbId && loc.id === dbId) return true;
+        if (questionIds?.length && loc.questionIds?.length === questionIds.length && loc.questionIds[0] === questionIds[0]) {
+          return true;
+        }
+        const locTime = Date.parse(loc.tanggal);
+        return (
+          Number.isFinite(dbTime) &&
+          Number.isFinite(locTime) &&
+          Math.abs(dbTime - locTime) < 60_000 &&
+          loc.skorTotal === skorTotal &&
+          loc.skorTWK === skorTWK
+        );
+      });
+
+      const localMatch = localIdx >= 0 ? localSessions[localIdx] : undefined;
+      if (localIdx >= 0) matchedLocalIndices.add(localIdx);
+
+      const resolvedQuestionIds = questionIds?.length ? questionIds : localMatch?.questionIds;
+      const resolvedTotalMax =
+        localMatch?.totalMaxSkor ??
+        (resolvedQuestionIds?.length ? resolvedQuestionIds.length * 5 : undefined);
+
+      return {
+        id: dbId ?? localMatch?.id,
+        tanggal,
+        skorTotal,
+        skorTWK,
+        skorTIU,
+        skorTKP,
+        lulusSemua: Boolean(r.lulus_semua),
+        mode: localMatch?.mode,
+        formasi: localMatch?.formasi,
+        durasiDetik: durasiDetik ?? localMatch?.durasiDetik,
+        totalMaxSkor: resolvedTotalMax,
+        questionIds: resolvedQuestionIds,
+        answers: answers?.length ? answers : localMatch?.answers,
+      };
+    });
+
+    const localOnly = localSessions.filter((_, idx) => !matchedLocalIndices.has(idx));
+    return [...dbRows, ...localOnly]
+      .sort((a, b) => Date.parse(b.tanggal) - Date.parse(a.tanggal))
+      .slice(0, 15);
   } catch {
-    return loadSesiFromLocal(nickname);
+    return localSessions;
   }
 }

@@ -1,12 +1,15 @@
 import {
   TryoutQuestion,
   TryoutResult,
+  TryoutMode,
   AnswerSlot,
   PASSING_GRADE,
   SOAL_COMPOSITION,
-  MAX_SKOR,
+  TRYOUT_MODE_INFO,
+  FORMASI_PASSING_RULES,
   TryoutSesiRingkas,
 } from './tryoutTypes';
+import type { Formasi } from './types';
 import { isPlayableQuestion } from './gameLogic';
 
 /** Fisher-Yates unbiased shuffle */
@@ -31,31 +34,139 @@ export function hitungSkorSoal(
   return jawaban === question.jawaban ? 5 : 0;
 }
 
+export interface PassingEvaluationInput {
+  skorTWK: number;
+  skorTIU: number;
+  skorTKP: number;
+  countTWK: number;
+  countTIU: number;
+  countTKP: number;
+  formasi?: Formasi;
+}
+
+export interface PassingEvaluationResult {
+  maxTWK: number;
+  maxTIU: number;
+  maxTKP: number;
+  totalMaxSkor: number;
+  passingGradeTWK: number | null;
+  passingGradeTIU: number | null;
+  passingGradeTKP: number | null;
+  passingGradeTotal: number | null;
+  lulusTWK: boolean;
+  lulusTIU: boolean;
+  lulusTKP: boolean;
+  lulusTotal: boolean;
+  lulusSemua: boolean;
+}
+
+/** Infer TryoutMode when only pillar question counts are known. */
+export function inferTryoutModeFromCounts(
+  countTWK: number,
+  countTIU: number,
+  countTKP: number
+): TryoutMode {
+  if (countTWK === 10 && countTIU === 12 && countTKP === 15) return 'mini';
+  if (countTWK > 0 && countTIU === 0 && countTKP === 0) return 'twk';
+  if (countTIU > 0 && countTWK === 0 && countTKP === 0) return 'tiu';
+  if (countTKP > 0 && countTWK === 0 && countTIU === 0) return 'tkp';
+  return 'full';
+}
+
+/**
+ * Evaluate tryout scores against formasi-specific thresholds scaled proportionally
+ * to the actual number of questions per pillar in the session.
+ */
+export function evaluateTryoutPassingGrade(
+  input: PassingEvaluationInput
+): PassingEvaluationResult {
+  const formasi: Formasi = input.formasi ?? 'umum';
+  const rule = FORMASI_PASSING_RULES[formasi] ?? FORMASI_PASSING_RULES.umum;
+
+  const maxTWK = input.countTWK * 5;
+  const maxTIU = input.countTIU * 5;
+  const maxTKP = input.countTKP * 5;
+  const totalMaxSkor = maxTWK + maxTIU + maxTKP;
+  const totalCount = input.countTWK + input.countTIU + input.countTKP;
+  const skorTotal = input.skorTWK + input.skorTIU + input.skorTKP;
+
+  const passingGradeTWK =
+    rule.twkMin !== null && input.countTWK > 0
+      ? Math.round((rule.twkMin * input.countTWK) / SOAL_COMPOSITION.TWK)
+      : null;
+  const passingGradeTIU =
+    rule.tiuMin !== null && input.countTIU > 0
+      ? Math.round((rule.tiuMin * input.countTIU) / SOAL_COMPOSITION.TIU)
+      : null;
+  const passingGradeTKP =
+    rule.tkpMin !== null && input.countTKP > 0
+      ? Math.round((rule.tkpMin * input.countTKP) / SOAL_COMPOSITION.TKP)
+      : null;
+  const passingGradeTotal =
+    rule.totalMin !== null && totalCount > 0
+      ? Math.round((rule.totalMin * totalCount) / SOAL_COMPOSITION.TOTAL)
+      : null;
+
+  const lulusTWK = passingGradeTWK === null || input.skorTWK >= passingGradeTWK;
+  const lulusTIU = passingGradeTIU === null || input.skorTIU >= passingGradeTIU;
+  const lulusTKP = passingGradeTKP === null || input.skorTKP >= passingGradeTKP;
+  const lulusTotal = passingGradeTotal === null || skorTotal >= passingGradeTotal;
+  const lulusSemua = lulusTWK && lulusTIU && lulusTKP && lulusTotal;
+
+  return {
+    maxTWK,
+    maxTIU,
+    maxTKP,
+    totalMaxSkor,
+    passingGradeTWK,
+    passingGradeTIU,
+    passingGradeTKP,
+    passingGradeTotal,
+    lulusTWK,
+    lulusTIU,
+    lulusTKP,
+    lulusTotal,
+    lulusSemua,
+  };
+}
+
 // ── Hitung hasil lengkap sesi ──────────────────────────
 export function hitungHasilSesi(
   questions: TryoutQuestion[],
   answers: AnswerSlot[],
   nickname: string,
   durasiDetik: number,
-  sessionId: string
+  sessionId: string,
+  options?: { mode?: TryoutMode; formasi?: Formasi }
 ): TryoutResult {
   let skorTWK = 0, skorTIU = 0, skorTKP = 0;
   let totalBenar = 0, totalSalah = 0, totalKosong = 0;
+  let countTWK = 0, countTIU = 0, countTKP = 0;
 
-  answers.forEach((slot) => {
-    const q = questions[slot.questionIndex];
-    if (!q) return;
+  const answerByIndex = new Map<number, AnswerSlot>();
+  for (const slot of answers) {
+    answerByIndex.set(slot.questionIndex, slot);
+  }
 
-    const skor = hitungSkorSoal(q, slot.answer);
+  questions.forEach((q, idx) => {
+    if (q.kategori === 'TWK') countTWK += 1;
+    else if (q.kategori === 'TIU') countTIU += 1;
+    else if (q.kategori === 'TKP') countTKP += 1;
 
+    const slot = answerByIndex.get(idx);
+    const chosen = slot?.answer ?? null;
+    if (!chosen) {
+      totalKosong++;
+      return;
+    }
+
+    const skor = hitungSkorSoal(q, chosen);
     if (q.kategori === 'TWK') skorTWK += skor;
     else if (q.kategori === 'TIU') skorTIU += skor;
     else if (q.kategori === 'TKP') skorTKP += skor;
 
-    if (!slot.answer) {
-      totalKosong++;
-    } else if (q.kategori === 'TKP') {
-      // TKP tidak ada salah, selalu benar
+    if (q.kategori === 'TKP') {
+      // TKP tidak ada salah, selalu bernilai 1..5
       totalBenar++;
     } else if (skor > 0) {
       totalBenar++;
@@ -65,9 +176,17 @@ export function hitungHasilSesi(
   });
 
   const skorTotal = skorTWK + skorTIU + skorTKP;
-  const maxTWK = questions.filter((q) => q.kategori === 'TWK').length * 5 || MAX_SKOR.TWK;
-  const maxTIU = questions.filter((q) => q.kategori === 'TIU').length * 5 || MAX_SKOR.TIU;
-  const maxTKP = questions.filter((q) => q.kategori === 'TKP').length * 5 || MAX_SKOR.TKP;
+  const formasi: Formasi = options?.formasi ?? 'umum';
+  const mode: TryoutMode = options?.mode ?? inferTryoutModeFromCounts(countTWK, countTIU, countTKP);
+  const evaluation = evaluateTryoutPassingGrade({
+    skorTWK,
+    skorTIU,
+    skorTKP,
+    countTWK,
+    countTIU,
+    countTKP,
+    formasi,
+  });
 
   return {
     sessionId,
@@ -77,16 +196,21 @@ export function hitungHasilSesi(
     skorTIU,
     skorTKP,
     skorTotal,
-    maxTWK,
-    maxTIU,
-    maxTKP,
-    lulusTWK: skorTWK >= PASSING_GRADE.TWK,
-    lulusTIU: skorTIU >= PASSING_GRADE.TIU,
-    lulusTKP: skorTKP >= PASSING_GRADE.TKP,
-    lulusSemua:
-      skorTWK >= PASSING_GRADE.TWK &&
-      skorTIU >= PASSING_GRADE.TIU &&
-      skorTKP >= PASSING_GRADE.TKP,
+    maxTWK: evaluation.maxTWK,
+    maxTIU: evaluation.maxTIU,
+    maxTKP: evaluation.maxTKP,
+    lulusTWK: evaluation.lulusTWK,
+    lulusTIU: evaluation.lulusTIU,
+    lulusTKP: evaluation.lulusTKP,
+    lulusSemua: evaluation.lulusSemua,
+    mode,
+    formasi,
+    passingGradeTWK: evaluation.passingGradeTWK,
+    passingGradeTIU: evaluation.passingGradeTIU,
+    passingGradeTKP: evaluation.passingGradeTKP,
+    passingGradeTotal: evaluation.passingGradeTotal,
+    totalMaxSkor: evaluation.totalMaxSkor,
+    lulusTotal: evaluation.lulusTotal,
     totalBenar,
     totalSalah,
     totalKosong,
@@ -96,11 +220,14 @@ export function hitungHasilSesi(
   };
 }
 
-// ── Seleksi 110 soal dari pool ─────────────────────────
+export { PASSING_GRADE };
+
+// ── Seleksi soal sesuai mode dari pool ──────────────────
 // Fase 1: Gunakan soal lokal, tracking via localStorage
 export function selectQuestionsLocal(
   allQuestions: TryoutQuestion[],
-  userId: string  // userId unik per device, bukan nickname
+  userId: string,  // userId unik per device, bukan nickname
+  mode: TryoutMode = 'full'
 ): TryoutQuestion[] {
   const historyKey = `dpn_q_history_${userId}`;
   let history: string[] = [];
@@ -110,12 +237,14 @@ export function selectQuestionsLocal(
     if (saved) history = JSON.parse(saved) as string[];
   } catch { history = []; }
 
+  const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
   const playable = allQuestions.filter(isPlayableQuestion);
   const twkPool = playable.filter((q) => q.kategori === 'TWK');
   const tiuPool = playable.filter((q) => q.kategori === 'TIU');
   const tkpPool = playable.filter((q) => q.kategori === 'TKP');
 
   function pickFrom(pool: TryoutQuestion[], count: number): TryoutQuestion[] {
+    if (count <= 0 || pool.length === 0) return [];
     // Belum pernah keluar
     let available = pool.filter((q) => !history.includes(q.id));
     // Jika kurang, reset histori untuk pilar ini
@@ -128,9 +257,9 @@ export function selectQuestionsLocal(
     return shuffleArray(available).slice(0, count);
   }
 
-  const selectedTWK = pickFrom(twkPool, Math.min(SOAL_COMPOSITION.TWK, twkPool.length));
-  const selectedTIU = pickFrom(tiuPool, Math.min(SOAL_COMPOSITION.TIU, tiuPool.length));
-  const selectedTKP = pickFrom(tkpPool, Math.min(SOAL_COMPOSITION.TKP, tkpPool.length));
+  const selectedTWK = pickFrom(twkPool, Math.min(composition.TWK, twkPool.length));
+  const selectedTIU = pickFrom(tiuPool, Math.min(composition.TIU, tiuPool.length));
+  const selectedTKP = pickFrom(tkpPool, Math.min(composition.TKP, tkpPool.length));
 
   const selected = [...selectedTWK, ...selectedTIU, ...selectedTKP];
 
@@ -140,8 +269,7 @@ export function selectQuestionsLocal(
     localStorage.setItem(historyKey, JSON.stringify(newHistory));
   } catch { /* ignore */ }
 
-  // Shuffle urutan campuran (opsional — atau biarkan urut TWK-TIU-TKP)
-  // Untuk simulasi BKN, urutannya TWK dulu, TIU, TKP — jadi tidak diacak
+  // Urutan simulasi BKN: TWK dulu, TIU, lalu TKP
   return selected;
 }
 
@@ -168,17 +296,85 @@ export function saveSesiToLocal(result: TryoutResult): void {
     const existing: TryoutSesiRingkas[] = JSON.parse(
       localStorage.getItem(key) ?? '[]'
     );
+    const totalMaxSkor =
+      result.totalMaxSkor ?? result.maxTWK + result.maxTIU + result.maxTKP;
     const ringkas: TryoutSesiRingkas = {
+      id: result.sessionId,
       tanggal: result.tanggal,
       skorTotal: result.skorTotal,
       skorTWK: result.skorTWK,
       skorTIU: result.skorTIU,
       skorTKP: result.skorTKP,
       lulusSemua: result.lulusSemua,
+      mode: result.mode,
+      formasi: result.formasi,
+      durasiDetik: result.durasiDetik,
+      totalMaxSkor,
+      questionIds: result.questions.map((q) => q.id),
+      answers: result.answers.map((a) => ({
+        questionIndex: a.questionIndex,
+        answer: a.answer,
+        status: a.status,
+        timeAnswered: a.timeAnswered,
+      })),
     };
-    const updated = [ringkas, ...existing].slice(0, 10);
+    const filtered = existing.filter(
+      (item) => (item.id && item.id !== ringkas.id) || (!item.id && item.tanggal !== ringkas.tanggal)
+    );
+    const updated = [ringkas, ...filtered].slice(0, 15);
     localStorage.setItem(key, JSON.stringify(updated));
   } catch { /* ignore */ }
+}
+
+/** Reconstruct a complete TryoutResult from a saved summary record + full question bank. */
+export function reconstructTryoutResultFromSesi(
+  sesi: TryoutSesiRingkas,
+  bank: TryoutQuestion[],
+  nickname: string,
+  fallbackFormasi: Formasi = 'umum'
+): TryoutResult | null {
+  if (!Array.isArray(sesi.questionIds) || sesi.questionIds.length === 0) {
+    return null;
+  }
+  const byId = new Map<string, TryoutQuestion>();
+  for (const q of bank) byId.set(q.id, q);
+
+  const questions: TryoutQuestion[] = [];
+  const rawAnswers = Array.isArray(sesi.answers) ? sesi.answers : [];
+  const resolvedAnswers: AnswerSlot[] = [];
+
+  sesi.questionIds.forEach((qid, origIdx) => {
+    const q = byId.get(qid);
+    if (!q) return;
+    const matchedSlot = rawAnswers.find((a) => a.questionIndex === origIdx) ?? rawAnswers[origIdx];
+    const ans = matchedSlot?.answer ?? null;
+    resolvedAnswers.push({
+      questionIndex: questions.length,
+      answer: ans,
+      status: matchedSlot?.status ?? (ans ? 'answered' : 'unanswered'),
+      timeAnswered: matchedSlot?.timeAnswered,
+    });
+    questions.push(q);
+  });
+
+  if (questions.length === 0) return null;
+
+  const rebuilt = hitungHasilSesi(
+    questions,
+    resolvedAnswers,
+    nickname,
+    sesi.durasiDetik ?? 0,
+    sesi.id ?? `ses-${sesi.tanggal}`,
+    {
+      mode: sesi.mode,
+      formasi: sesi.formasi ?? fallbackFormasi,
+    }
+  );
+
+  return {
+    ...rebuilt,
+    tanggal: sesi.tanggal,
+  };
 }
 
 export function loadSesiFromLocal(nickname: string): TryoutSesiRingkas[] {
@@ -208,6 +404,7 @@ export function generateTryoutRoomCode(): string {
 
 // ── Persentase skor ────────────────────────────────────
 export function hitungPersentase(skor: number, max: number): number {
+  if (max <= 0) return 0;
   return Math.round((skor / max) * 100);
 }
 
@@ -220,6 +417,8 @@ export interface TryoutAutosave {
   currentIndex: number;
   timeLeftSeconds: number;
   savedAt: string;
+  mode?: TryoutMode;
+  durationSeconds?: number;
 }
 
 export function saveTryoutAutosave(data: TryoutAutosave): void {

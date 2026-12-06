@@ -150,12 +150,13 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
 
   if (error) {
     return (
-      <div className="min-h-[60vh] flex flex-col items-center justify-center p-6 text-center gap-4">
+      <div className="min-h-[60dvh] rounded-3xl bg-[#131c31] border border-slate-800 flex flex-col items-center justify-center p-6 text-center gap-4">
         <span className="text-5xl">📷</span>
-        <p className="font-bold text-slate-700">{error}</p>
+        <p className="font-bold text-slate-200">{error}</p>
         <button
+          type="button"
           onClick={onBack}
-          className="px-6 py-2 bg-slate-900 text-white font-bold rounded-lg border-2 border-slate-900 shadow-[3px_3px_0px_0px_#374151]"
+          className="min-h-[44px] px-6 py-2.5 bg-[#18233d] hover:bg-slate-800 text-white font-display font-bold rounded-xl border border-slate-700 cursor-pointer"
         >
           Kembali
         </button>
@@ -164,15 +165,20 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
   }
 
   return (
-    <div className="rounded-3xl bg-white p-4 space-y-4">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] md:p-5 space-y-4">
       {/* Header */}
       <div className="flex items-center gap-3">
-        <button onClick={onBack} className="p-2 border-2 border-slate-900 rounded-lg bg-white shadow-[2px_2px_0px_0px_#0f172a] active:shadow-none">
+        <button
+          type="button"
+          onClick={onBack}
+          aria-label="Kembali ke Wall Galeri"
+          className="w-11 h-11 rounded-xl border border-slate-700 bg-[#18233d] text-slate-100 hover:bg-slate-800 flex items-center justify-center cursor-pointer flex-shrink-0"
+        >
           <X size={18} />
         </button>
         <div>
-          <h1 className="font-black text-lg text-slate-900 font-syne">📸 PHOTOBOOTH</h1>
-          <p className="text-xs text-slate-500">Ambil foto lalu share ke Wall Pejuang!</p>
+          <h1 className="font-display font-black text-lg text-white leading-none">📸 PHOTOBOOTH</h1>
+          <p className="text-xs text-slate-400 font-semibold mt-1">Ambil foto lalu share ke Wall Pejuang!</p>
         </div>
       </div>
 
@@ -182,11 +188,13 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
           {STICKERS.map((s) => (
             <button
               key={s}
+              type="button"
+              aria-label={`Pilih stiker ${s}`}
               onClick={() => setSelectedStickerState(selectedSticker === s ? null : s)}
-              className={`text-xl p-1.5 rounded-lg border-2 transition-all ${
+              className={`text-xl min-w-[44px] min-h-[44px] p-1.5 rounded-xl border transition-all cursor-pointer ${
                 selectedSticker === s
-                  ? 'border-indigo-600 bg-indigo-50 scale-110'
-                  : 'border-slate-300 bg-white'
+                  ? 'border-sky-400 bg-sky-500/20 scale-105'
+                  : 'border-slate-700 bg-[#18233d] hover:border-slate-500'
               }`}
             >
               {s}
@@ -203,7 +211,7 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.95 }}
-            className="relative aspect-square rounded-2xl overflow-hidden border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] bg-black"
+            className="relative aspect-square rounded-2xl overflow-hidden border border-slate-700 bg-black"
           >
             <video
               ref={videoRef}
@@ -241,13 +249,13 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
             key="preview"
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className={`relative aspect-square rounded-2xl overflow-hidden border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] bg-black ${frameClass}`}
+            className={`relative aspect-square rounded-2xl overflow-hidden border border-slate-700 bg-black ${frameClass}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={capturedUrl} alt="Preview foto" className="w-full h-full object-cover" />
             {phase === 'uploading' && (
-              <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center gap-3">
-                <div className="w-10 h-10 border-4 border-white border-t-transparent rounded-full animate-spin" />
+              <div className="absolute inset-0 bg-slate-950/75 flex flex-col items-center justify-center gap-3">
+                <div className="w-10 h-10 border-4 border-sky-400 border-t-transparent rounded-full animate-spin" />
                 <p className="text-white font-bold text-sm">Mengupload foto…</p>
               </div>
             )}
@@ -259,10 +267,10 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
             key="done"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="aspect-square rounded-2xl border-2 border-slate-900 bg-indigo-50 flex flex-col items-center justify-center gap-4 shadow-[4px_4px_0px_0px_#0f172a]"
+            className="aspect-square rounded-2xl border border-emerald-500/40 bg-[#131c31] flex flex-col items-center justify-center gap-4"
           >
-            <CheckCircle size={64} className="text-green-500" />
-            <p className="font-black text-xl text-slate-900 font-syne text-center">Foto berhasil<br />dibagikan! 🎉</p>
+            <CheckCircle size={64} className="text-emerald-400" />
+            <p className="font-display font-black text-xl text-white text-center">Foto berhasil<br />dibagikan! 🎉</p>
           </motion.div>
         )}
       </AnimatePresence>
@@ -276,11 +284,12 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
           {FRAMES.map((f) => (
             <button
               key={f.id}
+              type="button"
               onClick={() => setSelectedFrame(f.id)}
-              className={`px-3 py-1 text-xs font-bold rounded-lg border-2 transition-all ${
+              className={`px-3 min-h-[44px] py-1.5 text-xs font-display font-extrabold rounded-xl border transition-all cursor-pointer ${
                 selectedFrame === f.id
-                  ? 'bg-slate-900 text-white border-slate-900'
-                  : 'bg-white text-slate-700 border-slate-300'
+                  ? 'bg-sky-500 text-white border-sky-400'
+                  : 'bg-[#18233d] text-slate-300 border-slate-700 hover:border-slate-500'
               }`}
             >
               {f.label}
@@ -293,10 +302,11 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
       <div className="flex gap-3">
         {phase === 'camera' && (
           <motion.button
-            whileTap={{ scale: 0.95 }}
+            type="button"
+            whileTap={{ scale: 0.97 }}
             onClick={startCountdown}
             disabled={countdown !== null}
-            className="flex-1 flex items-center justify-center gap-2 py-3 bg-indigo-600 text-white font-black rounded-xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:shadow-none disabled:opacity-60 font-syne"
+            className="flex-1 min-h-[44px] flex items-center justify-center gap-2 py-3.5 bg-violet-500 hover:bg-violet-400 text-white font-display font-black rounded-2xl border-b-4 border-violet-700 active:border-b-0 disabled:opacity-60 cursor-pointer"
           >
             <Camera size={20} />
             {countdown !== null ? `${countdown}…` : 'FOTO SEKARANG'}
@@ -305,17 +315,19 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
         {phase === 'preview' && (
           <>
             <motion.button
-              whileTap={{ scale: 0.95 }}
+              type="button"
+              whileTap={{ scale: 0.97 }}
               onClick={retake}
-              className="flex items-center justify-center gap-2 px-5 py-3 bg-white text-slate-900 font-bold rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:shadow-none"
+              className="flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-extrabold rounded-xl border border-slate-700 cursor-pointer"
             >
               <RotateCcw size={18} />
               Ulangi
             </motion.button>
             <motion.button
-              whileTap={{ scale: 0.95 }}
+              type="button"
+              whileTap={{ scale: 0.97 }}
               onClick={shareToWall}
-              className="flex-1 flex items-center justify-center gap-2 py-3 bg-rose-500 text-white font-black rounded-xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:shadow-none font-syne"
+              className="flex-1 min-h-[44px] flex items-center justify-center gap-2 py-3 bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black rounded-xl border-b-4 border-emerald-700 active:border-b-0 cursor-pointer"
             >
               <Share2 size={18} />
               SHARE KE WALL
@@ -324,9 +336,10 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
         )}
         {phase === 'done' && (
           <motion.button
-            whileTap={{ scale: 0.95 }}
+            type="button"
+            whileTap={{ scale: 0.97 }}
             onClick={onGoWall}
-            className="flex-1 py-3 bg-indigo-600 text-white font-black rounded-xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] active:shadow-none font-syne"
+            className="flex-1 min-h-[44px] py-3.5 bg-sky-500 hover:bg-sky-400 text-white font-display font-black rounded-2xl border-b-4 border-sky-700 active:border-b-0 cursor-pointer"
           >
             LIHAT WALL GALERI →
           </motion.button>

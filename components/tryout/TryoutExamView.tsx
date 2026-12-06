@@ -1,16 +1,19 @@
 'use client';
 
 import { useEffect, useRef, useReducer, useCallback, useState } from 'react';
-import { ChevronLeft, ChevronRight, Grid3x3, LogOut } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Grid3x3, Loader2, LogOut } from 'lucide-react';
 import {
   TryoutQuestion,
+  TryoutMode,
   AnswerSlot,
   AnswerStatus,
-  EXAM_DURATION_SECONDS,
+  TRYOUT_MODE_INFO,
   type TryoutResult,
 } from '@/lib/tryoutTypes';
+import type { Formasi } from '@/lib/types';
 import {
   hitungHasilSesi,
+  inferTryoutModeFromCounts,
   generateSessionId,
   saveTryoutAutosave,
   clearTryoutAutosave,
@@ -19,12 +22,15 @@ import {
 
 import TryoutTimerBar from './TryoutTimerBar';
 import TryoutQuestionCard from './TryoutQuestionCard';
-import TryoutNavPanel from './TryoutNavPanel';
+import TryoutNavPanel, { TryoutNavPanelGrid } from './TryoutNavPanel';
 import TryoutSubmitModal from './TryoutSubmitModal';
 
 interface TryoutExamViewProps {
   questions: TryoutQuestion[];
   nickname: string;
+  mode?: TryoutMode;
+  formasi?: Formasi;
+  durationSeconds?: number;
   initialAutosave?: TryoutAutosave | null;
   onFinish: (result: TryoutResult) => void;
   onExit: () => void;
@@ -87,10 +93,26 @@ function examReducer(state: LocalExamState, action: ExamAction): LocalExamState 
 export default function TryoutExamView({
   questions,
   nickname,
+  mode,
+  formasi = 'umum',
+  durationSeconds,
   initialAutosave,
   onFinish,
   onExit,
 }: TryoutExamViewProps) {
+  const inferredMode: TryoutMode =
+    mode ??
+    initialAutosave?.mode ??
+    inferTryoutModeFromCounts(
+      questions.filter((q) => q.kategori === 'TWK').length,
+      questions.filter((q) => q.kategori === 'TIU').length,
+      questions.filter((q) => q.kategori === 'TKP').length
+    );
+  const effectiveDuration =
+    durationSeconds ??
+    initialAutosave?.durationSeconds ??
+    TRYOUT_MODE_INFO[inferredMode].durationSeconds;
+
   const [state, dispatch] = useReducer(examReducer, {
     answers: initialAutosave?.answers ?? initAnswers(questions),
     currentIndex: initialAutosave?.currentIndex ?? 0,
@@ -98,7 +120,7 @@ export default function TryoutExamView({
   });
 
   // Wall-clock deadline timer — tahan throttling tab di HP / browser background
-  const initialTime = Math.max(0, initialAutosave?.timeLeftSeconds ?? EXAM_DURATION_SECONDS);
+  const initialTime = Math.max(0, initialAutosave?.timeLeftSeconds ?? effectiveDuration);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const deadlineMsRef = useRef<number>(0);
   const timeLeftRef = useRef<number>(initialTime);
@@ -112,6 +134,7 @@ export default function TryoutExamView({
   const finishTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const answersRef = useRef(state.answers);
   const onFinishRef = useRef(onFinish);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     answersRef.current = state.answers;
@@ -197,8 +220,10 @@ export default function TryoutExamView({
       currentIndex: state.currentIndex,
       timeLeftSeconds: timeLeftRef.current,
       savedAt: new Date().toISOString(),
+      mode: inferredMode,
+      durationSeconds: effectiveDuration,
     });
-  }, [questions, state.answers, state.currentIndex, state.isSubmitted]);
+  }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveDuration]);
 
   useEffect(() => {
     const autoSaveTimer = setInterval(() => {
@@ -209,17 +234,19 @@ export default function TryoutExamView({
           currentIndex: state.currentIndex,
           timeLeftSeconds: timeLeftRef.current,
           savedAt: new Date().toISOString(),
+          mode: inferredMode,
+          durationSeconds: effectiveDuration,
         });
       }
     }, 5000);
     return () => clearInterval(autoSaveTimer);
-  }, [questions, state.answers, state.currentIndex, state.isSubmitted]);
+  }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveDuration]);
 
   // Ketika submitted → hitung hasil & hapus autosave
   useEffect(() => {
     if (!state.isSubmitted) return;
     clearTryoutAutosave();
-    const durasiDetik = Math.max(0, EXAM_DURATION_SECONDS - timeLeftRef.current);
+    const durasiDetik = Math.max(0, effectiveDuration - timeLeftRef.current);
     const sid = sessionIdRef.current || generateSessionId();
     sessionIdRef.current = sid;
     const result = hitungHasilSesi(
@@ -227,7 +254,8 @@ export default function TryoutExamView({
       answersRef.current,
       nickname,
       durasiDetik,
-      sid
+      sid,
+      { mode: inferredMode, formasi }
     );
     finishTimerRef.current = setTimeout(() => onFinishRef.current(result), 300);
     return () => {
@@ -236,11 +264,14 @@ export default function TryoutExamView({
         finishTimerRef.current = null;
       }
     };
-  }, [state.isSubmitted, questions, nickname]);
+  }, [state.isSubmitted, questions, nickname, effectiveDuration, inferredMode, formasi]);
 
   const navigate = useCallback((newIndex: number) => {
     setSlideDirection(newIndex > state.currentIndex ? 'right' : 'left');
     dispatch({ type: 'NAVIGATE', index: newIndex });
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTo({ top: 0, behavior: 'auto' });
+    }
   }, [state.currentIndex]);
 
   const answered = state.answers.filter((a) => a.answer !== null).length;
@@ -250,73 +281,110 @@ export default function TryoutExamView({
   if (!currentQ) return null;
 
   return (
-    <div className="min-h-screen w-full max-w-3xl mx-auto bg-slate-100 flex flex-col">
+    <div className="h-[100dvh] md:h-[calc(100dvh-2rem)] w-full max-w-5xl mx-auto bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 md:overflow-hidden flex flex-col">
 
       {/* Timer bar */}
       <TryoutTimerBar
         timeLeftSeconds={timeLeftDisplay}
+        totalSeconds={effectiveDuration}
         answeredCount={answered}
         totalQuestions={questions.length}
+        modeLabel={TRYOUT_MODE_INFO[inferredMode].shortLabel}
       />
 
       {/* Top bar */}
-      <div className="bg-white border-b border-slate-200 px-4 py-2 flex items-center justify-between">
+      <div className="bg-[#0d1527] border-b border-slate-800 px-3 sm:px-4 py-1.5 flex items-center justify-between gap-2 flex-shrink-0">
         <button
+          type="button"
           onClick={() => setShowExitModal(true)}
-          className="flex items-center gap-1 text-slate-500 hover:text-red-500 font-bold text-sm transition-colors"
+          className="flex items-center gap-1.5 min-h-[40px] px-2 -ml-1 text-slate-300 hover:text-rose-400 font-display font-bold text-xs sm:text-sm transition-colors cursor-pointer"
         >
           <LogOut className="w-4 h-4" /> Keluar
         </button>
-        <span className="font-black text-slate-900 text-sm">
-          Simulasi CAT SKD
+        <span className="font-display font-black text-white text-xs sm:text-sm truncate">
+          {TRYOUT_MODE_INFO[inferredMode].label}
         </span>
-        <button
-          onClick={() => setShowNavPanel(true)}
-          className="flex items-center gap-1.5 bg-indigo-50 border border-indigo-200 text-indigo-700 font-bold text-xs px-2.5 py-1.5 rounded-xl hover:bg-indigo-100 transition-colors"
-        >
-          <Grid3x3 className="w-3.5 h-3.5" /> Panel
-        </button>
-      </div>
-
-      {/* Konten soal */}
-      <div className="flex-1 overflow-y-auto px-4 py-4">
-        <TryoutQuestionCard
-          question={currentQ}
-          questionNumber={state.currentIndex + 1}
-          slot={currentSlot}
-          onAnswer={(opt) => dispatch({ type: 'ANSWER', index: state.currentIndex, option: opt })}
-          onToggleFlag={() => dispatch({ type: 'TOGGLE_FLAG', index: state.currentIndex })}
-          direction={slideDirection}
-        />
-      </div>
-
-      {/* Footer navigasi */}
-      <div className="bg-white border-t-2 border-slate-900 shadow-[0_-3px_0px_0px_#0f172a] px-4 py-3 flex flex-col gap-2">
-        {/* Prev / Next */}
-        <div className="flex gap-2">
+        <div className="flex items-center gap-1.5 flex-shrink-0">
           <button
-            onClick={() => navigate(Math.max(0, state.currentIndex - 1))}
-            disabled={state.currentIndex === 0}
-            className="flex items-center gap-1.5 flex-1 justify-center py-3 bg-slate-100 hover:bg-slate-200 disabled:opacity-40 font-bold text-slate-700 rounded-xl border-2 border-slate-300 transition-all active:translate-y-0.5 text-sm"
+            type="button"
+            onClick={() => setShowNavPanel(true)}
+            className="lg:hidden flex items-center gap-1 min-h-[40px] bg-sky-500/15 border border-sky-400/40 text-sky-300 font-display font-extrabold text-xs px-2.5 py-1.5 rounded-xl hover:bg-sky-500/25 transition-colors cursor-pointer"
           >
-            <ChevronLeft className="w-4 h-4" /> Sebelumnya
+            <Grid3x3 className="w-3.5 h-3.5" /> Panel
           </button>
           <button
-            onClick={() => navigate(Math.min(questions.length - 1, state.currentIndex + 1))}
-            disabled={state.currentIndex === questions.length - 1}
-            className="flex items-center gap-1.5 flex-1 justify-center py-3 bg-slate-100 hover:bg-slate-200 disabled:opacity-40 font-bold text-slate-700 rounded-xl border-2 border-slate-300 transition-all active:translate-y-0.5 text-sm"
+            type="button"
+            onClick={() => setShowSubmitModal(true)}
+            className="lg:hidden flex items-center gap-1 min-h-[40px] bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs px-3 py-1.5 rounded-xl border-b-2 border-emerald-700 cursor-pointer"
           >
-            Selanjutnya <ChevronRight className="w-4 h-4" />
+            Selesai
           </button>
         </div>
+      </div>
 
-        {/* Submit */}
-        <button
-          onClick={() => setShowSubmitModal(true)}
-          className="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-base rounded-2xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all"
-        >
-          ✅ Selesai &amp; Kirim Jawaban
-        </button>
+      {/* Body 2-kolom di Desktop (CAT BKN layout), 1-kolom di Mobile */}
+      <div className="flex-1 min-h-0 flex flex-col lg:grid lg:grid-cols-[1fr_300px]">
+        <div className="flex-1 min-h-0 flex flex-col">
+          {/* Konten soal */}
+          <div ref={scrollContainerRef} className="flex-1 min-h-0 overflow-y-auto px-3 sm:px-4 py-3 sm:py-4">
+            <TryoutQuestionCard
+              question={currentQ}
+              questionNumber={state.currentIndex + 1}
+              slot={currentSlot}
+              onAnswer={(opt) => dispatch({ type: 'ANSWER', index: state.currentIndex, option: opt })}
+              onToggleFlag={() => dispatch({ type: 'TOGGLE_FLAG', index: state.currentIndex })}
+              direction={slideDirection}
+            />
+          </div>
+
+          {/* Slim Footer navigasi (1 baris agar Opsi E & Ragu-ragu bebas terpotong) */}
+          <div className="flex-shrink-0 bg-[#11192c] border-t border-slate-800 px-3 sm:px-4 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] flex gap-2">
+            <button
+              type="button"
+              onClick={() => navigate(Math.max(0, state.currentIndex - 1))}
+              disabled={state.currentIndex === 0}
+              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-[#18233d] hover:bg-[#1f2d4f] disabled:opacity-40 font-display font-bold text-slate-200 rounded-xl border border-slate-700 transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
+            >
+              <ChevronLeft className="w-4 h-4" /> Sebelumnya
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate(Math.min(questions.length - 1, state.currentIndex + 1))}
+              disabled={state.currentIndex === questions.length - 1}
+              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-[#18233d] hover:bg-[#1f2d4f] disabled:opacity-40 font-display font-bold text-slate-200 rounded-xl border border-slate-700 transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
+            >
+              Selanjutnya <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+
+        {/* Desktop Permanent Right CAT Panel */}
+        <aside className="hidden lg:flex flex-col border-l border-slate-800 bg-[#0d1527]/80 min-h-0">
+          <div className="px-4 py-2.5 border-b border-slate-800 flex items-center justify-between flex-shrink-0">
+            <span className="font-display font-black text-white text-xs uppercase tracking-wider">
+              Panel Nomor Soal
+            </span>
+            <span className="text-[11px] font-extrabold text-sky-300 tabular-nums">
+              {answered}/{questions.length} terjawab
+            </span>
+          </div>
+          <TryoutNavPanelGrid
+            answers={state.answers}
+            questions={questions}
+            currentIndex={state.currentIndex}
+            onSelect={navigate}
+            columnsClass="grid-cols-6"
+          />
+          <div className="p-3 border-t border-slate-800 bg-[#11192c] flex-shrink-0">
+            <button
+              type="button"
+              onClick={() => setShowSubmitModal(true)}
+              className="w-full min-h-[44px] py-2.5 bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-sm rounded-2xl border-b-4 border-emerald-700 active:border-b-0 transition-all cursor-pointer"
+            >
+              ✅ Selesai &amp; Kirim Jawaban
+            </button>
+          </div>
+        </aside>
       </div>
 
       {/* Nav panel */}
@@ -328,6 +396,19 @@ export default function TryoutExamView({
         currentIndex={state.currentIndex}
         onNavigate={navigate}
       />
+
+      {/* Submit in-progress overlay while server grades & hydrates pembahasan */}
+      {state.isSubmitted && (
+        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+          <div className="w-full max-w-xs rounded-2xl border border-slate-700 bg-[#131c31] p-5 text-center shadow-2xl">
+            <Loader2 className="mx-auto mb-2.5 h-8 w-8 animate-spin text-sky-400" />
+            <p className="font-display font-black text-white text-base">Menilai Jawaban Tryout…</p>
+            <p className="mt-1 text-xs text-slate-400">
+              Menghitung skor TWK/TIU/TKP &amp; menyiapkan pembahasan resmi.
+            </p>
+          </div>
+        </div>
+      )}
 
       {/* Submit modal */}
       {showSubmitModal && (
@@ -341,28 +422,37 @@ export default function TryoutExamView({
 
       {/* Exit confirmation modal */}
       {showExitModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-black/60 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm">
-          <div className="w-full max-h-[calc(100dvh-2rem)] max-w-xs overflow-y-auto rounded-2xl border-2 border-slate-900 bg-white p-5 text-center shadow-[6px_6px_0px_0px_#0f172a]">
+        <div className="fixed inset-0 z-[60] flex items-center justify-center overflow-y-auto bg-slate-950/80 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm">
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="tryout-exit-title"
+            className="w-full max-h-[calc(100dvh-2rem)] max-w-xs overflow-y-auto rounded-2xl border border-slate-700 bg-[#131c31] p-5 text-center shadow-2xl"
+          >
             <div className="text-4xl mb-2">⚠️</div>
-            <h3 className="font-black text-slate-900 text-lg mb-1">Keluar dari Tryout?</h3>
-            <p className="text-xs text-slate-600 mb-4">
+            <h3 id="tryout-exit-title" className="font-display font-black text-white text-lg mb-1">
+              Keluar dari Tryout?
+            </h3>
+            <p className="text-xs text-slate-400 mb-4">
               Semua jawaban yang sudah kamu isi ({answered}/{questions.length} soal) tidak akan disimpan.
             </p>
             <div className="flex gap-2">
               <button
+                type="button"
                 onClick={() => setShowExitModal(false)}
-                className="flex-1 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-black text-sm rounded-xl border-2 border-slate-900"
+                className="flex-1 min-h-[44px] py-2.5 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-sm rounded-xl border border-slate-700 cursor-pointer"
               >
                 Lanjut Ujian
               </button>
               <button
+                type="button"
                 onClick={() => {
                   finishedRef.current = true;
                   clearTryoutAutosave();
                   setShowExitModal(false);
                   onExit();
                 }}
-                className="flex-1 py-2.5 bg-red-500 hover:bg-red-600 text-white font-black text-sm rounded-xl border-2 border-slate-900 shadow-[2px_2px_0px_0px_#0f172a]"
+                className="flex-1 min-h-[44px] py-2.5 bg-rose-500 hover:bg-rose-400 text-white font-display font-black text-sm rounded-xl border-b-4 border-rose-700 active:border-b-0 cursor-pointer"
               >
                 Ya, Keluar
               </button>

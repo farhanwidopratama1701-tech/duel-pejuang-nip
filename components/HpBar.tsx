@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import type { Formasi } from '@/lib/types';
 import { FORMASI_INFO } from '@/lib/types';
+import { getAvatarInitials } from '@/lib/gameLogic';
 
 interface DamageFloat {
   id: number;
@@ -31,7 +32,7 @@ export default function HpBar({ hp, maxHp, label, formasi, isEnemy = false, devi
   const isCritical = pct <= 25;
   const hpColor = pct > 55 ? 'bg-emerald-500' : pct > 25 ? 'bg-amber-500' : 'bg-red-500';
   const formasiInfo = FORMASI_INFO[formasi];
-  const initials = (avatarLabel ?? label.slice(0, 2)).toUpperCase();
+  const initials = (avatarLabel ?? getAvatarInitials(label) ?? 'P').toUpperCase();
 
   useEffect(() => {
     if (prevHp.current === hp) return;

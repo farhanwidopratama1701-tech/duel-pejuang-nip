@@ -8,6 +8,7 @@ import { Monitor, Smartphone, Users } from 'lucide-react';
 import { UserPresence, getActivePresence, subscribePresence } from '@/lib/presenceSupabase';
 import { getTopArenaLeaderboard, type ArenaLeaderboardEntry } from '@/lib/leaderboardSupabase';
 import { getGallery, type PhotoboothEntry } from '@/lib/photoboothSupabase';
+import { getOrCreateUserId } from '@/lib/gameLogic';
 import Image from 'next/image';
 
 const VIEW_LABEL: Record<string, string> = {
@@ -101,22 +102,31 @@ export default function CommunityPanel() {
 
       {/* Mini Leaderboard */}
       <section className="p-4 border-b border-slate-800">
-        <h3 className="font-display font-extrabold text-xs text-slate-300 uppercase tracking-wider mb-3">
-          Top 5 Arena
-        </h3>
+        <div className="flex items-center justify-between mb-3">
+          <h3 className="font-display font-extrabold text-xs text-slate-300 uppercase tracking-wider">
+            Top 5 Arena Global
+          </h3>
+          <span className="text-[10px] font-bold text-slate-500">Pemain</span>
+        </div>
         {topPlayers.length === 0 ? (
           <p className="text-xs text-slate-500">Belum ada data</p>
         ) : (
           <ol className="space-y-2">
-            {topPlayers.map((p, i) => (
-              <li key={p.user_id} className="flex items-center gap-2 text-xs">
-                <span className={`font-black w-4 ${i === 0 ? 'text-amber-400' : 'text-slate-500'}`}>
-                  {i + 1}
-                </span>
-                <span className="font-bold text-slate-200 truncate flex-1">{p.nickname}</span>
-                <span className="font-black text-amber-400 tabular-nums">{p.rank_points}</span>
-              </li>
-            ))}
+            {topPlayers.map((p, i) => {
+              const isMe = typeof window !== 'undefined' && p.user_id === getOrCreateUserId();
+              return (
+                <li key={p.user_id} className="flex items-center gap-2 text-xs">
+                  <span className={`font-black w-4 ${i === 0 ? 'text-amber-400' : 'text-slate-500'}`}>
+                    {i + 1}
+                  </span>
+                  <span className={`font-bold truncate flex-1 ${isMe ? 'text-sky-300' : 'text-slate-200'}`}>
+                    {p.nickname}
+                    {isMe ? ' (kamu)' : ''}
+                  </span>
+                  <span className="font-black text-amber-400 tabular-nums">{p.rank_points}</span>
+                </li>
+              );
+            })}
           </ol>
         )}
       </section>

@@ -243,12 +243,12 @@ export default function ResultView({
   }
 
   return (
-    <div className="min-h-screen md:min-h-0 flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
       {/* Victory / Defeat Splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (
           <motion.div
-            className={`fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center ${
+            className={`fixed inset-0 z-[60] flex flex-col items-center justify-center px-6 text-center ${
               won ? 'bg-emerald-500' : 'bg-rose-600'
             }`}
             initial={{ opacity: 0 }}
@@ -390,7 +390,7 @@ export default function ResultView({
                   <div className="min-w-0">
                     <span className="flex items-center gap-2 font-display font-extrabold text-sm text-white">
                       <BookOpen className="w-4 h-4 text-amber-400 flex-shrink-0" />
-                      Bedah Semua Soal &amp; Pembahasan
+                      Bedah Soal &amp; Pembahasan
                     </span>
                     <p className="text-[11px] text-slate-400 mt-0.5">
                       {reviewEntries.length} soal terjawab · {weakQuestionIds.length > 0 ? `${weakQuestionIds.length} perlu evaluasi` : 'Semua tepat/maksimal!'}
@@ -469,7 +469,11 @@ export default function ResultView({
               }`}
             >
               {shareState === 'shared' ? <Check className="w-4 h-4" /> : <Share2 className="w-4 h-4" />}
-              {shareState === 'shared' ? 'Kartu Hasil Diunduh & Teks Disalin!' : 'Bagikan Kartu Kemenangan'}
+              {shareState === 'shared'
+                ? 'Kartu Hasil Diunduh & Teks Disalin!'
+                : won
+                  ? 'Bagikan Kartu Kemenangan'
+                  : 'Bagikan Kartu Hasil Duel'}
             </motion.button>
           </motion.div>
         )}

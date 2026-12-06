@@ -2,19 +2,28 @@
 
 import { useEffect } from 'react';
 import { HERO_MODEL_URLS } from '@/lib/heroModels';
+import { isLite3dMode } from '@/lib/displayPrefs';
 
 export default function PwaRegister() {
   useEffect(() => {
     if (typeof window === 'undefined') return;
 
-    const warmMobileModels = () => {
+    const warmDesktopModels = async () => {
+      if (isLite3dMode()) return;
+      // Jangan membebani kuota mobile (<768px) dengan pre-warm 3 file GLB sekaligus
+      if (window.innerWidth < 768) return;
       const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
       if (conn?.saveData || conn?.effectiveType === '2g' || conn?.effectiveType === 'slow-2g') {
         return;
       }
-      // Pre-warm cache untuk model 3D mobile saat browser idle
+      // Pre-warm bertahap satu per satu agar tidak menyebabkan request dibatalkan bersamaan
       for (const url of Object.values(HERO_MODEL_URLS)) {
-        void fetch(url, { cache: 'force-cache' }).catch(() => {});
+        if (isLite3dMode()) break;
+        try {
+          await fetch(url, { cache: 'force-cache' });
+        } catch {
+          // ignore prefetch failures
+        }
       }
     };
 
@@ -26,9 +35,13 @@ export default function PwaRegister() {
       }
       if ('requestIdleCallback' in window) {
         (window as Window & { requestIdleCallback: (cb: () => void, opts?: { timeout: number }) => number })
-          .requestIdleCallback(warmMobileModels, { timeout: 3500 });
+          .requestIdleCallback(() => {
+            void warmDesktopModels();
+          }, { timeout: 4000 });
       } else {
-        setTimeout(warmMobileModels, 2500);
+        setTimeout(() => {
+          void warmDesktopModels();
+        }, 3000);
       }
     };
 

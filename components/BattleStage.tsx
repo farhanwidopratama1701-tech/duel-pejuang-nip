@@ -8,6 +8,7 @@ import { Flame } from 'lucide-react';
 import type { BattleMode, BotDifficulty, Formasi, RoomMember } from '@/lib/types';
 import RiggedFighter, { type FighterPose, type FighterVariant } from './RiggedFighter';
 import BattleScene, { type HeroRole, type SceneFighter } from './BattleScene';
+import { useLite3dMode } from '@/lib/displayPrefs';
 
 export type BattleEventType =
   | 'idle'
@@ -113,7 +114,9 @@ export default function BattleStage({
   const isEnemyHeal = event?.type === 'enemy_heal';
   const isHeal = isPlayerHeal || isEnemyHeal;
   const isUlt = event?.type === 'ultimate';
+  const lite3d = useLite3dMode();
   const [sceneReady, setSceneReady] = useState(false);
+  const show3dScene = !lite3d && sceneReady;
 
   const rawLeftTeam: RoomMember[] =
     myTeamMembers && myTeamMembers.length > 0
@@ -229,15 +232,17 @@ export default function BattleStage({
 
       {/* Fighters Row */}
       <div className="relative z-10 h-[124px] lg:h-[300px]">
-        <BattleScene
-          className="z-0"
-          fighters={sceneFighters}
-          eventId={event?.id}
-          eventType={event?.type}
-          attackerId={event?.attackerId}
-          isClash={isFinalClash || isSuddenDeath}
-          onReady={() => setSceneReady(true)}
-        />
+        {!lite3d && (
+          <BattleScene
+            className="z-0"
+            fighters={sceneFighters}
+            eventId={event?.id}
+            eventType={event?.type}
+            attackerId={event?.attackerId}
+            isClash={isFinalClash || isSuddenDeath}
+            onReady={() => setSceneReady(true)}
+          />
+        )}
         <div className={`relative z-10 flex h-full min-w-0 items-end justify-between ${isTrio ? 'gap-0' : 'gap-1'}`}>
         {/* Left Squad (Your Team) */}
         <div className={isTrio ? 'grid w-[42%] min-w-0 flex-none grid-cols-3 items-end gap-0.5' : 'flex items-end justify-start'}>
@@ -246,7 +251,7 @@ export default function BattleStage({
               key={m.userId}
               className={`flex min-w-0 flex-col items-center ${!isTrio && idx > 0 ? '-ml-2' : ''}`}
             >
-              <div className={sceneReady ? 'invisible' : undefined}>
+              <div className={show3dScene ? 'invisible' : undefined}>
                 <RiggedFighter
                   variant={resolveFallbackVariant(m, botDifficulty)}
                   pose={getLeftPose(m)}
@@ -326,7 +331,7 @@ export default function BattleStage({
               key={m.userId}
               className={`flex min-w-0 flex-col items-center ${!isTrio && idx > 0 ? '-ml-2' : ''}`}
             >
-              <div className={sceneReady ? 'invisible' : undefined}>
+              <div className={show3dScene ? 'invisible' : undefined}>
                 <RiggedFighter
                   variant={resolveFallbackVariant(m, botDifficulty)}
                   pose={getRightPose(m)}

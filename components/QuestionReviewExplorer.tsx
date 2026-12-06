@@ -112,7 +112,7 @@ function QuestionStudyCard({
   return (
     <div
       id={`review-q-${number}`}
-      className={`rounded-2xl border bg-[#131c31] overflow-hidden transition-colors ${
+      className={`scroll-mt-24 rounded-2xl border bg-[#131c31] overflow-hidden transition-colors ${
         ev.status === 'perfect'
           ? 'border-emerald-500/30'
           : ev.status === 'suboptimal'
@@ -372,8 +372,17 @@ export default function QuestionReviewExplorer({
   const [topicFilter, setTopicFilter] = useState<string>('ALL');
   const [searchQuery, setSearchQuery] = useState('');
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
-  const [expandedMap, setExpandedMap] = useState<Record<string, boolean>>({});
-  const [expandAll, setExpandAll] = useState(entries.length <= 25);
+  const [expandedMap, setExpandedMap] = useState<Record<string, boolean>>(() => {
+    if (entries.length <= 10) return {};
+    const initial: Record<string, boolean> = {};
+    const priority = entries.filter((e) => evaluateReviewEntry(e).needsReview);
+    const seedList = priority.length > 0 ? priority.slice(0, 3) : entries.slice(0, 2);
+    for (const item of seedList) {
+      initial[item.uid] = true;
+    }
+    return initial;
+  });
+  const [expandAll, setExpandAll] = useState(entries.length <= 10);
 
   const evaluatedList = useMemo(
     () =>
@@ -476,7 +485,7 @@ export default function QuestionReviewExplorer({
   const weakTopics = topicBreakdown.filter((t) => t.needsReviewCount > 0).slice(0, 4);
 
   return (
-    <div className="min-h-[calc(100vh-4rem)] md:min-h-0 flex flex-col bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-hidden">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
       {/* Sticky Header */}
       <div className="sticky top-0 z-20 bg-[#0d1527]/95 backdrop-blur-md border-b border-slate-800 px-4 py-3">
         <div className="flex items-center justify-between gap-2 max-w-3xl mx-auto">
@@ -488,7 +497,7 @@ export default function QuestionReviewExplorer({
                 onBack();
               }}
               aria-label={backLabel}
-              className="flex-shrink-0 w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
+              className="flex-shrink-0 w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
             </button>
@@ -513,7 +522,7 @@ export default function QuestionReviewExplorer({
       </div>
 
       {/* Body */}
-      <div className="max-w-3xl w-full mx-auto px-4 py-4 flex flex-col gap-3.5">
+      <div className="max-w-3xl w-full mx-auto px-4 py-4 pb-6 flex flex-col gap-3.5">
         {/* Ringkasan & Rapor Kelemahan Topik */}
         <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5 flex flex-col gap-3">
           <div className="grid grid-cols-4 gap-2 text-center">
@@ -642,7 +651,7 @@ export default function QuestionReviewExplorer({
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Cari kata kunci soal atau topik..."
+                placeholder="Cari soal, topik, atau pembahasan..."
                 className="w-full pl-8 pr-3 py-1.5 rounded-xl bg-[#131c31] border border-slate-800 focus:border-sky-400 focus:outline-none text-xs text-slate-200 placeholder:text-slate-500"
               />
             </div>

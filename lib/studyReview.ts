@@ -98,21 +98,30 @@ export function loadTopicMastery(): TopicBreakdownItem[] {
       string,
       { kategori: Kategori; label: string; total: number; perfectCount: number }
     >;
-    return Object.entries(parsed)
-      .map(([key, item]) => ({
-        key,
+    const merged = new Map<string, TopicBreakdownItem>();
+    for (const item of Object.values(parsed)) {
+      const normalizedLabel = formatSubkategori(item.label) || item.kategori;
+      const normalizedKey = `${item.kategori}::${normalizedLabel}`;
+      const prev = merged.get(normalizedKey) ?? {
+        key: normalizedKey,
         kategori: item.kategori,
-        label: item.label,
-        total: item.total,
-        perfectCount: item.perfectCount,
-        needsReviewCount: Math.max(0, item.total - item.perfectCount),
-        accuracyPct: item.total > 0 ? Math.round((item.perfectCount / item.total) * 100) : 0,
-      }))
-      .sort((a, b) => {
-        if (a.accuracyPct !== b.accuracyPct) return a.accuracyPct - b.accuracyPct;
-        if (b.needsReviewCount !== a.needsReviewCount) return b.needsReviewCount - a.needsReviewCount;
-        return b.total - a.total;
-      });
+        label: normalizedLabel,
+        total: 0,
+        perfectCount: 0,
+        needsReviewCount: 0,
+        accuracyPct: 0,
+      };
+      prev.total += item.total;
+      prev.perfectCount += item.perfectCount;
+      prev.needsReviewCount = Math.max(0, prev.total - prev.perfectCount);
+      prev.accuracyPct = prev.total > 0 ? Math.round((prev.perfectCount / prev.total) * 100) : 0;
+      merged.set(normalizedKey, prev);
+    }
+    return Array.from(merged.values()).sort((a, b) => {
+      if (a.accuracyPct !== b.accuracyPct) return a.accuracyPct - b.accuracyPct;
+      if (b.needsReviewCount !== a.needsReviewCount) return b.needsReviewCount - a.needsReviewCount;
+      return b.total - a.total;
+    });
   } catch {
     return [];
   }
@@ -289,8 +298,9 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
   const text = (raw ?? '').trim();
   if (!text) return [];
 
-  // Mendukung format terstruktur berlabel (untuk Tahap 2 nanti) maupun paragraf standar saat ini.
-  const structuredPattern = /(?:^|\n)\s*\*{0,2}(Konsep(?:\s+Kunci)?|Langkah(?:\s+Cepat)?|Trik\s+Cepat|Analisis\s+Opsi|Prinsip\s+ASN|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
+  // Mendukung format terstruktur berlabel santai maupun label baku serta paragraf standar.
+  const structuredPattern =
+    /(?:^|\n)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Prinsip\s+ASN|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
   const matches = [...text.matchAll(structuredPattern)];
 
   if (matches.length >= 2) {

@@ -3,8 +3,7 @@ import {
   getServerSupabase,
   isUuid,
   isValidUserId,
-  checkMemoryRateLimit,
-  getClientRateKey,
+  checkPersistentRateLimit,
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
 
@@ -35,11 +34,11 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: 'userId tidak valid.' }, { status: 400 });
   }
 
-  if (!checkMemoryRateLimit(getClientRateKey(req, 'photobooth-delete', userId), 15, 60_000)) {
+  const ctx = getServerSupabase();
+  if (!(await checkPersistentRateLimit(req, 'photobooth-delete', 15, 60_000, userId, ctx))) {
     return NextResponse.json({ ok: false, error: 'Terlalu banyak permintaan hapus.' }, { status: 429 });
   }
 
-  const ctx = getServerSupabase();
   if (!ctx) {
     return NextResponse.json({ ok: false, error: 'Supabase belum dikonfigurasi.' }, { status: 503 });
   }

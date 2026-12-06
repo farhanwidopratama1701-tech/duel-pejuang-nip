@@ -2,13 +2,15 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X } from 'lucide-react';
+import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
+import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
 import { generateTryoutRoomCode, shuffleArray } from '@/lib/tryoutLogic';
 import { isPlayableQuestion, getOrCreateUserId } from '@/lib/gameLogic';
 import { detectDevice } from '@/lib/presenceSupabase';
 import { SOAL_COMPOSITION, type TryoutParticipant, type TryoutQuestion } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
+import PlayerAvatar from '../PlayerAvatar';
 
 interface TryoutRoomLobbyProps {
   nickname: string;
@@ -42,10 +44,30 @@ export default function TryoutRoomLobby({
   const [maxP, setMaxP] = useState(10);
   const [error, setError] = useState('');
   const [myUserId, setMyUserId] = useState('');
+  const [isCreating, setIsCreating] = useState(false);
+  const [isJoining, setIsJoining] = useState(false);
+  const [isStartingExam, setIsStartingExam] = useState(false);
+  const [openTryoutRooms, setOpenTryoutRooms] = useState<OpenRoomListing[]>([]);
+  const [isPublicRoom, setIsPublicRoom] = useState(true);
   const channelRef = useRef<RealtimeChannel | null>(null);
+  const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
+  const connectTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const participantsRef = useRef<TryoutParticipant[]>([]);
   const maxPRef = useRef(maxP);
+  const allQuestionsRef = useRef(allQuestions);
   const handingOffChannelRef = useRef(false);
+  const actionLockRef = useRef(false);
+
+  useEffect(() => {
+    allQuestionsRef.current = allQuestions;
+  }, [allQuestions]);
+
+  const clearPendingTimeout = () => {
+    if (connectTimeoutRef.current) {
+      clearTimeout(connectTimeoutRef.current);
+      connectTimeoutRef.current = null;
+    }
+  };
 
   useEffect(() => {
     participantsRef.current = participants;
@@ -71,11 +93,45 @@ export default function TryoutRoomLobby({
   // Cleanup channel on unmount unless handed off to TryoutRoomExamView
   useEffect(() => {
     return () => {
+      clearPendingTimeout();
+      publisherRef.current?.stop();
       if (!handingOffChannelRef.current) {
         channelRef.current?.unsubscribe();
       }
     };
   }, []);
+
+  // Subscribe open tryout rooms in choose view
+  useEffect(() => {
+    if (mode !== 'choose' || !supabase) return;
+    return subscribeOpenRooms('tryout', (rooms) => {
+      setOpenTryoutRooms(rooms);
+    });
+  }, [mode]);
+
+  // Publish open tryout room when host is in waiting room & toggled public
+  useEffect(() => {
+    if (mode !== 'waiting' || !isHost || !isPublicRoom || !roomCode || !myUserId || isStartingExam) {
+      publisherRef.current?.stop();
+      publisherRef.current = null;
+      return;
+    }
+    const pub = startOpenRoomPublisher({
+      kind: 'tryout',
+      roomCode,
+      hostUserId: myUserId,
+      hostName: nickname || 'Host',
+      playerCount: participants.length,
+      maxPlayers: maxP,
+    });
+    publisherRef.current = pub;
+    return () => {
+      pub.stop();
+      if (publisherRef.current === pub) {
+        publisherRef.current = null;
+      }
+    };
+  }, [mode, isHost, isPublicRoom, roomCode, myUserId, nickname, participants.length, maxP, isStartingExam]);
 
   const ensureClientUserId = () => {
     if (myUserId) return myUserId;
@@ -86,14 +142,24 @@ export default function TryoutRoomLobby({
 
   // ── Buat Room ──────────────────────────────────────────
   const handleCreateRoom = () => {
-    if (!supabase) return;
+    if (actionLockRef.current || isCreating || isJoining) return;
+    if (!supabase) {
+      setError('Fitur Tryout Bareng memerlukan koneksi ke server Supabase.');
+      return;
+    }
+
+    actionLockRef.current = true;
+    clearPendingTimeout();
+    channelRef.current?.unsubscribe();
+    channelRef.current = null;
+
     const uid = ensureClientUserId();
     const code = generateTryoutRoomCode();
     handingOffChannelRef.current = false;
     setRoomCode(code);
     setIsHost(true);
     setError('');
-    setMode('waiting');
+    setIsCreating(true);
 
     const me: TryoutParticipant = {
       userId: uid,
@@ -110,6 +176,17 @@ export default function TryoutRoomLobby({
       config: { presence: { key: uid } },
     });
     channelRef.current = channel;
+
+    let subscribed = false;
+    connectTimeoutRef.current = setTimeout(() => {
+      if (!subscribed) {
+        channel.unsubscribe();
+        channelRef.current = null;
+        actionLockRef.current = false;
+        setIsCreating(false);
+        setError('Waktu koneksi habis saat membuat room. Periksa jaringan lalu coba lagi.');
+      }
+    }, 6000);
 
     channel
       .on('broadcast', { event: 'participant_join' }, ({ payload }) => {
@@ -157,19 +234,49 @@ export default function TryoutRoomLobby({
           return next;
         });
       })
-      .subscribe();
+      .subscribe((status) => {
+        if (status === 'SUBSCRIBED') {
+          subscribed = true;
+          clearPendingTimeout();
+          actionLockRef.current = false;
+          setIsCreating(false);
+          setMode('waiting');
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+          subscribed = true;
+          clearPendingTimeout();
+          channel.unsubscribe();
+          channelRef.current = null;
+          actionLockRef.current = false;
+          setIsCreating(false);
+          setError('Gagal membuat room tryout. Coba ulangi beberapa saat lagi.');
+        }
+      });
   };
 
   // ── Gabung Room ────────────────────────────────────────
-  const handleJoinRoom = () => {
-    if (!supabase || !joinInput.trim()) return;
+  const handleJoinRoom = (overrideCode?: string) => {
+    if (actionLockRef.current || isCreating || isJoining) return;
+    const code = (overrideCode ?? joinInput).trim().toUpperCase();
+    if (!code) {
+      setError('Masukkan kode room terlebih dahulu.');
+      return;
+    }
+    if (!supabase) {
+      setError('Fitur Tryout Bareng memerlukan koneksi ke server Supabase.');
+      return;
+    }
+
+    actionLockRef.current = true;
+    clearPendingTimeout();
+    channelRef.current?.unsubscribe();
+    channelRef.current = null;
+
     const uid = ensureClientUserId();
-    const code = joinInput.trim().toUpperCase();
     handingOffChannelRef.current = false;
     setRoomCode(code);
     setIsHost(false);
-    setMode('waiting');
     setError('');
+    setIsJoining(true);
 
     const me: TryoutParticipant = {
       userId: uid,
@@ -184,8 +291,25 @@ export default function TryoutRoomLobby({
     const channel = supabase.channel(`tryout-room-${code}`);
     channelRef.current = channel;
 
+    let joined = false;
+    connectTimeoutRef.current = setTimeout(() => {
+      if (!joined) {
+        channel.unsubscribe();
+        channelRef.current = null;
+        actionLockRef.current = false;
+        setIsJoining(false);
+        setMode('choose');
+        setError(`Room "${code}" tidak ditemukan atau host belum siap. Periksa kembali kode room.`);
+      }
+    }, 6000);
+
     channel
       .on('broadcast', { event: 'room_state' }, ({ payload }) => {
+        joined = true;
+        clearPendingTimeout();
+        actionLockRef.current = false;
+        setIsJoining(false);
+        setMode('waiting');
         const { maxParticipants, participants: remoteList } = payload as {
           hostId: string;
           maxParticipants: number;
@@ -196,13 +320,19 @@ export default function TryoutRoomLobby({
           const merged = remoteList.some((x) => x.userId === uid) ? remoteList : [...remoteList, me];
           participantsRef.current = merged;
           setParticipants(merged);
+        } else {
+          setParticipants([me]);
         }
       })
       .on('broadcast', { event: 'room_rejected' }, ({ payload }) => {
         const { userId, reason } = payload as { userId: string; reason: string };
         if (userId === uid) {
+          joined = true;
+          clearPendingTimeout();
           channelRef.current?.unsubscribe();
           channelRef.current = null;
+          actionLockRef.current = false;
+          setIsJoining(false);
           setMode('choose');
           setError(reason || 'Gagal bergabung ke room.');
         }
@@ -235,8 +365,11 @@ export default function TryoutRoomLobby({
       .on('broadcast', { event: 'participant_kicked' }, ({ payload }) => {
         const { userId } = payload as { userId: string };
         if (userId === uid) {
+          clearPendingTimeout();
           channelRef.current?.unsubscribe();
           channelRef.current = null;
+          actionLockRef.current = false;
+          setIsJoining(false);
           setMode('choose');
           setError('Kamu dikeluarkan oleh host dari room ini.');
         } else {
@@ -248,12 +381,16 @@ export default function TryoutRoomLobby({
         }
       })
       .on('broadcast', { event: 'exam_start' }, ({ payload }) => {
+        joined = true;
+        clearPendingTimeout();
+        actionLockRef.current = false;
+        setIsJoining(false);
         const { questionIds, participants: roster, startedAtMs } = payload as {
           questionIds: string[];
           participants?: TryoutParticipant[];
           startedAtMs?: number;
         };
-        const playablePool = allQuestions.filter(isPlayableQuestion);
+        const playablePool = allQuestionsRef.current.filter(isPlayableQuestion);
         const byId = new Map(playablePool.map((q) => [q.id, q]));
         const selected = questionIds
           .map((id) => byId.get(id))
@@ -269,14 +406,24 @@ export default function TryoutRoomLobby({
           startedAtMs
         );
       })
-      .subscribe(() => {
-        // Umumkan ke semua bahwa kita join
-        channel.send({
-          type: 'broadcast',
-          event: 'participant_join',
-          payload: me,
-        });
-        setParticipants([me]);
+      .subscribe((status) => {
+        if (status === 'SUBSCRIBED') {
+          channel.send({
+            type: 'broadcast',
+            event: 'participant_join',
+            payload: me,
+          });
+          setParticipants([me]);
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+          joined = true;
+          clearPendingTimeout();
+          channel.unsubscribe();
+          channelRef.current = null;
+          actionLockRef.current = false;
+          setIsJoining(false);
+          setMode('choose');
+          setError('Gagal terhubung ke room tryout. Periksa jaringan lalu coba lagi.');
+        }
       });
   };
 
@@ -300,13 +447,24 @@ export default function TryoutRoomLobby({
 
   // ── Host Mulai ──────────────────────────────────────────
   const handleHostStart = () => {
-    if (!channelRef.current) return;
-    const uid = ensureClientUserId();
-    const playable = allQuestions.filter(isPlayableQuestion);
+    if (actionLockRef.current || isStartingExam || !channelRef.current) return;
+    const playable = allQuestionsRef.current.filter(isPlayableQuestion);
     const twk = shuffleArray(playable.filter((q) => q.kategori === 'TWK')).slice(0, SOAL_COMPOSITION.TWK);
     const tiu = shuffleArray(playable.filter((q) => q.kategori === 'TIU')).slice(0, SOAL_COMPOSITION.TIU);
     const tkp = shuffleArray(playable.filter((q) => q.kategori === 'TKP')).slice(0, SOAL_COMPOSITION.TKP);
     const selected = [...twk, ...tiu, ...tkp];
+    if (selected.length === 0) {
+      setError('Bank soal tidak tersedia untuk memulai ujian. Silakan muat ulang halaman.');
+      return;
+    }
+
+    actionLockRef.current = true;
+    setIsStartingExam(true);
+    setError('');
+    publisherRef.current?.stop();
+    publisherRef.current = null;
+
+    const uid = ensureClientUserId();
     const questionIds = selected.map((q) => q.id);
     const startedAtMs = Date.now();
     const roster = participantsRef.current.length > 0 ? participantsRef.current : participants;
@@ -348,42 +506,67 @@ export default function TryoutRoomLobby({
   // ── View: Pilih mode ────────────────────────────────────
   if (mode === 'choose') {
     return (
-      <div className="min-h-full rounded-3xl overflow-hidden bg-gradient-to-b from-emerald-50 to-teal-50">
-        <div className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-3">
+      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
+        <div className="bg-[#0d1527] border-b border-slate-800 px-4 py-3">
           <div className="flex items-center gap-3 max-w-xl mx-auto">
-            <motion.button onClick={onBack} aria-label="Kembali" className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 active:shadow-none transition-all" whileTap={{ scale: 0.9 }}>
+            <motion.button
+              type="button"
+              onClick={() => {
+                clearPendingTimeout();
+                channelRef.current?.unsubscribe();
+                channelRef.current = null;
+                actionLockRef.current = false;
+                onBack();
+              }}
+              aria-label="Kembali ke Tryout"
+              className="w-11 h-11 rounded-xl border border-slate-700 bg-[#18233d] text-slate-200 hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
+              whileTap={{ scale: 0.94 }}
+            >
               <ArrowLeft className="w-5 h-5" />
             </motion.button>
             <div>
-              <h1 className="font-black text-slate-900 text-xl">👥 Tryout Bareng</h1>
-              <p className="text-xs text-slate-500 font-semibold">Ujian sinkron, hasil bareng</p>
+              <h1 className="font-display font-black text-white text-lg">👥 Tryout Bareng</h1>
+              <p className="text-xs text-slate-400 font-semibold">Ujian sinkron, hasil bareng</p>
             </div>
           </div>
         </div>
 
-        <div className="max-w-xl mx-auto px-4 py-6 flex flex-col gap-4">
+        <div className="max-w-xl mx-auto px-4 py-5 pb-6 flex flex-col gap-4">
           {error && (
-            <div className="bg-red-50 border-2 border-red-300 rounded-2xl p-3 text-sm font-bold text-red-700">
-              ⚠️ {error}
+            <div role="alert" className="bg-rose-500/15 border border-rose-500/40 rounded-2xl p-3 text-xs sm:text-sm font-bold text-rose-200 flex items-start gap-2">
+              <AlertCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
+              <span className="flex-1">{error}</span>
             </div>
           )}
 
           {/* Info cara kerja */}
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="bg-emerald-600 rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 text-white">
-            <h2 className="font-black text-base mb-2">ℹ️ Cara Kerja</h2>
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="bg-[#131c31] rounded-2xl border border-emerald-500/30 p-4 text-white">
+            <h2 className="font-display font-black text-sm text-emerald-300 mb-2">ℹ️ Cara Kerja</h2>
             {['Host buat room → dapat kode → bagikan ke teman', 'Semua peserta klik Siap → host mulai ujian', 'Soal sama, timer bersamaan, dikerjakan sendiri', 'Setelah semua submit → leaderboard muncul bersama'].map((s, i) => (
-              <p key={i} className="text-sm text-white/90 font-semibold flex gap-2 mb-1">
-                <span className="text-white/60">{i + 1}.</span>{s}
+              <p key={i} className="text-xs sm:text-sm text-slate-300 font-semibold flex gap-2 mb-1">
+                <span className="text-emerald-400 font-black">{i + 1}.</span>{s}
               </p>
             ))}
           </motion.div>
 
           {/* Maks peserta */}
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="bg-white rounded-2xl border-2 border-slate-200 p-4">
-            <label className="font-black text-slate-900 text-sm block mb-2">Maks. Peserta Room</label>
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 }} className="bg-[#131c31] rounded-2xl border border-slate-800 p-4">
+            <label className="font-display font-extrabold text-slate-300 text-xs uppercase tracking-wider block mb-2.5">
+              Maks. Peserta Room
+            </label>
             <div className="flex gap-2">
               {[2, 5, 10, 20, 50].map((n) => (
-                <button key={n} onClick={() => setMaxP(n)} className={`flex-1 py-2 rounded-xl border-2 font-black text-sm transition-all ${maxP === n ? 'border-emerald-500 bg-emerald-50 text-emerald-700' : 'border-slate-200 bg-white text-slate-600'}`}>
+                <button
+                  key={n}
+                  type="button"
+                  disabled={isCreating || isJoining}
+                  onClick={() => setMaxP(n)}
+                  className={`flex-1 min-h-[44px] py-2 rounded-xl border font-display font-black text-sm transition-all cursor-pointer disabled:opacity-50 ${
+                    maxP === n
+                      ? 'border-emerald-400 bg-emerald-500/20 text-emerald-300'
+                      : 'border-slate-700 bg-[#18233d] text-slate-300 hover:border-slate-500'
+                  }`}
+                >
                   {n}
                 </button>
               ))}
@@ -391,26 +574,100 @@ export default function TryoutRoomLobby({
           </motion.div>
 
           {/* Tombol buat / gabung */}
-          <motion.button onClick={handleCreateRoom} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="flex items-center gap-4 w-full px-5 py-4 bg-gradient-to-r from-emerald-500 to-teal-600 text-white rounded-2xl border-2 border-slate-900 shadow-[5px_5px_0px_0px_#0f172a] active:translate-y-1 active:shadow-[2px_2px_0px_0px_#0f172a] transition-all" whileTap={{ scale: 0.98 }}>
-            <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center text-2xl">🏠</div>
-            <div className="text-left flex-1">
-              <p className="font-black text-lg">Buat Room</p>
-              <p className="text-white/80 text-sm font-semibold">Jadi host, bagikan kode ke teman</p>
+          <motion.button
+            type="button"
+            onClick={handleCreateRoom}
+            disabled={isCreating || isJoining}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.14 }}
+            className="flex items-center gap-4 w-full px-5 py-4 bg-emerald-500 hover:bg-emerald-400 text-white rounded-2xl border-b-[5px] border-emerald-700 active:border-b-0 transition-all cursor-pointer disabled:opacity-70 disabled:cursor-not-allowed"
+            whileTap={{ scale: 0.98 }}
+          >
+            <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center text-2xl flex-shrink-0">
+              {isCreating ? <Loader2 className="w-6 h-6 animate-spin text-white" /> : '🏠'}
+            </div>
+            <div className="text-left flex-1 min-w-0">
+              <p className="font-display font-black text-lg leading-tight">{isCreating ? 'Menyiapkan Room…' : 'Buat Room'}</p>
+              <p className="text-emerald-50/90 text-xs sm:text-sm font-semibold mt-0.5">
+                {isCreating ? 'Menghubungkan ke server realtime…' : 'Jadi host, bagikan kode ke teman'}
+              </p>
             </div>
           </motion.button>
 
-          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }} className="flex gap-2">
+          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="flex gap-2">
             <input
               value={joinInput}
-              onChange={(e) => setJoinInput(e.target.value.toUpperCase())}
-              placeholder="Kode Room (mis: TRY-X7K)"
+              onChange={(e) => {
+                setJoinInput(e.target.value.toUpperCase());
+                if (error) setError('');
+              }}
+              placeholder="Kode (mis: TRY123)"
               maxLength={8}
-              className="flex-1 border-2 border-slate-900 rounded-xl px-3 py-3 font-bold text-slate-900 focus:outline-none focus:border-emerald-500 uppercase tracking-widest bg-white shadow-[2px_2px_0px_0px_#0f172a]"
+              disabled={isCreating || isJoining}
+              className="flex-1 min-w-0 border border-slate-700 rounded-xl px-3 py-3 font-display font-extrabold text-xs sm:text-sm text-white focus:outline-none focus:border-sky-400 uppercase tracking-wider sm:tracking-widest bg-[#0b1120] disabled:opacity-60"
             />
-            <motion.button onClick={handleJoinRoom} disabled={!joinInput.trim()} className="bg-indigo-500 hover:bg-indigo-600 disabled:opacity-40 text-white font-black px-5 rounded-xl border-2 border-slate-900 shadow-[3px_3px_0px_0px_#0f172a] active:translate-y-1 active:shadow-none transition-all" whileTap={{ scale: 0.96 }}>
-              Masuk
+            <motion.button
+              type="button"
+              onClick={() => handleJoinRoom()}
+              disabled={!joinInput.trim() || isCreating || isJoining}
+              className="bg-sky-500 hover:bg-sky-400 disabled:opacity-40 text-white font-display font-black px-5 min-h-[44px] rounded-xl border-b-4 border-sky-700 active:border-b-0 transition-all flex items-center gap-1.5 cursor-pointer disabled:cursor-not-allowed flex-shrink-0"
+              whileTap={{ scale: 0.96 }}
+            >
+              {isJoining ? (
+                <>
+                  <Loader2 className="w-4 h-4 animate-spin" />
+                  Masuk…
+                </>
+              ) : (
+                'Masuk'
+              )}
             </motion.button>
           </motion.div>
+
+          {/* Open Tryout Rooms */}
+          {supabase && (
+            <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5">
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <span className="flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-300">
+                  <Globe className="w-3.5 h-3.5" />
+                  Room Tryout Terbuka ({openTryoutRooms.length})
+                </span>
+                <span className="text-[10px] font-bold text-slate-500">Realtime</span>
+              </div>
+              {openTryoutRooms.length === 0 ? (
+                <p className="text-xs text-slate-400">
+                  Belum ada room tryout terbuka. Buat room baru agar teman lain bisa langsung ikut!
+                </p>
+              ) : (
+                <div className="flex flex-col gap-2">
+                  {openTryoutRooms.slice(0, 6).map((room) => (
+                    <div
+                      key={room.roomCode}
+                      className="flex items-center justify-between gap-2 rounded-xl bg-[#0b1120] border border-slate-800 px-3 py-2"
+                    >
+                      <div className="min-w-0">
+                        <p className="text-xs font-display font-extrabold text-white truncate">
+                          Room {room.hostName}
+                        </p>
+                        <p className="text-[10px] text-slate-400">
+                          Kode {room.roomCode} · {room.playerCount}/{room.maxPlayers} peserta
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        disabled={isCreating || isJoining}
+                        onClick={() => handleJoinRoom(room.roomCode)}
+                        className="min-h-[36px] px-3 py-1 rounded-lg bg-sky-500 hover:bg-sky-400 text-white font-display font-black text-xs flex-shrink-0 cursor-pointer disabled:opacity-50"
+                      >
+                        Masuk
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
         </div>
       </div>
     );
@@ -418,51 +675,83 @@ export default function TryoutRoomLobby({
 
   // ── View: Ruang Tunggu ──────────────────────────────────
   return (
-    <div className="min-h-full rounded-3xl overflow-hidden bg-gradient-to-b from-emerald-50 to-teal-50">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
       {/* Header */}
-      <div className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-3">
+      <div className="bg-[#0d1527] border-b border-slate-800 px-4 py-3">
         <div className="flex items-center gap-3 max-w-xl mx-auto">
           <motion.button
+            type="button"
             onClick={() => {
+              clearPendingTimeout();
+              actionLockRef.current = false;
+              setIsStartingExam(false);
               channelRef.current?.send({ type: 'broadcast', event: 'participant_leave', payload: { userId: myUserId } });
               channelRef.current?.unsubscribe();
+              channelRef.current = null;
               setMode('choose');
               setParticipants([]);
             }}
-            aria-label="Kembali"
-            className="w-9 h-9 rounded-xl border-2 border-slate-900 bg-slate-100 flex items-center justify-center shadow-[2px_2px_0px_0px_#0f172a] active:translate-y-0.5 transition-all"
-            whileTap={{ scale: 0.9 }}
+            aria-label="Kembali ke pilihan room"
+            className="w-11 h-11 rounded-xl border border-slate-700 bg-[#18233d] text-slate-200 hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
+            whileTap={{ scale: 0.94 }}
           >
             <ArrowLeft className="w-5 h-5" />
           </motion.button>
-          <div className="flex-1">
-            <h1 className="font-black text-slate-900 text-xl">Ruang Tunggu</h1>
-            <p className="text-xs text-slate-500 font-semibold">{isHost ? '👑 Kamu adalah host' : '🎯 Menunggu host memulai'}</p>
+          <div className="flex-1 min-w-0">
+            <h1 className="font-display font-black text-white text-lg">Ruang Tunggu</h1>
+            <p className="text-xs text-slate-400 font-semibold">{isHost ? '👑 Kamu adalah host' : '🎯 Menunggu host memulai'}</p>
           </div>
-          <div className="flex items-center gap-1 text-sm font-bold text-slate-600">
-            <Users className="w-4 h-4" />
+          <div className="flex items-center gap-1 text-sm font-bold text-slate-300 tabular-nums">
+            <Users className="w-4 h-4 text-sky-400" />
             {participants.length}/{maxP}
           </div>
         </div>
       </div>
 
-      <div className="max-w-xl mx-auto px-4 py-4 flex flex-col gap-4">
+      <div className="max-w-xl mx-auto px-4 py-4 pb-6 flex flex-col gap-4">
+        {error && (
+          <div role="alert" className="bg-rose-500/15 border border-rose-500/40 rounded-2xl p-3 text-xs sm:text-sm font-bold text-rose-200 flex items-start gap-2">
+            <AlertCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
+            <span className="flex-1">{error}</span>
+          </div>
+        )}
 
         {/* Kode room */}
-        <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="bg-emerald-600 rounded-2xl border-2 border-slate-900 shadow-[4px_4px_0px_0px_#0f172a] p-4 text-center">
-          <p className="text-white/70 text-xs font-bold mb-1">KODE ROOM</p>
-          <p className="text-4xl font-black text-white tracking-widest mb-3">{roomCode}</p>
-          <button onClick={handleCopy} className={`flex items-center gap-2 mx-auto px-4 py-2 rounded-xl border-2 font-bold text-sm transition-all ${copied ? 'border-white bg-white text-emerald-700' : 'border-white/50 bg-white/20 text-white hover:bg-white/30'}`}>
+        <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="bg-[#131c31] rounded-2xl border border-emerald-500/40 p-4 text-center">
+          <p className="text-emerald-300 text-xs font-extrabold uppercase tracking-wider mb-1">KODE ROOM</p>
+          <p className="text-4xl font-display font-black text-white tracking-widest mb-3">{roomCode}</p>
+          <button
+            type="button"
+            onClick={handleCopy}
+            className={`flex items-center gap-2 mx-auto px-4 min-h-[44px] py-2 rounded-xl border font-display font-bold text-sm transition-all cursor-pointer ${
+              copied ? 'border-emerald-400 bg-emerald-500/20 text-emerald-200' : 'border-slate-600 bg-[#18233d] text-slate-200 hover:border-slate-500'
+            }`}
+          >
             {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
             {copied ? 'Tersalin!' : 'Salin Kode'}
           </button>
+
+          {isHost && (
+            <button
+              type="button"
+              onClick={() => setIsPublicRoom((v) => !v)}
+              className={`mt-2.5 inline-flex items-center gap-1.5 px-3 min-h-[36px] py-1.5 rounded-xl border text-[11px] font-display font-extrabold cursor-pointer ${
+                isPublicRoom
+                  ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-200'
+                  : 'border-slate-700 bg-[#0b1120] text-slate-300'
+              }`}
+            >
+              {isPublicRoom ? <Globe className="w-3.5 h-3.5" /> : <Lock className="w-3.5 h-3.5" />}
+              {isPublicRoom ? 'Room Terbuka (Publik)' : 'Room Privat (Khusus Kode)'}
+            </button>
+          )}
         </motion.div>
 
         {/* Daftar peserta */}
-        <div className="bg-white rounded-2xl border-2 border-slate-200 shadow-[3px_3px_0px_0px_#cbd5e1] overflow-hidden">
-          <div className="px-4 py-3 border-b border-slate-100 flex items-center gap-2">
-            <Users className="w-4 h-4 text-slate-500" />
-            <h3 className="font-black text-slate-900 text-sm">Peserta ({participants.length})</h3>
+        <div className="bg-[#131c31] rounded-2xl border border-slate-800 overflow-hidden">
+          <div className="px-4 py-3 border-b border-slate-800 bg-[#0d1527] flex items-center gap-2">
+            <Users className="w-4 h-4 text-sky-400" />
+            <h3 className="font-display font-black text-white text-sm">Peserta ({participants.length})</h3>
           </div>
 
           <AnimatePresence>
@@ -473,37 +762,46 @@ export default function TryoutRoomLobby({
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: 20 }}
                 transition={{ delay: i * 0.05 }}
-                className="flex items-center gap-3 px-4 py-3 border-b border-slate-50 last:border-0"
+                className="flex items-center gap-3 px-4 py-3 border-b border-slate-800/70 last:border-0"
               >
                 {/* Avatar */}
-                <div className={`w-9 h-9 rounded-xl border-2 border-slate-900 flex items-center justify-center font-black text-white text-sm flex-shrink-0 ${p.userId === myUserId ? 'bg-indigo-500' : 'bg-slate-500'}`}>
-                  {p.nickname.slice(0, 2).toUpperCase()}
-                </div>
+                <PlayerAvatar
+                  nickname={p.nickname}
+                  tone={p.userId === myUserId ? 'indigo' : 'slate'}
+                  size="sm"
+                />
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5">
-                    <span className="font-bold text-slate-900 text-sm truncate">{p.nickname}</span>
+                    <span className="font-bold text-white text-sm truncate">{p.nickname}</span>
                     {p.deviceType && (
                       <span
                         title={p.deviceType === 'mobile' ? 'HP (Mobile)' : 'Web Desktop'}
-                        className={`text-[10px] font-bold px-1.5 py-0.5 rounded border border-slate-200 ${
-                          p.deviceType === 'mobile' ? 'bg-rose-50 text-rose-600' : 'bg-indigo-50 text-indigo-600'
+                        className={`text-[10px] font-bold px-1.5 py-0.5 rounded border ${
+                          p.deviceType === 'mobile'
+                            ? 'bg-rose-500/15 border-rose-500/30 text-rose-300'
+                            : 'bg-sky-500/15 border-sky-500/30 text-sky-300'
                         }`}
                       >
                         {p.deviceType === 'mobile' ? '📱' : '💻'}
                       </span>
                     )}
-                    {i === 0 && <Crown className="w-3.5 h-3.5 text-yellow-500 fill-yellow-400 flex-shrink-0" />}
+                    {i === 0 && <Crown className="w-3.5 h-3.5 text-amber-400 fill-amber-400 flex-shrink-0" />}
                     {p.userId === myUserId && <span className="text-xs text-slate-400">(kamu)</span>}
                   </div>
                 </div>
                 {/* Status ready */}
-                <span className={`text-xs font-black px-2 py-1 rounded-lg flex-shrink-0 ${p.isReady ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-400'}`}>
+                <span className={`text-xs font-black px-2 py-1 rounded-lg flex-shrink-0 ${p.isReady ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-[#18233d] text-slate-400 border border-slate-700'}`}>
                   {p.isReady ? '✅ Siap' : '⏳ Belum'}
                 </span>
                 {/* Kick button (host only, bukan diri sendiri) */}
                 {isHost && p.userId !== myUserId && (
-                  <button onClick={() => handleKick(p.userId)} className="w-7 h-7 rounded-lg bg-red-50 border border-red-200 flex items-center justify-center text-red-400 hover:bg-red-100 transition-colors flex-shrink-0">
-                    <X className="w-3.5 h-3.5" />
+                  <button
+                    type="button"
+                    aria-label={`Keluarkan ${p.nickname}`}
+                    onClick={() => handleKick(p.userId)}
+                    className="w-9 h-9 rounded-lg bg-rose-500/15 border border-rose-500/30 flex items-center justify-center text-rose-300 hover:bg-rose-500/25 transition-colors flex-shrink-0 cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
                   </button>
                 )}
               </motion.div>
@@ -513,7 +811,7 @@ export default function TryoutRoomLobby({
           {participants.length === 1 && (
             <div className="px-4 py-6 text-center">
               <motion.div animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 2, ease: 'linear' }} className="inline-block mb-2">
-                <Loader2 className="w-8 h-8 text-slate-300" />
+                <Loader2 className="w-7 h-7 text-slate-500" />
               </motion.div>
               <p className="text-sm text-slate-400 font-semibold">Menunggu peserta lain...</p>
             </div>
@@ -522,13 +820,14 @@ export default function TryoutRoomLobby({
 
         {/* Tombol Siap */}
         <motion.button
+          type="button"
           onClick={handleToggleReady}
-          className={`w-full py-4 font-black text-lg rounded-2xl border-2 border-slate-900 transition-all active:translate-y-1 active:shadow-none ${
+          className={`w-full min-h-[44px] py-3.5 font-display font-black text-base rounded-2xl transition-all cursor-pointer ${
             myState?.isReady
-              ? 'bg-slate-200 text-slate-600 shadow-[3px_3px_0px_0px_#0f172a]'
-              : 'bg-emerald-500 hover:bg-emerald-600 text-white shadow-[4px_4px_0px_0px_#0f172a]'
+              ? 'bg-[#18233d] border border-slate-700 text-slate-200 hover:bg-[#1f2d4f]'
+              : 'bg-emerald-500 hover:bg-emerald-400 text-white border-b-4 border-emerald-700 active:border-b-0'
           }`}
-          whileTap={{ y: 4 }}
+          whileTap={{ y: 3 }}
         >
           <span className="flex items-center justify-center gap-2">
             <Shield className="w-5 h-5" />
@@ -544,18 +843,20 @@ export default function TryoutRoomLobby({
                 initial={{ opacity: 0, y: 12, scale: 0.95 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
+                type="button"
+                disabled={isStartingExam}
                 onClick={handleHostStart}
-                className="w-full py-4 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-black text-lg rounded-2xl border-2 border-slate-900 shadow-[5px_5px_0px_0px_#0f172a] active:translate-y-1 active:shadow-[2px_2px_0px_0px_#0f172a] transition-all"
+                className="w-full min-h-[44px] py-4 bg-sky-500 hover:bg-sky-400 text-white font-display font-black text-base rounded-2xl border-b-4 border-sky-700 active:border-b-0 transition-all cursor-pointer disabled:opacity-70 disabled:cursor-not-allowed"
                 whileTap={{ scale: 0.97 }}
               >
                 <span className="flex items-center justify-center gap-2">
-                  <Play className="w-5 h-5" />
-                  Mulai Ujian! ({participants.length} peserta)
+                  {isStartingExam ? <Loader2 className="w-5 h-5 animate-spin" /> : <Play className="w-5 h-5" />}
+                  {isStartingExam ? 'Memulai ujian…' : `Mulai Ujian! (${participants.length} peserta)`}
                 </span>
               </motion.button>
             )}
             {!allReady && participants.length >= 2 && (
-              <p className="text-center text-sm text-slate-500 font-semibold">
+              <p className="text-center text-sm text-slate-400 font-semibold">
                 ⏳ Tunggu semua peserta klik Siap...
               </p>
             )}

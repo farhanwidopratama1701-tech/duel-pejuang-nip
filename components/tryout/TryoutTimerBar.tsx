@@ -10,6 +10,7 @@ interface TryoutTimerBarProps {
   totalSeconds?: number;
   answeredCount: number;
   totalQuestions: number;
+  modeLabel?: string;
 }
 
 export default function TryoutTimerBar({
@@ -17,29 +18,33 @@ export default function TryoutTimerBar({
   totalSeconds = EXAM_DURATION_SECONDS,
   answeredCount,
   totalQuestions,
+  modeLabel,
 }: TryoutTimerBarProps) {
-  const pct      = Math.max(0, Math.min(100, (timeLeftSeconds / totalSeconds) * 100));
-  const isWarning = timeLeftSeconds <= 10 * 60;
-  const isDanger  = timeLeftSeconds <= 3 * 60;
-  const isShake   = timeLeftSeconds <= 60 && timeLeftSeconds > 0; // < 1 menit
+  const safeTotal = Math.max(1, totalSeconds);
+  const pct = Math.max(0, Math.min(100, (timeLeftSeconds / safeTotal) * 100));
+  const warningThreshold = Math.min(10 * 60, Math.round(safeTotal * 0.25));
+  const dangerThreshold = Math.min(3 * 60, Math.round(safeTotal * 0.1));
+  const isWarning = timeLeftSeconds <= warningThreshold;
+  const isDanger = timeLeftSeconds <= dangerThreshold;
+  const isShake = timeLeftSeconds <= 60 && timeLeftSeconds > 0; // < 1 menit
 
   const barColor = isDanger
-    ? 'bg-red-500'
+    ? 'bg-rose-500'
     : isWarning
-    ? 'bg-orange-400'
+    ? 'bg-amber-400'
     : 'bg-emerald-500';
 
   return (
     <motion.div
-      className="bg-white border-b-2 border-slate-900 shadow-[0_3px_0px_0px_#0f172a] px-4 py-2"
+      className="bg-[#11192c] border-b border-slate-800 px-4 py-2.5 flex-shrink-0"
       animate={isShake ? { x: [-2, 2, -2, 2, 0] } : { x: 0 }}
       transition={isShake ? { duration: 0.3, ease: 'easeInOut', repeat: Infinity, repeatDelay: 0.7 } : {}}
     >
       <div className="flex items-center justify-between mb-1.5">
         {/* Timer */}
         <motion.div
-          className={`flex items-center gap-1.5 font-black text-xl tabular-nums ${
-            isDanger ? 'text-red-600' : isWarning ? 'text-orange-500' : 'text-slate-900'
+          className={`flex items-center gap-1.5 font-display font-black text-xl tabular-nums ${
+            isDanger ? 'text-rose-400' : isWarning ? 'text-amber-400' : 'text-white'
           }`}
           animate={isDanger ? { scale: [1, 1.05, 1] } : { scale: 1 }}
           transition={{ repeat: isDanger ? Infinity : 0, duration: 0.6 }}
@@ -49,14 +54,21 @@ export default function TryoutTimerBar({
         </motion.div>
 
         {/* Progress soal */}
-        <div className="text-sm font-bold text-slate-600">
-          <span className="text-slate-900 font-black">{answeredCount}</span>
-          <span className="text-slate-400">/{totalQuestions} dijawab</span>
+        <div className="flex items-center gap-2 text-sm font-bold text-slate-400 tabular-nums">
+          {modeLabel && (
+            <span className="hidden sm:inline-block rounded-lg border border-slate-700 bg-[#18233d] px-2 py-0.5 text-[11px] font-extrabold text-sky-300">
+              {modeLabel}
+            </span>
+          )}
+          <span>
+            <span className="text-white font-black">{answeredCount}</span>
+            <span>/{totalQuestions} dijawab</span>
+          </span>
         </div>
       </div>
 
       {/* Progress bar */}
-      <div className="w-full h-2 bg-slate-200 rounded-full border border-slate-300 overflow-hidden">
+      <div className="w-full h-2 bg-slate-800 rounded-full border border-slate-700/80 overflow-hidden">
         <motion.div
           className={`h-full rounded-full transition-colors duration-500 ${barColor}`}
           animate={{ width: `${pct}%` }}
@@ -67,7 +79,7 @@ export default function TryoutTimerBar({
       {/* Warning text */}
       {isWarning && (
         <motion.p
-          className={`text-xs font-bold mt-1 text-center ${isDanger ? 'text-red-600' : 'text-orange-500'}`}
+          className={`text-xs font-bold mt-1 text-center ${isDanger ? 'text-rose-400' : 'text-amber-300'}`}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
         >

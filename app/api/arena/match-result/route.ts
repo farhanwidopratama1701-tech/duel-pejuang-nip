@@ -6,8 +6,7 @@ import {
   getServerSupabase,
   isValidUserId,
   sanitizeNickname,
-  checkMemoryRateLimit,
-  getClientRateKey,
+  checkPersistentRateLimit,
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
 import {
@@ -29,7 +28,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false, error: 'userId tidak valid.' }, { status: 400 });
   }
 
-  if (!checkMemoryRateLimit(getClientRateKey(req, 'arena-result', userId), 20, 60_000)) {
+  const ctx = getServerSupabase();
+  if (!(await checkPersistentRateLimit(req, 'arena-result', 20, 60_000, userId, ctx))) {
     return NextResponse.json({ ok: false, error: 'Terlalu banyak permintaan.' }, { status: 429 });
   }
 
@@ -43,7 +43,6 @@ export async function POST(req: Request) {
     : 'umum';
 
   const action = body.action === 'claim_mission' ? 'claim_mission' : 'match';
-  const ctx = getServerSupabase();
 
   let pointsDelta = 0;
   let streakMode: 'increment' | 'reset' | 'keep' = 'keep';

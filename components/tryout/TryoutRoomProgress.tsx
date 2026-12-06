@@ -20,17 +20,18 @@ export default function TryoutRoomProgress({
   const submitted = participants.filter((p) => p.isSubmitted).length;
 
   return (
-    <div className="bg-white border-b border-slate-100">
+    <div className="bg-[#0d1527] border-b border-slate-800 flex-shrink-0">
       {/* Header toggle */}
       <button
+        type="button"
         onClick={() => setExpanded(!expanded)}
-        className="w-full flex items-center justify-between px-4 py-2 hover:bg-slate-50 transition-colors"
+        className="w-full flex items-center justify-between px-4 py-2 hover:bg-[#131c31] transition-colors cursor-pointer"
       >
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-600">
-          <Users className="w-4 h-4" />
+        <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-slate-300">
+          <Users className="w-4 h-4 text-sky-400" />
           <span>
             {participants.length} Peserta ·{' '}
-            <span className="text-emerald-600">{submitted} selesai</span>
+            <span className="text-emerald-400">{submitted} selesai</span>
           </span>
         </div>
         {expanded
@@ -53,19 +54,24 @@ export default function TryoutRoomProgress({
                 const pct = Math.round((p.answeredCount / totalQuestions) * 100);
                 const isMe = p.userId === myUserId;
                 return (
-                  <div key={p.userId} className={`rounded-xl p-2 ${isMe ? 'bg-indigo-50 border border-indigo-200' : 'bg-slate-50'}`}>
+                  <div
+                    key={p.userId}
+                    className={`rounded-xl p-2.5 border ${
+                      isMe ? 'bg-sky-500/15 border-sky-400/40' : 'bg-[#131c31] border-slate-800'
+                    }`}
+                  >
                     <div className="flex items-center justify-between mb-1">
-                      <span className={`text-xs font-bold truncate max-w-32 ${isMe ? 'text-indigo-700' : 'text-slate-700'}`}>
+                      <span className={`text-xs font-bold truncate max-w-40 ${isMe ? 'text-sky-300' : 'text-slate-200'}`}>
                         {p.nickname}{isMe ? ' (kamu)' : ''}
                       </span>
-                      <span className={`text-xs font-black ${p.isSubmitted ? 'text-emerald-600' : 'text-slate-500'}`}>
+                      <span className={`text-xs font-black tabular-nums ${p.isSubmitted ? 'text-emerald-400' : 'text-slate-400'}`}>
                         {p.isSubmitted ? '✅ Selesai' : `${p.answeredCount}/${totalQuestions}`}
                       </span>
                     </div>
                     {/* Mini progress bar */}
-                    <div className="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
+                    <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
                       <motion.div
-                        className={`h-full rounded-full ${p.isSubmitted ? 'bg-emerald-400' : isMe ? 'bg-indigo-400' : 'bg-slate-400'}`}
+                        className={`h-full rounded-full ${p.isSubmitted ? 'bg-emerald-400' : isMe ? 'bg-sky-400' : 'bg-slate-500'}`}
                         animate={{ width: `${p.isSubmitted ? 100 : pct}%` }}
                         transition={{ duration: 0.5 }}
                       />

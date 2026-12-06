@@ -134,9 +134,54 @@ export function isPlayableQuestion(
   return Boolean(question.jawaban);
 }
 
+const SUBKATEGORI_ALIAS_MAP: Record<string, string> = {
+  soalcerita: 'Soal Cerita',
+  uud1945: 'UUD 1945',
+  tata_negara: 'Tata Negara',
+  belanegara: 'Bela Negara',
+  bhineka: 'Bhinneka Tunggal Ika',
+  bhinneka: 'Bhinneka Tunggal Ika',
+  sejarah: 'Sejarah Kebangsaan',
+  bahasa: 'Bahasa Indonesia',
+  nasionalisme: 'Nasionalisme',
+  pancasila: 'Pancasila',
+  nkri: 'NKRI',
+  integritas: 'Integritas',
+  sinonim: 'Sinonim',
+  verbal_sinonim: 'Sinonim',
+  antonim: 'Antonim',
+  analogi: 'Analogi',
+  verbal_analogi: 'Analogi',
+  deret: 'Deret Angka',
+  numerik_deret: 'Deret Angka',
+  aritmatika: 'Berhitung',
+  numerik_aritmatika: 'Berhitung',
+  silogisme: 'Silogisme',
+  logika_silogisme: 'Silogisme',
+  logika: 'Analitis',
+  numerik_perbandingan: 'Perbandingan Kuantitatif',
+  figural: 'Figural',
+  pelayanan_publik: 'Pelayanan Publik',
+  jejaring_kerja: 'Jejaring Kerja',
+  sosial_budaya: 'Sosial Budaya',
+  teknologi_informasi: 'Teknologi Informasi',
+  profesionalisme: 'Profesionalisme',
+  kepemimpinan: 'Kepemimpinan',
+  anti_radikalisme: 'Anti Radikalisme',
+};
+
 export function formatSubkategori(sub: string): string {
   if (!sub) return '';
-  return sub
+  const cleaned = sub.replace(/\s+/g, ' ').trim();
+  const aliasKey = cleaned.toLowerCase().replace(/\s+/g, '_');
+  if (SUBKATEGORI_ALIAS_MAP[aliasKey]) {
+    return SUBKATEGORI_ALIAS_MAP[aliasKey];
+  }
+  const snakeAlias = cleaned.toLowerCase();
+  if (SUBKATEGORI_ALIAS_MAP[snakeAlias]) {
+    return SUBKATEGORI_ALIAS_MAP[snakeAlias];
+  }
+  return cleaned
     .replace(/_/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
@@ -211,6 +256,35 @@ export function createPlayerState(id: string, profile: PlayerProfile): PlayerSta
   };
 }
 
+export interface RemoteArenaIdentityRow {
+  user_id: string;
+  nickname: string;
+  rank_points: number;
+  win_streak: number;
+  selected_formasi: string;
+}
+
+export function normalizeLoadedProfile(raw: unknown): PlayerProfile {
+  const obj = raw && typeof raw === 'object' ? (raw as Record<string, unknown>) : {};
+  const rawFormasi = obj.selectedFormasi;
+  const selectedFormasi: Formasi =
+    rawFormasi === 'cumlaude' || rawFormasi === 'umum' || rawFormasi === 'daerah'
+      ? rawFormasi
+      : 'umum';
+  return {
+    nickname: typeof obj.nickname === 'string' ? normalizeNickname(obj.nickname) : '',
+    rankPoints:
+      typeof obj.rankPoints === 'number' && Number.isFinite(obj.rankPoints) && obj.rankPoints >= 0
+        ? obj.rankPoints
+        : 0,
+    winStreak:
+      typeof obj.winStreak === 'number' && Number.isFinite(obj.winStreak) && obj.winStreak >= 0
+        ? obj.winStreak
+        : 0,
+    selectedFormasi,
+  };
+}
+
 export function loadProfile(): PlayerProfile {
   if (typeof window === 'undefined') {
     return { nickname: '', rankPoints: 0, winStreak: 0, selectedFormasi: 'umum' };
@@ -218,8 +292,7 @@ export function loadProfile(): PlayerProfile {
   try {
     const saved = localStorage.getItem('dpn_profile');
     if (saved) {
-      const parsed = JSON.parse(saved) as PlayerProfile;
-      return parsed;
+      return normalizeLoadedProfile(JSON.parse(saved));
     }
   } catch {
     // ignore
@@ -230,6 +303,203 @@ export function loadProfile(): PlayerProfile {
 export function saveProfile(profile: PlayerProfile): void {
   if (typeof window === 'undefined') return;
   localStorage.setItem('dpn_profile', JSON.stringify(profile));
+}
+
+/**
+ * Konsistensi identitas strict berdasarkan userId sesi aktif.
+ * Tidak pernah menggabungkan skor/profil milik user_id lain meskipun namanya mirip.
+ */
+export function reconcileRemoteProfile(
+  localProfile: PlayerProfile,
+  localUserId: string,
+  serverRow: RemoteArenaIdentityRow | null | undefined
+): PlayerProfile | null {
+  if (!serverRow || !localUserId || serverRow.user_id !== localUserId) {
+    return null;
+  }
+
+  const validServerFormasi: Formasi =
+    serverRow.selected_formasi === 'cumlaude' ||
+    serverRow.selected_formasi === 'umum' ||
+    serverRow.selected_formasi === 'daerah'
+      ? serverRow.selected_formasi
+      : localProfile.selectedFormasi;
+
+  const hasLocalNickname = Boolean(localProfile.nickname.trim());
+  const nextNickname = hasLocalNickname
+    ? normalizeNickname(localProfile.nickname)
+    : normalizeNickname(serverRow.nickname ?? '');
+  const nextFormasi = hasLocalNickname ? localProfile.selectedFormasi : validServerFormasi;
+
+  const serverRp =
+    typeof serverRow.rank_points === 'number' && Number.isFinite(serverRow.rank_points)
+      ? Math.max(0, serverRow.rank_points)
+      : 0;
+  const serverStreak =
+    typeof serverRow.win_streak === 'number' && Number.isFinite(serverRow.win_streak)
+      ? Math.max(0, serverRow.win_streak)
+      : 0;
+
+  const takeServerRp = serverRp > localProfile.rankPoints;
+  const nextRankPoints = takeServerRp ? serverRp : localProfile.rankPoints;
+  const nextWinStreak = takeServerRp ? serverStreak : localProfile.winStreak;
+
+  if (
+    nextNickname === localProfile.nickname &&
+    nextFormasi === localProfile.selectedFormasi &&
+    nextRankPoints === localProfile.rankPoints &&
+    nextWinStreak === localProfile.winStreak
+  ) {
+    return null;
+  }
+
+  return {
+    nickname: nextNickname,
+    selectedFormasi: nextFormasi,
+    rankPoints: nextRankPoints,
+    winStreak: nextWinStreak,
+  };
+}
+
+export interface SaveProfileSettingsResult {
+  ok: boolean;
+  error?: string;
+  nextProfile?: PlayerProfile;
+  syncNotice?: string;
+}
+
+export async function saveProfileSettings(params: {
+  currentProfile: PlayerProfile;
+  draftNickname: string;
+  draftFormasi: Formasi;
+  userId: string;
+  checkAvailability: (
+    nickname: string,
+    currentUserId: string
+  ) => Promise<{ available: boolean; reason?: 'duplicate' | 'error' }>;
+  syncProfile: (
+    nextProfile: PlayerProfile
+  ) => Promise<{ synced: boolean; skipped?: boolean; error?: string }>;
+}): Promise<SaveProfileSettingsResult> {
+  const validation = validateNickname(params.draftNickname);
+  if (!validation.valid) {
+    return {
+      ok: false,
+      error: validation.error ?? 'Nickname tidak valid.',
+    };
+  }
+
+  const availability = await params.checkAvailability(validation.normalized, params.userId);
+  if (!availability.available && availability.reason === 'duplicate') {
+    return {
+      ok: false,
+      error: `Nickname "${validation.normalized}" sudah digunakan pemain lain di Leaderboard. Pilih nama lain.`,
+    };
+  }
+
+  const nextProfile: PlayerProfile = {
+    ...params.currentProfile,
+    nickname: validation.normalized,
+    selectedFormasi: params.draftFormasi,
+  };
+
+  const syncRes = await params.syncProfile(nextProfile);
+  const syncNotice = syncRes.synced
+    ? `Profil "${validation.normalized}" berhasil disimpan & disinkronkan.`
+    : syncRes.skipped
+      ? `Profil "${validation.normalized}" berhasil disimpan di sesi ini.`
+      : `Profil "${validation.normalized}" disimpan lokal (sinkronisasi server tertunda).`;
+
+  return {
+    ok: true,
+    nextProfile,
+    syncNotice,
+  };
+}
+
+export const NICKNAME_MIN_LENGTH = 2;
+export const NICKNAME_MAX_LENGTH = 20;
+
+const RESERVED_NICKNAMES = new Set([
+  'bot bkn',
+  'bot magang',
+  'bot pns',
+  'bot eselon',
+  'bot garuda nip',
+  'bot bkn pro',
+  'bot pejuang skd',
+  'bot cpns pemula',
+  'pejuang tamu',
+  'tamu',
+]);
+
+const ALLOWED_NICKNAME_RE = /^[a-zA-Z0-9 _.\-]+$/;
+
+export interface NicknameValidationResult {
+  valid: boolean;
+  normalized: string;
+  error?: string;
+}
+
+export function normalizeNickname(raw: string): string {
+  return raw.trim().replace(/\s+/g, ' ');
+}
+
+/** Validasi aturan nickname pemain (panjang, karakter aman, bukan nama bot sistem) */
+export function validateNickname(raw: string): NicknameValidationResult {
+  const normalized = normalizeNickname(raw);
+  if (!normalized) {
+    return { valid: false, normalized: '', error: 'Nickname wajib diisi.' };
+  }
+  if (normalized.length < NICKNAME_MIN_LENGTH) {
+    return {
+      valid: false,
+      normalized,
+      error: `Nickname minimal ${NICKNAME_MIN_LENGTH} karakter.`,
+    };
+  }
+  if (normalized.length > NICKNAME_MAX_LENGTH) {
+    return {
+      valid: false,
+      normalized: normalized.slice(0, NICKNAME_MAX_LENGTH),
+      error: `Nickname maksimal ${NICKNAME_MAX_LENGTH} karakter.`,
+    };
+  }
+  if (!ALLOWED_NICKNAME_RE.test(normalized) || !/[a-zA-Z0-9]/.test(normalized)) {
+    return {
+      valid: false,
+      normalized,
+      error: 'Gunakan huruf atau angka (boleh spasi, titik, _, atau -).',
+    };
+  }
+  if (RESERVED_NICKNAMES.has(normalized.toLowerCase())) {
+    return {
+      valid: false,
+      normalized,
+      error: 'Nama ini dipakai oleh sistem/bot. Gunakan nickname lain.',
+    };
+  }
+  return { valid: true, normalized };
+}
+
+/**
+ * Ambil inisial 1-2 karakter yang valid dari nickname untuk avatar.
+ * Mengembalikan null bila nickname kosong atau tidak punya huruf/angka (jangan tampilkan "??").
+ */
+export function getAvatarInitials(nickname?: string | null): string | null {
+  if (!nickname) return null;
+  const cleaned = normalizeNickname(nickname);
+  if (!cleaned) return null;
+  const words = cleaned
+    .split(' ')
+    .map((w) => w.replace(/[^a-zA-Z0-9]/g, ''))
+    .filter(Boolean);
+  if (words.length >= 2) {
+    return `${words[0][0]}${words[1][0]}`.toUpperCase();
+  }
+  const alnum = cleaned.replace(/[^a-zA-Z0-9]/g, '');
+  if (!alnum) return null;
+  return alnum.slice(0, 2).toUpperCase();
 }
 
 /**

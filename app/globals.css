@@ -21,6 +21,12 @@ body {
   background-color: #0b1120;
 }
 
+@media (max-width: 767px) {
+  html {
+    scroll-padding-bottom: calc(6.5rem + env(safe-area-inset-bottom));
+  }
+}
+
 /* Display headings — Outfit for crisp game typography */
 h1, h2, .font-display, .font-syne {
   font-family: var(--font-syne), var(--font-nunito), system-ui, sans-serif;

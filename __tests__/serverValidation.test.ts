@@ -1,8 +1,24 @@
 import { describe, it, expect } from 'vitest';
 import questionsData from '@/data/questions.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
-import { scoreTryoutAuthoritatively, verifyDuelAnswers } from '@/lib/server/questionBank';
-import { isUuid, isValidUserId, sanitizeNickname } from '@/lib/server/supabaseServer';
+import {
+  getPlayableQuestionBank,
+  getReviewKeysForQuestionIds,
+  sanitizeQuestionForExam,
+  scoreTryoutAuthoritatively,
+  selectExamQuestionsFromServer,
+  verifyDuelAnswers,
+} from '@/lib/server/questionBank';
+import {
+  checkMemoryRateLimit,
+  checkPersistentRateLimit,
+  isUuid,
+  isValidUserId,
+  sanitizeNickname,
+  type ServerSupabaseContext,
+} from '@/lib/server/supabaseServer';
+import { hydrateTryoutResultWithKeys } from '@/lib/tryoutSupabase';
+import { SOAL_COMPOSITION } from '@/lib/tryoutTypes';
 import type { Question } from '@/lib/types';
 
 const playable = (questionsData as Question[]).filter(isPlayableQuestion);
@@ -72,5 +88,96 @@ describe('server validation & authoritative scoring', () => {
     expect(isValidUserId('abc')).toBe(false);
     expect(isUuid('12345678-1234-4123-8123-123456789abc')).toBe(true);
     expect(isUuid('not-a-uuid')).toBe(false);
+  });
+
+  it('selects 110 tryout questions without exposing answer keys and hydrates them after submit', () => {
+    expect(getPlayableQuestionBank().length).toBe(playable.length);
+
+    const { selected } = selectExamQuestionsFromServer(new Set([twkSample.id]));
+    expect(selected.length).toBe(SOAL_COMPOSITION.TOTAL);
+    expect(selected.some((q) => q.id === twkSample.id)).toBe(false);
+
+    for (const q of selected) {
+      expect(q.jawaban).toBeNull();
+      expect(q.pembahasan).toBe('');
+      expect(q.tkpScores).toBeNull();
+    }
+
+    const samplePacket = [sanitizeQuestionForExam(twkSample), sanitizeQuestionForExam(tkpSample)];
+    const bestTkpKey = Object.entries(tkpSample.tkpScores!).sort((a, b) => b[1] - a[1])[0][0];
+    const reviewKeys = getReviewKeysForQuestionIds(samplePacket.map((q) => q.id));
+
+    expect(reviewKeys[twkSample.id]?.jawaban).toBe(twkSample.jawaban);
+    expect(reviewKeys[tkpSample.id]?.tkpScores).toEqual(tkpSample.tkpScores);
+
+    const hydrated = hydrateTryoutResultWithKeys(
+      {
+        sessionId: 'ses-test',
+        nickname: 'Pejuang',
+        tanggal: new Date().toISOString(),
+        skorTWK: 0,
+        skorTIU: 0,
+        skorTKP: 0,
+        skorTotal: 0,
+        maxTWK: 5,
+        maxTIU: 0,
+        maxTKP: 5,
+        lulusTWK: false,
+        lulusTIU: false,
+        lulusTKP: false,
+        lulusSemua: false,
+        totalBenar: 0,
+        totalSalah: 0,
+        totalKosong: 0,
+        durasiDetik: 120,
+        answers: [
+          { questionIndex: 0, answer: twkSample.jawaban, status: 'answered' },
+          { questionIndex: 1, answer: bestTkpKey, status: 'answered' },
+        ],
+        questions: samplePacket,
+      },
+      reviewKeys
+    );
+
+    expect(hydrated.skorTotal).toBe(10);
+    expect(hydrated.questions[0]?.jawaban).toBe(twkSample.jawaban);
+    expect(hydrated.questions[1]?.tkpScores).toEqual(tkpSample.tkpScores);
+  });
+
+  it('enforces memory + persistent PostgreSQL rate limiting with missing-RPC fallback', async () => {
+    const scopeKey = `test-scope-${Date.now()}`;
+    expect(checkMemoryRateLimit(scopeKey, 2, 60_000)).toBe(true);
+    expect(checkMemoryRateLimit(scopeKey, 2, 60_000)).toBe(true);
+    expect(checkMemoryRateLimit(scopeKey, 2, 60_000)).toBe(false);
+
+    const makeReq = (ip: string) =>
+      new Request('http://localhost/api/test', {
+        headers: { 'x-forwarded-for': ip },
+      });
+
+    const denyRpcCtx = {
+      isAdmin: true,
+      client: {
+        rpc: async () => ({ data: false, error: null }),
+      },
+    } as unknown as ServerSupabaseContext;
+
+    expect(
+      await checkPersistentRateLimit(makeReq('203.0.113.10'), `rpc-deny-${Date.now()}`, 5, 60_000, 'u-1', denyRpcCtx)
+    ).toBe(false);
+
+    const missingRpcCtx = {
+      isAdmin: false,
+      client: {
+        rpc: async () => ({
+          data: null,
+          error: { code: 'PGRST202', message: 'Could not find the function public.check_api_rate_limit' },
+        }),
+      },
+    } as unknown as ServerSupabaseContext;
+
+    expect(
+      await checkPersistentRateLimit(makeReq('203.0.113.11'), `rpc-missing-${Date.now()}`, 5, 60_000, 'u-2', missingRpcCtx)
+    ).toBe(true);
   });
 });

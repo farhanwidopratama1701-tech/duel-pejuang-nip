@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v2';
+const CACHE_NAME = 'pejuang-nip-v4';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -15,13 +15,44 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'CACHE_OFFLINE_PACK') {
+    event.waitUntil(
+      caches.open(CACHE_NAME).then((cache) =>
+        cache.addAll(['/', '/api/questions', '/manifest.webmanifest']).catch(() => {})
+      )
+    );
+  }
+});
+
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
 
   const url = new URL(request.url);
-  // Skip Supabase / external API calls so realtime & DB data are never stale
-  if (url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return;
+  if (url.origin !== self.location.origin) return;
+
+  // Cache bank soal umum untuk akses offline Ruang Belajar / Latihan / fallback
+  if (url.pathname === '/api/questions') {
+    event.respondWith(
+      caches.match(request).then((cached) => {
+        const networkFetch = fetch(request)
+          .then((res) => {
+            if (res.ok) {
+              const copy = res.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+            }
+            return res;
+          })
+          .catch(() => cached);
+        return cached || networkFetch;
+      })
+    );
+    return;
+  }
+
+  // Skip Supabase / API mutasi & session tryout agar skor & auth tidak pernah stale
+  if (url.pathname.startsWith('/api/')) return;
 
   // Navigation requests: network-first, fallback to cached shell
   if (request.mode === 'navigate') {

@@ -34,7 +34,10 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   if (HIDDEN_VIEWS.includes(currentView)) return null;
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 md:hidden">
+    <nav
+      aria-label="Navigasi utama"
+      className="fixed bottom-0 left-0 right-0 z-40 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 md:hidden"
+    >
       <div className="mx-auto flex h-16 max-w-md items-stretch">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
@@ -55,11 +58,7 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
               aria-current={isActive ? 'page' : undefined}
             >
               {isActive && (
-                <motion.div
-                  layoutId="bottom-nav-indicator"
-                  className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-1 bg-amber-400 rounded-b-full"
-                  transition={{ type: 'spring', stiffness: 500, damping: 40 }}
-                />
+                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-1 bg-amber-400 rounded-b-full transition-all duration-150" />
               )}
               <motion.div
                 whileTap={{ scale: 0.85 }}

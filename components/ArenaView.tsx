@@ -870,8 +870,8 @@ export default function ArenaView({
       const newMyHp = Math.min(myTeamMaxHp, state.myHp + healGain);
       const newOppHp = Math.max(0, state.opponentHp - (result.damage > 0 ? result.damage : 0));
 
-      // Pause briefly so player sees green/red feedback or TKP score before advancing
-      const revealMs = result.isCorrect ? 1000 : 1100;
+      // Pause briefly so player sees green/red feedback or TKP best-option hint before advancing
+      const revealMs = result.isCorrect ? 1050 : 1350;
       checkGameOver(newMyHp, newOppHp, state.currentQIndex + 1);
       if (!gameOverRef.current) {
         scheduleTimeout(
@@ -1066,7 +1066,7 @@ export default function ArenaView({
     <motion.div
       animate={screenShake ? { x: [-6, 6, -5, 5, -2, 2, 0], y: [-2, 2, -2, 0] } : { x: 0, y: 0 }}
       transition={{ duration: 0.3, ease: 'easeOut' }}
-      className={`relative min-h-screen md:min-h-0 flex flex-col p-2.5 lg:p-4 gap-2 w-full max-w-md lg:max-w-5xl mx-auto md:rounded-3xl md:border bg-[#0b1120] transition-colors ${
+      className={`relative min-h-[100dvh] md:min-h-0 flex flex-col p-2.5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] lg:p-4 gap-2 w-full max-w-md lg:max-w-5xl mx-auto md:rounded-3xl md:border bg-[#0b1120] transition-colors ${
         isTimerPanic || isSuddenDeath ? 'border-red-500' : 'border-slate-800'
       }`}
     >
@@ -1074,7 +1074,7 @@ export default function ArenaView({
       <AnimatePresence>
         {introPhase !== 'done' && (
           <motion.div
-            className={`fixed inset-0 z-50 flex flex-col items-center justify-center overflow-hidden px-6 text-center ${
+            className={`fixed inset-0 z-[60] flex flex-col items-center justify-center overflow-hidden px-6 text-center ${
               introPhase === 'fight' ? 'bg-emerald-500' : 'bg-[#070b16]/96 backdrop-blur-md'
             }`}
             initial={{ opacity: 0 }}
@@ -1156,7 +1156,7 @@ export default function ArenaView({
       <AnimatePresence>
         {ultimateFlash && (
           <motion.div
-            className="fixed inset-0 pointer-events-none z-50 bg-amber-400"
+            className="fixed inset-0 pointer-events-none z-[60] bg-amber-400"
             initial={{ opacity: 0.85 }}
             animate={{ opacity: 0 }}
             exit={{ opacity: 0 }}
@@ -1186,21 +1186,34 @@ export default function ArenaView({
                   : BATTLE_MODE_INFO[battleMode].label}
               </span>
               <button
+                type="button"
                 onClick={toggleBgm}
-                aria-label={bgmMuted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
-                title={bgmMuted ? 'BGM Nonaktif' : 'BGM Aktif'}
-                className={`w-8 h-8 rounded-xl bg-[#131c31] border flex items-center justify-center cursor-pointer transition-colors ${
+                aria-label={bgmMuted || muted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
+                aria-pressed={!bgmMuted && !muted}
+                title={bgmMuted || muted ? 'Musik BGM: Nonaktif' : 'Musik BGM: Aktif'}
+                className={`relative w-8 h-8 rounded-xl bg-[#131c31] border flex items-center justify-center cursor-pointer transition-colors ${
                   bgmMuted || muted ? 'border-slate-700 text-slate-500' : 'border-sky-500/40 text-sky-400'
                 }`}
               >
                 <Music className="w-3.5 h-3.5" />
+                {(bgmMuted || muted) && (
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute w-4 h-0.5 bg-red-400 rotate-45 rounded-full"
+                  />
+                )}
               </button>
               <button
+                type="button"
                 onClick={toggleMute}
-                aria-label={muted ? 'Aktifkan suara' : 'Bisukan suara'}
-                className="w-8 h-8 rounded-xl bg-[#131c31] border border-slate-700 flex items-center justify-center cursor-pointer"
+                aria-label={muted ? 'Aktifkan suara efek' : 'Bisukan suara efek'}
+                aria-pressed={!muted}
+                title={muted ? 'Efek Suara: Nonaktif' : 'Efek Suara: Aktif'}
+                className={`w-8 h-8 rounded-xl bg-[#131c31] border flex items-center justify-center cursor-pointer ${
+                  muted ? 'border-red-500/40 text-red-400' : 'border-emerald-500/40 text-emerald-400'
+                }`}
               >
-                {muted ? <VolumeX className="w-4 h-4 text-red-400" /> : <Volume2 className="w-4 h-4 text-emerald-400" />}
+                {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
               </button>
             </div>
           </div>
@@ -1290,11 +1303,11 @@ export default function ArenaView({
 
       {/* Quit confirmation modal */}
       {showQuitModal && (
-        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-[60] flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
           <motion.div
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            className="w-full max-w-xs bg-[#131c31] border border-slate-700 rounded-2xl p-5 text-center shadow-2xl"
+            className="w-full max-h-[calc(100dvh-2rem)] overflow-y-auto max-w-xs bg-[#131c31] border border-slate-700 rounded-2xl p-5 text-center shadow-2xl"
           >
             <p className="font-display text-xs font-extrabold uppercase tracking-wider text-red-400 mb-1">
               Konfirmasi

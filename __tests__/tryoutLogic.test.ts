@@ -1,7 +1,12 @@
 import { describe, it, expect } from 'vitest';
 import questionsData from '@/data/questions.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
-import { hitungHasilSesi, selectQuestionsLocal } from '@/lib/tryoutLogic';
+import {
+  evaluateTryoutPassingGrade,
+  hitungHasilSesi,
+  reconstructTryoutResultFromSesi,
+  selectQuestionsLocal,
+} from '@/lib/tryoutLogic';
 import { MAX_SKOR, PASSING_GRADE, SOAL_COMPOSITION, type TryoutQuestion } from '@/lib/tryoutTypes';
 
 const allPlayableQuestions = (questionsData as TryoutQuestion[]).filter(isPlayableQuestion);
@@ -74,5 +79,116 @@ describe('tryoutLogic', () => {
     expect(failRes.skorTIU).toBe(75);
     expect(failRes.lulusTIU).toBe(false);
     expect(failRes.lulusSemua).toBe(false);
+  });
+
+  it('selects mini tryout (37) and single-pilar timed drill compositions', () => {
+    const mini = selectQuestionsLocal(allPlayableQuestions, 'test-mini-uuid', 'mini');
+    expect(mini).toHaveLength(37);
+    expect(mini.filter((q) => q.kategori === 'TWK')).toHaveLength(10);
+    expect(mini.filter((q) => q.kategori === 'TIU')).toHaveLength(12);
+    expect(mini.filter((q) => q.kategori === 'TKP')).toHaveLength(15);
+
+    const twkDrill = selectQuestionsLocal(allPlayableQuestions, 'test-twk-uuid', 'twk');
+    expect(twkDrill).toHaveLength(30);
+    expect(twkDrill.every((q) => q.kategori === 'TWK')).toBe(true);
+
+    const tiuDrill = selectQuestionsLocal(allPlayableQuestions, 'test-tiu-uuid', 'tiu');
+    expect(tiuDrill).toHaveLength(35);
+    expect(tiuDrill.every((q) => q.kategori === 'TIU')).toBe(true);
+
+    const tkpDrill = selectQuestionsLocal(allPlayableQuestions, 'test-tkp-uuid', 'tkp');
+    expect(tkpDrill).toHaveLength(45);
+    expect(tkpDrill.every((q) => q.kategori === 'TKP')).toBe(true);
+  });
+
+  it('scales passing grade dynamically for umum, cumlaude, and daerah formasi', () => {
+    const umumMini = evaluateTryoutPassingGrade({
+      skorTWK: 22,
+      skorTIU: 27,
+      skorTKP: 55,
+      countTWK: 10,
+      countTIU: 12,
+      countTKP: 15,
+      formasi: 'umum',
+    });
+    expect(umumMini.passingGradeTWK).toBe(22);
+    expect(umumMini.passingGradeTIU).toBe(27);
+    expect(umumMini.passingGradeTKP).toBe(55);
+    expect(umumMini.passingGradeTotal).toBeNull();
+    expect(umumMini.lulusSemua).toBe(true);
+
+    const cumlaudeFullFailTiu = evaluateTryoutPassingGrade({
+      skorTWK: 90,
+      skorTIU: 80,
+      skorTKP: 180,
+      countTWK: 30,
+      countTIU: 35,
+      countTKP: 45,
+      formasi: 'cumlaude',
+    });
+    expect(cumlaudeFullFailTiu.passingGradeTWK).toBeNull();
+    expect(cumlaudeFullFailTiu.passingGradeTIU).toBe(85);
+    expect(cumlaudeFullFailTiu.passingGradeTotal).toBe(311);
+    expect(cumlaudeFullFailTiu.lulusTWK).toBe(true);
+    expect(cumlaudeFullFailTiu.lulusTIU).toBe(false);
+    expect(cumlaudeFullFailTiu.lulusSemua).toBe(false);
+
+    const daerahFullPass = evaluateTryoutPassingGrade({
+      skorTWK: 50,
+      skorTIU: 60,
+      skorTKP: 176,
+      countTWK: 30,
+      countTIU: 35,
+      countTKP: 45,
+      formasi: 'daerah',
+    });
+    expect(daerahFullPass.passingGradeTIU).toBe(60);
+    expect(daerahFullPass.passingGradeTotal).toBe(286);
+    expect(daerahFullPass.lulusSemua).toBe(true);
+  });
+
+  it('reconstructs replayable TryoutResult from saved summary metadata', () => {
+    const sampleQs = allPlayableQuestions.slice(0, 5);
+    const answers = sampleQs.map((q, idx) => ({
+      questionIndex: idx,
+      answer: q.kategori === 'TKP' ? 'A' : q.jawaban,
+      status: 'answered' as const,
+    }));
+    const rebuilt = reconstructTryoutResultFromSesi(
+      {
+        id: 'ses-replay-1',
+        tanggal: '2026-12-05T10:00:00.000Z',
+        skorTotal: 25,
+        skorTWK: 25,
+        skorTIU: 0,
+        skorTKP: 0,
+        lulusSemua: true,
+        mode: 'twk',
+        formasi: 'umum',
+        durasiDetik: 145,
+        questionIds: sampleQs.map((q) => q.id),
+        answers,
+      },
+      allPlayableQuestions,
+      'Farhan'
+    );
+    expect(rebuilt).not.toBeNull();
+    expect(rebuilt?.questions).toHaveLength(5);
+    expect(rebuilt?.durasiDetik).toBe(145);
+    expect(rebuilt?.tanggal).toBe('2026-12-05T10:00:00.000Z');
+
+    const legacyNull = reconstructTryoutResultFromSesi(
+      {
+        tanggal: '2026-12-01T10:00:00.000Z',
+        skorTotal: 300,
+        skorTWK: 80,
+        skorTIU: 90,
+        skorTKP: 130,
+        lulusSemua: false,
+      },
+      allPlayableQuestions,
+      'Farhan'
+    );
+    expect(legacyNull).toBeNull();
   });
 });
