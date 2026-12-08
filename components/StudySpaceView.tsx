@@ -14,19 +14,29 @@ import {
   Clock,
   Download,
   GraduationCap,
+  Layers,
   Lightbulb,
   Loader2,
+  Lock,
   Play,
   RotateCcw,
+  Search,
+  Sparkles,
   Swords,
   Target,
   Wifi,
+  X,
   XCircle,
 } from 'lucide-react';
 import { loadQuestionBank } from '@/lib/questionBankClient';
 import type { Kategori, Question } from '@/lib/types';
 import { formatSubkategori, isPlayableQuestion } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
+import {
+  STUDY_TRACK_GROUPS,
+  countQuestionsForCard,
+  type StudyCatalogCard,
+} from '@/lib/studyCatalog';
 import {
   STUDY_MATERIALS,
   matchModuleQuestions,
@@ -55,11 +65,40 @@ interface StudySpaceViewProps {
 }
 
 type StudyTab = 'materi' | 'bank' | 'rapor';
+type WorkspaceScope = {
+  slug: string;
+  title: string;
+  pilar: 'ALL' | Kategori;
+};
 type SubView =
-  | { kind: 'tabs' }
-  | { kind: 'module'; mod: StudyMaterialModule }
-  | { kind: 'practice'; title: string; pool: Question[]; returnTo: 'tabs' | 'module'; mod?: StudyMaterialModule }
-  | { kind: 'review'; title: string; entries: ReviewEntry[]; returnTo: 'tabs' | 'module'; mod?: StudyMaterialModule };
+  | { kind: 'directory' }
+  | { kind: 'workspace'; scope: WorkspaceScope }
+  | { kind: 'module'; mod: StudyMaterialModule; returnScope?: WorkspaceScope }
+  | {
+      kind: 'practice';
+      title: string;
+      pool: Question[];
+      returnTo: 'directory' | 'workspace' | 'module';
+      scope?: WorkspaceScope;
+      mod?: StudyMaterialModule;
+    }
+  | {
+      kind: 'review';
+      title: string;
+      entries: ReviewEntry[];
+      returnTo: 'directory' | 'workspace' | 'module';
+      scope?: WorkspaceScope;
+      mod?: StudyMaterialModule;
+    };
+
+const ACCENT_ICON_STYLE: Record<StudyCatalogCard['accent'], string> = {
+  sky: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
+  amber: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
+  emerald: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+  violet: 'bg-violet-500/20 border-violet-400/40 text-violet-300',
+  rose: 'bg-rose-500/20 border-rose-400/40 text-rose-300',
+  teal: 'bg-teal-500/20 border-teal-400/40 text-teal-300',
+};
 
 const KATEGORI_BADGE: Record<Kategori, string> = {
   TWK: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
@@ -403,7 +442,9 @@ export default function StudySpaceView({
 }: StudySpaceViewProps) {
   const [activeTab, setActiveTab] = useState<StudyTab>('materi');
   const [pilarFilter, setPilarFilter] = useState<'ALL' | Kategori>('ALL');
-  const [subView, setSubView] = useState<SubView>({ kind: 'tabs' });
+  const [directoryQuery, setDirectoryQuery] = useState('');
+  const [comingSoonCard, setComingSoonCard] = useState<StudyCatalogCard | null>(null);
+  const [subView, setSubView] = useState<SubView>({ kind: 'directory' });
   const [practiceNonce, setPracticeNonce] = useState(0);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());
@@ -417,7 +458,7 @@ export default function StudySpaceView({
       try {
         const savedMeta = typeof window !== 'undefined' ? localStorage.getItem('dpn_offline_pack_at') : null;
         if (typeof caches !== 'undefined') {
-          const matched = await caches.match('/api/questions');
+          const matched = (await caches.match('/api/questions/meta')) || (await caches.match('/api/questions'));
           if (active && matched) {
             setOfflinePackState('ready');
             setOfflineSavedAt(savedMeta);
@@ -445,8 +486,12 @@ export default function StudySpaceView({
     try {
       await loadQuestionBank();
       if (typeof caches !== 'undefined') {
-        const cache = await caches.open('pejuang-nip-v4');
-        await cache.add('/api/questions');
+        const cache = await caches.open('pejuang-nip-v5');
+        await Promise.allSettled(
+          ['/api/questions/meta', '/api/questions/twk', '/api/questions/tiu', '/api/questions/tkp', '/api/questions'].map(
+            (url) => cache.add(url)
+          )
+        );
       }
       if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
         const reg = await navigator.serviceWorker.ready.catch(() => null);
@@ -492,19 +537,32 @@ export default function StudySpaceView({
     setBookmarkedIds(toggleBookmarkedQuestionId(id));
   };
 
+  const openWorkspace = (scope: WorkspaceScope, tab: StudyTab = 'materi') => {
+    refreshSavedState();
+    setPilarFilter(scope.pilar);
+    setActiveTab(tab);
+    setSubView({ kind: 'workspace', scope });
+  };
+
   const startPractice = (
     title: string,
     pool: Question[],
-    returnTo: 'tabs' | 'module',
+    returnTo: 'directory' | 'workspace' | 'module',
+    scope?: WorkspaceScope,
     mod?: StudyMaterialModule
   ) => {
     const picked = pickPracticeSet(pool, 10);
     if (picked.length === 0) return;
     setPracticeNonce((n) => n + 1);
-    setSubView({ kind: 'practice', title, pool: picked, returnTo, mod });
+    setSubView({ kind: 'practice', title, pool: picked, returnTo, scope, mod });
   };
 
-  const openBankReview = (title: string, ids: string[]) => {
+  const openBankReview = (
+    title: string,
+    ids: string[],
+    returnTo: 'directory' | 'workspace' = 'workspace',
+    scope?: WorkspaceScope
+  ) => {
     const entries: ReviewEntry[] = ids
       .map((id) => questionById.get(id))
       .filter((q): q is Question => Boolean(q))
@@ -515,7 +573,7 @@ export default function StudySpaceView({
         chosen: null,
       }));
     if (entries.length === 0) return;
-    setSubView({ kind: 'review', title, entries, returnTo: 'tabs' });
+    setSubView({ kind: 'review', title, entries, returnTo, scope });
   };
 
   // Sub-view: Review Explorer
@@ -527,7 +585,13 @@ export default function StudySpaceView({
         entries={subView.entries}
         onBack={() => {
           refreshSavedState();
-          setSubView(subView.returnTo === 'module' && subView.mod ? { kind: 'module', mod: subView.mod } : { kind: 'tabs' });
+          if (subView.returnTo === 'module' && subView.mod) {
+            setSubView({ kind: 'module', mod: subView.mod, returnScope: subView.scope });
+          } else if (subView.returnTo === 'workspace' && subView.scope) {
+            setSubView({ kind: 'workspace', scope: subView.scope });
+          } else {
+            setSubView({ kind: 'directory' });
+          }
         }}
         onPracticeQuestions={(ids) => onPracticeInDuel(ids)}
       />
@@ -549,23 +613,33 @@ export default function StudySpaceView({
             title: `Pembahasan: ${subView.title}`,
             entries,
             returnTo: subView.returnTo,
+            scope: subView.scope,
             mod: subView.mod,
           })
         }
         onRestartSet={() => {
           const fullPool = subView.mod
             ? matchModuleQuestions(subView.mod, playableQuestions)
+            : subView.scope && subView.scope.pilar !== 'ALL'
+            ? playableQuestions.filter((q) => q.kategori === subView.scope?.pilar)
             : playableQuestions.filter((q) => wrongIds.includes(q.id) || bookmarkedIds.includes(q.id));
           startPractice(
             subView.title,
             fullPool.length > 0 ? fullPool : subView.pool,
             subView.returnTo,
+            subView.scope,
             subView.mod
           );
         }}
         onBack={() => {
           refreshSavedState();
-          setSubView(subView.returnTo === 'module' && subView.mod ? { kind: 'module', mod: subView.mod } : { kind: 'tabs' });
+          if (subView.returnTo === 'module' && subView.mod) {
+            setSubView({ kind: 'module', mod: subView.mod, returnScope: subView.scope });
+          } else if (subView.returnTo === 'workspace' && subView.scope) {
+            setSubView({ kind: 'workspace', scope: subView.scope });
+          } else {
+            setSubView({ kind: 'directory' });
+          }
         }}
       />
     );
@@ -584,7 +658,11 @@ export default function StudySpaceView({
             type="button"
             onClick={() => {
               playSound('click');
-              setSubView({ kind: 'tabs' });
+              if (subView.returnScope) {
+                setSubView({ kind: 'workspace', scope: subView.returnScope });
+              } else {
+                setSubView({ kind: 'directory' });
+              }
             }}
             aria-label="Kembali ke daftar materi"
             className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
@@ -644,7 +722,7 @@ export default function StudySpaceView({
             disabled={modQuestions.length === 0}
             onClick={() => {
               playSound('click');
-              startPractice(mod.title, modQuestions, 'module', mod);
+              startPractice(mod.title, modQuestions, 'module', subView.returnScope, mod);
             }}
             className="py-3 px-4 rounded-2xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 border-b-4 border-emerald-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
           >
@@ -669,15 +747,468 @@ export default function StudySpaceView({
     );
   }
 
-  // Main Tabs View
-  const filteredModules = STUDY_MATERIALS.filter(
-    (m) => pilarFilter === 'ALL' || m.kategori === pilarFilter
-  );
-
   const wrongQuestions = wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q));
   const bookmarkedQuestions = bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q));
 
-  const pilarSummary = (['TWK', 'TIU', 'TKP'] as const).map((kat) => {
+  // ============================================================
+  // LEVEL 1: DIREKTORI RUANG BELAJAR 2.0 (SKD CPNS + Peta CASN)
+  // ============================================================
+  if (subView.kind === 'directory') {
+    const qLower = directoryQuery.trim().toLowerCase();
+    const filteredGroups = STUDY_TRACK_GROUPS.map((group) => ({
+      ...group,
+      cards: group.cards.filter(
+        (c) =>
+          !qLower ||
+          c.title.toLowerCase().includes(qLower) ||
+          c.description.toLowerCase().includes(qLower) ||
+          group.heading.toLowerCase().includes(qLower)
+      ),
+    })).filter((group) => group.cards.length > 0);
+
+    return (
+      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+        {/* Header */}
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                onBack();
+              }}
+              aria-label="Kembali ke Beranda"
+              className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            >
+              <ArrowLeft className="w-4 h-4" />
+            </button>
+            <div className="min-w-0">
+              <h1 className="font-display font-black text-lg sm:text-xl text-white leading-tight flex items-center gap-2">
+                <GraduationCap className="w-5 h-5 text-emerald-400 flex-shrink-0" />
+                Direktori Ruang Belajar CASN
+              </h1>
+              <p className="text-[11px] sm:text-xs font-bold text-slate-400 mt-0.5">
+                {playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif · Materi ringkas, Bank Soal, &amp; Peta Jalur CASN
+              </p>
+            </div>
+          </div>
+
+          <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider px-2.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">
+            <Layers className="w-3.5 h-3.5" />
+            SKD 2026 Aktif
+          </span>
+        </div>
+
+        {/* Search + Shortcut Pills */}
+        <div className="flex flex-col gap-2.5">
+          <div className="relative">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              type="search"
+              value={directoryQuery}
+              onChange={(e) => setDirectoryQuery(e.target.value)}
+              placeholder="Cari modul jalur: TIU, TWK, TKP, Rumpun SKB, Kedinasan, PPPK, Psikotes..."
+              className="w-full min-h-[42px] pl-10 pr-4 rounded-xl bg-[#0d1527] border border-slate-700/80 focus:border-sky-400 focus:outline-none text-xs sm:text-sm text-white placeholder:text-slate-500"
+            />
+          </div>
+
+          <div className="flex flex-wrap gap-1.5">
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                openWorkspace({ slug: 'all-bank', title: 'Semua Bank & Pembahasan SKD', pilar: 'ALL' }, 'bank');
+              }}
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-sky-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+            >
+              <BookOpen className="w-3.5 h-3.5" />
+              Semua Bank ({playableQuestions.length.toLocaleString('id-ID')})
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                openWorkspace({ slug: 'all-pr', title: 'PR Soal Salah & Tersimpan ★', pilar: 'ALL' }, 'bank');
+              }}
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-rose-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+            >
+              <AlertTriangle className="w-3.5 h-3.5" />
+              PR Salah ({wrongQuestions.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                openWorkspace({ slug: 'all-bookmark', title: 'Soal Tersimpan ★', pilar: 'ALL' }, 'bank');
+              }}
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-amber-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+            >
+              <Bookmark className="w-3.5 h-3.5" />
+              Tersimpan ★ ({bookmarkedQuestions.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                openWorkspace({ slug: 'all-rapor', title: 'Rapor Kelemahan Topik SKD', pilar: 'ALL' }, 'rapor');
+              }}
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-emerald-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+            >
+              <BarChart3 className="w-3.5 h-3.5" />
+              Rapor Topik
+            </button>
+          </div>
+        </div>
+
+        {/* Offline PWA Strip + Smart Drill */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+          {/* Paket Belajar Offline PWA */}
+          <div className="rounded-2xl border border-slate-800 bg-[#131c31] px-3.5 py-3 flex items-center justify-between gap-2.5">
+            <div className="flex items-center gap-2.5 min-w-0">
+              <div
+                className={`w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${
+                  offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/15 text-sky-300'
+                }`}
+              >
+                {offlinePackState === 'ready' ? <Wifi className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+              </div>
+              <div className="min-w-0">
+                <p className="text-xs font-display font-extrabold text-white">
+                  {offlinePackState === 'ready' ? 'Paket Bank Soal Tersimpan Offline' : 'Simpan Paket Soal Offline'}
+                </p>
+                <p className="text-[10px] text-slate-400 truncate">
+                  {offlinePackState === 'ready'
+                    ? offlineSavedAt
+                      ? `${playableQuestions.length.toLocaleString('id-ID')} soal siap offline · ${new Date(offlineSavedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}`
+                      : `${playableQuestions.length.toLocaleString('id-ID')} soal sudah ter-cache untuk belajar tanpa kuota`
+                    : offlinePackState === 'error'
+                      ? 'Gagal menyimpan cache — cek koneksi lalu coba lagi'
+                      : `Unduh ${playableQuestions.length.toLocaleString('id-ID')} soal & shard SKD ke penyimpanan perangkat`}
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              disabled={offlinePackState === 'saving'}
+              onClick={handleSaveOfflinePack}
+              className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-[11px] font-display font-black flex items-center gap-1.5 flex-shrink-0 cursor-pointer disabled:opacity-60 ${
+                offlinePackState === 'ready'
+                  ? 'bg-[#18233d] hover:bg-[#1f2d4f] border-slate-700 text-emerald-300'
+                  : 'bg-sky-500 hover:bg-sky-400 border-sky-400/50 text-white'
+              }`}
+            >
+              {offlinePackState === 'saving' ? (
+                <>
+                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                  Menyimpan…
+                </>
+              ) : offlinePackState === 'ready' ? (
+                <>
+                  <CheckCircle className="w-3.5 h-3.5" />
+                  Perbarui
+                </>
+              ) : (
+                <>
+                  <Download className="w-3.5 h-3.5" />
+                  Simpan Offline
+                </>
+              )}
+            </button>
+          </div>
+
+          {/* Smart Drill Adaptif */}
+          {smartDrill.questions.length > 0 && (
+            <div className="rounded-2xl border border-indigo-500/40 bg-gradient-to-br from-indigo-950/70 via-[#131c31] to-sky-950/40 px-3.5 py-3 flex items-center justify-between gap-2.5">
+              <div className="min-w-0">
+                <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider text-amber-300">
+                  <Target className="w-3.5 h-3.5 text-amber-400" />
+                  Smart Drill Adaptif · {smartDrill.questions.length} Soal
+                </span>
+                <p className="font-display font-black text-xs sm:text-sm text-white mt-0.5 truncate">
+                  {smartDrill.title}
+                </p>
+              </div>
+              <div className="flex items-center gap-1.5 flex-shrink-0">
+                <button
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    startPractice(smartDrill.title, smartDrill.questions, 'directory');
+                  }}
+                  className="min-h-[36px] px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-[11px] flex items-center gap-1 cursor-pointer"
+                >
+                  <Play className="w-3.5 h-3.5" /> Latih
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    onPracticeInDuel(smartDrill.questions.map((q) => q.id));
+                  }}
+                  className="min-h-[36px] px-3 py-1.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-display font-black text-[11px] flex items-center gap-1 cursor-pointer"
+                >
+                  <Swords className="w-3.5 h-3.5" /> Duel
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* Grouped Track Cards */}
+        {filteredGroups.length === 0 ? (
+          <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-10 px-4 text-center">
+            <p className="font-display font-bold text-sm text-slate-300">
+              Tidak ada modul yang cocok dengan pencarian &ldquo;{directoryQuery}&rdquo;
+            </p>
+          </div>
+        ) : (
+          <div className="flex flex-col gap-5">
+            {filteredGroups.map((group) => (
+              <section key={group.track} className="flex flex-col gap-2.5">
+                <div>
+                  <h2 className="font-display font-black text-base text-white tracking-tight">
+                    {group.heading}
+                  </h2>
+                  <p className="text-[11px] text-slate-400 leading-snug">{group.subtitle}</p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+                  {group.cards.map((card) => {
+                    const count = countQuestionsForCard(card, playableQuestions);
+                    const isActive = card.status === 'active';
+
+                    return (
+                      <button
+                        key={card.slug}
+                        type="button"
+                        onClick={() => {
+                          playSound('click');
+                          if (isActive && card.kategoriFilter) {
+                            openWorkspace(
+                              {
+                                slug: card.slug,
+                                title: card.title,
+                                pilar: card.kategoriFilter,
+                              },
+                              'materi'
+                            );
+                          } else {
+                            setComingSoonCard(card);
+                          }
+                        }}
+                        className={`text-left rounded-2xl border p-4 flex flex-col justify-between gap-3 transition-all cursor-pointer ${
+                          isActive
+                            ? 'border-slate-700/90 hover:border-sky-400/70 bg-[#131c31] hover:bg-[#17233d] shadow-sm'
+                            : 'border-slate-800/80 hover:border-slate-700 bg-[#101829]/80 hover:bg-[#131c31]'
+                        }`}
+                      >
+                        <div className="flex items-start gap-3">
+                          <div
+                            className={`w-10 h-10 rounded-xl border flex items-center justify-center font-display font-black text-base flex-shrink-0 ${
+                              ACCENT_ICON_STYLE[card.accent]
+                            } ${!isActive ? 'opacity-75' : ''}`}
+                          >
+                            {card.emoji}
+                          </div>
+                          <div className="min-w-0 flex-1">
+                            <div className="flex items-center justify-between gap-2 flex-wrap">
+                              <span
+                                className={`text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border ${
+                                  isActive
+                                    ? 'bg-emerald-500/15 border-emerald-400/40 text-emerald-300'
+                                    : 'bg-slate-800 border-slate-700 text-slate-400'
+                                }`}
+                              >
+                                {isActive ? 'AKTIF · SKD' : 'SEGERA HADIR'}
+                              </span>
+                            </div>
+                            <h3 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
+                              {card.title}
+                            </h3>
+                            <p className="text-xs text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                              {card.description}
+                            </p>
+                          </div>
+                        </div>
+
+                        <div className="flex items-center justify-between pt-2 border-t border-slate-800/80">
+                          <span
+                            className={`text-xs font-display font-extrabold tabular-nums ${
+                              isActive ? 'text-sky-300' : 'text-slate-500'
+                            }`}
+                          >
+                            {isActive
+                              ? `${count.toLocaleString('id-ID')} soal tersedia`
+                              : '0 soal tersedia · Roadmap'}
+                          </span>
+                          {isActive ? (
+                            <ChevronRight className="w-4 h-4 text-sky-400 flex-shrink-0" />
+                          ) : (
+                            <Lock className="w-3.5 h-3.5 text-slate-500 flex-shrink-0" />
+                          )}
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </section>
+            ))}
+          </div>
+        )}
+
+        {/* Bottom Readiness CTA Banner */}
+        <div className="rounded-2xl border border-sky-500/40 bg-gradient-to-r from-sky-600/20 via-indigo-600/20 to-emerald-600/20 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <p className="font-display font-black text-sm sm:text-base text-white flex items-center gap-1.5">
+              <Sparkles className="w-4 h-4 text-amber-300" />
+              Siap Menguji Ketajaman SKD Sekarang?
+            </p>
+            <p className="text-xs text-slate-300 mt-0.5">
+              Terapkan materi ke sesi Latihan Santai bebas timer atau langsung tantang Duel Bot interaktif.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2 flex-shrink-0">
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                startPractice('Latihan Campuran SKD', smartDrill.questions.length ? smartDrill.questions : playableQuestions, 'directory');
+              }}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-[3px] border-emerald-700 active:border-b-0 text-white font-display font-black text-xs flex items-center gap-1.5 cursor-pointer"
+            >
+              <Play className="w-3.5 h-3.5" /> Latihan Cerdas SKD
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                onPracticeInDuel(smartDrill.questions.map((q) => q.id));
+              }}
+              className="min-h-[40px] px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center gap-1.5 cursor-pointer"
+            >
+              <Swords className="w-3.5 h-3.5" /> Duel Bot Arena
+            </button>
+          </div>
+        </div>
+
+        {/* Roadmap Transparency Modal for Segera Hadir Cards */}
+        {comingSoonCard && (
+          <div
+            className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4"
+            role="dialog"
+            aria-modal="true"
+          >
+            <div className="w-full max-w-md rounded-2xl border border-slate-700 bg-[#131c31] p-5 shadow-2xl flex flex-col gap-3">
+              <div className="flex items-start justify-between gap-2">
+                <div className="flex items-center gap-2.5">
+                  <div
+                    className={`w-10 h-10 rounded-xl border flex items-center justify-center text-base ${ACCENT_ICON_STYLE[comingSoonCard.accent]}`}
+                  >
+                    {comingSoonCard.emoji}
+                  </div>
+                  <div>
+                    <span className="text-[10px] font-display font-black uppercase tracking-wider text-amber-300">
+                      SEGERA HADIR · {comingSoonCard.trackLabel}
+                    </span>
+                    <h3 className="font-display font-black text-base text-white leading-tight">
+                      {comingSoonCard.title}
+                    </h3>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  aria-label="Tutup dialog roadmap"
+                  onClick={() => setComingSoonCard(null)}
+                  className="w-9 h-9 rounded-lg bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                {comingSoonCard.description}
+              </p>
+
+              <div className="rounded-xl bg-[#0d1527] border border-slate-800 p-3 text-xs text-sky-200 leading-relaxed">
+                <strong className="text-sky-300 block mb-0.5">Info Roadmap &amp; Transparansi Bank:</strong>
+                {comingSoonCard.roadmapNote ||
+                  'Modul ini masih dalam tahap kurasi bank soal bersih bebas duplikat agar standar pembahasan tetap tinggi.'}
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    const fallbackPilar: Kategori =
+                      comingSoonCard.track === 'pppk'
+                        ? 'TKP'
+                        : comingSoonCard.track === 'kedinasan' || comingSoonCard.track === 'psikotes-skb'
+                          ? 'TIU'
+                          : 'TWK';
+                    const targetSlug = fallbackPilar.toLowerCase();
+                    const titleMap: Record<Kategori, string> = {
+                      TIU: 'Tes Intelegensi Umum',
+                      TWK: 'Tes Wawasan Kebangsaan',
+                      TKP: 'Tes Karakteristik Pribadi',
+                    };
+                    setComingSoonCard(null);
+                    openWorkspace({ slug: targetSlug, title: titleMap[fallbackPilar], pilar: fallbackPilar }, 'materi');
+                  }}
+                  className="min-h-[40px] px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <BookOpen className="w-3.5 h-3.5" /> Latih Modul SKD Serupa
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setComingSoonCard(null)}
+                  className="min-h-[40px] px-3 py-2 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-200 font-display font-extrabold text-xs cursor-pointer"
+                >
+                  Mengerti, Kembali
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  // ============================================================
+  // LEVEL 2: WORKSPACE TOPIK TERFOKUS (Materi, Bank Soal, Rapor)
+  // ============================================================
+  const activeScope: WorkspaceScope =
+    subView.kind === 'workspace'
+      ? subView.scope
+      : { slug: 'all', title: 'Semua Bank & Materi SKD', pilar: 'ALL' };
+
+  const scopedQuestions =
+    activeScope.pilar === 'ALL'
+      ? playableQuestions
+      : playableQuestions.filter((q) => q.kategori === activeScope.pilar);
+
+  const scopedWrongQuestions =
+    activeScope.pilar === 'ALL'
+      ? wrongQuestions
+      : wrongQuestions.filter((q) => q.kategori === activeScope.pilar);
+
+  const scopedBookmarkedQuestions =
+    activeScope.pilar === 'ALL'
+      ? bookmarkedQuestions
+      : bookmarkedQuestions.filter((q) => q.kategori === activeScope.pilar);
+
+  const filteredModules = STUDY_MATERIALS.filter(
+    (m) => (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
+  );
+
+  const scopedMasteryList =
+    activeScope.pilar === 'ALL'
+      ? masteryList
+      : masteryList.filter((item) => item.kategori === activeScope.pilar);
+
+  const pilarSummary = (
+    activeScope.pilar === 'ALL' ? (['TWK', 'TIU', 'TKP'] as const) : ([activeScope.pilar] as const)
+  ).map((kat) => {
     const items = masteryList.filter((m) => m.kategori === kat);
     const total = items.reduce((s, x) => s + x.total, 0);
     const perfect = items.reduce((s, x) => s + x.perfectCount, 0);
@@ -691,87 +1222,73 @@ export default function StudySpaceView({
 
   return (
     <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
-      {/* Header */}
-      <div className="flex items-center gap-3">
+      {/* Header Breadcrumb Workspace */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-3 min-w-0">
+          <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              setSubView({ kind: 'directory' });
+            }}
+            aria-label="Kembali ke Direktori Ruang Belajar"
+            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+          >
+            <ArrowLeft className="w-4 h-4" />
+          </button>
+          <div className="min-w-0">
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                setSubView({ kind: 'directory' });
+              }}
+              className="text-[11px] font-bold text-sky-400 hover:text-sky-300 cursor-pointer flex items-center gap-1"
+            >
+              Direktori Ruang Belajar / {activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar}
+            </button>
+            <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate mt-0.5">
+              {activeScope.title}
+            </h1>
+          </div>
+        </div>
+
+        <span className="text-[11px] font-display font-black px-2.5 py-1 rounded-xl bg-[#18233d] border border-slate-700 text-sky-300 tabular-nums">
+          {scopedQuestions.length.toLocaleString('id-ID')} soal tersedia
+        </span>
+      </div>
+
+      {/* Topic Quick Action Strip */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
         <button
           type="button"
+          disabled={scopedQuestions.length === 0}
           onClick={() => {
             playSound('click');
-            onBack();
+            startPractice(`Latihan Cepat ${activeScope.title}`, scopedQuestions, 'workspace', activeScope);
           }}
-          aria-label="Kembali ke Beranda"
-          className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+          className="min-h-[42px] py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 border-b-[3px] border-emerald-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
         >
-          <ArrowLeft className="w-4 h-4" />
+          <Play className="w-3.5 h-3.5" /> Latihan Santai (10 Soal Acak)
         </button>
-        <div>
-          <h1 className="font-display font-black text-lg text-white leading-none flex items-center gap-2">
-            <GraduationCap className="w-5 h-5 text-emerald-400" />
-            Ruang Belajar SKD
-          </h1>
-          <p className="text-[11px] font-bold text-slate-400 mt-0.5">
-            Pelajari materi ringkas, lalu uji di latihan santai atau duel topik
-          </p>
-        </div>
-      </div>
-
-      {/* Paket Belajar Offline PWA */}
-      <div className="rounded-2xl border border-slate-800 bg-[#131c31] px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2.5 min-w-0">
-          <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${
-            offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/15 text-sky-300'
-          }`}>
-            {offlinePackState === 'ready' ? <Wifi className="w-4 h-4" /> : <Download className="w-4 h-4" />}
-          </div>
-          <div className="min-w-0">
-            <p className="text-xs font-display font-extrabold text-white">
-              {offlinePackState === 'ready' ? 'Paket Soal Tersimpan Offline' : 'Simpan Paket Soal Offline'}
-            </p>
-            <p className="text-[10px] text-slate-400 truncate">
-              {offlinePackState === 'ready'
-                ? offlineSavedAt
-                  ? `${playableQuestions.length} soal siap tanpa kuota · disimpan ${new Date(offlineSavedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}`
-                  : `${playableQuestions.length} soal sudah ter-cache & siap diakses offline`
-                : offlinePackState === 'error'
-                  ? 'Gagal menyimpan cache — periksa koneksi lalu coba lagi'
-                  : `Unduh ${playableQuestions.length} soal agar tetap bisa belajar saat offline`}
-            </p>
-          </div>
-        </div>
         <button
           type="button"
-          disabled={offlinePackState === 'saving'}
-          onClick={handleSaveOfflinePack}
-          className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-[11px] font-display font-black flex items-center gap-1.5 flex-shrink-0 cursor-pointer disabled:opacity-60 ${
-            offlinePackState === 'ready'
-              ? 'bg-[#18233d] hover:bg-[#1f2d4f] border-slate-700 text-emerald-300'
-              : 'bg-sky-500 hover:bg-sky-400 border-sky-400/50 text-white'
-          }`}
+          disabled={scopedQuestions.length === 0}
+          onClick={() => {
+            playSound('click');
+            onPracticeInDuel(scopedQuestions.map((q) => q.id));
+          }}
+          className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
         >
-          {offlinePackState === 'saving' ? (
-            <>
-              <Loader2 className="w-3.5 h-3.5 animate-spin" />
-              Menyimpan…
-            </>
-          ) : offlinePackState === 'ready' ? (
-            <>
-              <CheckCircle className="w-3.5 h-3.5" />
-              Perbarui Cache
-            </>
-          ) : (
-            <>
-              <Download className="w-3.5 h-3.5" />
-              Simpan Offline
-            </>
-          )}
+          <Swords className="w-3.5 h-3.5" /> Duel Bot Topik Ini
         </button>
       </div>
 
-      {/* Tabs */}
+      {/* Tabs inside Workspace */}
       <div className="grid grid-cols-3 gap-1.5 bg-[#0d1527] p-1.5 rounded-2xl border border-slate-800">
         {[
-          { key: 'materi' as const, label: 'Materi', icon: BookOpen },
-          { key: 'bank' as const, label: `Bank (${playableQuestions.length})`, icon: Bookmark },
+          { key: 'materi' as const, label: `Materi (${filteredModules.length})`, icon: BookOpen },
+          { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
           { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
         ].map(({ key, label, icon: Icon }) => (
           <button
@@ -783,9 +1300,7 @@ export default function StudySpaceView({
               setActiveTab(key);
             }}
             className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
-              activeTab === key
-                ? 'bg-sky-500 text-white'
-                : 'text-slate-400 hover:text-slate-200'
+              activeTab === key ? 'bg-sky-500 text-white' : 'text-slate-400 hover:text-slate-200'
             }`}
           >
             <Icon className="w-3.5 h-3.5 flex-shrink-0" />
@@ -794,73 +1309,30 @@ export default function StudySpaceView({
         ))}
       </div>
 
-      {/* TAB 1: MATERI & TOPIK */}
+      {/* TAB 1: MATERI & SUBTOPIK */}
       {activeTab === 'materi' && (
         <div className="flex flex-col gap-3">
-          {/* Smart Drill Adaptif */}
-          {smartDrill.questions.length > 0 && (
-            <div className="rounded-2xl border border-indigo-500/40 bg-gradient-to-br from-indigo-950/70 via-[#131c31] to-sky-950/40 p-3.5 flex flex-col gap-2.5">
-              <div className="flex items-start justify-between gap-2">
-                <div className="min-w-0">
-                  <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider text-amber-300">
-                    <Target className="w-3.5 h-3.5 text-amber-400" />
-                    Smart Drill Adaptif
-                  </span>
-                  <p className="font-display font-black text-sm text-white mt-0.5 truncate">
-                    {smartDrill.title}
-                  </p>
-                  <p className="text-[11px] text-slate-300 leading-snug mt-0.5">
-                    {smartDrill.subtitle}
-                  </p>
-                </div>
-                <span className="flex-shrink-0 text-[10px] font-black px-2 py-1 rounded-lg bg-indigo-500/20 border border-indigo-400/40 text-indigo-200 tabular-nums">
-                  {smartDrill.questions.length} Soal
-                </span>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          {activeScope.pilar === 'ALL' && (
+            <div className="flex flex-wrap gap-1.5">
+              {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
                 <button
+                  key={kat}
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    startPractice(smartDrill.title, smartDrill.questions, 'tabs');
+                    setPilarFilter(kat);
                   }}
-                  className="py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-[3px] border-emerald-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  className={`px-3 py-1.5 rounded-xl border text-xs font-display font-black cursor-pointer transition-colors ${
+                    pilarFilter === kat
+                      ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
+                      : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
+                  }`}
                 >
-                  <Play className="w-3.5 h-3.5" /> Latihan Cerdas (Santai)
+                  {kat === 'ALL' ? `Semua (${STUDY_MATERIALS.length})` : kat}
                 </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    onPracticeInDuel(smartDrill.questions.map((q) => q.id));
-                  }}
-                  className="py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <Swords className="w-3.5 h-3.5" /> Duel Bot Smart Drill
-                </button>
-              </div>
+              ))}
             </div>
           )}
-
-          <div className="flex flex-wrap gap-1.5">
-            {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
-              <button
-                key={kat}
-                type="button"
-                onClick={() => {
-                  playSound('click');
-                  setPilarFilter(kat);
-                }}
-                className={`px-3 py-1.5 rounded-xl border text-xs font-display font-black cursor-pointer transition-colors ${
-                  pilarFilter === kat
-                    ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
-                    : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                {kat === 'ALL' ? `Semua (${STUDY_MATERIALS.length})` : kat}
-              </button>
-            ))}
-          </div>
 
           <div className="flex flex-col gap-2.5">
             {filteredModules.map((mod) => {
@@ -871,7 +1343,7 @@ export default function StudySpaceView({
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    setSubView({ kind: 'module', mod });
+                    setSubView({ kind: 'module', mod, returnScope: activeScope });
                   }}
                   className="w-full text-left rounded-2xl border border-slate-800 hover:border-sky-500/50 bg-[#131c31] hover:bg-[#17223b] p-3.5 flex items-center gap-3 transition-colors cursor-pointer"
                 >
@@ -895,7 +1367,7 @@ export default function StudySpaceView({
         </div>
       )}
 
-      {/* TAB 2: BANK SOAL TERSIMPAN & PR SALAH */}
+      {/* TAB 2: BANK SOAL, PR SALAH & TERSIMPAN */}
       {activeTab === 'bank' && (
         <div className="flex flex-col gap-3">
           {/* PR Soal Salah */}
@@ -904,21 +1376,21 @@ export default function StudySpaceView({
               <div>
                 <p className="font-display font-black text-sm text-white">PR Soal Salah / Belum Maks</p>
                 <p className="text-xs text-slate-400 mt-0.5">
-                  Otomatis terkumpul dari Duel, Tryout, &amp; Latihan. Akan terhapus bila sudah terjawab benar!
+                  Otomatis terkumpul dari Duel, Tryout, &amp; Latihan. Terhapus bila sudah terjawab benar!
                 </p>
               </div>
               <span className="font-display font-black text-xl text-rose-400 tabular-nums">
-                {wrongQuestions.length}
+                {scopedWrongQuestions.length}
               </span>
             </div>
 
-            {wrongQuestions.length > 0 ? (
+            {scopedWrongQuestions.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 <button
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    startPractice('Latihan PR Soal Salah', wrongQuestions, 'tabs');
+                    startPractice('Latihan PR Soal Salah', scopedWrongQuestions, 'workspace', activeScope);
                   }}
                   className="py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
@@ -928,7 +1400,12 @@ export default function StudySpaceView({
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    openBankReview('Pembahasan PR Soal Salah', wrongIds);
+                    openBankReview(
+                      'Pembahasan PR Soal Salah',
+                      scopedWrongQuestions.map((q) => q.id),
+                      'workspace',
+                      activeScope
+                    );
                   }}
                   className="py-2 px-3 rounded-xl bg-[#18233d] border border-slate-700 hover:border-sky-400 text-sky-300 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
@@ -938,7 +1415,7 @@ export default function StudySpaceView({
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    onPracticeInDuel(wrongQuestions.map((q) => q.id));
+                    onPracticeInDuel(scopedWrongQuestions.map((q) => q.id));
                   }}
                   className="py-2 px-3 rounded-xl bg-amber-400/15 border border-amber-400/40 hover:bg-amber-400/25 text-amber-300 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
@@ -947,7 +1424,7 @@ export default function StudySpaceView({
               </div>
             ) : (
               <p className="text-xs text-slate-400 bg-[#0d1527] border border-slate-800 rounded-xl p-3">
-                Belum ada PR soal salah — mainkan Duel, Tryout, atau Latihan Santai terlebih dahulu!
+                Belum ada PR soal salah di topik ini — mainkan Duel, Tryout, atau Latihan Santai terlebih dahulu!
               </p>
             )}
           </div>
@@ -962,17 +1439,22 @@ export default function StudySpaceView({
                 </p>
               </div>
               <span className="font-display font-black text-xl text-amber-400 tabular-nums">
-                {bookmarkedQuestions.length}
+                {scopedBookmarkedQuestions.length}
               </span>
             </div>
 
-            {bookmarkedQuestions.length > 0 ? (
+            {scopedBookmarkedQuestions.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 <button
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    openBankReview('Soal Tersimpan ★', bookmarkedIds);
+                    openBankReview(
+                      'Soal Tersimpan ★',
+                      scopedBookmarkedQuestions.map((q) => q.id),
+                      'workspace',
+                      activeScope
+                    );
                   }}
                   className="py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
@@ -982,7 +1464,7 @@ export default function StudySpaceView({
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    startPractice('Latihan Soal Tersimpan ★', bookmarkedQuestions, 'tabs');
+                    startPractice('Latihan Soal Tersimpan ★', scopedBookmarkedQuestions, 'workspace', activeScope);
                   }}
                   className="py-2 px-3 rounded-xl bg-[#18233d] border border-slate-700 hover:border-emerald-400 text-emerald-300 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
@@ -991,25 +1473,27 @@ export default function StudySpaceView({
               </div>
             ) : (
               <p className="text-xs text-slate-400 bg-[#0d1527] border border-slate-800 rounded-xl p-3">
-                Belum ada soal disimpan. Tekan ikon pita (Bookmark) pada soal mana pun untuk menyimpannya ke sini.
+                Belum ada soal disimpan pada topik ini. Tekan ikon pita (Bookmark) pada soal mana pun untuk menyimpannya di sini.
               </p>
             )}
           </div>
 
-          {/* Jelajahi Semua Bank Soal & Pembahasan */}
+          {/* Jelajahi Bank Soal & Pembahasan */}
           <StudyBankBrowser
+            key={activeScope.slug}
             questions={playableQuestions}
+            initialPilar={activeScope.pilar}
             bookmarkedIds={bookmarkedIds}
             onToggleBookmark={handleToggleBookmark}
-            onStartFilteredPractice={(title, pool) => startPractice(title, pool, 'tabs')}
+            onStartFilteredPractice={(title, pool) => startPractice(title, pool, 'workspace', activeScope)}
           />
         </div>
       )}
 
-      {/* TAB 3: RAPOR TOPIK KUMULATIF */}
+      {/* TAB 3: RAPOR TOPIK */}
       {activeTab === 'rapor' && (
         <div className="flex flex-col gap-3">
-          <div className="grid grid-cols-3 gap-2">
+          <div className={`grid gap-2 ${pilarSummary.length === 1 ? 'grid-cols-1' : 'grid-cols-3'}`}>
             {pilarSummary.map((p) => (
               <div key={p.kategori} className="rounded-2xl border border-slate-800 bg-[#131c31] p-3 text-center">
                 <span className={`inline-block text-[10px] font-extrabold px-2 py-0.5 rounded-md border mb-1 ${KATEGORI_BADGE[p.kategori]}`}>
@@ -1023,7 +1507,7 @@ export default function StudySpaceView({
             ))}
           </div>
 
-          {masteryList.length === 0 ? (
+          {scopedMasteryList.length === 0 ? (
             <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-10 px-4 text-center">
               <BarChart3 className="w-8 h-8 text-slate-500 mx-auto mb-2" />
               <p className="font-display font-extrabold text-sm text-slate-200">
@@ -1038,7 +1522,7 @@ export default function StudySpaceView({
               <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
                 Peta Penguasaan Topik (Terlemah → Terkuat)
               </p>
-              {masteryList.map((item) => {
+              {scopedMasteryList.map((item) => {
                 const matchedMod = STUDY_MATERIALS.find(
                   (m) =>
                     m.kategori === item.kategori &&
@@ -1080,7 +1564,7 @@ export default function StudySpaceView({
                         type="button"
                         onClick={() => {
                           playSound('click');
-                          setSubView({ kind: 'module', mod: matchedMod });
+                          setSubView({ kind: 'module', mod: matchedMod, returnScope: activeScope });
                         }}
                         className="flex-shrink-0 px-2.5 py-1.5 rounded-lg bg-[#18233d] border border-slate-700 hover:border-sky-400 text-[10px] font-display font-extrabold text-sky-300 cursor-pointer"
                       >

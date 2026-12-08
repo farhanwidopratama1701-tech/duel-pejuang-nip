@@ -1,4 +1,6 @@
 export type Kategori = 'TWK' | 'TIU' | 'TKP';
+export type ExamTrack = 'skd-cpns' | 'skb-rumpun' | 'psikotes-skb' | 'kedinasan' | 'pppk';
+export type QuestionPackSlug = 'twk' | 'tiu' | 'tkp';
 export type Formasi = 'cumlaude' | 'umum' | 'daerah';
 export type TierRank = 'honorer' | 'cpns' | 'pelaksana' | 'analis' | 'kasi' | 'eselon';
 export type BotDifficulty = 'magang' | 'pns' | 'eselon';
@@ -46,6 +48,17 @@ export interface Question {
   jawaban: string | null;
   pembahasan: string;
   tkpScores: { A: number; B: number; C: number; D: number; E: number } | null;
+  examTrack?: ExamTrack;
+  moduleSlug?: string;
+  scoreScale?: '5-4-3-2-1' | '1-4';
+}
+
+export interface QuestionBankManifest {
+  ok: boolean;
+  version: string;
+  total: number;
+  counts: Record<Kategori, number>;
+  packs: QuestionPackSlug[];
 }
 
 export interface PlayerProfile {

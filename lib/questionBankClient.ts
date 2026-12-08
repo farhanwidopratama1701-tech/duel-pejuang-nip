@@ -1,12 +1,28 @@
 import { isPlayableQuestion } from './gameLogic';
-import type { Question } from './types';
+import type { Question, QuestionBankManifest, QuestionPackSlug } from './types';
 import type { TryoutQuestion } from './tryoutTypes';
 
+const IDB_DB_NAME = 'duel-pejuang-nip-bank';
+const IDB_STORE_NAME = 'packs';
+const IDB_BANK_KEY = 'skd-full-bank';
+const PACK_LIST: QuestionPackSlug[] = ['twk', 'tiu', 'tkp'];
+
+interface CachedIdbBankRecord {
+  version: string;
+  savedAt: number;
+  questions: Question[];
+}
+
 let cachedBank: Question[] | null = null;
+let cachedVersion: string | null = null;
 let pendingBankPromise: Promise<Question[]> | null = null;
 
 export function getCachedQuestionBank(): Question[] {
   return cachedBank ?? [];
+}
+
+export function getCachedQuestionBankVersion(): string | null {
+  return cachedVersion;
 }
 
 export function toTryoutQuestions(list: readonly Question[]): TryoutQuestion[] {
@@ -24,9 +40,112 @@ export function toTryoutQuestions(list: readonly Question[]): TryoutQuestion[] {
     }));
 }
 
+function openBankIdb(): Promise<IDBDatabase | null> {
+  if (typeof window === 'undefined' || !('indexedDB' in window)) {
+    return Promise.resolve(null);
+  }
+  return new Promise((resolve) => {
+    try {
+      const req = window.indexedDB.open(IDB_DB_NAME, 1);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains(IDB_STORE_NAME)) {
+          db.createObjectStore(IDB_STORE_NAME);
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => resolve(null);
+      req.onblocked = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+async function readIdbBank(): Promise<CachedIdbBankRecord | null> {
+  const db = await openBankIdb();
+  if (!db) return null;
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE_NAME, 'readonly');
+      const store = tx.objectStore(IDB_STORE_NAME);
+      const req = store.get(IDB_BANK_KEY);
+      req.onsuccess = () => {
+        const val = req.result as CachedIdbBankRecord | undefined;
+        resolve(val && Array.isArray(val.questions) ? val : null);
+      };
+      req.onerror = () => resolve(null);
+      tx.oncomplete = () => db.close();
+      tx.onerror = () => db.close();
+    } catch {
+      db.close();
+      resolve(null);
+    }
+  });
+}
+
+async function writeIdbBank(record: CachedIdbBankRecord): Promise<void> {
+  const db = await openBankIdb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE_NAME, 'readwrite');
+      tx.objectStore(IDB_STORE_NAME).put(record, IDB_BANK_KEY);
+      tx.oncomplete = () => {
+        db.close();
+        resolve();
+      };
+      tx.onerror = () => {
+        db.close();
+        resolve();
+      };
+    } catch {
+      db.close();
+      resolve();
+    }
+  });
+}
+
+async function fetchManifestWithTimeout(timeoutMs = 3_000): Promise<QuestionBankManifest | null> {
+  const controller = new AbortController();
+  const id = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch('/api/questions/meta', { method: 'GET', signal: controller.signal });
+    if (!res.ok) return null;
+    const json = (await res.json()) as QuestionBankManifest;
+    return json?.ok && typeof json.version === 'string' ? json : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(id);
+  }
+}
+
+export async function loadQuestionPack(
+  pack: QuestionPackSlug,
+  signal?: AbortSignal
+): Promise<{ questions: Question[]; version?: string }> {
+  const res = await fetch(`/api/questions/${pack}`, { method: 'GET', signal });
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status} saat memuat pack ${pack}`);
+  }
+  const json = (await res.json()) as {
+    ok?: boolean;
+    version?: string;
+    questions?: Question[];
+  };
+  if (!json?.ok || !Array.isArray(json.questions)) {
+    throw new Error(`Respons pack ${pack} tidak valid`);
+  }
+  return {
+    questions: json.questions.filter(isPlayableQuestion),
+    version: json.version,
+  };
+}
+
 /**
- * Muat bank soal SKD dari endpoint server on-demand dan simpan di memori.
- * Memisahkan 1,5 MB data soal dari bundle awal "/" agar halaman utama cepat dibuka.
+ * Muat 5.000+ bank soal SKD lewat cache IndexedDB berversi atau shard paralel per pilar (/api/questions/[pack]),
+ * dengan fallback aman ke /api/questions agar ringan di seluler maupun saat offline.
  */
 export async function loadQuestionBank(): Promise<Question[]> {
   if (cachedBank && cachedBank.length > 0) {
@@ -38,21 +157,62 @@ export async function loadQuestionBank(): Promise<Question[]> {
 
   pendingBankPromise = (async () => {
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 12_000);
+    const timeoutId = setTimeout(() => controller.abort(), 16_000);
     try {
-      const res = await fetch('/api/questions', {
-        method: 'GET',
-        signal: controller.signal,
-      });
-      if (!res.ok) {
-        throw new Error(`HTTP ${res.status}`);
+      const [idbRecord, manifest] = await Promise.all([
+        readIdbBank(),
+        fetchManifestWithTimeout(3_000),
+      ]);
+
+      // Jika IndexedDB masih segar sesuai versi manifest (atau sedang offline total), pakai instan!
+      if (idbRecord && idbRecord.questions.length > 0) {
+        const versionMatches = !manifest || idbRecord.version === manifest.version;
+        if (versionMatches) {
+          const playableCached = idbRecord.questions.filter(isPlayableQuestion);
+          if (playableCached.length > 0) {
+            cachedBank = playableCached;
+            cachedVersion = idbRecord.version;
+            return playableCached;
+          }
+        }
       }
-      const json = (await res.json()) as { ok?: boolean; questions?: Question[] };
-      if (!json?.ok || !Array.isArray(json.questions)) {
-        throw new Error('Respons bank soal tidak valid');
+
+      // Ambil 3 shard per pilar paralel agar payload dipecah ringan
+      let playable: Question[] = [];
+      let nextVersion = manifest?.version ?? `v-${Date.now()}`;
+
+      try {
+        const shardResults = await Promise.all(
+          PACK_LIST.map((pack) => loadQuestionPack(pack, controller.signal))
+        );
+        playable = shardResults.flatMap((r) => r.questions);
+        const firstVer = shardResults.find((r) => r.version)?.version;
+        if (firstVer) nextVersion = firstVer;
+      } catch {
+        // Fallback aman ke endpoint agregat /api/questions
+        const res = await fetch('/api/questions', {
+          method: 'GET',
+          signal: controller.signal,
+        });
+        if (!res.ok) {
+          if (idbRecord?.questions?.length) {
+            const offlinePlayable = idbRecord.questions.filter(isPlayableQuestion);
+            cachedBank = offlinePlayable;
+            cachedVersion = idbRecord.version;
+            return offlinePlayable;
+          }
+          throw new Error(`HTTP ${res.status}`);
+        }
+        const json = (await res.json()) as { ok?: boolean; questions?: Question[] };
+        if (!json?.ok || !Array.isArray(json.questions)) {
+          throw new Error('Respons bank soal tidak valid');
+        }
+        playable = json.questions.filter(isPlayableQuestion);
       }
-      const playable = json.questions.filter(isPlayableQuestion);
+
       cachedBank = playable;
+      cachedVersion = nextVersion;
+      void writeIdbBank({ version: nextVersion, savedAt: Date.now(), questions: playable });
       return playable;
     } finally {
       clearTimeout(timeoutId);

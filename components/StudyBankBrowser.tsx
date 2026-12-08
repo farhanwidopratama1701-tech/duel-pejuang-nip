@@ -17,6 +17,7 @@ interface StudyBankBrowserProps {
   bookmarkedIds: string[];
   onToggleBookmark: (id: string) => void;
   onStartFilteredPractice: (title: string, pool: Question[]) => void;
+  initialPilar?: 'ALL' | Kategori;
 }
 
 const PAGE_SIZE = 15;
@@ -32,8 +33,9 @@ export default function StudyBankBrowser({
   bookmarkedIds,
   onToggleBookmark,
   onStartFilteredPractice,
+  initialPilar = 'ALL',
 }: StudyBankBrowserProps) {
-  const [pilar, setPilar] = useState<'ALL' | Kategori>('ALL');
+  const [pilar, setPilar] = useState<'ALL' | Kategori>(initialPilar);
   const [topic, setTopic] = useState<string>('ALL');
   const [query, setQuery] = useState('');
   const [page, setPage] = useState(1);

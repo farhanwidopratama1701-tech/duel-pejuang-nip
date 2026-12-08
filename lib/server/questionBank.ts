@@ -2,7 +2,7 @@ import questionsData from '@/data/questions.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import { evaluateTryoutPassingGrade, inferTryoutModeFromCounts } from '@/lib/tryoutLogic';
 import { TRYOUT_MODE_INFO, type TryoutMode, type TryoutQuestion } from '@/lib/tryoutTypes';
-import type { Question, BotDifficulty, Formasi, Kategori } from '@/lib/types';
+import type { Question, BotDifficulty, Formasi, Kategori, QuestionBankManifest, QuestionPackSlug } from '@/lib/types';
 
 const VALID_OPTIONS = new Set(['A', 'B', 'C', 'D', 'E']);
 const VALID_FORMASI = new Set<Formasi>(['cumlaude', 'umum', 'daerah']);
@@ -11,15 +11,44 @@ const VALID_TRYOUT_MODE = new Set<TryoutMode>(['full', 'mini', 'twk', 'tiu', 'tk
 
 const QUESTION_MAP = new Map<string, Question>();
 const PLAYABLE_QUESTIONS: Question[] = [];
+const PLAYABLE_BY_PACK: Record<QuestionPackSlug, Question[]> = {
+  twk: [],
+  tiu: [],
+  tkp: [],
+};
+
 for (const q of questionsData as Question[]) {
   QUESTION_MAP.set(q.id, q);
   if (isPlayableQuestion(q)) {
     PLAYABLE_QUESTIONS.push(q);
+    if (q.kategori === 'TWK') PLAYABLE_BY_PACK.twk.push(q);
+    else if (q.kategori === 'TIU') PLAYABLE_BY_PACK.tiu.push(q);
+    else if (q.kategori === 'TKP') PLAYABLE_BY_PACK.tkp.push(q);
   }
 }
 
+const QUESTION_BANK_VERSION = `skd-${PLAYABLE_QUESTIONS.length}-${PLAYABLE_BY_PACK.twk.length}-${PLAYABLE_BY_PACK.tiu.length}-${PLAYABLE_BY_PACK.tkp.length}`;
+
 export function getPlayableQuestionBank(): Question[] {
   return PLAYABLE_QUESTIONS;
+}
+
+export function getPlayableQuestionsByPack(pack: QuestionPackSlug): Question[] {
+  return PLAYABLE_BY_PACK[pack] ?? [];
+}
+
+export function getQuestionBankManifest(): QuestionBankManifest {
+  return {
+    ok: true,
+    version: QUESTION_BANK_VERSION,
+    total: PLAYABLE_QUESTIONS.length,
+    counts: {
+      TWK: PLAYABLE_BY_PACK.twk.length,
+      TIU: PLAYABLE_BY_PACK.tiu.length,
+      TKP: PLAYABLE_BY_PACK.tkp.length,
+    },
+    packs: ['twk', 'tiu', 'tkp'],
+  };
 }
 
 export function sanitizeQuestionForExam(q: Question): TryoutQuestion {

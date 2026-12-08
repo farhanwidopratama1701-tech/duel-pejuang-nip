@@ -29,12 +29,12 @@ const tkpSample = playable.find((q) => q.kategori === 'TKP' && q.tkpScores)!;
 describe('server validation & authoritative scoring', () => {
   it('recomputes tryout scores strictly from canonical bank soal', () => {
     const qids = [twkSample.id, tiuSample.id, tkpSample.id];
-    const wrongKey = twkSample.jawaban === 'A' ? 'B' : 'A';
+    const wrongTiuKey = tiuSample.jawaban === 'A' ? 'B' : 'A';
     const bestTkpKey = Object.entries(tkpSample.tkpScores!).sort((a, b) => b[1] - a[1])[0][0];
 
     const res = scoreTryoutAuthoritatively(qids, [
       { questionIndex: 0, answer: twkSample.jawaban },
-      { questionIndex: 1, answer: wrongKey },
+      { questionIndex: 1, answer: wrongTiuKey },
       { questionIndex: 2, answer: bestTkpKey },
     ]);
 

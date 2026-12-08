@@ -20,9 +20,24 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
   });
 
   it('parses every single question explanation into structured learning sections without generic boilerplate', () => {
-    expect(allQuestions.length).toBe(1584);
+    expect(allQuestions.length).toBe(5000);
+
+    const byCategory = { TWK: 0, TIU: 0, TKP: 0 };
+    const seenIds = new Set<string>();
+    const seenStems = new Set<string>();
 
     for (const q of allQuestions) {
+      expect(seenIds.has(q.id), `ID duplikat: ${q.id}`).toBe(false);
+      seenIds.add(q.id);
+      byCategory[q.kategori] += 1;
+
+      const normStem = q.pertanyaan.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+      expect(seenStems.has(normStem), `Stem duplikat pada ${q.id}`).toBe(false);
+      seenStems.add(normStem);
+
+      const distinctOpts = new Set(Object.values(q.pilihan).map((v) => v.trim()));
+      expect(distinctOpts.size, `Opsi kembar pada ${q.id}`).toBe(5);
+
       const text = (q.pembahasan || '').trim();
       expect(text.length, `${q.id} terlalu singkat`).toBeGreaterThan(180);
       expect(text, `${q.id} masih memakai template lama`).not.toMatch(
@@ -32,5 +47,7 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
       const sections = parseExplanationSections(text);
       expect(sections.length, `${q.id} gagal di-parse ke section terstruktur`).toBeGreaterThanOrEqual(3);
     }
+
+    expect(byCategory).toEqual({ TWK: 1365, TIU: 1600, TKP: 2035 });
   });
 });

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v4';
+const CACHE_NAME = 'pejuang-nip-v5';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -19,7 +19,17 @@ self.addEventListener('message', (event) => {
   if (event.data && event.data.type === 'CACHE_OFFLINE_PACK') {
     event.waitUntil(
       caches.open(CACHE_NAME).then((cache) =>
-        cache.addAll(['/', '/api/questions', '/manifest.webmanifest']).catch(() => {})
+        cache
+          .addAll([
+            '/',
+            '/api/questions/meta',
+            '/api/questions/twk',
+            '/api/questions/tiu',
+            '/api/questions/tkp',
+            '/api/questions',
+            '/manifest.webmanifest',
+          ])
+          .catch(() => {})
       )
     );
   }
@@ -32,8 +42,24 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Cache bank soal umum untuk akses offline Ruang Belajar / Latihan / fallback
-  if (url.pathname === '/api/questions') {
+  // Endpoint /api/questions/meta selalu network-first dengan fallback cache offline
+  if (url.pathname === '/api/questions/meta') {
+    event.respondWith(
+      fetch(request)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(request))
+    );
+    return;
+  }
+
+  // Cache bank soal & shard per pilar (/api/questions, /api/questions/twk|tiu|tkp) untuk offline Ruang Belajar
+  if (url.pathname === '/api/questions' || url.pathname.startsWith('/api/questions/')) {
     event.respondWith(
       caches.match(request).then((cached) => {
         const networkFetch = fetch(request)
