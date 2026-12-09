@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Nunito, Outfit } from 'next/font/google';
 import './globals.css';
 import PwaRegister from '@/components/PwaRegister';
+import MotionProvider from '@/components/MotionProvider';
 
 const nunito = Nunito({
   subsets: ['latin'],
@@ -81,7 +82,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
         />
         <PwaRegister />
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );

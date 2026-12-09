@@ -5,6 +5,7 @@ import { motion } from 'framer-motion';
 import {
   AlertTriangle,
   ArrowLeft,
+  Award,
   BarChart3,
   Bookmark,
   BookOpen,
@@ -13,6 +14,7 @@ import {
   ChevronRight,
   Clock,
   Download,
+  Flame,
   GraduationCap,
   Layers,
   Lightbulb,
@@ -29,7 +31,10 @@ import {
   XCircle,
 } from 'lucide-react';
 import { loadQuestionBank } from '@/lib/questionBankClient';
-import type { Kategori, Question } from '@/lib/types';
+import type { Formasi, Kategori, Question } from '@/lib/types';
+import { loadSesiFromLocal } from '@/lib/tryoutLogic';
+import type { TryoutSesiRingkas } from '@/lib/tryoutTypes';
+import { loadStudyStreak, recordDailyPractice, type StudyStreakState } from '@/lib/dailyMissions';
 import { formatSubkategori, isPlayableQuestion } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import {
@@ -45,9 +50,13 @@ import {
 import {
   OPTION_KEYS,
   type ReviewEntry,
+  type ReviewQueueItem,
   buildSmartDrillSelection,
+  computePassingGradeReadiness,
   evaluateReviewEntry,
+  getTopPriorityTopics,
   loadBookmarkedQuestionIds,
+  loadReviewQueue,
   loadTopicMastery,
   loadWrongHistoryIds,
   parseExplanationSections,
@@ -64,6 +73,8 @@ interface StudySpaceViewProps {
   onPracticeInDuel: (questionIds: string[]) => void;
   initialModuleSlug?: string;
   initialMateriId?: string;
+  selectedFormasi?: Formasi;
+  nickname?: string;
 }
 
 type StudyTab = 'materi' | 'bank' | 'rapor';
@@ -80,6 +91,7 @@ type SubView =
       kind: 'practice';
       title: string;
       pool: Question[];
+      sourcePool?: Question[];
       returnTo: 'directory' | 'workspace' | 'module';
       scope?: WorkspaceScope;
       mod?: StudyMaterialModule;
@@ -242,6 +254,7 @@ function StudyPracticeRunner({
     playSound(ev.status === 'perfect' ? 'correct' : 'wrong');
     setChosenMap((prev) => ({ ...prev, [idx]: opt }));
     recordStudyOutcomes([{ question: current, isPerfect: ev.status === 'perfect' }]);
+    recordDailyPractice({ count: 1, correctCount: ev.status === 'perfect' ? 1 : 0 });
   };
 
   return (
@@ -453,6 +466,8 @@ export default function StudySpaceView({
   onPracticeInDuel,
   initialModuleSlug,
   initialMateriId,
+  selectedFormasi = 'umum',
+  nickname = '',
 }: StudySpaceViewProps) {
   const initialScope = resolveInitialScope(initialModuleSlug);
   const initialMateri = initialMateriId
@@ -490,7 +505,11 @@ export default function StudySpaceView({
   const [practiceNonce, setPracticeNonce] = useState(0);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());
+  const [reviewQueue, setReviewQueue] = useState<ReviewQueueItem[]>(() => loadReviewQueue());
+  const [reviewSnapshotAt, setReviewSnapshotAt] = useState<number>(() => Date.now());
   const [masteryList, setMasteryList] = useState(() => loadTopicMastery());
+  const [studyStreak, setStudyStreak] = useState<StudyStreakState>(() => loadStudyStreak());
+  const [latestTryout, setLatestTryout] = useState<TryoutSesiRingkas | null>(() => loadSesiFromLocal(nickname)[0] ?? null);
   const [offlinePackState, setOfflinePackState] = useState<'idle' | 'saving' | 'ready' | 'error'>('idle');
   const [offlineSavedAt, setOfflineSavedAt] = useState<string | null>(null);
 
@@ -558,20 +577,64 @@ export default function StudySpaceView({
     return map;
   }, [playableQuestions]);
 
+  const dueQueueIds = useMemo(
+    () => reviewQueue.filter((item) => item.dueAt <= reviewSnapshotAt).map((item) => item.questionId),
+    [reviewQueue, reviewSnapshotAt]
+  );
+
+  const scheduledSrsCount = useMemo(
+    () => reviewQueue.filter((item) => item.dueAt > reviewSnapshotAt).length,
+    [reviewQueue, reviewSnapshotAt]
+  );
+
+  const dueQueueQuestions = useMemo(() => {
+    const picked: Question[] = [];
+    const seen = new Set<string>();
+    for (const id of [...dueQueueIds, ...bookmarkedIds]) {
+      if (seen.has(id)) continue;
+      const q = questionById.get(id);
+      if (q) {
+        seen.add(id);
+        picked.push(q);
+      }
+    }
+    return picked;
+  }, [dueQueueIds, bookmarkedIds, questionById]);
+
+  const priorityTopics = useMemo(
+    () => getTopPriorityTopics(masteryList, reviewQueue, questionById, 3),
+    [masteryList, reviewQueue, questionById]
+  );
+
+  const readiness = useMemo(
+    () =>
+      computePassingGradeReadiness({
+        mastery: masteryList,
+        latestTryout,
+        formasi: selectedFormasi,
+      }),
+    [masteryList, latestTryout, selectedFormasi]
+  );
+
   const smartDrill = useMemo(
     () =>
       buildSmartDrillSelection(playableQuestions, {
         wrongIds,
+        dueIds: dueQueueIds,
         mastery: masteryList,
         limit: 10,
       }),
-    [playableQuestions, wrongIds, masteryList]
+    [playableQuestions, wrongIds, dueQueueIds, masteryList]
   );
 
   const refreshSavedState = () => {
     setBookmarkedIds(loadBookmarkedQuestionIds());
     setWrongIds(loadWrongHistoryIds());
+    setReviewQueue(loadReviewQueue());
+    setReviewSnapshotAt(Date.now());
     setMasteryList(loadTopicMastery());
+    setStudyStreak(loadStudyStreak());
+    setLatestTryout(loadSesiFromLocal(nickname)[0] ?? null);
   };
 
   const handleToggleBookmark = (id: string) => {
@@ -596,7 +659,7 @@ export default function StudySpaceView({
     const picked = pickPracticeSet(pool, 10);
     if (picked.length === 0) return;
     setPracticeNonce((n) => n + 1);
-    setSubView({ kind: 'practice', title, pool: picked, returnTo, scope, mod });
+    setSubView({ kind: 'practice', title, pool: picked, sourcePool: pool, returnTo, scope, mod });
   };
 
   const openBankReview = (
@@ -660,7 +723,9 @@ export default function StudySpaceView({
           })
         }
         onRestartSet={() => {
-          const fullPool = subView.mod
+          const fullPool = subView.sourcePool && subView.sourcePool.length > 0
+            ? subView.sourcePool
+            : subView.mod
             ? matchModuleQuestions(subView.mod, playableQuestions)
             : subView.scope && subView.scope.pilar !== 'ALL'
             ? playableQuestions.filter((q) => q.kategori === subView.scope?.pilar)
@@ -835,10 +900,16 @@ export default function StudySpaceView({
             </div>
           </div>
 
-          <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider px-2.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">
-            <Layers className="w-3.5 h-3.5" />
-            SKD 2026 Aktif
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black px-2.5 py-1.5 rounded-xl bg-orange-500/15 border border-orange-400/35 text-orange-300 tabular-nums">
+              <Flame className="w-3.5 h-3.5 text-orange-400" />
+              Streak {studyStreak.streakDays} Hari · {Math.min(studyStreak.todaySolved, studyStreak.dailyGoal)}/{studyStreak.dailyGoal} soal
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider px-2.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">
+              <Layers className="w-3.5 h-3.5" />
+              SKD 2026 Aktif
+            </span>
+          </div>
         </div>
 
         {/* Search + Shortcut Pills */}
@@ -870,12 +941,16 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                openWorkspace({ slug: 'all-pr', title: 'PR Soal Salah & Tersimpan ★', pilar: 'ALL' }, 'bank');
+                if (dueQueueQuestions.length > 0) {
+                  startPractice('Ulangi Soal Salah & Ragu', dueQueueQuestions, 'directory');
+                } else {
+                  openWorkspace({ slug: 'all-pr', title: 'PR Soal Salah & Tersimpan ★', pilar: 'ALL' }, 'bank');
+                }
               }}
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-rose-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <AlertTriangle className="w-3.5 h-3.5" />
-              PR Salah ({wrongQuestions.length})
+              Ulangi Salah &amp; Ragu ({dueQueueIds.length})
             </button>
             <button
               type="button"
@@ -1532,9 +1607,169 @@ export default function StudySpaceView({
         </div>
       )}
 
-      {/* TAB 3: RAPOR TOPIK */}
+      {/* TAB 3: RAPOR TOPIK, METERAN PASSING GRADE & PRIORITAS */}
       {activeTab === 'rapor' && (
         <div className="flex flex-col gap-3">
+          {/* Meteran Kesiapan Passing Grade Resmi BKN */}
+          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
+                  <Award className="w-4 h-4 text-amber-400" />
+                  Meteran Kesiapan Passing Grade SKD
+                </p>
+                <p className="text-[11px] font-semibold text-slate-400 mt-0.5">
+                  {readiness.formasiLabel} ({readiness.ruleSummary})
+                </p>
+              </div>
+              <div className="flex items-center gap-1.5 flex-wrap">
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-800 border border-slate-700 text-slate-300">
+                  {readiness.source === 'tryout'
+                    ? 'Basis: Tryout Terakhir'
+                    : readiness.source === 'estimasi'
+                      ? 'Basis: Estimasi Akurasi'
+                      : 'Belum Ada Data'}
+                </span>
+                <span
+                  className={`text-[10px] font-display font-black px-2 py-0.5 rounded-full border ${
+                    readiness.overallReady
+                      ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300'
+                      : 'bg-amber-500/15 border-amber-400/40 text-amber-300'
+                  }`}
+                >
+                  {readiness.overallReady ? 'Lolos PG' : `Total ${readiness.totalScore}/${readiness.totalMax}`}
+                </span>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              {readiness.pilars.map((p) => {
+                const pgPct = p.threshold !== null ? Math.round((p.threshold / p.maxSkor) * 100) : null;
+                return (
+                  <div key={p.kategori} className="rounded-xl border border-slate-800 bg-[#0d1527] p-3">
+                    <div className="flex items-center justify-between gap-1 mb-1.5">
+                      <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[p.kategori]}`}>
+                        {p.kategori}
+                      </span>
+                      <span className="font-display font-black text-sm text-white tabular-nums">
+                        {p.score}
+                        <span className="text-[11px] font-semibold text-slate-400">/{p.maxSkor}</span>
+                      </span>
+                    </div>
+                    <div className="relative h-2 bg-slate-800 rounded-full overflow-visible my-2">
+                      {pgPct !== null && (
+                        <div
+                          className="absolute -top-0.5 -bottom-0.5 w-0.5 bg-amber-400 z-10"
+                          style={{ left: `${pgPct}%` }}
+                          title={`Ambang batas PG ${p.threshold}`}
+                        />
+                      )}
+                      <motion.div
+                        className={`h-full rounded-full ${
+                          !p.hasData ? 'bg-slate-700' : p.met ? 'bg-emerald-400' : 'bg-rose-400'
+                        }`}
+                        initial={{ width: 0 }}
+                        animate={{ width: `${Math.min(100, Math.max(p.hasData ? 4 : 0, p.pct))}%` }}
+                        transition={{ duration: 0.45, ease: [0.23, 1, 0.32, 1] }}
+                      />
+                    </div>
+                    <p
+                      className={`text-[10px] font-bold ${
+                        !p.hasData
+                          ? 'text-slate-400'
+                          : p.threshold === null
+                            ? 'text-sky-300'
+                            : p.met
+                              ? 'text-emerald-300'
+                              : 'text-rose-300'
+                      }`}
+                    >
+                      {p.threshold === null
+                        ? 'Masuk target total formasi'
+                        : !p.hasData
+                          ? `Target PG: ≥ ${p.threshold}`
+                          : p.met
+                            ? `Memenuhi PG (≥ ${p.threshold})`
+                            : `Kurang ${p.threshold - p.score} dr PG ${p.threshold}`}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* 3 Topik Prioritas Pekan Ini + 1-Klik Latih Topik Lemah */}
+          <div className="rounded-2xl border border-indigo-500/35 bg-[#131c31] p-4 flex flex-col gap-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
+                <Target className="w-4 h-4 text-amber-400" />
+                3 Topik Prioritas Pekan Ini
+              </p>
+              <span className="text-[10px] font-bold text-indigo-200 bg-indigo-500/15 border border-indigo-400/30 px-2 py-0.5 rounded-full">
+                SRS 1→3→7h: {dueQueueIds.length} jatuh tempo · {scheduledSrsCount} terjadwal
+              </span>
+            </div>
+
+            {priorityTopics.length > 0 ? (
+              <div className="flex flex-col gap-2">
+                {priorityTopics.map((item, rank) => {
+                  const topicPool = playableQuestions.filter((q) => {
+                    if (q.kategori !== item.kategori) return false;
+                    const lbl = formatSubkategori(q.subkategori) || q.kategori;
+                    return lbl.toLowerCase() === item.label.toLowerCase();
+                  });
+                  return (
+                    <div
+                      key={item.key}
+                      className="rounded-xl bg-[#0d1527] border border-slate-800 px-3 py-2.5 flex items-center justify-between gap-2"
+                    >
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span className="text-[10px] font-black text-amber-300 tabular-nums">#{rank + 1}</span>
+                          <span className={`text-[9px] font-extrabold px-1.5 py-0.5 rounded border ${KATEGORI_BADGE[item.kategori]}`}>
+                            {item.kategori}
+                          </span>
+                          <span className="text-xs font-extrabold text-white truncate">{item.label}</span>
+                        </div>
+                        <p className="text-[10px] font-semibold text-slate-400 mt-0.5">
+                          Akurasi {item.accuracyPct}% ({item.perfectCount}/{item.total})
+                          {item.dueCount > 0 ? ` · ${item.dueCount} PR jatuh tempo` : ''}
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        disabled={topicPool.length === 0}
+                        onClick={() => {
+                          playSound('click');
+                          startPractice(`Latih Topik: ${item.label}`, topicPool, 'workspace', activeScope);
+                        }}
+                        className="flex-shrink-0 px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-white font-display font-black text-[11px] inline-flex items-center gap-1 cursor-pointer"
+                      >
+                        <Play className="w-3 h-3" /> Latih Topik Lemah
+                      </button>
+                    </div>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="rounded-xl bg-[#0d1527] border border-slate-800 px-3 py-2.5 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs text-slate-300">
+                  Belum ada riwayat salah/latihan — mulai 10 soal adaptif untuk memetakan 3 topik prioritasmu.
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    startPractice(smartDrill.title, smartDrill.questions, 'workspace', activeScope);
+                  }}
+                  className="px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-[11px] inline-flex items-center gap-1 cursor-pointer"
+                >
+                  <Play className="w-3 h-3" /> Mulai Smart Drill
+                </button>
+              </div>
+            )}
+          </div>
+
           <div className={`grid gap-2 ${pilarSummary.length === 1 ? 'grid-cols-1' : 'grid-cols-3'}`}>
             {pilarSummary.map((p) => (
               <div key={p.kategori} className="rounded-2xl border border-slate-800 bg-[#131c31] p-3 text-center">

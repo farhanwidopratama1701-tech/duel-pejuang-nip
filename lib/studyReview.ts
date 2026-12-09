@@ -1,5 +1,11 @@
-import type { Kategori, Question } from './types';
-import type { TryoutResult } from './tryoutTypes';
+import type { Formasi, Kategori, Question } from './types';
+import {
+  FORMASI_PASSING_RULES,
+  MAX_SKOR,
+  TRYOUT_MODE_INFO,
+  type TryoutResult,
+  type TryoutSesiRingkas,
+} from './tryoutTypes';
 import type { DuelStats } from '@/components/ArenaView';
 import { formatSubkategori, getBestTkpOption } from './gameLogic';
 
@@ -51,9 +57,49 @@ export interface SmartDrillPlan {
   mode: 'remediation' | 'weak_topic' | 'balanced';
 }
 
+export type SrsIntervalDays = 0 | 1 | 3 | 7;
+
+export interface ReviewQueueItem {
+  questionId: string;
+  wrongCount: number;
+  streak: number;
+  intervalDays: SrsIntervalDays;
+  flagged: boolean;
+  dueAt: number;
+  updatedAt: number;
+}
+
+export interface PriorityTopicItem extends TopicBreakdownItem {
+  dueCount: number;
+}
+
+export interface PilarReadinessItem {
+  kategori: Kategori;
+  score: number;
+  maxSkor: number;
+  threshold: number | null;
+  pct: number;
+  met: boolean;
+  hasData: boolean;
+}
+
+export interface PassingGradeReadiness {
+  formasi: Formasi;
+  formasiLabel: string;
+  ruleSummary: string;
+  source: 'tryout' | 'estimasi' | 'kosong';
+  pilars: PilarReadinessItem[];
+  totalScore: number;
+  totalMax: number;
+  totalThreshold: number | null;
+  overallReady: boolean;
+}
+
+const DAY_MS = 24 * 60 * 60 * 1000;
 const BOOKMARK_STORAGE_KEY = 'dpn_bookmarked_questions';
 const WRONG_HISTORY_STORAGE_KEY = 'dpn_wrong_history';
 const TOPIC_MASTERY_STORAGE_KEY = 'dpn_topic_mastery';
+const SRS_QUEUE_STORAGE_KEY = 'dpn_srs_queue_v1';
 
 function readStringArray(key: string): string[] {
   if (typeof window === 'undefined') return [];
@@ -87,6 +133,77 @@ export function toggleBookmarkedQuestionId(questionId: string): string[] {
 
 export function loadWrongHistoryIds(): string[] {
   return readStringArray(WRONG_HISTORY_STORAGE_KEY);
+}
+
+function readSrsMap(): Record<string, ReviewQueueItem> {
+  if (typeof window === 'undefined') return {};
+  try {
+    const raw = localStorage.getItem(SRS_QUEUE_STORAGE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as Record<string, Partial<ReviewQueueItem>>;
+    const out: Record<string, ReviewQueueItem> = {};
+    for (const [id, item] of Object.entries(parsed)) {
+      if (!item || typeof id !== 'string') continue;
+      const interval = item.intervalDays === 1 || item.intervalDays === 3 || item.intervalDays === 7 ? item.intervalDays : 0;
+      out[id] = {
+        questionId: id,
+        wrongCount: Math.max(0, Number(item.wrongCount ?? 0)),
+        streak: Math.max(0, Number(item.streak ?? 0)),
+        intervalDays: interval,
+        flagged: Boolean(item.flagged),
+        dueAt: Number(item.dueAt ?? 0),
+        updatedAt: Number(item.updatedAt ?? 0),
+      };
+    }
+    return out;
+  } catch {
+    return {};
+  }
+}
+
+export function loadReviewQueue(): ReviewQueueItem[] {
+  const srsMap = readSrsMap();
+  const seeded = new Map<string, ReviewQueueItem>(Object.entries(srsMap));
+  for (const id of loadWrongHistoryIds()) {
+    if (!seeded.has(id)) {
+      seeded.set(id, {
+        questionId: id,
+        wrongCount: 1,
+        streak: 0,
+        intervalDays: 0,
+        flagged: false,
+        dueAt: 0,
+        updatedAt: 0,
+      });
+    }
+  }
+  return Array.from(seeded.values()).sort((a, b) => {
+    if (a.dueAt !== b.dueAt) return a.dueAt - b.dueAt;
+    if (a.flagged !== b.flagged) return a.flagged ? -1 : 1;
+    return b.wrongCount - a.wrongCount;
+  });
+}
+
+export function getDueReviewQueueIds(opts?: {
+  now?: number;
+  includeBookmarked?: boolean;
+}): string[] {
+  const now = opts?.now ?? Date.now();
+  const queue = loadReviewQueue();
+  const due = queue
+    .filter((item) => item.dueAt <= now)
+    .map((item) => item.questionId);
+  if (!opts?.includeBookmarked) return due;
+
+  const merged = [...due];
+  const seen = new Set(merged);
+  for (const id of loadBookmarkedQuestionIds()) {
+    if (!seen.has(id)) {
+      seen.add(id);
+      merged.push(id);
+    }
+  }
+  return merged;
 }
 
 export function loadTopicMastery(): TopicBreakdownItem[] {
@@ -128,11 +245,14 @@ export function loadTopicMastery(): TopicBreakdownItem[] {
 }
 
 export function recordStudyOutcomes(
-  outcomes: { question: Question; isPerfect: boolean }[]
+  outcomes: { question: Question; isPerfect: boolean; isFlagged?: boolean }[],
+  opts?: { now?: number }
 ): void {
   if (typeof window === 'undefined' || outcomes.length === 0) return;
 
+  const now = opts?.now ?? Date.now();
   const wrongSet = new Set(loadWrongHistoryIds());
+  const srsMap = readSrsMap();
   let masteryMap: Record<string, { kategori: Kategori; label: string; total: number; perfectCount: number }> = {};
   try {
     const raw = localStorage.getItem(TOPIC_MASTERY_STORAGE_KEY);
@@ -141,11 +261,59 @@ export function recordStudyOutcomes(
     masteryMap = {};
   }
 
-  for (const { question, isPerfect } of outcomes) {
-    if (isPerfect) {
-      wrongSet.delete(question.id);
+  for (const { question, isPerfect, isFlagged } of outcomes) {
+    const prevSrs = srsMap[question.id];
+    const flagged = Boolean(isFlagged);
+
+    if (!isPerfect || flagged) {
+      if (!isPerfect) {
+        wrongSet.add(question.id);
+      }
+      srsMap[question.id] = {
+        questionId: question.id,
+        wrongCount: (prevSrs?.wrongCount ?? 0) + (isPerfect ? 0 : 1),
+        streak: 0,
+        intervalDays: 0,
+        flagged: flagged || Boolean(prevSrs?.flagged && !isPerfect),
+        dueAt: now,
+        updatedAt: now,
+      };
     } else {
-      wrongSet.add(question.id);
+      wrongSet.delete(question.id);
+      if (prevSrs) {
+        const nextStreak = prevSrs.streak + 1;
+        // Siklus spaced repetition bertahap 1 hari -> 3 hari -> 7 hari lalu lulus dari antrean
+        if (prevSrs.intervalDays === 0) {
+          srsMap[question.id] = {
+            ...prevSrs,
+            streak: nextStreak,
+            intervalDays: 1,
+            flagged: false,
+            dueAt: now + DAY_MS,
+            updatedAt: now,
+          };
+        } else if (prevSrs.intervalDays === 1) {
+          srsMap[question.id] = {
+            ...prevSrs,
+            streak: nextStreak,
+            intervalDays: 3,
+            flagged: false,
+            dueAt: now + 3 * DAY_MS,
+            updatedAt: now,
+          };
+        } else if (prevSrs.intervalDays === 3) {
+          srsMap[question.id] = {
+            ...prevSrs,
+            streak: nextStreak,
+            intervalDays: 7,
+            flagged: false,
+            dueAt: now + 7 * DAY_MS,
+            updatedAt: now,
+          };
+        } else {
+          delete srsMap[question.id];
+        }
+      }
     }
 
     const label = formatSubkategori(question.subkategori) || question.kategori;
@@ -162,21 +330,30 @@ export function recordStudyOutcomes(
   }
 
   try {
-    const wrongArr = Array.from(wrongSet).slice(-200);
+    const wrongArr = Array.from(wrongSet).slice(-250);
+    const trimmedSrsEntries = Object.entries(srsMap)
+      .sort((a, b) => b[1].updatedAt - a[1].updatedAt)
+      .slice(0, 300);
     localStorage.setItem(WRONG_HISTORY_STORAGE_KEY, JSON.stringify(wrongArr));
+    localStorage.setItem(SRS_QUEUE_STORAGE_KEY, JSON.stringify(Object.fromEntries(trimmedSrsEntries)));
     localStorage.setItem(TOPIC_MASTERY_STORAGE_KEY, JSON.stringify(masteryMap));
   } catch {
     // ignore storage quota errors
   }
 }
 
-export function recordReviewEntriesToHistory(entries: ReviewEntry[]): void {
+export function recordReviewEntriesToHistory(
+  entries: ReviewEntry[],
+  opts?: { now?: number }
+): void {
   if (entries.length === 0) return;
   recordStudyOutcomes(
     entries.map((entry) => ({
       question: entry.question,
       isPerfect: evaluateReviewEntry(entry).status === 'perfect',
-    }))
+      isFlagged: Boolean(entry.isFlagged),
+    })),
+    opts
   );
 }
 
@@ -338,12 +515,14 @@ export function buildSmartDrillSelection(
   playableQuestions: Question[],
   opts?: {
     wrongIds?: string[];
+    dueIds?: string[];
     mastery?: TopicBreakdownItem[];
     limit?: number;
   }
 ): SmartDrillPlan {
   const limit = Math.max(1, opts?.limit ?? 10);
   const wrongIds = opts?.wrongIds ?? loadWrongHistoryIds();
+  const dueIds = opts?.dueIds ?? (opts?.wrongIds ? [] : getDueReviewQueueIds({ includeBookmarked: false }));
   const mastery = opts?.mastery ?? loadTopicMastery();
 
   const picked: Question[] = [];
@@ -358,9 +537,18 @@ export function buildSmartDrillSelection(
   };
 
   let remediationCount = 0;
+  for (const id of dueIds) {
+    if (picked.length >= limit) break;
+    const q = byId.get(id);
+    if (q) {
+      pushUnique(q);
+      remediationCount += 1;
+    }
+  }
+
   for (let i = wrongIds.length - 1; i >= 0 && picked.length < limit; i--) {
     const q = byId.get(wrongIds[i]);
-    if (q) {
+    if (q && !pickedSet.has(q.id)) {
       pushUnique(q);
       remediationCount += 1;
     }
@@ -435,5 +623,142 @@ export function buildSmartDrillSelection(
     weakTopicLabel: null,
     questions: picked,
     mode: 'balanced',
+  };
+}
+
+/**
+ * Mengambil maksimal N topik prioritas terlemah yang diperkaya hitungan soal jatuh tempo SRS.
+ */
+export function getTopPriorityTopics(
+  mastery: TopicBreakdownItem[],
+  queue: ReviewQueueItem[],
+  questionsById: Map<string, Question>,
+  limit = 3
+): PriorityTopicItem[] {
+  const dueByTopic = new Map<string, number>();
+  const now = Date.now();
+  for (const item of queue) {
+    if (item.dueAt > now) continue;
+    const q = questionsById.get(item.questionId);
+    if (!q) continue;
+    const lbl = formatSubkategori(q.subkategori) || q.kategori;
+    const key = `${q.kategori}::${lbl}`;
+    dueByTopic.set(key, (dueByTopic.get(key) ?? 0) + 1);
+  }
+
+  return [...mastery]
+    .map((m) => ({
+      ...m,
+      dueCount: dueByTopic.get(m.key) ?? 0,
+    }))
+    .sort((a, b) => {
+      if (a.accuracyPct !== b.accuracyPct) return a.accuracyPct - b.accuracyPct;
+      if (b.dueCount !== a.dueCount) return b.dueCount - a.dueCount;
+      if (b.needsReviewCount !== a.needsReviewCount) return b.needsReviewCount - a.needsReviewCount;
+      return b.total - a.total;
+    })
+    .slice(0, Math.max(1, limit));
+}
+
+/**
+ * Menghitung meteran kesiapan Passing Grade SKD BKN per pilar berdasarkan sesi Tryout terbaru
+ * atau estimasi proporsional dari akurasi Ruang Belajar.
+ */
+export function computePassingGradeReadiness(params: {
+  mastery: TopicBreakdownItem[];
+  latestTryout?: TryoutSesiRingkas | null;
+  formasi?: Formasi;
+}): PassingGradeReadiness {
+  const formasi: Formasi = params.formasi ?? params.latestTryout?.formasi ?? 'umum';
+  const rule = FORMASI_PASSING_RULES[formasi];
+  const latest = params.latestTryout ?? null;
+  const comp = latest ? TRYOUT_MODE_INFO[latest.mode ?? 'full'].composition : null;
+
+  let usedTryout = false;
+  let usedEstimasi = false;
+
+  const thresholdMap: Record<Kategori, number | null> = {
+    TWK: rule.twkMin,
+    TIU: rule.tiuMin,
+    TKP: rule.tkpMin,
+  };
+
+  const pilars: PilarReadinessItem[] = (['TWK', 'TIU', 'TKP'] as const).map((kat) => {
+    const maxSkor = MAX_SKOR[kat];
+    const threshold = thresholdMap[kat];
+
+    const rawTryoutSkor =
+      latest && comp && comp[kat] > 0
+        ? kat === 'TWK'
+          ? latest.skorTWK
+          : kat === 'TIU'
+            ? latest.skorTIU
+            : latest.skorTKP
+        : null;
+
+    if (rawTryoutSkor !== null && comp) {
+      usedTryout = true;
+      const modeMax = comp[kat] * 5;
+      const scaledScore = modeMax > 0 ? Math.min(maxSkor, Math.round((rawTryoutSkor / modeMax) * maxSkor)) : 0;
+      const met = threshold === null || scaledScore >= threshold;
+      return {
+        kategori: kat,
+        score: scaledScore,
+        maxSkor,
+        threshold,
+        pct: Math.round((scaledScore / maxSkor) * 100),
+        met,
+        hasData: true,
+      };
+    }
+
+    const masteryItems = params.mastery.filter((m) => m.kategori === kat);
+    const total = masteryItems.reduce((s, m) => s + m.total, 0);
+    const perfect = masteryItems.reduce((s, m) => s + m.perfectCount, 0);
+    if (total > 0) {
+      usedEstimasi = true;
+      const ratio = perfect / total;
+      const estScore = Math.round(ratio * maxSkor);
+      const met = threshold === null || estScore >= threshold;
+      return {
+        kategori: kat,
+        score: estScore,
+        maxSkor,
+        threshold,
+        pct: Math.round((estScore / maxSkor) * 100),
+        met,
+        hasData: true,
+      };
+    }
+
+    return {
+      kategori: kat,
+      score: 0,
+      maxSkor,
+      threshold,
+      pct: 0,
+      met: false,
+      hasData: false,
+    };
+  });
+
+  const totalScore = pilars.reduce((s, p) => s + p.score, 0);
+  const allHaveData = pilars.every((p) => p.hasData);
+  const totalThreshold = rule.totalMin;
+  const overallReady =
+    allHaveData &&
+    pilars.every((p) => p.threshold === null || p.met) &&
+    (totalThreshold === null || totalScore >= totalThreshold);
+
+  return {
+    formasi,
+    formasiLabel: rule.label,
+    ruleSummary: rule.summary,
+    source: usedTryout ? 'tryout' : usedEstimasi ? 'estimasi' : 'kosong',
+    pilars,
+    totalScore,
+    totalMax: MAX_SKOR.TOTAL,
+    totalThreshold,
+    overallReady,
   };
 }

@@ -11,10 +11,12 @@ import { useLite3dMode, setLite3dMode } from '@/lib/displayPrefs';
 import {
   DAILY_MISSIONS,
   loadDailyMissions,
+  loadStudyStreak,
   getMissionProgress,
   claimDailyMissionReward,
   type DailyMissionId,
   type DailyMissionState,
+  type StudyStreakState,
 } from '@/lib/dailyMissions';
 import RankBadge from './RankBadge';
 import HeroShowcaseScene from './HeroShowcaseScene';
@@ -51,6 +53,7 @@ export default function MainMenu({
   const [muted, setMuted] = useState(false);
   const [bgmMuted, setBgmMutedState] = useState(false);
   const [dailyState, setDailyState] = useState<DailyMissionState | null>(null);
+  const [studyStreak, setStudyStreak] = useState<StudyStreakState | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -59,6 +62,7 @@ export default function MainMenu({
       setMuted(isSoundMuted());
       setBgmMutedState(isBgmMuted());
       setDailyState(loadDailyMissions());
+      setStudyStreak(loadStudyStreak());
     });
     return () => {
       active = false;
@@ -375,12 +379,20 @@ export default function MainMenu({
       {/* ── Misi SKD Harian (Retention Loop) ── */}
       {mounted && dailyState && (
         <div className="bg-[#131c31]/90 border border-slate-800 rounded-2xl p-3">
-          <div className="flex items-center justify-between mb-2">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
             <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-amber-300">
               <Gift className="w-3.5 h-3.5 text-amber-400" />
               Misi SKD Harian
             </span>
-            <span className="text-[10px] font-bold text-slate-400">Reset tiap hari</span>
+            <div className="flex items-center gap-2">
+              {studyStreak && (
+                <span className="inline-flex items-center gap-1 text-[10px] font-display font-black px-2 py-0.5 rounded-full bg-orange-500/15 border border-orange-400/35 text-orange-300 tabular-nums">
+                  <Flame className="w-3 h-3 text-orange-400" />
+                  Streak {studyStreak.streakDays} Hari · {Math.min(studyStreak.todaySolved, studyStreak.dailyGoal)}/{studyStreak.dailyGoal} soal
+                </span>
+              )}
+              <span className="text-[10px] font-bold text-slate-400">Reset tiap hari</span>
+            </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             {DAILY_MISSIONS.map((m) => {

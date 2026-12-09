@@ -412,12 +412,14 @@ export function hitungPersentase(skor: number, max: number): number {
 const AUTOSAVE_KEY = 'dpn_tryout_autosave';
 
 export interface TryoutAutosave {
+  sessionId?: string;
   questions: TryoutQuestion[];
   answers: AnswerSlot[];
   currentIndex: number;
   timeLeftSeconds: number;
   savedAt: string;
   mode?: TryoutMode;
+  formasi?: Formasi;
   durationSeconds?: number;
 }
 

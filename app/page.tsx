@@ -1330,7 +1330,10 @@ export default function Home() {
   const handleTryoutFinish = useCallback(async (result: TryoutResult) => {
     const activeFormasi = profileRef.current?.selectedFormasi ?? result.formasi ?? 'umum';
     const finalized = await saveSesiToDB(result, activeFormasi); // skor otoritatif & pembahasan dihidrasi dari server
-    recordDailyTryout({ correctCount: finalized.totalBenar });
+    recordDailyTryout({
+      correctCount: finalized.totalBenar,
+      totalAnswered: finalized.totalBenar + finalized.totalSalah,
+    });
     recordReviewEntriesToHistory(buildTryoutReviewEntries(finalized));
     dispatch({ type: 'TRYOUT_FINISH', result: finalized });
   }, []);
@@ -1359,7 +1362,10 @@ export default function Home() {
   const handleRoomFinish = useCallback(async (result: TryoutResult, participants: TryoutParticipant[]) => {
     const activeFormasi = profileRef.current?.selectedFormasi ?? result.formasi ?? 'umum';
     const finalized = await saveSesiToDB(result, activeFormasi);
-    recordDailyTryout({ correctCount: finalized.totalBenar });
+    recordDailyTryout({
+      correctCount: finalized.totalBenar,
+      totalAnswered: finalized.totalBenar + finalized.totalSalah,
+    });
     recordReviewEntriesToHistory(buildTryoutReviewEntries(finalized));
     const syncedParticipants = participants.map((p) =>
       p.result?.sessionId === finalized.sessionId ? { ...p, result: finalized } : p
@@ -1463,6 +1469,8 @@ export default function Home() {
             questions={questionBank}
             initialModuleSlug={studyDeepLink?.module}
             initialMateriId={studyDeepLink?.materi}
+            selectedFormasi={profile.selectedFormasi}
+            nickname={profile.nickname}
             onBack={() => {
               setStudyDeepLink(null);
               dispatch({ type: 'GOTO', view: 'menu' });
@@ -1582,6 +1590,11 @@ export default function Home() {
             onUlang={() => handleStartTryout(tryoutResult.mode ?? tryoutMode)}
             onPembahasan={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
             onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            onPracticeWeakTopic={async (pilar) => {
+              await ensureQuestionBank();
+              setStudyDeepLink({ module: pilar.toLowerCase() });
+              dispatch({ type: 'GOTO', view: 'study' });
+            }}
             isStartingSolo={isStartingTryout}
             startError={startTryoutError}
           />

@@ -3,19 +3,21 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2 } from 'lucide-react';
+import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2, Target, Play } from 'lucide-react';
 import {
   TryoutResult,
   TRYOUT_MODE_INFO,
   FORMASI_PASSING_RULES,
 } from '@/lib/tryoutTypes';
 import { hitungPersentase } from '@/lib/tryoutLogic';
+import { buildTryoutReviewEntries, computeTopicBreakdown } from '@/lib/studyReview';
 
 interface TryoutResultViewProps {
   result: TryoutResult;
   onUlang: () => void;
   onPembahasan: () => void;
   onBackToMenu: () => void;
+  onPracticeWeakTopic?: (pilar: 'TWK' | 'TIU' | 'TKP', topicLabel: string) => void;
   isStartingSolo?: boolean;
   startError?: string;
 }
@@ -123,6 +125,7 @@ export default function TryoutResultView({
   onUlang,
   onPembahasan,
   onBackToMenu,
+  onPracticeWeakTopic,
   isStartingSolo = false,
   startError = '',
 }: TryoutResultViewProps) {
@@ -144,6 +147,10 @@ export default function TryoutResultView({
   const passingTotal = result.passingGradeTotal ?? null;
   const totalQCount = Math.max(1, result.questions.length);
   const avgSecPerQ = Math.round(result.durasiDetik / totalQCount);
+  const flaggedCount = result.answers.filter((a) => a.status === 'flagged').length;
+  const weakTopics = computeTopicBreakdown(buildTryoutReviewEntries(result))
+    .filter((t) => t.needsReviewCount > 0)
+    .slice(0, 3);
 
   return (
     <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
@@ -243,6 +250,50 @@ export default function TryoutResultView({
         >
           ⏱ Waktu pengerjaan: {Math.floor(result.durasiDetik / 60)} menit {result.durasiDetik % 60} detik · rata-rata {avgSecPerQ} detik/soal
         </motion.p>
+
+        {/* Topik Prioritas Evaluasi + Antrean Spaced Repetition */}
+        {(weakTopics.length > 0 || flaggedCount > 0 || result.totalSalah > 0) && (
+          <div className="rounded-2xl border border-indigo-500/35 bg-[#131c31] p-3.5 flex flex-col gap-2.5">
+            <div className="flex items-center justify-between gap-2 flex-wrap">
+              <span className="inline-flex items-center gap-1.5 text-xs font-display font-black text-amber-300">
+                <Target className="w-4 h-4 text-amber-400" />
+                Topik Prioritas Evaluasi
+              </span>
+              <span className="text-[10px] font-bold text-indigo-200 bg-indigo-500/15 border border-indigo-400/30 px-2 py-0.5 rounded-full">
+                {result.totalSalah} salah{flaggedCount > 0 ? ` · ${flaggedCount} ragu` : ''} → Antrean Ulang 1–3–7h
+              </span>
+            </div>
+
+            {weakTopics.length > 0 && (
+              <div className="flex flex-col gap-1.5">
+                {weakTopics.map((topic) => (
+                  <div
+                    key={topic.key}
+                    className="flex items-center justify-between gap-2 rounded-xl bg-[#0b1120]/80 border border-slate-800 px-3 py-2"
+                  >
+                    <div className="min-w-0">
+                      <p className="text-xs font-extrabold text-white truncate">
+                        {topic.kategori} · {topic.label}
+                      </p>
+                      <p className="text-[10px] font-semibold text-slate-400">
+                        Akurasi {topic.accuracyPct}% ({topic.needsReviewCount} perlu diulang)
+                      </p>
+                    </div>
+                    {onPracticeWeakTopic && (
+                      <button
+                        type="button"
+                        onClick={() => onPracticeWeakTopic(topic.kategori, topic.label)}
+                        className="flex-shrink-0 px-2.5 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-[11px] inline-flex items-center gap-1 cursor-pointer"
+                      >
+                        <Play className="w-3 h-3" /> Latih
+                      </button>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Tombol aksi */}
         <div className="flex flex-col gap-2.5 mt-1 pb-4">

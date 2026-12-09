@@ -108,6 +108,7 @@ export default function TryoutExamView({
       questions.filter((q) => q.kategori === 'TIU').length,
       questions.filter((q) => q.kategori === 'TKP').length
     );
+  const effectiveFormasi: Formasi = formasi ?? initialAutosave?.formasi ?? 'umum';
   const effectiveDuration =
     durationSeconds ??
     initialAutosave?.durationSeconds ??
@@ -129,7 +130,7 @@ export default function TryoutExamView({
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showExitModal, setShowExitModal] = useState(false);
   const [slideDirection, setSlideDirection] = useState<'left' | 'right'>('right');
-  const sessionIdRef = useRef<string>('');
+  const sessionIdRef = useRef<string>(initialAutosave?.sessionId ?? '');
   const finishedRef = useRef(false);
   const finishTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const answersRef = useRef(state.answers);
@@ -215,32 +216,36 @@ export default function TryoutExamView({
   useEffect(() => {
     if (finishedRef.current || state.isSubmitted) return;
     saveTryoutAutosave({
+      sessionId: sessionIdRef.current || undefined,
       questions,
       answers: state.answers,
       currentIndex: state.currentIndex,
       timeLeftSeconds: timeLeftRef.current,
       savedAt: new Date().toISOString(),
       mode: inferredMode,
+      formasi: effectiveFormasi,
       durationSeconds: effectiveDuration,
     });
-  }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveDuration]);
+  }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveFormasi, effectiveDuration]);
 
   useEffect(() => {
     const autoSaveTimer = setInterval(() => {
       if (!finishedRef.current && !state.isSubmitted) {
         saveTryoutAutosave({
+          sessionId: sessionIdRef.current || undefined,
           questions,
           answers: state.answers,
           currentIndex: state.currentIndex,
           timeLeftSeconds: timeLeftRef.current,
           savedAt: new Date().toISOString(),
           mode: inferredMode,
+          formasi: effectiveFormasi,
           durationSeconds: effectiveDuration,
         });
       }
     }, 5000);
     return () => clearInterval(autoSaveTimer);
-  }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveDuration]);
+  }, [questions, state.answers, state.currentIndex, state.isSubmitted, inferredMode, effectiveFormasi, effectiveDuration]);
 
   // Ketika submitted → hitung hasil & hapus autosave
   useEffect(() => {
@@ -255,7 +260,7 @@ export default function TryoutExamView({
       nickname,
       durasiDetik,
       sid,
-      { mode: inferredMode, formasi }
+      { mode: inferredMode, formasi: effectiveFormasi }
     );
     finishTimerRef.current = setTimeout(() => onFinishRef.current(result), 300);
     return () => {
@@ -264,7 +269,7 @@ export default function TryoutExamView({
         finishTimerRef.current = null;
       }
     };
-  }, [state.isSubmitted, questions, nickname, effectiveDuration, inferredMode, formasi]);
+  }, [state.isSubmitted, questions, nickname, effectiveDuration, inferredMode, effectiveFormasi]);
 
   const navigate = useCallback((newIndex: number) => {
     setSlideDirection(newIndex > state.currentIndex ? 'right' : 'left');
