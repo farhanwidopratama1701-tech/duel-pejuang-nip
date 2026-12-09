@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Swords, BookOpen, GraduationCap, Target } from 'lucide-react';
+import { Swords, BookOpen, GraduationCap, Target, Compass } from 'lucide-react';
 
 export function PublicNavbar() {
   return (
@@ -33,6 +33,13 @@ export function PublicNavbar() {
           >
             <GraduationCap className="h-3.5 w-3.5 text-emerald-400" />
             <span>Materi SKD</span>
+          </Link>
+          <Link
+            href="/panduan"
+            className="hidden md:inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-slate-700/80 bg-[#131c31] px-3 py-1.5 text-xs font-display font-extrabold text-slate-200 hover:border-violet-400 hover:text-white"
+          >
+            <Compass className="h-3.5 w-3.5 text-violet-400" />
+            <span>Panduan</span>
           </Link>
           <Link
             href="/tryout-cat-cpns"
@@ -98,6 +105,11 @@ export function PublicFooter() {
             Panduan &amp; Simulasi
           </p>
           <ul className="mt-2 space-y-1.5">
+            <li>
+              <Link href="/panduan" className="hover:text-violet-300">
+                Panduan Strategi SKD &amp; Trik Cepat
+              </Link>
+            </li>
             <li>
               <Link href="/materi" className="hover:text-emerald-300">
                 Ringkasan Materi &amp; Rumus Cepat SKD

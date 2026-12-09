@@ -468,6 +468,10 @@ export default function MainMenu({
           14 Modul Materi SKD
         </Link>
         <span aria-hidden="true" className="text-slate-700">•</span>
+        <Link href="/panduan" className="hover:text-violet-300 transition-colors">
+          Panduan Strategi SKD
+        </Link>
+        <span aria-hidden="true" className="text-slate-700">•</span>
         <Link href="/tryout-cat-cpns" className="hover:text-amber-300 transition-colors">
           Passing Grade Tryout CAT
         </Link>

@@ -7,6 +7,7 @@ import {
 } from '@/lib/server/supabaseServer';
 import { isValidTryoutMode, selectExamQuestionsFromServer } from '@/lib/server/questionBank';
 import { isValidTryoutFocusCluster } from '@/lib/tryoutLogic';
+import { isValidAkbarEditionKey } from '@/lib/tryoutAkbar';
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -59,7 +60,13 @@ export async function POST(req: Request) {
 
   const mode = isValidTryoutMode(body.mode) ? body.mode : 'full';
   const focusCluster = isValidTryoutFocusCluster(body.focusCluster) ? body.focusCluster : 'all';
-  const { selected, resetCategories } = selectExamQuestionsFromServer(usedSet, mode, focusCluster);
+  const akbarEdition = isValidAkbarEditionKey(body.akbarEdition) ? body.akbarEdition : undefined;
+  const { selected, resetCategories } = selectExamQuestionsFromServer(
+    usedSet,
+    akbarEdition ? 'full' : mode,
+    focusCluster,
+    akbarEdition
+  );
   const selectedIds = selected.map((q) => q.id);
 
   if (ctx && selectedIds.length > 0) {
@@ -92,7 +99,7 @@ export async function POST(req: Request) {
   }
 
   return NextResponse.json(
-    { ok: true, mode, focusCluster, questions: selected },
+    { ok: true, mode: akbarEdition ? 'full' : mode, focusCluster, akbarEdition, questions: selected },
     { headers: { 'Cache-Control': 'no-store' } }
   );
 }

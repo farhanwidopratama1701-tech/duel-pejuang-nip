@@ -13,7 +13,14 @@ import {
   Info,
   Pencil,
   RefreshCw,
+  Calendar,
 } from 'lucide-react';
+import {
+  getTryoutAkbarSchedule,
+  loadAkbarRecordForEdition,
+  type TryoutAkbarRecord,
+  type TryoutAkbarScheduleInfo,
+} from '@/lib/tryoutAkbar';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO, type Formasi } from '@/lib/types';
 import { getTierRank, getOrCreateUserId } from '@/lib/gameLogic';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
@@ -69,6 +76,8 @@ export default function LeaderboardView({
   const [loadingArena, setLoadingArena] = useState(true);
   const [loadingTryout, setLoadingTryout] = useState(false);
   const [isLive, setIsLive] = useState(false);
+  const [akbarInfo, setAkbarInfo] = useState<TryoutAkbarScheduleInfo | null>(null);
+  const [akbarRecord, setAkbarRecord] = useState<TryoutAkbarRecord | null>(null);
 
   const loadArena = useCallback(async () => {
     setLoadingArena(true);
@@ -126,6 +135,9 @@ export default function LeaderboardView({
     let cancelled = false;
     Promise.resolve().then(() => {
       if (cancelled) return;
+      const schedule = getTryoutAkbarSchedule();
+      setAkbarInfo(schedule);
+      setAkbarRecord(loadAkbarRecordForEdition(schedule.editionKey));
       void loadArena();
       void loadTryout();
     });
@@ -246,6 +258,24 @@ export default function LeaderboardView({
       {/* Tryout Tab */}
       {tab === 'tryout' && (
         <div className="flex flex-col gap-2.5">
+          {akbarInfo && (
+            <div className="rounded-2xl bg-gradient-to-r from-amber-500/12 via-[#131c31] to-sky-950/40 border border-amber-400/35 p-3.5 flex flex-col gap-1.5">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
+                <span className="inline-flex items-center gap-1.5 text-xs font-display font-black text-amber-300">
+                  <Calendar className="w-3.5 h-3.5 text-amber-400" />
+                  Tryout Akbar Mingguan · {akbarInfo.editionLabel}
+                </span>
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-900/80 border border-slate-700 text-sky-300">
+                  {akbarInfo.countdownText}
+                </span>
+              </div>
+              <p className="text-[11px] text-slate-300">
+                {akbarRecord
+                  ? `Partisipasi tercatat: Skor ${akbarRecord.skorTotal}/550 (TWK ${akbarRecord.skorTWK} · TIU ${akbarRecord.skorTIU} · TKP ${akbarRecord.skorTKP})`
+                  : 'Paket 110 soal serentak dibuka tiap Sabtu 08:00 – Minggu 22:00 WIB. Ikuti lewat menu Tryout SKD!'}
+              </p>
+            </div>
+          )}
           <div className="rounded-xl bg-[#131c31] border border-slate-800 px-3 py-2.5 flex items-start gap-2 text-[11px] text-slate-300">
             <Info className="w-4 h-4 text-sky-400 flex-shrink-0 mt-0.5" />
             <span>

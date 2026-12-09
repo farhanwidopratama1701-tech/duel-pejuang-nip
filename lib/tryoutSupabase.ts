@@ -245,7 +245,8 @@ export function hydrateTryoutResultWithKeys(
 export async function startTryoutExamFromServer(
   userId: string,
   mode: TryoutMode = 'full',
-  focusCluster: TryoutFocusCluster = 'all'
+  focusCluster: TryoutFocusCluster = 'all',
+  akbarEdition?: string
 ): Promise<TryoutQuestion[] | null> {
   if (!userId) return null;
   const controller = new AbortController();
@@ -254,7 +255,7 @@ export async function startTryoutExamFromServer(
     const res = await fetch('/api/tryout/start', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ userId, mode, focusCluster }),
+      body: JSON.stringify({ userId, mode, focusCluster, akbarEdition }),
       signal: controller.signal,
     });
     if (!res.ok) return null;

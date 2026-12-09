@@ -3,7 +3,8 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2, Target, Play } from 'lucide-react';
+import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2, Target, Play, Share2, Check } from 'lucide-react';
+import { playSound } from '@/lib/soundEffects';
 import {
   TryoutResult,
   TRYOUT_MODE_INFO,
@@ -129,6 +130,7 @@ export default function TryoutResultView({
   isStartingSolo = false,
   startError = '',
 }: TryoutResultViewProps) {
+  const [shareCopied, setShareCopied] = useState(false);
   useEffect(() => {
     if (result.lulusSemua) {
       confetti({ particleCount: 150, spread: 90, origin: { y: 0.5 }, colors: ['#6366f1', '#10b981', '#f59e0b', '#ef4444'] });
@@ -151,6 +153,37 @@ export default function TryoutResultView({
   const weakTopics = computeTopicBreakdown(buildTryoutReviewEntries(result))
     .filter((t) => t.needsReviewCount > 0)
     .slice(0, 3);
+
+  const handleShareScorecard = async () => {
+    playSound('click');
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://duel-pejuang-nip.vercel.app';
+    const shareUrl =
+      `${origin}/share?mode=tryout` +
+      `&name=${encodeURIComponent(result.nickname || 'Pejuang NIP')}` +
+      `&formasi=${encodeURIComponent(formasiInfo.label)}` +
+      `&total=${result.skorTotal}&max=${totalMaxSkor}` +
+      `&twk=${result.skorTWK}&tiu=${result.skorTIU}&tkp=${result.skorTKP}` +
+      `&pass=${result.lulusSemua ? '1' : '0'}`;
+    const shareText = `Skor Tryout CAT SKD saya: ${result.skorTotal}/${totalMaxSkor} (TWK ${result.skorTWK} · TIU ${result.skorTIU} · TKP ${result.skorTKP}). Coba kalahkan di: ${shareUrl}`;
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: 'Kartu Skor Tryout CAT BKN', text: shareText, url: shareUrl });
+      } else {
+        await navigator.clipboard?.writeText(shareText);
+      }
+      playSound('correct');
+      setShareCopied(true);
+      setTimeout(() => setShareCopied(false), 2500);
+    } catch {
+      try {
+        await navigator.clipboard?.writeText(shareText);
+        setShareCopied(true);
+        setTimeout(() => setShareCopied(false), 2500);
+      } catch {
+        // ignore
+      }
+    }
+  };
 
   return (
     <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
@@ -326,6 +359,23 @@ export default function TryoutResultView({
           >
             {isStartingSolo ? <Loader2 className="w-5 h-5 animate-spin" /> : <RotateCcw className="w-5 h-5" />}
             {isStartingSolo ? 'Menyiapkan tryout…' : 'Tryout Lagi'}
+          </motion.button>
+          <motion.button
+            type="button"
+            onClick={handleShareScorecard}
+            disabled={isStartingSolo}
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.9 }}
+            className={`flex items-center justify-center gap-2 w-full min-h-[44px] py-3 rounded-2xl border font-display font-extrabold text-sm transition-colors cursor-pointer disabled:opacity-50 ${
+              shareCopied
+                ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                : 'bg-[#131c31] hover:bg-[#18233d] border-sky-500/40 text-sky-300'
+            }`}
+            whileTap={{ y: 2 }}
+          >
+            {shareCopied ? <Check className="w-4 h-4" /> : <Share2 className="w-4 h-4" />}
+            {shareCopied ? 'Link Kartu Skor Tersalin!' : 'Bagikan Kartu Skor & Tantang Teman'}
           </motion.button>
           <motion.button
             type="button"

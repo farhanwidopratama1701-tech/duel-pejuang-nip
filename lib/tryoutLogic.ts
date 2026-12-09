@@ -15,10 +15,10 @@ import type { Formasi, Kategori } from './types';
 import { formatSubkategori, isPlayableQuestion } from './gameLogic';
 
 /** Fisher-Yates unbiased shuffle */
-export function shuffleArray<T>(items: readonly T[]): T[] {
+export function shuffleArray<T>(items: readonly T[], rng: () => number = Math.random): T[] {
   const arr = [...items];
   for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
+    const j = Math.floor(rng() * (i + 1));
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
@@ -303,17 +303,18 @@ function matchesFocusCluster(
 /** Acak seragam sambil merotasikan subkategori agar soal bertipe sama tidak menumpuk berurutan. */
 function pickRoundRobinBySubtopic<T extends { subkategori: string }>(
   items: readonly T[],
-  limit: number
+  limit: number,
+  rng: () => number = Math.random
 ): T[] {
   if (limit <= 0 || items.length === 0) return [];
   const buckets = new Map<string, T[]>();
-  for (const item of shuffleArray(items)) {
+  for (const item of shuffleArray(items, rng)) {
     const key = formatSubkategori(item.subkategori) || '_';
     const arr = buckets.get(key) ?? [];
     arr.push(item);
     buckets.set(key, arr);
   }
-  const bucketList = shuffleArray(Array.from(buckets.values()));
+  const bucketList = shuffleArray(Array.from(buckets.values()), rng);
   const out: T[] = [];
   let exhausted = false;
   while (out.length < limit && !exhausted) {
@@ -343,10 +344,12 @@ export function selectStratifiedPilarQuestions<
   opts?: {
     usedIds?: ReadonlySet<string>;
     focusCluster?: TryoutFocusCluster;
+    rng?: () => number;
   }
 ): { picked: T[]; usedReset: boolean } {
   if (count <= 0 || pool.length === 0) return { picked: [], usedReset: false };
 
+  const rng = opts?.rng ?? Math.random;
   const usedIds = opts?.usedIds ?? new Set<string>();
   const focus = opts?.focusCluster ?? 'all';
   const pilarItems = pool.filter((q) => q.kategori === kategori);
@@ -368,7 +371,7 @@ export function selectStratifiedPilarQuestions<
 
   if (validForMode && focusedPool.length >= count) {
     return {
-      picked: pickRoundRobinBySubtopic(candidatePool, count),
+      picked: pickRoundRobinBySubtopic(candidatePool, count, rng),
       usedReset,
     };
   }
@@ -404,7 +407,7 @@ export function selectStratifiedPilarQuestions<
         !chosenIds.has(q.id) &&
         classifySubtopicToBlueprint(kategori, q.subkategori) === w.cluster
     );
-    const take = pickRoundRobinBySubtopic(clusterItems, quota);
+    const take = pickRoundRobinBySubtopic(clusterItems, quota, rng);
     for (const item of take) {
       chosen.push(item);
       chosenIds.add(item.id);
@@ -414,7 +417,7 @@ export function selectStratifiedPilarQuestions<
   // Lengkapi kekurangan jika satu kluster tidak penuh atau focus pool kecil
   if (chosen.length < count) {
     const leftover = candidatePool.filter((q) => !chosenIds.has(q.id));
-    for (const item of pickRoundRobinBySubtopic(leftover, count - chosen.length)) {
+    for (const item of pickRoundRobinBySubtopic(leftover, count - chosen.length, rng)) {
       chosen.push(item);
       chosenIds.add(item.id);
     }
@@ -422,7 +425,7 @@ export function selectStratifiedPilarQuestions<
 
   if (chosen.length < count && activePool.length > chosen.length) {
     const fallbackAll = activePool.filter((q) => !chosenIds.has(q.id));
-    for (const item of pickRoundRobinBySubtopic(fallbackAll, count - chosen.length)) {
+    for (const item of pickRoundRobinBySubtopic(fallbackAll, count - chosen.length, rng)) {
       chosen.push(item);
       chosenIds.add(item.id);
     }
@@ -430,14 +433,14 @@ export function selectStratifiedPilarQuestions<
 
   if (chosen.length < count && pilarItems.length > chosen.length) {
     const fallbackPilar = pilarItems.filter((q) => !chosenIds.has(q.id));
-    for (const item of pickRoundRobinBySubtopic(fallbackPilar, count - chosen.length)) {
+    for (const item of pickRoundRobinBySubtopic(fallbackPilar, count - chosen.length, rng)) {
       chosen.push(item);
       chosenIds.add(item.id);
     }
   }
 
   return {
-    picked: shuffleArray(chosen),
+    picked: shuffleArray(chosen, rng),
     usedReset,
   };
 }

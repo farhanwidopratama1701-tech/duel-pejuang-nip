@@ -2,7 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2, Loader2, AlertCircle, FileSearch } from 'lucide-react';
+import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2, Loader2, AlertCircle, FileSearch, Calendar, Trophy } from 'lucide-react';
+import {
+  getTryoutAkbarSchedule,
+  loadAkbarRecordForEdition,
+  type TryoutAkbarRecord,
+  type TryoutAkbarScheduleInfo,
+} from '@/lib/tryoutAkbar';
 import { PlayerProfile } from '@/lib/types';
 import {
   TryoutSesiRingkas,
@@ -25,6 +31,7 @@ import { playSound } from '@/lib/soundEffects';
 interface TryoutMenuViewProps {
   profile: PlayerProfile;
   onStartSolo: (mode: TryoutMode, focusCluster?: TryoutFocusCluster) => void;
+  onStartAkbar?: (editionKey: string) => void;
   onResumeSolo?: (autosave: TryoutAutosave) => void;
   onOpenHistoryReview?: (sesi: TryoutSesiRingkas) => Promise<void> | void;
   onStartRoom: () => void;
@@ -147,6 +154,7 @@ function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
 export default function TryoutMenuView({
   profile,
   onStartSolo,
+  onStartAkbar,
   onResumeSolo,
   onOpenHistoryReview,
   onStartRoom,
@@ -160,11 +168,17 @@ export default function TryoutMenuView({
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
   const [openingHistoryIdx, setOpeningHistoryIdx] = useState<number | null>(null);
+  const [akbarInfo, setAkbarInfo] = useState<TryoutAkbarScheduleInfo | null>(null);
+  const [akbarRecord, setAkbarRecord] = useState<TryoutAkbarRecord | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     Promise.resolve().then(() => {
-      if (!cancelled) setAutosave(loadTryoutAutosave());
+      if (cancelled) return;
+      setAutosave(loadTryoutAutosave());
+      const schedule = getTryoutAkbarSchedule();
+      setAkbarInfo(schedule);
+      setAkbarRecord(loadAkbarRecordForEdition(schedule.editionKey));
     });
     loadSesiFromDB(profile.nickname || 'Pejuang').then((rows) => {
       if (!cancelled) setRiwayat(rows);
@@ -267,6 +281,48 @@ export default function TryoutMenuView({
             Lanjutkan Tryout Terakhir
           </motion.button>
         </motion.div>
+      )}
+
+      {/* Tryout Akbar Nasional Akhir Pekan */}
+      {akbarInfo && onStartAkbar && (
+        <div className="rounded-2xl border border-amber-400/40 bg-gradient-to-br from-amber-500/12 via-[#131c31] to-indigo-950/50 p-4 flex flex-col gap-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-black uppercase tracking-wider text-amber-300">
+              <Trophy className="w-3.5 h-3.5 text-amber-400" />
+              Tryout Akbar Nasional · {akbarInfo.editionLabel}
+            </span>
+            <span
+              className={`text-[10px] font-display font-black px-2 py-0.5 rounded-full border ${
+                akbarInfo.isWeekendWindowOpen
+                  ? 'bg-emerald-500/20 border-emerald-400/45 text-emerald-300'
+                  : 'bg-sky-500/15 border-sky-400/35 text-sky-300'
+              }`}
+            >
+              {akbarInfo.countdownText}
+            </span>
+          </div>
+          <p className="text-xs text-slate-300 leading-relaxed flex items-start gap-1.5">
+            <Calendar className="w-3.5 h-3.5 text-amber-300 flex-shrink-0 mt-0.5" />
+            <span>{akbarInfo.scheduleSummary}</span>
+          </p>
+          {akbarRecord && (
+            <p className="text-[11px] font-bold text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 rounded-xl px-3 py-1.5">
+              Skormu pekan ini: {akbarRecord.skorTotal}/550 ({akbarRecord.lulusSemua ? 'Lulus Passing Grade' : 'Belum Lulus PG'})
+            </p>
+          )}
+          <button
+            type="button"
+            disabled={isStartingSolo}
+            onClick={() => {
+              playSound('click');
+              onStartAkbar(akbarInfo.editionKey);
+            }}
+            className="w-full min-h-[42px] py-2.5 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 border-b-4 border-amber-600 active:border-b-0 text-slate-950 font-display font-black text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+          >
+            <Trophy className="w-4 h-4" />
+            {akbarRecord ? 'Ulangi Paket Akbar Pekan Ini (110 Soal)' : 'Ikut Tryout Akbar Serentak (110 Soal)'}
+          </button>
+        </div>
       )}
 
       {/* Pemilih Mode Tryout */}

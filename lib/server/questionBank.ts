@@ -5,6 +5,7 @@ import {
   inferTryoutModeFromCounts,
   selectStratifiedPilarQuestions,
 } from '@/lib/tryoutLogic';
+import { isValidAkbarEditionKey, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
 import {
   TRYOUT_MODE_INFO,
   type TryoutFocusCluster,
@@ -86,11 +87,21 @@ export function isValidTryoutMode(value: unknown): value is TryoutMode {
 export function selectExamQuestionsFromServer(
   usedIds: Set<string> = new Set(),
   mode: TryoutMode = 'full',
-  focusCluster: TryoutFocusCluster = 'all'
+  focusCluster: TryoutFocusCluster = 'all',
+  akbarEdition?: string
 ): {
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
 } {
+  if (akbarEdition && isValidAkbarEditionKey(akbarEdition)) {
+    return {
+      selected: selectAkbarExamQuestions(PLAYABLE_QUESTIONS, akbarEdition).map((raw) =>
+        sanitizeQuestionForExam(raw as Question)
+      ),
+      resetCategories: [],
+    };
+  }
+
   const resetCategories: Kategori[] = [];
   const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
 

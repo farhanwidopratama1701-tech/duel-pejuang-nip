@@ -39,6 +39,7 @@ import {
   reconstructTryoutResultFromSesi,
   type TryoutAutosave,
 } from '@/lib/tryoutLogic';
+import { recordAkbarParticipation, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
 import { startTryoutExamFromServer, saveSesiToDB } from '@/lib/tryoutSupabase';
 import { calibrateBotDifficultyByRp, findOpenArenaRoomForQuickMatch } from '@/lib/openRoomsSupabase';
 import {
@@ -335,6 +336,7 @@ export default function Home() {
   const creatingRoomRef = useRef(false);
   const startingBotRef = useRef(false);
   const startingTryoutRef = useRef(false);
+  const activeAkbarEditionRef = useRef<string | null>(null);
   const quickMatchLockRef = useRef(false);
   const [opponentEvent, setOpponentEvent] = useState<OpponentBattleEvent | null>(null);
   const [isCreatingRoom, setIsCreatingRoom] = useState(false);
@@ -1307,25 +1309,30 @@ export default function Home() {
 
   // ── Tryout handlers ──
   const handleStartTryout = useCallback(
-    async (modeArg?: TryoutMode, focusCluster: TryoutFocusCluster = 'all') => {
+    async (modeArg?: TryoutMode, focusCluster: TryoutFocusCluster = 'all', akbarEdition?: string) => {
       if (startingTryoutRef.current) return;
       startingTryoutRef.current = true;
       setIsStartingTryout(true);
       setStartTryoutError('');
       clearTryoutAutosave();
       setActiveTryoutAutosave(null);
+      activeAkbarEditionRef.current = akbarEdition ?? null;
 
-      const targetMode: TryoutMode = modeArg ?? gameState.tryoutResult?.mode ?? gameState.tryoutMode ?? 'full';
+      const targetMode: TryoutMode = akbarEdition
+        ? 'full'
+        : modeArg ?? gameState.tryoutResult?.mode ?? gameState.tryoutMode ?? 'full';
 
       try {
         const userId = getOrCreateUserId();
 
-        // Ambil soal dari server API sesuai kisi-kisi BKN & fokus subtopik (tanpa membocorkan kunci), fallback lokal jika offline
-        let selected = await startTryoutExamFromServer(userId, targetMode, focusCluster);
+        // Ambil soal dari server API sesuai kisi-kisi BKN, fokus subtopik, atau seed edisi Akbar mingguan
+        let selected = await startTryoutExamFromServer(userId, targetMode, focusCluster, akbarEdition);
         if (!selected || selected.length === 0) {
           const bank = await ensureQuestionBank();
           if (bank.length > 0) {
-            selected = selectQuestionsLocal(toTryoutQuestions(bank), userId, targetMode, focusCluster);
+            selected = akbarEdition
+              ? selectAkbarExamQuestions(toTryoutQuestions(bank), akbarEdition)
+              : selectQuestionsLocal(toTryoutQuestions(bank), userId, targetMode, focusCluster);
           }
         }
         if (!selected || selected.length === 0) {
@@ -1374,6 +1381,10 @@ export default function Home() {
   const handleTryoutFinish = useCallback(async (result: TryoutResult) => {
     const activeFormasi = profileRef.current?.selectedFormasi ?? result.formasi ?? 'umum';
     const finalized = await saveSesiToDB(result, activeFormasi); // skor otoritatif & pembahasan dihidrasi dari server
+    if (activeAkbarEditionRef.current) {
+      recordAkbarParticipation(activeAkbarEditionRef.current, finalized);
+      activeAkbarEditionRef.current = null;
+    }
     recordDailyTryout({
       correctCount: finalized.totalBenar,
       totalAnswered: finalized.totalBenar + finalized.totalSalah,
@@ -1532,6 +1543,7 @@ export default function Home() {
           <TryoutMenuView
             profile={profile}
             onStartSolo={(mode, focusCluster) => handleStartTryout(mode, focusCluster)}
+            onStartAkbar={(editionKey) => handleStartTryout('full', 'all', editionKey)}
             onResumeSolo={handleResumeTryout}
             onOpenHistoryReview={handleOpenHistoryReview}
             onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}

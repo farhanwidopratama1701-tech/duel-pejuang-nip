@@ -125,7 +125,9 @@ export default function ResultView({
   const handleShareResult = async () => {
     playSound('click');
     const tierLabel = TIER_RANKS[getTierRank(newRankPoints)].label;
-    const shareText = `${won ? '🏆 VICTORY' : '⚔️ DUEL SKD'} di Duel Pejuang NIP!\nPejuang: ${nickname} (${tierLabel} · ${newRankPoints} RP)\nHP Akhir: ${myHp} vs ${opponentHp}${stats ? ` · Akurasi ${accuracy}% · ${stats.totalDamage} DMG` : ''}\nAyo adu cepat SKD CPNS di ${typeof window !== 'undefined' ? window.location.origin : ''}`;
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://duel-pejuang-nip.vercel.app';
+    const shareUrl = `${origin}/share?mode=duel&name=${encodeURIComponent(nickname)}&won=${won ? '1' : '0'}&rp=${newRankPoints}&acc=${accuracy}&dmg=${stats?.totalDamage ?? 0}`;
+    const shareText = `${won ? '🏆 VICTORY' : '⚔️ DUEL SKD'} di Duel Pejuang NIP!\nPejuang: ${nickname} (${tierLabel} · ${newRankPoints} RP)\nHP Akhir: ${myHp} vs ${opponentHp}${stats ? ` · Akurasi ${accuracy}% · ${stats.totalDamage} DMG` : ''}\nKartu Skor & Tantangan: ${shareUrl}`;
 
     try {
       const canvas = document.createElement('canvas');
