@@ -6,6 +6,7 @@ import {
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
 import { isValidTryoutMode, selectExamQuestionsFromServer } from '@/lib/server/questionBank';
+import { isValidTryoutFocusCluster } from '@/lib/tryoutLogic';
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -57,7 +58,8 @@ export async function POST(req: Request) {
   }
 
   const mode = isValidTryoutMode(body.mode) ? body.mode : 'full';
-  const { selected, resetCategories } = selectExamQuestionsFromServer(usedSet, mode);
+  const focusCluster = isValidTryoutFocusCluster(body.focusCluster) ? body.focusCluster : 'all';
+  const { selected, resetCategories } = selectExamQuestionsFromServer(usedSet, mode, focusCluster);
   const selectedIds = selected.map((q) => q.id);
 
   if (ctx && selectedIds.length > 0) {
@@ -90,7 +92,7 @@ export async function POST(req: Request) {
   }
 
   return NextResponse.json(
-    { ok: true, mode, questions: selected },
+    { ok: true, mode, focusCluster, questions: selected },
     { headers: { 'Cache-Control': 'no-store' } }
   );
 }

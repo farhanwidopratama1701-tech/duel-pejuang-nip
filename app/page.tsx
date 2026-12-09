@@ -10,6 +10,8 @@ import {
   reconcileRemoteProfile,
   createPlayerState,
   shuffleQuestions,
+  loadDuelRecentIds,
+  recordDuelRecentIds,
   calculateRankPointsChange,
   getInitialHp,
   getOrCreateUserId,
@@ -23,13 +25,14 @@ import {
   OpponentBattleEvent,
   BattleMode,
   BATTLE_MODE_INFO,
+  type ArenaQuestionFocus,
   RoomMember,
   TeamId,
   Formasi,
 } from '@/lib/types';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
-import type { TryoutMode, TryoutParticipant, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from '@/lib/tryoutTypes';
+import type { TryoutFocusCluster, TryoutMode, TryoutParticipant, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from '@/lib/tryoutTypes';
 import {
   selectQuestionsLocal,
   clearTryoutAutosave,
@@ -75,6 +78,7 @@ import StudySpaceView from '@/components/StudySpaceView';
 import {
   buildDuelReviewEntries,
   buildTryoutReviewEntries,
+  getDueReviewQueueIds,
   recordReviewEntriesToHistory,
 } from '@/lib/studyReview';
 
@@ -94,6 +98,7 @@ interface GameState {
   isBot: boolean;
   botDifficulty: BotDifficulty;
   battleMode: BattleMode;
+  arenaFocus: ArenaQuestionFocus;
   myTeam: TeamId;
   myUserId: string;
   isRoomHost: boolean;
@@ -124,10 +129,10 @@ interface GameState {
 
 type GameAction =
   | { type: 'SET_PROFILE'; profile: PlayerProfile }
-  | { type: 'START_BOT'; myState: PlayerState; opponentState: PlayerState; questionOrder: number[]; difficulty: BotDifficulty; battleMode: BattleMode; members: RoomMember[]; myUserId: string }
-  | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState; battleMode: BattleMode; members: RoomMember[]; myUserId: string }
-  | { type: 'SYNC_ROOM'; roomCode: string; battleMode: BattleMode; members: RoomMember[]; myState?: PlayerState; myUserId: string }
-  | { type: 'START_ROOM_ARENA'; battleMode: BattleMode; members: RoomMember[]; myTeam: TeamId; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
+  | { type: 'START_BOT'; myState: PlayerState; opponentState: PlayerState; questionOrder: number[]; difficulty: BotDifficulty; battleMode: BattleMode; arenaFocus?: ArenaQuestionFocus; members: RoomMember[]; myUserId: string }
+  | { type: 'CREATE_ROOM'; roomCode: string; myState: PlayerState; battleMode: BattleMode; arenaFocus?: ArenaQuestionFocus; members: RoomMember[]; myUserId: string }
+  | { type: 'SYNC_ROOM'; roomCode: string; battleMode: BattleMode; arenaFocus?: ArenaQuestionFocus; members: RoomMember[]; myState?: PlayerState; myUserId: string }
+  | { type: 'START_ROOM_ARENA'; battleMode: BattleMode; arenaFocus?: ArenaQuestionFocus; members: RoomMember[]; myTeam: TeamId; myState: PlayerState; opponentState: PlayerState; questionOrder: number[] }
   | { type: 'GAME_END'; won: boolean; myHp: number; opponentHp: number; myMaxHp?: number; opponentMaxHp?: number; pointsChange: number; newRankPoints: number; stats?: DuelStats }
   | { type: 'SET_SABOTAGED'; value: boolean }
   | { type: 'BACK_TO_LOBBY' }
@@ -161,6 +166,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         isBot: true,
         botDifficulty: action.difficulty,
         battleMode: action.battleMode,
+        arenaFocus: action.arenaFocus ?? 'all',
         myTeam: 'A',
         myUserId: action.myUserId,
         isRoomHost: true,
@@ -175,6 +181,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         myState: action.myState,
         isBot: false,
         battleMode: action.battleMode,
+        arenaFocus: action.arenaFocus ?? 'all',
         myTeam: 'A',
         myUserId: action.myUserId,
         isRoomHost: true,
@@ -187,6 +194,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         view: 'waiting',
         roomCode: action.roomCode,
         battleMode: action.battleMode,
+        arenaFocus: action.arenaFocus ?? state.arenaFocus,
         roomMembers: action.members,
         myTeam: me?.team ?? state.myTeam,
         myUserId: action.myUserId,
@@ -199,6 +207,7 @@ function gameReducer(state: GameState, action: GameAction): GameState {
         ...state,
         view: 'arena',
         battleMode: action.battleMode,
+        arenaFocus: action.arenaFocus ?? state.arenaFocus,
         roomMembers: action.members,
         myTeam: action.myTeam,
         myState: action.myState,
@@ -290,6 +299,7 @@ const INITIAL_GAME_STATE: GameState = {
   isBot: true,
   botDifficulty: 'pns',
   battleMode: '1v1',
+  arenaFocus: 'all',
   myTeam: 'A',
   myUserId: 'me',
   isRoomHost: true,
@@ -318,6 +328,7 @@ export default function Home() {
   const opponentSeqRef = useRef(0);
   const roomMembersRef = useRef<RoomMember[]>([]);
   const battleModeRef = useRef<BattleMode>('1v1');
+  const arenaFocusRef = useRef<ArenaQuestionFocus>('all');
   const myTeamRef = useRef<TeamId>('A');
   const myUserIdRef = useRef<string>('me');
   const joiningRoomRef = useRef(false);
@@ -556,15 +567,18 @@ export default function Home() {
           setIsJoiningRoom(false);
           setJoinRoomError('');
           const mode = (payload.mode as BattleMode) ?? '1v1';
+          const focus = (payload.focus as ArenaQuestionFocus) ?? 'all';
           const members = (payload.members as RoomMember[]) ?? [];
           const me = members.find((m) => m.userId === myUid);
           if (me) myTeamRef.current = me.team;
           roomMembersRef.current = members;
           battleModeRef.current = mode;
+          arenaFocusRef.current = focus;
           dispatch({
             type: 'SYNC_ROOM',
             roomCode: code,
             battleMode: mode,
+            arenaFocus: focus,
             members,
             myState,
             myUserId: myUid,
@@ -578,6 +592,7 @@ export default function Home() {
           setIsJoiningRoom(false);
           setJoinRoomError('');
           const mode = (payload.mode as BattleMode) ?? '1v1';
+          const focus = (payload.focus as ArenaQuestionFocus) ?? 'all';
           const members = (payload.members as RoomMember[]) ?? [];
           const order = payload.questionOrder as number[];
           const me = members.find((m) => m.userId === myUid);
@@ -596,9 +611,11 @@ export default function Home() {
           myTeamRef.current = myTeam;
           roomMembersRef.current = members;
           battleModeRef.current = mode;
+          arenaFocusRef.current = focus;
           dispatch({
             type: 'START_ROOM_ARENA',
             battleMode: mode,
+            arenaFocus: focus,
             members,
             myTeam,
             myState,
@@ -751,7 +768,8 @@ export default function Home() {
       difficulty: BotDifficulty = gameState.botDifficulty,
       mode: BattleMode = gameState.battleMode,
       priorityQuestionIds?: string[],
-      customOpponent?: { nickname: string; rankPoints: number; selectedFormasi: Formasi }
+      customOpponent?: { nickname: string; rankPoints: number; selectedFormasi: Formasi },
+      focus: ArenaQuestionFocus = 'all'
     ) => {
       if (startingBotRef.current) return;
       startingBotRef.current = true;
@@ -805,10 +823,21 @@ export default function Home() {
                 : m
             )
           : rawMembers;
-        const order = shuffleQuestions(bank, priorityQuestionIds);
+        const resolvedPriorityIds =
+          priorityQuestionIds && priorityQuestionIds.length > 0
+            ? priorityQuestionIds
+            : focus === 'review'
+              ? getDueReviewQueueIds({ includeBookmarked: true })
+              : undefined;
+        const order = shuffleQuestions(bank, resolvedPriorityIds, {
+          focus,
+          recentIds: loadDuelRecentIds(),
+        });
+        recordDuelRecentIds(order.map((idx) => bank[idx]?.id).filter((id): id is string => Boolean(id)));
         myTeamRef.current = 'A';
         myUserIdRef.current = myUid;
         battleModeRef.current = mode;
+        arenaFocusRef.current = focus;
         roomMembersRef.current = members;
         setOpponentEvent(null);
         dispatch({
@@ -818,6 +847,7 @@ export default function Home() {
           questionOrder: order,
           difficulty,
           battleMode: mode,
+          arenaFocus: focus,
           members,
           myUserId: myUid,
         });
@@ -844,7 +874,7 @@ export default function Home() {
 
   // Create Mabar Room (1v1 / 2v2 / 3v3)
   const handleCreateRoom = useCallback(
-    (code: string, mode: BattleMode) => {
+    (code: string, mode: BattleMode, focus: ArenaQuestionFocus = 'all') => {
       if (creatingRoomRef.current) return;
       if (!supabase || !isSupabaseConfigured) {
         setCreateRoomError('Mode offline: fitur Mabar Online memerlukan koneksi ke server Supabase.');
@@ -877,6 +907,7 @@ export default function Home() {
       const initialMembers = [hostMember];
       roomMembersRef.current = initialMembers;
       battleModeRef.current = mode;
+      arenaFocusRef.current = focus;
       myTeamRef.current = 'A';
       myUserIdRef.current = myUid;
       void ensureQuestionBank();
@@ -903,13 +934,14 @@ export default function Home() {
           type: 'SYNC_ROOM',
           roomCode: code,
           battleMode: mode,
+          arenaFocus: focus,
           members: nextMembers,
           myUserId: myUid,
         });
         channel.send({
           type: 'broadcast',
           event: 'room_state',
-          payload: { mode, members: nextMembers },
+          payload: { mode, focus, members: nextMembers },
         });
       };
 
@@ -987,6 +1019,7 @@ export default function Home() {
               roomCode: code,
               myState,
               battleMode: mode,
+              arenaFocus: focus,
               members: initialMembers,
               myUserId: myUid,
             });
@@ -1029,7 +1062,7 @@ export default function Home() {
         channelRef.current?.send({
           type: 'broadcast',
           event: 'room_state',
-          payload: { mode, members: next },
+          payload: { mode, focus: arenaFocusRef.current, members: next },
         });
       } else {
         channelRef.current?.send({
@@ -1050,8 +1083,14 @@ export default function Home() {
         return;
       }
       const mode = battleModeRef.current;
+      const focus = arenaFocusRef.current;
       const finalMembers = buildFilledMembers(roomMembersRef.current, mode, gameState.botDifficulty, fillWithBots);
-      const order = shuffleQuestions(bank);
+      const priorityIds = focus === 'review' ? getDueReviewQueueIds({ includeBookmarked: true }) : undefined;
+      const order = shuffleQuestions(bank, priorityIds, {
+        focus,
+        recentIds: loadDuelRecentIds(),
+      });
+      recordDuelRecentIds(order.map((idx) => bank[idx]?.id).filter((id): id is string => Boolean(id)));
       const uid = myUserIdRef.current;
       const me = finalMembers.find((m) => m.userId === uid);
       const myTeam: TeamId = me?.team ?? 'A';
@@ -1073,12 +1112,13 @@ export default function Home() {
       channelRef.current?.send({
         type: 'broadcast',
         event: 'game_start',
-        payload: { mode, members: finalMembers, questionOrder: order },
+        payload: { mode, focus, members: finalMembers, questionOrder: order },
       });
 
       dispatch({
         type: 'START_ROOM_ARENA',
         battleMode: mode,
+        arenaFocus: focus,
         members: finalMembers,
         myTeam,
         myState: gameState.myState,
@@ -1126,7 +1166,11 @@ export default function Home() {
     profileRef.current = updated;
     saveProfile(updated);
     dispatch({ type: 'SET_PROFILE', profile: updated });
-    recordDailyMatch({ won, correctCount: stats?.correctCount ?? 0 });
+    recordDailyMatch({
+      won,
+      correctCount: stats?.correctCount ?? 0,
+      totalAnswered: stats?.answerHistory?.length ?? ((stats?.correctCount ?? 0) + (stats?.wrongCount ?? 0)),
+    });
     recordReviewEntriesToHistory(buildDuelReviewEntries(stats));
 
     dispatch({ type: 'GAME_END', won, myHp, opponentHp, myMaxHp, opponentMaxHp, pointsChange, newRankPoints, stats });
@@ -1230,7 +1274,7 @@ export default function Home() {
 
   // ── Quick Match (1-tap join open room or calibrated bot) ──
   const handleQuickMatch = useCallback(
-    async (mode: BattleMode = '1v1') => {
+    async (mode: BattleMode = '1v1', focus: ArenaQuestionFocus = 'all') => {
       if (quickMatchLockRef.current || startingBotRef.current || joiningRoomRef.current) return;
       quickMatchLockRef.current = true;
       setIsQuickMatching(true);
@@ -1252,7 +1296,7 @@ export default function Home() {
           `Room kosong — langsung tanding vs ${BOT_DIFFICULTY_INFO[calibratedDiff].label}!`,
           'info'
         );
-        await handleStartBot(calibratedDiff, mode);
+        await handleStartBot(calibratedDiff, mode, undefined, undefined, focus);
       } finally {
         quickMatchLockRef.current = false;
         setIsQuickMatching(false);
@@ -1263,7 +1307,7 @@ export default function Home() {
 
   // ── Tryout handlers ──
   const handleStartTryout = useCallback(
-    async (modeArg?: TryoutMode) => {
+    async (modeArg?: TryoutMode, focusCluster: TryoutFocusCluster = 'all') => {
       if (startingTryoutRef.current) return;
       startingTryoutRef.current = true;
       setIsStartingTryout(true);
@@ -1276,12 +1320,12 @@ export default function Home() {
       try {
         const userId = getOrCreateUserId();
 
-        // Ambil soal dari server API (tanpa membocorkan kunci/pembahasan selama ujian), fallback lokal jika offline
-        let selected = await startTryoutExamFromServer(userId, targetMode);
+        // Ambil soal dari server API sesuai kisi-kisi BKN & fokus subtopik (tanpa membocorkan kunci), fallback lokal jika offline
+        let selected = await startTryoutExamFromServer(userId, targetMode, focusCluster);
         if (!selected || selected.length === 0) {
           const bank = await ensureQuestionBank();
           if (bank.length > 0) {
-            selected = selectQuestionsLocal(toTryoutQuestions(bank), userId, targetMode);
+            selected = selectQuestionsLocal(toTryoutQuestions(bank), userId, targetMode, focusCluster);
           }
         }
         if (!selected || selected.length === 0) {
@@ -1375,7 +1419,7 @@ export default function Home() {
 
   const {
     view, profile, questionOrder, myState, opponentState, isBot, botDifficulty,
-    battleMode, myTeam, myUserId, isRoomHost, roomMembers,
+    battleMode, arenaFocus, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
     tryoutMode, tryoutQuestions, tryoutResult, tryoutReviewReturnView,
     tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs,
@@ -1487,7 +1531,7 @@ export default function Home() {
         <PageTransition key="tryout-menu">
           <TryoutMenuView
             profile={profile}
-            onStartSolo={(mode) => handleStartTryout(mode)}
+            onStartSolo={(mode, focusCluster) => handleStartTryout(mode, focusCluster)}
             onResumeSolo={handleResumeTryout}
             onOpenHistoryReview={handleOpenHistoryReview}
             onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
@@ -1645,7 +1689,7 @@ export default function Home() {
             profile={profile}
             onProfileChange={handleProfileChange}
             onOpenProfile={() => setIsProfileModalOpen(true)}
-            onStartBot={handleStartBot}
+            onStartBot={(diff, mode, focus) => void handleStartBot(diff, mode, undefined, undefined, focus)}
             onCreateRoom={handleCreateRoom}
             onJoinRoom={handleJoinRoom}
             onQuickMatch={handleQuickMatch}
@@ -1660,6 +1704,7 @@ export default function Home() {
             isQuickMatching={isQuickMatching}
             initialBotDifficulty={botDifficulty}
             initialBattleMode={battleMode}
+            initialFocus={arenaFocus}
             initialJoinCode={invitedRoomCode}
           />
         </PageTransition>
@@ -1672,6 +1717,7 @@ export default function Home() {
           <WaitingRoom
             roomCode={roomCode}
             battleMode={battleMode}
+            arenaFocus={arenaFocus}
             members={roomMembers}
             myUserId={myUserId}
             isHost={isRoomHost}
@@ -1718,6 +1764,7 @@ export default function Home() {
             isBot={isBot}
             botDifficulty={botDifficulty}
             battleMode={battleMode}
+            arenaFocus={arenaFocus}
             myTeam={myTeam}
             myUserId={myUserId}
             isHost={isRoomHost}

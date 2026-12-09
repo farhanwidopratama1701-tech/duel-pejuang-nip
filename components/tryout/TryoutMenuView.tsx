@@ -7,6 +7,8 @@ import { PlayerProfile } from '@/lib/types';
 import {
   TryoutSesiRingkas,
   TryoutMode,
+  TryoutFocusCluster,
+  TRYOUT_FOCUS_BY_MODE,
   TRYOUT_MODE_INFO,
   FORMASI_PASSING_RULES,
 } from '@/lib/tryoutTypes';
@@ -22,7 +24,7 @@ import { playSound } from '@/lib/soundEffects';
 
 interface TryoutMenuViewProps {
   profile: PlayerProfile;
-  onStartSolo: (mode: TryoutMode) => void;
+  onStartSolo: (mode: TryoutMode, focusCluster?: TryoutFocusCluster) => void;
   onResumeSolo?: (autosave: TryoutAutosave) => void;
   onOpenHistoryReview?: (sesi: TryoutSesiRingkas) => Promise<void> | void;
   onStartRoom: () => void;
@@ -154,6 +156,7 @@ export default function TryoutMenuView({
   onClearStartError,
 }: TryoutMenuViewProps) {
   const [selectedMode, setSelectedMode] = useState<TryoutMode>('full');
+  const [selectedFocus, setSelectedFocus] = useState<TryoutFocusCluster>('all');
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
   const [openingHistoryIdx, setOpeningHistoryIdx] = useState<number | null>(null);
@@ -172,6 +175,8 @@ export default function TryoutMenuView({
   }, [profile.nickname]);
 
   const activeModeCfg = TRYOUT_MODE_INFO[selectedMode];
+  const focusOptions = TRYOUT_FOCUS_BY_MODE[selectedMode] ?? [];
+  const activeFocusOption = focusOptions.find((f) => f.id === selectedFocus) ?? focusOptions[0] ?? null;
   const activeFormasi = profile.selectedFormasi ?? 'umum';
   const formasiRule = FORMASI_PASSING_RULES[activeFormasi];
   const scaledThresholds = evaluateTryoutPassingGrade({
@@ -281,6 +286,7 @@ export default function TryoutMenuView({
                   playSound('click');
                   onClearStartError?.();
                   setSelectedMode(modeKey);
+                  setSelectedFocus('all');
                 }}
                 className={`min-h-[44px] rounded-xl border px-3 py-2 text-left transition-all cursor-pointer ${
                   isActive
@@ -297,6 +303,43 @@ export default function TryoutMenuView({
           })}
         </div>
         <p className="text-[11px] text-slate-300 mt-2.5">{activeModeCfg.description}</p>
+
+        {focusOptions.length > 0 ? (
+          <div className="mt-3 pt-3 border-t border-slate-800/80">
+            <p className="text-[10px] font-extrabold uppercase tracking-wider text-amber-300 mb-2">
+              Fokus Rumpun Materi Soal
+            </p>
+            <div className="grid grid-cols-2 gap-1.5">
+              {focusOptions.map((opt) => {
+                const isOptActive = (activeFocusOption?.id ?? 'all') === opt.id;
+                return (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      onClearStartError?.();
+                      setSelectedFocus(opt.id);
+                    }}
+                    className={`min-h-[40px] rounded-xl border px-2.5 py-2 text-left transition-colors cursor-pointer ${
+                      isOptActive
+                        ? 'border-amber-400/75 bg-amber-500/15 text-amber-100'
+                        : 'border-slate-800 bg-[#0b1120]/80 text-slate-300 hover:border-slate-700'
+                    }`}
+                  >
+                    <p className="font-display font-extrabold text-[11px] leading-tight">{opt.label}</p>
+                    <p className="text-[10px] text-slate-400 mt-0.5 line-clamp-1">{opt.hint}</p>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ) : (
+          <div className="mt-2.5 rounded-xl bg-[#0b1120]/70 border border-slate-800/90 px-3 py-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold text-slate-300">
+            <span className="font-display font-extrabold text-sky-300">Sebaran Kisi-Kisi BKN:</span>
+            <span>Pilar Negara · Nasionalisme · Verbal · Numerik · Figural SVG · 6 Aspek TKP</span>
+          </div>
+        )}
       </div>
 
       {/* Info Simulasi */}
@@ -464,7 +507,7 @@ export default function TryoutMenuView({
               type="button"
               onClick={() => {
                 onClearStartError?.();
-                onStartSolo(selectedMode);
+                onStartSolo(selectedMode, activeFocusOption?.id ?? 'all');
               }}
               className="px-2.5 py-1 rounded-lg bg-red-500/25 hover:bg-red-500/40 text-red-100 font-display font-black text-[11px] flex-shrink-0 cursor-pointer"
             >
@@ -479,7 +522,7 @@ export default function TryoutMenuView({
           onClick={() => {
             if (isStartingSolo) return;
             playSound('click');
-            onStartSolo(selectedMode);
+            onStartSolo(selectedMode, activeFocusOption?.id ?? 'all');
           }}
           whileTap={!isStartingSolo ? { y: 4 } : undefined}
           className="flex w-full cursor-pointer items-center gap-4 rounded-2xl bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 px-5 py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"

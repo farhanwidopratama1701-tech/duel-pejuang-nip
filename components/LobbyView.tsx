@@ -23,7 +23,10 @@ import {
   BOT_DIFFICULTY_INFO,
   BattleMode,
   BATTLE_MODE_INFO,
+  ARENA_FOCUS_OPTIONS,
+  type ArenaQuestionFocus,
 } from '@/lib/types';
+import { getDueReviewQueueIds } from '@/lib/studyReview';
 import { isSupabaseConfigured } from '@/lib/supabase';
 import { generateRoomCode, getInitialHp, validateNickname, NICKNAME_MAX_LENGTH } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
@@ -36,10 +39,10 @@ interface LobbyViewProps {
   profile: PlayerProfile;
   onProfileChange: (p: PlayerProfile) => void;
   onOpenProfile: () => void;
-  onStartBot: (difficulty: BotDifficulty, mode: BattleMode) => void;
-  onCreateRoom: (code: string, mode: BattleMode) => void;
+  onStartBot: (difficulty: BotDifficulty, mode: BattleMode, focus?: ArenaQuestionFocus) => void;
+  onCreateRoom: (code: string, mode: BattleMode, focus?: ArenaQuestionFocus) => void;
   onJoinRoom: (code: string) => void;
-  onQuickMatch?: (mode: BattleMode) => void;
+  onQuickMatch?: (mode: BattleMode, focus?: ArenaQuestionFocus) => void;
   onBack: () => void;
   isCreatingRoom?: boolean;
   createRoomError?: string;
@@ -51,6 +54,7 @@ interface LobbyViewProps {
   isQuickMatching?: boolean;
   initialBotDifficulty?: BotDifficulty;
   initialBattleMode?: BattleMode;
+  initialFocus?: ArenaQuestionFocus;
   initialJoinCode?: string;
 }
 
@@ -73,10 +77,13 @@ export default function LobbyView({
   isQuickMatching = false,
   initialBotDifficulty = 'pns',
   initialBattleMode = '1v1',
+  initialFocus = 'all',
   initialJoinCode = '',
 }: LobbyViewProps) {
   const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('pvp');
   const [battleMode, setBattleMode] = useState<BattleMode>(initialBattleMode);
+  const [arenaFocus, setArenaFocus] = useState<ArenaQuestionFocus>(initialFocus);
+  const [reviewQueueCount, setReviewQueueCount] = useState(0);
   const [joinCodeDraft, setJoinCodeDraft] = useState<string | null>(null);
   const [nicknameDraft, setNicknameDraft] = useState<string>('');
   const [nicknameError, setNicknameError] = useState('');
@@ -92,6 +99,9 @@ export default function LobbyView({
   const isBusy = isCreatingRoom || isJoiningRoom || isStartingBot || isQuickMatching;
 
   useEffect(() => {
+    Promise.resolve().then(() => {
+      setReviewQueueCount(getDueReviewQueueIds({ includeBookmarked: true }).length);
+    });
     if (!isSupabaseConfigured) return;
     return subscribeOpenRooms('arena', (rooms) => {
       setOpenRooms(rooms);
@@ -128,7 +138,7 @@ export default function LobbyView({
     setTimeout(() => {
       actionLockRef.current = false;
     }, 600);
-    onCreateRoom(generateRoomCode(), battleMode);
+    onCreateRoom(generateRoomCode(), battleMode, arenaFocus);
   };
 
   const handleJoinRoom = () => {
@@ -167,7 +177,7 @@ export default function LobbyView({
     setTimeout(() => {
       actionLockRef.current = false;
     }, 600);
-    onStartBot(botDifficulty, battleMode);
+    onStartBot(botDifficulty, battleMode, arenaFocus);
   };
 
   const handleQuickMatchClick = () => {
@@ -187,7 +197,7 @@ export default function LobbyView({
     setTimeout(() => {
       actionLockRef.current = false;
     }, 600);
-    onQuickMatch(battleMode);
+    onQuickMatch(battleMode, arenaFocus);
   };
 
   const handleJoinOpenRoom = (code: string) => {
@@ -353,6 +363,44 @@ export default function LobbyView({
                       {info.label.replace(`${info.short} `, '').replace(` ${info.short}`, '')}
                     </p>
                     <p className="text-[10px] text-slate-400 mt-0.5">{info.desc}</p>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* ── Fokus Soal Duel ── */}
+          <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+            <div className="flex items-center justify-between gap-2 mb-2">
+              <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                Fokus Materi Soal
+              </p>
+              <span className="text-[10px] font-bold text-sky-300">
+                {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.desc}
+              </span>
+            </div>
+            <div className="grid grid-cols-3 gap-1.5">
+              {ARENA_FOCUS_OPTIONS.map((opt) => {
+                const active = arenaFocus === opt.id;
+                return (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    disabled={isBusy}
+                    onClick={() => {
+                      playSound('click');
+                      setArenaFocus(opt.id);
+                    }}
+                    className={`min-h-[38px] px-2 py-1.5 rounded-xl border text-center transition-colors cursor-pointer disabled:opacity-60 ${
+                      active
+                        ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
+                        : 'bg-[#18233d]/60 border-slate-800 text-slate-300 hover:border-slate-700'
+                    }`}
+                  >
+                    <p className="font-display font-extrabold text-[11px] leading-tight">
+                      {opt.short}
+                      {opt.id === 'review' && reviewQueueCount > 0 ? ` (${reviewQueueCount})` : ''}
+                    </p>
                   </button>
                 );
               })}

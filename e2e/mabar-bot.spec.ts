@@ -10,6 +10,9 @@ test.describe('Suite 2 — Arena Mulai Mabar vs Bot & Guardrails', () => {
 
     await page.goto('/?view=lobby');
     await expect(page.getByRole('heading', { name: 'Arena Mabar' })).toBeVisible();
+    await expect(page.getByText('Fokus Materi Soal')).toBeVisible();
+    await page.getByRole('button', { name: /^TIU$/i }).click();
+    await expect(page.getByText(/Verbal, Numerik & Figural SVG/i)).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     await page.getByRole('button', { name: 'Latihan Bot' }).click();
@@ -21,6 +24,7 @@ test.describe('Suite 2 — Arena Mulai Mabar vs Bot & Guardrails', () => {
     await expect(page.locator('aside').filter({ hasText: 'PEJUANG NIP' })).toBeHidden();
     const optionA = page.locator('button').filter({ has: page.locator('span', { hasText: /^A\.?$/ }) }).first();
     await expect(optionA).toBeVisible({ timeout: 12_000 });
+    await expect(page.getByText(/Fokus: TIU/i)).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     // Clicking option A triggers 1-line instant learning feedback

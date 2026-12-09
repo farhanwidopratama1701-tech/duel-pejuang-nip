@@ -6,7 +6,7 @@
  */
 
 import { supabase } from './supabase';
-import type { AnswerSlot, TryoutMode, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
+import type { AnswerSlot, TryoutFocusCluster, TryoutMode, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
 import { TRYOUT_MODE_INFO } from './tryoutTypes';
 import type { Formasi } from './types';
 import { saveSesiToLocal, loadSesiFromLocal, shuffleArray, hitungHasilSesi } from './tryoutLogic';
@@ -244,7 +244,8 @@ export function hydrateTryoutResultWithKeys(
  */
 export async function startTryoutExamFromServer(
   userId: string,
-  mode: TryoutMode = 'full'
+  mode: TryoutMode = 'full',
+  focusCluster: TryoutFocusCluster = 'all'
 ): Promise<TryoutQuestion[] | null> {
   if (!userId) return null;
   const controller = new AbortController();
@@ -253,7 +254,7 @@ export async function startTryoutExamFromServer(
     const res = await fetch('/api/tryout/start', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ userId, mode }),
+      body: JSON.stringify({ userId, mode, focusCluster }),
       signal: controller.signal,
     });
     if (!res.ok) return null;

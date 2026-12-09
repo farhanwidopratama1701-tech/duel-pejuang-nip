@@ -56,6 +56,7 @@ function main() {
   const seenStems = new Map();
   const duplicateStems = [];
   const unplayableTkpIds = [];
+  const duplicateTkpScoreIds = [];
   const figuralQuestions = [];
 
   const totalByCat = { TWK: 0, TIU: 0, TKP: 0 };
@@ -126,6 +127,12 @@ function main() {
               errors.push(`[${idLabel}] tkpScores.${opt} harus integer 1..5 (dapat: ${val}).`);
             }
           }
+          const scoreSig = OPTIONS.map((opt) => q.tkpScores[opt])
+            .sort((a, b) => a - b)
+            .join(',');
+          if (scoreSig !== '1,2,3,4,5') {
+            duplicateTkpScoreIds.push(idLabel);
+          }
         }
       } else if (!q.jawaban) {
         unplayableTkpIds.push(idLabel);
@@ -155,6 +162,14 @@ function main() {
     const msg =
       `${unplayableTkpIds.length} soal TKP unplayable (tkpScores: null & jawaban: null, mis. ` +
       `${unplayableTkpIds.slice(0, 3).join(', ')}) — otomatis difilter oleh isPlayableQuestion().`;
+    if (STRICT) errors.push(msg);
+    else warnings.push(msg);
+  }
+
+  if (duplicateTkpScoreIds.length > 0) {
+    const msg =
+      `${duplicateTkpScoreIds.length} soal TKP masih memiliki skor opsi kembar (bukan 1-2-3-4-5 unik, mis. ` +
+      `${duplicateTkpScoreIds.slice(0, 3).join(', ')}).`;
     if (STRICT) errors.push(msg);
     else warnings.push(msg);
   }

@@ -10,6 +10,8 @@ import {
   BattleMode,
   BATTLE_MODE_INFO,
   FORMASI_INFO,
+  ARENA_FOCUS_OPTIONS,
+  type ArenaQuestionFocus,
   RoomMember,
   TeamId,
 } from '@/lib/types';
@@ -17,6 +19,7 @@ import {
 interface WaitingRoomProps {
   roomCode: string;
   battleMode: BattleMode;
+  arenaFocus?: ArenaQuestionFocus;
   members: RoomMember[];
   myUserId: string;
   isHost: boolean;
@@ -28,6 +31,7 @@ interface WaitingRoomProps {
 export default function WaitingRoom({
   roomCode,
   battleMode,
+  arenaFocus = 'all',
   members,
   myUserId,
   isHost,
@@ -195,10 +199,17 @@ export default function WaitingRoom({
         {/* Header + Room Code */}
         <div className="flex items-center justify-between gap-2">
           <div>
-            <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">
-              <Users className="w-3 h-3" />
-              Room {modeInfo.label}
-            </span>
+            <div className="flex items-center gap-1.5 flex-wrap">
+              <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">
+                <Users className="w-3 h-3" />
+                Room {modeInfo.label}
+              </span>
+              {arenaFocus !== 'all' && (
+                <span className="inline-flex items-center text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                  {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.short ?? arenaFocus}
+                </span>
+              )}
+            </div>
             <h2 className="font-display font-black text-xl text-white mt-1">
               Lobi Mabar ({totalHuman}/{totalSlots})
             </h2>

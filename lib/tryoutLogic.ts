@@ -2,6 +2,8 @@ import {
   TryoutQuestion,
   TryoutResult,
   TryoutMode,
+  TryoutFocusCluster,
+  TRYOUT_FOCUS_BY_MODE,
   AnswerSlot,
   PASSING_GRADE,
   SOAL_COMPOSITION,
@@ -9,8 +11,8 @@ import {
   FORMASI_PASSING_RULES,
   TryoutSesiRingkas,
 } from './tryoutTypes';
-import type { Formasi } from './types';
-import { isPlayableQuestion } from './gameLogic';
+import type { Formasi, Kategori } from './types';
+import { formatSubkategori, isPlayableQuestion } from './gameLogic';
 
 /** Fisher-Yates unbiased shuffle */
 export function shuffleArray<T>(items: readonly T[]): T[] {
@@ -222,12 +224,231 @@ export function hitungHasilSesi(
 
 export { PASSING_GRADE };
 
+const VALID_FOCUS_SET = new Set<TryoutFocusCluster>([
+  'all',
+  'twk_pilar',
+  'twk_nasional',
+  'twk_integritas_bhs',
+  'tiu_numerik',
+  'tiu_verbal',
+  'tiu_figural',
+  'tkp_pelayanan',
+  'tkp_profesional',
+  'tkp_sosbud',
+]);
+
+export function isValidTryoutFocusCluster(value: unknown): value is TryoutFocusCluster {
+  return typeof value === 'string' && VALID_FOCUS_SET.has(value as TryoutFocusCluster);
+}
+
+/** Memetakan subkategori kanonik ke kluster kisi-kisi resmi BKN per pilar. */
+export function classifySubtopicToBlueprint(
+  kategori: Kategori,
+  subkategori: string
+): string {
+  const norm = formatSubkategori(subkategori).toLowerCase();
+  if (kategori === 'TWK') {
+    if (/(bahasa indonesia)/.test(norm)) return 'twk_bahasa';
+    if (/(integritas)/.test(norm)) return 'twk_integritas';
+    if (/(bela negara)/.test(norm)) return 'twk_bela';
+    if (/(nasionalisme|sejarah)/.test(norm)) return 'twk_nasionalisme';
+    return 'twk_pilar';
+  }
+  if (kategori === 'TIU') {
+    if (/(figural)/.test(norm)) return 'tiu_figural';
+    if (/(analogi|silogisme|analitis|sinonim|antonim)/.test(norm)) return 'tiu_verbal';
+    return 'tiu_numerik';
+  }
+  if (/(pelayanan|jejaring|kepemimpinan)/.test(norm)) return 'tkp_pelayanan';
+  if (/(profesional|teknologi|integritas)/.test(norm)) return 'tkp_profesional';
+  return 'tkp_sosbud';
+}
+
+const BLUEPRINT_WEIGHTS: Record<Kategori, { cluster: string; weight: number }[]> = {
+  TWK: [
+    { cluster: 'twk_pilar', weight: 0.27 },
+    { cluster: 'twk_nasionalisme', weight: 0.20 },
+    { cluster: 'twk_bela', weight: 0.16 },
+    { cluster: 'twk_integritas', weight: 0.17 },
+    { cluster: 'twk_bahasa', weight: 0.20 },
+  ],
+  TIU: [
+    { cluster: 'tiu_numerik', weight: 0.43 },
+    { cluster: 'tiu_verbal', weight: 0.34 },
+    { cluster: 'tiu_figural', weight: 0.23 },
+  ],
+  TKP: [
+    { cluster: 'tkp_pelayanan', weight: 0.35 },
+    { cluster: 'tkp_profesional', weight: 0.34 },
+    { cluster: 'tkp_sosbud', weight: 0.31 },
+  ],
+};
+
+function matchesFocusCluster(
+  kategori: Kategori,
+  subkategori: string,
+  focusCluster: TryoutFocusCluster
+): boolean {
+  if (focusCluster === 'all') return true;
+  const blueprint = classifySubtopicToBlueprint(kategori, subkategori);
+  if (focusCluster === 'twk_nasional') {
+    return blueprint === 'twk_nasionalisme' || blueprint === 'twk_bela';
+  }
+  if (focusCluster === 'twk_integritas_bhs') {
+    return blueprint === 'twk_integritas' || blueprint === 'twk_bahasa';
+  }
+  return blueprint === focusCluster;
+}
+
+/** Acak seragam sambil merotasikan subkategori agar soal bertipe sama tidak menumpuk berurutan. */
+function pickRoundRobinBySubtopic<T extends { subkategori: string }>(
+  items: readonly T[],
+  limit: number
+): T[] {
+  if (limit <= 0 || items.length === 0) return [];
+  const buckets = new Map<string, T[]>();
+  for (const item of shuffleArray(items)) {
+    const key = formatSubkategori(item.subkategori) || '_';
+    const arr = buckets.get(key) ?? [];
+    arr.push(item);
+    buckets.set(key, arr);
+  }
+  const bucketList = shuffleArray(Array.from(buckets.values()));
+  const out: T[] = [];
+  let exhausted = false;
+  while (out.length < limit && !exhausted) {
+    exhausted = true;
+    for (const bucket of bucketList) {
+      const next = bucket.shift();
+      if (next) {
+        out.push(next);
+        exhausted = false;
+        if (out.length >= limit) break;
+      }
+    }
+  }
+  return out;
+}
+
+/**
+ * Selektor terstratifikasi sesuai kisi-kisi proporsional SKD BKN (dan opsional fokus kluster).
+ * Menghindari soal berulang terhadap `usedIds`, tetap menjaga distribusi subtopik seimbang.
+ */
+export function selectStratifiedPilarQuestions<
+  T extends Pick<TryoutQuestion, 'id' | 'kategori' | 'subkategori'>,
+>(
+  pool: readonly T[],
+  kategori: Kategori,
+  count: number,
+  opts?: {
+    usedIds?: ReadonlySet<string>;
+    focusCluster?: TryoutFocusCluster;
+  }
+): { picked: T[]; usedReset: boolean } {
+  if (count <= 0 || pool.length === 0) return { picked: [], usedReset: false };
+
+  const usedIds = opts?.usedIds ?? new Set<string>();
+  const focus = opts?.focusCluster ?? 'all';
+  const pilarItems = pool.filter((q) => q.kategori === kategori);
+  if (pilarItems.length === 0) return { picked: [], usedReset: false };
+
+  // Cek apakah fokus kluster relevan dengan pilar ini
+  const validForMode =
+    focus !== 'all' &&
+    (TRYOUT_FOCUS_BY_MODE[kategori.toLowerCase() as TryoutMode]?.some((f) => f.id === focus) ?? false);
+
+  const focusedPool = validForMode
+    ? pilarItems.filter((q) => matchesFocusCluster(kategori, q.subkategori, focus))
+    : pilarItems;
+  const activePool = focusedPool.length > 0 ? focusedPool : pilarItems;
+
+  const freshItems = activePool.filter((q) => !usedIds.has(q.id));
+  const usedReset = freshItems.length < count;
+  const candidatePool = usedReset ? activePool : freshItems;
+
+  if (validForMode && focusedPool.length >= count) {
+    return {
+      picked: pickRoundRobinBySubtopic(candidatePool, count),
+      usedReset,
+    };
+  }
+
+  // Hitung kuota tiap kluster kisi-kisi memakai largest-remainder rounding
+  const weights = BLUEPRINT_WEIGHTS[kategori];
+  const quotas = new Map<string, number>();
+  const remainders: { cluster: string; frac: number }[] = [];
+  let assigned = 0;
+
+  for (const w of weights) {
+    const exact = count * w.weight;
+    const base = Math.floor(exact);
+    quotas.set(w.cluster, base);
+    assigned += base;
+    remainders.push({ cluster: w.cluster, frac: exact - base });
+  }
+  remainders.sort((a, b) => b.frac - a.frac);
+  for (let i = 0; assigned < count && i < remainders.length; i++) {
+    const cl = remainders[i].cluster;
+    quotas.set(cl, (quotas.get(cl) ?? 0) + 1);
+    assigned += 1;
+  }
+
+  const chosen: T[] = [];
+  const chosenIds = new Set<string>();
+
+  for (const w of weights) {
+    const quota = quotas.get(w.cluster) ?? 0;
+    if (quota <= 0) continue;
+    const clusterItems = candidatePool.filter(
+      (q) =>
+        !chosenIds.has(q.id) &&
+        classifySubtopicToBlueprint(kategori, q.subkategori) === w.cluster
+    );
+    const take = pickRoundRobinBySubtopic(clusterItems, quota);
+    for (const item of take) {
+      chosen.push(item);
+      chosenIds.add(item.id);
+    }
+  }
+
+  // Lengkapi kekurangan jika satu kluster tidak penuh atau focus pool kecil
+  if (chosen.length < count) {
+    const leftover = candidatePool.filter((q) => !chosenIds.has(q.id));
+    for (const item of pickRoundRobinBySubtopic(leftover, count - chosen.length)) {
+      chosen.push(item);
+      chosenIds.add(item.id);
+    }
+  }
+
+  if (chosen.length < count && activePool.length > chosen.length) {
+    const fallbackAll = activePool.filter((q) => !chosenIds.has(q.id));
+    for (const item of pickRoundRobinBySubtopic(fallbackAll, count - chosen.length)) {
+      chosen.push(item);
+      chosenIds.add(item.id);
+    }
+  }
+
+  if (chosen.length < count && pilarItems.length > chosen.length) {
+    const fallbackPilar = pilarItems.filter((q) => !chosenIds.has(q.id));
+    for (const item of pickRoundRobinBySubtopic(fallbackPilar, count - chosen.length)) {
+      chosen.push(item);
+      chosenIds.add(item.id);
+    }
+  }
+
+  return {
+    picked: shuffleArray(chosen),
+    usedReset,
+  };
+}
+
 // ── Seleksi soal sesuai mode dari pool ──────────────────
 // Fase 1: Gunakan soal lokal, tracking via localStorage
 export function selectQuestionsLocal(
   allQuestions: TryoutQuestion[],
   userId: string,  // userId unik per device, bukan nickname
-  mode: TryoutMode = 'full'
+  mode: TryoutMode = 'full',
+  focusCluster: TryoutFocusCluster = 'all'
 ): TryoutQuestion[] {
   const historyKey = `dpn_q_history_${userId}`;
   let history: string[] = [];
@@ -237,34 +458,28 @@ export function selectQuestionsLocal(
     if (saved) history = JSON.parse(saved) as string[];
   } catch { history = []; }
 
+  let historySet = new Set(history);
   const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
   const playable = allQuestions.filter(isPlayableQuestion);
-  const twkPool = playable.filter((q) => q.kategori === 'TWK');
-  const tiuPool = playable.filter((q) => q.kategori === 'TIU');
-  const tkpPool = playable.filter((q) => q.kategori === 'TKP');
 
-  function pickFrom(pool: TryoutQuestion[], count: number): TryoutQuestion[] {
-    if (count <= 0 || pool.length === 0) return [];
-    // Belum pernah keluar
-    let available = pool.filter((q) => !history.includes(q.id));
-    // Jika kurang, reset histori untuk pilar ini
-    if (available.length < count) {
-      const usedIds = pool.map((q) => q.id);
-      history = history.filter((id) => !usedIds.includes(id));
-      available = pool;
+  const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
+    const res = selectStratifiedPilarQuestions(playable, kat, count, {
+      usedIds: historySet,
+      focusCluster,
+    });
+    if (res.usedReset) {
+      const pilarIds = new Set(playable.filter((q) => q.kategori === kat).map((q) => q.id));
+      historySet = new Set([...historySet].filter((id) => !pilarIds.has(id)));
     }
-    // Shuffle dan ambil sejumlah count
-    return shuffleArray(available).slice(0, count);
-  }
+    return res.picked;
+  };
 
-  const selectedTWK = pickFrom(twkPool, Math.min(composition.TWK, twkPool.length));
-  const selectedTIU = pickFrom(tiuPool, Math.min(composition.TIU, tiuPool.length));
-  const selectedTKP = pickFrom(tkpPool, Math.min(composition.TKP, tkpPool.length));
-
+  const selectedTWK = pickPilar('TWK', composition.TWK);
+  const selectedTIU = pickPilar('TIU', composition.TIU);
+  const selectedTKP = pickPilar('TKP', composition.TKP);
   const selected = [...selectedTWK, ...selectedTIU, ...selectedTKP];
 
-  // Update history
-  const newHistory = [...new Set([...history, ...selected.map((q) => q.id)])];
+  const newHistory = [...new Set([...historySet, ...selected.map((q) => q.id)])];
   try {
     localStorage.setItem(historyKey, JSON.stringify(newHistory));
   } catch { /* ignore */ }

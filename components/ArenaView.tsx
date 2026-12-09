@@ -11,6 +11,8 @@ import {
   OpponentBattleEvent,
   BattleMode,
   BATTLE_MODE_INFO,
+  ARENA_FOCUS_OPTIONS,
+  type ArenaQuestionFocus,
   TeamId,
   RoomMember,
   Formasi,
@@ -67,6 +69,7 @@ interface ArenaViewProps {
   isBot: boolean;
   botDifficulty?: BotDifficulty;
   battleMode?: BattleMode;
+  arenaFocus?: ArenaQuestionFocus;
   myTeam?: TeamId;
   myUserId?: string;
   isHost?: boolean;
@@ -166,6 +169,7 @@ export default function ArenaView({
   isBot,
   botDifficulty = 'pns',
   battleMode = '1v1',
+  arenaFocus = 'all',
   myTeam = 'A',
   myUserId = 'me',
   isHost = true,
@@ -1180,6 +1184,11 @@ export default function ArenaView({
               Menyerah
             </button>
             <div className="flex items-center gap-2">
+              {arenaFocus !== 'all' && (
+                <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-1 rounded-xl bg-emerald-500/15 border border-emerald-400/35 text-emerald-300">
+                  Fokus: {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.short ?? arenaFocus}
+                </span>
+              )}
               <span className="text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-xl bg-[#131c31] border border-slate-700 text-amber-400">
                 {isBot
                   ? `${BATTLE_MODE_INFO[battleMode].short} · ${BOT_DIFFICULTY_INFO[botDifficulty].label}`

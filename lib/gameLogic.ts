@@ -3,9 +3,11 @@ import {
   PlayerState,
   Question,
   Formasi,
+  Kategori,
   TierRank,
   TIER_RANKS,
   BattleMode,
+  ArenaQuestionFocus,
 } from './types';
 
 export function getTierRank(points: number): TierRank {
@@ -204,10 +206,123 @@ export function getBestTkpOption(question: Question): string | null {
   return entries[0][0];
 }
 
-export function shuffleQuestions(questions: Question[], priorityIds?: string[]): number[] {
+const DUEL_RECENT_STORAGE_KEY = 'dpn_duel_recent_ids';
+const MAX_DUEL_RECENT_IDS = 150;
+const DUEL_IDEAL_MAX_STEM_LENGTH = 360;
+
+export function loadDuelRecentIds(): string[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = localStorage.getItem(DUEL_RECENT_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function recordDuelRecentIds(ids: readonly string[]): void {
+  if (typeof window === 'undefined' || ids.length === 0) return;
+  try {
+    const prev = loadDuelRecentIds();
+    const incomingSet = new Set(ids);
+    const merged = [...prev.filter((id) => !incomingSet.has(id)), ...ids];
+    localStorage.setItem(DUEL_RECENT_STORAGE_KEY, JSON.stringify(merged.slice(-MAX_DUEL_RECENT_IDS)));
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function shuffleIndicesInPlace(arr: number[]): number[] {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function interleaveBySubtopicIndices(questions: Question[], indices: number[]): number[] {
+  const bySub = new Map<string, number[]>();
+  for (const idx of shuffleIndicesInPlace([...indices])) {
+    const key = formatSubkategori(questions[idx].subkategori) || questions[idx].kategori;
+    const arr = bySub.get(key) ?? [];
+    arr.push(idx);
+    bySub.set(key, arr);
+  }
+  const buckets = Array.from(bySub.values());
+  for (let i = buckets.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [buckets[i], buckets[j]] = [buckets[j], buckets[i]];
+  }
+  const out: number[] = [];
+  let moved = true;
+  while (moved) {
+    moved = false;
+    for (const bucket of buckets) {
+      const next = bucket.shift();
+      if (next !== undefined) {
+        out.push(next);
+        moved = true;
+      }
+    }
+  }
+  return out;
+}
+
+function interleaveBalancedIndices(questions: Question[], indices: number[], focus: ArenaQuestionFocus): number[] {
+  if (focus === 'twk' || focus === 'tiu' || focus === 'tkp' || focus === 'figural') {
+    return interleaveBySubtopicIndices(questions, indices);
+  }
+  const perPilar: Record<Kategori, number[]> = { TWK: [], TIU: [], TKP: [] };
+  for (const idx of indices) {
+    perPilar[questions[idx].kategori].push(idx);
+  }
+  const streams: number[][] = (['TWK', 'TIU', 'TKP'] as const).map((kat) =>
+    interleaveBySubtopicIndices(questions, perPilar[kat])
+  );
+  const out: number[] = [];
+  let moved = true;
+  while (moved) {
+    moved = false;
+    for (const s of streams) {
+      const next = s.shift();
+      if (next !== undefined) {
+        out.push(next);
+        moved = true;
+      }
+    }
+  }
+  return out;
+}
+
+function matchesArenaFocus(q: Question, focus: ArenaQuestionFocus): boolean {
+  if (focus === 'twk') return q.kategori === 'TWK';
+  if (focus === 'tiu') return q.kategori === 'TIU';
+  if (focus === 'tkp') return q.kategori === 'TKP';
+  if (focus === 'figural') return q.kategori === 'TIU' && /figural/i.test(q.subkategori || '');
+  return true;
+}
+
+export function shuffleQuestions(
+  questions: Question[],
+  priorityIds?: string[],
+  opts?: {
+    focus?: ArenaQuestionFocus;
+    recentIds?: readonly string[];
+    maxDuelStemLength?: number;
+  }
+): number[] {
+  const focus = opts?.focus ?? 'all';
+  const recentSet = new Set(opts?.recentIds ?? []);
+  const maxStem = opts?.maxDuelStemLength ?? DUEL_IDEAL_MAX_STEM_LENGTH;
+
   const playableIndices = questions
     .map((q, i) => (isPlayableQuestion(q) ? i : -1))
     .filter((i) => i >= 0);
+
+  const focusedIndices = playableIndices.filter((i) => matchesArenaFocus(questions[i], focus));
+  const activeIndices = focusedIndices.length > 0 ? focusedIndices : playableIndices;
 
   const priorityIndexSet = new Set<number>();
   const prioritized: number[] = [];
@@ -217,22 +332,37 @@ export function shuffleQuestions(questions: Question[], priorityIds?: string[]):
     for (const id of priorityIds) {
       const match = idToIndex.get(id);
       if (match !== undefined && !priorityIndexSet.has(match)) {
-        priorityIndexSet.add(match);
-        prioritized.push(match);
+        if (focus === 'review' || focus === 'all' || matchesArenaFocus(questions[match], focus)) {
+          priorityIndexSet.add(match);
+          prioritized.push(match);
+        }
       }
     }
   }
 
-  const remaining = prioritized.length > 0
-    ? playableIndices.filter((i) => !priorityIndexSet.has(i))
-    : playableIndices;
+  const remaining = activeIndices.filter((i) => !priorityIndexSet.has(i));
+  const freshPaced: number[] = [];
+  const freshLong: number[] = [];
+  const stale: number[] = [];
 
-  for (let i = remaining.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [remaining[i], remaining[j]] = [remaining[j], remaining[i]];
+  for (const idx of remaining) {
+    const q = questions[idx];
+    const isRecent = recentSet.has(q.id);
+    const isLong = q.pertanyaan.length > maxStem;
+    if (!isRecent && !isLong) freshPaced.push(idx);
+    else if (!isRecent) freshLong.push(idx);
+    else stale.push(idx);
   }
+
+  const ordered = [
+    ...prioritized,
+    ...interleaveBalancedIndices(questions, freshPaced, focus),
+    ...interleaveBalancedIndices(questions, freshLong, focus),
+    ...interleaveBalancedIndices(questions, stale, focus),
+  ];
+
   // 20 normal rounds + up to 5 sudden-death tiebreakers
-  return [...prioritized, ...remaining].slice(0, Math.min(25, playableIndices.length));
+  return ordered.slice(0, Math.min(25, activeIndices.length));
 }
 
 export function generateRoomCode(): string {

@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowLeft, Copy, Check, Crown, Users, Loader2, Play, Shield, X, AlertCircle, Globe, Lock } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
-import { generateTryoutRoomCode, shuffleArray } from '@/lib/tryoutLogic';
+import { generateTryoutRoomCode, selectStratifiedPilarQuestions } from '@/lib/tryoutLogic';
 import { isPlayableQuestion, getOrCreateUserId } from '@/lib/gameLogic';
 import { detectDevice } from '@/lib/presenceSupabase';
 import { SOAL_COMPOSITION, type TryoutParticipant, type TryoutQuestion } from '@/lib/tryoutTypes';
@@ -449,9 +449,9 @@ export default function TryoutRoomLobby({
   const handleHostStart = () => {
     if (actionLockRef.current || isStartingExam || !channelRef.current) return;
     const playable = allQuestionsRef.current.filter(isPlayableQuestion);
-    const twk = shuffleArray(playable.filter((q) => q.kategori === 'TWK')).slice(0, SOAL_COMPOSITION.TWK);
-    const tiu = shuffleArray(playable.filter((q) => q.kategori === 'TIU')).slice(0, SOAL_COMPOSITION.TIU);
-    const tkp = shuffleArray(playable.filter((q) => q.kategori === 'TKP')).slice(0, SOAL_COMPOSITION.TKP);
+    const twk = selectStratifiedPilarQuestions(playable, 'TWK', SOAL_COMPOSITION.TWK).picked;
+    const tiu = selectStratifiedPilarQuestions(playable, 'TIU', SOAL_COMPOSITION.TIU).picked;
+    const tkp = selectStratifiedPilarQuestions(playable, 'TKP', SOAL_COMPOSITION.TKP).picked;
     const selected = [...twk, ...tiu, ...tkp];
     if (selected.length === 0) {
       setError('Bank soal tidak tersedia untuk memulai ujian. Silakan muat ulang halaman.');

@@ -11,7 +11,13 @@ test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
     await page.goto('/?view=tryout');
     await expect(page.getByRole('heading', { name: 'Tryout CAT BKN' })).toBeVisible();
 
+    // Verifikasi pemilih fokus rumpun materi saat Drill TIU dipilih
+    await page.getByRole('button', { name: /TIU \(35\)/i }).click();
+    await expect(page.getByText('Fokus Rumpun Materi Soal')).toBeVisible();
+    await expect(page.getByRole('button', { name: /Figural Visual SVG/i })).toBeVisible();
+
     await page.getByRole('button', { name: /Mini \(37\)/i }).click();
+    await expect(page.getByText(/Sebaran Kisi-Kisi BKN/i)).toBeVisible();
     await page.getByRole('button', { name: /MULAI MINI TRYOUT/i }).click();
 
     // Exam started (37 soal untuk mode Mini)

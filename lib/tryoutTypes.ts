@@ -2,6 +2,17 @@ import type { Formasi } from './types';
 
 export type TryoutKategori = 'TWK' | 'TIU' | 'TKP';
 export type TryoutMode = 'full' | 'mini' | 'twk' | 'tiu' | 'tkp';
+export type TryoutFocusCluster =
+  | 'all'
+  | 'twk_pilar'
+  | 'twk_nasional'
+  | 'twk_integritas_bhs'
+  | 'tiu_numerik'
+  | 'tiu_verbal'
+  | 'tiu_figural'
+  | 'tkp_pelayanan'
+  | 'tkp_profesional'
+  | 'tkp_sosbud';
 export type AnswerStatus = 'unanswered' | 'answered' | 'flagged';
 
 export interface TryoutQuestion {
@@ -210,4 +221,31 @@ export const FORMASI_PASSING_RULES: Record<Formasi, FormasiPassingRule> = {
     totalMin: 286,
     summary: 'TIU ≥ 60 & Total ≥ 286',
   },
+};
+
+export interface TryoutFocusOption {
+  id: TryoutFocusCluster;
+  label: string;
+  hint: string;
+}
+
+export const TRYOUT_FOCUS_BY_MODE: Partial<Record<TryoutMode, TryoutFocusOption[]>> = {
+  twk: [
+    { id: 'all', label: 'Semua Kisi-Kisi TWK', hint: 'Proporsi resmi seluruh subtopik TWK' },
+    { id: 'twk_pilar', label: 'Pilar Negara & UUD', hint: 'Pancasila, UUD 1945, Bhinneka, NKRI' },
+    { id: 'twk_nasional', label: 'Nasionalisme & Bela Negara', hint: 'Sejarah, semangat kebangsaan, bela negara' },
+    { id: 'twk_integritas_bhs', label: 'Integritas & B. Indo', hint: 'Anti-korupsi, etika ASN, EYD & kalimat efektif' },
+  ],
+  tiu: [
+    { id: 'all', label: 'Semua Kisi-Kisi TIU', hint: 'Seimbang Verbal, Numerik, & Figural SVG' },
+    { id: 'tiu_numerik', label: 'Numerik & Cerita', hint: 'Deret angka, berhitung, perbandingan, soal cerita' },
+    { id: 'tiu_verbal', label: 'Verbal & Penalaran', hint: 'Analogi, silogisme, analitis, sinonim/antonim' },
+    { id: 'tiu_figural', label: 'Figural Visual SVG', hint: 'Deret gambar, analogi pola & ketidaksamaan' },
+  ],
+  tkp: [
+    { id: 'all', label: 'Semua Kisi-Kisi TKP', hint: '6 aspek pelayanan ASN berskor unik 1–5' },
+    { id: 'tkp_pelayanan', label: 'Pelayanan & Jejaring', hint: 'Pelayanan publik, jejaring kerja, kepemimpinan' },
+    { id: 'tkp_profesional', label: 'Profesionalisme & TIK', hint: 'Profesionalisme kerja, integritas & literasi digital' },
+    { id: 'tkp_sosbud', label: 'Sosbud & Anti-Radikal', hint: 'Sosial budaya & anti radikalisme' },
+  ],
 };

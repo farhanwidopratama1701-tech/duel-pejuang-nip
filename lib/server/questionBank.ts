@@ -1,7 +1,16 @@
 import questionsData from '@/data/questions.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
-import { evaluateTryoutPassingGrade, inferTryoutModeFromCounts } from '@/lib/tryoutLogic';
-import { TRYOUT_MODE_INFO, type TryoutMode, type TryoutQuestion } from '@/lib/tryoutTypes';
+import {
+  evaluateTryoutPassingGrade,
+  inferTryoutModeFromCounts,
+  selectStratifiedPilarQuestions,
+} from '@/lib/tryoutLogic';
+import {
+  TRYOUT_MODE_INFO,
+  type TryoutFocusCluster,
+  type TryoutMode,
+  type TryoutQuestion,
+} from '@/lib/tryoutTypes';
 import type { Question, BotDifficulty, Formasi, Kategori, QuestionBankManifest, QuestionPackSlug } from '@/lib/types';
 
 const VALID_OPTIONS = new Set(['A', 'B', 'C', 'D', 'E']);
@@ -64,15 +73,6 @@ export function sanitizeQuestionForExam(q: Question): TryoutQuestion {
   };
 }
 
-function shuffleInServer<T>(items: readonly T[]): T[] {
-  const arr = [...items];
-  for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [arr[i], arr[j]] = [arr[j], arr[i]];
-  }
-  return arr;
-}
-
 export interface ReviewAnswerKeyPayload {
   jawaban: string | null;
   pembahasan: string;
@@ -85,7 +85,8 @@ export function isValidTryoutMode(value: unknown): value is TryoutMode {
 
 export function selectExamQuestionsFromServer(
   usedIds: Set<string> = new Set(),
-  mode: TryoutMode = 'full'
+  mode: TryoutMode = 'full',
+  focusCluster: TryoutFocusCluster = 'all'
 ): {
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
@@ -95,15 +96,12 @@ export function selectExamQuestionsFromServer(
 
   const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
     if (count <= 0) return [];
-    const pool = PLAYABLE_QUESTIONS.filter((q) => q.kategori === kat);
-    let available = pool.filter((q) => !usedIds.has(q.id));
-    if (available.length < count) {
-      resetCategories.push(kat);
-      available = pool;
-    }
-    return shuffleInServer(available)
-      .slice(0, Math.min(count, available.length))
-      .map(sanitizeQuestionForExam);
+    const { picked, usedReset } = selectStratifiedPilarQuestions(PLAYABLE_QUESTIONS, kat, count, {
+      usedIds,
+      focusCluster,
+    });
+    if (usedReset) resetCategories.push(kat);
+    return picked.map((raw) => sanitizeQuestionForExam(raw as Question));
   };
 
   const twk = pickPilar('TWK', composition.TWK);

@@ -1,4 +1,5 @@
 export type Kategori = 'TWK' | 'TIU' | 'TKP';
+export type ArenaQuestionFocus = 'all' | 'twk' | 'tiu' | 'tkp' | 'figural' | 'review';
 export type ExamTrack = 'skd-cpns' | 'skb-rumpun' | 'psikotes-skb' | 'kedinasan' | 'pppk';
 export type QuestionPackSlug = 'twk' | 'tiu' | 'tkp';
 export type Formasi = 'cumlaude' | 'umum' | 'daerah';
@@ -38,6 +39,20 @@ export const BATTLE_MODE_INFO: Record<BattleMode, {
   '2v2': { label: 'Duo 2v2', short: '2v2', teamSize: 2, desc: '2 lawan 2' },
   '3v3': { label: 'Trio 3v3', short: '3v3', teamSize: 3, desc: '3 lawan 3' },
 };
+
+export const ARENA_FOCUS_OPTIONS: {
+  id: ArenaQuestionFocus;
+  label: string;
+  short: string;
+  desc: string;
+}[] = [
+  { id: 'all', label: 'SKD Campuran', short: 'Campuran', desc: 'Seimbang TWK · TIU · TKP' },
+  { id: 'twk', label: 'Khusus TWK', short: 'TWK', desc: 'Pilar, UUD, Nasionalisme & B.Indo' },
+  { id: 'tiu', label: 'Khusus TIU', short: 'TIU', desc: 'Verbal, Numerik & Figural SVG' },
+  { id: 'tkp', label: 'Khusus TKP', short: 'TKP', desc: 'Skor bertingkat 1–5 pelayanan ASN' },
+  { id: 'figural', label: 'Figural SVG', short: 'Figural', desc: 'Adu cepat pola gambar visual' },
+  { id: 'review', label: 'PR Salah & Ragu', short: 'Ulang PR', desc: 'Remedial soal salah & ragu' },
+];
 
 export interface Question {
   id: string;
