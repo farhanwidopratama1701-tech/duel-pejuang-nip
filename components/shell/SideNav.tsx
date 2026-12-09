@@ -39,18 +39,18 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
   const hasNickname = Boolean(profile.nickname.trim());
 
   return (
-    <aside className="hidden md:flex flex-col w-60 min-h-screen bg-[#11192c] border-r border-slate-800 flex-shrink-0">
+    <aside className="hidden md:flex flex-col w-60 h-screen sticky top-0 bg-[#11192c] border-r border-slate-800 flex-shrink-0">
       {/* Logo */}
-      <div className="px-5 py-5 border-b border-slate-800/80">
+      <div className="px-4 py-3.5 border-b border-slate-800/80">
         <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-emerald-500 border-b-4 border-emerald-700 flex items-center justify-center text-white shadow-sm">
-            <Swords size={18} strokeWidth={2.5} />
+          <div className="w-8 h-8 rounded-xl bg-emerald-500 border-b-4 border-emerald-700 flex items-center justify-center text-white shadow-sm">
+            <Swords size={16} strokeWidth={2.5} />
           </div>
           <div>
             <p className="font-display font-black text-base text-white tracking-tight leading-none">
               PEJUANG NIP
             </p>
-            <p className="text-[11px] font-bold text-amber-400 mt-1">SKD ARENA 2026</p>
+            <p className="text-[11px] font-bold text-amber-400 mt-0.5">SKD ARENA 2026</p>
           </div>
         </div>
       </div>
@@ -62,7 +62,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
           playSound('click');
           onOpenProfile?.();
         }}
-        className="mx-3 mt-3 p-3 rounded-2xl bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700/70 text-left transition-colors cursor-pointer"
+        className="mx-3 mt-2.5 p-2.5 rounded-2xl bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700/70 text-left transition-colors cursor-pointer"
       >
         <div className="flex items-center gap-2.5">
           <PlayerAvatar nickname={profile.nickname} size="sm" />
@@ -85,7 +85,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
       </button>
 
       {/* Nav items */}
-      <nav className="flex-1 py-4 px-3 space-y-1.5">
+      <nav className="flex-1 py-2.5 px-3 space-y-1">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
@@ -101,7 +101,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
                 playSound('click');
                 onNavigate(view);
               }}
-              className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-extrabold text-sm transition-all cursor-pointer ${
+              className={`w-full flex items-center gap-3 px-3.5 py-2 rounded-xl font-extrabold text-sm transition-all cursor-pointer ${
                 isActive
                   ? 'bg-sky-500 text-white border-b-4 border-sky-700'
                   : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-100 border-b-4 border-transparent'
@@ -116,8 +116,8 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
       </nav>
 
       {/* Footer */}
-      <div className="p-4 border-t border-slate-800/80">
-        <p className="text-[11px] text-slate-500 text-center font-bold">1.584 Soal Aktif · Live</p>
+      <div className="px-4 py-3 border-t border-slate-800/80">
+        <p className="text-[11px] text-slate-400 text-center font-bold">5.000 Soal Aktif · Live</p>
       </div>
     </aside>
   );

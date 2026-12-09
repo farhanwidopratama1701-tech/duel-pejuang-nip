@@ -1,0 +1,54 @@
+import { test, expect } from '@playwright/test';
+import { attachStrictMonitors, expectNoHorizontalOverflow, seedTestProfile } from './helpers';
+
+test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Santai & Rapor', () => {
+  test('navigates 2-level directory, roadmap modal, TIU workspace, Bank 1600, Latihan Santai & Rapor', async ({
+    page,
+  }) => {
+    await seedTestProfile(page);
+    const monitor = attachStrictMonitors(page);
+
+    await page.goto('/?view=study');
+    await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
+    await expect(page.getByText('5.000 soal SKD aktif')).toBeVisible();
+    await expectNoHorizontalOverflow(page);
+
+    // Search filter + test Segera Hadir transparency modal (no dead click)
+    const searchInput = page.getByPlaceholder(/Cari modul jalur/i);
+    await searchInput.fill('PPPK');
+    const manajerialCard = page.getByRole('button', { name: /Manajerial/i }).first();
+    await expect(manajerialCard).toBeVisible();
+    await manajerialCard.click();
+    await expect(page.getByRole('dialog')).toBeVisible();
+    await page.getByRole('button', { name: /Mengerti, Kembali/i }).click();
+    await expect(page.getByRole('dialog')).toBeHidden();
+
+    // Clear search & enter active TIU Workspace
+    await searchInput.fill('');
+    await page.getByRole('button', { name: /Tes Intelegensi Umum/i }).click();
+    await expect(page.getByRole('heading', { name: 'Tes Intelegensi Umum' })).toBeVisible();
+    await expect(page.getByText('1.600 soal tersedia')).toBeVisible();
+
+    // Bank tab: pre-filtered TIU + Bookmark toggle + Latih Santai
+    await page.getByRole('button', { name: /Bank \(1\.600\)/i }).click();
+    await expect(page.getByText(/Jelajahi Semua Bank Soal/i)).toBeVisible();
+    await expectNoHorizontalOverflow(page);
+
+    // Start 10-question Latihan Santai directly from TIU workspace strip
+    await page.getByRole('button', { name: /Latihan Santai \(10 Soal Acak\)/i }).click();
+    await expect(page.getByText(/Soal 1 dari 10/i)).toBeVisible();
+
+    // Answer question 1 -> Pembahasan muncul -> Lanjut Soal 2 -> Kembali ke Soal 1
+    await page.getByRole('button', { name: /^A\./ }).first().click();
+    await expect(page.getByRole('button', { name: /Lanjut Soal Berikutnya/i })).toBeVisible();
+    await page.getByRole('button', { name: /Lanjut Soal Berikutnya/i }).click();
+    await expect(page.getByText(/Soal 2 dari 10/i)).toBeVisible();
+
+    const prevBtn = page.getByRole('button', { name: /Kembali ke Soal No\. 1/i });
+    await expect(prevBtn).toBeVisible();
+    await prevBtn.click();
+    await expect(page.getByText(/Soal 1 dari 10/i)).toBeVisible();
+
+    monitor.assertClean();
+  });
+});

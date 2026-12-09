@@ -337,6 +337,7 @@ export default function Home() {
   const [isProfileModalOpen, setIsProfileModalOpen] = useState(false);
   const [profileNotice, setProfileNotice] = useState<{ text: string; tone: 'success' | 'info' } | null>(null);
   const [invitedRoomCode, setInvitedRoomCode] = useState('');
+  const [studyDeepLink, setStudyDeepLink] = useState<{ module?: string; materi?: string } | null>(null);
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
   const questionBankRef = useRef<Question[]>([]);
   const [questionBank, setQuestionBank] = useState<Question[]>([]);
@@ -650,6 +651,10 @@ export default function Home() {
     if (typeof window !== 'undefined') {
       const params = new URLSearchParams(window.location.search);
       const roomParam = params.get('room')?.trim().toUpperCase();
+      const viewParam = params.get('view')?.trim().toLowerCase();
+      const moduleParam = params.get('module')?.trim().toLowerCase() || undefined;
+      const materiParam = params.get('materi')?.trim().toLowerCase() || undefined;
+
       if (roomParam) {
         window.history.replaceState({}, '', window.location.pathname);
         Promise.resolve().then(() => {
@@ -661,13 +666,36 @@ export default function Home() {
             dispatch({ type: 'GOTO', view: 'lobby' });
           }
         });
+      } else if (viewParam === 'study' || moduleParam || materiParam) {
+        Promise.resolve().then(() => {
+          if (!active) return;
+          setStudyDeepLink({ module: moduleParam, materi: materiParam });
+          void ensureQuestionBank();
+          dispatch({ type: 'GOTO', view: 'study' });
+        });
+      } else if (viewParam === 'tryout') {
+        Promise.resolve().then(() => {
+          if (!active) return;
+          void ensureQuestionBank();
+          dispatch({ type: 'GOTO', view: 'tryout-menu' });
+        });
+      } else if (viewParam === 'lobby') {
+        Promise.resolve().then(() => {
+          if (!active) return;
+          dispatch({ type: 'GOTO', view: 'lobby' });
+        });
+      } else if (viewParam === 'leaderboard') {
+        Promise.resolve().then(() => {
+          if (!active) return;
+          dispatch({ type: 'GOTO', view: 'leaderboard' });
+        });
       }
     }
 
     return () => {
       active = false;
     };
-  }, [handleJoinRoom]);
+  }, [handleJoinRoom, ensureQuestionBank]);
 
   // ── Presence: upsert saat mount & saat view berubah ──────────
   useEffect(() => {
@@ -1431,8 +1459,14 @@ export default function Home() {
       return (
         <PageTransition key="study">
           <StudySpaceView
+            key={`${studyDeepLink?.module ?? 'dir'}-${studyDeepLink?.materi ?? ''}`}
             questions={questionBank}
-            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            initialModuleSlug={studyDeepLink?.module}
+            initialMateriId={studyDeepLink?.materi}
+            onBack={() => {
+              setStudyDeepLink(null);
+              dispatch({ type: 'GOTO', view: 'menu' });
+            }}
             onPracticeInDuel={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
           />
         </PageTransition>

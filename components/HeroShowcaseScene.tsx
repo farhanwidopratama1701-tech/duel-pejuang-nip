@@ -19,6 +19,7 @@ import {
   HERO_ROLE_COLORS,
   HERO_ROLE_META,
   applySceneEnvironment,
+  createHeroGltfLoader,
   findClipName,
   type HeroRole,
 } from '@/lib/heroModels';
@@ -97,6 +98,7 @@ function HeroShowcaseCanvas({
     let mixer: AnimationMixer | null = null;
     let introTimer: ReturnType<typeof setTimeout> | null = null;
     let handleContextLost: ((e: Event) => void) | null = null;
+    let detachPointerListeners: (() => void) | null = null;
 
     const reducedMotion =
       typeof window !== 'undefined' &&
@@ -104,9 +106,9 @@ function HeroShowcaseCanvas({
 
     const initialize = async () => {
       try {
-        const [THREE, { GLTFLoader }, { clone: cloneSkinned }] = await Promise.all([
+        const [THREE, loader, { clone: cloneSkinned }] = await Promise.all([
           import('three'),
-          import('three/addons/loaders/GLTFLoader.js'),
+          createHeroGltfLoader(),
           import('three/addons/utils/SkeletonUtils.js'),
         ]);
         if (cancelled || !containerRef.current) return;
@@ -213,7 +215,8 @@ function HeroShowcaseCanvas({
         renderer.outputColorSpace = THREE.SRGBColorSpace;
         renderer.toneMapping = THREE.ACESFilmicToneMapping;
         renderer.toneMappingExposure = 1.18;
-        renderer.domElement.className = 'block h-full w-full';
+        renderer.domElement.className = `block h-full w-full ${mode === 'showcase' ? 'cursor-grab active:cursor-grabbing' : ''}`;
+        renderer.domElement.style.touchAction = 'pan-y';
         renderer.domElement.setAttribute('aria-hidden', 'true');
         handleContextLost = (e: Event) => {
           e.preventDefault();
@@ -228,7 +231,7 @@ function HeroShowcaseCanvas({
           return;
         }
 
-        const modelPromise = new GLTFLoader().loadAsync(HERO_MODEL_URLS[role]);
+        const modelPromise = loader.loadAsync(HERO_MODEL_URLS[role]);
         const timeoutPromise = new Promise<never>((_, reject) => {
           setTimeout(() => reject(new Error('GLB load timeout')), 12_000);
         });
@@ -321,12 +324,64 @@ function HeroShowcaseCanvas({
 
         let lastTime = performance.now();
         const startedAt = lastTime;
+
+        // Interactive horizontal drag-rotate in lobby showcase with smooth inertia
+        let isDragging = false;
+        let lastPointerX = 0;
+        let dragYawOffset = 0;
+        let dragYawVelocity = 0;
+        let lastDragAt = 0;
+
+        if (mode === 'showcase' && renderer) {
+          const dom = renderer.domElement;
+          const onPointerDown = (e: PointerEvent) => {
+            if (e.button !== 0 && e.pointerType === 'mouse') return;
+            isDragging = true;
+            lastPointerX = e.clientX;
+            dragYawVelocity = 0;
+            dom.setPointerCapture?.(e.pointerId);
+          };
+          const onPointerMove = (e: PointerEvent) => {
+            if (!isDragging) return;
+            const dx = e.clientX - lastPointerX;
+            lastPointerX = e.clientX;
+            const deltaYaw = dx * 0.012;
+            dragYawOffset = Math.max(-Math.PI, Math.min(Math.PI, dragYawOffset + deltaYaw));
+            dragYawVelocity = deltaYaw * 18;
+            lastDragAt = performance.now();
+          };
+          const onPointerEnd = (e: PointerEvent) => {
+            if (!isDragging) return;
+            isDragging = false;
+            lastDragAt = performance.now();
+            dom.releasePointerCapture?.(e.pointerId);
+          };
+          dom.addEventListener('pointerdown', onPointerDown);
+          dom.addEventListener('pointermove', onPointerMove);
+          dom.addEventListener('pointerup', onPointerEnd);
+          dom.addEventListener('pointercancel', onPointerEnd);
+          detachPointerListeners = () => {
+            dom.removeEventListener('pointerdown', onPointerDown);
+            dom.removeEventListener('pointermove', onPointerMove);
+            dom.removeEventListener('pointerup', onPointerEnd);
+            dom.removeEventListener('pointercancel', onPointerEnd);
+          };
+        }
+
         const animate = (now: number) => {
           if (cancelled || !renderer || !scene || !camera) return;
           const dt = Math.min((now - lastTime) / 1000, 0.05);
           lastTime = now;
           const t = now * 0.001;
           const elapsed = (now - startedAt) * 0.001;
+
+          if (!isDragging) {
+            dragYawOffset += dragYawVelocity * dt;
+            dragYawVelocity *= Math.pow(0.08, dt);
+            if (now - lastDragAt > 1800) {
+              dragYawOffset *= Math.pow(0.18, dt);
+            }
+          }
 
           if (!reducedMotion) {
             mixer?.update(dt);
@@ -356,12 +411,15 @@ function HeroShowcaseCanvas({
               innerRing.rotation.z = -t * 1.4;
               motes.rotation.y = t * 1.5;
             } else {
-              root.rotation.y = -1.32 + Math.sin(t * 0.85) * 0.28;
+              const swayAmplitude = Math.abs(dragYawOffset) > 0.04 ? 0.06 : 0.28;
+              root.rotation.y = -1.32 + dragYawOffset + Math.sin(t * 0.85) * swayAmplitude;
               outerRing.rotation.z = t * 0.45;
               innerRing.rotation.z = -t * 0.32;
               motes.rotation.y = t * 0.35;
               motes.position.y = Math.sin(t * 1.4) * 0.05;
             }
+          } else if (mode === 'showcase') {
+            root.rotation.y = -1.32 + dragYawOffset;
           }
 
           renderer.render(scene, camera);
@@ -379,6 +437,7 @@ function HeroShowcaseCanvas({
       cancelled = true;
       if (introTimer) clearTimeout(introTimer);
       if (frame) cancelAnimationFrame(frame);
+      detachPointerListeners?.();
       resizeObserver?.disconnect();
       mixer?.stopAllAction();
       if (rigHandles) {
@@ -416,6 +475,11 @@ function HeroShowcaseCanvas({
         className={`relative h-full w-full transition-opacity duration-300 ${status === 'ready' ? 'opacity-100' : 'opacity-0'}`}
       />
       {status !== 'ready' && <HeroShowcaseFallback role={role} compact={compact} />}
+      {status === 'ready' && mode === 'showcase' && !compact && (
+        <span className="pointer-events-none absolute bottom-1.5 right-2 rounded-full bg-slate-950/65 border border-slate-700/70 px-2 py-0.5 text-[9px] font-bold text-slate-300/90 backdrop-blur-sm">
+          Geser putar 3D
+        </span>
+      )}
     </div>
   );
 }

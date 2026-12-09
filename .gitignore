@@ -44,5 +44,9 @@ next-env.d.ts
 # skills (agent context — tidak perlu di repo)
 .agent/
 
+# playwright artifacts
+/playwright-report/
+/test-results/
+
 # temp scripts
 scripts/migrate-*.mjs

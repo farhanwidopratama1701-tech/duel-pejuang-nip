@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
@@ -441,6 +442,24 @@ export default function MainMenu({
           </div>
         </div>
       )}
+
+      {/* Tautan SEO Publik (SSR crawlable ke Hub Bank Soal, Materi, & Info Tryout CAT) */}
+      <nav
+        aria-label="Sumber Belajar Publik"
+        className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 px-2 pt-1 text-[11px] font-bold text-slate-400"
+      >
+        <Link href="/latihan-soal" className="hover:text-sky-300 transition-colors">
+          Direktori 5.000 Soal CASN
+        </Link>
+        <span aria-hidden="true" className="text-slate-700">•</span>
+        <Link href="/materi" className="hover:text-emerald-300 transition-colors">
+          14 Modul Materi SKD
+        </Link>
+        <span aria-hidden="true" className="text-slate-700">•</span>
+        <Link href="/tryout-cat-cpns" className="hover:text-amber-300 transition-colors">
+          Passing Grade Tryout CAT
+        </Link>
+      </nav>
     </div>
   );
 }

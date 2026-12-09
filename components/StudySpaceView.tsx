@@ -62,6 +62,8 @@ interface StudySpaceViewProps {
   questions: Question[];
   onBack: () => void;
   onPracticeInDuel: (questionIds: string[]) => void;
+  initialModuleSlug?: string;
+  initialMateriId?: string;
 }
 
 type StudyTab = 'materi' | 'bank' | 'rapor';
@@ -435,16 +437,56 @@ function StudyPracticeRunner({
   );
 }
 
+function resolveInitialScope(slug?: string): WorkspaceScope | null {
+  if (!slug) return null;
+  const s = slug.toLowerCase();
+  if (s === 'tiu') return { slug: 'tiu', title: 'Tes Intelegensi Umum', pilar: 'TIU' };
+  if (s === 'twk') return { slug: 'twk', title: 'Tes Wawasan Kebangsaan', pilar: 'TWK' };
+  if (s === 'tkp') return { slug: 'tkp', title: 'Tes Karakteristik Pribadi', pilar: 'TKP' };
+  if (s === 'all' || s === 'all-bank') return { slug: 'all-bank', title: 'Semua Bank & Pembahasan SKD', pilar: 'ALL' };
+  return null;
+}
+
 export default function StudySpaceView({
   questions,
   onBack,
   onPracticeInDuel,
+  initialModuleSlug,
+  initialMateriId,
 }: StudySpaceViewProps) {
-  const [activeTab, setActiveTab] = useState<StudyTab>('materi');
-  const [pilarFilter, setPilarFilter] = useState<'ALL' | Kategori>('ALL');
+  const initialScope = resolveInitialScope(initialModuleSlug);
+  const initialMateri = initialMateriId
+    ? STUDY_MATERIALS.find((m) => m.id === initialMateriId)
+    : undefined;
+
+  const [activeTab, setActiveTab] = useState<StudyTab>(() =>
+    initialModuleSlug === 'all-bank' ? 'bank' : 'materi'
+  );
+  const [pilarFilter, setPilarFilter] = useState<'ALL' | Kategori>(() => initialScope?.pilar ?? 'ALL');
   const [directoryQuery, setDirectoryQuery] = useState('');
   const [comingSoonCard, setComingSoonCard] = useState<StudyCatalogCard | null>(null);
-  const [subView, setSubView] = useState<SubView>({ kind: 'directory' });
+  const [subView, setSubView] = useState<SubView>(() => {
+    if (initialMateri) {
+      return {
+        kind: 'module',
+        mod: initialMateri,
+        returnScope: {
+          slug: initialMateri.kategori.toLowerCase(),
+          title:
+            initialMateri.kategori === 'TIU'
+              ? 'Tes Intelegensi Umum'
+              : initialMateri.kategori === 'TWK'
+                ? 'Tes Wawasan Kebangsaan'
+                : 'Tes Karakteristik Pribadi',
+          pilar: initialMateri.kategori,
+        },
+      };
+    }
+    if (initialScope) {
+      return { kind: 'workspace', scope: initialScope };
+    }
+    return { kind: 'directory' };
+  });
   const [practiceNonce, setPracticeNonce] = useState(0);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());

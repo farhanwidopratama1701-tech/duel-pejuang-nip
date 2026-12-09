@@ -52,6 +52,22 @@ export const metadata: Metadata = {
   },
 };
 
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Duel Pejuang NIP',
+  applicationCategory: 'EducationalApplication',
+  operatingSystem: 'Web',
+  url: 'https://duel-pejuang-nip.vercel.app/',
+  description:
+    'Platform simulasi duel SKD CPNS interaktif, Tryout CAT BKN 110 soal, dan Ruang Belajar berbasis 5.000 soal unik lengkap dengan pembahasan.',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'IDR',
+  },
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -60,6 +76,10 @@ export default function RootLayout({
   return (
     <html lang="id" className={`${nunito.variable} ${outfit.variable}`}>
       <body className="font-nunito antialiased bg-[#0b1120] text-slate-100">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
+        />
         <PwaRegister />
         {children}
       </body>

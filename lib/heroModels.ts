@@ -72,6 +72,16 @@ export function findClipName(clips: AnimationClip[], target: string): string | u
   return clips.find((clip) => normalized(clip.name).includes(wanted))?.name;
 }
 
+export async function createHeroGltfLoader() {
+  const [{ GLTFLoader }, { MeshoptDecoder }] = await Promise.all([
+    import('three/addons/loaders/GLTFLoader.js'),
+    import('three/addons/libs/meshopt_decoder.module.js'),
+  ]);
+  const loader = new GLTFLoader();
+  loader.setMeshoptDecoder(MeshoptDecoder);
+  return loader;
+}
+
 /**
  * Image-Based Lighting (PMREM + RoomEnvironment) agar material PBR metalik/kulit
  * pada model .glb punya pantulan realistis dan tidak terlihat seperti plastik matte.

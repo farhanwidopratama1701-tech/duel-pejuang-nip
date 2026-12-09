@@ -13,10 +13,12 @@ import type {
 } from 'three';
 import type { FighterPose } from './RiggedFighter';
 import { WebGLErrorBoundary, hasWebGLSupport } from './WebGLErrorBoundary';
+import { setLite3dMode } from '@/lib/displayPrefs';
 import {
   HERO_MODEL_URLS,
   HERO_ROLE_COLORS,
   applySceneEnvironment,
+  createHeroGltfLoader,
   findClipName,
   type HeroRole,
 } from '@/lib/heroModels';
@@ -168,9 +170,9 @@ function BattleSceneCanvas({
 
     const initialize = async () => {
       try {
-        const [THREE, { GLTFLoader }, { clone: cloneSkinned }] = await Promise.all([
+        const [THREE, loader, { clone: cloneSkinned }] = await Promise.all([
           import('three'),
-          import('three/addons/loaders/GLTFLoader.js'),
+          createHeroGltfLoader(),
           import('three/addons/utils/SkeletonUtils.js'),
         ]);
         if (cancelled || !containerRef.current) return;
@@ -238,6 +240,43 @@ function BattleSceneCanvas({
         centerCoreRing.rotation.x = -Math.PI / 2;
         centerCoreRing.position.y = 0.004;
         stageGroup.add(centerCoreRing);
+
+        // Shader aura gelombang lantai ringan (custom GLSL pulse ring)
+        const auraShaderUniforms = {
+          uTime: { value: 0 },
+          uColor: { value: new THREE.Color(0x38bdf8) },
+        };
+        const floorAuraShaderMesh = new THREE.Mesh(
+          new THREE.PlaneGeometry(6.6, 6.6),
+          new THREE.ShaderMaterial({
+            uniforms: auraShaderUniforms,
+            transparent: true,
+            depthWrite: false,
+            vertexShader: `
+              varying vec2 vUv;
+              void main() {
+                vUv = uv * 2.0 - 1.0;
+                gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+              }
+            `,
+            fragmentShader: `
+              uniform float uTime;
+              uniform vec3 uColor;
+              varying vec2 vUv;
+              void main() {
+                float r = length(vUv);
+                float pulse = fract(r * 2.2 - uTime * 0.45);
+                float ring = smoothstep(0.0, 0.14, pulse) * (1.0 - smoothstep(0.14, 0.48, pulse));
+                float edgeMask = smoothstep(0.95, 0.25, r) * smoothstep(0.15, 0.35, r);
+                float alpha = ring * edgeMask * 0.28;
+                gl_FragColor = vec4(uColor, alpha);
+              }
+            `,
+          })
+        );
+        floorAuraShaderMesh.rotation.x = -Math.PI / 2;
+        floorAuraShaderMesh.position.y = 0.002;
+        stageGroup.add(floorAuraShaderMesh);
 
         const innerRim = new THREE.Mesh(
           new THREE.TorusGeometry(1.58, 0.013, 6, 64),
@@ -348,7 +387,6 @@ function BattleSceneCanvas({
           return;
         }
 
-        const loader = new GLTFLoader();
         const prototypes = new Map<HeroRole, HeroPrototype>();
         const modelPromises = new Map<HeroRole, Promise<HeroPrototype>>();
         const loadHero = (role: HeroRole) => {
@@ -817,12 +855,41 @@ function BattleSceneCanvas({
         readyRef.current?.();
 
         let previous = performance.now() / 1000;
+        let fpsWindowStart = performance.now();
+        let fpsFrameCount = 0;
+        let degradedPixelRatio = false;
+        let lowFpsStrikes = 0;
         const render = (timestamp: number) => {
           if (cancelled || !renderer || !scene || !camera) return;
           const now = timestamp / 1000;
           const delta = Math.min(now - previous, 0.05);
           previous = now;
 
+          // Frame-time watchdog ringan (abaikan tab hidden agar tidak salah deteksi)
+          if (actorsReady && typeof document !== 'undefined' && document.visibilityState === 'visible') {
+            fpsFrameCount += 1;
+            const winMs = timestamp - fpsWindowStart;
+            if (winMs >= 2500) {
+              const avgFps = (fpsFrameCount * 1000) / winMs;
+              fpsFrameCount = 0;
+              fpsWindowStart = timestamp;
+              if (avgFps < 22) {
+                lowFpsStrikes += 1;
+                if (!degradedPixelRatio) {
+                  degradedPixelRatio = true;
+                  renderer.setPixelRatio(1);
+                } else if (lowFpsStrikes >= 2) {
+                  setLite3dMode(true);
+                  return;
+                }
+              } else {
+                lowFpsStrikes = Math.max(0, lowFpsStrikes - 1);
+              }
+            }
+          }
+
+          auraShaderUniforms.uTime.value = now;
+          auraShaderUniforms.uColor.value.setHex(isClashRef.current ? 0xfbbf24 : 0x38bdf8);
           ambientMotes.rotation.y = now * 0.14;
           ambientMotes.position.y = Math.sin(now * 1.1) * 0.05;
           arenaHalo.scale.setScalar(1 + Math.sin(now * 1.4) * 0.025);
