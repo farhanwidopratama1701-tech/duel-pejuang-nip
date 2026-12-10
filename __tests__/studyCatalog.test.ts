@@ -12,7 +12,7 @@ import {
 } from '@/lib/server/questionBank';
 
 describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
-  it('exposes active SKD, PPPK, Psikotes SKB, and Kedinasan tracks plus roadmap SKB Rumpun/Teknis cards', () => {
+  it('exposes all 17 SKD, SKB Rumpun, Kedinasan, PPPK, and Psikotes SKB tracks as active', () => {
     const slugs = new Set(ALL_STUDY_CATALOG_CARDS.map((c) => c.slug));
     expect(slugs.size).toBe(ALL_STUDY_CATALOG_CARDS.length);
 
@@ -27,20 +27,27 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
       'tiu',
       'twk',
       'tkp',
+      'skb-matstat',
+      'skb-komputer',
+      'skb-hayat',
+      'skb-sosbud',
       'stan-tpa',
       'stan-tbi',
       'stis-math',
       'pppk-manajerial',
       'pppk-sosiokultural',
       'pppk-wawancara',
+      'pppk-teknis-pendidikan',
+      'pppk-teknis-kesehatan',
+      'pppk-teknis-administrasi',
       'skb-psikotes',
     ]);
 
     const comingSoonCards = ALL_STUDY_CATALOG_CARDS.filter((c) => c.status === 'coming_soon');
-    expect(comingSoonCards.length).toBe(7);
+    expect(comingSoonCards.length).toBe(0);
   });
 
-  it('keeps SKD 5.000 items pure while counting active multi-track modules accurately', () => {
+  it('keeps SKD 5.000 items pure while counting all 14 active multi-track modules accurately', () => {
     const playable = getPlayableQuestionBank();
     const extra = getExtraTrackQuestions();
     const combined = [...playable, ...extra];
@@ -49,7 +56,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     expect(playable.length).toBe(5000);
     expect(manifest.total).toBe(5000);
     expect(manifest.counts).toEqual({ TWK: 1365, TIU: 1600, TKP: 2035 });
-    expect(extra.length).toBe(145);
+    expect(extra.length).toBe(285);
 
     const twkPack = getPlayableQuestionsByPack('twk');
     const tiuPack = getPlayableQuestionsByPack('tiu');
@@ -66,6 +73,8 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const stanCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'stan-tpa')!;
     const pppkCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-manajerial')!;
     const psiCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-psikotes')!;
+    const kompCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-komputer')!;
+    const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
 
     expect(countQuestionsForCard(tiuCard, combined)).toBe(1600);
     expect(countQuestionsForCard(twkCard, combined)).toBe(1365);
@@ -73,5 +82,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     expect(countQuestionsForCard(stanCard, combined)).toBe(20);
     expect(countQuestionsForCard(pppkCard, combined)).toBe(20);
     expect(countQuestionsForCard(psiCard, combined)).toBe(25);
+    expect(countQuestionsForCard(kompCard, combined)).toBe(20);
+    expect(countQuestionsForCard(tekPendCard, combined)).toBe(20);
   });
 });

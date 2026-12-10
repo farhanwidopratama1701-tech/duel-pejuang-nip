@@ -10,12 +10,19 @@ describe('Multi-Track Expansion — PPPK (1-4), Psikotes SKB, & Kedinasan', () =
   const counts = getExtraTrackCountsByModule();
 
   it('contains expected clean question counts per active extended track without colliding with SKD', () => {
-    expect(extra).toHaveLength(145);
+    expect(extra).toHaveLength(285);
     expect(counts).toEqual({
       'pppk-manajerial': 20,
       'pppk-sosiokultural': 20,
       'pppk-wawancara': 20,
+      'pppk-teknis-pendidikan': 20,
+      'pppk-teknis-kesehatan': 20,
+      'pppk-teknis-administrasi': 20,
       'skb-psikotes': 25,
+      'skb-matstat': 20,
+      'skb-komputer': 20,
+      'skb-hayat': 20,
+      'skb-sosbud': 20,
       'stan-tpa': 20,
       'stan-tbi': 20,
       'stis-math': 20,
@@ -33,7 +40,7 @@ describe('Multi-Track Expansion — PPPK (1-4), Psikotes SKB, & Kedinasan', () =
   });
 
   it('evaluates PPPK 1-4 options accurately on A-D without expecting option E or score 5', () => {
-    const pppkQuestions = extra.filter((q) => q.examTrack === 'pppk');
+    const pppkQuestions = extra.filter((q) => q.examTrack === 'pppk' && q.scoreScale === '1-4');
     expect(pppkQuestions).toHaveLength(60);
 
     for (const q of pppkQuestions) {
@@ -63,7 +70,7 @@ describe('Multi-Track Expansion — PPPK (1-4), Psikotes SKB, & Kedinasan', () =
   it('matches extended study material modules purely to their track questions', () => {
     const combined = [...skd, ...extra];
     const extendedMats = STUDY_MATERIALS.filter((m) => Boolean(m.moduleSlug));
-    expect(extendedMats).toHaveLength(7);
+    expect(extendedMats).toHaveLength(14);
 
     for (const mod of extendedMats) {
       const matched = matchModuleQuestions(mod, combined);

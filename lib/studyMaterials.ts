@@ -561,6 +561,210 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     trapWarning:
       'Cek kuadran sudut trigonometri untuk tanda (+/-) sinus/kosinus dan ingat permutasi dipakai saat posisi jabatan berbeda sedangkan kombinasi untuk tim setara.',
   },
+  {
+    id: 'skb-matstat-ringkasan',
+    kategori: 'TIU',
+    moduleSlug: 'skb-matstat',
+    trackLabel: 'SKB Rumpun · Matematika & Statistika',
+    title: 'Intisari SKB Rumpun Matematika, Statistika & Aktuaria',
+    tagline: 'Distribusi peluang, p-value, sampling probabilitas, matriks eigen, & aktuaria',
+    readMinutes: 5,
+    subcategories: [
+      'Distribusi Peluang & Statistika',
+      'Uji Hipotesis & Inferensia',
+      'Regresi & Korelasi',
+      'Teknik Sampling Statistik',
+      'Matematika Aktuaria & Finansial',
+      'Aljabar Linear & Matriks',
+      'Kalkulus & Optimasi',
+    ],
+    sections: [
+      {
+        heading: 'Rumus & Patokan Cepat Statistika SKB',
+        points: [
+          'Keputusan Uji Hipotesis: tolak H0 apabila p-value <= alpha. Alpha membatasi peluang Galat Tipe I (salah menolak H0 yang benar).',
+          'Matriks Eigen 2x2: jumlah nilai eigen = Trace(A) dan hasil kali nilai eigen = det(A) — cek kedua syarat ini tanpa menyusun polinomial panjang.',
+          'Stratified vs Cluster: pakai Stratified bila populasi homogen di dalam kelompok namun heterogen antargrup; pakai Cluster saat antargrup mirip dan acak klaster wilayah.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Varians sampel selalu memakai pembagi (n - 1), sedangkan varians populasi membagi dengan n; dan Standard Error rata-rata selalu memakai akar n (sigma / sqrt(n)).',
+  },
+  {
+    id: 'skb-komputer-ringkasan',
+    kategori: 'TIU',
+    moduleSlug: 'skb-komputer',
+    trackLabel: 'SKB Rumpun · Kekomputeran & SPBE',
+    title: 'Intisari SKB Rumpun Kekomputeran & Arsitektur SPBE',
+    tagline: 'Normalisasi SQL 3NF, Subnetting CIDR, OWASP Security, Big-O, & SPBE SPLP',
+    readMinutes: 5,
+    subcategories: [
+      'Basis Data & Normalisasi',
+      'SQL Query & Agregasi',
+      'Jaringan & Subnetting CIDR',
+      'Keamanan Siber & Aplikasi Web',
+      'Algoritma & Kompleksitas Waktu',
+      'Tata Kelola SPBE & Arsitektur Nasional',
+    ],
+    sections: [
+      {
+        heading: 'Konsep Fundamental Pranata Komputer & Manggala',
+        points: [
+          'Database & SQL: WHERE menyaring baris mentah sebelum GROUP BY, sedangkan HAVING menyaring kelompok setelah fungsi agregat (COUNT/SUM). 3NF menghapus ketergantungan transitif antar-kolom non-kunci.',
+          'Keamanan Aplikasi: tangkal SQL Injection lewat Prepared Statement / Parameterized Query; tangkal Stored XSS lewat output encoding, CSP, serta HttpOnly cookie.',
+          'Subnetting & Jaringan: usable IPv4 = 2^(32 - prefix) - 2 (mis. /27 = 30 host); pilih TCP bila butuh urutan terjamin dan UDP untuk latensi kilat (DNS/streaming).',
+        ],
+      },
+    ],
+    trapWarning:
+      'Jangan menyimpan kata sandi dengan Base64/MD5 polos maupun enkripsi simetris — gunakan adaptive salted hashing (Argon2id/bcrypt)!',
+  },
+  {
+    id: 'skb-hayat-ringkasan',
+    kategori: 'TWK',
+    moduleSlug: 'skb-hayat',
+    trackLabel: 'SKB Rumpun · Ilmu Hayat',
+    title: 'Intisari SKB Rumpun Ilmu Hayat, Pangan, Ekologi & Biosekuriti',
+    tagline: 'Sterilisasi autoklaf 121°C, Siklus N, HACCP, PCR, Cold Chain, & Konservasi In-situ',
+    readMinutes: 5,
+    subcategories: [
+      'Mikrobiologi & Sterilisasi Laboratorium',
+      'Ekologi & Siklus Biogeokimia',
+      'Biologi Sel & Ekspresi Gen',
+      'Agronomi & Pengendalian Hama Terpadu',
+      'Keamanan Pangan & HACCP',
+      'Konservasi Hayati & Kehutanan',
+    ],
+    sections: [
+      {
+        heading: 'Prinsip Terapan Biologi, Pangan & Konservasi',
+        points: [
+          'Mikrobiologi & Pangan: Autoklaf 121°C / 15 psi / 15–20 menit membunuh spora tahan panas; Pewarnaan Gram menghasilkan Ungu pada Gram positif & Merah Muda pada Gram negatif.',
+          'Ekologi & Konservasi: Nitrosomonas (amonia -> nitrit) dilanjutkan Nitrobacter (nitrit -> nitrat) pada nitrifikasi aerob; In-situ melindungi di habitat asli (Taman Nasional) dan Ex-situ di luar habitat.',
+          'Biosekuriti & PHT: pestisida kimia hanya dipakai selektif ketika hama melewati Ambang Ekonomi; rantai dingin 2–8°C wajib mencegah vaksin DPT/HepB bersentuhan es beku langsung.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Eutrofikasi akibat limpasan fosfat-nitrat memicu ledakan alga dan menurunkan oksigen terlarut air (DO), bukan meningkatkan kesuburan ikan jangka panjang!',
+  },
+  {
+    id: 'skb-sosbud-ringkasan',
+    kategori: 'TWK',
+    moduleSlug: 'skb-sosbud',
+    trackLabel: 'SKB Rumpun · Sosial, Budaya & Kearsipan',
+    title: 'Intisari SKB Rumpun Sosial, Budaya, Kearsipan & Moderasi',
+    tagline: 'Instrumen JRA UU 43/2009, Akulturasi vs Asimilasi, Modal Sosial, & Moderasi Beragama',
+    readMinutes: 5,
+    subcategories: [
+      'Kearsipan Dinamis & UU 43/2009',
+      'Klasifikasi & Siklus Hidup Arsip',
+      'Sosiologi Perubahan & Interaksi Budaya',
+      'Modal Sosial & Pembangunan Masyarakat',
+      'Moderasi Beragama',
+      'Pemajuan Kebudayaan Nasional',
+    ],
+    sections: [
+      {
+        heading: 'Pilar Kearsipan ANRI & Pembinaan Sosial Budaya',
+        points: [
+          'Kearsipan UU 43/2009: pemusnahan maupun serah arsip statis ke ANRI/LKD wajib berlandaskan Jadwal Retensi Arsip (JRA) dan panitia penilai.',
+          'Sosial & Budaya: Akulturasi memadukan unsur budaya baru tanpa menghilangkan ciri asli; Moderasi Beragama bertumpu pada komitmen kebangsaan, toleransi, antikekerasan, dan penerimaan tradisi lokal.',
+          'Modal Sosial: Bridging social capital menjembatani kerja sama lintas suku/profesi yang memperluas kohesi inklusif warga.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Bedakan Etnosentrisme (mengukur budaya lain rendah dengan standar kelompok sendiri) dari Relativisme Budaya; dan ingat pemusnahan arsip tanpa JRA bisa melanggar hukum.',
+  },
+  {
+    id: 'pppk-teknis-pendidikan-ringkasan',
+    kategori: 'TWK',
+    moduleSlug: 'pppk-teknis-pendidikan',
+    trackLabel: 'PPPK Teknis · Guru & Tendik',
+    title: 'Intisari Kompetensi Teknis PPPK Pendidikan & Pedagogi',
+    tagline: 'Kurikulum Merdeka CP-TP-ATP, Asesmen Formatif, ZPD Scaffolding, & Segitiga Restitusi',
+    readMinutes: 5,
+    subcategories: [
+      'Kurikulum Merdeka & CP-ATP',
+      'Asesmen Diagnostik & Formatif',
+      'Pembelajaran Berdiferensiasi',
+      'Teori Belajar Vygotsky & Scaffolding',
+      'Taksonomi Bloom Revisi (HOTS)',
+      'Budaya Positif & Segitiga Restitusi',
+    ],
+    sections: [
+      {
+        heading: 'Kerangka Pedagogi Adaptif & Asesmen Kurikulum Merdeka',
+        points: [
+          'Alur Perencanaan: CP (pemerintah per fase) -> TP (tujuan spesifik) -> ATP (urutan logis) -> Modul Ajar + Asesmen Awal untuk memetakan kesiapan belajar.',
+          'Teori & Strategi: Vygotsky menekankan ZPD + Scaffolding bertahap; Piaget memetakan anak SD usia 7–11 tahun pada tahap Operasional Konkret (butuh alat peraga nyata).',
+          'Budaya Positif & Inklusif: Segitiga Restitusi memulihkan kesalahan berbasis keyakinan kelas; UDL menyediakan akses setara bagi murid berkebutuhan khusus tanpa menurunkan makna belajar.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Jika >50% siswa belum tuntas saat sumatif, guru wajib pembelajaran ulang (reteaching) klasikal dengan metode berbeda, bukan sekadar memberi remedial soal sama!',
+  },
+  {
+    id: 'pppk-teknis-kesehatan-ringkasan',
+    kategori: 'TWK',
+    moduleSlug: 'pppk-teknis-kesehatan',
+    trackLabel: 'PPPK Teknis · Tenaga Kesehatan',
+    title: 'Intisari Kompetensi Teknis PPPK Kesehatan & Keselamatan Pasien',
+    tagline: '6 SKP, 5 Momen Cuci Tangan WHO, Triage START, BHD 30:2, & Limbah Medis',
+    readMinutes: 5,
+    subcategories: [
+      'Keselamatan Pasien (6 SKP)',
+      'Pencegahan & Pengendalian Infeksi (WHO 5 Moments)',
+      'Manajemen Limbah Medis Fasyankes',
+      'Kegawatdaruratan & Triage Bencana START',
+      'Bantuan Hidup Dasar (BHD)',
+      'Pelayanan Kesehatan Primer & Posyandu ILP',
+    ],
+    sections: [
+      {
+        heading: 'Standar Keselamatan Pasien & Layanan Primer Nakes',
+        points: [
+          '6 SKP Wajib: 1) Identifikasi min. 2 penanda (Nama + Tgl Lahir, dilarang nomor kamar), 2) Komunikasi SBAR + TBAK, 3) Obat High Alert & LASA (Tall Man Lettering), 4) Checklist OK (Sign In - Time Out - Sign Out), 5) Cuci tangan 5 momen WHO, 6) Cegah jatuh (gelang kuning).',
+          'Kegawatdaruratan: RJP dewasa penolong terlatih 30:2 (100–120x/menit, 5–6 cm); Syok Anafilaksis ditangani SEGERA dengan Epinefrin IM paha anterolateral; Triage START Merah bila napas >30, CRT >2s, atau gagal ikut perintah.',
+          'Limbah & Cold Chain: Infeksius kantong kuning, non-medis hitam, tajam di Safety Box antibocor; vaksin layak hanya jika kotak VVM A/B lebih terang dari cincin luar.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Pemakaian sarung tangan (handscoon) TIDAK pernah menggantikan cuci tangan WHO, dan isi rekam medis adalah rahasia pribadi pasien meski berkasnya milik fasyankes.',
+  },
+  {
+    id: 'pppk-teknis-administrasi-ringkasan',
+    kategori: 'TWK',
+    moduleSlug: 'pppk-teknis-administrasi',
+    trackLabel: 'PPPK Teknis · Administrasi Perkantoran',
+    title: 'Intisari Kompetensi Teknis PPPK Administrasi & Layanan Publik',
+    tagline: 'Tata Naskah Dinas, SRIKANDI/SKKAAD, Standar Pelayanan UU 25/2009, & PBJ/BMN',
+    readMinutes: 5,
+    subcategories: [
+      'Tata Naskah Dinas & Jenis Surat',
+      'Keamanan & Akses Naskah Dinas (SKKAAD)',
+      'Standar Pelayanan Publik (UU 25/2009)',
+      'Pengadaan Barang/Jasa Pemerintah (PBJ)',
+      'Pengelolaan Barang Milik Negara/Daerah (BMN/BMD)',
+      'Transparansi Informasi Publik (UU KIP 14/2008)',
+    ],
+    sections: [
+      {
+        heading: 'Tata Kelola Persuratan, Layanan & Akuntabilitas Birokrasi',
+        points: [
+          'Naskah Dinas & SRIKANDI: gunakan Nota Dinas untuk korespondensi internal se-instansi, Surat Tugas untuk dasar penugasan & SPPD, dan TTE tersertifikasi BSrE/QR (bukan gambar scan tanda tangan).',
+          'Pelayanan Publik & Aduan: patuhi 6 komponen Service Delivery UU 25/2009, tindak lanjuti SP4N-LAPOR! secara objektif bebas retaliasi, dan susun RTL perbaikan dari hasil SKM.',
+          'Pengadaan & SPJ: tetapkan HPS berdasar survei harga pasar wajar, utamakan e-Purchasing e-Katalog & PDN tanpa memecah paket, serta lampirkan SPJ at-cost bebas kuitansi fiktif.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Dalam penulisan surat dinas baku hindari bentuk "Kepada Yth." (cukup langsung "Yth. [Jabatan Tujuan]"); dan jangan pernah membuat SPJ fiktif demi menyerap pagu anggaran.',
+  },
 ];
 
 export function matchModuleQuestions(mod: StudyMaterialModule, allQuestions: Question[]): Question[] {

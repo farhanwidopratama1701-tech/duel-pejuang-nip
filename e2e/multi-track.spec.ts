@@ -13,7 +13,7 @@ test.describe('Suite 8 — Multi-Track CASN Expansion: PPPK 1-4, Psikotes Kecerm
     const tracksRes = await request.get('/api/questions/tracks');
     expect(tracksRes.status()).toBe(200);
     const tracksJson = await tracksRes.json();
-    expect(tracksJson.total).toBe(145);
+    expect(tracksJson.total).toBe(285);
 
     await page.goto('/?view=study');
     await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
@@ -44,10 +44,13 @@ test.describe('Suite 8 — Multi-Track CASN Expansion: PPPK 1-4, Psikotes Kecerm
     // 4) Check active SSR SEO routes for new tracks
     const ssrUrls = [
       '/latihan-soal/pppk-manajerial',
+      '/latihan-soal/pppk-teknis-kesehatan',
+      '/latihan-soal/skb-komputer',
       '/latihan-soal/skb-psikotes',
       '/latihan-soal/stan-tbi',
       '/latihan-soal/stis-math',
       '/materi/pppk-manajerial-skoring',
+      '/materi/skb-komputer-ringkasan',
     ];
     for (const url of ssrUrls) {
       const res = await request.get(url);

@@ -213,10 +213,10 @@ export default function LatihanSoalDirectoryPage() {
           </div>
           <div>
             <h2 className="font-display text-lg font-black text-white">
-              Kapan Modul PPPK, Kedinasan, Psikotes SKB, dan Rumpun SKB Dibuka?
+              Jalur Seleksi Apa Saja yang Sudah Aktif Tersedia?
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
-              Kartu bertanda Segera Hadir menampilkan status jujur ketersediaan bank soal saat ini agar pengguna tidak menemukan halaman kosong. Penambahan konten untuk Psikotes kecepatan/ketelitian dan PPPK skala skor 1–4 dijadwalkan pada fase ekspansi konten berikutnya setelah pengisian penuh 5.000 soal SKD CPNS selesai.
+              Seluruh 17 modul di katalog sudah aktif penuh tanpa kartu terkunci: 5.000 soal SKD CPNS (TWK, TIU, TKP), 4 modul SKB Rumpun Keppres 87/1999 (Matematika/Statistika, Kekomputeran, Ilmu Hayat, Sosial-Budaya-Kearsipan), Psikotes SKB Kecermatan 60 detik, Kedinasan (TPA STAN, TBI STAN, Matematika STIS), serta PPPK Manajerial, Sosiokultural, Wawancara berskala 1–4, dan PPPK Kompetensi Teknis (Pendidikan, Kesehatan, Administrasi).
             </p>
           </div>
           <div className="pt-1">

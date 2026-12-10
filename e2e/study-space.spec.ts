@@ -13,15 +13,17 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await expect(page.getByText('5.000 soal SKD aktif')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
-    // Search filter + test Segera Hadir transparency modal (no dead click)
+    // Search filter + verify formerly coming_soon PPPK Teknis Pendidikan opens active workspace cleanly
     const searchInput = page.getByPlaceholder(/Cari modul jalur/i);
     await searchInput.fill('PPPK');
-    const comingSoonCard = page.getByRole('button', { name: /Teknis Pendidikan/i }).first();
-    await expect(comingSoonCard).toBeVisible();
-    await comingSoonCard.click();
-    await expect(page.getByRole('dialog')).toBeVisible();
-    await page.getByRole('button', { name: /Mengerti, Kembali/i }).click();
-    await expect(page.getByRole('dialog')).toBeHidden();
+    const tekPendCard = page.getByRole('button', { name: /Teknis Pendidikan/i }).first();
+    await expect(tekPendCard).toBeVisible();
+    await expect(tekPendCard).toContainText('20 soal tersedia');
+    await tekPendCard.click();
+    await expect(page.getByRole('heading', { name: 'Teknis Pendidikan' })).toBeVisible();
+    await expect(page.getByText('20 soal tersedia')).toBeVisible();
+    await page.getByRole('button', { name: 'Kembali ke Direktori Ruang Belajar' }).click();
+    await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
 
     // Clear search & enter active TIU Workspace
     await searchInput.fill('');

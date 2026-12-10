@@ -1,13 +1,17 @@
 #!/usr/bin/env node
 /**
- * Generator & verifier deterministik untuk data/extraTracks.json (145 soal Multi-Jalur CASN):
+ * Generator & verifier deterministik untuk data/extraTracks.json (285 soal Multi-Jalur CASN):
  * - PPPK (Manajerial 20, Sosiokultural 20, Wawancara 20) dengan bobot autentik 1-4 (opsi A-D)
+ * - PPPK Kompetensi Teknis (Pendidikan 20, Kesehatan 20, Administrasi 20, opsi A-E)
  * - Psikotes SKB (25 soal Kecermatan Angka/Huruf/Simbol Hilang & Ketelitian Data, opsi A-E)
+ * - SKB Rumpun Keppres 87/1999 (Matstat 20, Kekomputeran 20, Ilmu Hayat 20, Sosbud 20, opsi A-E)
  * - Sekolah Kedinasan (STAN TPA 20, STAN Bahasa Inggris 20, Matematika STIS 20, opsi A-E)
  */
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { buildSkbRumpunQuestions } from './extra-tracks-skb-rumpun.mjs';
+import { buildPppkTeknisQuestions } from './extra-tracks-pppk-teknis.mjs';
 
 const SKD_PATH = path.resolve(process.cwd(), 'data', 'questions.json');
 const OUT_PATH = path.resolve(process.cwd(), 'data', 'extraTracks.json');
@@ -2301,6 +2305,8 @@ const extraQuestions = [
   ...buildStanTpaQuestions(),
   ...buildStanTbiQuestions(),
   ...buildStisMathQuestions(),
+  ...buildSkbRumpunQuestions(makeStandardQuestion),
+  ...buildPppkTeknisQuestions(makeStandardQuestion),
 ];
 
 const skdQuestions = JSON.parse(fs.readFileSync(SKD_PATH, 'utf8'));

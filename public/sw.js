@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v5';
+const CACHE_NAME = 'pejuang-nip-v6';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', (event) => {
@@ -26,6 +26,7 @@ self.addEventListener('message', (event) => {
             '/api/questions/twk',
             '/api/questions/tiu',
             '/api/questions/tkp',
+            '/api/questions/tracks',
             '/api/questions',
             '/manifest.webmanifest',
           ])

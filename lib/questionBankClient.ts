@@ -5,7 +5,7 @@ import type { TryoutQuestion } from './tryoutTypes';
 const IDB_DB_NAME = 'duel-pejuang-nip-bank';
 const IDB_STORE_NAME = 'packs';
 const IDB_BANK_KEY = 'skd-full-bank';
-const IDB_EXTRA_TRACKS_KEY = 'extra-tracks-v1';
+const IDB_EXTRA_TRACKS_KEY = 'extra-tracks-v2';
 const PACK_LIST: QuestionPackSlug[] = ['twk', 'tiu', 'tkp'];
 
 interface CachedIdbBankRecord {

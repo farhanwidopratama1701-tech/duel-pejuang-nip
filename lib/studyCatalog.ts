@@ -69,53 +69,45 @@ export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
         slug: 'skb-matstat',
         title: 'Matematika, Statistika & Berkaitan',
         description:
-          '[Keppres 87/1999 Rumpun 2] Penelitian dan penerapan konsep matematika, aktuaria, statistika, serta ilmu sosial terkait.',
+          '[Keppres 87/1999 Rumpun 2] Distribusi peluang, uji hipotesis, regresi, sampling BPS, aktuaria, matriks eigen, & kalkulus.',
         track: 'skb-rumpun',
         trackLabel: 'SKB Rumpun',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'violet',
         emoji: '📊',
-        roadmapNote:
-          'Disiapkan pada Phase 2 setelah ekspansi SKD 5.000 soal penuh. Saat ini gunakan modul Berhitung, Deret, & Perbandingan di TIU sebagai pemanasan.',
       },
       {
         slug: 'skb-komputer',
         title: 'Kekomputeran',
         description:
-          '[Keppres 87/1999 Rumpun 3] Perencanaan, pengembangan, keamanan informasi, dan operasi sistem berbasis komputer.',
+          '[Keppres 87/1999 Rumpun 3] Basis data/SQL, normalisasi, subnetting CIDR, keamanan web OWASP, algoritma, cloud, & SPBE.',
         track: 'skb-rumpun',
         trackLabel: 'SKB Rumpun',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'sky',
         emoji: '💻',
-        roadmapNote:
-          'Akan hadir sebagai paket SKB Pranata Komputer & Manggala Informatika lengkap dengan simulasi studi kasus SPBE.',
       },
       {
         slug: 'skb-hayat',
         title: 'Ilmu Hayat',
         description:
-          '[Keppres 87/1999 Rumpun 6] Biologi, mikrobiologi, botani, ilmu hewan, agronomi, kehutanan, dan farmakologi.',
+          '[Keppres 87/1999 Rumpun 6] Mikrobiologi pangan/HACCP, genetika molekuler PCR, ekologi konservasi, agronomi, & biosekuriti.',
         track: 'skb-rumpun',
         trackLabel: 'SKB Rumpun',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'teal',
         emoji: '🧬',
-        roadmapNote:
-          'Sedang dikurasi untuk formasi teknis kesehatan, pertanian, peternakan, dan pengawasan pangan.',
       },
       {
         slug: 'skb-sosbud',
         title: 'Sosial, Budaya, dan Keagamaan',
         description:
-          '[Keppres 87/1999 Rumpun 22–24] Gabungan rumpun sosio-kultural, pembinaan masyarakat, kearsipan, & keagamaan.',
+          '[Keppres 87/1999 Rumpun 22–24] Kearsipan dinamis-statis ANRI, sosiologi pemberdayaan, pemajuan kebudayaan, & moderasi beragama.',
         track: 'skb-rumpun',
         trackLabel: 'SKB Rumpun',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'rose',
         emoji: '🏛️',
-        roadmapNote:
-          'Akan meluncur pada ekspansi Rumpun SKB bersama modul penyuluhan sosial dan kebijakan publik.',
       },
     ],
   },
@@ -204,40 +196,34 @@ export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
         slug: 'pppk-teknis-pendidikan',
         title: 'Teknis Pendidikan',
         description:
-          'Soal kompetensi teknis PPPK guru & tenaga kependidikan: kurikulum merdeka, pedagogi kelas, dan asesmen belajar.',
+          'Kompetensi teknis PPPK guru & tendik: Kurikulum Merdeka (CP-TP-ATP), diferensiasi, Vygotsky, HOTS Bloom, & asesmen diagnostik.',
         track: 'pppk',
         trackLabel: 'PPPK',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'teal',
         emoji: '📚',
-        roadmapNote:
-          'Sedang disusun bersama kumpulan skenario pembelajaran adaptif guru & kepala sekolah.',
       },
       {
         slug: 'pppk-teknis-kesehatan',
         title: 'Teknis Kesehatan',
         description:
-          'Soal kompetensi teknis PPPK tenaga kesehatan: kasus klinis dasar, keselamatan pasien, sanitasi, & layanan puskesmas.',
+          'Kompetensi teknis PPPK nakes: 6 Sasaran Keselamatan Pasien, PPI WHO, triage START, BHD 30:2, limbah medis, & ILP primer.',
         track: 'pppk',
         trackLabel: 'PPPK',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'rose',
         emoji: '🩺',
-        roadmapNote:
-          'Meliputi standar profesi nakes fasyankes tingkat pertama dan rumah sakit daerah.',
       },
       {
         slug: 'pppk-teknis-administrasi',
         title: 'Teknis Administrasi',
         description:
-          'Soal kompetensi teknis PPPK rumpun administrasi: tata naskah dinas, kearsipan modern, & layanan operasional perkantoran.',
+          'Kompetensi teknis PPPK administrasi: Tata Naskah Dinas, SRIKANDI/SKKAAD, Standar Pelayanan UU 25/2009, PBJ, & tata kelola BMN.',
         track: 'pppk',
         trackLabel: 'PPPK',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'violet',
         emoji: '🗂️',
-        roadmapNote:
-          'Akan mencakup tata naskah dinas, ANRI, dan pengelolaan arsip elektronik instansi.',
       },
     ],
   },

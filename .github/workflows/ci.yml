@@ -27,7 +27,7 @@ jobs:
       - name: TypeScript & ESLint check
         run: |
           npx tsc --noEmit
-          npx eslint app components lib __tests__
+          npx eslint app components lib __tests__ e2e
 
       - name: Vitest unit tests & strict bank QA
         run: |
