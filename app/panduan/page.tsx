@@ -5,7 +5,7 @@ import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
 import { STRATEGY_GUIDES } from '@/lib/strategyGuides';
 
 export const metadata: Metadata = {
-  title: 'Panduan Strategi SKD CPNS 2026: TWK, TIU & TKP | Duel Pejuang NIP',
+  title: 'Panduan Strategi SKD CPNS 2026: TWK, TIU & TKP',
   description:
     'Kumpulan 6 panduan strategi menjawab soal Silogisme, Deret Angka, Figural SVG, TWK HOTS, TKP Skor 5, dan manajemen waktu 100 menit Tryout CAT BKN.',
   alternates: {

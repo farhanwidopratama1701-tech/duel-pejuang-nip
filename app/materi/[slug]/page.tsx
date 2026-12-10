@@ -4,7 +4,19 @@ import { notFound } from 'next/navigation';
 import { AlertTriangle, ArrowLeft, BookOpen, Clock, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
 import { getExtraTrackQuestions, getPlayableQuestionBank } from '@/lib/server/questionBank';
-import { STUDY_MATERIALS, matchModuleQuestions } from '@/lib/studyMaterials';
+import { STUDY_MATERIALS, matchModuleQuestions, type StudyMaterialModule } from '@/lib/studyMaterials';
+
+function buildMateriSeoTitle(mod: StudyMaterialModule): string {
+  const rawBase = mod.title.trim();
+  const shortSuffix = mod.moduleSlug ? 'CASN' : `${mod.kategori} CPNS`;
+  const candidate = `${rawBase} | ${shortSuffix}`;
+  if (candidate.length <= 58) return candidate;
+  if (rawBase.length <= 58) return rawBase;
+  const sliced = rawBase.slice(0, 56);
+  const lastSpace = sliced.lastIndexOf(' ');
+  const cutoff = lastSpace > 24 ? sliced.slice(0, lastSpace) : sliced;
+  return cutoff.replace(/[\s,&—:-]+$/, '');
+}
 
 export function generateStaticParams() {
   return STUDY_MATERIALS.map((mod) => ({ slug: mod.id }));
@@ -19,12 +31,15 @@ export async function generateMetadata({
   const mod = STUDY_MATERIALS.find((m) => m.id === slug);
   if (!mod) return { title: 'Materi Tidak Ditemukan' };
 
+  const seoTitle = buildMateriSeoTitle(mod);
+  const ogLabel = mod.moduleSlug ? (mod.trackLabel ?? 'Jalur CASN') : `${mod.kategori} SKD CPNS`;
+
   return {
-    title: `${mod.title} — Materi & Trik ${mod.kategori} CPNS`,
+    title: seoTitle,
     description: `${mod.tagline}. Dilengkapi rangkuman poin inti, peringatan jebakan SKD, dan bank latihan soal interaktif gratis.`,
     alternates: { canonical: `/materi/${mod.id}` },
     openGraph: {
-      title: `${mod.title} (${mod.kategori} SKD CPNS)`,
+      title: `${mod.title} (${ogLabel})`,
       description: mod.tagline,
       type: 'article',
       url: `/materi/${mod.id}`,

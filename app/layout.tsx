@@ -28,6 +28,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://duel-pejuang-nip.vercel.app'),
+  alternates: {
+    canonical: '/',
+  },
   title: 'Duel Pejuang NIP — Game Duel SKD CPNS & Tryout CAT BKN',
   description: 'Game duel multiplayer berbasis soal SKD CPNS & simulasi Tryout CAT BKN 110 soal. Jawab soal, kuras HP lawan, lolos NIP!',
   icons: {
