@@ -19,7 +19,8 @@ export type SoundName =
   | 'heal'
   | 'stun'
   | 'sabotage'
-  | 'sudden_death';
+  | 'sudden_death'
+  | 'emote';
 
 export type BgmTrack = 'none' | 'lobby' | 'arena' | 'intense';
 
@@ -466,6 +467,10 @@ export function playSound(name: SoundName, opts?: PlaySoundOptions): void {
         playToneOnBus('sfx', 554.37, 0.09, 'triangle', 0.1, 0.14);
         playToneOnBus('sfx', 659.25, 0.09, 'triangle', 0.2, 0.14);
         playToneOnBus('sfx', 880, 0.3, 'triangle', 0.3, 0.19);
+        break;
+      case 'emote':
+        playToneOnBus('sfx', 587.33, 0.055, 'triangle', 0, 0.12, 740);
+        playToneOnBus('sfx', 987.77, 0.09, 'sine', 0.05, 0.13, 1174.66);
         break;
     }
   } catch {

@@ -11,8 +11,19 @@ import path from 'node:path';
 
 const STRICT = process.argv.includes('--strict');
 const DATA_PATH = path.resolve(process.cwd(), 'data', 'questions.json');
+const EXTRA_TRACKS_PATH = path.resolve(process.cwd(), 'data', 'extraTracks.json');
 const FIGURAL_SPEC_PATH = path.resolve(process.cwd(), 'lib', 'figuralSpec.ts');
 const OPTIONS = ['A', 'B', 'C', 'D', 'E'];
+const PPPK_OPTIONS = ['A', 'B', 'C', 'D'];
+const EXTRA_ACTIVE_MODULES = [
+  'pppk-manajerial',
+  'pppk-sosiokultural',
+  'pppk-wawancara',
+  'skb-psikotes',
+  'stan-tpa',
+  'stan-tbi',
+  'stis-math',
+];
 const CATEGORIES = new Set(['TWK', 'TIU', 'TKP']);
 const BKN_MIN_QUOTA = { TWK: 30, TIU: 35, TKP: 45 };
 
@@ -200,6 +211,84 @@ function main() {
     );
   }
 
+  // Validasi Jalur Lanjutan (data/extraTracks.json)
+  let extraCount = 0;
+  const extraModuleCounts = {};
+  if (fs.existsSync(EXTRA_TRACKS_PATH)) {
+    let extraQuestions = [];
+    try {
+      extraQuestions = JSON.parse(fs.readFileSync(EXTRA_TRACKS_PATH, 'utf8'));
+    } catch (err) {
+      errors.push(`[extraTracks] Gagal parse JSON: ${err.message}`);
+    }
+
+    if (Array.isArray(extraQuestions)) {
+      extraCount = extraQuestions.length;
+      for (let i = 0; i < extraQuestions.length; i++) {
+        const q = extraQuestions[i];
+        const idLabel = q?.id || `extra:${i}`;
+        if (!q || typeof q !== 'object') {
+          errors.push(`[${idLabel}] Item extra bukan object valid.`);
+          continue;
+        }
+        if (!q.id || seenIds.has(q.id)) {
+          errors.push(`[${idLabel}] ID soal extra kosong atau duplikat dengan bank utama.`);
+        } else {
+          seenIds.add(q.id);
+        }
+
+        const st = normalizeStem(q.pertanyaan);
+        if (!st) {
+          errors.push(`[${idLabel}] Pertanyaan extra kosong.`);
+        } else if (seenStems.has(st)) {
+          errors.push(`[${idLabel}] Stem extra duplikat dengan ${seenStems.get(st)}.`);
+        } else {
+          seenStems.set(st, idLabel);
+        }
+
+        if (!q.moduleSlug) {
+          errors.push(`[${idLabel}] moduleSlug wajib diisi pada extraTracks.`);
+        } else {
+          extraModuleCounts[q.moduleSlug] = (extraModuleCounts[q.moduleSlug] || 0) + 1;
+        }
+
+        if (q.scoreScale === '1-4') {
+          for (const opt of PPPK_OPTIONS) {
+            if (typeof q.pilihan?.[opt] !== 'string' || !q.pilihan[opt].trim()) {
+              errors.push(`[${idLabel}] Opsi ${opt} wajib diisi pada PPPK skala 1-4.`);
+            }
+          }
+          const scoreSig = PPPK_OPTIONS.map((opt) => q.tkpScores?.[opt])
+            .sort((a, b) => a - b)
+            .join(',');
+          if (scoreSig !== '1,2,3,4') {
+            errors.push(`[${idLabel}] Skor PPPK harus tepat 1,2,3,4 unik (dapat: ${scoreSig}).`);
+          }
+        } else {
+          for (const opt of OPTIONS) {
+            if (typeof q.pilihan?.[opt] !== 'string' || !q.pilihan[opt].trim()) {
+              errors.push(`[${idLabel}] Opsi ${opt} kosong pada soal jalur lanjutan.`);
+            }
+          }
+          if (!OPTIONS.includes(String(q.jawaban || ''))) {
+            errors.push(`[${idLabel}] Soal extra standar tidak memiliki kunci A-E valid.`);
+          }
+        }
+
+        if (typeof q.pembahasan !== 'string' || q.pembahasan.trim().length < 150) {
+          errors.push(`[${idLabel}] Pembahasan extra terlalu singkat (< 150 karakter).`);
+        }
+      }
+
+      for (const modSlug of EXTRA_ACTIVE_MODULES) {
+        const qty = extraModuleCounts[modSlug] || 0;
+        if (qty < 15) {
+          errors.push(`[extraTracks] Modul aktif '${modSlug}' kurang dari 15 soal (${qty}).`);
+        }
+      }
+    }
+  }
+
   // Ringkasan laporan
   console.log('=== QA Bank Soal (data/questions.json) ===');
   console.log(`Total item        : ${questions.length}`);
@@ -212,6 +301,13 @@ function main() {
   console.log(
     `Soal Figural TIU  : ${figuralQuestions.length} (diagram SVG terdaftar: ${figuralDiagramIds.size})`
   );
+  if (extraCount > 0) {
+    console.log(
+      `Jalur Lanjutan    : ${extraCount} soal (${Object.entries(extraModuleCounts)
+        .map(([k, v]) => `${k}=${v}`)
+        .join(', ')})`
+    );
+  }
 
   if (warnings.length > 0) {
     console.log(`\n[WARN] ${warnings.length} peringatan:`);

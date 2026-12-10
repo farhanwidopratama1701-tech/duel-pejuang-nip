@@ -5,7 +5,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Flame } from 'lucide-react';
-import type { BattleMode, BotDifficulty, Formasi, RoomMember } from '@/lib/types';
+import type { ActiveArenaEmote, BattleMode, BotDifficulty, Formasi, RoomMember } from '@/lib/types';
+import { FloatingEmoteBubble } from './ArenaEmoteBar';
 import RiggedFighter, { type FighterPose, type FighterVariant } from './RiggedFighter';
 import BattleScene, { type HeroRole, type SceneFighter } from './BattleScene';
 import { useLite3dMode } from '@/lib/displayPrefs';
@@ -46,6 +47,8 @@ interface BattleStageProps {
   isFinalClash?: boolean;
   isSuddenDeath?: boolean;
   event: BattleEvent | null;
+  myEmote?: ActiveArenaEmote | null;
+  oppEmote?: ActiveArenaEmote | null;
 }
 
 const FORMATION_ROLE: Record<Formasi, HeroRole> = {
@@ -104,6 +107,8 @@ export default function BattleStage({
   isFinalClash = false,
   isSuddenDeath = false,
   event,
+  myEmote = null,
+  oppEmote = null,
 }: BattleStageProps) {
   const isPlayerSideAttack =
     event?.type === 'player_attack' || event?.type === 'player_crit' || event?.type === 'ultimate';
@@ -232,6 +237,15 @@ export default function BattleStage({
 
       {/* Fighters Row */}
       <div className="relative z-10 h-[124px] lg:h-[300px]">
+        {/* Animated Taunt Emote Bubbles */}
+        <div className="pointer-events-none absolute inset-x-2 top-1.5 sm:inset-x-4 sm:top-2.5 z-30 flex items-start justify-between gap-2">
+          <div className="flex justify-start">
+            <FloatingEmoteBubble activeEmote={myEmote} align="left" compact />
+          </div>
+          <div className="flex justify-end">
+            <FloatingEmoteBubble activeEmote={oppEmote} align="right" compact />
+          </div>
+        </div>
         {!lite3d && (
           <BattleScene
             className="z-0"

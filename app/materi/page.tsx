@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Clock, Play } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getPlayableQuestionBank } from '@/lib/server/questionBank';
+import { getExtraTrackQuestions, getPlayableQuestionBank } from '@/lib/server/questionBank';
 import { STUDY_MATERIALS, matchModuleQuestions } from '@/lib/studyMaterials';
 
 export const metadata: Metadata = {
@@ -20,8 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function MateriIndexPage() {
-  const playable = getPlayableQuestionBank();
+  const playable = [...getPlayableQuestionBank(), ...getExtraTrackQuestions()];
   const categories = ['TWK', 'TIU', 'TKP'] as const;
+  const extendedModules = STUDY_MATERIALS.filter((m) => Boolean(m.moduleSlug));
 
   return (
     <div className="min-h-screen bg-[#0b1120] text-slate-100">
@@ -75,7 +76,9 @@ export default function MateriIndexPage() {
                   const qCount = matchModuleQuestions(mod, playable).length;
                   return (
                     <tr key={mod.id}>
-                      <td className="py-2.5 pr-4 font-display font-bold text-sky-300">{mod.kategori}</td>
+                      <td className="py-2.5 pr-4 font-display font-bold text-sky-300">
+                        {mod.trackLabel ?? mod.kategori}
+                      </td>
                       <th scope="row" className="py-2.5 px-4 font-bold">
                         <Link href={`/materi/${mod.id}`} className="text-white hover:text-emerald-300 hover:underline">
                           {mod.title}
@@ -94,7 +97,7 @@ export default function MateriIndexPage() {
         </section>
 
         {categories.map((kat) => {
-          const items = STUDY_MATERIALS.filter((m) => m.kategori === kat);
+          const items = STUDY_MATERIALS.filter((m) => !m.moduleSlug && m.kategori === kat);
           return (
             <section key={kat} className="flex flex-col gap-3">
               <div className="flex items-center justify-between gap-2">
@@ -133,6 +136,42 @@ export default function MateriIndexPage() {
             </section>
           );
         })}
+        {extendedModules.length > 0 && (
+          <section className="flex flex-col gap-3">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="font-display text-xl font-black text-white">
+                Modul Jalur Lanjutan (PPPK 1–4, Psikotes SKB &amp; Kedinasan)
+              </h2>
+              <Link href="/latihan-soal" className="text-xs font-display font-extrabold text-sky-300 hover:underline">
+                Semua Bank Soal CASN →
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
+              {extendedModules.map((mod) => {
+                const count = matchModuleQuestions(mod, playable).length;
+                return (
+                  <Link
+                    key={mod.id}
+                    href={`/materi/${mod.id}`}
+                    className="flex flex-col justify-between gap-3 rounded-2xl border border-slate-800 bg-[#131c31] p-4 hover:border-emerald-400"
+                  >
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 text-[10px] font-bold text-amber-300">
+                        <Clock className="h-3 w-3" /> {mod.trackLabel} · {count.toLocaleString('id-ID')} soal
+                      </span>
+                      <h3 className="mt-1 font-display text-base font-black text-white">{mod.title}</h3>
+                      <p className="mt-1 text-xs leading-relaxed text-slate-400">{mod.tagline}</p>
+                    </div>
+                    <span className="inline-flex items-center gap-1 text-xs font-display font-extrabold text-emerald-300">
+                      <BookOpen className="h-3.5 w-3.5" />
+                      Pelajari Modul <ArrowRight className="h-3.5 w-3.5" />
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
       </main>
 
       <PublicFooter />

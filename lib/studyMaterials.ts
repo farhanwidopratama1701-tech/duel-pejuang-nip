@@ -9,6 +9,8 @@ export interface StudyMaterialSection {
 export interface StudyMaterialModule {
   id: string;
   kategori: Kategori;
+  moduleSlug?: string;
+  trackLabel?: string;
   title: string;
   tagline: string;
   readMinutes: number;
@@ -404,13 +406,171 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     trapWarning:
       'Diam/pasif melihat kecurangan atau menyalahkan pihak lain di TKP hampir selalu mendapat skor 1–2.',
   },
+  // ── JALUR LANJUTAN: PPPK (SKOR 1-4), PSIKOTES SKB & KEDINASAN ─────────────
+  {
+    id: 'pppk-manajerial-skoring',
+    kategori: 'TKP',
+    moduleSlug: 'pppk-manajerial',
+    trackLabel: 'PPPK · Skor 1-4',
+    title: '8 Kompetensi Manajerial PPPK (Skala 1-4)',
+    tagline: 'Strategi raih skor 4 pada Integritas, Kerja Sama, Orientasi Hasil, & Keputusan',
+    readMinutes: 4,
+    subcategories: ['Integritas', 'Kerja Sama', 'Komunikasi', 'Orientasi pada Hasil', 'Pelayanan Publik', 'Pengembangan Diri', 'Mengelola Perubahan', 'Pengambilan Keputusan'],
+    sections: [
+      {
+        heading: 'Struktur 8 Kompetensi Manajerial PermenPANRB 38/2017',
+        points: [
+          'Integritas & Mengelola Perubahan: skor 4 selalu mengambil tindakan korektif prosedural berbasis bukti dan aktif mengajak tim ikut beradaptasi.',
+          'Kerja Sama, Komunikasi & Pengembangan Diri: jangan sekadar patuh sendiri — pilih tindakan yang menjembatani koordinasi tim atau berbagi ilmu ke rekan sejawat.',
+          'Orientasi pada Hasil & Keputusan: analisis risiko layanan publik jangka panjang dan perbaiki alur sistem ketimbang sekadar lembur tanpa metode.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Di PPPK Manajerial hanya tersedia 4 opsi (A-D) bernilai 1 sampai 4; jangan memilih jawaban pasif "menunggu perintah atasan" saat Anda berada di posisi koordinator.',
+  },
+  {
+    id: 'pppk-sosiokultural-perekat',
+    kategori: 'TKP',
+    moduleSlug: 'pppk-sosiokultural',
+    trackLabel: 'PPPK · Skor 1-4',
+    title: 'Kompetensi Sosiokultural PPPK (Perekat Bangsa)',
+    tagline: 'Kepekaan keberagaman, empati layanan inklusif, & mediasi konflik sosial',
+    readMinutes: 4,
+    subcategories: ['Kepekaan Keberagaman', 'Empati Pelayanan Inklusif', 'Perekat Bangsa', 'Konflik Sosial', 'Hubungan Sosial', 'Empati'],
+    sections: [
+      {
+        heading: 'Kunci Poin 4 Perekat Bangsa',
+        points: [
+          'Keberagaman Budaya & Ibadah: hormati perbedaan adat/bahasa/agama dan proaktif menyesuaikan jadwal maupun media komunikasi agar inklusif.',
+          'Konflik Sosial: tenangkan pihak bertikai lewat dialog terbuka dan data resmi yang adil, serta libatkan tokoh lokal terpercaya.',
+          'Layanan Kelompok Rentan: dampingi warga disabilitas, lansia, atau warga belum fasih berbahasa Indonesia sampai urusannya tuntas.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Menghapus seluruh ekspresi budaya atau menunda layanan warga karena kendala bahasa sering menjatuhkan nilai ke poin 1-2.',
+  },
+  {
+    id: 'pppk-wawancara-integritas',
+    kategori: 'TKP',
+    moduleSlug: 'pppk-wawancara',
+    trackLabel: 'PPPK · Skor 1-4',
+    title: 'Wawancara Tertulis PPPK (Integritas & Moralitas)',
+    tagline: 'Anti-gratifikasi, netralitas ASN 24 jam, rahasia negara, & motivasi BerAKHLAK',
+    readMinutes: 3,
+    subcategories: ['Integritas & Antikorupsi', 'Komitmen Tugas', 'Netralitas ASN', 'Kerahasiaan Negara', 'Moralitas Kerja', 'Anti Konflik Kepentingan'],
+    sections: [
+      {
+        heading: 'Prinsip Mutlak Nilai 4 Wawancara PPPK',
+        points: [
+          'Zero Tolerance Gratifikasi & Suap: tolak halus sejak awal atau laporkan resmi ke UPG; hindari kalimat "menyesuaikan budaya kantor sementara".',
+          'Netralitas & Rahasia Negara: jaga netralitas di media sosial luar jam kerja serta tolak bocoran data pribadi warga ke siapa pun.',
+          'Konflik Kepentingan: deklarasikan terbuka kepada atasan dan mundur dari tim penilai (recusal) jika berkas milik keluarga.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Jawaban berkompromi sementara seperti "terima dulu demi sopan santun" atau "kasih bocoran umum tanpa NIK" langsung menurunkan skor integritas.',
+  },
+  {
+    id: 'psikotes-kecermatan-trik',
+    kategori: 'TIU',
+    moduleSlug: 'skb-psikotes',
+    trackLabel: 'Psikotes SKB',
+    title: 'Trik Kecepatan Tes Kecermatan SKB (Hilang Kolom)',
+    tagline: 'Teknik memindai Angka, Huruf Mirip, Simbol, & Ketelitian Data di bawah 5 detik',
+    readMinutes: 4,
+    subcategories: ['Kecermatan Angka Hilang', 'Kecermatan Huruf Hilang', 'Kecermatan Simbol Hilang', 'Ketelitian Data'],
+    sections: [
+      {
+        heading: 'Metode Pindai Cepat Anti Salah Baca',
+        points: [
+          'Angka & Huruf Hilang: jangan baca acuan berkali-kali; pegang urutan acuan (kecil ke besar atau kiri ke kanan) lalu eliminasi 4 item yang tampak di soal.',
+          'Huruf Kembar Visual (b/d/p/q, M/N/W/V): bedakan fokus pada arah tangkai/sudut tajam daripada membaca bunyinya.',
+          'Ketelitian Kode Panjang: bagi string menjadi segmen 3-4 karakter dan cek khusus karakter rawan tertukar (I vs 1, O vs 0, m vs n).',
+        ],
+      },
+    ],
+    trapWarning:
+      'Mengubah strategi di tengah sesi (misal mengecek acuan berulang ke depan-belakang) memperlambat ritme dan memicu kelelahan mata.',
+  },
+  {
+    id: 'kedinasan-tpa-stan',
+    kategori: 'TIU',
+    moduleSlug: 'stan-tpa',
+    trackLabel: 'Sekolah Kedinasan',
+    title: 'Rumus Cepat TPA Kedinasan (SPMB PKN STAN)',
+    tagline: 'Identitas selisih kuadrat, deret 2-larik, laju kerja paralel, & blok analitis',
+    readMinutes: 5,
+    subcategories: ['Analogi Verbal', 'Silogisme Lanjut', 'Deret Campuran', 'Numerik Aljabar STAN', 'Penalaran Analitis STAN'],
+    sections: [
+      {
+        heading: 'Senjata Hemat Waktu TPA Numerik & Logika',
+        points: [
+          'Selisih Kuadrat: ubah a^2 - b^2 menjadi (a - b)(a + b) agar pecahan ratusan langsung habis dicoret.',
+          'Diskon Beruntun & Gabungan Kerja: diskon berturut-turut dikalikan sisa persentasenya; dua kran bekerja bersama pakai 1/T = 1/t1 + 1/t2.',
+          'Analitis Posisi & Jadwal: kunci simpul ujung paling pasti dahulu, lalu letakkan blok pasangan berdampingan.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Hati-hati mengonversi pecahan jam desimal (0,4 jam = 24 menit, bukan 40 menit) serta membaca kata "tambahan pekerja" vs "total pekerja".',
+  },
+  {
+    id: 'kedinasan-tbi-grammar',
+    kategori: 'TIU',
+    moduleSlug: 'stan-tbi',
+    trackLabel: 'Sekolah Kedinasan',
+    title: 'Bedah Structure & Error Recognition TBI STAN',
+    tagline: 'Inversion, Subjunctive, Conditional Type 3, Agreement, & Parallel Structure',
+    readMinutes: 5,
+    subcategories: ['Subject-Verb Agreement', 'Inversion & Negative Adverb', 'Conditional Sentence Type 3', 'Subjunctive Mood', 'Error Recognition', 'Parallel Structure'],
+    sections: [
+      {
+        heading: 'Top 5 Pola Grammar Paling Sering Keluar di TBI',
+        points: [
+          'Negative Inversion: Not only / Never / Hardly di awal kalimat memaksa pola Auxiliary + Subject + V1.',
+          'Mandative Subjunctive: suggest / recommend / insist + that + Subject + Verb 1 murni (tanpa -s, tanpa -ed).',
+          'Agreement Jebakan: "The number of + plural" memakai verb TUNGGAL; "Neither A nor B" ikut subjek B; Every/Each memakai kata ganti tunggal.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Frasa dengan preposisi "to" seperti "committed to", "look forward to", dan "used to" selalu diikuti V-ing (gerund), bukan V1!',
+  },
+  {
+    id: 'kedinasan-stis-math',
+    kategori: 'TIU',
+    moduleSlug: 'stis-math',
+    trackLabel: 'Sekolah Kedinasan',
+    title: 'Intisari Matematika Lanjut Polstat STIS',
+    tagline: 'Logaritma basis pecah, Vieta kuadrat, Limit, Peluang, & Transformasi Statistika',
+    readMinutes: 5,
+    subcategories: ['Logaritma & Eksponen', 'Persamaan Kuadrat', 'Fungsi Komposisi & Invers', 'Trigonometri', 'Limit Aljabar', 'Turunan & Nilai Maksimum', 'Peluang Bersyarat & Kejadian', 'Statistika Simpangan Baku'],
+    sections: [
+      {
+        heading: 'Rumus Inti Matematika STIS Tanpa Panjang Hitung',
+        points: [
+          'Transformasi Statistika Y = aX + b: Mean/Median menjadi aX + b; Jangkauan & Simpangan Baku hanya berubah sebesar |a| x S (penjumlahan konstanta +b tidak berpengaruh).',
+          'Pantulan Bola Tak Hingga: rasio r = p/q -> Total Lintasan = h0 x (q + p) / (q - p).',
+          'Invers Cepat & Ekstremum: f^-1(k) = a berarti f(a) = k; luas maksimum pada keliling tetap selalu berbentuk persegi.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Cek kuadran sudut trigonometri untuk tanda (+/-) sinus/kosinus dan ingat permutasi dipakai saat posisi jabatan berbeda sedangkan kombinasi untuk tim setara.',
+  },
 ];
 
 export function matchModuleQuestions(mod: StudyMaterialModule, allQuestions: Question[]): Question[] {
+  if (mod.moduleSlug) {
+    return allQuestions.filter((q) => q.moduleSlug === mod.moduleSlug);
+  }
   const subSet = new Set(mod.subcategories.map((s) => s.toLowerCase()));
   const normSet = new Set(mod.subcategories.map((s) => formatSubkategori(s).toLowerCase()));
   return allQuestions.filter((q) => {
-    if (q.kategori !== mod.kategori) return false;
+    if (q.moduleSlug || q.kategori !== mod.kategori) return false;
     const raw = (q.subkategori || '').toLowerCase();
     const norm = formatSubkategori(q.subkategori || '').toLowerCase();
     return subSet.has(raw) || normSet.has(norm);

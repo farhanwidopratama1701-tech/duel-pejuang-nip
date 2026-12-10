@@ -2,7 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Lock, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getPlayableQuestionBank, getQuestionBankManifest } from '@/lib/server/questionBank';
+import {
+  getExtraTrackQuestions,
+  getPlayableQuestionBank,
+  getQuestionBankManifest,
+} from '@/lib/server/questionBank';
 import { STUDY_TRACK_GROUPS, countQuestionsForCard } from '@/lib/studyCatalog';
 
 export const metadata: Metadata = {
@@ -23,6 +27,8 @@ export const metadata: Metadata = {
 
 export default function LatihanSoalDirectoryPage() {
   const playable = getPlayableQuestionBank();
+  const extraTracks = getExtraTrackQuestions();
+  const allCatalogQuestions = [...playable, ...extraTracks];
   const manifest = getQuestionBankManifest();
 
   const breadcrumbSchema = {
@@ -141,7 +147,7 @@ export default function LatihanSoalDirectoryPage() {
 
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
               {group.cards.map((card) => {
-                const count = countQuestionsForCard(card, playable);
+                const count = countQuestionsForCard(card, allCatalogQuestions);
                 const isActive = card.status === 'active';
                 return (
                   <Link
@@ -165,7 +171,13 @@ export default function LatihanSoalDirectoryPage() {
                               : 'border-slate-700 bg-slate-800 text-slate-400'
                           }`}
                         >
-                          {isActive ? 'AKTIF' : 'SEGERA HADIR'}
+                          {isActive
+                            ? card.kategoriFilter
+                              ? 'AKTIF · SKD'
+                              : card.scoreScale === '1-4'
+                                ? 'AKTIF · SKOR 1–4'
+                                : 'AKTIF'
+                            : 'SEGERA HADIR'}
                         </span>
                         <h3 className="mt-1 font-display text-sm font-black text-white">{card.title}</h3>
                         <p className="mt-1 line-clamp-2 text-xs text-slate-400">{card.description}</p>

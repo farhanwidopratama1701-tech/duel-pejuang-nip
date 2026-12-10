@@ -3,14 +3,18 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, BookOpen, CheckCircle2, Lock, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getPlayableQuestionBank, getPlayableQuestionsByPack } from '@/lib/server/questionBank';
+import {
+  getExtraTrackQuestions,
+  getPlayableQuestionBank,
+  getPlayableQuestionsByPack,
+} from '@/lib/server/questionBank';
 import {
   ALL_STUDY_CATALOG_CARDS,
   STUDY_TRACK_GROUPS,
   countQuestionsForCard,
 } from '@/lib/studyCatalog';
 import { STUDY_MATERIALS } from '@/lib/studyMaterials';
-import { formatSubkategori } from '@/lib/gameLogic';
+import { formatSubkategori, getBestTkpOption, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { OPTION_KEYS, parseExplanationSections } from '@/lib/studyReview';
 
 export function generateStaticParams() {
@@ -28,7 +32,8 @@ export async function generateMetadata({
     return { title: 'Modul Tidak Ditemukan' };
   }
   const playable = getPlayableQuestionBank();
-  const count = countQuestionsForCard(card, playable);
+  const allCatalog = [...playable, ...getExtraTrackQuestions()];
+  const count = countQuestionsForCard(card, allCatalog);
   const title =
     card.status === 'active'
       ? `Latihan Soal ${card.title} (${count.toLocaleString('id-ID')} Soal)`
@@ -56,9 +61,13 @@ export default async function LatihanSoalDetailPage({
   const card = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === slug);
   if (!card) notFound();
 
-  const isActive = card.status === 'active' && Boolean(card.kategoriFilter);
+  const isActive = card.status === 'active';
   const packSlug = (card.kategoriFilter?.toLowerCase() ?? 'tiu') as 'twk' | 'tiu' | 'tkp';
-  const packQuestions = isActive ? getPlayableQuestionsByPack(packSlug) : [];
+  const packQuestions = isActive
+    ? card.kategoriFilter
+      ? getPlayableQuestionsByPack(packSlug)
+      : getExtraTrackQuestions(card.slug)
+    : [];
 
   // Rekap distribusi subtopik per modul aktif
   const subStatsMap = new Map<string, number>();
@@ -80,11 +89,19 @@ export default async function LatihanSoalDetailPage({
     }
   }
 
-  const relatedModules = STUDY_MATERIALS.filter((m) =>
-    isActive
-      ? m.kategori === card.kategoriFilter
-      : m.kategori === (card.track === 'pppk' ? 'TKP' : card.track === 'kedinasan' || card.track === 'psikotes-skb' ? 'TIU' : 'TWK')
-  );
+  const relatedModules = STUDY_MATERIALS.filter((m) => {
+    if (!isActive) {
+      return (
+        !m.moduleSlug &&
+        m.kategori ===
+          (card.track === 'pppk' ? 'TKP' : card.track === 'kedinasan' || card.track === 'psikotes-skb' ? 'TIU' : 'TWK')
+      );
+    }
+    if (card.kategoriFilter) {
+      return !m.moduleSlug && m.kategori === card.kategoriFilter;
+    }
+    return m.moduleSlug === card.slug;
+  });
 
   const fallbackActiveSlug =
     card.track === 'pppk' ? 'tkp' : card.track === 'kedinasan' || card.track === 'psikotes-skb' ? 'tiu' : 'twk';
@@ -151,15 +168,24 @@ export default async function LatihanSoalDetailPage({
                   className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-b-4 border-emerald-700 bg-emerald-500 px-5 py-2.5 text-sm font-display font-black text-white hover:bg-emerald-400"
                 >
                   <Play className="h-4 w-4" />
-                  Mulai Latihan {card.kategoriFilter} di Ruang Belajar
+                  Mulai Latihan {card.kategoriFilter ?? card.title} di Ruang Belajar
                 </Link>
-                <Link
-                  href="/?view=lobby"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-b-4 border-sky-700 bg-sky-500 px-5 py-2.5 text-sm font-display font-black text-white hover:bg-sky-400"
-                >
-                  <Swords className="h-4 w-4" />
-                  Tantang Lawan di Duel Mabar
-                </Link>
+                {card.kategoriFilter ? (
+                  <Link
+                    href="/?view=lobby"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-b-4 border-sky-700 bg-sky-500 px-5 py-2.5 text-sm font-display font-black text-white hover:bg-sky-400"
+                  >
+                    <Swords className="h-4 w-4" />
+                    Tantang Lawan di Duel Mabar
+                  </Link>
+                ) : (
+                  <Link
+                    href="/latihan-soal"
+                    className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-700 bg-[#18233d] px-5 py-2.5 text-sm font-display font-extrabold text-sky-300 hover:border-sky-400"
+                  >
+                    Jelajahi Jalur CASN Lainnya
+                  </Link>
+                )}
               </>
             ) : (
               <>
@@ -185,7 +211,7 @@ export default async function LatihanSoalDetailPage({
         {isActive ? (
           <section className="rounded-3xl border border-slate-800 bg-[#11192c] p-6">
             <h2 className="font-display text-xl font-black text-white">
-              Apa Saja Sebaran Subtopik di Bank Soal {card.kategoriFilter}?
+              Apa Saja Sebaran Subtopik di Bank Soal {card.kategoriFilter ?? card.title}?
             </h2>
             <p className="mt-1.5 text-sm text-slate-300">
               Seluruh butir soal telah dinormalisasi bebas duplikat dan dilengkapi pembahasan langkah demi langkah.
@@ -258,7 +284,7 @@ export default async function LatihanSoalDetailPage({
           <section className="flex flex-col gap-4">
             <div>
               <h2 className="font-display text-xl font-black text-white">
-                Contoh Soal &amp; Bedah Pembahasan {card.kategoriFilter}
+                Contoh Soal &amp; Bedah Pembahasan {card.kategoriFilter ?? card.title}
               </h2>
               <p className="mt-1 text-sm text-slate-400">
                 Cuplikan soal dari bank aktif {card.title} untuk menguji tingkat kesulitan sebelum masuk arena latihan.
@@ -267,21 +293,27 @@ export default async function LatihanSoalDetailPage({
 
             {samples.map((q, idx) => {
               const sections = parseExplanationSections(q.pembahasan);
+              const isWeighted = hasWeightedOptionScores(q);
+              const bestKey = isWeighted ? getBestTkpOption(q) : q.jawaban;
               return (
                 <article key={q.id} className="rounded-2xl border border-slate-800 bg-[#131c31] p-5">
                   <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold">
                     <span className="rounded-md border border-sky-400/40 bg-sky-500/15 px-2 py-0.5 text-sky-300">
                       Contoh {idx + 1} · {formatSubkategori(q.subkategori)}
                     </span>
+                    {q.scoreScale === '1-4' && (
+                      <span className="rounded-md border border-amber-400/40 bg-amber-500/15 px-2 py-0.5 text-amber-300">
+                        Bobot 1–4
+                      </span>
+                    )}
                     <span className="text-slate-500">{q.id}</span>
                   </div>
                   <p className="mt-2.5 whitespace-pre-line text-sm font-semibold leading-relaxed text-white">
                     {q.pertanyaan}
                   </p>
                   <ul className="mt-3 grid grid-cols-1 gap-1.5 text-xs sm:grid-cols-2 sm:text-sm">
-                    {OPTION_KEYS.map((key) => {
-                      const isBest =
-                        q.kategori === 'TKP' ? q.tkpScores?.[key] === 5 : q.jawaban === key;
+                    {OPTION_KEYS.filter((key) => Boolean(q.pilihan[key]?.trim())).map((key) => {
+                      const isBest = key === bestKey;
                       return (
                         <li
                           key={key}
@@ -292,7 +324,7 @@ export default async function LatihanSoalDetailPage({
                           }`}
                         >
                           <strong className="font-display">{key}.</strong> {q.pilihan[key]}
-                          {q.kategori === 'TKP' && q.tkpScores?.[key] != null && (
+                          {isWeighted && q.tkpScores?.[key] != null && q.tkpScores[key] > 0 && (
                             <span className="ml-2 text-[11px] font-bold text-emerald-300">
                               (Skor {q.tkpScores[key]})
                             </span>
@@ -304,7 +336,7 @@ export default async function LatihanSoalDetailPage({
                   <div className="mt-3 rounded-xl border border-slate-800 bg-[#0d1527] p-3.5 text-xs leading-relaxed text-slate-300 space-y-1.5">
                     <p className="flex items-center gap-1.5 font-display font-black text-emerald-300">
                       <CheckCircle2 className="h-3.5 w-3.5" />
-                      Kunci Jawaban Terbaik: {q.jawaban}
+                      Kunci Jawaban Terbaik: {bestKey}
                     </p>
                     {sections.slice(0, 2).map((sec, sIdx) => (
                       <p key={sIdx}>

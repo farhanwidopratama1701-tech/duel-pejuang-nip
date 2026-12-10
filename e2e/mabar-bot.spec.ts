@@ -13,6 +13,11 @@ test.describe('Suite 2 — Arena Mulai Mabar vs Bot & Guardrails', () => {
     await expect(page.getByText('Fokus Materi Soal')).toBeVisible();
     await page.getByRole('button', { name: /^TIU$/i }).click();
     await expect(page.getByText(/Verbal, Numerik & Figural SVG/i)).toBeVisible();
+
+    // Host/Player configures custom timer (45s per question) in Lobby
+    await expect(page.getByText('Waktu per Soal')).toBeVisible();
+    await page.getByRole('button', { name: '45d', exact: true }).click();
+    await expect(page.getByText('45 detik / soal')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     await page.getByRole('button', { name: 'Latihan Bot' }).click();
@@ -20,11 +25,13 @@ test.describe('Suite 2 — Arena Mulai Mabar vs Bot & Guardrails', () => {
     await expect(startBotBtn).toBeVisible();
     await startBotBtn.click();
 
-    // Arena must load question options cleanly and hide SideNav even on desktop (allow brief 3-2-1 intro)
+    // Arena must load question options cleanly, show 45s/soal timer badge, and hide SideNav
     await expect(page.locator('aside').filter({ hasText: 'PEJUANG NIP' })).toBeHidden();
     const optionA = page.locator('button').filter({ has: page.locator('span', { hasText: /^A\.?$/ }) }).first();
     await expect(optionA).toBeVisible({ timeout: 12_000 });
     await expect(page.getByText(/Fokus: TIU/i)).toBeVisible();
+    await expect(page.getByText(/45s\/soal/i)).toBeVisible();
+    await expect(page.getByText(/^(4[0-5]|3[5-9])s$/).first()).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     // Clicking option A triggers 1-line instant learning feedback

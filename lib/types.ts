@@ -2,11 +2,22 @@ export type Kategori = 'TWK' | 'TIU' | 'TKP';
 export type ArenaQuestionFocus = 'all' | 'twk' | 'tiu' | 'tkp' | 'figural' | 'review';
 export type ExamTrack = 'skd-cpns' | 'skb-rumpun' | 'psikotes-skb' | 'kedinasan' | 'pppk';
 export type QuestionPackSlug = 'twk' | 'tiu' | 'tkp';
+export type ExtraTrackSlug =
+  | 'pppk-manajerial'
+  | 'pppk-sosiokultural'
+  | 'pppk-wawancara'
+  | 'skb-psikotes'
+  | 'stan-tpa'
+  | 'stan-tbi'
+  | 'stis-math';
 export type Formasi = 'cumlaude' | 'umum' | 'daerah';
 export type TierRank = 'honorer' | 'cpns' | 'pelaksana' | 'analis' | 'kasi' | 'eselon';
 export type BotDifficulty = 'magang' | 'pns' | 'eselon';
 export type BattleMode = '1v1' | '2v2' | '3v3';
 export type TeamId = 'A' | 'B';
+
+export const DEFAULT_ARENA_QUESTION_SECONDS = 20;
+export const ARENA_QUESTION_TIME_OPTIONS = [15, 20, 30, 45, 60] as const;
 
 export interface RoomMember {
   userId: string;
@@ -16,17 +27,118 @@ export interface RoomMember {
   maxHp: number;
   deviceType?: 'mobile' | 'desktop';
   isBot?: boolean;
+  isReady?: boolean;
+}
+
+export type ArenaEmoteId = 'ez' | 'ngopi' | 'autonip' | 'panik' | 'pemanasan' | 'ggwp';
+export type ArenaEmoteMotion = 'bounce' | 'wiggle' | 'pop' | 'pulse';
+
+export interface ArenaEmotePreset {
+  id: ArenaEmoteId;
+  emoji: string;
+  label: string;
+  tauntText: string;
+  motion: ArenaEmoteMotion;
+  tone: 'emerald' | 'amber' | 'orange' | 'sky' | 'rose' | 'violet';
+}
+
+export const ARENA_EMOTES: readonly ArenaEmotePreset[] = [
+  {
+    id: 'ez',
+    emoji: '😎',
+    label: 'EZ',
+    tauntText: 'Terlalu EZ!',
+    motion: 'pop',
+    tone: 'emerald',
+  },
+  {
+    id: 'ngopi',
+    emoji: '☕',
+    label: 'Ngopi',
+    tauntText: 'Ngopi dulu bos!',
+    motion: 'wiggle',
+    tone: 'amber',
+  },
+  {
+    id: 'autonip',
+    emoji: '🔥',
+    label: 'Auto NIP',
+    tauntText: 'Auto lolos NIP!',
+    motion: 'pulse',
+    tone: 'orange',
+  },
+  {
+    id: 'panik',
+    emoji: '👀',
+    label: 'Panik?',
+    tauntText: 'Lagi mikir ya?',
+    motion: 'wiggle',
+    tone: 'sky',
+  },
+  {
+    id: 'pemanasan',
+    emoji: '💪',
+    label: 'Gas!',
+    tauntText: 'Baru pemanasan!',
+    motion: 'bounce',
+    tone: 'rose',
+  },
+  {
+    id: 'ggwp',
+    emoji: '🤝',
+    label: 'GGWP',
+    tauntText: 'GG, lawan tangguh!',
+    motion: 'pop',
+    tone: 'violet',
+  },
+] as const;
+
+export interface ActiveArenaEmote {
+  seq: number;
+  emoteId: ArenaEmoteId;
+  senderName: string;
+  senderUserId?: string;
+}
+
+export function getArenaEmotePreset(emoteId?: string | null): ArenaEmotePreset | null {
+  if (!emoteId) return null;
+  return ARENA_EMOTES.find((preset) => preset.id === emoteId) ?? null;
+}
+
+export interface ArenaMatchHydration {
+  myHp: number;
+  opponentHp: number;
+  currentQIndex: number;
+  timeLeft: number;
+  skipIntro?: boolean;
+}
+
+export interface ArenaMatchSnapshot {
+  roomCode: string;
+  hostUserId: string;
+  mode: BattleMode;
+  focus: ArenaQuestionFocus;
+  questionSeconds: number;
+  members: RoomMember[];
+  questionOrder: number[];
+  teamHp: { A: number; B: number };
+  teamMaxHp: { A: number; B: number };
+  currentQIndex: number;
+  timeLeft: number;
+  updatedAt: number;
 }
 
 export interface OpponentBattleEvent {
   seq: number;
-  type: 'damage' | 'heal' | 'ultimate' | 'quit';
+  type: 'damage' | 'heal' | 'ultimate' | 'quit' | 'emote' | 'resync';
   amount: number;
   senderTeam?: TeamId;
   senderUserId?: string;
   attackerName?: string;
   isCritical?: boolean;
   label?: string;
+  emoteId?: ArenaEmoteId;
+  resyncHydration?: ArenaMatchHydration;
 }
 
 export const BATTLE_MODE_INFO: Record<BattleMode, {
@@ -95,7 +207,19 @@ export interface PlayerState {
 }
 
 export interface BroadcastEvent {
-  type: 'answer' | 'skill1' | 'skill2' | 'ultimate' | 'sabotage' | 'game_start' | 'game_end' | 'hp_update' | 'ready';
+  type:
+    | 'answer'
+    | 'skill1'
+    | 'skill2'
+    | 'ultimate'
+    | 'sabotage'
+    | 'game_start'
+    | 'game_end'
+    | 'hp_update'
+    | 'ready'
+    | 'emote'
+    | 'match_resync'
+    | 'match_resync_request';
   payload: Record<string, unknown>;
   senderId: string;
 }

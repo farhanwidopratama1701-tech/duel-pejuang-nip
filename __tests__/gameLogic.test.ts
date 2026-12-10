@@ -3,10 +3,13 @@ import {
   calculateDamage,
   calculateRankPointsChange,
   formatSubkategori,
+  getArenaRoomReadySummary,
   isPlayableQuestion,
+  sanitizeArenaQuestionSeconds,
   shuffleQuestions,
+  toggleMemberReady,
 } from '@/lib/gameLogic';
-import { FORMASI_INFO, type Question } from '@/lib/types';
+import { FORMASI_INFO, type Question, type RoomMember } from '@/lib/types';
 
 const sampleTwk: Question = {
   id: 'TWK-TEST-1',
@@ -106,5 +109,56 @@ describe('gameLogic', () => {
     expect(umum.speedBonus).toBe(5);
     expect(FORMASI_INFO.cumlaude.detailDesc).toContain('+8');
     expect(FORMASI_INFO.cumlaude.detailDesc).not.toContain('+5 ekstra');
+  });
+
+  it('sanitizes custom arena question duration and scales speed bonus proportionally', () => {
+    expect(sanitizeArenaQuestionSeconds(30)).toBe(30);
+    expect(sanitizeArenaQuestionSeconds('45')).toBe(45);
+    expect(sanitizeArenaQuestionSeconds('bad')).toBe(20);
+    expect(sanitizeArenaQuestionSeconds(3)).toBe(10);
+    expect(sanitizeArenaQuestionSeconds(180)).toBe(90);
+
+    // On a 45s match, answering after 25s (timeLeft=20) should NOT earn the 25% speed bonus
+    const slowOn45 = calculateDamage(sampleTwk, 'A', 'cumlaude', 20, 0, false, 45);
+    expect(slowOn45.speedBonus).toBe(0);
+
+    // Answering within first 11s on a 45s match (timeLeft=40) SHOULD earn +8 Cumlaude speed bonus
+    const fastOn45 = calculateDamage(sampleTwk, 'A', 'cumlaude', 40, 0, false, 45);
+    expect(fastOn45.speedBonus).toBe(8);
+  });
+
+  it('tracks Host/Guest Saya Siap & Batalkan Siap state transitions cleanly', () => {
+    const initial: RoomMember[] = [
+      { userId: 'host-1', nickname: 'Host', formasi: 'cumlaude', team: 'A', maxHp: 100, isReady: false },
+      { userId: 'guest-2', nickname: 'Tamu', formasi: 'umum', team: 'B', maxHp: 120, isReady: false },
+      { userId: 'bot-enemy-B-1', nickname: 'Bot BKN', formasi: 'umum', team: 'B', maxHp: 120, isBot: true, isReady: true },
+    ];
+
+    expect(getArenaRoomReadySummary(initial)).toEqual({
+      readyHumanCount: 0,
+      totalHumans: 2,
+      allHumansReady: false,
+    });
+
+    const step1 = toggleMemberReady(initial, 'host-1');
+    expect(step1.nextReady).toBe(true);
+    expect(getArenaRoomReadySummary(step1.members).allHumansReady).toBe(false);
+
+    const step2 = toggleMemberReady(step1.members, 'guest-2');
+    expect(step2.nextReady).toBe(true);
+    expect(getArenaRoomReadySummary(step2.members)).toEqual({
+      readyHumanCount: 2,
+      totalHumans: 2,
+      allHumansReady: true,
+    });
+
+    // Batalkan siap -> host cannot start again until ready again
+    const stepCancel = toggleMemberReady(step2.members, 'guest-2');
+    expect(stepCancel.nextReady).toBe(false);
+    expect(getArenaRoomReadySummary(stepCancel.members)).toEqual({
+      readyHumanCount: 1,
+      totalHumans: 2,
+      allHumansReady: false,
+    });
   });
 });

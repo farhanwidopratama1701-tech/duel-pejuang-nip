@@ -14,6 +14,7 @@ import {
   Pencil,
   Zap,
   Globe,
+  Clock,
 } from 'lucide-react';
 import { subscribeOpenRooms, type OpenRoomListing } from '@/lib/openRoomsSupabase';
 import {
@@ -24,6 +25,9 @@ import {
   BattleMode,
   BATTLE_MODE_INFO,
   ARENA_FOCUS_OPTIONS,
+  ARENA_QUESTION_TIME_OPTIONS,
+  DEFAULT_ARENA_QUESTION_SECONDS,
+  type ArenaMatchSnapshot,
   type ArenaQuestionFocus,
 } from '@/lib/types';
 import { getDueReviewQueueIds } from '@/lib/studyReview';
@@ -39,10 +43,24 @@ interface LobbyViewProps {
   profile: PlayerProfile;
   onProfileChange: (p: PlayerProfile) => void;
   onOpenProfile: () => void;
-  onStartBot: (difficulty: BotDifficulty, mode: BattleMode, focus?: ArenaQuestionFocus) => void;
-  onCreateRoom: (code: string, mode: BattleMode, focus?: ArenaQuestionFocus) => void;
+  onStartBot: (
+    difficulty: BotDifficulty,
+    mode: BattleMode,
+    focus?: ArenaQuestionFocus,
+    questionSeconds?: number
+  ) => void;
+  onCreateRoom: (
+    code: string,
+    mode: BattleMode,
+    focus?: ArenaQuestionFocus,
+    questionSeconds?: number
+  ) => void;
   onJoinRoom: (code: string) => void;
-  onQuickMatch?: (mode: BattleMode, focus?: ArenaQuestionFocus) => void;
+  onQuickMatch?: (
+    mode: BattleMode,
+    focus?: ArenaQuestionFocus,
+    questionSeconds?: number
+  ) => void;
   onBack: () => void;
   isCreatingRoom?: boolean;
   createRoomError?: string;
@@ -55,7 +73,10 @@ interface LobbyViewProps {
   initialBotDifficulty?: BotDifficulty;
   initialBattleMode?: BattleMode;
   initialFocus?: ArenaQuestionFocus;
+  initialQuestionSeconds?: number;
   initialJoinCode?: string;
+  resumableMabarSession?: ArenaMatchSnapshot | null;
+  onDismissResumableMabar?: () => void;
 }
 
 export default function LobbyView({
@@ -78,11 +99,15 @@ export default function LobbyView({
   initialBotDifficulty = 'pns',
   initialBattleMode = '1v1',
   initialFocus = 'all',
+  initialQuestionSeconds = DEFAULT_ARENA_QUESTION_SECONDS,
   initialJoinCode = '',
+  resumableMabarSession = null,
+  onDismissResumableMabar,
 }: LobbyViewProps) {
   const [modeTab, setModeTab] = useState<'bot' | 'pvp'>('pvp');
   const [battleMode, setBattleMode] = useState<BattleMode>(initialBattleMode);
   const [arenaFocus, setArenaFocus] = useState<ArenaQuestionFocus>(initialFocus);
+  const [questionSeconds, setQuestionSeconds] = useState<number>(initialQuestionSeconds);
   const [reviewQueueCount, setReviewQueueCount] = useState(0);
   const [joinCodeDraft, setJoinCodeDraft] = useState<string | null>(null);
   const [nicknameDraft, setNicknameDraft] = useState<string>('');
@@ -138,7 +163,7 @@ export default function LobbyView({
     setTimeout(() => {
       actionLockRef.current = false;
     }, 600);
-    onCreateRoom(generateRoomCode(), battleMode, arenaFocus);
+    onCreateRoom(generateRoomCode(), battleMode, arenaFocus, questionSeconds);
   };
 
   const handleJoinRoom = () => {
@@ -177,7 +202,7 @@ export default function LobbyView({
     setTimeout(() => {
       actionLockRef.current = false;
     }, 600);
-    onStartBot(botDifficulty, battleMode, arenaFocus);
+    onStartBot(botDifficulty, battleMode, arenaFocus, questionSeconds);
   };
 
   const handleQuickMatchClick = () => {
@@ -197,7 +222,7 @@ export default function LobbyView({
     setTimeout(() => {
       actionLockRef.current = false;
     }, 600);
-    onQuickMatch(battleMode, arenaFocus);
+    onQuickMatch(battleMode, arenaFocus, questionSeconds);
   };
 
   const handleJoinOpenRoom = (code: string) => {
@@ -405,6 +430,42 @@ export default function LobbyView({
                 );
               })}
             </div>
+
+            <div className="mt-3 pt-2.5 border-t border-slate-800/80">
+              <div className="flex items-center justify-between gap-2 mb-1.5">
+                <span className="inline-flex items-center gap-1 text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                  <Clock className="w-3.5 h-3.5 text-sky-400" />
+                  Waktu per Soal
+                </span>
+                <span className="text-[10px] font-bold text-amber-300 tabular-nums">
+                  {questionSeconds} detik / soal
+                </span>
+              </div>
+              <div className="grid grid-cols-5 gap-1.5">
+                {ARENA_QUESTION_TIME_OPTIONS.map((sec) => {
+                  const active = questionSeconds === sec;
+                  return (
+                    <button
+                      key={sec}
+                      type="button"
+                      disabled={isBusy}
+                      aria-pressed={active}
+                      onClick={() => {
+                        playSound('click');
+                        setQuestionSeconds(sec);
+                      }}
+                      className={`min-h-[36px] py-1.5 rounded-xl border font-display font-black text-xs tabular-nums transition-colors cursor-pointer disabled:opacity-60 ${
+                        active
+                          ? 'bg-sky-500/20 border-sky-400 text-sky-200'
+                          : 'bg-[#18233d]/60 border-slate-800 text-slate-300 hover:border-slate-700'
+                      }`}
+                    >
+                      {sec}d
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           </div>
 
           {/* ── Quick Match (1-Tap) + Tab Switcher ── */}
@@ -464,6 +525,60 @@ export default function LobbyView({
 
             {modeTab === 'pvp' ? (
               <div className="flex flex-col gap-2.5">
+                {resumableMabarSession && isSupabaseConfigured && (
+                  <div
+                    data-testid="mabar-resume-banner"
+                    className="rounded-xl border border-emerald-500/45 bg-emerald-500/10 p-3 flex flex-col gap-2"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="min-w-0">
+                        <p className="font-display text-[11px] font-black uppercase tracking-wider text-emerald-300">
+                          Duel Mabar Sedang Berjalan
+                        </p>
+                        <p className="text-xs text-slate-200 font-bold mt-0.5">
+                          Room <span className="font-black text-amber-300">{resumableMabarSession.roomCode}</span> ·{' '}
+                          {BATTLE_MODE_INFO[resumableMabarSession.mode]?.short ?? resumableMabarSession.mode} · Soal{' '}
+                          {resumableMabarSession.currentQIndex + 1}/{resumableMabarSession.questionOrder.length}
+                        </p>
+                      </div>
+                      {onDismissResumableMabar && (
+                        <button
+                          type="button"
+                          onClick={onDismissResumableMabar}
+                          disabled={isBusy}
+                          className="text-[11px] font-bold text-slate-400 hover:text-slate-200 underline flex-shrink-0 cursor-pointer disabled:opacity-50"
+                        >
+                          Abaikan
+                        </button>
+                      )}
+                    </div>
+                    <button
+                      type="button"
+                      disabled={isBusy}
+                      onClick={() => {
+                        if (!validateNicknameForRoom('gabung ulang ke duel')) return;
+                        playSound('click');
+                        setJoinError('');
+                        onClearJoinError?.();
+                        onJoinRoom(resumableMabarSession.roomCode);
+                      }}
+                      className="w-full min-h-[38px] py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-slate-950 font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-50"
+                    >
+                      {isJoiningRoom ? (
+                        <>
+                          <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                          MENYAMBUNG KE DUEL…
+                        </>
+                      ) : (
+                        <>
+                          <LogIn className="w-3.5 h-3.5" />
+                          MASUK KEMBALI KE PERTANDINGAN
+                        </>
+                      )}
+                    </button>
+                  </div>
+                )}
+
                 {!isSupabaseConfigured && (
                   <div className="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs">
                     <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />

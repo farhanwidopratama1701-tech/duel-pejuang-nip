@@ -1,9 +1,10 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Copy, Check, Swords, ArrowLeftRight, Bot, Users, Link2, Loader2, Globe, Lock } from 'lucide-react';
+import { Copy, Check, Swords, ArrowLeftRight, Bot, Users, Link2, Loader2, Globe, Lock, Shield, Clock } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
 import { startOpenRoomPublisher } from '@/lib/openRoomsSupabase';
+import { getArenaRoomReadySummary } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
 import PlayerAvatar from './PlayerAvatar';
 import {
@@ -11,6 +12,8 @@ import {
   BATTLE_MODE_INFO,
   FORMASI_INFO,
   ARENA_FOCUS_OPTIONS,
+  ARENA_QUESTION_TIME_OPTIONS,
+  DEFAULT_ARENA_QUESTION_SECONDS,
   type ArenaQuestionFocus,
   RoomMember,
   TeamId,
@@ -20,10 +23,13 @@ interface WaitingRoomProps {
   roomCode: string;
   battleMode: BattleMode;
   arenaFocus?: ArenaQuestionFocus;
+  questionSeconds?: number;
   members: RoomMember[];
   myUserId: string;
   isHost: boolean;
   onSwitchTeam: (targetTeam: TeamId) => void;
+  onToggleReady?: () => void;
+  onChangeQuestionSeconds?: (seconds: number) => void;
   onStartMatch: (fillWithBots: boolean) => void;
   onCancel: () => void;
 }
@@ -32,10 +38,13 @@ export default function WaitingRoom({
   roomCode,
   battleMode,
   arenaFocus = 'all',
+  questionSeconds = DEFAULT_ARENA_QUESTION_SECONDS,
   members,
   myUserId,
   isHost,
   onSwitchTeam,
+  onToggleReady,
+  onChangeQuestionSeconds,
   onStartMatch,
   onCancel,
 }: WaitingRoomProps) {
@@ -75,6 +84,9 @@ export default function WaitingRoom({
   const isFull = totalHuman >= totalSlots && teamA.length === teamSize && teamB.length === teamSize;
   const emptySlots = Math.max(0, totalSlots - totalHuman);
   const hostName = me?.nickname || members[0]?.nickname || 'Host';
+  const { readyHumanCount, totalHumans, allHumansReady } = getArenaRoomReadySummary(members);
+  const amIReady = Boolean(me?.isReady);
+  const readyGateBlocked = Boolean(onToggleReady) && !allHumansReady;
 
   useEffect(() => {
     if (!isHost || !isPublicRoom || startingMode !== 'none') {
@@ -159,6 +171,7 @@ export default function WaitingRoom({
           );
         }
         const isMe = m.userId === myUserId;
+        const memberReady = m.isBot || Boolean(m.isReady);
         return (
           <div
             key={m.userId}
@@ -183,6 +196,15 @@ export default function WaitingRoom({
                 {FORMASI_INFO[m.formasi].label}
               </p>
             </div>
+            <span
+              className={`text-[9px] font-display font-black px-1.5 py-0.5 rounded border flex-shrink-0 ${
+                memberReady
+                  ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300'
+                  : 'bg-[#18233d] border-slate-700 text-slate-400'
+              }`}
+            >
+              {memberReady ? '✅ Siap' : '⏳'}
+            </span>
           </div>
         );
       })}
@@ -209,6 +231,10 @@ export default function WaitingRoom({
                   {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.short ?? arenaFocus}
                 </span>
               )}
+              <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 tabular-nums">
+                <Clock className="w-3 h-3" />
+                {questionSeconds}d/soal
+              </span>
             </div>
             <h2 className="font-display font-black text-xl text-white mt-1">
               Lobi Mabar ({totalHuman}/{totalSlots})
@@ -266,38 +292,110 @@ export default function WaitingRoom({
           </button>
         )}
 
+        {/* Pengaturan Waktu Soal (Host bisa atur, Guest melihat info sync) */}
+        {isHost && onChangeQuestionSeconds ? (
+          <div className="rounded-xl border border-slate-800 bg-[#0b1120] p-2.5">
+            <div className="flex items-center justify-between gap-2 mb-1.5">
+              <span className="inline-flex items-center gap-1 text-[10px] font-display font-extrabold uppercase tracking-wider text-slate-400">
+                <Clock className="w-3 h-3 text-sky-400" />
+                Waktu Soal (Host)
+              </span>
+              <span className="text-[10px] font-bold text-amber-300 tabular-nums">{questionSeconds} detik / soal</span>
+            </div>
+            <div className="grid grid-cols-5 gap-1.5">
+              {ARENA_QUESTION_TIME_OPTIONS.map((sec) => {
+                const active = questionSeconds === sec;
+                return (
+                  <button
+                    key={sec}
+                    type="button"
+                    disabled={startingMode !== 'none'}
+                    aria-pressed={active}
+                    onClick={() => {
+                      playSound('click');
+                      onChangeQuestionSeconds(sec);
+                    }}
+                    className={`min-h-[32px] py-1 rounded-lg border font-display font-black text-xs tabular-nums transition-colors cursor-pointer disabled:opacity-50 ${
+                      active
+                        ? 'bg-sky-500/20 border-sky-400 text-sky-200'
+                        : 'bg-[#131c31] border-slate-800 text-slate-300 hover:border-slate-700'
+                    }`}
+                  >
+                    {sec}d
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        ) : (
+          <div className="rounded-xl border border-slate-800 bg-[#0b1120] px-3 py-2 flex items-center justify-between text-xs">
+            <span className="inline-flex items-center gap-1.5 text-slate-400 font-bold">
+              <Clock className="w-3.5 h-3.5 text-sky-400" />
+              Waktu per Soal (Diatur Host)
+            </span>
+            <span className="font-display font-black text-amber-300 tabular-nums">{questionSeconds} detik</span>
+          </div>
+        )}
+
         {/* Team A vs Team B Roster */}
         <div className="grid grid-cols-2 gap-2.5">
           {renderTeamColumn('A', teamA, 'sky')}
           {renderTeamColumn('B', teamB, 'rose')}
         </div>
 
-        {/* Switch Team Button */}
-        {battleMode !== '1v1' && (
-          <button
-            type="button"
-            disabled={!canSwitchTeam}
-            onClick={() => {
-              playSound('click');
-              onSwitchTeam(otherTeam);
-            }}
-            className="w-full py-2.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-xs font-display font-extrabold text-slate-200 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
-          >
-            <ArrowLeftRight className="w-3.5 h-3.5 text-sky-400" />
-            Pindah ke Tim {otherTeam}
-          </button>
-        )}
+        {/* Switch Team & Tombol Siap / Batalkan Siap (seperti Ruang Tryout) */}
+        <div className="flex flex-col gap-2">
+          {battleMode !== '1v1' && (
+            <button
+              type="button"
+              disabled={!canSwitchTeam}
+              onClick={() => {
+                playSound('click');
+                onSwitchTeam(otherTeam);
+              }}
+              className="w-full py-2.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-xs font-display font-extrabold text-slate-200 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            >
+              <ArrowLeftRight className="w-3.5 h-3.5 text-sky-400" />
+              Pindah ke Tim {otherTeam}
+            </button>
+          )}
+
+          {onToggleReady && (
+            <motion.button
+              type="button"
+              disabled={startingMode !== 'none'}
+              whileTap={startingMode === 'none' ? { y: 3 } : undefined}
+              onClick={() => {
+                playSound('click');
+                onToggleReady();
+              }}
+              className={`w-full min-h-[44px] py-3 rounded-2xl font-display font-black text-sm flex items-center justify-center gap-2 transition-all cursor-pointer disabled:opacity-60 ${
+                amIReady
+                  ? 'bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-600 text-slate-100'
+                  : 'bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-white'
+              }`}
+            >
+              <Shield className="w-4 h-4" />
+              {amIReady ? '✅ Siap — Batalkan' : 'Saya Siap!'}
+            </motion.button>
+          )}
+        </div>
 
         {/* Host Start Controls vs Guest Status */}
         <div className="flex flex-col gap-2">
           {isHost ? (
             <>
+              {readyGateBlocked && (
+                <p className="text-center text-[11px] font-bold text-amber-300">
+                  ⏳ Menunggu semua peserta klik Saya Siap! ({readyHumanCount}/{totalHumans} siap)
+                </p>
+              )}
               {isFull ? (
                 <motion.button
-                  disabled={startingMode !== 'none'}
-                  whileTap={startingMode === 'none' ? { y: 4 } : undefined}
+                  disabled={startingMode !== 'none' || readyGateBlocked}
+                  whileTap={startingMode === 'none' && !readyGateBlocked ? { y: 4 } : undefined}
                   onClick={() => triggerStart(false)}
-                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="w-full py-3.5 bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-sm text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {startingMode === 'normal' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Swords className="w-4 h-4" />}
                   {startingMode === 'normal' ? 'MEMULAI PERTANDINGAN…' : 'MULAI PERTANDINGAN'}
@@ -306,10 +404,10 @@ export default function WaitingRoom({
                 <>
                   {teamA.length > 0 && teamB.length > 0 && (
                     <motion.button
-                      disabled={startingMode !== 'none'}
-                      whileTap={startingMode === 'none' ? { y: 4 } : undefined}
+                      disabled={startingMode !== 'none' || readyGateBlocked}
+                      whileTap={startingMode === 'none' && !readyGateBlocked ? { y: 4 } : undefined}
                       onClick={() => triggerStart(false)}
-                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                      className="w-full py-3 bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-white flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       {startingMode === 'normal' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Swords className="w-4 h-4" />}
                       {startingMode === 'normal' ? 'MEMULAI DUEL…' : `MULAI SEKARANG (${teamA.length}v${teamB.length})`}
@@ -317,10 +415,10 @@ export default function WaitingRoom({
                   )}
 
                   <motion.button
-                    disabled={startingMode !== 'none'}
-                    whileTap={startingMode === 'none' ? { y: 4 } : undefined}
+                    disabled={startingMode !== 'none' || readyGateBlocked}
+                    whileTap={startingMode === 'none' && !readyGateBlocked ? { y: 4 } : undefined}
                     onClick={() => triggerStart(true)}
-                    className="w-full py-3.5 bg-amber-500 hover:bg-amber-400 border-b-[5px] border-amber-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-slate-950 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                    className="w-full py-3.5 bg-amber-500 hover:bg-amber-400 border-b-[5px] border-amber-700 active:border-b-0 rounded-2xl font-display font-black text-xs text-slate-950 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {startingMode === 'bots' ? <Loader2 className="w-4 h-4 animate-spin" /> : <Bot className="w-4 h-4" />}
                     {startingMode === 'bots' ? 'MENYIAPKAN BOT & ARENA…' : `MULAI + ISI BOT (${emptySlots} SLOT KOSONG)`}
@@ -331,10 +429,12 @@ export default function WaitingRoom({
           ) : (
             <div className="py-3 px-4 rounded-2xl bg-[#0b1120] border border-slate-800 text-center">
               <p className="font-display font-extrabold text-xs text-sky-400">
-                Menunggu Host memulai mabar…
+                {amIReady
+                  ? `Menunggu Host memulai mabar… (${readyHumanCount}/${totalHumans} siap)`
+                  : 'Klik "Saya Siap!" dulu agar Host dapat memulai'}
               </p>
               <p className="text-[11px] text-slate-400 mt-0.5">
-                Kamu bisa pindah tim selama slot masih tersedia
+                Kamu bisa pindah tim atau batalkan status siap kapan saja
               </p>
             </div>
           )}

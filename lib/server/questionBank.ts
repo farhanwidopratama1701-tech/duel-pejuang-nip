@@ -1,4 +1,5 @@
 import questionsData from '@/data/questions.json';
+import extraTracksData from '@/data/extraTracks.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import {
   evaluateTryoutPassingGrade,
@@ -12,7 +13,15 @@ import {
   type TryoutMode,
   type TryoutQuestion,
 } from '@/lib/tryoutTypes';
-import type { Question, BotDifficulty, Formasi, Kategori, QuestionBankManifest, QuestionPackSlug } from '@/lib/types';
+import type {
+  Question,
+  BotDifficulty,
+  ExtraTrackSlug,
+  Formasi,
+  Kategori,
+  QuestionBankManifest,
+  QuestionPackSlug,
+} from '@/lib/types';
 
 const VALID_OPTIONS = new Set(['A', 'B', 'C', 'D', 'E']);
 const VALID_FORMASI = new Set<Formasi>(['cumlaude', 'umum', 'daerah']);
@@ -37,10 +46,36 @@ for (const q of questionsData as Question[]) {
   }
 }
 
-const QUESTION_BANK_VERSION = `skd-${PLAYABLE_QUESTIONS.length}-${PLAYABLE_BY_PACK.twk.length}-${PLAYABLE_BY_PACK.tiu.length}-${PLAYABLE_BY_PACK.tkp.length}`;
+const EXTRA_TRACK_QUESTIONS: Question[] = [];
+const EXTRA_BY_MODULE = new Map<string, Question[]>();
+
+for (const raw of extraTracksData as Question[]) {
+  if (!isPlayableQuestion(raw)) continue;
+  EXTRA_TRACK_QUESTIONS.push(raw);
+  if (raw.moduleSlug) {
+    const bucket = EXTRA_BY_MODULE.get(raw.moduleSlug) ?? [];
+    bucket.push(raw);
+    EXTRA_BY_MODULE.set(raw.moduleSlug, bucket);
+  }
+}
+
+const QUESTION_BANK_VERSION = `skd-${PLAYABLE_QUESTIONS.length}-${PLAYABLE_BY_PACK.twk.length}-${PLAYABLE_BY_PACK.tiu.length}-${PLAYABLE_BY_PACK.tkp.length}-ext-${EXTRA_TRACK_QUESTIONS.length}`;
 
 export function getPlayableQuestionBank(): Question[] {
   return PLAYABLE_QUESTIONS;
+}
+
+export function getExtraTrackQuestions(moduleSlug?: ExtraTrackSlug | string): Question[] {
+  if (!moduleSlug) return EXTRA_TRACK_QUESTIONS;
+  return EXTRA_BY_MODULE.get(moduleSlug) ?? [];
+}
+
+export function getExtraTrackCountsByModule(): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const [slug, list] of EXTRA_BY_MODULE.entries()) {
+    counts[slug] = list.length;
+  }
+  return counts;
 }
 
 export function getPlayableQuestionsByPack(pack: QuestionPackSlug): Question[] {

@@ -30,14 +30,20 @@ import {
   X,
   XCircle,
 } from 'lucide-react';
-import { loadQuestionBank } from '@/lib/questionBankClient';
-import type { Formasi, Kategori, Question } from '@/lib/types';
+import { loadExtraTrackQuestions, loadQuestionBank } from '@/lib/questionBankClient';
+import type { ExamTrack, Formasi, Kategori, Question } from '@/lib/types';
 import { loadSesiFromLocal } from '@/lib/tryoutLogic';
 import type { TryoutSesiRingkas } from '@/lib/tryoutTypes';
 import { loadStudyStreak, recordDailyPractice, type StudyStreakState } from '@/lib/dailyMissions';
-import { formatSubkategori, isPlayableQuestion } from '@/lib/gameLogic';
+import {
+  formatSubkategori,
+  getQuestionBadgeLabel,
+  hasWeightedOptionScores,
+  isPlayableQuestion,
+} from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import {
+  ALL_STUDY_CATALOG_CARDS,
   STUDY_TRACK_GROUPS,
   countQuestionsForCard,
   type StudyCatalogCard,
@@ -82,6 +88,10 @@ type WorkspaceScope = {
   slug: string;
   title: string;
   pilar: 'ALL' | Kategori;
+  moduleSlug?: string;
+  track?: ExamTrack;
+  trackLabel?: string;
+  scoreScale?: '5-4-3-2-1' | '1-4';
 };
 type SubView =
   | { kind: 'directory' }
@@ -92,6 +102,7 @@ type SubView =
       title: string;
       pool: Question[];
       sourcePool?: Question[];
+      timedSeconds?: number;
       returnTo: 'directory' | 'workspace' | 'module';
       scope?: WorkspaceScope;
       mod?: StudyMaterialModule;
@@ -132,6 +143,7 @@ function pickPracticeSet(pool: Question[], limit = 10): Question[] {
 function StudyPracticeRunner({
   title,
   sessionQuestions,
+  timedSeconds = 0,
   bookmarkedIds,
   onToggleBookmark,
   onOpenReview,
@@ -140,6 +152,7 @@ function StudyPracticeRunner({
 }: {
   title: string;
   sessionQuestions: Question[];
+  timedSeconds?: number;
   bookmarkedIds: string[];
   onToggleBookmark: (id: string) => void;
   onOpenReview: (entries: ReviewEntry[]) => void;
@@ -149,7 +162,23 @@ function StudyPracticeRunner({
   const [idx, setIdx] = useState(0);
   const [chosenMap, setChosenMap] = useState<Record<number, string>>({});
   const [finished, setFinished] = useState(false);
+  const [secondsLeft, setSecondsLeft] = useState(timedSeconds);
   const topRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!timedSeconds || timedSeconds <= 0 || finished) return;
+    const timer = setInterval(() => {
+      setSecondsLeft((prev) => {
+        if (prev <= 1) {
+          clearInterval(timer);
+          setFinished(true);
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [timedSeconds, finished]);
 
   const goToIdx = (nextIdx: number) => {
     setIdx(nextIdx);
@@ -173,13 +202,15 @@ function StudyPracticeRunner({
   );
 
   if (!current || finished) {
-    const evaluated = entries.map((e) => evaluateReviewEntry(e));
+    const answeredEntries = timedSeconds > 0 ? entries.filter((e) => Boolean(e.chosen)) : entries;
+    const targetEntries = answeredEntries.length > 0 ? answeredEntries : entries;
+    const evaluated = targetEntries.map((e) => evaluateReviewEntry(e));
     const perfectCount = evaluated.filter((ev) => ev.status === 'perfect').length;
-    const total = entries.length;
+    const total = timedSeconds > 0 ? answeredEntries.length : entries.length;
     const pct = total > 0 ? Math.round((perfectCount / total) * 100) : 0;
 
     return (
-      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-6 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-6 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
         <div className="flex items-center gap-2.5">
           <button
             type="button"
@@ -190,19 +221,25 @@ function StudyPracticeRunner({
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div>
-            <h2 className="font-display font-black text-base text-white">Selesai Latihan Santai</h2>
+            <h2 className="font-display font-black text-base text-white">
+              {timedSeconds > 0 ? `Selesai Mode Kecermatan (${timedSeconds}s)` : 'Selesai Latihan Santai'}
+            </h2>
             <p className="text-[11px] font-bold text-slate-400">{title}</p>
           </div>
         </div>
 
         <div className="rounded-2xl border border-emerald-500/30 bg-[#131c31] p-5 text-center">
-          <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-300">Skor Penguasaan Set</p>
+          <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-300">
+            {timedSeconds > 0 ? 'Skor Kecermatan & Ketelitian' : 'Skor Penguasaan Set'}
+          </p>
           <p className="font-display font-black text-4xl text-white mt-1 tabular-nums">
             {perfectCount}
             <span className="text-lg text-slate-400">/{total}</span>
           </p>
           <p className="text-xs font-bold text-slate-300 mt-1">
-            {pct}% tepat / maksimal · Hasil otomatis tercatat ke Rapor Topik
+            {timedSeconds > 0
+              ? `Terjawab ${answeredEntries.length} soal dalam ${timedSeconds - secondsLeft} detik · Akurasi ${pct}%`
+              : `${pct}% tepat / maksimal · Hasil otomatis tercatat ke Rapor Topik`}
           </p>
         </div>
 
@@ -227,7 +264,7 @@ function StudyPracticeRunner({
             className="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
           >
             <RotateCcw className="w-4 h-4" />
-            Latih 10 Soal Lainnya
+            {timedSeconds > 0 ? 'Ulangi Tantangan Kecermatan' : 'Latih 10 Soal Lainnya'}
           </button>
           <button
             type="button"
@@ -272,8 +309,10 @@ function StudyPracticeRunner({
           </button>
           <div className="min-w-0">
             <h2 className="font-display font-black text-sm sm:text-base text-white truncate">{title}</h2>
-            <p className="text-[11px] font-bold text-emerald-400">
-              Mode Santai Tanpa Timer · Soal {idx + 1} dari {sessionQuestions.length}
+            <p className={`text-[11px] font-bold ${timedSeconds > 0 ? 'text-amber-300 tabular-nums' : 'text-emerald-400'}`}>
+              {timedSeconds > 0
+                ? `Mode Kecermatan · Sisa ${secondsLeft}s · Soal ${idx + 1}/${sessionQuestions.length}`
+                : `Mode Santai Tanpa Timer · Soal ${idx + 1} dari ${sessionQuestions.length}`}
             </p>
           </div>
         </div>
@@ -304,9 +343,14 @@ function StudyPracticeRunner({
       <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-3">
         <div className="flex items-center gap-2 flex-wrap">
           <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[current.kategori]}`}>
-            {current.kategori}
+            {getQuestionBadgeLabel(current)}
           </span>
           <span className="text-[11px] font-bold text-slate-400">{subLabel}</span>
+          {current.scoreScale === '1-4' && (
+            <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded border border-amber-400/35 bg-amber-500/15 text-amber-300">
+              Skala 1–4
+            </span>
+          )}
         </div>
 
         <p className="text-sm sm:text-base font-semibold text-white leading-relaxed whitespace-pre-line">
@@ -318,7 +362,7 @@ function StudyPracticeRunner({
           {OPTION_KEYS.filter((k) => Boolean(current.pilihan[k])).map((k) => {
             const isPicked = chosen === k;
             const isBest = evalResult ? k === evalResult.bestKey : false;
-            const tkpScore = current.kategori === 'TKP' ? (current.tkpScores?.[k] ?? 0) : null;
+            const tkpScore = hasWeightedOptionScores(current) ? (current.tkpScores?.[k] ?? 0) : null;
 
             let cls = 'border-slate-700 bg-[#18233d] hover:border-sky-400 text-slate-100';
             if (chosen) {
@@ -371,7 +415,7 @@ function StudyPracticeRunner({
               ) : evalResult.status === 'suboptimal' ? (
                 <>
                   <Target className="w-4 h-4 text-amber-400" />
-                  Skor {evalResult.tkpScore}/{evalResult.bestTkpScore} — Cek Opsi Poin 5
+                  Skor {evalResult.tkpScore}/{evalResult.bestTkpScore} — Cek Opsi Poin {evalResult.bestTkpScore}
                 </>
               ) : (
                 <>
@@ -457,6 +501,19 @@ function resolveInitialScope(slug?: string): WorkspaceScope | null {
   if (s === 'twk') return { slug: 'twk', title: 'Tes Wawasan Kebangsaan', pilar: 'TWK' };
   if (s === 'tkp') return { slug: 'tkp', title: 'Tes Karakteristik Pribadi', pilar: 'TKP' };
   if (s === 'all' || s === 'all-bank') return { slug: 'all-bank', title: 'Semua Bank & Pembahasan SKD', pilar: 'ALL' };
+
+  const card = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === s && c.status === 'active');
+  if (card) {
+    return {
+      slug: card.slug,
+      title: card.title,
+      pilar: card.track === 'pppk' ? 'TKP' : 'TIU',
+      moduleSlug: card.slug,
+      track: card.track,
+      trackLabel: card.trackLabel,
+      scoreScale: card.scoreScale,
+    };
+  }
   return null;
 }
 
@@ -482,10 +539,13 @@ export default function StudySpaceView({
   const [comingSoonCard, setComingSoonCard] = useState<StudyCatalogCard | null>(null);
   const [subView, setSubView] = useState<SubView>(() => {
     if (initialMateri) {
+      const scopeByModule = initialMateri.moduleSlug
+        ? resolveInitialScope(initialMateri.moduleSlug)
+        : undefined;
       return {
         kind: 'module',
         mod: initialMateri,
-        returnScope: {
+        returnScope: scopeByModule ?? {
           slug: initialMateri.kategori.toLowerCase(),
           title:
             initialMateri.kategori === 'TIU'
@@ -503,6 +563,8 @@ export default function StudySpaceView({
     return { kind: 'directory' };
   });
   const [practiceNonce, setPracticeNonce] = useState(0);
+  const [extraQuestions, setExtraQuestions] = useState<Question[]>([]);
+  const [extraLoading, setExtraLoading] = useState(true);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());
   const [reviewQueue, setReviewQueue] = useState<ReviewQueueItem[]>(() => loadReviewQueue());
@@ -535,6 +597,13 @@ export default function StudySpaceView({
       }
     };
     Promise.resolve().then(checkCached);
+    loadExtraTrackQuestions()
+      .then((extra) => {
+        if (active) setExtraQuestions(extra);
+      })
+      .finally(() => {
+        if (active) setExtraLoading(false);
+      });
     return () => {
       active = false;
     };
@@ -545,13 +614,18 @@ export default function StudySpaceView({
     playSound('click');
     setOfflinePackState('saving');
     try {
-      await loadQuestionBank();
+      await Promise.all([loadQuestionBank(), loadExtraTrackQuestions()]);
       if (typeof caches !== 'undefined') {
         const cache = await caches.open('pejuang-nip-v5');
         await Promise.allSettled(
-          ['/api/questions/meta', '/api/questions/twk', '/api/questions/tiu', '/api/questions/tkp', '/api/questions'].map(
-            (url) => cache.add(url)
-          )
+          [
+            '/api/questions/meta',
+            '/api/questions/twk',
+            '/api/questions/tiu',
+            '/api/questions/tkp',
+            '/api/questions/tracks',
+            '/api/questions',
+          ].map((url) => cache.add(url))
         );
       }
       if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
@@ -571,11 +645,15 @@ export default function StudySpaceView({
   };
 
   const playableQuestions = useMemo(() => questions.filter(isPlayableQuestion), [questions]);
+  const allCatalogQuestions = useMemo(
+    () => [...playableQuestions, ...extraQuestions],
+    [playableQuestions, extraQuestions]
+  );
   const questionById = useMemo(() => {
     const map = new Map<string, Question>();
-    playableQuestions.forEach((q) => map.set(q.id, q));
+    allCatalogQuestions.forEach((q) => map.set(q.id, q));
     return map;
-  }, [playableQuestions]);
+  }, [allCatalogQuestions]);
 
   const dueQueueIds = useMemo(
     () => reviewQueue.filter((item) => item.dueAt <= reviewSnapshotAt).map((item) => item.questionId),
@@ -654,12 +732,14 @@ export default function StudySpaceView({
     pool: Question[],
     returnTo: 'directory' | 'workspace' | 'module',
     scope?: WorkspaceScope,
-    mod?: StudyMaterialModule
+    mod?: StudyMaterialModule,
+    timedSeconds = 0
   ) => {
-    const picked = pickPracticeSet(pool, 10);
+    const limit = timedSeconds > 0 ? Math.min(25, pool.length) : 10;
+    const picked = pickPracticeSet(pool, limit);
     if (picked.length === 0) return;
     setPracticeNonce((n) => n + 1);
-    setSubView({ kind: 'practice', title, pool: picked, sourcePool: pool, returnTo, scope, mod });
+    setSubView({ kind: 'practice', title, pool: picked, sourcePool: pool, timedSeconds, returnTo, scope, mod });
   };
 
   const openBankReview = (
@@ -703,13 +783,14 @@ export default function StudySpaceView({
     );
   }
 
-  // Sub-view: Interactive Untimed Practice
+  // Sub-view: Interactive Practice (Untimed or Kecermatan 60s)
   if (subView.kind === 'practice') {
     return (
       <StudyPracticeRunner
         key={practiceNonce}
         title={subView.title}
         sessionQuestions={subView.pool}
+        timedSeconds={subView.timedSeconds}
         bookmarkedIds={bookmarkedIds}
         onToggleBookmark={handleToggleBookmark}
         onOpenReview={(entries) =>
@@ -726,7 +807,9 @@ export default function StudySpaceView({
           const fullPool = subView.sourcePool && subView.sourcePool.length > 0
             ? subView.sourcePool
             : subView.mod
-            ? matchModuleQuestions(subView.mod, playableQuestions)
+            ? matchModuleQuestions(subView.mod, allCatalogQuestions)
+            : subView.scope?.moduleSlug
+            ? allCatalogQuestions.filter((q) => q.moduleSlug === subView.scope?.moduleSlug)
             : subView.scope && subView.scope.pilar !== 'ALL'
             ? playableQuestions.filter((q) => q.kategori === subView.scope?.pilar)
             : playableQuestions.filter((q) => wrongIds.includes(q.id) || bookmarkedIds.includes(q.id));
@@ -735,7 +818,8 @@ export default function StudySpaceView({
             fullPool.length > 0 ? fullPool : subView.pool,
             subView.returnTo,
             subView.scope,
-            subView.mod
+            subView.mod,
+            subView.timedSeconds ?? 0
           );
         }}
         onBack={() => {
@@ -755,7 +839,7 @@ export default function StudySpaceView({
   // Sub-view: Reading Module Detail
   if (subView.kind === 'module') {
     const mod = subView.mod;
-    const modQuestions = matchModuleQuestions(mod, playableQuestions);
+    const modQuestions = matchModuleQuestions(mod, allCatalogQuestions);
     const modIds = modQuestions.map((q) => q.id);
 
     return (
@@ -779,7 +863,7 @@ export default function StudySpaceView({
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap">
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[mod.kategori]}`}>
-                {mod.kategori}
+                {mod.trackLabel ?? mod.kategori}
               </span>
               <span className="inline-flex items-center gap-1 text-[10px] font-bold text-slate-400">
                 <Clock className="w-3 h-3" /> Baca {mod.readMinutes} mnt · {modQuestions.length} soal latihan
@@ -837,18 +921,47 @@ export default function StudySpaceView({
             Latihan Santai (10 Soal)
           </button>
 
-          <button
-            type="button"
-            disabled={modIds.length === 0}
-            onClick={() => {
-              playSound('click');
-              onPracticeInDuel(modIds);
-            }}
-            className="py-3 px-4 rounded-2xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-4 border-sky-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
-          >
-            <Swords className="w-4 h-4" />
-            Duel Bot Topik Ini
-          </button>
+          {mod.moduleSlug ? (
+            <button
+              type="button"
+              disabled={modQuestions.length === 0}
+              onClick={() => {
+                playSound('click');
+                if (mod.moduleSlug === 'skb-psikotes') {
+                  startPractice('Mode Kecermatan Psikotes SKB', modQuestions, 'module', subView.returnScope, mod, 60);
+                } else {
+                  const scope = resolveInitialScope(mod.moduleSlug);
+                  if (scope) openWorkspace(scope, 'bank');
+                }
+              }}
+              className="py-3 px-4 rounded-2xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-4 border-sky-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
+            >
+              {mod.moduleSlug === 'skb-psikotes' ? (
+                <>
+                  <Clock className="w-4 h-4" />
+                  Mode Kecermatan (60 Detik)
+                </>
+              ) : (
+                <>
+                  <BookOpen className="w-4 h-4" />
+                  Buka Bank Soal {modQuestions.length} Item
+                </>
+              )}
+            </button>
+          ) : (
+            <button
+              type="button"
+              disabled={modIds.length === 0}
+              onClick={() => {
+                playSound('click');
+                onPracticeInDuel(modIds);
+              }}
+              className="py-3 px-4 rounded-2xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-4 border-sky-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <Swords className="w-4 h-4" />
+              Duel Bot Topik Ini
+            </button>
+          )}
         </div>
       </div>
     );
@@ -895,7 +1008,8 @@ export default function StudySpaceView({
                 Direktori Ruang Belajar CASN
               </h1>
               <p className="text-[11px] sm:text-xs font-bold text-slate-400 mt-0.5">
-                {playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif · Materi ringkas, Bank Soal, &amp; Peta Jalur CASN
+                {playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif
+                {extraQuestions.length > 0 ? ` · +${extraQuestions.length} PPPK, Psikotes & Kedinasan` : ''} · Materi &amp; Peta Jalur CASN
               </p>
             </div>
           </div>
@@ -1091,7 +1205,7 @@ export default function StudySpaceView({
 
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
                   {group.cards.map((card) => {
-                    const count = countQuestionsForCard(card, playableQuestions);
+                    const count = countQuestionsForCard(card, allCatalogQuestions);
                     const isActive = card.status === 'active';
 
                     return (
@@ -1106,6 +1220,19 @@ export default function StudySpaceView({
                                 slug: card.slug,
                                 title: card.title,
                                 pilar: card.kategoriFilter,
+                              },
+                              'materi'
+                            );
+                          } else if (isActive) {
+                            openWorkspace(
+                              {
+                                slug: card.slug,
+                                title: card.title,
+                                pilar: card.track === 'pppk' ? 'TKP' : 'TIU',
+                                moduleSlug: card.slug,
+                                track: card.track,
+                                trackLabel: card.trackLabel,
+                                scoreScale: card.scoreScale,
                               },
                               'materi'
                             );
@@ -1136,7 +1263,13 @@ export default function StudySpaceView({
                                     : 'bg-slate-800 border-slate-700 text-slate-400'
                                 }`}
                               >
-                                {isActive ? 'AKTIF · SKD' : 'SEGERA HADIR'}
+                                {isActive
+                                  ? card.kategoriFilter
+                                    ? 'AKTIF · SKD'
+                                    : card.scoreScale === '1-4'
+                                      ? 'AKTIF · SKOR 1–4'
+                                      : `AKTIF · ${card.trackLabel.toUpperCase()}`
+                                  : 'SEGERA HADIR'}
                               </span>
                             </div>
                             <h3 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
@@ -1155,7 +1288,9 @@ export default function StudySpaceView({
                             }`}
                           >
                             {isActive
-                              ? `${count.toLocaleString('id-ID')} soal tersedia`
+                              ? !card.kategoriFilter && extraLoading && count === 0
+                                ? 'Memuat paket jalur…'
+                                : `${count.toLocaleString('id-ID')} soal tersedia`
                               : '0 soal tersedia · Roadmap'}
                           </span>
                           {isActive ? (
@@ -1299,33 +1434,43 @@ export default function StudySpaceView({
       ? subView.scope
       : { slug: 'all', title: 'Semua Bank & Materi SKD', pilar: 'ALL' };
 
-  const scopedQuestions =
-    activeScope.pilar === 'ALL'
+  const scopedQuestions = activeScope.moduleSlug
+    ? allCatalogQuestions.filter((q) => q.moduleSlug === activeScope.moduleSlug)
+    : activeScope.pilar === 'ALL'
       ? playableQuestions
       : playableQuestions.filter((q) => q.kategori === activeScope.pilar);
 
-  const scopedWrongQuestions =
-    activeScope.pilar === 'ALL'
+  const scopedWrongQuestions = activeScope.moduleSlug
+    ? wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
+    : activeScope.pilar === 'ALL'
       ? wrongQuestions
       : wrongQuestions.filter((q) => q.kategori === activeScope.pilar);
 
-  const scopedBookmarkedQuestions =
-    activeScope.pilar === 'ALL'
+  const scopedBookmarkedQuestions = activeScope.moduleSlug
+    ? bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
+    : activeScope.pilar === 'ALL'
       ? bookmarkedQuestions
       : bookmarkedQuestions.filter((q) => q.kategori === activeScope.pilar);
 
-  const filteredModules = STUDY_MATERIALS.filter(
-    (m) => (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
-  );
+  const filteredModules = activeScope.moduleSlug
+    ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
+    : STUDY_MATERIALS.filter(
+        (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
+      );
 
-  const scopedMasteryList =
-    activeScope.pilar === 'ALL'
+  const scopedMasteryList = activeScope.moduleSlug
+    ? masteryList.filter((item) =>
+        scopedQuestions.some(
+          (q) => (formatSubkategori(q.subkategori) || q.kategori).toLowerCase() === item.label.toLowerCase()
+        )
+      )
+    : activeScope.pilar === 'ALL'
       ? masteryList
       : masteryList.filter((item) => item.kategori === activeScope.pilar);
 
-  const pilarSummary = (
-    activeScope.pilar === 'ALL' ? (['TWK', 'TIU', 'TKP'] as const) : ([activeScope.pilar] as const)
-  ).map((kat) => {
+  const pilarSummary = activeScope.moduleSlug
+    ? []
+    : (activeScope.pilar === 'ALL' ? (['TWK', 'TIU', 'TKP'] as const) : ([activeScope.pilar] as const)).map((kat) => {
     const items = masteryList.filter((m) => m.kategori === kat);
     const total = items.reduce((s, x) => s + x.total, 0);
     const perfect = items.reduce((s, x) => s + x.perfectCount, 0);
@@ -1362,7 +1507,7 @@ export default function StudySpaceView({
               }}
               className="text-[11px] font-bold text-sky-400 hover:text-sky-300 cursor-pointer flex items-center gap-1"
             >
-              Direktori Ruang Belajar / {activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar}
+              Direktori Ruang Belajar / {activeScope.trackLabel ?? (activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar)}
             </button>
             <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate mt-0.5">
               {activeScope.title}
@@ -1371,7 +1516,9 @@ export default function StudySpaceView({
         </div>
 
         <span className="text-[11px] font-display font-black px-2.5 py-1 rounded-xl bg-[#18233d] border border-slate-700 text-sky-300 tabular-nums">
-          {scopedQuestions.length.toLocaleString('id-ID')} soal tersedia
+          {activeScope.moduleSlug && extraLoading && scopedQuestions.length === 0
+            ? 'Memuat paket…'
+            : `${scopedQuestions.length.toLocaleString('id-ID')} soal tersedia`}
         </span>
       </div>
 
@@ -1388,17 +1535,43 @@ export default function StudySpaceView({
         >
           <Play className="w-3.5 h-3.5" /> Latihan Santai (10 Soal Acak)
         </button>
-        <button
-          type="button"
-          disabled={scopedQuestions.length === 0}
-          onClick={() => {
-            playSound('click');
-            onPracticeInDuel(scopedQuestions.map((q) => q.id));
-          }}
-          className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-        >
-          <Swords className="w-3.5 h-3.5" /> Duel Bot Topik Ini
-        </button>
+        {activeScope.moduleSlug === 'skb-psikotes' ? (
+          <button
+            type="button"
+            disabled={scopedQuestions.length === 0}
+            onClick={() => {
+              playSound('click');
+              startPractice('Mode Kecermatan Psikotes SKB', scopedQuestions, 'workspace', activeScope, undefined, 60);
+            }}
+            className="min-h-[42px] py-2.5 px-4 rounded-xl bg-rose-500 hover:bg-rose-400 disabled:opacity-50 border-b-[3px] border-rose-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+          >
+            <Clock className="w-3.5 h-3.5" /> Mode Kecermatan (60 Detik)
+          </button>
+        ) : activeScope.moduleSlug ? (
+          <button
+            type="button"
+            disabled={scopedQuestions.length === 0}
+            onClick={() => {
+              playSound('click');
+              setActiveTab('bank');
+            }}
+            className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+          >
+            <BookOpen className="w-3.5 h-3.5" /> Buka Bank &amp; Pembahasan ({scopedQuestions.length})
+          </button>
+        ) : (
+          <button
+            type="button"
+            disabled={scopedQuestions.length === 0}
+            onClick={() => {
+              playSound('click');
+              onPracticeInDuel(scopedQuestions.map((q) => q.id));
+            }}
+            className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+          >
+            <Swords className="w-3.5 h-3.5" /> Duel Bot Topik Ini
+          </button>
+        )}
       </div>
 
       {/* Tabs inside Workspace */}
@@ -1429,7 +1602,7 @@ export default function StudySpaceView({
       {/* TAB 1: MATERI & SUBTOPIK */}
       {activeTab === 'materi' && (
         <div className="flex flex-col gap-3">
-          {activeScope.pilar === 'ALL' && (
+          {activeScope.pilar === 'ALL' && !activeScope.moduleSlug && (
             <div className="flex flex-wrap gap-1.5">
               {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
                 <button
@@ -1445,7 +1618,7 @@ export default function StudySpaceView({
                       : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
                   }`}
                 >
-                  {kat === 'ALL' ? `Semua (${STUDY_MATERIALS.length})` : kat}
+                  {kat === 'ALL' ? `Semua (${STUDY_MATERIALS.filter((m) => !m.moduleSlug).length})` : kat}
                 </button>
               ))}
             </div>
@@ -1453,7 +1626,7 @@ export default function StudySpaceView({
 
           <div className="flex flex-col gap-2.5">
             {filteredModules.map((mod) => {
-              const count = matchModuleQuestions(mod, playableQuestions).length;
+              const count = matchModuleQuestions(mod, allCatalogQuestions).length;
               return (
                 <button
                   key={mod.id}
@@ -1467,7 +1640,7 @@ export default function StudySpaceView({
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 flex-wrap mb-1">
                       <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[mod.kategori]}`}>
-                        {mod.kategori}
+                        {mod.trackLabel ?? mod.kategori}
                       </span>
                       <span className="text-[10px] font-bold text-slate-400">
                         {mod.readMinutes} mnt baca · {count} soal
@@ -1598,8 +1771,9 @@ export default function StudySpaceView({
           {/* Jelajahi Bank Soal & Pembahasan */}
           <StudyBankBrowser
             key={activeScope.slug}
-            questions={playableQuestions}
-            initialPilar={activeScope.pilar}
+            questions={activeScope.moduleSlug ? scopedQuestions : playableQuestions}
+            initialPilar={activeScope.moduleSlug ? 'ALL' : activeScope.pilar}
+            hidePilarTabs={Boolean(activeScope.moduleSlug)}
             bookmarkedIds={bookmarkedIds}
             onToggleBookmark={handleToggleBookmark}
             onStartFilteredPractice={(title, pool) => startPractice(title, pool, 'workspace', activeScope)}
@@ -1610,6 +1784,25 @@ export default function StudySpaceView({
       {/* TAB 3: RAPOR TOPIK, METERAN PASSING GRADE & PRIORITAS */}
       {activeTab === 'rapor' && (
         <div className="flex flex-col gap-3">
+          {activeScope.moduleSlug ? (
+            <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-2">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
+                <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
+                  <Award className="w-4 h-4 text-amber-400" />
+                  Rapor Penguasaan Jalur {activeScope.trackLabel ?? activeScope.title}
+                </p>
+                <span className="text-[10px] font-display font-black px-2 py-0.5 rounded-full bg-sky-500/15 border border-sky-400/35 text-sky-300">
+                  {activeScope.scoreScale === '1-4' ? 'Penilaian Bobot 1–4' : 'Penilaian Jawaban Benar'}
+                </span>
+              </div>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                {activeScope.scoreScale === '1-4'
+                  ? 'Pada jalur PPPK (Manajerial, Sosiokultural, & Wawancara), opsi A–D bernilai bertingkat 1 sampai 4. Latih kepekaan memilih respons skor 4 secara konsisten.'
+                  : 'Tingkatkan akurasi dan kecepatan baca pola soal agar statistik subtopik pada peta penguasaan di bawah menembus 80%+.'}
+              </p>
+            </div>
+          ) : (
+          <>
           {/* Meteran Kesiapan Passing Grade Resmi BKN */}
           <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -1783,6 +1976,8 @@ export default function StudySpaceView({
               </div>
             ))}
           </div>
+          </>
+          )}
 
           {scopedMasteryList.length === 0 ? (
             <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-10 px-4 text-center">

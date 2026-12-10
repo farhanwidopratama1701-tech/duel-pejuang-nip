@@ -8,7 +8,45 @@ import {
   TIER_RANKS,
   BattleMode,
   ArenaQuestionFocus,
+  DEFAULT_ARENA_QUESTION_SECONDS,
+  type ArenaMatchHydration,
+  type ArenaMatchSnapshot,
+  type TeamId,
+  type RoomMember,
 } from './types';
+
+export function sanitizeArenaQuestionSeconds(raw: unknown): number {
+  const n = typeof raw === 'number' ? raw : Number(raw);
+  if (!Number.isFinite(n)) return DEFAULT_ARENA_QUESTION_SECONDS;
+  return Math.max(10, Math.min(90, Math.round(n)));
+}
+
+export function getArenaRoomReadySummary(members: readonly RoomMember[]): {
+  readyHumanCount: number;
+  totalHumans: number;
+  allHumansReady: boolean;
+} {
+  const humans = members.filter((m) => !m.isBot);
+  const readyHumanCount = humans.filter((m) => Boolean(m.isReady)).length;
+  return {
+    readyHumanCount,
+    totalHumans: humans.length,
+    allHumansReady: humans.length > 0 && readyHumanCount === humans.length,
+  };
+}
+
+export function toggleMemberReady(
+  members: readonly RoomMember[],
+  userId: string
+): { members: RoomMember[]; nextReady: boolean } {
+  let nextReady = false;
+  const updated = members.map((m) => {
+    if (m.userId !== userId) return m;
+    nextReady = !Boolean(m.isReady);
+    return { ...m, isReady: nextReady };
+  });
+  return { members: updated, nextReady };
+}
 
 export function getTierRank(points: number): TierRank {
   const entries = Object.entries(TIER_RANKS) as [TierRank, (typeof TIER_RANKS)[TierRank]][];
@@ -90,11 +128,16 @@ export function calculateDamage(
   formasi: Formasi,
   timeLeft: number,
   combo = 0,
-  isFinalClash = false
+  isFinalClash = false,
+  totalSeconds = DEFAULT_ARENA_QUESTION_SECONDS
 ): DamageResult {
+  const safeTotal = sanitizeArenaQuestionSeconds(totalSeconds);
   const comboMultiplier = combo >= 4 ? 1.5 : combo >= 2 ? 1.25 : 1;
   const clashMultiplier = isFinalClash ? 1.5 : 1;
-  const isFast = timeLeft >= 15; // jawab < 5 detik dari 20s
+  // Bonus kecepatan proporsional (~25% pertama durasi soal, mis. 5 detik dari 20 detik, min 4 detik)
+  const fastWindow = Math.max(4, Math.round(safeTotal * 0.25));
+  const elapsed = Math.max(0, safeTotal - Math.max(0, timeLeft));
+  const isFast = elapsed <= fastWindow;
 
   if (question.kategori === 'TKP' && question.tkpScores) {
     const score = question.tkpScores[chosenOption as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 1;
@@ -127,9 +170,42 @@ export function calculateRankPointsChange(won: boolean, winStreak: number): numb
   return -15;
 }
 
-export function isPlayableQuestion(
-  question: Pick<Question, 'kategori' | 'jawaban' | 'tkpScores'>
+export function hasWeightedOptionScores(
+  question: Pick<Question, 'kategori' | 'tkpScores' | 'scoreScale'>
 ): boolean {
+  return Boolean(
+    question.tkpScores &&
+      (question.kategori === 'TKP' ||
+        question.scoreScale === '5-4-3-2-1' ||
+        question.scoreScale === '1-4')
+  );
+}
+
+const MODULE_BADGE_MAP: Record<string, string> = {
+  'pppk-manajerial': 'PPPK · Manajerial',
+  'pppk-sosiokultural': 'PPPK · Sosiokultural',
+  'pppk-wawancara': 'PPPK · Wawancara',
+  'skb-psikotes': 'Psikotes SKB',
+  'stan-tpa': 'Kedinasan · TPA',
+  'stan-tbi': 'Kedinasan · B.Inggris',
+  'stis-math': 'Kedinasan · Mat STIS',
+};
+
+export function getQuestionBadgeLabel(
+  question: Pick<Question, 'kategori' | 'moduleSlug'>
+): string {
+  if (question.moduleSlug && MODULE_BADGE_MAP[question.moduleSlug]) {
+    return MODULE_BADGE_MAP[question.moduleSlug];
+  }
+  return question.kategori;
+}
+
+export function isPlayableQuestion(
+  question: Pick<Question, 'kategori' | 'jawaban' | 'tkpScores' | 'scoreScale'>
+): boolean {
+  if (hasWeightedOptionScores(question)) {
+    return true;
+  }
   if (question.kategori === 'TKP') {
     return Boolean(question.tkpScores || question.jawaban);
   }
@@ -199,8 +275,11 @@ export function formatSubkategori(sub: string): string {
 }
 
 export function getBestTkpOption(question: Question): string | null {
-  if (question.kategori !== 'TKP' || !question.tkpScores) return null;
-  const entries = Object.entries(question.tkpScores) as [string, number][];
+  if (!hasWeightedOptionScores(question) || !question.tkpScores) return null;
+  const entries = (Object.entries(question.tkpScores) as [string, number][]).filter(([key, val]) => {
+    const optText = question.pilihan?.[key as keyof Question['pilihan']];
+    return Boolean(optText && optText.trim()) && val > 0;
+  });
   if (entries.length === 0) return null;
   entries.sort((a, b) => b[1] - a[1]);
   return entries[0][0];
@@ -695,4 +774,135 @@ export function pickBotOption(
   if (Math.random() < accuracy) return correct;
   const wrong = opts.filter((o) => o !== correct);
   return wrong[Math.floor(Math.random() * wrong.length)];
+}
+
+export const ACTIVE_MABAR_SESSION_KEY = 'dpn_active_mabar_v1';
+export const ACTIVE_MABAR_MAX_AGE_MS = 25 * 60 * 1000;
+
+/**
+ * Cari anggota room yang sedang reconnect berdasarkan userId atau fallback nickname manusia.
+ */
+export function findRejoiningMember(
+  members: RoomMember[],
+  candidateUid: string,
+  candidateNickname?: string | null
+): RoomMember | null {
+  const byId = members.find((m) => m.userId === candidateUid);
+  if (byId) return byId;
+
+  const cleanNick = normalizeNickname(candidateNickname ?? '').toLowerCase();
+  if (!cleanNick) return null;
+
+  return (
+    members.find(
+      (m) => !m.isBot && normalizeNickname(m.nickname).toLowerCase() === cleanNick
+    ) ?? null
+  );
+}
+
+/**
+ * Perbarui snapshot match aktif jika peserta yang disconnect masuk kembali (termasuk jika userId berganti).
+ */
+export function applyGuestRejoinToSnapshot(
+  snapshot: ArenaMatchSnapshot,
+  candidateUid: string,
+  candidateNickname?: string | null,
+  deviceType?: 'mobile' | 'desktop'
+): { matchedMember: RoomMember | null; updatedSnapshot: ArenaMatchSnapshot } {
+  const matched = findRejoiningMember(snapshot.members, candidateUid, candidateNickname);
+  if (!matched) {
+    return { matchedMember: null, updatedSnapshot: snapshot };
+  }
+
+  const prevUid = matched.userId;
+  const cleanNick = candidateNickname?.trim() ? candidateNickname.trim() : matched.nickname;
+  const nextMembers = snapshot.members.map((m) =>
+    m.userId === prevUid
+      ? {
+          ...m,
+          userId: candidateUid,
+          nickname: cleanNick,
+          deviceType: deviceType ?? m.deviceType,
+        }
+      : m
+  );
+
+  const nextHostUid = snapshot.hostUserId === prevUid ? candidateUid : snapshot.hostUserId;
+  const refreshedMember = nextMembers.find((m) => m.userId === candidateUid) ?? matched;
+
+  return {
+    matchedMember: refreshedMember,
+    updatedSnapshot: {
+      ...snapshot,
+      hostUserId: nextHostUid,
+      members: nextMembers,
+      updatedAt: Date.now(),
+    },
+  };
+}
+
+/**
+ * Bangun state hidrasi ArenaView dari snapshot match berjalan untuk tim tertentu.
+ */
+export function buildClientArenaHydration(
+  snapshot: ArenaMatchSnapshot,
+  myTeam: TeamId
+): ArenaMatchHydration {
+  const oppTeam: TeamId = myTeam === 'A' ? 'B' : 'A';
+  const myMaxHp = Math.max(1, snapshot.teamMaxHp?.[myTeam] ?? 100);
+  const oppMaxHp = Math.max(1, snapshot.teamMaxHp?.[oppTeam] ?? 100);
+  const safeQCount = Math.max(1, snapshot.questionOrder.length);
+  const safeQIndex = Math.max(0, Math.min(safeQCount - 1, Math.floor(snapshot.currentQIndex || 0)));
+  const safeQuestionSeconds = sanitizeArenaQuestionSeconds(snapshot.questionSeconds);
+  const safeTimeLeft = Math.max(
+    1,
+    Math.min(safeQuestionSeconds, Math.floor(snapshot.timeLeft || safeQuestionSeconds))
+  );
+
+  return {
+    myHp: Math.max(0, Math.min(myMaxHp, Math.round(snapshot.teamHp?.[myTeam] ?? myMaxHp))),
+    opponentHp: Math.max(0, Math.min(oppMaxHp, Math.round(snapshot.teamHp?.[oppTeam] ?? oppMaxHp))),
+    currentQIndex: safeQIndex,
+    timeLeft: safeTimeLeft,
+    skipIntro: true,
+  };
+}
+
+export function saveActiveMabarSession(snapshot: ArenaMatchSnapshot | null): void {
+  if (typeof window === 'undefined') return;
+  try {
+    if (!snapshot) {
+      localStorage.removeItem(ACTIVE_MABAR_SESSION_KEY);
+      return;
+    }
+    localStorage.setItem(ACTIVE_MABAR_SESSION_KEY, JSON.stringify(snapshot));
+  } catch {
+    // ignore storage quota failures
+  }
+}
+
+export function loadActiveMabarSession(now = Date.now()): ArenaMatchSnapshot | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const raw = localStorage.getItem(ACTIVE_MABAR_SESSION_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<ArenaMatchSnapshot>;
+    if (
+      !parsed ||
+      typeof parsed.roomCode !== 'string' ||
+      !parsed.roomCode.trim() ||
+      !Array.isArray(parsed.questionOrder) ||
+      parsed.questionOrder.length === 0 ||
+      !Array.isArray(parsed.members) ||
+      parsed.members.length === 0 ||
+      typeof parsed.updatedAt !== 'number' ||
+      now - parsed.updatedAt > ACTIVE_MABAR_MAX_AGE_MS
+    ) {
+      localStorage.removeItem(ACTIVE_MABAR_SESSION_KEY);
+      return null;
+    }
+    return parsed as ArenaMatchSnapshot;
+  } catch {
+    return null;
+  }
 }

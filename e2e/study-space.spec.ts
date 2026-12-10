@@ -16,9 +16,9 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     // Search filter + test Segera Hadir transparency modal (no dead click)
     const searchInput = page.getByPlaceholder(/Cari modul jalur/i);
     await searchInput.fill('PPPK');
-    const manajerialCard = page.getByRole('button', { name: /Manajerial/i }).first();
-    await expect(manajerialCard).toBeVisible();
-    await manajerialCard.click();
+    const comingSoonCard = page.getByRole('button', { name: /Teknis Pendidikan/i }).first();
+    await expect(comingSoonCard).toBeVisible();
+    await comingSoonCard.click();
     await expect(page.getByRole('dialog')).toBeVisible();
     await page.getByRole('button', { name: /Mengerti, Kembali/i }).click();
     await expect(page.getByRole('dialog')).toBeHidden();

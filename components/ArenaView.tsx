@@ -12,7 +12,13 @@ import {
   BattleMode,
   BATTLE_MODE_INFO,
   ARENA_FOCUS_OPTIONS,
+  DEFAULT_ARENA_QUESTION_SECONDS,
+  ARENA_EMOTES,
+  type ActiveArenaEmote,
+  type ArenaEmoteId,
+  type ArenaMatchHydration,
   type ArenaQuestionFocus,
+  getArenaEmotePreset,
   TeamId,
   RoomMember,
   Formasi,
@@ -25,6 +31,7 @@ import {
   getOptionsToHide,
   pickBotOption,
   getBotModeTuning,
+  sanitizeArenaQuestionSeconds,
   NORMAL_ROUND_COUNT,
 } from '@/lib/gameLogic';
 import {
@@ -39,6 +46,7 @@ import HpBar from './HpBar';
 import QuestionCard from './QuestionCard';
 import SkillDock from './SkillDock';
 import BattleStage, { type BattleEvent, type BattleEventType } from './BattleStage';
+import { ArenaEmoteBar } from './ArenaEmoteBar';
 import UltimateCutsceneOverlay, { type ActiveUltimateCutscene } from './UltimateCutsceneOverlay';
 
 export interface DuelAnswerRecord {
@@ -70,6 +78,7 @@ interface ArenaViewProps {
   botDifficulty?: BotDifficulty;
   battleMode?: BattleMode;
   arenaFocus?: ArenaQuestionFocus;
+  questionSeconds?: number;
   myTeam?: TeamId;
   myUserId?: string;
   isHost?: boolean;
@@ -88,6 +97,14 @@ interface ArenaViewProps {
   broadcastEvent?: (type: string, payload: Record<string, unknown>) => void;
   isSabotaged: boolean;
   onSabotageCleared: () => void;
+  initialMatchHydration?: ArenaMatchHydration | null;
+  onMatchStateChange?: (snap: {
+    myHp: number;
+    opponentHp: number;
+    currentQIndex: number;
+    timeLeft: number;
+  }) => void;
+  onRequestResync?: () => void;
 }
 
 interface ArenaLocalState {
@@ -114,9 +131,10 @@ type ArenaAction =
   | { type: 'SET_HIDDEN'; options: string[] }
   | { type: 'INCREMENT_COMBO' }
   | { type: 'RESET_COMBO' }
-  | { type: 'NEXT_QUESTION' }
+  | { type: 'NEXT_QUESTION'; seconds: number }
   | { type: 'TICK' }
-  | { type: 'RESET_TIMER' }
+  | { type: 'RESET_TIMER'; seconds: number }
+  | { type: 'HYDRATE_RESYNC'; myHp: number; opponentHp: number; currentQIndex: number; timeLeft: number }
   | { type: 'GAME_OVER' };
 
 function arenaReducer(state: ArenaLocalState, action: ArenaAction): ArenaLocalState {
@@ -148,12 +166,23 @@ function arenaReducer(state: ArenaLocalState, action: ArenaAction): ArenaLocalSt
         ...state,
         currentQIndex: state.currentQIndex + 1,
         hiddenOptions: [],
-        timeLeft: 20,
+        timeLeft: action.seconds,
       };
     case 'TICK':
       return { ...state, timeLeft: Math.max(0, state.timeLeft - 1) };
     case 'RESET_TIMER':
-      return { ...state, timeLeft: 20 };
+      return { ...state, timeLeft: action.seconds };
+    case 'HYDRATE_RESYNC': {
+      const advanced = action.currentQIndex > state.currentQIndex;
+      return {
+        ...state,
+        myHp: action.myHp,
+        opponentHp: action.opponentHp,
+        currentQIndex: advanced ? action.currentQIndex : state.currentQIndex,
+        hiddenOptions: advanced ? [] : state.hiddenOptions,
+        timeLeft: advanced ? action.timeLeft : state.timeLeft,
+      };
+    }
     case 'GAME_OVER':
       return { ...state, gameOver: true };
     default:
@@ -170,6 +199,7 @@ export default function ArenaView({
   botDifficulty = 'pns',
   battleMode = '1v1',
   arenaFocus = 'all',
+  questionSeconds = DEFAULT_ARENA_QUESTION_SECONDS,
   myTeam = 'A',
   myUserId = 'me',
   isHost = true,
@@ -181,6 +211,9 @@ export default function ArenaView({
   broadcastEvent,
   isSabotaged,
   onSabotageCleared,
+  initialMatchHydration = null,
+  onMatchStateChange,
+  onRequestResync,
 }: ArenaViewProps) {
   const myTeamMaxHp =
     myTeamMembers && myTeamMembers.length > 0
@@ -191,14 +224,16 @@ export default function ArenaView({
       ? oppTeamMembers.reduce((sum, m) => sum + m.maxHp, 0)
       : opponentState.maxHp;
 
+  const safeQuestionSeconds = sanitizeArenaQuestionSeconds(questionSeconds);
+
   const [state, dispatch] = useReducer(arenaReducer, {
-    myHp: myTeamMaxHp,
-    opponentHp: oppTeamMaxHp,
+    myHp: initialMatchHydration ? initialMatchHydration.myHp : myTeamMaxHp,
+    opponentHp: initialMatchHydration ? initialMatchHydration.opponentHp : oppTeamMaxHp,
     myEnergy: 0,
     myStunnedUntil: 0,
-    currentQIndex: 0,
+    currentQIndex: initialMatchHydration ? initialMatchHydration.currentQIndex : 0,
     hiddenOptions: [],
-    timeLeft: 20,
+    timeLeft: initialMatchHydration ? initialMatchHydration.timeLeft : safeQuestionSeconds,
     gameOver: false,
     combo: 0,
   });
@@ -221,7 +256,10 @@ export default function ArenaView({
     answerHistory: [],
   });
 
-  const [introPhase, setIntroPhase] = useState<'vs' | 'fight' | 'done'>('vs');
+  const [introPhase, setIntroPhase] = useState<'vs' | 'fight' | 'done'>(
+    initialMatchHydration?.skipIntro ? 'done' : 'vs'
+  );
+  const skipIntroOnMountRef = useRef(Boolean(initialMatchHydration?.skipIntro));
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [ultimateFlash, setUltimateFlash] = useState(false);
   const [ultimateCutscene, setUltimateCutscene] = useState<ActiveUltimateCutscene | null>(null);
@@ -308,7 +346,108 @@ export default function ArenaView({
     [scheduleTimeout]
   );
 
-  // Intro splash sequence (VS -> DUEL! -> Start)
+  const [myEmote, setMyEmote] = useState<ActiveArenaEmote | null>(null);
+  const [oppEmote, setOppEmote] = useState<ActiveArenaEmote | null>(null);
+  const [emoteCooldownUntil, setEmoteCooldownUntil] = useState(0);
+  const [emoteCooldownLeftMs, setEmoteCooldownLeftMs] = useState(0);
+  const emoteSeqRef = useRef(0);
+
+  useEffect(() => {
+    if (emoteCooldownUntil <= 0) {
+      const resetId = setTimeout(() => setEmoteCooldownLeftMs(0), 0);
+      return () => clearTimeout(resetId);
+    }
+
+    const updateCooldown = () => {
+      const remaining = emoteCooldownUntil - Date.now();
+      if (remaining <= 0) {
+        setEmoteCooldownLeftMs(0);
+        setEmoteCooldownUntil(0);
+      } else {
+        setEmoteCooldownLeftMs(remaining);
+      }
+    };
+
+    const tickZeroId = setTimeout(updateCooldown, 0);
+    const id = setInterval(updateCooldown, 150);
+    return () => {
+      clearTimeout(tickZeroId);
+      clearInterval(id);
+    };
+  }, [emoteCooldownUntil]);
+
+  const triggerTeamEmote = useCallback(
+    (side: 'my' | 'opp', emoteId: ArenaEmoteId, senderName: string, senderUserId?: string) => {
+      emoteSeqRef.current += 1;
+      const nextSeq = emoteSeqRef.current;
+      const payload: ActiveArenaEmote = {
+        seq: nextSeq,
+        emoteId,
+        senderName,
+        senderUserId,
+      };
+      if (side === 'my') {
+        setMyEmote(payload);
+        scheduleTimeout(() => {
+          setMyEmote((curr) => (curr?.seq === nextSeq ? null : curr));
+        }, 2600);
+      } else {
+        setOppEmote(payload);
+        scheduleTimeout(() => {
+          setOppEmote((curr) => (curr?.seq === nextSeq ? null : curr));
+        }, 2600);
+      }
+      playSound('emote');
+    },
+    [scheduleTimeout]
+  );
+
+  const handleSendEmote = useCallback(
+    (emoteId: ArenaEmoteId) => {
+      if (state.gameOver || introPhase !== 'done') return;
+      const now = Date.now();
+      if (now < emoteCooldownUntil) return;
+
+      const senderName = myState.profile.nickname || 'Kamu';
+      const cooldownMs = 3000;
+      setEmoteCooldownLeftMs(cooldownMs);
+      setEmoteCooldownUntil(now + cooldownMs);
+      triggerTeamEmote('my', emoteId, senderName, myUserId);
+
+      broadcastEvent?.('emote', {
+        emoteId,
+        senderTeam: myTeam,
+        senderUserId: myUserId,
+        attackerName: senderName,
+      });
+
+      if (isBot && !gameOverRef.current) {
+        const counterPool = ARENA_EMOTES.filter((preset) => preset.id !== emoteId);
+        const botPreset = counterPool[Math.floor(Math.random() * counterPool.length)] ?? ARENA_EMOTES[0];
+        const botName = opponentState.profile.nickname || 'Bot BKN';
+        scheduleTimeout(() => {
+          if (!gameOverRef.current) {
+            triggerTeamEmote('opp', botPreset.id, botName, 'bot');
+          }
+        }, 950);
+      }
+    },
+    [
+      broadcastEvent,
+      emoteCooldownUntil,
+      introPhase,
+      isBot,
+      myState.profile.nickname,
+      myTeam,
+      myUserId,
+      opponentState.profile.nickname,
+      scheduleTimeout,
+      state.gameOver,
+      triggerTeamEmote,
+    ]
+  );
+
+  // Intro splash sequence (VS -> DUEL! -> Start), or skip straight to combat when reconnecting
   useEffect(() => {
     let cancelled = false;
     Promise.resolve().then(() => {
@@ -316,6 +455,18 @@ export default function ArenaView({
       setMuted(isSoundMuted());
       setBgmMutedState(isBgmMuted());
     });
+    if (skipIntroOnMountRef.current) {
+      const toastTimer = setTimeout(() => {
+        if (!cancelled) {
+          triggerBattleEvent('player_heal', 0, 'Tersambung kembali ke duel!', false);
+        }
+      }, 120);
+      return () => {
+        cancelled = true;
+        clearTimeout(toastTimer);
+        setBgmTrack('none');
+      };
+    }
     playSound('found_opponent');
     const t1 = setTimeout(() => {
       setIntroPhase('fight');
@@ -330,7 +481,41 @@ export default function ArenaView({
       clearTimeout(t2);
       setBgmTrack('none');
     };
-  }, []);
+  }, [triggerBattleEvent]);
+
+  // Publish latest local match progress so host/peers can resync returning/reconnecting players
+  useEffect(() => {
+    if (isBot || state.gameOver) return;
+    onMatchStateChange?.({
+      myHp: state.myHp,
+      opponentHp: state.opponentHp,
+      currentQIndex: state.currentQIndex,
+      timeLeft: state.timeLeft,
+    });
+  }, [
+    isBot,
+    onMatchStateChange,
+    state.myHp,
+    state.opponentHp,
+    state.currentQIndex,
+    state.timeLeft,
+    state.gameOver,
+  ]);
+
+  // Request live resync whenever device network returns or tab regains focus mid-duel
+  useEffect(() => {
+    if (isBot || state.gameOver || !onRequestResync || typeof window === 'undefined') return;
+    const handleRecover = () => {
+      if (document.visibilityState === 'hidden') return;
+      onRequestResync();
+    };
+    window.addEventListener('online', handleRecover);
+    document.addEventListener('visibilitychange', handleRecover);
+    return () => {
+      window.removeEventListener('online', handleRecover);
+      document.removeEventListener('visibilitychange', handleRecover);
+    };
+  }, [isBot, onRequestResync, state.gameOver]);
 
   // Arena dynamic BGM controller (speeds up on Final Clash / Sudden Death)
   useEffect(() => {
@@ -445,10 +630,10 @@ export default function ArenaView({
       setIsQuestionLocked(false);
       checkGameOver(myHp, oppHp, nextIdx);
       if (!gameOverRef.current) {
-        dispatch({ type: 'NEXT_QUESTION' });
+        dispatch({ type: 'NEXT_QUESTION', seconds: safeQuestionSeconds });
       }
     },
-    [checkGameOver]
+    [checkGameOver, safeQuestionSeconds]
   );
 
   // Question countdown timer (only runs after intro finishes)
@@ -478,14 +663,14 @@ export default function ArenaView({
           isCorrect: false,
           tkpScore: 0,
           damage: 0,
-          timeSpentSec: 20,
+          timeSpentSec: safeQuestionSeconds,
           isTimeout: true,
         });
       }
       dispatch({ type: 'RESET_COMBO' });
       nextQuestion(state.myHp, state.opponentHp, state.currentQIndex + 1);
     }
-  }, [introPhase, state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, currentQuestion, nextQuestion]);
+  }, [introPhase, state.timeLeft, state.gameOver, state.myHp, state.opponentHp, state.currentQIndex, currentQuestion, nextQuestion, safeQuestionSeconds]);
 
   // Real-time Mabar incoming events (handles both teammates and enemies!)
   useEffect(() => {
@@ -559,6 +744,31 @@ export default function ArenaView({
           false
         );
       }
+    } else if (opponentEvent.type === 'emote' && opponentEvent.emoteId) {
+      const preset = getArenaEmotePreset(opponentEvent.emoteId);
+      if (preset) {
+        const side: 'my' | 'opp' = fromMyTeam ? 'my' : 'opp';
+        const emoteId = preset.id;
+        scheduleTimeout(() => {
+          triggerTeamEmote(side, emoteId, actorName, opponentEvent.senderUserId);
+        }, 0);
+      }
+    } else if (opponentEvent.type === 'resync' && opponentEvent.resyncHydration) {
+      const hydration = opponentEvent.resyncHydration;
+      scheduleTimeout(() => {
+        dispatch({
+          type: 'HYDRATE_RESYNC',
+          myHp: hydration.myHp,
+          opponentHp: hydration.opponentHp,
+          currentQIndex: hydration.currentQIndex,
+          timeLeft: hydration.timeLeft,
+        });
+        checkGameOver(
+          hydration.myHp,
+          hydration.opponentHp,
+          Math.max(qIndexRef.current, hydration.currentQIndex)
+        );
+      }, 0);
     }
   }, [
     opponentEvent,
@@ -573,6 +783,8 @@ export default function ArenaView({
     opponentState.profile.selectedFormasi,
     launchUltimateCutscene,
     triggerBattleEvent,
+    triggerTeamEmote,
+    scheduleTimeout,
     checkGameOver,
   ]);
 
@@ -630,9 +842,10 @@ export default function ArenaView({
               q,
               pick,
               bot.formasi,
-              13,
+              Math.max(1, Math.round(safeQuestionSeconds * 0.65)),
               cappedCombo,
-              isFinalClashRef.current
+              isFinalClashRef.current,
+              safeQuestionSeconds
             );
             botComboMapRef.current[bot.userId] = result.isCorrect
               ? Math.min(rawCombo + 1, modeTuning.maxBotCombo)
@@ -742,6 +955,7 @@ export default function ArenaView({
     broadcastEvent,
     triggerBattleEvent,
     checkGameOver,
+    safeQuestionSeconds,
   ]);
 
   const handleAnswer = useCallback(
@@ -769,11 +983,12 @@ export default function ArenaView({
         myState.profile.selectedFormasi,
         state.timeLeft,
         state.combo,
-        isFinalClash
+        isFinalClash,
+        safeQuestionSeconds
       );
 
       // Catat statistik & riwayat lengkap jawaban duel
-      const timeSpentSec = Math.max(1, 20 - state.timeLeft);
+      const timeSpentSec = Math.max(1, safeQuestionSeconds - state.timeLeft);
       if (result.isCorrect) {
         statsRef.current.correctCount += 1;
         dispatch({ type: 'INCREMENT_COMBO' });
@@ -899,6 +1114,7 @@ export default function ArenaView({
       nextQuestion,
       scheduleTimeout,
       triggerBattleEvent,
+      safeQuestionSeconds,
     ]
   );
 
@@ -1189,6 +1405,11 @@ export default function ArenaView({
                   Fokus: {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.short ?? arenaFocus}
                 </span>
               )}
+              {safeQuestionSeconds !== DEFAULT_ARENA_QUESTION_SECONDS && (
+                <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-1 rounded-xl bg-sky-500/15 border border-sky-400/35 text-sky-300 tabular-nums">
+                  ⏱ {safeQuestionSeconds}s/soal
+                </span>
+              )}
               <span className="text-[11px] font-display font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-xl bg-[#131c31] border border-slate-700 text-amber-400">
                 {isBot
                   ? `${BATTLE_MODE_INFO[battleMode].short} · ${BOT_DIFFICULTY_INFO[botDifficulty].label}`
@@ -1274,6 +1495,16 @@ export default function ArenaView({
             isFinalClash={isFinalClash}
             isSuddenDeath={isSuddenDeath}
             event={battleEvent}
+            myEmote={myEmote}
+            oppEmote={oppEmote}
+          />
+
+          {/* Taunt Emote Bar */}
+          <ArenaEmoteBar
+            onSendEmote={handleSendEmote}
+            cooldownLeftMs={emoteCooldownLeftMs}
+            disabled={state.gameOver || introPhase !== 'done'}
+            variant="arena"
           />
         </div>
 
@@ -1283,6 +1514,7 @@ export default function ArenaView({
             <QuestionCard
               question={currentQuestion}
               timeLeft={state.timeLeft}
+              totalSeconds={safeQuestionSeconds}
               questionNumber={Math.min(state.currentQIndex + 1, NORMAL_ROUND_COUNT)}
               totalQuestions={NORMAL_ROUND_COUNT}
               onAnswer={handleAnswer}
@@ -1325,7 +1557,7 @@ export default function ArenaView({
             <p className="text-xs text-slate-400 mb-4">
               {isBot
                 ? 'Progres latihan saat ini akan hilang dan kamu kembali ke lobby.'
-                : 'Keluar di tengah duel akan membatalkan pertandingan ini.'}
+                : 'Keluar lewat tombol ini dianggap menyerah. Jika hanya ingin lanjut lagi nanti / sinyal putus, tutup atau muat ulang tab lalu masuk kembali pakai kode room.'}
             </p>
             <div className="flex gap-2">
               <button
@@ -1341,7 +1573,7 @@ export default function ArenaView({
                 }}
                 className="flex-1 py-2.5 bg-red-500 hover:bg-red-400 text-white font-display font-black text-sm rounded-xl border-b-4 border-red-700 active:border-b-0 cursor-pointer"
               >
-                Keluar
+                {isBot ? 'Keluar' : 'Menyerah'}
               </button>
             </div>
           </motion.div>

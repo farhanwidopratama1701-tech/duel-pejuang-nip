@@ -9,6 +9,7 @@ export interface StudyCatalogCard {
   track: ExamTrack;
   trackLabel: string;
   kategoriFilter?: Kategori;
+  scoreScale?: '5-4-3-2-1' | '1-4';
   status: StudyModuleStatus;
   accent: 'sky' | 'amber' | 'emerald' | 'violet' | 'rose' | 'teal';
   emoji: string;
@@ -127,40 +128,34 @@ export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
         slug: 'stan-tpa',
         title: 'Tes Potensi Akademik',
         description:
-          'Seleksi lanjutan PKN STAN: penalaran verbal, numerik cepat, dan logika tingkat kesulitan di atas TIU SKD standar.',
+          'Seleksi lanjutan PKN STAN: analogi verbal, silogisme majemuk, deret campuran dua larik, aljabar cepat, dan penalaran analitis.',
         track: 'kedinasan',
         trackLabel: 'Sekolah Kedinasan',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'violet',
         emoji: '🎓',
-        roadmapNote:
-          'Sembari menunggu paket TPA STAN dibuka, kamu sudah bisa melatih dasar logika & hitungan pada modul TIU SKD CPNS.',
       },
       {
         slug: 'stan-tbi',
         title: 'Tes Bahasa Inggris',
         description:
-          'Seleksi lanjutan PKN STAN: Structure & Written Expression, Error Recognition, serta Reading Comprehension akademik.',
+          'Seleksi lanjutan PKN STAN: Structure & Written Expression, Inversion, Subjunctive, Error Recognition, & Reading bergaya TOEFL ITP.',
         track: 'kedinasan',
         trackLabel: 'Sekolah Kedinasan',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'sky',
         emoji: '📘',
-        roadmapNote:
-          'Sedang dalam tahap kurasi soal Structure, Written Expression, dan bacaan bergaya TOEFL ITP.',
       },
       {
         slug: 'stis-math',
         title: 'Matematika STIS',
         description:
-          'Seleksi lanjutan Polstat STIS: aljabar lanjut, fungsi, trigonometri, kalkulus dasar, peluang, & kombinatorika.',
+          'Seleksi lanjutan Polstat STIS: logaritma, persamaan kuadrat, fungsi komposisi-invers, trigonometri, limit, turunan, peluang, & statistika.',
         track: 'kedinasan',
         trackLabel: 'Sekolah Kedinasan',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'amber',
         emoji: '📐',
-        roadmapNote:
-          'Modul Matematika SMA lanjutan khusus seleksi Polstat STIS dijadwalkan pada rilis jalur Kedinasan.',
       },
     ],
   },
@@ -173,40 +168,37 @@ export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
         slug: 'pppk-manajerial',
         title: 'Manajerial',
         description:
-          'Soal kompetensi manajerial PPPK: studi kasus integritas, kerja sama, dan pengambilan keputusan ber-skor 1–4 tiap opsi.',
+          'Soal kompetensi manajerial PPPK: integritas, kerja sama, komunikasi, orientasi hasil, & keputusan ber-skor 1–4 tiap opsi A–D.',
         track: 'pppk',
         trackLabel: 'PPPK',
-        status: 'coming_soon',
+        scoreScale: '1-4',
+        status: 'active',
         accent: 'amber',
         emoji: '🧭',
-        roadmapNote:
-          'Skema skor 1–4 Manajerial PPPK sedang disiapkan. Untuk saat ini, pola sikap kerja ASN serupa dapat dilatih di modul TKP.',
       },
       {
         slug: 'pppk-sosiokultural',
         title: 'Sosiokultural',
         description:
-          'Soal kompetensi sosiokultural PPPK tentang perekat bangsa, kepekaan konflik sosial, empati, & pelayanan inklusif.',
+          'Soal kompetensi sosiokultural PPPK tentang perekat bangsa, kepekaan konflik sosial, empati, & pelayanan inklusif ber-skor 1–4.',
         track: 'pppk',
         trackLabel: 'PPPK',
-        status: 'coming_soon',
+        scoreScale: '1-4',
+        status: 'active',
         accent: 'emerald',
         emoji: '🤝',
-        roadmapNote:
-          'Akan memakai penilaian bertingkat 1–4 pada studi kasus pelayanan masyarakat multikultural.',
       },
       {
         slug: 'pppk-wawancara',
         title: 'Wawancara',
         description:
-          'Soal wawancara tertulis PPPK berbasis komputer mengukur integritas, etika, komitmen pelayanan, dan moralitas kerja.',
+          'Soal wawancara tertulis PPPK berbasis komputer mengukur integritas, antikorupsi, netralitas, dan moralitas ASN ber-skor 1–4.',
         track: 'pppk',
         trackLabel: 'PPPK',
-        status: 'coming_soon',
+        scoreScale: '1-4',
+        status: 'active',
         accent: 'sky',
         emoji: '🎙️',
-        roadmapNote:
-          'Modul simulasi wawancara tertulis 10 butir/sesi dijadwalkan rilis bersamaan paket PPPK gelombang berikutnya.',
       },
       {
         slug: 'pppk-teknis-pendidikan',
@@ -258,14 +250,12 @@ export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
         slug: 'skb-psikotes',
         title: 'Tes Psikotes',
         description:
-          'Latihan psikotes kecepatan & ketelitian SKB instansi: tes kecermatan, angka hilang, huruf hilang, dan simbol hilang.',
+          'Latihan psikotes kecepatan & ketelitian SKB instansi: tes kecermatan angka hilang, huruf hilang, simbol hilang, & ketelitian data (Mode 60s).',
         track: 'psikotes-skb',
         trackLabel: 'Psikotes SKB',
-        status: 'coming_soon',
+        status: 'active',
         accent: 'rose',
         emoji: '🎯',
-        roadmapNote:
-          'Mode kecermatan berjangka waktu cepat (timer ketat per kolom) sedang dirancang sebagai mode latihan terpisah pada Phase 2.',
       },
     ],
   },
@@ -277,8 +267,13 @@ export function countQuestionsForCard(
   card: StudyCatalogCard,
   playableQuestions: readonly Question[]
 ): number {
-  if (card.status !== 'active' || !card.kategoriFilter) {
+  if (card.status !== 'active') {
     return 0;
   }
-  return playableQuestions.filter((q) => q.kategori === card.kategoriFilter).length;
+  if (card.kategoriFilter) {
+    return playableQuestions.filter(
+      (q) => !q.moduleSlug && q.kategori === card.kategoriFilter
+    ).length;
+  }
+  return playableQuestions.filter((q) => q.moduleSlug === card.slug).length;
 }

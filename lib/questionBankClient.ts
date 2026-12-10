@@ -5,6 +5,7 @@ import type { TryoutQuestion } from './tryoutTypes';
 const IDB_DB_NAME = 'duel-pejuang-nip-bank';
 const IDB_STORE_NAME = 'packs';
 const IDB_BANK_KEY = 'skd-full-bank';
+const IDB_EXTRA_TRACKS_KEY = 'extra-tracks-v1';
 const PACK_LIST: QuestionPackSlug[] = ['twk', 'tiu', 'tkp'];
 
 interface CachedIdbBankRecord {
@@ -16,9 +17,15 @@ interface CachedIdbBankRecord {
 let cachedBank: Question[] | null = null;
 let cachedVersion: string | null = null;
 let pendingBankPromise: Promise<Question[]> | null = null;
+let cachedExtraTracks: Question[] | null = null;
+let pendingExtraTracksPromise: Promise<Question[]> | null = null;
 
 export function getCachedQuestionBank(): Question[] {
   return cachedBank ?? [];
+}
+
+export function getCachedExtraTrackQuestions(): Question[] {
+  return cachedExtraTracks ?? [];
 }
 
 export function getCachedQuestionBankVersion(): string | null {
@@ -62,14 +69,14 @@ function openBankIdb(): Promise<IDBDatabase | null> {
   });
 }
 
-async function readIdbBank(): Promise<CachedIdbBankRecord | null> {
+async function readIdbBank(storeKey = IDB_BANK_KEY): Promise<CachedIdbBankRecord | null> {
   const db = await openBankIdb();
   if (!db) return null;
   return new Promise((resolve) => {
     try {
       const tx = db.transaction(IDB_STORE_NAME, 'readonly');
       const store = tx.objectStore(IDB_STORE_NAME);
-      const req = store.get(IDB_BANK_KEY);
+      const req = store.get(storeKey);
       req.onsuccess = () => {
         const val = req.result as CachedIdbBankRecord | undefined;
         resolve(val && Array.isArray(val.questions) ? val : null);
@@ -84,13 +91,13 @@ async function readIdbBank(): Promise<CachedIdbBankRecord | null> {
   });
 }
 
-async function writeIdbBank(record: CachedIdbBankRecord): Promise<void> {
+async function writeIdbBank(record: CachedIdbBankRecord, storeKey = IDB_BANK_KEY): Promise<void> {
   const db = await openBankIdb();
   if (!db) return;
   await new Promise<void>((resolve) => {
     try {
       const tx = db.transaction(IDB_STORE_NAME, 'readwrite');
-      tx.objectStore(IDB_STORE_NAME).put(record, IDB_BANK_KEY);
+      tx.objectStore(IDB_STORE_NAME).put(record, storeKey);
       tx.oncomplete = () => {
         db.close();
         resolve();
@@ -221,4 +228,79 @@ export async function loadQuestionBank(): Promise<Question[]> {
   })();
 
   return pendingBankPromise;
+}
+
+/**
+ * Muat bank soal Jalur Lanjutan (PPPK 1-4, Psikotes SKB, & Kedinasan STAN/STIS) dari /api/questions/tracks
+ * dengan cache IndexedDB berversi supaya terpisah rapi dari bank SKD 5.000.
+ */
+export async function loadExtraTrackQuestions(): Promise<Question[]> {
+  if (cachedExtraTracks && cachedExtraTracks.length > 0) {
+    return cachedExtraTracks;
+  }
+  if (pendingExtraTracksPromise) {
+    return pendingExtraTracksPromise;
+  }
+
+  pendingExtraTracksPromise = (async () => {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 12_000);
+    try {
+      const [idbRecord, manifest] = await Promise.all([
+        readIdbBank(IDB_EXTRA_TRACKS_KEY),
+        fetchManifestWithTimeout(2_500),
+      ]);
+
+      if (idbRecord && idbRecord.questions.length > 0) {
+        const versionMatches = !manifest || idbRecord.version === manifest.version;
+        if (versionMatches) {
+          const playableCached = idbRecord.questions.filter(isPlayableQuestion);
+          if (playableCached.length > 0) {
+            cachedExtraTracks = playableCached;
+            return playableCached;
+          }
+        }
+      }
+
+      const res = await fetch('/api/questions/tracks', {
+        method: 'GET',
+        signal: controller.signal,
+      });
+      if (!res.ok) {
+        if (idbRecord?.questions?.length) {
+          cachedExtraTracks = idbRecord.questions.filter(isPlayableQuestion);
+          return cachedExtraTracks;
+        }
+        throw new Error(`HTTP ${res.status} saat memuat bank jalur lanjutan`);
+      }
+
+      const json = (await res.json()) as {
+        ok?: boolean;
+        version?: string;
+        questions?: Question[];
+      };
+      if (!json?.ok || !Array.isArray(json.questions)) {
+        throw new Error('Respons bank jalur lanjutan tidak valid');
+      }
+
+      const playable = json.questions.filter(isPlayableQuestion);
+      cachedExtraTracks = playable;
+      const version = json.version ?? manifest?.version ?? `ext-${Date.now()}`;
+      void writeIdbBank({ version, savedAt: Date.now(), questions: playable }, IDB_EXTRA_TRACKS_KEY);
+      return playable;
+    } catch {
+      const idbFallback = await readIdbBank(IDB_EXTRA_TRACKS_KEY);
+      if (idbFallback?.questions?.length) {
+        const playable = idbFallback.questions.filter(isPlayableQuestion);
+        cachedExtraTracks = playable;
+        return playable;
+      }
+      return [];
+    } finally {
+      clearTimeout(timeoutId);
+      pendingExtraTracksPromise = null;
+    }
+  })();
+
+  return pendingExtraTracksPromise;
 }

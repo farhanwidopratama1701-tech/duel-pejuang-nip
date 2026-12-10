@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AlertTriangle, ArrowLeft, BookOpen, Clock, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getPlayableQuestionBank } from '@/lib/server/questionBank';
+import { getExtraTrackQuestions, getPlayableQuestionBank } from '@/lib/server/questionBank';
 import { STUDY_MATERIALS, matchModuleQuestions } from '@/lib/studyMaterials';
 
 export function generateStaticParams() {
@@ -41,9 +41,11 @@ export default async function MateriDetailPage({
   const mod = STUDY_MATERIALS.find((m) => m.id === slug);
   if (!mod) notFound();
 
-  const playable = getPlayableQuestionBank();
+  const playable = [...getPlayableQuestionBank(), ...getExtraTrackQuestions()];
   const modQuestions = matchModuleQuestions(mod, playable);
-  const siblings = STUDY_MATERIALS.filter((m) => m.kategori === mod.kategori && m.id !== mod.id);
+  const siblings = STUDY_MATERIALS.filter((m) =>
+    mod.moduleSlug ? Boolean(m.moduleSlug) && m.id !== mod.id : !m.moduleSlug && m.kategori === mod.kategori && m.id !== mod.id
+  );
 
   return (
     <div className="min-h-screen bg-[#0b1120] text-slate-100">
@@ -64,7 +66,7 @@ export default async function MateriDetailPage({
           <header className="rounded-3xl border border-slate-800 bg-[#11192c] p-6 sm:p-8">
             <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
               <span className="rounded-md border border-sky-400/40 bg-sky-500/15 px-2.5 py-0.5 font-display font-black text-sky-300">
-                {mod.kategori} SKD
+                {mod.trackLabel ?? `${mod.kategori} SKD`}
               </span>
               <span className="inline-flex items-center gap-1 text-slate-400">
                 <Clock className="h-3.5 w-3.5" /> {mod.readMinutes} menit baca · {modQuestions.length.toLocaleString('id-ID')} soal latihan terkait
@@ -85,10 +87,10 @@ export default async function MateriDetailPage({
                 Latihan Langsung Topik Ini
               </Link>
               <Link
-                href={`/latihan-soal/${mod.kategori.toLowerCase()}`}
+                href={`/latihan-soal/${mod.moduleSlug ?? mod.kategori.toLowerCase()}`}
                 className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-700 bg-[#18233d] px-4 py-2.5 text-sm font-display font-extrabold text-sky-300 hover:border-sky-400"
               >
-                Bank Soal {mod.kategori} →
+                Bank Soal {mod.trackLabel ?? mod.kategori} →
               </Link>
             </div>
           </header>

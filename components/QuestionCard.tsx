@@ -9,6 +9,7 @@ import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 interface QuestionCardProps {
   question: Question;
   timeLeft: number;
+  totalSeconds?: number;
   questionNumber: number;
   totalQuestions: number;
   onAnswer: (option: string) => void;
@@ -33,6 +34,7 @@ const KATEGORI_BADGE: Record<string, string> = {
 export default function QuestionCard({
   question,
   timeLeft,
+  totalSeconds = 20,
   questionNumber,
   totalQuestions,
   onAnswer,
@@ -45,9 +47,10 @@ export default function QuestionCard({
   selectedOption = null,
   isSuddenDeath = false,
 }: QuestionCardProps) {
-  const timerPct = (timeLeft / 20) * 100;
-  const isPanic = timeLeft <= 5 && timeLeft > 0 && !selectedOption;
-  const isWarn = timeLeft <= 10 && !isPanic;
+  const safeTotal = Math.max(1, totalSeconds);
+  const timerPct = Math.max(0, Math.min(100, (timeLeft / safeTotal) * 100));
+  const isPanic = timeLeft <= Math.min(5, Math.max(3, Math.floor(safeTotal * 0.25))) && timeLeft > 0 && !selectedOption;
+  const isWarn = timeLeft <= Math.max(6, Math.round(safeTotal * 0.45)) && !isPanic;
   const timerBarColor = isPanic ? 'bg-red-500' : isWarn ? 'bg-amber-500' : 'bg-emerald-500';
   const bestTkpKey = question.kategori === 'TKP' ? getBestTkpOption(question) : null;
   const chosenTkpVal =

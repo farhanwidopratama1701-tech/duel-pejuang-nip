@@ -19,7 +19,7 @@ import {
   Zap,
 } from 'lucide-react';
 import type { Kategori } from '@/lib/types';
-import { formatSubkategori } from '@/lib/gameLogic';
+import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import {
   OPTION_KEYS,
@@ -96,10 +96,12 @@ function QuestionStudyCard({
 
   const statusText = (() => {
     if (ev.status === 'perfect') {
-      return question.kategori === 'TKP' ? `Skor Maks (${ev.tkpScore}/${ev.bestTkpScore})` : 'Benar';
+      return hasWeightedOptionScores(question)
+        ? `Skor Maks (${ev.tkpScore}/${ev.bestTkpScore})`
+        : 'Benar';
     }
     if (ev.status === 'suboptimal') {
-      return `TKP ${ev.tkpScore}/${ev.bestTkpScore}`;
+      return `Skor ${ev.tkpScore}/${ev.bestTkpScore}`;
     }
     if (ev.status === 'unanswered') {
       return isTimeout ? 'Waktu Habis' : 'Tidak Dijawab';
@@ -145,7 +147,7 @@ function QuestionStudyCard({
             <div className="flex items-center gap-1.5 flex-wrap mb-1.5">
               <span className="font-display font-black text-xs text-slate-200">No. {number}</span>
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[question.kategori]}`}>
-                {question.kategori}
+                {getQuestionBadgeLabel(question)}
               </span>
               <span className="text-[11px] font-bold text-slate-400 truncate max-w-[180px]">
                 {subLabel}
@@ -212,7 +214,8 @@ function QuestionStudyCard({
                 {OPTION_KEYS.filter((k) => Boolean(question.pilihan[k])).map((k) => {
                   const isBest = k === ev.bestKey;
                   const isUserPick = k === chosen;
-                  const tkpVal = question.kategori === 'TKP' ? (question.tkpScores?.[k] ?? 0) : null;
+                  const isWeighted = hasWeightedOptionScores(question);
+                  const tkpVal = isWeighted ? (question.tkpScores?.[k] ?? 0) : null;
 
                   let rowClass = 'border-slate-800 bg-[#131c31] text-slate-300';
                   if (isBest) {
@@ -248,7 +251,7 @@ function QuestionStudyCard({
                         )}
                         {isBest && (
                           <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-emerald-500 text-slate-950">
-                            {question.kategori === 'TKP' ? 'Terbaik' : 'Kunci'}
+                            {hasWeightedOptionScores(question) ? 'Terbaik' : 'Kunci'}
                           </span>
                         )}
                         {isUserPick && !isBest && (

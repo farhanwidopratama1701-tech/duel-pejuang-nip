@@ -7,7 +7,7 @@ import {
   type TryoutSesiRingkas,
 } from './tryoutTypes';
 import type { DuelStats } from '@/components/ArenaView';
-import { formatSubkategori, getBestTkpOption } from './gameLogic';
+import { formatSubkategori, getBestTkpOption, hasWeightedOptionScores } from './gameLogic';
 
 export const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
 export type OptionKey = (typeof OPTION_KEYS)[number];
@@ -402,11 +402,12 @@ export function buildTryoutReviewEntries(result: TryoutResult): ReviewEntry[] {
 
 export function evaluateReviewEntry(entry: ReviewEntry): EvaluatedReviewEntry {
   const { question, chosen } = entry;
-  const bestKey = question.kategori === 'TKP' ? getBestTkpOption(question) : question.jawaban;
+  const isWeighted = hasWeightedOptionScores(question);
+  const bestKey = isWeighted ? getBestTkpOption(question) : question.jawaban;
 
   const rankedTkpOptions =
-    question.kategori === 'TKP' && question.tkpScores
-      ? OPTION_KEYS.filter((k) => Boolean(question.pilihan[k]))
+    isWeighted && question.tkpScores
+      ? OPTION_KEYS.filter((k) => Boolean(question.pilihan[k]?.trim()))
           .map((k) => ({
             key: k,
             score: question.tkpScores?.[k] ?? 0,
@@ -415,16 +416,17 @@ export function evaluateReviewEntry(entry: ReviewEntry): EvaluatedReviewEntry {
           .sort((a, b) => b.score - a.score)
       : [];
 
-  const bestTkpScore = rankedTkpOptions[0]?.score ?? 5;
+  const defaultMaxScore = question.scoreScale === '1-4' ? 4 : 5;
+  const bestTkpScore = rankedTkpOptions[0]?.score ?? defaultMaxScore;
   const tkpScore =
-    question.kategori === 'TKP' && question.tkpScores && chosen
+    isWeighted && question.tkpScores && chosen
       ? (question.tkpScores[chosen as OptionKey] ?? 0)
       : null;
 
   let status: ReviewStatus;
   if (!chosen) {
     status = 'unanswered';
-  } else if (question.kategori === 'TKP' && question.tkpScores) {
+  } else if (isWeighted && question.tkpScores) {
     status = (tkpScore ?? 0) >= bestTkpScore ? 'perfect' : 'suboptimal';
   } else {
     status = chosen === question.jawaban ? 'perfect' : 'wrong';

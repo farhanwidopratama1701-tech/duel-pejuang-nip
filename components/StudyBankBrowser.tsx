@@ -3,7 +3,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { Bookmark, BookOpen, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Lightbulb, Play, Search } from 'lucide-react';
 import type { Kategori, Question } from '@/lib/types';
-import { formatSubkategori } from '@/lib/gameLogic';
+import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
 import {
   OPTION_KEYS,
@@ -18,6 +18,7 @@ interface StudyBankBrowserProps {
   onToggleBookmark: (id: string) => void;
   onStartFilteredPractice: (title: string, pool: Question[]) => void;
   initialPilar?: 'ALL' | Kategori;
+  hidePilarTabs?: boolean;
 }
 
 const PAGE_SIZE = 15;
@@ -34,6 +35,7 @@ export default function StudyBankBrowser({
   onToggleBookmark,
   onStartFilteredPractice,
   initialPilar = 'ALL',
+  hidePilarTabs = false,
 }: StudyBankBrowserProps) {
   const [pilar, setPilar] = useState<'ALL' | Kategori>(initialPilar);
   const [topic, setTopic] = useState<string>('ALL');
@@ -113,27 +115,29 @@ export default function StudyBankBrowser({
 
       {/* Filters */}
       <div className="flex flex-col gap-2">
-        <div className="flex flex-wrap gap-1.5">
-          {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
-            <button
-              key={kat}
-              type="button"
-              onClick={() => {
-                playSound('click');
-                setPilar(kat);
-                setTopic('ALL');
-                setPage(1);
-              }}
-              className={`px-2.5 py-1.5 rounded-xl border text-[11px] font-display font-black cursor-pointer transition-colors ${
-                pilar === kat
-                  ? 'bg-sky-500/20 border-sky-400 text-sky-200'
-                  : 'bg-[#0d1527] border-slate-800 text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              {kat === 'ALL' ? 'Semua Pilar' : kat}
-            </button>
-          ))}
-        </div>
+        {!hidePilarTabs && (
+          <div className="flex flex-wrap gap-1.5">
+            {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
+              <button
+                key={kat}
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  setPilar(kat);
+                  setTopic('ALL');
+                  setPage(1);
+                }}
+                className={`px-2.5 py-1.5 rounded-xl border text-[11px] font-display font-black cursor-pointer transition-colors ${
+                  pilar === kat
+                    ? 'bg-sky-500/20 border-sky-400 text-sky-200'
+                    : 'bg-[#0d1527] border-slate-800 text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                {kat === 'ALL' ? 'Semua Pilar' : kat}
+              </button>
+            ))}
+          </div>
+        )}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <select
@@ -232,7 +236,7 @@ export default function StudyBankBrowser({
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-1.5 flex-wrap mb-1">
                         <span className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded border ${KATEGORI_BADGE[q.kategori]}`}>
-                          {q.kategori}
+                          {getQuestionBadgeLabel(q)}
                         </span>
                         <span className="text-[11px] font-bold text-slate-400 truncate max-w-[200px]">
                           {subLabel}
@@ -267,7 +271,8 @@ export default function StudyBankBrowser({
                     <div className="flex flex-col gap-1">
                       {OPTION_KEYS.filter((k) => Boolean(q.pilihan[k])).map((k) => {
                         const isBest = k === ev.bestKey;
-                        const tkpVal = q.kategori === 'TKP' ? (q.tkpScores?.[k] ?? 0) : null;
+                        const isWeighted = hasWeightedOptionScores(q);
+                        const tkpVal = isWeighted ? (q.tkpScores?.[k] ?? 0) : null;
                         return (
                           <div
                             key={k}
@@ -288,7 +293,7 @@ export default function StudyBankBrowser({
                             )}
                             {isBest && (
                               <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-emerald-500 text-slate-950 flex-shrink-0">
-                                {q.kategori === 'TKP' ? 'Terbaik' : 'Kunci'}
+                                {hasWeightedOptionScores(q) ? 'Terbaik' : 'Kunci'}
                               </span>
                             )}
                           </div>
@@ -299,7 +304,7 @@ export default function StudyBankBrowser({
                     <div className="rounded-xl border border-indigo-500/30 bg-indigo-950/30 p-2.5 flex flex-col gap-2">
                       <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-extrabold text-indigo-300">
                         <Lightbulb className="w-3.5 h-3.5 text-amber-400" />
-                        Pembahasan ({ev.bestKey ? (q.kategori === 'TKP' ? `Terbaik: ${ev.bestKey}` : `Kunci: ${ev.bestKey}`) : '-'})
+                        Pembahasan ({ev.bestKey ? (hasWeightedOptionScores(q) ? `Terbaik: ${ev.bestKey}` : `Kunci: ${ev.bestKey}`) : '-'})
                       </span>
                       {sections.map((sec, sIdx) => (
                         <div key={sIdx} className="rounded-lg bg-[#0d1527] border border-slate-800 px-2.5 py-2">
