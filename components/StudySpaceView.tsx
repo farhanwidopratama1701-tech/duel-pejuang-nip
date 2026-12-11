@@ -1086,7 +1086,7 @@ export default function StudySpaceView({
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
           {/* Paket Belajar Offline PWA */}
           <details className="self-start rounded-2xl border border-slate-800 bg-[#131c31]">
-            <summary className="min-h-[48px] cursor-pointer px-3.5 py-3 text-xs font-display font-extrabold text-white marker:text-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
+            <summary className="min-h-[40px] cursor-pointer px-3.5 py-2 text-xs font-display font-extrabold text-white marker:text-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
               Paket soal offline
               <span className="ml-2 text-[10px] font-sans font-medium text-slate-400">
                 {offlinePackState === 'ready'
@@ -1154,14 +1154,11 @@ export default function StudySpaceView({
 
           {/* Smart Drill Adaptif */}
           {smartDrill.questions.length > 0 && (
-            <div className="rounded-2xl border border-indigo-500/40 bg-gradient-to-br from-indigo-950/70 via-[#131c31] to-sky-950/40 px-3.5 py-3 flex items-center justify-between gap-2.5">
-              <div className="min-w-0">
-                <span className="inline-flex items-center gap-1 text-[10px] font-display font-black uppercase tracking-wider text-amber-300">
-                  <Target className="w-3.5 h-3.5 text-amber-400" />
-                  Smart Drill Adaptif · {smartDrill.questions.length} Soal
-                </span>
-                <p className="font-display font-black text-xs sm:text-sm text-white mt-0.5 truncate">
-                  {smartDrill.title}
+            <div className="rounded-2xl border border-indigo-500/40 bg-gradient-to-br from-indigo-950/70 via-[#131c31] to-sky-950/40 px-3.5 py-2 flex items-center justify-between gap-2.5">
+              <div className="flex min-w-0 items-center gap-1.5">
+                <Target className="w-3.5 h-3.5 flex-shrink-0 text-amber-400" />
+                <p className="font-display font-black text-xs text-white truncate">
+                  {smartDrill.title} · {smartDrill.questions.length} soal
                 </p>
               </div>
               <div className="flex items-center gap-1.5 flex-shrink-0">

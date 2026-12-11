@@ -19,7 +19,7 @@ Audit mencakup beranda, pengaturan profil, Mabar, direktori belajar, Tryout, lea
 
 - **BUG-01 — diperbaiki di kode:** pencarian direktori kini mencocokkan judul, deskripsi, slug, kategori, dan nama grup; `TIU`, `TWK`, dan `TKP` mendapat tes regresi.
 - **CONTENT-01 — diperbaiki di kode:** FAQ publik mengambil jumlah soal Mini langsung dari konfigurasi `TRYOUT_MODE_INFO`, bukan angka yang ditulis terpisah. Tes juga memastikan konfigurasi Mini sejalan dengan jumlah soal yang dipilih.
-- **UX-01 — diperbaiki di kode:** panel paket offline kini bisa dibuka saat diperlukan; Smart Drill tetap terlihat dan tes E2E memeriksa keadaan tutup/buka.
+- **UX-01 — diperbaiki di kode:** panel paket offline kini bisa dibuka saat diperlukan, Smart Drill dibuat lebih ringkas, dan tes E2E memeriksa judul modul pertama terlihat di atas navigasi bawah serta keadaan panel tutup/buka.
 - **TECH-01 — belum diubah:** peringatan preload font masih berupa catatan performa, bukan bug UI yang terkonfirmasi.
 
 ## Temuan
