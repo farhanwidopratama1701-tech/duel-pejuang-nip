@@ -13,6 +13,13 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await expect(page.getByText('5.000 soal SKD aktif')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
+    const offlinePack = page.locator('details').filter({ hasText: 'Paket soal offline' });
+    await expect(offlinePack).toHaveCount(1);
+    await expect(offlinePack.getByRole('button')).toBeHidden();
+    await offlinePack.locator('summary').click();
+    await expect(offlinePack.getByRole('button')).toBeVisible();
+    await offlinePack.locator('summary').click();
+
     // Search filter + verify formerly coming_soon PPPK Teknis Pendidikan opens active workspace cleanly
     const searchInput = page.getByPlaceholder(/Cari modul jalur/i);
     await searchInput.fill('PPPK');

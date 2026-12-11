@@ -1085,58 +1085,72 @@ export default function StudySpaceView({
         {/* Offline PWA Strip + Smart Drill */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
           {/* Paket Belajar Offline PWA */}
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] px-3.5 py-3 flex items-center justify-between gap-2.5">
-            <div className="flex items-center gap-2.5 min-w-0">
-              <div
-                className={`w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${
-                  offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/15 text-sky-300'
-                }`}
-              >
-                {offlinePackState === 'ready' ? <Wifi className="w-4 h-4" /> : <Download className="w-4 h-4" />}
-              </div>
-              <div className="min-w-0">
-                <p className="text-xs font-display font-extrabold text-white">
-                  {offlinePackState === 'ready' ? 'Paket Bank Soal Tersimpan Offline' : 'Simpan Paket Soal Offline'}
-                </p>
-                <p className="text-[10px] text-slate-400 truncate">
-                  {offlinePackState === 'ready'
-                    ? offlineSavedAt
-                      ? `${playableQuestions.length.toLocaleString('id-ID')} soal siap offline · ${new Date(offlineSavedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}`
-                      : `${playableQuestions.length.toLocaleString('id-ID')} soal sudah ter-cache untuk belajar tanpa kuota`
-                    : offlinePackState === 'error'
-                      ? 'Gagal menyimpan cache — cek koneksi lalu coba lagi'
-                      : `Unduh ${playableQuestions.length.toLocaleString('id-ID')} soal & shard SKD ke penyimpanan perangkat`}
-                </p>
+          <details className="self-start rounded-2xl border border-slate-800 bg-[#131c31]">
+            <summary className="min-h-[48px] cursor-pointer px-3.5 py-3 text-xs font-display font-extrabold text-white marker:text-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
+              Paket soal offline
+              <span className="ml-2 text-[10px] font-sans font-medium text-slate-400">
+                {offlinePackState === 'ready'
+                  ? 'Tersimpan'
+                  : offlinePackState === 'error'
+                    ? 'Gagal menyimpan'
+                    : `${playableQuestions.length.toLocaleString('id-ID')} soal tersedia`}
+              </span>
+            </summary>
+            <div className="px-3.5 pb-3.5">
+              <div className="flex items-center justify-between gap-2.5 border-t border-slate-800 pt-3">
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <div
+                    className={`w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${
+                      offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/15 text-sky-300'
+                    }`}
+                  >
+                    {offlinePackState === 'ready' ? <Wifi className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-xs font-display font-extrabold text-white">
+                      {offlinePackState === 'ready' ? 'Paket Bank Soal Tersimpan Offline' : 'Simpan Paket Soal Offline'}
+                    </p>
+                    <p className="text-[10px] text-slate-400 truncate">
+                      {offlinePackState === 'ready'
+                        ? offlineSavedAt
+                          ? `${playableQuestions.length.toLocaleString('id-ID')} soal siap offline · ${new Date(offlineSavedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}`
+                          : `${playableQuestions.length.toLocaleString('id-ID')} soal sudah ter-cache untuk belajar tanpa kuota`
+                        : offlinePackState === 'error'
+                          ? 'Gagal menyimpan cache — cek koneksi lalu coba lagi'
+                          : `Unduh ${playableQuestions.length.toLocaleString('id-ID')} soal & shard SKD ke penyimpanan perangkat`}
+                    </p>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  disabled={offlinePackState === 'saving'}
+                  onClick={handleSaveOfflinePack}
+                  className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-[11px] font-display font-black flex items-center gap-1.5 flex-shrink-0 cursor-pointer disabled:opacity-60 ${
+                    offlinePackState === 'ready'
+                      ? 'bg-[#18233d] hover:bg-[#1f2d4f] border-slate-700 text-emerald-300'
+                      : 'bg-sky-500 hover:bg-sky-400 border-sky-400/50 text-white'
+                  }`}
+                >
+                  {offlinePackState === 'saving' ? (
+                    <>
+                      <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                      Menyimpan…
+                    </>
+                  ) : offlinePackState === 'ready' ? (
+                    <>
+                      <CheckCircle className="w-3.5 h-3.5" />
+                      Perbarui
+                    </>
+                  ) : (
+                    <>
+                      <Download className="w-3.5 h-3.5" />
+                      Simpan Offline
+                    </>
+                  )}
+                </button>
               </div>
             </div>
-            <button
-              type="button"
-              disabled={offlinePackState === 'saving'}
-              onClick={handleSaveOfflinePack}
-              className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-[11px] font-display font-black flex items-center gap-1.5 flex-shrink-0 cursor-pointer disabled:opacity-60 ${
-                offlinePackState === 'ready'
-                  ? 'bg-[#18233d] hover:bg-[#1f2d4f] border-slate-700 text-emerald-300'
-                  : 'bg-sky-500 hover:bg-sky-400 border-sky-400/50 text-white'
-              }`}
-            >
-              {offlinePackState === 'saving' ? (
-                <>
-                  <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                  Menyimpan…
-                </>
-              ) : offlinePackState === 'ready' ? (
-                <>
-                  <CheckCircle className="w-3.5 h-3.5" />
-                  Perbarui
-                </>
-              ) : (
-                <>
-                  <Download className="w-3.5 h-3.5" />
-                  Simpan Offline
-                </>
-              )}
-            </button>
-          </div>
+          </details>
 
           {/* Smart Drill Adaptif */}
           {smartDrill.questions.length > 0 && (
