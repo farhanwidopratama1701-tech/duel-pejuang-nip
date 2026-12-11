@@ -1,0 +1,3442 @@
+[
+  {
+    "id": "GEN-TIU-000001",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "3, 13, 43, 133, 403, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "2.426",
+      "B": "1.223",
+      "C": "1.203",
+      "D": "1.215",
+      "E": "1.213"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: setiap suku dikali 3 lalu ditambah 4. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 1.213.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000002",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "7, 14, 28, 56, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "116",
+      "B": "108",
+      "C": "113",
+      "D": "114",
+      "E": "112"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: dikali 2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 112.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000003",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "1, 2, 4, 8, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "16",
+      "B": "6",
+      "C": "14",
+      "D": "15",
+      "E": "18"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: dikali 2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 16.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000004",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "8, 16, 20, 40, 44, 88, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "1.408",
+      "B": "176",
+      "C": "180",
+      "D": "178",
+      "E": "264"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: pola bergantian: ×2, +4, ×2, +4, .... Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 176.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000005",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "14, 33, 18, 41, 22, 49, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "67",
+      "B": "57",
+      "C": "86",
+      "D": "49",
+      "E": "53"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: dua pola selang-seling: suku ganjil +4, suku genap +8. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 57.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000006",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "7, 11, 18, 29, 47, 76, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "127",
+      "B": "123",
+      "C": "121",
+      "D": "185",
+      "E": "492"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: setiap suku adalah jumlah dua suku sebelumnya. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 123.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000007",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "18, 34, 24, 42, 30, 50, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "56",
+      "B": "54",
+      "C": "66",
+      "D": "58",
+      "E": "87"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: dua pola selang-seling: suku ganjil +6, suku genap +8. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 58.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000008",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "10, 37, 15, 41, 20, 45, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "59",
+      "B": "53",
+      "C": "74",
+      "D": "49",
+      "E": "51"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: dua pola selang-seling: suku ganjil +5, suku genap +4. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 49.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000009",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "21, 30, 41, 54, 69, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "86",
+      "B": "76",
+      "C": "96",
+      "D": "87",
+      "E": "82"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: pola bilangan kuadrat ditambah 5. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 86.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000010",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "4, 6, 10, 16, 26, 42, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "64",
+      "B": "58",
+      "C": "66",
+      "D": "68",
+      "E": "70"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: setiap suku adalah jumlah dua suku sebelumnya. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 68.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000011",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "6, 51, 12, 58, 18, 65, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "71",
+      "B": "144",
+      "C": "68",
+      "D": "72",
+      "E": "74"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: dua pola selang-seling: suku ganjil +6, suku genap +7. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 72.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000012",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "12, 17, 24, 33, 44, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "59",
+      "B": "49",
+      "C": "53",
+      "D": "57",
+      "E": "114"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: pola bilangan kuadrat ditambah 8. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 57.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000013",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "5, 8, 13, 21, 34, 55, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "99",
+      "B": "90",
+      "C": "45",
+      "D": "178",
+      "E": "89"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: setiap suku adalah jumlah dua suku sebelumnya. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 89.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000014",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "8, 24, 72, 216, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "648",
+      "B": "649",
+      "C": "2.592",
+      "D": "324",
+      "E": "646"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: dikali 3. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 648.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000015",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "8, 32, 128, 512, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "2.048",
+      "B": "2.046",
+      "C": "1.024",
+      "D": "2.047",
+      "E": "2.044"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: dikali 4. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 2.048.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000016",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "10, 20, 16, 26, 22, 32, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "76",
+      "B": "30",
+      "C": "36",
+      "D": "48",
+      "E": "38"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: dua pola selang-seling: suku ganjil +6, suku genap +6. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 38.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000017",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "14, 45, 19, 52, 24, 59, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "264",
+      "B": "132",
+      "C": "66",
+      "D": "62",
+      "E": "65"
+    },
+    "jawaban": "C",
+    "pembahasan": "Pola deret: dua pola selang-seling: suku ganjil +5, suku genap +7. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 66.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000018",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "5, 10, 20, 40, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "80",
+      "B": "84",
+      "C": "40",
+      "D": "78",
+      "E": "90"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: dikali 2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 80.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000019",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "7, 10, 15, 22, 31, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "44",
+      "B": "42",
+      "C": "46",
+      "D": "63",
+      "E": "52"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: pola bilangan kuadrat ditambah 6. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 42.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000020",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "3, 12, 48, 192, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "768",
+      "B": "760",
+      "C": "766",
+      "D": "764",
+      "E": "778"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: dikali 4. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 768.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000021",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "5, 10, 16, 32, 38, 76, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "304",
+      "B": "152",
+      "C": "142",
+      "D": "608",
+      "E": "162"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: pola bergantian: ×2, +6, ×2, +6, .... Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 152.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000022",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "3, 10, 31, 94, 283, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "850",
+      "B": "6.800",
+      "C": "1.275",
+      "D": "846",
+      "E": "848"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: setiap suku dikali 3 lalu ditambah 1. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 850.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000023",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "6, 19, 58, 175, 526, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "790",
+      "B": "3.158",
+      "C": "1.581",
+      "D": "1.577",
+      "E": "1.579"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: setiap suku dikali 3 lalu ditambah 1. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 1.579.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000024",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "31, 35, 42, 52, 65, 81, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "800",
+      "B": "100",
+      "C": "200",
+      "D": "102",
+      "E": "92"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: selisih bertingkat 4, 7, 10, ... (naik 3). Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 100.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000025",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "25, 27, 29, 31, 33, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "36",
+      "B": "70",
+      "C": "31",
+      "D": "35",
+      "E": "37"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: selisih tetap +2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 35.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000026",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "17, 26, 37, 50, 65, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "656",
+      "B": "80",
+      "C": "83",
+      "D": "81",
+      "E": "82"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: pola bilangan kuadrat ditambah 1. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 82.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000027",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "15, 22, 31, 42, 55, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "60",
+      "B": "35",
+      "C": "62",
+      "D": "105",
+      "E": "70"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: pola bilangan kuadrat ditambah 6. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 70.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000028",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "7, 14, 18, 36, 40, 80, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "162",
+      "B": "160",
+      "C": "240",
+      "D": "168",
+      "E": "320"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: pola bergantian: ×2, +4, ×2, +4, .... Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 160.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000029",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "16, 18, 22, 28, 36, 46, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "60",
+      "B": "58",
+      "C": "29",
+      "D": "66",
+      "E": "116"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: selisih bertingkat 2, 4, 6, ... (naik 2). Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 58.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000030",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "6, 11, 18, 27, 38, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "47",
+      "B": "51",
+      "C": "59",
+      "D": "52",
+      "E": "61"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: pola bilangan kuadrat ditambah 2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 51.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000031",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "5, 4, 9, 13, 22, 35, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "58",
+      "B": "228",
+      "C": "86",
+      "D": "57",
+      "E": "53"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: setiap suku adalah jumlah dua suku sebelumnya. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 57.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000032",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "6, 14, 30, 62, 126, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "252",
+      "B": "381",
+      "C": "264",
+      "D": "254",
+      "E": "1.016"
+    },
+    "jawaban": "D",
+    "pembahasan": "Pola deret: setiap suku dikali 2 lalu ditambah 2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 254.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000033",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "3, 9, 21, 45, 93, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "187",
+      "B": "189",
+      "C": "378",
+      "D": "197",
+      "E": "185"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: setiap suku dikali 2 lalu ditambah 3. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 189.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000034",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "50, 63, 76, 89, 102, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "115",
+      "B": "230",
+      "C": "105",
+      "D": "460",
+      "E": "920"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: selisih tetap +13. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 115.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000035",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "8, 16, 19, 38, 41, 82, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "166",
+      "B": "164",
+      "C": "1.312",
+      "D": "246",
+      "E": "82"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: pola bergantian: ×2, +3, ×2, +3, .... Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 164.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000036",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "5, 20, 80, 320, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "1.280",
+      "B": "1.284",
+      "C": "1.281",
+      "D": "1.278",
+      "E": "1.276"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: dikali 4. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 1.280.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000037",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "1, 6, 21, 66, 201, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "606",
+      "B": "608",
+      "C": "596",
+      "D": "2.424",
+      "E": "598"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: setiap suku dikali 3 lalu ditambah 3. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 606.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000038",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "8, 16, 32, 64, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "130",
+      "B": "128",
+      "C": "120",
+      "D": "512",
+      "E": "126"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola deret: dikali 2. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 128.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000039",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "1, 7, 19, 43, 91, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "187",
+      "B": "281",
+      "C": "185",
+      "D": "179",
+      "E": "94"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola deret: setiap suku dikali 2 lalu ditambah 5. Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 187.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000040",
+    "kategori": "TIU",
+    "subkategori": "Deret Angka",
+    "pertanyaan": "18, 24, 35, 51, 72, 98, .... Bilangan yang tepat untuk melanjutkan deret tersebut adalah ...",
+    "pilihan": {
+      "A": "130",
+      "B": "139",
+      "C": "516",
+      "D": "131",
+      "E": "129"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola deret: selisih bertingkat 6, 11, 16, ... (naik 5). Suku berikutnya dihitung dengan pola yang sama, sehingga jawabannya 129.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000041",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 6 bilangan adalah 60. Jumlah ke-6 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "1.080",
+      "B": "358",
+      "C": "363",
+      "D": "360",
+      "E": "355"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 60 × 6 = 360.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000042",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "27 + 12 × 9 − 26 = ...",
+    "pilihan": {
+      "A": "545",
+      "B": "99",
+      "C": "109",
+      "D": "119",
+      "E": "164"
+    },
+    "jawaban": "C",
+    "pembahasan": "Kerjakan perkalian dulu: 12 × 9 = 108. Lalu 27 + 108 − 26 = 109.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000043",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "10% dari 4.100 adalah ...",
+    "pilihan": {
+      "A": "408",
+      "B": "410",
+      "C": "400",
+      "D": "409",
+      "E": "411"
+    },
+    "jawaban": "B",
+    "pembahasan": "10% × 4.100 = 10/100 × 4.100 = 410.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000044",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 5 bilangan adalah 52. Jumlah ke-5 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "250",
+      "B": "262",
+      "C": "260",
+      "D": "263",
+      "E": "257"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 52 × 5 = 260.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000045",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "1/2 dari 18 adalah ...",
+    "pilihan": {
+      "A": "11",
+      "B": "10",
+      "C": "5",
+      "D": "9",
+      "E": "14"
+    },
+    "jawaban": "D",
+    "pembahasan": "1/2 × 18 = 1 × 9 = 9.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000046",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "40 + 14 × 7 − 17 = ...",
+    "pilihan": {
+      "A": "126",
+      "B": "118",
+      "C": "121",
+      "D": "61",
+      "E": "363"
+    },
+    "jawaban": "C",
+    "pembahasan": "Kerjakan perkalian dulu: 14 × 7 = 98. Lalu 40 + 98 − 17 = 121.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000047",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "96 : 4 = ...",
+    "pilihan": {
+      "A": "48",
+      "B": "24",
+      "C": "23,75",
+      "D": "23,98",
+      "E": "24,50"
+    },
+    "jawaban": "B",
+    "pembahasan": "96 : 4 = 24.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000048",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "10³ = ...",
+    "pilihan": {
+      "A": "1.005",
+      "B": "3.000",
+      "C": "1.002",
+      "D": "990",
+      "E": "1.000"
+    },
+    "jawaban": "E",
+    "pembahasan": "10³ = 10 × 10 × 10 = 1.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000049",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "7³ = ...",
+    "pilihan": {
+      "A": "341",
+      "B": "345",
+      "C": "1.715",
+      "D": "343",
+      "E": "515"
+    },
+    "jawaban": "D",
+    "pembahasan": "7³ = 7 × 7 × 7 = 343.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000050",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Faktor Persekutuan Terbesar (FPB) dari 8 dan 20 adalah ...",
+    "pilihan": {
+      "A": "6",
+      "B": "5",
+      "C": "4",
+      "D": "1",
+      "E": "8"
+    },
+    "jawaban": "C",
+    "pembahasan": "8 = 4 × 2 dan 20 = 4 × 5. Karena 2 dan 5 saling prima, FPB = 4.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000051",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "13³ = ...",
+    "pilihan": {
+      "A": "6.591",
+      "B": "4.394",
+      "C": "2.195",
+      "D": "2.197",
+      "E": "2.207"
+    },
+    "jawaban": "D",
+    "pembahasan": "13³ = 13 × 13 × 13 = 2.197.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000052",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 8 bilangan adalah 27. Jumlah ke-8 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "432",
+      "B": "215",
+      "C": "213",
+      "D": "211",
+      "E": "216"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 27 × 8 = 216.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000053",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "40% dari 980 adalah ...",
+    "pilihan": {
+      "A": "393",
+      "B": "392",
+      "C": "387",
+      "D": "390",
+      "E": "784"
+    },
+    "jawaban": "B",
+    "pembahasan": "40% × 980 = 40/100 × 980 = 392.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000054",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "2/5 dari 185 adalah ...",
+    "pilihan": {
+      "A": "74",
+      "B": "222",
+      "C": "84",
+      "D": "64",
+      "E": "73"
+    },
+    "jawaban": "A",
+    "pembahasan": "2/5 × 185 = 2 × 37 = 74.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000055",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Kelipatan Persekutuan Terkecil (KPK) dari 18 dan 30 adalah ...",
+    "pilihan": {
+      "A": "180",
+      "B": "100",
+      "C": "45",
+      "D": "85",
+      "E": "90"
+    },
+    "jawaban": "E",
+    "pembahasan": "KPK = (18 × 30) : FPB = (18 × 30) : 6 = 90.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000056",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 5 bilangan adalah 10. Jumlah ke-5 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "50",
+      "B": "53",
+      "C": "100",
+      "D": "45",
+      "E": "250"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 10 × 5 = 50.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000057",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "15 : 4 = ...",
+    "pilihan": {
+      "A": "1,88",
+      "B": "3,75",
+      "C": "3,76",
+      "D": "3,85",
+      "E": "7,50"
+    },
+    "jawaban": "B",
+    "pembahasan": "15 : 4 = 3,75.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000058",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "2/3 dari 15 adalah ...",
+    "pilihan": {
+      "A": "11",
+      "B": "10",
+      "C": "15",
+      "D": "5",
+      "E": "20"
+    },
+    "jawaban": "B",
+    "pembahasan": "2/3 × 15 = 2 × 5 = 10.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000059",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "15% dari 1.840 adalah ...",
+    "pilihan": {
+      "A": "138",
+      "B": "266",
+      "C": "552",
+      "D": "276",
+      "E": "281"
+    },
+    "jawaban": "D",
+    "pembahasan": "15% × 1.840 = 15/100 × 1.840 = 276.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000060",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "75% dari 740 adalah ...",
+    "pilihan": {
+      "A": "555",
+      "B": "1.110",
+      "C": "557",
+      "D": "565",
+      "E": "553"
+    },
+    "jawaban": "A",
+    "pembahasan": "75% × 740 = 75/100 × 740 = 555.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000061",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "40% dari 750 adalah ...",
+    "pilihan": {
+      "A": "300",
+      "B": "1.500",
+      "C": "600",
+      "D": "310",
+      "E": "290"
+    },
+    "jawaban": "A",
+    "pembahasan": "40% × 750 = 40/100 × 750 = 300.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000062",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "1/3 dari 120 adalah ...",
+    "pilihan": {
+      "A": "41",
+      "B": "45",
+      "C": "42",
+      "D": "40",
+      "E": "20"
+    },
+    "jawaban": "D",
+    "pembahasan": "1/3 × 120 = 1 × 40 = 40.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000063",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Faktor Persekutuan Terbesar (FPB) dari 27 dan 63 adalah ...",
+    "pilihan": {
+      "A": "27",
+      "B": "14",
+      "C": "9",
+      "D": "8",
+      "E": "19"
+    },
+    "jawaban": "C",
+    "pembahasan": "27 = 9 × 3 dan 63 = 9 × 7. Karena 3 dan 7 saling prima, FPB = 9.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000064",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 5 bilangan adalah 28. Jumlah ke-5 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "140",
+      "B": "141",
+      "C": "139",
+      "D": "130",
+      "E": "143"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 28 × 5 = 140.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000065",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "12³ = ...",
+    "pilihan": {
+      "A": "1.733",
+      "B": "1.730",
+      "C": "1.727",
+      "D": "1.728",
+      "E": "8.640"
+    },
+    "jawaban": "D",
+    "pembahasan": "12³ = 12 × 12 × 12 = 1.728.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000066",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "30 : 8 = ...",
+    "pilihan": {
+      "A": "3,76",
+      "B": "3,65",
+      "C": "2,75",
+      "D": "93,75",
+      "E": "3,75"
+    },
+    "jawaban": "E",
+    "pembahasan": "30 : 8 = 3,75.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000067",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "35 + 10 × 7 − 49 = ...",
+    "pilihan": {
+      "A": "57",
+      "B": "51",
+      "C": "112",
+      "D": "56",
+      "E": "59"
+    },
+    "jawaban": "D",
+    "pembahasan": "Kerjakan perkalian dulu: 10 × 7 = 70. Lalu 35 + 70 − 49 = 56.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000068",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "√1.764 = ...",
+    "pilihan": {
+      "A": "42",
+      "B": "40",
+      "C": "84",
+      "D": "52",
+      "E": "47"
+    },
+    "jawaban": "A",
+    "pembahasan": "Karena 42 × 42 = 1.764, maka √1.764 = 42.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000069",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 8 bilangan adalah 12. Jumlah ke-8 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "96",
+      "B": "192",
+      "C": "94",
+      "D": "98",
+      "E": "144"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 12 × 8 = 96.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000070",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "42 + 15 × 5 − 11 = ...",
+    "pilihan": {
+      "A": "107",
+      "B": "109",
+      "C": "318",
+      "D": "106",
+      "E": "212"
+    },
+    "jawaban": "D",
+    "pembahasan": "Kerjakan perkalian dulu: 15 × 5 = 75. Lalu 42 + 75 − 11 = 106.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000071",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "9 : 8 = ...",
+    "pilihan": {
+      "A": "28,25",
+      "B": "1,63",
+      "C": "1,13",
+      "D": "1,70",
+      "E": "1,12"
+    },
+    "jawaban": "C",
+    "pembahasan": "9 : 8 = 1,13.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000072",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "6/8 dari 208 adalah ...",
+    "pilihan": {
+      "A": "156",
+      "B": "154",
+      "C": "151",
+      "D": "234",
+      "E": "312"
+    },
+    "jawaban": "A",
+    "pembahasan": "6/8 × 208 = 6 × 26 = 156.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000073",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "√256 = ...",
+    "pilihan": {
+      "A": "21",
+      "B": "17",
+      "C": "19",
+      "D": "32",
+      "E": "16"
+    },
+    "jawaban": "E",
+    "pembahasan": "Karena 16 × 16 = 256, maka √256 = 16.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000074",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "16 + 14 × 9 − 28 = ...",
+    "pilihan": {
+      "A": "104",
+      "B": "114",
+      "C": "116",
+      "D": "171",
+      "E": "112"
+    },
+    "jawaban": "B",
+    "pembahasan": "Kerjakan perkalian dulu: 14 × 9 = 126. Lalu 16 + 126 − 28 = 114.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000075",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 6 bilangan adalah 85. Jumlah ke-6 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "510",
+      "B": "512",
+      "C": "765",
+      "D": "513",
+      "E": "1.530"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 85 × 6 = 510.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000076",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "Rata-rata dari 8 bilangan adalah 13. Jumlah ke-8 bilangan tersebut adalah ...",
+    "pilihan": {
+      "A": "105",
+      "B": "99",
+      "C": "312",
+      "D": "103",
+      "E": "104"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jumlah = rata-rata × banyak bilangan = 13 × 8 = 104.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000077",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "46 : 4 = ...",
+    "pilihan": {
+      "A": "11,50",
+      "B": "11,75",
+      "C": "11,40",
+      "D": "11",
+      "E": "10,50"
+    },
+    "jawaban": "A",
+    "pembahasan": "46 : 4 = 11,50.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000078",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "15% dari 1.650 adalah ...",
+    "pilihan": {
+      "A": "495",
+      "B": "248",
+      "C": "253",
+      "D": "258",
+      "E": "245"
+    },
+    "jawaban": "B",
+    "pembahasan": "15% × 1.650 = 15/100 × 1.650 = 248.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000079",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "6³ = ...",
+    "pilihan": {
+      "A": "206",
+      "B": "216",
+      "C": "217",
+      "D": "324",
+      "E": "214"
+    },
+    "jawaban": "B",
+    "pembahasan": "6³ = 6 × 6 × 6 = 216.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000080",
+    "kategori": "TIU",
+    "subkategori": "Berhitung",
+    "pertanyaan": "31² = ...",
+    "pilihan": {
+      "A": "961",
+      "B": "966",
+      "C": "959",
+      "D": "956",
+      "E": "971"
+    },
+    "jawaban": "A",
+    "pembahasan": "31² = 31 × 31 = 961.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000081",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 75% dari 80 dan Q = 10% dari 340. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000082",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = luas persegi dengan sisi 5 cm dan Q = luas persegi panjang dengan panjang 6 cm dan lebar 4 cm. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000083",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = luas persegi dengan sisi 4 cm dan Q = luas persegi panjang dengan panjang 5 cm dan lebar 3 cm. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000084",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = luas persegi dengan sisi 3 cm dan Q = luas persegi panjang dengan panjang 5 cm dan lebar 2 cm. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000085",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 8 × 18 dan Q = 23 × 22. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000086",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 12² dan Q = 2². Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000087",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 11 × 7 dan Q = 23 × 19. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000088",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 14 × 15 dan Q = 8 × 7. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000089",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 20 × 12 dan Q = 11 × 25. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000090",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 7 × 17 dan Q = 6 × 21. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000091",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = luas persegi dengan sisi 5 cm dan Q = luas persegi panjang dengan panjang 11 cm dan lebar 2 cm. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000092",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 17 × 22 dan Q = 24 × 5. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000093",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 50% dari 120 dan Q = 25% dari 80. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000094",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 5² dan Q = 11². Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000095",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 23 × 5 dan Q = 10 × 25. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000096",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 9² dan Q = 4². Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih besar daripada Q, sehingga jawabannya P > Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000097",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "Jika x adalah bilangan real, P = 6x dan Q = 7x, maka hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Karena tanda x tidak diketahui: jika x > 0 maka P < Q, jika x = 0 maka P = Q, dan jika x < 0 maka P > Q. Jadi hubungan tidak dapat ditentukan.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000098",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 17 × 10 dan Q = 21 × 21. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000099",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 20% dari 540 dan Q = 20% dari 600. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000100",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = luas persegi dengan sisi 5 cm dan Q = luas persegi panjang dengan panjang 6 cm dan lebar 5 cm. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000101",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "Jika x adalah bilangan real, P = 3x dan Q = 4x, maka hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Karena tanda x tidak diketahui: jika x > 0 maka P < Q, jika x = 0 maka P = Q, dan jika x < 0 maka P > Q. Jadi hubungan tidak dapat ditentukan.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000102",
+    "kategori": "TIU",
+    "subkategori": "Perbandingan Kuantitatif",
+    "pertanyaan": "P = 5 × 4 dan Q = 5 × 25. Hubungan antara P dan Q adalah ...",
+    "pilihan": {
+      "A": "P > Q",
+      "B": "P < Q",
+      "C": "P = Q",
+      "D": "P ≥ Q",
+      "E": "Hubungan P dan Q tidak dapat ditentukan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung nilai P dan Q secara langsung: P lebih kecil daripada Q, sehingga jawabannya P < Q.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000103",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Kirana menempuh jarak 420 km dalam waktu 6 jam. Kecepatan rata-rata Kirana adalah ... km/jam",
+    "pilihan": {
+      "A": "76",
+      "B": "80",
+      "C": "70",
+      "D": "420",
+      "E": "60"
+    },
+    "jawaban": "C",
+    "pembahasan": "Kecepatan = jarak : waktu = 420 : 6 = 70 km/jam.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000104",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Nilai ulangan Tono pada 6 mata pelajaran adalah 60, 60, 70, 90, 100, 100. Rata-rata nilai Tono adalah ...",
+    "pilihan": {
+      "A": "80",
+      "B": "79",
+      "C": "160",
+      "D": "40",
+      "E": "800"
+    },
+    "jawaban": "A",
+    "pembahasan": "Rata-rata = (60 + 60 + 70 + 90 + 100 + 100) : 6 = 480 : 6 = 80.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000105",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Nilai ulangan Nanda pada 6 mata pelajaran adalah 70, 90, 80, 70, 90, 90. Rata-rata nilai Nanda adalah ...",
+    "pilihan": {
+      "A": "82,7",
+      "B": "122,6",
+      "C": "81,2",
+      "D": "81,9",
+      "E": "81,7"
+    },
+    "jawaban": "E",
+    "pembahasan": "Rata-rata = (70 + 90 + 80 + 70 + 90 + 90) : 6 = 490 : 6 = 81,7.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000106",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Nilai ulangan Joko pada 5 mata pelajaran adalah 70, 90, 100, 100, 70. Rata-rata nilai Joko adalah ...",
+    "pilihan": {
+      "A": "86,1",
+      "B": "860",
+      "C": "172",
+      "D": "430",
+      "E": "86"
+    },
+    "jawaban": "E",
+    "pembahasan": "Rata-rata = (70 + 90 + 100 + 100 + 70) : 5 = 430 : 5 = 86.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000107",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Jumlah umur Andi dan anaknya 21 tahun. Umur Andi 2 kali umur anaknya. Umur anaknya adalah ... tahun",
+    "pilihan": {
+      "A": "17",
+      "B": "9",
+      "C": "11",
+      "D": "5",
+      "E": "7"
+    },
+    "jawaban": "E",
+    "pembahasan": "Misal umur anak = x, maka umur Andi = 2x. Jadi x + 2x = 21 → 3x = 21 → x = 7.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000108",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Indah membeli barang seharga Rp10.000 kemudian menjualnya dengan keuntungan 20%. Harga jual barang tersebut adalah ...",
+    "pilihan": {
+      "A": "Rp12.000",
+      "B": "Rp22.000",
+      "C": "Rp12.002",
+      "D": "Rp120.000.000",
+      "E": "Rp7.000"
+    },
+    "jawaban": "A",
+    "pembahasan": "Untung = 20% × Rp10.000 = Rp2.000. Harga jual = Rp10.000 + Rp2.000 = Rp12.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000109",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Lukman dapat menyelesaikan sebuah pekerjaan dalam 10 hari, sedangkan Hani dalam 6 hari. Jika mereka bekerja bersama-sama, pekerjaan itu selesai dalam ... hari",
+    "pilihan": {
+      "A": "16",
+      "B": "4",
+      "C": "4,8",
+      "D": "3,8",
+      "E": "2,8"
+    },
+    "jawaban": "D",
+    "pembahasan": "Laju Lukman = 1/10 per hari, laju Hani = 1/6 per hari. Laju gabungan = 1/10 + 1/6 = 16/60, sehingga waktu = 60/16 = 3,8 hari.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000110",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Eka menempuh jarak 240 km dalam waktu 4 jam. Kecepatan rata-rata Eka adalah ... km/jam",
+    "pilihan": {
+      "A": "59",
+      "B": "62",
+      "C": "58",
+      "D": "70",
+      "E": "60"
+    },
+    "jawaban": "E",
+    "pembahasan": "Kecepatan = jarak : waktu = 240 : 4 = 60 km/jam.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000111",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Fajar dapat menyelesaikan sebuah pekerjaan dalam 12 hari, sedangkan Hani dalam 4 hari. Jika mereka bekerja bersama-sama, pekerjaan itu selesai dalam ... hari",
+    "pilihan": {
+      "A": "8",
+      "B": "16",
+      "C": "3",
+      "D": "2",
+      "E": "4"
+    },
+    "jawaban": "C",
+    "pembahasan": "Laju Fajar = 1/12 per hari, laju Hani = 1/4 per hari. Laju gabungan = 1/12 + 1/4 = 16/48, sehingga waktu = 48/16 = 3 hari.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000112",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Jumlah umur Andi dan anaknya 28 tahun. Umur Andi 3 kali umur anaknya. Umur anaknya adalah ... tahun",
+    "pilihan": {
+      "A": "3",
+      "B": "4",
+      "C": "13",
+      "D": "7",
+      "E": "8"
+    },
+    "jawaban": "D",
+    "pembahasan": "Misal umur anak = x, maka umur Andi = 3x. Jadi x + 3x = 28 → 4x = 28 → x = 7.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000113",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Sebuah mobil dapat menempuh 12 km dengan 1 liter bensin. Untuk menempuh jarak 348 km, bensin yang dibutuhkan adalah ... liter",
+    "pilihan": {
+      "A": "174",
+      "B": "31",
+      "C": "29",
+      "D": "116",
+      "E": "25"
+    },
+    "jawaban": "C",
+    "pembahasan": "Bensin = jarak : konsumsi = 348 : 12 = 29 liter.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000114",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Sebuah mobil dapat menempuh 12 km dengan 1 liter bensin. Untuk menempuh jarak 300 km, bensin yang dibutuhkan adalah ... liter",
+    "pilihan": {
+      "A": "50",
+      "B": "25",
+      "C": "23",
+      "D": "19",
+      "E": "27"
+    },
+    "jawaban": "B",
+    "pembahasan": "Bensin = jarak : konsumsi = 300 : 12 = 25 liter.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000115",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Maya membeli barang seharga Rp108.000 kemudian menjualnya dengan keuntungan 20%. Harga jual barang tersebut adalah ...",
+    "pilihan": {
+      "A": "Rp648.000.000",
+      "B": "Rp129.599",
+      "C": "Rp129.598",
+      "D": "Rp129.610",
+      "E": "Rp129.600"
+    },
+    "jawaban": "E",
+    "pembahasan": "Untung = 20% × Rp108.000 = Rp21.600. Harga jual = Rp108.000 + Rp21.600 = Rp129.600.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000116",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Nilai ulangan Fajar pada 5 mata pelajaran adalah 90, 70, 100, 60, 80. Rata-rata nilai Fajar adalah ...",
+    "pilihan": {
+      "A": "79",
+      "B": "82",
+      "C": "79,5",
+      "D": "80",
+      "E": "80,1"
+    },
+    "jawaban": "D",
+    "pembahasan": "Rata-rata = (90 + 70 + 100 + 60 + 80) : 5 = 400 : 5 = 80.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000117",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Kirana dapat menyelesaikan sebuah pekerjaan dalam 5 hari, sedangkan Zahra dalam 10 hari. Jika mereka bekerja bersama-sama, pekerjaan itu selesai dalam ... hari",
+    "pilihan": {
+      "A": "2,3",
+      "B": "15",
+      "C": "5",
+      "D": "3,3",
+      "E": "4,3"
+    },
+    "jawaban": "D",
+    "pembahasan": "Laju Kirana = 1/5 per hari, laju Zahra = 1/10 per hari. Laju gabungan = 1/5 + 1/10 = 15/50, sehingga waktu = 50/15 = 3,3 hari.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000118",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Dedi mengendarai mobil dengan kecepatan rata-rata 80 km/jam selama 5 jam. Jarak yang ditempuh Dedi adalah ... km",
+    "pilihan": {
+      "A": "200",
+      "B": "400",
+      "C": "390",
+      "D": "402",
+      "E": "800"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jarak = kecepatan × waktu = 80 × 5 = 400 km.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000119",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Perbandingan uang Yusuf dan Irfan adalah 3 : 5. Jika jumlah uang mereka Rp264.000, maka besar uang Yusuf adalah ...",
+    "pilihan": {
+      "A": "Rp99.000",
+      "B": "Rp132.000",
+      "C": "Rp264.000",
+      "D": "Rp66.000",
+      "E": "Rp165.000"
+    },
+    "jawaban": "A",
+    "pembahasan": "Total bagian = 3 + 5 = 8. Uang Yusuf = 3/8 × Rp264.000 = Rp99.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000120",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Perbandingan uang Oki dan Citra adalah 6 : 4. Jika jumlah uang mereka Rp20.000, maka besar uang Oki adalah ...",
+    "pilihan": {
+      "A": "Rp14.000",
+      "B": "Rp20.000",
+      "C": "Rp10.000",
+      "D": "Rp12.000",
+      "E": "Rp8.000"
+    },
+    "jawaban": "D",
+    "pembahasan": "Total bagian = 6 + 4 = 10. Uang Oki = 6/10 × Rp20.000 = Rp12.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000121",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Sebuah mobil dapat menempuh 10 km dengan 1 liter bensin. Untuk menempuh jarak 60 km, bensin yang dibutuhkan adalah ... liter",
+    "pilihan": {
+      "A": "3",
+      "B": "8",
+      "C": "4",
+      "D": "24",
+      "E": "6"
+    },
+    "jawaban": "E",
+    "pembahasan": "Bensin = jarak : konsumsi = 60 : 10 = 6 liter.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000122",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Tono mengendarai mobil dengan kecepatan rata-rata 40 km/jam selama 4 jam. Jarak yang ditempuh Tono adalah ... km",
+    "pilihan": {
+      "A": "162",
+      "B": "80",
+      "C": "160",
+      "D": "164",
+      "E": "170"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jarak = kecepatan × waktu = 40 × 4 = 160 km.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000123",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Sebuah toko memberikan diskon 30% untuk sebuah barang seharga Rp360.000. Harga yang harus dibayar pembeli adalah ...",
+    "pilihan": {
+      "A": "Rp2.520.000.000",
+      "B": "Rp247.000",
+      "C": "Rp252.001",
+      "D": "Rp252.000",
+      "E": "Rp251.999"
+    },
+    "jawaban": "D",
+    "pembahasan": "Diskon = 30% × Rp360.000 = Rp108.000. Harga bayar = Rp360.000 − Rp108.000 = Rp252.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000124",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Perbandingan uang Rina dan Sari adalah 3 : 7. Jika jumlah uang mereka Rp90.000, maka besar uang Rina adalah ...",
+    "pilihan": {
+      "A": "Rp90.000",
+      "B": "Rp36.000",
+      "C": "Rp27.000",
+      "D": "Rp45.000",
+      "E": "Rp18.000"
+    },
+    "jawaban": "C",
+    "pembahasan": "Total bagian = 3 + 7 = 10. Uang Rina = 3/10 × Rp90.000 = Rp27.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000125",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Oki dapat menyelesaikan sebuah pekerjaan dalam 6 hari, sedangkan Agus dalam 5 hari. Jika mereka bekerja bersama-sama, pekerjaan itu selesai dalam ... hari",
+    "pilihan": {
+      "A": "1,7",
+      "B": "5",
+      "C": "2,7",
+      "D": "3,7",
+      "E": "11"
+    },
+    "jawaban": "C",
+    "pembahasan": "Laju Oki = 1/6 per hari, laju Agus = 1/5 per hari. Laju gabungan = 1/6 + 1/5 = 11/30, sehingga waktu = 30/11 = 2,7 hari.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000126",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Perbandingan uang Wawan dan Citra adalah 4 : 2. Jika jumlah uang mereka Rp222.000, maka besar uang Wawan adalah ...",
+    "pilihan": {
+      "A": "Rp74.000",
+      "B": "Rp148.000",
+      "C": "Rp222.000",
+      "D": "Rp185.000",
+      "E": "Rp111.000"
+    },
+    "jawaban": "B",
+    "pembahasan": "Total bagian = 4 + 2 = 6. Uang Wawan = 4/6 × Rp222.000 = Rp148.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000127",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Sebuah mobil dapat menempuh 15 km dengan 1 liter bensin. Untuk menempuh jarak 225 km, bensin yang dibutuhkan adalah ... liter",
+    "pilihan": {
+      "A": "8",
+      "B": "17",
+      "C": "9",
+      "D": "15",
+      "E": "30"
+    },
+    "jawaban": "D",
+    "pembahasan": "Bensin = jarak : konsumsi = 225 : 15 = 15 liter.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000128",
+    "kategori": "TIU",
+    "subkategori": "Soal Cerita",
+    "pertanyaan": "Perbandingan uang Agus dan Indah adalah 3 : 6. Jika jumlah uang mereka Rp135.000, maka besar uang Agus adalah ...",
+    "pilihan": {
+      "A": "Rp45.000",
+      "B": "Rp60.000",
+      "C": "Rp90.000",
+      "D": "Rp30.000",
+      "E": "Rp67.500"
+    },
+    "jawaban": "A",
+    "pembahasan": "Total bagian = 3 + 6 = 9. Uang Agus = 3/9 × Rp135.000 = Rp45.000.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000129",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua pengusaha adalah bertanggung jawab. Joko adalah seorang pengusaha. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Joko bukan bertanggung jawab",
+      "B": "Joko belum tentu bertanggung jawab",
+      "C": "Sebagian pengusaha bukan bertanggung jawab",
+      "D": "Joko adalah bertanggung jawab",
+      "E": "Semua bertanggung jawab adalah pengusaha"
+    },
+    "jawaban": "D",
+    "pembahasan": "Karena Joko termasuk pengusaha dan semua pengusaha adalah bertanggung jawab, maka Joko pasti bertanggung jawab.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000130",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua rambutan adalah buah tropis. Sebagian salak adalah rambutan. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Tidak ada salak yang buah tropis",
+      "B": "Sebagian rambutan bukan buah tropis",
+      "C": "Semua salak adalah buah tropis",
+      "D": "Sebagian salak adalah buah tropis",
+      "E": "Semua buah tropis adalah salak"
+    },
+    "jawaban": "D",
+    "pembahasan": "Sebagian salak termasuk rambutan, dan semua rambutan adalah buah tropis. Jadi sebagian salak itu pasti juga buah tropis.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000131",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua kapal feri adalah alat transportasi. Sebagian bus adalah kapal feri. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Sebagian kapal feri bukan alat transportasi",
+      "B": "Semua alat transportasi adalah bus",
+      "C": "Tidak ada bus yang alat transportasi",
+      "D": "Semua bus adalah alat transportasi",
+      "E": "Sebagian bus adalah alat transportasi"
+    },
+    "jawaban": "E",
+    "pembahasan": "Sebagian bus termasuk kapal feri, dan semua kapal feri adalah alat transportasi. Jadi sebagian bus itu pasti juga alat transportasi.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000132",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua kucing adalah pemakan daging. Putri adalah seorang kucing. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Putri belum tentu pemakan daging",
+      "B": "Putri adalah pemakan daging",
+      "C": "Semua pemakan daging adalah kucing",
+      "D": "Putri bukan pemakan daging",
+      "E": "Sebagian kucing bukan pemakan daging"
+    },
+    "jawaban": "B",
+    "pembahasan": "Karena Putri termasuk kucing dan semua kucing adalah pemakan daging, maka Putri pasti pemakan daging.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000133",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada ikan paus yang vertebrata. Semua ikan pari adalah vertebrata. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Sebagian ikan paus adalah ikan pari",
+      "B": "Tidak ada ikan pari yang merupakan ikan paus",
+      "C": "Semua ikan pari adalah ikan paus",
+      "D": "Sebagian ikan pari adalah ikan paus",
+      "E": "Semua ikan paus adalah ikan pari"
+    },
+    "jawaban": "B",
+    "pembahasan": "Semua ikan pari termasuk golongan vertebrata, sedangkan tidak ada ikan paus yang vertebrata. Jadi ikan paus dan ikan pari terpisah: tidak ada ikan pari yang merupakan ikan paus.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000134",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada luwak yang hewan berkaki empat. Semua musang adalah hewan berkaki empat. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Sebagian musang adalah luwak",
+      "B": "Sebagian luwak adalah musang",
+      "C": "Semua luwak adalah musang",
+      "D": "Semua musang adalah luwak",
+      "E": "Tidak ada musang yang merupakan luwak"
+    },
+    "jawaban": "E",
+    "pembahasan": "Semua musang termasuk golongan hewan berkaki empat, sedangkan tidak ada luwak yang hewan berkaki empat. Jadi luwak dan musang terpisah: tidak ada musang yang merupakan luwak.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000135",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua pesawat adalah kendaraan umum. Semua yang kendaraan umum juga membutuhkan bahan bakar. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Hanya sebagian pesawat yang kendaraan umum",
+      "B": "Semua pesawat adalah membutuhkan bahan bakar",
+      "C": "Semua membutuhkan bahan bakar adalah pesawat",
+      "D": "Sebagian pesawat bukan membutuhkan bahan bakar",
+      "E": "Tidak ada pesawat yang membutuhkan bahan bakar"
+    },
+    "jawaban": "B",
+    "pembahasan": "Premis: pesawat ⊂ kendaraan umum ⊂ membutuhkan bahan bakar. Karena semua pesawat termasuk kendaraan umum dan semua kendaraan umum termasuk membutuhkan bahan bakar, maka semua pesawat pasti membutuhkan bahan bakar.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000136",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua kucing adalah hewan peliharaan. Semua yang hewan peliharaan juga mamalia. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Hanya sebagian kucing yang hewan peliharaan",
+      "B": "Semua mamalia adalah kucing",
+      "C": "Sebagian kucing bukan mamalia",
+      "D": "Semua kucing adalah mamalia",
+      "E": "Tidak ada kucing yang mamalia"
+    },
+    "jawaban": "D",
+    "pembahasan": "Premis: kucing ⊂ hewan peliharaan ⊂ mamalia. Karena semua kucing termasuk hewan peliharaan dan semua hewan peliharaan termasuk mamalia, maka semua kucing pasti mamalia.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000137",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada luwak yang pemakan daging. Semua kucing adalah pemakan daging. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Sebagian kucing adalah luwak",
+      "B": "Tidak ada kucing yang merupakan luwak",
+      "C": "Semua kucing adalah luwak",
+      "D": "Semua luwak adalah kucing",
+      "E": "Sebagian luwak adalah kucing"
+    },
+    "jawaban": "B",
+    "pembahasan": "Semua kucing termasuk golongan pemakan daging, sedangkan tidak ada luwak yang pemakan daging. Jadi luwak dan kucing terpisah: tidak ada kucing yang merupakan luwak.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000138",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada mangga yang buah tropis. Semua rambutan adalah buah tropis. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Tidak ada rambutan yang merupakan mangga",
+      "B": "Sebagian mangga adalah rambutan",
+      "C": "Semua rambutan adalah mangga",
+      "D": "Sebagian rambutan adalah mangga",
+      "E": "Semua mangga adalah rambutan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Semua rambutan termasuk golongan buah tropis, sedangkan tidak ada mangga yang buah tropis. Jadi mangga dan rambutan terpisah: tidak ada rambutan yang merupakan mangga.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000139",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua ikan duyung adalah bernafas dengan paru-paru. Oki adalah seorang ikan duyung. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Semua bernafas dengan paru-paru adalah ikan duyung",
+      "B": "Oki adalah bernafas dengan paru-paru",
+      "C": "Oki belum tentu bernafas dengan paru-paru",
+      "D": "Sebagian ikan duyung bukan bernafas dengan paru-paru",
+      "E": "Oki bukan bernafas dengan paru-paru"
+    },
+    "jawaban": "B",
+    "pembahasan": "Karena Oki termasuk ikan duyung dan semua ikan duyung adalah bernafas dengan paru-paru, maka Oki pasti bernafas dengan paru-paru.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000140",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua macan tutul adalah hewan peliharaan. Gilang adalah seorang macan tutul. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Gilang bukan hewan peliharaan",
+      "B": "Semua hewan peliharaan adalah macan tutul",
+      "C": "Sebagian macan tutul bukan hewan peliharaan",
+      "D": "Gilang belum tentu hewan peliharaan",
+      "E": "Gilang adalah hewan peliharaan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Karena Gilang termasuk macan tutul dan semua macan tutul adalah hewan peliharaan, maka Gilang pasti hewan peliharaan.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000141",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada musang yang pemakan daging. Semua singa adalah pemakan daging. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Semua singa adalah musang",
+      "B": "Tidak ada singa yang merupakan musang",
+      "C": "Sebagian singa adalah musang",
+      "D": "Sebagian musang adalah singa",
+      "E": "Semua musang adalah singa"
+    },
+    "jawaban": "B",
+    "pembahasan": "Semua singa termasuk golongan pemakan daging, sedangkan tidak ada musang yang pemakan daging. Jadi musang dan singa terpisah: tidak ada singa yang merupakan musang.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000142",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua ikan paus adalah vertebrata. Lukman adalah seorang ikan paus. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Semua vertebrata adalah ikan paus",
+      "B": "Lukman bukan vertebrata",
+      "C": "Lukman belum tentu vertebrata",
+      "D": "Sebagian ikan paus bukan vertebrata",
+      "E": "Lukman adalah vertebrata"
+    },
+    "jawaban": "E",
+    "pembahasan": "Karena Lukman termasuk ikan paus dan semua ikan paus adalah vertebrata, maka Lukman pasti vertebrata.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000143",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "itik : cacing = kucing : ...",
+    "pilihan": {
+      "A": "pohon",
+      "B": "cempe",
+      "C": "anak kuda",
+      "D": "remote",
+      "E": "ikan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Hubungan \"itik : cacing\" adalah hewan dan makanannya. Pasangan yang setara untuk \"kucing\" adalah \"ikan\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000144",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "petani : sawah = dokter : ...",
+    "pilihan": {
+      "A": "rumah sakit",
+      "B": "mengamati benda kecil",
+      "C": "menerangi",
+      "D": "rupiah",
+      "E": "kayu"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hubungan \"petani : sawah\" adalah profesi dan tempat kerja. Pasangan yang setara untuk \"dokter\" adalah \"rumah sakit\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000145",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "payung : melindungi dari hujan = kamera : ...",
+    "pilihan": {
+      "A": "Manila",
+      "B": "Berlin",
+      "C": "markas",
+      "D": "memotret",
+      "E": "tepung terigu"
+    },
+    "jawaban": "D",
+    "pembahasan": "Hubungan \"payung : melindungi dari hujan\" adalah alat dan fungsinya. Pasangan yang setara untuk \"kamera\" adalah \"memotret\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000146",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "payung : melindungi dari hujan = pisau : ...",
+    "pilihan": {
+      "A": "rupiah",
+      "B": "memotong",
+      "C": "ikan",
+      "D": "anak anjing",
+      "E": "anak harimau"
+    },
+    "jawaban": "B",
+    "pembahasan": "Hubungan \"payung : melindungi dari hujan\" adalah alat dan fungsinya. Pasangan yang setara untuk \"pisau\" adalah \"memotong\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000147",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "patung : tanah liat = cincin : ...",
+    "pilihan": {
+      "A": "emas",
+      "B": "kapal",
+      "C": "ikan",
+      "D": "dolar",
+      "E": "toko"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hubungan \"patung : tanah liat\" adalah benda dan bahan pembuatnya. Pasangan yang setara untuk \"cincin\" adalah \"emas\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000148",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "pramugari : pesawat = pustakawan : ...",
+    "pilihan": {
+      "A": "perpustakaan",
+      "B": "London",
+      "C": "nektar",
+      "D": "rumah",
+      "E": "kulit"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hubungan \"pramugari : pesawat\" adalah profesi dan tempat kerja. Pasangan yang setara untuk \"pustakawan\" adalah \"perpustakaan\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000149",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "Mesir : Kairo = Tiongkok : ...",
+    "pilihan": {
+      "A": "gergaji",
+      "B": "tangan",
+      "C": "menulis",
+      "D": "memotong",
+      "E": "Beijing"
+    },
+    "jawaban": "E",
+    "pembahasan": "Hubungan \"Mesir : Kairo\" adalah negara dan ibu kotanya. Pasangan yang setara untuk \"Tiongkok\" adalah \"Beijing\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000150",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "roda : mobil = jari : ...",
+    "pilihan": {
+      "A": "dapur",
+      "B": "pisang",
+      "C": "ulat",
+      "D": "kain",
+      "E": "tangan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Hubungan \"roda : mobil\" adalah bagian dan keseluruhannya. Pasangan yang setara untuk \"jari\" adalah \"tangan\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000151",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "meja : kayu = baju : ...",
+    "pilihan": {
+      "A": "kain",
+      "B": "menyapu",
+      "C": "baht",
+      "D": "perpustakaan",
+      "E": "pesawat"
+    },
+    "jawaban": "A",
+    "pembahasan": "Hubungan \"meja : kayu\" adalah benda dan bahan pembuatnya. Pasangan yang setara untuk \"baju\" adalah \"kain\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000152",
+    "kategori": "TIU",
+    "subkategori": "Analogi",
+    "pertanyaan": "kuda : anak kuda = anjing : ...",
+    "pilihan": {
+      "A": "rubel",
+      "B": "gergaji",
+      "C": "rupiah",
+      "D": "cangkul",
+      "E": "anak anjing"
+    },
+    "jawaban": "E",
+    "pembahasan": "Hubungan \"kuda : anak kuda\" adalah hewan dan anaknya. Pasangan yang setara untuk \"anjing\" adalah \"anak anjing\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000153",
+    "kategori": "TIU",
+    "subkategori": "Sinonim",
+    "pertanyaan": "Persamaan kata \"utopis\" adalah ...",
+    "pilihan": {
+      "A": "kekurangan",
+      "B": "penguasaan",
+      "C": "setara",
+      "D": "khayali",
+      "E": "berpindah-pindah"
+    },
+    "jawaban": "D",
+    "pembahasan": "Kata \"utopis\" bersinonim dengan \"khayali\". Pilihan lain memiliki makna berbeda.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000154",
+    "kategori": "TIU",
+    "subkategori": "Sinonim",
+    "pertanyaan": "Persamaan kata \"fenomena\" adalah ...",
+    "pilihan": {
+      "A": "manfaat",
+      "B": "serentak",
+      "C": "tidak memihak",
+      "D": "pemisahan",
+      "E": "gejala"
+    },
+    "jawaban": "E",
+    "pembahasan": "Kata \"fenomena\" bersinonim dengan \"gejala\". Pilihan lain memiliki makna berbeda.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000155",
+    "kategori": "TIU",
+    "subkategori": "Sinonim",
+    "pertanyaan": "Sinonim dari kata \"benefit\" adalah ...",
+    "pilihan": {
+      "A": "menyeluruh",
+      "B": "manfaat",
+      "C": "bergengsi",
+      "D": "pengabdian",
+      "E": "bakal"
+    },
+    "jawaban": "B",
+    "pembahasan": "Kata \"benefit\" bersinonim dengan \"manfaat\". Pilihan lain memiliki makna berbeda.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000156",
+    "kategori": "TIU",
+    "subkategori": "Sinonim",
+    "pertanyaan": "Persamaan kata \"frustrasi\" adalah ...",
+    "pilihan": {
+      "A": "lisan",
+      "B": "penggabungan",
+      "C": "kekecewaan",
+      "D": "sesuai",
+      "E": "hemat"
+    },
+    "jawaban": "C",
+    "pembahasan": "Kata \"frustrasi\" bersinonim dengan \"kekecewaan\". Pilihan lain memiliki makna berbeda.",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000157",
+    "kategori": "TIU",
+    "subkategori": "Antonim",
+    "pertanyaan": "Kata yang berlawanan makna dengan \"kuantitatif\" adalah ...",
+    "pilihan": {
+      "A": "khusus",
+      "B": "pasif",
+      "C": "kualitatif",
+      "D": "pengecut",
+      "E": "ragu"
+    },
+    "jawaban": "C",
+    "pembahasan": "Lawan kata \"kuantitatif\" adalah \"kualitatif\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000158",
+    "kategori": "TIU",
+    "subkategori": "Antonim",
+    "pertanyaan": "Kata yang berlawanan makna dengan \"absurd\" adalah ...",
+    "pilihan": {
+      "A": "negatif",
+      "B": "nyata",
+      "C": "masuk akal",
+      "D": "terpaksa",
+      "E": "ragu"
+    },
+    "jawaban": "C",
+    "pembahasan": "Lawan kata \"absurd\" adalah \"masuk akal\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000159",
+    "kategori": "TIU",
+    "subkategori": "Antonim",
+    "pertanyaan": "Kata yang berlawanan makna dengan \"empati\" adalah ...",
+    "pilihan": {
+      "A": "tersendat",
+      "B": "apatis",
+      "C": "berselisih",
+      "D": "tradisional",
+      "E": "pesimistis"
+    },
+    "jawaban": "B",
+    "pembahasan": "Lawan kata \"empati\" adalah \"apatis\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TIU-000160",
+    "kategori": "TIU",
+    "subkategori": "Antonim",
+    "pertanyaan": "Kata yang berlawanan makna dengan \"netral\" adalah ...",
+    "pilihan": {
+      "A": "jelas",
+      "B": "ceroboh",
+      "C": "memihak",
+      "D": "apatis",
+      "E": "fanatik"
+    },
+    "jawaban": "C",
+    "pembahasan": "Lawan kata \"netral\" adalah \"memihak\".",
+    "tkpScores": null
+  },
+  {
+    "id": "GEN-TKP-000001",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Anda diminta Bu Rahmawati menyelesaikan laporan dalam 5 hari, padahal biasanya butuh waktu lebih lama. Padahal akhir pekan ini Anda sudah punya acara keluarga. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menyusun rencana kerja yang efisien agar laporan selesai tepat waktu tanpa mengorbankan kualitas",
+      "B": "Membatalkan acara keluarga demi menyelesaikan laporan",
+      "C": "Mengerjakan lembur di hari kerja dan tetap meluangkan waktu singkat untuk keluarga",
+      "D": "Meminta tambahan waktu kepada Bu Rahmawati dengan alasan kualitas laporan",
+      "E": "Mengerjakan laporan seadanya yang penting selesai tepat waktu"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000002",
+    "kategori": "TKP",
+    "subkategori": "Integritas",
+    "pertanyaan": "Bu Anggraini meminta Anda mengubah data laporan di dinas pendidikan agar hasilnya terlihat lebih baik dari kenyataan. Anda tahu data asli sudah diverifikasi. Sikap Anda ...",
+    "pilihan": {
+      "A": "Meminta perintah tertulis resmi sambil menjelaskan keberatan Anda atas perubahan data",
+      "B": "Mengubah data sesuai permintaan tetapi menyimpan salinan data asli",
+      "C": "Menolak dengan sopan, menjelaskan risiko memanipulasi data, dan menawarkan solusi perbaikan kinerja yang jujur",
+      "D": "Mengubah data sesuai permintaan karena itu perintah atasan",
+      "E": "Meminta waktu mempertimbangkan dan berdiskusi dengan rekan senior"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Integritas: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000003",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Anda mengetahui rekan kerja Anda, Rudi, sering datang terlambat dan meninggalkan pekerjaan lebih awal di kantor pelayanan pajak, sehingga sebagian tugasnya terbengkalai. Sikap Anda ...",
+    "pilihan": {
+      "A": "Fokus menyelesaikan tugas sendiri dengan sebaik mungkin sebagai contoh",
+      "B": "Melaporkan kondisi tersebut kepada Pak Santoso agar ditindaklanjuti",
+      "C": "Mengingatkan Rudi secara pribadi dengan baik dan membantunya menata jadwal kerjanya",
+      "D": "Membiarkannya karena itu urusan Rudi dengan atasan",
+      "E": "Menyampaikan dalam forum tim pentingnya kedisiplinan tanpa menyebut nama"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000004",
+    "kategori": "TKP",
+    "subkategori": "Sosial Budaya",
+    "pertanyaan": "Anda baru dipindah ke dinas pendidikan di daerah yang adat dan bahasanya berbeda dari daerah asal Anda. Rekan kerja baru Anda sering bercanda menggunakan bahasa daerah yang belum Anda pahami. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memanfaatkannya sebagai kesempatan belajar bahasa dan budaya setempat sambil aktif bergaul",
+      "B": "Menanyakan arti candaannya dengan santai agar cepat akrab dengan rekan kerja",
+      "C": "Membatasi interaksi karena merasa sulit menyesuaikan diri",
+      "D": "Tersenyum saja meski belum paham, sambil perlahan mempelajari bahasa setempat",
+      "E": "Meminta rekan menggunakan bahasa Indonesia saat berbicara dengan Anda"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Sosial Budaya: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000005",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "dinas sosial tempat Anda bekerja mulai menerapkan sistem layanan digital yang baru. Anda belum terbiasa menggunakannya, sementara warga sudah mulai bertanya. Sikap Anda ...",
+    "pilihan": {
+      "A": "Mempelajari sistem baru itu secara mandiri dan bertanya pada rekan yang paham agar bisa melayani dengan lancar",
+      "B": "Meminta rekan yang lebih paham menangani pertanyaan warga terkait sistem",
+      "C": "Menggunakan fitur dasarnya dulu sambil perlahan mempelajari fitur lain",
+      "D": "Menunggu pelatihan resmi sebelum menggunakan sistem tersebut",
+      "E": "Mengikuti panduan resmi sistem dan berlatih di luar jam sibuk"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000006",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "Anda menemukan dokumen internal dinas kesehatan yang seharusnya rahasia tersebar di grup media sosial. Dokumen itu pertama kali diunggah oleh akun yang Anda kenali milik rekan kerja. Sikap Anda ...",
+    "pilihan": {
+      "A": "Mengingatkan di grup bahwa dokumen tersebut bersifat internal",
+      "B": "Menyimpan bukti penyebaran dokumen untuk berjaga-jaga",
+      "C": "Membiarkannya karena bukan Anda yang mengunggah",
+      "D": "Melaporkan temuan kepada Bu Lestari dan unit keamanan informasi agar ditindak sesuai prosedur",
+      "E": "Menghubungi rekan tersebut untuk segera menghapus unggahannya, lalu melaporkan kejadiannya"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000007",
+    "kategori": "TKP",
+    "subkategori": "Anti Radikalisme",
+    "pertanyaan": "Rekan kerja Anda di dinas pendidikan, Gilang, mulai sering menyampaikan pandangan bahwa hanya kelompoknya yang benar dan mengajak rekan lain menjauhi yang berbeda pendapat. Sikap Anda ...",
+    "pilihan": {
+      "A": "Mengajaknya berdialog tentang pentingnya toleransi dan keberagaman, serta melapor jika sikapnya makin mengganggu",
+      "B": "Menjaga jarak dari topik tersebut agar suasana kerja tetap kondusif",
+      "C": "Menyarankan rekan lain tidak menanggapi ajakannya",
+      "D": "Membiarkannya karena setiap orang bebas berpendapat",
+      "E": "Mengingatkan bahwa di lingkungan kerja ASN menjunjung keberagaman dan persatuan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Anti Radikalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000008",
+    "kategori": "TKP",
+    "subkategori": "Pelayanan Publik",
+    "pertanyaan": "Anda bertugas di loket pelayanan dinas perhubungan. Saat jam sibuk, seorang warga lanjut usia tampak kebingungan mengisi formulir, sementara antrean di belakangnya cukup panjang. Sikap Anda ...",
+    "pilihan": {
+      "A": "Meminta rekan membantu mengelola antrean, lalu membantu warga tersebut mengisi formulir sampai selesai",
+      "B": "Meminta warga tersebut menunggu sampai antrean berkurang",
+      "C": "Membantu warga tersebut mengisi formulir dengan cepat sambil tetap melayani antrean",
+      "D": "Memintanya kembali lain waktu agar tidak menghambat antrean",
+      "E": "Memberikan formulir dan memintanya mengisi sendiri sesuai contoh yang tersedia"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Pelayanan Publik: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000009",
+    "kategori": "TKP",
+    "subkategori": "Pelayanan Publik",
+    "pertanyaan": "Anda bertugas di loket pelayanan kantor kelurahan. Saat jam sibuk, seorang warga lanjut usia tampak kebingungan mengisi formulir, sementara antrean di belakangnya cukup panjang. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memberikan formulir dan memintanya mengisi sendiri sesuai contoh yang tersedia",
+      "B": "Meminta warga tersebut menunggu sampai antrean berkurang",
+      "C": "Membantu warga tersebut mengisi formulir dengan cepat sambil tetap melayani antrean",
+      "D": "Meminta rekan membantu mengelola antrean, lalu membantu warga tersebut mengisi formulir sampai selesai",
+      "E": "Memintanya kembali lain waktu agar tidak menghambat antrean"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Pelayanan Publik: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000010",
+    "kategori": "TKP",
+    "subkategori": "Sosial Budaya",
+    "pertanyaan": "Di dinas pendidikan, Anda mendapati rekan kerja, Budi, menjalankan ibadah sesuai keyakinannya di waktu istirahat, sehingga kadang ia bergabung agak terlambat saat kerja kelompok. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memintanya mengatur waktu agar tidak terlambat bergabung",
+      "B": "Melaporkan kebiasaan tersebut kepada Pak Hartono karena mengganggu kerja tim",
+      "C": "Mengingatkan jadwal kerja kelompok sambil tetap menghormati waktu ibadahnya",
+      "D": "Menghormati hak ibadahnya dan mengatur jadwal kerja kelompok agar tidak berbenturan dengan waktu ibadah",
+      "E": "Memaklumi dan menunggunya bergabung tanpa banyak bertanya"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Sosial Budaya: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000011",
+    "kategori": "TKP",
+    "subkategori": "Integritas",
+    "pertanyaan": "Pak Wibowo meminta Anda mengubah data laporan di dinas perhubungan agar hasilnya terlihat lebih baik dari kenyataan. Anda tahu data asli sudah diverifikasi. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menolak dengan sopan, menjelaskan risiko memanipulasi data, dan menawarkan solusi perbaikan kinerja yang jujur",
+      "B": "Meminta perintah tertulis resmi sambil menjelaskan keberatan Anda atas perubahan data",
+      "C": "Meminta waktu mempertimbangkan dan berdiskusi dengan rekan senior",
+      "D": "Mengubah data sesuai permintaan karena itu perintah atasan",
+      "E": "Mengubah data sesuai permintaan tetapi menyimpan salinan data asli"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Integritas: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000012",
+    "kategori": "TKP",
+    "subkategori": "Sosial Budaya",
+    "pertanyaan": "Tetangga di lingkungan tempat tinggal Anda mengadakan acara adat yang ramai hingga malam hari, padahal besok Anda harus bekerja pagi di dinas pendidikan. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menutup jendela dan mencoba tidur meski agak terganggu",
+      "B": "Meminta panitia mengecilkan volume suara dengan sopan",
+      "C": "Menghormati acara adat tersebut, menghadirinya sebentar sebagai bentuk kebersamaan, lalu beristirahat",
+      "D": "Menegur panitia karena acaranya mengganggu istirahat Anda",
+      "E": "Memaklumi karena acara adat tidak setiap hari, dan beristirahat lebih awal"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Sosial Budaya: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000013",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Anda diminta Pak Wibowo menyelesaikan laporan dalam 5 hari, padahal biasanya butuh waktu lebih lama. Padahal akhir pekan ini Anda sudah punya acara keluarga. Sikap Anda ...",
+    "pilihan": {
+      "A": "Membatalkan acara keluarga demi menyelesaikan laporan",
+      "B": "Mengerjakan lembur di hari kerja dan tetap meluangkan waktu singkat untuk keluarga",
+      "C": "Meminta tambahan waktu kepada Pak Wibowo dengan alasan kualitas laporan",
+      "D": "Menyusun rencana kerja yang efisien agar laporan selesai tepat waktu tanpa mengorbankan kualitas",
+      "E": "Mengerjakan laporan seadanya yang penting selesai tepat waktu"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000014",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Anda diminta Bu Rahmawati menyelesaikan laporan dalam 3 hari, padahal biasanya butuh waktu lebih lama. Padahal akhir pekan ini Anda sudah punya acara keluarga. Sikap Anda ...",
+    "pilihan": {
+      "A": "Meminta tambahan waktu kepada Bu Rahmawati dengan alasan kualitas laporan",
+      "B": "Membatalkan acara keluarga demi menyelesaikan laporan",
+      "C": "Mengerjakan laporan seadanya yang penting selesai tepat waktu",
+      "D": "Mengerjakan lembur di hari kerja dan tetap meluangkan waktu singkat untuk keluarga",
+      "E": "Menyusun rencana kerja yang efisien agar laporan selesai tepat waktu tanpa mengorbankan kualitas"
+    },
+    "jawaban": "E",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"E\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 5
+    }
+  },
+  {
+    "id": "GEN-TKP-000015",
+    "kategori": "TKP",
+    "subkategori": "Anti Radikalisme",
+    "pertanyaan": "Di media sosial, Anda melihat unggahan yang berisi ajakan memerangi kelompok lain atas nama agama dan dibagikan di grup warga kantor imigrasi. Sikap Anda ...",
+    "pilihan": {
+      "A": "Membagikannya ke grup lain untuk meminta pendapat",
+      "B": "Menghapus tautan tersebut dari grup tanpa banyak komentar",
+      "C": "Tidak ikut menyebarkan, melaporkan konten tersebut, dan mengingatkan anggota grup akan bahaya hoaks serta ujaran kebencian",
+      "D": "Mengabaikannya karena tidak ingin terlibat masalah",
+      "E": "Melaporkan konten ke platform media sosial dan tidak menanggapinya"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Anti Radikalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000016",
+    "kategori": "TKP",
+    "subkategori": "Sosial Budaya",
+    "pertanyaan": "Di puskesmas, Anda mendapati rekan kerja, Rudi, menjalankan ibadah sesuai keyakinannya di waktu istirahat, sehingga kadang ia bergabung agak terlambat saat kerja kelompok. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memaklumi dan menunggunya bergabung tanpa banyak bertanya",
+      "B": "Memintanya mengatur waktu agar tidak terlambat bergabung",
+      "C": "Menghormati hak ibadahnya dan mengatur jadwal kerja kelompok agar tidak berbenturan dengan waktu ibadah",
+      "D": "Melaporkan kebiasaan tersebut kepada Pak Wibowo karena mengganggu kerja tim",
+      "E": "Mengingatkan jadwal kerja kelompok sambil tetap menghormati waktu ibadahnya"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Sosial Budaya: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000017",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Anda mengetahui rekan kerja Anda, Wawan, sering datang terlambat dan meninggalkan pekerjaan lebih awal di balai desa, sehingga sebagian tugasnya terbengkalai. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menyampaikan dalam forum tim pentingnya kedisiplinan tanpa menyebut nama",
+      "B": "Melaporkan kondisi tersebut kepada Bu Anggraini agar ditindaklanjuti",
+      "C": "Fokus menyelesaikan tugas sendiri dengan sebaik mungkin sebagai contoh",
+      "D": "Mengingatkan Wawan secara pribadi dengan baik dan membantunya menata jadwal kerjanya",
+      "E": "Membiarkannya karena itu urusan Wawan dengan atasan"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000018",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "Rekan Anda, Maya, meminta username dan password akun kerja Anda karena akunnya sedang bermasalah dan ia harus menyelesaikan tugas mendesak di perpustakaan daerah. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menjelaskan bahwa akun bersifat pribadi dan menawarkan bantuan menyelesaikan tugasnya bersama",
+      "B": "Memberikan akun Anda karena situasinya mendesak",
+      "C": "Memberikan akses hanya untuk hari itu dan memintanya mengganti password setelahnya",
+      "D": "Menolak dengan sopan dan membantunya melapor ke admin sistem agar akunnya segera pulih",
+      "E": "Memintanya menggunakan komputer Anda dengan pengawasan Anda"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000019",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "puskesmas tempat Anda bekerja mulai menerapkan sistem layanan digital yang baru. Anda belum terbiasa menggunakannya, sementara warga sudah mulai bertanya. Sikap Anda ...",
+    "pilihan": {
+      "A": "Meminta rekan yang lebih paham menangani pertanyaan warga terkait sistem",
+      "B": "Menunggu pelatihan resmi sebelum menggunakan sistem tersebut",
+      "C": "Menggunakan fitur dasarnya dulu sambil perlahan mempelajari fitur lain",
+      "D": "Mempelajari sistem baru itu secara mandiri dan bertanya pada rekan yang paham agar bisa melayani dengan lancar",
+      "E": "Mengikuti panduan resmi sistem dan berlatih di luar jam sibuk"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000020",
+    "kategori": "TKP",
+    "subkategori": "Anti Radikalisme",
+    "pertanyaan": "Di media sosial, Anda melihat unggahan yang berisi ajakan memerangi kelompok lain atas nama agama dan dibagikan di grup warga balai desa. Sikap Anda ...",
+    "pilihan": {
+      "A": "Membagikannya ke grup lain untuk meminta pendapat",
+      "B": "Mengabaikannya karena tidak ingin terlibat masalah",
+      "C": "Menghapus tautan tersebut dari grup tanpa banyak komentar",
+      "D": "Melaporkan konten ke platform media sosial dan tidak menanggapinya",
+      "E": "Tidak ikut menyebarkan, melaporkan konten tersebut, dan mengingatkan anggota grup akan bahaya hoaks serta ujaran kebencian"
+    },
+    "jawaban": "E",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"E\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Anti Radikalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    }
+  },
+  {
+    "id": "GEN-TKP-000021",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Bu Lestari memberikan Anda tugas tambahan yang sebenarnya di luar uraian tugas pokok Anda di kantor imigrasi, sementara beban kerja Anda sedang penuh. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menolak karena tugas tersebut bukan tanggung jawab Anda",
+      "B": "Menerima tugas dan mengerjakannya setelah tugas pokok selesai",
+      "C": "Menjelaskan beban kerja Anda dan meminta tugas diberikan bertahap",
+      "D": "Menerima tugas dengan lapang dada, mengatur skala prioritas, dan mengomunikasikan target waktu yang realistis",
+      "E": "Menerima tugas sambil mendiskusikan penyesuaian tenggat dengan Bu Lestari"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000022",
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja",
+    "pertanyaan": "Pak Hartono meminta Anda bekerja sama dengan Tono, rekan dari unit lain yang selama ini kurang cocok dengan Anda, untuk menyelesaikan proyek di dinas pendidikan. Sikap Anda ...",
+    "pilihan": {
+      "A": "Bersedia bekerja sama tetapi membatasi komunikasi pada hal pekerjaan saja",
+      "B": "Menjalankan kerja sama secara profesional dan mengesampingkan masalah pribadi",
+      "C": "Menerima tugas tetapi mengerjakan bagian sendiri tanpa melibatkan Tono",
+      "D": "Meminta Pak Hartono mempertimbangkan rekan lain yang lebih cocok",
+      "E": "Menyambut baik dan mengajak Tono berdiskusi membagi peran sesuai keahlian masing-masing"
+    },
+    "jawaban": "E",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"E\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Jejaring Kerja: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 5
+    }
+  },
+  {
+    "id": "GEN-TKP-000023",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "Rekan Anda, Tono, meminta username dan password akun kerja Anda karena akunnya sedang bermasalah dan ia harus menyelesaikan tugas mendesak di dinas sosial. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memintanya menggunakan komputer Anda dengan pengawasan Anda",
+      "B": "Memberikan akun Anda karena situasinya mendesak",
+      "C": "Memberikan akses hanya untuk hari itu dan memintanya mengganti password setelahnya",
+      "D": "Menolak dengan sopan dan membantunya melapor ke admin sistem agar akunnya segera pulih",
+      "E": "Menjelaskan bahwa akun bersifat pribadi dan menawarkan bantuan menyelesaikan tugasnya bersama"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000024",
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja",
+    "pertanyaan": "Tim Anda di rumah sakit umum daerah mendapat tugas besar dengan tenggat ketat. Salah satu rekan Anda, Umar, terlihat kesulitan menyelesaikan bagiannya. Padahal tugas Anda sendiri belum selesai. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menyelesaikan tugas sendiri dengan lebih efisien, lalu menawarkan bantuan kepada Umar",
+      "B": "Mendiskusikan pembagian ulang tugas bersama tim agar semua selesai tepat waktu",
+      "C": "Membiarkan Umar menyelesaikan sendiri karena itu tanggung jawabnya",
+      "D": "Melaporkan kesulitan Umar kepada Bu Lestari agar diberi arahan",
+      "E": "Memberi semangat kepada Umar sambil fokus pada tugas sendiri"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Jejaring Kerja: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000025",
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja",
+    "pertanyaan": "Pak Hartono meminta Anda bekerja sama dengan Hani, rekan dari unit lain yang selama ini kurang cocok dengan Anda, untuk menyelesaikan proyek di kantor pelayanan pajak. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menjalankan kerja sama secara profesional dan mengesampingkan masalah pribadi",
+      "B": "Menerima tugas tetapi mengerjakan bagian sendiri tanpa melibatkan Hani",
+      "C": "Bersedia bekerja sama tetapi membatasi komunikasi pada hal pekerjaan saja",
+      "D": "Menyambut baik dan mengajak Hani berdiskusi membagi peran sesuai keahlian masing-masing",
+      "E": "Meminta Pak Hartono mempertimbangkan rekan lain yang lebih cocok"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Jejaring Kerja: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000026",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Bu Rahmawati memberikan Anda tugas tambahan yang sebenarnya di luar uraian tugas pokok Anda di rumah sakit umum daerah, sementara beban kerja Anda sedang penuh. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menjelaskan beban kerja Anda dan meminta tugas diberikan bertahap",
+      "B": "Menerima tugas dan mengerjakannya setelah tugas pokok selesai",
+      "C": "Menolak karena tugas tersebut bukan tanggung jawab Anda",
+      "D": "Menerima tugas dengan lapang dada, mengatur skala prioritas, dan mengomunikasikan target waktu yang realistis",
+      "E": "Menerima tugas sambil mendiskusikan penyesuaian tenggat dengan Bu Rahmawati"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000027",
+    "kategori": "TKP",
+    "subkategori": "Profesionalisme",
+    "pertanyaan": "Anda mengetahui rekan kerja Anda, Zahra, sering datang terlambat dan meninggalkan pekerjaan lebih awal di dinas perhubungan, sehingga sebagian tugasnya terbengkalai. Sikap Anda ...",
+    "pilihan": {
+      "A": "Melaporkan kondisi tersebut kepada Bu Anggraini agar ditindaklanjuti",
+      "B": "Fokus menyelesaikan tugas sendiri dengan sebaik mungkin sebagai contoh",
+      "C": "Mengingatkan Zahra secara pribadi dengan baik dan membantunya menata jadwal kerjanya",
+      "D": "Menyampaikan dalam forum tim pentingnya kedisiplinan tanpa menyebut nama",
+      "E": "Membiarkannya karena itu urusan Zahra dengan atasan"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Profesionalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000028",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "Anda menemukan dokumen internal kantor kelurahan yang seharusnya rahasia tersebar di grup media sosial. Dokumen itu pertama kali diunggah oleh akun yang Anda kenali milik rekan kerja. Sikap Anda ...",
+    "pilihan": {
+      "A": "Melaporkan temuan kepada Bu Lestari dan unit keamanan informasi agar ditindak sesuai prosedur",
+      "B": "Menyimpan bukti penyebaran dokumen untuk berjaga-jaga",
+      "C": "Membiarkannya karena bukan Anda yang mengunggah",
+      "D": "Menghubungi rekan tersebut untuk segera menghapus unggahannya, lalu melaporkan kejadiannya",
+      "E": "Mengingatkan di grup bahwa dokumen tersebut bersifat internal"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000029",
+    "kategori": "TKP",
+    "subkategori": "Sosial Budaya",
+    "pertanyaan": "Tetangga di lingkungan tempat tinggal Anda mengadakan acara adat yang ramai hingga malam hari, padahal besok Anda harus bekerja pagi di dinas kesehatan. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memaklumi karena acara adat tidak setiap hari, dan beristirahat lebih awal",
+      "B": "Meminta panitia mengecilkan volume suara dengan sopan",
+      "C": "Menegur panitia karena acaranya mengganggu istirahat Anda",
+      "D": "Menutup jendela dan mencoba tidur meski agak terganggu",
+      "E": "Menghormati acara adat tersebut, menghadirinya sebentar sebagai bentuk kebersamaan, lalu beristirahat"
+    },
+    "jawaban": "E",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"E\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Sosial Budaya: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    }
+  },
+  {
+    "id": "GEN-TKP-000030",
+    "kategori": "TKP",
+    "subkategori": "Jejaring Kerja",
+    "pertanyaan": "Tim Anda di dinas pendidikan mendapat tugas besar dengan tenggat ketat. Salah satu rekan Anda, Yusuf, terlihat kesulitan menyelesaikan bagiannya. Padahal tugas Anda sendiri belum selesai. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menyelesaikan tugas sendiri dengan lebih efisien, lalu menawarkan bantuan kepada Yusuf",
+      "B": "Mendiskusikan pembagian ulang tugas bersama tim agar semua selesai tepat waktu",
+      "C": "Melaporkan kesulitan Yusuf kepada Pak Hartono agar diberi arahan",
+      "D": "Membiarkan Yusuf menyelesaikan sendiri karena itu tanggung jawabnya",
+      "E": "Memberi semangat kepada Yusuf sambil fokus pada tugas sendiri"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Jejaring Kerja: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000031",
+    "kategori": "TKP",
+    "subkategori": "Kepemimpinan",
+    "pertanyaan": "Anda ditunjuk Bu Anggraini menjadi ketua tim kecil di kantor pelayanan pajak. Pada hari pertama, dua anggota tim Anda berselisih pendapat tentang cara membagi tugas. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memfasilitasi diskusi agar keduanya menyampaikan pendapat, lalu mengambil keputusan pembagian yang adil sesuai keahlian",
+      "B": "Menengahi dengan membagi tugas berdasarkan beban yang seimbang",
+      "C": "Melaporkan perselisihan itu kepada Bu Anggraini agar diberi arahan",
+      "D": "Meminta keduanya menyelesaikan perbedaan pendapat secara kekeluargaan",
+      "E": "Memutuskan pembagian tugas sendiri agar tidak berlarut-larut"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Kepemimpinan: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000032",
+    "kategori": "TKP",
+    "subkategori": "Kepemimpinan",
+    "pertanyaan": "Tim Anda gagal mencapai target yang ditetapkan Bu Anggraini di dinas sosial. Sebagai ketua tim, dalam rapat evaluasi Anda akan ...",
+    "pilihan": {
+      "A": "Bertanggung jawab atas hasil tim, memaparkan evaluasi penyebab kegagalan, dan mengusulkan rencana perbaikan",
+      "B": "Meminta masukan anggota tim tentang penyebab gagalnya target",
+      "C": "Menjelaskan kendala yang dihadapi tim beserta solusi ke depannya",
+      "D": "Menjelaskan bahwa beberapa anggota kurang maksimal menjalankan tugas",
+      "E": "Menjelaskan bahwa target dari awal memang tidak realistis"
+    },
+    "jawaban": "A",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"A\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Kepemimpinan: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000033",
+    "kategori": "TKP",
+    "subkategori": "Anti Radikalisme",
+    "pertanyaan": "Di media sosial, Anda melihat unggahan yang berisi ajakan memerangi kelompok lain atas nama agama dan dibagikan di grup warga dinas kesehatan. Sikap Anda ...",
+    "pilihan": {
+      "A": "Mengabaikannya karena tidak ingin terlibat masalah",
+      "B": "Tidak ikut menyebarkan, melaporkan konten tersebut, dan mengingatkan anggota grup akan bahaya hoaks serta ujaran kebencian",
+      "C": "Menghapus tautan tersebut dari grup tanpa banyak komentar",
+      "D": "Melaporkan konten ke platform media sosial dan tidak menanggapinya",
+      "E": "Membagikannya ke grup lain untuk meminta pendapat"
+    },
+    "jawaban": "B",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"B\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Anti Radikalisme: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000034",
+    "kategori": "TKP",
+    "subkategori": "Pelayanan Publik",
+    "pertanyaan": "Seorang warga datang ke kantor kelurahan dan marah-marah karena merasa berkasnya dipersulit, padahal memang ada dokumen yang belum lengkap. Tindakan Anda ...",
+    "pilihan": {
+      "A": "Menjelaskan bahwa Anda hanya menjalankan aturan yang berlaku",
+      "B": "Menjelaskan aturan persyaratan dengan sopan dan memintanya melengkapi dokumen",
+      "C": "Meminta keamanan menenangkan warga tersebut agar tidak mengganggu pelayanan",
+      "D": "Meminta maaf dan menyarankannya menemui atasan Anda",
+      "E": "Tetap tenang, mendengarkan keluhannya, lalu menjelaskan kekurangan dokumen dan membantu mencarikan solusi tercepat"
+    },
+    "jawaban": "E",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"E\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Pelayanan Publik: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    }
+  },
+  {
+    "id": "GEN-TKP-000035",
+    "kategori": "TKP",
+    "subkategori": "Sosial Budaya",
+    "pertanyaan": "Di kantor pelayanan pajak, Anda mendapati rekan kerja, Fitri, menjalankan ibadah sesuai keyakinannya di waktu istirahat, sehingga kadang ia bergabung agak terlambat saat kerja kelompok. Sikap Anda ...",
+    "pilihan": {
+      "A": "Mengingatkan jadwal kerja kelompok sambil tetap menghormati waktu ibadahnya",
+      "B": "Melaporkan kebiasaan tersebut kepada Pak Santoso karena mengganggu kerja tim",
+      "C": "Memaklumi dan menunggunya bergabung tanpa banyak bertanya",
+      "D": "Menghormati hak ibadahnya dan mengatur jadwal kerja kelompok agar tidak berbenturan dengan waktu ibadah",
+      "E": "Memintanya mengatur waktu agar tidak terlambat bergabung"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Sosial Budaya: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000036",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "kantor pelayanan pajak tempat Anda bekerja mulai menerapkan sistem layanan digital yang baru. Anda belum terbiasa menggunakannya, sementara warga sudah mulai bertanya. Sikap Anda ...",
+    "pilihan": {
+      "A": "Meminta rekan yang lebih paham menangani pertanyaan warga terkait sistem",
+      "B": "Mengikuti panduan resmi sistem dan berlatih di luar jam sibuk",
+      "C": "Menggunakan fitur dasarnya dulu sambil perlahan mempelajari fitur lain",
+      "D": "Mempelajari sistem baru itu secara mandiri dan bertanya pada rekan yang paham agar bisa melayani dengan lancar",
+      "E": "Menunggu pelatihan resmi sebelum menggunakan sistem tersebut"
+    },
+    "jawaban": "D",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"D\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    }
+  },
+  {
+    "id": "GEN-TKP-000037",
+    "kategori": "TKP",
+    "subkategori": "Teknologi Informasi",
+    "pertanyaan": "Rekan Anda, Bintang, meminta username dan password akun kerja Anda karena akunnya sedang bermasalah dan ia harus menyelesaikan tugas mendesak di dinas kesehatan. Sikap Anda ...",
+    "pilihan": {
+      "A": "Memberikan akses hanya untuk hari itu dan memintanya mengganti password setelahnya",
+      "B": "Memintanya menggunakan komputer Anda dengan pengawasan Anda",
+      "C": "Menolak dengan sopan dan membantunya melapor ke admin sistem agar akunnya segera pulih",
+      "D": "Memberikan akun Anda karena situasinya mendesak",
+      "E": "Menjelaskan bahwa akun bersifat pribadi dan menawarkan bantuan menyelesaikan tugasnya bersama"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Teknologi Informasi: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    }
+  },
+  {
+    "id": "GEN-TKP-000038",
+    "kategori": "TKP",
+    "subkategori": "Integritas",
+    "pertanyaan": "Saat bertugas di puskesmas, seorang warga menawarkan sejumlah uang agar pengurusan dokumennya dipercepat, melewati antrean warga lain. Sikap Anda ...",
+    "pilihan": {
+      "A": "Menerima uangnya karena dokumennya memang akan tetap diproses",
+      "B": "Menolak pemberiannya dan tetap melayani sesuai prosedur yang berlaku",
+      "C": "Menolak tegas dan menjelaskan bahwa semua warga dilayani sesuai antrean dan prosedur",
+      "D": "Mengabaikan tawarannya dan melanjutkan pekerjaan",
+      "E": "Menolak sambil menjelaskan jalur resmi percepatan layanan jika tersedia"
+    },
+    "jawaban": "C",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"C\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Integritas: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    }
+  },
+  {
+    "id": "GEN-TKP-000039",
+    "kategori": "TKP",
+    "subkategori": "Kepemimpinan",
+    "pertanyaan": "Tim Anda gagal mencapai target yang ditetapkan Pak Santoso di kantor imigrasi. Sebagai ketua tim, dalam rapat evaluasi Anda akan ...",
+    "pilihan": {
+      "A": "Menjelaskan bahwa target dari awal memang tidak realistis",
+      "B": "Bertanggung jawab atas hasil tim, memaparkan evaluasi penyebab kegagalan, dan mengusulkan rencana perbaikan",
+      "C": "Menjelaskan kendala yang dihadapi tim beserta solusi ke depannya",
+      "D": "Meminta masukan anggota tim tentang penyebab gagalnya target",
+      "E": "Menjelaskan bahwa beberapa anggota kurang maksimal menjalankan tugas"
+    },
+    "jawaban": "B",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"B\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Kepemimpinan: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    }
+  },
+  {
+    "id": "GEN-TKP-000040",
+    "kategori": "TKP",
+    "subkategori": "Integritas",
+    "pertanyaan": "Bu Lestari meminta Anda mengubah data laporan di kantor imigrasi agar hasilnya terlihat lebih baik dari kenyataan. Anda tahu data asli sudah diverifikasi. Sikap Anda ...",
+    "pilihan": {
+      "A": "Mengubah data sesuai permintaan karena itu perintah atasan",
+      "B": "Menolak dengan sopan, menjelaskan risiko memanipulasi data, dan menawarkan solusi perbaikan kinerja yang jujur",
+      "C": "Meminta waktu mempertimbangkan dan berdiskusi dengan rekan senior",
+      "D": "Meminta perintah tertulis resmi sambil menjelaskan keberatan Anda atas perubahan data",
+      "E": "Mengubah data sesuai permintaan tetapi menyimpan salinan data asli"
+    },
+    "jawaban": "B",
+    "pembahasan": "Soal TKP dinilai dengan skala 1-5 per opsi. Opsi \"B\" memperoleh skor tertinggi (5) karena menunjukkan sikap paling sesuai nilai Integritas: proaktif, berorientasi solusi, dan menjunjung integritas. Opsi lain bernilai lebih rendah sesuai tingkat ketepatannya.",
+    "tkpScores": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 3
+    }
+  }
+]
