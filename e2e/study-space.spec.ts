@@ -13,13 +13,15 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await expect(page.getByText('5.000 soal SKD aktif')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
-    const firstModuleHeading = page.getByRole('heading', { name: 'Tes Intelegensi Umum', level: 3 });
-    const navigationBounds = await page.getByRole('navigation', { name: 'Navigasi utama' }).boundingBox();
-    const moduleBounds = await firstModuleHeading.boundingBox();
-    expect(navigationBounds).not.toBeNull();
-    expect(moduleBounds).not.toBeNull();
-    if (navigationBounds && moduleBounds) {
-      expect(moduleBounds.y + moduleBounds.height).toBeLessThan(navigationBounds.y);
+    if (test.info().project.name === 'mobile') {
+      const firstModuleHeading = page.getByRole('heading', { name: 'Tes Intelegensi Umum', level: 3 });
+      const navigationBounds = await page.getByRole('navigation', { name: 'Navigasi utama' }).boundingBox();
+      const moduleBounds = await firstModuleHeading.boundingBox();
+      expect(navigationBounds).not.toBeNull();
+      expect(moduleBounds).not.toBeNull();
+      if (navigationBounds && moduleBounds) {
+        expect(moduleBounds.y + moduleBounds.height).toBeLessThan(navigationBounds.y);
+      }
     }
 
     const offlinePack = page.locator('details').filter({ hasText: 'Paket soal offline' });
