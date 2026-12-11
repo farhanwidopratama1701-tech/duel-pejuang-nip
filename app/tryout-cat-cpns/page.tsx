@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { BookOpen, CheckCircle2, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
 import { getQuestionBankManifest } from '@/lib/server/questionBank';
+import { TRYOUT_MODE_INFO } from '@/lib/tryoutTypes';
 
 export const metadata: Metadata = {
   title: 'Simulasi Tryout CAT CPNS 110 Soal Gratis (Passing Grade BKN)',
@@ -123,7 +124,7 @@ export default function TryoutCatLandingPage() {
               Apakah Bisa Mengikuti Tryout Paket Singkat atau Bareng Teman?
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
-              Ya. Di menu Tryout SKD tersedia paket Tryout Akbar 110 soal, Mini Tryout 30 soal untuk latihan cepat, fokus satu pilar (TWK/TIU/TKP saja), serta Tryout Bareng menggunakan kode room yang dibagikan ke grup belajar.
+              Ya. Di menu Tryout SKD tersedia paket Tryout Akbar 110 soal, Mini Tryout {TRYOUT_MODE_INFO.mini.composition.TOTAL} soal untuk latihan cepat, fokus satu pilar (TWK/TIU/TKP saja), serta Tryout Bareng menggunakan kode room yang dibagikan ke grup belajar.
             </p>
           </div>
           <div>

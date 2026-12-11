@@ -249,6 +249,31 @@ export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
 
 export const ALL_STUDY_CATALOG_CARDS: StudyCatalogCard[] = STUDY_TRACK_GROUPS.flatMap((g) => g.cards);
 
+export function filterStudyTrackGroupsByQuery(
+  groups: readonly StudyTrackGroup[],
+  query: string
+): StudyTrackGroup[] {
+  const normalizedQuery = query.trim().toLowerCase();
+  if (!normalizedQuery) {
+    return [...groups];
+  }
+
+  return groups
+    .map((group) => ({
+      ...group,
+      cards: group.cards.filter((card) =>
+        [
+          card.title,
+          card.description,
+          card.slug,
+          card.kategoriFilter,
+          group.heading,
+        ].some((value) => value?.toLowerCase().includes(normalizedQuery))
+      ),
+    }))
+    .filter((group) => group.cards.length > 0);
+}
+
 export function countQuestionsForCard(
   card: StudyCatalogCard,
   playableQuestions: readonly Question[]

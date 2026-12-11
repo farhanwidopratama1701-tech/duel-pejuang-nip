@@ -3,6 +3,7 @@ import {
   ALL_STUDY_CATALOG_CARDS,
   STUDY_TRACK_GROUPS,
   countQuestionsForCard,
+  filterStudyTrackGroupsByQuery,
 } from '@/lib/studyCatalog';
 import {
   getExtraTrackQuestions,
@@ -12,6 +13,18 @@ import {
 } from '@/lib/server/questionBank';
 
 describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
+  it('finds SKD modules by the acronyms advertised in the search placeholder', () => {
+    const findSlugs = (query: string) =>
+      filterStudyTrackGroupsByQuery(STUDY_TRACK_GROUPS, query)
+        .flatMap((group) => group.cards)
+        .map((card) => card.slug);
+
+    expect(findSlugs('TIU')).toEqual(['tiu']);
+    expect(findSlugs('twk')).toEqual(['twk']);
+    expect(findSlugs(' TKP ')).toEqual(['tkp']);
+    expect(findSlugs('Tes Intelegensi Umum')).toEqual(['tiu']);
+  });
+
   it('exposes all 17 SKD, SKB Rumpun, Kedinasan, PPPK, and Psikotes SKB tracks as active', () => {
     const slugs = new Set(ALL_STUDY_CATALOG_CARDS.map((c) => c.slug));
     expect(slugs.size).toBe(ALL_STUDY_CATALOG_CARDS.length);

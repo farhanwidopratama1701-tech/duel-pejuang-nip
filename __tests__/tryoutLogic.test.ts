@@ -7,7 +7,13 @@ import {
   reconstructTryoutResultFromSesi,
   selectQuestionsLocal,
 } from '@/lib/tryoutLogic';
-import { MAX_SKOR, PASSING_GRADE, SOAL_COMPOSITION, type TryoutQuestion } from '@/lib/tryoutTypes';
+import {
+  MAX_SKOR,
+  PASSING_GRADE,
+  SOAL_COMPOSITION,
+  TRYOUT_MODE_INFO,
+  type TryoutQuestion,
+} from '@/lib/tryoutTypes';
 
 const allPlayableQuestions = (questionsData as TryoutQuestion[]).filter(isPlayableQuestion);
 
@@ -84,6 +90,7 @@ describe('tryoutLogic', () => {
   it('selects mini tryout (37) and single-pilar timed drill compositions', () => {
     const mini = selectQuestionsLocal(allPlayableQuestions, 'test-mini-uuid', 'mini');
     expect(mini).toHaveLength(37);
+    expect(TRYOUT_MODE_INFO.mini.composition.TOTAL).toBe(mini.length);
     expect(mini.filter((q) => q.kategori === 'TWK')).toHaveLength(10);
     expect(mini.filter((q) => q.kategori === 'TIU')).toHaveLength(12);
     expect(mini.filter((q) => q.kategori === 'TKP')).toHaveLength(15);

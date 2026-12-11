@@ -46,6 +46,7 @@ import {
   ALL_STUDY_CATALOG_CARDS,
   STUDY_TRACK_GROUPS,
   countQuestionsForCard,
+  filterStudyTrackGroupsByQuery,
   type StudyCatalogCard,
 } from '@/lib/studyCatalog';
 import {
@@ -974,17 +975,7 @@ export default function StudySpaceView({
   // LEVEL 1: DIREKTORI RUANG BELAJAR 2.0 (SKD CPNS + Peta CASN)
   // ============================================================
   if (subView.kind === 'directory') {
-    const qLower = directoryQuery.trim().toLowerCase();
-    const filteredGroups = STUDY_TRACK_GROUPS.map((group) => ({
-      ...group,
-      cards: group.cards.filter(
-        (c) =>
-          !qLower ||
-          c.title.toLowerCase().includes(qLower) ||
-          c.description.toLowerCase().includes(qLower) ||
-          group.heading.toLowerCase().includes(qLower)
-      ),
-    })).filter((group) => group.cards.length > 0);
+    const filteredGroups = filterStudyTrackGroupsByQuery(STUDY_TRACK_GROUPS, directoryQuery);
 
     return (
       <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
