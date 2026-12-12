@@ -3,7 +3,7 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, ChevronRight, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
@@ -173,14 +173,18 @@ export default function MainMenu({
         aria-label={mounted && hasNickname ? `Atur profil ${profile.nickname}` : 'Atur Nickname dan Role'}
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
-        className="relative overflow-hidden w-full text-left bg-gradient-to-br from-[#131c31] via-[#152039] to-[#0f172a] hover:from-[#17223b] hover:to-[#131c31] border border-slate-700/80 rounded-2xl p-3.5 transition-colors cursor-pointer"
+        className="relative overflow-hidden w-full text-left bg-gradient-to-br from-[#131c31] via-[#152039] to-[#0f172a] hover:from-[#17223b] hover:to-[#131c31] border border-slate-700/80 rounded-2xl p-2 sm:p-3.5 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
       >
-        <div className="flex items-stretch gap-3">
-          <div className="flex-1 min-w-0 flex flex-col justify-between gap-2.5">
+        <div className="flex items-stretch gap-2 sm:gap-3">
+          <div className="flex-1 min-w-0 flex flex-col justify-between gap-0.5 sm:gap-2.5">
             <div className="flex items-center gap-2.5">
               {/* Shield Avatar */}
               <div className="relative flex-shrink-0">
-                <PlayerAvatar nickname={mounted ? profile.nickname : ''} size="md" />
+                <PlayerAvatar
+                  nickname={mounted ? profile.nickname : ''}
+                  size="md"
+                  className="!h-9 !w-9 sm:!h-11 sm:!w-11"
+                />
                 <span
                   className={`absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full border-2 border-[#131c31] ${
                     mounted && hasNickname ? 'bg-emerald-400' : 'bg-slate-400'
@@ -203,33 +207,38 @@ export default function MainMenu({
 
                 <div className="flex items-center gap-1.5 mt-1 flex-wrap">
                   <RankBadge points={points} size="sm" />
-                  <span className="text-[11px] font-extrabold text-amber-400 tabular-nums">{points} RP</span>
+                  <span className="text-[10px] sm:text-[11px] font-extrabold text-amber-400 tabular-nums">{points} RP</span>
                 </div>
               </div>
             </div>
 
-            <div className="flex items-center gap-1.5 flex-wrap">
+            <div className="flex items-center gap-1 sm:gap-1.5 flex-wrap">
               <span
-                className={`inline-flex items-center gap-1 text-[11px] font-display font-extrabold px-2.5 py-0.5 rounded-lg border ${
+                className={`inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-display font-extrabold px-2 py-0.5 rounded-lg border ${
                   mounted && hasNickname
                     ? 'bg-[#18233d] border-slate-600 text-sky-300'
                     : 'bg-amber-400 border-amber-500 text-slate-950'
                 }`}
               >
                 <Pencil className="w-3 h-3" />
-                {mounted && hasNickname ? 'Ubah Profil' : 'Atur Nickname'}
+                {mounted && hasNickname ? (
+                  <>
+                    <span className="sm:hidden">Edit Profil</span>
+                    <span className="hidden sm:inline">Ubah Profil</span>
+                  </>
+                ) : 'Atur Nickname'}
               </span>
-              <span className={`inline-flex items-center gap-1 text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${activeRoleMeta.badgeClass}`}>
+              <span className={`inline-flex items-center gap-1 text-[9px] sm:text-[10px] font-extrabold px-1.5 sm:px-2 py-0.5 rounded-md border ${activeRoleMeta.badgeClass}`}>
                 {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
               </span>
-              <span className="text-[10px] font-bold text-slate-400">
+              <span className="hidden sm:inline text-[10px] font-bold text-slate-400">
                 {mounted && hasNickname ? 'Profil aktif' : 'Sesi tamu lokal'}
               </span>
             </div>
 
             {/* Tier Progress Bar */}
             <div>
-              <div className="flex justify-between text-[10px] font-bold text-slate-400 mb-1">
+              <div className="flex justify-between text-[9px] sm:text-[10px] font-bold text-slate-400 mb-1">
                 <span>Progress Rank</span>
                 <span className="tabular-nums">
                   {tierInfo.max === Infinity ? 'Maksimal!' : `${points} / ${nextTierTarget} RP`}
@@ -247,7 +256,7 @@ export default function MainMenu({
           </div>
 
           {/* Looping 3D Hero Preview */}
-          <div className="w-[96px] sm:w-[114px] h-[112px] sm:h-[120px] flex-shrink-0 rounded-xl bg-[#0b1120]/80 border border-slate-700/70 relative overflow-hidden">
+          <div className="w-[76px] sm:w-[114px] h-[88px] sm:h-[120px] flex-shrink-0 rounded-xl bg-[#0b1120]/80 border border-slate-700/70 relative overflow-hidden">
             {mounted && (
               <HeroShowcaseScene
                 formasi={activeFormasi}
@@ -262,78 +271,78 @@ export default function MainMenu({
         </div>
       </motion.button>
 
-      {/* ── Primary Play CTA (Duolingo 3D Push Button) ── */}
-      <motion.button
-        onClick={() => {
-          playSound('click');
-          onPlay();
-        }}
-        whileTap={{ y: 4 }}
-        className="w-full bg-emerald-500 hover:bg-emerald-400 border-b-[5px] border-emerald-700 active:border-b-0 rounded-2xl p-4 flex items-center gap-4 text-left text-white transition-colors cursor-pointer"
-      >
-        <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
-          <Swords className="w-6 h-6" strokeWidth={2.5} />
-        </div>
-        <div className="flex-1 min-w-0">
-          <p className="font-display font-black text-lg leading-tight">MULAI MABAR</p>
-          <p className="text-xs font-bold text-emerald-50/90 mt-0.5">
-            Duel 1v1, Duo 2v2, Trio 3v3, atau Lawan Bot
-          </p>
-        </div>
-        <ChevronRight className="w-6 h-6 opacity-80 flex-shrink-0" />
-      </motion.button>
+      {/* ── Primary learning actions ── */}
+      <section aria-label="Aksi utama" className="grid grid-cols-2 gap-3">
+        {onStudy && (
+          <motion.button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              onStudy();
+            }}
+            whileTap={{ y: 3 }}
+            className="bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl p-3 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
+              <GraduationCap className="w-5 h-5" strokeWidth={2.5} />
+            </div>
+            <div className="mt-2">
+              <p className="font-display font-black text-sm leading-tight">Ruang Belajar SKD</p>
+              <p className="text-[10px] font-bold text-emerald-50/90 mt-0.5">Materi &amp; latihan soal</p>
+            </div>
+          </motion.button>
+        )}
 
-      {/* ── Ruang Belajar (Materi & Latihan Topik) ── */}
-      {onStudy && (
         <motion.button
-          onClick={() => {
-            playSound('click');
-            onStudy();
-          }}
-          whileTap={{ y: 3 }}
-          className="w-full bg-indigo-500 hover:bg-indigo-400 border-b-4 border-indigo-700 active:border-b-0 rounded-2xl px-4 py-3 flex items-center gap-3 text-left text-white transition-colors cursor-pointer"
-        >
-          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center flex-shrink-0">
-            <GraduationCap className="w-5 h-5" strokeWidth={2.5} />
-          </div>
-          <div className="flex-1 min-w-0">
-            <p className="font-display font-black text-base leading-tight">Ruang Belajar SKD</p>
-            <p className="text-[11px] font-bold text-indigo-50/90 mt-0.5">
-              Materi Ringkas, Latihan Santai per Topik, &amp; Bank Soal
-            </p>
-          </div>
-          <ChevronRight className="w-5 h-5 opacity-80 flex-shrink-0" />
-        </motion.button>
-      )}
-
-      {/* ── Secondary 2-Column Tiles ── */}
-      <div className="grid grid-cols-2 gap-3">
-        <motion.button
+          type="button"
           onClick={() => {
             playSound('click');
             onTryout();
           }}
           whileTap={{ y: 3 }}
-          className="bg-sky-500 hover:bg-sky-400 border-b-4 border-sky-700 active:border-b-0 rounded-2xl p-4 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px]"
+          className="bg-sky-500 hover:bg-sky-400 border-b-4 border-sky-700 active:border-b-0 rounded-2xl p-3 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center">
+          <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
             <Target className="w-5 h-5" strokeWidth={2.5} />
           </div>
+          <div className="mt-2">
+            <p className="font-display font-black text-sm leading-tight">Tryout CAT</p>
+            <p className="text-[10px] font-bold text-sky-50/90 mt-0.5">110 soal · 100 mnt</p>
+          </div>
+        </motion.button>
+      </section>
+
+      {/* ── Secondary actions ── */}
+      <div className="grid grid-cols-2 gap-3">
+        <motion.button
+          type="button"
+          onClick={() => {
+            playSound('click');
+            onPlay();
+          }}
+          whileTap={{ y: 3 }}
+          aria-label="Mulai Mabar: Duel 1v1, Duo 2v2, Trio 3v3, atau Lawan Bot"
+          className="bg-[#18233d] hover:bg-[#1e2c4c] border border-emerald-500/35 border-b-4 border-b-slate-950 active:border-b rounded-2xl p-4 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
+        >
+          <div className="w-10 h-10 rounded-xl bg-emerald-400/15 flex items-center justify-center">
+            <Swords className="w-5 h-5 text-emerald-300" strokeWidth={2.5} />
+          </div>
           <div className="mt-3">
-            <p className="font-display font-black text-base leading-tight">Tryout CAT</p>
-            <p className="text-[11px] font-bold text-sky-50/85 mt-0.5">110 soal · 100 mnt</p>
+            <p className="font-display font-black text-base leading-tight">Mabar</p>
+            <p className="text-[11px] font-bold text-slate-300 mt-0.5">Duel, duo, trio, atau bot</p>
           </div>
         </motion.button>
 
         <motion.button
+          type="button"
           onClick={() => {
             playSound('click');
             onLeaderboard();
           }}
           whileTap={{ y: 3 }}
-          className="bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-2xl p-4 text-left text-slate-950 transition-colors cursor-pointer flex flex-col justify-between min-h-[112px]"
+          className="bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-2xl p-4 text-left text-slate-950 transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          <div className="w-10 h-10 rounded-xl bg-black/15 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center">
             <Trophy className="w-5 h-5" strokeWidth={2.5} />
           </div>
           <div className="mt-3">

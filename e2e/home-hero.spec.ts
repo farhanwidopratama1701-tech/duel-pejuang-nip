@@ -1,0 +1,42 @@
+import { test, expect } from '@playwright/test';
+import { seedTestProfile } from './helpers';
+
+test.describe('Beranda hero actions', () => {
+  test('prioritizes Belajar and Tryout and keeps actions clear of mobile navigation', async ({ page }) => {
+    await seedTestProfile(page, 'PejuangUji');
+    await page.goto('/');
+
+    const profile = page.getByRole('button', { name: 'Atur profil PejuangUji' });
+    const study = page.getByRole('button', { name: /Ruang Belajar SKD/ });
+    const tryout = page.getByRole('button', { name: /Tryout CAT/ });
+    const mabar = page.getByRole('button', { name: /Mulai Mabar/ });
+
+    await expect(profile).toBeVisible();
+    await expect(study).toBeVisible();
+    await expect(tryout).toBeVisible();
+    await expect(mabar).toBeVisible();
+    await expect(study).toBeInViewport();
+    await expect(tryout).toBeInViewport();
+
+    await profile.focus();
+    await page.keyboard.press('Tab');
+    await expect(study).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(tryout).toBeFocused();
+
+    if ((page.viewportSize()?.width ?? 0) < 768) {
+      const nav = await page.getByRole('navigation', { name: 'Navigasi utama' }).boundingBox();
+      const profileBounds = await profile.boundingBox();
+      const studyBounds = await study.boundingBox();
+      const tryoutBounds = await tryout.boundingBox();
+      const mabarBounds = await mabar.boundingBox();
+
+      expect(nav).not.toBeNull();
+      expect(profileBounds?.height).toBeLessThanOrEqual(120);
+      for (const bounds of [studyBounds, tryoutBounds, mabarBounds]) {
+        expect(bounds).not.toBeNull();
+        expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(nav!.y);
+      }
+    }
+  });
+});

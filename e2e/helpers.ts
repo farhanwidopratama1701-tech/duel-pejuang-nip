@@ -37,7 +37,7 @@ export async function expectNoHorizontalOverflow(page: Page) {
 export async function seedTestProfile(page: Page, nickname = 'PejuangUji') {
   await page.addInitScript((name) => {
     window.localStorage.setItem(
-      'dpn_player_profile',
+      'dpn_profile',
       JSON.stringify({
         nickname: name,
         rankPoints: 150,
