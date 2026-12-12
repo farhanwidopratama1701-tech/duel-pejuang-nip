@@ -16,13 +16,23 @@ export default function PwaRegister() {
       if (conn?.saveData || conn?.effectiveType === '2g' || conn?.effectiveType === 'slow-2g') {
         return;
       }
+      if (!('serviceWorker' in navigator)) return;
+      await navigator.serviceWorker.ready;
+      if (!navigator.serviceWorker.controller) {
+        console.warn('Hero model precache skipped because the service worker does not control this page yet.');
+        return;
+      }
+
       // Pre-warm bertahap satu per satu agar tidak menyebabkan request dibatalkan bersamaan
       for (const url of Object.values(HERO_MODEL_URLS)) {
         if (isLite3dMode()) break;
         try {
-          await fetch(url, { cache: 'force-cache' });
-        } catch {
-          // ignore prefetch failures
+          const response = await fetch(url, { cache: 'force-cache' });
+          if (!response.ok) {
+            console.warn(`Hero model precache failed (${response.status}): ${url}`);
+          }
+        } catch (error) {
+          console.warn(`Hero model precache request failed: ${url}`, error);
         }
       }
     };

@@ -62,6 +62,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
           playSound('click');
           onOpenProfile?.();
         }}
+        aria-label={hasNickname ? `Atur profil ${profile.nickname}` : 'Atur Nickname dan Role'}
         className="mx-3 mt-2.5 p-2.5 rounded-2xl bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700/70 text-left transition-colors cursor-pointer"
       >
         <div className="flex items-center gap-2.5">
@@ -85,7 +86,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
       </button>
 
       {/* Nav items */}
-      <nav className="flex-1 py-2.5 px-3 space-y-1">
+      <nav aria-label="Navigasi utama" className="flex-1 py-2.5 px-3 space-y-1">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
@@ -96,12 +97,13 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
           return (
             <motion.button
               key={view}
+              type="button"
               whileTap={{ scale: 0.98 }}
               onClick={() => {
                 playSound('click');
                 onNavigate(view);
               }}
-              className={`w-full flex items-center gap-3 px-3.5 py-2 rounded-xl font-extrabold text-sm transition-all cursor-pointer ${
+              className={`w-full flex items-center gap-3 px-3.5 py-2 rounded-xl font-extrabold text-sm transition-all cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 ${
                 isActive
                   ? 'bg-sky-500 text-white border-b-4 border-sky-700'
                   : 'text-slate-400 hover:bg-slate-800/70 hover:text-slate-100 border-b-4 border-transparent'

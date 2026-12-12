@@ -49,11 +49,12 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
           return (
             <button
               key={view}
+              type="button"
               onClick={() => {
                 playSound('click');
                 onNavigate(view);
               }}
-              className="relative flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5"
+              className="relative flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-amber-300"
               aria-label={label}
               aria-current={isActive ? 'page' : undefined}
             >

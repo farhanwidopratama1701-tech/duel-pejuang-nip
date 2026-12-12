@@ -7,7 +7,7 @@ test.describe('Beranda hero actions', () => {
     const monitor = attachStrictMonitors(page);
     await page.goto('/');
 
-    const profile = page.getByRole('button', { name: 'Atur profil PejuangUji' });
+    const profile = page.getByRole('main').getByRole('button', { name: 'Atur profil PejuangUji' });
     const study = page.getByRole('button', { name: /Ruang Belajar SKD/ });
     const tryout = page.getByRole('button', { name: /Tryout CAT/ });
     const mabar = page.getByRole('button', { name: /Mulai Mabar/ });
@@ -16,6 +16,7 @@ test.describe('Beranda hero actions', () => {
     await expect(study).toBeVisible();
     await expect(tryout).toBeVisible();
     await expect(mabar).toBeVisible();
+    await expect(page.getByRole('navigation', { name: 'Navigasi utama' })).toBeVisible();
     await expect(study).toBeInViewport();
     await expect(tryout).toBeInViewport();
 
