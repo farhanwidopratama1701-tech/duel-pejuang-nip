@@ -266,8 +266,13 @@ export default function MainMenu({
                 className="w-full h-full"
               />
             )}
-            <span className="pointer-events-none absolute bottom-1 inset-x-1 text-center text-[9px] font-display font-black uppercase tracking-wider text-slate-300/90 truncate">
-              {activeRoleMeta.specialty}
+            <span
+              aria-label={activeRoleMeta.specialty}
+              title={activeRoleMeta.specialty}
+              className="pointer-events-none absolute bottom-1 inset-x-1 text-center text-[9px] font-display font-black uppercase tracking-wider text-slate-300/90 truncate"
+            >
+              <span className="sm:hidden">{activeRoleMeta.codename}</span>
+              <span className="hidden sm:inline">{activeRoleMeta.specialty}</span>
             </span>
           </div>
         </div>

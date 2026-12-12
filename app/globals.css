@@ -1,8 +1,6 @@
 @import "tailwindcss";
 
 :root {
-  --font-nunito: 'Nunito', sans-serif;
-  --font-syne: 'Outfit', sans-serif;
   --color-brand: #0b1120;
   --color-accent: #f59e0b;
   --color-surface: #131c31;
