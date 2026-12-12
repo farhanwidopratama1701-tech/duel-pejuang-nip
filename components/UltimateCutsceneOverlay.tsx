@@ -1,9 +1,11 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import { motion } from 'framer-motion';
 import type { Formasi } from '@/lib/types';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
-import HeroShowcaseScene from './HeroShowcaseScene';
+
+const HeroShowcaseScene = dynamic(() => import('./HeroShowcaseScene'));
 
 export interface ActiveUltimateCutscene {
   id: number;

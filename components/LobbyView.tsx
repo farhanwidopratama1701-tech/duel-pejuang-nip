@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState, useRef } from 'react';
+import dynamic from 'next/dynamic';
 import { motion } from 'framer-motion';
 import {
   ArrowLeft,
@@ -36,8 +37,9 @@ import { generateRoomCode, getInitialHp, validateNickname, NICKNAME_MAX_LENGTH }
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
 import { playSound } from '@/lib/soundEffects';
 import RankBadge from './RankBadge';
-import HeroShowcaseScene from './HeroShowcaseScene';
 import PlayerAvatar from './PlayerAvatar';
+
+const HeroShowcaseScene = dynamic(() => import('./HeroShowcaseScene'));
 
 interface LobbyViewProps {
   profile: PlayerProfile;

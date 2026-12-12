@@ -1,9 +1,10 @@
 import { test, expect } from '@playwright/test';
-import { seedTestProfile } from './helpers';
+import { attachStrictMonitors, seedTestProfile } from './helpers';
 
 test.describe('Beranda hero actions', () => {
   test('prioritizes Belajar and Tryout and keeps actions clear of mobile navigation', async ({ page }) => {
     await seedTestProfile(page, 'PejuangUji');
+    const monitor = attachStrictMonitors(page);
     await page.goto('/');
 
     const profile = page.getByRole('button', { name: 'Atur profil PejuangUji' });
@@ -38,5 +39,7 @@ test.describe('Beranda hero actions', () => {
         expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(nav!.y);
       }
     }
+
+    monitor.assertClean();
   });
 });

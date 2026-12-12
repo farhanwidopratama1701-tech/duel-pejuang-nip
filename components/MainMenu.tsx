@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
+import dynamic from 'next/dynamic';
 import { motion } from 'framer-motion';
 import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
@@ -19,9 +20,10 @@ import {
   type StudyStreakState,
 } from '@/lib/dailyMissions';
 import RankBadge from './RankBadge';
-import HeroShowcaseScene from './HeroShowcaseScene';
 import PlayerAvatar from './PlayerAvatar';
 import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from '@/lib/soundEffects';
+
+const HeroShowcaseScene = dynamic(() => import('./HeroShowcaseScene'));
 
 interface MainMenuProps {
   profile: PlayerProfile;

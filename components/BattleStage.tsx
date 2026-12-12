@@ -2,14 +2,17 @@
 
 // components/BattleStage.tsx
 // Arena pertarungan visual 1v1, 2v2 Duo, & 3v3 Trio dengan karakter Chibi ber-rigging
+import dynamic from 'next/dynamic';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Flame } from 'lucide-react';
 import type { ActiveArenaEmote, BattleMode, BotDifficulty, Formasi, RoomMember } from '@/lib/types';
 import { FloatingEmoteBubble } from './ArenaEmoteBar';
 import RiggedFighter, { type FighterPose, type FighterVariant } from './RiggedFighter';
-import BattleScene, { type HeroRole, type SceneFighter } from './BattleScene';
+import type { HeroRole, SceneFighter } from './BattleScene';
 import { useLite3dMode } from '@/lib/displayPrefs';
+
+const BattleScene = dynamic(() => import('./BattleScene'));
 
 export type BattleEventType =
   | 'idle'
