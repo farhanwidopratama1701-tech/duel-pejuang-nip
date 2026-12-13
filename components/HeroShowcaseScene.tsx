@@ -253,7 +253,9 @@ function HeroShowcaseCanvas({
         const scaledCenter = scaledBox.getCenter(new THREE.Vector3());
         visual.position.set(-scaledCenter.x, -scaledBox.min.y, -scaledCenter.z);
         root.add(visual);
-        if (mode === 'showcase' && !compact) root.position.x = 0.28;
+        if (mode === 'showcase' && !compact) {
+          root.position.set(0, 0, 0);
+        }
         // Tripo GLB menghadap +X saat rot.y = 0 -> rotasi -1.32 rad agar menghadap langsung ke kamera!
         root.rotation.y = -1.32;
         scene.add(root);
@@ -350,7 +352,7 @@ function HeroShowcaseCanvas({
           if (mode === 'showcase' && !compact) {
             const aspect = w / h;
             camera.position.z = 2.65 + Math.max(0, 1 - aspect) * 3;
-            root.position.x = aspect < 0.9 ? 0.16 : 0.28;
+            root.position.set(0, 0, 0);
             root.scale.setScalar(aspect < 0.9 ? 0.72 : 1);
           }
           camera.updateProjectionMatrix();

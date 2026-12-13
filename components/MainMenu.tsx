@@ -207,7 +207,7 @@ export default function MainMenu({
                 className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-between gap-1 rounded-xl border-b-4 border-emerald-800 bg-emerald-400 px-2 py-2 text-left text-slate-950 shadow-lg shadow-emerald-950/25 transition hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4"
               >
                 <span className="flex min-w-0 items-center gap-2">
-                  <GraduationCap className="hidden h-5 w-5 shrink-0 min-[380px]:block" strokeWidth={2.5} />
+                  <GraduationCap className="hidden h-5 w-5 shrink-0 sm:block" strokeWidth={2.5} />
                   <span className="min-w-0">
                     <span className="block whitespace-nowrap font-display text-[10px] font-black sm:truncate sm:text-sm">Ruang Belajar</span>
                     <span className="hidden text-[9px] font-bold text-emerald-950/75 sm:block">Materi &amp; latihan SKD</span>
@@ -225,7 +225,7 @@ export default function MainMenu({
               className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-between gap-1 rounded-xl border border-sky-200/20 bg-sky-500/90 px-2 py-2 text-left text-white shadow-lg shadow-sky-950/25 transition hover:bg-sky-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4"
             >
               <span className="flex min-w-0 items-center gap-2">
-                <Target className="hidden h-4 w-4 shrink-0 min-[380px]:block" strokeWidth={2.5} />
+                <Target className="hidden h-4 w-4 shrink-0 sm:block" strokeWidth={2.5} />
                 <span className="min-w-0">
                   <span className="block whitespace-nowrap font-display text-[10px] font-black sm:truncate sm:text-sm">Tryout CAT</span>
                   <span className="hidden text-[9px] font-bold text-sky-50/85 sm:block">Simulasi 110 soal</span>
