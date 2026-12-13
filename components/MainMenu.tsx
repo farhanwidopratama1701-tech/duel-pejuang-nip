@@ -169,12 +169,12 @@ export default function MainMenu({
         aria-labelledby="home-hero-heading"
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
-        className="relative isolate min-h-[310px] overflow-hidden rounded-[1.6rem] border border-sky-300/20 bg-[#101a2d] shadow-[0_24px_70px_-38px_rgba(16,185,129,0.5)] sm:min-h-[330px]"
+        className="relative isolate min-h-[440px] overflow-hidden rounded-[1.6rem] border border-sky-300/20 bg-[#101a2d] shadow-[0_24px_70px_-38px_rgba(16,185,129,0.5)] sm:min-h-[330px]"
       >
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_48%,rgba(14,165,233,0.2),transparent_35%),radial-gradient(ellipse_at_90%_88%,rgba(16,185,129,0.15),transparent_42%),linear-gradient(112deg,#111b30_12%,rgba(17,27,48,0.95)_47%,rgba(17,27,48,0.15)_100%)]" />
         <div className="pointer-events-none absolute -right-8 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full border border-sky-200/10 sm:right-6 sm:h-72 sm:w-72" />
         <div className="pointer-events-none absolute -right-1 top-1/2 h-48 w-48 -translate-y-1/2 rounded-full border border-emerald-200/10 sm:right-13 sm:h-56 sm:w-56" />
-        <div className="absolute inset-y-0 right-0 z-0 w-[56%] sm:w-[48%]">
+        <div className="absolute inset-y-0 right-0 z-0 w-[44%] sm:w-[48%]">
           {mounted && <HeroShowcaseScene formasi={activeFormasi} className="h-full w-full" />}
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#111b30] via-[#111b30]/55 to-transparent sm:via-[#111b30]/20" />
           <span className="pointer-events-none absolute right-3 top-3 hidden items-center gap-1.5 rounded-full border border-emerald-200/25 bg-slate-950/55 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.16em] text-emerald-100 backdrop-blur-md sm:right-5 sm:top-5 sm:inline-flex">
@@ -186,17 +186,17 @@ export default function MainMenu({
           </span>
         </div>
 
-        <div className="relative z-10 flex min-h-[310px] w-[75%] flex-col justify-center p-4 sm:min-h-[330px] sm:w-[58%] sm:p-7">
-          <span className="mb-3 inline-flex w-fit items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-300/10 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.18em] text-amber-200 sm:text-[10px]">
+        <div className="relative z-10 flex min-h-[440px] w-[66%] flex-col justify-center p-4 sm:min-h-[330px] sm:w-[58%] sm:p-7">
+          <span className="mb-3 inline-flex w-fit max-w-full whitespace-nowrap items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-300/10 px-2.5 py-1 text-[8px] font-black uppercase tracking-[0.13em] text-amber-200 sm:text-[10px] sm:tracking-[0.18em]">
             <Sparkles className="h-3 w-3" /> Arena Persiapan CPNS
           </span>
-          <h2 id="home-hero-heading" className="max-w-[15ch] font-display text-[clamp(1.65rem,5vw,2.55rem)] font-black leading-[1.04] tracking-tight text-white">
+          <h2 id="home-hero-heading" className="max-w-[10ch] font-display text-[clamp(1.55rem,5vw,2.55rem)] font-black leading-[1.02] tracking-tight text-white sm:max-w-[15ch]">
             Satu langkah lebih dekat jadi ASN.
           </h2>
-          <p className="mt-3 max-w-[34ch] text-[11px] font-semibold leading-relaxed text-slate-300 sm:text-sm">
+          <p className="mt-3 max-w-[25ch] text-[10px] font-semibold leading-relaxed text-slate-300 sm:max-w-[34ch] sm:text-sm">
             Belajar terarah, ukur kesiapanmu, dan bangun rank bersama para pejuang.
           </p>
-          <div aria-label="Aksi utama" className="mt-5 flex max-w-[420px] flex-col gap-2 sm:flex-row">
+          <div aria-label="Aksi utama" className="mt-5 flex w-full max-w-[220px] flex-row gap-2 sm:max-w-[420px]">
             {onStudy && (
               <button
                 type="button"
@@ -204,16 +204,16 @@ export default function MainMenu({
                   playSound('click');
                   onStudy();
                 }}
-                className="inline-flex min-h-11 items-center justify-between gap-2 rounded-xl border-b-4 border-emerald-800 bg-emerald-400 px-3 py-2 text-left text-slate-950 shadow-lg shadow-emerald-950/25 transition hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:flex-1 sm:px-4"
+                className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-between gap-1 rounded-xl border-b-4 border-emerald-800 bg-emerald-400 px-2 py-2 text-left text-slate-950 shadow-lg shadow-emerald-950/25 transition hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4"
               >
                 <span className="flex min-w-0 items-center gap-2">
-                  <GraduationCap className="h-5 w-5 shrink-0" strokeWidth={2.5} />
+                  <GraduationCap className="hidden h-5 w-5 shrink-0 min-[380px]:block" strokeWidth={2.5} />
                   <span className="min-w-0">
-                    <span className="block truncate font-display text-xs font-black sm:text-sm">Ruang Belajar</span>
-                    <span className="block text-[9px] font-bold text-emerald-950/75">Materi &amp; latihan SKD</span>
+                    <span className="block whitespace-nowrap font-display text-[10px] font-black sm:truncate sm:text-sm">Ruang Belajar</span>
+                    <span className="hidden text-[9px] font-bold text-emerald-950/75 sm:block">Materi &amp; latihan SKD</span>
                   </span>
                 </span>
-                <ArrowUpRight className="h-4 w-4 shrink-0" />
+                <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
               </button>
             )}
             <button
@@ -222,16 +222,16 @@ export default function MainMenu({
                 playSound('click');
                 onTryout();
               }}
-              className="inline-flex min-h-11 items-center justify-between gap-2 rounded-xl border border-sky-200/20 bg-sky-500/90 px-3 py-2 text-left text-white shadow-lg shadow-sky-950/25 transition hover:bg-sky-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:flex-1 sm:px-4"
+              className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-between gap-1 rounded-xl border border-sky-200/20 bg-sky-500/90 px-2 py-2 text-left text-white shadow-lg shadow-sky-950/25 transition hover:bg-sky-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4"
             >
               <span className="flex min-w-0 items-center gap-2">
-                <Target className="h-4 w-4 shrink-0" strokeWidth={2.5} />
+                <Target className="hidden h-4 w-4 shrink-0 min-[380px]:block" strokeWidth={2.5} />
                 <span className="min-w-0">
-                  <span className="block truncate font-display text-xs font-black sm:text-sm">Tryout CAT</span>
-                  <span className="block text-[9px] font-bold text-sky-50/85">Simulasi 110 soal</span>
+                  <span className="block whitespace-nowrap font-display text-[10px] font-black sm:truncate sm:text-sm">Tryout CAT</span>
+                  <span className="hidden text-[9px] font-bold text-sky-50/85 sm:block">Simulasi 110 soal</span>
                 </span>
               </span>
-              <ArrowUpRight className="h-4 w-4 shrink-0" />
+              <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
             </button>
           </div>
           <p className="mt-3 text-[9px] font-bold text-slate-400 sm:text-[10px]">Progres belajar dimulai dari satu sesi hari ini.</p>
