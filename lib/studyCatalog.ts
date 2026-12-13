@@ -276,10 +276,14 @@ export function filterStudyTrackGroupsByQuery(
 
 export function countQuestionsForCard(
   card: StudyCatalogCard,
-  playableQuestions: readonly Question[]
+  playableQuestions: readonly Question[],
+  manifestCounts?: Record<string, number>
 ): number {
   if (card.status !== 'active') {
     return 0;
+  }
+  if (manifestCounts && typeof manifestCounts[card.slug] === 'number') {
+    return manifestCounts[card.slug];
   }
   if (card.kategoriFilter) {
     return playableQuestions.filter(

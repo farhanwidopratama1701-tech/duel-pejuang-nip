@@ -479,7 +479,7 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
 
   // Mendukung format terstruktur berlabel santai maupun label baku serta paragraf standar.
   const structuredPattern =
-    /(?:^|\n)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Prinsip\s+ASN|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
+    /(?:^|\n)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Kunci\s+Jawaban|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Prinsip\s+ASN|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
   const matches = [...text.matchAll(structuredPattern)];
 
   if (matches.length >= 2) {

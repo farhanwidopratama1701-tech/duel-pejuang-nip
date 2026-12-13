@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { attachStrictMonitors, expectNoHorizontalOverflow, seedTestProfile } from './helpers';
 
 test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Santai & Rapor', () => {
-  test('navigates 2-level directory, roadmap modal, TIU workspace, Bank 1600, Latihan Santai & Rapor', async ({
+  test('navigates 2-level directory, roadmap modal, TIU workspace, Bank 5.000, Latihan Santai & Rapor', async ({
     page,
   }) => {
     await seedTestProfile(page);
@@ -10,7 +10,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
 
     await page.goto('/?view=study');
     await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
-    await expect(page.getByText('5.000 soal SKD aktif')).toBeVisible();
+    await expect(page.getByText('85.000 soal aktif (17 modul × 5.000)')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     if (test.info().project.name === 'mobile') {
@@ -36,10 +36,10 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await searchInput.fill('PPPK');
     const tekPendCard = page.getByRole('button', { name: /Teknis Pendidikan/i }).first();
     await expect(tekPendCard).toBeVisible();
-    await expect(tekPendCard).toContainText('20 soal tersedia');
+    await expect(tekPendCard).toContainText('5.000 soal tersedia');
     await tekPendCard.click();
     await expect(page.getByRole('heading', { name: 'Teknis Pendidikan' })).toBeVisible();
-    await expect(page.getByText('20 soal tersedia')).toBeVisible();
+    await expect(page.getByText('5.000 soal tersedia')).toBeVisible();
     await page.getByRole('button', { name: 'Kembali ke Direktori Ruang Belajar' }).click();
     await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
 
@@ -47,10 +47,10 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await searchInput.fill('');
     await page.getByRole('button', { name: /Tes Intelegensi Umum/i }).click();
     await expect(page.getByRole('heading', { name: 'Tes Intelegensi Umum' })).toBeVisible();
-    await expect(page.getByText('1.600 soal tersedia')).toBeVisible();
+    await expect(page.getByText('5.000 soal tersedia')).toBeVisible();
 
     // Bank tab: pre-filtered TIU + Bookmark toggle + Latih Santai
-    await page.getByRole('button', { name: /Bank \(1\.600\)/i }).click();
+    await page.getByRole('button', { name: /Bank \(5\.000\)/i }).click();
     await expect(page.getByText(/Jelajahi Semua Bank Soal/i)).toBeVisible();
     await expectNoHorizontalOverflow(page);
 

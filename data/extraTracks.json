@@ -5548,5 +5548,731 @@
     "tkpScores": null,
     "examTrack": "pppk",
     "moduleSlug": "pppk-teknis-administrasi"
+  },
+  {
+    "id": "ORIG-EXTRA-001",
+    "kategori": "TKP",
+    "subkategori": "Integritas & Keamanan Informasi",
+    "pertanyaan": "Anda menerima laporan bahwa dokumen berisi data pribadi warga terkirim ke alamat surel yang keliru. Tindakan pertama yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Mengamankan bukti kejadian, segera melapor melalui prosedur insiden yang berlaku, dan meminta penerima yang tidak berwenang menghapus salinan tanpa meneruskan dokumen",
+      "B": "Meminta rekan yang mengirim surel untuk menghapus pesan lalu menganggap masalah selesai",
+      "C": "Meneruskan dokumen ke grup kantor agar semua pegawai mengetahui risiko tersebut",
+      "D": "Menunggu sampai warga mengajukan keluhan sebelum melakukan tindakan",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Sikap ASN: Insiden data harus ditangani cepat, terbatas pada pihak berwenang, dan mengikuti prosedur pelaporan.\n\nKenapa Paling Tepat: Opsi A (Skor 4) membatasi penyebaran lanjutan, menjaga bukti, dan mengaktifkan penanganan resmi agar dampaknya dapat dinilai.\n\nAnalisis Opsi:\n• Opsi A (Skor 4): Respons segera dan terdokumentasi melalui jalur resmi.\n• Opsi B (Skor 3): Berusaha menghentikan penyebaran, tetapi tidak melaporkan insiden sehingga penilaian dampak dan mitigasi dapat terlambat.\n• Opsi C (Skor 2): Memperluas akses data sensitif kepada pihak yang tidak memerlukannya.\n• Opsi D (Skor 1): Menunda penanganan dan membiarkan risiko berlanjut.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 0
+    },
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-manajerial",
+    "scoreScale": "1-4"
+  },
+  {
+    "id": "ORIG-EXTRA-002",
+    "kategori": "TKP",
+    "subkategori": "Orientasi Hasil & Kerja Sama",
+    "pertanyaan": "Tim Anda memperkirakan target layanan bulanan tidak tercapai karena satu tahapan verifikasi memakan waktu lebih lama dari rencana. Sebagai koordinator, langkah terbaik adalah...",
+    "pilihan": {
+      "A": "Memetakan hambatan bersama tim, menyusun ulang prioritas dan pembagian kerja, lalu menyampaikan risiko serta rencana pemulihan kepada atasan",
+      "B": "Mengajak tim mengerjakan lembur beberapa hari tanpa mengubah proses yang menjadi sumber keterlambatan",
+      "C": "Meminta anggota bekerja lebih cepat dan baru membahas kendala setelah tenggat lewat",
+      "D": "Mengurangi pemeriksaan wajib agar jumlah layanan yang selesai tampak sesuai target",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Sikap ASN: Orientasi hasil perlu menjaga mutu layanan sekaligus mengelola kendala secara terbuka dan kolaboratif.\n\nKenapa Paling Tepat: Opsi A (Skor 4) mengidentifikasi akar hambatan, menata sumber daya, dan memberi informasi dini agar keputusan pemulihan dapat dibuat.\n\nAnalisis Opsi:\n• Opsi A (Skor 4): Menggabungkan pemecahan masalah, koordinasi, mutu, dan akuntabilitas.\n• Opsi B (Skor 3): Menunjukkan usaha, tetapi tidak mengatasi penyebab keterlambatan dan berisiko membebani tim.\n• Opsi C (Skor 2): Instruksi umum tanpa analisis atau komunikasi risiko.\n• Opsi D (Skor 1): Mengorbankan kontrol wajib dan dapat merugikan pengguna layanan.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 0
+    },
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-manajerial",
+    "scoreScale": "1-4"
+  },
+  {
+    "id": "ORIG-EXTRA-003",
+    "kategori": "TKP",
+    "subkategori": "Pelayanan Inklusif",
+    "pertanyaan": "Seorang warga yang kurang fasih berbahasa Indonesia kesulitan memahami persyaratan layanan. Anda sebaiknya...",
+    "pilihan": {
+      "A": "Menjelaskan dengan bahasa sederhana, memastikan pemahaman, dan menggunakan bantuan penerjemah atau pendamping yang disetujui warga bila diperlukan",
+      "B": "Meminta warga kembali bersama anggota keluarga yang dapat menerjemahkan tanpa memberi penjelasan lebih lanjut",
+      "C": "Menyuruh warga membaca papan informasi yang sama berulang kali",
+      "D": "Melewati persyaratan agar proses cepat selesai meskipun data permohonan belum jelas",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Sikap ASN: Layanan inklusif memberi akses yang setara tanpa mengurangi ketepatan prosedur maupun martabat warga.\n\nKenapa Paling Tepat: Opsi A (Skor 4) menyesuaikan komunikasi, memeriksa pemahaman, dan meminta bantuan secara tepat dengan persetujuan warga.\n\nAnalisis Opsi:\n• Opsi A (Skor 4): Respons empatik, aman, dan tetap menjaga persyaratan layanan.\n• Opsi B (Skor 3): Dapat membantu, tetapi memindahkan beban kepada keluarga dan belum menawarkan akomodasi saat ini.\n• Opsi C (Skor 2): Mengulang media yang terbukti belum dipahami tanpa menyesuaikan cara komunikasi.\n• Opsi D (Skor 1): Mengabaikan ketepatan administrasi dan berisiko merugikan warga.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 0
+    },
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-sosiokultural",
+    "scoreScale": "1-4"
+  },
+  {
+    "id": "ORIG-EXTRA-004",
+    "kategori": "TKP",
+    "subkategori": "Mediasi Konflik Sosial",
+    "pertanyaan": "Dua kelompok warga berselisih mengenai penggunaan balai bersama dan meminta Anda memihak. Sebagai petugas, tindakan yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Mendengar kedua pihak secara seimbang, memeriksa aturan penggunaan fasilitas, lalu memfasilitasi kesepakatan yang adil dan tercatat",
+      "B": "Mendukung kelompok yang datang lebih dahulu agar perselisihan cepat berakhir",
+      "C": "Meminta salah satu kelompok mengalah tanpa mendengar alasan mereka",
+      "D": "Menghentikan semua kegiatan warga di balai untuk waktu yang tidak ditentukan",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Sikap ASN: Perekat bangsa perlu bersikap imparsial, menghormati keberagaman, dan menyelesaikan konflik berdasarkan aturan serta dialog.\n\nKenapa Paling Tepat: Opsi A (Skor 4) memberi ruang setara bagi kedua pihak dan menghasilkan kesepakatan yang dapat dipertanggungjawabkan.\n\nAnalisis Opsi:\n• Opsi A (Skor 4): Berimbang, berbasis aturan, dan mengarah pada solusi bersama.\n• Opsi B (Skor 3): Memakai urutan kedatangan sebagai pertimbangan awal, tetapi belum menyelesaikan kebutuhan penggunaan bersama.\n• Opsi C (Skor 2): Mengabaikan proses dialog dan dapat memperbesar rasa tidak adil.\n• Opsi D (Skor 1): Menghentikan hak seluruh warga tanpa batas waktu atau upaya penyelesaian.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 0
+    },
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-sosiokultural",
+    "scoreScale": "1-4"
+  },
+  {
+    "id": "ORIG-EXTRA-005",
+    "kategori": "TKP",
+    "subkategori": "Konflik Kepentingan",
+    "pertanyaan": "Anda diminta ikut menilai penawaran pengadaan, tetapi salah satu penyedia dimiliki kerabat dekat Anda. Langkah yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Mengungkapkan hubungan tersebut kepada pejabat berwenang dan mengikuti arahan untuk menghindari keterlibatan dalam penilaian",
+      "B": "Tetap menilai karena Anda yakin dapat bersikap objektif tanpa memberi tahu siapa pun",
+      "C": "Meminta kerabat mengubah nama perusahaan agar hubungan tidak diketahui",
+      "D": "Membocorkan kisaran nilai penawaran penyedia lain kepada kerabat",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Sikap ASN: Konflik kepentingan harus diungkap dan dikelola sebelum memengaruhi keputusan, termasuk ketika seseorang merasa mampu bersikap netral.\n\nKenapa Paling Tepat: Opsi A (Skor 4) menjaga integritas proses dengan transparansi dan mekanisme penghindaran yang ditetapkan pejabat berwenang.\n\nAnalisis Opsi:\n• Opsi A (Skor 4): Mengungkapkan potensi konflik dan mengikuti prosedur.\n• Opsi B (Skor 3): Niat objektif belum menghilangkan konflik yang tampak maupun risiko pengaruh.\n• Opsi C (Skor 2): Menyembunyikan hubungan, bukan mengelola konflik kepentingan.\n• Opsi D (Skor 1): Membocorkan informasi penawaran dan merusak keadilan pengadaan.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 0
+    },
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-wawancara",
+    "scoreScale": "1-4"
+  },
+  {
+    "id": "ORIG-EXTRA-006",
+    "kategori": "TKP",
+    "subkategori": "Netralitas ASN",
+    "pertanyaan": "Pada jam kerja, seorang rekan meminta Anda memakai akun media sosial resmi unit untuk mengunggah ajakan memilih calon tertentu. Sikap Anda adalah...",
+    "pilihan": {
+      "A": "Menolak penggunaan akun kedinasan untuk dukungan politik dan melaporkan permintaan tersebut melalui mekanisme yang berlaku",
+      "B": "Mengunggahnya setelah jam kerja agar tidak mengganggu pekerjaan utama",
+      "C": "Meneruskan ajakan itu hanya ke grup internal pegawai",
+      "D": "Menghapus unggahan setelah beberapa hari jika ada yang keberatan",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Sikap ASN: Netralitas menuntut penggunaan fasilitas kedinasan secara tidak partisan serta kepatuhan terhadap aturan yang berlaku.\n\nKenapa Paling Tepat: Opsi A (Skor 4) mencegah penyalahgunaan akun resmi dan menggunakan saluran pelaporan yang tepat.\n\nAnalisis Opsi:\n• Opsi A (Skor 4): Tegas, menjaga netralitas, dan terdokumentasi melalui prosedur.\n• Opsi B (Skor 3): Menghindari jam kerja tetapi tetap memakai kanal kedinasan untuk dukungan politik.\n• Opsi C (Skor 2): Memperluas penyebaran pesan partisan di lingkungan kerja.\n• Opsi D (Skor 1): Membiarkan pelanggaran terjadi lebih dahulu dan bertindak hanya setelah ada keberatan.",
+    "tkpScores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 0
+    },
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-wawancara",
+    "scoreScale": "1-4"
+  },
+  {
+    "id": "ORIG-EXTRA-007",
+    "kategori": "TWK",
+    "subkategori": "Asesmen Pembelajaran",
+    "pertanyaan": "Hasil asesmen formatif menunjukkan sebagian besar murid belum memahami konsep pecahan. Tindak lanjut guru yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Menganalisis kesalahan murid, mengajarkan kembali konsep dengan representasi berbeda, lalu memeriksa pemahaman ulang",
+      "B": "Melanjutkan materi sesuai jadwal karena asesmen formatif tidak menentukan nilai rapor",
+      "C": "Memberi semua murid nilai rendah agar mereka belajar lebih giat",
+      "D": "Mengulang tes yang sama tanpa membahas kesulitan yang muncul",
+      "E": "Menghapus tujuan pembelajaran pecahan dari semester tersebut"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Asesmen formatif digunakan untuk memperbaiki proses belajar ketika pembelajaran masih berlangsung.\n\nCara Pahami: Guru perlu membaca pola kesalahan, memilih penjelasan atau media yang sesuai kebutuhan, lalu mengecek kembali apakah konsep sudah dipahami.\n\nBedah Pilihan: Melanjutkan materi tanpa tindak lanjut mengabaikan bukti belajar; memberi nilai rendah bukan intervensi pembelajaran; mengulang tes tanpa umpan balik tidak mengatasi miskonsepsi; menghapus tujuan menurunkan standar alih-alih membantu murid mencapainya.",
+    "tkpScores": null,
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-teknis-pendidikan"
+  },
+  {
+    "id": "ORIG-EXTRA-008",
+    "kategori": "TWK",
+    "subkategori": "Pembelajaran Berdiferensiasi",
+    "pertanyaan": "Dalam satu kelas, murid memiliki kesiapan awal yang berbeda untuk mencapai tujuan pembelajaran yang sama. Praktik yang paling sesuai adalah...",
+    "pilihan": {
+      "A": "Memberi dukungan, bahan, atau tingkat tantangan yang disesuaikan berdasarkan kebutuhan belajar sambil mempertahankan tujuan inti",
+      "B": "Memberi tugas identik dengan cara bantuan yang sama kepada semua murid tanpa melihat hasil asesmen awal",
+      "C": "Mengelompokkan murid berdasarkan nilai awal secara permanen sepanjang tahun",
+      "D": "Menghapus tujuan pembelajaran bagi murid yang belum siap",
+      "E": "Membiarkan murid yang kesulitan belajar sendiri agar terbiasa mandiri"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Pembelajaran berdiferensiasi menyesuaikan dukungan terhadap kesiapan, minat, atau profil belajar tanpa menghilangkan tujuan esensial.\n\nCara Pahami: Hasil asesmen awal membantu guru menentukan scaffolding dan tantangan yang tepat; pengelompokan dapat berubah sesuai perkembangan murid.\n\nBedah Pilihan: Perlakuan identik mengabaikan kebutuhan yang berbeda; pengelompokan permanen berisiko memberi label; menghapus tujuan menurunkan harapan belajar; dan membiarkan murid tanpa bantuan bukan diferensiasi yang bertanggung jawab.",
+    "tkpScores": null,
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-teknis-pendidikan"
+  },
+  {
+    "id": "ORIG-EXTRA-009",
+    "kategori": "TWK",
+    "subkategori": "Keselamatan Pasien",
+    "pertanyaan": "Sebelum memberikan obat, petugas perlu memastikan identitas pasien menggunakan...",
+    "pilihan": {
+      "A": "Nama lengkap dan tanggal lahir atau identitas lain yang disetujui, bukan nomor kamar",
+      "B": "Nomor tempat tidur saja karena mudah terlihat",
+      "C": "Warna pakaian pasien dan nama ruang rawat",
+      "D": "Konfirmasi dari pasien di ranjang sebelah",
+      "E": "Nama panggilan tanpa mencocokkan data pada gelang atau rekam medis"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Identifikasi pasien yang benar merupakan langkah keselamatan sebelum tindakan atau pemberian obat.\n\nCara Pahami: Gunakan sekurang-kurangnya dua pengenal yang sesuai kebijakan fasilitas kesehatan, seperti nama lengkap dan tanggal lahir, lalu cocokkan dengan instruksi dan identitas pasien. Nomor kamar atau tempat tidur bukan pengenal pasien.\n\nBedah Pilihan: Nomor tempat tidur, pakaian, ruang rawat, konfirmasi pasien lain, atau nama panggilan saja tidak cukup untuk memastikan identitas secara aman.",
+    "tkpScores": null,
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-teknis-kesehatan"
+  },
+  {
+    "id": "ORIG-EXTRA-010",
+    "kategori": "TWK",
+    "subkategori": "Pencegahan Infeksi",
+    "pertanyaan": "Dalam prinsip kebersihan tangan tenaga kesehatan, penggunaan sarung tangan...",
+    "pilihan": {
+      "A": "Tidak menggantikan kebersihan tangan sebelum dan sesudah pemakaian sesuai indikasi",
+      "B": "Selalu menghilangkan kebutuhan cuci tangan jika sarung tangan tampak bersih",
+      "C": "Boleh dipakai untuk beberapa pasien berturut-turut selama tidak terlihat robek",
+      "D": "Hanya diperlukan setelah prosedur, bukan sebelum kontak dengan pasien",
+      "E": "Dapat dicuci dan digunakan kembali untuk menghemat persediaan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Sarung tangan merupakan alat pelindung, tetapi tidak menggantikan kebersihan tangan.\n\nCara Pahami: Kebersihan tangan dilakukan pada momen yang relevan, termasuk sebelum dan sesudah memakai sarung tangan, mengikuti pedoman pencegahan infeksi fasilitas kesehatan.\n\nBedah Pilihan: Sarung tangan dapat mengalami kontaminasi atau kebocoran yang tidak tampak; penggunaan ulang antar pasien meningkatkan risiko penularan. Kebutuhan kebersihan tangan tidak ditentukan hanya oleh apakah sarung tangan tampak kotor.",
+    "tkpScores": null,
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-teknis-kesehatan"
+  },
+  {
+    "id": "ORIG-EXTRA-011",
+    "kategori": "TWK",
+    "subkategori": "Kearsipan Dinamis",
+    "pertanyaan": "Sebuah unit hendak memusnahkan arsip yang masa simpannya telah berakhir. Langkah yang paling sesuai tata kelola kearsipan adalah...",
+    "pilihan": {
+      "A": "Memeriksa Jadwal Retensi Arsip dan mengikuti prosedur penilaian serta persetujuan pemusnahan yang berlaku",
+      "B": "Langsung membuang semua berkas lama tanpa daftar atau berita acara",
+      "C": "Menyimpan seluruh arsip selamanya tanpa memilah nilai guna",
+      "D": "Memberikan arsip kepada pegawai yang meminta sebagai dokumen pribadi",
+      "E": "Menghapus berkas digital tanpa memeriksa salinan dan status arsipnya"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Pemusnahan arsip kedinasan harus mengikuti Jadwal Retensi Arsip dan prosedur yang dapat dipertanggungjawabkan.\n\nCara Pahami: Pastikan retensi telah berakhir, arsip tidak sedang terkait perkara atau kepentingan lain, lakukan penilaian dan persetujuan sesuai kewenangan, serta dokumentasikan prosesnya.\n\nBedah Pilihan: Pembuangan tanpa daftar menghilangkan akuntabilitas; menyimpan semuanya bukan pengelolaan yang efektif; pemberian kepada pegawai melanggar penguasaan arsip; penghapusan digital tanpa pemeriksaan dapat menghilangkan arsip yang masih wajib disimpan.",
+    "tkpScores": null,
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-teknis-administrasi"
+  },
+  {
+    "id": "ORIG-EXTRA-012",
+    "kategori": "TWK",
+    "subkategori": "Pelayanan Publik & Informasi",
+    "pertanyaan": "Permohonan informasi publik memuat bagian yang termasuk informasi pribadi yang dikecualikan. Tindakan PPID yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Menilai dasar pengecualian dan, jika dapat dipisahkan, memberikan bagian informasi yang terbuka dengan menyamarkan bagian yang dilindungi",
+      "B": "Menolak seluruh permohonan tanpa memberi alasan atau mekanisme keberatan",
+      "C": "Membuka seluruh data pribadi karena pemohon menyebut dirinya warga negara",
+      "D": "Mengunggah dokumen lengkap ke media sosial agar semua orang mendapat akses",
+      "E": "Mengubah isi dokumen agar tidak memuat data yang diminta"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Keterbukaan informasi perlu diseimbangkan dengan perlindungan informasi yang dikecualikan dan data pribadi.\n\nCara Pahami: Lakukan uji konsekuensi dan ikuti prosedur layanan informasi. Bila bagian terbuka dapat dipisahkan, berikan bagian tersebut dan lindungi bagian yang memang dikecualikan.\n\nBedah Pilihan: Penolakan harus memiliki dasar dan mengikuti prosedur; status pemohon tidak otomatis membolehkan pembukaan data pribadi; publikasi tanpa dasar melanggar perlindungan informasi; mengubah dokumen merusak keutuhan arsip.",
+    "tkpScores": null,
+    "examTrack": "pppk",
+    "moduleSlug": "pppk-teknis-administrasi"
+  },
+  {
+    "id": "ORIG-EXTRA-013",
+    "kategori": "TIU",
+    "subkategori": "Kecermatan Angka",
+    "pertanyaan": "Perhatikan pola bilangan berikut: 3, 5, 8, 12, 17, ... Bilangan berikutnya adalah...",
+    "pilihan": {
+      "A": "21",
+      "B": "22",
+      "C": "23",
+      "D": "24",
+      "E": "25"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: Periksa selisih antarsuku sebelum menebak pola.\n\nCara Pahami: Selisihnya berturut-turut +2, +3, +4, dan +5. Selisih berikutnya +6, sehingga suku selanjutnya adalah 17 + 6 = 23.\n\nBedah Pilihan: 21 dan 22 tidak mengikuti selisih yang meningkat satu demi satu; 24 dan 25 melampaui hasil penambahan +6.",
+    "tkpScores": null,
+    "examTrack": "psikotes-skb",
+    "moduleSlug": "skb-psikotes"
+  },
+  {
+    "id": "ORIG-EXTRA-014",
+    "kategori": "TIU",
+    "subkategori": "Ketelitian Data",
+    "pertanyaan": "Kode acuan berkas adalah \"KD-26/04/A18\". Pilih kode yang sama persis.",
+    "pilihan": {
+      "A": "KD-26/04/A81",
+      "B": "KD-26/40/A18",
+      "C": "KD-26/04/A18",
+      "D": "KD-26/O4/A18",
+      "E": "KD-26/04/AI8"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: Tugas kecermatan adalah mencocokkan setiap karakter, bukan sekadar kemiripan visual keseluruhan.\n\nCara Pahami: Bandingkan bagian demi bagian: KD, 26, 04, lalu A18. Kode C identik dengan acuan.\n\nBedah Pilihan: A menukar urutan 1 dan 8; B menukar urutan angka 0 dan 4; D mengganti angka 0 dengan huruf O; E mengganti angka 1 dengan huruf I.",
+    "tkpScores": null,
+    "examTrack": "psikotes-skb",
+    "moduleSlug": "skb-psikotes"
+  },
+  {
+    "id": "ORIG-EXTRA-015",
+    "kategori": "TIU",
+    "subkategori": "Distribusi Peluang",
+    "pertanyaan": "Sebuah kotak berisi 3 bola merah dan 2 bola biru. Satu bola diambil secara acak. Peluang terambil bola biru adalah...",
+    "pilihan": {
+      "A": "1/5",
+      "B": "2/5",
+      "C": "3/5",
+      "D": "1/2",
+      "E": "2/3"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: Peluang kejadian adalah banyak hasil yang diinginkan dibagi banyak seluruh hasil yang sama mungkin.\n\nCara Pahami: Ada 2 bola biru dari total 3 + 2 = 5 bola, sehingga peluangnya 2/5.\n\nBedah Pilihan: 3/5 adalah peluang bola merah; 1/5 tidak mencerminkan jumlah bola biru; 1/2 menganggap jumlah warna sama; 2/3 memakai penyebut yang bukan jumlah seluruh bola.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-016",
+    "kategori": "TIU",
+    "subkategori": "Statistika Deskriptif",
+    "pertanyaan": "Data 4, 6, 8, 10, dan 12 memiliki rata-rata sebesar...",
+    "pilihan": {
+      "A": "6",
+      "B": "7",
+      "C": "8",
+      "D": "9",
+      "E": "10"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: Rata-rata aritmetika diperoleh dengan membagi jumlah seluruh nilai dengan banyaknya data.\n\nCara Pahami: Jumlah data adalah 4 + 6 + 8 + 10 + 12 = 40. Ada 5 nilai, jadi rata-ratanya 40/5 = 8.\n\nBedah Pilihan: Nilai 6, 7, 9, dan 10 muncul karena kekeliruan penjumlahan atau pembagian; pemeriksaan cepat, 8 adalah nilai tengah dan data simetris terhadapnya.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-017",
+    "kategori": "TIU",
+    "subkategori": "Basis Data & SQL",
+    "pertanyaan": "Dalam SQL, klausa yang digunakan untuk menyaring hasil pengelompokan berdasarkan nilai agregat seperti COUNT(*) adalah...",
+    "pilihan": {
+      "A": "WHERE",
+      "B": "ORDER BY",
+      "C": "HAVING",
+      "D": "JOIN",
+      "E": "DISTINCT"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: WHERE menyaring baris sebelum pengelompokan, sedangkan HAVING menyaring kelompok setelah GROUP BY.\n\nCara Pahami: Jika syarat melibatkan hasil agregat seperti COUNT(*) per kelompok, gunakan HAVING, misalnya GROUP BY unit HAVING COUNT(*) > 5.\n\nBedah Pilihan: ORDER BY mengurutkan hasil; JOIN menggabungkan tabel; DISTINCT menghapus duplikasi nilai. WHERE tepat untuk syarat pada baris individual, bukan sebagai pengganti HAVING untuk agregat kelompok.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer"
+  },
+  {
+    "id": "ORIG-EXTRA-018",
+    "kategori": "TIU",
+    "subkategori": "Keamanan Aplikasi",
+    "pertanyaan": "Praktik yang paling tepat untuk mengurangi risiko SQL injection pada aplikasi yang menjalankan kueri dengan masukan pengguna adalah...",
+    "pilihan": {
+      "A": "Menggabungkan masukan langsung ke string SQL setelah menghapus tanda kutip",
+      "B": "Menggunakan kueri berparameter atau prepared statement",
+      "C": "Menyembunyikan nama tabel dari halaman aplikasi",
+      "D": "Menyimpan semua masukan pengguna dalam kolom bertipe angka",
+      "E": "Mengandalkan validasi di browser tanpa pemeriksaan di server"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: Pemisahan struktur kueri dari nilai masukan merupakan pertahanan utama terhadap injeksi SQL.\n\nCara Pahami: Prepared statement mengirim perintah dan parameter secara terpisah sehingga nilai pengguna diperlakukan sebagai data, bukan sintaks SQL.\n\nBedah Pilihan: Menghapus karakter tertentu bukan perlindungan yang andal; menyembunyikan nama tabel dan mengganti tipe kolom tidak mencegah injeksi; validasi sisi klien dapat dilewati dan harus dilengkapi validasi serta otorisasi di server.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer"
+  },
+  {
+    "id": "ORIG-EXTRA-019",
+    "kategori": "TWK",
+    "subkategori": "Mikrobiologi",
+    "pertanyaan": "Pada pewarnaan Gram, bakteri Gram positif umumnya tampak berwarna ungu karena...",
+    "pilihan": {
+      "A": "Dinding selnya mempertahankan kompleks kristal violet-iodin setelah proses pelunturan",
+      "B": "Membran luarnya menyerap pewarna merah lebih banyak",
+      "C": "Tidak memiliki lapisan peptidoglikan",
+      "D": "Selalu menghasilkan pigmen ungu secara alami",
+      "E": "Pewarna tandingan tidak dapat menempel pada semua jenis bakteri"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Perbedaan hasil Gram berkaitan dengan struktur dinding sel dan kemampuan mempertahankan pewarna utama.\n\nCara Pahami: Lapisan peptidoglikan Gram positif yang tebal mempertahankan kompleks kristal violet-iodin saat pelunturan, sehingga sel tetap tampak ungu.\n\nBedah Pilihan: Gram positif tidak ditandai membran luar seperti Gram negatif dan bukan karena pigmen alami. Gram negatif memiliki lapisan peptidoglikan lebih tipis sehingga kehilangan pewarna utama dan kemudian tampak merah muda setelah pewarna tandingan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-hayat"
+  },
+  {
+    "id": "ORIG-EXTRA-020",
+    "kategori": "TWK",
+    "subkategori": "Ekologi & Konservasi",
+    "pertanyaan": "Konservasi in-situ berarti pelestarian keanekaragaman hayati...",
+    "pilihan": {
+      "A": "Di habitat alaminya",
+      "B": "Hanya di laboratorium kultur jaringan",
+      "C": "Di kebun binatang tanpa mempertahankan habitat",
+      "D": "Dengan memindahkan seluruh populasi ke luar wilayah asal",
+      "E": "Melalui penyimpanan spesimen yang telah diawetkan saja"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: In-situ dan ex-situ dibedakan berdasarkan lokasi pelestarian organisme terhadap habitat alaminya.\n\nCara Pahami: In-situ melindungi spesies beserta ekosistemnya di habitat asli, misalnya taman nasional atau cagar alam.\n\nBedah Pilihan: Kebun botani, kebun binatang, bank benih, dan kultur jaringan merupakan contoh pendekatan ex-situ karena berlangsung di luar habitat alami atau dalam fasilitas terkelola.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-hayat"
+  },
+  {
+    "id": "ORIG-EXTRA-021",
+    "kategori": "TWK",
+    "subkategori": "Sosiologi Budaya",
+    "pertanyaan": "Perpaduan unsur budaya baru dengan budaya setempat yang tetap mempertahankan ciri khas budaya lama disebut...",
+    "pilihan": {
+      "A": "Akulturasi",
+      "B": "Asimilasi",
+      "C": "Segregasi",
+      "D": "Disorganisasi",
+      "E": "Etnosentrisme"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Akulturasi terjadi ketika unsur budaya berbeda bertemu dan saling memengaruhi tanpa menghilangkan seluruh ciri budaya asal.\n\nCara Pahami: Perhatikan petunjuk bahwa identitas budaya lama masih dipertahankan. Itu membedakan akulturasi dari asimilasi yang cenderung menghasilkan pembauran lebih jauh.\n\nBedah Pilihan: Segregasi memisahkan kelompok; disorganisasi menggambarkan melemahnya keteraturan sosial; etnosentrisme menilai budaya lain dengan ukuran kelompok sendiri.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-sosbud"
+  },
+  {
+    "id": "ORIG-EXTRA-022",
+    "kategori": "TWK",
+    "subkategori": "Moderasi Beragama",
+    "pertanyaan": "Dalam pelayanan publik yang melibatkan warga dengan keyakinan berbeda, sikap yang paling mencerminkan toleransi adalah...",
+    "pilihan": {
+      "A": "Memberikan layanan setara sesuai aturan dan menghormati hak warga menjalankan ibadah",
+      "B": "Mewajibkan semua warga mengikuti praktik ibadah petugas",
+      "C": "Menunda layanan bagi warga yang berbeda keyakinan",
+      "D": "Menghapus semua komunikasi mengenai kebutuhan layanan agar tidak membahas perbedaan",
+      "E": "Memberi prioritas hanya kepada kelompok mayoritas"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Toleransi dalam pelayanan publik berarti menghormati hak dan keyakinan warga sambil menerapkan standar layanan yang adil.\n\nCara Pahami: Petugas tidak memaksakan keyakinan pribadi, tidak membeda-bedakan penerima layanan, dan tetap menjalankan aturan secara profesional.\n\nBedah Pilihan: Memaksakan ibadah, menunda layanan, menghindari komunikasi yang diperlukan, atau memprioritaskan mayoritas melanggar prinsip kesetaraan dan penghormatan terhadap keberagaman.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-sosbud"
+  },
+  {
+    "id": "ORIG-EXTRA-023",
+    "kategori": "TIU",
+    "subkategori": "Aritmetika Kerja",
+    "pertanyaan": "Enam pegawai menyelesaikan pekerjaan dengan beban sama dalam 12 hari. Jika produktivitas setiap pegawai sama, delapan pegawai akan menyelesaikan pekerjaan itu dalam...",
+    "pilihan": {
+      "A": "8 hari",
+      "B": "9 hari",
+      "C": "10 hari",
+      "D": "12 hari",
+      "E": "16 hari"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: Untuk beban kerja tetap dan produktivitas sama, jumlah pegawai dan waktu berbanding terbalik.\n\nCara Pahami: Total pekerjaan = 6 × 12 = 72 hari-orang. Dengan 8 pegawai, waktu = 72 ÷ 8 = 9 hari.\n\nBedah Pilihan: 8 hari terlalu singkat untuk beban 72 hari-orang; 10 dan 12 hari tidak memenuhi hasil pembagian; 16 hari justru lebih lama meskipun jumlah pegawai bertambah.",
+    "tkpScores": null,
+    "examTrack": "kedinasan",
+    "moduleSlug": "stan-tpa"
+  },
+  {
+    "id": "ORIG-EXTRA-024",
+    "kategori": "TIU",
+    "subkategori": "Persentase Beruntun",
+    "pertanyaan": "Harga sebuah barang didiskon 20%, kemudian diberi diskon tambahan 10% dari harga setelah diskon pertama. Persentase diskon total terhadap harga awal adalah...",
+    "pilihan": {
+      "A": "28%",
+      "B": "30%",
+      "C": "32%",
+      "D": "18%",
+      "E": "12%"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Diskon beruntun diterapkan pada harga tersisa, bukan dijumlahkan langsung.\n\nCara Pahami: Misalkan harga awal 100. Setelah diskon 20%, harga menjadi 80. Diskon 10% berikutnya adalah 8, sehingga harga akhir 72 dan potongan total 28 dari 100, yaitu 28%.\n\nBedah Pilihan: 30% keliru karena menjumlahkan 20% dan 10%; pilihan lain tidak sesuai dengan harga akhir 72.",
+    "tkpScores": null,
+    "examTrack": "kedinasan",
+    "moduleSlug": "stan-tpa"
+  },
+  {
+    "id": "ORIG-EXTRA-025",
+    "kategori": "TIU",
+    "subkategori": "Subjunctive",
+    "pertanyaan": "Choose the grammatically correct sentence: The committee recommended that each applicant ___ the form before Friday.",
+    "pilihan": {
+      "A": "submits",
+      "B": "submit",
+      "C": "submitted",
+      "D": "to submit",
+      "E": "submitting"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: In a mandative subjunctive clause after verbs such as recommend, the base form of the verb is used.\n\nCara Pahami: The subject is \"each applicant,\" but the clause after \"recommended that\" takes the bare verb \"submit,\" not the third-person singular form.\n\nBedah Pilihan: \"Submits\" adds -s; \"submitted\" changes the required base form to past tense; \"to submit\" and \"submitting\" do not fit this clause structure.",
+    "tkpScores": null,
+    "examTrack": "kedinasan",
+    "moduleSlug": "stan-tbi"
+  },
+  {
+    "id": "ORIG-EXTRA-026",
+    "kategori": "TIU",
+    "subkategori": "Subject-Verb Agreement",
+    "pertanyaan": "Choose the correct verb: Neither the director nor the assistants ___ available for the meeting.",
+    "pilihan": {
+      "A": "is",
+      "B": "was",
+      "C": "are",
+      "D": "has",
+      "E": "be"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: With \"neither ... nor,\" the verb commonly agrees with the subject closest to it in standard test grammar.\n\nCara Pahami: The closest subject to the verb is the plural noun \"assistants,\" so the present-tense verb is \"are.\"\n\nBedah Pilihan: \"Is\" and \"was\" are singular; \"has\" does not agree with the plural subject and changes the sentence structure; \"be\" is not the finite verb required here.",
+    "tkpScores": null,
+    "examTrack": "kedinasan",
+    "moduleSlug": "stan-tbi"
+  },
+  {
+    "id": "ORIG-EXTRA-027",
+    "kategori": "TIU",
+    "subkategori": "Logaritma",
+    "pertanyaan": "Nilai dari logaritma basis 2 berikut, log₂ 8 + log₂ 4, adalah...",
+    "pilihan": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7",
+      "E": "12"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: log₂ 8 mencari pangkat yang menghasilkan 8 dari basis 2, begitu pula log₂ 4.\n\nCara Pahami: log₂ 8 = 3 karena 2³ = 8, dan log₂ 4 = 2 karena 2² = 4. Jumlahnya 3 + 2 = 5.\n\nBedah Pilihan: 4, 6, dan 7 berasal dari kesalahan menentukan salah satu pangkat atau menjumlahkan; 12 bukan hasil penjumlahan kedua logaritma.",
+    "tkpScores": null,
+    "examTrack": "kedinasan",
+    "moduleSlug": "stis-math"
+  },
+  {
+    "id": "ORIG-EXTRA-028",
+    "kategori": "TIU",
+    "subkategori": "Fungsi Komposisi",
+    "pertanyaan": "Diketahui f(x) = 2x + 3 dan g(x) = x². Nilai (g ∘ f)(1) adalah...",
+    "pilihan": {
+      "A": "5",
+      "B": "16",
+      "C": "25",
+      "D": "36",
+      "E": "49"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: Komposisi (g ∘ f)(x) berarti menghitung g(f(x)), sehingga f dikerjakan lebih dahulu.\n\nCara Pahami: f(1) = 2(1) + 3 = 5. Kemudian g(5) = 5² = 25.\n\nBedah Pilihan: 5 adalah nilai antara f(1), bukan hasil komposisi; 16, 36, dan 49 berasal dari kekeliruan menghitung atau mengkuadratkan nilai yang salah.",
+    "tkpScores": null,
+    "examTrack": "kedinasan",
+    "moduleSlug": "stis-math"
+  },
+  {
+    "id": "ORIG-EXTRA-029",
+    "kategori": "TIU",
+    "subkategori": "Distribusi Binomial",
+    "pertanyaan": "Jika X berdistribusi binomial dengan n = 30 dan peluang sukses p = 0,4, nilai harapan X adalah...",
+    "pilihan": {
+      "A": "12",
+      "B": "7,2",
+      "C": "18",
+      "D": "30",
+      "E": "0,4"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Untuk distribusi binomial, nilai harapan adalah n × p.\n\nCara Pahami: E(X) = 30 × 0,4 = 12. Dalam banyak pengulangan, jumlah sukses yang diharapkan per 30 percobaan adalah 12.\n\nBedah Pilihan: 7,2 adalah varians n p (1-p), bukan nilai harapan; 18 memakai peluang gagal; 30 adalah jumlah percobaan; 0,4 adalah peluang sukses per percobaan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-030",
+    "kategori": "TIU",
+    "subkategori": "Distribusi Binomial",
+    "pertanyaan": "Simpangan baku distribusi binomial dengan n = 25 dan p = 0,2 adalah...",
+    "pilihan": {
+      "A": "1",
+      "B": "2",
+      "C": "4",
+      "D": "5",
+      "E": "20"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: Simpangan baku binomial adalah akar dari n × p × (1-p).\n\nCara Pahami: Var(X) = 25 × 0,2 × 0,8 = 4, sehingga SD(X) = √4 = 2.\n\nBedah Pilihan: 4 adalah varians, bukan simpangan baku; 1, 5, dan 20 tidak dihasilkan oleh rumus setelah peluang gagal 0,8 ikut diperhitungkan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-031",
+    "kategori": "TIU",
+    "subkategori": "Distribusi Binomial",
+    "pertanyaan": "Dalam 5 percobaan independen dengan peluang sukses 0,4 pada setiap percobaan, peluang tepat 2 sukses adalah...",
+    "pilihan": {
+      "A": "0,6000",
+      "B": "0,4000",
+      "C": "0,3456",
+      "D": "0,03456",
+      "E": "0,2304"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: Peluang tepat k sukses dalam n percobaan binomial adalah C(n,k) p^k (1-p)^(n-k).\n\nCara Pahami: C(5,2) × 0,4² × 0,6³ = 10 × 0,16 × 0,216 = 0,3456.\n\nBedah Pilihan: Faktor kombinasi 10 menghitung posisi dua sukses. Menghilangkan faktor tersebut atau menukar peluang sukses dan gagal menghasilkan nilai berbeda. Jawaban benar 0,3456 muncul sekali sebagai opsi C.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-032",
+    "kategori": "TIU",
+    "subkategori": "Distribusi Binomial",
+    "pertanyaan": "Peluang satu percobaan berhasil adalah 0,9. Jika dilakukan 4 percobaan independen, peluang seluruh percobaan berhasil adalah...",
+    "pilihan": {
+      "A": "0,9999",
+      "B": "0,9000",
+      "C": "0,3600",
+      "D": "0,6561",
+      "E": "0,7290"
+    },
+    "jawaban": "D",
+    "pembahasan": "Inti Soal: Kejadian seluruh percobaan berhasil berarti sukses terjadi pada keempat percobaan independen.\n\nCara Pahami: Peluangnya adalah 0,9 × 0,9 × 0,9 × 0,9 = 0,9⁴ = 0,6561.\n\nBedah Pilihan: 0,9 hanya peluang satu percobaan; 0,9999 adalah peluang setidaknya satu sukses, bukan seluruh percobaan sukses; 0,36 dan 0,729 berasal dari jumlah faktor yang keliru.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-033",
+    "kategori": "TIU",
+    "subkategori": "Distribusi Binomial",
+    "pertanyaan": "Untuk X berdistribusi binomial dengan n = 40 dan p = 0,25, varians X adalah...",
+    "pilihan": {
+      "A": "0,25",
+      "B": "10",
+      "C": "30",
+      "D": "40",
+      "E": "7,5"
+    },
+    "jawaban": "E",
+    "pembahasan": "Inti Soal: Varians distribusi binomial adalah n × p × (1-p).\n\nCara Pahami: Var(X) = 40 × 0,25 × 0,75 = 7,5.\n\nBedah Pilihan: 10 adalah nilai harapan n p; 30 memakai peluang gagal sebagai pengganti seluruh rumus; 40 adalah banyak percobaan; 0,25 hanya peluang sukses. Simpangan bakunya adalah akar 7,5, bukan varians yang ditanyakan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-034",
+    "kategori": "TIU",
+    "subkategori": "Regresi Linear",
+    "pertanyaan": "Model regresi menghasilkan ŷ = 7 + 1,5x. Nilai prediksi ŷ ketika x = 8 adalah...",
+    "pilihan": {
+      "A": "19",
+      "B": "15",
+      "C": "12",
+      "D": "21",
+      "E": "28"
+    },
+    "jawaban": "A",
+    "pembahasan": "Inti Soal: Prediksi pada model regresi diperoleh dengan memasukkan nilai x ke persamaan taksiran.\n\nCara Pahami: ŷ = 7 + 1,5(8) = 7 + 12 = 19.\n\nBedah Pilihan: 12 hanya hasil perkalian koefisien dengan x tanpa intersep; pilihan lain berasal dari penjumlahan atau perkalian yang tidak sesuai persamaan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-035",
+    "kategori": "TIU",
+    "subkategori": "Regresi Linear",
+    "pertanyaan": "Dalam model ŷ = 50 − 2x, interpretasi koefisien −2 yang paling tepat adalah...",
+    "pilihan": {
+      "A": "Nilai y selalu sama dengan 2 untuk seluruh pengamatan",
+      "B": "Setiap kenaikan satu unit x berkaitan dengan penurunan nilai prediksi y sebesar 2 unit",
+      "C": "Setiap kenaikan dua unit x menyebabkan y pasti turun satu unit",
+      "D": "Saat x = 0, nilai prediksi y adalah −2",
+      "E": "Hubungan x dan y pasti bersifat kausal"
+    },
+    "jawaban": "B",
+    "pembahasan": "Inti Soal: Pada model linear, koefisien di depan x adalah kemiringan garis taksiran.\n\nCara Pahami: Koefisien −2 berarti kenaikan x satu unit dihubungkan dengan penurunan nilai prediksi ŷ sebesar 2 unit dalam model. Interpretasi ini tidak dengan sendirinya membuktikan sebab-akibat.\n\nBedah Pilihan: Intersep 50 adalah prediksi saat x = 0; koefisien bukan nilai tetap y; tanda negatif menunjukkan arah menurun; klaim kausal membutuhkan rancangan dan asumsi tambahan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-036",
+    "kategori": "TIU",
+    "subkategori": "Regresi Linear",
+    "pertanyaan": "Metode kuadrat terkecil memilih parameter model dengan cara meminimalkan...",
+    "pilihan": {
+      "A": "Nilai maksimum variabel penjelas",
+      "B": "Jumlah seluruh nilai prediksi tanpa melihat pengamatan",
+      "C": "Jumlah kuadrat selisih antara nilai pengamatan dan nilai yang diprediksi",
+      "D": "Jumlah koefisien regresi",
+      "E": "Jumlah nilai pengamatan yang berada di atas rata-rata"
+    },
+    "jawaban": "C",
+    "pembahasan": "Inti Soal: Least squares memperkirakan parameter dengan meminimalkan jumlah kuadrat penyimpangan antara data dan model.\n\nCara Pahami: Untuk tiap observasi, hitung residual (nilai diamati dikurangi nilai taksiran), kuadratkan residual, lalu jumlahkan. Parameter dipilih agar jumlah tersebut sekecil mungkin.\n\nBedah Pilihan: Jumlah prediksi, nilai maksimum x, jumlah koefisien, dan banyak data di atas rata-rata bukan fungsi objektif metode kuadrat terkecil.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-037",
+    "kategori": "TIU",
+    "subkategori": "Regresi Linear",
+    "pertanyaan": "Untuk satu pengamatan, nilai aktual y = 17 dan nilai prediksi model ŷ = 20. Jika residual didefinisikan sebagai y − ŷ, residualnya adalah...",
+    "pilihan": {
+      "A": "20",
+      "B": "3",
+      "C": "17",
+      "D": "−3",
+      "E": "37"
+    },
+    "jawaban": "D",
+    "pembahasan": "Inti Soal: Residual adalah selisih nilai aktual dengan nilai yang diprediksi model, sesuai konvensi y − ŷ.\n\nCara Pahami: e = 17 − 20 = −3. Tanda negatif menunjukkan prediksi berada 3 unit di atas nilai aktual.\n\nBedah Pilihan: 3 membalik urutan pengurangan; 17 dan 20 adalah nilai aktual dan prediksi; 37 menjumlahkannya, bukan menghitung residual.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
+  },
+  {
+    "id": "ORIG-EXTRA-038",
+    "kategori": "TIU",
+    "subkategori": "Regresi Linear",
+    "pertanyaan": "Model f(x) = β₀ + β₁x + β₂x² disebut linear dalam parameter karena...",
+    "pilihan": {
+      "A": "Koefisien β₀, β₁, dan β₂ harus bernilai sama",
+      "B": "Grafiknya selalu berupa garis lurus terhadap x",
+      "C": "Nilai x hanya boleh positif",
+      "D": "Model tidak memiliki residual",
+      "E": "Setiap parameter β muncul dengan pangkat satu dan tidak saling dikalikan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Inti Soal: Linear dalam parameter berarti model tersusun linear terhadap parameter yang ditaksir, tidak harus berupa garis lurus terhadap x.\n\nCara Pahami: β₀, β₁, dan β₂ masing-masing muncul pada pangkat satu dan tidak dikalikan satu sama lain. Suku x² mengubah bentuk terhadap x, tetapi tidak membuat model nonlinear dalam parameter.\n\nBedah Pilihan: Grafik dapat melengkung; pembatasan x positif tidak menentukan linearitas parameter; residual tetap dapat ada; dan koefisien tidak harus sama.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-matstat"
   }
 ]

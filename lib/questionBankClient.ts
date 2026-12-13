@@ -1,11 +1,17 @@
 import { isPlayableQuestion } from './gameLogic';
-import type { Question, QuestionBankManifest, QuestionPackSlug } from './types';
+import type {
+  Question,
+  QuestionBankManifest,
+  QuestionPackSlug,
+  StudyCatalogManifest,
+} from './types';
 import type { TryoutQuestion } from './tryoutTypes';
 
 const IDB_DB_NAME = 'duel-pejuang-nip-bank';
 const IDB_STORE_NAME = 'packs';
 const IDB_BANK_KEY = 'skd-full-bank';
 const IDB_EXTRA_TRACKS_KEY = 'extra-tracks-v2';
+const IDB_MANIFEST_KEY = 'catalog-manifest-v1';
 const PACK_LIST: QuestionPackSlug[] = ['twk', 'tiu', 'tkp'];
 
 interface CachedIdbBankRecord {
@@ -14,11 +20,20 @@ interface CachedIdbBankRecord {
   questions: Question[];
 }
 
+interface CachedIdbManifestRecord {
+  savedAt: number;
+  manifest: StudyCatalogManifest;
+}
+
 let cachedBank: Question[] | null = null;
 let cachedVersion: string | null = null;
 let pendingBankPromise: Promise<Question[]> | null = null;
 let cachedExtraTracks: Question[] | null = null;
 let pendingExtraTracksPromise: Promise<Question[]> | null = null;
+let cachedCatalogManifest: StudyCatalogManifest | null = null;
+let pendingCatalogManifestPromise: Promise<StudyCatalogManifest | null> | null = null;
+const cachedModulePacks = new Map<string, Question[]>();
+const pendingModulePackPromises = new Map<string, Promise<Question[]>>();
 
 export function getCachedQuestionBank(): Question[] {
   return cachedBank ?? [];
@@ -26,6 +41,10 @@ export function getCachedQuestionBank(): Question[] {
 
 export function getCachedExtraTrackQuestions(): Question[] {
   return cachedExtraTracks ?? [];
+}
+
+export function getCachedModulePack(slug: string): Question[] | null {
+  return cachedModulePacks.get(slug) ?? null;
 }
 
 export function getCachedQuestionBankVersion(): string | null {
@@ -303,4 +322,163 @@ export async function loadExtraTrackQuestions(): Promise<Question[]> {
   })();
 
   return pendingExtraTracksPromise;
+}
+
+async function readIdbManifest(): Promise<StudyCatalogManifest | null> {
+  const db = await openBankIdb();
+  if (!db) return null;
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE_NAME, 'readonly');
+      const req = tx.objectStore(IDB_STORE_NAME).get(IDB_MANIFEST_KEY);
+      req.onsuccess = () => {
+        const val = req.result as CachedIdbManifestRecord | undefined;
+        resolve(val?.manifest?.ok ? val.manifest : null);
+      };
+      req.onerror = () => resolve(null);
+      tx.oncomplete = () => db.close();
+      tx.onerror = () => db.close();
+    } catch {
+      db.close();
+      resolve(null);
+    }
+  });
+}
+
+async function writeIdbManifest(manifest: StudyCatalogManifest): Promise<void> {
+  const db = await openBankIdb();
+  if (!db) return;
+  await new Promise<void>((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE_NAME, 'readwrite');
+      tx.objectStore(IDB_STORE_NAME).put({ savedAt: Date.now(), manifest }, IDB_MANIFEST_KEY);
+      tx.oncomplete = () => {
+        db.close();
+        resolve();
+      };
+      tx.onerror = () => {
+        db.close();
+        resolve();
+      };
+    } catch {
+      db.close();
+      resolve();
+    }
+  });
+}
+
+/**
+ * Muat manifest ringkas 17 x 5.000 soal (/data/catalog-manifest.json, ~120 KB) untuk hitungan
+ * instan Direktori Ruang Belajar tanpa mengunduh seluruh 85.000 soal saat awal buka.
+ */
+export async function loadCatalogManifest(): Promise<StudyCatalogManifest | null> {
+  if (cachedCatalogManifest) return cachedCatalogManifest;
+  if (pendingCatalogManifestPromise) return pendingCatalogManifestPromise;
+
+  pendingCatalogManifestPromise = (async () => {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5_000);
+    try {
+      const res = await fetch('/data/catalog-manifest.json', {
+        method: 'GET',
+        signal: controller.signal,
+      });
+      if (res.ok) {
+        const json = (await res.json()) as StudyCatalogManifest;
+        if (json?.ok && json.modules) {
+          cachedCatalogManifest = json;
+          void writeIdbManifest(json);
+          return json;
+        }
+      }
+      const fallback = await readIdbManifest();
+      if (fallback) cachedCatalogManifest = fallback;
+      return fallback;
+    } catch {
+      const fallback = await readIdbManifest();
+      if (fallback) cachedCatalogManifest = fallback;
+      return fallback;
+    } finally {
+      clearTimeout(timeoutId);
+      pendingCatalogManifestPromise = null;
+    }
+  })();
+
+  return pendingCatalogManifestPromise;
+}
+
+/**
+ * Muat shard 5.000 soal per modul (/data/packs/<slug>.json) secara on-demand hanya ketika pengguna
+ * membuka workspace modul terkait, lengkap dengan cache IndexedDB per modul.
+ */
+export async function loadModulePackQuestions(slug: string): Promise<Question[]> {
+  const cached = cachedModulePacks.get(slug);
+  if (cached && cached.length > 0) return cached;
+
+  const existing = pendingModulePackPromises.get(slug);
+  if (existing) return existing;
+
+  const idbKey = `pack-${slug}-v1`;
+  const promise = (async () => {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 20_000);
+    try {
+      const [idbRecord, manifest] = await Promise.all([
+        readIdbBank(idbKey),
+        loadCatalogManifest().catch(() => null),
+      ]);
+
+      const expectedCount = manifest?.modules?.[slug];
+      if (
+        idbRecord &&
+        idbRecord.questions.length > 0 &&
+        (!manifest || idbRecord.version === manifest.version) &&
+        (!expectedCount || idbRecord.questions.length >= expectedCount)
+      ) {
+        const playableCached = idbRecord.questions.filter(isPlayableQuestion);
+        if (playableCached.length > 0) {
+          cachedModulePacks.set(slug, playableCached);
+          return playableCached;
+        }
+      }
+
+      const res = await fetch(`/data/packs/${encodeURIComponent(slug)}.json`, {
+        method: 'GET',
+        signal: controller.signal,
+      });
+      if (!res.ok) {
+        if (idbRecord?.questions?.length) {
+          const offlinePlayable = idbRecord.questions.filter(isPlayableQuestion);
+          cachedModulePacks.set(slug, offlinePlayable);
+          return offlinePlayable;
+        }
+        throw new Error(`HTTP ${res.status} saat memuat modul ${slug}`);
+      }
+
+      const rawList = (await res.json()) as Question[];
+      if (!Array.isArray(rawList)) {
+        throw new Error(`Format shard modul '${slug}' tidak valid`);
+      }
+
+      const playable = rawList.filter(isPlayableQuestion);
+      cachedModulePacks.set(slug, playable);
+      const nextVersion = manifest?.version ?? `pack-${slug}-${playable.length}`;
+      void writeIdbBank({ version: nextVersion, savedAt: Date.now(), questions: playable }, idbKey);
+      return playable;
+    } catch {
+      const idbFallback = await readIdbBank(idbKey);
+      if (idbFallback?.questions?.length) {
+        const playable = idbFallback.questions.filter(isPlayableQuestion);
+        cachedModulePacks.set(slug, playable);
+        return playable;
+      }
+      return [];
+    } finally {
+      clearTimeout(timeoutId);
+      pendingModulePackPromises.delete(slug);
+    }
+  })();
+
+  pendingModulePackPromises.set(slug, promise);
+  return promise;
 }

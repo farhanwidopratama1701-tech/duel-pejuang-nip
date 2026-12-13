@@ -209,7 +209,7 @@ function HeroShowcaseCanvas({
           powerPreference: 'low-power',
           premultipliedAlpha: false,
         });
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.4));
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, compact ? 1 : 1.4));
         renderer.setSize(width, height, false);
         renderer.setClearColor(0x000000, 0);
         renderer.outputColorSpace = THREE.SRGBColorSpace;

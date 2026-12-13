@@ -10,22 +10,22 @@ describe('Multi-Track Expansion — PPPK (1-4), Psikotes SKB, & Kedinasan', () =
   const counts = getExtraTrackCountsByModule();
 
   it('contains expected clean question counts per active extended track without colliding with SKD', () => {
-    expect(extra).toHaveLength(285);
+    expect(extra).toHaveLength(323);
     expect(counts).toEqual({
-      'pppk-manajerial': 20,
-      'pppk-sosiokultural': 20,
-      'pppk-wawancara': 20,
-      'pppk-teknis-pendidikan': 20,
-      'pppk-teknis-kesehatan': 20,
-      'pppk-teknis-administrasi': 20,
-      'skb-psikotes': 25,
-      'skb-matstat': 20,
-      'skb-komputer': 20,
-      'skb-hayat': 20,
-      'skb-sosbud': 20,
-      'stan-tpa': 20,
-      'stan-tbi': 20,
-      'stis-math': 20,
+      'pppk-manajerial': 22,
+      'pppk-sosiokultural': 22,
+      'pppk-wawancara': 22,
+      'pppk-teknis-pendidikan': 22,
+      'pppk-teknis-kesehatan': 22,
+      'pppk-teknis-administrasi': 22,
+      'skb-psikotes': 27,
+      'skb-matstat': 32,
+      'skb-komputer': 22,
+      'skb-hayat': 22,
+      'skb-sosbud': 22,
+      'stan-tpa': 22,
+      'stan-tbi': 22,
+      'stis-math': 22,
     });
 
     const skdIds = new Set(skd.map((q) => q.id));
@@ -41,7 +41,7 @@ describe('Multi-Track Expansion — PPPK (1-4), Psikotes SKB, & Kedinasan', () =
 
   it('evaluates PPPK 1-4 options accurately on A-D without expecting option E or score 5', () => {
     const pppkQuestions = extra.filter((q) => q.examTrack === 'pppk' && q.scoreScale === '1-4');
-    expect(pppkQuestions).toHaveLength(60);
+    expect(pppkQuestions).toHaveLength(66);
 
     for (const q of pppkQuestions) {
       expect(q.scoreScale).toBe('1-4');

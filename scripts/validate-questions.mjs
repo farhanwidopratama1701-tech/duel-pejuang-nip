@@ -296,6 +296,111 @@ function main() {
     }
   }
 
+  // Validasi 17 Shard Publik (public/data/packs/<slug>.json) + catalog-manifest.json (target 17 x 5.000 = 85.000)
+  const PACKS_DIR = path.resolve(process.cwd(), 'public', 'data', 'packs');
+  const MANIFEST_PATH = path.resolve(process.cwd(), 'public', 'data', 'catalog-manifest.json');
+  const ALL_SHARD_SLUGS = ['twk', 'tiu', 'tkp', ...EXTRA_ACTIVE_MODULES];
+  const TARGET_SHARD_SIZE = 5000;
+  let totalShardQuestions = 0;
+
+  if (fs.existsSync(PACKS_DIR)) {
+    const globalShardIds = new Set();
+    const globalShardStems = new Set();
+    const shardCounts = {};
+
+    for (const slug of ALL_SHARD_SLUGS) {
+      const shardPath = path.join(PACKS_DIR, `${slug}.json`);
+      if (!fs.existsSync(shardPath)) {
+        errors.push(`[shard] File shard modul '${slug}' tidak ditemukan di ${shardPath}.`);
+        continue;
+      }
+      let arr;
+      try {
+        arr = JSON.parse(fs.readFileSync(shardPath, 'utf8'));
+      } catch (err) {
+        errors.push(`[shard:${slug}] Gagal parse JSON: ${err.message}`);
+        continue;
+      }
+      if (!Array.isArray(arr) || arr.length < TARGET_SHARD_SIZE) {
+        errors.push(`[shard:${slug}] Jumlah soal kurang dari target 5.000 (${Array.isArray(arr) ? arr.length : 0}).`);
+        continue;
+      }
+
+      shardCounts[slug] = arr.length;
+      totalShardQuestions += arr.length;
+
+      for (let i = 0; i < arr.length; i++) {
+        const q = arr[i];
+        const label = `${slug}:${q?.id || i}`;
+        if (!q || typeof q !== 'object' || !q.id) {
+          errors.push(`[shard:${label}] Item rusak atau ID kosong.`);
+          continue;
+        }
+        if (globalShardIds.has(q.id)) {
+          errors.push(`[shard:${label}] ID duplikat lintas shard.`);
+        } else {
+          globalShardIds.add(q.id);
+        }
+
+        const st = normalizeStem(q.pertanyaan);
+        if (!st) {
+          errors.push(`[shard:${label}] Pertanyaan kosong.`);
+        } else if (globalShardStems.has(st)) {
+          errors.push(`[shard:${label}] Stem pertanyaan duplikat lintas 85.000 soal.`);
+        } else {
+          globalShardStems.add(st);
+        }
+
+        const optKeys = q.scoreScale === '1-4' ? PPPK_OPTIONS : OPTIONS;
+        const seenOptTxt = new Set();
+        for (const k of optKeys) {
+          const val = String(q.pilihan?.[k] || '').trim().replace(/\s+/g, ' ');
+          if (!val) {
+            errors.push(`[shard:${label}] Opsi ${k} kosong.`);
+          } else if (seenOptTxt.has(val)) {
+            errors.push(`[shard:${label}] Opsi ${k} memiliki teks identik dengan opsi lain.`);
+          } else {
+            seenOptTxt.add(val);
+          }
+        }
+
+        if (q.scoreScale === '1-4') {
+          const sig = PPPK_OPTIONS.map((o) => q.tkpScores?.[o]).sort((a, b) => a - b).join(',');
+          if (sig !== '1,2,3,4') {
+            errors.push(`[shard:${label}] Skor PPPK harus 1,2,3,4 unik.`);
+          }
+        } else if (q.kategori === 'TKP') {
+          const sig = OPTIONS.map((o) => q.tkpScores?.[o]).sort((a, b) => a - b).join(',');
+          if (sig !== '1,2,3,4,5') {
+            errors.push(`[shard:${label}] Skor TKP harus 1,2,3,4,5 unik.`);
+          }
+        } else if (!OPTIONS.includes(String(q.jawaban || ''))) {
+          errors.push(`[shard:${label}] Jawaban valid A-E tidak ditemukan.`);
+        }
+      }
+    }
+
+    if (!fs.existsSync(MANIFEST_PATH)) {
+      errors.push(`[manifest] File public/data/catalog-manifest.json tidak ditemukan.`);
+    } else {
+      try {
+        const man = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
+        if (man.total !== totalShardQuestions) {
+          errors.push(`[manifest] Total manifest (${man.total}) != total shard aktual (${totalShardQuestions}).`);
+        }
+        for (const slug of ALL_SHARD_SLUGS) {
+          if (man.modules?.[slug] !== shardCounts[slug]) {
+            errors.push(`[manifest] Hitungan modul '${slug}' mismatch (${man.modules?.[slug]} vs ${shardCounts[slug]}).`);
+          }
+        }
+      } catch (err) {
+        errors.push(`[manifest] Gagal parse JSON: ${err.message}`);
+      }
+    }
+  } else {
+    warnings.push('Direktori public/data/packs belum dibangun (lewati validasi 17x5.000 shard).');
+  }
+
   // Ringkasan laporan
   console.log('=== QA Bank Soal (data/questions.json) ===');
   console.log(`Total item        : ${questions.length}`);
@@ -314,6 +419,9 @@ function main() {
         .map(([k, v]) => `${k}=${v}`)
         .join(', ')})`
     );
+  }
+  if (totalShardQuestions > 0) {
+    console.log(`Shard 17 Modul    : ${totalShardQuestions.toLocaleString('id-ID')} soal (${ALL_SHARD_SLUGS.length} x 5.000)`);
   }
 
   if (warnings.length > 0) {

@@ -70,6 +70,7 @@ import ArenaView, { type DuelStats } from '@/components/ArenaView';
 import ResultView from '@/components/ResultView';
 import WaitingRoom from '@/components/WaitingRoom';
 import MainMenu from '@/components/MainMenu';
+import ArcadeView from '@/components/ArcadeView';
 import GuideView from '@/components/GuideView';
 import LeaderboardView from '@/components/LeaderboardView';
 import ProfileModal from '@/components/ProfileModal';
@@ -91,6 +92,7 @@ import {
   recordReviewEntriesToHistory,
 } from '@/lib/studyReview';
 import { DEFAULT_PROFILE, INITIAL_GAME_STATE, gameReducer, type View } from '@/lib/gameState';
+import type { ArcadeCompletion } from '@/lib/arcadeGames';
 
 export default function Home() {
   const profileRef = useRef<PlayerProfile | null>(DEFAULT_PROFILE);
@@ -177,6 +179,15 @@ export default function Home() {
       noticeTimerRef.current = null;
     }, 4000);
   }, []);
+
+  const handleArcadeComplete = useCallback((completion: ArcadeCompletion) => {
+    if (completion.totalAnswered === 0) return;
+    recordDailyTryout({
+      correctCount: completion.correctCount,
+      totalAnswered: completion.totalAnswered,
+    });
+    showProfileNotice('Progres latihan Game Center dicatat untuk misi dan streak harian.');
+  }, [showProfileNotice]);
 
   useEffect(() => {
     roomMembersRef.current = gameState.roomMembers;
@@ -1492,6 +1503,7 @@ export default function Home() {
       'leaderboard',
       'tryout-menu',
       'tryout-room',
+      'arcade',
     ];
     setBgmTrack(lobbyViews.includes(gameState.view) ? 'lobby' : 'none');
   }, [gameState.view]);
@@ -1502,7 +1514,8 @@ export default function Home() {
       gameState.view !== 'study' &&
       gameState.view !== 'lobby' &&
       gameState.view !== 'tryout-room' &&
-      gameState.view !== 'arena'
+      gameState.view !== 'arena' &&
+      gameState.view !== 'arcade'
     ) {
       return;
     }
@@ -1742,6 +1755,7 @@ export default function Home() {
             onGuide={() => dispatch({ type: 'GOTO', view: 'guide' })}
             onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
             onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
+            onArcade={() => dispatch({ type: 'GOTO', view: 'arcade' })}
             onPhotobooth={() => dispatch({ type: 'GOTO', view: 'photobooth-wall' })}
             onClaimMission={(missionId, rewardRp) => {
               const current = profileRef.current ?? gameState.profile;
@@ -1769,6 +1783,31 @@ export default function Home() {
                 upsertArenaLeaderboard(updated);
               }
             }}
+          />
+        </PageTransition>
+      );
+    }
+
+    if (view === 'arcade') {
+      if (questionBank.length === 0) {
+        return (
+          <PageTransition key="arcade-loading">
+            <QuestionBankGate
+              isLoading={isLoadingQuestions}
+              error={questionsLoadError}
+              title="Menyiapkan Game Center…"
+              onRetry={() => void ensureQuestionBank()}
+              onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            />
+          </PageTransition>
+        );
+      }
+      return (
+        <PageTransition key="arcade">
+          <ArcadeView
+            questions={questionBank}
+            onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
+            onComplete={handleArcadeComplete}
           />
         </PageTransition>
       );

@@ -1,5 +1,5 @@
-const CACHE_NAME = 'pejuang-nip-v6';
-const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
+const CACHE_NAME = 'pejuang-nip-v7';
+const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/data/catalog-manifest.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -22,6 +22,7 @@ self.addEventListener('message', (event) => {
         cache
           .addAll([
             '/',
+            '/data/catalog-manifest.json',
             '/api/questions/meta',
             '/api/questions/twk',
             '/api/questions/tiu',
@@ -59,8 +60,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache bank soal & shard per pilar (/api/questions, /api/questions/twk|tiu|tkp) untuk offline Ruang Belajar
-  if (url.pathname === '/api/questions' || url.pathname.startsWith('/api/questions/')) {
+  // Cache bank soal & shard statis (/api/questions*, /data/catalog-manifest.json, /data/packs/*)
+  if (
+    url.pathname === '/api/questions' ||
+    url.pathname.startsWith('/api/questions/') ||
+    url.pathname === '/data/catalog-manifest.json' ||
+    url.pathname.startsWith('/data/packs/')
+  ) {
     event.respondWith(
       caches.match(request).then((cached) => {
         const networkFetch = fetch(request)

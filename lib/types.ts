@@ -195,6 +195,18 @@ export interface QuestionBankManifest {
   packs: QuestionPackSlug[];
 }
 
+export interface StudyCatalogManifest {
+  ok: boolean;
+  version: string;
+  total: number;
+  skdTotal: number;
+  perModuleTarget: number;
+  moduleCount: number;
+  modules: Record<string, number>;
+  subStatsByModule: Record<string, Record<string, number>>;
+  sampleByModule: Record<string, Question[]>;
+}
+
 export interface PlayerProfile {
   nickname: string;
   rankPoints: number;

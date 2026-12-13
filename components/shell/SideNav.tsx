@@ -15,7 +15,7 @@ type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
-  | 'photobooth' | 'photobooth-wall';
+  | 'photobooth' | 'photobooth-wall' | 'arcade';
 
 interface SideNavProps {
   currentView: View;
@@ -119,7 +119,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
 
       {/* Footer */}
       <div className="px-4 py-3 border-t border-slate-800/80">
-        <p className="text-[11px] text-slate-400 text-center font-bold">5.000 Soal Aktif · Live</p>
+        <p className="text-[11px] text-slate-400 text-center font-bold">85.000 Soal Aktif · Live</p>
       </div>
     </aside>
   );

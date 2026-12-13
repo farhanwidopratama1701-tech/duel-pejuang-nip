@@ -3,8 +3,17 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AlertTriangle, ArrowLeft, BookOpen, Clock, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getExtraTrackQuestions, getPlayableQuestionBank } from '@/lib/server/questionBank';
-import { STUDY_MATERIALS, matchModuleQuestions, type StudyMaterialModule } from '@/lib/studyMaterials';
+import {
+  getExtraTrackQuestions,
+  getPlayableQuestionBank,
+  getStudyCatalogManifest,
+} from '@/lib/server/questionBank';
+import {
+  STUDY_MATERIALS,
+  countModuleQuestionsFromManifest,
+  matchModuleQuestions,
+  type StudyMaterialModule,
+} from '@/lib/studyMaterials';
 
 function buildMateriSeoTitle(mod: StudyMaterialModule): string {
   const rawBase = mod.title.trim();
@@ -57,7 +66,10 @@ export default async function MateriDetailPage({
   if (!mod) notFound();
 
   const playable = [...getPlayableQuestionBank(), ...getExtraTrackQuestions()];
-  const modQuestions = matchModuleQuestions(mod, playable);
+  const studyManifest = getStudyCatalogManifest();
+  const modQuestionCount =
+    countModuleQuestionsFromManifest(mod, studyManifest?.subStatsByModule, studyManifest?.modules) ??
+    matchModuleQuestions(mod, playable).length;
   const siblings = STUDY_MATERIALS.filter((m) =>
     mod.moduleSlug ? Boolean(m.moduleSlug) && m.id !== mod.id : !m.moduleSlug && m.kategori === mod.kategori && m.id !== mod.id
   );
@@ -84,7 +96,7 @@ export default async function MateriDetailPage({
                 {mod.trackLabel ?? `${mod.kategori} SKD`}
               </span>
               <span className="inline-flex items-center gap-1 text-slate-400">
-                <Clock className="h-3.5 w-3.5" /> {mod.readMinutes} menit baca · {modQuestions.length.toLocaleString('id-ID')} soal latihan terkait
+                <Clock className="h-3.5 w-3.5" /> {mod.readMinutes} menit baca · {modQuestionCount.toLocaleString('id-ID')} soal latihan terkait
               </span>
             </div>
             <h1 className="mt-2 font-display text-2xl font-black text-white sm:text-3xl">

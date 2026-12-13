@@ -4,7 +4,7 @@ import { useEffect, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, CheckCircle2, Gift, GraduationCap, Pencil, Box, Gamepad2 } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
@@ -33,6 +33,7 @@ interface MainMenuProps {
   onGuide: () => void;
   onLeaderboard: () => void;
   onTryout: () => void;
+  onArcade: () => void;
   onPhotobooth?: () => void;
   onClaimMission?: (missionId: DailyMissionId, rewardRp: number) => void;
 }
@@ -47,6 +48,7 @@ export default function MainMenu({
   onGuide,
   onLeaderboard,
   onTryout,
+  onArcade,
   onPhotobooth,
   onClaimMission,
 }: MainMenuProps) {
@@ -359,6 +361,31 @@ export default function MainMenu({
         </motion.button>
       </div>
 
+      <motion.button
+        type="button"
+        onClick={() => {
+          playSound('click');
+          onArcade();
+        }}
+        whileTap={{ y: 2 }}
+        aria-label="Buka Game Center: empat mode kuis dan tiga mini-game"
+        className="group relative flex min-h-20 items-center justify-between gap-3 overflow-hidden rounded-2xl border border-violet-400/35 bg-gradient-to-r from-violet-500/20 via-[#18233d] to-sky-500/15 px-4 py-3 text-left text-white transition hover:border-violet-300/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-300"
+      >
+        <div className="pointer-events-none absolute -right-4 -top-8 h-28 w-28 rounded-full border border-white/5 bg-white/[0.03] transition-transform duration-300 group-hover:scale-125" aria-hidden="true" />
+        <div className="relative flex min-w-0 items-center gap-3">
+          <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl border border-violet-300/20 bg-violet-400/15 text-violet-200">
+            <Gamepad2 className="h-5 w-5" />
+          </span>
+          <span className="min-w-0">
+            <span className="block font-display text-sm font-black">Game Center</span>
+            <span className="mt-0.5 block text-[10px] font-bold text-slate-300">4 mode kuis · 3 mini-game</span>
+          </span>
+        </div>
+        <span className="relative inline-flex flex-shrink-0 items-center gap-1 text-[11px] font-black text-violet-200">
+          Main <Target className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+        </span>
+      </motion.button>
+
       {/* ── Utility Row ── */}
       <div className="grid grid-cols-2 gap-3">
         <motion.button
@@ -477,7 +504,7 @@ export default function MainMenu({
         className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 px-2 pt-1 text-[11px] font-bold text-slate-400"
       >
         <Link href="/latihan-soal" className="hover:text-sky-300 transition-colors">
-          Direktori 5.000 Soal CASN
+          Direktori 85.000 Soal CASN
         </Link>
         <span aria-hidden="true" className="text-slate-700">•</span>
         <Link href="/materi" className="hover:text-emerald-300 transition-colors">

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "batch": "orig-extra-029-038",
+  "generatedOn": "2026-12-13",
+  "authoringDisclosure": "AI-assisted original practice questions; not official BKN questions.",
+  "reviewStatus": "key-blind self-check completed; no independent human review",
+  "sources": [
+    {
+      "id": "nist-binomial",
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods: Binomial Distribution",
+      "organization": "National Institute of Standards and Technology",
+      "section": "1.3.6.6.18",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm",
+      "accessedOn": "2026-12-13",
+      "supports": "Binomial probability mass function, mean, and standard deviation."
+    },
+    {
+      "id": "nist-linear-regression",
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods: Linear Least Squares Regression",
+      "organization": "National Institute of Standards and Technology",
+      "section": "4.1.4.1",
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm",
+      "accessedOn": "2026-12-13",
+      "supports": "Linear least-squares model form, minimizing squared deviations, and linearity in model parameters."
+    }
+  ],
+  "items": [
+    { "questionId": "ORIG-EXTRA-029", "sourceIds": ["nist-binomial"], "check": "Recomputed E(X) = np = 12." },
+    { "questionId": "ORIG-EXTRA-030", "sourceIds": ["nist-binomial"], "check": "Recomputed SD = sqrt(np(1-p)) = 2." },
+    { "questionId": "ORIG-EXTRA-031", "sourceIds": ["nist-binomial"], "check": "Recomputed C(5,2) * 0.4^2 * 0.6^3 = 0.3456." },
+    { "questionId": "ORIG-EXTRA-032", "sourceIds": ["nist-binomial"], "check": "Recomputed probability of four successes as 0.9^4 = 0.6561." },
+    { "questionId": "ORIG-EXTRA-033", "sourceIds": ["nist-binomial"], "check": "Recomputed variance = np(1-p) = 7.5." },
+    { "questionId": "ORIG-EXTRA-034", "sourceIds": ["nist-linear-regression"], "check": "Substituted x = 8 into the stated fitted model: 7 + 1.5(8) = 19." },
+    { "questionId": "ORIG-EXTRA-035", "sourceIds": ["nist-linear-regression"], "check": "Checked interpretation against the stated fitted equation; explicitly avoids a causal claim." },
+    { "questionId": "ORIG-EXTRA-036", "sourceIds": ["nist-linear-regression"], "check": "Verified the least-squares objective is the sum of squared data-to-model deviations." },
+    { "questionId": "ORIG-EXTRA-037", "sourceIds": ["nist-linear-regression"], "check": "Applied the stem's residual convention: 17 - 20 = -3." },
+    { "questionId": "ORIG-EXTRA-038", "sourceIds": ["nist-linear-regression"], "check": "Checked linearity in parameters; x squared does not change the first-degree parameter form." }
+  ]
+}

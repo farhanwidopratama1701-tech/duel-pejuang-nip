@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { attachStrictMonitors, expectNoHorizontalOverflow, seedTestProfile } from './helpers';
 
-test.describe('Suite 1 — Home Shell, SideNav 5.000 & SEO SSR Routes', () => {
+test.describe('Suite 1 — Home Shell, SideNav 85.000 & SEO SSR Routes', () => {
   test('renders home cleanly without overflow, fits SideNav on desktop 1280x800, and validates SSR SEO pages', async ({
     page,
     request,
@@ -14,7 +14,7 @@ test.describe('Suite 1 — Home Shell, SideNav 5.000 & SEO SSR Routes', () => {
     await expectNoHorizontalOverflow(page);
 
     if (testInfo.project.name === 'desktop') {
-      const sideFooter = page.getByText('5.000 Soal Aktif · Live');
+      const sideFooter = page.getByText('85.000 Soal Aktif · Live');
       await expect(sideFooter).toBeVisible();
       const box = await sideFooter.boundingBox();
       expect(box).not.toBeNull();

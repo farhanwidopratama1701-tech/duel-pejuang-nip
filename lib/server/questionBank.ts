@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import questionsData from '@/data/questions.json';
 import extraTracksData from '@/data/extraTracks.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
@@ -21,6 +23,7 @@ import type {
   Kategori,
   QuestionBankManifest,
   QuestionPackSlug,
+  StudyCatalogManifest,
 } from '@/lib/types';
 
 const VALID_OPTIONS = new Set(['A', 'B', 'C', 'D', 'E']);
@@ -80,6 +83,41 @@ export function getExtraTrackCountsByModule(): Record<string, number> {
 
 export function getPlayableQuestionsByPack(pack: QuestionPackSlug): Question[] {
   return PLAYABLE_BY_PACK[pack] ?? [];
+}
+
+let cachedStudyManifest: StudyCatalogManifest | null | undefined;
+
+/**
+ * Baca manifest katalog sharded 17 x 5.000 soal dari public/data/catalog-manifest.json (~123 KB)
+ * agar halaman SSR menampilkan statistik 85.000 soal tanpa menahan seluruh 17 shard di memori server.
+ */
+export function getStudyCatalogManifest(): StudyCatalogManifest | null {
+  if (cachedStudyManifest !== undefined) {
+    return cachedStudyManifest;
+  }
+  try {
+    const manifestPath = path.resolve(process.cwd(), 'public', 'data', 'catalog-manifest.json');
+    if (!fs.existsSync(manifestPath)) {
+      cachedStudyManifest = null;
+      return null;
+    }
+    const parsed = JSON.parse(fs.readFileSync(manifestPath, 'utf8')) as StudyCatalogManifest;
+    cachedStudyManifest = parsed?.ok ? parsed : null;
+  } catch {
+    cachedStudyManifest = null;
+  }
+  return cachedStudyManifest;
+}
+
+export function getStudyModuleCount(slug: string): number {
+  const man = getStudyCatalogManifest();
+  if (man?.modules && typeof man.modules[slug] === 'number') {
+    return man.modules[slug];
+  }
+  if (slug === 'twk' || slug === 'tiu' || slug === 'tkp') {
+    return PLAYABLE_BY_PACK[slug].length;
+  }
+  return EXTRA_BY_MODULE.get(slug)?.length ?? 0;
 }
 
 export function getQuestionBankManifest(): QuestionBankManifest {

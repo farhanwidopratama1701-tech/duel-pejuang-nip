@@ -1,0 +1,58 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { describe, it, expect } from 'vitest';
+import { ALL_STUDY_CATALOG_CARDS } from '@/lib/studyCatalog';
+import { STUDY_MATERIALS, countModuleQuestionsFromManifest } from '@/lib/studyMaterials';
+import { getStudyCatalogManifest, getStudyModuleCount } from '@/lib/server/questionBank';
+import { isPlayableQuestion } from '@/lib/gameLogic';
+import type { Question } from '@/lib/types';
+
+describe('17x5.000 Static Sharded Bank Soal & Manifest', () => {
+  it('exposes complete 85.000 question catalog manifest across all 17 modules', () => {
+    const manifest = getStudyCatalogManifest();
+    expect(manifest).not.toBeNull();
+    expect(manifest?.ok).toBe(true);
+    expect(manifest?.total).toBe(85000);
+    expect(manifest?.skdTotal).toBe(15000);
+    expect(manifest?.moduleCount).toBe(17);
+
+    for (const card of ALL_STUDY_CATALOG_CARDS) {
+      expect(manifest?.modules[card.slug], `Missing count for ${card.slug}`).toBe(5000);
+      expect(getStudyModuleCount(card.slug)).toBe(5000);
+      const samples = manifest?.sampleByModule[card.slug] ?? [];
+      expect(samples.length).toBeGreaterThanOrEqual(4);
+      for (const s of samples) {
+        expect(isPlayableQuestion(s)).toBe(true);
+      }
+    }
+  });
+
+  it('computes accurate subtopic counts for every STUDY_MATERIALS card via manifest', () => {
+    const manifest = getStudyCatalogManifest();
+    expect(manifest).not.toBeNull();
+    for (const mod of STUDY_MATERIALS) {
+      const count = countModuleQuestionsFromManifest(
+        mod,
+        manifest?.subStatsByModule,
+        manifest?.modules
+      );
+      expect(count, `Manifest count missing for ${mod.id}`).not.toBeNull();
+      expect(count!).toBeGreaterThan(0);
+    }
+  });
+
+  it('stores 5.000 playable JSON questions per static public/data/packs/<slug>.json shard', () => {
+    const packsDir = path.resolve(process.cwd(), 'public', 'data', 'packs');
+    // Spot-check REPRESENTATIVE shards (SKD, Psikotes, Kedinasan, PPPK 1-4, SKB Rumpun) to keep unit test ultra fast
+    for (const slug of ['twk', 'tiu', 'tkp', 'skb-psikotes', 'stan-tbi', 'stis-math', 'pppk-manajerial', 'pppk-teknis-kesehatan', 'skb-matstat']) {
+      const filePath = path.join(packsDir, `${slug}.json`);
+      expect(fs.existsSync(filePath), `Missing shard ${filePath}`).toBe(true);
+      const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8')) as Question[];
+      expect(parsed).toHaveLength(5000);
+      expect(parsed.every((q) => isPlayableQuestion(q))).toBe(true);
+      if (slug === 'pppk-manajerial') {
+        expect(parsed.every((q) => q.scoreScale === '1-4' && q.pilihan.E === '')).toBe(true);
+      }
+    }
+  });
+});

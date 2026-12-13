@@ -11,7 +11,7 @@ type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
-  | 'photobooth' | 'photobooth-wall';
+  | 'photobooth' | 'photobooth-wall' | 'arcade';
 
 interface BottomNavProps {
   currentView: View;
@@ -28,7 +28,7 @@ const NAV_ITEMS = [
 ];
 
 // View yang menyembunyikan BottomNav (layar penuh game)
-const HIDDEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
+const HIDDEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting', 'arcade'];
 
 export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   if (HIDDEN_VIEWS.includes(currentView)) return null;

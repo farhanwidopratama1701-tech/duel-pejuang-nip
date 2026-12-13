@@ -15,10 +15,10 @@ type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
-  | 'photobooth' | 'photobooth-wall';
+  | 'photobooth' | 'photobooth-wall' | 'arcade';
 
 // View full-screen game — sembunyikan panel komunitas
-const FULLSCREEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting'];
+const FULLSCREEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting', 'arcade'];
 
 interface AppShellProps {
   currentView: View;
@@ -54,9 +54,11 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
         ? 'max-w-md lg:max-w-4xl'
         : currentView === 'study' || currentView === 'tryout-review'
           ? 'max-w-md lg:max-w-3xl'
-          : currentView === 'tryout-menu' || currentView === 'tryout-result' || currentView === 'tryout-room-result'
+          :           currentView === 'tryout-menu' || currentView === 'tryout-result' || currentView === 'tryout-room-result'
             ? 'max-w-md md:max-w-2xl'
-            : 'max-w-md md:max-w-xl';
+            : currentView === 'arcade'
+              ? 'max-w-5xl'
+              : 'max-w-md md:max-w-xl';
 
   return (
     <div className="relative min-h-[100dvh] flex flex-col md:flex-row bg-[#0b1120] text-slate-100">

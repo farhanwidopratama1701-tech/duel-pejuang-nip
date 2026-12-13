@@ -60,22 +60,22 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     expect(comingSoonCards.length).toBe(0);
   });
 
-  it('keeps SKD 5.000 items pure while counting all 14 active multi-track modules accurately', () => {
+  it('keeps SKD items pure while counting all 14 active multi-track modules accurately', () => {
     const playable = getPlayableQuestionBank();
     const extra = getExtraTrackQuestions();
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(5000);
-    expect(manifest.total).toBe(5000);
-    expect(manifest.counts).toEqual({ TWK: 1365, TIU: 1600, TKP: 2035 });
-    expect(extra.length).toBe(285);
+    expect(playable.length).toBe(5020);
+    expect(manifest.total).toBe(5020);
+    expect(manifest.counts).toEqual({ TWK: 1385, TIU: 1600, TKP: 2035 });
+    expect(extra.length).toBe(323);
 
     const twkPack = getPlayableQuestionsByPack('twk');
     const tiuPack = getPlayableQuestionsByPack('tiu');
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
-    expect(twkPack.length).toBe(1365);
+    expect(twkPack.length).toBe(1385);
     expect(tiuPack.length).toBe(1600);
     expect(tkpPack.length).toBe(2035);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
@@ -88,14 +88,22 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const psiCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-psikotes')!;
     const kompCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-komputer')!;
     const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
+    const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
     expect(countQuestionsForCard(tiuCard, combined)).toBe(1600);
-    expect(countQuestionsForCard(twkCard, combined)).toBe(1365);
+    expect(countQuestionsForCard(twkCard, combined)).toBe(1385);
     expect(countQuestionsForCard(tkpCard, combined)).toBe(2035);
-    expect(countQuestionsForCard(stanCard, combined)).toBe(20);
-    expect(countQuestionsForCard(pppkCard, combined)).toBe(20);
-    expect(countQuestionsForCard(psiCard, combined)).toBe(25);
-    expect(countQuestionsForCard(kompCard, combined)).toBe(20);
-    expect(countQuestionsForCard(tekPendCard, combined)).toBe(20);
+    expect(countQuestionsForCard(stanCard, combined)).toBe(22);
+    expect(countQuestionsForCard(pppkCard, combined)).toBe(22);
+    expect(countQuestionsForCard(psiCard, combined)).toBe(27);
+    expect(countQuestionsForCard(kompCard, combined)).toBe(22);
+    expect(countQuestionsForCard(tekPendCard, combined)).toBe(22);
+    expect(countQuestionsForCard(matstatCard, combined)).toBe(32);
+
+    const mockManifestCounts = Object.fromEntries(
+      ALL_STUDY_CATALOG_CARDS.map((c) => [c.slug, 5000])
+    );
+    expect(countQuestionsForCard(tiuCard, combined, mockManifestCounts)).toBe(5000);
+    expect(countQuestionsForCard(pppkCard, combined, mockManifestCounts)).toBe(5000);
   });
 });

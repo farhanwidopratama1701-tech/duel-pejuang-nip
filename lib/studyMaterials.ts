@@ -780,3 +780,29 @@ export function matchModuleQuestions(mod: StudyMaterialModule, allQuestions: Que
     return subSet.has(raw) || normSet.has(norm);
   });
 }
+
+export function countModuleQuestionsFromManifest(
+  mod: StudyMaterialModule,
+  subStatsByModule: Record<string, Record<string, number>> | undefined,
+  modulesCount?: Record<string, number>
+): number | null {
+  if (!subStatsByModule) return null;
+  if (mod.moduleSlug) {
+    return modulesCount?.[mod.moduleSlug] ?? null;
+  }
+  const packSlug = mod.kategori.toLowerCase();
+  const packStats = subStatsByModule[packSlug];
+  if (!packStats) return null;
+
+  const subSet = new Set(mod.subcategories.map((s) => s.toLowerCase()));
+  const normSet = new Set(mod.subcategories.map((s) => formatSubkategori(s).toLowerCase()));
+  let total = 0;
+  for (const [subLabel, qty] of Object.entries(packStats)) {
+    const raw = subLabel.toLowerCase();
+    const norm = formatSubkategori(subLabel).toLowerCase();
+    if (subSet.has(raw) || normSet.has(norm)) {
+      total += qty;
+    }
+  }
+  return total;
+}

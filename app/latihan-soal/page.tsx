@@ -6,20 +6,21 @@ import {
   getExtraTrackQuestions,
   getPlayableQuestionBank,
   getQuestionBankManifest,
+  getStudyCatalogManifest,
 } from '@/lib/server/questionBank';
 import { STUDY_TRACK_GROUPS, countQuestionsForCard } from '@/lib/studyCatalog';
 
 export const metadata: Metadata = {
-  title: 'Latihan Soal CPNS & Direktori CASN 2026 (5.000 Soal)',
+  title: 'Latihan Soal CPNS & Direktori CASN 2026 (85.000 Soal)',
   description:
-    'Akses 5.000 soal SKD CPNS unik (TIU, TWK, TKP) beserta pembahasan terstruktur plus peta modul Rumpun SKB, Kedinasan, PPPK, dan Psikotes.',
+    'Akses 85.000 soal unik lintas 17 modul CASN (masing-masing 5.000 soal: TIU, TWK, TKP, SKB Rumpun, Kedinasan STAN/STIS, PPPK 1–4 & Teknis, serta Psikotes).',
   alternates: {
     canonical: '/latihan-soal',
   },
   openGraph: {
-    title: 'Latihan Soal CPNS & Direktori CASN 2026 — 5.000 Soal Unik',
+    title: 'Latihan Soal CPNS & Direktori CASN 2026 — 85.000 Soal Unik',
     description:
-      'Direktori modul latihan soal TIU, TWK, TKP gratis dengan pembahasan 4 bagian dan statistik bank soal langsung.',
+      'Direktori 17 modul latihan soal CASN masing-masing 5.000 butir unik dengan pembahasan 4 bagian dan statistik bank soal langsung.',
     type: 'website',
     url: '/latihan-soal',
   },
@@ -30,6 +31,11 @@ export default function LatihanSoalDirectoryPage() {
   const extraTracks = getExtraTrackQuestions();
   const allCatalogQuestions = [...playable, ...extraTracks];
   const manifest = getQuestionBankManifest();
+  const studyManifest = getStudyCatalogManifest();
+  const totalBankCount = studyManifest?.total ?? manifest.total;
+  const tiuStockCount = studyManifest?.modules?.tiu ?? manifest.counts.TIU;
+  const twkStockCount = studyManifest?.modules?.twk ?? manifest.counts.TWK;
+  const tkpStockCount = studyManifest?.modules?.tkp ?? manifest.counts.TKP;
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -54,10 +60,10 @@ export default function LatihanSoalDirectoryPage() {
             Direktori Bank Soal CASN 2026
           </p>
           <h1 className="mt-1.5 font-display text-2xl font-black leading-tight text-white sm:text-4xl">
-            Latihan Soal CPNS Online &amp; Direktori Jalur CASN ({manifest.total.toLocaleString('id-ID')} Soal)
+            Latihan Soal CPNS Online &amp; Direktori Jalur CASN ({totalBankCount.toLocaleString('id-ID')} Soal)
           </h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            Duel Pejuang NIP menyediakan {manifest.total.toLocaleString('id-ID')} soal Seleksi Kompetensi Dasar (SKD) CPNS yang sudah terverifikasi bebas duplikat dan dilengkapi pembahasan empat bagian. Kamu bisa berlatih gratis di web berdasarkan modul TWK ({manifest.counts.TWK.toLocaleString('id-ID')} soal), TIU ({manifest.counts.TIU.toLocaleString('id-ID')} soal), dan TKP ({manifest.counts.TKP.toLocaleString('id-ID')} soal), atau memantau peta ekspansi menuju SKB Rumpun, Kedinasan, PPPK, dan Psikotes SKB.
+            Duel Pejuang NIP menyediakan {totalBankCount.toLocaleString('id-ID')} soal latihan terverifikasi bebas duplikat pada {studyManifest?.moduleCount ?? 17} modul jalur CASN lengkap dengan pembahasan empat bagian. Modul SKD TWK ({twkStockCount.toLocaleString('id-ID')} soal), TIU ({tiuStockCount.toLocaleString('id-ID')} soal), TKP ({tkpStockCount.toLocaleString('id-ID')} soal), SKB Rumpun Keppres, Kedinasan, PPPK skala 1–4, hingga PPPK Teknis dan Psikotes siap dipelajari gratis.
           </p>
 
           <div className="mt-5 flex flex-wrap gap-3">
@@ -105,7 +111,7 @@ export default function LatihanSoalDirectoryPage() {
                       Tes Intelegensi Umum (TIU)
                     </Link>
                   </th>
-                  <td className="py-3 px-4 tabular-nums font-bold">{manifest.counts.TIU.toLocaleString('id-ID')} soal</td>
+                  <td className="py-3 px-4 tabular-nums font-bold">{tiuStockCount.toLocaleString('id-ID')} soal</td>
                   <td className="py-3 px-4">35 butir</td>
                   <td className="py-3 px-4">80 poin</td>
                   <td className="py-3 pl-4">175 poin (+5 / 0)</td>
@@ -116,7 +122,7 @@ export default function LatihanSoalDirectoryPage() {
                       Tes Wawasan Kebangsaan (TWK)
                     </Link>
                   </th>
-                  <td className="py-3 px-4 tabular-nums font-bold">{manifest.counts.TWK.toLocaleString('id-ID')} soal</td>
+                  <td className="py-3 px-4 tabular-nums font-bold">{twkStockCount.toLocaleString('id-ID')} soal</td>
                   <td className="py-3 px-4">30 butir</td>
                   <td className="py-3 px-4">65 poin</td>
                   <td className="py-3 pl-4">150 poin (+5 / 0)</td>
@@ -127,7 +133,7 @@ export default function LatihanSoalDirectoryPage() {
                       Tes Karakteristik Pribadi (TKP)
                     </Link>
                   </th>
-                  <td className="py-3 px-4 tabular-nums font-bold">{manifest.counts.TKP.toLocaleString('id-ID')} soal</td>
+                  <td className="py-3 px-4 tabular-nums font-bold">{tkpStockCount.toLocaleString('id-ID')} soal</td>
                   <td className="py-3 px-4">45 butir</td>
                   <td className="py-3 px-4">166 poin</td>
                   <td className="py-3 pl-4">225 poin (Skor 1–5)</td>
@@ -147,7 +153,11 @@ export default function LatihanSoalDirectoryPage() {
 
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
               {group.cards.map((card) => {
-                const count = countQuestionsForCard(card, allCatalogQuestions);
+                const count = countQuestionsForCard(
+                  card,
+                  allCatalogQuestions,
+                  studyManifest?.modules
+                );
                 const isActive = card.status === 'active';
                 return (
                   <Link
@@ -216,7 +226,7 @@ export default function LatihanSoalDirectoryPage() {
               Jalur Seleksi Apa Saja yang Sudah Aktif Tersedia?
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
-              Seluruh 17 modul di katalog sudah aktif penuh tanpa kartu terkunci: 5.000 soal SKD CPNS (TWK, TIU, TKP), 4 modul SKB Rumpun Keppres 87/1999 (Matematika/Statistika, Kekomputeran, Ilmu Hayat, Sosial-Budaya-Kearsipan), Psikotes SKB Kecermatan 60 detik, Kedinasan (TPA STAN, TBI STAN, Matematika STIS), serta PPPK Manajerial, Sosiokultural, Wawancara berskala 1–4, dan PPPK Kompetensi Teknis (Pendidikan, Kesehatan, Administrasi).
+              Seluruh 17 modul di katalog sudah aktif penuh dengan masing-masing 5.000 butir soal unik (total 85.000 soal): SKD CPNS (TWK, TIU, TKP), 4 modul SKB Rumpun Keppres 87/1999 (Matematika/Statistika, Kekomputeran, Ilmu Hayat, Sosial-Budaya-Kearsipan), Psikotes SKB Kecermatan 60 detik, Kedinasan (TPA STAN, TBI STAN, Matematika STIS), serta PPPK Manajerial, Sosiokultural, Wawancara berskala 1–4, dan PPPK Kompetensi Teknis (Pendidikan, Kesehatan, Administrasi).
             </p>
           </div>
           <div className="pt-1">

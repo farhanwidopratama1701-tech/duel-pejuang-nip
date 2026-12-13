@@ -7,6 +7,8 @@ import {
   getExtraTrackQuestions,
   getPlayableQuestionBank,
   getPlayableQuestionsByPack,
+  getStudyCatalogManifest,
+  getStudyModuleCount,
 } from '@/lib/server/questionBank';
 import {
   ALL_STUDY_CATALOG_CARDS,
@@ -33,7 +35,8 @@ export async function generateMetadata({
   }
   const playable = getPlayableQuestionBank();
   const allCatalog = [...playable, ...getExtraTrackQuestions()];
-  const count = countQuestionsForCard(card, allCatalog);
+  const studyManifest = getStudyCatalogManifest();
+  const count = countQuestionsForCard(card, allCatalog, studyManifest?.modules);
   const title =
     card.status === 'active'
       ? `Latihan Soal ${card.title} (${count.toLocaleString('id-ID')} Soal)`
@@ -62,6 +65,8 @@ export default async function LatihanSoalDetailPage({
   if (!card) notFound();
 
   const isActive = card.status === 'active';
+  const studyManifest = getStudyCatalogManifest();
+  const moduleCount = isActive ? getStudyModuleCount(card.slug) : 0;
   const packSlug = (card.kategoriFilter?.toLowerCase() ?? 'tiu') as 'twk' | 'tiu' | 'tkp';
   const packQuestions = isActive
     ? card.kategoriFilter
@@ -69,23 +74,32 @@ export default async function LatihanSoalDetailPage({
       : getExtraTrackQuestions(card.slug)
     : [];
 
-  // Rekap distribusi subtopik per modul aktif
-  const subStatsMap = new Map<string, number>();
-  for (const q of packQuestions) {
-    const label = formatSubkategori(q.subkategori);
-    subStatsMap.set(label, (subStatsMap.get(label) ?? 0) + 1);
+  // Rekap distribusi subtopik per modul aktif (pakai manifest 5.000 jika tersedia agar hemat RAM)
+  const manifestSubMap = studyManifest?.subStatsByModule?.[card.slug];
+  let subStats: [string, number][] = [];
+  if (manifestSubMap) {
+    subStats = Object.entries(manifestSubMap).sort((a, b) => b[1] - a[1]);
+  } else {
+    const subStatsMap = new Map<string, number>();
+    for (const q of packQuestions) {
+      const label = formatSubkategori(q.subkategori);
+      subStatsMap.set(label, (subStatsMap.get(label) ?? 0) + 1);
+    }
+    subStats = Array.from(subStatsMap.entries()).sort((a, b) => b[1] - a[1]);
   }
-  const subStats = Array.from(subStatsMap.entries()).sort((a, b) => b[1] - a[1]);
 
   // Pilih 4 contoh soal representatif beragam subkategori untuk SSR HTML
-  const samples: typeof packQuestions = [];
-  const pickedSubs = new Set<string>();
-  for (const q of packQuestions) {
-    const label = formatSubkategori(q.subkategori);
-    if (!pickedSubs.has(label)) {
-      pickedSubs.add(label);
-      samples.push(q);
-      if (samples.length >= 4) break;
+  const manifestSamples = studyManifest?.sampleByModule?.[card.slug];
+  const samples: typeof packQuestions = manifestSamples && manifestSamples.length > 0 ? manifestSamples : [];
+  if (samples.length === 0) {
+    const pickedSubs = new Set<string>();
+    for (const q of packQuestions) {
+      const label = formatSubkategori(q.subkategori);
+      if (!pickedSubs.has(label)) {
+        pickedSubs.add(label);
+        samples.push(q);
+        if (samples.length >= 4) break;
+      }
     }
   }
 
@@ -148,12 +162,12 @@ export default async function LatihanSoalDetailPage({
                   : 'border-amber-400/40 bg-amber-500/15 text-amber-300'
               }`}
             >
-              {isActive ? `${packQuestions.length.toLocaleString('id-ID')} Soal Tersedia` : 'Segera Hadir · Roadmap'}
+              {isActive ? `${moduleCount.toLocaleString('id-ID')} Soal Tersedia` : 'Segera Hadir · Roadmap'}
             </span>
           </div>
 
           <h1 className="mt-2 font-display text-2xl font-black text-white sm:text-3xl">
-            {isActive ? `Latihan Soal ${card.title} (${packQuestions.length.toLocaleString('id-ID')} Soal & Pembahasan)` : `Peta Kisi-Kisi ${card.title}`}
+            {isActive ? `Latihan Soal ${card.title} (${moduleCount.toLocaleString('id-ID')} Soal & Pembahasan)` : `Peta Kisi-Kisi ${card.title}`}
           </h1>
 
           <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">

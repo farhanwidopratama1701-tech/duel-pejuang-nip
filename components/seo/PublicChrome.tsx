@@ -14,7 +14,7 @@ export function PublicNavbar() {
               DUEL PEJUANG NIP
             </span>
             <span className="mt-0.5 block text-[10px] font-bold text-amber-400">
-              Bank 5.000 Soal &amp; Tryout CAT 2026
+              Bank 85.000 Soal &amp; Tryout CAT 2026
             </span>
           </span>
         </Link>
@@ -68,7 +68,7 @@ export function PublicFooter() {
         <div>
           <p className="font-display text-sm font-black text-white">Duel Pejuang NIP</p>
           <p className="mt-2 leading-relaxed">
-            Platform simulasi duel SKD CPNS, Tryout CAT standar BKN 110 soal, dan Ruang Belajar berbasis 5.000 soal unik lengkap dengan pembahasan terstruktur.
+            Platform simulasi duel SKD CPNS, Tryout CAT standar BKN 110 soal, dan Ruang Belajar berbasis 85.000 soal unik (17 modul × 5.000 soal) lengkap dengan pembahasan terstruktur.
           </p>
         </div>
 
@@ -79,17 +79,17 @@ export function PublicFooter() {
           <ul className="mt-2 space-y-1.5">
             <li>
               <Link href="/latihan-soal/tiu" className="hover:text-sky-300">
-                Latihan Soal TIU SKD (1.600 Soal)
+                Latihan Soal TIU SKD (5.000 Soal)
               </Link>
             </li>
             <li>
               <Link href="/latihan-soal/twk" className="hover:text-sky-300">
-                Latihan Soal TWK SKD (1.365 Soal)
+                Latihan Soal TWK SKD (5.000 Soal)
               </Link>
             </li>
             <li>
               <Link href="/latihan-soal/tkp" className="hover:text-sky-300">
-                Latihan Soal TKP Skor 1–5 (2.035 Soal)
+                Latihan Soal TKP Skor 1–5 (5.000 Soal)
               </Link>
             </li>
             <li>

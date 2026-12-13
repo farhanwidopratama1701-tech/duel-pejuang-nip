@@ -13,12 +13,12 @@ test.describe('Suite 8 — Multi-Track CASN Expansion: PPPK 1-4, Psikotes Kecerm
     const tracksRes = await request.get('/api/questions/tracks');
     expect(tracksRes.status()).toBe(200);
     const tracksJson = await tracksRes.json();
-    expect(tracksJson.total).toBe(285);
+    expect(tracksJson.total).toBe(323);
 
     await page.goto('/?view=study');
     await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
     const manajerialBtn = page.getByRole('button', { name: /Manajerial/i }).first();
-    await expect(manajerialBtn).toContainText('20 soal tersedia');
+    await expect(manajerialBtn).toContainText('5.000 soal tersedia');
     await expectNoHorizontalOverflow(page);
 
     // 2) Enter PPPK Manajerial Workspace -> start 10-question practice with A-D (Skala 1-4)
@@ -36,7 +36,7 @@ test.describe('Suite 8 — Multi-Track CASN Expansion: PPPK 1-4, Psikotes Kecerm
     // 3) Deep-link Psikotes SKB & test Mode Kecermatan (60 Detik)
     await page.goto('/?view=study&module=skb-psikotes');
     await expect(page.getByRole('heading', { name: 'Tes Psikotes' })).toBeVisible();
-    await expect(page.getByText('25 soal tersedia')).toBeVisible();
+    await expect(page.getByText('5.000 soal tersedia')).toBeVisible();
     await page.getByRole('button', { name: /Mode Kecermatan \(60 Detik\)/i }).click();
     await expect(page.getByText(/Mode Kecermatan · Sisa/i)).toBeVisible();
     await expectNoHorizontalOverflow(page);

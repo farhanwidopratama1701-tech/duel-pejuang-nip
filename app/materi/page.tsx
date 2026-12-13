@@ -2,8 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Clock, Play } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getExtraTrackQuestions, getPlayableQuestionBank } from '@/lib/server/questionBank';
-import { STUDY_MATERIALS, matchModuleQuestions } from '@/lib/studyMaterials';
+import {
+  getExtraTrackQuestions,
+  getPlayableQuestionBank,
+  getStudyCatalogManifest,
+} from '@/lib/server/questionBank';
+import {
+  STUDY_MATERIALS,
+  countModuleQuestionsFromManifest,
+  matchModuleQuestions,
+} from '@/lib/studyMaterials';
 
 export const metadata: Metadata = {
   title: 'Materi SKD CPNS Lengkap & Rumus Cepat (TWK, TIU, TKP)',
@@ -21,8 +29,12 @@ export const metadata: Metadata = {
 
 export default function MateriIndexPage() {
   const playable = [...getPlayableQuestionBank(), ...getExtraTrackQuestions()];
+  const studyManifest = getStudyCatalogManifest();
   const categories = ['TWK', 'TIU', 'TKP'] as const;
   const extendedModules = STUDY_MATERIALS.filter((m) => Boolean(m.moduleSlug));
+  const getMatCount = (mod: (typeof STUDY_MATERIALS)[number]) =>
+    countModuleQuestionsFromManifest(mod, studyManifest?.subStatsByModule, studyManifest?.modules) ??
+    matchModuleQuestions(mod, playable).length;
 
   return (
     <div className="min-h-screen bg-[#0b1120] text-slate-100">
@@ -51,7 +63,7 @@ export default function MateriIndexPage() {
               href="/latihan-soal"
               className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-slate-700 bg-[#18233d] px-5 py-2.5 text-sm font-display font-extrabold text-slate-200 hover:border-sky-400"
             >
-              Lihat 5.000 Bank Soal
+              Lihat 85.000 Bank Soal
             </Link>
           </div>
         </section>
@@ -73,7 +85,7 @@ export default function MateriIndexPage() {
               </thead>
               <tbody className="divide-y divide-slate-800 text-slate-200">
                 {STUDY_MATERIALS.map((mod) => {
-                  const qCount = matchModuleQuestions(mod, playable).length;
+                  const qCount = getMatCount(mod);
                   return (
                     <tr key={mod.id}>
                       <td className="py-2.5 pr-4 font-display font-bold text-sky-300">
@@ -111,7 +123,7 @@ export default function MateriIndexPage() {
               </div>
               <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
                 {items.map((mod) => {
-                  const count = matchModuleQuestions(mod, playable).length;
+                  const count = getMatCount(mod);
                   return (
                     <Link
                       key={mod.id}
@@ -148,7 +160,7 @@ export default function MateriIndexPage() {
             </div>
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-3">
               {extendedModules.map((mod) => {
-                const count = matchModuleQuestions(mod, playable).length;
+                const count = getMatCount(mod);
                 return (
                   <Link
                     key={mod.id}

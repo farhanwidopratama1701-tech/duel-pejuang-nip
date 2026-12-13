@@ -30,8 +30,12 @@ import {
   X,
   XCircle,
 } from 'lucide-react';
-import { loadExtraTrackQuestions, loadQuestionBank } from '@/lib/questionBankClient';
-import type { ExamTrack, Formasi, Kategori, Question } from '@/lib/types';
+import {
+  loadCatalogManifest,
+  loadModulePackQuestions,
+  loadQuestionBank,
+} from '@/lib/questionBankClient';
+import type { ExamTrack, Formasi, Kategori, Question, StudyCatalogManifest } from '@/lib/types';
 import { loadSesiFromLocal } from '@/lib/tryoutLogic';
 import type { TryoutSesiRingkas } from '@/lib/tryoutTypes';
 import { loadStudyStreak, recordDailyPractice, type StudyStreakState } from '@/lib/dailyMissions';
@@ -564,8 +568,10 @@ export default function StudySpaceView({
     return { kind: 'directory' };
   });
   const [practiceNonce, setPracticeNonce] = useState(0);
-  const [extraQuestions, setExtraQuestions] = useState<Question[]>([]);
-  const [extraLoading, setExtraLoading] = useState(true);
+  const [catalogManifest, setCatalogManifest] = useState<StudyCatalogManifest | null>(null);
+  const [manifestLoading, setManifestLoading] = useState(true);
+  const [loadedModulePacks, setLoadedModulePacks] = useState<Record<string, Question[]>>({});
+  const [failedPackSlugs, setFailedPackSlugs] = useState<Record<string, boolean>>({});
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());
   const [reviewQueue, setReviewQueue] = useState<ReviewQueueItem[]>(() => loadReviewQueue());
@@ -576,13 +582,25 @@ export default function StudySpaceView({
   const [offlinePackState, setOfflinePackState] = useState<'idle' | 'saving' | 'ready' | 'error'>('idle');
   const [offlineSavedAt, setOfflineSavedAt] = useState<string | null>(null);
 
+  const activeRequestedPackSlug = useMemo(() => {
+    if (subView.kind === 'workspace') {
+      if (subView.scope.moduleSlug) return subView.scope.moduleSlug;
+      if (subView.scope.pilar !== 'ALL') return subView.scope.pilar.toLowerCase();
+      return null;
+    }
+    if (subView.kind === 'module') {
+      return subView.mod.moduleSlug ?? subView.mod.kategori.toLowerCase();
+    }
+    return null;
+  }, [subView]);
+
   useEffect(() => {
     let active = true;
     const checkCached = async () => {
       try {
         const savedMeta = typeof window !== 'undefined' ? localStorage.getItem('dpn_offline_pack_at') : null;
         if (typeof caches !== 'undefined') {
-          const matched = (await caches.match('/api/questions/meta')) || (await caches.match('/api/questions'));
+          const matched = (await caches.match('/data/catalog-manifest.json')) || (await caches.match('/api/questions/meta'));
           if (active && matched) {
             setOfflinePackState('ready');
             setOfflineSavedAt(savedMeta);
@@ -598,34 +616,70 @@ export default function StudySpaceView({
       }
     };
     Promise.resolve().then(checkCached);
-    loadExtraTrackQuestions()
-      .then((extra) => {
-        if (active) setExtraQuestions(extra);
+    loadCatalogManifest()
+      .then((man) => {
+        if (active && man) setCatalogManifest(man);
       })
       .finally(() => {
-        if (active) setExtraLoading(false);
+        if (active) setManifestLoading(false);
       });
     return () => {
       active = false;
     };
   }, []);
 
+  useEffect(() => {
+    if (!activeRequestedPackSlug) return;
+    if (loadedModulePacks[activeRequestedPackSlug]?.length) return;
+    let active = true;
+    loadModulePackQuestions(activeRequestedPackSlug)
+      .then((packQs) => {
+        if (!active) return;
+        if (packQs.length > 0) {
+          setLoadedModulePacks((prev) => ({
+            ...prev,
+            [activeRequestedPackSlug]: packQs,
+          }));
+        } else {
+          setFailedPackSlugs((prev) => ({ ...prev, [activeRequestedPackSlug]: true }));
+        }
+      })
+      .catch(() => {
+        if (active) {
+          setFailedPackSlugs((prev) => ({ ...prev, [activeRequestedPackSlug]: true }));
+        }
+      });
+    return () => {
+      active = false;
+    };
+  }, [activeRequestedPackSlug, loadedModulePacks]);
+
+  const isPackLoading = Boolean(
+    activeRequestedPackSlug &&
+      !loadedModulePacks[activeRequestedPackSlug]?.length &&
+      !failedPackSlugs[activeRequestedPackSlug]
+  );
+
   const handleSaveOfflinePack = async () => {
     if (offlinePackState === 'saving') return;
     playSound('click');
     setOfflinePackState('saving');
     try {
-      await Promise.all([loadQuestionBank(), loadExtraTrackQuestions()]);
+      await Promise.all([
+        loadQuestionBank(),
+        loadCatalogManifest(),
+        ...(activeRequestedPackSlug ? [loadModulePackQuestions(activeRequestedPackSlug)] : []),
+      ]);
       if (typeof caches !== 'undefined') {
-        const cache = await caches.open('pejuang-nip-v5');
+        const cache = await caches.open('pejuang-nip-v7');
         await Promise.allSettled(
           [
+            '/data/catalog-manifest.json',
             '/api/questions/meta',
             '/api/questions/twk',
             '/api/questions/tiu',
             '/api/questions/tkp',
-            '/api/questions/tracks',
-            '/api/questions',
+            ...(activeRequestedPackSlug ? [`/data/packs/${activeRequestedPackSlug}.json`] : []),
           ].map((url) => cache.add(url))
         );
       }
@@ -646,10 +700,15 @@ export default function StudySpaceView({
   };
 
   const playableQuestions = useMemo(() => questions.filter(isPlayableQuestion), [questions]);
-  const allCatalogQuestions = useMemo(
-    () => [...playableQuestions, ...extraQuestions],
-    [playableQuestions, extraQuestions]
-  );
+  const coreSkdIdSet = useMemo(() => new Set(playableQuestions.map((q) => q.id)), [playableQuestions]);
+  const allCatalogQuestions = useMemo(() => {
+    const byId = new Map<string, Question>();
+    for (const q of playableQuestions) byId.set(q.id, q);
+    for (const list of Object.values(loadedModulePacks)) {
+      for (const q of list) byId.set(q.id, q);
+    }
+    return Array.from(byId.values());
+  }, [playableQuestions, loadedModulePacks]);
   const questionById = useMemo(() => {
     const map = new Map<string, Question>();
     allCatalogQuestions.forEach((q) => map.set(q.id, q));
@@ -945,7 +1004,7 @@ export default function StudySpaceView({
               ) : (
                 <>
                   <BookOpen className="w-4 h-4" />
-                  Buka Bank Soal {modQuestions.length} Item
+                  Buka Bank Soal {modQuestions.length.toLocaleString('id-ID')} Item
                 </>
               )}
             </button>
@@ -955,7 +1014,8 @@ export default function StudySpaceView({
               disabled={modIds.length === 0}
               onClick={() => {
                 playSound('click');
-                onPracticeInDuel(modIds);
+                const coreIds = modIds.filter((id) => coreSkdIdSet.has(id));
+                onPracticeInDuel(coreIds.length > 0 ? coreIds : modIds);
               }}
               className="py-3 px-4 rounded-2xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-4 border-sky-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
             >
@@ -999,8 +1059,9 @@ export default function StudySpaceView({
                 Direktori Ruang Belajar CASN
               </h1>
               <p className="text-[11px] sm:text-xs font-bold text-slate-400 mt-0.5">
-                {playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif
-                {extraQuestions.length > 0 ? ` · +${extraQuestions.length} PPPK, Psikotes & Kedinasan` : ''} · Materi &amp; Peta Jalur CASN
+                {catalogManifest
+                  ? `${catalogManifest.total.toLocaleString('id-ID')} soal aktif (${catalogManifest.moduleCount} modul × ${catalogManifest.perModuleTarget.toLocaleString('id-ID')})`
+                  : `${playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif · Materi & Peta Jalur CASN`}
               </p>
             </div>
           </div>
@@ -1207,7 +1268,11 @@ export default function StudySpaceView({
 
                 <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
                   {group.cards.map((card) => {
-                    const count = countQuestionsForCard(card, allCatalogQuestions);
+                    const count = countQuestionsForCard(
+                      card,
+                      allCatalogQuestions,
+                      catalogManifest?.modules
+                    );
                     const isActive = card.status === 'active';
 
                     return (
@@ -1290,7 +1355,7 @@ export default function StudySpaceView({
                             }`}
                           >
                             {isActive
-                              ? !card.kategoriFilter && extraLoading && count === 0
+                              ? manifestLoading && count === 0
                                 ? 'Memuat paket jalur…'
                                 : `${count.toLocaleString('id-ID')} soal tersedia`
                               : '0 soal tersedia · Roadmap'}
@@ -1437,10 +1502,12 @@ export default function StudySpaceView({
       : { slug: 'all', title: 'Semua Bank & Materi SKD', pilar: 'ALL' };
 
   const scopedQuestions = activeScope.moduleSlug
-    ? allCatalogQuestions.filter((q) => q.moduleSlug === activeScope.moduleSlug)
+    ? (loadedModulePacks[activeScope.moduleSlug] ??
+      allCatalogQuestions.filter((q) => q.moduleSlug === activeScope.moduleSlug))
     : activeScope.pilar === 'ALL'
       ? playableQuestions
-      : playableQuestions.filter((q) => q.kategori === activeScope.pilar);
+      : (loadedModulePacks[activeScope.pilar.toLowerCase()] ??
+        playableQuestions.filter((q) => q.kategori === activeScope.pilar));
 
   const scopedWrongQuestions = activeScope.moduleSlug
     ? wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
@@ -1518,8 +1585,8 @@ export default function StudySpaceView({
         </div>
 
         <span className="text-[11px] font-display font-black px-2.5 py-1 rounded-xl bg-[#18233d] border border-slate-700 text-sky-300 tabular-nums">
-          {activeScope.moduleSlug && extraLoading && scopedQuestions.length === 0
-            ? 'Memuat paket…'
+          {isPackLoading && scopedQuestions.length === 0
+            ? 'Memuat 5.000 soal modul…'
             : `${scopedQuestions.length.toLocaleString('id-ID')} soal tersedia`}
         </span>
       </div>
@@ -1559,7 +1626,7 @@ export default function StudySpaceView({
             }}
             className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
           >
-            <BookOpen className="w-3.5 h-3.5" /> Buka Bank &amp; Pembahasan ({scopedQuestions.length})
+            <BookOpen className="w-3.5 h-3.5" /> Buka Bank &amp; Pembahasan ({scopedQuestions.length.toLocaleString('id-ID')})
           </button>
         ) : (
           <button
@@ -1567,7 +1634,8 @@ export default function StudySpaceView({
             disabled={scopedQuestions.length === 0}
             onClick={() => {
               playSound('click');
-              onPracticeInDuel(scopedQuestions.map((q) => q.id));
+              const coreIds = scopedQuestions.filter((q) => coreSkdIdSet.has(q.id)).map((q) => q.id);
+              onPracticeInDuel(coreIds.length > 0 ? coreIds : scopedQuestions.map((q) => q.id));
             }}
             className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
           >

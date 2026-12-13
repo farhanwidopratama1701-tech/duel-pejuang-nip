@@ -22,13 +22,13 @@ export default function PanduanIndexPage() {
         <section className="rounded-3xl border border-slate-800 bg-gradient-to-br from-[#131c31] via-[#0f172a] to-[#0b1120] p-6 sm:p-8">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/35 bg-emerald-500/15 px-3 py-1 text-xs font-display font-extrabold text-emerald-300">
             <Compass className="h-3.5 w-3.5" />
-            Panduan Praktis Berbasis Bank 5.000 Soal
+            Panduan Praktis Berbasis Bank 85.000 Soal
           </span>
           <h1 className="mt-4 font-display text-2xl font-black tracking-tight text-white sm:text-4xl">
             Panduan strategi SKD CPNS &amp; manajemen Tryout CAT BKN
           </h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            Setiap panduan di bawah membedah pola soal nyata dari 5.000 bank soal aktif di Duel Pejuang NIP lengkap dengan tabel rumus cepat, contoh soal, dan latihan interaktif tanpa timer maupun duel.
+            Setiap panduan di bawah membedah pola soal nyata dari 85.000 bank soal aktif di Duel Pejuang NIP lengkap dengan tabel rumus cepat, contoh soal, dan latihan interaktif tanpa timer maupun duel.
           </p>
         </section>
 
@@ -80,7 +80,7 @@ export default function PanduanIndexPage() {
             className="flex items-center justify-between rounded-2xl border border-slate-800 bg-[#131c31] p-5 hover:border-sky-400/50"
           >
             <div>
-              <p className="font-display text-sm font-black text-white">Direktori 5.000 Bank Soal CASN</p>
+              <p className="font-display text-sm font-black text-white">Direktori 85.000 Bank Soal CASN</p>
               <p className="mt-1 text-xs text-slate-400">Jelajahi bank soal TWK, TIU, TKP lengkap dengan pembahasan 4 bagian.</p>
             </div>
             <BookOpen className="h-6 w-6 text-sky-400 flex-shrink-0" />
