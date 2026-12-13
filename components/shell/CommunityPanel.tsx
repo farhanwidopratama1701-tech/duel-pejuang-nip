@@ -65,7 +65,7 @@ export default function CommunityPanel() {
   }, []);
 
   return (
-    <aside className="hidden md:flex flex-col w-64 min-h-screen bg-[#11192c] border-l border-slate-800 flex-shrink-0 overflow-y-auto">
+    <aside className="hidden lg:flex flex-col w-64 min-h-screen bg-[#11192c] border-l border-slate-800 flex-shrink-0 overflow-y-auto">
       {/* Online Users */}
       <section className="p-4 border-b border-slate-800">
         <h3 className="font-display font-extrabold text-xs text-slate-300 uppercase tracking-wider flex items-center gap-2 mb-3">

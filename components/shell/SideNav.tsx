@@ -40,7 +40,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
   const hasNickname = Boolean(profile.nickname.trim());
 
   return (
-    <aside className="hidden md:flex flex-col w-60 h-screen sticky top-0 bg-[#11192c] border-r border-slate-800 flex-shrink-0">
+    <aside className="hidden lg:flex flex-col w-60 h-screen sticky top-0 bg-[#11192c] border-r border-slate-800 flex-shrink-0">
       {/* Logo */}
       <div className="px-4 py-3.5 border-b border-slate-800/80">
         <div className="flex items-center gap-2.5">

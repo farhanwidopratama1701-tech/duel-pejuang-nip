@@ -37,7 +37,7 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   return (
     <nav
       aria-label="Navigasi utama"
-      className="fixed bottom-0 left-0 right-0 z-40 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 md:hidden"
+      className="fixed bottom-0 left-0 right-0 z-40 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 lg:hidden"
     >
       <div className="mx-auto flex h-16 max-w-md items-stretch">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {

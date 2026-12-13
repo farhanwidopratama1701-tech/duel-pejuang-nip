@@ -61,9 +61,9 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
               : 'max-w-md md:max-w-xl';
 
   return (
-    <div className="relative min-h-[100dvh] flex flex-col md:flex-row bg-[#0b1120] text-slate-100">
+    <div className="relative min-h-[100dvh] flex flex-col lg:flex-row bg-[#0b1120] text-slate-100">
       <AmbientArenaBackdrop mood={backdropMood} />
-      <div className="relative z-10 flex w-full flex-col md:flex-row">
+      <div className="relative z-10 flex w-full flex-col lg:flex-row">
         {!isFullscreen && (
           <SideNav currentView={currentView} profile={profile} onNavigate={onNavigate} onOpenProfile={onOpenProfile} />
         )}
@@ -72,10 +72,10 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
           className={`min-h-[100dvh] flex-1 overflow-y-auto ${
             isFullscreen
               ? 'pb-[env(safe-area-inset-bottom)] md:pb-0'
-              : 'pb-[calc(6.5rem+env(safe-area-inset-bottom))] scroll-pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-6 md:scroll-pb-6'
+              : 'pb-[calc(6.5rem+env(safe-area-inset-bottom))] scroll-pb-[calc(6.5rem+env(safe-area-inset-bottom))] lg:pb-6 lg:scroll-pb-6'
           }`}
         >
-          <div className={`mx-auto md:py-4 md:px-4 ${containerWidthClass}`}>
+          <div className={`mx-auto lg:py-4 lg:px-4 ${containerWidthClass}`}>
             <OfflineStatusBar />
             {children}
           </div>

@@ -350,8 +350,8 @@ function HeroShowcaseCanvas({
           if (mode === 'showcase' && !compact) {
             const aspect = w / h;
             camera.position.z = 2.65 + Math.max(0, 1 - aspect) * 3;
-            root.position.x = aspect < 0.9 ? 0.72 : 0.28;
-            root.scale.setScalar(aspect < 0.9 ? 0.68 : 1);
+            root.position.x = aspect < 0.9 ? 0.48 : 0.28;
+            root.scale.setScalar(aspect < 0.9 ? 0.78 : 1);
           }
           camera.updateProjectionMatrix();
           renderer.setSize(w, h, false);
