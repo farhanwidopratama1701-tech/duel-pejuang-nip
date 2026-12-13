@@ -26,7 +26,7 @@ import {
 import { getOrCreateUserId } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE } from '@/lib/heroModels';
 import type { Formasi } from '@/lib/types';
-import { findOpenBossRaidRoomForQuickMatch, startOpenRoomPublisher, subscribeOpenRooms, type OpenRoomListing } from '@/lib/openRoomsSupabase';
+import { startOpenRoomPublisher, subscribeOpenRooms, type OpenRoomListing } from '@/lib/openRoomsSupabase';
 import { supabase } from '@/lib/supabase';
 import type { Question } from '@/lib/types';
 import type { SceneEventType, SceneFighter } from './BattleScene';
@@ -217,7 +217,6 @@ export default function BossRaidView({
   const [isPublicRoom, setIsPublicRoom] = useState(true);
   const [openRooms, setOpenRooms] = useState<OpenRoomListing[]>([]);
   const [isConnecting, setIsConnecting] = useState(false);
-  const [isQuickMatching, setIsQuickMatching] = useState(false);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [timeNow, setTimeNow] = useState(0);
   const [myUserId, setMyUserId] = useState('');
@@ -655,26 +654,23 @@ export default function BossRaidView({
     sendRoomEvent('raid-start', snapshot);
   };
 
-  const quickMatch = async () => {
+  const quickMatch = () => {
     if (!supabase) {
       setError('Quick Match memerlukan koneksi Supabase yang aktif.');
       return;
     }
-    if (isQuickMatching || isConnecting) return;
-    setIsQuickMatching(true);
+    if (isConnecting) return;
     setError('');
-    try {
-      const room = await findOpenBossRaidRoomForQuickMatch(ensureUserId(), 2500);
-      if (!room) {
-        setError('Belum ada party Boss Raid terbuka. Buat room publik atau coba lagi sebentar.');
-        return;
-      }
-      connectToRoom(room.roomCode, false);
-    } catch {
-      setError('Quick Match gagal mencari room. Coba lagi.');
-    } finally {
-      setIsQuickMatching(false);
+    const userId = ensureUserId();
+    const room = openRooms.find((candidate) =>
+      candidate.hostUserId !== userId
+      && candidate.playerCount < candidate.maxPlayers
+    );
+    if (!room) {
+      setError('Belum ada party Boss Raid terbuka. Buat room publik atau coba lagi sebentar.');
+      return;
     }
+    connectToRoom(room.roomCode, false);
   };
 
   const submitAnswer = (option: string) => {
@@ -1049,8 +1045,8 @@ export default function BossRaidView({
             }} className="inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-rose-300/30 bg-rose-500/15 px-3 text-xs font-black text-rose-100 disabled:opacity-50">
               {isConnecting ? <Loader2 className="h-4 w-4 animate-spin" /> : <Crown className="h-4 w-4" />} Buat Room
             </button>
-            <button type="button" disabled={isQuickMatching || isConnecting || !progressLoaded} onClick={() => void quickMatch()} className="inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-slate-600 bg-slate-900 px-3 text-xs font-black text-slate-100 disabled:opacity-50">
-              {isQuickMatching ? <Loader2 className="h-4 w-4 animate-spin" /> : <Zap className="h-4 w-4 text-amber-300" />} Quick Match
+            <button type="button" disabled={isConnecting || !progressLoaded} onClick={quickMatch} className="inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-slate-600 bg-slate-900 px-3 text-xs font-black text-slate-100 disabled:opacity-50">
+              {isConnecting ? <Loader2 className="h-4 w-4 animate-spin" /> : <Zap className="h-4 w-4 text-amber-300" />} Quick Match
             </button>
           </div>
           <div className="mt-2 flex gap-2">

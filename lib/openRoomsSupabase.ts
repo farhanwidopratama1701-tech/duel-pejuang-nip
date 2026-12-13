@@ -160,13 +160,6 @@ export async function findOpenArenaRoomForQuickMatch(
   return findOpenRoomForQuickMatch('arena', myUserId, timeoutMs, preferredMode);
 }
 
-export async function findOpenBossRaidRoomForQuickMatch(
-  myUserId: string,
-  timeoutMs = 1300
-): Promise<OpenRoomListing | null> {
-  return findOpenRoomForQuickMatch('boss-raid', myUserId, timeoutMs);
-}
-
 async function findOpenRoomForQuickMatch(
   kind: OpenRoomKind,
   myUserId: string,
