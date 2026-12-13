@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v8';
+const CACHE_NAME = 'pejuang-nip-v9';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/data/catalog-manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -122,6 +122,26 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Static assets: stale-while-revalidate
+  // Next.js chunks are hashed. Use network-first for CSS/JS so a freshly deployed
+  // HTML can never keep using stale framework bundles or mismatched styles.
+  if (
+    url.pathname.startsWith('/_next/static/') &&
+    (url.pathname.endsWith('.js') || url.pathname.endsWith('.css'))
+  ) {
+    event.respondWith(
+      fetch(request)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(request))
+    );
+    return;
+  }
+
   if (
     url.pathname.startsWith('/_next/static/') ||
     url.pathname.endsWith('.png') ||
