@@ -18,6 +18,13 @@ export interface ArcadeCompletion {
   totalAnswered: number;
   score: number;
   won: boolean;
+  bossRaidReward?: {
+    xp: number;
+    coins: number;
+    level: number;
+    weaponLevel: number;
+    armorLevel: number;
+  };
 }
 
 export interface ArcadeGameInfo {
@@ -38,9 +45,9 @@ export const ARCADE_GAME_INFO: Record<ArcadeGameId, ArcadeGameInfo> = {
     detail: 'Maks. 30 soal · 3 nyawa',
   },
   boss: {
-    title: 'Boss Battle',
-    description: 'Jawab benar untuk mengalahkan boss.',
-    detail: '10 soal · 3 nyawa',
+    title: 'Boss Raid 3D',
+    description: 'Lawan boss dengan hero 3D, solo atau co-op.',
+    detail: 'Solo / co-op · 10 soal',
   },
   daily: {
     title: 'Tantangan Harian',

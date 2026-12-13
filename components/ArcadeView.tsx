@@ -18,7 +18,8 @@ import {
   Trophy,
   Zap,
 } from 'lucide-react';
-import type { Question } from '@/lib/types';
+import type { Formasi, Question } from '@/lib/types';
+import BossRaidView from './BossRaidView';
 import {
   ARCADE_GAME_INFO,
   createMemoryPairs,
@@ -34,6 +35,8 @@ import {
 
 interface ArcadeViewProps {
   questions: Question[];
+  nickname: string;
+  formasi: Formasi;
   onBack: () => void;
   onComplete: (completion: ArcadeCompletion) => void;
 }
@@ -196,9 +199,10 @@ function todayLabel(): string {
   }).format(new Date());
 }
 
-export default function ArcadeView({ questions, onBack, onComplete }: ArcadeViewProps) {
+export default function ArcadeView({ questions, nickname, formasi, onBack, onComplete }: ArcadeViewProps) {
   const [session, setSession] = useState<ArcadeSession | null>(null);
   const [completion, setCompletion] = useState<ArcadeCompletion | null>(null);
+  const [bossRaidOpen, setBossRaidOpen] = useState(false);
   const [error, setError] = useState('');
   const completionSentRef = useRef(false);
   const runTokenRef = useRef(0);
@@ -226,6 +230,12 @@ export default function ArcadeView({ questions, onBack, onComplete }: ArcadeView
     runTokenRef.current += 1;
     setCompletion(null);
     setError('');
+    if (gameId === 'boss') {
+      sessionRef.current = null;
+      setSession(null);
+      setBossRaidOpen(true);
+      return;
+    }
 
     if (gameId === 'logic-puzzle') {
       const prompts = selectLogicPuzzles(5).map(puzzleToPrompt);
@@ -427,6 +437,21 @@ export default function ArcadeView({ questions, onBack, onComplete }: ArcadeView
     return session.prompts[session.index] ?? null;
   }, [session]);
 
+  if (bossRaidOpen) {
+    return (
+      <BossRaidView
+        questions={questions}
+        nickname={nickname}
+        formasi={formasi}
+        onBack={() => setBossRaidOpen(false)}
+        onComplete={(result) => {
+          setBossRaidOpen(false);
+          reportCompletion(result);
+        }}
+      />
+    );
+  }
+
   if (completion) {
     const info = ARCADE_GAME_INFO[completion.gameId];
     return (
@@ -452,6 +477,17 @@ export default function ArcadeView({ questions, onBack, onComplete }: ArcadeView
               </p>
             </div>
           </div>
+          {completion.bossRaidReward && (
+            <div className="mx-auto mt-3 max-w-md rounded-2xl border border-amber-400/30 bg-amber-500/10 p-4 text-left">
+              <p className="text-xs font-black uppercase tracking-wider text-amber-200">Hadiah Boss Raid</p>
+              <p className="mt-1 text-sm font-black text-white">
+                +{completion.bossRaidReward.xp} XP · +{completion.bossRaidReward.coins} koin
+              </p>
+              <p className="mt-1 text-xs font-bold text-slate-300">
+                Hero Lv {completion.bossRaidReward.level} · Senjata Lv {completion.bossRaidReward.weaponLevel} · Armor Lv {completion.bossRaidReward.armorLevel}
+              </p>
+            </div>
+          )}
           <p className="mt-4 text-xs font-semibold text-slate-400">
             Skor ini untuk latihan dan tidak mengubah RP leaderboard.
           </p>
@@ -491,7 +527,7 @@ export default function ArcadeView({ questions, onBack, onComplete }: ArcadeView
               <p className="text-xs font-black uppercase tracking-[0.22em] text-emerald-300">Pejuang NIP · Arcade</p>
               <h1 className="mt-2 font-display text-3xl font-black tracking-tight text-white sm:text-4xl">Game Center</h1>
               <p className="mt-2 max-w-xl text-sm font-semibold leading-relaxed text-slate-300">
-                Pilih tantangan singkat untuk melatih fokus, kecepatan, dan nalar.
+                Pilih tantangan singkat, mini-game, atau Boss Raid RPG 3D.
               </p>
               <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-slate-600 bg-slate-950/45 px-3 py-1 text-[11px] font-bold text-slate-300">
                 <CalendarDays className="h-3.5 w-3.5 text-sky-300" />
@@ -518,7 +554,7 @@ export default function ArcadeView({ questions, onBack, onComplete }: ArcadeView
         <div className="mb-3 flex items-end justify-between gap-3">
           <div>
             <h2 className="font-display text-lg font-black text-white">Pilih mode</h2>
-            <p className="text-xs font-semibold text-slate-400">4 mode kuis + 3 mini-game</p>
+            <p className="text-xs font-semibold text-slate-400">Latihan kuis · mini-game · raid hero 3D</p>
           </div>
           <span className="hidden items-center gap-1 text-[11px] font-bold text-slate-400 sm:inline-flex">
             <Clock3 className="h-3.5 w-3.5" /> Sesi singkat

@@ -1805,6 +1805,8 @@ export default function Home() {
         <PageTransition key="arcade">
           <ArcadeView
             questions={questionBank}
+            nickname={gameState.profile.nickname}
+            formasi={gameState.profile.selectedFormasi}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
             onComplete={handleArcadeComplete}
           />

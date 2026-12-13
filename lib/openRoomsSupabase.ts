@@ -1,7 +1,7 @@
 import { supabase } from './supabase';
 import type { BattleMode, BotDifficulty } from './types';
 
-export type OpenRoomKind = 'arena' | 'tryout';
+export type OpenRoomKind = 'arena' | 'tryout' | 'boss-raid';
 
 export interface OpenRoomListing {
   kind: OpenRoomKind;
@@ -37,7 +37,7 @@ function extractValidRooms(
       if (!raw || typeof raw !== 'object') continue;
       const item = raw as Partial<OpenRoomListing>;
       if (
-        (item.kind !== 'arena' && item.kind !== 'tryout') ||
+        (item.kind !== 'arena' && item.kind !== 'tryout' && item.kind !== 'boss-raid') ||
         typeof item.roomCode !== 'string' ||
         !item.roomCode ||
         typeof item.hostUserId !== 'string' ||
@@ -157,6 +157,22 @@ export async function findOpenArenaRoomForQuickMatch(
   myUserId: string,
   timeoutMs = 1300
 ): Promise<OpenRoomListing | null> {
+  return findOpenRoomForQuickMatch('arena', myUserId, timeoutMs, preferredMode);
+}
+
+export async function findOpenBossRaidRoomForQuickMatch(
+  myUserId: string,
+  timeoutMs = 1300
+): Promise<OpenRoomListing | null> {
+  return findOpenRoomForQuickMatch('boss-raid', myUserId, timeoutMs);
+}
+
+async function findOpenRoomForQuickMatch(
+  kind: OpenRoomKind,
+  myUserId: string,
+  timeoutMs: number,
+  preferredMode?: BattleMode
+): Promise<OpenRoomListing | null> {
   if (!supabase) return null;
   const client = supabase;
 
@@ -176,11 +192,14 @@ export async function findOpenArenaRoomForQuickMatch(
 
     const pickRoom = () => {
       const state = channel.presenceState() as Record<string, unknown[]>;
-      const rooms = extractValidRooms(state, 'arena', Date.now()).filter(
+      const rooms = extractValidRooms(state, kind, Date.now()).filter(
         (r) => r.hostUserId !== myUserId
       );
       if (rooms.length === 0) return null;
-      return rooms.find((r) => r.battleMode === preferredMode) ?? rooms[0];
+      if (preferredMode) {
+        return rooms.find((room) => room.battleMode === preferredMode) ?? rooms[0];
+      }
+      return rooms[0];
     };
 
     const timer = setTimeout(() => {
