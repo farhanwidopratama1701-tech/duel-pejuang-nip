@@ -522,6 +522,14 @@ function resolveInitialScope(slug?: string): WorkspaceScope | null {
   return null;
 }
 
+const OFFLINE_CACHE_NAME = 'pejuang-nip-v7';
+const OFFLINE_CACHE_URLS_KEY = 'dpn_offline_pack_urls';
+const OFFLINE_SAVED_AT_KEY = 'dpn_offline_pack_at';
+
+function isOfflineCacheUrlList(value: unknown): value is string[] {
+  return Array.isArray(value) && value.every((url) => typeof url === 'string' && url.startsWith('/'));
+}
+
 export default function StudySpaceView({
   questions,
   onBack,
@@ -572,6 +580,7 @@ export default function StudySpaceView({
   const [manifestLoading, setManifestLoading] = useState(true);
   const [loadedModulePacks, setLoadedModulePacks] = useState<Record<string, Question[]>>({});
   const [failedPackSlugs, setFailedPackSlugs] = useState<Record<string, boolean>>({});
+  const [packRetryNonce, setPackRetryNonce] = useState(0);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
   const [wrongIds, setWrongIds] = useState<string[]>(() => loadWrongHistoryIds());
   const [reviewQueue, setReviewQueue] = useState<ReviewQueueItem[]>(() => loadReviewQueue());
@@ -593,26 +602,33 @@ export default function StudySpaceView({
     }
     return null;
   }, [subView]);
+  const activePackHasFailed = Boolean(
+    activeRequestedPackSlug && failedPackSlugs[activeRequestedPackSlug]
+  );
 
   useEffect(() => {
     let active = true;
     const checkCached = async () => {
       try {
-        const savedMeta = typeof window !== 'undefined' ? localStorage.getItem('dpn_offline_pack_at') : null;
-        if (typeof caches !== 'undefined') {
-          const matched = (await caches.match('/data/catalog-manifest.json')) || (await caches.match('/api/questions/meta'));
-          if (active && matched) {
+        const savedMeta = typeof window !== 'undefined' ? localStorage.getItem(OFFLINE_SAVED_AT_KEY) : null;
+        const savedUrlsRaw = typeof window !== 'undefined' ? localStorage.getItem(OFFLINE_CACHE_URLS_KEY) : null;
+        const parsedUrls: unknown = savedUrlsRaw ? JSON.parse(savedUrlsRaw) : null;
+        const savedUrls = isOfflineCacheUrlList(parsedUrls) ? parsedUrls : [];
+        if (savedMeta && savedUrls.length > 0 && typeof caches !== 'undefined') {
+          const cache = await caches.open(OFFLINE_CACHE_NAME);
+          const cachedResponses = await Promise.all(savedUrls.map((url) => cache.match(url)));
+          if (active && cachedResponses.every(Boolean)) {
             setOfflinePackState('ready');
             setOfflineSavedAt(savedMeta);
             return;
           }
         }
-        if (active && savedMeta) {
-          setOfflinePackState('ready');
-          setOfflineSavedAt(savedMeta);
+        if (active && typeof window !== 'undefined' && (savedMeta || savedUrlsRaw)) {
+          localStorage.removeItem(OFFLINE_SAVED_AT_KEY);
+          localStorage.removeItem(OFFLINE_CACHE_URLS_KEY);
         }
       } catch {
-        // ignore cache check failure
+        if (active) setOfflinePackState('error');
       }
     };
     Promise.resolve().then(checkCached);
@@ -631,65 +647,86 @@ export default function StudySpaceView({
   useEffect(() => {
     if (!activeRequestedPackSlug) return;
     if (loadedModulePacks[activeRequestedPackSlug]?.length) return;
+    if (activePackHasFailed) return;
+    const packSlug = activeRequestedPackSlug;
     let active = true;
-    loadModulePackQuestions(activeRequestedPackSlug)
+    loadModulePackQuestions(packSlug)
       .then((packQs) => {
         if (!active) return;
         if (packQs.length > 0) {
           setLoadedModulePacks((prev) => ({
             ...prev,
-            [activeRequestedPackSlug]: packQs,
+            [packSlug]: packQs,
           }));
         } else {
-          setFailedPackSlugs((prev) => ({ ...prev, [activeRequestedPackSlug]: true }));
+          setFailedPackSlugs((prev) => ({ ...prev, [packSlug]: true }));
         }
       })
       .catch(() => {
         if (active) {
-          setFailedPackSlugs((prev) => ({ ...prev, [activeRequestedPackSlug]: true }));
+          setFailedPackSlugs((prev) => ({ ...prev, [packSlug]: true }));
         }
       });
     return () => {
       active = false;
     };
-  }, [activeRequestedPackSlug, loadedModulePacks]);
+  }, [activeRequestedPackSlug, loadedModulePacks, activePackHasFailed, packRetryNonce]);
 
   const isPackLoading = Boolean(
     activeRequestedPackSlug &&
       !loadedModulePacks[activeRequestedPackSlug]?.length &&
-      !failedPackSlugs[activeRequestedPackSlug]
+      !activePackHasFailed
   );
+
+  const retryActivePack = () => {
+    if (!activeRequestedPackSlug) return;
+    setFailedPackSlugs((prev) => {
+      const next = { ...prev };
+      delete next[activeRequestedPackSlug];
+      return next;
+    });
+    setPackRetryNonce((nonce) => nonce + 1);
+  };
 
   const handleSaveOfflinePack = async () => {
     if (offlinePackState === 'saving') return;
     playSound('click');
     setOfflinePackState('saving');
     try {
-      await Promise.all([
+      const modulePackPromise = activeRequestedPackSlug
+        ? loadModulePackQuestions(activeRequestedPackSlug)
+        : Promise.resolve(null);
+      const [bank, manifest, modulePack] = await Promise.all([
         loadQuestionBank(),
         loadCatalogManifest(),
-        ...(activeRequestedPackSlug ? [loadModulePackQuestions(activeRequestedPackSlug)] : []),
+        modulePackPromise,
       ]);
-      if (typeof caches !== 'undefined') {
-        const cache = await caches.open('pejuang-nip-v7');
-        await Promise.allSettled(
-          [
-            '/data/catalog-manifest.json',
-            '/api/questions/meta',
-            '/api/questions/twk',
-            '/api/questions/tiu',
-            '/api/questions/tkp',
-            ...(activeRequestedPackSlug ? [`/data/packs/${activeRequestedPackSlug}.json`] : []),
-          ].map((url) => cache.add(url))
-        );
+      if (bank.length === 0 || !manifest || (activeRequestedPackSlug && !modulePack?.length)) {
+        throw new Error('Bank soal atau manifest tidak tersedia untuk disimpan offline.');
       }
+      if (typeof caches === 'undefined') {
+        throw new Error('Cache offline tidak didukung browser ini.');
+      }
+      const cacheUrls = [
+        '/data/catalog-manifest.json',
+        '/api/questions/meta',
+        '/api/questions/twk',
+        '/api/questions/tiu',
+        '/api/questions/tkp',
+        ...(activeRequestedPackSlug
+          ? [`/data/packs/${encodeURIComponent(activeRequestedPackSlug)}.json`]
+          : []),
+      ];
+      const cache = await caches.open(OFFLINE_CACHE_NAME);
+      await Promise.all(cacheUrls.map((url) => cache.add(url)));
       if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
         const reg = await navigator.serviceWorker.ready.catch(() => null);
         reg?.active?.postMessage({ type: 'CACHE_OFFLINE_PACK' });
       }
       const nowIso = new Date().toISOString();
       if (typeof window !== 'undefined') {
-        localStorage.setItem('dpn_offline_pack_at', nowIso);
+        localStorage.setItem(OFFLINE_CACHE_URLS_KEY, JSON.stringify(cacheUrls));
+        localStorage.setItem(OFFLINE_SAVED_AT_KEY, nowIso);
       }
       playSound('correct');
       setOfflineSavedAt(nowIso);
@@ -1585,11 +1622,31 @@ export default function StudySpaceView({
         </div>
 
         <span className="text-[11px] font-display font-black px-2.5 py-1 rounded-xl bg-[#18233d] border border-slate-700 text-sky-300 tabular-nums">
-          {isPackLoading && scopedQuestions.length === 0
-            ? 'Memuat 5.000 soal modul…'
-            : `${scopedQuestions.length.toLocaleString('id-ID')} soal tersedia`}
+          {activeRequestedPackSlug &&
+          activePackHasFailed &&
+          scopedQuestions.length === 0
+            ? 'Gagal memuat soal'
+            : isPackLoading && scopedQuestions.length === 0
+              ? 'Memuat 5.000 soal modul…'
+              : `${scopedQuestions.length.toLocaleString('id-ID')} soal tersedia`}
         </span>
       </div>
+
+      {activeRequestedPackSlug && activePackHasFailed && (
+        <div
+          role="alert"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-sm font-bold text-rose-200"
+        >
+          <p>Gagal memuat paket soal modul. Periksa koneksi, lalu coba lagi.</p>
+          <button
+            type="button"
+            onClick={retryActivePack}
+            className="min-h-9 rounded-lg border border-rose-300/40 px-3 text-xs font-black text-rose-100 transition hover:bg-rose-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-200"
+          >
+            Coba lagi
+          </button>
+        </div>
+      )}
 
       {/* Topic Quick Action Strip */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
