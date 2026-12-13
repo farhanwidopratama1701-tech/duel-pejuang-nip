@@ -4,7 +4,7 @@ import { useEffect, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { motion } from 'framer-motion';
-import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, CheckCircle2, Gift, GraduationCap, Pencil, Box } from 'lucide-react';
+import { Swords, Target, Trophy, BookOpen, Camera, Music, Volume2, VolumeX, Flame, CheckCircle2, Gift, GraduationCap, Pencil, Box, ArrowUpRight, Sparkles } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS, FORMASI_INFO } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
@@ -165,7 +165,79 @@ export default function MainMenu({
         </div>
       </div>
 
-      {/* ── Hero Player Rank Card + Live 3D Showcase (opens Profile settings, NOT Mabar) ── */}
+      <motion.section
+        aria-labelledby="home-hero-heading"
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="relative isolate min-h-[310px] overflow-hidden rounded-[1.6rem] border border-sky-300/20 bg-[#101a2d] shadow-[0_24px_70px_-38px_rgba(16,185,129,0.5)] sm:min-h-[330px]"
+      >
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_48%,rgba(14,165,233,0.2),transparent_35%),radial-gradient(ellipse_at_90%_88%,rgba(16,185,129,0.15),transparent_42%),linear-gradient(112deg,#111b30_12%,rgba(17,27,48,0.95)_47%,rgba(17,27,48,0.15)_100%)]" />
+        <div className="pointer-events-none absolute -right-8 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full border border-sky-200/10 sm:right-6 sm:h-72 sm:w-72" />
+        <div className="pointer-events-none absolute -right-1 top-1/2 h-48 w-48 -translate-y-1/2 rounded-full border border-emerald-200/10 sm:right-13 sm:h-56 sm:w-56" />
+        <div className="absolute inset-y-0 right-0 z-0 w-[56%] sm:w-[48%]">
+          {mounted && <HeroShowcaseScene formasi={activeFormasi} className="h-full w-full" />}
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#111b30] via-[#111b30]/55 to-transparent sm:via-[#111b30]/20" />
+          <span className="pointer-events-none absolute right-3 top-3 hidden items-center gap-1.5 rounded-full border border-emerald-200/25 bg-slate-950/55 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.16em] text-emerald-100 backdrop-blur-md sm:right-5 sm:top-5 sm:inline-flex">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-300" />
+            3D Hero
+          </span>
+          <span className={`pointer-events-none absolute bottom-4 right-3 hidden rounded-full border bg-slate-950/55 px-2.5 py-1 text-[9px] font-black uppercase tracking-wider backdrop-blur-md sm:bottom-5 sm:right-5 sm:inline-flex ${activeRoleMeta.badgeClass}`}>
+            {activeRoleMeta.codename} · {activeRoleMeta.specialty}
+          </span>
+        </div>
+
+        <div className="relative z-10 flex min-h-[310px] w-[75%] flex-col justify-center p-4 sm:min-h-[330px] sm:w-[58%] sm:p-7">
+          <span className="mb-3 inline-flex w-fit items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-300/10 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.18em] text-amber-200 sm:text-[10px]">
+            <Sparkles className="h-3 w-3" /> Arena Persiapan CPNS
+          </span>
+          <h2 id="home-hero-heading" className="max-w-[15ch] font-display text-[clamp(1.65rem,5vw,2.55rem)] font-black leading-[1.04] tracking-tight text-white">
+            Satu langkah lebih dekat jadi ASN.
+          </h2>
+          <p className="mt-3 max-w-[34ch] text-[11px] font-semibold leading-relaxed text-slate-300 sm:text-sm">
+            Belajar terarah, ukur kesiapanmu, dan bangun rank bersama para pejuang.
+          </p>
+          <div aria-label="Aksi utama" className="mt-5 flex max-w-[420px] flex-col gap-2 sm:flex-row">
+            {onStudy && (
+              <button
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  onStudy();
+                }}
+                className="inline-flex min-h-11 items-center justify-between gap-2 rounded-xl border-b-4 border-emerald-800 bg-emerald-400 px-3 py-2 text-left text-slate-950 shadow-lg shadow-emerald-950/25 transition hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:flex-1 sm:px-4"
+              >
+                <span className="flex min-w-0 items-center gap-2">
+                  <GraduationCap className="h-5 w-5 shrink-0" strokeWidth={2.5} />
+                  <span className="min-w-0">
+                    <span className="block truncate font-display text-xs font-black sm:text-sm">Ruang Belajar</span>
+                    <span className="block text-[9px] font-bold text-emerald-950/75">Materi &amp; latihan SKD</span>
+                  </span>
+                </span>
+                <ArrowUpRight className="h-4 w-4 shrink-0" />
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                onTryout();
+              }}
+              className="inline-flex min-h-11 items-center justify-between gap-2 rounded-xl border border-sky-200/20 bg-sky-500/90 px-3 py-2 text-left text-white shadow-lg shadow-sky-950/25 transition hover:bg-sky-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:flex-1 sm:px-4"
+            >
+              <span className="flex min-w-0 items-center gap-2">
+                <Target className="h-4 w-4 shrink-0" strokeWidth={2.5} />
+                <span className="min-w-0">
+                  <span className="block truncate font-display text-xs font-black sm:text-sm">Tryout CAT</span>
+                  <span className="block text-[9px] font-bold text-sky-50/85">Simulasi 110 soal</span>
+                </span>
+              </span>
+              <ArrowUpRight className="h-4 w-4 shrink-0" />
+            </button>
+          </div>
+          <p className="mt-3 text-[9px] font-bold text-slate-400 sm:text-[10px]">Progres belajar dimulai dari satu sesi hari ini.</p>
+        </div>
+      </motion.section>
+
       <motion.button
         type="button"
         onClick={() => {
@@ -173,151 +245,45 @@ export default function MainMenu({
           onOpenProfile();
         }}
         aria-label={mounted && hasNickname ? `Atur profil ${profile.nickname}` : 'Atur Nickname dan Role'}
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="relative overflow-hidden w-full text-left bg-gradient-to-br from-[#131c31] via-[#152039] to-[#0f172a] hover:from-[#17223b] hover:to-[#131c31] border border-slate-700/80 rounded-2xl p-2 sm:p-3.5 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300"
+        whileTap={{ y: 1 }}
+        className="flex w-full items-center gap-3 rounded-2xl border border-slate-700/80 bg-[#131c31]/90 px-3 py-2.5 text-left transition hover:border-slate-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 sm:px-4"
       >
-        <div className="flex items-stretch gap-2 sm:gap-3">
-          <div className="flex-1 min-w-0 flex flex-col justify-between gap-0.5 sm:gap-2.5">
-            <div className="flex items-center gap-2.5">
-              {/* Shield Avatar */}
-              <div className="relative flex-shrink-0">
-                <PlayerAvatar
-                  nickname={mounted ? profile.nickname : ''}
-                  size="md"
-                  className="!h-9 !w-9 sm:!h-11 sm:!w-11"
-                />
-                <span
-                  className={`absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full border-2 border-[#131c31] ${
-                    mounted && hasNickname ? 'bg-emerald-400' : 'bg-slate-400'
-                  }`}
-                />
-              </div>
-
-              <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-1.5 flex-wrap">
-                  <p className="font-display font-black text-sm sm:text-base text-white truncate">
-                    {mounted && hasNickname ? profile.nickname : 'Pejuang Tamu'}
-                  </p>
-                  {mounted && profile.winStreak >= 2 && (
-                    <span className="inline-flex items-center gap-0.5 text-[10px] font-black bg-amber-500/20 text-amber-300 border border-amber-500/40 px-1.5 py-0.5 rounded-full flex-shrink-0">
-                      <Flame className="w-3 h-3" />
-                      {profile.winStreak}
-                    </span>
-                  )}
-                </div>
-
-                <div className="flex items-center gap-1.5 mt-1 flex-wrap">
-                  <RankBadge points={points} size="sm" />
-                  <span className="text-[10px] sm:text-[11px] font-extrabold text-amber-400 tabular-nums">{points} RP</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-1 sm:gap-1.5 flex-wrap">
-              <span
-                className={`inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-display font-extrabold px-2 py-0.5 rounded-lg border ${
-                  mounted && hasNickname
-                    ? 'bg-[#18233d] border-slate-600 text-sky-300'
-                    : 'bg-amber-400 border-amber-500 text-slate-950'
-                }`}
-              >
-                <Pencil className="w-3 h-3" />
-                {mounted && hasNickname ? (
-                  <>
-                    <span className="sm:hidden">Edit Profil</span>
-                    <span className="hidden sm:inline">Ubah Profil</span>
-                  </>
-                ) : 'Atur Nickname'}
+        <div className="relative shrink-0">
+          <PlayerAvatar nickname={mounted ? profile.nickname : ''} size="md" className="!h-10 !w-10" />
+          <span className={`absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full border-2 border-[#131c31] ${mounted && hasNickname ? 'bg-emerald-400' : 'bg-slate-400'}`} />
+        </div>
+        <div className="min-w-0 flex-1">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+            <span className="max-w-[12rem] truncate font-display text-sm font-black text-white">{mounted && hasNickname ? profile.nickname : 'Pejuang Tamu'}</span>
+            <RankBadge points={points} size="sm" />
+            <span className="text-[10px] font-extrabold tabular-nums text-amber-300">{points} RP</span>
+            {mounted && profile.winStreak >= 2 && (
+              <span className="inline-flex items-center gap-0.5 rounded-full border border-amber-500/40 bg-amber-500/15 px-1.5 py-0.5 text-[9px] font-black text-amber-200">
+                <Flame className="h-3 w-3" /> {profile.winStreak}
               </span>
-              <span className={`inline-flex items-center gap-1 text-[9px] sm:text-[10px] font-extrabold px-1.5 sm:px-2 py-0.5 rounded-md border ${activeRoleMeta.badgeClass}`}>
-                {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
-              </span>
-              <span className="hidden sm:inline text-[10px] font-bold text-slate-400">
-                {mounted && hasNickname ? 'Profil aktif' : 'Sesi tamu lokal'}
-              </span>
-            </div>
-
-            {/* Tier Progress Bar */}
-            <div>
-              <div className="flex justify-between text-[9px] sm:text-[10px] font-bold text-slate-400 mb-1">
-                <span>Progress Rank</span>
-                <span className="tabular-nums">
-                  {tierInfo.max === Infinity ? 'Maksimal!' : `${points} / ${nextTierTarget} RP`}
-                </span>
-              </div>
-              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
-                <motion.div
-                  className="h-full bg-gradient-to-r from-amber-400 to-emerald-400 rounded-full"
-                  initial={{ width: 0 }}
-                  animate={{ width: `${progressPct}%` }}
-                  transition={{ duration: 0.6, ease: 'easeOut' }}
-                />
-              </div>
-            </div>
-          </div>
-
-          {/* Looping 3D Hero Preview */}
-          <div className="w-[76px] sm:w-[114px] h-[88px] sm:h-[120px] flex-shrink-0 rounded-xl bg-[#0b1120]/80 border border-slate-700/70 relative overflow-hidden">
-            {mounted && (
-              <HeroShowcaseScene
-                formasi={activeFormasi}
-                compact
-                className="w-full h-full"
-              />
             )}
-            <span
-              aria-label={activeRoleMeta.specialty}
-              title={activeRoleMeta.specialty}
-              className="pointer-events-none absolute bottom-1 inset-x-1 text-center text-[9px] font-display font-black uppercase tracking-wider text-slate-300/90 truncate"
-            >
-              <span className="sm:hidden">{activeRoleMeta.codename}</span>
-              <span className="hidden sm:inline">{activeRoleMeta.specialty}</span>
+          </div>
+          <div className="mt-1 flex items-center gap-2">
+            <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-800">
+              <motion.div
+                className="h-full rounded-full bg-gradient-to-r from-amber-400 to-emerald-400"
+                initial={{ width: 0 }}
+                animate={{ width: `${progressPct}%` }}
+                transition={{ duration: 0.6, ease: 'easeOut' }}
+              />
+            </div>
+            <span className="shrink-0 text-[9px] font-bold text-slate-400">
+              {tierInfo.max === Infinity ? 'Maks rank' : `${points}/${nextTierTarget} RP`}
             </span>
           </div>
         </div>
+        <span className={`hidden shrink-0 items-center gap-1 rounded-lg border px-2 py-1 text-[10px] font-extrabold sm:inline-flex ${activeRoleMeta.badgeClass}`}>
+          {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
+        </span>
+        <span className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-[10px] font-black text-slate-200">
+          <Pencil className="h-3 w-3" /><span className="hidden sm:inline">{mounted && hasNickname ? 'Edit profil' : 'Atur profil'}</span>
+        </span>
       </motion.button>
-
-      {/* ── Primary learning actions ── */}
-      <section aria-label="Aksi utama" className="grid grid-cols-2 gap-3">
-        {onStudy && (
-          <motion.button
-            type="button"
-            onClick={() => {
-              playSound('click');
-              onStudy();
-            }}
-            whileTap={{ y: 3 }}
-            className="bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 rounded-2xl p-3 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-          >
-            <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
-              <GraduationCap className="w-5 h-5" strokeWidth={2.5} />
-            </div>
-            <div className="mt-2">
-              <p className="font-display font-black text-sm leading-tight">Ruang Belajar SKD</p>
-              <p className="text-[10px] font-bold text-emerald-50/90 mt-0.5">Materi &amp; latihan soal</p>
-            </div>
-          </motion.button>
-        )}
-
-        <motion.button
-          type="button"
-          onClick={() => {
-            playSound('click');
-            onTryout();
-          }}
-          whileTap={{ y: 3 }}
-          className="bg-sky-500 hover:bg-sky-400 border-b-4 border-sky-700 active:border-b-0 rounded-2xl p-3 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-        >
-          <div className="w-9 h-9 rounded-xl bg-white/20 flex items-center justify-center">
-            <Target className="w-5 h-5" strokeWidth={2.5} />
-          </div>
-          <div className="mt-2">
-            <p className="font-display font-black text-sm leading-tight">Tryout CAT</p>
-            <p className="text-[10px] font-bold text-sky-50/90 mt-0.5">110 soal · 100 mnt</p>
-          </div>
-        </motion.button>
-      </section>
 
       {/* ── Secondary actions ── */}
       <div className="grid grid-cols-2 gap-3">

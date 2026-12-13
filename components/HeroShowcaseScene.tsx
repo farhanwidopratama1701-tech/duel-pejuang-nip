@@ -15,6 +15,7 @@ import RiggedFighter from './RiggedFighter';
 import { useLite3dMode } from '@/lib/displayPrefs';
 import {
   FORMASI_TO_ROLE,
+  HERO_SHOWCASE_MODEL_URLS,
   HERO_MODEL_URLS,
   HERO_ROLE_COLORS,
   HERO_ROLE_META,
@@ -195,21 +196,21 @@ function HeroShowcaseCanvas({
 
         const width = Math.max(container.clientWidth, 1);
         const height = Math.max(container.clientHeight, 1);
-        camera = new THREE.PerspectiveCamera(mode === 'cutscene' ? 30 : 26, width / height, 0.1, 25);
+        camera = new THREE.PerspectiveCamera(mode === 'cutscene' ? 30 : compact ? 26 : 31, width / height, 0.1, 25);
         camera.position.set(
           mode === 'cutscene' ? -0.35 : 0,
-          mode === 'cutscene' ? 0.96 : compact ? 1.18 : 1.24,
-          mode === 'cutscene' ? 2.7 : compact ? 3.55 : 3.4
+          mode === 'cutscene' ? 0.96 : compact ? 1.18 : 1.12,
+          mode === 'cutscene' ? 2.7 : compact ? 3.55 : 2.65
         );
-        camera.lookAt(0, mode === 'cutscene' ? 0.88 : 0.76, 0);
+        camera.lookAt(0, mode === 'cutscene' ? 0.88 : compact ? 0.76 : 0.72, 0);
 
         renderer = new THREE.WebGLRenderer({
           alpha: true,
           antialias: true,
-          powerPreference: 'low-power',
+          powerPreference: compact ? 'low-power' : 'high-performance',
           premultipliedAlpha: false,
         });
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, compact ? 1 : 1.4));
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, compact ? 1 : 1.65));
         renderer.setSize(width, height, false);
         renderer.setClearColor(0x000000, 0);
         renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -231,7 +232,10 @@ function HeroShowcaseCanvas({
           return;
         }
 
-        const modelPromise = loader.loadAsync(HERO_MODEL_URLS[role]);
+        const modelUrl = mode === 'showcase' && !compact
+          ? HERO_SHOWCASE_MODEL_URLS[role]
+          : HERO_MODEL_URLS[role];
+        const modelPromise = loader.loadAsync(modelUrl);
         const timeoutPromise = new Promise<never>((_, reject) => {
           setTimeout(() => reject(new Error('GLB load timeout')), 12_000);
         });
@@ -249,6 +253,7 @@ function HeroShowcaseCanvas({
         const scaledCenter = scaledBox.getCenter(new THREE.Vector3());
         visual.position.set(-scaledCenter.x, -scaledBox.min.y, -scaledCenter.z);
         root.add(visual);
+        if (mode === 'showcase' && !compact) root.position.x = 0.28;
         // Tripo GLB menghadap +X saat rot.y = 0 -> rotasi -1.32 rad agar menghadap langsung ke kamera!
         root.rotation.y = -1.32;
         scene.add(root);
@@ -279,34 +284,59 @@ function HeroShowcaseCanvas({
 
         const burstName =
           role === 'healer'
-            ? (findClipName(gltf.animations, 'cast_a_spell') ?? 'dash_strike')
-            : 'dash_strike';
+            ? (
+              findClipName(gltf.animations, 'cast_a_spell')
+              ?? findClipName(gltf.animations, 'slash')
+              ?? 'dash_strike'
+            )
+            : (findClipName(gltf.animations, 'slash') ?? 'dash_strike');
         const idleAction = idleName ? actions.get(idleName) : undefined;
         const burstAction = actions.get(burstName);
         let currentRigPose: RigPose = 'idle';
         let burstStartSec = performance.now() / 1000;
 
-        if (burstAction && burstAction !== idleAction && !reducedMotion) {
-          currentRigPose = mode === 'cutscene' ? 'ultimate' : 'attack';
-          burstStartSec = performance.now() / 1000;
-          burstAction.reset();
-          burstAction.setLoop(THREE.LoopOnce, 1);
-          burstAction.clampWhenFinished = true;
-          configureTripoActionPlayback(burstAction, burstName, currentRigPose, role);
-          burstAction.play();
-
-          introTimer = setTimeout(() => {
-            if (cancelled || !idleAction) return;
-            currentRigPose = mode === 'cutscene' ? 'victory' : 'idle';
-            const postName = mode === 'cutscene' ? 'cheer_victory' : (idleName ?? 'idle');
-            const postAction = actions.get(postName) ?? idleAction;
-            postAction.reset().setEffectiveWeight(1).play();
-            configureTripoActionPlayback(postAction, postName, currentRigPose, role);
-            burstAction.crossFadeTo(postAction, 0.25, false);
-          }, mode === 'cutscene' ? 760 : 720);
-        } else if (idleAction) {
+        if (idleAction) {
           idleAction.reset().play();
           configureTripoActionPlayback(idleAction, idleName ?? 'idle', 'idle', role);
+        }
+
+        if (burstAction && burstAction !== idleAction && !reducedMotion) {
+          const playGesture = () => {
+            if (cancelled || !idleAction || !burstAction) return;
+            currentRigPose = mode === 'cutscene' ? 'ultimate' : 'attack';
+            burstStartSec = performance.now() / 1000;
+            burstAction.reset();
+            burstAction.setLoop(THREE.LoopOnce, 1);
+            burstAction.clampWhenFinished = true;
+            configureTripoActionPlayback(burstAction, burstName, currentRigPose, role);
+            burstAction.crossFadeFrom(idleAction, 0.28, false).play();
+
+            const gestureDuration = Math.max(
+              700,
+              Math.min(
+                2200,
+                ((burstAction.getClip().duration - burstAction.time) / Math.max(burstAction.timeScale, 0.1)) * 1000
+              )
+            );
+            introTimer = setTimeout(() => {
+              if (cancelled || !idleAction) return;
+              currentRigPose = mode === 'cutscene' ? 'victory' : 'idle';
+              const postName = mode === 'cutscene' ? 'cheer_victory' : (idleName ?? 'idle');
+              const postAction = actions.get(postName) ?? idleAction;
+              postAction.reset().setEffectiveWeight(1).play();
+              configureTripoActionPlayback(postAction, postName, currentRigPose, role);
+              burstAction.crossFadeTo(postAction, 0.35, false);
+              if (mode === 'showcase') {
+                introTimer = setTimeout(playGesture, 6500);
+              }
+            }, gestureDuration);
+          };
+
+          if (mode === 'showcase') {
+            introTimer = setTimeout(playGesture, 4500);
+          } else {
+            playGesture();
+          }
         }
 
         setStatus('ready');
@@ -317,6 +347,12 @@ function HeroShowcaseCanvas({
           const w = Math.max(entry.contentRect.width, 1);
           const h = Math.max(entry.contentRect.height, 1);
           camera.aspect = w / h;
+          if (mode === 'showcase' && !compact) {
+            const aspect = w / h;
+            camera.position.z = 2.65 + Math.max(0, 1 - aspect) * 3;
+            root.position.x = aspect < 0.9 ? 0.72 : 0.28;
+            root.scale.setScalar(aspect < 0.9 ? 0.68 : 1);
+          }
           camera.updateProjectionMatrix();
           renderer.setSize(w, h, false);
         });
@@ -476,7 +512,7 @@ function HeroShowcaseCanvas({
       />
       {status !== 'ready' && <HeroShowcaseFallback role={role} compact={compact} />}
       {status === 'ready' && mode === 'showcase' && !compact && (
-        <span className="pointer-events-none absolute bottom-1.5 right-2 rounded-full bg-slate-950/65 border border-slate-700/70 px-2 py-0.5 text-[9px] font-bold text-slate-300/90 backdrop-blur-sm">
+        <span className="pointer-events-none absolute bottom-1.5 right-2 hidden rounded-full border border-slate-700/70 bg-slate-950/65 px-2 py-0.5 text-[9px] font-bold text-slate-300/90 backdrop-blur-sm sm:inline-flex">
           Geser putar 3D
         </span>
       )}

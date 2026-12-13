@@ -9,6 +9,12 @@ export const HERO_MODEL_URLS: Record<HeroRole, string> = {
   tank: '/models/heroes/mobile/tank-animated.glb',
 };
 
+export const HERO_SHOWCASE_MODEL_URLS: Record<HeroRole, string> = {
+  assassin: '/models/heroes/showcase/assassin-animated.glb',
+  healer: '/models/heroes/showcase/healer-animated.glb',
+  tank: '/models/heroes/showcase/tank-animated.glb',
+};
+
 export const HERO_ROLE_COLORS: Record<HeroRole, number> = {
   assassin: 0xfbbf24,
   healer: 0x34d399,
