@@ -132,6 +132,13 @@ async function writeIdbBank(record: CachedIdbBankRecord, storeKey = IDB_BANK_KEY
   });
 }
 
+function scheduleIdbBankWrite(record: CachedIdbBankRecord, storeKey = IDB_BANK_KEY): void {
+  if (typeof window === 'undefined') return;
+  window.setTimeout(() => {
+    void writeIdbBank(record, storeKey);
+  }, 150);
+}
+
 async function fetchManifestWithTimeout(timeoutMs = 3_000): Promise<QuestionBankManifest | null> {
   const controller = new AbortController();
   const id = setTimeout(() => controller.abort(), timeoutMs);
@@ -238,7 +245,7 @@ export async function loadQuestionBank(): Promise<Question[]> {
 
       cachedBank = playable;
       cachedVersion = nextVersion;
-      void writeIdbBank({ version: nextVersion, savedAt: Date.now(), questions: playable });
+      scheduleIdbBankWrite({ version: nextVersion, savedAt: Date.now(), questions: playable });
       return playable;
     } finally {
       clearTimeout(timeoutId);
@@ -305,7 +312,7 @@ export async function loadExtraTrackQuestions(): Promise<Question[]> {
       const playable = json.questions.filter(isPlayableQuestion);
       cachedExtraTracks = playable;
       const version = json.version ?? manifest?.version ?? `ext-${Date.now()}`;
-      void writeIdbBank({ version, savedAt: Date.now(), questions: playable }, IDB_EXTRA_TRACKS_KEY);
+      scheduleIdbBankWrite({ version, savedAt: Date.now(), questions: playable }, IDB_EXTRA_TRACKS_KEY);
       return playable;
     } catch {
       const idbFallback = await readIdbBank(IDB_EXTRA_TRACKS_KEY);
@@ -463,7 +470,7 @@ export async function loadModulePackQuestions(slug: string): Promise<Question[]>
       const playable = rawList.filter(isPlayableQuestion);
       cachedModulePacks.set(slug, playable);
       const nextVersion = manifest?.version ?? `pack-${slug}-${playable.length}`;
-      void writeIdbBank({ version: nextVersion, savedAt: Date.now(), questions: playable }, idbKey);
+      scheduleIdbBankWrite({ version: nextVersion, savedAt: Date.now(), questions: playable }, idbKey);
       return playable;
     } catch {
       const idbFallback = await readIdbBank(idbKey);
@@ -471,6 +478,19 @@ export async function loadModulePackQuestions(slug: string): Promise<Question[]>
         const playable = idbFallback.questions.filter(isPlayableQuestion);
         cachedModulePacks.set(slug, playable);
         return playable;
+      }
+      if (typeof caches !== 'undefined') {
+        const cachedRes = await caches
+          .match(`/data/packs/${encodeURIComponent(slug)}.json`)
+          .catch(() => undefined);
+        if (cachedRes?.ok) {
+          const rawList = (await cachedRes.json().catch(() => null)) as Question[] | null;
+          if (Array.isArray(rawList)) {
+            const playable = rawList.filter(isPlayableQuestion);
+            cachedModulePacks.set(slug, playable);
+            return playable;
+          }
+        }
       }
       return [];
     } finally {

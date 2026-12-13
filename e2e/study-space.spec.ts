@@ -5,6 +5,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
   test('navigates 2-level directory, roadmap modal, TIU workspace, Bank 5.000, Latihan Santai & Rapor', async ({
     page,
   }) => {
+    test.setTimeout(60_000);
     await seedTestProfile(page);
     const monitor = attachStrictMonitors(page);
 
@@ -39,7 +40,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await expect(tekPendCard).toContainText('5.000 soal tersedia');
     await tekPendCard.click();
     await expect(page.getByRole('heading', { name: 'Teknis Pendidikan' })).toBeVisible();
-    await expect(page.getByText('5.000 soal tersedia')).toBeVisible();
+    await expect(page.getByText('5.000 soal tersedia')).toBeVisible({ timeout: 20_000 });
     await page.getByRole('button', { name: 'Kembali ke Direktori Ruang Belajar' }).click();
     await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
 

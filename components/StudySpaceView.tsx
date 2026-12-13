@@ -522,7 +522,7 @@ function resolveInitialScope(slug?: string): WorkspaceScope | null {
   return null;
 }
 
-const OFFLINE_CACHE_NAME = 'pejuang-nip-v7';
+const OFFLINE_CACHE_NAME = 'pejuang-nip-v8';
 const OFFLINE_CACHE_URLS_KEY = 'dpn_offline_pack_urls';
 const OFFLINE_SAVED_AT_KEY = 'dpn_offline_pack_at';
 

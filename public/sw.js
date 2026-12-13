@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v7';
+const CACHE_NAME = 'pejuang-nip-v8';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/data/catalog-manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -60,12 +60,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache bank soal & shard statis (/api/questions*, /data/catalog-manifest.json, /data/packs/*)
+  // Cache bank soal inti & manifest katalog (/api/questions*, /data/catalog-manifest.json).
+  // Shard /data/packs/* (5-12 MB per modul) disimpan via IndexedDB + HTTP Cache-Control agar
+  // tidak membebani stream cloning SW saat modul dibuka pertama kali.
   if (
     url.pathname === '/api/questions' ||
     url.pathname.startsWith('/api/questions/') ||
-    url.pathname === '/data/catalog-manifest.json' ||
-    url.pathname.startsWith('/data/packs/')
+    url.pathname === '/data/catalog-manifest.json'
   ) {
     event.respondWith(
       caches.match(request).then((cached) => {
@@ -73,7 +74,7 @@ self.addEventListener('fetch', (event) => {
           .then((res) => {
             if (res.ok) {
               const copy = res.clone();
-              caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+              event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.put(request, copy)));
             }
             return res;
           })

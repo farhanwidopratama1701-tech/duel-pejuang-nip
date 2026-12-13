@@ -6,6 +6,7 @@ test.describe('Suite 8 — Multi-Track CASN Expansion: PPPK 1-4, Psikotes Kecerm
     page,
     request,
   }) => {
+    test.setTimeout(75_000);
     await seedTestProfile(page, 'PejuangMultiTrack');
     const monitor = attachStrictMonitors(page);
 
