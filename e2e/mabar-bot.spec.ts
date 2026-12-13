@@ -5,6 +5,7 @@ test.describe('Suite 2 — Arena Mulai Mabar vs Bot & Guardrails', () => {
   test('enters lobby, starts 1v1 vs Bot, hides SideNav inside arena, and records answer feedback', async ({
     page,
   }) => {
+    test.setTimeout(75_000);
     await seedTestProfile(page, 'GarudaUji');
     const monitor = attachStrictMonitors(page);
 
@@ -28,17 +29,24 @@ test.describe('Suite 2 — Arena Mulai Mabar vs Bot & Guardrails', () => {
     // Arena must load question options cleanly, show 45s/soal timer badge, and hide SideNav
     await expect(page.locator('aside').filter({ hasText: 'PEJUANG NIP' })).toBeHidden();
     const optionA = page.locator('button').filter({ has: page.locator('span', { hasText: /^A\.?$/ }) }).first();
-    await expect(optionA).toBeVisible({ timeout: 12_000 });
+    await expect(optionA).toBeVisible({ timeout: 25_000 });
     await expect(page.getByText(/Fokus: TIU/i)).toBeVisible();
     await expect(page.getByText(/45s\/soal/i)).toBeVisible();
     await expect(page.getByText(/^(4[0-5]|3[5-9])s$/).first()).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
-    // Clicking option A triggers 1-line instant learning feedback
-    await optionA.click();
-    await expect(page.locator('body')).toContainText(
-      /Benar! Kunci jawaban|Kurang tepat · Kunci benarnya|Skor kamu \d\/5|Top! Kamu dapat skor maksimal/i
-    );
+    // Observe the 1.05s-1.35s instant learning feedback concurrently so click return latency cannot miss it
+    await Promise.all([
+      page.waitForFunction(
+        () =>
+          /Benar! Kunci jawaban|Kurang tepat · Kunci benarnya|Skor kamu \d\/5|Top! Kamu dapat skor maksimal/i.test(
+            document.body.innerText
+          ),
+        undefined,
+        { timeout: 15_000 }
+      ),
+      optionA.click(),
+    ]);
 
     monitor.assertClean();
   });

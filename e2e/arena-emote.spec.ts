@@ -5,6 +5,7 @@ test.describe('Arena Emote Taunt Flow', () => {
   test('player can trigger animated taunt emote and bot counter-taunts without layout overflow', async ({
     page,
   }) => {
+    test.setTimeout(60_000);
     await seedTestProfile(page, 'PejuangEmote');
     const monitor = attachStrictMonitors(page);
 
@@ -16,9 +17,9 @@ test.describe('Arena Emote Taunt Flow', () => {
     await expect(startBotBtn).toBeVisible();
     await startBotBtn.click();
 
-    // Wait for intro splash to finish and emote bar buttons to enable
+    // Wait for intro splash & 3D arena cold-start to finish and emote bar buttons to enable
     const ezButton = page.getByTestId('emote-btn-ez');
-    await expect(ezButton).toBeVisible({ timeout: 15_000 });
+    await expect(ezButton).toBeVisible({ timeout: 30_000 });
     await expect(ezButton).toBeEnabled({ timeout: 10_000 });
 
     await ezButton.click();

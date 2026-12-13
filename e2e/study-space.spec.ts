@@ -48,11 +48,12 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await searchInput.fill('');
     await page.getByRole('button', { name: /Tes Intelegensi Umum/i }).click();
     await expect(page.getByRole('heading', { name: 'Tes Intelegensi Umum' })).toBeVisible();
-    await expect(page.getByText('5.000 soal tersedia')).toBeVisible();
+    await expect(page.getByText('5.000 soal tersedia')).toBeVisible({ timeout: 20_000 });
 
-    // Bank tab: pre-filtered TIU + Bookmark toggle + Latih Santai
+    // Bank tab: pre-filtered 5.000 TIU + Bookmark toggle + Latih Santai
     await page.getByRole('button', { name: /Bank \(5\.000\)/i }).click();
     await expect(page.getByText(/Jelajahi Semua Bank Soal/i)).toBeVisible();
+    await expect(page.getByText('5.000 soal cocok')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     // Start 10-question Latihan Santai directly from TIU workspace strip

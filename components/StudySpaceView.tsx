@@ -1898,9 +1898,17 @@ export default function StudySpaceView({
           {/* Jelajahi Bank Soal & Pembahasan */}
           <StudyBankBrowser
             key={activeScope.slug}
-            questions={activeScope.moduleSlug ? scopedQuestions : playableQuestions}
-            initialPilar={activeScope.moduleSlug ? 'ALL' : activeScope.pilar}
-            hidePilarTabs={Boolean(activeScope.moduleSlug)}
+            questions={
+              activeScope.moduleSlug || activeScope.pilar !== 'ALL'
+                ? scopedQuestions
+                : playableQuestions
+            }
+            initialPilar={
+              activeScope.moduleSlug || activeScope.pilar !== 'ALL'
+                ? 'ALL'
+                : activeScope.pilar
+            }
+            hidePilarTabs={Boolean(activeScope.moduleSlug || activeScope.pilar !== 'ALL')}
             bookmarkedIds={bookmarkedIds}
             onToggleBookmark={handleToggleBookmark}
             onStartFilteredPractice={(title, pool) => startPractice(title, pool, 'workspace', activeScope)}
