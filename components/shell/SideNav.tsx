@@ -4,7 +4,7 @@
 // Sidebar navigasi untuk Desktop (≥768px) — Duolingo × MLBB style
 
 import { motion } from 'framer-motion';
-import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap, Pencil } from 'lucide-react';
+import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap, Pencil, Gamepad2 } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
@@ -27,6 +27,7 @@ interface SideNavProps {
 const NAV_ITEMS = [
   { view: 'menu' as View, icon: Home, label: 'Beranda' },
   { view: 'study' as View, icon: GraduationCap, label: 'Ruang Belajar' },
+  { view: 'arcade' as View, icon: Gamepad2, label: 'Game Center' },
   { view: 'lobby' as View, icon: Swords, label: 'Arena Mabar' },
   { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout SKD' },
   { view: 'leaderboard' as View, icon: Trophy, label: 'Leaderboard' },

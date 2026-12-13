@@ -1755,7 +1755,6 @@ export default function Home() {
             onGuide={() => dispatch({ type: 'GOTO', view: 'guide' })}
             onLeaderboard={() => dispatch({ type: 'GOTO', view: 'leaderboard' })}
             onTryout={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-            onArcade={() => dispatch({ type: 'GOTO', view: 'arcade' })}
             onPhotobooth={() => dispatch({ type: 'GOTO', view: 'photobooth-wall' })}
             onClaimMission={(missionId, rewardRp) => {
               const current = profileRef.current ?? gameState.profile;

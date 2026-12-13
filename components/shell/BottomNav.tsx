@@ -4,7 +4,7 @@
 // Navigasi bawah untuk tampilan Mobile (<768px) — Duolingo × MLBB style
 
 import { motion } from 'framer-motion';
-import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap } from 'lucide-react';
+import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap, Gamepad2 } from 'lucide-react';
 import { playSound } from '@/lib/soundEffects';
 
 type View =
@@ -21,6 +21,7 @@ interface BottomNavProps {
 const NAV_ITEMS = [
   { view: 'menu' as View, icon: Home, label: 'Beranda' },
   { view: 'study' as View, icon: GraduationCap, label: 'Belajar' },
+  { view: 'arcade' as View, icon: Gamepad2, label: 'Game' },
   { view: 'lobby' as View, icon: Swords, label: 'Mabar' },
   { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout' },
   { view: 'leaderboard' as View, icon: Trophy, label: 'Rank' },
