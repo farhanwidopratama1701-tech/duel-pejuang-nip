@@ -52,6 +52,7 @@ export interface TryoutTopRow {
   skor_tiu: number;
   skor_tkp: number;
   lulus_semua: boolean;
+  question_ids?: string[] | null;
 }
 
 /** Ambil entri leaderboard khusus untuk userId sesi aktif ini (tanpa mencocokkan nama orang lain) */
@@ -214,12 +215,19 @@ export async function fetchTryoutTopScores(limit = 15): Promise<TryoutTopRow[]> 
   try {
     const { data, error } = await supabase
       .from('tryout_sessions')
-      .select('user_id, nickname, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua')
+      .select('user_id, nickname, skor_total, skor_twk, skor_tiu, skor_tkp, lulus_semua, question_ids')
+      .lte('skor_total', 550)
       .order('skor_total', { ascending: false })
-      .limit(limit);
+      .limit(limit * 3);
 
     if (error || !data) return [];
-    return data as TryoutTopRow[];
+    const skdOnly = (data as TryoutTopRow[]).filter((row) => {
+      if (!Array.isArray(row.question_ids) || row.question_ids.length === 0) return true;
+      return !row.question_ids.some((id) =>
+        /^(?:pppk|stan|stis|skb|psi|matstat)-/i.test(String(id))
+      );
+    });
+    return skdOnly.slice(0, limit);
   } catch {
     return [];
   }

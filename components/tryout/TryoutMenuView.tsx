@@ -13,10 +13,13 @@ import { PlayerProfile } from '@/lib/types';
 import {
   TryoutSesiRingkas,
   TryoutMode,
+  TryoutTrackCategory,
   TryoutFocusCluster,
   TRYOUT_FOCUS_BY_MODE,
   TRYOUT_MODE_INFO,
+  TRYOUT_TRACK_GROUPS,
   FORMASI_PASSING_RULES,
+  isSkdTryoutMode,
 } from '@/lib/tryoutTypes';
 import { loadSesiFromDB } from '@/lib/tryoutSupabase';
 import {
@@ -40,8 +43,6 @@ interface TryoutMenuViewProps {
   startError?: string;
   onClearStartError?: () => void;
 }
-
-const MODE_ORDER: TryoutMode[] = ['full', 'mini', 'twk', 'tiu', 'tkp'];
 
 function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
   const chronological = [...sessions].slice(0, 10).reverse();
@@ -163,6 +164,7 @@ export default function TryoutMenuView({
   startError = '',
   onClearStartError,
 }: TryoutMenuViewProps) {
+  const [selectedTrack, setSelectedTrack] = useState<TryoutTrackCategory>('skd-cpns');
   const [selectedMode, setSelectedMode] = useState<TryoutMode>('full');
   const [selectedFocus, setSelectedFocus] = useState<TryoutFocusCluster>('all');
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
@@ -188,7 +190,10 @@ export default function TryoutMenuView({
     };
   }, [profile.nickname]);
 
+  const activeTrackGroup =
+    TRYOUT_TRACK_GROUPS.find((g) => g.track === selectedTrack) ?? TRYOUT_TRACK_GROUPS[0];
   const activeModeCfg = TRYOUT_MODE_INFO[selectedMode];
+  const isSkdSelected = isSkdTryoutMode(selectedMode);
   const focusOptions = TRYOUT_FOCUS_BY_MODE[selectedMode] ?? [];
   const activeFocusOption = focusOptions.find((f) => f.id === selectedFocus) ?? focusOptions[0] ?? null;
   const activeFormasi = profile.selectedFormasi ?? 'umum';
@@ -210,13 +215,19 @@ export default function TryoutMenuView({
       : null;
 
   const durationMinutes = Math.round(activeModeCfg.durationSeconds / 60);
-  const compParts = [
-    activeModeCfg.composition.TWK > 0 ? `${activeModeCfg.composition.TWK} TWK` : null,
-    activeModeCfg.composition.TIU > 0 ? `${activeModeCfg.composition.TIU} TIU` : null,
-    activeModeCfg.composition.TKP > 0 ? `${activeModeCfg.composition.TKP} TKP` : null,
-  ]
-    .filter(Boolean)
-    .join(' · ');
+  const compParts = isSkdSelected
+    ? [
+        activeModeCfg.composition.TWK > 0 ? `${activeModeCfg.composition.TWK} TWK` : null,
+        activeModeCfg.composition.TIU > 0 ? `${activeModeCfg.composition.TIU} TIU` : null,
+        activeModeCfg.composition.TKP > 0 ? `${activeModeCfg.composition.TKP} TKP` : null,
+      ]
+        .filter(Boolean)
+        .join(' · ')
+    : (activeModeCfg.moduleQuotas ?? [])
+        .map((q) => `${q.count} ${q.label}`)
+        .join(' · ');
+
+  const visibleModes = activeTrackGroup.modes;
 
   return (
     <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
@@ -283,8 +294,8 @@ export default function TryoutMenuView({
         </motion.div>
       )}
 
-      {/* Tryout Akbar Nasional Akhir Pekan */}
-      {akbarInfo && onStartAkbar && (
+      {/* Tryout Akbar Nasional Akhir Pekan (hanya di track SKD CPNS) */}
+      {selectedTrack === 'skd-cpns' && akbarInfo && onStartAkbar && (
         <div className="rounded-2xl border border-amber-400/40 bg-gradient-to-br from-amber-500/12 via-[#131c31] to-indigo-950/50 p-4 flex flex-col gap-2.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-black uppercase tracking-wider text-amber-300">
@@ -325,13 +336,44 @@ export default function TryoutMenuView({
         </div>
       )}
 
-      {/* Pemilih Mode Tryout */}
+      {/* Pemilih Track & Mode Tryout */}
       <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5">
-        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5">
-          Pilih Paket Tryout & Drill
+        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
+          Pilih Jalur Seleksi CASN &amp; Kedinasan
+        </p>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 mb-3">
+          {TRYOUT_TRACK_GROUPS.map((group) => {
+            const isTrackActive = selectedTrack === group.track;
+            return (
+              <button
+                key={group.track}
+                type="button"
+                aria-pressed={isTrackActive}
+                onClick={() => {
+                  playSound('click');
+                  onClearStartError?.();
+                  setSelectedTrack(group.track);
+                  setSelectedMode(group.modes[0]);
+                  setSelectedFocus('all');
+                }}
+                className={`min-h-[42px] rounded-xl border px-2.5 py-2 text-left transition-all cursor-pointer ${
+                  isTrackActive
+                    ? 'border-amber-400/80 bg-amber-500/15 text-amber-100 shadow-sm'
+                    : 'border-slate-700/70 bg-[#0f172a] text-slate-300 hover:bg-[#18233d]'
+                }`}
+              >
+                <p className="font-display font-black text-xs leading-tight">{group.label}</p>
+                <p className="text-[10px] font-bold text-slate-400 mt-0.5">{group.badge}</p>
+              </button>
+            );
+          })}
+        </div>
+
+        <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
+          Pilih Paket Tryout · {activeTrackGroup.poolLabel}
         </p>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-          {MODE_ORDER.map((modeKey) => {
+          {visibleModes.map((modeKey) => {
             const cfg = TRYOUT_MODE_INFO[modeKey];
             const isActive = selectedMode === modeKey;
             return (
@@ -352,7 +394,7 @@ export default function TryoutMenuView({
               >
                 <p className="font-display font-black text-xs leading-tight">{cfg.shortLabel}</p>
                 <p className="text-[10px] text-slate-400 mt-0.5">
-                  {Math.round(cfg.durationSeconds / 60)} menit
+                  {cfg.composition.TOTAL} soal · {Math.round(cfg.durationSeconds / 60)} menit
                 </p>
               </button>
             );
@@ -392,8 +434,23 @@ export default function TryoutMenuView({
           </div>
         ) : (
           <div className="mt-2.5 rounded-xl bg-[#0b1120]/70 border border-slate-800/90 px-3 py-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold text-slate-300">
-            <span className="font-display font-extrabold text-sky-300">Sebaran Kisi-Kisi BKN:</span>
-            <span>Pilar Negara · Nasionalisme · Verbal · Numerik · Figural SVG · 6 Aspek TKP</span>
+            <span className="font-display font-extrabold text-sky-300">
+              {isSkdSelected ? 'Sebaran Kisi-Kisi BKN:' : 'Struktur Modul Paket:'}
+            </span>
+            <span>
+              {isSkdSelected
+                ? 'Pilar Negara · Nasionalisme · Verbal · Numerik · Figural SVG · 6 Aspek TKP'
+                : `${compParts}${
+                    activeModeCfg.moduleQuotas?.some(
+                      (q) =>
+                        q.packSlug.startsWith('pppk-man') ||
+                        q.packSlug.startsWith('pppk-sos') ||
+                        q.packSlug.startsWith('pppk-waw')
+                    )
+                      ? ' · Skala 1–4'
+                      : ''
+                  }`}
+            </span>
           </div>
         )}
       </div>
@@ -433,30 +490,38 @@ export default function TryoutMenuView({
           })}
         </div>
 
-        {/* Dynamic Formasi-Aware Passing Grade */}
+        {/* Dynamic Formasi / Track Passing Grade */}
         <div className="mt-3 bg-[#0b1120] border border-slate-800 rounded-xl p-3">
           <div className="flex items-center justify-between gap-2 mb-1.5">
             <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
-              Ambang Batas ({formasiRule.label})
+              {isSkdSelected
+                ? `Ambang Batas (${formasiRule.label})`
+                : `Ambang Batas (${activeModeCfg.shortLabel})`}
             </p>
-            {selectedMode !== 'full' && (
+            {isSkdSelected && selectedMode !== 'full' && (
               <span className="text-[10px] font-bold text-amber-300">Skala proporsional</span>
             )}
           </div>
-          <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-display font-black text-white">
-            {scaledThresholds.passingGradeTWK !== null && (
-              <span className="text-sky-400">TWK ≥ {scaledThresholds.passingGradeTWK}</span>
-            )}
-            {scaledThresholds.passingGradeTIU !== null && (
-              <span className="text-amber-400">TIU ≥ {scaledThresholds.passingGradeTIU}</span>
-            )}
-            {scaledThresholds.passingGradeTKP !== null && (
-              <span className="text-emerald-400">TKP ≥ {scaledThresholds.passingGradeTKP}</span>
-            )}
-            {scaledThresholds.passingGradeTotal !== null && (
-              <span className="text-violet-300">Total ≥ {scaledThresholds.passingGradeTotal}</span>
-            )}
-          </div>
+          {isSkdSelected ? (
+            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-display font-black text-white">
+              {scaledThresholds.passingGradeTWK !== null && (
+                <span className="text-sky-400">TWK ≥ {scaledThresholds.passingGradeTWK}</span>
+              )}
+              {scaledThresholds.passingGradeTIU !== null && (
+                <span className="text-amber-400">TIU ≥ {scaledThresholds.passingGradeTIU}</span>
+              )}
+              {scaledThresholds.passingGradeTKP !== null && (
+                <span className="text-emerald-400">TKP ≥ {scaledThresholds.passingGradeTKP}</span>
+              )}
+              {scaledThresholds.passingGradeTotal !== null && (
+                <span className="text-violet-300">Total ≥ {scaledThresholds.passingGradeTotal}</span>
+              )}
+            </div>
+          ) : (
+            <p className="text-xs font-display font-black text-emerald-300">
+              {activeModeCfg.passingSummary ?? 'Standar kelulusan resmi paket'}
+            </p>
+          )}
         </div>
       </div>
 
@@ -504,7 +569,9 @@ export default function TryoutMenuView({
                       </span>
                     </div>
                     <p className="text-[11px] text-slate-400 mt-0.5">
-                      TWK {sesi.skorTWK} · TIU {sesi.skorTIU} · TKP {sesi.skorTKP}
+                      {!sesi.mode || isSkdTryoutMode(sesi.mode)
+                        ? `TWK ${sesi.skorTWK} · TIU ${sesi.skorTIU} · TKP ${sesi.skorTKP}`
+                        : `Skor ${sesi.skorTotal}/${sesi.totalMaxSkor ?? TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL * 5} · ${TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL} soal`}
                     </p>
                   </div>
                   <div className="flex items-center gap-2">

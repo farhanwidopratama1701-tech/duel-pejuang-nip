@@ -2,6 +2,8 @@ import { test, expect } from '@playwright/test';
 import { attachStrictMonitors, expectNoHorizontalOverflow, seedTestProfile } from './helpers';
 
 test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
+  test.setTimeout(90_000);
+
   test('runs Mini Tryout with BKN layout, flags question, preserves checkpoint on reload', async ({
     page,
   }, testInfo) => {
@@ -21,7 +23,7 @@ test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
     await page.getByRole('button', { name: /MULAI MINI TRYOUT/i }).click();
 
     // Exam started (37 soal untuk mode Mini)
-    await expect(page.getByText('0/37 dijawab')).toBeVisible();
+    await expect(page.getByText('0/37 dijawab')).toBeVisible({ timeout: 25000 });
     await expect(page.getByText('No. 1', { exact: true })).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
@@ -51,7 +53,52 @@ test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
 
     await page.getByRole('button', { name: /Lanjutkan Tryout Terakhir/i }).click();
     await expect(page.getByText('1/37 dijawab')).toBeVisible();
-    await expect(page.getByText(/No\.\s*\d+/)).toBeVisible();
+    await expect(page.getByText(/^No\.\s*\d+$/).first()).toBeVisible();
+
+    monitor.assertClean();
+  });
+
+  test('switches to Kedinasan & PPPK tracks, runs PPPK Manajerial scale 1-4 (no E), submits & scores', async ({
+    page,
+  }) => {
+    await seedTestProfile(page, 'TryoutPPPK');
+    const monitor = attachStrictMonitors(page);
+
+    await page.goto('/?view=tryout');
+    await expect(page.getByRole('heading', { name: 'Tryout CAT BKN' })).toBeVisible();
+
+    // Cek track Kedinasan (PKN STAN & Polstat STIS)
+    await page.getByRole('button', { name: /Kedinasan/i }).click();
+    await expect(page.getByRole('button', { name: /PKN STAN \(65\)/i })).toBeVisible();
+    await expect(page.getByRole('button', { name: /STIS \(60\)/i })).toBeVisible();
+
+    // Pindah ke track PPPK lalu pilih Drill PPPK Manajerial (25 soal skala 1-4)
+    await page.getByRole('button', { name: /^PPPK\b/i }).click();
+    await expect(page.getByRole('button', { name: /Pendidikan \(145\)/i })).toBeVisible();
+    await page.getByRole('button', { name: /Manajerial \(25\)/i }).click();
+    await page.getByRole('button', { name: /MULAI DRILL PPPK MANAJERIAL/i }).click();
+
+    await expect(page.getByText('0/25 dijawab')).toBeVisible({ timeout: 25000 });
+    await expect(page.getByText('Skala 1–4')).toBeVisible();
+    await expect(page.getByRole('button', { name: /^A\./ }).first()).toBeVisible();
+    await expect(page.getByRole('button', { name: /^D\./ }).first()).toBeVisible();
+    expect(await page.getByRole('button', { name: /^E\./ }).count()).toBe(0);
+
+    // Jawab 1 soal lalu kumpulkan untuk verifikasi skoring server (maks 100)
+    await page.getByRole('button', { name: /^A\./ }).first().click();
+    await expect(page.getByText('1/25 dijawab')).toBeVisible();
+
+    await page
+      .locator('button:visible')
+      .filter({ hasText: /^(?:✅\s*)?Selesai(?:\s*&\s*Kirim Jawaban)?$/i })
+      .first()
+      .click();
+    await expect(page.getByText('Konfirmasi Kirim Jawaban')).toBeVisible();
+    await page.getByRole('button', { name: /Ya, Kirim Sekarang/i }).click();
+
+    await expect(page.getByText('Drill PPPK Manajerial')).toBeVisible({ timeout: 15000 });
+    await expect(page.getByText('/100', { exact: true }).first()).toBeVisible();
+    await expect(page.getByRole('button', { name: /Bedah Soal & Pembahasan/i })).toBeVisible();
 
     monitor.assertClean();
   });

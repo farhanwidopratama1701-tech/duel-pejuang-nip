@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
+import { getQuestionBadgeLabel } from '@/lib/gameLogic';
 import { AnswerSlot, TryoutQuestion } from '@/lib/tryoutTypes';
 
 interface TryoutNavPanelProps {
@@ -38,15 +39,46 @@ export function TryoutNavPanelGrid({
   const flagged = answers.filter((a) => a.status === 'flagged').length;
   const unanswered = answers.filter((a) => a.answer === null && a.status !== 'flagged').length;
 
-  const pilarSections = (['TWK', 'TIU', 'TKP'] as const)
-    .map((label) => ({
-      label,
-      color: PILAR_STYLE[label],
-      indices: questions
-        .map((q, idx) => (q.kategori === label && idx < answers.length ? idx : -1))
-        .filter((idx) => idx >= 0),
-    }))
-    .filter((section) => section.indices.length > 0);
+  const hasMultiTrackModules = questions.some(
+    (q) =>
+      Boolean(q.moduleSlug) &&
+      q.moduleSlug !== 'twk' &&
+      q.moduleSlug !== 'tiu' &&
+      q.moduleSlug !== 'tkp'
+  );
+
+  const SECTION_STYLES = [
+    'bg-sky-500/20 border border-sky-400/40 text-sky-300',
+    'bg-amber-500/20 border border-amber-400/40 text-amber-300',
+    'bg-emerald-500/20 border border-emerald-400/40 text-emerald-300',
+    'bg-violet-500/20 border border-violet-400/40 text-violet-300',
+  ];
+
+  const pilarSections = hasMultiTrackModules
+    ? (() => {
+        const grouped = new Map<string, { label: string; indices: number[] }>();
+        questions.forEach((q, idx) => {
+          if (idx >= answers.length) return;
+          const key = q.moduleSlug ?? q.kategori;
+          const entry = grouped.get(key) ?? { label: getQuestionBadgeLabel(q), indices: [] };
+          entry.indices.push(idx);
+          grouped.set(key, entry);
+        });
+        return Array.from(grouped.values()).map((entry, sIdx) => ({
+          label: entry.label,
+          color: SECTION_STYLES[sIdx % SECTION_STYLES.length],
+          indices: entry.indices,
+        }));
+      })()
+    : (['TWK', 'TIU', 'TKP'] as const)
+        .map((label) => ({
+          label,
+          color: PILAR_STYLE[label],
+          indices: questions
+            .map((q, idx) => (q.kategori === label && idx < answers.length ? idx : -1))
+            .filter((idx) => idx >= 0),
+        }))
+        .filter((section) => section.indices.length > 0);
 
   function getButtonStyle(index: number): string {
     const slot = answers[index];

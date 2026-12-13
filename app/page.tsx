@@ -40,7 +40,15 @@ import {
 } from '@/lib/types';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import type { RealtimeChannel } from '@supabase/supabase-js';
-import type { TryoutFocusCluster, TryoutMode, TryoutParticipant, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from '@/lib/tryoutTypes';
+import {
+  isSkdTryoutMode,
+  type TryoutFocusCluster,
+  type TryoutMode,
+  type TryoutParticipant,
+  type TryoutQuestion,
+  type TryoutResult,
+  type TryoutSesiRingkas,
+} from '@/lib/tryoutTypes';
 import {
   selectQuestionsLocal,
   clearTryoutAutosave,
@@ -53,6 +61,8 @@ import { calibrateBotDifficultyByRp, findOpenArenaRoomForQuickMatch } from '@/li
 import {
   getCachedQuestionBank,
   loadQuestionBank,
+  loadQuestionsForIds,
+  loadQuestionsForTryoutMode,
   toTryoutQuestions,
 } from '@/lib/questionBankClient';
 import {
@@ -1613,7 +1623,8 @@ export default function Home() {
         // Ambil soal dari server API sesuai kisi-kisi BKN, fokus subtopik, atau seed edisi Akbar mingguan
         let selected = await startTryoutExamFromServer(userId, targetMode, focusCluster, akbarEdition);
         if (!selected || selected.length === 0) {
-          const bank = await ensureQuestionBank();
+          const packBank = await loadQuestionsForTryoutMode(akbarEdition ? 'full' : targetMode);
+          const bank = packBank.length > 0 ? packBank : await ensureQuestionBank();
           if (bank.length > 0) {
             selected = akbarEdition
               ? selectAkbarExamQuestions(toTryoutQuestions(bank), akbarEdition)
@@ -1642,8 +1653,11 @@ export default function Home() {
 
   const handleOpenHistoryReview = useCallback(
     async (sesi: TryoutSesiRingkas) => {
-      const bank = await ensureQuestionBank();
       const currentProfile = profileRef.current ?? gameState.profile;
+      const targeted = sesi.questionIds?.length
+        ? await loadQuestionsForIds(sesi.questionIds, sesi.mode)
+        : [];
+      const bank = targeted.length > 0 ? targeted : await ensureQuestionBank();
       if (bank.length === 0) {
         showProfileNotice('Gagal memuat bank soal untuk bedah riwayat tryout.', 'info');
         return;
@@ -1958,9 +1972,12 @@ export default function Home() {
             onUlang={() => handleStartTryout(tryoutResult.mode ?? tryoutMode)}
             onPembahasan={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
             onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
-            onPracticeWeakTopic={async (pilar) => {
-              await ensureQuestionBank();
-              setStudyDeepLink({ module: pilar.toLowerCase() });
+            onPracticeWeakTopic={async (pilarOrSlug) => {
+              const target = pilarOrSlug.toLowerCase();
+              if (target === 'twk' || target === 'tiu' || target === 'tkp') {
+                await ensureQuestionBank();
+              }
+              setStudyDeepLink({ module: target });
               dispatch({ type: 'GOTO', view: 'study' });
             }}
             isStartingSolo={isStartingTryout}
@@ -1977,7 +1994,11 @@ export default function Home() {
           <TryoutReviewView
             result={tryoutResult}
             onBack={() => dispatch({ type: 'GOTO', view: tryoutReviewReturnView })}
-            onPracticeQuestions={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
+            onPracticeQuestions={
+              !tryoutResult.mode || isSkdTryoutMode(tryoutResult.mode)
+                ? (ids) => handleStartBot(botDifficulty, '1v1', ids)
+                : undefined
+            }
           />
         </PageTransition>
       );

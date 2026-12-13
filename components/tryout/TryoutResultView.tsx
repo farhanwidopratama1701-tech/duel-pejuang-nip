@@ -7,9 +7,12 @@ import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2, Target, Play,
 import { playSound } from '@/lib/soundEffects';
 import {
   TryoutResult,
+  TryoutSectionScore,
   TRYOUT_MODE_INFO,
   FORMASI_PASSING_RULES,
+  isSkdTryoutMode,
 } from '@/lib/tryoutTypes';
+import { formatSubkategori } from '@/lib/gameLogic';
 import { hitungPersentase } from '@/lib/tryoutLogic';
 import { buildTryoutReviewEntries, computeTopicBreakdown } from '@/lib/studyReview';
 
@@ -18,7 +21,7 @@ interface TryoutResultViewProps {
   onUlang: () => void;
   onPembahasan: () => void;
   onBackToMenu: () => void;
-  onPracticeWeakTopic?: (pilar: 'TWK' | 'TIU' | 'TKP', topicLabel: string) => void;
+  onPracticeWeakTopic?: (pilarOrModule: string, topicLabel: string) => void;
   isStartingSolo?: boolean;
   startError?: string;
 }
@@ -57,9 +60,10 @@ interface PilarBarProps {
   lulus: boolean;
   color: string;
   delay: number;
+  noThresholdNote?: string;
 }
 
-function PilarBar({ label, skor, max, passing, lulus, color, delay }: PilarBarProps) {
+function PilarBar({ label, skor, max, passing, lulus, color, delay, noThresholdNote }: PilarBarProps) {
   const pct = hitungPersentase(skor, max);
   const passingPct = passing !== null ? hitungPersentase(passing, max) : null;
   return (
@@ -112,7 +116,7 @@ function PilarBar({ label, skor, max, passing, lulus, color, delay }: PilarBarPr
         }`}
       >
         {passing === null
-          ? 'Tanpa ambang pilar (masuk target total formasi)'
+          ? (noThresholdNote ?? 'Tanpa ambang pilar (masuk target total formasi)')
           : lulus
           ? '✅ LULUS ambang batas'
           : `❌ Kurang ${passing - skor} poin dari ambang batas`}
@@ -142,10 +146,21 @@ export default function TryoutResultView({
     result.totalMaxSkor ?? result.maxTWK + result.maxTIU + result.maxTKP;
   const totalPct = hitungPersentase(result.skorTotal, totalMaxSkor);
   const modeInfo = TRYOUT_MODE_INFO[result.mode ?? 'full'];
+  const isSkdMode = isSkdTryoutMode(result.mode);
+  const hasSectionBreakdown =
+    !isSkdMode && Array.isArray(result.sectionBreakdown) && result.sectionBreakdown.length > 0;
+  const SECTION_COLORS: Record<NonNullable<TryoutSectionScore['color']>, string> = {
+    sky: 'bg-sky-500',
+    amber: 'bg-amber-500',
+    emerald: 'bg-emerald-500',
+    violet: 'bg-violet-500',
+    rose: 'bg-rose-500',
+    teal: 'bg-teal-500',
+  };
   const formasiInfo = FORMASI_PASSING_RULES[result.formasi ?? 'umum'];
-  const passingTWK = result.passingGradeTWK !== undefined ? result.passingGradeTWK : 65;
-  const passingTIU = result.passingGradeTIU !== undefined ? result.passingGradeTIU : 80;
-  const passingTKP = result.passingGradeTKP !== undefined ? result.passingGradeTKP : 166;
+  const passingTWK = result.passingGradeTWK !== undefined ? result.passingGradeTWK : isSkdMode ? 65 : null;
+  const passingTIU = result.passingGradeTIU !== undefined ? result.passingGradeTIU : isSkdMode ? 80 : null;
+  const passingTKP = result.passingGradeTKP !== undefined ? result.passingGradeTKP : isSkdMode ? 166 : null;
   const passingTotal = result.passingGradeTotal ?? null;
   const totalQCount = Math.max(1, result.questions.length);
   const avgSecPerQ = Math.round(result.durasiDetik / totalQCount);
@@ -157,14 +172,17 @@ export default function TryoutResultView({
   const handleShareScorecard = async () => {
     playSound('click');
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://duel-pejuang-nip.vercel.app';
+    const trackLabel = isSkdMode ? formasiInfo.label : modeInfo.shortLabel;
     const shareUrl =
       `${origin}/share?mode=tryout` +
       `&name=${encodeURIComponent(result.nickname || 'Pejuang NIP')}` +
-      `&formasi=${encodeURIComponent(formasiInfo.label)}` +
+      `&formasi=${encodeURIComponent(trackLabel)}` +
       `&total=${result.skorTotal}&max=${totalMaxSkor}` +
       `&twk=${result.skorTWK}&tiu=${result.skorTIU}&tkp=${result.skorTKP}` +
       `&pass=${result.lulusSemua ? '1' : '0'}`;
-    const shareText = `Skor Tryout CAT SKD saya: ${result.skorTotal}/${totalMaxSkor} (TWK ${result.skorTWK} · TIU ${result.skorTIU} · TKP ${result.skorTKP}). Coba kalahkan di: ${shareUrl}`;
+    const shareText = isSkdMode
+      ? `Skor Tryout CAT SKD saya: ${result.skorTotal}/${totalMaxSkor} (TWK ${result.skorTWK} · TIU ${result.skorTIU} · TKP ${result.skorTKP}). Coba kalahkan di: ${shareUrl}`
+      : `Skor Tryout ${modeInfo.label} saya: ${result.skorTotal}/${totalMaxSkor} (${totalPct}%). Coba kalahkan di: ${shareUrl}`;
     try {
       if (navigator.share) {
         await navigator.share({ title: 'Kartu Skor Tryout CAT BKN', text: shareText, url: shareUrl });
@@ -202,7 +220,7 @@ export default function TryoutResultView({
             {modeInfo.label}
           </span>
           <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/35 text-amber-200">
-            {formasiInfo.label}
+            {isSkdMode ? formasiInfo.label : (result.passingRuleLabel ?? modeInfo.shortLabel)}
           </span>
         </div>
         <motion.h1
@@ -237,7 +255,7 @@ export default function TryoutResultView({
           <p className="text-sky-300 text-sm font-bold mt-1">{totalPct}% dari skor maksimal</p>
           {passingTotal !== null && (
             <p className={`text-xs font-extrabold mt-1 ${result.lulusTotal !== false ? 'text-emerald-300' : 'text-rose-300'}`}>
-              Target Total {formasiInfo.label}: ≥ {passingTotal}
+              Target Total {isSkdMode ? formasiInfo.label : modeInfo.shortLabel}: ≥ {passingTotal}
             </p>
           )}
         </motion.div>
@@ -263,15 +281,33 @@ export default function TryoutResultView({
           ))}
         </motion.div>
 
-        {/* Per pilar (hanya tampilkan pilar yang ada pada sesi) */}
-        {result.maxTWK > 0 && (
-          <PilarBar label="TWK" skor={result.skorTWK} max={result.maxTWK} passing={passingTWK} lulus={result.lulusTWK} color="bg-sky-500" delay={0.4} />
-        )}
-        {result.maxTIU > 0 && (
-          <PilarBar label="TIU" skor={result.skorTIU} max={result.maxTIU} passing={passingTIU} lulus={result.lulusTIU} color="bg-amber-500" delay={0.5} />
-        )}
-        {result.maxTKP > 0 && (
-          <PilarBar label="TKP" skor={result.skorTKP} max={result.maxTKP} passing={passingTKP} lulus={result.lulusTKP} color="bg-emerald-500" delay={0.6} />
+        {/* Per bagian / per pilar */}
+        {hasSectionBreakdown ? (
+          result.sectionBreakdown!.map((sec, idx) => (
+            <PilarBar
+              key={sec.key}
+              label={sec.label}
+              skor={sec.skor}
+              max={sec.maxSkor}
+              passing={sec.passingGrade}
+              lulus={sec.lulus}
+              color={SECTION_COLORS[sec.color ?? 'sky']}
+              delay={0.4 + idx * 0.08}
+              noThresholdNote="Mengikuti target gabungan paket ini"
+            />
+          ))
+        ) : (
+          <>
+            {result.maxTWK > 0 && (
+              <PilarBar label="TWK" skor={result.skorTWK} max={result.maxTWK} passing={passingTWK} lulus={result.lulusTWK} color="bg-sky-500" delay={0.4} />
+            )}
+            {result.maxTIU > 0 && (
+              <PilarBar label="TIU" skor={result.skorTIU} max={result.maxTIU} passing={passingTIU} lulus={result.lulusTIU} color="bg-amber-500" delay={0.5} />
+            )}
+            {result.maxTKP > 0 && (
+              <PilarBar label="TKP" skor={result.skorTKP} max={result.maxTKP} passing={passingTKP} lulus={result.lulusTKP} color="bg-emerald-500" delay={0.6} />
+            )}
+          </>
         )}
 
         {/* Durasi & Pacing */}
@@ -315,7 +351,20 @@ export default function TryoutResultView({
                     {onPracticeWeakTopic && (
                       <button
                         type="button"
-                        onClick={() => onPracticeWeakTopic(topic.kategori, topic.label)}
+                        onClick={() => {
+                          const targetSlug = isSkdMode
+                            ? topic.kategori
+                            : result.questions.find(
+                                (q) =>
+                                  q.kategori === topic.kategori &&
+                                  formatSubkategori(q.subkategori) === topic.label &&
+                                  q.moduleSlug
+                              )?.moduleSlug ??
+                              result.questions.find((q) => q.kategori === topic.kategori && q.moduleSlug)
+                                ?.moduleSlug ??
+                              topic.kategori;
+                          onPracticeWeakTopic(targetSlug, topic.label);
+                        }}
                         className="flex-shrink-0 px-2.5 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-[11px] inline-flex items-center gap-1 cursor-pointer"
                       >
                         <Play className="w-3 h-3" /> Latih

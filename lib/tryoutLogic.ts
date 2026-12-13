@@ -3,6 +3,7 @@ import {
   TryoutResult,
   TryoutMode,
   TryoutFocusCluster,
+  TryoutSectionScore,
   TRYOUT_FOCUS_BY_MODE,
   AnswerSlot,
   PASSING_GRADE,
@@ -10,9 +11,11 @@ import {
   TRYOUT_MODE_INFO,
   FORMASI_PASSING_RULES,
   TryoutSesiRingkas,
+  isSkdTryoutMode,
+  getPackSlugsForTryoutMode,
 } from './tryoutTypes';
 import type { Formasi, Kategori } from './types';
-import { formatSubkategori, isPlayableQuestion } from './gameLogic';
+import { formatSubkategori, hasWeightedOptionScores, isPlayableQuestion } from './gameLogic';
 
 /** Fisher-Yates unbiased shuffle */
 export function shuffleArray<T>(items: readonly T[], rng: () => number = Math.random): T[] {
@@ -24,14 +27,20 @@ export function shuffleArray<T>(items: readonly T[], rng: () => number = Math.ra
   return arr;
 }
 
+export function getQuestionMaxScore(
+  question: Pick<TryoutQuestion, 'kategori' | 'scoreScale' | 'tkpScores'>
+): number {
+  return question.scoreScale === '1-4' ? 4 : 5;
+}
+
 // ── Hitung skor satu soal ──────────────────────────────
 export function hitungSkorSoal(
   question: TryoutQuestion,
   jawaban: string | null
 ): number {
   if (!jawaban) return 0;
-  if (question.kategori === 'TKP' && question.tkpScores) {
-    return question.tkpScores[jawaban as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 1;
+  if (hasWeightedOptionScores(question) && question.tkpScores) {
+    return question.tkpScores[jawaban as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 0;
   }
   return jawaban === question.jawaban ? 5 : 0;
 }
@@ -62,12 +71,29 @@ export interface PassingEvaluationResult {
   lulusSemua: boolean;
 }
 
-/** Infer TryoutMode when only pillar question counts are known. */
+/** Infer TryoutMode when question counts (and optionally moduleSlugs) are known. */
 export function inferTryoutModeFromCounts(
   countTWK: number,
   countTIU: number,
-  countTKP: number
+  countTKP: number,
+  questions?: readonly Pick<TryoutQuestion, 'moduleSlug' | 'kategori'>[]
 ): TryoutMode {
+  if (questions && questions.length > 0) {
+    const slugs = new Set(questions.map((q) => q.moduleSlug).filter((s): s is string => Boolean(s)));
+    if (slugs.size > 0) {
+      if (slugs.has('pppk-teknis-pendidikan')) return 'pppk-pendidikan';
+      if (slugs.has('pppk-teknis-kesehatan')) return 'pppk-kesehatan';
+      if (slugs.has('pppk-teknis-administrasi')) return 'pppk-administrasi';
+      if (slugs.has('pppk-manajerial') && slugs.has('pppk-sosiokultural') && slugs.has('pppk-wawancara')) {
+        return 'pppk-mansoswa';
+      }
+      if (slugs.has('stan-tpa') && slugs.has('stan-tbi')) return 'stan-full';
+      const only = Array.from(slugs)[0];
+      if (only in TRYOUT_MODE_INFO) {
+        return only as TryoutMode;
+      }
+    }
+  }
   if (countTWK === 10 && countTIU === 12 && countTKP === 15) return 'mini';
   if (countTWK > 0 && countTIU === 0 && countTKP === 0) return 'twk';
   if (countTIU > 0 && countTWK === 0 && countTKP === 0) return 'tiu';
@@ -132,6 +158,205 @@ export function evaluateTryoutPassingGrade(
   };
 }
 
+export interface EvaluatedTryoutSummary {
+  skorTWK: number;
+  skorTIU: number;
+  skorTKP: number;
+  skorTotal: number;
+  maxTWK: number;
+  maxTIU: number;
+  maxTKP: number;
+  totalMaxSkor: number;
+  passingGradeTWK: number | null;
+  passingGradeTIU: number | null;
+  passingGradeTKP: number | null;
+  passingGradeTotal: number | null;
+  lulusTWK: boolean;
+  lulusTIU: boolean;
+  lulusTKP: boolean;
+  lulusTotal: boolean;
+  lulusSemua: boolean;
+  mode: TryoutMode;
+  formasi: Formasi;
+  totalBenar: number;
+  totalSalah: number;
+  totalKosong: number;
+  sectionBreakdown?: TryoutSectionScore[];
+  passingRuleLabel?: string;
+}
+
+/**
+ * Evaluasi skor & kelulusan otoritatif bersama (dipakai identik oleh client maupun server).
+ * Mendukung mode SKD BKN (3 pilar + formasi) serta mode Multi-Track (PPPK 1–4/Teknis, Kedinasan, SKB).
+ */
+export function evaluateTryoutSessionScores(
+  questions: readonly TryoutQuestion[],
+  answerByIndex: ReadonlyMap<number, string | null>,
+  options?: { mode?: TryoutMode; formasi?: Formasi }
+): EvaluatedTryoutSummary {
+  let skorTWK = 0;
+  let skorTIU = 0;
+  let skorTKP = 0;
+  let maxTWK = 0;
+  let maxTIU = 0;
+  let maxTKP = 0;
+  let totalBenar = 0;
+  let totalSalah = 0;
+  let totalKosong = 0;
+  let countTWK = 0;
+  let countTIU = 0;
+  let countTKP = 0;
+
+  const perModuleBucket = new Map<
+    string,
+    { skor: number; maxSkor: number; count: number }
+  >();
+
+  questions.forEach((q, idx) => {
+    const qMax = getQuestionMaxScore(q);
+    if (q.kategori === 'TWK') {
+      countTWK += 1;
+      maxTWK += qMax;
+    } else if (q.kategori === 'TIU') {
+      countTIU += 1;
+      maxTIU += qMax;
+    } else {
+      countTKP += 1;
+      maxTKP += qMax;
+    }
+
+    const chosen = answerByIndex.get(idx) ?? null;
+    let skor = 0;
+    if (!chosen) {
+      totalKosong += 1;
+    } else {
+      skor = hitungSkorSoal(q, chosen);
+      if (q.kategori === 'TWK') skorTWK += skor;
+      else if (q.kategori === 'TIU') skorTIU += skor;
+      else skorTKP += skor;
+
+      if (hasWeightedOptionScores(q)) {
+        totalBenar += 1;
+      } else if (skor > 0) {
+        totalBenar += 1;
+      } else {
+        totalSalah += 1;
+      }
+    }
+
+    if (q.moduleSlug) {
+      const prev = perModuleBucket.get(q.moduleSlug) ?? { skor: 0, maxSkor: 0, count: 0 };
+      prev.skor += skor;
+      prev.maxSkor += qMax;
+      prev.count += 1;
+      perModuleBucket.set(q.moduleSlug, prev);
+    }
+  });
+
+  const skorTotal = skorTWK + skorTIU + skorTKP;
+  const formasi: Formasi = options?.formasi ?? 'umum';
+  const inferredMode = inferTryoutModeFromCounts(countTWK, countTIU, countTKP, questions);
+  const hasNonSkdModule = questions.some(
+    (q) =>
+      Boolean(q.moduleSlug) &&
+      q.moduleSlug !== 'twk' &&
+      q.moduleSlug !== 'tiu' &&
+      q.moduleSlug !== 'tkp'
+  );
+  const resolvedMode: TryoutMode = hasNonSkdModule
+    ? inferredMode
+    : (options?.mode ?? inferredMode);
+  const modeCfg = TRYOUT_MODE_INFO[resolvedMode];
+
+  if (isSkdTryoutMode(resolvedMode)) {
+    const evaluation = evaluateTryoutPassingGrade({
+      skorTWK,
+      skorTIU,
+      skorTKP,
+      countTWK,
+      countTIU,
+      countTKP,
+      formasi,
+    });
+    return {
+      skorTWK,
+      skorTIU,
+      skorTKP,
+      skorTotal,
+      maxTWK: evaluation.maxTWK,
+      maxTIU: evaluation.maxTIU,
+      maxTKP: evaluation.maxTKP,
+      totalMaxSkor: evaluation.totalMaxSkor,
+      passingGradeTWK: evaluation.passingGradeTWK,
+      passingGradeTIU: evaluation.passingGradeTIU,
+      passingGradeTKP: evaluation.passingGradeTKP,
+      passingGradeTotal: evaluation.passingGradeTotal,
+      lulusTWK: evaluation.lulusTWK,
+      lulusTIU: evaluation.lulusTIU,
+      lulusTKP: evaluation.lulusTKP,
+      lulusTotal: evaluation.lulusTotal,
+      lulusSemua: evaluation.lulusSemua,
+      mode: resolvedMode,
+      formasi,
+      totalBenar,
+      totalSalah,
+      totalKosong,
+    };
+  }
+
+  const sectionBreakdown: TryoutSectionScore[] = [];
+  for (const quota of modeCfg?.moduleQuotas ?? []) {
+    const bucket = perModuleBucket.get(quota.packSlug);
+    if (!bucket || bucket.count === 0) continue;
+    const passingGrade =
+      quota.minPct !== null ? Math.round(bucket.maxSkor * quota.minPct) : null;
+    const lulus = passingGrade === null || bucket.skor >= passingGrade;
+    sectionBreakdown.push({
+      key: quota.sectionKey,
+      label: quota.label,
+      skor: bucket.skor,
+      maxSkor: bucket.maxSkor,
+      passingGrade,
+      lulus,
+      questionCount: bucket.count,
+      color: quota.color,
+    });
+  }
+
+  const totalMaxSkor = maxTWK + maxTIU + maxTKP;
+  const lulusSemua =
+    sectionBreakdown.length > 0
+      ? sectionBreakdown.every((sec) => sec.lulus)
+      : totalMaxSkor > 0 && skorTotal >= Math.round(totalMaxSkor * 0.6);
+
+  return {
+    skorTWK,
+    skorTIU,
+    skorTKP,
+    skorTotal,
+    maxTWK,
+    maxTIU,
+    maxTKP,
+    totalMaxSkor,
+    passingGradeTWK: null,
+    passingGradeTIU: null,
+    passingGradeTKP: null,
+    passingGradeTotal: null,
+    lulusTWK: true,
+    lulusTIU: true,
+    lulusTKP: true,
+    lulusTotal: lulusSemua,
+    lulusSemua,
+    mode: resolvedMode,
+    formasi,
+    totalBenar,
+    totalSalah,
+    totalKosong,
+    sectionBreakdown,
+    passingRuleLabel: modeCfg?.passingSummary,
+  };
+}
+
 // ── Hitung hasil lengkap sesi ──────────────────────────
 export function hitungHasilSesi(
   questions: TryoutQuestion[],
@@ -141,81 +366,41 @@ export function hitungHasilSesi(
   sessionId: string,
   options?: { mode?: TryoutMode; formasi?: Formasi }
 ): TryoutResult {
-  let skorTWK = 0, skorTIU = 0, skorTKP = 0;
-  let totalBenar = 0, totalSalah = 0, totalKosong = 0;
-  let countTWK = 0, countTIU = 0, countTKP = 0;
-
-  const answerByIndex = new Map<number, AnswerSlot>();
+  const answerByIndex = new Map<number, string | null>();
   for (const slot of answers) {
-    answerByIndex.set(slot.questionIndex, slot);
+    answerByIndex.set(slot.questionIndex, slot.answer ?? null);
   }
 
-  questions.forEach((q, idx) => {
-    if (q.kategori === 'TWK') countTWK += 1;
-    else if (q.kategori === 'TIU') countTIU += 1;
-    else if (q.kategori === 'TKP') countTKP += 1;
-
-    const slot = answerByIndex.get(idx);
-    const chosen = slot?.answer ?? null;
-    if (!chosen) {
-      totalKosong++;
-      return;
-    }
-
-    const skor = hitungSkorSoal(q, chosen);
-    if (q.kategori === 'TWK') skorTWK += skor;
-    else if (q.kategori === 'TIU') skorTIU += skor;
-    else if (q.kategori === 'TKP') skorTKP += skor;
-
-    if (q.kategori === 'TKP') {
-      // TKP tidak ada salah, selalu bernilai 1..5
-      totalBenar++;
-    } else if (skor > 0) {
-      totalBenar++;
-    } else {
-      totalSalah++;
-    }
-  });
-
-  const skorTotal = skorTWK + skorTIU + skorTKP;
-  const formasi: Formasi = options?.formasi ?? 'umum';
-  const mode: TryoutMode = options?.mode ?? inferTryoutModeFromCounts(countTWK, countTIU, countTKP);
-  const evaluation = evaluateTryoutPassingGrade({
-    skorTWK,
-    skorTIU,
-    skorTKP,
-    countTWK,
-    countTIU,
-    countTKP,
-    formasi,
-  });
+  const evaluated = evaluateTryoutSessionScores(questions, answerByIndex, options);
 
   return {
     sessionId,
     nickname,
     tanggal: new Date().toISOString(),
-    skorTWK,
-    skorTIU,
-    skorTKP,
-    skorTotal,
-    maxTWK: evaluation.maxTWK,
-    maxTIU: evaluation.maxTIU,
-    maxTKP: evaluation.maxTKP,
-    lulusTWK: evaluation.lulusTWK,
-    lulusTIU: evaluation.lulusTIU,
-    lulusTKP: evaluation.lulusTKP,
-    lulusSemua: evaluation.lulusSemua,
-    mode,
-    formasi,
-    passingGradeTWK: evaluation.passingGradeTWK,
-    passingGradeTIU: evaluation.passingGradeTIU,
-    passingGradeTKP: evaluation.passingGradeTKP,
-    passingGradeTotal: evaluation.passingGradeTotal,
-    totalMaxSkor: evaluation.totalMaxSkor,
-    lulusTotal: evaluation.lulusTotal,
-    totalBenar,
-    totalSalah,
-    totalKosong,
+    skorTWK: evaluated.skorTWK,
+    skorTIU: evaluated.skorTIU,
+    skorTKP: evaluated.skorTKP,
+    skorTotal: evaluated.skorTotal,
+    maxTWK: evaluated.maxTWK,
+    maxTIU: evaluated.maxTIU,
+    maxTKP: evaluated.maxTKP,
+    lulusTWK: evaluated.lulusTWK,
+    lulusTIU: evaluated.lulusTIU,
+    lulusTKP: evaluated.lulusTKP,
+    lulusSemua: evaluated.lulusSemua,
+    mode: evaluated.mode,
+    formasi: evaluated.formasi,
+    passingGradeTWK: evaluated.passingGradeTWK,
+    passingGradeTIU: evaluated.passingGradeTIU,
+    passingGradeTKP: evaluated.passingGradeTKP,
+    passingGradeTotal: evaluated.passingGradeTotal,
+    totalMaxSkor: evaluated.totalMaxSkor,
+    lulusTotal: evaluated.lulusTotal,
+    sectionBreakdown: evaluated.sectionBreakdown,
+    passingRuleLabel: evaluated.passingRuleLabel,
+    totalBenar: evaluated.totalBenar,
+    totalSalah: evaluated.totalSalah,
+    totalKosong: evaluated.totalKosong,
     durasiDetik,
     answers,
     questions,
@@ -445,6 +630,96 @@ export function selectStratifiedPilarQuestions<
   };
 }
 
+/**
+ * Seleksi soal multi-track dari pool/shard sesuai moduleQuotas (PPPK, Kedinasan, SKB, Psikotes).
+ * Menghindari pengulangan ID dalam `usedIds` sambil merotasikan subtopik agar sebaran soal merata.
+ */
+export function selectMultiTrackQuestions<
+  T extends Pick<TryoutQuestion, 'id' | 'kategori' | 'subkategori' | 'moduleSlug'>,
+>(
+  pool: readonly T[],
+  mode: TryoutMode,
+  opts?: {
+    usedIds?: ReadonlySet<string>;
+    rng?: () => number;
+  }
+): { picked: T[]; resetPackSlugs: string[] } {
+  const cfg = TRYOUT_MODE_INFO[mode];
+  if (!cfg?.moduleQuotas?.length) {
+    return { picked: [], resetPackSlugs: [] };
+  }
+
+  const rng = opts?.rng ?? Math.random;
+  const usedIds = opts?.usedIds ?? new Set<string>();
+  const selected: T[] = [];
+  const resetPackSlugs: string[] = [];
+
+  for (const quota of cfg.moduleQuotas) {
+    const modItems = pool.filter((q) => q.moduleSlug === quota.packSlug);
+    if (modItems.length === 0) continue;
+
+    const freshItems = modItems.filter((q) => !usedIds.has(q.id));
+    const needsReset = freshItems.length < quota.count;
+    if (needsReset) resetPackSlugs.push(quota.packSlug);
+
+    const candidatePool = needsReset ? modItems : freshItems;
+    selected.push(...pickRoundRobinBySubtopic(candidatePool, quota.count, rng));
+  }
+
+  return { picked: selected, resetPackSlugs };
+}
+
+const ID_PREFIX_PACK_RULES: readonly [RegExp, string][] = [
+  [/^pppk-man/i, 'pppk-manajerial'],
+  [/^pppk-sos/i, 'pppk-sosiokultural'],
+  [/^pppk-waw/i, 'pppk-wawancara'],
+  [/^pppk-(?:tpend|pend)/i, 'pppk-teknis-pendidikan'],
+  [/^pppk-(?:tkes|kes)/i, 'pppk-teknis-kesehatan'],
+  [/^pppk-(?:tadm|adm)/i, 'pppk-teknis-administrasi'],
+  [/^(?:skb-matstat|matstat-gen)/i, 'skb-matstat'],
+  [/^(?:skb-komp|skb-komp)/i, 'skb-komputer'],
+  [/^skb-hayat/i, 'skb-hayat'],
+  [/^skb-sosbud/i, 'skb-sosbud'],
+  [/^(?:psi-|psi-gen)/i, 'skb-psikotes'],
+  [/^stan-tpa/i, 'stan-tpa'],
+  [/^stan-tbi/i, 'stan-tbi'],
+  [/^(?:stis-math|stis-gen)/i, 'stis-math'],
+];
+
+/** Menyimpulkan slug shard publik yang dibutuhkan untuk memuat ulang daftar ID soal Tryout. */
+export function inferPackSlugsFromQuestionIds(
+  questionIds: readonly string[],
+  modeHint?: TryoutMode
+): string[] {
+  const slugs = new Set<string>(modeHint ? getPackSlugsForTryoutMode(modeHint) : []);
+  let needsSkd = false;
+
+  for (const id of questionIds) {
+    let matched = false;
+    for (const [pattern, slug] of ID_PREFIX_PACK_RULES) {
+      if (pattern.test(id)) {
+        slugs.add(slug);
+        matched = true;
+        break;
+      }
+    }
+    if (!matched && !id.startsWith('ORIG-EXTRA-')) {
+      needsSkd = true;
+    }
+  }
+
+  if (needsSkd) {
+    slugs.add('twk');
+    slugs.add('tiu');
+    slugs.add('tkp');
+  }
+
+  if (slugs.size === 0) {
+    return ['twk', 'tiu', 'tkp'];
+  }
+  return Array.from(slugs);
+}
+
 // ── Seleksi soal sesuai mode dari pool ──────────────────
 // Fase 1: Gunakan soal lokal, tracking via localStorage
 export function selectQuestionsLocal(
@@ -462,32 +737,48 @@ export function selectQuestionsLocal(
   } catch { history = []; }
 
   let historySet = new Set(history);
-  const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
   const playable = allQuestions.filter(isPlayableQuestion);
 
-  const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
-    const res = selectStratifiedPilarQuestions(playable, kat, count, {
-      usedIds: historySet,
-      focusCluster,
-    });
-    if (res.usedReset) {
-      const pilarIds = new Set(playable.filter((q) => q.kategori === kat).map((q) => q.id));
-      historySet = new Set([...historySet].filter((id) => !pilarIds.has(id)));
+  let selected: TryoutQuestion[] = [];
+  if (!isSkdTryoutMode(mode)) {
+    const multi = selectMultiTrackQuestions(playable, mode, { usedIds: historySet });
+    selected = multi.picked;
+    if (multi.resetPackSlugs.length > 0) {
+      const resetIds = new Set(
+        playable.filter((q) => q.moduleSlug && multi.resetPackSlugs.includes(q.moduleSlug)).map((q) => q.id)
+      );
+      historySet = new Set([...historySet].filter((id) => !resetIds.has(id)));
     }
-    return res.picked;
-  };
+  } else {
+    const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
+    const skdPool = playable.filter(
+      (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
+    );
 
-  const selectedTWK = pickPilar('TWK', composition.TWK);
-  const selectedTIU = pickPilar('TIU', composition.TIU);
-  const selectedTKP = pickPilar('TKP', composition.TKP);
-  const selected = [...selectedTWK, ...selectedTIU, ...selectedTKP];
+    const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
+      const res = selectStratifiedPilarQuestions(skdPool, kat, count, {
+        usedIds: historySet,
+        focusCluster,
+      });
+      if (res.usedReset) {
+        const pilarIds = new Set(skdPool.filter((q) => q.kategori === kat).map((q) => q.id));
+        historySet = new Set([...historySet].filter((id) => !pilarIds.has(id)));
+      }
+      return res.picked;
+    };
+
+    const selectedTWK = pickPilar('TWK', composition.TWK);
+    const selectedTIU = pickPilar('TIU', composition.TIU);
+    const selectedTKP = pickPilar('TKP', composition.TKP);
+    // Urutan simulasi BKN: TWK dulu, TIU, lalu TKP
+    selected = [...selectedTWK, ...selectedTIU, ...selectedTKP];
+  }
 
   const newHistory = [...new Set([...historySet, ...selected.map((q) => q.id)])];
   try {
     localStorage.setItem(historyKey, JSON.stringify(newHistory));
   } catch { /* ignore */ }
 
-  // Urutan simulasi BKN: TWK dulu, TIU, lalu TKP
   return selected;
 }
 

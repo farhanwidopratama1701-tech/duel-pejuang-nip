@@ -5,7 +5,8 @@ import type {
   QuestionPackSlug,
   StudyCatalogManifest,
 } from './types';
-import type { TryoutQuestion } from './tryoutTypes';
+import { getPackSlugsForTryoutMode, type TryoutMode, type TryoutQuestion } from './tryoutTypes';
+import { inferPackSlugsFromQuestionIds } from './tryoutLogic';
 
 const IDB_DB_NAME = 'duel-pejuang-nip-bank';
 const IDB_STORE_NAME = 'packs';
@@ -63,6 +64,9 @@ export function toTryoutQuestions(list: readonly Question[]): TryoutQuestion[] {
       jawaban: q.jawaban,
       pembahasan: q.pembahasan,
       tkpScores: q.tkpScores,
+      ...(q.examTrack ? { examTrack: q.examTrack } : {}),
+      ...(q.moduleSlug ? { moduleSlug: q.moduleSlug } : {}),
+      ...(q.scoreScale ? { scoreScale: q.scoreScale } : {}),
     }));
 }
 
@@ -501,4 +505,47 @@ export async function loadModulePackQuestions(slug: string): Promise<Question[]>
 
   pendingModulePackPromises.set(slug, promise);
   return promise;
+}
+
+function dedupeQuestionsById(lists: readonly (readonly Question[])[]): Question[] {
+  const byId = new Map<string, Question>();
+  for (const list of lists) {
+    for (const q of list) {
+      if (!byId.has(q.id)) byId.set(q.id, q);
+    }
+  }
+  return Array.from(byId.values());
+}
+
+/**
+ * Muat pool soal lengkap langsung dari shard modul yang sesuai dengan mode Tryout
+ * (mis. 15.000 SKD dari {twk,tiu,tkp}.json atau paket PPPK / Kedinasan / SKB).
+ */
+export async function loadQuestionsForTryoutMode(mode: TryoutMode = 'full'): Promise<Question[]> {
+  const slugs = getPackSlugsForTryoutMode(mode);
+  const shardLists = await Promise.all(slugs.map((slug) => loadModulePackQuestions(slug)));
+  const merged = dedupeQuestionsById(shardLists);
+  if (merged.length > 0) return merged;
+
+  const fallbackLists = await Promise.all([loadQuestionBank(), loadExtraTrackQuestions()]);
+  return dedupeQuestionsById(fallbackLists);
+}
+
+/**
+ * Muat soal berdasarkan daftar ID (mis. untuk Bedah Soal riwayat & fallback submit offline).
+ */
+export async function loadQuestionsForIds(
+  questionIds: readonly string[],
+  modeHint?: TryoutMode
+): Promise<Question[]> {
+  if (questionIds.length === 0) return [];
+  const slugs = inferPackSlugsFromQuestionIds(questionIds, modeHint);
+  const shardLists = await Promise.all(slugs.map((slug) => loadModulePackQuestions(slug)));
+  const needExtra = questionIds.some((id) => id.startsWith('ORIG-EXTRA-'));
+  const extraList = needExtra ? await loadExtraTrackQuestions() : [];
+  const merged = dedupeQuestionsById([...shardLists, extraList]);
+  if (merged.length > 0) return merged;
+
+  const fallbackLists = await Promise.all([loadQuestionBank(), loadExtraTrackQuestions()]);
+  return dedupeQuestionsById(fallbackLists);
 }

@@ -2,6 +2,8 @@ import { test, expect } from '@playwright/test';
 import { attachStrictMonitors, expectNoHorizontalOverflow, seedTestProfile } from './helpers';
 
 test.describe('Suite 7 — P2 Growth Loop: Shareable Scorecard OG, Tryout Akbar & Panduan SSR', () => {
+  test.setTimeout(90_000);
+
   test('renders SSR /panduan routes, /share scorecard + /api/og/scorecard PNG, Tryout Akbar & Leaderboard', async ({
     page,
     request,

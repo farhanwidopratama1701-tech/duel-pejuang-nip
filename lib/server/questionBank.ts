@@ -4,16 +4,21 @@ import questionsData from '@/data/questions.json';
 import extraTracksData from '@/data/extraTracks.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import {
-  evaluateTryoutPassingGrade,
-  inferTryoutModeFromCounts,
+  evaluateTryoutSessionScores,
+  inferPackSlugsFromQuestionIds,
+  selectMultiTrackQuestions,
   selectStratifiedPilarQuestions,
 } from '@/lib/tryoutLogic';
 import { isValidAkbarEditionKey, selectAkbarExamQuestions } from '@/lib/tryoutAkbar';
 import {
   TRYOUT_MODE_INFO,
+  getPackSlugsForTryoutMode,
+  isSkdTryoutMode,
+  isValidTryoutMode,
   type TryoutFocusCluster,
   type TryoutMode,
   type TryoutQuestion,
+  type TryoutSectionScore,
 } from '@/lib/tryoutTypes';
 import type {
   Question,
@@ -29,7 +34,6 @@ import type {
 const VALID_OPTIONS = new Set(['A', 'B', 'C', 'D', 'E']);
 const VALID_FORMASI = new Set<Formasi>(['cumlaude', 'umum', 'daerah']);
 const VALID_BOT_DIFF = new Set<BotDifficulty>(['magang', 'pns', 'eselon']);
-const VALID_TRYOUT_MODE = new Set<TryoutMode>(['full', 'mini', 'twk', 'tiu', 'tkp']);
 
 const QUESTION_MAP = new Map<string, Question>();
 const PLAYABLE_QUESTIONS: Question[] = [];
@@ -55,11 +59,121 @@ const EXTRA_BY_MODULE = new Map<string, Question[]>();
 for (const raw of extraTracksData as Question[]) {
   if (!isPlayableQuestion(raw)) continue;
   EXTRA_TRACK_QUESTIONS.push(raw);
+  if (!QUESTION_MAP.has(raw.id)) {
+    QUESTION_MAP.set(raw.id, raw);
+  }
   if (raw.moduleSlug) {
     const bucket = EXTRA_BY_MODULE.get(raw.moduleSlug) ?? [];
     bucket.push(raw);
     EXTRA_BY_MODULE.set(raw.moduleSlug, bucket);
   }
+}
+
+const MAX_CACHED_SERVER_PACKS = 8;
+const SERVER_PACK_CACHE = new Map<string, Question[]>();
+const SERVER_PACK_BY_ID = new Map<string, Map<string, Question>>();
+const VALID_PACK_SLUGS = new Set([
+  'twk',
+  'tiu',
+  'tkp',
+  'pppk-manajerial',
+  'pppk-sosiokultural',
+  'pppk-wawancara',
+  'pppk-teknis-pendidikan',
+  'pppk-teknis-kesehatan',
+  'pppk-teknis-administrasi',
+  'skb-psikotes',
+  'skb-matstat',
+  'skb-komputer',
+  'skb-hayat',
+  'skb-sosbud',
+  'stan-tpa',
+  'stan-tbi',
+  'stis-math',
+]);
+
+function storeServerPackCache(slug: string, list: Question[]): Question[] {
+  if (SERVER_PACK_CACHE.has(slug)) {
+    SERVER_PACK_CACHE.delete(slug);
+    SERVER_PACK_BY_ID.delete(slug);
+  } else if (SERVER_PACK_CACHE.size >= MAX_CACHED_SERVER_PACKS) {
+    const oldestKey = SERVER_PACK_CACHE.keys().next().value;
+    if (oldestKey) {
+      SERVER_PACK_CACHE.delete(oldestKey);
+      SERVER_PACK_BY_ID.delete(oldestKey);
+    }
+  }
+  const byId = new Map<string, Question>();
+  for (const q of list) byId.set(q.id, q);
+  SERVER_PACK_CACHE.set(slug, list);
+  SERVER_PACK_BY_ID.set(slug, byId);
+  return list;
+}
+
+function getFallbackPackQuestions(slug: string): Question[] {
+  if (slug === 'twk' || slug === 'tiu' || slug === 'tkp') {
+    return PLAYABLE_BY_PACK[slug];
+  }
+  return EXTRA_BY_MODULE.get(slug) ?? [];
+}
+
+function readPackFromDiskSync(slug: string): Question[] | null {
+  if (!VALID_PACK_SLUGS.has(slug)) return null;
+  const cached = SERVER_PACK_CACHE.get(slug);
+  if (cached) return cached;
+  try {
+    const filePath = path.resolve(process.cwd(), 'public', 'data', 'packs', `${slug}.json`);
+    if (!fs.existsSync(filePath)) return null;
+    const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8')) as Question[];
+    if (!Array.isArray(parsed) || parsed.length === 0) return null;
+    const playable = parsed.filter(isPlayableQuestion);
+    if (playable.length === 0) return null;
+    return storeServerPackCache(slug, playable);
+  } catch {
+    return null;
+  }
+}
+
+async function fetchPackFromRequestOrigin(slug: string, req?: Request): Promise<Question[] | null> {
+  if (!VALID_PACK_SLUGS.has(slug) || !req) return null;
+  try {
+    const targetUrl = new URL(`/data/packs/${encodeURIComponent(slug)}.json`, req.url).toString();
+    const headers: Record<string, string> = {};
+    const cookie = req.headers.get('cookie');
+    const bypass = req.headers.get('x-vercel-protection-bypass');
+    if (cookie) headers.cookie = cookie;
+    if (bypass) headers['x-vercel-protection-bypass'] = bypass;
+
+    const res = await fetch(targetUrl, {
+      method: 'GET',
+      headers,
+      signal: AbortSignal.timeout(8_000),
+    });
+    if (!res.ok) return null;
+    const parsed = (await res.json()) as Question[];
+    if (!Array.isArray(parsed) || parsed.length === 0) return null;
+    const playable = parsed.filter(isPlayableQuestion);
+    if (playable.length === 0) return null;
+    return storeServerPackCache(slug, playable);
+  } catch {
+    return null;
+  }
+}
+
+export async function loadServerPackQuestions(slug: string, req?: Request): Promise<Question[]> {
+  const fromDisk = readPackFromDiskSync(slug);
+  if (fromDisk) return fromDisk;
+  const fromCdn = await fetchPackFromRequestOrigin(slug, req);
+  if (fromCdn) return fromCdn;
+  return getFallbackPackQuestions(slug);
+}
+
+function getServerQuestionFromLoadedPacks(id: string): Question | undefined {
+  for (const byId of SERVER_PACK_BY_ID.values()) {
+    const hit = byId.get(id);
+    if (hit) return hit;
+  }
+  return QUESTION_MAP.get(id);
 }
 
 const QUESTION_BANK_VERSION = `skd-${PLAYABLE_QUESTIONS.length}-${PLAYABLE_BY_PACK.twk.length}-${PLAYABLE_BY_PACK.tiu.length}-${PLAYABLE_BY_PACK.tkp.length}-ext-${EXTRA_TRACK_QUESTIONS.length}`;
@@ -144,6 +258,9 @@ export function sanitizeQuestionForExam(q: Question): TryoutQuestion {
     jawaban: null,
     pembahasan: '',
     tkpScores: null,
+    ...(q.examTrack ? { examTrack: q.examTrack } : {}),
+    ...(q.moduleSlug ? { moduleSlug: q.moduleSlug } : {}),
+    ...(q.scoreScale ? { scoreScale: q.scoreScale } : {}),
   };
 }
 
@@ -153,34 +270,47 @@ export interface ReviewAnswerKeyPayload {
   tkpScores: Question['tkpScores'];
 }
 
-export function isValidTryoutMode(value: unknown): value is TryoutMode {
-  return typeof value === 'string' && VALID_TRYOUT_MODE.has(value as TryoutMode);
-}
+export { isValidTryoutMode };
 
-export function selectExamQuestionsFromServer(
-  usedIds: Set<string> = new Set(),
-  mode: TryoutMode = 'full',
-  focusCluster: TryoutFocusCluster = 'all',
+function selectExamFromLoadedPool(
+  pool: readonly Question[],
+  usedIds: Set<string>,
+  mode: TryoutMode,
+  focusCluster: TryoutFocusCluster,
   akbarEdition?: string
 ): {
   selected: TryoutQuestion[];
   resetCategories: Kategori[];
 } {
   if (akbarEdition && isValidAkbarEditionKey(akbarEdition)) {
+    const skdPool = pool.filter(
+    (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
+  );
     return {
-      selected: selectAkbarExamQuestions(PLAYABLE_QUESTIONS, akbarEdition).map((raw) =>
+      selected: selectAkbarExamQuestions(skdPool, akbarEdition).map((raw) =>
         sanitizeQuestionForExam(raw as Question)
       ),
       resetCategories: [],
     };
   }
 
+  if (!isSkdTryoutMode(mode)) {
+    const multi = selectMultiTrackQuestions(pool, mode, { usedIds });
+    return {
+      selected: multi.picked.map((raw) => sanitizeQuestionForExam(raw as Question)),
+      resetCategories: [],
+    };
+  }
+
+  const skdPool = pool.filter(
+    (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
+  );
   const resetCategories: Kategori[] = [];
   const composition = (TRYOUT_MODE_INFO[mode] ?? TRYOUT_MODE_INFO.full).composition;
 
   const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
     if (count <= 0) return [];
-    const { picked, usedReset } = selectStratifiedPilarQuestions(PLAYABLE_QUESTIONS, kat, count, {
+    const { picked, usedReset } = selectStratifiedPilarQuestions(skdPool, kat, count, {
       usedIds,
       focusCluster,
     });
@@ -198,12 +328,60 @@ export function selectExamQuestionsFromServer(
   };
 }
 
+export function selectExamQuestionsFromServer(
+  usedIds: Set<string> = new Set(),
+  mode: TryoutMode = 'full',
+  focusCluster: TryoutFocusCluster = 'all',
+  akbarEdition?: string
+): {
+  selected: TryoutQuestion[];
+  resetCategories: Kategori[];
+} {
+  const effectiveMode: TryoutMode = akbarEdition ? 'full' : mode;
+  const pool = getPackSlugsForTryoutMode(effectiveMode).flatMap(
+    (slug) => readPackFromDiskSync(slug) ?? getFallbackPackQuestions(slug)
+  );
+  return selectExamFromLoadedPool(pool, usedIds, effectiveMode, focusCluster, akbarEdition);
+}
+
+export async function selectExamQuestionsFromServerAsync(
+  usedIds: Set<string> = new Set(),
+  mode: TryoutMode = 'full',
+  focusCluster: TryoutFocusCluster = 'all',
+  akbarEdition?: string,
+  req?: Request
+): Promise<{
+  selected: TryoutQuestion[];
+  resetCategories: Kategori[];
+}> {
+  const effectiveMode: TryoutMode = akbarEdition ? 'full' : mode;
+  const slugs = getPackSlugsForTryoutMode(effectiveMode);
+  const packLists = await Promise.all(slugs.map((slug) => loadServerPackQuestions(slug, req)));
+  return selectExamFromLoadedPool(
+    packLists.flat(),
+    usedIds,
+    effectiveMode,
+    focusCluster,
+    akbarEdition
+  );
+}
+
+function ensureSyncPacksLoadedForIds(questionIds: readonly string[], modeHint?: TryoutMode): void {
+  const hasMissing = questionIds.some((id) => !getServerQuestionFromLoadedPacks(id));
+  if (!hasMissing) return;
+  for (const slug of inferPackSlugsFromQuestionIds(questionIds, modeHint)) {
+    readPackFromDiskSync(slug);
+  }
+}
+
 export function getReviewKeysForQuestionIds(
-  questionIds: readonly string[]
+  questionIds: readonly string[],
+  modeHint?: TryoutMode
 ): Record<string, ReviewAnswerKeyPayload> {
+  ensureSyncPacksLoadedForIds(questionIds, modeHint);
   const keys: Record<string, ReviewAnswerKeyPayload> = {};
   for (const id of questionIds) {
-    const q = QUESTION_MAP.get(id);
+    const q = getServerQuestionFromLoadedPacks(id);
     if (!q) continue;
     keys[id] = {
       jawaban: q.jawaban,
@@ -214,8 +392,21 @@ export function getReviewKeysForQuestionIds(
   return keys;
 }
 
+export async function getReviewKeysForQuestionIdsAsync(
+  questionIds: readonly string[],
+  modeHint?: TryoutMode,
+  req?: Request
+): Promise<Record<string, ReviewAnswerKeyPayload>> {
+  const hasMissing = questionIds.some((id) => !getServerQuestionFromLoadedPacks(id));
+  if (hasMissing) {
+    const slugs = inferPackSlugsFromQuestionIds(questionIds, modeHint);
+    await Promise.all(slugs.map((slug) => loadServerPackQuestions(slug, req)));
+  }
+  return getReviewKeysForQuestionIds(questionIds, modeHint);
+}
+
 export function getServerQuestion(id: string): Question | undefined {
-  return QUESTION_MAP.get(id);
+  return getServerQuestionFromLoadedPacks(id);
 }
 
 export function isValidFormasi(value: unknown): value is Formasi {
@@ -254,29 +445,39 @@ export interface AuthoritativeTryoutScore {
   totalBenar: number;
   totalSalah: number;
   totalKosong: number;
+  sectionBreakdown?: TryoutSectionScore[];
+  passingRuleLabel?: string;
   sanitizedAnswers: TryoutAnswerInput[];
 }
 
 export function scoreTryoutAuthoritatively(
   questionIds: unknown,
   rawAnswers: unknown,
-  formasi: Formasi = 'umum'
+  formasi: Formasi = 'umum',
+  modeHint?: TryoutMode
 ): { ok: true; score: AuthoritativeTryoutScore } | { ok: false; error: string } {
-  if (!Array.isArray(questionIds) || questionIds.length === 0 || questionIds.length > 150) {
+  if (!Array.isArray(questionIds) || questionIds.length === 0 || questionIds.length > 160) {
     return { ok: false, error: 'Daftar ID soal tryout tidak valid.' };
   }
 
+  const validStringIds: string[] = [];
   const seenQids = new Set<string>();
-  const resolvedQuestions: Question[] = [];
   for (const rawId of questionIds) {
     if (typeof rawId !== 'string' || seenQids.has(rawId)) {
       return { ok: false, error: 'Terdapat ID soal duplikat atau tidak valid.' };
     }
-    const q = QUESTION_MAP.get(rawId);
-    if (!q || !isPlayableQuestion(q)) {
-      return { ok: false, error: `Soal "${String(rawId)}" tidak ditemukan atau tidak valid.` };
-    }
     seenQids.add(rawId);
+    validStringIds.push(rawId);
+  }
+
+  ensureSyncPacksLoadedForIds(validStringIds, modeHint);
+
+  const resolvedQuestions: TryoutQuestion[] = [];
+  for (const id of validStringIds) {
+    const q = getServerQuestionFromLoadedPacks(id);
+    if (!q || !isPlayableQuestion(q)) {
+      return { ok: false, error: `Soal "${id}" tidak ditemukan atau tidak valid.` };
+    }
     resolvedQuestions.push(q);
   }
 
@@ -297,83 +498,41 @@ export function scoreTryoutAuthoritatively(
     }
   }
 
-  let skorTWK = 0;
-  let skorTIU = 0;
-  let skorTKP = 0;
-  let totalBenar = 0;
-  let totalSalah = 0;
-  let totalKosong = 0;
-  let countTWK = 0;
-  let countTIU = 0;
-  let countTKP = 0;
+  const sanitizedAnswers: TryoutAnswerInput[] = resolvedQuestions.map((_, idx) => ({
+    questionIndex: idx,
+    answer: answerByIndex.get(idx) ?? null,
+  }));
 
-  const sanitizedAnswers: TryoutAnswerInput[] = resolvedQuestions.map((q, idx) => {
-    const chosen = answerByIndex.get(idx) ?? null;
-    if (q.kategori === 'TWK') countTWK += 1;
-    else if (q.kategori === 'TIU') countTIU += 1;
-    else countTKP += 1;
-
-    if (!chosen) {
-      totalKosong += 1;
-    } else if (q.kategori === 'TKP' && q.tkpScores) {
-      const pts = q.tkpScores[chosen as 'A' | 'B' | 'C' | 'D' | 'E'] ?? 1;
-      skorTKP += pts;
-      totalBenar += 1;
-    } else {
-      const correct = chosen === q.jawaban;
-      const pts = correct ? 5 : 0;
-      if (q.kategori === 'TWK') skorTWK += pts;
-      else if (q.kategori === 'TIU') skorTIU += pts;
-      else skorTKP += pts;
-
-      if (correct) totalBenar += 1;
-      else totalSalah += 1;
-    }
-
-    return { questionIndex: idx, answer: chosen };
-  });
-
-  const skorTotal = skorTWK + skorTIU + skorTKP;
   const resolvedFormasi: Formasi = isValidFormasi(formasi) ? formasi : 'umum';
-  const mode = inferTryoutModeFromCounts(countTWK, countTIU, countTKP);
-  const evaluation = evaluateTryoutPassingGrade({
-    skorTWK,
-    skorTIU,
-    skorTKP,
-    countTWK,
-    countTIU,
-    countTKP,
+  const evaluated = evaluateTryoutSessionScores(resolvedQuestions, answerByIndex, {
+    mode: modeHint,
     formasi: resolvedFormasi,
   });
 
   return {
     ok: true,
     score: {
-      skorTWK,
-      skorTIU,
-      skorTKP,
-      skorTotal,
-      maxTWK: evaluation.maxTWK,
-      maxTIU: evaluation.maxTIU,
-      maxTKP: evaluation.maxTKP,
-      totalMaxSkor: evaluation.totalMaxSkor,
-      passingGradeTWK: evaluation.passingGradeTWK,
-      passingGradeTIU: evaluation.passingGradeTIU,
-      passingGradeTKP: evaluation.passingGradeTKP,
-      passingGradeTotal: evaluation.passingGradeTotal,
-      lulusTWK: evaluation.lulusTWK,
-      lulusTIU: evaluation.lulusTIU,
-      lulusTKP: evaluation.lulusTKP,
-      lulusTotal: evaluation.lulusTotal,
-      lulusSemua: evaluation.lulusSemua,
-      mode,
-      formasi: resolvedFormasi,
-      totalBenar,
-      totalSalah,
-      totalKosong,
+      ...evaluated,
       sanitizedAnswers,
     },
   };
+}
+
+export async function scoreTryoutAuthoritativelyAsync(
+  questionIds: unknown,
+  rawAnswers: unknown,
+  formasi: Formasi = 'umum',
+  modeHint?: TryoutMode,
+  req?: Request
+): Promise<{ ok: true; score: AuthoritativeTryoutScore } | { ok: false; error: string }> {
+  if (Array.isArray(questionIds) && questionIds.every((id) => typeof id === 'string')) {
+    const hasMissing = questionIds.some((id) => !getServerQuestionFromLoadedPacks(id));
+    if (hasMissing) {
+      const slugs = inferPackSlugsFromQuestionIds(questionIds, modeHint);
+      await Promise.all(slugs.map((slug) => loadServerPackQuestions(slug, req)));
+    }
+  }
+  return scoreTryoutAuthoritatively(questionIds, rawAnswers, formasi, modeHint);
 }
 
 export interface DuelAnswerProofItem {

@@ -43,11 +43,11 @@ function buildOgQuery(params: ShareSearchParams): string {
     q.set('acc', String(clampInt(params.acc, 85, 0, 100)));
     q.set('dmg', String(clampInt(params.dmg, 120, 0, 9999)));
   } else {
-    q.set('total', String(clampInt(params.total, 360, 0, 550)));
-    q.set('max', String(clampInt(params.max, 550, 1, 550)));
-    q.set('twk', String(clampInt(params.twk, 90, 0, 150)));
-    q.set('tiu', String(clampInt(params.tiu, 100, 0, 175)));
-    q.set('tkp', String(clampInt(params.tkp, 170, 0, 225)));
+    q.set('total', String(clampInt(params.total, 360, 0, 1000)));
+    q.set('max', String(clampInt(params.max, 550, 1, 1000)));
+    q.set('twk', String(clampInt(params.twk, 90, 0, 500)));
+    q.set('tiu', String(clampInt(params.tiu, 100, 0, 500)));
+    q.set('tkp', String(clampInt(params.tkp, 170, 0, 500)));
     q.set('pass', params.pass === '1' ? '1' : '0');
   }
   return q.toString();
@@ -85,8 +85,8 @@ export async function generateMetadata({
     };
   }
 
-  const total = clampInt(sp.total, 360, 0, 550);
-  const max = clampInt(sp.max, 550, 1, 550);
+  const total = clampInt(sp.total, 360, 0, 1000);
+  const max = clampInt(sp.max, 550, 1, 1000);
   const title = `Skor Tryout CAT ${name}: ${total}/${max} | Duel Pejuang NIP`;
   const description = `Hasil simulasi Tryout CAT BKN ${name}: total ${total}/${max}. Uji kesiapanmu dan kalahkan skor ini secara gratis!`;
   return {
@@ -117,11 +117,11 @@ async function ShareCardBody({
   const name = cleanText(sp.name, 'Pejuang NIP', 24);
   const formasi = cleanText(sp.formasi, 'Umum', 18);
 
-  const total = clampInt(sp.total, 360, 0, 550);
-  const max = clampInt(sp.max, 550, 1, 550);
-  const twk = clampInt(sp.twk, 90, 0, 150);
-  const tiu = clampInt(sp.tiu, 100, 0, 175);
-  const tkp = clampInt(sp.tkp, 170, 0, 225);
+  const total = clampInt(sp.total, 360, 0, 1000);
+  const max = clampInt(sp.max, 550, 1, 1000);
+  const twk = clampInt(sp.twk, 90, 0, 500);
+  const tiu = clampInt(sp.tiu, 100, 0, 500);
+  const tkp = clampInt(sp.tkp, 170, 0, 500);
   const passed = sp.pass === '1';
 
   const won = sp.won === '1';
@@ -218,7 +218,7 @@ async function ShareCardBody({
           href="/latihan-soal"
           className="flex min-h-[46px] items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-[#18233d] px-5 py-3 font-display text-sm font-extrabold text-slate-200 hover:border-sky-400"
         >
-          Jelajahi 5.000 Bank Soal
+          Jelajahi 85.000 Bank Soal
         </Link>
       </div>
     </div>

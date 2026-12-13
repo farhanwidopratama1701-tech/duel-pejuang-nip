@@ -6,12 +6,12 @@
  */
 
 import { supabase } from './supabase';
-import type { AnswerSlot, TryoutFocusCluster, TryoutMode, TryoutQuestion, TryoutResult, TryoutSesiRingkas } from './tryoutTypes';
+import type { AnswerSlot, TryoutFocusCluster, TryoutMode, TryoutQuestion, TryoutResult, TryoutSectionScore, TryoutSesiRingkas } from './tryoutTypes';
 import { TRYOUT_MODE_INFO } from './tryoutTypes';
 import type { Formasi } from './types';
 import { saveSesiToLocal, loadSesiFromLocal, shuffleArray, hitungHasilSesi } from './tryoutLogic';
 import { getOrCreateUserId, isPlayableQuestion } from './gameLogic';
-import { loadQuestionBank } from './questionBankClient';
+import { loadQuestionsForIds } from './questionBankClient';
 
 // ── Konversi row DB → TryoutQuestion ──────────────────────
 function rowToQuestion(row: Record<string, unknown>): TryoutQuestion {
@@ -200,6 +200,8 @@ export interface TryoutServerScoreSummary {
   totalBenar: number;
   totalSalah: number;
   totalKosong: number;
+  sectionBreakdown?: TryoutSectionScore[];
+  passingRuleLabel?: string;
 }
 
 export function hydrateTryoutResultWithKeys(
@@ -250,7 +252,7 @@ export async function startTryoutExamFromServer(
 ): Promise<TryoutQuestion[] | null> {
   if (!userId) return null;
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 7000);
+  const timeoutId = setTimeout(() => controller.abort(), 20000);
   try {
     const res = await fetch('/api/tryout/start', {
       method: 'POST',
@@ -279,7 +281,7 @@ export async function saveSesiToDB(
   const uid = getOrCreateUserId();
   const effectiveFormasi = result.formasi ?? formasi;
   const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), 7000);
+  const timeoutId = setTimeout(() => controller.abort(), 20000);
 
   try {
     const res = await fetch('/api/tryout/submit', {
@@ -289,6 +291,7 @@ export async function saveSesiToDB(
         userId: uid,
         nickname: result.nickname,
         formasi: effectiveFormasi,
+        mode: result.mode,
         durasiDetik: result.durasiDetik,
         questionIds: result.questions.map((q) => q.id),
         answers: result.answers.map((a) => ({
@@ -321,7 +324,10 @@ export async function saveSesiToDB(
   const hasPlayableKeys = result.questions.some(isPlayableQuestion);
   if (!hasPlayableKeys) {
     try {
-      const bank = await loadQuestionBank();
+      const bank = await loadQuestionsForIds(
+        result.questions.map((q) => q.id),
+        result.mode
+      );
       const map: Record<string, TryoutServerReviewKey> = {};
       for (const q of bank) {
         map[q.id] = {
@@ -410,9 +416,13 @@ export async function loadSesiFromDB(nickname: string): Promise<TryoutSesiRingka
       if (localIdx >= 0) matchedLocalIndices.add(localIdx);
 
       const resolvedQuestionIds = questionIds?.length ? questionIds : localMatch?.questionIds;
-      const resolvedTotalMax =
-        localMatch?.totalMaxSkor ??
-        (resolvedQuestionIds?.length ? resolvedQuestionIds.length * 5 : undefined);
+      const estimatedTotalMax = resolvedQuestionIds?.length
+        ? resolvedQuestionIds.reduce(
+            (sum, qid) => sum + (/^pppk-(?:man|sos|waw)/i.test(qid) ? 4 : 5),
+            0
+          )
+        : undefined;
+      const resolvedTotalMax = localMatch?.totalMaxSkor ?? estimatedTotalMax;
 
       return {
         id: dbId ?? localMatch?.id,

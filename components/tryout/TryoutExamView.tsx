@@ -106,7 +106,8 @@ export default function TryoutExamView({
     inferTryoutModeFromCounts(
       questions.filter((q) => q.kategori === 'TWK').length,
       questions.filter((q) => q.kategori === 'TIU').length,
-      questions.filter((q) => q.kategori === 'TKP').length
+      questions.filter((q) => q.kategori === 'TKP').length,
+      questions
     );
   const effectiveFormasi: Formasi = formasi ?? initialAutosave?.formasi ?? 'umum';
   const effectiveDuration =
@@ -409,7 +410,7 @@ export default function TryoutExamView({
             <Loader2 className="mx-auto mb-2.5 h-8 w-8 animate-spin text-sky-400" />
             <p className="font-display font-black text-white text-base">Menilai Jawaban Tryout…</p>
             <p className="mt-1 text-xs text-slate-400">
-              Menghitung skor TWK/TIU/TKP &amp; menyiapkan pembahasan resmi.
+              Menghitung skor &amp; menyiapkan pembahasan resmi.
             </p>
           </div>
         </div>

@@ -5,7 +5,12 @@ import {
   checkPersistentRateLimit,
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
-import { isValidTryoutMode, selectExamQuestionsFromServer } from '@/lib/server/questionBank';
+import {
+  isValidTryoutMode,
+  loadServerPackQuestions,
+  selectExamQuestionsFromServerAsync,
+} from '@/lib/server/questionBank';
+import { getPackSlugsForTryoutMode } from '@/lib/tryoutTypes';
 import { isValidTryoutFocusCluster } from '@/lib/tryoutLogic';
 import { isValidAkbarEditionKey } from '@/lib/tryoutAkbar';
 
@@ -30,10 +35,17 @@ export async function POST(req: Request) {
     );
   }
 
+  const mode = isValidTryoutMode(body.mode) ? body.mode : 'full';
+  const focusCluster = isValidTryoutFocusCluster(body.focusCluster) ? body.focusCluster : 'all';
+  const akbarEdition = isValidAkbarEditionKey(body.akbarEdition) ? body.akbarEdition : undefined;
+  const effectiveMode = akbarEdition ? 'full' : mode;
+  const packSlugs = getPackSlugsForTryoutMode(effectiveMode);
+
   const usedSet = new Set<string>();
   let rpcHistoryMissing = false;
 
-  if (ctx) {
+  const fetchHistoryTask = async () => {
+    if (!ctx) return;
     try {
       const { data: rpcIds, error: rpcErr } = await ctx.client.rpc('get_user_question_history', {
         p_user_id: userId,
@@ -56,16 +68,19 @@ export async function POST(req: Request) {
     } catch {
       // Tetap lanjut menyusun paket ujian dari bank soal server kanonik
     }
-  }
+  };
 
-  const mode = isValidTryoutMode(body.mode) ? body.mode : 'full';
-  const focusCluster = isValidTryoutFocusCluster(body.focusCluster) ? body.focusCluster : 'all';
-  const akbarEdition = isValidAkbarEditionKey(body.akbarEdition) ? body.akbarEdition : undefined;
-  const { selected, resetCategories } = selectExamQuestionsFromServer(
+  await Promise.all([
+    fetchHistoryTask(),
+    Promise.all(packSlugs.map((slug) => loadServerPackQuestions(slug, req))),
+  ]);
+
+  const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(
     usedSet,
-    akbarEdition ? 'full' : mode,
+    effectiveMode,
     focusCluster,
-    akbarEdition
+    akbarEdition,
+    req
   );
   const selectedIds = selected.map((q) => q.id);
 

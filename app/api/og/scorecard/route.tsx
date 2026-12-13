@@ -29,11 +29,11 @@ export async function GET(req: Request) {
   const acc = clampInt(searchParams.get('acc'), 85, 0, 100);
   const dmg = clampInt(searchParams.get('dmg'), 120, 0, 9999);
 
-  const total = clampInt(searchParams.get('total'), 345, 0, 550);
-  const max = clampInt(searchParams.get('max'), 550, 1, 550);
-  const twk = clampInt(searchParams.get('twk'), 85, 0, 150);
-  const tiu = clampInt(searchParams.get('tiu'), 100, 0, 175);
-  const tkp = clampInt(searchParams.get('tkp'), 175, 0, 225);
+  const total = clampInt(searchParams.get('total'), 345, 0, 1000);
+  const max = clampInt(searchParams.get('max'), 550, 1, 1000);
+  const twk = clampInt(searchParams.get('twk'), 85, 0, 500);
+  const tiu = clampInt(searchParams.get('tiu'), 100, 0, 500);
+  const tkp = clampInt(searchParams.get('tkp'), 175, 0, 500);
   const passed = searchParams.get('pass') === '1';
 
   const headerBrand = isDuel ? 'DUEL PEJUANG NIP' : 'DUEL PEJUANG NIP · TRYOUT CAT';

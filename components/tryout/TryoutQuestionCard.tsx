@@ -2,7 +2,7 @@
 
 import { motion, AnimatePresence } from 'framer-motion';
 import { Flag } from 'lucide-react';
-import { formatSubkategori } from '@/lib/gameLogic';
+import { formatSubkategori, getQuestionBadgeLabel } from '@/lib/gameLogic';
 import { TryoutQuestion, AnswerSlot } from '@/lib/tryoutTypes';
 import { FiguralDiagram, FiguralOptionText } from '../FiguralVisual';
 
@@ -47,8 +47,13 @@ export default function TryoutQuestionCard({
         <div className="flex items-center justify-between mb-3 gap-2">
           <div className="flex items-center gap-2 flex-wrap">
             <span className={`text-[11px] font-black px-2 py-0.5 rounded-lg ${KATEGORI_STYLE[question.kategori]}`}>
-              {question.kategori}
+              {getQuestionBadgeLabel(question)}
             </span>
+            {question.scoreScale === '1-4' && (
+              <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-400/30 text-emerald-200">
+                Skala 1–4
+              </span>
+            )}
             <span className="text-xs font-bold text-slate-300">{formatSubkategori(question.subkategori)}</span>
           </div>
           <span className="text-xs font-extrabold text-slate-400 tabular-nums flex-shrink-0">No. {questionNumber}</span>

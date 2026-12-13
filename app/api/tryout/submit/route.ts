@@ -7,9 +7,10 @@ import {
   isMissingRpcError,
 } from '@/lib/server/supabaseServer';
 import {
-  getReviewKeysForQuestionIds,
+  getReviewKeysForQuestionIdsAsync,
   isValidFormasi,
-  scoreTryoutAuthoritatively,
+  isValidTryoutMode,
+  scoreTryoutAuthoritativelyAsync,
 } from '@/lib/server/questionBank';
 
 export async function POST(req: Request) {
@@ -33,18 +34,19 @@ export async function POST(req: Request) {
   const nickname = sanitizeNickname(body.nickname, 'Pejuang');
   const rawDurasi = Number(body.durasiDetik ?? 0);
   const durasiDetik = Number.isFinite(rawDurasi)
-    ? Math.max(0, Math.min(7200, Math.round(rawDurasi)))
+    ? Math.max(0, Math.min(9000, Math.round(rawDurasi)))
     : 0;
 
   const formasi = isValidFormasi(body.formasi) ? body.formasi : 'umum';
-  const scored = scoreTryoutAuthoritatively(body.questionIds, body.answers, formasi);
+  const modeHint = isValidTryoutMode(body.mode) ? body.mode : undefined;
+  const scored = await scoreTryoutAuthoritativelyAsync(body.questionIds, body.answers, formasi, modeHint, req);
   if (!scored.ok) {
     return NextResponse.json({ ok: false, error: scored.error }, { status: 400 });
   }
 
   const { score } = scored;
   const questionIds = body.questionIds as string[];
-  const reviewKeys = getReviewKeysForQuestionIds(questionIds);
+  const reviewKeys = await getReviewKeysForQuestionIdsAsync(questionIds, score.mode, req);
 
   if (!ctx) {
     return NextResponse.json({ ok: true, persisted: false, score, reviewKeys });

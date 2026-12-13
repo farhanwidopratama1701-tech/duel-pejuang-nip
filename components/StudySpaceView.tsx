@@ -37,7 +37,7 @@ import {
 } from '@/lib/questionBankClient';
 import type { ExamTrack, Formasi, Kategori, Question, StudyCatalogManifest } from '@/lib/types';
 import { loadSesiFromLocal } from '@/lib/tryoutLogic';
-import type { TryoutSesiRingkas } from '@/lib/tryoutTypes';
+import { isSkdTryoutMode, type TryoutSesiRingkas } from '@/lib/tryoutTypes';
 import { loadStudyStreak, recordDailyPractice, type StudyStreakState } from '@/lib/dailyMissions';
 import {
   formatSubkategori,
@@ -587,7 +587,9 @@ export default function StudySpaceView({
   const [reviewSnapshotAt, setReviewSnapshotAt] = useState<number>(() => Date.now());
   const [masteryList, setMasteryList] = useState(() => loadTopicMastery());
   const [studyStreak, setStudyStreak] = useState<StudyStreakState>(() => loadStudyStreak());
-  const [latestTryout, setLatestTryout] = useState<TryoutSesiRingkas | null>(() => loadSesiFromLocal(nickname)[0] ?? null);
+  const [latestTryout, setLatestTryout] = useState<TryoutSesiRingkas | null>(
+    () => loadSesiFromLocal(nickname).find((s) => !s.mode || isSkdTryoutMode(s.mode)) ?? null
+  );
   const [offlinePackState, setOfflinePackState] = useState<'idle' | 'saving' | 'ready' | 'error'>('idle');
   const [offlineSavedAt, setOfflineSavedAt] = useState<string | null>(null);
 

@@ -2,13 +2,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BookOpen, CheckCircle2, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
-import { getQuestionBankManifest } from '@/lib/server/questionBank';
+import {
+  getQuestionBankManifest,
+  getStudyCatalogManifest,
+  getStudyModuleCount,
+} from '@/lib/server/questionBank';
 import { TRYOUT_MODE_INFO } from '@/lib/tryoutTypes';
 
 export const metadata: Metadata = {
-  title: 'Simulasi Tryout CAT CPNS 110 Soal Gratis (Passing Grade BKN)',
+  title: 'Simulasi Tryout CAT CPNS, PPPK, Kedinasan & SKB Gratis (Standar BKN)',
   description:
-    'Ikuti simulasi Tryout CAT BKN 110 soal (100 menit) ditarik acak dari 5.000 soal unik lengkap skor Passing Grade TWK, TIU, TKP dan pembahasan.',
+    'Ikuti simulasi Tryout CAT BKN 110 soal SKD (15.000 pool soal), Tryout PPPK (30.000 soal, Skala 1-4), Kedinasan STAN/STIS (15.000 soal), & SKB (25.000 soal) dengan pembahasan.',
   alternates: { canonical: '/tryout-cat-cpns' },
   openGraph: {
     title: 'Simulasi Tryout CAT CPNS 110 Soal Gratis — Duel Pejuang NIP',
@@ -21,6 +25,12 @@ export const metadata: Metadata = {
 
 export default function TryoutCatLandingPage() {
   const manifest = getQuestionBankManifest();
+  const catalog = getStudyCatalogManifest();
+  const twkBankCount = getStudyModuleCount('twk') || manifest.counts.TWK;
+  const tiuBankCount = getStudyModuleCount('tiu') || manifest.counts.TIU;
+  const tkpBankCount = getStudyModuleCount('tkp') || manifest.counts.TKP;
+  const skdPoolTotal = twkBankCount + tiuBankCount + tkpBankCount;
+  const catalogTotal = catalog?.total ?? skdPoolTotal;
 
   return (
     <div className="min-h-screen bg-[#0b1120] text-slate-100">
@@ -35,7 +45,7 @@ export default function TryoutCatLandingPage() {
             Simulasi Tryout CAT CPNS Gratis Berstandar BKN
           </h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            Mode Tryout CAT di Duel Pejuang NIP menguji kesiapanmu menghadapi 110 butir soal SKD CPNS dalam batas waktu 100 menit, lengkap dengan Panel Nomor Soal, penanda Ragu-ragu, autosave anti-hilang bila tab ter-refresh, dan evaluasi kelulusan Passing Grade resmi langsung dari pool {manifest.total.toLocaleString('id-ID')} soal unik.
+            Mode Tryout CAT di Duel Pejuang NIP menguji kesiapanmu menghadapi 110 butir soal SKD CPNS dalam batas waktu 100 menit, lengkap dengan Panel Nomor Soal, penanda Ragu-ragu, autosave anti-hilang bila tab ter-refresh, dan evaluasi kelulusan Passing Grade resmi langsung dari pool {skdPoolTotal.toLocaleString('id-ID')} soal unik SKD (serta jalur PPPK, Kedinasan STAN/STIS, dan SKB/Psikotes dari total {catalogTotal.toLocaleString('id-ID')} bank soal).
           </p>
 
           <div className="mt-5 flex flex-wrap gap-3">
@@ -84,7 +94,7 @@ export default function TryoutCatLandingPage() {
                   <td className="py-3 px-4">30 soal</td>
                   <td className="py-3 px-4">Benar +5, Salah/Kosong 0</td>
                   <td className="py-3 px-4 font-bold text-white">65 poin</td>
-                  <td className="py-3 pl-4 tabular-nums">{manifest.counts.TWK.toLocaleString('id-ID')} soal</td>
+                  <td className="py-3 pl-4 tabular-nums">{twkBankCount.toLocaleString('id-ID')} soal</td>
                 </tr>
                 <tr>
                   <th scope="row" className="py-3 pr-4 font-bold text-amber-300">
@@ -93,7 +103,7 @@ export default function TryoutCatLandingPage() {
                   <td className="py-3 px-4">35 soal</td>
                   <td className="py-3 px-4">Benar +5, Salah/Kosong 0</td>
                   <td className="py-3 px-4 font-bold text-white">80 poin (85 Cumlaude)</td>
-                  <td className="py-3 pl-4 tabular-nums">{manifest.counts.TIU.toLocaleString('id-ID')} soal</td>
+                  <td className="py-3 pl-4 tabular-nums">{tiuBankCount.toLocaleString('id-ID')} soal</td>
                 </tr>
                 <tr>
                   <th scope="row" className="py-3 pr-4 font-bold text-emerald-300">
@@ -102,7 +112,7 @@ export default function TryoutCatLandingPage() {
                   <td className="py-3 px-4">45 soal</td>
                   <td className="py-3 px-4">Terbaik +5 hingga terendah +1 (kosong 0)</td>
                   <td className="py-3 px-4 font-bold text-white">166 poin</td>
-                  <td className="py-3 pl-4 tabular-nums">{manifest.counts.TKP.toLocaleString('id-ID')} soal</td>
+                  <td className="py-3 pl-4 tabular-nums">{tkpBankCount.toLocaleString('id-ID')} soal</td>
                 </tr>
               </tbody>
             </table>
@@ -121,10 +131,10 @@ export default function TryoutCatLandingPage() {
           </div>
           <div>
             <h2 className="font-display text-lg font-black text-white">
-              Apakah Bisa Mengikuti Tryout Paket Singkat atau Bareng Teman?
+              Apakah Bisa Mengikuti Tryout Paket Singkat, PPPK, Kedinasan, SKB, atau Bareng Teman?
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
-              Ya. Di menu Tryout SKD tersedia paket Tryout Akbar 110 soal, Mini Tryout {TRYOUT_MODE_INFO.mini.composition.TOTAL} soal untuk latihan cepat, fokus satu pilar (TWK/TIU/TKP saja), serta Tryout Bareng menggunakan kode room yang dibagikan ke grup belajar.
+              Ya. Selain Tryout Akbar 110 soal, Mini Tryout {TRYOUT_MODE_INFO.mini.composition.TOTAL} soal, dan fokus satu pilar (TWK/TIU/TKP), tersedia juga tab Tryout PPPK (Pendidikan, Kesehatan, Administrasi, dan Mansoswa skala 1–4), Kedinasan PKN STAN &amp; Polstat STIS, SKB Rumpun &amp; Psikotes Kecermatan, serta Tryout Bareng lewat kode room.
             </p>
           </div>
           <div>

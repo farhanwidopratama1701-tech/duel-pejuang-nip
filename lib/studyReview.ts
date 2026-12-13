@@ -3,6 +3,7 @@ import {
   FORMASI_PASSING_RULES,
   MAX_SKOR,
   TRYOUT_MODE_INFO,
+  isSkdTryoutMode,
   type TryoutResult,
   type TryoutSesiRingkas,
 } from './tryoutTypes';
@@ -393,6 +394,9 @@ export function buildTryoutReviewEntries(result: TryoutResult): ReviewEntry[] {
         jawaban: q.jawaban,
         pembahasan: q.pembahasan,
         tkpScores: q.tkpScores,
+        examTrack: q.examTrack,
+        moduleSlug: q.moduleSlug,
+        scoreScale: q.scoreScale,
       },
       chosen: slot?.answer ?? null,
       isFlagged: slot?.status === 'flagged',
@@ -673,7 +677,9 @@ export function computePassingGradeReadiness(params: {
 }): PassingGradeReadiness {
   const formasi: Formasi = params.formasi ?? params.latestTryout?.formasi ?? 'umum';
   const rule = FORMASI_PASSING_RULES[formasi];
-  const latest = params.latestTryout ?? null;
+  const rawLatest = params.latestTryout ?? null;
+  const latest =
+    rawLatest && (!rawLatest.mode || isSkdTryoutMode(rawLatest.mode)) ? rawLatest : null;
   const comp = latest ? TRYOUT_MODE_INFO[latest.mode ?? 'full'].composition : null;
 
   let usedTryout = false;
