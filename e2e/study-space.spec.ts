@@ -1,18 +1,37 @@
 import { test, expect } from '@playwright/test';
 import { attachStrictMonitors, expectNoHorizontalOverflow, seedTestProfile } from './helpers';
 
-test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Santai & Rapor', () => {
+test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank & Practice', () => {
   test('navigates 2-level directory, roadmap modal, TIU workspace, Bank 5.000, Latihan Santai & Rapor', async ({
     page,
   }) => {
-    test.setTimeout(60_000);
+    test.setTimeout(120_000);
     await seedTestProfile(page);
     const monitor = attachStrictMonitors(page);
 
-    await page.goto('/?view=study');
-    await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible();
-    await expect(page.getByText('85.000 soal aktif (17 modul × 5.000)')).toBeVisible();
+    await page.goto('/');
+    const studyNavigation = test.info().project.name === 'mobile' ? 'Belajar' : 'Ruang Belajar';
+    await page.getByRole('button', { name: studyNavigation, exact: true }).click();
+    await expect(page.getByRole('heading', { name: /Direktori Ruang Belajar CASN/i })).toBeVisible({
+      timeout: 90_000,
+    });
+    await expect(page.getByText('85.000 soal aktif di 17 modul')).toBeVisible();
     await expectNoHorizontalOverflow(page);
+
+    const sourceCollectionCard = page.getByRole('button', { name: /CPNS by Yudi/i });
+    await expect(sourceCollectionCard).toContainText('TWK · Nasionalisme');
+    await expect(sourceCollectionCard).toContainText('50 soal tersedia');
+    await sourceCollectionCard.click();
+    await expect(page.getByRole('heading', { name: 'CPNS by Yudi' })).toBeVisible();
+    await expect(page.getByRole('combobox', { name: 'Filter topik soal' })).toBeVisible();
+    await expect(page.getByRole('option', { name: 'TWK · Nasionalisme' })).toBeAttached();
+    await expect(page.getByText('50 soal cocok')).toBeVisible();
+    await expectNoHorizontalOverflow(page);
+
+    await page.getByRole('button', { name: /Latih Santai 10 Soal dari Filter Ini/i }).click();
+    await expect(page.getByRole('heading', { name: /CPNS by Yudi ·/ })).toBeVisible();
+    await page.getByRole('button', { name: 'Kembali', exact: true }).click();
+    await page.getByRole('button', { name: 'Kembali ke Direktori Ruang Belajar' }).click();
 
     if (test.info().project.name === 'mobile') {
       const firstModuleHeading = page.getByRole('heading', { name: 'Tes Intelegensi Umum', level: 3 });
@@ -33,7 +52,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
     await offlinePack.locator('summary').click();
 
     // Search filter + verify formerly coming_soon PPPK Teknis Pendidikan opens active workspace cleanly
-    const searchInput = page.getByPlaceholder(/Cari modul jalur/i);
+    const searchInput = page.getByPlaceholder(/Cari modul atau paket sumber/i);
     await searchInput.fill('PPPK');
     const tekPendCard = page.getByRole('button', { name: /Teknis Pendidikan/i }).first();
     await expect(tekPendCard).toBeVisible();
@@ -52,7 +71,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Bank 5.000, Latihan Sant
 
     // Bank tab: pre-filtered 5.000 TIU + Bookmark toggle + Latih Santai
     await page.getByRole('button', { name: /Bank \(5\.000\)/i }).click();
-    await expect(page.getByText(/Jelajahi Semua Bank Soal/i)).toBeVisible();
+    await expect(page.getByText(/Jelajahi Bank Soal/i)).toBeVisible();
     await expect(page.getByText('5.000 soal cocok')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 

@@ -102,7 +102,7 @@ export default function StudyBankBrowser({
         <div>
           <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
             <BookOpen className="w-4 h-4 text-sky-400" />
-            Jelajahi Semua Bank Soal &amp; Pembahasan
+            Jelajahi Bank Soal &amp; Pembahasan
           </p>
           <p className="text-xs text-slate-400 mt-0.5">
             Cari, baca pembahasan santai, dan tandai soal dari total {questions.length.toLocaleString('id-ID')} soal aktif.

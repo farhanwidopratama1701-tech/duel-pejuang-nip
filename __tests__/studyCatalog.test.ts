@@ -4,7 +4,9 @@ import {
   STUDY_TRACK_GROUPS,
   countQuestionsForCard,
   filterStudyTrackGroupsByQuery,
+  getStudySourceCollections,
 } from '@/lib/studyCatalog';
+import type { Kategori, Question } from '@/lib/types';
 import {
   getExtraTrackQuestions,
   getPlayableQuestionBank,
@@ -13,6 +15,45 @@ import {
 } from '@/lib/server/questionBank';
 
 describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
+  it('groups source questions into named collections with category and topic summaries', () => {
+    const makeQuestion = (id: string, kategori: Kategori, subkategori: string): Question => ({
+      id,
+      kategori,
+      subkategori,
+      pertanyaan: `Pertanyaan ${id}`,
+      pilihan: { A: 'A', B: 'B', C: 'C', D: 'D', E: 'E' },
+      jawaban: 'A',
+      pembahasan: 'Pembahasan',
+      tkpScores: null,
+      source: {
+        collectionId: 'cpns-by-yudi',
+        collectionName: 'CPNS by Yudi',
+        pdf: 'TWK/1 - Nasionalisme.pdf',
+        questionPages: [1],
+        explanationPages: [18],
+      },
+    });
+
+    const collections = getStudySourceCollections([
+      makeQuestion('yudi-1', 'TWK', 'Nasionalisme'),
+      makeQuestion('yudi-2', 'TWK', 'Nasionalisme'),
+      makeQuestion('yudi-3', 'TIU', 'Analogi'),
+      {
+        ...makeQuestion('other', 'TIU', 'Analogi'),
+        source: undefined,
+      },
+    ]);
+
+    expect(collections).toEqual([
+      {
+        id: 'cpns-by-yudi',
+        title: 'CPNS by Yudi',
+        questionCount: 3,
+        topics: ['TIU · Analogi', 'TWK · Nasionalisme'],
+      },
+    ]);
+  });
+
   it('finds SKD modules by the acronyms advertised in the search placeholder', () => {
     const findSlugs = (query: string) =>
       filterStudyTrackGroupsByQuery(STUDY_TRACK_GROUPS, query)
@@ -66,16 +107,24 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(5020);
-    expect(manifest.total).toBe(5020);
-    expect(manifest.counts).toEqual({ TWK: 1385, TIU: 1600, TKP: 2035 });
+    expect(playable.length).toBe(5070);
+    expect(manifest.total).toBe(5070);
+    expect(manifest.counts).toEqual({ TWK: 1435, TIU: 1600, TKP: 2035 });
     expect(extra.length).toBe(323);
+    expect(getStudySourceCollections(playable)).toEqual([
+      {
+        id: 'cpns-by-yudi',
+        title: 'CPNS by Yudi',
+        questionCount: 50,
+        topics: ['TWK · Nasionalisme'],
+      },
+    ]);
 
     const twkPack = getPlayableQuestionsByPack('twk');
     const tiuPack = getPlayableQuestionsByPack('tiu');
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
-    expect(twkPack.length).toBe(1385);
+    expect(twkPack.length).toBe(1435);
     expect(tiuPack.length).toBe(1600);
     expect(tkpPack.length).toBe(2035);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
@@ -91,7 +140,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
     expect(countQuestionsForCard(tiuCard, combined)).toBe(1600);
-    expect(countQuestionsForCard(twkCard, combined)).toBe(1385);
+    expect(countQuestionsForCard(twkCard, combined)).toBe(1435);
     expect(countQuestionsForCard(tkpCard, combined)).toBe(2035);
     expect(countQuestionsForCard(stanCard, combined)).toBe(22);
     expect(countQuestionsForCard(pppkCard, combined)).toBe(22);

@@ -7,14 +7,15 @@ import { getStudyCatalogManifest, getStudyModuleCount } from '@/lib/server/quest
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import type { Question } from '@/lib/types';
 
-describe('17x5.000 Static Sharded Bank Soal & Manifest', () => {
-  it('exposes complete 85.000 question catalog manifest across all 17 modules', () => {
+describe('17-module Static Sharded Bank Soal & Manifest', () => {
+  it('exposes a complete 85.000-question catalog across all 17 modules', () => {
     const manifest = getStudyCatalogManifest();
     expect(manifest).not.toBeNull();
     expect(manifest?.ok).toBe(true);
     expect(manifest?.total).toBe(85000);
     expect(manifest?.skdTotal).toBe(15000);
     expect(manifest?.moduleCount).toBe(17);
+    expect(manifest?.perModuleTarget).toBe(5000);
 
     for (const card of ALL_STUDY_CATALOG_CARDS) {
       expect(manifest?.modules[card.slug], `Missing count for ${card.slug}`).toBe(5000);
@@ -41,7 +42,7 @@ describe('17x5.000 Static Sharded Bank Soal & Manifest', () => {
     }
   });
 
-  it('stores 5.000 playable JSON questions per static public/data/packs/<slug>.json shard', () => {
+  it('stores playable JSON questions in each static public/data/packs/<slug>.json shard', () => {
     const packsDir = path.resolve(process.cwd(), 'public', 'data', 'packs');
     // Spot-check REPRESENTATIVE shards (SKD, Psikotes, Kedinasan, PPPK 1-4, SKB Rumpun) to keep unit test ultra fast
     for (const slug of ['twk', 'tiu', 'tkp', 'skb-psikotes', 'stan-tbi', 'stis-math', 'pppk-manajerial', 'pppk-teknis-kesehatan', 'skb-matstat']) {

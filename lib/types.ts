@@ -186,6 +186,8 @@ export interface Question {
   moduleSlug?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';
   source?: {
+    collectionId?: string;
+    collectionName?: string;
     pdf: string;
     questionPages: number[];
     explanationPages: number[];

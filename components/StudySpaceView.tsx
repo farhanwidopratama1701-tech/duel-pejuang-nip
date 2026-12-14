@@ -51,6 +51,7 @@ import {
   STUDY_TRACK_GROUPS,
   countQuestionsForCard,
   filterStudyTrackGroupsByQuery,
+  getStudySourceCollections,
   type StudyCatalogCard,
 } from '@/lib/studyCatalog';
 import {
@@ -95,6 +96,7 @@ type WorkspaceScope = {
   title: string;
   pilar: 'ALL' | Kategori;
   moduleSlug?: string;
+  sourceCollectionId?: string;
   track?: ExamTrack;
   trackLabel?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';
@@ -741,6 +743,10 @@ export default function StudySpaceView({
   };
 
   const playableQuestions = useMemo(() => questions.filter(isPlayableQuestion), [questions]);
+  const sourceCollections = useMemo(
+    () => getStudySourceCollections(playableQuestions),
+    [playableQuestions]
+  );
   const coreSkdIdSet = useMemo(() => new Set(playableQuestions.map((q) => q.id)), [playableQuestions]);
   const allCatalogQuestions = useMemo(() => {
     const byId = new Map<string, Question>();
@@ -1077,6 +1083,12 @@ export default function StudySpaceView({
   // ============================================================
   if (subView.kind === 'directory') {
     const filteredGroups = filterStudyTrackGroupsByQuery(STUDY_TRACK_GROUPS, directoryQuery);
+    const normalizedQuery = directoryQuery.trim().toLowerCase();
+    const filteredSourceCollections = sourceCollections.filter((collection) =>
+      [collection.title, ...collection.topics].some((value) =>
+        value.toLowerCase().includes(normalizedQuery)
+      )
+    );
 
     return (
       <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
@@ -1127,7 +1139,7 @@ export default function StudySpaceView({
               type="search"
               value={directoryQuery}
               onChange={(e) => setDirectoryQuery(e.target.value)}
-              placeholder="Cari modul jalur: TIU, TWK, TKP, Rumpun SKB, Kedinasan, PPPK, Psikotes..."
+              placeholder="Cari modul atau paket sumber: TWK, TIU, TKP, CPNS by Yudi..."
               className="w-full min-h-[42px] pl-10 pr-4 rounded-xl bg-[#0d1527] border border-slate-700/80 focus:border-sky-400 focus:outline-none text-xs sm:text-sm text-white placeholder:text-slate-500"
             />
           </div>
@@ -1183,6 +1195,63 @@ export default function StudySpaceView({
             </button>
           </div>
         </div>
+
+        {filteredSourceCollections.length > 0 && (
+          <section className="flex flex-col gap-2.5">
+            <div>
+              <h2 className="font-display font-black text-base text-white tracking-tight">
+                Paket Sumber
+              </h2>
+              <p className="text-[11px] text-slate-400 leading-snug">
+                Jelajahi soal berdasarkan paket dan subtopik asal.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-3">
+              {filteredSourceCollections.map((collection) => (
+                <button
+                  key={collection.id}
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    openWorkspace(
+                      {
+                        slug: `source-${collection.id}`,
+                        title: collection.title,
+                        pilar: 'ALL',
+                        sourceCollectionId: collection.id,
+                      },
+                      'bank'
+                    );
+                  }}
+                  className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
+                >
+                  <div className="flex items-start gap-3">
+                    <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-200 flex items-center justify-center flex-shrink-0">
+                      <BookOpen className="w-5 h-5" />
+                    </div>
+                    <div className="min-w-0 flex-1">
+                      <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-200">
+                        PAKET SUMBER
+                      </span>
+                      <h3 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
+                        {collection.title}
+                      </h3>
+                      <p className="text-xs text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                        {collection.topics.join(' · ')}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between pt-2 border-t border-violet-400/15">
+                    <span className="text-xs font-display font-extrabold tabular-nums text-violet-200">
+                      {collection.questionCount.toLocaleString('id-ID')} soal tersedia
+                    </span>
+                    <ChevronRight className="w-4 h-4 text-violet-300 flex-shrink-0" />
+                  </div>
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Offline PWA Strip + Smart Drill */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 items-stretch">
@@ -1290,13 +1359,13 @@ export default function StudySpaceView({
         </div>
 
         {/* Grouped Track Cards */}
-        {filteredGroups.length === 0 ? (
+        {filteredGroups.length === 0 && filteredSourceCollections.length === 0 ? (
           <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-10 px-4 text-center">
             <p className="font-display font-bold text-sm text-slate-300">
               Tidak ada modul yang cocok dengan pencarian &ldquo;{directoryQuery}&rdquo;
             </p>
           </div>
-        ) : (
+        ) : filteredGroups.length > 0 ? (
           <div className="flex flex-col gap-5">
             {filteredGroups.map((group) => (
               <section key={group.track} className="flex flex-col gap-2.5">
@@ -1414,7 +1483,7 @@ export default function StudySpaceView({
               </section>
             ))}
           </div>
-        )}
+        ) : null}
 
         {/* Bottom Readiness CTA Banner */}
         <div className="rounded-2xl border border-sky-500/40 bg-gradient-to-r from-sky-600/20 via-indigo-600/20 to-emerald-600/20 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1542,43 +1611,65 @@ export default function StudySpaceView({
       ? subView.scope
       : { slug: 'all', title: 'Semua Bank & Materi SKD', pilar: 'ALL' };
 
-  const scopedQuestions = activeScope.moduleSlug
-    ? (loadedModulePacks[activeScope.moduleSlug] ??
-      allCatalogQuestions.filter((q) => q.moduleSlug === activeScope.moduleSlug))
-    : activeScope.pilar === 'ALL'
-      ? playableQuestions
-      : (loadedModulePacks[activeScope.pilar.toLowerCase()] ??
-        playableQuestions.filter((q) => q.kategori === activeScope.pilar));
+  const scopedQuestions = activeScope.sourceCollectionId
+    ? allCatalogQuestions.filter(
+        (q) => q.source?.collectionId === activeScope.sourceCollectionId
+      )
+    : activeScope.moduleSlug
+      ? (loadedModulePacks[activeScope.moduleSlug] ??
+        allCatalogQuestions.filter((q) => q.moduleSlug === activeScope.moduleSlug))
+      : activeScope.pilar === 'ALL'
+        ? playableQuestions
+        : (loadedModulePacks[activeScope.pilar.toLowerCase()] ??
+          playableQuestions.filter((q) => q.kategori === activeScope.pilar));
 
-  const scopedWrongQuestions = activeScope.moduleSlug
-    ? wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
-    : activeScope.pilar === 'ALL'
-      ? wrongQuestions
-      : wrongQuestions.filter((q) => q.kategori === activeScope.pilar);
+  const scopedWrongQuestions = activeScope.sourceCollectionId
+    ? wrongIds
+        .map((id) => questionById.get(id))
+        .filter((q): q is Question => Boolean(q?.source?.collectionId === activeScope.sourceCollectionId))
+    : activeScope.moduleSlug
+      ? wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
+      : activeScope.pilar === 'ALL'
+        ? wrongQuestions
+        : wrongQuestions.filter((q) => q.kategori === activeScope.pilar);
 
-  const scopedBookmarkedQuestions = activeScope.moduleSlug
-    ? bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
-    : activeScope.pilar === 'ALL'
-      ? bookmarkedQuestions
-      : bookmarkedQuestions.filter((q) => q.kategori === activeScope.pilar);
+  const scopedBookmarkedQuestions = activeScope.sourceCollectionId
+    ? bookmarkedIds
+        .map((id) => questionById.get(id))
+        .filter((q): q is Question => Boolean(q?.source?.collectionId === activeScope.sourceCollectionId))
+    : activeScope.moduleSlug
+      ? bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
+      : activeScope.pilar === 'ALL'
+        ? bookmarkedQuestions
+        : bookmarkedQuestions.filter((q) => q.kategori === activeScope.pilar);
 
-  const filteredModules = activeScope.moduleSlug
-    ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
-    : STUDY_MATERIALS.filter(
-        (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
-      );
+  const filteredModules = activeScope.sourceCollectionId
+    ? []
+    : activeScope.moduleSlug
+      ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
+      : STUDY_MATERIALS.filter(
+          (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
+        );
 
-  const scopedMasteryList = activeScope.moduleSlug
+  const scopedMasteryList = activeScope.sourceCollectionId
     ? masteryList.filter((item) =>
         scopedQuestions.some(
-          (q) => (formatSubkategori(q.subkategori) || q.kategori).toLowerCase() === item.label.toLowerCase()
+          (q) =>
+            q.kategori === item.kategori &&
+            (formatSubkategori(q.subkategori) || q.kategori).toLowerCase() === item.label.toLowerCase()
         )
       )
-    : activeScope.pilar === 'ALL'
-      ? masteryList
-      : masteryList.filter((item) => item.kategori === activeScope.pilar);
+    : activeScope.moduleSlug
+      ? masteryList.filter((item) =>
+          scopedQuestions.some(
+            (q) => (formatSubkategori(q.subkategori) || q.kategori).toLowerCase() === item.label.toLowerCase()
+          )
+        )
+      : activeScope.pilar === 'ALL'
+        ? masteryList
+        : masteryList.filter((item) => item.kategori === activeScope.pilar);
 
-  const pilarSummary = activeScope.moduleSlug
+  const pilarSummary = activeScope.sourceCollectionId || activeScope.moduleSlug
     ? []
     : (activeScope.pilar === 'ALL' ? (['TWK', 'TIU', 'TKP'] as const) : ([activeScope.pilar] as const)).map((kat) => {
     const items = masteryList.filter((m) => m.kategori === kat);
@@ -1617,7 +1708,7 @@ export default function StudySpaceView({
               }}
               className="text-[11px] font-bold text-sky-400 hover:text-sky-300 cursor-pointer flex items-center gap-1"
             >
-              Direktori Ruang Belajar / {activeScope.trackLabel ?? (activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar)}
+              Direktori Ruang Belajar / {activeScope.sourceCollectionId ? 'Paket Sumber' : activeScope.trackLabel ?? (activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar)}
             </button>
             <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate mt-0.5">
               {activeScope.title}
@@ -1723,29 +1814,31 @@ export default function StudySpaceView({
       </div>
 
       {/* Tabs inside Workspace */}
-      <div className="grid grid-cols-3 gap-1.5 bg-[#0d1527] p-1.5 rounded-2xl border border-slate-800">
-        {[
-          { key: 'materi' as const, label: `Materi (${filteredModules.length})`, icon: BookOpen },
-          { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
-          { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
-        ].map(({ key, label, icon: Icon }) => (
-          <button
-            key={key}
-            type="button"
-            onClick={() => {
-              playSound('click');
-              refreshSavedState();
-              setActiveTab(key);
-            }}
-            className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
-              activeTab === key ? 'bg-sky-500 text-white' : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            <Icon className="w-3.5 h-3.5 flex-shrink-0" />
-            <span className="truncate">{label}</span>
-          </button>
-        ))}
-      </div>
+      {!activeScope.sourceCollectionId && (
+        <div className="grid grid-cols-3 gap-1.5 bg-[#0d1527] p-1.5 rounded-2xl border border-slate-800">
+          {[
+            { key: 'materi' as const, label: `Materi (${filteredModules.length})`, icon: BookOpen },
+            { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
+            { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
+          ].map(({ key, label, icon: Icon }) => (
+            <button
+              key={key}
+              type="button"
+              onClick={() => {
+                playSound('click');
+                refreshSavedState();
+                setActiveTab(key);
+              }}
+              className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
+                activeTab === key ? 'bg-sky-500 text-white' : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              <Icon className="w-3.5 h-3.5 flex-shrink-0" />
+              <span className="truncate">{label}</span>
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* TAB 1: MATERI & SUBTOPIK */}
       {activeTab === 'materi' && (
@@ -1920,19 +2013,26 @@ export default function StudySpaceView({
           <StudyBankBrowser
             key={activeScope.slug}
             questions={
-              activeScope.moduleSlug || activeScope.pilar !== 'ALL'
+              activeScope.sourceCollectionId || activeScope.moduleSlug || activeScope.pilar !== 'ALL'
                 ? scopedQuestions
                 : playableQuestions
             }
             initialPilar={
-              activeScope.moduleSlug || activeScope.pilar !== 'ALL'
+              activeScope.sourceCollectionId || activeScope.moduleSlug || activeScope.pilar !== 'ALL'
                 ? 'ALL'
                 : activeScope.pilar
             }
-            hidePilarTabs={Boolean(activeScope.moduleSlug || activeScope.pilar !== 'ALL')}
+            hidePilarTabs={Boolean(activeScope.sourceCollectionId || activeScope.moduleSlug || activeScope.pilar !== 'ALL')}
             bookmarkedIds={bookmarkedIds}
             onToggleBookmark={handleToggleBookmark}
-            onStartFilteredPractice={(title, pool) => startPractice(title, pool, 'workspace', activeScope)}
+            onStartFilteredPractice={(title, pool) =>
+              startPractice(
+                activeScope.sourceCollectionId ? `${activeScope.title} · ${title}` : title,
+                pool,
+                'workspace',
+                activeScope
+              )
+            }
           />
         </div>
       )}

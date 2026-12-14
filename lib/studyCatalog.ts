@@ -23,6 +23,40 @@ export interface StudyTrackGroup {
   cards: StudyCatalogCard[];
 }
 
+export interface StudySourceCollection {
+  id: string;
+  title: string;
+  questionCount: number;
+  topics: string[];
+}
+
+export function getStudySourceCollections(questions: readonly Question[]): StudySourceCollection[] {
+  const collections = new Map<string, { title: string; questionCount: number; topics: Set<string> }>();
+  for (const question of questions) {
+    const id = question.source?.collectionId?.trim();
+    const title = question.source?.collectionName?.trim();
+    if (!id || !title) continue;
+
+    const collection = collections.get(id) ?? {
+      title,
+      questionCount: 0,
+      topics: new Set<string>(),
+    };
+    collection.questionCount += 1;
+    collection.topics.add(
+      `${question.kategori} · ${question.subkategori.trim().replace(/_/g, ' ') || question.kategori}`
+    );
+    collections.set(id, collection);
+  }
+
+  return Array.from(collections, ([id, collection]) => ({
+    id,
+    title: collection.title,
+    questionCount: collection.questionCount,
+    topics: Array.from(collection.topics).sort((a, b) => a.localeCompare(b, 'id')),
+  })).sort((a, b) => a.title.localeCompare(b.title, 'id'));
+}
+
 export const STUDY_TRACK_GROUPS: StudyTrackGroup[] = [
   {
     track: 'skd-cpns',

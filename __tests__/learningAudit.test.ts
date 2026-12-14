@@ -20,7 +20,7 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
   });
 
   it('parses every single question explanation into structured learning sections without generic boilerplate', () => {
-    expect(allQuestions.length).toBe(5020);
+    expect(allQuestions.length).toBe(5070);
 
     const byCategory = { TWK: 0, TIU: 0, TKP: 0 };
     const seenIds = new Set<string>();
@@ -39,6 +39,13 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
       expect(distinctOpts.size, `Opsi kembar pada ${q.id}`).toBe(5);
 
       const text = (q.pembahasan || '').trim();
+      if (q.source?.collectionId) {
+        expect(q.source.questionPages.length, `${q.id} kehilangan halaman sumber soal`).toBeGreaterThan(0);
+        expect(q.source.explanationPages.length, `${q.id} kehilangan halaman sumber pembahasan`).toBeGreaterThan(0);
+        expect(text.length, `${q.id} tidak memiliki pembahasan sumber`).toBeGreaterThan(0);
+        continue;
+      }
+
       expect(text.length, `${q.id} terlalu singkat`).toBeGreaterThan(180);
       expect(text, `${q.id} masih memakai template lama`).not.toMatch(
         /paling tepat menjawab persoalan|Opsi lain \([A-E/]+\) tidak sesuai|Opsi pengecoh lainnya \([A-E/]+\) tidak memenuhi/i
@@ -48,6 +55,6 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
       expect(sections.length, `${q.id} gagal di-parse ke section terstruktur`).toBeGreaterThanOrEqual(3);
     }
 
-    expect(byCategory).toEqual({ TWK: 1385, TIU: 1600, TKP: 2035 });
+    expect(byCategory).toEqual({ TWK: 1435, TIU: 1600, TKP: 2035 });
   });
 });

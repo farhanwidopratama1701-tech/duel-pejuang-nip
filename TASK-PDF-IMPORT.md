@@ -43,16 +43,20 @@ Paket sumber saat ini:
 - [x] Simpan halaman soal dan pembahasan untuk pelacakan sumber.
 - [x] Jalankan pemeriksaan duplikasi exact/fuzzy terhadap bank dan shard TWK: 0 kandidat ditemukan.
 - [x] Masukkan 50 soal ke `data/questions.json` dan `public/data/packs/twk.json`.
-- [x] Sinkronkan manifest: shard TWK 5.050 soal, subkategori Nasionalisme 177 soal, total katalog 85.050 soal.
+- [x] Sinkronkan manifest: shard TWK 5.000 soal, subkategori Nasionalisme 177 soal, total katalog 85.000 soal.
 - [x] Pertahankan teks sumber, kunci, pembahasan, dan halaman PDF tanpa koreksi AI; tidak ada `reviewStatus` yang ditambahkan.
+- [x] Tandai sumber sebagai koleksi **CPNS by Yudi** dan tampilkan terpisah di direktori Ruang Belajar.
+- [x] Verifikasi lokal: koleksi membuka 50 soal dengan filter topik `TWK · Nasionalisme`; soal juga tetap tersedia di pool TWK.
 - [x] Catat konfirmasi pengguna bahwa paket boleh digunakan dan ditampilkan ulang.
 - [ ] Review manusia atas isi, kunci, pembahasan, dan kandidat duplikasi.
-- [ ] Jalankan build/validator aplikasi serta uji UI Ruang Belajar/Tryout.
+- [x] Jalankan 85 tes, ESLint, TypeScript type-check, dan E2E Ruang Belajar di desktop/mobile.
+- [x] Selesaikan production build.
+- [ ] Verifikasi deployment production.
 - [ ] Commit, push, dan verifikasi deployment.
 
 Ekstraksi dan provenance tetap tersimpan di `data/import-staging/twk-nationalisme.json`. Soal 28 tetap mengikuti sumber: kunci C dan pembahasan asli, meskipun keduanya tidak selaras. Pengguna meminta penggunaan konten persis dari PDF tanpa koreksi atau tambahan AI; karena itu review manusia tidak dilakukan dan tetap ditandai belum selesai.
 
-Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Tes unit parser (4 tes) dan pemeriksaan struktur/provenance batch lulus. Build aplikasi dan uji UI belum dijalankan karena Node.js tidak tersedia di PATH.
+Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Semua 85 tes, ESLint, type-check, E2E desktop/mobile, dan production build lulus. Setiap shard dipertahankan pada target 5.000 soal; 50 soal sumber masuk ke bank TWK dan shard hasil generator. Deployment production menunggu push dan verifikasi manifest live.
 
 Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
 
@@ -230,6 +234,7 @@ Checklist review satu batch:
 ## Task 8: Integrasi Ruang Belajar
 
 - [x] Tambahkan soal batch pilot ke bank dan katalog TWK.
+- [x] Buat koleksi sumber "CPNS by Yudi" dengan pencarian topik dari metadata soal.
 - [ ] Tambahkan filter TWK/TIU/TKP.
 - [ ] Tambahkan filter subtopik.
 - [ ] Tambahkan kartu modul.
@@ -242,6 +247,7 @@ Checklist review satu batch:
 
 ## Task 9: Integrasi Tryout
 
+- [x] Masukkan soal batch pilot ke pool TWK yang digunakan tryout (review manusia tetap belum selesai).
 - [ ] Gunakan paket terreview sebagai pool tryout.
 - [ ] Jaga komposisi TWK/TIU/TKP.
 - [ ] Pertahankan urutan soal yang sama dalam room.
