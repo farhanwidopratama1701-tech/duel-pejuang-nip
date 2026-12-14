@@ -83,7 +83,8 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CP
 - [x] Masukkan 55 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
 - [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
 - [x] Jalankan validasi data, suite tes, ESLint terarah, production build, dan E2E desktop/mobile.
-- [ ] Commit, push, dan verifikasi deployment.
+- [x] Commit dan push implementasi (`60313c2`).
+- [x] Verifikasi deployment: shard TIU live berisi 5.000 soal, termasuk 55 soal sumber `CPNS by Yudi` dengan subtopik `Hitung Cepat`.
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Koleksi CPNS by Yudi sekarang mencakup 200 soal: 50 TWK Nasionalisme, 95 TIU Analogi, dan 55 TIU Hitung Cepat. Bank seed menjadi 5.219 soal dengan kategori TWK 1.435, TIU 1.749, dan TKP 2.035.
 
