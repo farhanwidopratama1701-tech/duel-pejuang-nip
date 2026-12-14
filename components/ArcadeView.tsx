@@ -562,8 +562,9 @@ export default function ArcadeView({ questions, nickname, formasi, onBack, onCom
         </div>
 
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {GAME_CARDS.map(({ id, icon: Icon, gradient, accent }) => {
+          {GAME_CARDS.map(({ id, icon: Icon, gradient, accent }, idx) => {
             const info = ARCADE_GAME_INFO[id];
+            const isFullWidthTail = idx === GAME_CARDS.length - 1;
             return (
               <motion.button
                 key={id}
@@ -571,7 +572,9 @@ export default function ArcadeView({ questions, nickname, formasi, onBack, onCom
                 onClick={() => startGame(id)}
                 whileTap={{ scale: 0.985 }}
                 aria-label={`Mulai ${info.title}. ${info.description} ${info.detail}.`}
-                className={`group relative min-h-40 overflow-hidden rounded-2xl border border-slate-700/80 bg-gradient-to-br ${gradient} p-4 text-left shadow-lg transition hover:-translate-y-0.5 hover:border-slate-500 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300`}
+                className={`group relative overflow-hidden rounded-2xl border border-slate-700/80 bg-gradient-to-br ${gradient} p-4 text-left shadow-lg transition hover:-translate-y-0.5 hover:border-slate-500 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 ${
+                  isFullWidthTail ? 'sm:col-span-2 lg:col-span-3 min-h-[132px]' : 'min-h-40'
+                }`}
               >
                 <div className="pointer-events-none absolute -right-5 -top-8 h-28 w-28 rounded-full border border-white/5 bg-white/[0.03] transition-transform duration-300 group-hover:scale-125" aria-hidden="true" />
                 <div className="relative flex items-start justify-between gap-2">

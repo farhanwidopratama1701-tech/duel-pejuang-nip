@@ -36,14 +36,14 @@ export default function TryoutTimerBar({
 
   return (
     <motion.div
-      className="bg-[#11192c] border-b border-slate-800 px-4 py-2.5 flex-shrink-0"
+      className="bg-[#11192c] border-b border-slate-800 px-3 sm:px-4 py-2 flex-shrink-0"
       animate={isShake ? { x: [-2, 2, -2, 2, 0] } : { x: 0 }}
       transition={isShake ? { duration: 0.3, ease: 'easeInOut', repeat: Infinity, repeatDelay: 0.7 } : {}}
     >
-      <div className="flex items-center justify-between mb-1.5">
+      <div className="flex items-center justify-between mb-1">
         {/* Timer */}
         <motion.div
-          className={`flex items-center gap-1.5 font-display font-black text-xl tabular-nums ${
+          className={`flex items-center gap-1.5 font-display font-black text-lg sm:text-xl tabular-nums ${
             isDanger ? 'text-rose-400' : isWarning ? 'text-amber-400' : 'text-white'
           }`}
           animate={isDanger ? { scale: [1, 1.05, 1] } : { scale: 1 }}

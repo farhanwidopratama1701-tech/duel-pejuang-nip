@@ -41,7 +41,7 @@ export default function TryoutRoomResult({
   }, [myRank]);
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
+    <div className="md:rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
       {/* Header */}
       <div className="pt-8 pb-6 px-4 text-center border-b border-slate-800 bg-gradient-to-b from-slate-900 to-[#11192c]">
         <motion.div

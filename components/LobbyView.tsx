@@ -245,7 +245,7 @@ export default function LobbyView({
   const selectedInitialHp = getInitialHp(profile.selectedFormasi);
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-3.5 p-4 pb-24 md:p-5 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
       {/* ── Header ── */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
@@ -301,11 +301,13 @@ export default function LobbyView({
               </div>
             ) : (
               <div>
-                <div className="flex items-center justify-between mb-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
                   <label htmlFor="lobby-nickname" className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
-                    Nickname Pejuang (opsional Bot · wajib Mabar)
+                    Nickname Pejuang
                   </label>
-                  <span className="text-xs font-black text-amber-400 tabular-nums">{profile.rankPoints} RP</span>
+                  <span className="text-xs font-black text-amber-400 tabular-nums whitespace-nowrap flex-shrink-0">
+                    {profile.rankPoints} RP
+                  </span>
                 </div>
                 <input
                   id="lobby-nickname"
@@ -322,8 +324,11 @@ export default function LobbyView({
                     nicknameError ? 'border-red-500' : 'border-slate-700 focus:border-sky-400'
                   }`}
                 />
+                <p className="text-[11px] text-slate-400 mt-1">
+                  Opsional untuk Latihan Bot · wajib untuk Mabar Online
+                </p>
                 {nicknameError && (
-                  <p role="alert" className="text-xs font-bold text-red-400 mt-1.5">
+                  <p role="alert" className="text-xs font-bold text-red-400 mt-1">
                     {nicknameError}
                   </p>
                 )}
@@ -355,11 +360,8 @@ export default function LobbyView({
               </div>
             </div>
           </div>
-        </div>
 
-        {/* Right column: Mode Pertandingan & Matchmaking */}
-        <div className="flex flex-col gap-3.5 min-w-0">
-          {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) ── */}
+          {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) di kolom kiri agar tinggi kiri/kanan seimbang ── */}
           <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
             <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
               Mode Pertandingan
@@ -377,7 +379,7 @@ export default function LobbyView({
                       playSound('click');
                       setBattleMode(m);
                     }}
-                    className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer disabled:opacity-60 ${
+                    className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer disabled:opacity-60 min-w-0 ${
                       active
                         ? 'bg-sky-500/15 border-sky-400'
                         : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
@@ -386,15 +388,19 @@ export default function LobbyView({
                     <p className={`font-display font-black text-sm ${active ? 'text-sky-400' : 'text-white'}`}>
                       {info.short}
                     </p>
-                    <p className="text-[11px] font-bold text-slate-300 leading-tight mt-0.5">
+                    <p className="text-[11px] font-bold text-slate-300 leading-tight mt-0.5 truncate">
                       {info.label.replace(`${info.short} `, '').replace(` ${info.short}`, '')}
                     </p>
-                    <p className="text-[10px] text-slate-400 mt-0.5">{info.desc}</p>
+                    <p className="text-[10px] text-slate-400 mt-0.5 leading-snug">{info.desc}</p>
                   </button>
                 );
               })}
             </div>
           </div>
+        </div>
+
+        {/* Right column: Fokus Soal & Matchmaking */}
+        <div className="flex flex-col gap-3.5 min-w-0">
 
           {/* ── Fokus Soal Duel ── */}
           <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">

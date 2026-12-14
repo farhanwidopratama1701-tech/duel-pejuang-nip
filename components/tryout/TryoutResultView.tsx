@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import confetti from 'canvas-confetti';
-import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2, Target, Play, Share2, Check } from 'lucide-react';
+import { RotateCcw, BookOpen, Home, CheckCircle, XCircle, Loader2, Target, Play, Share2, Check, Award, BarChart3 } from 'lucide-react';
 import { playSound } from '@/lib/soundEffects';
 import {
   TryoutResult,
@@ -94,7 +94,11 @@ function PilarBar({ label, skor, max, passing, lulus, color, delay, noThresholdN
             className="absolute top-0 bottom-0 w-0.5 bg-rose-400 z-10"
             style={{ left: `${passingPct}%` }}
           >
-            <span className="absolute -top-5 left-1 text-[11px] font-bold text-rose-300 whitespace-nowrap">
+            <span
+              className={`absolute -top-5 text-[11px] font-bold text-rose-300 whitespace-nowrap ${
+                passingPct > 75 ? 'right-0' : passingPct < 20 ? 'left-0' : '-translate-x-1/2 left-0'
+              }`}
+            >
               PG: {passing}
             </span>
           </div>
@@ -204,16 +208,20 @@ export default function TryoutResultView({
   };
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
+    <div className="md:rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
       {/* Header */}
-      <div className={`py-8 px-4 text-center border-b border-slate-800 ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-950/90 to-[#11192c]' : 'bg-gradient-to-b from-slate-900 to-[#11192c]'}`}>
+      <div className={`py-6 sm:py-8 px-4 text-center border-b border-slate-800 ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-950/90 to-[#11192c]' : 'bg-gradient-to-b from-slate-900 to-[#11192c]'}`}>
         <motion.div
-          initial={{ scale: 0 }}
-          animate={{ scale: 1 }}
-          transition={{ type: 'spring', stiffness: 200, damping: 15 }}
-          className="text-6xl mb-3"
+          initial={{ scale: 0.8, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={{ type: 'spring', stiffness: 200, damping: 16 }}
+          className={`w-16 h-16 mx-auto mb-3 rounded-2xl border flex items-center justify-center ${
+            result.lulusSemua
+              ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+              : 'bg-sky-500/15 border-sky-400/40 text-sky-300'
+          }`}
         >
-          {result.lulusSemua ? '🎉' : '📊'}
+          {result.lulusSemua ? <Award className="w-8 h-8" /> : <BarChart3 className="w-8 h-8" />}
         </motion.div>
         <div className="flex flex-wrap items-center justify-center gap-1.5 mb-2">
           <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-400/35 text-sky-200">
@@ -261,7 +269,7 @@ export default function TryoutResultView({
         </motion.div>
       </div>
 
-      <div className="max-w-xl mx-auto px-4 py-5 flex flex-col gap-3.5">
+      <div className="max-w-2xl mx-auto px-4 py-5 flex flex-col gap-3.5">
         {/* Stats ringkas */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -409,35 +417,37 @@ export default function TryoutResultView({
             {isStartingSolo ? <Loader2 className="w-5 h-5 animate-spin" /> : <RotateCcw className="w-5 h-5" />}
             {isStartingSolo ? 'Menyiapkan tryout…' : 'Tryout Lagi'}
           </motion.button>
-          <motion.button
-            type="button"
-            onClick={handleShareScorecard}
-            disabled={isStartingSolo}
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9 }}
-            className={`flex items-center justify-center gap-2 w-full min-h-[44px] py-3 rounded-2xl border font-display font-extrabold text-sm transition-colors cursor-pointer disabled:opacity-50 ${
-              shareCopied
-                ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
-                : 'bg-[#131c31] hover:bg-[#18233d] border-sky-500/40 text-sky-300'
-            }`}
-            whileTap={{ y: 2 }}
-          >
-            {shareCopied ? <Check className="w-4 h-4" /> : <Share2 className="w-4 h-4" />}
-            {shareCopied ? 'Link Kartu Skor Tersalin!' : 'Bagikan Kartu Skor & Tantang Teman'}
-          </motion.button>
-          <motion.button
-            type="button"
-            onClick={onBackToMenu}
-            disabled={isStartingSolo}
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.95 }}
-            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-base rounded-2xl border border-slate-700 transition-all disabled:opacity-50 cursor-pointer"
-            whileTap={{ y: 2 }}
-          >
-            <Home className="w-5 h-5" /> Kembali ke Menu
-          </motion.button>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <motion.button
+              type="button"
+              onClick={handleShareScorecard}
+              disabled={isStartingSolo}
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.9 }}
+              className={`flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 rounded-2xl border font-display font-extrabold text-sm transition-colors cursor-pointer disabled:opacity-50 ${
+                shareCopied
+                  ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
+                  : 'bg-[#131c31] hover:bg-[#18233d] border-sky-500/40 text-sky-300'
+              }`}
+              whileTap={{ y: 2 }}
+            >
+              {shareCopied ? <Check className="w-4 h-4 flex-shrink-0" /> : <Share2 className="w-4 h-4 flex-shrink-0" />}
+              <span className="truncate">{shareCopied ? 'Link Tersalin!' : 'Bagikan Kartu Skor'}</span>
+            </motion.button>
+            <motion.button
+              type="button"
+              onClick={onBackToMenu}
+              disabled={isStartingSolo}
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.95 }}
+              className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-sm rounded-2xl border border-slate-700 transition-all disabled:opacity-50 cursor-pointer"
+              whileTap={{ y: 2 }}
+            >
+              <Home className="w-4 h-4 flex-shrink-0" /> Kembali ke Menu
+            </motion.button>
+          </div>
         </div>
       </div>
     </div>

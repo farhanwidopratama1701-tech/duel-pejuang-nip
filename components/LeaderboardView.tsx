@@ -69,7 +69,9 @@ export default function LeaderboardView({
   onBack,
 }: LeaderboardViewProps) {
   const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
-  const [entries, setEntries] = useState<LeaderboardEntry[]>([]);
+  const [entries, setEntries] = useState<LeaderboardEntry[]>(() =>
+    RIVAL_BOTS.map((b) => ({ ...b })).sort((a, b) => b.rankPoints - a.rankPoints)
+  );
   const [tryoutTop, setTryoutTop] = useState<TryoutTopRow[]>([]);
   const [tab, setTab] = useState<'arena' | 'tryout'>('arena');
   const [arenaFilter, setArenaFilter] = useState<ArenaFilter>('all');
@@ -169,20 +171,18 @@ export default function LeaderboardView({
 
   const myUid = mounted ? getOrCreateUserId() : '';
   const shortSessionId = myUid ? myUid.slice(0, 8) : 'lokal';
-  const hasNickname = Boolean(currentProfile.nickname?.trim());
+  const hasNickname = mounted && Boolean(currentProfile.nickname?.trim());
 
   // Rank strictly computed by userId so another user with the same nickname is never confused as "you"
-  const myRank = entries.findIndex((e) => !e.isBot && e.userId === myUid) + 1;
+  const myRank = mounted ? entries.findIndex((e) => !e.isBot && e.userId === myUid) + 1 : 0;
   const filteredEntries = entries.filter((e) => {
     if (arenaFilter === 'real') return !e.isBot;
     if (arenaFilter === 'bot') return Boolean(e.isBot);
     return true;
   });
 
-  if (!mounted) return null;
-
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
@@ -340,11 +340,11 @@ export default function LeaderboardView({
         <>
           {/* Identitas Sesi Aktif (selalu konsisten dengan Beranda, termasuk mode Tamu / 0 RP) */}
           <motion.div
-            initial={{ opacity: 0, y: 8 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             className={`rounded-2xl p-4 border ${
               myRank > 0
-                ? 'bg-sky-500 border-b-4 border-sky-700 text-white'
+                ? 'bg-gradient-to-br from-sky-500/20 via-[#15223d] to-indigo-950/60 border-sky-400/60 text-white'
                 : 'bg-[#131c31] border-slate-700 text-slate-100'
             }`}
           >
@@ -379,15 +379,20 @@ export default function LeaderboardView({
                     {FORMASI_INFO[currentProfile.selectedFormasi]?.label ?? 'Umum'}
                   </span>
                 </div>
-                {myRank === 0 && (
+                {mounted && !hasNickname && (
                   <p className="text-[11px] text-slate-400 mt-1.5">
                     Profil ini terikat ke perangkatmu. Atur nickname untuk masuk ke daftar peringkat global.
+                  </p>
+                )}
+                {mounted && hasNickname && myRank === 0 && !loadingArena && (
+                  <p className="text-[11px] text-slate-400 mt-1.5">
+                    Mainkan Duel Mabar atau Latihan Bot untuk mencatatkan skor pertamamu di peringkat global.
                   </p>
                 )}
               </div>
 
               <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
-                {currentProfile.winStreak >= 2 && (
+                {mounted && currentProfile.winStreak >= 2 && (
                   <span className="inline-flex items-center gap-1 text-xs font-black bg-black/20 px-2.5 py-1 rounded-full">
                     <Flame className="w-3.5 h-3.5 text-amber-300" />
                     {currentProfile.winStreak}
@@ -553,7 +558,7 @@ export default function LeaderboardView({
                             });
                           }}
                           title={`Tantang Ghost ${entry.nickname}`}
-                          className="min-h-[36px] px-2.5 py-1.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/40 text-rose-200 font-display font-black text-[11px] flex items-center gap-1 cursor-pointer"
+                          className="min-h-[40px] px-3 py-1.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/40 text-rose-200 font-display font-black text-[11px] flex items-center gap-1 cursor-pointer"
                         >
                           <Swords className="w-3.5 h-3.5" />
                           Lawan

@@ -100,22 +100,22 @@ export default function MainMenu({
   };
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 md:p-5 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="flex flex-col gap-3 sm:gap-4 p-3.5 sm:p-5 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
       {/* ── Top Bar ── */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-emerald-500 border-b-4 border-emerald-700 flex items-center justify-center text-white">
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2.5 min-w-0">
+          <div className="w-9 h-9 rounded-xl bg-emerald-500 border-b-4 border-emerald-700 flex items-center justify-center text-white flex-shrink-0">
             <Swords className="w-5 h-5" strokeWidth={2.5} />
           </div>
-          <div>
-            <h1 className="font-display font-black text-lg text-white leading-none tracking-tight">
+          <div className="min-w-0">
+            <h1 className="font-display font-black text-base sm:text-lg text-white leading-none tracking-tight truncate">
               Duel Pejuang NIP
             </h1>
-            <p className="text-[11px] font-bold text-slate-400 mt-0.5">SKD CPNS Battle Arena</p>
+            <p className="text-[11px] font-bold text-slate-400 mt-0.5 truncate">SKD CPNS Battle Arena</p>
           </div>
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-1.5 flex-shrink-0">
           <button
             type="button"
             onClick={() => {
@@ -125,7 +125,7 @@ export default function MainMenu({
             aria-label={lite3d ? 'Aktifkan tampilan Hero 3D' : 'Aktifkan mode hemat kuota 2D'}
             aria-pressed={!lite3d}
             title={lite3d ? 'Mode 2D Hemat Kuota (klik untuk aktifkan 3D)' : 'Mode 3D Aktif (klik untuk Hemat Kuota 2D)'}
-            className={`w-11 h-11 rounded-xl bg-[#18233d] border flex flex-col items-center justify-center transition-colors cursor-pointer ${
+            className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#18233d] border flex flex-col items-center justify-center transition-colors cursor-pointer ${
               lite3d ? 'border-slate-700 text-slate-400 hover:text-slate-200' : 'border-violet-500/40 text-violet-300 hover:text-violet-200'
             }`}
           >
@@ -138,7 +138,7 @@ export default function MainMenu({
             aria-label={bgmMuted || muted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
             aria-pressed={!bgmMuted && !muted}
             title={bgmMuted || muted ? 'Musik BGM: Nonaktif' : 'Musik BGM: Aktif'}
-            className={`relative w-11 h-11 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
+            className={`relative w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
               bgmMuted || muted ? 'border-slate-700 text-slate-500' : 'border-sky-500/40 text-sky-400 hover:text-sky-300'
             }`}
           >
@@ -156,7 +156,7 @@ export default function MainMenu({
             aria-label={muted ? 'Aktifkan suara efek' : 'Bisukan suara efek'}
             aria-pressed={!muted}
             title={muted ? 'Efek Suara: Nonaktif' : 'Efek Suara: Aktif'}
-            className={`w-11 h-11 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
+            className={`w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#18233d] border flex items-center justify-center transition-colors cursor-pointer ${
               muted ? 'border-red-500/40 text-red-400' : 'border-emerald-500/40 text-emerald-400 hover:text-emerald-300'
             }`}
           >
@@ -165,79 +165,7 @@ export default function MainMenu({
         </div>
       </div>
 
-      <motion.section
-        aria-labelledby="home-hero-heading"
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="relative isolate min-h-[440px] overflow-hidden rounded-[1.6rem] border border-sky-300/20 bg-[#101a2d] shadow-[0_24px_70px_-38px_rgba(16,185,129,0.5)] sm:min-h-[330px]"
-      >
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_78%_48%,rgba(14,165,233,0.2),transparent_35%),radial-gradient(ellipse_at_90%_88%,rgba(16,185,129,0.15),transparent_42%),linear-gradient(112deg,#111b30_12%,rgba(17,27,48,0.95)_47%,rgba(17,27,48,0.15)_100%)]" />
-        <div className="pointer-events-none absolute -right-8 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full border border-sky-200/10 sm:right-6 sm:h-72 sm:w-72" />
-        <div className="pointer-events-none absolute -right-1 top-1/2 h-48 w-48 -translate-y-1/2 rounded-full border border-emerald-200/10 sm:right-13 sm:h-56 sm:w-56" />
-        <div className="absolute inset-y-0 right-0 z-0 w-[44%] sm:w-[48%]">
-          {mounted && <HeroShowcaseScene formasi={activeFormasi} className="h-full w-full" />}
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#111b30] via-[#111b30]/55 to-transparent sm:via-[#111b30]/20" />
-          <span className="pointer-events-none absolute right-3 top-3 hidden items-center gap-1.5 rounded-full border border-emerald-200/25 bg-slate-950/55 px-2.5 py-1 text-[9px] font-black uppercase tracking-[0.16em] text-emerald-100 backdrop-blur-md sm:right-5 sm:top-5 sm:inline-flex">
-            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-300" />
-            3D Hero
-          </span>
-          <span className={`pointer-events-none absolute bottom-4 right-3 hidden rounded-full border bg-slate-950/55 px-2.5 py-1 text-[9px] font-black uppercase tracking-wider backdrop-blur-md sm:bottom-5 sm:right-5 sm:inline-flex ${activeRoleMeta.badgeClass}`}>
-            {activeRoleMeta.codename} · {activeRoleMeta.specialty}
-          </span>
-        </div>
-
-        <div className="relative z-10 flex min-h-[440px] w-[66%] flex-col justify-center p-4 sm:min-h-[330px] sm:w-[58%] sm:p-7">
-          <span className="mb-3 inline-flex w-fit max-w-full whitespace-nowrap items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-300/10 px-2.5 py-1 text-[8px] font-black uppercase tracking-[0.13em] text-amber-200 sm:text-[10px] sm:tracking-[0.18em]">
-            <Sparkles className="h-3 w-3" /> Arena Persiapan CPNS
-          </span>
-          <h2 id="home-hero-heading" className="max-w-[10ch] font-display text-[clamp(1.55rem,5vw,2.55rem)] font-black leading-[1.02] tracking-tight text-white sm:max-w-[15ch]">
-            Satu langkah lebih dekat jadi ASN.
-          </h2>
-          <p className="mt-3 max-w-[25ch] text-[10px] font-semibold leading-relaxed text-slate-300 sm:max-w-[34ch] sm:text-sm">
-            Belajar terarah, ukur kesiapanmu, dan bangun rank bersama para pejuang.
-          </p>
-          <div aria-label="Aksi utama" className="mt-5 flex w-full max-w-[220px] flex-row gap-2 sm:max-w-[420px]">
-            {onStudy && (
-              <button
-                type="button"
-                onClick={() => {
-                  playSound('click');
-                  onStudy();
-                }}
-                className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-between gap-1 rounded-xl border-b-4 border-emerald-800 bg-emerald-400 px-2 py-2 text-left text-slate-950 shadow-lg shadow-emerald-950/25 transition hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4"
-              >
-                <span className="flex min-w-0 items-center gap-2">
-                  <GraduationCap className="hidden h-5 w-5 shrink-0 sm:block" strokeWidth={2.5} />
-                  <span className="min-w-0">
-                    <span className="block whitespace-nowrap font-display text-[10px] font-black sm:truncate sm:text-sm">Ruang Belajar</span>
-                    <span className="hidden text-[9px] font-bold text-emerald-950/75 sm:block">Materi &amp; latihan SKD</span>
-                  </span>
-                </span>
-                <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
-              </button>
-            )}
-            <button
-              type="button"
-              onClick={() => {
-                playSound('click');
-                onTryout();
-              }}
-              className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-between gap-1 rounded-xl border border-sky-200/20 bg-sky-500/90 px-2 py-2 text-left text-white shadow-lg shadow-sky-950/25 transition hover:bg-sky-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4"
-            >
-              <span className="flex min-w-0 items-center gap-2">
-                <Target className="hidden h-4 w-4 shrink-0 sm:block" strokeWidth={2.5} />
-                <span className="min-w-0">
-                  <span className="block whitespace-nowrap font-display text-[10px] font-black sm:truncate sm:text-sm">Tryout CAT</span>
-                  <span className="hidden text-[9px] font-bold text-sky-50/85 sm:block">Simulasi 110 soal</span>
-                </span>
-              </span>
-              <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
-            </button>
-          </div>
-          <p className="mt-3 text-[9px] font-bold text-slate-400 sm:text-[10px]">Progres belajar dimulai dari satu sesi hari ini.</p>
-        </div>
-      </motion.section>
-
+      {/* ── Profile Strip (Compact above Hero for fast keyboard flow & clear mobile fold) ── */}
       <motion.button
         type="button"
         onClick={() => {
@@ -246,17 +174,19 @@ export default function MainMenu({
         }}
         aria-label={mounted && hasNickname ? `Atur profil ${profile.nickname}` : 'Atur Nickname dan Role'}
         whileTap={{ y: 1 }}
-        className="flex w-full items-center gap-3 rounded-2xl border border-slate-700/80 bg-[#131c31]/90 px-3 py-2.5 text-left transition hover:border-slate-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 sm:px-4"
+        className="flex w-full items-center gap-2.5 sm:gap-3 rounded-2xl border border-slate-700/80 bg-[#131c31]/95 px-3 py-2 text-left transition hover:border-slate-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300 sm:px-4 sm:py-2.5 cursor-pointer"
       >
         <div className="relative shrink-0">
-          <PlayerAvatar nickname={mounted ? profile.nickname : ''} size="md" className="!h-10 !w-10" />
-          <span className={`absolute -bottom-0.5 -right-0.5 h-3 w-3 rounded-full border-2 border-[#131c31] ${mounted && hasNickname ? 'bg-emerald-400' : 'bg-slate-400'}`} />
+          <PlayerAvatar nickname={mounted ? profile.nickname : ''} size="md" className="!h-9 !w-9 sm:!h-10 sm:!w-10" />
+          <span className={`absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 sm:h-3 sm:w-3 rounded-full border-2 border-[#131c31] ${mounted && hasNickname ? 'bg-emerald-400' : 'bg-slate-400'}`} />
         </div>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-            <span className="max-w-[12rem] truncate font-display text-sm font-black text-white">{mounted && hasNickname ? profile.nickname : 'Pejuang Tamu'}</span>
+            <span className="max-w-[10rem] sm:max-w-[14rem] truncate font-display text-xs sm:text-sm font-black text-white">
+              {mounted && hasNickname ? profile.nickname : 'Pejuang Tamu'}
+            </span>
             <RankBadge points={points} size="sm" />
-            <span className="text-[10px] font-extrabold tabular-nums text-amber-300">{points} RP</span>
+            <span className="text-[10px] font-extrabold tabular-nums text-amber-300 whitespace-nowrap">{points} RP</span>
             {mounted && profile.winStreak >= 2 && (
               <span className="inline-flex items-center gap-0.5 rounded-full border border-amber-500/40 bg-amber-500/15 px-1.5 py-0.5 text-[9px] font-black text-amber-200">
                 <Flame className="h-3 w-3" /> {profile.winStreak}
@@ -272,21 +202,115 @@ export default function MainMenu({
                 transition={{ duration: 0.6, ease: 'easeOut' }}
               />
             </div>
-            <span className="shrink-0 text-[9px] font-bold text-slate-400">
+            <span className="shrink-0 text-[9px] font-bold text-slate-400 tabular-nums">
               {tierInfo.max === Infinity ? 'Maks rank' : `${points}/${nextTierTarget} RP`}
             </span>
           </div>
         </div>
-        <span className={`hidden shrink-0 items-center gap-1 rounded-lg border px-2 py-1 text-[10px] font-extrabold sm:inline-flex ${activeRoleMeta.badgeClass}`}>
-          {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
+        <span
+          title={activeRoleMeta.specialty}
+          className={`inline-flex shrink-0 items-center gap-1 rounded-lg border px-2 py-1 text-[10px] font-extrabold ${activeRoleMeta.badgeClass}`}
+        >
+          <span>{activeRoleMeta.codename}</span>
+          <span className="hidden md:inline">· {activeRoleMeta.specialty}</span>
         </span>
         <span className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-[10px] font-black text-slate-200">
-          <Pencil className="h-3 w-3" /><span className="hidden sm:inline">{mounted && hasNickname ? 'Edit profil' : 'Atur profil'}</span>
+          <Pencil className="h-3 w-3" />
+          <span className="hidden sm:inline">{mounted && hasNickname ? 'Edit' : 'Atur'}</span>
         </span>
       </motion.button>
 
+      {/* ── Hero Showcase Card (Clean split layout on all viewports, zero text clipping) ── */}
+      <motion.section
+        aria-labelledby="home-hero-heading"
+        initial={false}
+        animate={{ opacity: 1, y: 0 }}
+        className="relative isolate overflow-hidden rounded-2xl sm:rounded-[1.6rem] border border-sky-300/20 bg-[#101a2d] p-3.5 sm:p-6 shadow-[0_24px_70px_-38px_rgba(16,185,129,0.45)]"
+      >
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_40%,rgba(14,165,233,0.22),transparent_42%),radial-gradient(ellipse_at_90%_88%,rgba(16,185,129,0.16),transparent_48%),linear-gradient(125deg,#111b30_15%,rgba(17,27,48,0.92)_58%,rgba(17,27,48,0.45)_100%)]" />
+        <div className="pointer-events-none absolute -right-10 top-6 h-48 w-48 rounded-full border border-sky-200/10 sm:h-64 sm:w-64" />
+        <div className="pointer-events-none absolute -right-2 top-14 h-32 w-32 rounded-full border border-emerald-200/10 sm:h-48 sm:w-48" />
+
+        <div className="relative z-10 grid grid-cols-[1fr_104px] sm:grid-cols-[1.2fr_0.85fr] items-center gap-2.5 sm:gap-5">
+          <div className="min-w-0">
+            <span className="mb-1.5 sm:mb-2.5 inline-flex w-fit max-w-full items-center gap-1.5 rounded-full border border-amber-300/25 bg-amber-300/10 px-2.5 py-0.5 text-[9px] sm:text-[10px] font-black uppercase tracking-[0.12em] text-amber-200">
+              <Sparkles className="h-3 w-3 flex-shrink-0" /> Arena Persiapan CPNS
+            </span>
+            <h2
+              id="home-hero-heading"
+              className="font-display text-[clamp(1.28rem,4.5vw,2.2rem)] font-black leading-[1.08] tracking-tight text-white max-w-[16ch]"
+            >
+              Satu langkah lebih dekat jadi ASN.
+            </h2>
+            <p className="mt-1.5 sm:mt-2.5 max-w-[34ch] text-[11px] sm:text-sm font-semibold leading-snug text-slate-300">
+              Belajar terarah, simulasi CAT resmi, dan bangun rank bersama pejuang lain.
+            </p>
+          </div>
+
+          <div className="relative h-[108px] sm:h-[210px] w-full rounded-2xl border border-slate-700/40 bg-[#0d1527]/55 overflow-hidden">
+            {mounted && <HeroShowcaseScene formasi={activeFormasi} compact className="h-full w-full sm:hidden" />}
+            {mounted && <HeroShowcaseScene formasi={activeFormasi} className="hidden sm:block h-full w-full" />}
+            <span className="pointer-events-none absolute right-2.5 top-2.5 hidden items-center gap-1.5 rounded-full border border-emerald-200/25 bg-slate-950/60 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.14em] text-emerald-100 backdrop-blur-md sm:inline-flex">
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-300" />
+              3D Hero
+            </span>
+            <span className={`pointer-events-none absolute bottom-2 right-2 hidden rounded-full border bg-slate-950/65 px-2 py-0.5 text-[9px] font-black uppercase tracking-wider backdrop-blur-md sm:inline-flex ${activeRoleMeta.badgeClass}`}>
+              {FORMASI_INFO[activeFormasi].label} · {activeRoleMeta.codename}
+            </span>
+          </div>
+        </div>
+
+        {/* Hero Primary CTAs (Full width row, crisp readability on all viewports) */}
+        <div aria-label="Aksi utama" className="relative z-10 mt-3 sm:mt-4 grid grid-cols-2 gap-2 sm:gap-3">
+          {onStudy && (
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                onStudy();
+              }}
+              className="inline-flex min-h-[52px] sm:min-h-[56px] min-w-0 items-center justify-between gap-2 rounded-xl border-b-4 border-emerald-800 bg-emerald-400 px-3 py-2 text-left text-slate-950 shadow-lg shadow-emerald-950/25 transition hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4 cursor-pointer"
+            >
+              <span className="flex min-w-0 items-center gap-2">
+                <GraduationCap className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" strokeWidth={2.5} />
+                <span className="min-w-0">
+                  <span className="block truncate font-display text-xs sm:text-sm font-black leading-tight">
+                    Ruang Belajar SKD
+                  </span>
+                  <span className="block truncate text-[10px] font-bold text-emerald-950/80">
+                    Materi &amp; 85.000 soal
+                  </span>
+                </span>
+              </span>
+              <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
+            </button>
+          )}
+          <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              onTryout();
+            }}
+            className="inline-flex min-h-[52px] sm:min-h-[56px] min-w-0 items-center justify-between gap-2 rounded-xl border-b-4 border-sky-800 bg-sky-500 px-3 py-2 text-left text-white shadow-lg shadow-sky-950/25 transition hover:bg-sky-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:px-4 cursor-pointer"
+          >
+            <span className="flex min-w-0 items-center gap-2">
+              <Target className="h-4 w-4 sm:h-5 sm:w-5 shrink-0" strokeWidth={2.5} />
+              <span className="min-w-0">
+                <span className="block truncate font-display text-xs sm:text-sm font-black leading-tight">
+                  Tryout CAT
+                </span>
+                <span className="block truncate text-[10px] font-bold text-sky-50/85">
+                  Simulasi 110 soal
+                </span>
+              </span>
+            </span>
+            <ArrowUpRight className="hidden h-4 w-4 shrink-0 sm:block" />
+          </button>
+        </div>
+      </motion.section>
+
       {/* ── Secondary actions ── */}
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
         <motion.button
           type="button"
           onClick={() => {
@@ -295,13 +319,13 @@ export default function MainMenu({
           }}
           whileTap={{ y: 3 }}
           aria-label="Mulai Mabar: Duel 1v1, Duo 2v2, Trio 3v3, atau Lawan Bot"
-          className="bg-[#18233d] hover:bg-[#1e2c4c] border border-emerald-500/35 border-b-4 border-b-slate-950 active:border-b rounded-2xl p-4 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
+          className="bg-[#18233d] hover:bg-[#1e2c4c] border border-emerald-500/35 border-b-4 border-b-slate-950 active:border-b rounded-2xl p-3.5 sm:p-4 text-left text-white transition-colors cursor-pointer flex flex-col justify-between min-h-[96px] sm:min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
         >
-          <div className="w-10 h-10 rounded-xl bg-emerald-400/15 flex items-center justify-center">
+          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-emerald-400/15 flex items-center justify-center">
             <Swords className="w-5 h-5 text-emerald-300" strokeWidth={2.5} />
           </div>
-          <div className="mt-3">
-            <p className="font-display font-black text-base leading-tight">Mabar</p>
+          <div className="mt-2 sm:mt-3">
+            <p className="font-display font-black text-sm sm:text-base leading-tight">Mabar</p>
             <p className="text-[11px] font-bold text-slate-300 mt-0.5">Duel, duo, trio, atau bot</p>
           </div>
         </motion.button>
@@ -313,13 +337,13 @@ export default function MainMenu({
             onLeaderboard();
           }}
           whileTap={{ y: 3 }}
-          className="bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-2xl p-4 text-left text-slate-950 transition-colors cursor-pointer flex flex-col justify-between min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="bg-amber-500 hover:bg-amber-400 border-b-4 border-amber-700 active:border-b-0 rounded-2xl p-3.5 sm:p-4 text-left text-slate-950 transition-colors cursor-pointer flex flex-col justify-between min-h-[96px] sm:min-h-[112px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
-          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center">
+          <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/20 flex items-center justify-center">
             <Trophy className="w-5 h-5" strokeWidth={2.5} />
           </div>
-          <div className="mt-3">
-            <p className="font-display font-black text-base leading-tight">Leaderboard</p>
+          <div className="mt-2 sm:mt-3">
+            <p className="font-display font-black text-sm sm:text-base leading-tight">Leaderboard</p>
             <p className="text-[11px] font-extrabold text-slate-900/75 mt-0.5">Ranking Pejuang</p>
           </div>
         </motion.button>

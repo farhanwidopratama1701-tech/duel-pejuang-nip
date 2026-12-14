@@ -245,7 +245,7 @@ export default function ResultView({
   }
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
       {/* Victory / Defeat Splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (

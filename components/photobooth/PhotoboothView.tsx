@@ -165,7 +165,7 @@ export default function PhotoboothView({ nickname, onGoWall, onBack }: Photoboot
   }
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 p-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] md:p-5 space-y-4">
+    <div className="md:rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 p-4 pb-5 md:p-6 space-y-4">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button

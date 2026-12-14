@@ -488,7 +488,7 @@ export default function QuestionReviewExplorer({
   const weakTopics = topicBreakdown.filter((t) => t.needsReviewCount > 0).slice(0, 4);
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
+    <div className="flex flex-col bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
       {/* Sticky Header */}
       <div className="sticky top-0 z-20 bg-[#0d1527]/95 backdrop-blur-md border-b border-slate-800 px-4 py-3">
         <div className="flex items-center justify-between gap-2 max-w-3xl mx-auto">

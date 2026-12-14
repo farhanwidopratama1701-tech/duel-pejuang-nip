@@ -256,7 +256,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                       playSound('click');
                       setDraftFormasi(key);
                     }}
-                    className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1 ${
+                    className={`min-w-0 px-2 py-2 sm:p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1 ${
                       isSelected
                         ? ui.activeBg
                         : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'

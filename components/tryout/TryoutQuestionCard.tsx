@@ -41,10 +41,10 @@ export default function TryoutQuestionCard({
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: direction === 'right' ? -60 : 60 }}
         transition={{ type: 'spring', stiffness: 300, damping: 28 }}
-        className="bg-[#131c31] rounded-2xl border border-slate-800 p-4 w-full"
+        className="bg-[#131c31] rounded-2xl border border-slate-800 p-3.5 sm:p-4 w-full"
       >
         {/* Header */}
-        <div className="flex items-center justify-between mb-3 gap-2">
+        <div className="flex items-center justify-between mb-2.5 sm:mb-3 gap-2">
           <div className="flex items-center gap-2 flex-wrap">
             <span className={`text-[11px] font-black px-2 py-0.5 rounded-lg ${KATEGORI_STYLE[question.kategori]}`}>
               {getQuestionBadgeLabel(question)}
@@ -60,15 +60,15 @@ export default function TryoutQuestionCard({
         </div>
 
         {/* Pertanyaan & Diagram Figural SVG */}
-        <p className="font-semibold text-white text-sm sm:text-base leading-relaxed mb-4 whitespace-pre-wrap">
+        <p className="font-semibold text-white text-sm sm:text-base leading-relaxed mb-3 sm:mb-4 whitespace-pre-wrap">
           {question.pertanyaan}
         </p>
-        <div className="mb-4 empty:hidden">
+        <div className="mb-3 sm:mb-4 empty:hidden">
           <FiguralDiagram questionId={question.id} theme="dark" />
         </div>
 
         {/* Pilihan */}
-        <div className="flex flex-col gap-2.5 mb-4">
+        <div className="flex flex-col gap-2 sm:gap-2.5 mb-3 sm:mb-4">
           {OPTION_KEYS.filter((k) => question.pilihan[k]).map((key) => {
             const isSelected = slot.answer === key;
             return (
@@ -76,7 +76,7 @@ export default function TryoutQuestionCard({
                 key={key}
                 type="button"
                 onClick={() => onAnswer(key)}
-                className={`flex items-start gap-3 w-full min-h-[44px] text-left px-3.5 py-3 rounded-xl border font-semibold text-sm transition-all cursor-pointer ${
+                className={`flex items-start gap-2.5 sm:gap-3 w-full min-h-[44px] text-left px-3 sm:px-3.5 py-2.5 sm:py-3 rounded-xl border font-semibold text-sm transition-all cursor-pointer ${
                   isSelected
                     ? 'border-sky-400 bg-sky-500/15 text-white shadow-[0_0_0_1px_rgba(56,189,248,0.4)]'
                     : 'border-slate-700 bg-[#18233d] hover:border-slate-500 text-slate-100'
