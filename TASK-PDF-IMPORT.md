@@ -68,7 +68,8 @@ Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas
 - [x] Masukkan 95 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
 - [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
 - [x] Jalankan validasi data, suite tes, ESLint terarah, production build, dan E2E desktop/mobile.
-- [ ] Commit, push, dan verifikasi deployment.
+- [x] Commit dan push implementasi (`db8571b`).
+- [x] Verifikasi deployment: shard TIU live berisi 5.000 soal, termasuk 95 soal sumber `CPNS by Yudi` dengan subtopik `Analogi`.
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CPNS by Yudi sekarang mencakup 145 soal staging/produk: 50 TWK Nasionalisme dan 95 TIU Analogi. Bank seed menjadi 5.164 soal dengan kategori TWK 1.435, TIU 1.694, dan TKP 2.035.
 
