@@ -96573,5 +96573,1554 @@
       "collectionName": "CPNS by Yudi"
     },
     "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-001",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Nilai yang paling mendekati hasil dari 464 × 61 21 adalah …",
+    "pilihan": {
+      "A": "800",
+      "B": "1.000",
+      "C": "1.200",
+      "D": "1.400",
+      "E": "1.600"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban : D. 1.400 464 × 61 21 = ⋯ Bulatkan 464 ke 460, 61 ke 60, dan 21 ke 20. 460 × (60/20) = 460 × 3 = 1.380 Pilihan paling dekat adalah 1.400.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-002",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Nilai yang paling mendekati hasil dari 744 × 78 41 adalah …",
+    "pilihan": {
+      "A": "1.500",
+      "B": "2.000",
+      "C": "2.500",
+      "D": "3.000",
+      "E": "3.500"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. 1.500 744 × 78 41 = ⋯ Bulatkan 744 ke 740, 78 ke 80, dan 41 ke 40. 740 × (80/40) = 740 × 2 = 1.480 Pilihan paling dekat adalah 1.500.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-003",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Nilai yang paling mendekati hasil dari 339 × 27 18 adalah …",
+    "pilihan": {
+      "A": "400",
+      "B": "500",
+      "C": "600",
+      "D": "700",
+      "E": "800"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. 500 339 × 27 18 = ⋯ Sederhanakan 27/18 dengan membagi pembilang dan penyebut dengan 9. 339 × (3/2) ≈ 340 × (3/2) Bagi 340 dengan 2, lalu kali 3. 170 x 3 = 510 Pilihan paling dekat adalah 500.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-004",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Nilai yang paling mendekati hasil dari 397 × 23 12 adalah …",
+    "pilihan": {
+      "A": "500",
+      "B": "750",
+      "C": "1.000",
+      "D": "1.250",
+      "E": "1.500"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. 750 397 × 23 12 = ⋯ Dekati 397 dengan 396 agar habis dibagi 12. (396 ÷ 12) × 23 = 33 × 23 Hitung 33 × 23 = 759. Pilihan paling dekat adalah 750.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-005",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Nilai yang paling mendekati hasil dari 359 × 41 9 adalah …",
+    "pilihan": {
+      "A": "1.000",
+      "B": "1.500",
+      "C": "2.000",
+      "D": "2.500",
+      "E": "3.000"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. 1.500 359 × 41 9 = ⋯ Bulatkan 359 ke 360 agar habis dibagi 9. (360 ÷ 9) × 41 = 40 × 41 = 1.640 Pilihan paling dekat adalah 1.500.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-006",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari perkalian 240 × 120 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "120 × 200",
+      "B": "180 × 120",
+      "C": "200 × 180",
+      "D": "180 × 160",
+      "E": "300 × 125"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 200 × 180 Pembahasan: 240 × 120= 28.800 Cek setiap pilihan: a. 120 X 200 = 24.000 b. 180 X 120 = 21.600 c. 200 X 180 = 36.000 d. 180 X 160 = 28.800 e. 300 X 125 = 37.500",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-007",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama! [Soal sumber 7]",
+    "pilihan": {
+      "A": "210 × 320 = 280 × 240",
+      "B": "240 × 300 = 340 × 200",
+      "C": "250 × 280 = 350 × 210",
+      "D": "275 × 240 = 330 × 210",
+      "E": "320 × 180 = 240 × 250"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. 210 × 320 = 280 × 240 a. 210 × 320 = 67.200 280 × 240 = 67.200 BENAR b. 240 × 300 = 72.000 340 × 200 = 68.000 c. 250 × 280 = 70.000 350 × 210 = 73.500 d. 275 × 240 = 66.000 330 × 210 = 69.300 e. 320 × 180 = 57.600 240 × 250 = 60.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-008",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari pembagian 4.800 ÷ 12 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "2.400 ÷ 8",
+      "B": "4.500 ÷ 9",
+      "C": "1.200 ÷ 4",
+      "D": "9.600 ÷ 24",
+      "E": "6.000 ÷ 12"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban : D. 9.600 : 24 = 400 4800:12 = 400 Uji semua opsi: a. 2.400 : 8 = 300 b. 4.500 : 9 = 500 c. 1.200 : 4 = 300 d. 9.600 : 24 = 400 e. 6.000 : 12 = 500",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-009",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi pembagian yang menghasilkan nilai sama adalah ... [Soal sumber 9]",
+    "pilihan": {
+      "A": "7.200 ÷ 24 = 9.600 ÷ 32",
+      "B": "8.400 ÷ 28 = 10.000 ÷ 20",
+      "C": "9.600 ÷ 24 = 12.000 ÷ 25",
+      "D": "8.000 ÷ 20 = 9.000 ÷ 18",
+      "E": "7.500 ÷ 25 = 12.000 ÷ 30"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. Pembahasan : a. 7.200 ÷ 24 = 300 dan 9.600 ÷ 32 = 300 b. 8.400 ÷ 28 = 300 dan 10.000 ÷ 20 = 500 c. 9.600 ÷ 24 = 400 dan 12.000 ÷ 25 = 480 d. 8.000 ÷ 20 = 400 dan 9.000 ÷ 18 = 500 e. 7.500 ÷ 25 = 300 dan 12.000 ÷ 30 = 400",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-010",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Perkalian 400 × 2500 memiliki nilai yang sama dengan ...",
+    "pilihan": {
+      "A": "200 × 4.500",
+      "B": "250 × 3500",
+      "C": "500 × 1800",
+      "D": "800 × 1250",
+      "E": "900 × 1000"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban : D. 800 × 1250 Hitung terlebih dahulu: 400 × 2.500 = 1.000.000 Cek pilihan: a. 200 × 4.500 = 900.000 b. 250 × 3.500 = 875.000 c. 500 × 1.800 = 900.000 HITUNG CEPAT TIU – SKD CPNS d. 800 × 1250 = 1.000.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        6,
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-011",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari pembagian 6.300 ÷ 21 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "2.400 ÷ 8",
+      "B": "5.600 ÷ 14",
+      "C": "7.200 ÷ 18",
+      "D": "8.000 ÷ 40",
+      "E": "9.600 ÷ 24 HITUNG CEPAT TIU – SKD CPNS"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. 6.300 ÷ 21 = 300 a. 2.400 ÷ 8 = 300 b. 5.600 ÷ 14 = 400 c. 7.200 ÷ 18 = 400 d. 8.000 ÷ 40 = 200 e. 9.600 ÷ 24 = 400",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        1,
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-012",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah",
+    "pilihan": {
+      "A": "200 × 380 sama dengan 400 × 190",
+      "B": "250 × 360 sama dengan 300 × 250",
+      "C": "300 × 420 sama dengan 500 × 240",
+      "D": "350 × 400 sama dengan 450 × 300",
+      "E": "400 × 280 sama dengan 500 × 220"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. 200 × 380 sama dengan 400 × 190 Cek pilihan : a. 200 × 380 = 76.000 400 × 190 = 76.000 b. 250 × 360 = 90.000 300 × 250 = 75.000 c. 300 × 420 = 126.000 500 × 240 = 120.000 d. 350 × 400 = 140.000 450 × 300 = 135.000 e. 400 × 280 = 112.000 500 × 220 = 110.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-013",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ... [Soal sumber 13]",
+    "pilihan": {
+      "A": "8.400 ÷ 20 = 12.000 ÷ 30",
+      "B": "9.600 ÷ 24 = 15.000 ÷ 25",
+      "C": "7.500 ÷ 15 = 10.000 ÷ 20",
+      "D": "6.400 ÷ 16 = 9.000 ÷ 20",
+      "E": "8.100 ÷ 27 = 12.000 ÷ 30"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban : C. 7.500 : 15 = 10.000 : 20 Pembahasan: a. 8.400 ÷ 20 = 420 dan 12.000 ÷ 30 = 400 b. 9.600 ÷ 24 = 400 dan 15.000 ÷ 25 = 600 c. 7.500 ÷ 15 = 500 dan 10.000 ÷ 20 = 500 d. 6.400 ÷ 16 = 400 dan 9.000 ÷ 20 = 450 e. 8.100 ÷ 27 = 300 dan 12.000 ÷ 30 = 400",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-014",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Nilai dari 240 × 350 dapat dinyatakan dengan bentuk perkalian lain yang setara. Bentuk yang tepat adalah ...",
+    "pilihan": {
+      "A": "400 × 200",
+      "B": "450 × 180",
+      "C": "500 × 160",
+      "D": "600 × 200",
+      "E": "300 × 280"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban : E. 300 X 280 Hitung nilai 240 × 350 = 84.000 Kemudian periksa setiap pilihan: a. 400 × 200 = 80.000 b. 450 × 180 = 81.000 c. 500 × 160 = 80.000 d. 600 × 200 = 120.000 e. 300 × 280 = 84.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-015",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ... [Soal sumber 15]",
+    "pilihan": {
+      "A": "9.000 ÷ 45 = 12.000 ÷ 30",
+      "B": "8.400 ÷ 21 = 15.000 ÷ 25",
+      "C": "7.200 ÷ 18 = 10.000 ÷ 20",
+      "D": "6.300 ÷ 21 = 9.600 ÷ 32",
+      "E": "8.100 ÷ 27 = 12.000 ÷ 30"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban : D Pembahasan: a. 9.000 ÷ 45 = 200 dan 12.000 ÷ 30 = 400 b. 8.400 ÷ 21 = 400 dan 15.000 ÷ 25 = 600 c. 7.200 ÷ 18 = 400 dan 10.000 ÷ 20 = 500 d. 6.300 ÷ 21 = 300 dan 9.600 ÷ 32 = 300 e. 8.100 ÷ 27 = 300 dan 12.000 ÷ 30 = 400",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-016",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan perkalian yang menunjukkan total yang sama adalah…",
+    "pilihan": {
+      "A": "200 × 350 = 250 × 300",
+      "B": "450 × 200 = 500 × 180",
+      "C": "250 × 360 = 300 × 280",
+      "D": "300 × 400 = 500 × 220",
+      "E": "350 × 240 = 400 × 200"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B.450 × 200 = 500 × 180 Pembahasan Hitung setiap pasangan perkalian: a. 200 × 350 = 70.000 250 × 300 = 75.000 b. 450 × 200 = 90.000 500 × 180 = 90.000 c. 250 × 360 = 90.000 300 × 280 = 84.000 d. 300 × 400 = 120.000 500 × 220 = 110.000 e. 350 × 240 = 84.000 400 × 200 = 80.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-017",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Dua kelompok bantuan menyiapkan sejumlah paket kebutuhan. Tentukan pasangan bentuk perkalian yang mempunyai hasil yang sama …",
+    "pilihan": {
+      "A": "250 × 400 = 500 × 220",
+      "B": "300 × 350 = 400 × 250",
+      "C": "200 × 360 = 240 × 300",
+      "D": "350 × 280 = 450 × 220",
+      "E": "450 × 240 = 500 × 220"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban : C. 200 × 360 = 240 × 300 Pembahasan Hitung setiap pasangan perkalian: a. 250 × 400 = 100.000 500 × 220 = 110.000 b. 300 × 350 = 105.000 400 × 250 = 100.000 c. 200 × 360 = 72.000 240 × 300 = 72.000 d. 350 × 280 = 98.000 450 × 220 = 99.000 e. 450 × 240 = 108.000 500 × 220 = 110.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-018",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Sebuah gudang menyusun barang dalam beberapa baris dan kolom. Catatan jumlah barang dituliskan dalam bentuk perkalian. Manakah pasangan yang menunjukkan jumlah yang sama?",
+    "pilihan": {
+      "A": "200 × 450 = 300 × 280",
+      "B": "250 × 360 = 400 × 220",
+      "C": "350 × 300 = 450 × 240",
+      "D": "300 × 400 = 500 × 240",
+      "E": "400 × 300 = 500 × 280"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban :D. 300 x 400 = 500 x 240 Pembahasan a. 200 × 450 = 90.000 300 × 280 = 84.000 HITUNG CEPAT TIU – SKD CPNS b. 250 × 360 = 90.000 400 × 220 = 88.000 c. 350 × 300 = 105.000 450 × 240 = 108.000 d. 300 × 400 = 120.000 500 × 240 = 120.000 e. 400 × 350 = 120.000 500 × 280 = 140.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        7,
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-019",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari perkalian 250 × 360 bernilai sama dengan",
+    "pilihan": {
+      "A": "200 × 400",
+      "B": "300 × 280",
+      "C": "450 × 200",
+      "D": "500 × 160",
+      "E": "600 × 140"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban : C. 450 x 2 Pembahasan Hitung dulu 250 × 360 = 90.000 a. 200 × 400 = 80.000 b. 300 × 280 = 84.000 c. 450 × 200 = 90.000 d. 500 × 160 = 80.000 e. 600 × 140 = 84.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-020",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari perkalian 450 × 200 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "300 × 250",
+      "B": "400 × 220",
+      "C": "300 × 200",
+      "D": "600 × 120",
+      "E": "300 × 300"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban : E. 300 x 300 = 90.000 Pembahasan Hitung dulu 450 × 200 = 90.000 a. 300 × 250 = 75.000 b. 400 × 220 = 88.000 c. 300 × 200 = 60.000 d. 600 × 120 = 72.000 e. 300 × 300 = 90.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-021",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 21]",
+    "pilihan": {
+      "A": "46 + 19 = 80 – 14",
+      "B": "81 : 9 > 6 + 4",
+      "C": "17 x 3 < 70 – 18",
+      "D": "64 - 27 > 8 x 5",
+      "E": "28 + 16 < 60 – 17"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 17 x 3 < 70 – 18 Pembahasan: a. 65 = 66 → salah. b. 9 > 10 → salah. c. 51 < 52→ benar. d. 37 > 40→ salah. e. 44 < 43 → salah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-022",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 22]",
+    "pilihan": {
+      "A": "8 + 24 > 90 – 27",
+      "B": "16 x 4 = 85 – 21",
+      "C": "96 : 8 < 7 + 4",
+      "D": "73 - 28 > 9 x 5",
+      "E": "25 + 18 = 60 – 16 HITUNG CEPAT TIU – SKD CPNS"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 16 x 4 = 85 – 21 Pembahasan: a. 32 > 63 → salah. b. 64 = 64 → benar. c. 12 < 11 → salah. d. 45 > 45 → salah. e. 43 = 44 → salah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        2,
+        3
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-023",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 23]",
+    "pilihan": {
+      "A": "24 x 3 - 15 > 90 – 28",
+      "B": "120 : 6 + 18 < 7 x 5",
+      "C": "45 + 36 : 4 = 9 x 6",
+      "D": "( 64 – 16 ) : 8 > 15 – 8",
+      "E": "18 x 4 + 6 < 100 – 25"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 45 + 36 : 4 = 9 x 6 Pembahasan: a. 57 > 62, salah. b. 38 < 35, salah. c. 54 = 54, benar. d. 6 > 7, salah. e. 78 < 75, salah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-024",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 24]",
+    "pilihan": {
+      "A": "150 - 12 x 8 > 60",
+      "B": "( 84 + 36) : 10 = 15",
+      "C": "96 : 8 + 25 < 35",
+      "D": "16 x 5 - 14 > 130 : 2",
+      "E": "72 – 48 : 6 < 63"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 16 x 5 - 14 > 130 : 2 Pembahasan: a. 150 - 96 > 60) → 54 > 60, salah. b. 120 : 10 = 15 → 12 = 15, salah c. 12 + 25 < 35 → 37 < 35, salah. d. 80 - 14 > 65 → 66 > 65, benar. e. 72 - 8 < 63→ 64 < 63, salah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-025",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 25]",
+    "pilihan": {
+      "A": "45 + 28 > 100 – 25",
+      "B": "108 : 9 = 8 + 5",
+      "C": "18 x 4 < 90 – 19",
+      "D": "86 – 29 > 7 x 8",
+      "E": "32 + 17 = 70 – 20"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 86 – 29 > 7 x 8 a. 73 > 75 → salah b. 12 = 13 → salah c. 72 < 71 → salah d. 57 > 56 → benar e. 49 = 50 → salah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-026",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari perkalian 180 × 240 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "120 × 320",
+      "B": "160 × 270",
+      "C": "200 × 240",
+      "D": "150 × 280",
+      "E": "250 × 180"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 160 × 270 Pembahasan:180 × 240 = 43.200 a. 120 × 320 = 38.400 b. 160 × 270 = 43.200 BENAR c. 200 × 240 = 48.000 d. 150 × 280 = 42.000 e. 250 × 180 = 45.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-027",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama! [Soal sumber 27]",
+    "pilihan": {
+      "A": "150 × 360 = 240 × 200",
+      "B": "280 × 150 = 200 × 220",
+      "C": "320 × 180 = 240 × 250",
+      "D": "225 × 160 = 180 × 200",
+      "E": "350 × 120 = 250 × 180"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 225 × 160 = 180 × 200 Pembahasan: a. 150 × 360 = 54.000 240 × 200 = 48.000 b. 280 × 150 = 42.000 200 × 220 = 44.000 c. 320 × 180 = 57.600 240 × 250 = 60.000 d. 225 × 160 = 36.000 180 × 200 = 36.000 e. 350 × 120 = 42.000 250 × 180 = 45.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-028",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari pembagian 6.300 ÷ 18 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "2.800 ÷ 8",
+      "B": "4.800 ÷ 12",
+      "C": "7.200 ÷ 24",
+      "D": "9.000 ÷ 20",
+      "E": "6.000 ÷ 15"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 2.800 ÷ 8 Pembahasan: 6.300 ÷ 18 = 350 a. 2.800 ÷ 8 = 350 b. 4.800 ÷ 12 = 400 c. 7.200 ÷ 24 = 300 d. 9.000 ÷ 20 = 450 e. 6.000 ÷ 15 = 400 HITUNG CEPAT TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        8,
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-029",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi pembagian yang menghasilkan nilai sama adalah ... [Soal sumber 29]",
+    "pilihan": {
+      "A": "5.400 ÷ 18 = 8.400 ÷ 21",
+      "B": "8.100 ÷ 27 = 7.200 ÷ 18",
+      "C": "6.400 ÷ 16 = 9.000 ÷ 30",
+      "D": "9.900 ÷ 33 = 8.000 ÷ 20",
+      "E": "8.800 ÷ 22 = 10.400 ÷ 26"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 8.800 ÷ 22 = 10.400 ÷ 26 Pembahasan: a. 5.400 ÷ 18 = 300 8.400 ÷ 21 = 400 b. 8.100 ÷ 27 = 300 7.200 ÷ 18 = 400 c. 6.400 ÷ 16 = 400 9.000 ÷ 30 = 300 d. 9.900 ÷ 33 = 300 8.000 ÷ 20 = 400 e. 8.800 ÷ 22 = 400 10.400 ÷ 26 = 400",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-030",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Perkalian 600 × 1.500 memiliki nilai yang sama dengan ...",
+    "pilihan": {
+      "A": "300 × 2.500",
+      "B": "450 × 1.800",
+      "C": "750 × 1.200",
+      "D": "800 × 1.000",
+      "E": "500 × 2.000"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 750 × 1.200 Pembahasan: 600 × 1.500 = 900.000 Cek setiap pilihan: a. 300 × 2.500 = 750.000 b. 450 × 1.800 = 810.000 c. 750 × 1.200 = 900.000 d. 800 × 1.000 = 800.000 e. 500 × 2.000 = 1.000.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-031",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari perkalian 350 × 160 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "250 × 220",
+      "B": "320 × 180",
+      "C": "400 × 150",
+      "D": "280 × 200",
+      "E": "175 × 300"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 280 × 200 Pembahasan: 350 × 160 = 56.000 Cek setiap pilihan: a. 250 × 220 = 55.00 b. 320 × 180 = 57.600 c. 400 × 150 = 60.000 d. 280 × 200 = 56.000 e. 175 × 300 = 52.500",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-032",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama! [Soal sumber 32]",
+    "pilihan": {
+      "A": "160 × 450 = 300 × 220",
+      "B": "240 × 350 = 280 × 300",
+      "C": "180 × 320 = 240 × 250",
+      "D": "420 × 150 = 350 × 200",
+      "E": "275 × 240 = 330 × 220"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 240 × 350 = 280 × 300 Pembahasan: Cek setiap pilihan: a. 160 × 450 = 72.000 300 × 220 = 66.000 b. 240 × 350 = 84.000 280 × 300 = 84.000 c. 180 × 320 = 57.600 240 × 250 = 60.000 d. 420 × 150 = 63.000 350 × 200 = 70.000 e. 275 × 240 = 66.000 330 × 220 = 72.600",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-033",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari pembagian 8.100 ÷ 18 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "6.400 ÷ 16",
+      "B": "7.500 ÷ 15",
+      "C": "12.600 ÷ 28",
+      "D": "9.600 ÷ 24",
+      "E": "10.800 ÷ 36"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 12.600 ÷ 28 Pembahasan: 8.100 ÷ 18 = 450 Cek setiap pilihan: a. 6.400 ÷ 16 = 400 b. 7.500 ÷ 15 = 500 c. 12.600 ÷ 28 = 450 d. 9.600 ÷ 24 = 400 e. 10.800 ÷ 36 = 300",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-034",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi pembagian yang menghasilkan nilai sama adalah ... [Soal sumber 34]",
+    "pilihan": {
+      "A": "9.100 ÷ 26 = 11.200 ÷ 32",
+      "B": "8.400 ÷ 21 = 9.000 ÷ 25",
+      "C": "7.200 ÷ 16 = 10.800 ÷ 27",
+      "D": "12.000 ÷ 24 = 13.500 ÷ 30",
+      "E": "6.600 ÷ 22 = 8.400 ÷ 24 HITUNG CEPAT TIU – SKD CPNS"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 9.100 ÷ 26 = 11.200 ÷ 32 Pembahasan: Cek setiap pilihan: a. 9.100 ÷ 26 = 350 11.200 ÷ 32 = 350 b. 8.400 ÷ 21 = 400 9.000 ÷ 25 = 360 c. 7.200 ÷ 16 = 450 10.800 ÷ 27 = 400 d. 12.000 ÷ 24 = 500 13.500 ÷ 30 = 450 e. 6.600 ÷ 22 = 300 8.400 ÷ 24 = 350",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        3,
+        4
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-035",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Perkalian 800 × 1.750 memiliki nilai yang sama dengan ...",
+    "pilihan": {
+      "A": "600 × 2.200",
+      "B": "900 × 1.500",
+      "C": "750 × 1.800",
+      "D": "1.200 × 1.250",
+      "E": "700 × 2.000"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 700 × 2.000 Pembahasan: 800 × 1.750 = 1.400.000 a. 600 × 2.200 = 1.320.000 b. 900 × 1.500 = 1.350.000 c. 750 × 1.800 = 1.350.000 d. 1.200 × 1.250 = 1.500.000 e. 700 × 2.000 = 1.400.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-036",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 36]",
+    "pilihan": {
+      "A": "36 + 27 > 90 – 20",
+      "B": "144 : 12 = 7 + 6",
+      "C": "16 × 5 < 100 – 21",
+      "D": "95 − 38 > 8 × 7",
+      "E": "42 + 19 = 80 − 20"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 95 − 38 > 8 × 7 Pembahasan: a. 63 > 70 b. 12 = 13 c. 80 < 79 d. 57 > 56 → benar. e. 61 = 60",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-037",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 37]",
+    "pilihan": {
+      "A": "48 + 25 < 90 – 18",
+      "B": "135 : 9 = 8 + 7",
+      "C": "14 × 6 > 100 – 15",
+      "D": "92 − 37 = 7 × 8",
+      "E": "33 + 28 > 9 × 7"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 135 : 9 = 8 + 7 Pembahasan: a. 73 < 72 b. 15 = 15 → benar. c. 84 > 85 d. 55 = 56 e. 61 > 63 HITUNG CEPAT TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        9,
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-038",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 38]",
+    "pilihan": {
+      "A": "56 + 18 > 100 – 24",
+      "B": "168 : 12 = 9 + 6",
+      "C": "19 × 4 < 90 – 13",
+      "D": "83 − 29 = 6 × 9 + 1",
+      "E": "27 + 35 < 8 × 7"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 19 × 4 < 90 – 13 Pembahasan: a. 74 > 76 b. 14 = 15 c. 76 < 77 → benar. d. 54 = 55 e. 62 < 56",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-039",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 39]",
+    "pilihan": {
+      "A": "64 + 17 < 100 – 20",
+      "B": "156 : 12 = 6 + 8",
+      "C": "17 × 5 > 100 – 14",
+      "D": "94 − 36 = 7 × 8",
+      "E": "46 + 28 = 100 − 26"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 46 + 28 = 100 – 26 Pembahasan: a. 81 < 80 b. 13 = 14 c. 85 > 86 d. 58 = 56 e. 74 = 74 → benar.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-040",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 40]",
+    "pilihan": {
+      "A": "72 − 28 < 6 × 7",
+      "B": "192 : 16 > 8 + 5",
+      "C": "23 × 3 = 90 – 20",
+      "D": "38 + 26 > 9 × 7",
+      "E": "85 − 19 = 8 × 8"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 38 + 26 > 9 × 7 Pembahasan: a. 44 < 42 b. 12 > 13 c. 69 = 70 d. 64 > 63 → benar. e. 66 = 64",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-041",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 41]",
+    "pilihan": {
+      "A": "47 + 26 > 100 – 25",
+      "B": "180 : 15 = 5 + 8",
+      "C": "18 × 4 = 95 – 23",
+      "D": "86 − 29 < 7 × 8",
+      "E": "35 + 28 = 9 × 8"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 18 × 4 = 95 − 23 Pembahasan: a. 73 > 75 b. 12 = 13 c. 72 = 72 → benar d. 57 < 56 e. 63 = 72",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-042",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 42]",
+    "pilihan": {
+      "A": "63 − 18 > 6 × 7",
+      "B": "154 : 14 = 6 + 6",
+      "C": "15 × 5 < 90 – 16",
+      "D": "49 + 23 = 8 × 8",
+      "E": "91 − 34 < 7 × 8"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 63 − 18 > 6 × 7 Pembahasan: a. 45 > 42 → benar b. 11 = 12 c. 75 < 74 d. 72 = 64 e. 57 < 56",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-043",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 43]",
+    "pilihan": {
+      "A": "58 + 16 < 90 – 17",
+      "B": "216 : 18 > 7 + 6",
+      "C": "21 × 3 = 80 – 18",
+      "D": "87 − 28 < 8 × 7",
+      "E": "39 + 28 > 9 × 7"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 39 + 28 > 9 × 7 Pembahasan: a. 74 < 73 b. 12 > 13 c. 63 = 62 d. 59 < 56 e. 67 > 63 → benar",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-044",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 44]",
+    "pilihan": {
+      "A": "76 − 29 > 6 × 8",
+      "B": "196 : 14 = 8 + 6",
+      "C": "13 × 6 < 95 – 18",
+      "D": "45 + 27 = 9 × 7",
+      "E": "93 − 35 < 7 × 8"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 196 : 14 = 8 + 6 Pembahasan: a. 47 > 48 b. 14 = 14 → benar c. 78 < 77 d. 72 = 63 e. 58 < 56",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-045",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 45]",
+    "pilihan": {
+      "A": "67 + 18 < 100 – 16",
+      "B": "225 : 15 > 9 + 7",
+      "C": "24 × 3 = 90 – 19",
+      "D": "96 − 29 > 8 × 8",
+      "E": "48 + 25 = 9 × 8"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 96 − 29 > 8 × 8 Pembahasan: a. 85 < 84 b. 15 > 16 c. 72 = 71 d. 67 > 64 → benar e. 73 = 72",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-046",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari perkalian 280 × 150 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "200 × 180",
+      "B": "240 × 160",
+      "C": "350 × 120",
+      "D": "300 × 160",
+      "E": "250 × 180 HITUNG CEPAT TIU – SKD CPNS"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 350 × 120 Pembahasan: 280 × 150 = 42.000 a. 200 × 180 = 36.000 b. 240 × 160 = 38.400 c. 350 × 120 = 42.000 → benar d. 300 × 160 = 48.000 e. 250 × 180 = 45.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        4,
+        5
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-047",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama! [Soal sumber 47]",
+    "pilihan": {
+      "A": "180 × 250 = 225 × 180",
+      "B": "320 × 150 = 240 × 180",
+      "C": "250 × 240 = 300 × 220",
+      "D": "350 × 180 = 280 × 225",
+      "E": "420 × 120 = 360 × 150"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 350 × 180 = 280 × 225 Pembahasan: a. 45.000 = 40.500 b. 48.000 = 43.200 c. 60.000 = 66.000 d. 63.000 = 63.000 → benar. e. 50.400 = 54.000",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-048",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Hasil dari pembagian 7.200 ÷ 16 bernilai sama dengan ...",
+    "pilihan": {
+      "A": "5.400 ÷ 12",
+      "B": "6.000 ÷ 15",
+      "C": "8.400 ÷ 24",
+      "D": "9.000 ÷ 18",
+      "E": "10.800 ÷ 36"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 5.400 ÷ 12 Pembahasan: 7.200 ÷ 16 = 450 a. 5.400 ÷ 12 = 450 → benar. b. 6.000 ÷ 15 = 400 c. 8.400 ÷ 24 = 350 d. 9.000 ÷ 18 = 500 e. 10.800 ÷ 36 = 300",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-049",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi pembagian yang menghasilkan nilai sama adalah ... [Soal sumber 49]",
+    "pilihan": {
+      "A": "6.300 ÷ 21 = 8.000 ÷ 20",
+      "B": "9.600 ÷ 32 = 7.500 ÷ 25",
+      "C": "8.100 ÷ 18 = 9.000 ÷ 20 + 10",
+      "D": "7.200 ÷ 18 = 10.500 ÷ 30",
+      "E": "12.000 ÷ 24 = 9.600 ÷ 32"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 9.600 ÷ 32 = 7.500 ÷ 25 a. 300 = 400 b. 300 = 300 → benar c. 450 = 460 d. 400 = 350 e. 500 = 300",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-050",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Perkalian 450 × 2.400 memiliki nilai yang sama dengan ...",
+    "pilihan": {
+      "A": "600 × 1.600",
+      "B": "750 × 1.400",
+      "C": "800 × 1.500",
+      "D": "500 × 2.000",
+      "E": "900 × 1.200"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 900 × 1.200 HITUNG CEPAT TIU – SKD CPNS Pembahasan: 450 × 2.400 = 1.080.000 a. 600 × 1.600 = 960.000 b. 750 × 1.400 = 1.050.000 c. 800 × 1.500 = 1.200.000 d. 500 × 2.000 = 1.000.000 e. 900 × 1.200 = 1.080.000 → benar",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        10,
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-051",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 51]",
+    "pilihan": {
+      "A": "54 + 19 > 100 – 24",
+      "B": "182 : 14 = 7 + 7",
+      "C": "17 × 4 < 90 – 21",
+      "D": "88 − 29 = 8 × 7",
+      "E": "36 + 27 < 7 × 8"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 17 × 4 < 90 − 21 Pembahasan: a. 73 > 76 b. 13 = 14 c. 68 < 69 → benar. d. 59 = 56 e. 63 < 56",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-052",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ... [Soal sumber 52]",
+    "pilihan": {
+      "A": "82 − 27 < 7 × 8",
+      "B": "204 : 17 > 6 + 7",
+      "C": "22 × 3 = 85 – 18",
+      "D": "43 + 29 > 9 × 8",
+      "E": "97 − 38 = 6 × 9"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 82 − 27 < 7 × 8 Pembahasan: a. 55 < 56 → benar b. 12 > 13 c. 66 = 67 d. 72 > 72 e. 59 = 54",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-053",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 53]",
+    "pilihan": {
+      "A": "65 + 17 < 100 – 19",
+      "B": "240 : 16 = 8 + 8",
+      "C": "16 × 5 > 100 – 18",
+      "D": "92 − 25 = 8 × 8",
+      "E": "44 + 23 > 9 × 7"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 44 + 23 > 9 × 7 Pembahasan: a. 82 < 81 b. 15 = 16 c. 80 > 82 d. 67 = 64 e. 67 > 63 → benar",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-054",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah .... [Soal sumber 54]",
+    "pilihan": {
+      "A": "84 − 26 > 7 × 9",
+      "B": "234 : 18 = 6 + 7",
+      "C": "19 × 4 < 95 – 20",
+      "D": "37 + 28 = 8 × 8",
+      "E": "98 − 39 < 7 × 8"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 234 : 18 = 6 + 7 Pembahasan: a. 58 > 63 b. 13 = 13 → benar c. 76 < 75 d. 65 = 64 e. 59 < 56",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
+  },
+  {
+    "id": "SRC-YUDI-TIU-HITUNG-CEPAT-055",
+    "kategori": "TIU",
+    "subkategori": "Hitung Cepat",
+    "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ... [Soal sumber 55]",
+    "pilihan": {
+      "A": "57 + 24 < 100 – 20",
+      "B": "256 : 16 > 8 + 9",
+      "C": "26 × 3 = 95 – 16",
+      "D": "89 − 24 > 7 × 9",
+      "E": "46 + 27 = 8 × 9"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 89 − 24 > 7 × 9 a. 81 < 80 b. 16 > 17 c. 78 = 79 d. 65 > 63 → benar. e. 73 = 72",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/1 - HITUNG CEPAT.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi"
+    },
+    "reviewStatus": "pending"
   }
 ]

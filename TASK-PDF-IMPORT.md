@@ -73,6 +73,20 @@ Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CPNS by Yudi sekarang mencakup 145 soal staging/produk: 50 TWK Nasionalisme dan 95 TIU Analogi. Bank seed menjadi 5.164 soal dengan kategori TWK 1.435, TIU 1.694, dan TKP 2.035.
 
+## Status Batch TIU Hitung Cepat
+
+- [x] Ekstrak 55 soal beserta kunci dan pembahasan dari PDF `1 - HITUNG CEPAT.pdf`.
+- [x] Simpan halaman soal dan pembahasan untuk pelacakan sumber.
+- [x] Validasi 55 nomor, lima opsi, kunci A-E, dan pembahasan.
+- [x] Pertahankan seluruh 55 soal sebagai batch sumber; tidak ada stem persis sama dengan bank lama.
+- [x] Tandai seluruh 55 soal sebagai koleksi `CPNS by Yudi` dengan subtopik `Hitung Cepat`.
+- [x] Masukkan 55 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
+- [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
+- [x] Jalankan validasi data, suite tes, ESLint terarah, production build, dan E2E desktop/mobile.
+- [ ] Commit, push, dan verifikasi deployment.
+
+Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Koleksi CPNS by Yudi sekarang mencakup 200 soal: 50 TWK Nasionalisme, 95 TIU Analogi, dan 55 TIU Hitung Cepat. Bank seed menjadi 5.219 soal dengan kategori TWK 1.435, TIU 1.749, dan TKP 2.035.
+
 Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
 
 ## Definisi Batch
