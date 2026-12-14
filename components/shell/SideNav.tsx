@@ -15,6 +15,7 @@ type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
+  | 'study-room'
   | 'photobooth' | 'photobooth-wall' | 'arcade';
 
 interface SideNavProps {

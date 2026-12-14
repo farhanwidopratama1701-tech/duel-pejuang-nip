@@ -24,6 +24,7 @@ interface TryoutRoomExamViewProps {
   channel: RealtimeChannel;
   initialParticipants?: TryoutParticipant[];
   startedAtMs?: number;
+  secondsPerQuestion?: number;
   onFinish: (result: TryoutResult, participants: TryoutParticipant[]) => void;
   onExit: () => void;
 }
@@ -81,6 +82,7 @@ export default function TryoutRoomExamView({
   channel,
   initialParticipants = [],
   startedAtMs,
+  secondsPerQuestion = 60,
   onFinish,
   onExit,
 }: TryoutRoomExamViewProps) {
@@ -106,8 +108,8 @@ export default function TryoutRoomExamView({
 
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const deadlineMsRef = useRef<number>(0);
-  const timeLeftRef = useRef(EXAM_DURATION_SECONDS);
-  const [timeLeft, setTimeLeft] = useState(EXAM_DURATION_SECONDS);
+  const timeLeftRef = useRef(secondsPerQuestion);
+  const [timeLeft, setTimeLeft] = useState(secondsPerQuestion);
   const [showNavPanel, setShowNavPanel] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showExitModal, setShowExitModal] = useState(false);
@@ -205,6 +207,14 @@ export default function TryoutRoomExamView({
           ];
         });
       })
+      .on('broadcast', { event: 'room_question_sync' }, ({ payload }) => {
+        const sync = payload as { currentIndex: number; startedAtMs: number };
+        dispatch({ type: 'NAVIGATE', index: sync.currentIndex });
+        deadlineMsRef.current = sync.startedAtMs + secondsPerQuestion * 1000;
+        timeLeftRef.current = secondsPerQuestion;
+        setTimeLeft(secondsPerQuestion);
+        setSlideDir('right');
+      })
       .on('broadcast', { event: 'result_reveal' }, ({ payload }) => {
         if (revealedRef.current) return;
         revealedRef.current = true;
@@ -226,7 +236,7 @@ export default function TryoutRoomExamView({
     return () => {
       channel.unsubscribe();
     };
-  }, [channel, questions, nickname, userId]);
+  }, [channel, questions, nickname, userId, secondsPerQuestion]);
 
   // ── Wall-clock Timer + visibilitychange ─────────────────
   useEffect(() => {
@@ -234,7 +244,7 @@ export default function TryoutRoomExamView({
       sessionIdRef.current = generateSessionId();
     }
     const baseStart = startedAtMs ?? Date.now();
-    deadlineMsRef.current = baseStart + EXAM_DURATION_SECONDS * 1000;
+    deadlineMsRef.current = baseStart + secondsPerQuestion * 1000;
 
     const syncClock = () => {
       if (finishedRef.current) return;
@@ -253,7 +263,7 @@ export default function TryoutRoomExamView({
       if (timerRef.current) clearInterval(timerRef.current);
       document.removeEventListener('visibilitychange', syncClock);
     };
-  }, [startedAtMs, handleSubmit]);
+  }, [startedAtMs, handleSubmit, secondsPerQuestion]);
 
   // ── Broadcast progress tiap 5 detik ───────────────────
   useEffect(() => {
@@ -311,10 +321,20 @@ export default function TryoutRoomExamView({
   const navigate = useCallback((newIdx: number) => {
     setSlideDir(newIdx > state.currentIndex ? 'right' : 'left');
     dispatch({ type: 'NAVIGATE', index: newIdx });
+    deadlineMsRef.current = Date.now() + secondsPerQuestion * 1000;
+    timeLeftRef.current = secondsPerQuestion;
+    setTimeLeft(secondsPerQuestion);
+    if (isHost) {
+      channel.send({
+        type: 'broadcast',
+        event: 'room_question_sync',
+        payload: { currentIndex: newIdx, startedAtMs: Date.now() },
+      });
+    }
     if (scrollContainerRef.current) {
       scrollContainerRef.current.scrollTo({ top: 0, behavior: 'auto' });
     }
-  }, [state.currentIndex]);
+  }, [state.currentIndex, isHost, channel, secondsPerQuestion]);
 
   const answered = state.answers.filter((a) => a.answer !== null).length;
   const currentQ  = questions[state.currentIndex];
@@ -378,7 +398,14 @@ export default function TryoutRoomExamView({
               question={currentQ}
               questionNumber={state.currentIndex + 1}
               slot={currentSlot}
-              onAnswer={(opt) => dispatch({ type: 'ANSWER', index: state.currentIndex, option: opt })}
+              onAnswer={(opt) => {
+                dispatch({ type: 'ANSWER', index: state.currentIndex, option: opt });
+                channel.send({
+                  type: 'broadcast',
+                  event: 'participant_answer',
+                  payload: { userId, nickname, index: state.currentIndex, option: opt },
+                });
+              }}
               onToggleFlag={() => dispatch({ type: 'TOGGLE_FLAG', index: state.currentIndex })}
               direction={slideDir}
             />

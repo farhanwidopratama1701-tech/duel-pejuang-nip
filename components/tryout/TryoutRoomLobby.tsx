@@ -21,7 +21,8 @@ interface TryoutRoomLobbyProps {
     userId: string,
     isHost: boolean,
     participants: TryoutParticipant[],
-    startedAtMs?: number
+    startedAtMs?: number,
+    secondsPerQuestion?: number
   ) => void;
   onBack: () => void;
   allQuestions: TryoutQuestion[];
@@ -47,6 +48,7 @@ export default function TryoutRoomLobby({
   const [isCreating, setIsCreating] = useState(false);
   const [isJoining, setIsJoining] = useState(false);
   const [isStartingExam, setIsStartingExam] = useState(false);
+  const [secondsPerQuestion, setSecondsPerQuestion] = useState(60);
   const [openTryoutRooms, setOpenTryoutRooms] = useState<OpenRoomListing[]>([]);
   const [isPublicRoom, setIsPublicRoom] = useState(true);
   const channelRef = useRef<RealtimeChannel | null>(null);
@@ -385,10 +387,11 @@ export default function TryoutRoomLobby({
         clearPendingTimeout();
         actionLockRef.current = false;
         setIsJoining(false);
-        const { questionIds, participants: roster, startedAtMs } = payload as {
+        const { questionIds, participants: roster, startedAtMs, secondsPerQuestion: remoteSeconds } = payload as {
           questionIds: string[];
           participants?: TryoutParticipant[];
           startedAtMs?: number;
+          secondsPerQuestion?: number;
         };
         const playablePool = allQuestionsRef.current.filter(isPlayableQuestion);
         const byId = new Map(playablePool.map((q) => [q.id, q]));
@@ -403,7 +406,8 @@ export default function TryoutRoomLobby({
           uid,
           false,
           roster && roster.length > 0 ? roster : participantsRef.current,
-          startedAtMs
+          startedAtMs,
+          remoteSeconds
         );
       })
       .subscribe((status) => {
@@ -472,11 +476,11 @@ export default function TryoutRoomLobby({
     channelRef.current.send({
       type: 'broadcast',
       event: 'exam_start',
-      payload: { questionIds, participants: roster, startedAtMs },
+      payload: { questionIds, participants: roster, startedAtMs, secondsPerQuestion },
     });
 
     handingOffChannelRef.current = true;
-    onStartExam(selected, roomCode, channelRef.current, uid, true, roster, startedAtMs);
+    onStartExam(selected, roomCode, channelRef.current, uid, true, roster, startedAtMs, secondsPerQuestion);
   };
 
   // ── Kick peserta (host only) ───────────────────────────
@@ -506,7 +510,7 @@ export default function TryoutRoomLobby({
   // ── View: Pilih mode ────────────────────────────────────
   if (mode === 'choose') {
     return (
-      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
+      <div className="bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
         <div className="bg-[#0d1527] border-b border-slate-800 px-4 py-3">
           <div className="flex items-center gap-3 max-w-xl mx-auto">
             <motion.button
@@ -568,6 +572,29 @@ export default function TryoutRoomLobby({
                   }`}
                 >
                   {n}
+                </button>
+              ))}
+            </div>
+          </motion.div>
+
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="bg-[#131c31] rounded-2xl border border-slate-800 p-4">
+            <label className="font-display font-extrabold text-slate-300 text-xs uppercase tracking-wider block mb-2.5">
+              Timer Diskusi Per Soal
+            </label>
+            <div className="flex gap-2">
+              {[30, 60, 120, 180].map((seconds) => (
+                <button
+                  key={seconds}
+                  type="button"
+                  disabled={isCreating || isJoining}
+                  onClick={() => setSecondsPerQuestion(seconds)}
+                  className={`flex-1 min-h-[44px] rounded-xl border font-display font-black text-xs ${
+                    secondsPerQuestion === seconds
+                      ? 'border-sky-400 bg-sky-500/20 text-sky-300'
+                      : 'border-slate-700 bg-[#18233d] text-slate-300'
+                  }`}
+                >
+                  {seconds < 60 ? `${seconds} dtk` : `${seconds / 60} mnt`}
                 </button>
               ))}
             </div>

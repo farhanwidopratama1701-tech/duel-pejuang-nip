@@ -1,7 +1,7 @@
 import { supabase } from './supabase';
 import type { BattleMode, BotDifficulty } from './types';
 
-export type OpenRoomKind = 'arena' | 'tryout' | 'boss-raid';
+export type OpenRoomKind = 'arena' | 'tryout' | 'boss-raid' | 'study';
 
 export interface OpenRoomListing {
   kind: OpenRoomKind;
@@ -37,7 +37,7 @@ function extractValidRooms(
       if (!raw || typeof raw !== 'object') continue;
       const item = raw as Partial<OpenRoomListing>;
       if (
-        (item.kind !== 'arena' && item.kind !== 'tryout' && item.kind !== 'boss-raid') ||
+        (item.kind !== 'arena' && item.kind !== 'tryout' && item.kind !== 'boss-raid' && item.kind !== 'study') ||
         typeof item.roomCode !== 'string' ||
         !item.roomCode ||
         typeof item.hostUserId !== 'string' ||

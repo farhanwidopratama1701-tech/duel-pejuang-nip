@@ -95,6 +95,7 @@ import AppShell from '@/components/shell/AppShell';
 import PhotoboothView from '@/components/photobooth/PhotoboothView';
 import PhotoboothWall from '@/components/photobooth/PhotoboothWall';
 import StudySpaceView from '@/components/StudySpaceView';
+import StudyRoomLobby from '@/components/study/StudyRoomLobby';
 import {
   buildDuelReviewEntries,
   buildTryoutReviewEntries,
@@ -1513,6 +1514,7 @@ export default function Home() {
       'leaderboard',
       'tryout-menu',
       'tryout-room',
+      'study-room',
       'arcade',
     ];
     setBgmTrack(lobbyViews.includes(gameState.view) ? 'lobby' : 'none');
@@ -1522,6 +1524,7 @@ export default function Home() {
   useEffect(() => {
     if (
       gameState.view !== 'study' &&
+      gameState.view !== 'study-room' &&
       gameState.view !== 'lobby' &&
       gameState.view !== 'tryout-room' &&
       gameState.view !== 'arena' &&
@@ -1699,7 +1702,8 @@ export default function Home() {
     userId: string,
     isHost: boolean,
     participants: TryoutParticipant[],
-    startedAtMs?: number
+    startedAtMs?: number,
+    secondsPerQuestion?: number
   ) => {
     dispatch({
       type: 'START_TRYOUT_ROOM_EXAM',
@@ -1710,6 +1714,7 @@ export default function Home() {
       isHost,
       participants,
       startedAtMs,
+      secondsPerQuestion,
     });
   }, []);
 
@@ -1732,7 +1737,7 @@ export default function Home() {
     battleMode, arenaFocus, arenaQuestionSeconds, myTeam, myUserId, isRoomHost, roomMembers,
     roomCode, isSabotaged, resultData,
     tryoutMode, tryoutQuestions, tryoutResult, tryoutReviewReturnView,
-    tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs,
+    tryoutRoomChannel, tryoutRoomUserId, tryoutRoomIsHost, tryoutRoomParticipants, tryoutRoomStartedAtMs, tryoutRoomSecondsPerQuestion,
   } = gameState;
 
   /** Navigate dari shell nav */
@@ -1856,7 +1861,33 @@ export default function Home() {
               setStudyDeepLink(null);
               dispatch({ type: 'GOTO', view: 'menu' });
             }}
+            onOpenRoom={() => dispatch({ type: 'GOTO', view: 'study-room' })}
             onPracticeInDuel={(ids) => handleStartBot(botDifficulty, '1v1', ids)}
+          />
+        </PageTransition>
+      );
+    }
+
+    if (view === 'study-room') {
+      if (questionBank.length === 0) {
+        return (
+          <PageTransition key="study-room-loading">
+            <QuestionBankGate
+              isLoading={isLoadingQuestions}
+              error={questionsLoadError}
+              title="Menyiapkan Ruang Belajar Bareng…"
+              onRetry={() => void ensureQuestionBank()}
+              onBack={() => dispatch({ type: 'GOTO', view: 'study' })}
+            />
+          </PageTransition>
+        );
+      }
+      return (
+        <PageTransition key="study-room">
+          <StudyRoomLobby
+            nickname={profile.nickname || 'Pejuang'}
+            questions={questionBank}
+            onBack={() => dispatch({ type: 'GOTO', view: 'study' })}
           />
         </PageTransition>
       );
@@ -1921,6 +1952,7 @@ export default function Home() {
             channel={tryoutRoomChannel}
             initialParticipants={tryoutRoomParticipants}
             startedAtMs={tryoutRoomStartedAtMs}
+            secondsPerQuestion={tryoutRoomSecondsPerQuestion}
             onFinish={handleRoomFinish}
             onExit={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
           />
@@ -2222,7 +2254,7 @@ export default function Home() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed top-3 left-1/2 -translate-x-1/2 z-[60] w-[min(92vw,26rem)] rounded-2xl border border-emerald-500/40 bg-[#131c31]/95 px-4 py-2.5 text-xs font-bold text-emerald-200 shadow-2xl backdrop-blur-md flex items-center gap-2"
+          className="fixed bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-5 left-1/2 -translate-x-1/2 lg:left-auto lg:right-5 lg:translate-x-0 z-[60] w-[min(92vw,26rem)] rounded-2xl border border-emerald-500/40 bg-[#131c31]/95 px-4 py-2.5 text-xs font-bold text-emerald-200 shadow-2xl backdrop-blur-md flex items-center gap-2"
         >
           <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
           <span className="flex-1">{profileNotice.text}</span>
@@ -2245,10 +2277,9 @@ export default function Home() {
 function PageTransition({ children }: { children: React.ReactNode }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 16 }}
+      initial={false}
       animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -16 }}
-      transition={{ duration: 0.22, ease: 'easeInOut' }}
+      transition={{ duration: 0.18, ease: 'easeOut' }}
     >
       {children}
     </motion.div>
@@ -2269,7 +2300,7 @@ function QuestionBankGate({
   onBack: () => void;
 }) {
   return (
-    <div className="min-h-[60dvh] rounded-3xl bg-[#11192c] border border-slate-800 p-6 flex flex-col items-center justify-center text-center gap-3">
+    <div className="min-h-[60dvh] md:rounded-3xl bg-[#11192c] border border-slate-800 p-6 flex flex-col items-center justify-center text-center gap-3">
       {error && !isLoading ? (
         <>
           <AlertCircle className="w-8 h-8 text-rose-400" />

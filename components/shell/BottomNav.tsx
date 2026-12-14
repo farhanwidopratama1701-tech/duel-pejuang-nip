@@ -11,6 +11,7 @@ type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
+  | 'study-room'
   | 'photobooth' | 'photobooth-wall' | 'arcade';
 
 interface BottomNavProps {
@@ -39,7 +40,7 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
       aria-label="Navigasi utama"
       className="fixed bottom-0 left-0 right-0 z-40 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 lg:hidden"
     >
-      <div className="mx-auto flex h-16 max-w-md items-stretch">
+      <div className="mx-auto flex h-16 max-w-xl md:max-w-3xl items-stretch px-1 sm:px-3">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
@@ -63,13 +64,13 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-1 bg-amber-400 rounded-b-full transition-all duration-150" />
               )}
               <motion.div
-                whileTap={{ scale: 0.85 }}
-                className={`flex min-w-0 flex-col items-center gap-0.5 rounded-xl px-1.5 py-1 transition-colors sm:px-3 ${
-                  isActive ? 'text-amber-400' : 'text-slate-400'
+                whileTap={{ scale: 0.9 }}
+                className={`flex min-w-0 flex-col items-center gap-1 rounded-xl px-1.5 py-1.5 transition-colors sm:px-3 ${
+                  isActive ? 'bg-amber-400/10 text-amber-300' : 'text-slate-400 hover:text-slate-200'
                 }`}
               >
-                <Icon size={20} strokeWidth={isActive ? 2.5 : 1.9} />
-                <span className="max-w-full truncate text-[9px] font-extrabold font-display sm:text-[10px]">{label}</span>
+                <Icon size={19} strokeWidth={isActive ? 2.5 : 1.9} />
+                <span className="max-w-full truncate text-[10px] leading-none font-extrabold font-display tracking-tight">{label}</span>
               </motion.div>
             </button>
           );

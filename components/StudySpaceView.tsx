@@ -81,6 +81,7 @@ import { playSound } from '@/lib/soundEffects';
 interface StudySpaceViewProps {
   questions: Question[];
   onBack: () => void;
+  onOpenRoom?: () => void;
   onPracticeInDuel: (questionIds: string[]) => void;
   initialModuleSlug?: string;
   initialMateriId?: string;
@@ -300,7 +301,7 @@ function StudyPracticeRunner({
   };
 
   return (
-    <div ref={topRef} className="scroll-mt-4 min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-3.5 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div ref={topRef} className="scroll-mt-4 flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2.5 min-w-0">
@@ -522,7 +523,7 @@ function resolveInitialScope(slug?: string): WorkspaceScope | null {
   return null;
 }
 
-const OFFLINE_CACHE_NAME = 'pejuang-nip-v8';
+const OFFLINE_CACHE_NAME = 'pejuang-nip-v10';
 const OFFLINE_CACHE_URLS_KEY = 'dpn_offline_pack_urls';
 const OFFLINE_SAVED_AT_KEY = 'dpn_offline_pack_at';
 
@@ -533,6 +534,7 @@ function isOfflineCacheUrlList(value: unknown): value is string[] {
 export default function StudySpaceView({
   questions,
   onBack,
+  onOpenRoom,
   onPracticeInDuel,
   initialModuleSlug,
   initialMateriId,
@@ -942,7 +944,7 @@ export default function StudySpaceView({
     const modIds = modQuestions.map((q) => q.id);
 
     return (
-      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
         <div className="flex items-center gap-2.5">
           <button
             type="button"
@@ -1077,7 +1079,7 @@ export default function StudySpaceView({
     const filteredGroups = filterStudyTrackGroupsByQuery(STUDY_TRACK_GROUPS, directoryQuery);
 
     return (
-      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
@@ -1183,10 +1185,10 @@ export default function StudySpaceView({
         </div>
 
         {/* Offline PWA Strip + Smart Drill */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 items-stretch">
           {/* Paket Belajar Offline PWA */}
           <details className="self-start rounded-2xl border border-slate-800 bg-[#131c31]">
-            <summary className="min-h-[40px] cursor-pointer px-3.5 py-2 text-xs font-display font-extrabold text-white marker:text-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
+            <summary className="min-h-[44px] cursor-pointer px-3.5 py-2.5 text-xs font-display font-extrabold text-white marker:text-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
               Paket soal offline
               <span className="ml-2 text-[10px] font-sans font-medium text-slate-400">
                 {offlinePackState === 'ready'
@@ -1305,7 +1307,7 @@ export default function StudySpaceView({
                   <p className="text-[11px] text-slate-400 leading-snug">{group.subtitle}</p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
+                <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-3">
                   {group.cards.map((card) => {
                     const count = countQuestionsForCard(
                       card,
@@ -1591,7 +1593,7 @@ export default function StudySpaceView({
   });
 
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-24 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
       {/* Header Breadcrumb Workspace */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
@@ -1648,6 +1650,23 @@ export default function StudySpaceView({
             Coba lagi
           </button>
         </div>
+      )}
+
+      {onOpenRoom && scopedQuestions.length > 0 && (
+        <button
+          type="button"
+          onClick={() => {
+            playSound('click');
+            onOpenRoom();
+          }}
+          className="flex min-h-12 items-center justify-between rounded-2xl border border-sky-400/30 bg-sky-500/15 px-4 text-left transition hover:border-sky-300/60 hover:bg-sky-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+        >
+          <span>
+            <span className="block font-display text-sm font-black text-sky-100">Belajar Bareng Room</span>
+            <span className="block text-[10px] font-bold text-sky-300/80">Satu soal, jawaban bersama, diskusi realtime</span>
+          </span>
+          <Swords className="h-5 w-5 text-sky-300" />
+        </button>
       )}
 
       {/* Topic Quick Action Strip */}

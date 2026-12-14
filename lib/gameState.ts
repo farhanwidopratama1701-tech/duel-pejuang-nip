@@ -24,6 +24,7 @@ export type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
+  | 'study-room'
   | 'photobooth' | 'photobooth-wall' | 'arcade';
 
 export interface GameState {
@@ -65,6 +66,7 @@ export interface GameState {
   tryoutRoomIsHost: boolean;
   tryoutRoomParticipants: TryoutParticipant[];
   tryoutRoomStartedAtMs?: number;
+  tryoutRoomSecondsPerQuestion: number;
 }
 
 export type GameAction =
@@ -142,6 +144,7 @@ export type GameAction =
       isHost: boolean;
       participants: TryoutParticipant[];
       startedAtMs?: number;
+      secondsPerQuestion?: number;
     }
   | { type: 'TRYOUT_ROOM_FINISH'; result: TryoutResult; participants: TryoutParticipant[] };
 
@@ -285,6 +288,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         tryoutRoomIsHost: action.isHost,
         tryoutRoomParticipants: action.participants,
         tryoutRoomStartedAtMs: action.startedAtMs,
+        tryoutRoomSecondsPerQuestion: action.secondsPerQuestion ?? 60,
       };
     case 'TRYOUT_ROOM_FINISH':
       return {
@@ -342,4 +346,5 @@ export const INITIAL_GAME_STATE: GameState = {
   tryoutRoomUserId: '',
   tryoutRoomIsHost: false,
   tryoutRoomParticipants: [],
+  tryoutRoomSecondsPerQuestion: 60,
 };
