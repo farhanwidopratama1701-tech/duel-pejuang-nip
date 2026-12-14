@@ -1,0 +1,333 @@
+# PDF Soal CPNS: Import dan Publikasi
+
+## Tujuan
+
+Mengubah paket PDF soal, jawaban, pembahasan, dan rangkuman materi menjadi data terstruktur yang aman digunakan di:
+
+- Ruang Belajar.
+- Room Belajar.
+- Tryout CAT.
+- Tryout Bareng.
+- Pencarian soal dan filter subtopik.
+
+Paket sumber saat ini:
+
+- 26 PDF.
+- 776 halaman.
+- 25 PDF soal dan pembahasan.
+- 1 PDF rangkuman.
+- 21 gambar rangkuman PNG.
+
+## Prinsip Pengerjaan
+
+1. Jangan mengubah aplikasi sampai analisis satu batch pertama selesai.
+2. Jangan mempublikasikan batch sebelum semua soal direview, kecuali pengguna secara eksplisit meminta publikasi apa adanya; catat status review yang belum selesai dan ketidaksesuaian sumber.
+3. Setiap batch dibatasi sekitar 100-200 soal.
+4. Tetap simpan sumber PDF, halaman asal, dan posisi gambar.
+5. Duplikasi soal diperiksa sebelum masuk database.
+6. Jawaban, pembahasan, dan gambar figural diperiksa terpisah.
+7. Paket berbayar hanya dipakai setelah lisensi penggunaan dan tampil ulang dikonfirmasi sah.
+
+## Status Paket
+
+- TWK: tersedia sebagai teks digital pada PDF.
+- TIU: tersedia sebagai teks dan gambar, termasuk soal figural.
+- TKP: tersedia sebagai teks digital pada PDF.
+- Rangkuman: format campuran PDF/gambar.
+- Soal dan pembahasan dipisahkan menurut kategori dan modul.
+
+## Status Pilot TWK Nasionalisme
+
+- [x] Ekstrak 50 soal beserta kunci dan pembahasan dari PDF 40 halaman.
+- [x] Validasi struktur: nomor 1-50 berurutan, lima opsi terisi, dan kunci A-E terdeteksi.
+- [x] Simpan halaman soal dan pembahasan untuk pelacakan sumber.
+- [x] Jalankan pemeriksaan duplikasi exact/fuzzy terhadap bank dan shard TWK: 0 kandidat ditemukan.
+- [x] Masukkan 50 soal ke `data/questions.json` dan `public/data/packs/twk.json`.
+- [x] Sinkronkan manifest: shard TWK 5.050 soal, subkategori Nasionalisme 177 soal, total katalog 85.050 soal.
+- [x] Pertahankan teks sumber, kunci, pembahasan, dan halaman PDF tanpa koreksi AI; tidak ada `reviewStatus` yang ditambahkan.
+- [x] Catat konfirmasi pengguna bahwa paket boleh digunakan dan ditampilkan ulang.
+- [ ] Review manusia atas isi, kunci, pembahasan, dan kandidat duplikasi.
+- [ ] Jalankan build/validator aplikasi serta uji UI Ruang Belajar/Tryout.
+- [ ] Commit, push, dan verifikasi deployment.
+
+Ekstraksi dan provenance tetap tersimpan di `data/import-staging/twk-nationalisme.json`. Soal 28 tetap mengikuti sumber: kunci C dan pembahasan asli, meskipun keduanya tidak selaras. Pengguna meminta penggunaan konten persis dari PDF tanpa koreksi atau tambahan AI; karena itu review manusia tidak dilakukan dan tetap ditandai belum selesai.
+
+Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Tes unit parser (4 tes) dan pemeriksaan struktur/provenance batch lulus. Build aplikasi dan uji UI belum dijalankan karena Node.js tidak tersedia di PATH.
+
+Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
+
+## Definisi Batch
+
+Satu batch berisi:
+
+- Maksimal 200 soal.
+- Satu modul atau subtopik.
+- Sumber PDF dan halaman asal.
+- Hasil ekstraksi mentah.
+- Hasil koreksi manusia.
+- Hasil review akhir.
+
+Rekomendasi batch pertama:
+
+1. TWK Nasionalisme.
+2. TWK Bela Negara.
+3. TIU Pecahan dan Desimal.
+4. TKP Pelayanan Publik.
+
+## Task 1: Persiapan dan Inventaris
+
+- [ ] Audit lisensi paket PDF.
+- [x] Catat konfirmasi pengguna bahwa penggunaan dan publikasi ulang diizinkan.
+- [ ] Buat daftar seluruh PDF beserta kategori dan modul.
+- [ ] Catat jumlah halaman setiap PDF.
+- [ ] Tentukan nama paket internal.
+- [ ] Tentukan nama sumber yang ditampilkan ke pengguna.
+- [ ] Pindahkan atau referensikan aset tanpa menggandakan file tanpa kontrol.
+- [x] Buat folder kerja staging untuk batch pilot TWK Nasionalisme.
+- [ ] Buat pembatasan akses untuk file sumber berbayar jika diperlukan.
+
+Hasil yang diharapkan:
+
+- Manifest paket JSON/CSV.
+- Daftar sumber PDF.
+- Daftar kategori dan subtopik.
+- Status lisensi per paket.
+
+## Task 2: Ekstraksi Teks Digital
+
+- [x] Ekstrak teks TWK Nasionalisme dari PDF (batch pilot).
+- [ ] Ekstrak teks TIU dari PDF.
+- [ ] Ekstrak teks TKP dari PDF.
+- [x] Deteksi nomor soal (batch pilot).
+- [x] Deteksi opsi A-E (batch pilot).
+- [x] Deteksi kunci jawaban (batch pilot).
+- [x] Deteksi bagian pembahasan (batch pilot).
+- [x] Pertahankan nomor halaman soal dan pembahasan sumber (batch pilot).
+- [ ] Simpan teks mentah sebelum koreksi.
+- [ ] Tandai baris yang gagal diparse.
+
+Alat yang dibutuhkan:
+
+- PyMuPDF untuk ekstraksi teks.
+- OCR hanya untuk halaman scan atau PDF berbasis gambar.
+- Script parser khusus format PDF pilot.
+- File staging JSON untuk review/provenance pilot.
+
+## Task 3: Ekstraksi Gambar dan Figural
+
+- [ ] Potong gambar soal figural.
+- [ ] Potong pilihan jawaban figural.
+- [ ] Potong diagram dan tabel.
+- [ ] Beri nama aset berdasarkan ID soal.
+- [ ] Buat teks alternatif untuk aksesibilitas.
+- [ ] Periksa resolusi dan rasio gambar.
+- [ ] Konversi gambar besar ke format WebP.
+- [ ] Simpan referensi gambar pada record soal.
+- [ ] Uji semua gambar pada mobile dan desktop.
+
+Format gambar tujuan:
+
+- WebP untuk aset publik.
+- Ukuran responsif bila diperlukan.
+- Tidak memotong bagian soal atau pilihan.
+
+## Task 4: Normalisasi Data
+
+Setiap soal harus memiliki:
+
+- ID soal unik.
+- Teks pertanyaan.
+- Pilihan A-E atau format figural.
+- Kunci jawaban.
+- Pembahasan.
+- Kategori TWK, TIU, atau TKP.
+- Subkategori.
+- Modul atau paket.
+- Nomor soal sumber.
+- Referensi halaman PDF.
+- Referensi sumber/gambar.
+- Status review.
+
+Contoh struktur konseptual:
+
+```json
+{
+  "id": "nationalisme-001",
+  "kategori": "TWK",
+  "subkategori": "Nasionalisme",
+  "pertanyaan": "...",
+  "pilihan": {
+    "A": "...",
+    "B": "...",
+    "C": "...",
+    "D": "...",
+    "E": "..."
+  },
+  "jawaban": "A",
+  "pembahasan": "...",
+  "gambar": [],
+  "source": {
+    "paket": "Yudi Pilato",
+    "pdf": "1 - Nasionalisme.pdf",
+    "halaman": [1]
+  },
+  "reviewStatus": "pending"
+}
+```
+
+## Task 5: Deteksi Duplikasi dan Kesalahan
+
+- [x] Deteksi soal persis duplikat untuk batch pilot.
+- [x] Deteksi soal mirip dengan teks berbeda sedikit untuk batch pilot.
+- [x] Deteksi opsi yang hilang untuk batch pilot.
+- [x] Deteksi nomor soal loncat atau ganda untuk batch pilot.
+- [ ] Review kecocokan kunci jawaban dan pembahasan oleh manusia.
+- [ ] Deteksi pembahasan yang tertukar.
+- [ ] Deteksi file figural yang salah pasangan.
+- [ ] Pisahkan soal TKP dan skor 1-5 dengan benar.
+- [ ] Tentukan soal yang tidak dapat diparsing dan kirim ke queue manual.
+
+## Task 6: Review Batch
+
+Setiap batch diproses secara berurutan:
+
+1. Ekstraksi otomatis.
+2. Koreksi struktur soal.
+3. Koreksi kunci jawaban.
+4. Koreksi pembahasan.
+5. Koreksi gambar figural.
+6. Cek subtopik.
+7. Cek duplikasi.
+8. Review akhir oleh reviewer manusia.
+9. Approve batch.
+10. Baru masuk database produksi.
+
+Checklist review satu batch:
+
+- [ ] Semua nomor soal tersedia.
+- [ ] Semua opsi lengkap.
+- [ ] Semua kunci jawaban ada.
+- [ ] Semua pembahasan sesuai.
+- [ ] Semua gambar terbaca dan tidak terpotong.
+- [ ] Tidak ada soal duplikat.
+- [ ] Kategori dan subtopik benar.
+- [ ] PDF sumber dapat ditelusuri.
+- [ ] Batch dinyatakan siap publik.
+
+## Task 7: Database dan Migrasi
+
+- [ ] Buat tabel staging untuk soal mentah.
+- [ ] Buat tabel review batch.
+- [ ] Tambah tabel soal produk.
+- [ ] Tambah tabel aset gambar.
+- [ ] Tambah referensi sumber PDF.
+- [ ] Tambah status review.
+- [ ] Tambah histori perubahan.
+- [ ] Tambah indeks kategori dan subtopik.
+- [ ] Tambah kemampuan filter paket.
+- [ ] Tambah kemampuan rollback batch.
+
+## Task 8: Integrasi Ruang Belajar
+
+- [x] Tambahkan soal batch pilot ke bank dan katalog TWK.
+- [ ] Tambahkan filter TWK/TIU/TKP.
+- [ ] Tambahkan filter subtopik.
+- [ ] Tambahkan kartu modul.
+- [ ] Tampilkan pembahasan setelah menjawab.
+- [ ] Tampilkan gambar figural.
+- [ ] Tambahkan pemarkahan soal tersimpan.
+- [ ] Tambahkan riwayat salah dan benar.
+- [ ] Tambahkan smart drill dari subtopik.
+- [ ] Tambahkan mode latihan room sinkron.
+
+## Task 9: Integrasi Tryout
+
+- [ ] Gunakan paket terreview sebagai pool tryout.
+- [ ] Jaga komposisi TWK/TIU/TKP.
+- [ ] Pertahankan urutan soal yang sama dalam room.
+- [ ] Pertahankan pilihan jawaban yang sama dalam room.
+- [ ] Sinkronkan timer.
+- [ ] Simpan hasil individu.
+- [ ] Tampilkan pembahasan setelah selesai.
+- [ ] Hindari soal yang belum lulus review.
+- [ ] Hindari soal duplikat dalam satu paket.
+
+## Task 10: Moderasi dan Publikasi
+
+- [ ] Buat mode staging/nonpublik.
+- [ ] Preview satu batch di admin.
+- [ ] Jalankan query validasi database.
+- [ ] Jalankan test mobile.
+- [ ] Jalankan test desktop.
+- [ ] Jalankan test soal gambar.
+- [ ] Jalankan test room belajar.
+- [ ] Jalankan test tryout bareng.
+- [ ] Publikasikan batch.
+- [ ] Catat versi batch dan tanggal publikasi.
+
+## Batch Pertama yang Direkomendasikan
+
+Batch pilot:
+
+1. TWK Nasionalisme.
+2. Kurang lebih 100 soal.
+3. Soal, pilihan, kunci, pembahasan.
+4. Tidak ada figural.
+5. Cocok untuk menguji seluruh pipeline.
+
+Setelah pilot lulus:
+
+1. TWK Bela Negara.
+2. TWK Integritas.
+3. TKP satu modul.
+4. TIU teks.
+5. TIU figural setelah pipeline gambar stabil.
+
+## Estimasi Workload
+
+Paket total:
+
+- 776 halaman.
+- Sekitar 2.579 marker soal.
+- Diperkirakan 2.300-2.500 soal valid setelah duplikasi dan koreksi.
+
+Estimasi pengembangan:
+
+- Infrastruktur import dan staging: 2-4 hari.
+- Parser PDF teks dan review UI: 3-5 hari.
+- Pipeline gambar dan figural: 2-4 hari.
+- Integrasi database/Ruang Belajar/Tryout: 2-5 hari.
+- Testing end-to-end: 2-3 hari.
+
+Estimasi review:
+
+- PDF teks berkualitas tinggi: sekitar 1-2 menit per soal.
+- PDF campuran teks/gambar: sekitar 2-4 menit per soal.
+- Soal figural: sekitar 3-6 menit per soal.
+- Dengan target 100 soal per batch, review diperkirakan 2-10 jam per batch.
+- Untuk seluruh paket, estimasi 40-125 jam review manusia.
+
+## Risiko
+
+- PDF berbayar bisa memiliki format layout berbeda.
+- Figural memerlukan pemotongan manual atau koreksi gambar.
+- Pembahasan bisa berada di halaman/kolom yang berbeda.
+- Opsi TKP bisa menggunakan skor 1-5, bukan kunci tunggal.
+- Kunci atau pembahasan dapat salah transkripsi.
+- Soal duplikat dari model lama dan paket baru.
+- Lisensi atau kredit sumber perlu dicatat.
+
+## Kriteria Selesai
+
+Fitur dianggap selesai bila:
+
+- [ ] Minimal satu batch TWK berhasil dari PDF sampai deployment publik.
+- [x] Semua record batch pilot lolos validasi struktur dan provenance.
+- [ ] Semua soal memiliki kunci atau skor TKP.
+- [ ] Semua pembahasan tampil.
+- [ ] Gambar figural tampil tanpa potong.
+- [ ] Duplikasi terdeteksi.
+- [ ] Ruang Belajar menampilkan soal batch.
+- [ ] Tryout CAT menggunakan soal terreview.
+- [ ] Tryout Bareng memakai urutan soal identik.
+- [ ] Semua perubahan dapat di-rollback.

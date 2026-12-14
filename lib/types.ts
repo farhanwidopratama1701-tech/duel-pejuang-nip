@@ -185,6 +185,11 @@ export interface Question {
   examTrack?: ExamTrack;
   moduleSlug?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';
+  source?: {
+    pdf: string;
+    questionPages: number[];
+    explanationPages: number[];
+  };
 }
 
 export interface QuestionBankManifest {

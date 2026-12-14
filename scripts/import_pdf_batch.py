@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""Extract a numbered MCQ PDF and its numbered explanations into a review batch."""
+
+import argparse
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})\.\s*(.*)$")
+OPTION_LINE = re.compile(r"^\s*([A-Ea-e])\s*[.)]\s*(.*)$")
+ANSWER_LINE = re.compile(r"^\s*\d{1,3}\.\s*Jawaban(?:\s+Tepat)?\s*:\s*([A-E])\b", re.I)
+HEADER_LINES = {
+    "nasionalisme",
+    "pembahasan",
+    "twk – skd cpns",
+    "twk - skd cpns",
+}
+OPTIONS = ("A", "B", "C", "D", "E")
+
+
+def clean_line(line):
+    return re.sub(r"\s+", " ", line).strip()
+
+
+def normalized_text(lines):
+    parts = []
+    for raw in lines:
+        line = clean_line(raw)
+        if not line:
+            continue
+        if parts and parts[-1].endswith("-"):
+            parts[-1] += line
+        else:
+            parts.append(line)
+    return re.sub(r"\s+", " ", " ".join(parts)).strip()
+
+
+def is_header(line):
+    cleaned = clean_line(line).casefold()
+    return cleaned in HEADER_LINES or bool(re.fullmatch(r"by\s*:\s*yudi pilato", cleaned))
+
+
+def numbered_blocks(pages, expected_count):
+    blocks = []
+    current = None
+    expected = 1
+
+    for page_number, text in pages:
+        visible_line_number = 0
+        for raw_line in text.splitlines():
+            line = clean_line(raw_line)
+            if not line:
+                continue
+            visible_line_number += 1
+            if visible_line_number <= 4 and is_header(line):
+                continue
+            match = NUMBERED_LINE.match(line)
+            if match and int(match.group(1)) == expected:
+                if current is not None:
+                    blocks.append(current)
+                current = {
+                    "number": expected,
+                    "pages": [],
+                    "lines": [],
+                }
+                expected += 1
+            if current is not None:
+                current["lines"].append(line)
+                if not current["pages"] or current["pages"][-1] != page_number:
+                    current["pages"].append(page_number)
+
+    if current is not None:
+        blocks.append(current)
+
+    actual = [block["number"] for block in blocks]
+    wanted = list(range(1, expected_count + 1))
+    if actual != wanted:
+        raise ValueError(f"Nomor soal tidak berurutan: ditemukan {actual}, diharapkan {wanted}.")
+    return blocks
+
+
+def parse_question(block):
+    lines = block["lines"]
+    first = NUMBERED_LINE.match(lines[0])
+    stem_lines = [first.group(2)] if first else []
+    pilihan = {}
+    active_option = None
+
+    for line in lines[1:]:
+        match = OPTION_LINE.match(line)
+        if match:
+            key = match.group(1).upper()
+            if key in pilihan:
+                raise ValueError(f"Opsi {key} berulang pada soal {block['number']}.")
+            active_option = key
+            pilihan[key] = [match.group(2)]
+        elif active_option:
+            pilihan[active_option].append(line)
+        else:
+            stem_lines.append(line)
+
+    missing = [key for key in OPTIONS if key not in pilihan]
+    if missing:
+        raise ValueError(f"Soal {block['number']} kehilangan opsi: {', '.join(missing)}.")
+
+    stem = normalized_text(stem_lines)
+    choices = {key: normalized_text(pilihan[key]) for key in OPTIONS}
+    if not stem or any(not value for value in choices.values()):
+        raise ValueError(f"Pertanyaan atau opsi kosong pada soal {block['number']}.")
+    return stem, choices
+
+
+def parse_explanation(block):
+    text = normalized_text(block["lines"])
+    match = ANSWER_LINE.match(text)
+    if match is None:
+        raise ValueError(f"Kunci jawaban A-E tidak ditemukan pada pembahasan soal {block['number']}.")
+    return match.group(1).upper(), re.sub(r"^\d{1,3}\.\s*", "", text, count=1)
+
+
+def normalize_stem(text):
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", text.casefold(), flags=re.UNICODE)).strip()
+
+
+def token_set(text):
+    return {word for word in normalize_stem(text).split() if len(word) >= 2}
+
+
+def jaccard(left, right):
+    if not left or not right:
+        return 0
+    return len(left & right) / len(left | right)
+
+
+def find_duplicate_candidates(items, bank_path, threshold=0.78):
+    existing = []
+    if bank_path.exists():
+        bank = json.loads(bank_path.read_text(encoding="utf-8"))
+        existing = [item for item in bank if item.get("kategori") == "TWK"]
+    candidates = {}
+
+    for index, item in enumerate(items):
+        stem = normalize_stem(item["pertanyaan"])
+        tokens = token_set(item["pertanyaan"])
+        matches = []
+        comparisons = [(previous, "bank") for previous in existing]
+        comparisons.extend((previous, "same-batch") for previous in items[:index])
+        for previous, match_source in comparisons:
+            previous_stem = normalize_stem(previous.get("pertanyaan", ""))
+            previous_subcategory = str(previous.get("subkategori") or "").strip().casefold()
+            same_subcategory = previous_subcategory == item["subkategori"].casefold()
+            score = 1.0 if stem == previous_stem else jaccard(tokens, token_set(previous.get("pertanyaan", "")))
+            if score == 1.0 or (same_subcategory and score >= threshold):
+                matches.append({
+                    "id": previous.get("id"),
+                    "matchSource": match_source,
+                    "similarity": round(score, 3),
+                    "pertanyaan": previous.get("pertanyaan", ""),
+                })
+        if matches:
+            candidates[item["id"]] = matches
+    return candidates
+
+
+def extract_batch(source_path, expected_count):
+    try:
+        import pymupdf
+    except ImportError as exc:
+        raise RuntimeError("PyMuPDF dibutuhkan. Pasang pada Python lokal dengan `python -m pip install pymupdf`.") from exc
+
+    with pymupdf.open(source_path) as document:
+        pages = [(index + 1, page.get_text("text")) for index, page in enumerate(document)]
+
+    heading_index = None
+    for page_index, (_, text) in enumerate(pages):
+        if any(clean_line(line).casefold() == "pembahasan" for line in text.splitlines()):
+            heading_index = page_index
+            break
+    if heading_index is None:
+        raise ValueError("Bagian PEMBAHASAN tidak ditemukan.")
+
+    questions = numbered_blocks(pages[:heading_index], expected_count)
+    explanations = numbered_blocks(pages[heading_index:], expected_count)
+    explanation_by_number = {block["number"]: block for block in explanations}
+    items = []
+
+    for question_block in questions:
+        number = question_block["number"]
+        stem, choices = parse_question(question_block)
+        answer, explanation = parse_explanation(explanation_by_number[number])
+        items.append({
+            "id": f"SRC-YUDI-TWK-NAS-{number:03d}",
+            "kategori": "TWK",
+            "subkategori": "Nasionalisme",
+            "pertanyaan": stem,
+            "pilihan": choices,
+            "jawaban": answer,
+            "pembahasan": explanation,
+            "tkpScores": None,
+            "source": {
+                "pdf": "TWK/1 - Nasionalisme.pdf",
+                "questionPages": question_block["pages"],
+                "explanationPages": explanation_by_number[number]["pages"],
+            },
+            "reviewStatus": "pending",
+        })
+    return items
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", type=Path, required=True, help="Path to the source PDF.")
+    parser.add_argument("--output", type=Path, default=Path("data/import-staging/twk-nationalisme.json"))
+    parser.add_argument("--bank", type=Path, default=Path("data/questions.json"))
+    parser.add_argument("--expected-count", type=int, default=50)
+    parser.add_argument("--overwrite", action="store_true")
+    args = parser.parse_args()
+
+    output = args.output.resolve()
+    if output.exists() and not args.overwrite:
+        parser.error(f"Output sudah ada: {output} (gunakan --overwrite untuk mengganti).")
+
+    try:
+        items = extract_batch(args.source.resolve(), args.expected_count)
+        duplicate_candidates = find_duplicate_candidates(items, args.bank.resolve())
+    except (OSError, ValueError, RuntimeError, json.JSONDecodeError) as exc:
+        print(f"[ERROR] {exc}", file=sys.stderr)
+        return 1
+
+    batch = {
+        "schemaVersion": 1,
+        "batch": "yudi-pdf-twk-nationalisme",
+        "generatedOn": date.today().isoformat(),
+        "publicationStatus": "staging-only",
+        "reviewStatus": "pending-human-review",
+        "source": {
+            "pdf": "TWK/1 - Nasionalisme.pdf",
+            "publisher": "Yudi Pilato",
+            "licenseStatus": "user-asserted-not-independently-verified",
+            "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+        },
+        "counts": {
+            "questions": len(items),
+            "duplicateCandidates": len(duplicate_candidates),
+            "itemsWithDuplicateCandidates": len(duplicate_candidates),
+        },
+        "duplicateCandidates": duplicate_candidates,
+        "items": items,
+    }
+
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(batch, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[STAGED] {len(items)} soal -> {output}")
+    print(f"[REVIEW] {len(duplicate_candidates)} soal memiliki kandidat duplikasi di data/questions.json.")
+    print("[SAFEGUARD] Batch belum dipublikasikan; seluruh soal berstatus pending-human-review.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

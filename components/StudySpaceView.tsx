@@ -1101,7 +1101,7 @@ export default function StudySpaceView({
               </h1>
               <p className="text-[11px] sm:text-xs font-bold text-slate-400 mt-0.5">
                 {catalogManifest
-                  ? `${catalogManifest.total.toLocaleString('id-ID')} soal aktif (${catalogManifest.moduleCount} modul × ${catalogManifest.perModuleTarget.toLocaleString('id-ID')})`
+                  ? `${catalogManifest.total.toLocaleString('id-ID')} soal aktif di ${catalogManifest.moduleCount} modul`
                   : `${playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif · Materi & Peta Jalur CASN`}
               </p>
             </div>
