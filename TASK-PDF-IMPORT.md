@@ -51,12 +51,12 @@ Paket sumber saat ini:
 - [ ] Review manusia atas isi, kunci, pembahasan, dan kandidat duplikasi.
 - [x] Jalankan 85 tes, ESLint, TypeScript type-check, dan E2E Ruang Belajar di desktop/mobile.
 - [x] Selesaikan production build.
-- [ ] Verifikasi deployment production.
-- [ ] Commit, push, dan verifikasi deployment.
+- [x] Verifikasi deployment production: manifest 85.000 soal dan shard TWK 5.000 soal dengan 50 soal `CPNS by Yudi`.
+- [x] Commit dan push implementasi (`9d3d61f`), lalu verifikasi deployment.
 
 Ekstraksi dan provenance tetap tersimpan di `data/import-staging/twk-nationalisme.json`. Soal 28 tetap mengikuti sumber: kunci C dan pembahasan asli, meskipun keduanya tidak selaras. Pengguna meminta penggunaan konten persis dari PDF tanpa koreksi atau tambahan AI; karena itu review manusia tidak dilakukan dan tetap ditandai belum selesai.
 
-Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Semua 85 tes, ESLint, type-check, E2E desktop/mobile, dan production build lulus. Setiap shard dipertahankan pada target 5.000 soal; 50 soal sumber masuk ke bank TWK dan shard hasil generator. Deployment production menunggu push dan verifikasi manifest live.
+Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Semua 85 tes, ESLint, type-check, E2E desktop/mobile, dan production build lulus. Setiap shard dipertahankan pada target 5.000 soal; 50 soal sumber masuk ke bank TWK dan shard hasil generator. Deployment production diverifikasi setelah push `9d3d61f`: manifest live berisi 85.000 soal, shard TWK berisi 5.000 soal, dan metadata paket `CPNS by Yudi` tersedia pada seluruh 50 soal.
 
 Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
 
