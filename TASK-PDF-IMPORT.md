@@ -58,6 +58,20 @@ Ekstraksi dan provenance tetap tersimpan di `data/import-staging/twk-nationalism
 
 Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Semua 85 tes, ESLint, type-check, E2E desktop/mobile, dan production build lulus. Setiap shard dipertahankan pada target 5.000 soal; 50 soal sumber masuk ke bank TWK dan shard hasil generator. Deployment production diverifikasi setelah push `9d3d61f`: manifest live berisi 85.000 soal, shard TWK berisi 5.000 soal, dan metadata paket `CPNS by Yudi` tersedia pada seluruh 50 soal.
 
+## Status Batch TIU Analogi
+
+- [x] Ekstrak 95 soal beserta kunci dan pembahasan dari PDF TIU model lama.
+- [x] Simpan halaman soal dan pembahasan untuk pelacakan sumber.
+- [x] Validasi 95 nomor, lima opsi, kunci A-E, dan pembahasan.
+- [x] Pertahankan satu soal yang persis sama dengan bank lama sebagai satu record sumber, bukan record ganda.
+- [x] Tandai seluruh 95 soal sebagai koleksi `CPNS by Yudi`.
+- [x] Masukkan 95 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
+- [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
+- [x] Jalankan validasi data, suite tes, ESLint terarah, production build, dan E2E desktop/mobile.
+- [ ] Commit, push, dan verifikasi deployment.
+
+Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CPNS by Yudi sekarang mencakup 145 soal staging/produk: 50 TWK Nasionalisme dan 95 TIU Analogi. Bank seed menjadi 5.164 soal dengan kategori TWK 1.435, TIU 1.694, dan TKP 2.035.
+
 Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
 
 ## Definisi Batch

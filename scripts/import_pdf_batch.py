@@ -114,7 +114,11 @@ def parse_question(block):
 
 def parse_explanation(block):
     text = normalized_text(block["lines"])
-    match = ANSWER_LINE.match(text)
+    match = ANSWER_LINE.search(text) or re.search(
+        r"\bJawaban(?:\s+Tepat)?\s*[:\-]?\s*([A-E])\b",
+        text,
+        re.I,
+    )
     if match is None:
         raise ValueError(f"Kunci jawaban A-E tidak ditemukan pada pembahasan soal {block['number']}.")
     return match.group(1).upper(), re.sub(r"^\d{1,3}\.\s*", "", text, count=1)
@@ -134,11 +138,14 @@ def jaccard(left, right):
     return len(left & right) / len(left | right)
 
 
-def find_duplicate_candidates(items, bank_path, threshold=0.78):
+def find_duplicate_candidates(items, bank_path, category=None, threshold=0.78):
     existing = []
     if bank_path.exists():
         bank = json.loads(bank_path.read_text(encoding="utf-8"))
-        existing = [item for item in bank if item.get("kategori") == "TWK"]
+        existing = [
+            item for item in bank
+            if category is None or item.get("kategori") == category
+        ]
     candidates = {}
 
     for index, item in enumerate(items):
@@ -164,7 +171,16 @@ def find_duplicate_candidates(items, bank_path, threshold=0.78):
     return candidates
 
 
-def extract_batch(source_path, expected_count):
+def extract_batch(
+    source_path,
+    expected_count,
+    category,
+    subcategory,
+    id_prefix,
+    source_pdf,
+    collection_id,
+    collection_name,
+):
     try:
         import pymupdf
     except ImportError as exc:
@@ -191,18 +207,20 @@ def extract_batch(source_path, expected_count):
         stem, choices = parse_question(question_block)
         answer, explanation = parse_explanation(explanation_by_number[number])
         items.append({
-            "id": f"SRC-YUDI-TWK-NAS-{number:03d}",
-            "kategori": "TWK",
-            "subkategori": "Nasionalisme",
+            "id": f"{id_prefix}-{number:03d}",
+            "kategori": category,
+            "subkategori": subcategory,
             "pertanyaan": stem,
             "pilihan": choices,
             "jawaban": answer,
             "pembahasan": explanation,
             "tkpScores": None,
             "source": {
-                "pdf": "TWK/1 - Nasionalisme.pdf",
+                "pdf": source_pdf,
                 "questionPages": question_block["pages"],
                 "explanationPages": explanation_by_number[number]["pages"],
+                "collectionId": collection_id,
+                "collectionName": collection_name,
             },
             "reviewStatus": "pending",
         })
@@ -212,9 +230,16 @@ def extract_batch(source_path, expected_count):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, required=True, help="Path to the source PDF.")
-    parser.add_argument("--output", type=Path, default=Path("data/import-staging/twk-nationalisme.json"))
+    parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--bank", type=Path, default=Path("data/questions.json"))
-    parser.add_argument("--expected-count", type=int, default=50)
+    parser.add_argument("--expected-count", type=int, required=True)
+    parser.add_argument("--category", choices=("TWK", "TIU", "TKP"), required=True)
+    parser.add_argument("--subcategory", required=True)
+    parser.add_argument("--id-prefix", required=True)
+    parser.add_argument("--source-pdf", required=True)
+    parser.add_argument("--batch", required=True)
+    parser.add_argument("--collection-id", required=True)
+    parser.add_argument("--collection-name", required=True)
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
 
@@ -223,23 +248,38 @@ def main():
         parser.error(f"Output sudah ada: {output} (gunakan --overwrite untuk mengganti).")
 
     try:
-        items = extract_batch(args.source.resolve(), args.expected_count)
-        duplicate_candidates = find_duplicate_candidates(items, args.bank.resolve())
+        items = extract_batch(
+            args.source.resolve(),
+            args.expected_count,
+            args.category,
+            args.subcategory,
+            args.id_prefix,
+            args.source_pdf,
+            args.collection_id,
+            args.collection_name,
+        )
+        duplicate_candidates = find_duplicate_candidates(
+            items,
+            args.bank.resolve(),
+            category=args.category,
+        )
     except (OSError, ValueError, RuntimeError, json.JSONDecodeError) as exc:
         print(f"[ERROR] {exc}", file=sys.stderr)
         return 1
 
     batch = {
         "schemaVersion": 1,
-        "batch": "yudi-pdf-twk-nationalisme",
+        "batch": args.batch,
         "generatedOn": date.today().isoformat(),
         "publicationStatus": "staging-only",
         "reviewStatus": "pending-human-review",
         "source": {
-            "pdf": "TWK/1 - Nasionalisme.pdf",
+            "pdf": args.source_pdf,
             "publisher": "Yudi Pilato",
             "licenseStatus": "user-asserted-not-independently-verified",
             "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+            "collectionId": args.collection_id,
+            "collectionName": args.collection_name,
         },
         "counts": {
             "questions": len(items),

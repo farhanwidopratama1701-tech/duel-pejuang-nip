@@ -22,11 +22,11 @@ import {
 import type { Question } from '@/lib/types';
 
 describe('Multi-Track Tryout & 15k SKD Pool', () => {
-  it('draws 110 fresh SKD questions from the 15,000-question shard pool even when core 5,070 IDs are excluded', async () => {
+  it('draws 110 fresh SKD questions from the 15,000-question shard pool even when core 5,164 IDs are excluded', async () => {
     const coreIds = new Set(
       (questionsData as Question[]).filter(isPlayableQuestion).map((q) => q.id)
     );
-    expect(coreIds.size).toBe(5070);
+    expect(coreIds.size).toBe(5164);
 
     const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(coreIds, 'full');
     expect(selected).toHaveLength(110);

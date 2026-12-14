@@ -1,0 +1,2711 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tiu-analogi",
+  "generatedOn": "2026-12-14",
+  "publicationStatus": "imported-to-public-shard",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi"
+  },
+  "counts": {
+    "questions": 95,
+    "duplicateCandidates": 1,
+    "itemsWithDuplicateCandidates": 1
+  },
+  "duplicateCandidates": {
+    "SRC-YUDI-TIU-ANALOGI-059": [
+      {
+        "id": "JAL-P4-TIU-09",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "PADI : BERAS = TEBU : ..."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-001",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "RUPIAH : INDONESIA = … : …",
+      "pilihan": {
+        "A": "Arab : Riyal",
+        "B": "Jepang : Won",
+        "C": "Korea : Yen",
+        "D": "Ringgit : Malaysia",
+        "E": "Mesir : Dolar"
+      },
+      "jawaban": "D",
+      "pembahasan": "RUPIAH : INDONESIA = … : … Jawaban : D. RINGGIT : MALAYSIA Hubungan antara Rupiah dan Indonesia adalah hubungan mata uang dan negara yang menggunakan mata uang tersebut sebagai alat pembayaran resmi. Rupiah merupakan mata uang yang digunakan di Indonesia. Hal ini sama dengan Ringgit dan Malaysia, di mana Ringgit adalah mata uang resmi yang digunakan di Malaysia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-002",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MENCURI : MENYESAL = … : ….",
+      "pilihan": {
+        "A": "Gula : Kopi",
+        "B": "Menanam : Menyiang",
+        "C": "Menyakiti : Menangis",
+        "D": "Mencotek : Curang",
+        "E": "Makan : Lapar"
+      },
+      "jawaban": "C",
+      "pembahasan": "MENCURI : MENYESAL = … : …. Jawaban : C. MENYAKITI : MENANGIS Hubungan antara mencuri dan menyesal adalah perbuatan dan akibat yang ditimbulkan. Tujuan atau dampak setelah seseorang mencuri adalah munculnya rasa menyesal. Hal ini sama dengan menyakiti dan menangis, di mana perbuatan menyakiti menimbulkan akibat berupa tangisan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-003",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MOBIL : BENSIN = …. : ….",
+      "pilihan": {
+        "A": "Motor : Solar",
+        "B": "Penyakit : Virus",
+        "C": "Pesawat Terbang : Propeler",
+        "D": "Sapi : Susu",
+        "E": "Manusia : Makanan"
+      },
+      "jawaban": "E",
+      "pembahasan": "MOBIL : BENSIN = … : … Jawaban : E. MANUSIA : MAKANAN Hubungan antara mobil dan bensin adalah alat dan sumber energi yang dibutuhkan agar dapat berfungsi. Tujuan penggunaan bensin adalah agar mobil bisa berjalan. Hal ini sama dengan manusia dan makanan, di mana manusia membutuhkan makanan sebagai sumber energi agar dapat beraktivitas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-004",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "LAPAR : KENYANG =",
+      "pilihan": {
+        "A": "Murni : Lembut",
+        "B": "Asli : Palsu",
+        "C": "Tulen : Asli",
+        "D": "Benar : Betul",
+        "E": "Haus : Dahaga"
+      },
+      "jawaban": "B",
+      "pembahasan": "LAPAR : KENYANG = … : … Jawaban: B. ASLI : PALSU Hubungan antara lapar dan kenyang adalah hubungan berlawanan makna (antonim). Seseorang yang lapar berada pada kondisi tidak kenyang, sedangkan kenyang merupakan keadaan setelah kebutuhan makan terpenuhi. Hal ini sama dengan asli dan palsu yang juga memiliki hubungan berlawanan makna, yaitu sesuatu yang asli berarti benar atau tidak tiruan, sedangkan palsu berarti tidak asli atau tiruan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-005",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "API : PANAS = … : …",
+      "pilihan": {
+        "A": "Beku : Air",
+        "B": "Listrik : Lampu",
+        "C": "Matahari : Siang",
+        "D": "Awan : Hujan",
+        "E": "Selimut : Hangat"
+      },
+      "jawaban": "E",
+      "pembahasan": "API : PANAS = … : … Jawaban : E. SELIMUT : HANGAT Hubungan antara api dan panas adalah sumber dan hasil/sifat yang ditimbulkan. Api menghasilkan panas sebagai akibat dari keberadaannya. Hal ini sama dengan selimut dan hangat, di mana selimut menimbulkan rasa hangat bagi penggunanya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-006",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "NELAYAN : PERAHU = … : …",
+      "pilihan": {
+        "A": "Koki : Oven",
+        "B": "Petani : Traktor",
+        "C": "Penulis : Pena",
+        "D": "Fotografer : Kamera",
+        "E": "Dosen : Kelas"
+      },
+      "jawaban": "B",
+      "pembahasan": "NELAYAN : PERAHU = … : … Jawaban : B. PETANI : TRAKTOR Hubungan antara nelayan dan perahu adalah pekerjaan dan alat yang digunakan untuk membantu pekerjaan. Nelayan menggunakan perahu untuk mencari ikan di laut. Hal ini sama dengan petani dan traktor, di mana petani menggunakan traktor sebagai alat untuk membantu mengolah lahan pertanian agar pekerjaannya lebih mudah dan efisien. Nelayan menggunakan perahu untuk menangkap ikan sebagaimana petani menggunakan tractor membajak sawah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-007",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Umur : Tahun = … : ….",
+      "pilihan": {
+        "A": "Jam : Detik",
+        "B": "Kertas : Lembar",
+        "C": "Air : Minum",
+        "D": "Ilmu : Nilai",
+        "E": "Kecepatan : Jauh"
+      },
+      "jawaban": "B",
+      "pembahasan": "UMUR : TAHUN = … : …. Jawaban : B. KERTAS : LEMBAR Hubungan antara umur dan tahun adalah sesuatu dan satuan pengukurannya. Umur diukur menggunakan satuan tahun. Hal ini sama dengan kertas dan lembar, di mana kertas dihitung atau diukur menggunakan satuan lembar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-008",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Bata : Tanah Liat = Beton : …",
+      "pilihan": {
+        "A": "Keramik",
+        "B": "Semen",
+        "C": "Buku",
+        "D": "Pasir",
+        "E": "Air"
+      },
+      "jawaban": "B",
+      "pembahasan": "BATA : TANAH LIAT = BETON : … Jawaban : B. SEMEN Hubungan antara bata dan tanah liat adalah bahan pembentuk. Bata terbuat dari tanah liat. Hal ini sama dengan beton dan semen, di mana beton dibuat menggunakan ANALOGI KATA TIU – SKD CPNS bahan utama semen sebagai penyusunnya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-009",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "GURU : SISWA : SEKOLAH = … :…:..",
+      "pilihan": {
+        "A": "Pasar : Buah : Penjual",
+        "B": "Buku : Pensil : Penggaris",
+        "C": "Siswa : Buku : Perpustakaan",
+        "D": "Panjang : Pendek : Tinggi",
+        "E": "Dokter : Pasien : Rumah Sakit"
+      },
+      "jawaban": "E",
+      "pembahasan": "GURU : SISWA : SEKOLAH = … Jawaban: E. DOKTER : PASIEN : RUMAH SAKIT Pembahasan: Hubungan antara “guru : siswa : sekolah” adalah hubungan pelaku, yang dilayani/dibimbing, dan tempat berlangsungnya kegiatan. Guru membimbing siswa, dan kegiatan tersebut berlangsung di sekolah. Hal ini sama dengan “dokter : pasien : rumah sakit”, di mana dokter adalah pelaku yang melayani pasien, dan proses pelayanan kesehatan berlangsung di rumah sakit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-010",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Murid : Buku : Perpustakaan = Nasabah : … : …",
+      "pilihan": {
+        "A": "Uang : Bank",
+        "B": "Teller : Pegawai",
+        "C": "Bank : Teller",
+        "D": "Uang : Tabungan",
+        "E": "Rekening : ATM"
+      },
+      "jawaban": "A",
+      "pembahasan": "MURID : BUKU : PERPUSTAKAAN = NASABAH : … : … Jawaban : A. UANG : BANK Hubungan antara murid, buku, dan perpustakaan adalah pengguna, objek yang digunakan, dan tempatnya. Murid menggunakan buku di perpustakaan. Hal ini sama dengan nasabah, uang, dan bank, di mana nasabah menggunakan atau menyimpan uang di bank.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-011",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Biru : Kuning : Hijau = … : … :…",
+      "pilihan": {
+        "A": "Merah : Putih : Indonesia",
+        "B": "Air : Dingin : Es",
+        "C": "Kotak : Lingkaran : Segitiga",
+        "D": "Hitam : Putih : Abu-Abu",
+        "E": "Panas : Dingin : Cuaca"
+      },
+      "jawaban": "D",
+      "pembahasan": "BIRU : KUNING : HIJAU = … : … :.. Jawaban : D. HITAM : PUTIH : ABU-ABU Hubungan antara biru, kuning, dan hijau adalah dua warna yang dicampur menghasilkan warna baru. Biru dan kuning jika dicampur akan menghasilkan warna hijau. Hal ini sama dengan hitam dan putih, di mana jika dicampur akan menghasilkan warna abu-abu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-012",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "IKAN : BERENANG = BURUNG =..",
+      "pilihan": {
+        "A": "Bertelur",
+        "B": "Merpati",
+        "C": "Mamalia",
+        "D": "Terbang",
+        "E": "Sangkar"
+      },
+      "jawaban": "D",
+      "pembahasan": "IKAN = BERENANG = BURUNG : Jawaban : D. TERBANG Hubungan antara “ikan : berenang” adalah hubungan makhluk hidup dengan cara gerak utama yang menjadi ciri khasnya. Ikan bergerak atau hidup dengan cara berenang di air. Hal ini sama dengan “burung : terbang”, di mana burung memiliki cara bergerak utama yaitu terbang di udara sebagai ciri khas utamanya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-013",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Lampu Kuning : Pelan – Pelan = Matahari : ….",
+      "pilihan": {
+        "A": "Silau",
+        "B": "Panas",
+        "C": "Siang",
+        "D": "Tenggelam",
+        "E": "Bersinar ANALOGI KATA TIU – SKD CPNS"
+      },
+      "jawaban": "C",
+      "pembahasan": "LAMPU KUNING : PELAN–PELAN = MATAHARI : … Jawaban : C. SIANG Hubungan antara lampu kuning dan pelan-pelan adalah tanda/sinyal dan maknanya. Lampu kuning memberi isyarat agar kendaraan berjalan pelan-pelan. Hal ini sama dengan matahari dan siang, di mana matahari menandakan siang hari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-014",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "TENGGARA : BARAT LAUT : …..",
+      "pilihan": {
+        "A": "Barat : Selatan",
+        "B": "Timur Laut : Barat Daya",
+        "C": "Utara : Timur Laut",
+        "D": "Timur : Barat Daya",
+        "E": "Timur Laut : Tenggara"
+      },
+      "jawaban": "B",
+      "pembahasan": "TENGGARA : BARAT LAUT : … Jawaban : B. TIMUR LAUT : BARAT DAYA Hubungan antara tenggara dan barat laut adalah arah yang saling berlawanan. Hal ini sama dengan timur laut dan barat daya yang juga merupakan arah yang saling berlawanan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-015",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MOBIL : GARASI = PESAWAT TERBANG : …",
+      "pilihan": {
+        "A": "Hanggar",
+        "B": "Apron",
+        "C": "Gate",
+        "D": "Landasan",
+        "E": "Bandara"
+      },
+      "jawaban": "A",
+      "pembahasan": "MOBIL : GARASI = PESAWAT TERBANG : … Jawaban : A. HANGGAR Pembahasan: Hubungan antara “mobil : garasi” adalah hubungan antara kendaraan dan tempat penyimpanan atau tempat parkir khusus bagi kendaraan tersebut. Mobil disimpan di garasi ketika tidak digunakan. Hal ini sama dengan “pesawat terbang : hanggar”, di mana pesawat disimpan atau diparkir di hanggar saat tidak beroperasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-016",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KORUPSI : KPK = NARKOTIKA : …",
+      "pilihan": {
+        "A": "POLRI",
+        "B": "PNS",
+        "C": "BNN",
+        "D": "IMIGRASI",
+        "E": "BASARNAS"
+      },
+      "jawaban": "C",
+      "pembahasan": "KORUPSI : KPK = NARKOTIKA : … Jawaban : C. BNN ANALOGI KATA TIU – SKD CPNS Hubungan antara korupsi dan KPK adalah jenis kejahatan dan lembaga yang menanganinya. Hal ini sama dengan narkotika dan BNN, di mana BNN adalah lembaga yang menangani kasus narkotika.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-017",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "EMPIRIS : EKSPERIMENTAL = PENGALAMAN : ….",
+      "pilihan": {
+        "A": "Penelitian",
+        "B": "Pembelajaran",
+        "C": "Penglihatan",
+        "D": "Perlakuan",
+        "E": "Percobaan"
+      },
+      "jawaban": "E",
+      "pembahasan": "EMPIRIS : EKSPERIMENTAL = PENGALAMAN : … Jawaban : E. PERCOBAAN Hubungan antara empiris dan eksperimental adalah konsep dan cara pembuktiannya. Empiris berkaitan dengan pengalaman yang dibuktikan melalui eksperimen (percobaan). Hal ini sama dengan pengalaman dan percobaan, di mana pengalaman dapat diperoleh atau dibuktikan melalui percobaan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-018",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KAMI : AKU = .... : ....",
+      "pilihan": {
+        "A": "Kamu : Dia",
+        "B": "Saya : Anda",
+        "C": "Dia : Mereka",
+        "D": "Kalian : Kamu",
+        "E": "Kita : Kalian"
+      },
+      "jawaban": "D",
+      "pembahasan": "KAMI : AKU = … : … Jawaban : D. KALIAN : KAMU Hubungan antara kami dan aku adalah jamak dan tunggal. Kami menunjukkan banyak orang, sedangkan aku menunjukkan satu orang. Hal ini sama dengan kalian dan kamu, di mana kalian adalah jamak dan kamu adalah tunggal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-019",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MAJU : MUNDUR = DEPAN : ...",
+      "pilihan": {
+        "A": "Atas",
+        "B": "Kiri",
+        "C": "Maju",
+        "D": "Belakang",
+        "E": "Lurus"
+      },
+      "jawaban": "D",
+      "pembahasan": "MAJU : MUNDUR = DEPAN : … Jawaban : D. BELAKANG Hubungan antara “maju : mundur” adalah hubungan antonim atau berlawanan arah. Maju berarti bergerak ke depan, sedangkan mundur berarti bergerak ke belakang. Hal ini sama dengan “depan : belakang”, di mana depan dan belakang juga merupakan pasangan kata yang memiliki hubungan berlawanan arah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-020",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KOSONG : HAMPA =…:….",
+      "pilihan": {
+        "A": "Sendirian : Pasangan",
+        "B": "Penuh : Terisi",
+        "C": "Siang : Gelap",
+        "D": "Ribut : Serak",
+        "E": "Ubi : Akar"
+      },
+      "jawaban": "B",
+      "pembahasan": "KOSONG : HAMPA = … : … Jawaban : B. PENUH : TERISI Hubungan antara kosong dan hampa adalah sinonim atau kata yang memiliki makna yang sama. Kosong berarti tidak berisi, sama artinya dengan hampa. Hal ini sama dengan penuh dan terisi, di mana terisi berarti dalam keadaan ada isinya atau tidak kosong, yang maknanya sepadan dengan penuh.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-021",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "NARAPIDANA : PENJARA = .... : ….",
+      "pilihan": {
+        "A": "Kerbau : Kandang",
+        "B": "Semut : Gula",
+        "C": "Tentara : Perang",
+        "D": "Harimau : Hutan",
+        "E": "Burung : Pelihara"
+      },
+      "jawaban": "A",
+      "pembahasan": "NARAPIDANA : PENJARA = … : … Jawaban : A. KERBAU : KANDANG Hubungan antara narapidana dan penjara adalah makhluk dan tempat tinggal/penampungannya. Narapidana berada di penjara. Hal ini sama dengan kerbau dan kandang, di mana kerbau berada atau ditempatkan di kandang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-022",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "SENIN : RABU : JUMAT = …",
+      "pilihan": {
+        "A": "Hari : Minggu : Bulan",
+        "B": "Timur : Barat : Utara",
+        "C": "Februari : April : Juli",
+        "D": "Kiri : Kanan : Atas",
+        "E": "Agustus : Oktober : Desember"
+      },
+      "jawaban": "E",
+      "pembahasan": "SENIN : RABU : JUMAT = … Jawaban: E. AGUSTUS : OKTOBER : DESEMBER Hubungan antara Senin, Rabu, dan Jumat adalah pola selang-seling (lompat satu) dalam urutan hari. Hal ini sama dengan Agustus, Oktober, dan Desember, di mana juga memiliki pola selang-seling (melewati satu bulan di antaranya).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-023",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "JANUARI : DESEMBER = …",
+      "pilihan": {
+        "A": "Senin : Sabtu",
+        "B": "Kemarin : Besok",
+        "C": "Satu : Sebelas",
+        "D": "Hari : Bulan",
+        "E": "Awal : Akhir"
+      },
+      "jawaban": "E",
+      "pembahasan": "JANUARI : DESEMBER = … Jawaban : E. AWAL : AKHIR Hubungan antara Januari dan Desember adalah awal dan akhir dalam satu urutan waktu (tahun). Januari merupakan awal tahun, sedangkan Desember merupakan akhir tahun. Hal ini sama dengan awal dan akhir, di mana menunjukkan permulaan dan penutup dari suatu rangkaian.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-024",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "GARAM : ASIN =",
+      "pilihan": {
+        "A": "Daun : Hijau",
+        "B": "Gula : Manis",
+        "C": "Susu : Putih",
+        "D": "Mawar : Merah",
+        "E": "Dingin : Es"
+      },
+      "jawaban": "B",
+      "pembahasan": "GARAM : ASIN = … Jawaban : B. GULA : MANIS Pembahasan: Hubungan antara “garam : asin” adalah hubungan benda dengan sifat utama yang melekat pada benda tersebut. Garam memiliki rasa khas yaitu asin. ANALOGI KATA TIU – SKD CPNS Hal ini sama dengan “gula : manis”, di mana gula memiliki sifat rasa utama yaitu manis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-025",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KAMPUNG : ASRI = … : …",
+      "pilihan": {
+        "A": "Kampus : Perpustakaan",
+        "B": "Sawah : Padi",
+        "C": "Sekolah : Belajar",
+        "D": "Kota : Polusi",
+        "E": "Bumbu : Dapur"
+      },
+      "jawaban": "D",
+      "pembahasan": "KAMPUNG : ASRI = … : … Jawaban : D. KOTA : POLUSI Hubungan antara kampung dan asri adalah tempat dan ciri/karakteristiknya. Kampung identik dengan suasana yang asri. Hal ini sama dengan kota dan polusi, di mana kota identik dengan adanya polusi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-026",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MURID : BUKU : PERPUSTAKAAN = … : … : ….",
+      "pilihan": {
+        "A": "Anak : Kelereng : Rumah",
+        "B": "Orang Tua : Anak : Ibu",
+        "C": "Dosen : Mahasiswa : Kuliah",
+        "D": "Nasabah : Uang : Bank",
+        "E": "Pembeli : Makanan : Gudang"
+      },
+      "jawaban": "D",
+      "pembahasan": "MURID : BUKU : PERPUSTAKAAN = … : … : … Jawaban : D. NASABAH : UANG : BANK Hubungan antara murid, buku, dan perpustakaan adalah pengguna, objek, dan tempat. Murid menggunakan buku di perpustakaan. Hal ini sama dengan nasabah, uang, dan bank, di mana nasabah menggunakan atau menyimpan uang di bank.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-027",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "PELANGI : CAHAYA : HUJAN = …",
+      "pilihan": {
+        "A": "Gerhana : Bulan : Matahari ANALOGI KATA TIU – SKD CPNS",
+        "B": "Bunga : Merah : Mawar",
+        "C": "Buku : Novel : Misteri",
+        "D": "Mata : Telinga : Hidung",
+        "E": "Baju : Celana : Topi"
+      },
+      "jawaban": "A",
+      "pembahasan": "PELANGI : CAHAYA : HUJAN = … Jawaban : A. GERHANA : BULAN : MATAHARI Hubungan antara pelangi, cahaya, dan hujan adalah fenomena yang terjadi karena dua unsur/penyebab. Pelangi terbentuk karena adanya cahaya dan hujan. Hal ini sama dengan gerhana, bulan, dan matahari, di mana gerhana terjadi karena adanya interaksi antara bulan dan matahari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-028",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "HUJAN : GERIMIS : BADAI = …",
+      "pilihan": {
+        "A": "Dingin : Gigil : Hipotermia",
+        "B": "Angin : Topan : Sepoi-Sepoi",
+        "C": "Kerja : Cuti : Lembur",
+        "D": "Tentara : Kavaleri : Prajurit",
+        "E": "Lelah : Letih : Lesu"
+      },
+      "jawaban": "A",
+      "pembahasan": "HUJAN : GERIMIS : BADAI = … Jawaban : A. DINGIN : GIGIL : HIPOTERMIA Hubungan antara hujan, gerimis, dan badai adalah tingkatan kondisi dari ringan ke berat. Hal ini sama dengan dingin, gigil, dan hipotermia, yang menunjukkan tingkatan kondisi dari ringan ke berat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-029",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "IKAN : KUCING = BIJI - BIJIAN : …",
+      "pilihan": {
+        "A": "Panda",
+        "B": "Kadal",
+        "C": "Koala",
+        "D": "Marmut",
+        "E": "Cicak"
+      },
+      "jawaban": "D",
+      "pembahasan": "IKAN : KUCING = BIJI-BIJIAN : … Jawaban : D. MARMUT Hubungan antara ikan dan kucing adalah makanan dan pemakannya. Ikan dimakan oleh kucing. Hal ini sama dengan biji-bijian dan marmut, di mana marmut memakan biji-bijian.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-030",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KERTAS : BUKU = …",
+      "pilihan": {
+        "A": "Gambar : Tulisan",
+        "B": "Koran : Baca",
+        "C": "Kuku : Jari",
+        "D": "Pulpen : Menulis",
+        "E": "Aku : Kamu"
+      },
+      "jawaban": "C",
+      "pembahasan": "KERTAS : BUKU = … Jawaban : C. KUKU : JARI Hubungan antara kertas dan buku adalah bagian dan keseluruhan. Buku tersusun dari kertas. Hal ini sama dengan kuku dan jari, di mana kuku merupakan bagian dari jari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-031",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KAYU : KERTAS =",
+      "pilihan": {
+        "A": "Mawar : Duri",
+        "B": "Kapas : Tissue",
+        "C": "Karet : Ban",
+        "D": "Lampu : Pijar",
+        "E": "Pisau : Besi"
+      },
+      "jawaban": "C",
+      "pembahasan": "KAYU : KERTAS = … Jawaban: C. KARET : BAN Hubungan antara “kayu : kertas” adalah hubungan bahan baku dan hasil olahan. Kayu diolah menjadi kertas sebagai produk akhirnya. Hal ini sama dengan “karet : ban”, di mana karet merupakan bahan baku yang diolah menjadi ban sebagai hasil akhirnya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-032",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BADAN : GEMUK : OLAHRAGA = …",
+      "pilihan": {
+        "A": "Rumah Sakit : Pasien : Dokter",
+        "B": "Ulangan : Murid : Guru",
+        "C": "Gelas : Jatuh : Pecah",
+        "D": "Kaos Kaki : Sepatu : Sepasang",
+        "E": "Rambut : Uban : Cat Rambut"
+      },
+      "jawaban": "E",
+      "pembahasan": "BADAN : GEMUK : OLAHRAGA = … Jawaban : E. RAMBUT : UBAN : CAT RAMBUT Hubungan antara badan, gemuk, dan olahraga adalah objek, kondisi, dan solusi. Badan yang gemuk dapat diatasi dengan olahraga. Hal ini sama dengan rambut, uban, dan cat rambut, di mana rambut yang beruban dapat diatasi dengan cat rambut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-033",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MINYAK : … = BISKUIT : RENYAH",
+      "pilihan": {
+        "A": "Cair",
+        "B": "Panas",
+        "C": "Licin",
+        "D": "Goreng",
+        "E": "Kental"
+      },
+      "jawaban": "C",
+      "pembahasan": "MINYAK : … = BISKUIT : RENYAH Jawaban : C. LICIN ANALOGI KATA TIU – SKD CPNS Hubungan antara biskuit dan renyah adalah objek dan sifatnya. Biskuit memiliki sifat renyah. Hal ini sama dengan minyak, di mana minyak memiliki sifat licin.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-034",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "GANDUM : TEPUNG : KUE = …",
+      "pilihan": {
+        "A": "Tempe : Tahu : Kedelai",
+        "B": "Tempe : Kedelai : Tahu",
+        "C": "Padi : Beras : Nasi",
+        "D": "Kacang : Polong : Hijau",
+        "E": "Gandum : Kue : Bolu"
+      },
+      "jawaban": "C",
+      "pembahasan": "GANDUM : TEPUNG : KUE = … Jawaban : C. PADI : BERAS : NASI Hubungan antara “gandum : tepung : kue” adalah hubungan bahan baku, hasil olahan antara, dan produk akhir. Gandum diolah menjadi tepung, kemudian tepung digunakan untuk membuat kue. Hal ini sama dengan “padi : beras : nasi”, di mana padi diolah menjadi beras, kemudian beras dimasak menjadi nasi sebagai hasil akhir.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-035",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MAKANAN : LAPAR : KENYANG =",
+      "pilihan": {
+        "A": "Lampu : Gelap : Terang",
+        "B": "Makanan : Enak : Lapar",
+        "C": "Minuman : Dahaga : Haus",
+        "D": "Matahari : Terik : Panas",
+        "E": "Bulan : Bintang : Matahari"
+      },
+      "jawaban": "A",
+      "pembahasan": "MAKANAN : LAPAR : KENYANG = … Jawaban : A. LAMPU : GELAP : TERANG Hubungan antara “makanan : lapar : kenyang” adalah hubungan antara alat/penyebab yang mengubah kondisi dari keadaan kekurangan menjadi keadaan terpenuhi. Makanan berfungsi menghilangkan rasa lapar sehingga seseorang menjadi kenyang. Hal ini sama dengan “lampu : gelap : terang”, di mana lampu berfungsi mengubah kondisi gelap menjadi terang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-036",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MAHASISWA : ASRAMA = TENTARA : ...",
+      "pilihan": {
+        "A": "Asrama",
+        "B": "Tenda",
+        "C": "Barak",
+        "D": "Gardu",
+        "E": "Penjara"
+      },
+      "jawaban": "C",
+      "pembahasan": "MAHASISWA : ASRAMA = TENTARA : … Jawaban : C. BARAK Hubungan antara “mahasiswa : asrama” adalah hubungan kelompok orang dengan tempat tinggal atau tempat tinggal bersama yang disediakan untuk mereka. Mahasiswa dapat tinggal di asrama sebagai tempat hunian bersama. Hal ini sama dengan “tentara : barak”, di mana tentara tinggal dan berkumpul di barak sebagai tempat tinggal atau tempat penampungan resmi bagi anggota militer.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-037",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Gerahang dan taring merupakan bagian dari jenis gigi. Hubungan objek yang setara dengan kalimat di atas adalah…",
+      "pilihan": {
+        "A": "Jendela dan pintu merupakan bagian dari jenis rumah",
+        "B": "Tawa dan sedih merupakan bagian dari jenis hiburan",
+        "C": "Tangan dan kaki merupakan bagian anggota tubuh",
+        "D": "Iga dan rusuk merupakan bagian dari jenis tulang",
+        "E": "Mobil dan motor merupakan bagian dari jenis kendaraan"
+      },
+      "jawaban": "D",
+      "pembahasan": "GERAHAM DAN TARING MERUPAKAN BAGIAN DARI JENIS GIGI. Jawaban : D. Iga Dan Rusuk Merupakan Bagian Dari Jenis Tulang Kalimat awal menunjukkan hubungan geraham dan taring adalah jenis gigi Hubungan yang sama, yaitu iga dan rusuk sebagai bagian dari jenis tulang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-038",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Mata digunakan melihat. Kalimat tersebut setara dengan …",
+      "pilihan": {
+        "A": "Hidung digunakan mencium",
+        "B": "Telinga digunakan mendengar",
+        "C": "Lidah digunakan merasakan",
+        "D": "Kulit digunakan merasakan sentuhan",
+        "E": "Otak digunakan untuk berpikir ANALOGI KATA TIU – SKD CPNS"
+      },
+      "jawaban": "B",
+      "pembahasan": "MATA DIGUNAKAN MELIHAT. Jawaban : B. Telinga Digunakan Mendengar Hubungan pada kalimat tersebut adalah organ dan fungsinya. Mata berfungsi untuk melihat. Hal ini sama dengan telinga, di mana telinga berfungsi untuk mendengar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-039",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Dokumen penting disimpan di brankas. Kalimat tersebut setara dengan…",
+      "pilihan": {
+        "A": "Pakaian kotor dicuci di mesin cuci",
+        "B": "Makanan lezat dimasak di dapur.",
+        "C": "Barang antik dipamerkan di museum.",
+        "D": "Uang ditabung di bank.",
+        "E": "Tanaman ditanam di pot."
+      },
+      "jawaban": "D",
+      "pembahasan": "DOKUMEN PENTING DISIMPAN DI BRANKAS. Jawaban :D. Uang Ditabung Di Bank Hubungan pada kalimat tersebut adalah benda berharga dan tempat penyimpanannya yang aman. Dokumen penting disimpan di brankas. Hal ini sama dengan uang, di mana uang disimpan atau ditabung di bank agar aman.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-040",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Sebuah pohon memiliki akar dan daun. Hubungan ini sama dengan …",
+      "pilihan": {
+        "A": "Mobil memiliki mesin dan ban.",
+        "B": "Rumah memiliki atap dan taman.",
+        "C": "Tas memiliki tali bahu dan resleting.",
+        "D": "Sepeda memiliki lampu dan klakson.",
+        "E": "Buku memiliki pensil dan kertas."
+      },
+      "jawaban": "A",
+      "pembahasan": "SEBUAH POHON MEMILIKI AKAR DAN DAUN. Jawaban : A. Mobil Memiliki Mesin Dan Ban Hubungan pada kalimat tersebut adalah objek dan bagian-bagian penting penyusunnya. Pohon memiliki akar dan daun sebagai bagian. Hal ini sama dengan mobil, di mana mobil memiliki mesin dan ban sebagai bagian pentingnya. ANALOGI KATA TIU – SKD CPNS",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-041",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Burung-burung itu tengah bertengger di atas dahan-dahan pohon. Hubungan ini sama dengan …",
+      "pilihan": {
+        "A": "Mereka berdua saling berpegangan tangan.",
+        "B": "Karya seni itu bernafaskan ajaran agama Islam.",
+        "C": "Pak ustaz sedang berceramah di depan para jemaah.",
+        "D": "Mereka sedang berlatih upacara.",
+        "E": "Perempuan itu telah menjual beberapa perhiasan miliknya."
+      },
+      "jawaban": "C",
+      "pembahasan": "BURUNG-BURUNG ITU TENGAH BERTENGGER DI ATAS DAHAN-DAHAN POHON. Jawaban : C. Pak Ustaz Sedang Berceramah Di Depan Para Jemaah Hubungan pada kalimat tersebut adalah subjek yang melakukan aktivitas di suatu tempat. Burung bertengger di dahan pohon. Hal ini sama dengan pak ustaz, di mana pak ustaz melakukan aktivitas berceramah di depan jemaah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-042",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KAYU : DI KETAM = BESI : …",
+      "pilihan": {
+        "A": "Dipukul",
+        "B": "Digergaji",
+        "C": "Dibakar",
+        "D": "Ditempa",
+        "E": "Dipilah"
+      },
+      "jawaban": "D",
+      "pembahasan": "KAYU : DIKETAM = BESI : … Jawaban : D. DITEMPA Hubungan antara kayu dan diketam adalah proses untuk menghaluskan permukaan benda. Kayu diketam agar permukaannya menjadi rata dan halus. Hal ini sama dengan besi dan ditempa, di mana besi ditempa untuk dibentuk dengan proses penempaan Kayu diketam untuk menghaluskan permukaan sebagaimana besi ditempa untuk dibentuk",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-043",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BUTA : WARNA = TULI :…",
+      "pilihan": {
+        "A": "Kata",
+        "B": "Mendengar",
+        "C": "Telinga",
+        "D": "Isyarat",
+        "E": "Nada"
+      },
+      "jawaban": "E",
+      "pembahasan": "BUTA : WARNA = TULI : … Jawaban : E. NADA Hubungan antara buta dan warna adalah ketidakmampuan indra terhadap objek tertentu. Orang buta tidak dapat melihat warna.Hal ini sama dengan tuli dan nada, di mana orang tuli tidak dapat mendengar nada. Orang buta tidak dapat melihat warna sebagaimana orang tuli tidak dapat mendengar nada.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-044",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "REFORMASI : PERUBAHAN = REGULASI : …",
+      "pilihan": {
+        "A": "Pemberdayaan",
+        "B": "Penanggulangan",
+        "C": "Perputaran",
+        "D": "Pencegahan",
+        "E": "Kebijakan"
+      },
+      "jawaban": "E",
+      "pembahasan": "REFORMASI : PERUBAHAN = REGULASI : … Jawaban : E. KEBIJAKAN Hubungan antara reformasi dan perubahan adalah makna yang sepadan (sinonim/konsep utama). Reformasi berarti perubahan. Hal ini sama dengan regulasi dan kebijakan, di mana regulasi merupakan bentuk kebijakan atau aturan yang ditetapkan. Reformasi berarti perubahan sebagaimana regulasi merupakan kebijakan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-045",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "ULAR : SISIK = … : …",
+      "pilihan": {
+        "A": "Burung : Bulu",
+        "B": "Pohon : Daun",
+        "C": "Kepala : Rambut",
+        "D": "Kucing : Lucu",
+        "E": "Gajah : Belalai"
+      },
+      "jawaban": "A",
+      "pembahasan": "ULAR : SISIK = … : … Jawaban: A. BURUNG : BULU Pembahasan: Hubungan antara ular dan sisik adalah hewan dengan penutup tubuhnya. Ular memiliki penutup tubuh berupa sisik. Hal ini sama dengan burung yang memiliki penutup tubuh berupa bulu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-046",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "RAMBUT : BOTAK = … : …",
+      "pilihan": {
+        "A": "Bulu : Helai",
+        "B": "Mobil : Kendaraan",
+        "C": "Rambut : Kepala",
+        "D": "Pakaian : Bugil",
+        "E": "Lantai : Licin"
+      },
+      "jawaban": "D",
+      "pembahasan": "RAMBUT : BOTAK = … : … Jawaban : D. PAKAIAN : BUGIL Hubungan antara rambut dan botak adalah kondisi tidak adanya sesuatu. Botak berarti tidak memiliki rambut. Hal ini sama dengan pakaian dan bugil, di mana bugil berarti tidak mengenakan pakaian.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-047",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "GUNUNG : … = PASAR : ….",
+      "pilihan": {
+        "A": "Naik : Turun",
+        "B": "Pohon : Sepi",
+        "C": "Sejuk : Membeli",
+        "D": "Tinggi : Desa",
+        "E": "Sepi : Ramai"
+      },
+      "jawaban": "E",
+      "pembahasan": "GUNUNG : … = PASAR : … Jawaban : E. SEPI : RAMAI Hubungan antara gunung dan sepi adalah ciri atau kondisi yang melekat. Gunung identik dengan suasana yang sepi. Hal ini sama dengan pasar dan ramai, di mana pasar identik dengan suasana yang ramai karena banyak aktivitas jual beli.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-048",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "RUMAH SAKIT : …. = …. : KERETA API",
+      "pilihan": {
+        "A": "Dokter : Rel",
+        "B": "Ambulans : Stasiun",
+        "C": "Pasien : Masinis",
+        "D": "Perawat : Tiket",
+        "E": "Obat : Gerbong"
+      },
+      "jawaban": "B",
+      "pembahasan": "RUMAH SAKIT : …. = …. : KERETA API Jawaban: B.AMBULANS : STASIUN Hubungan antara rumah sakit dan ambulans adalah sarana pendukung yang berkaitan dalam layanan kesehatan. Ambulans berfungsi sebagai transportasi untuk membawa pasien menuju atau dari rumah sakit. Hal ini sama dengan kereta api dan stasiun, di mana stasiun adalah tempat yang menjadi titik keberangkatan, kedatangan kereta api. ANALOGI KATA TIU – SKD CPNS Rumah sakit berhubungan dengan ambulans sebagaimana kereta api berhubungan dengan stasiun.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-049",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "SEKOLAH : …. = …. : PILOT",
+      "pilihan": {
+        "A": "Guru : Bandara",
+        "B": "Murid : Penumpang",
+        "C": "Kelas : Landasan",
+        "D": "Buku : Tiket",
+        "E": "Kepala sekolah : Pramugari"
+      },
+      "jawaban": "A",
+      "pembahasan": "SEKOLAH : …. = …. : PILOT Jawaban : A. GURU : BANDARA Hubungan antara sekolah dan guru adalah tempat dan profesi Guru bekerja dan menjalankan tugas di sekolah. Hal ini sama dengan pilot dan bandara, di mana bandara merupakan tempat bertugasnya pilot dalam menjalankan pekerjaannya. Guru bekerja di sekolah sebagaimana pilot bertugas di bandara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-050",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KUNCI : PINTU = PASSWORD : …",
+      "pilihan": {
+        "A": "Laptop",
+        "B": "Data",
+        "C": "Akses",
+        "D": "Sistem",
+        "E": "Login ANALOGI KATA TIU – SKD CPNS"
+      },
+      "jawaban": "A",
+      "pembahasan": "KUNCI : PINTU = PASSWORD : … Jawaban : A. LAPTOP Hubungan antara kunci dan pintu adalah alat untuk membuka atau mengamankan sesuatu. Kunci digunakan untuk membuka pintu agar bisa masuk ke dalam suatu ruangan. Hal ini sama dengan password dan laptop, di mana password digunakan untuk membuka atau mengakses laptop agar bisa digunakan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-051",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Bara itu dingin, lalu hangat, hingga akhirnya menyala-nyala\" setara dengan …",
+      "pilihan": {
+        "A": "Tulisan itu kecil, lalu sedang, lalu besar.",
+        "B": "Langit itu kelabu, lalu gelap, hingga akhirnya hitam pekat.",
+        "C": "Nada itu rendah, lalu sedang, lalu tinggi.",
+        "D": "Taman itu bersih, lalu kotor, lalu rusak.",
+        "E": "Asap itu tipis, lalu tebal, lalu hilang."
+      },
+      "jawaban": "B",
+      "pembahasan": "Bara itu dingin, lalu hangat, hingga akhirnya menyala-nyala setara dengan … Jawaban: B. Langit itu kelabu, lalu gelap, hingga akhirnya hitam pekat. Hubungan pada kalimat \"Bara itu dingin, lalu hangat, hingga akhirnya menyala-nyala\" menunjukkan perubahan yang berlangsung secara bertahap dengan intensitas yang semakin meningkat hingga mencapai kondisi paling kuat. Hal ini sama dengan \"Langit itu kelabu, lalu gelap, hingga akhirnya hitam pekat\", yang juga menggambarkan perubahan bertahap dari kondisi yang kurang gelap menjadi sangat gelap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-052",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Bunyi itu samar, lalu terdengar, hingga akhirnya memekakkan telinga\" setara dengan …",
+      "pilihan": {
+        "A": "Warna itu terang, lalu redup, lalu hilang.",
+        "B": "Cahaya itu remang, lalu terang, hingga akhirnya menyilaukan mata.",
+        "C": "Suasana itu tenang, lalu ramai, lalu sepi kembali.",
+        "D": "Kayu itu keras, lalu rapuh, lalu hancur.",
+        "E": "Angin itu sepoi, lalu berhenti, lalu diam."
+      },
+      "jawaban": "B",
+      "pembahasan": "Bunyi itu samar, lalu terdengar, hingga akhirnya memekakkan telinga setara dengan … Jawaban: B. Cahaya itu remang, lalu terang, hingga akhirnya menyilaukan mata. Hubungan pada kalimat \"Bunyi itu samar, lalu terdengar, hingga akhirnya memekakkan telinga\" menunjukkan perubahan yang berlangsung secara bertahap dengan intensitas yang terus meningkat hingga mencapai kondisi yang sangat kuat. Hal ini sama dengan \"Cahaya itu remang, lalu terang, hingga akhirnya menyilaukan mata\", yang juga menggambarkan peningkatan intensitas secara bertahap dari cahaya yang lemah menjadi sangat terang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-053",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Air itu dingin, lalu hangat, akhirnya mendidih, setara dengan …",
+      "pilihan": {
+        "A": "Jalan itu sepi, lalu ramai, hingga akhirnya macet.",
+        "B": "Buku itu baru, lalu bekas, lalu rusak.",
+        "C": "Pohon itu kecil, lalu ditebang, lalu habis.",
+        "D": "Hujan itu deras, lalu reda, lalu berhenti.",
+        "E": "Kertas itu putih, lalu dilipat, lalu dibuang."
+      },
+      "jawaban": "A",
+      "pembahasan": "Air itu dingin, lalu hangat, akhirnya mendidih setara dengan … Jawaban: A. Jalan itu sepi, lalu ramai, hingga akhirnya macet. Pembahasan: Hubungan pada kalimat \"Air itu dingin, lalu hangat, hingga akhirnya mendidih\" menunjukkan perubahan yang berlangsung secara bertahap dengan intensitas yang terus meningkat hingga mencapai kondisi puncak. Hal ini sama dengan \"Jalan itu sepi, lalu ramai, hingga akhirnya macet\", yang juga menggambarkan peningkatan bertahap pada tingkat kepadatan hingga mencapai kondisi paling padat, yaitu macet.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-054",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Jalan – jalan dengan sepatu roda, Hubungan yang setara dengan …",
+      "pilihan": {
+        "A": "Menulis dengan pena",
+        "B": "Kiri kanan ikuti irama lagu",
+        "C": "Memasak di dapur",
+        "D": "Tidur dengan lelap",
+        "E": "Berdagang di pasar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jalan-jalan dengan sepatu roda, hubungan yang setara dengan … Jawaban: A. Menulis dengan pena Pembahasan: Hubungan pada kalimat \"Jalan-jalan dengan sepatu roda\" adalah aktivitas yang dilakukan menggunakan suatu alat. Sepatu roda merupakan alat yang digunakan untuk melakukan aktivitas jalan-jalan. ANALOGI KATA TIU – SKD CPNS Hal ini sama dengan \"Menulis dengan pena\", yaitu aktivitas menulis dilakukan menggunakan alat berupa pena.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-055",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "…. : BARANG = BANK : ….",
+      "pilihan": {
+        "A": "Pabrik, Rekening",
+        "B": "Formulir, ATM",
+        "C": "Tempat, E-Wallet",
+        "D": "Gudang, Uang",
+        "E": "Bank, Buku Tabungan"
+      },
+      "jawaban": "D",
+      "pembahasan": "…. : BARANG = BANK : …. Jawaban : D. Gudang, Uang Hubungan antara gudang dan barang adalah tempat penyimpanan. Gudang merupakan tempat menyimpan barang. Hal ini setara dengan bank yang merupakan tempat menyimpan uang. Gudang merupakan tempat menyimpan barang sebagaimana bank merupakan tempat menyimpan uang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-056",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Kompas : Arah = Termometer : ....",
+      "pilihan": {
+        "A": "Cuaca",
+        "B": "Suhu",
+        "C": "Angin",
+        "D": "Udara",
+        "E": "Musim"
+      },
+      "jawaban": "B",
+      "pembahasan": "KOMPAS : ARAH = TERMOMETER : …. Jawaban : B. Suhu Hubungan antara kompas dan arah adalah alat dan fungsi yang diukur atau ditunjukkan. Kompas digunakan untuk menunjukkan arah. Hal ini setara dengan termometer yang digunakan untuk mengukur suhu. Kompas digunakan untuk menunjukkan arah sebagaimana termometer digunakan untuk mengukur suhu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-057",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Bensin : Kendaraan = Listrik : ....",
+      "pilihan": {
+        "A": "Mesin",
+        "B": "Lampu",
+        "C": "Rumah",
+        "D": "Peralatan Elektronik",
+        "E": "Kabel"
+      },
+      "jawaban": "D",
+      "pembahasan": "BENSIN : KENDARAAN = LISTRIK : …. Jawaban : D. Peralatan Elektronik Hubungan antara bensin dan kendaraan adalah sumber energi dan benda yang menggunakan energi tersebut. Bensin menjadi bahan bakar kendaraan. Hal ini setara dengan listrik yang menjadi sumber energi bagi peralatan elektronik. Bensin menjadi sumber energi kendaraan sebagaimana listrik menjadi sumber energi peralatan elektronik.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-058",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "AKAR : POHON = PONDASI : ....",
+      "pilihan": {
+        "A": "Bangunan",
+        "B": "Bata",
+        "C": "Semen",
+        "D": "Atap",
+        "E": "Tiang"
+      },
+      "jawaban": "A",
+      "pembahasan": "AKAR : POHON = PONDASI : …. Jawaban : A. Bangunan Hubungan antara akar dan pohon adalah bagian yang menjadi penopang utama. Akar berfungsi menopang dan memperkokoh pohon. Hal ini setara dengan pondasi yang menopang sebuah bangunan. Akar menopang pohon sebagaimana pondasi menopang bangunan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-059",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "PADI : BERAS = TEBU : ....",
+      "pilihan": {
+        "A": "Air",
+        "B": "Gula",
+        "C": "Sirup",
+        "D": "Minuman",
+        "E": "Tepung"
+      },
+      "jawaban": "B",
+      "pembahasan": "PADI : BERAS = TEBU : …. Jawaban : B. Gula Hubungan antara padi dan beras adalah bahan baku dan hasil olahan. Padi diolah menjadi beras. Hal ini setara dengan tebu yang diolah menjadi gula. Padi diolah menjadi beras sebagaimana tebu diolah menjadi gula.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-060",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "POHON : KAYU : MEJA = ...",
+      "pilihan": {
+        "A": "Kapas : Benang : Kain",
+        "B": "Batu : Gunung : Bukit",
+        "C": "Air : Sungai : Laut",
+        "D": "Besi : Tambang : Baja",
+        "E": "Padi : Sawah : Beras"
+      },
+      "jawaban": "A",
+      "pembahasan": "POHON : KAYU : MEJA = … Jawaban : A. Kapas : Benang : Kain Hubungan antara pohon, kayu, dan meja adalah urutan proses, yaitu bahan baku menjadi bahan olahan, kemudian menjadi produk akhir. Pohon diolah menjadi kayu, lalu kayu digunakan untuk membuat meja. Hal ini setara dengan kapas yang diolah menjadi benang, kemudian benang diolah menjadi kain. Pohon diolah menjadi kayu, kemudian kayu menjadi meja sebagaimana kapas diolah menjadi benang, kemudian benang menjadi kain.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-061",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BIJI : POHON : KAYU = ...",
+      "pilihan": {
+        "A": "Telur : Ayam : Daging",
+        "B": "Benang : Kain : Baju ANALOGI KATA TIU – SKD CPNS",
+        "C": "Padi : Beras : Nasi",
+        "D": "Bunga : Buah : Biji",
+        "E": "Batu : Kerikil : Jalan"
+      },
+      "jawaban": "A",
+      "pembahasan": "BIJI : POHON : KAYU = … Jawaban : A. Telur : Ayam : Daging Hubungan antara biji, pohon, dan kayu adalah urutan perkembangan yang menghasilkan suatu manfaat. Biji tumbuh menjadi pohon, kemudian pohon menghasilkan kayu. Hal ini setara dengan telur yang berkembang menjadi ayam, kemudian ayam menghasilkan daging. Biji tumbuh menjadi pohon yang menghasilkan kayu sebagaimana telur berkembang menjadi ayam yang menghasilkan daging. ANALOGI KATA TIU – SKD CPNS",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-062",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Dokter merawat pasien di rumah sakit, setara dengan ...",
+      "pilihan": {
+        "A": "Polisi memakai seragam saat bertugas.",
+        "B": "Petani menanam padi di sawah.",
+        "C": "Sopir mengendarai mobil di jalan.",
+        "D": "Guru mengajar murid di sekolah.",
+        "E": "Nelayan menngkap ikan di laut."
+      },
+      "jawaban": "D",
+      "pembahasan": "Dokter merawat pasien di rumah sakit, setara dengan … Jawaban : D. Guru mengajar murid di sekolah Hubungan kalimat tersebut adalah profesi, tugas, objek pekerjaan, dan tempat bekerja. Dokter memiliki tugas merawat pasien di rumah sakit. Hal ini setara dengan guru yang bertugas mengajar murid di sekolah. Dokter merawat pasien di rumah sakit sebagaimana guru mengajar murid di sekolah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-063",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Koki memasak makanan menggunakan kompor,hubungan yang setara dengan ...",
+      "pilihan": {
+        "A": "Dokter memeriksa pasien di klinik",
+        "B": "Penjahit menjahit pakaian menggunakan mesin jahit",
+        "C": "Polisi mengatur lalulintas di jalan.",
+        "D": "Guru mengajar di sekolah.",
+        "E": "Tukang kebun menyiram tanaman."
+      },
+      "jawaban": "B",
+      "pembahasan": "Koki memasak makanan menggunakan kompor, hubungan yang setara dengan … Jawaban : B. Penjahit menjahit pakaian menggunakan mesin jahit Hubungan kalimat tersebut adalah profesi, aktivitas, dan alat yang digunakan. Koki memasak makanan menggunakan kompor. Hal ini setara dengan penjahit yang menjahit pakaian menggunakan mesin jahit. Koki memasak makanan menggunakan kompor sebagaimana penjahit menjahit pakaian menggunakan mesin jahit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-064",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Siswa belajar agar memperoleh ilmu, setara dengan ...",
+      "pilihan": {
+        "A": "Dokter memeriksa pasien di rumah sakit.",
+        "B": "Polisi menjaga keamanan masyarakat.",
+        "C": "Petani memanen padi saat musim panen.",
+        "D": "Atlet berlatih agar meraih prestasi.",
+        "E": "Pedagang menjual barang di pasar"
+      },
+      "jawaban": "D",
+      "pembahasan": "Siswa belajar agar memperoleh ilmu, setara dengan … Jawaban : D. Atlet berlatih agar meraih prestasi Hubungan kalimat tersebut adalah usaha yang dilakukan untuk mencapai tujuan tertentu. Siswa belajar dengan tujuan memperoleh ilmu. Hal ini setara dengan atlet yang berlatih agar dapat meraih prestasi. Siswa belajar untuk memperoleh ilmu sebagaimana atlet berlatih untuk meraih prestasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-065",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Dina sukses karena bekerja keras dan konsisten. Hubungan ini sepadan dengan",
+      "pilihan": {
+        "A": "Leni gagal meskipun ia terlalu rajin.",
+        "B": "Faiz sehat karena pola makan dan tidurnya teratur.",
+        "C": "Anisa marah karena hari ini hujan deras.",
+        "D": "Maria kaya raya sebab sudah banyak berhutang.",
+        "E": "Denis lapar walau sudah banyak makan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Faiz sehat karena pola makan dan tidurnya teratur. Jawaban : B. Faiz sehat karena pola makan dan tidurnya teratur. Hubungan antara Dina sukses dan bekerja keras serta konsisten adalah sebab dan akibat. Kesuksesan merupakan hasil yang diperoleh karena adanya usaha berupa kerja keras dan konsistensi. Hal ini sama dengan Faiz sehat karena pola makan dan tidurnya teratur, di mana kesehatan merupakan akibat dari kebiasaan baik, yaitu menjaga pola makan dan tidur secara teratur. Keduanya menunjukkan bahwa hasil yang positif diperoleh karena penyebab atau kebiasaan yang positif.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-066",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "DEMAM : IMUNITAS = INFLASI : …",
+      "pilihan": {
+        "A": "Bank",
+        "B": "Konsumen",
+        "C": "Ekonomi",
+        "D": "Politik",
+        "E": "Perdagangan"
+      },
+      "jawaban": "C",
+      "pembahasan": "DEMAM : IMUNITAS = INFLASI : … Jawaban : C. EKONOMI Hubungan antara demam dan imunitas adalah demam merupakan kondisi yang berkaitan dengan sistem imunitas tubuh. Demam biasanya muncul sebagai respons ketika sistem imun bekerja melawan infeksi atau penyakit. Hal ini sama dengan inflasi dan ekonomi, di mana inflasi merupakan kondisi yang berkaitan dengan perekonomian. Inflasi menjadi salah satu indikator yang digunakan untuk menggambarkan keadaan ekonomi suatu negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-067",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BEGAH : KENYANG = … : POLUSI",
+      "pilihan": {
+        "A": "Kendaraan",
+        "B": "Lalulintas",
+        "C": "Sesak",
+        "D": "Asap",
+        "E": "Pabrik"
+      },
+      "jawaban": "C",
+      "pembahasan": "BEGAH : KENYANG = POLUSI : … Jawaban : C. SESAK Hubungan antara begah dan kenyang adalah begah merupakan keadaan atau akibat dari rasa kenyang yang berlebihan. ini sama dengan polusi dan sesak, di mana sesak merupakan salah satu akibat yang dapat ditimbulkan oleh polusi, terutama polusi udara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-068",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Kaca Pembesar : … = Teleskop : …",
+      "pilihan": {
+        "A": "Kecil : Jauh",
+        "B": "Manual : Lensa",
+        "C": "Cembung : Cekung",
+        "D": "Lensa : Zoom",
+        "E": "Besar : Kecil"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kaca Pembesar : … = Teleskop : … Jawaban : A. KECIL : JAUH Hubungan antara kaca pembesar dan kecil adalah kaca pembesar digunakan untuk melihat benda yang ANALOGI KATA TIU – SKD CPNS berukuran kecil agar tampak lebih besar. Hal ini sama dengan teleskop dan jauh, di mana teleskop digunakan untuk mengamati benda yang letaknya jauh agar terlihat lebih jelas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-069",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Tumbuhan : Fotosintesis = Manusia : …",
+      "pilihan": {
+        "A": "Beraktifitas",
+        "B": "Bernapas",
+        "C": "Berburu",
+        "D": "Tertidur",
+        "E": "Memasak"
+      },
+      "jawaban": "B",
+      "pembahasan": "Tumbuhan : Fotosintesis = Manusia : … Jawaban : B. BERNAPAS Hubungan antara tumbuhan dan fotosintesis adalah fotosintesis merupakan proses utama yang dilakukan tumbuhan untuk menghasilkan makanan. Hal ini sama dengan manusia dan bernapas, di mana bernapas merupakan proses utama yang dilakukan manusia untuk mempertahankan kehidupan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-070",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Lipstik : Bibir = Sepatu : …",
+      "pilihan": {
+        "A": "Berwarna",
+        "B": "Kaus kaki",
+        "C": "Sandal",
+        "D": "Sepasang",
+        "E": "Kaki"
+      },
+      "jawaban": "E",
+      "pembahasan": "Lipstik : Bibir = Sepatu : … Jawaban : E. KAKI Hubungan antara lipstik dan bibir adalah lipstik merupakan benda yang digunakan pada bibir. Hal ini sama dengan sepatu dan kaki, di mana sepatu merupakan benda yang digunakan pada kaki.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-071",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "Indonesia : Jakarta = Laos : …",
+      "pilihan": {
+        "A": "Dilli",
+        "B": "Vientiane",
+        "C": "Manilla",
+        "D": "Phnom Penh",
+        "E": "Hanoi ANALOGI KATA TIU – SKD CPNS"
+      },
+      "jawaban": "B",
+      "pembahasan": "Indonesia : Jakarta = Laos : … Jawaban : B. VIENTIANE Hubungan antara Indonesia dan Jakarta adalah Jakarta merupakan ibu kota negara Indonesia. Hal ini sama dengan Laos dan Vientiane, di mana Vientiane merupakan ibu kota negara Laos.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-072",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "SENTER : GELAP = MINUM : ...",
+      "pilihan": {
+        "A": "LELAH",
+        "B": "AIR",
+        "C": "LAPAR",
+        "D": "LETIH",
+        "E": "HAUS"
+      },
+      "jawaban": "E",
+      "pembahasan": "SENTER : GELAP = MINUM : ... Jawaban: E. HAUS Hubungan antara “senter : gelap” adalah hubungan alat dan keadaan yang diatasi. Senter digunakan untuk membantu mengatasi keadaan gelap. Hal ini sama dengan “minum : haus”, di mana minum merupakan kegiatan yang dilakukan untuk mengatasi rasa haus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-073",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KANCIL : CERDIK =",
+      "pilihan": {
+        "A": "SINGA : JINAK",
+        "B": "GAJAH : GADING",
+        "C": "BABI : RAKUS",
+        "D": "SERIGALA : PEMALU",
+        "E": "KUDA : LAMBAT"
+      },
+      "jawaban": "C",
+      "pembahasan": "KANCIL : CERDIK = ... Jawaban: C. BABI : RAKUS Hubungan antara “kancil : cerdik” adalah hubungan hewan dan sifat yang melekat atau sering dikaitkan dengannya. Kancil dikenal sebagai hewan yang cerdik. Hal ini sama dengan “babi : rakus”, di mana babi sering dikaitkan dengan sifat rakus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-074",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BERLIAN : KARAT = KAYU : …",
+      "pilihan": {
+        "A": "LAPUK",
+        "B": "PAPAN",
+        "C": "METER",
+        "D": "HUTAN",
+        "E": "BATANG"
+      },
+      "jawaban": "C",
+      "pembahasan": "BERLIAN : KARAT = KAYU : … Jawaban: C. METER Hubungan antara “berlian : karat” adalah hubungan benda dan satuan ukur. Karat merupakan satuan yang digunakan untuk menyatakan berat berlian. Hal ini sama dengan “kayu : meter”, di mana meter merupakan satuan yang dapat digunakan untuk mengukur panjang kayu. Jadi, hubungan keduanya adalah benda : satuan ukuran.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-075",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BAWANG : SIUNG =",
+      "pilihan": {
+        "A": "JARAK : KILOMETER",
+        "B": "KAIN : METER",
+        "C": "TELUR : BUTIR",
+        "D": "PAKAIAN : KODI",
+        "E": "BUKU : KERTAS"
+      },
+      "jawaban": "C",
+      "pembahasan": "BAWANG : SIUNG = ... Jawaban: C. TELUR : BUTIR Hubungan antara “bawang : siung” adalah hubungan benda dan satuan/bagian untuk menghitungnya. Bawang dapat dihitung berdasarkan siung. Hal ini sama dengan “telur : butir”, di mana telur dapat dihitung berdasarkan butir.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-076",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KABIN : KAPAL =",
+      "pilihan": {
+        "A": "KERETA API : BALAI YASA",
+        "B": "GUDANG : BENGKEL",
+        "C": "KOKPIT : PESAWAT",
+        "D": "KAMAR : HOTEL",
+        "E": "BUKU : RUAS"
+      },
+      "jawaban": "C",
+      "pembahasan": "KABIN : KAPAL = ... Jawaban: C. KOKPIT : PESAWAT Hubungan antara “kabin : kapal” adalah hubungan bagian atau ruangan pada suatu kendaraan. Kabin merupakan bagian atau ruangan yang terdapat pada kapal. Hal ini sama dengan “kokpit : pesawat”, di mana kokpit merupakan bagian atau ruangan pada pesawat yang digunakan oleh pilot untuk mengendalikan pesawat. ANALOGI KATA TIU – SKD CPNS",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-077",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KERETA : REL : MASINIS =",
+      "pilihan": {
+        "A": "PESAWAT : UDARA : PILOT",
+        "B": "PELANGI : HUJAN : AIR",
+        "C": "KAPAL : PERAHU : NAHKODA",
+        "D": "DELMAN : KUSIR : KUDA",
+        "E": "BUS : JALAN : KONDEKTUR"
+      },
+      "jawaban": "A",
+      "pembahasan": "KERETA : REL : MASINIS = ... Jawaban: A. PESAWAT : UDARA : PILOT Hubungan antara “kereta : rel : masinis” adalah hubungan kendaraan : media/jalur perjalanan : pengemudi. Kereta bergerak melalui rel dan dikendalikan oleh masinis. Hal ini sama dengan “pesawat : udara : pilot”, di mana pesawat bergerak melalui udara dan dikendalikan oleh pilot.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-078",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "PEMBURU : SENJATA : BURUNG =",
+      "pilihan": {
+        "A": "Tenda : Kemah : Api unggun",
+        "B": "Sopir : Bus : Darat",
+        "C": "Polisi : Borgol : Penjahat",
+        "D": "Pahlawan : Penjajah : Panah",
+        "E": "Dokter : Stetoskop : Suntik"
+      },
+      "jawaban": "C",
+      "pembahasan": "PEMBURU : SENJATA : BURUNG = … Jawaban: C. POLISI : BORGOl : PENJAHAT Hubungan antara “pemburu : senjata : burung” adalah profesi : alat yang digunakan : sasaran. Pemburu menggunakan senjata untuk memburu burung. Hal ini sama dengan “polisi : borgol : penjahat”, di mana polisi menggunakan borgol untuk menangani atau mengamankan penjahat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-079",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "DINGIN : SELIMUT = HUJAN : …",
+      "pilihan": {
+        "A": "ANGIN",
+        "B": "BASAH",
+        "C": "DINGIN",
+        "D": "PAYUNG",
+        "E": "AIR"
+      },
+      "jawaban": "D",
+      "pembahasan": "DINGIN : SELIMUT = HUJAN : … Jawaban: D. PAYUNG Hubungan antara “dingin : selimut” adalah hubungan keadaan dan alat yang digunakan untuk mengatasinya. Selimut digunakan untuk melindungi tubuh dari rasa dingin. Hal ini sama dengan “hujan : payung”, di mana payung digunakan untuk melindungi diri dari hujan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-080",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MOBIL : BENSIN = PELARI : ...",
+      "pilihan": {
+        "A": "LAPANGAN",
+        "B": "LINTASAN",
+        "C": "KAOS",
+        "D": "SEPATU",
+        "E": "MAKANAN"
+      },
+      "jawaban": "D",
+      "pembahasan": "MOBIL : BENSIN = PELARI : … Jawaban: D. SEPATU Hubungan antara “mobil : bensin” adalah hubungan sarana dan sesuatu yang digunakan untuk menunjang penggunaannya. Bensin digunakan sebagai bahan bakar mobil. Hal ini sama dengan “pelari : sepatu”, di mana sepatu merupakan perlengkapan yang digunakan untuk menunjang aktivitas berlari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-081",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "SUARA : TELEPON = FOTO : ...",
+      "pilihan": {
+        "A": "TELEVISI",
+        "B": "KAMERA",
+        "C": "VIDEO",
+        "D": "RADIO",
+        "E": "TELEGRAF"
+      },
+      "jawaban": "B",
+      "pembahasan": "SUARA : TELEPON = FOTO : … Jawaban: B. KAMERA Hubungan antara “suara : telepon” adalah hubungan hasil/informasi dan alat yang digunakan untuk menghasilkan atau menangkapnya. Telepon digunakan untuk menangkap atau menyampaikan suara. Hal ini sama dengan “foto : kamera”, di mana kamera digunakan untuk menghasilkan atau mengambil foto.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-082",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MATA : TELINGA = HIDUNG : ...",
+      "pilihan": {
+        "A": "MULUT",
+        "B": "KEPALA",
+        "C": "TANGAN",
+        "D": "LIDAH",
+        "E": "KULIT"
+      },
+      "jawaban": "A",
+      "pembahasan": "MATA : TELINGA = HIDUNG : … Jawaban: A. MULUT Hubungan antara “mata : telinga” adalah hubungan sesama anggota pancaindra yang terletak pada bagian kepala. Hal ini sama dengan “hidung : mulut”, di mana hidung dan mulut juga merupakan anggota tubuh yang termasuk bagian wajah dan berkaitan dengan fungsi pancaindra/pernapasan dan makan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-083",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KERAK : NASI = ARANG : ...",
+      "pilihan": {
+        "A": "BESI",
+        "B": "PLASTIK",
+        "C": "RAYAP",
+        "D": "POHON",
+        "E": "KAYU ANALOGI KATA TIU – SKD CPNS"
+      },
+      "jawaban": "E",
+      "pembahasan": "KERAK : NASI = ARANG : … Jawaban: E. KAYU Hubungan antara “kerak : nasi” adalah hubungan hasil dari proses pemanasan atau pembakaran. Kerak dapat terbentuk pada nasi yang mengalami pemanasan. Hal ini sama dengan “arang : kayu”, di mana arang merupakan hasil pembakaran kayu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-084",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "PANAS : DINGIN = TERANG : ...",
+      "pilihan": {
+        "A": "CAHAYA",
+        "B": "GELAP",
+        "C": "LAMPU",
+        "D": "SIANG",
+        "E": "MATAHARI"
+      },
+      "jawaban": "B",
+      "pembahasan": "PANAS : DINGIN = TERANG : … Jawaban: B. GELAP Hubungan antara “panas : dingin” adalah hubungan antonim atau berlawanan makna. Panas merupakan kebalikan dari dingin. Hal ini sama dengan “terang : gelap”, di mana terang dan gelap juga merupakan pasangan kata yang berlawanan makna.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-085",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "PISAU : MEMOTONG = PENA : ...",
+      "pilihan": {
+        "A": "MEMBACA",
+        "B": "MENULIS",
+        "C": "MENGHAPUS",
+        "D": "MENGGAMBAR",
+        "E": "MENGHITUNG"
+      },
+      "jawaban": "B",
+      "pembahasan": "PISAU : MEMOTONG = PENA : … Jawaban: B. MENULIS ANALOGI KATA TIU – SKD CPNS Hubungan antara “pisau : memotong” adalah hubungan alat dan fungsi. Pisau digunakan untuk memotong. Hal ini sama dengan “pena : menulis”, di mana pena digunakan untuk menulis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-086",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "IKAN : AIR = BURUNG : ...",
+      "pilihan": {
+        "A": "POHON",
+        "B": "TANAH",
+        "C": "UDARA",
+        "D": "SANGKAR",
+        "E": "HUTAN"
+      },
+      "jawaban": "C",
+      "pembahasan": "IKAN : AIR = BURUNG : … Jawaban: C. UDARA Hubungan antara “ikan : air” adalah hubungan makhluk hidup dan tempat/media hidup atau bergeraknya. Ikan hidup dan bergerak di dalam air. Hal ini sama dengan “burung : udara”, di mana burung bergerak dan terbang di udara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-087",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BUNGA : TAMAN = BUKU : ...",
+      "pilihan": {
+        "A": "PENA",
+        "B": "RAK",
+        "C": "PERPUSTAKAAN",
+        "D": "KERTAS",
+        "E": "MEJA"
+      },
+      "jawaban": "C",
+      "pembahasan": "BUNGA : TAMAN = BUKU : … Jawaban: C. PERPUSTAKAAN Hubungan antara “bunga : taman” adalah hubungan benda dan tempat keberadaannya. Taman merupakan tempat bunga tumbuh dan ditemukan. Hal ini sama dengan “buku : perpustakaan”, di mana perpustakaan merupakan tempat buku disimpan dan ditemukan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-088",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "MOBIL : RODA = RUMAH : ...",
+      "pilihan": {
+        "A": "PINTU",
+        "B": "JALAN",
+        "C": "TAMAN",
+        "D": "HALAMAN",
+        "E": "GARASI"
+      },
+      "jawaban": "A",
+      "pembahasan": "MOBIL : RODA = RUMAH : … Jawaban: A. PINTU Hubungan antara “mobil : roda” adalah hubungan keseluruhan dan bagian. Roda merupakan salah satu bagian dari mobil. Hal ini sama dengan “rumah : pintu”, di mana pintu merupakan salah satu bagian dari rumah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-089",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KUCING : MENGEONG = ANJING :...",
+      "pilihan": {
+        "A": "BERLARI",
+        "B": "MENGGONGGONG",
+        "C": "MELOMPAT",
+        "D": "MENGGIGIT",
+        "E": "MENGEJAR"
+      },
+      "jawaban": "B",
+      "pembahasan": "KUCING : MENGEONG = ANJING : … Jawaban: B. MENGGONGGONG Hubungan antara “kucing : mengeong” adalah hubungan hewan dan suara yang dihasilkannya. Mengeong merupakan suara yang dihasilkan kucing. Hal ini sama dengan “anjing : menggonggong”, di mana menggonggong merupakan suara yang dihasilkan anjing.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-090",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "EMAS : LOGAM = MANGGA : ...",
+      "pilihan": {
+        "A": "POHON",
+        "B": "BUAH",
+        "C": "MANIS",
+        "D": "KUNING",
+        "E": "BIJI"
+      },
+      "jawaban": "B",
+      "pembahasan": "EMAS : LOGAM = MANGGA : … Jawaban: B. BUAH Hubungan antara “emas : logam” adalah hubungan jenis dan kelompoknya. Emas merupakan salah satu jenis logam. Hal ini sama dengan “mangga : buah”, di mana mangga merupakan salah satu jenis buah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-091",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KAPAL : LAUT = PESAWAT : ...",
+      "pilihan": {
+        "A": "BANDARA",
+        "B": "JALAN",
+        "C": "TERBANG",
+        "D": "UDARA",
+        "E": "GARASI"
+      },
+      "jawaban": "D",
+      "pembahasan": "KAPAL : LAUT = PESAWAT : … Jawaban: D. UDARA Hubungan antara “kapal : laut” adalah hubungan kendaraan dan tempat/media bergeraknya. Kapal bergerak di laut. Hal ini sama dengan “pesawat : udara”, di mana pesawat bergerak atau terbang di udara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-092",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "BERLIAN : KILAU = GULA : ...",
+      "pilihan": {
+        "A": "PUTIH",
+        "B": "MANIS",
+        "C": "CAIR",
+        "D": "KRISTAL",
+        "E": "MAKANAN"
+      },
+      "jawaban": "B",
+      "pembahasan": "BERLIAN : KILAU = GULA : … Jawaban: B. MANIS Hubungan antara “berlian : kilau” adalah hubungan benda dan sifat atau karakteristiknya. Berlian memiliki karakteristik berupa kilau. Hal ini sama dengan “gula : manis”, di mana gula memiliki sifat atau rasa manis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-093",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "PETANI : SAWAH = NELAYAN : ...",
+      "pilihan": {
+        "A": "KAPAL",
+        "B": "LAUT",
+        "C": "IKAN",
+        "D": "JARING",
+        "E": "PANTAI"
+      },
+      "jawaban": "B",
+      "pembahasan": "PETANI : SAWAH = NELAYAN : … Jawaban: B. LAUT Hubungan antara “petani : sawah” adalah hubungan profesi dan tempat bekerja. Petani bekerja di sawah. Hal ini sama dengan “nelayan : laut”, di mana nelayan bekerja atau mencari ikan di laut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-094",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "TELUR : BUTIR = KAIN : ...",
+      "pilihan": {
+        "A": "METER",
+        "B": "LEMBAR",
+        "C": "GULUNG",
+        "D": "JAHIT",
+        "E": "BENANG"
+      },
+      "jawaban": "A",
+      "pembahasan": "TELUR : BUTIR = KAIN : … Jawaban: A. METER Hubungan antara “telur : butir” adalah hubungan benda dan satuan yang digunakan untuk menyatakan jumlah atau ukuran. Telur dapat dihitung dengan satuan butir. ANALOGI KATA TIU – SKD CPNS Hal ini sama dengan “kain : meter”, di mana kain umumnya diukur dengan satuan meter.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-ANALOGI-095",
+      "kategori": "TIU",
+      "subkategori": "Analogi",
+      "pertanyaan": "KERETA : REL = MOBIL : ...",
+      "pilihan": {
+        "A": "RODA",
+        "B": "MESIN",
+        "C": "JALAN",
+        "D": "GARASI",
+        "E": "BENSIN"
+      },
+      "jawaban": "C",
+      "pembahasan": "KERETA : REL = MOBIL : … Jawaban: C. JALAN Hubungan antara “kereta : rel” adalah hubungan kendaraan dan jalur yang dilaluinya. Kereta berjalan di atas rel. Hal ini sama dengan “mobil : jalan”, di mana mobil berjalan melalui jalan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU (Buat Belajar)/5 - ANALOGI KATA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    }
+  ]
+}
