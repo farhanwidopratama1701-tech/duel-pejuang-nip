@@ -88,6 +88,22 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CP
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Koleksi CPNS by Yudi sekarang mencakup 200 soal: 50 TWK Nasionalisme, 95 TIU Analogi, dan 55 TIU Hitung Cepat. Bank seed menjadi 5.219 soal dengan kategori TWK 1.435, TIU 1.749, dan TKP 2.035.
 
+## Status Batch TIU Perbandingan Kuantitatif
+
+- [x] Ekstrak 20 soal beserta kunci dan pembahasan dari PDF `2 - PERBANDINGAN KUANTITATIF BARU.pdf`.
+- [x] Simpan halaman soal dan pembahasan untuk pelacakan sumber.
+- [x] Validasi 20 nomor, lima opsi, kunci A-E, dan pembahasan.
+- [x] Bersihkan kontaminasi header layout PDF tanpa mengubah kunci atau pembahasan sumber.
+- [x] Tidak ditemukan stem persis duplikat dengan bank lama.
+- [x] Tandai seluruh 20 soal sebagai koleksi `CPNS by Yudi` dengan subtopik `Perbandingan Kuantitatif`.
+- [x] Masukkan 20 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
+- [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
+- [x] Jalankan validasi data, 85 unit tes, ESLint terarah, dan production build.
+- [ ] Selesaikan E2E desktop penuh; rerun desktop melewati koleksi dan gagal pada timeout workspace PPPK Teknis Pendidikan, sedangkan mobile full pass.
+- [ ] Commit, push, dan verifikasi deployment.
+
+Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.json`. Koleksi CPNS by Yudi sekarang mencakup 220 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, dan 20 TIU Perbandingan Kuantitatif. Bank seed menjadi 5.239 soal dengan kategori TWK 1.435, TIU 1.769, dan TKP 2.035.
+
 Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
 
 ## Definisi Batch

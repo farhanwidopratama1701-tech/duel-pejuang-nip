@@ -22,14 +22,16 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
     await expect(sourceCollectionCard).toContainText('TWK · Nasionalisme');
     await expect(sourceCollectionCard).toContainText('TIU · Analogi');
     await expect(sourceCollectionCard).toContainText('TIU · Hitung Cepat');
-    await expect(sourceCollectionCard).toContainText('200 soal tersedia');
+    await expect(sourceCollectionCard).toContainText('TIU · Perbandingan Kuantitatif');
+    await expect(sourceCollectionCard).toContainText('220 soal tersedia');
     await sourceCollectionCard.click();
     await expect(page.getByRole('heading', { name: 'CPNS by Yudi' })).toBeVisible();
     await expect(page.getByRole('combobox', { name: 'Filter topik soal' })).toBeVisible();
     await expect(page.getByRole('option', { name: 'TWK · Nasionalisme' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Analogi' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Hitung Cepat' })).toBeAttached();
-    await expect(page.getByText('200 soal cocok')).toBeVisible();
+    await expect(page.getByRole('option', { name: 'TIU · Perbandingan Kuantitatif' })).toBeAttached();
+    await expect(page.getByText('220 soal cocok')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     await page.getByRole('button', { name: /Latih Santai 10 Soal dari Filter Ini/i }).click();

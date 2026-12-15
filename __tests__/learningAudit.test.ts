@@ -20,7 +20,7 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
   });
 
   it('parses every single question explanation into structured learning sections without generic boilerplate', () => {
-    expect(allQuestions.length).toBe(5219);
+    expect(allQuestions.length).toBe(5239);
 
     const byCategory = { TWK: 0, TIU: 0, TKP: 0 };
     const seenIds = new Set<string>();
@@ -55,6 +55,6 @@ describe('Learning audit — subcategories & human-friendly pembahasan', () => {
       expect(sections.length, `${q.id} gagal di-parse ke section terstruktur`).toBeGreaterThanOrEqual(3);
     }
 
-    expect(byCategory).toEqual({ TWK: 1435, TIU: 1749, TKP: 2035 });
+    expect(byCategory).toEqual({ TWK: 1435, TIU: 1769, TKP: 2035 });
   });
 });

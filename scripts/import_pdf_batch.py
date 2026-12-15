@@ -39,7 +39,12 @@ def normalized_text(lines):
 
 def is_header(line):
     cleaned = clean_line(line).casefold()
-    return cleaned in HEADER_LINES or bool(re.fullmatch(r"by\s*:\s*yudi pilato", cleaned))
+    return (
+        cleaned in HEADER_LINES
+        or cleaned.startswith("pembahasan ")
+        or cleaned == "perbandingan kuantitatif"
+        or bool(re.fullmatch(r"by\s*:\s*yudi pilato", cleaned))
+    )
 
 
 def numbered_blocks(pages, expected_count):
@@ -89,6 +94,8 @@ def parse_question(block):
     active_option = None
 
     for line in lines[1:]:
+        if is_header(line):
+            continue
         match = OPTION_LINE.match(line)
         if match:
             key = match.group(1).upper()
@@ -112,16 +119,51 @@ def parse_question(block):
     return stem, choices
 
 
-def parse_explanation(block):
+def parse_explanation(block, choices=None):
     text = normalized_text(block["lines"])
-    match = ANSWER_LINE.search(text) or re.search(
-        r"\bJawaban(?:\s+Tepat)?\s*[:\-]?\s*([A-E])\b",
+    match = re.search(
+        r"\b(?:Jawaban|Jawban)(?:\s+Tepat)?\s*[:\-]?\s*([A-E])(?:[.:\s])",
         text,
         re.I,
     )
-    if match is None:
+    answer = None
+    if match is not None:
+        answer = match.group(1).upper()
+
+    if answer is None:
+        answer_match = re.search(
+            r"\b(?:Jawaban|Jawban)(?:\s+Tepat)?\s*[:\-]?\s*(.+?)(?=\bPembahasan\b|$)",
+            text,
+            re.I,
+        )
+        answer_text = answer_match.group(1).strip() if answer_match else text
+        if choices:
+            answer_normalized = normalize_stem(answer_text)
+            matches = []
+            for key, choice in choices.items():
+                choice_normalized = normalize_stem(choice)
+                if (
+                    choice_normalized
+                    and (
+                        choice_normalized in answer_normalized
+                        or answer_normalized in choice_normalized
+                    )
+                ):
+                    matches.append(key)
+            if len(matches) == 1:
+                answer = matches[0]
+
+    match2 = re.search(
+        r"\b(?:Jawaban|Jawban)(?:\s+Tepat)?\s*[:\-]?\s*([A-E])\b",
+        text,
+        re.I,
+    )
+    if answer is None and match2 is not None:
+        answer = match2.group(1).upper()
+
+    if answer is None:
         raise ValueError(f"Kunci jawaban A-E tidak ditemukan pada pembahasan soal {block['number']}.")
-    return match.group(1).upper(), re.sub(r"^\d{1,3}\.\s*", "", text, count=1)
+    return answer, re.sub(r"^\d{1,3}\.\s*", "", text, count=1)
 
 
 def normalize_stem(text):
@@ -191,7 +233,11 @@ def extract_batch(
 
     heading_index = None
     for page_index, (_, text) in enumerate(pages):
-        if any(clean_line(line).casefold() == "pembahasan" for line in text.splitlines()):
+        if any(
+            clean_line(line).casefold() == "pembahasan"
+            or clean_line(line).casefold().startswith("pembahasan ")
+            for line in text.splitlines()
+        ):
             heading_index = page_index
             break
     if heading_index is None:
@@ -205,7 +251,7 @@ def extract_batch(
     for question_block in questions:
         number = question_block["number"]
         stem, choices = parse_question(question_block)
-        answer, explanation = parse_explanation(explanation_by_number[number])
+        answer, explanation = parse_explanation(explanation_by_number[number], choices)
         items.append({
             "id": f"{id_prefix}-{number:03d}",
             "kategori": category,

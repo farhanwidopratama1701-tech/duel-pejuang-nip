@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tiu-perbandingan-kuantitatif",
+  "generatedOn": "2026-12-15",
+  "publicationStatus": "imported-to-public-shard",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi"
+  },
+  "counts": {
+    "questions": 20,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "items": [
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-001",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui: P Q R √225 + 33 = … 72 − √64 = ⋯ √169 × 3 + 2 = ⋯. Hubungan P, Q,R yang benar adalah…",
+      "pilihan": {
+        "A": "P > Q = R",
+        "B": "Q > R > F",
+        "C": "P > R > Q",
+        "D": "R > P > Q",
+        "E": "P = Q > R"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. P > Q = R Pembahasan: hitung akar dan pangkat terlebih dahulu • P = √225 + 33 = 15 +27 =42 • Q = 72 − √64 = 49 – 8 = 41 • R = √169 × 3 + 2 = 13 × 3 + 2 = 41 Jadi 42 > 41 = 41 sehingga P > Q = R",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-002",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui P Q R Harga barang Rp. 120.000 dengan harga diskon 25% Harga barang Rp. 75.000 dengan harga naik 20% Harga barang Rp. 150.000 dengan harga diskon 40% Hubungan P, Q, R yang benar adalah…",
+      "pilihan": {
+        "A": "P > Q = R",
+        "B": "P = Q = R",
+        "C": "Q > P > R",
+        "D": "R > P > Q",
+        "E": "P = R > Q"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. P = Q = R Pembahasan: diskon mengurangi persentas harga awal, sedangkan kenaikan menambahnya • P = 𝑅𝑝. 120.000 × (100% −25%) = 𝑅𝑝. 120.000 × 75% = 𝑅𝑝. 90.000 • Q = 𝑅𝑝. 75.000 × (100% + 20%) = 𝑅𝑝. 75.000 × 120% = 𝑅𝑝. 90.000 • R = 𝑃𝑝. 150.000 × (100% −40%) = 𝑃𝑟. 150.000 × 60% 𝑅𝑝. 90.000 Harga akhir ketiganya sama, sehingga P = Q = R",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-003",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui : P Q R Jarak tempuh dengan kecepatan 60 km/jam selama 45 menit Jarak tempuh dengan kecepatan 15 m/detik selama 50 menit Jarak tempuh dengan kecepatan 90 km/jam dengan waktu 1 2 jam Hubungan P, Q, R yang benar adalah…",
+      "pilihan": {
+        "A": "P = Q = R",
+        "B": "P = R > Q",
+        "C": "Q > P = R",
+        "D": "P > Q > R",
+        "E": "R > Q > P"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban A. P = Q = R Pembahasan : gunakan rumus jarak = kecepatan ×waktu. Sesuaikan satuan waktu dengan satuan kecepatnnya. P = 45 𝑚𝑒𝑛𝑖𝑡= 3 4 𝑗𝑎𝑚. 𝑗𝑎𝑟𝑎𝑘= 60 𝑘𝑚 𝑗𝑎𝑚× 3 4 𝑗𝑎𝑚= 45 𝑘𝑚 Q = 50 𝑚𝑒𝑛𝑖𝑡= 3.000 𝑑𝑒𝑡𝑖𝑘. 𝐽𝑎𝑟𝑎𝑘= 15 𝑚 𝑑𝑒𝑡𝑖𝑘 × 3.000 𝑑𝑒𝑡𝑖𝑘= 45.000 = 45 𝑘𝑚 R = 𝐽𝑎𝑟𝑎𝑘= 90 𝑘𝑚 𝑗𝑎𝑚× 1 2 𝑗𝑎𝑚= 45 𝑘𝑚 Ketiganya menempuh jarak 45 km, sehingga P = Q = R",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-004",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tiga pelanggan berbelanja di minimarket dengan total harga dan promo berbeda X Y Z X adalah total bayar Dika untuk belanja Rp.180.000 yang mendapat potongan 25% Y adalah total belanja Eka untuk belanja Rp.150.000 yang mendapat potongan 10% Z adalah total bayar Fajar untuk belanja Rp.200.000 yang mendapat potongan langsung Rp. 65.000 Hubungan X,Y,Z yang benar adalah…",
+      "pilihan": {
+        "A": "X = Y > Z",
+        "B": "X > Y > Z",
+        "C": "Y > X > Z",
+        "D": "Z > X = Y",
+        "E": "X = Y = Z"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. X = Y = Z Pembahasan : • X ( Dika ) = 𝑅𝑝. 180.000 × 75% = 𝑅𝑝. 135.000 • Y ( Eka ) = 𝑅𝑝. 150.000 × 90% = 𝑅𝑝. 135.000 • Z (Fajar) = 𝑅𝑝. 200.000 −𝑅𝑝. 65.000 = 𝑅𝑝. 135.000 Ketiganya membayar Rp.135.000, sehingga hubungan yang benar adalah X = Y = Z",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-005",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua orang berbelanja kebutuhan bulanan dengan rincian berbeda: A B Total bayar Raka untuk belanjaan Rp240.000 dengan diskon 25%. Total bayar Sita untuk belanjaan Rp200.000 dengan potongan langsung Rp20.000. Kesimpulan cerita yang paling tepat berdasarkan pengeluaran mereka adalah...",
+      "pilihan": {
+        "A": "Raka membayar lebih mahal daripada Sita karena harga awal belanjaannya lebih besar",
+        "B": "Raka dan Sita membayar dalam jumlah yang sama persis",
+        "C": "Sita membayar lebih mahal daripada Raka meskipun diskon Raka lebih besar",
+        "D": "Selisih pembayaran mereka sama dengan harga satu paket barang seharga Rp30.000",
+        "E": "Jika Raka mendapat tambahan potongan Rp10.000, ia akan membayar dengan harga yang sama dengan Sita"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Raka dan Sinta membayar dalam jumlah yang sama persis Pembahasan: • Raka = 𝑅𝑝. 240.000 × 75% = 𝑅𝑝. 180.000 • Sita= 𝑟𝑃. 200.000 −𝑟𝑃. 20.000 = 𝑅𝑝. 180.000 Berdasarkan potongan yang diberikan, selisih pembayaran mereka adalah Rp.0.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-006",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua pekerja membuat kerajinan dengan target dan tempo kerja yang berbeda: X Y Total barang yang dibuat Bagas jika bekerja 4 jam per hari selama 5 hari dengan hasil 3 barang per jam. Total barang yang dibuat Citra jika bekerja 5 jam per hari selama 3 hari dengan hasil 4 barang per jam. Manakah cerita kondisi hasil kerja yang paling sesuai?",
+      "pilihan": {
+        "A": "Bagas menghasilkan lebih banyak barang karena jumlah harinya lebih lama",
+        "B": "Citra menghasilkan lebih banyak barang karena kecepatannya per jam lebih tinggi",
+        "C": "Bagas dan Citra menghasilkan jumlah barang yang sama persis",
+        "D": "Selisih hasil barang mereka adalah 12 unit dengan Bagas lebih unggul",
+        "E": "Jika Citra bekerja satu hari tambahan dengan pola yang sama, hasilnya tetap lebih sedikit dari Bagas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawban : C. Bagas dan Citra menghasilkan jumlah barang yang sama persis Pembahasan : kalikan jam kerja per hari, jumlah hari kerja,dan jumlah barang yang dihasilkan per jam • Bagas = 4 × 5 × 3 = 60 𝑏𝑎𝑟𝑎𝑛𝑔 • Citra = 5 × 3 × 4 = 60 𝑏𝑎𝑟𝑎𝑛𝑔 Bagas bekerja selama 20 jam dan Citra selama 15 jam. Citra menghasilkan lebih banyak barang per jam sehingga lebih banyak barang per jam. Sehingga total hasil mereka sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-007",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Toko Mawar memiliki stok awal 80 kg apel dan berhasil menjual 30 kg. Toko Melati memiliki stok awal 70 kg jeruk dan berhasil menjual 10 kg. Berdasarkan data tersebut, pernyataan yang benar adalah …",
+      "pilihan": {
+        "A": "Sisa apel 10 kg lebih banyak daripada sisa jeruk.",
+        "B": "Sisa jeruk 10 kg lebih banyak daripada sisa apel.",
+        "C": "Sisa apel dan jeruk sama banyak.",
+        "D": "Sisa jeruk 20 kg lebih banyak daripada sisa apel.",
+        "E": "Sisa apel 5 kg lebih banyak daripada sisa jeruk."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Sisa jeruk 10 kg lebih banyak daripada sisa apel. Pembahasan: • Sisa apel = 80 − 30 = 50 kg • Sisa jeruk = 70 − 10 = 60 kg Selisihnya 60 − 50 = 10 kg, sehingga sisa jeruk lebih banyak 10 kg.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-008",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua orang menabung untuk tujuan yang sama selama beberapa bulan: • M adalah total tabungan Dimas yang menabung Rp350.000 per bulan selama 4 bulan. • N adalah total tabungan Elsa yang menabung Rp250.000 per bulan selama 6 bulan. Kesimpulan cerita yang benar berdasarkan tabungan mereka adalah...",
+      "pilihan": {
+        "A": "Tabungan Dimas lebih banyak karena nominal bulannya lebih besar",
+        "B": "Tabungan Elsa lebih sedikit karena ia mulai menabung lebih lambat",
+        "C": "Total tabungan Dimas dan Elsa sama besarnya, meskipun waktunya berbeda",
+        "D": "Tabungan Elsa lebih banyak Rp100.000 daripada tabungan Dimas",
+        "E": "Jika Dimas menabung satu bulan lagi, totalnya akan melebihi tabungan Elsa sebesar Rp350.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Tabungan Elsa lebih banyak Rp100.000 daripada tabungan Dimas • Dimas = 𝑅𝑝. 350.000 × 4 = 𝑅𝑝. 1.400.000 • Elsa = 𝑅𝑝. 250.000 × 6 = 𝑅𝑝. 1.500.000 Selisih 𝑅𝑝. 1.500.000 −𝑅𝑝. 1.400.000 = 𝑅𝑝. 100.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-009",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui P Q R 3 3 4 × 12 + 7 = ⋯ 156 2 −0,25 × 16 = ⋯ 4,5 × 14 −11 = ⋯ Hubungan P,Q,R yang benar adalah…",
+      "pilihan": {
+        "A": "P > Q > R",
+        "B": "P = R > Q",
+        "C": "R > P > Q",
+        "D": "Q > P = R",
+        "E": "P > R > Q"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Q > P = R Pembahasan : • P = 3 3 4 × 12 + 7 = 52 • Q = 156 2 −0,25 × 16 = 78 −4 = 74 • R = 4,5 × 14 −11 = 63 −11 = 52 Karena 74 > 52 = 52, hubungan yang benar adalah Q > P = R",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-010",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui nilai P, Q, dan R sebagai berikut. P Q R 24 ÷ ¾ − 12 = … 25% × 40 + 6 = … ⅔ × 36 = ⋯ Hubungan P, Q, dan R yang benar adalah..",
+      "pilihan": {
+        "A": "P > Q > R",
+        "B": "Q > R > P",
+        "C": "R > P > Q",
+        "D": "P > R > Q",
+        "E": "Q > P > R"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban C. R > P > Q Pembahasan • P = 24 × ⁴⁄₃ − 12 = 32 − 12 = 20. • Q = (¼ × 40) + 6 = 10 + 6 = 16. • R = (36 ÷ 3) × 2 = 12 × 2 = 24. Karena 24 > 20 > 16, urutannya adalah R > P > Q.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-011",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui: P Q R 2 1 2 × 4 −6 = ⋯ 45 5 −0,5 × 6 = … 25% 𝑑𝑎𝑟𝑖 32 + 4 = ⋯ Hubungan P,Q,R yang benar adalah…",
+      "pilihan": {
+        "A": "2P = R×Q",
+        "B": "2R = P×Q",
+        "C": "3Q = P×R",
+        "D": "P > R = 4Q",
+        "E": "R > Q > P"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : R > Q > P Pembahasan : • P = 2 1 2 × 4 −6 = 10 −6 −4 • Q = 45 ÷ 5 −0,5 × 6 = 9 −3 = 6 • R = 25% × 32 + 4 = 8 + 4 = 12 Karena 12 > 6 > 4, hubungan yang benar adalah R > Q > P",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-012",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui : P Q R 18 ÷ 3 2 −9 = ⋯ 20% 𝑑𝑎𝑟𝑖 35 𝑘𝑒𝑚𝑢𝑑𝑖𝑎𝑛 𝑑𝑖 𝑘𝑢𝑟𝑎𝑛𝑔 2 = … 1,5 × 8 + 3 = ⋯ Hubungan P,Q,R yang benar adalah…",
+      "pilihan": {
+        "A": "2𝑅= 𝑃× 𝑄",
+        "B": "3𝑃= 𝑄× 𝑅",
+        "C": "𝑅= 𝑃× 𝑄",
+        "D": "2𝑄= 𝑃× 𝑅",
+        "E": "𝑃× 𝑅= 5𝑄"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 𝑹= 𝑷× 𝑸 Pembahasan : • P = 18 ÷ 3 2 −9 = 18 × 2 3 −9 = 12 −9 = 3 • Q = 20% × 35 −2 = 7 −2 = 5 • R = 1,5 × 8 + 3 = 12 + 3 = 15 Hasil perkalian 𝑃× 𝑄= 3 × 5 = 15, sama dengan nilai R. jadi, hubungan yang benar adalah 𝑅= 𝑃× 𝑄",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-013",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua tandon air diisi dengan kondisi debit dan waktu yang berbeda: • Volume air yang masuk ke Tandon 1 jika dialiri air dengan debit 15 liter/menit selama 24 menit. • Volume air yang masuk ke Tandon 2 jika dialiri air dengan debit 18 liter/menit selama 20 menit. Pernyataan cerita manakah yang paling tepat menggambarkan pengisian kedua tandon?",
+      "pilihan": {
+        "A": "Volume air di Tandon 1 lebih banyak karena waktunya lebih lama",
+        "B": "Volume air di Tandon 2 lebih banyak karena debitnya lebih besar",
+        "C": "Kedua tandon menerima volume air yang sama besar meskipun debit dan waktunya berbeda",
+        "D": "Selisih volume air kedua tandon adalah 60 liter dengan Tandon 2 lebih unggul",
+        "E": "Jika Tandon 1 dialiri air 6 menit lebih lama, volumenya akan melebihi Tandon 2 sebesar 90 liter"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C kedua tandon menerima volume air yang sama besar. Pembahasan : volume air dihitung dengan mengalikan debit dan waktu pengisian • Tandon 1 = 15 × 24 = 360 𝑙𝑖𝑡𝑒𝑟 • Tandon 2 = 18 × 20 = 360 𝑙𝑖𝑡𝑒𝑟 Opsi C menggambarkan kondisi pengisian pada soal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-014",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua pembeli membeli paket buku pelajaran di toko yang sama dengan ketentuan berbeda: • R adalah total uang yang dibayar Tari untuk belanjaan seharga Rp300.000 yang mendapat diskon 20%. • S adalah total uang yang dibayar Wawan untuk belanjaan seharga Rp260.000 yang mendapat potongan langsung Rp30.000. Kesimpulan cerita yang paling sesuai dengan transaksi mereka adalah...",
+      "pilihan": {
+        "A": "Tari membayar lebih mahal daripada Wawan karena harga awal belanjaannya lebih tinggi",
+        "B": "Wawan membayar lebih murah Rp10.000 daripada Tari setelah mendapat potongan",
+        "C": "Tari dan Wawan membayar dalam jumlah yang sama persis",
+        "D": "Selisih uang yang dibayar Tari dan Wawan adalah Rp20.000 dengan Tari lebih hemat",
+        "E": "Jika Wawan mendapat tambahan potongan Rp10.000, ia akan membayar lebih murah dari Tari"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban B. Wawan membayar Rp.10.000 lebih murah daripada Tari Pembahasan : • 𝑇𝑎𝑟𝑖= 𝑅𝑝. 300.000 × 80 = 𝑅𝑝. 240.000 • 𝑊𝑎𝑤𝑎𝑛= 𝑅𝑝. 260.000 −𝑅𝑝. 30.000 = 𝑅𝑝. 230.000 Selisih pembayaran mereka adalah 𝑅𝑝. 240.000 −𝑅𝑝. 230.000 = 𝑅𝑝. 10.000. Opsi E juga benar jika Wawan mendapat tambahan potongan Rp.10.000 Dalam kondisi itu, Wawan membayar Rp.220.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-015",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua peserta latihan mengerjakan modul soal dengan jadwal dan kecepatan berbeda: • Yoga mengerjakan 12 soal per hari selama 5 hari. • Zaki mengerjakan 16 soal per hari selama 4 hari. Berdasarkan cerita latihan mereka, manakah pernyataan yang benar?",
+      "pilihan": {
+        "A": "Yoga menyelesaikan lebih banyak soal karena jumlah harinya lebih Panjang",
+        "B": "Zaki menyelesaikan lebih banyak soal, dengan selisih 4 soal lebih banyak dari Yoga",
+        "C": "Yoga dan Zaki menyelesaikan jumlah soal yang sama persis",
+        "D": "Selisih jumlah soal yang mereka kerjakan adalah 12 soal dengan Zaki lebih unggu",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Zaki menyelesaikan 4 soal lebih banyak daripada Yoga • Yoga = 12 × 5 = 60 𝑆𝑜𝑎𝑙 • Zaki = 16 × 4 = 64 𝑠𝑜𝑎𝑙 Berdasarkan jadwal latihan pada soal, Zaki mengerjakan 64 – 60 = 4 soal lebih banyak darpada Yoga",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-016",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sepuluh petugas dapat menyelesaikan pendataan 120 berkas dalam waktu 6 jam. Setiap petugas mendata berkas dengan kecepatan yang sama dan tetap. X Y Waktu yang diperlukan 8 petugas untuk mendata 160 berkas Waktu yang diperlukan 12 petugas untuk mendata 144 berkas Manakah hubungan yang benar antara x dan y?",
+      "pilihan": {
+        "A": "x = y + 2",
+        "B": "x = 2y",
+        "C": "3x = 5y",
+        "D": "5x = 3y",
+        "E": "x < y"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 3x = 5y Pembahasan : Dalam satu jam, satu petugas dapat mendata 120 : (10 x 6) = 2 berkas. Kuantitas Jumlah berkas yang didata per jam Waktu yang diperlukan X 8 x 2 = 16 berkas 160 : 16 = 10 jam Y 12 x 2 = 24 berkas 144 : 24 = 6 jam Dengan kali silang, diperoleh 3x = 5y",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-017",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perbandingan uang Dimas dan Rani adalah 2 : 3. Jumlah uang mereka Rp100.000. X Y Uang Dimas Uang Rani Manakah hubungan yang benar antara x dan y?",
+      "pilihan": {
+        "A": "x = y",
+        "B": "x = 2y",
+        "C": "x - y = Rp20.000",
+        "D": "y - x = Rp20.000",
+        "E": "x + y = Rp120.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. y - x = Rp20.000 Pembahasan Perbandingan uang Dimas dan Rani = 2 : 3, sehingga jumlah bagiannya 2 + 3 = 5. • Uang Dimas (x) = 2 5 x Rp100.000 = Rp40.000 • Uang Rani (y) = 3 5 x Rp100.000 = Rp60.000 Uang Rani dikurangi uang Dimas: y – x = Rp60.000 Rp40.000 = Rp20.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-018",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga 3 pulpen adalah Rp12.000. X Y Harga 5 pulpen sejenis Rp22.000",
+      "pilihan": {
+        "A": "X > Y",
+        "B": "X < Y",
+        "C": "X = Y",
+        "D": "X = 2Y",
+        "E": "Hubungan X dan Y tidak dapat ditentukan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. X < Y Pembahasan Harga 1 pulpen = Rp12.000 ÷ 3 = Rp4.000. X = 5 × Rp4.000 = Rp20.000. Y = Rp22.000 Karena Rp20.000 < Rp22.000, maka X < Y.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-019",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui a = 2b, b = 4c, dan c > 0. X Y Z 𝑎 𝑏+ 𝑐 6𝑐 Hubungan yang tepat antara X, Y, dan Z adalah ....",
+      "pilihan": {
+        "A": "X > Y > Z",
+        "B": "X > Z > Y",
+        "C": "Y = Z < X",
+        "D": "X < Y < Z",
+        "E": "Hubungan X, Y, dan Z tidak dapat ditentukan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. X > Z > Y Pembahasan Ubah semua nilai ke dalam bentuk c. • X = a = 2b = 2(4c) = 8c • Y = b + c = 4c + c = 5c • Z = 6c Karena ( c > 0 ), diperoleh 8c > 6c > 5c. Jadi, X > Z > Y.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-020",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga awal sebuah jaket adalah Rp100.000. Data Keterangan X Harga jaket setelah diskon 10% Y Harga jaket setelah diskon 20% Z Harga jaket setelah diskon 20% ditambah ongkos kirim Rp5.000 Manakah hubungan yang tepat antara X, Y, dan Z?",
+      "pilihan": {
+        "A": "X > Y > Z",
+        "B": "X > Z > Y",
+        "C": "Z > X > Y",
+        "D": "X = Z > Y",
+        "E": "X = Y = Z"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. X > Z > Y Pembahasan • X = Rp100.000 − Rp10.000 = Rp90.000 • Y = Rp100.000 − Rp20.000 = Rp80.000 • Z = Rp80.000 + Rp5.000 = Rp85.000 Urutannya Rp90.000 > Rp85.000 > Rp80.000, jadi X > Z > Y.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi"
+      },
+      "reviewStatus": "pending"
+    }
+  ]
+}
