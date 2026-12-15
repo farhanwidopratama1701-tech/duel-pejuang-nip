@@ -128,9 +128,9 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-penalaran-induktif.json`.
 - [x] Masukkan 39 soal yang konsisten dengan isi sumber ke Model Baru dan bangun ulang 17 shard.
 - [x] Keluarkan soal nomor 32 dari bank aktif: tabel rute pada PDF mengulang data soal 31, sedangkan pembahasannya memakai tarif/rute berbeda yang tidak tercantum di tabel. Simpan ekstraksi aslinya di staging untuk koreksi sumber.
 - [x] Jalankan validator strict, tes fokus data/katalog, dan ESLint pada berkas TypeScript terkait.
-- [ ] Verifikasi deployment live dan pencarian/filter koleksi Model Baru di desktop/mobile.
+- [x] Verifikasi deployment live: shard TIU berisi 39 soal Optimasi Biaya dan soal 32 tidak diterbitkan.
+- [x] Verifikasi pencarian/filter Model Baru di browser production desktop dan mobile: koleksi 324 soal, Model Baru 229 soal.
 - [ ] E2E alur Ruang Belajar penuh masih gagal kemudian saat memuat shard PPPK Teknis Pendidikan; tes fokus Yudi lulus.
-- [ ] TypeScript/build terhalang error `@ts-expect-error` di `lib/useReducedMotion.ts` yang tidak terkait batch.
 - [ ] Review manusia atas isi, kunci, dan pembahasan 39 soal yang diterbitkan.
 
 Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soal nomor 32 tidak diterbitkan sebelum sumbernya diperbaiki. Koleksi CPNS by Yudi sekarang mencakup 324 soal aktif: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, 65 TIU Penalaran Induktif, dan 39 TIU Optimasi Biaya. Model Baru berisi 229 soal dan Model Lama 95 soal. Bank seed menjadi 5.343 soal dengan kategori TWK 1.435, TIU 1.873, dan TKP 2.035.
