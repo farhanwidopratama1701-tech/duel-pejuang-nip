@@ -94,7 +94,7 @@ def parse_question(block):
     active_option = None
 
     for line in lines[1:]:
-        if is_header(line):
+        if clean_line(line).casefold() == "perbandingan kuantitatif":
             continue
         match = OPTION_LINE.match(line)
         if match:
@@ -222,6 +222,7 @@ def extract_batch(
     source_pdf,
     collection_id,
     collection_name,
+    model_id,
 ):
     try:
         import pymupdf
@@ -267,6 +268,7 @@ def extract_batch(
                 "explanationPages": explanation_by_number[number]["pages"],
                 "collectionId": collection_id,
                 "collectionName": collection_name,
+                "modelId": model_id,
             },
             "reviewStatus": "pending",
         })
@@ -286,6 +288,7 @@ def main():
     parser.add_argument("--batch", required=True)
     parser.add_argument("--collection-id", required=True)
     parser.add_argument("--collection-name", required=True)
+    parser.add_argument("--model-id", choices=("model-baru", "model-lama"), required=True)
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
 
@@ -303,6 +306,7 @@ def main():
             args.source_pdf,
             args.collection_id,
             args.collection_name,
+            args.model_id,
         )
         duplicate_candidates = find_duplicate_candidates(
             items,
@@ -326,6 +330,7 @@ def main():
             "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
             "collectionId": args.collection_id,
             "collectionName": args.collection_name,
+            "modelId": args.model_id,
         },
         "counts": {
             "questions": len(items),

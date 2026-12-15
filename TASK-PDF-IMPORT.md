@@ -105,6 +105,14 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Kolek
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.json`. Koleksi CPNS by Yudi sekarang mencakup 220 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, dan 20 TIU Perbandingan Kuantitatif. Bank seed menjadi 5.239 soal dengan kategori TWK 1.435, TIU 1.769, dan TKP 2.035.
 
+## Struktur Rumah Koleksi CPNS by Yudi
+
+- [x] Pertahankan satu kartu induk `CPNS by Yudi` di direktori Ruang Belajar.
+- [x] Sediakan pilihan rumah `Model Baru` dan `Model Lama` di dalam kartu induk.
+- [x] Kelompokkan Analogi dari folder sumber `MODEL LAMA` ke Model Lama.
+- [x] Kelompokkan materi lain yang pengguna konfirmasi sebagai Model Baru.
+- [x] Tampilkan jumlah soal dan subtopik per model sebelum membuka bank soal.
+
 Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
 
 ## Definisi Batch

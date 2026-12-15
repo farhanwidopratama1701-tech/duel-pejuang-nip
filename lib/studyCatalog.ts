@@ -28,24 +28,49 @@ export interface StudySourceCollection {
   title: string;
   questionCount: number;
   topics: string[];
+  models: {
+    id: 'model-baru' | 'model-lama';
+    title: string;
+    questionCount: number;
+    topics: string[];
+  }[];
 }
 
 export function getStudySourceCollections(questions: readonly Question[]): StudySourceCollection[] {
-  const collections = new Map<string, { title: string; questionCount: number; topics: Set<string> }>();
+  const collections = new Map<
+    string,
+    {
+      title: string;
+      questionCount: number;
+      topics: Set<string>;
+      models: Map<
+        'model-baru' | 'model-lama',
+        { questionCount: number; topics: Set<string> }
+      >;
+    }
+  >();
   for (const question of questions) {
     const id = question.source?.collectionId?.trim();
     const title = question.source?.collectionName?.trim();
-    if (!id || !title) continue;
+    const modelId = question.source?.modelId;
+    if (!id || !title || !modelId) continue;
 
     const collection = collections.get(id) ?? {
       title,
       questionCount: 0,
       topics: new Set<string>(),
+      models: new Map(),
     };
     collection.questionCount += 1;
-    collection.topics.add(
-      `${question.kategori} · ${question.subkategori.trim().replace(/_/g, ' ') || question.kategori}`
-    );
+    const topic = `${question.kategori} · ${question.subkategori.trim().replace(/_/g, ' ') || question.kategori}`;
+    collection.topics.add(topic);
+    const model = collection.models.get(modelId) ?? {
+      questionCount: 0,
+      topics: new Set<string>(),
+    };
+    model.questionCount += 1;
+    model.topics.add(topic);
+    collection.models.set(modelId, model);
     collections.set(id, collection);
   }
 
@@ -54,6 +79,12 @@ export function getStudySourceCollections(questions: readonly Question[]): Study
     title: collection.title,
     questionCount: collection.questionCount,
     topics: Array.from(collection.topics).sort((a, b) => a.localeCompare(b, 'id')),
+    models: Array.from(collection.models, ([modelId, model]) => ({
+      id: modelId,
+      title: modelId === 'model-baru' ? 'Model Baru' : 'Model Lama',
+      questionCount: model.questionCount,
+      topics: Array.from(model.topics).sort((a, b) => a.localeCompare(b, 'id')),
+    })).sort((a, b) => a.title.localeCompare(b.title, 'id')),
   })).sort((a, b) => a.title.localeCompare(b.title, 'id'));
 }
 

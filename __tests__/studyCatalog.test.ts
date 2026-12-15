@@ -16,7 +16,12 @@ import {
 
 describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
   it('groups source questions into named collections with category and topic summaries', () => {
-    const makeQuestion = (id: string, kategori: Kategori, subkategori: string): Question => ({
+    const makeQuestion = (
+      id: string,
+      kategori: Kategori,
+      subkategori: string,
+      modelId: 'model-baru' | 'model-lama' = 'model-baru'
+    ): Question => ({
       id,
       kategori,
       subkategori,
@@ -28,6 +33,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
       source: {
         collectionId: 'cpns-by-yudi',
         collectionName: 'CPNS by Yudi',
+        modelId,
         pdf: 'TWK/1 - Nasionalisme.pdf',
         questionPages: [1],
         explanationPages: [18],
@@ -37,7 +43,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const collections = getStudySourceCollections([
       makeQuestion('yudi-1', 'TWK', 'Nasionalisme'),
       makeQuestion('yudi-2', 'TWK', 'Nasionalisme'),
-      makeQuestion('yudi-3', 'TIU', 'Analogi'),
+      makeQuestion('yudi-3', 'TIU', 'Analogi', 'model-lama'),
       {
         ...makeQuestion('other', 'TIU', 'Analogi'),
         source: undefined,
@@ -50,6 +56,20 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
         title: 'CPNS by Yudi',
         questionCount: 3,
         topics: ['TIU · Analogi', 'TWK · Nasionalisme'],
+        models: [
+          {
+            id: 'model-baru',
+            title: 'Model Baru',
+            questionCount: 2,
+            topics: ['TWK · Nasionalisme'],
+          },
+          {
+            id: 'model-lama',
+            title: 'Model Lama',
+            questionCount: 1,
+            topics: ['TIU · Analogi'],
+          },
+        ],
       },
     ]);
   });
@@ -117,6 +137,20 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
         title: 'CPNS by Yudi',
         questionCount: 220,
         topics: ['TIU · Analogi', 'TIU · Hitung Cepat', 'TIU · Perbandingan Kuantitatif', 'TWK · Nasionalisme'],
+        models: [
+          {
+            id: 'model-baru',
+            title: 'Model Baru',
+            questionCount: 125,
+            topics: ['TIU · Hitung Cepat', 'TIU · Perbandingan Kuantitatif', 'TWK · Nasionalisme'],
+          },
+          {
+            id: 'model-lama',
+            title: 'Model Lama',
+            questionCount: 95,
+            topics: ['TIU · Analogi'],
+          },
+        ],
       },
     ]);
 

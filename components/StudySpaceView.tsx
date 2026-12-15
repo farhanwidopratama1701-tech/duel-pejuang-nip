@@ -97,12 +97,14 @@ type WorkspaceScope = {
   pilar: 'ALL' | Kategori;
   moduleSlug?: string;
   sourceCollectionId?: string;
+  sourceModelId?: 'model-baru' | 'model-lama';
   track?: ExamTrack;
   trackLabel?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';
 };
 type SubView =
   | { kind: 'directory' }
+  | { kind: 'source-models'; collectionId: string }
   | { kind: 'workspace'; scope: WorkspaceScope }
   | { kind: 'module'; mod: StudyMaterialModule; returnScope?: WorkspaceScope }
   | {
@@ -1213,15 +1215,7 @@ export default function StudySpaceView({
                   type="button"
                   onClick={() => {
                     playSound('click');
-                    openWorkspace(
-                      {
-                        slug: `source-${collection.id}`,
-                        title: collection.title,
-                        pilar: 'ALL',
-                        sourceCollectionId: collection.id,
-                      },
-                      'bank'
-                    );
+                    setSubView({ kind: 'source-models', collectionId: collection.id });
                   }}
                   className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
                 >
@@ -1603,6 +1597,84 @@ export default function StudySpaceView({
     );
   }
 
+  if (subView.kind === 'source-models') {
+    const collection = sourceCollections.find((item) => item.id === subView.collectionId);
+    if (!collection) return null;
+
+    return (
+      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => {
+              playSound('click');
+              setSubView({ kind: 'directory' });
+            }}
+            aria-label="Kembali ke Direktori Ruang Belajar"
+            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+          >
+            <ArrowLeft className="w-4 h-4" />
+          </button>
+          <div className="min-w-0">
+            <p className="text-[11px] font-bold text-violet-300">Paket Sumber</p>
+            <h1 className="font-display font-black text-lg sm:text-xl text-white leading-tight">
+              {collection.title}
+            </h1>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Pilih model paket untuk melihat kumpulan soalnya.
+            </p>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          {collection.models.map((model) => (
+            <button
+              key={model.id}
+              type="button"
+              onClick={() => {
+                playSound('click');
+                openWorkspace(
+                  {
+                    slug: `source-${collection.id}-${model.id}`,
+                    title: `${collection.title} · ${model.title}`,
+                    pilar: 'ALL',
+                    sourceCollectionId: collection.id,
+                    sourceModelId: model.id,
+                  },
+                  'bank'
+                );
+              }}
+              className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
+            >
+              <div className="flex items-start gap-3">
+                <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-200 flex items-center justify-center flex-shrink-0">
+                  <BookOpen className="w-5 h-5" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-200">
+                    MODEL PAKET
+                  </span>
+                  <h2 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
+                    {model.title}
+                  </h2>
+                  <p className="text-xs text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                    {model.topics.join(' · ')}
+                  </p>
+                </div>
+              </div>
+              <div className="flex items-center justify-between pt-2 border-t border-violet-400/15">
+                <span className="text-xs font-display font-extrabold tabular-nums text-violet-200">
+                  {model.questionCount.toLocaleString('id-ID')} soal tersedia
+                </span>
+                <ChevronRight className="w-4 h-4 text-violet-300 flex-shrink-0" />
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+    );
+  }
+
   // ============================================================
   // LEVEL 2: WORKSPACE TOPIK TERFOKUS (Materi, Bank Soal, Rapor)
   // ============================================================
@@ -1610,11 +1682,23 @@ export default function StudySpaceView({
     subView.kind === 'workspace'
       ? subView.scope
       : { slug: 'all', title: 'Semua Bank & Materi SKD', pilar: 'ALL' };
+  const activeSourceCollection = activeScope.sourceCollectionId
+    ? sourceCollections.find((collection) => collection.id === activeScope.sourceCollectionId)
+    : undefined;
+  const returnToSourceModels = () => {
+    if (activeScope.sourceCollectionId && activeScope.sourceModelId) {
+      setSubView({ kind: 'source-models', collectionId: activeScope.sourceCollectionId });
+    } else {
+      setSubView({ kind: 'directory' });
+    }
+  };
+
+  const isInActiveSourceScope = (question: Question) =>
+    question.source?.collectionId === activeScope.sourceCollectionId &&
+    (!activeScope.sourceModelId || question.source?.modelId === activeScope.sourceModelId);
 
   const scopedQuestions = activeScope.sourceCollectionId
-    ? allCatalogQuestions.filter(
-        (q) => q.source?.collectionId === activeScope.sourceCollectionId
-      )
+    ? allCatalogQuestions.filter(isInActiveSourceScope)
     : activeScope.moduleSlug
       ? (loadedModulePacks[activeScope.moduleSlug] ??
         allCatalogQuestions.filter((q) => q.moduleSlug === activeScope.moduleSlug))
@@ -1626,7 +1710,7 @@ export default function StudySpaceView({
   const scopedWrongQuestions = activeScope.sourceCollectionId
     ? wrongIds
         .map((id) => questionById.get(id))
-        .filter((q): q is Question => Boolean(q?.source?.collectionId === activeScope.sourceCollectionId))
+        .filter((q): q is Question => Boolean(q && isInActiveSourceScope(q)))
     : activeScope.moduleSlug
       ? wrongIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
       : activeScope.pilar === 'ALL'
@@ -1636,7 +1720,7 @@ export default function StudySpaceView({
   const scopedBookmarkedQuestions = activeScope.sourceCollectionId
     ? bookmarkedIds
         .map((id) => questionById.get(id))
-        .filter((q): q is Question => Boolean(q?.source?.collectionId === activeScope.sourceCollectionId))
+        .filter((q): q is Question => Boolean(q && isInActiveSourceScope(q)))
     : activeScope.moduleSlug
       ? bookmarkedIds.map((id) => questionById.get(id)).filter((q): q is Question => Boolean(q && q.moduleSlug === activeScope.moduleSlug))
       : activeScope.pilar === 'ALL'
@@ -1692,9 +1776,13 @@ export default function StudySpaceView({
             type="button"
             onClick={() => {
               playSound('click');
-              setSubView({ kind: 'directory' });
+              returnToSourceModels();
             }}
-            aria-label="Kembali ke Direktori Ruang Belajar"
+            aria-label={
+              activeScope.sourceModelId
+                ? `Kembali ke pilihan model ${activeSourceCollection?.title ?? 'paket sumber'}`
+                : 'Kembali ke Direktori Ruang Belajar'
+            }
             className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -1704,11 +1792,11 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                setSubView({ kind: 'directory' });
+                returnToSourceModels();
               }}
               className="text-[11px] font-bold text-sky-400 hover:text-sky-300 cursor-pointer flex items-center gap-1"
             >
-              Direktori Ruang Belajar / {activeScope.sourceCollectionId ? 'Paket Sumber' : activeScope.trackLabel ?? (activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar)}
+              Direktori Ruang Belajar / {activeSourceCollection?.title ?? (activeScope.trackLabel ?? (activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar))}
             </button>
             <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate mt-0.5">
               {activeScope.title}

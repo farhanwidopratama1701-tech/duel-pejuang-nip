@@ -25,18 +25,34 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
     await expect(sourceCollectionCard).toContainText('TIU · Perbandingan Kuantitatif');
     await expect(sourceCollectionCard).toContainText('220 soal tersedia');
     await sourceCollectionCard.click();
-    await expect(page.getByRole('heading', { name: 'CPNS by Yudi' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'CPNS by Yudi', exact: true })).toBeVisible();
+    const oldModelCard = page.getByRole('button', { name: /Model Lama/i });
+    const newModelCard = page.getByRole('button', { name: /Model Baru/i });
+    await expect(oldModelCard).toContainText('95 soal tersedia');
+    await expect(oldModelCard).toContainText('TIU · Analogi');
+    await expect(newModelCard).toContainText('125 soal tersedia');
+    await expect(newModelCard).toContainText('TIU · Hitung Cepat');
+
+    await oldModelCard.click();
+    await expect(page.getByRole('heading', { name: 'CPNS by Yudi · Model Lama' })).toBeVisible();
+    await expect(page.getByRole('combobox', { name: 'Filter topik soal' })).toBeVisible();
+    await expect(page.getByRole('option', { name: 'TIU · Analogi' })).toBeAttached();
+    await expect(page.getByText('95 soal cocok')).toBeVisible();
+    await page.getByRole('button', { name: 'Kembali ke pilihan model CPNS by Yudi' }).click();
+
+    await newModelCard.click();
+    await expect(page.getByRole('heading', { name: 'CPNS by Yudi · Model Baru' })).toBeVisible();
     await expect(page.getByRole('combobox', { name: 'Filter topik soal' })).toBeVisible();
     await expect(page.getByRole('option', { name: 'TWK · Nasionalisme' })).toBeAttached();
-    await expect(page.getByRole('option', { name: 'TIU · Analogi' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Hitung Cepat' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Perbandingan Kuantitatif' })).toBeAttached();
-    await expect(page.getByText('220 soal cocok')).toBeVisible();
+    await expect(page.getByText('125 soal cocok')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     await page.getByRole('button', { name: /Latih Santai 10 Soal dari Filter Ini/i }).click();
-    await expect(page.getByRole('heading', { name: /CPNS by Yudi ·/ })).toBeVisible();
+    await expect(page.getByRole('heading', { name: /CPNS by Yudi · Model Baru ·/ })).toBeVisible();
     await page.getByRole('button', { name: 'Kembali', exact: true }).click();
+    await page.getByRole('button', { name: 'Kembali ke pilihan model CPNS by Yudi' }).click();
     await page.getByRole('button', { name: 'Kembali ke Direktori Ruang Belajar' }).click();
 
     if (test.info().project.name === 'mobile') {

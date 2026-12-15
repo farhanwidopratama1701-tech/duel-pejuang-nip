@@ -188,6 +188,7 @@ export interface Question {
   source?: {
     collectionId?: string;
     collectionName?: string;
+    modelId?: 'model-baru' | 'model-lama';
     pdf: string;
     questionPages: number[];
     explanationPages: number[];
