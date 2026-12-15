@@ -102130,6 +102130,34 @@
     }
   },
   {
+    "id": "yudi-tiu-kecukupan-data-010",
+    "kategori": "TIU",
+    "subkategori": "Kecukupan Data",
+    "pertanyaan": "Tiga peserta SKD, yaitu Yudi, Rian, dan Adi, memperoleh skor bilangan bulat pada rentang 350 sampai dengan 500. Berapakah skor individu yang diperoleh Yudi? Pernyataan (1): Rata-rata skor SKD Rian dan Yudi adalah 400. Pernyataan (2): Rata-rata skor SKD Yudi dan Adi adalah 420.",
+    "pilihan": {
+      "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+      "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+      "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
+      "D": "Masing-masing pernyataan cukup.",
+      "E": "Kedua pernyataan bersama-sama tidak cukup."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Kedua pernyataan bersama-sama tidak cukup. Pernyataan (1): rata-rata Rian dan Yudi adalah 400, sehingga Rian + Yudi = 800. Nilai Yudi tidak dapat ditentukan secara tunggal. Pernyataan (2): rata-rata Yudi dan Adi adalah 420, sehingga Yudi + Adi = 840. Nilai Yudi juga tidak dapat ditentukan secara tunggal. Jika digabungkan, lebih dari satu nilai Yudi memenuhi semua rentang skor: Yudi 400, Rian 400, dan Adi 440; atau Yudi 410, Rian 390, dan Adi 430. Jadi, kedua pernyataan bersama-sama tetap tidak cukup.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
     "id": "yudi-tiu-kecukupan-data-011",
     "kategori": "TIU",
     "subkategori": "Kecukupan Data",
@@ -105122,6 +105150,286 @@
       ],
       "explanationPages": [
         22
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-001",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 3, 11, 17\nBaris 2: 2, 5, ?\nBaris 3: 13, 23, 7.",
+    "pilihan": {
+      "A": "15",
+      "B": "19",
+      "C": "21",
+      "D": "25",
+      "E": "23"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 19. Isi kotak mengikuti bilangan prima berurutan: 2, 3, 5, 7, 11, 13, 17, 19, 23. Bilangan yang belum ada adalah 19.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-002",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 9, 16, 81\nBaris 2: 1, ?, 36\nBaris 3: 4, 64, 49.",
+    "pilihan": {
+      "A": "15",
+      "B": "20",
+      "C": "25",
+      "D": "27",
+      "E": "30"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 25. Angka pada kotak adalah kuadrat bilangan 1 sampai 9. Karena 1, 2, 3, 4, 6, 7, 8, dan 9 sudah muncul dalam bentuk kuadratnya, kotak kosong berisi 5 kuadrat, yaitu 25.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-003",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 7, 2, 1\nBaris 2: 5, 6, 3\nBaris 3: ?, 8, 4.",
+    "pilihan": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "13",
+      "E": "14"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. 12. Pada tiap kolom, angka terbawah adalah jumlah dua angka di atasnya: 2 + 6 = 8 dan 1 + 3 = 4. Maka kotak kosong adalah 7 + 5 = 12.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-004",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 2, 5, 7\nBaris 2: 6, 9, 11\nBaris 3: 1, 4, ?.",
+    "pilihan": {
+      "A": "5",
+      "B": "8",
+      "C": "4",
+      "D": "6",
+      "E": "12"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 6. Setiap baris bertambah 3 lalu bertambah 2. Baris terakhir menjadi 1, 4, 6.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-006",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 12, 3, 6, 30\nBaris 2: 8, 4, 15, 17\nBaris 3: 10, 4, 16, ?.",
+    "pilihan": {
+      "A": "35",
+      "B": "32",
+      "C": "29",
+      "D": "24",
+      "E": "18"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. 24. Pada setiap baris, angka terakhir diperoleh dari angka pertama dikali angka kedua, lalu dikurangi angka ketiga: 12 × 3 − 6 = 30 dan 8 × 4 − 15 = 17. Jadi 10 × 4 − 16 = 24.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-007",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 5, 8, 10, ?\nBaris 2: 4, 7, 9, 10\nBaris 3: 2, 5, 7, 8.",
+    "pilihan": {
+      "A": "11",
+      "B": "13",
+      "C": "15",
+      "D": "9",
+      "E": "7"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 11. Setiap baris bertambah berturut-turut +3, +2, dan +1. Pada baris pertama: 5, 8, 10, 11.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-008",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 1, 125, 729\nBaris 2: 27, 343, ?.",
+    "pilihan": {
+      "A": "1000",
+      "B": "1331",
+      "C": "972",
+      "D": "1128",
+      "E": "1234"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 1331. Angka merupakan pangkat tiga dari bilangan ganjil berurutan: 1³, 3³, 5³, 7³, 9³, 11³. Jadi kotak kosong adalah 11³ = 1331.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-009",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 3, 5, 8\nBaris 2: 13, 21, 34\nBaris 3: 55, 89, ?.",
+    "pilihan": {
+      "A": "95",
+      "B": "116",
+      "C": "134",
+      "D": "140",
+      "E": "144"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. 144. Deret mengikuti pola Fibonacci: setiap bilangan merupakan jumlah dua bilangan sebelumnya. Jadi 55 + 89 = 144.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-010",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 5, 7, 4, 6\nBaris 2: 1, 3, 8, ?.",
+    "pilihan": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. 2. Kotak-kotak memuat bilangan bulat 1 sampai 8 masing-masing satu kali. Bilangan yang belum muncul adalah 2.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-011",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 0,5; 1/4; ?\nBaris 2: 1 1/4; 100%; 75/100.",
+    "pilihan": {
+      "A": "1,5",
+      "B": "2",
+      "C": "2,25",
+      "D": "3",
+      "E": "4"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. 1,5. Samakan nilai ke bentuk desimal. Angka-angka mengikuti urutan kelipatan 0,25 dari 0,25 sampai 1,5: 0,25; 0,5; 0,75; 1; 1,25; 1,5. Jadi nilai yang hilang adalah 1,5.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
       ],
       "collectionId": "cpns-by-yudi",
       "collectionName": "CPNS by Yudi",

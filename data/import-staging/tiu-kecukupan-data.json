@@ -3,7 +3,7 @@
   "batch": "TIU Kecukupan Data",
   "generatedOn": "2026-12-15",
   "publicationStatus": "staging-only",
-  "reviewStatus": "partially-human-reviewed",
+  "reviewStatus": "human-reviewed",
   "source": {
     "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
     "publisher": "Yudi Pilato",
@@ -14,53 +14,13 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 49,
-    "excludedQuestions": 1,
+    "questions": 50,
+    "excludedQuestions": 0,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
   "duplicateCandidates": {},
-  "excludedItems": [
-    {
-      "number": 10,
-      "reason": "Rumus pernyataan (2) di pembahasan menyebut Rian, padahal pernyataan sumber menyebut Adi; tahan sampai sumber dikoreksi.",
-      "source": {
-        "questionPages": [
-          3
-        ],
-        "explanationPages": [
-          16
-        ],
-        "questionLines": [
-          "10. Tiga Peserta SKD yaitu Yudi, Rian & Adi adalah dengan skor berupa bilangan",
-          "bulat pada rentang 350 sampai dengan 500. Berapakah skor individu yang",
-          "diperoleh Yudi ?",
-          "Pernyataan (1) : Rata – rata skor SKD Rian dan Yudi adalah 400",
-          "Pernyataan (2) : Rata – rata skor SKD Yudi dan Adi adalah 420",
-          "a. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
-          "b. Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
-          "c. Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
-          "d. Masing-masing pernyataan cukup.",
-          "e. Kedua pernyataan bersama-sama tidak cukup."
-        ],
-        "explanationLines": [
-          "10. Jawaban : E. Kedua pernyataan bersama-sama tidak cukup.",
-          "•",
-          "Pernyataan (1) Rata-rata Rian dan Yudi = 400",
-          "𝑅𝑖𝑎𝑛+ 𝑌𝑢𝑑𝑖",
-          "2",
-          "= 400",
-          "Rian + Yudi= 800, Nilai keduanya tidak dapat diketahui. Jadi tidak cukup.",
-          "•",
-          "Pernyataan (2) Rata-rata Yudi dan Adi = 420",
-          "𝑌𝑢𝑑𝑖 + 𝑅𝑖𝑎𝑛",
-          "2",
-          "= 420",
-          "Yudi + Rian = 840, Nilai keduanya tidak dapat diketahui. Jadi tidak cukup"
-        ]
-      }
-    }
-  ],
+  "excludedItems": [],
   "items": [
     {
       "id": "yudi-tiu-kecukupan-data-001",
@@ -319,6 +279,35 @@
         ],
         "explanationPages": [
           15,
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-kecukupan-data-010",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Tiga peserta SKD, yaitu Yudi, Rian, dan Adi, memperoleh skor bilangan bulat pada rentang 350 sampai dengan 500. Berapakah skor individu yang diperoleh Yudi? Pernyataan (1): Rata-rata skor SKD Rian dan Yudi adalah 400. Pernyataan (2): Rata-rata skor SKD Yudi dan Adi adalah 420.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
+        "D": "Masing-masing pernyataan cukup.",
+        "E": "Kedua pernyataan bersama-sama tidak cukup."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Kedua pernyataan bersama-sama tidak cukup. Pernyataan (1): rata-rata Rian dan Yudi adalah 400, sehingga Rian + Yudi = 800. Nilai Yudi tidak dapat ditentukan secara tunggal. Pernyataan (2): rata-rata Yudi dan Adi adalah 420, sehingga Yudi + Adi = 840. Nilai Yudi juga tidak dapat ditentukan secara tunggal. Jika digabungkan, lebih dari satu nilai Yudi memenuhi semua rentang skor: Yudi 400, Rian 400, dan Adi 440; atau Yudi 410, Rian 390, dan Adi 430. Jadi, kedua pernyataan bersama-sama tetap tidak cukup.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
           16
         ],
         "collectionId": "cpns-by-yudi",

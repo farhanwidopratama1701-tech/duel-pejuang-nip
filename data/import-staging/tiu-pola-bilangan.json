@@ -3,7 +3,7 @@
   "batch": "TIU Pola Bilangan",
   "generatedOn": "2026-12-15",
   "publicationStatus": "staging-only",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "partially-human-reviewed",
   "source": {
     "pdf": "TIU/3 - POLA BILANGAN.pdf",
     "publisher": "Yudi Pilato",
@@ -14,126 +14,16 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 0,
-    "excludedQuestions": 94,
+    "questions": 10,
+    "excludedQuestions": 84,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
   "duplicateCandidates": {},
   "excludedItems": [
     {
-      "number": 1,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "1. Lengkapi kotak yang kosong !",
-          "a. 15",
-          "b. 19",
-          "c. 21",
-          "d. 25",
-          "e. 23"
-        ],
-        "explanationLines": [
-          "1.",
-          "Lengkapi kotak yang kosong !",
-          "Jawaban : B . 19",
-          "Pola Bilangan Prima",
-          "2,3,5,7,11,13,17,19,",
-          "23"
-        ]
-      }
-    },
-    {
-      "number": 2,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "2. Lengkapi kotak yang kosong !",
-          "a. 15",
-          "b. 20",
-          "c. 25",
-          "d. 27",
-          "e. 30"
-        ],
-        "explanationLines": [
-          "2. Lengkapi kotak yang kosong !",
-          "Jawaban : c. 25",
-          "Pola Bil. Kuadrat",
-          "1²,, 2², 3², 4², 5²,, 6², 7²,",
-          "8², 9²"
-        ]
-      }
-    },
-    {
-      "number": 3,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "3. Lengkapi kotak yang kosong !",
-          "a. 10",
-          "b. 11",
-          "c. 12",
-          "d. 13",
-          "e. 14"
-        ],
-        "explanationLines": [
-          "3. Lengkapi kotak yang kosong !",
-          "Jawaban C. 12",
-          "Pola Pertambahan",
-          "1 + 3 = 4, 2 + 6 = 8",
-          "Maka 7 + 5 = 12"
-        ]
-      }
-    },
-    {
-      "number": 4,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "4. Lengkapi kotak yang kosong !",
-          "a. 5",
-          "b. 8",
-          "c. 4",
-          "d. 6",
-          "e. 12"
-        ],
-        "explanationLines": [
-          "4. Lengkapi kotak yang kosong !",
-          "Jawaban : D. 6",
-          "Pola Pertambahan,",
-          "setiap baris +3 + 2",
-          "Maka. 1 + 3 = 4,",
-          "4 + 2 = 6"
-        ]
-      }
-    },
-    {
       "number": 5,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
+      "reason": "Penjelasan sumber hanya mencantumkan kunci B. 15 tanpa kaidah pola yang cukup untuk memverifikasi jawaban secara independen; tahan sampai pola dan kunci dapat dipastikan.",
       "source": {
         "questionPages": [
           1
@@ -152,421 +42,6 @@
         "explanationLines": [
           "5. Lengkapi kotak yang kosong !",
           "Jawaban : B. 15,"
-        ]
-      }
-    },
-    {
-      "number": 6,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "6. Lengkapi kotak yang kosong !",
-          "a. 35",
-          "b. 32",
-          "c. 29",
-          "d. 24",
-          "e. 18"
-        ],
-        "explanationLines": [
-          "6. Lengkapi kotak yang kosong !",
-          "Jawaban : D. 24"
-        ]
-      }
-    },
-    {
-      "number": 7,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "7. Lengkapi kotak yang kosong !",
-          "a. 11",
-          "b. 13",
-          "c. 15",
-          "d. 9",
-          "e. 7"
-        ],
-        "explanationLines": [
-          "7. Lengkapi kotak yang kosong !",
-          "Jawaban : A. 11",
-          "Setiap baris",
-          "memiliki pola",
-          "+ 3, +2 , +1"
-        ]
-      }
-    },
-    {
-      "number": 8,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "8. Lengkapi kotak yang kosong !",
-          "a. 1000",
-          "b. 1331",
-          "c. 972",
-          "d. 1128",
-          "e. 1234"
-        ],
-        "explanationLines": [
-          "8. Lengkapi kotak yang kosong !",
-          "Jawaban : B. 1331",
-          "Pola Bil.Ganjil",
-          "Pangkat 3",
-          "1³, 3³, 5³, 7³, 9³, 11³"
-        ]
-      }
-    },
-    {
-      "number": 9,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "9. Lengkap kotak yang kosong !",
-          "a. 95",
-          "b. 116",
-          "c. 134",
-          "d. 140",
-          "e. 144"
-        ],
-        "explanationLines": [
-          "9. Lengkap kotak yang kosong !",
-          "Jawaban : E. 144",
-          "Pola Fibonacci",
-          "`55 + 89 = 144"
-        ]
-      }
-    },
-    {
-      "number": 10,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1
-        ],
-        "explanationPages": [
-          15
-        ],
-        "questionLines": [
-          "10. Lengkapi kotak yang kosong !",
-          "a. 1",
-          "b. 2",
-          "c. 3",
-          "d. 4",
-          "e. 5"
-        ],
-        "explanationLines": [
-          "10. Lengkapi kotak yang kosong !",
-          "Jawaban : B. 2",
-          "Pola Bilangan",
-          "Bulat",
-          "1,2,3,4,5,6,7,8"
-        ]
-      }
-    },
-    {
-      "number": 11,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          1,
-          2
-        ],
-        "explanationPages": [
-          15,
-          16
-        ],
-        "questionLines": [
-          "11. Lengkapi kotak yang kosong !",
-          "a. 1,5",
-          "b. 2",
-          "c. 2,25",
-          "d. 3",
-          "e. 4",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "9",
-          "16",
-          "81",
-          "1",
-          "36",
-          "4",
-          "64",
-          "49",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "9",
-          "16",
-          "81",
-          "1",
-          "36",
-          "4",
-          "64",
-          "49",
-          "7",
-          "2",
-          "1",
-          "5",
-          "6",
-          "3",
-          "8",
-          "4",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "2",
-          "5",
-          "7",
-          "6",
-          "9",
-          "11",
-          "1",
-          "4",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "20",
-          "15",
-          "5",
-          "25",
-          "8",
-          "2",
-          "4",
-          "24",
-          "10",
-          "7",
-          "5",
-          "12",
-          "3",
-          "6",
-          "30",
-          "8",
-          "4",
-          "15",
-          "17",
-          "10",
-          "4",
-          "16",
-          "5",
-          "8",
-          "10",
-          "4",
-          "7",
-          "9",
-          "10",
-          "2",
-          "5",
-          "7",
-          "8",
-          "1",
-          "125 729",
-          "27",
-          "343",
-          "3",
-          "5",
-          "8",
-          "13",
-          "21",
-          "34",
-          "55",
-          "89",
-          "5",
-          "7",
-          "4",
-          "6",
-          "1",
-          "3",
-          "8",
-          "0.5",
-          "1",
-          "4",
-          "1",
-          "1",
-          "4",
-          "100%",
-          "75",
-          "100",
-          "POLA BILANGAN ( Model Tabel )"
-        ],
-        "explanationLines": [
-          "11. Lengkapi kotak yang kosong !",
-          "Jawaban : A.1,5",
-          "Samakan ke",
-          "decimal, akan",
-          "membentuk pola",
-          "yg berurutan",
-          "0,25 - 0,5 - 0,75 - 1 - 1,25 - 1,5",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "9",
-          "16",
-          "81",
-          "1",
-          "36",
-          "4",
-          "64",
-          "49",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "9",
-          "16",
-          "81",
-          "1",
-          "25",
-          "36",
-          "4",
-          "64",
-          "49",
-          "7",
-          "2",
-          "1",
-          "5",
-          "6",
-          "3",
-          "12",
-          "8",
-          "4",
-          "3",
-          "5",
-          "8",
-          "13",
-          "21",
-          "34",
-          "55",
-          "89 144",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "13",
-          "23",
-          "7",
-          "2",
-          "5",
-          "7",
-          "6",
-          "9",
-          "11",
-          "1",
-          "4",
-          "6",
-          "3",
-          "11",
-          "17",
-          "2",
-          "5",
-          "19",
-          "13",
-          "23",
-          "7",
-          "5",
-          "8",
-          "10",
-          "11",
-          "4",
-          "7",
-          "9",
-          "10",
-          "2",
-          "5",
-          "7",
-          "8",
-          "1",
-          "125 729",
-          "27",
-          "343 1331",
-          "5",
-          "7",
-          "4",
-          "6",
-          "1",
-          "3",
-          "8",
-          "2",
-          "0.5",
-          "1",
-          "4",
-          "1,5",
-          "1",
-          "1",
-          "4",
-          "100%",
-          "75",
-          "100",
-          "DERET ANGKA ( Model Tabel )"
         ]
       }
     },
@@ -4284,5 +3759,296 @@
       }
     }
   ],
-  "items": []
+  "items": [
+    {
+      "id": "yudi-tiu-pola-bilangan-001",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 3, 11, 17\nBaris 2: 2, 5, ?\nBaris 3: 13, 23, 7.",
+      "pilihan": {
+        "A": "15",
+        "B": "19",
+        "C": "21",
+        "D": "25",
+        "E": "23"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 19. Isi kotak mengikuti bilangan prima berurutan: 2, 3, 5, 7, 11, 13, 17, 19, 23. Bilangan yang belum ada adalah 19.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-002",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 9, 16, 81\nBaris 2: 1, ?, 36\nBaris 3: 4, 64, 49.",
+      "pilihan": {
+        "A": "15",
+        "B": "20",
+        "C": "25",
+        "D": "27",
+        "E": "30"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 25. Angka pada kotak adalah kuadrat bilangan 1 sampai 9. Karena 1, 2, 3, 4, 6, 7, 8, dan 9 sudah muncul dalam bentuk kuadratnya, kotak kosong berisi 5 kuadrat, yaitu 25.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-003",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 7, 2, 1\nBaris 2: 5, 6, 3\nBaris 3: ?, 8, 4.",
+      "pilihan": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 12. Pada tiap kolom, angka terbawah adalah jumlah dua angka di atasnya: 2 + 6 = 8 dan 1 + 3 = 4. Maka kotak kosong adalah 7 + 5 = 12.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-004",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 2, 5, 7\nBaris 2: 6, 9, 11\nBaris 3: 1, 4, ?.",
+      "pilihan": {
+        "A": "5",
+        "B": "8",
+        "C": "4",
+        "D": "6",
+        "E": "12"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 6. Setiap baris bertambah 3 lalu bertambah 2. Baris terakhir menjadi 1, 4, 6.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-006",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 12, 3, 6, 30\nBaris 2: 8, 4, 15, 17\nBaris 3: 10, 4, 16, ?.",
+      "pilihan": {
+        "A": "35",
+        "B": "32",
+        "C": "29",
+        "D": "24",
+        "E": "18"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 24. Pada setiap baris, angka terakhir diperoleh dari angka pertama dikali angka kedua, lalu dikurangi angka ketiga: 12 × 3 − 6 = 30 dan 8 × 4 − 15 = 17. Jadi 10 × 4 − 16 = 24.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-007",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 5, 8, 10, ?\nBaris 2: 4, 7, 9, 10\nBaris 3: 2, 5, 7, 8.",
+      "pilihan": {
+        "A": "11",
+        "B": "13",
+        "C": "15",
+        "D": "9",
+        "E": "7"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 11. Setiap baris bertambah berturut-turut +3, +2, dan +1. Pada baris pertama: 5, 8, 10, 11.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-008",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 1, 125, 729\nBaris 2: 27, 343, ?.",
+      "pilihan": {
+        "A": "1000",
+        "B": "1331",
+        "C": "972",
+        "D": "1128",
+        "E": "1234"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 1331. Angka merupakan pangkat tiga dari bilangan ganjil berurutan: 1³, 3³, 5³, 7³, 9³, 11³. Jadi kotak kosong adalah 11³ = 1331.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-009",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 3, 5, 8\nBaris 2: 13, 21, 34\nBaris 3: 55, 89, ?.",
+      "pilihan": {
+        "A": "95",
+        "B": "116",
+        "C": "134",
+        "D": "140",
+        "E": "144"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. 144. Deret mengikuti pola Fibonacci: setiap bilangan merupakan jumlah dua bilangan sebelumnya. Jadi 55 + 89 = 144.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-010",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 5, 7, 4, 6\nBaris 2: 1, 3, 8, ?.",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 2. Kotak-kotak memuat bilangan bulat 1 sampai 8 masing-masing satu kali. Bilangan yang belum muncul adalah 2.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-011",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\nBaris 1: 0,5; 1/4; ?\nBaris 2: 1 1/4; 100%; 75/100.",
+      "pilihan": {
+        "A": "1,5",
+        "B": "2",
+        "C": "2,25",
+        "D": "3",
+        "E": "4"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 1,5. Samakan nilai ke bentuk desimal. Angka-angka mengikuti urutan kelipatan 0,25 dari 0,25 sampai 1,5: 0,25; 0,5; 0,75; 1; 1,25; 1,5. Jadi nilai yang hilang adalah 1,5.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    }
+  ]
 }

@@ -139,7 +139,7 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 
 - [x] Inventarisasi lima PDF: Pola Bilangan 94 soal, Kecukupan Data 50, Silogisme 43, Figural 72, dan Analitis dan Soal Cerita 40.
 - [x] Tambahkan dukungan parser untuk mengarantina nomor soal bermasalah sambil menyimpan teks sumber dan halaman asal di staging.
-- [x] Ekstrak dan review 49 soal Kecukupan Data; soal nomor 10 ditahan karena pembahasan menyebut Rian, padahal pernyataan sumber menyebut Adi.
+- [x] Ekstrak dan review 49 soal Kecukupan Data; nomor 10 awalnya ditahan karena pembahasan menyebut Rian, padahal pernyataan sumber menyebut Adi.
 - [x] Review Silogisme dan tahan 11 soal bermasalah: kunci/pembahasan tidak mengikuti premis, atau terdapat jawaban ganda.
 - [x] Ekstrak 39 soal Analitis dan Soal Cerita; soal nomor 35 ditahan karena PDF hanya memuat opsi A-D. Gambar pembahasan tetap perlu dicocokkan saat review.
 - [x] Tahan seluruh 94 soal Pola Bilangan karena tabel/kotak pada soal tidak ikut terbaca dalam ekstraksi teks; soal 28 juga memiliki label opsi D/D/E/E/F.
@@ -149,6 +149,8 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Jalankan validator strict, 12 tes katalog/audit/tryout, dan 10 tes parser.
 - [x] Verifikasi deployment live: shard TIU berisi 49 soal Kecukupan Data dan soal 10 tidak diterbitkan.
 - [x] Verifikasi filter Model Baru di production desktop/mobile: koleksi 373 soal, Model Baru 278 soal, dan filter Kecukupan Data tampil.
+- [x] Cocokkan ulang soal 10 ke PDF; koreksi salah ekstraksi Rian menjadi Adi di pembahasan, buktikan kedua pernyataan tetap tidak cukup, dan masukkan soal ke bank aktif.
+- [ ] Bangun ulang shard dan verifikasi deployment terbaru untuk 50 soal Kecukupan Data.
 - [x] Tambahkan 32 soal Silogisme yang lolos review ke bank TIU dan bangun ulang 17 shard.
 - [x] Verifikasi deployment live: shard TIU berisi 32 soal Silogisme; 11 soal bermasalah tidak diterbitkan.
 - [x] Verifikasi filter Model Baru di production desktop/mobile: koleksi 405 soal, Model Baru 310 soal, dan filter Silogisme tampil.
@@ -157,11 +159,15 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Tambahkan 34 soal Analitis yang lolos review ke bank TIU dan bangun ulang 17 shard.
 - [x] Verifikasi shard TIU production memuat 34 soal Analitis dan tidak memuat soal yang dikarantina.
 - [x] Verifikasi UI production desktop/mobile: koleksi 439 soal, Model Baru 344 soal, dan filter Analitis tampil.
-- [ ] Perbaiki sumber atau cara representasi visual untuk 107 soal yang ditahan dan 72 soal Figural.
+- [x] Transkripsikan dan review visual soal Pola Bilangan nomor 1–4 dan 6–11 sebagai tabel teks; nomor 5 tetap dikarantina karena pembahasan sumber tidak cukup untuk mengonfirmasi polanya.
+- [x] Tambahkan 10 soal Pola Bilangan yang lolos ke bank TIU.
+- [x] Bangun ulang 17 shard setelah tambahan Kecukupan Data dan Pola Bilangan.
+- [ ] Verifikasi deployment terbaru untuk tambahan Kecukupan Data dan Pola Bilangan.
+- [ ] Lanjutkan review/transkripsi 83 soal Pola Bilangan dan 72 soal Figural; 101 soal saat ini masih ditahan di seluruh batch ini.
 
-Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 49 soal yang sudah direview dan diterbitkan; nomor 10 tetap dikarantina untuk koreksi sumber. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina.
+Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 50 soal yang lolos review. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina. Pola Bilangan memuat 10 soal yang direview dan diterbitkan; 84 masih ditahan, termasuk nomor 5 karena pembahasannya tidak mendukung verifikasi. Figural belum terstruktur 72 soal karena diagram/gambarnya.
 
-Koleksi CPNS by Yudi sekarang berisi 439 soal aktif (Model Baru 344, Model Lama 95). Bank seed berjumlah 5.458 soal: TWK 1.435, TIU 1.988, dan TKP 2.035.
+Koleksi CPNS by Yudi sekarang berisi 450 soal aktif (Model Baru 355, Model Lama 95). Bank seed berjumlah 5.469 soal: TWK 1.435, TIU 1.999, dan TKP 2.035.
 
 ## Struktur Rumah Koleksi CPNS by Yudi
 
