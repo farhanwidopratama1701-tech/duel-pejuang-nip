@@ -14,8 +14,8 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 29,
-    "excludedQuestions": 65,
+    "questions": 34,
+    "excludedQuestions": 60,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
@@ -79,246 +79,6 @@
           "Pola : A x B - 2 = C",
           "•",
           "8 x 3 - 2 = 22"
-        ]
-      }
-    },
-    {
-      "number": 32,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          5
-        ],
-        "explanationPages": [
-          18,
-          19
-        ],
-        "questionLines": [
-          "32. Perhatikan Tabel Berikut.",
-          "Suku ke-",
-          "Nilai",
-          "12",
-          "43",
-          "27",
-          "88",
-          "42",
-          "133",
-          "62",
-          "193",
-          "Nilai Suku pertama adalah…",
-          "a. 7",
-          "d. 10",
-          "b. 8",
-          "e. 12",
-          "c. 9"
-        ],
-        "explanationLines": [
-          "32. Jawaban : D. 10",
-          "Cari dulu Selisih",
-          "𝑏= 88 −43/(27 −12)",
-          "= 45/15",
-          "= 3",
-          "Untuk mencari suku pertama (a),",
-          "gunakan rumus:",
-          "DERET ANGKA ( Model Tabel )",
-          "𝑈𝑛= 𝑎+ (𝑛−1)𝑏",
-          "Diketahui (U12 = 43) dan (b=3), maka:",
-          "43",
-          "= 𝑎+ (12 −1) 3",
-          "43",
-          "= 𝑎+ 33",
-          "𝑎= 10",
-          "*Polanya : 3n + 7"
-        ]
-      }
-    },
-    {
-      "number": 33,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          5
-        ],
-        "explanationPages": [
-          19
-        ],
-        "questionLines": [
-          "33. Perhatikan Tabel Berikut.",
-          "Suku ke-",
-          "Nilai",
-          "20",
-          "88",
-          "35",
-          "148",
-          "50",
-          "208",
-          "70",
-          "288",
-          "Nilai Suku pertama adalah…",
-          "a. 8",
-          "d. 14",
-          "b. 10",
-          "e. 16",
-          "c. 12"
-        ],
-        "explanationLines": [
-          "33. Jawaban : C. 12",
-          "Cari dulu Selisih",
-          "𝑏= 148 −88/(35 −20)",
-          "= 60/15",
-          "= 4",
-          "Untuk mencari suku pertama (a),",
-          "gunakan rumus:",
-          "𝑈𝑛= 𝑎+ (𝑛−1)𝑏",
-          "Diketahui (U20 = 88) dan (b=4), maka:",
-          "88 = 𝑎+ (20 −1) 4",
-          "88 = 𝑎+ 76",
-          "𝑎= 12",
-          "*Polanya : 4n + 8"
-        ]
-      }
-    },
-    {
-      "number": 34,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          5
-        ],
-        "explanationPages": [
-          19
-        ],
-        "questionLines": [
-          "34. Perhatikan Tabel Berikut.",
-          "Suku ke-",
-          "Nilai",
-          "15",
-          "77",
-          "30",
-          "152",
-          "45",
-          "227",
-          "?",
-          "327",
-          "Nilai 327 adalah nilai suku ke...",
-          "a. 55",
-          "d. 70",
-          "b. 60",
-          "e. 75",
-          "c. 65"
-        ],
-        "explanationLines": [
-          "34. Jawaban : C. 65",
-          "Cari dulu Selisih",
-          "𝑏= 152 −77/(30 −15)",
-          "= 75/15",
-          "= 5",
-          "Untuk mencari suku ke berapa (n),",
-          "gunakan rumus:",
-          "𝑈𝑛= 𝑈𝑛𝑎+ (𝑁−𝑁𝑎)𝑏",
-          "Diketahui (Un = 327) ( Una = 77 ),",
-          "(Na = 15 ) dan (b=5), maka:",
-          "327 = 77 + ( 𝑛−15)5",
-          "250",
-          "= ( 𝑛−15) 5",
-          "50",
-          "= 𝑛−15",
-          "𝑛= 65",
-          "*Polanya : 5n + 2"
-        ]
-      }
-    },
-    {
-      "number": 35,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          5
-        ],
-        "explanationPages": [
-          19
-        ],
-        "questionLines": [
-          "35. Perhatikan Tabel Berikut.",
-          "Suku ke-",
-          "Nilai",
-          "16",
-          "66",
-          "31",
-          "126",
-          "46",
-          "186",
-          "?",
-          "286",
-          "Nilai 286 adalah nilai suku ke...",
-          "a. 61",
-          "d. 81",
-          "b. 71",
-          "e. 85",
-          "c. 76"
-        ],
-        "explanationLines": [
-          "35. Jawaban : B. 71",
-          "Cari dulu Selisih",
-          "𝑏= 126 −66/(31 −16)",
-          "= 60/15",
-          "= 4",
-          "Untuk mencari suku ke berapa (n),",
-          "gunakan rumus:",
-          "𝑈𝑛= 𝑈𝑛𝑎+ (𝑁−𝑁𝑎)𝑏",
-          "286 = 66 + ( 𝑛−16)4",
-          "220 = ( 𝑛−16) 4",
-          "55 = 𝑛−16",
-          "𝑛= 71",
-          "*Polanya : 4n + 2"
-        ]
-      }
-    },
-    {
-      "number": 36,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          5,
-          6
-        ],
-        "explanationPages": [
-          19
-        ],
-        "questionLines": [
-          "36. Perhatikan Tabel Berikut.",
-          "Suku ke-",
-          "Nilai",
-          "18",
-          "59",
-          "33",
-          "104",
-          "48",
-          "149",
-          "?",
-          "224",
-          "Nilai 224 adalah nilai suku ke...",
-          "a. 63",
-          "d. 71",
-          "b. 68",
-          "e. 73",
-          "c. 70",
-          "DERET ANGKA ( Model Tabel )"
-        ],
-        "explanationLines": [
-          "36. Jawaban : E . 73",
-          "Cari dulu Selisih",
-          "𝑏= 104 −59/(33 −18)",
-          "= 45/15",
-          "= 3",
-          "Untuk mencari suku ke berapa (n),",
-          "gunakan rumus:",
-          "𝑈𝑛= 𝑈𝑛𝑎+ (𝑁−𝑁𝑎)𝑏",
-          "224 = 59 + ( 𝑛−18)3",
-          "165 = ( 𝑛−18) 3",
-          "55 = 𝑛−18",
-          "𝑛= 73",
-          "*Polanya : 3n + 5"
         ]
       }
     },
@@ -3700,6 +3460,152 @@
         ],
         "explanationPages": [
           18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-032",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n12 | 43\n27 | 88\n42 | 133\n62 | 193\nNilai suku pertama adalah…",
+      "pilihan": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "12"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 10 Cari dulu Selisih 𝑏= (88 −43)/(27 −12) = 45/15 = 3 Untuk mencari suku pertama (a), gunakan rumus: DERET ANGKA ( Model Tabel ) 𝑈𝑛= 𝑎+ (𝑛−1)𝑏 Diketahui (U12 = 43) dan (b=3), maka: 43 = 𝑎+ (12 −1) 3 43 = 𝑎+ 33 𝑎= 10 *Polanya : 3n + 7",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-033",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n20 | 88\n35 | 148\n50 | 208\n70 | 288\nNilai suku pertama adalah…",
+      "pilihan": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14",
+        "E": "16"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 12 Cari dulu Selisih 𝑏= (148 −88)/(35 −20) = 60/15 = 4 Untuk mencari suku pertama (a), gunakan rumus: 𝑈𝑛= 𝑎+ (𝑛−1)𝑏 Diketahui (U20 = 88) dan (b=4), maka: 88 = 𝑎+ (20 −1) 4 88 = 𝑎+ 76 𝑎= 12 *Polanya : 4n + 8",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-034",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n15 | 77\n30 | 152\n45 | 227\n? | 327\nNilai 327 adalah nilai suku ke…",
+      "pilihan": {
+        "A": "55",
+        "B": "60",
+        "C": "65",
+        "D": "70",
+        "E": "75"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 65 Cari dulu Selisih 𝑏= (152 −77)/(30 −15) = 75/15 = 5 Untuk mencari suku ke berapa (n), gunakan rumus: 𝑈𝑛= 𝑈𝑛𝑎+ (𝑁−𝑁𝑎)𝑏 Diketahui (Un = 327) ( Una = 77 ), (Na = 15 ) dan (b=5), maka: 327 = 77 + ( 𝑛−15)5 250 = ( 𝑛−15) 5 50 = 𝑛−15 𝑛= 65 *Polanya : 5n + 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-035",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n16 | 66\n31 | 126\n46 | 186\n? | 286\nNilai 286 adalah nilai suku ke…",
+      "pilihan": {
+        "A": "61",
+        "B": "71",
+        "C": "76",
+        "D": "81",
+        "E": "85"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 71 Cari dulu Selisih 𝑏= (126 −66)/(31 −16) = 60/15 = 4 Untuk mencari suku ke berapa (n), gunakan rumus: 𝑈𝑛= 𝑈𝑛𝑎+ (𝑁−𝑁𝑎)𝑏 286 = 66 + ( 𝑛−16)4 220 = ( 𝑛−16) 4 55 = 𝑛−16 𝑛= 71 *Polanya : 4n + 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-036",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n18 | 59\n33 | 104\n48 | 149\n? | 224\nNilai 224 adalah nilai suku ke…",
+      "pilihan": {
+        "A": "63",
+        "B": "68",
+        "C": "70",
+        "D": "71",
+        "E": "73"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E . 73 Cari dulu Selisih 𝑏= (104 −59)/(33 −18) = 45/15 = 3 Untuk mencari suku ke berapa (n), gunakan rumus: 𝑈𝑛= 𝑈𝑛𝑎+ (𝑁−𝑁𝑎)𝑏 224 = 59 + ( 𝑛−18)3 165 = ( 𝑛−18) 3 55 = 𝑛−18 𝑛= 73 *Polanya : 3n + 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
