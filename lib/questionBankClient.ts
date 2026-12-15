@@ -64,6 +64,8 @@ export function toTryoutQuestions(list: readonly Question[]): TryoutQuestion[] {
       jawaban: q.jawaban,
       pembahasan: q.pembahasan,
       tkpScores: q.tkpScores,
+      ...(q.imageSrc ? { imageSrc: q.imageSrc } : {}),
+      ...(q.imageAlt ? { imageAlt: q.imageAlt } : {}),
       ...(q.examTrack ? { examTrack: q.examTrack } : {}),
       ...(q.moduleSlug ? { moduleSlug: q.moduleSlug } : {}),
       ...(q.scoreScale ? { scoreScale: q.scoreScale } : {}),

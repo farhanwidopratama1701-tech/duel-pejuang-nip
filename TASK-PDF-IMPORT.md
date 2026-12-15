@@ -161,8 +161,10 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Verifikasi UI production desktop/mobile: koleksi 439 soal, Model Baru 344 soal, dan filter Analitis tampil.
 - [x] Transkripsikan dan review visual soal Pola Bilangan nomor 1–4 dan 6–11 sebagai tabel teks; nomor 5 tetap dikarantina karena pembahasan sumber tidak cukup untuk mengonfirmasi polanya.
 - [x] Tambahkan 10 soal Pola Bilangan yang lolos ke bank TIU.
+- [x] Publikasikan 79 soal tambahan Pola Bilangan dari staging ke bank aktif; seluruh 89 soal Yudi dari PDF kini aktif, sementara nomor 5, 28, 49, 64, dan 70 tetap dikarantina.
+- [x] Bangun ulang 17 shard menjadi 85.000 soal dan verifikasi shard TIU memuat 89 soal Pola Bilangan Yudi.
 - [x] Bangun ulang 17 shard setelah tambahan Kecukupan Data dan Pola Bilangan.
-- [x] Verifikasi deployment terbaru setelah reload penuh di browser production: bank 5.469 soal, koleksi Yudi 450 soal, dan filter Pola Bilangan tampil.
+- [x] Verifikasi deployment sebelumnya: bank 5.469 soal, koleksi Yudi 450 soal, dan filter Pola Bilangan 10 soal tampil.
 - [x] Render seluruh halaman soal dan pembahasan Pola Bilangan; transkripsikan dan cocokkan 89 soal yang dapat dipastikan serta catat asal halaman untuk setiap soal.
 - [x] Koreksi salah ketik yang dapat dipastikan pada nomor 14 (hasil 67, bukan 47), nomor 19 (indeks U88, bukan U18), nomor 74 (nilai 96, bukan 98), dan nomor 88 (hasil -18); bersihkan header PDF yang terseret ke opsi lintas halaman.
 - [x] Tahan nomor 28 setelah pemeriksaan visual memastikan label opsinya ganda (D/D, E/E, dan F), sehingga kunci E.22 tidak dapat dipetakan secara unik.
@@ -175,7 +177,7 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 
 Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 50 soal yang lolos review. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina. Seluruh 94 soal Pola Bilangan sudah dipetakan: 89 soal direview ke staging dan 5 soal dikarantina (nomor 5, 28, 49, 64, dan 70). Figural belum terstruktur 72 soal karena diagram/gambarnya.
 
-Koleksi CPNS by Yudi masih berisi 450 soal aktif (Model Baru 355, Model Lama 95); 79 soal Pola Bilangan yang lolos review belum masuk bank aktif sampai batch diterbitkan bersama. Bank seed berjumlah 5.469 soal: TWK 1.435, TIU 1.999, dan TKP 2.035.
+Koleksi CPNS by Yudi kini berisi 529 soal aktif (Model Baru 434, Model Lama 95). Seluruh 89 soal Pola yang lolos review masuk bank aktif; lima soal sumber tetap dikarantina. Bank seed berjumlah 5.548 soal: TWK 1.435, TIU 2.078, dan TKP 2.035.
 
 ## Struktur Rumah Koleksi CPNS by Yudi
 

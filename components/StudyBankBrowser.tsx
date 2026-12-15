@@ -267,6 +267,16 @@ export default function StudyBankBrowser({
 
                 {isOpen && ev && (
                   <div className="px-3 pb-3 pt-2 border-t border-slate-800/80 bg-[#0b1120] flex flex-col gap-2.5">
+                    {q.imageSrc && (
+                      <div className="overflow-hidden rounded-xl border border-slate-700 bg-slate-950/40">
+                        <img
+                          src={q.imageSrc}
+                          alt={q.imageAlt || `Gambar soal ${q.id}`}
+                          className="block h-auto w-full max-h-[420px] object-contain"
+                          loading="lazy"
+                        />
+                      </div>
+                    )}
                     <FiguralDiagram questionId={q.id} theme="dark" />
                     <div className="flex flex-col gap-1">
                       {OPTION_KEYS.filter((k) => Boolean(q.pilihan[k])).map((k) => {

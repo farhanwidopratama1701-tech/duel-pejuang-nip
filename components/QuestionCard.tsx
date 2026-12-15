@@ -5,6 +5,7 @@ import { Question } from '@/lib/types';
 import { formatSubkategori, getBestTkpOption } from '@/lib/gameLogic';
 import SabotageModal from './SabotageModal';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
+import { useReducedMotion } from '@/lib/useReducedMotion';
 
 interface QuestionCardProps {
   question: Question;
@@ -47,6 +48,7 @@ export default function QuestionCard({
   selectedOption = null,
   isSuddenDeath = false,
 }: QuestionCardProps) {
+  const prefersReducedMotion = useReducedMotion();
   const safeTotal = Math.max(1, totalSeconds);
   const timerPct = Math.max(0, Math.min(100, (timeLeft / safeTotal) * 100));
   const isPanic = timeLeft <= Math.min(5, Math.max(3, Math.floor(safeTotal * 0.25))) && timeLeft > 0 && !selectedOption;
@@ -70,7 +72,7 @@ export default function QuestionCard({
     >
         {/* Panic red vignette overlay */}
         <AnimatePresence>
-          {isPanic && (
+          {isPanic && !prefersReducedMotion && (
             <motion.div
               className="absolute inset-0 pointer-events-none z-10 rounded-2xl"
               style={{ boxShadow: 'inset 0 0 24px 6px rgba(239,68,68,0.22)' }}
@@ -78,6 +80,12 @@ export default function QuestionCard({
               animate={{ opacity: [0.4, 1, 0.4] }}
               exit={{ opacity: 0 }}
               transition={{ repeat: Infinity, duration: 0.65 }}
+            />
+          )}
+          {isPanic && prefersReducedMotion && (
+            <div
+              className="absolute inset-0 pointer-events-none z-10 rounded-2xl"
+              style={{ boxShadow: 'inset 0 0 24px 6px rgba(239,68,68,0.5)' }}
             />
           )}
         </AnimatePresence>
@@ -108,7 +116,7 @@ export default function QuestionCard({
                 SUDDEN DEATH
               </span>
             )}
-            <span className="text-xs font-bold text-slate-500 truncate">
+            <span className="text-xs font-bold text-muted-safe truncate">
               {formatSubkategori(question.subkategori)}
             </span>
           </div>
@@ -120,17 +128,17 @@ export default function QuestionCard({
         {/* Timer */}
         <div className="mb-3 relative z-10">
           <div className="flex justify-between items-baseline mb-1">
-            <span className="text-[11px] font-bold text-slate-500">Sisa Waktu</span>
+            <span className="text-[11px] font-bold text-muted-safe">Sisa Waktu</span>
             <AnimatePresence mode="popLayout">
               <motion.span
                 key={timeLeft}
                 className={`font-display font-black tabular-nums leading-none ${
                   isPanic ? 'text-red-600 text-xl' : isWarn ? 'text-amber-600 text-sm' : 'text-emerald-600 text-sm'
                 }`}
-                initial={isPanic ? { scale: 1.3, opacity: 0.6 } : { scale: 1 }}
+                initial={isPanic && !prefersReducedMotion ? { scale: 1.3, opacity: 0.6 } : { scale: 1 }}
                 animate={{ scale: 1, opacity: 1 }}
                 exit={{ scale: 0.85, opacity: 0 }}
-                transition={{ duration: 0.14 }}
+                transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.14 }}
               >
                 {timeLeft}s
               </motion.span>
@@ -140,7 +148,7 @@ export default function QuestionCard({
             <motion.div
               className={`h-full rounded-full transition-colors duration-300 ${timerBarColor}`}
               animate={{ width: `${timerPct}%` }}
-              transition={{ duration: 0.9, ease: 'linear' }}
+              transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.9, ease: 'linear' }}
             />
           </div>
         </div>
@@ -149,6 +157,16 @@ export default function QuestionCard({
         <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-2.5 whitespace-pre-line">
           {question.pertanyaan}
         </p>
+        {question.imageSrc && (
+          <div className="relative z-10 mb-2.5 overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <img
+              src={question.imageSrc}
+              alt={question.imageAlt || `Gambar soal ${question.id}`}
+              className="block h-auto w-full max-h-[420px] object-contain"
+              loading="lazy"
+            />
+          </div>
+        )}
         <div className="relative z-10 mb-2.5 empty:hidden">
           <FiguralDiagram questionId={question.id} theme="light" />
         </div>

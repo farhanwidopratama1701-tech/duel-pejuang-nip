@@ -182,6 +182,8 @@ export interface Question {
   jawaban: string | null;
   pembahasan: string;
   tkpScores: { A: number; B: number; C: number; D: number; E: number } | null;
+  imageSrc?: string;
+  imageAlt?: string;
   examTrack?: ExamTrack;
   moduleSlug?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';

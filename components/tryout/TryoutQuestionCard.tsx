@@ -63,6 +63,16 @@ export default function TryoutQuestionCard({
         <p className="font-semibold text-white text-sm sm:text-base leading-relaxed mb-3 sm:mb-4 whitespace-pre-wrap">
           {question.pertanyaan}
         </p>
+        {question.imageSrc && (
+          <div className="mb-3 sm:mb-4 overflow-hidden rounded-xl border border-slate-700 bg-slate-950/40">
+            <img
+              src={question.imageSrc}
+              alt={question.imageAlt || `Gambar soal ${question.id}`}
+              className="block h-auto w-full max-h-[420px] object-contain"
+              loading="lazy"
+            />
+          </div>
+        )}
         <div className="mb-3 sm:mb-4 empty:hidden">
           <FiguralDiagram questionId={question.id} theme="dark" />
         </div>
