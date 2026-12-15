@@ -107736,5 +107736,2237 @@
       "modelId": "model-baru"
     },
     "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-001",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 01. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "1. Jawaban : E. Pada soal terdapat tiga elemen, yaitu titik hitam, titik putih, dan kotak. Polanya adalah titik hitam berada di tengah, titik putih di sebelah kanan, dan kotak di sebelah kiri. Dari semua opsi, hanya opsi E yang memiliki posisi berbeda sehingga tidak mengikuti pola tersebut.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-001.png",
+    "imageAlt": "Soal Figural Yudi nomor 1",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-002",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 02. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "2. Jawaban : D. Seluruh gambar memiliki pola yang sama jika dilakukan rotasi, kecuali opsi D. Opsi tersebut memiliki susunan elemen yang berbeda sehingga tidak termasuk dalam kelompok yang sama.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-002.png",
+    "imageAlt": "Soal Figural Yudi nomor 2",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-003",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 03. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "3. Jawaban : D. Semua gambar memiliki jumlah lingkaran yang sama, yaitu 5 lingkaran hitam dan 4 lingkaran putih. Namun, opsi D berbeda karena jumlahnya justru terbalik, yaitu 4 lingkaran hitam dan 5 lingkaran putih.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-003.png",
+    "imageAlt": "Soal Figural Yudi nomor 3",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-004",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 04. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "4. Jawaban : D. Semua gambar memiliki pola yang sama. Perbedaan hanya terdapat pada opsi D, karena susunannya tidak sesuai dengan pola gambar lainnya",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-004.png",
+    "imageAlt": "Soal Figural Yudi nomor 4",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-005",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 05. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "5. Jawaban : E . Setiap gambar memiliki jumlah lingkaran hitam yang genap. Pengecualian terdapat pada opsi E, karena jumlah lingkaran hitamnya ganjil sehingga tidak sesuai dengan pola",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-005.png",
+    "imageAlt": "Soal Figural Yudi nomor 5",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-006",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 06. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "6. Jawaban : C. Perhatikan posisi kotak terhadap lingkaran. Polanya adalah di sebelah kanan kotak terdapat lingkaran putih, dan di sebelah kiri terdapat lingkaran hitam. Semua opsi mengikuti pola tersebut, kecuali opsi C yang posisinya terbalik.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-006.png",
+    "imageAlt": "Soal Figural Yudi nomor 6",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-007",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 07. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "7. Jawaban : C. Ketika semua gambar di opsi A,B,C,D,E di rotasi dengan posisi yang sama, hanya gambar opsi C yang tidak memiliki letak lingkarang hitam dan putih yang sama",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-007.png",
+    "imageAlt": "Soal Figural Yudi nomor 7",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-008",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 08. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "8. Jawaban : B. Semua gambar ketika di rotasi dengan posisi yang sama, hanya gambar opsi b. yang memiliki urutan warna yang berbeda",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-008.png",
+    "imageAlt": "Soal Figural Yudi nomor 8",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        8
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-009",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 09. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "9. Jawaban : D Semua gambar ketika di rotasi dengan posisi yang sama, hanya gambar opsi d. yang memiliki arah panah yang berbeda",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-009.png",
+    "imageAlt": "Soal Figural Yudi nomor 9",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-010",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 10. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "10. Jawaban A. Semua gambar ketika di rotasi dengan posisi yang sama, hanya gambar opsi a. yang memiliki gambar berbeda",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-010.png",
+    "imageAlt": "Soal Figural Yudi nomor 10",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-011",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 11. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "11. Jawaban : A Perhatikan titik hitam disetiap gambar, hanya di opsi a. yang memiliki titik hitam sejajar dengan sudut jajar genjang yang berada di luar.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-011.png",
+    "imageAlt": "Soal Figural Yudi nomor 11",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-012",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 12. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "12. Jawaban C. Setiap gambar merupakan gabungan dari 2 objek yang berbeda berwarna hitam, hanya opsi c yang gabungan objeknya warna hitam dan putih",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-012.png",
+    "imageAlt": "Soal Figural Yudi nomor 12",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-013",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 13. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "13. Jawaban : E. Semua gambar memiliki objek kecil di dalam yang berwarna putih, hanya opsi e yang berbeda",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-013.png",
+    "imageAlt": "Soal Figural Yudi nomor 13",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-014",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 14. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "14. Jawaban : A Semua gambar ketika di rotasi dengan posisi yang sama, hanya gambar opsi a. yang memiliki urutan warna yang berbeda",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-014.png",
+    "imageAlt": "Soal Figural Yudi nomor 14",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-015",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 15. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "15. Jawaban : A Opsi b, c, d dan e memiliki gambar satu segitiga dan 2 segitiga di gabung menjadi satu. Hanya opsi a yang meiliki 3 gambar segitiga",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-015.png",
+    "imageAlt": "Soal Figural Yudi nomor 15",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-016",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 16. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "16. Jawaban : C. Perhatikan lingkaran merah, semua opsi kedua panahnya saling ketemu, hanya opsi d yang tidak",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-016.png",
+    "imageAlt": "Soal Figural Yudi nomor 16",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-017",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 17. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "17. Jawaban : E Hanya opsi E yang memiliki gabungan gambar yang tidak memiliki sudut",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-017.png",
+    "imageAlt": "Soal Figural Yudi nomor 17",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        9
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-018",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 18. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "18. Jawaban : B. Semua opsi memiliki jumlah kotak putih berjumlah genap kecuali opsi B",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-018.png",
+    "imageAlt": "Soal Figural Yudi nomor 18",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-019",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 19. Carilah gambar yang berbeda. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "19. Jawaban : C. Hanya opsi C yang memiliki tanda lingkaran sebelah kiri",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-019.png",
+    "imageAlt": "Soal Figural Yudi nomor 19",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-020",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 20. Lengkapi kotak yang kosong. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "20. Jawaban : B. Perhatikan perubahan dari gambar 1 → 2 → 3. Pola yang terjadi: • Setiap gambar mengalami pergeseran posisi kotak kecil di dalam bentuk utama. • • Pergeseran susunan kotak secara bertahap (searah pola tertentu). • Jika diperhatikan, ada satu bagian kotak yang berpindah posisi secara konsisten dari gambar 1 ke 2, lalu ke 3. Analisis ke gambar ke - 4: • Maka gambar ke-4 harus melanjutkan pola pergeseran tersebut.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-020.png",
+    "imageAlt": "Soal Figural Yudi nomor 20",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-021",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 21. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "21. Jawaban : B. Perhatikan gambar nomer 1-5, elemen lingkaran hitam berpindah tempat secara konsisten dari luar – ke dalam dan memiliki letak yang berurutan, begitu pula dengan elemen yang lainnya",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-021.png",
+    "imageAlt": "Soal Figural Yudi nomor 21",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-022",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 22. Lengkapi gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "22. Jawaban : B. Perhatikan gambar 1 -2 , memiliki pola rotasi 90 derajat searah jarum jam. Pola yang sama untuk gambar 3 – 4",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-022.png",
+    "imageAlt": "Soal Figural Yudi nomor 22",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-023",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 23. Lengkapi gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "23. Jawaban : A. Perhatikan gambar nomer 1 dan 2, mengalami pencerminan (mirror horizontal) sehingga menghasilkan gambar nomer 2, begitu pula pola gambar selanjutnya",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-023.png",
+    "imageAlt": "Soal Figural Yudi nomor 23",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-024",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 24. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "24. Jawaban : C Perhatikan letak panah dan lingkaran, dari gambar 1- 2, letak lingkkaran dan segitiga bertukar, gambar 3-4 memiliki pola yang sama, sehingga gambar 5 memiliki pola yang sama dengan opsi C.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-024.png",
+    "imageAlt": "Soal Figural Yudi nomor 24",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-025",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 25. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "25. Jawaban : B. Perhatikan perubahan dari gambar 1-2, memiliki pola rotasoi searah jarum jam 2 kali , pola yang sama di gambar 3-4 24 19 18 18 16",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-025.png",
+    "imageAlt": "Soal Figural Yudi nomor 25",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        10
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-026",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 26. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "26. Jawaban E. Perhatikan sudut bintang, setiap gambar memiliki sudut yang kosong dan elemen kecil diluar bintang berada disudut yang berbeda disetiap gambarnya.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-026.png",
+    "imageAlt": "Soal Figural Yudi nomor 26",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-027",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 27. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "27. Jawaban : C. Terdapat penambahan 1 garis di setiap gambarnya",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-027.png",
+    "imageAlt": "Soal Figural Yudi nomor 27",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-028",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 28. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "28. Jawaban : A. Warna lingkaran pada gambar no.2 berubah dari warna hitam menjadi warna putih dan menjadi ¾ bagian serta ada penambahan lingkaran hitam kecil dibagian yang hilang. Begitu pula di gambar no.4 kotak dari warna putih menjadi warna hitam dan menjadi ¾ bagian serta ada penambahan kotak kecil warna hitam dibagian hilang",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-028.png",
+    "imageAlt": "Soal Figural Yudi nomor 28",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-029",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 29. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "29. Jawaban : B. Tanda panah dari gambar 1 ke 2 memiliki pola pencerminan dan letak kotak kecil berpindah ke sebelah kanan. Begitupula gambar 3 dan 4 memiliki pola yang sama.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-029.png",
+    "imageAlt": "Soal Figural Yudi nomor 29",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-030",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 30. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "30. Jawaban : E. Perhatikan dari gambar 1 – 5, warna lingkaran hitam dan putih dibagian bawah/atas bertambah 1",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-030.png",
+    "imageAlt": "Soal Figural Yudi nomor 30",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-031",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 31. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "31. Jawaban D. Perhatikan gambar abstrak yang dilingkari. Dari gambar 1 – 5 ada penambanhan kotak. Begitu pula gambar abstrak yang lainnya.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-031.png",
+    "imageAlt": "Soal Figural Yudi nomor 31",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-032",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 32. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "32. Jawaban : A.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-032.png",
+    "imageAlt": "Soal Figural Yudi nomor 32",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-033",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 33. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "33. Jawaban: B. Arah gelas memiliki arah yang berbeda dan berulang begitu pula letak warna hitam yang di lingkari",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-033.png",
+    "imageAlt": "Soal Figural Yudi nomor 33",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-034",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 34. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "34. Jawaban : C Hitung Jumlah sisi + jumlah objek di dalam gambar, dari kiri – kanan memiliki jumlah 10, 9, 8, 7 maka selanjutnya adalah 6",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-034.png",
+    "imageAlt": "Soal Figural Yudi nomor 34",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-035",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 35. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "35. Jawaban : A. Pada gambar 1 dan 2 memiliki pola gambar besar pencerminan, sedangkan arah panahnya tetap. Sehingga jawabannya A.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-035.png",
+    "imageAlt": "Soal Figural Yudi nomor 35",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-036",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 36. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "36. Jawaban : C. Perhatikan objek kotak yang di lingkari warna merah, berpindah tempat dari gambar kiri ke kanan dan berubah warna dari hitam menjadi putih. Sedangkan objek kecil di tengah terus membesar",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-036.png",
+    "imageAlt": "Soal Figural Yudi nomor 36",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-037",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 37. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "37. Jawaban : C. Dari gambar 1 dan 2, ada 2 objek yang menjadi 1, dan mengikuti warna yang pertama. Kemudian objek kecil yang di luar berotasi searah jarum jam",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-037.png",
+    "imageAlt": "Soal Figural Yudi nomor 37",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-038",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 38. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "38. Jawaban : B. Angka 1 : Terbentuk dari 2 garis Angka 7 : Terbentuk dari 3 garis Angka 4 : Terbentuk dari 4 garis Angka 2 : Terbentuk dari 5 garis Maka pada gambar berikutnya merupakan angka yang terbentuk dari 6 garis",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-038.png",
+    "imageAlt": "Soal Figural Yudi nomor 38",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-039",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 39. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "39. Jawaban : E Memiliki pola selang seling, jadi jawaban yang paling tepat adalah E.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-039.png",
+    "imageAlt": "Soal Figural Yudi nomor 39",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        12
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-040",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 40. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "40. Jawaban : A. Perpindahan lingkaran putih searah jarum jam, sedangkan lingkaran hitam berlawanan arah jarum jam",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-040.png",
+    "imageAlt": "Soal Figural Yudi nomor 40",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-041",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 41. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "41. Jawaban : D. Perhatikan yang dilingkari warna biru, berotasi berlawanan arah jarum jam, dan gambar kotak hitam dan putih saling bertukar",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-041.png",
+    "imageAlt": "Soal Figural Yudi nomor 41",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-042",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 42. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "42. Jawaban : A. Setiap gambar memiliki 1 garis tambahan",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-042.png",
+    "imageAlt": "Soal Figural Yudi nomor 42",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-043",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 43. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "43. Jawaban : C. Semua gambar memiliki nilai jumlah 7, sehingga jawabannya C.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-043.png",
+    "imageAlt": "Soal Figural Yudi nomor 43",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-044",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 44. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "44. Jawaban : A. Dari gambar 1 ke gambar 2 pada gambar luar ada penambahan 1 garis, dan pengurangan 1 objek di dalamnya. Begitu sebaliknya dari gambar 3 ke 4",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-044.png",
+    "imageAlt": "Soal Figural Yudi nomor 44",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-045",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 45. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "45. Jawaban : B Gambar di atas memiliki jumlah lingkaran hitam dengan jumlah pola : 5,7,9, 11 ( bertambah 2 ). Sedangkan di bawah dengan jumlah pola 2,5,8,11 ( bertambah 3 )",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-045.png",
+    "imageAlt": "Soal Figural Yudi nomor 45",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-046",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 46. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "46. Jawaban : B. Dari gambar kiri ke kanan setiap objeknya memiliki pola rotasi, sehinga",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-046.png",
+    "imageAlt": "Soal Figural Yudi nomor 46",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-047",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 47. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "47. Jawaban : A. Perhatikan objek yang dilingkari warna merah, biru dan hijau memiliki pola rotasi, sehingga untuk mengisi gambar selanjutnya jawabannya A.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-047.png",
+    "imageAlt": "Soal Figural Yudi nomor 47",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-048",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 48. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "48. Jawaban : D. Gambar bagian dalam berlawanan arah jarum jam, sedangkan gambar bagian luar berotasi searah jarum jam",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-048.png",
+    "imageAlt": "Soal Figural Yudi nomor 48",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-049",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 49. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "49. Jawaban : D Perhatikan Perubahan gambar 1 dan 2, berlaku juga seperti gambar 3 dan 4",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-049.png",
+    "imageAlt": "Soal Figural Yudi nomor 49",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-050",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 50. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "50. Jawaban : B. Setiap kolom terdapat 1 kotak yang merupakan hasil penggabungan 2 gambar kotak yang lain",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-050.png",
+    "imageAlt": "Soal Figural Yudi nomor 50",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-051",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 51. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "51. Jawaban : D. Setiap baris memiliki pola penggabungan. Gambar 3 merupakan hasil penggabungan dari gambar 1 dan 2, tapi dengan syarat garis yang sama akan hilang di gambar nomer 3",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-051.png",
+    "imageAlt": "Soal Figural Yudi nomor 51",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-052",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 52. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "52. Jawaban : C. Perhatikan setiap elemen di setiap kotak dalam satu baris, setiap kotak memiliki elemen gambar yang berbeda, fokus di elemen segitiga, diamond dan segilima. Setiap baris memiliki elemen tersebut, sehingga di gambar yang kosong memiliki elemen sisa segitiga. Kemudian fokus di elemen bintang setiap baris memiliki sudut yang berbeda 4,5 dan 6. Sehingga di gambar kosong memiliki elemen bintang sudut 4",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-052.png",
+    "imageAlt": "Soal Figural Yudi nomor 52",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-053",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 53. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "53. Jawaban : D.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-053.png",
+    "imageAlt": "Soal Figural Yudi nomor 53",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        14
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-054",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 54. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "54. Jawaban : C. Perhatikan kolom pada gambar. Setiap kolom pada gambar merupakan hasil penggabungan dari 2 gambar yang lain.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-054.png",
+    "imageAlt": "Soal Figural Yudi nomor 54",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-055",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 55. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "55. Jawaban : A. Perhatikan gambar yang di lingkari. Setiap gambar pada baris memiliki gambar yang sama dan memiliki pola rotasi searah jarum jam.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-055.png",
+    "imageAlt": "Soal Figural Yudi nomor 55",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-056",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 56. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "56. Jawaban : E. Setiap kolom memiliki pola penggabungan. Gambar 3 merupakan hasil penggabungan dari gambar 1 dan 2, tapi dengan syarat garis yang sama akan hilang di gambar nomer 3",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-056.png",
+    "imageAlt": "Soal Figural Yudi nomor 56",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-057",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 57. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "57. Jawaban : D. Setiap gambar memiliki jumlah garis yang sama yaitu 9 garis",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-057.png",
+    "imageAlt": "Soal Figural Yudi nomor 57",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-058",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 58. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "58. Jawaban : A. Pada setiap kolom dari gambar 1-3 memiliki pola rotasi 90 derajat searah jarum jam",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-058.png",
+    "imageAlt": "Soal Figural Yudi nomor 58",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-059",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 59. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "59. Jawaban : B. Setiap baris memiliki elemen besar yang sama : 1 Segitiga dan 2 Persegi dan elemen kecil 1 lingkaran dan 2 segitiga",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-059.png",
+    "imageAlt": "Soal Figural Yudi nomor 59",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-060",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 60. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "60. Jawaban : A. Setiap baris memiliki pola yang sama dimana • Kotak arsir, hitam dan abu-abu memiliki jumlah : 1,2 dan 3 • Kotak arsir memiliki pola bercermin",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-060.png",
+    "imageAlt": "Soal Figural Yudi nomor 60",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-061",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 61. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "61. Jawaban : E. Perhatikan, gambar yang diberi tanda, setiap barisnya memiliki pola yang sama. Gambar yang diberi tanda selalu berubah sehingga menghasilkan gambar seperti di opsi E.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-061.png",
+    "imageAlt": "Soal Figural Yudi nomor 61",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-062",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 62. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "62. Jawaban : D. Setiap gambar pada baris memiliki memiliki gambar yang sama di setiap baris 1,2 dan 3 dan memiliki pola rotasi, namun arsir hitam di setiap baris tidak memiliki letak yang sama",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-062.png",
+    "imageAlt": "Soal Figural Yudi nomor 62",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-063",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 63. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "63. Jawaban : A. Setiap kolom/baris memiloiki 2 buah angka dadu dan berpola ke kanan ( angka diatas berkurang 1 dan angka dibawah berkurang 2). Maka jawaban yang tepat untuk mengisi kolom yang kosong adalah A.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-063.png",
+    "imageAlt": "Soal Figural Yudi nomor 63",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-064",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 64. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "64. Jawaban : A. Setiap baris pada gambar 1,2 dan 3 memiliki letak garis yang berbeda dan tidak ada yang sama . Sehingga untuk mengisi gambar yang kosong pada baris ke tiga melihat letak garis pada gambar 1 dan 2, sehinga jawaban yang paling tepat A.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-064.png",
+    "imageAlt": "Soal Figural Yudi nomor 64",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-065",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 65. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "65. Jawaban : E Perhatikan angka romawi di dalam setiap gambar, semua angka berurutan dari I-IX. Sehinga angka romawi di gambar kosong adalah V. Kemudian perhatikan elemen arsir hitam, putih dan garis setiap baris memiliki pola yang sama.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-065.png",
+    "imageAlt": "Soal Figural Yudi nomor 65",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-066",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 66. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "66. Jawaban : C. Perhatikan bagian kepala di setiap gambar, memiliki gambar lingkaran, segitiga dan kotak. Sehingga jawaban yang paling tepat adalah opsi C.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-066.png",
+    "imageAlt": "Soal Figural Yudi nomor 66",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-067",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 67. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "C",
+    "pembahasan": "67. Jawaban : C. Setiap baris jumlah lingkaran berjumlah 27, berarti pada baris ke tiga sudah ada 19 butir dan untuk melengkapi 27 butir lingkaran membutuhkan 8 butir, jadi jawabannya C.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-067.png",
+    "imageAlt": "Soal Figural Yudi nomor 67",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-068",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 68. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "E",
+    "pembahasan": "68. Jawaban : E. Setiap baris tidak memiliki letak kotak, lingkaran dan segitiga yang sama. Sehingga jawabannya adalah E.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-068.png",
+    "imageAlt": "Soal Figural Yudi nomor 68",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-069",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 69. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "B",
+    "pembahasan": "69. Jawaban : B. Sembilan huruf setelah huruf C adalah huruf M.",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-069.png",
+    "imageAlt": "Soal Figural Yudi nomor 69",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-070",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 70. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "A",
+    "pembahasan": "70. Jawaban : A. Memiliki Pola Menurun, setiap objek lingkaran berpindah tempat berotasi",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-070.png",
+    "imageAlt": "Soal Figural Yudi nomor 70",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-071",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 71. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "71. Jawaban : D. Setiap baris memiliki gambar berbeda, di bagian bawah memiliki gambar Segitiga, Setengah lingkaran dan Kotak. Sedangkan dibagian atas memiliki gambar lingkaran, segitiga dan diamond",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-071.png",
+    "imageAlt": "Soal Figural Yudi nomor 71",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-figural-072",
+    "kategori": "TIU",
+    "subkategori": "Figural",
+    "pertanyaan": "Figural Yudi nomor 72. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
+    "pilihan": {
+      "A": "Gambar A",
+      "B": "Gambar B",
+      "C": "Gambar C",
+      "D": "Gambar D",
+      "E": "Gambar E"
+    },
+    "jawaban": "D",
+    "pembahasan": "72. Jawaban : D. Baris pertama : 1 + 0 = 1 ( Menunjukan huruf abjad pertama ) Baris kedua : 3 + 1 = 4 ( Menunjukan huruf abjad ke empat )",
+    "tkpScores": null,
+    "imageSrc": "/data/figural/yudi-figural-072.png",
+    "imageAlt": "Soal Figural Yudi nomor 72",
+    "source": {
+      "pdf": "TIU/6 - FIGURAL.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    },
+    "reviewStatus": "human-reviewed"
   }
 ]
