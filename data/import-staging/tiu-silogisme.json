@@ -3,7 +3,7 @@
   "batch": "TIU Silogisme",
   "generatedOn": "2026-12-15",
   "publicationStatus": "staging-only",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "partially-human-reviewed",
   "source": {
     "pdf": "TIU/5 - SILOGISME.pdf",
     "publisher": "Yudi Pilato",
@@ -14,8 +14,8 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 42,
-    "excludedQuestions": 1,
+    "questions": 32,
+    "excludedQuestions": 11,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
@@ -23,7 +23,7 @@
   "excludedItems": [
     {
       "number": 3,
-      "reason": "Label opsi berulang dan tidak lengkap pada PDF sumber, tahan sampai sumber dikoreksi.",
+      "reason": "Label opsi berulang dan tidak lengkap pada PDF sumber.",
       "source": {
         "questionPages": [
           1
@@ -67,6 +67,467 @@
           "Maka: proposal tidak layak"
         ]
       }
+    },
+    {
+      "number": 19,
+      "reason": "Kesimpulan kunci menghilangkan syarat menyusun rencana belajar; kunci tidak didukung premis lengkap.",
+      "source": {
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "questionLines": [
+          "19. Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana",
+          "belajar secara teratur, biasanya mampu memahami materi pelajaran dengan",
+          "lebih mendalam. Orang yang mampu memahami materi pelajaran dengan lebih",
+          "mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan",
+          "memperoleh hasil yang memuaskan.",
+          "Berdasarkan pernyataan tersebut, manakah kesimpulan yang tepat?",
+          "a. Seseorang yang terbiasa mengatur waktu dengan baik cenderung",
+          "memperoleh hasil ujian yang memuaskan",
+          "b. Semua orang memperoleh hasil ujian yang memuaskan",
+          "c. Seseorang yang tidak mengatur waktu tidak akan lulus ujian",
+          "d. Hanya orang tertentu yang bisa memahami materi",
+          "e. Tidak dapat disimpulkan"
+        ],
+        "explanationLines": [
+          "19. Jawaban : A. Seseorang yang terbiasa mengatur waktu dengan baik",
+          "cenderung memperoleh hasil ujian yang memuaskan",
+          "Pembahasan",
+          "Premis 1 = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun",
+          "rencana belajar secara teratur, biasanya mampu memahami materi pelajaran",
+          "dengan lebih mendalam.",
+          "• P = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun",
+          "rencana belajar secara teratur",
+          "• Q = Konsisten dalam menjalankan jadwal yang telah dibuat biasanya",
+          "mampu memahami materi pelajaran dengan lebih mendalam.",
+          "Premis 2 = Orang yang mampu memahami materi pelajaran dengan lebih",
+          "mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan",
+          "memperoleh hasil yang memuaskan",
+          "• Q = Orang yang mampu memahami materi pelajaran dengan lebih",
+          "mendalam",
+          "• R = Cenderung dapat mengerjakan soal-soal ujian dengan lebih baik",
+          "dan memperoleh hasil yang memuaskan",
+          "Premis 1 = P → Q",
+          "Premis 2 = Q → R",
+          "Kesimpulan = P → R ( Seseorang yang terbiasa mengatur waktu dengan baik",
+          "cenderung memperoleh hasil ujian yang memuaskan )"
+        ]
+      }
+    },
+    {
+      "number": 21,
+      "reason": "Pembahasan menganggap permintaan laporan berarti laporan sudah diserahkan; kesimpulan tidak mengikuti premis.",
+      "source": {
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "questionLines": [
+          "21. Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di",
+          "laksanakan. Jika laporan kegiatan telah di serahkan, honor karyawan dibayarkan.",
+          "Honor karyawan tidak dibayarkan. Simpulan yang tepat adalah…",
+          "a. Laporan kegiatan belum diserahkan",
+          "b. Kegiatan telah dilaksanakan",
+          "c. Karyawan menerima honor",
+          "d. Kegiatan belum dilaksanakan",
+          "e. Semua karyawan tidak membuat laporan"
+        ],
+        "explanationLines": [
+          "21. Jawaban : D. Kegiatan belum/tidak dilaksanakan",
+          "Pembahasan",
+          "Premis 1 = Pimpinan meminta karyawan menyerahkan laporan kegiatan jika",
+          "kegiatan telah di laksanakan. ( Jika kegiatan telah di laksanakan, maka",
+          "pimpinan meminta karyawan menyerahkan laporan kegiatan )",
+          "• P = Kegiatan telah di laksanakan",
+          "• Q = Karyawan menyerahkan laporan kegiatan",
+          "Premis 2 = Laporan kegiatan telah di serahkan, honor karyawan dibayarkan.",
+          "• Q = Laporan kegiatann di serahkan",
+          "• R = Honor Karyawan dibayarkan",
+          "Premis 1 = P → Q",
+          "Premis 2 = Q → R",
+          "Kesimpulan 1 & 2 = P → R",
+          "Premis 3 : Honor karyawan tidak dibayarkan ( - R )",
+          "Kesimpulan :",
+          "Premis 1&2",
+          "= P → R",
+          "Premis 3",
+          "= - R",
+          "Kesimpulannya = - P ( D. Kegiatan belum/tidak dilaksanakan )"
+        ]
+      }
+    },
+    {
+      "number": 23,
+      "reason": "Opsi C mengulang fakta pada premis, sementara kunci E menyatakan tidak dapat disimpulkan; jawaban ganda.",
+      "source": {
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "questionLines": [
+          "23. Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas",
+          "serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan",
+          "akan memiliki cita rasa yang baik dan aman dikonsumsi.",
+          "Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran",
+          "tersebut",
+          "akan",
+          "mendapatkan",
+          "banyak",
+          "ulasan",
+          "positif",
+          "dari",
+          "pelanggan.",
+          "Dalam beberapa waktu terakhir, restoran tidak mengikuti standar kebersihan yang",
+          "ketat.",
+          "Simpulan yang tepat adalah…",
+          "a. Restoran tersebut banyak memiliki ulasan negatif dari pelanggan.",
+          "b. Makanan di restoran tersebut tidak aman dikonsumsi",
+          "c. Restoran tersebut tidak mengikuti standar kebersihan",
+          "d. Makanan di restoran tersebut tidak memiliki cita rasa yang baik",
+          "e. Tidak dapat disimpulkan"
+        ],
+        "explanationLines": [
+          "23. Jawaban : E. Tidak dapat disimpulkan",
+          "Premis 1 = Jika sebuah restoran menggunakan bahan makanan yang segar",
+          "dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan",
+          "yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi",
+          "• P = Restoran menggunakan bahan makanan yang segar dan",
+          "berkualitas serta mengikuti standar kebersihan yang ketat",
+          "• Q = Makanan yang disajikan akan memiliki cita rasa yang baik dan",
+          "aman dikonsumsi",
+          "Premis 2 = Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi,",
+          "maka restoran tersebut akan mendapatkan banyak ulasan positif dari",
+          "pelanggan.",
+          "• Q = Makanan memiliki cita rasa yang baik dan aman dikonsumsi",
+          "• R = Restoran tersebut akan mendapatkan banyak ulasan positif dari",
+          "pelanggan.",
+          "Premis 1 = P → Q",
+          "Premis 2 = Q → R",
+          "Kesimpulan 1 & 2 = P → R",
+          "Premis 3 : Restoran tidak mengikuti standar kebersihan yang ketat ( - P )",
+          "Kesimpulan :",
+          "Premis 1 & 2",
+          "= P → R",
+          "Premis 3",
+          "= - P",
+          "Kesimpulannya = ttds ( E. Tidak dapat disimpulkan )"
+        ]
+      }
+    },
+    {
+      "number": 24,
+      "reason": "Opsi kunci menghilangkan syarat mengikuti pelajaran dan mengerjakan tugas tepat waktu.",
+      "source": {
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "questionLines": [
+          "24. Semua siswa yang secara rajin mengikuti pelajaran dengan baik dan mengerjakan",
+          "tugas tepat waktu akan memperoleh nilai tinggi. Semua siswa yang memperoleh",
+          "nilai tinggi berkesempatan mendapatkan penghargaan akademik. Kesimpulan",
+          "yang tepat adalah…",
+          "a. Semua siswa mendapatkan penghargaan akademik",
+          "b. Semua siswa yang rajin akan memperoleh penghargaan akademik",
+          "c. Sebagian siswa tidak mendapatkan nilai tinggi",
+          "d. Semua siswa mengerjakan tugas tepat waktu",
+          "e. Tidak dapat disimpulkan"
+        ],
+        "explanationLines": [
+          "24. Jawaban : B. Semua siswa yang rajin akan memperoleh penghargaan",
+          "akademik",
+          "Semua – Semua = Semua",
+          "a. Semua siswa mendapatkan penghargaan akademik",
+          "→ Tidak disebut semua siswa rajin, jadi tidak bisa disimpulkan",
+          "b. Semua siswa yang rajin akan memperoleh penghargaan akademik",
+          "→ Siswa rajin → nilai tinggi → penghargaan",
+          "c. Sebagian siswa tidak mendapatkan nilai tinggi",
+          "→ Tidak ada info tentang “sebagian tidak”",
+          "d. Semua siswa mengerjakan tugas tepat waktu",
+          "→ Tidak disebut semua siswa rajin",
+          "e. Tidak dapat disimpulkan",
+          "→ Salah, karena ada kesimpulan yang valid (B)"
+        ]
+      }
+    },
+    {
+      "number": 25,
+      "reason": "Kunci menyimpulkan sebagian wisatawan asing bukan pemegang paspor Belanda, padahal premis tidak menyatakan itu.",
+      "source": {
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "questionLines": [
+          "25. Semua wisatawan asing memiliki paspor.",
+          "Sebagian wisatawan asing berpaspor Belanda.",
+          "Kesimpulannya adalah…",
+          "a. Wisatawan asing yang berpaspor adalah wisatawan Belanda.",
+          "b. Semua wisatawan asing berpaspor Belanda",
+          "c. Yang berpaspor Belanda pasti wisatawan",
+          "d. Sebagian wisatawan asing tidak berpaspor Belanda",
+          "e. Semua wisatawan Belanda berpaspor asing"
+        ],
+        "explanationLines": [
+          "25. Jawaban : D. Sebagian wisatawan asing tidak berpaspor Belanda",
+          "Semua – Sebagian = Sebagian",
+          "a. Wisatawan asing yang berpaspor adalah wisatawan Belanda",
+          "→ Terlalu luas (semua), padahal hanya sebagian",
+          "b. Semua wisatawan asing berpaspor Belanda",
+          "→ Salah, hanya sebagian",
+          "c. Yang berpaspor Belanda pasti wisatawan",
+          "→ Tidak disebut semua pemilik paspor Belanda adalah wisatawan",
+          "d. Sebagian wisatawan asing tidak berpaspor Belanda",
+          "→ kalau hanya sebagian yang Belanda, berarti ada yang bukan",
+          "e. Semua wisatawan Belanda berpaspor asing",
+          "→ Tidak relevan"
+        ]
+      }
+    },
+    {
+      "number": 27,
+      "reason": "Kunci menyimpulkan penerima penghargaan tidak pernah melanggar, sementara premis hanya menyebut tidak sering melanggar.",
+      "source": {
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20
+        ],
+        "questionLines": [
+          "27. Tidak ada karyawan yang sering melanggar aturan perusahaan yang akan",
+          "mendapatkan penghargaan tahunan.",
+          "Setiap karyawan yang mendapatkan penghargaan tahunan memiliki catatan",
+          "kinerja yang baik. Kesimpulan yang tepat adalah…",
+          "a. Semua karyawan memiliki kinerja baik",
+          "b. Karyawan yang melanggar aturan tidak memiliki kinerja baik",
+          "c. Karyawan yang mendapatkan penghargaan tidak pernah melanggar",
+          "aturan",
+          "d. Semua karyawan melanggar aturan",
+          "e. Tidak dapat disimpulkan"
+        ],
+        "explanationLines": [
+          "27. Jawaban : C. Karyawan yang mendapatkan penghargaan tidak pernah",
+          "melanggar aturan",
+          "Pembahasan",
+          "• Premis 1 :",
+          "Tidak ada karyawan yang sering melanggar aturan akan mendapatkan",
+          "penghargaan",
+          "→ artinya: karyawan yang mendapat penghargaan pasti tidak melanggar",
+          "aturan",
+          "• Premis 2 :",
+          "Setiap karyawan yang mendapatkan penghargaan memiliki kinerja yang",
+          "baik",
+          "→ artinya: yang mendapat penghargaan pasti berkinerja baik",
+          "Kesimpulan:",
+          "• Karyawan yang mendapat penghargaan → tidak melanggar aturan",
+          "• Karyawan yang mendapat penghargaan → kinerja baik",
+          "Jawabannya : C. Karyawan yang mendapatkan penghargaan tidak pernah",
+          "melanggar aturan."
+        ]
+      }
+    },
+    {
+      "number": 28,
+      "reason": "Premis hanya menyatakan sebagian makhluk hidup membutuhkan sinar matahari; tidak membuktikan ada pohon yang tidak membutuhkannya.",
+      "source": {
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "questionLines": [
+          "28. Tidak ada pohon yang tidak membutuhkan air. Semua tanaman yang",
+          "membutuhkan air adalah makhluk hidup. Beberapa makhluk hidup membutuhkan",
+          "sinar matahari. Kesimpulannnya adalah…",
+          "a. Semua pohon membutuhkan sinar matahari",
+          "b. Beberapa makhluk hidup adalah pohon",
+          "c. Semua tanaman yang membutuhkan air adalah pohon",
+          "d. Tidak ada pohon yang merupakan makhluk hidup",
+          "e. Beberapa pohon mungkin tidak membutuhkan sinar matahari"
+        ],
+        "explanationLines": [
+          "28. Jawaban : E. Beberapa pohon mungkin tidak membutuhkan sinar matahari",
+          "Penjelasannya :",
+          "• Premis 1 : Tidak ada pohon yang tidak membutuhkan air → artinya semua",
+          "pohon membutuhkan air.",
+          "• Premis 2 : Semua tanaman yang membutuhkan air adalah makhluk hidup →",
+          "berarti yang butuh air pasti makhluk hidup. Karena pohon butuh air → pohon",
+          "termasuk makhluk hidup.",
+          "• Premis 3 : Beberapa makhluk hidup membutuhkan sinar matahari → hanya",
+          "sebagian, tidak semua.",
+          "Sekarang cek opsi:",
+          "a. Semua pohon membutuhkan sinar matahari",
+          "Tidak pasti (tidak semua makhluk hidup butuh matahari)",
+          "b. Beberapa makhluk hidup adalah pohon",
+          "Tidak pasti (tidak ada info “beberapa” pohon secara khusus)",
+          "c. Semua tanaman yang membutuhkan air adalah pohon",
+          "Terbalik (tidak semua tanaman adalah pohon)",
+          "d. Tidak ada pohon yang merupakan makhluk hidup",
+          "Salah (justru pohon adalah makhluk hidup)",
+          "e. Beberapa pohon mungkin tidak membutuhkan sinar matahari",
+          "Benar (karena tidak semua makhluk hidup butuh matahari, maka",
+          "mungkin ada pohon yang tidak butuh sinar matahari)"
+        ]
+      }
+    },
+    {
+      "number": 29,
+      "reason": "Kunci menyimpulkan pasti percaya diri dari premis yang hanya menyebut biasanya; opsi A juga langsung dinyatakan premis.",
+      "source": {
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "questionLines": [
+          "29. Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Seseorang",
+          "yang disiplin selalu rajin berlatih. Orang yang kemampuannya meningkat biasanya",
+          "percaya diri.",
+          "Pernyataan yang tepat adalah …",
+          "a. Orang yang rajin berlatih memiliki kemampuan yang meningkat.",
+          "b. Orang yang memiliki kemampuan yang meningkat pasti disiplin.",
+          "c. Orang yang disiplin memiliki kemampuan yang meningkat.",
+          "d. Orang yang percaya diri pasti rajin berlatih.",
+          "e. Orang yang disiplin pasti percaya diri."
+        ],
+        "explanationLines": [
+          "29. Jawaban : E. Orang yang disiplin pasti percaya diri.",
+          "Premis 1 : P → Q",
+          "Premis 2 : R → P",
+          "Premis 3 : Q → S",
+          "P = Orang yang rajin berlatih",
+          "Q = Kemampuan meningkat",
+          "R = Seseorang disiplin",
+          "S = Percaya diri meningkat",
+          "Simpulkan dulu Premis 1 & 3",
+          "Premis 1 : P → Q",
+          "= Orang yang rajin berlatih pasti memiliki kemampuan",
+          "yang meningkat.",
+          "Premis 3 : Q → S",
+          "= Orang yang kemampuannya meningkat biasanya",
+          "percaya diri.",
+          "Kesimpulan 1 & 3",
+          "= Orang yang rajin berlatih biasanya percaya diri",
+          "Simpulkan Premis 1& 3 dan 2",
+          "Premis 1&3",
+          "= Orang yang rajin berlatih biasanya percaya diri",
+          "Premis 2",
+          "= Seseorang yang disiplin selalu rajin berlatih",
+          "Kesimpulan",
+          "= Seseorang yang disiplin biasanya/pasti percaya diri",
+          "(Jawaban E )"
+        ]
+      }
+    },
+    {
+      "number": 31,
+      "reason": "Opsi C mengulang fakta bahwa pementasan akan berlangsung, dan opsi D merupakan hasil inferensi; jawaban tidak tunggal.",
+      "source": {
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "questionLines": [
+          "31. Dika akan mengadakan latihan teater hari ini jika dua minggu lagi akan",
+          "diselenggarakan pementasan. Jika Dika mengadakan latihan teater hari ini,",
+          "properti panggung akan mulai dipersiapkan. Dua minggu lagi akan di",
+          "selenggarakan pementasan.",
+          "Pernyataan yang tepat adalah …",
+          "a. Dika tidak mengadakan latihan teater hari ini.",
+          "b. Dua minggu lagi tidak akan diselenggarakan pementasan.",
+          "c. Dua minggu lagi akan diselenggarakan pementasan.",
+          "d. Properti panggung akan mulai dipersiapakn",
+          "e. Properti panggung belum dipersiapakan"
+        ],
+        "explanationLines": [
+          "31. Jawaban: D. Properti panggung akan mulai dipersiapkan",
+          "Premis 1 : P → Q",
+          "Premis 2 : Q → R",
+          "Premis 3 : P",
+          "P = Dua minggu lagi akan diselenggarakan pementasan",
+          "Q = Dika mengadakan latihan teater hari ini",
+          "R = Properti panggung dipersiapkan",
+          "Simpulkan dulu Premis 1 dan 2",
+          "Premis 1 : P → Q = Jika dua minggu lagi ada pementasan, maka Dika latihan",
+          "hari ini",
+          "Premis 2 : Q → R = Jika Dika mengadakan latihan teater hari ini, properti",
+          "panggung akan mulai dipersiapkan",
+          "Kesimpulan:",
+          "P → R",
+          "= Jika dua minggu lagi ada pementasan, properti panggung",
+          "akan mulai dipersiapkan",
+          "Simpulkan Premis 1&2 dan 3",
+          "Premis 1&2 : P→R = Jika dua minggu lagi ada pementasan, properti",
+          "panggung",
+          "akan mulai dipersiapkan",
+          "Premis 3 : P",
+          "= Dua minggu lagi ada pementasan",
+          "Kesimpulan : R = Properti panggung akan mulai dipersiapkan (",
+          "Jawaban D)"
+        ]
+      }
+    },
+    {
+      "number": 40,
+      "reason": "Opsi D mengulang premis tentang warna biru yang menenangkan sementara kunci C juga diturunkan dari premis; jawaban tidak tunggal.",
+      "source": {
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          25
+        ],
+        "questionLines": [
+          "40. Semua kendaraan yang dimiliki perusahaan Y berwarna biru. Warna biru adalah",
+          "warna yang menenangkan dan dikaitkan dengan perasaan yang damai. Tidak ada",
+          "mobil yang berwarna biru",
+          "Kesimpulannya adalah…",
+          "a. Perusahaan Y memiliki mobil bukan berwarna biru",
+          "b. Semua mobil di perusahaan Y berwarna biru",
+          "c. Tidak ada mobil yang dimiliki oleh perusahaan Y",
+          "d. Warna biru adalah warna yang menenangkan",
+          "e. Perusahaan Y mungkin mempunyai mobil warna biru"
+        ],
+        "explanationLines": [
+          "40. Jawaban : C. Tidak ada mobil yang dimiliki oleh perusahaan Y.",
+          "1) Semua kendaraan yang dimiliki perusahaan Y berwarna biru.",
+          "▪ Kendaraan perusahaan Y → berwarna biru.",
+          "2) Warna biru adalah warna yang menenangkan dan dikaitkan dengan",
+          "perasaan yang damai.",
+          "▪ Ini hanya informasi tambahan dan tidak berpengaruh pada",
+          "hubungan kendaraan dan mobil.",
+          "3) Tidak ada mobil yang berwarna biru.",
+          "▪ Mobil → bukan berwarna biru.",
+          "Analisis",
+          "•",
+          "Jika semua kendaraan perusahaan Y berwarna biru, sedangkan tidak ada",
+          "mobil yang berwarna biru, maka Tidak ada mobil yang dimiliki oleh perusahaan",
+          "Y"
+        ]
+      }
     }
   ],
   "items": [
@@ -97,7 +558,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-002",
@@ -126,7 +587,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-004",
@@ -156,7 +617,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-005",
@@ -185,7 +646,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-006",
@@ -215,7 +676,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-007",
@@ -245,7 +706,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-008",
@@ -274,7 +735,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-009",
@@ -303,7 +764,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-010",
@@ -332,7 +793,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-011",
@@ -362,7 +823,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-012",
@@ -391,7 +852,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-013",
@@ -420,7 +881,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-014",
@@ -450,7 +911,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-015",
@@ -479,7 +940,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-016",
@@ -509,7 +970,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-017",
@@ -538,7 +999,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-018",
@@ -567,37 +1028,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-019",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur, biasanya mampu memahami materi pelajaran dengan lebih mendalam. Orang yang mampu memahami materi pelajaran dengan lebih mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan. Berdasarkan pernyataan tersebut, manakah kesimpulan yang tepat?",
-      "pilihan": {
-        "A": "Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan",
-        "B": "Semua orang memperoleh hasil ujian yang memuaskan",
-        "C": "Seseorang yang tidak mengatur waktu tidak akan lulus ujian",
-        "D": "Hanya orang tertentu yang bisa memahami materi",
-        "E": "Tidak dapat disimpulkan"
-      },
-      "jawaban": "A",
-      "pembahasan": "Jawaban : A. Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan Pembahasan Premis 1 = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur, biasanya mampu memahami materi pelajaran dengan lebih mendalam. • P = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur • Q = Konsisten dalam menjalankan jadwal yang telah dibuat biasanya mampu memahami materi pelajaran dengan lebih mendalam. Premis 2 = Orang yang mampu memahami materi pelajaran dengan lebih mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan • Q = Orang yang mampu memahami materi pelajaran dengan lebih mendalam • R = Cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan = P → R ( Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan )",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          4
-        ],
-        "explanationPages": [
-          16,
-          17
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-020",
@@ -626,37 +1057,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-021",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di laksanakan. Jika laporan kegiatan telah di serahkan, honor karyawan dibayarkan. Honor karyawan tidak dibayarkan. Simpulan yang tepat adalah…",
-      "pilihan": {
-        "A": "Laporan kegiatan belum diserahkan",
-        "B": "Kegiatan telah dilaksanakan",
-        "C": "Karyawan menerima honor",
-        "D": "Kegiatan belum dilaksanakan",
-        "E": "Semua karyawan tidak membuat laporan"
-      },
-      "jawaban": "D",
-      "pembahasan": "Jawaban : D. Kegiatan belum/tidak dilaksanakan Pembahasan Premis 1 = Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di laksanakan. ( Jika kegiatan telah di laksanakan, maka pimpinan meminta karyawan menyerahkan laporan kegiatan ) • P = Kegiatan telah di laksanakan • Q = Karyawan menyerahkan laporan kegiatan Premis 2 = Laporan kegiatan telah di serahkan, honor karyawan dibayarkan. • Q = Laporan kegiatann di serahkan • R = Honor Karyawan dibayarkan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Honor karyawan tidak dibayarkan ( - R ) Kesimpulan : Premis 1&2 = P → R Premis 3 = - R Kesimpulannya = - P ( D. Kegiatan belum/tidak dilaksanakan )",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          5
-        ],
-        "explanationPages": [
-          17,
-          18
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-022",
@@ -685,96 +1086,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-023",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi. Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. Dalam beberapa waktu terakhir, restoran tidak mengikuti standar kebersihan yang ketat. Simpulan yang tepat adalah…",
-      "pilihan": {
-        "A": "Restoran tersebut banyak memiliki ulasan negatif dari pelanggan.",
-        "B": "Makanan di restoran tersebut tidak aman dikonsumsi",
-        "C": "Restoran tersebut tidak mengikuti standar kebersihan",
-        "D": "Makanan di restoran tersebut tidak memiliki cita rasa yang baik",
-        "E": "Tidak dapat disimpulkan"
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan Premis 1 = Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi • P = Restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat • Q = Makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi Premis 2 = Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. • Q = Makanan memiliki cita rasa yang baik dan aman dikonsumsi • R = Restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Restoran tidak mengikuti standar kebersihan yang ketat ( - P ) Kesimpulan : Premis 1 & 2 = P → R Premis 3 = - P Kesimpulannya = ttds ( E. Tidak dapat disimpulkan )",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          5
-        ],
-        "explanationPages": [
-          18,
-          19
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-024",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Semua siswa yang secara rajin mengikuti pelajaran dengan baik dan mengerjakan tugas tepat waktu akan memperoleh nilai tinggi. Semua siswa yang memperoleh nilai tinggi berkesempatan mendapatkan penghargaan akademik. Kesimpulan yang tepat adalah…",
-      "pilihan": {
-        "A": "Semua siswa mendapatkan penghargaan akademik",
-        "B": "Semua siswa yang rajin akan memperoleh penghargaan akademik",
-        "C": "Sebagian siswa tidak mendapatkan nilai tinggi",
-        "D": "Semua siswa mengerjakan tugas tepat waktu",
-        "E": "Tidak dapat disimpulkan"
-      },
-      "jawaban": "B",
-      "pembahasan": "Jawaban : B. Semua siswa yang rajin akan memperoleh penghargaan akademik Semua – Semua = Semua a. Semua siswa mendapatkan penghargaan akademik → Tidak disebut semua siswa rajin, jadi tidak bisa disimpulkan b. Semua siswa yang rajin akan memperoleh penghargaan akademik → Siswa rajin → nilai tinggi → penghargaan c. Sebagian siswa tidak mendapatkan nilai tinggi → Tidak ada info tentang “sebagian tidak” d. Semua siswa mengerjakan tugas tepat waktu → Tidak disebut semua siswa rajin e. Tidak dapat disimpulkan → Salah, karena ada kesimpulan yang valid (B)",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          6
-        ],
-        "explanationPages": [
-          19
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-025",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Semua wisatawan asing memiliki paspor. Sebagian wisatawan asing berpaspor Belanda. Kesimpulannya adalah…",
-      "pilihan": {
-        "A": "Wisatawan asing yang berpaspor adalah wisatawan Belanda.",
-        "B": "Semua wisatawan asing berpaspor Belanda",
-        "C": "Yang berpaspor Belanda pasti wisatawan",
-        "D": "Sebagian wisatawan asing tidak berpaspor Belanda",
-        "E": "Semua wisatawan Belanda berpaspor asing"
-      },
-      "jawaban": "D",
-      "pembahasan": "Jawaban : D. Sebagian wisatawan asing tidak berpaspor Belanda Semua – Sebagian = Sebagian a. Wisatawan asing yang berpaspor adalah wisatawan Belanda → Terlalu luas (semua), padahal hanya sebagian b. Semua wisatawan asing berpaspor Belanda → Salah, hanya sebagian c. Yang berpaspor Belanda pasti wisatawan → Tidak disebut semua pemilik paspor Belanda adalah wisatawan d. Sebagian wisatawan asing tidak berpaspor Belanda → kalau hanya sebagian yang Belanda, berarti ada yang bukan e. Semua wisatawan Belanda berpaspor asing → Tidak relevan",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          6
-        ],
-        "explanationPages": [
-          19,
-          20
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-026",
@@ -803,96 +1115,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-027",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Tidak ada karyawan yang sering melanggar aturan perusahaan yang akan mendapatkan penghargaan tahunan. Setiap karyawan yang mendapatkan penghargaan tahunan memiliki catatan kinerja yang baik. Kesimpulan yang tepat adalah…",
-      "pilihan": {
-        "A": "Semua karyawan memiliki kinerja baik",
-        "B": "Karyawan yang melanggar aturan tidak memiliki kinerja baik",
-        "C": "Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan",
-        "D": "Semua karyawan melanggar aturan",
-        "E": "Tidak dapat disimpulkan"
-      },
-      "jawaban": "C",
-      "pembahasan": "Jawaban : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan Pembahasan • Premis 1 : Tidak ada karyawan yang sering melanggar aturan akan mendapatkan penghargaan → artinya: karyawan yang mendapat penghargaan pasti tidak melanggar aturan • Premis 2 : Setiap karyawan yang mendapatkan penghargaan memiliki kinerja yang baik → artinya: yang mendapat penghargaan pasti berkinerja baik Kesimpulan: • Karyawan yang mendapat penghargaan → tidak melanggar aturan • Karyawan yang mendapat penghargaan → kinerja baik Jawabannya : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          6
-        ],
-        "explanationPages": [
-          20
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-028",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Tidak ada pohon yang tidak membutuhkan air. Semua tanaman yang membutuhkan air adalah makhluk hidup. Beberapa makhluk hidup membutuhkan sinar matahari. Kesimpulannnya adalah…",
-      "pilihan": {
-        "A": "Semua pohon membutuhkan sinar matahari",
-        "B": "Beberapa makhluk hidup adalah pohon",
-        "C": "Semua tanaman yang membutuhkan air adalah pohon",
-        "D": "Tidak ada pohon yang merupakan makhluk hidup",
-        "E": "Beberapa pohon mungkin tidak membutuhkan sinar matahari"
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban : E. Beberapa pohon mungkin tidak membutuhkan sinar matahari Penjelasannya : • Premis 1 : Tidak ada pohon yang tidak membutuhkan air → artinya semua pohon membutuhkan air. • Premis 2 : Semua tanaman yang membutuhkan air adalah makhluk hidup → berarti yang butuh air pasti makhluk hidup. Karena pohon butuh air → pohon termasuk makhluk hidup. • Premis 3 : Beberapa makhluk hidup membutuhkan sinar matahari → hanya sebagian, tidak semua. Sekarang cek opsi: a. Semua pohon membutuhkan sinar matahari Tidak pasti (tidak semua makhluk hidup butuh matahari) b. Beberapa makhluk hidup adalah pohon Tidak pasti (tidak ada info “beberapa” pohon secara khusus) c. Semua tanaman yang membutuhkan air adalah pohon Terbalik (tidak semua tanaman adalah pohon) d. Tidak ada pohon yang merupakan makhluk hidup Salah (justru pohon adalah makhluk hidup) e. Beberapa pohon mungkin tidak membutuhkan sinar matahari Benar (karena tidak semua makhluk hidup butuh matahari, maka mungkin ada pohon yang tidak butuh sinar matahari)",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          6
-        ],
-        "explanationPages": [
-          20,
-          21
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-029",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Seseorang yang disiplin selalu rajin berlatih. Orang yang kemampuannya meningkat biasanya percaya diri. Pernyataan yang tepat adalah …",
-      "pilihan": {
-        "A": "Orang yang rajin berlatih memiliki kemampuan yang meningkat.",
-        "B": "Orang yang memiliki kemampuan yang meningkat pasti disiplin.",
-        "C": "Orang yang disiplin memiliki kemampuan yang meningkat.",
-        "D": "Orang yang percaya diri pasti rajin berlatih.",
-        "E": "Orang yang disiplin pasti percaya diri."
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban : E. Orang yang disiplin pasti percaya diri. Premis 1 : P → Q Premis 2 : R → P Premis 3 : Q → S P = Orang yang rajin berlatih Q = Kemampuan meningkat R = Seseorang disiplin S = Percaya diri meningkat Simpulkan dulu Premis 1 & 3 Premis 1 : P → Q = Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Premis 3 : Q → S = Orang yang kemampuannya meningkat biasanya percaya diri. Kesimpulan 1 & 3 = Orang yang rajin berlatih biasanya percaya diri Simpulkan Premis 1& 3 dan 2 Premis 1&3 = Orang yang rajin berlatih biasanya percaya diri Premis 2 = Seseorang yang disiplin selalu rajin berlatih Kesimpulan = Seseorang yang disiplin biasanya/pasti percaya diri (Jawaban E )",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          7
-        ],
-        "explanationPages": [
-          21,
-          22
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-030",
@@ -921,37 +1144,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-031",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Dika akan mengadakan latihan teater hari ini jika dua minggu lagi akan diselenggarakan pementasan. Jika Dika mengadakan latihan teater hari ini, properti panggung akan mulai dipersiapkan. Dua minggu lagi akan di selenggarakan pementasan. Pernyataan yang tepat adalah …",
-      "pilihan": {
-        "A": "Dika tidak mengadakan latihan teater hari ini.",
-        "B": "Dua minggu lagi tidak akan diselenggarakan pementasan.",
-        "C": "Dua minggu lagi akan diselenggarakan pementasan.",
-        "D": "Properti panggung akan mulai dipersiapakn",
-        "E": "Properti panggung belum dipersiapakan"
-      },
-      "jawaban": "D",
-      "pembahasan": "Jawaban: D. Properti panggung akan mulai dipersiapkan Premis 1 : P → Q Premis 2 : Q → R Premis 3 : P P = Dua minggu lagi akan diselenggarakan pementasan Q = Dika mengadakan latihan teater hari ini R = Properti panggung dipersiapkan Simpulkan dulu Premis 1 dan 2 Premis 1 : P → Q = Jika dua minggu lagi ada pementasan, maka Dika latihan hari ini Premis 2 : Q → R = Jika Dika mengadakan latihan teater hari ini, properti panggung akan mulai dipersiapkan Kesimpulan: P → R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Simpulkan Premis 1&2 dan 3 Premis 1&2 : P→R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Premis 3 : P = Dua minggu lagi ada pementasan Kesimpulan : R = Properti panggung akan mulai dipersiapkan ( Jawaban D)",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          7
-        ],
-        "explanationPages": [
-          22,
-          23
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-032",
@@ -980,7 +1173,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-033",
@@ -1011,7 +1204,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-034",
@@ -1040,7 +1233,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-035",
@@ -1069,7 +1262,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-036",
@@ -1098,7 +1291,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-037",
@@ -1128,7 +1321,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-038",
@@ -1158,7 +1351,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-039",
@@ -1187,36 +1380,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-silogisme-040",
-      "kategori": "TIU",
-      "subkategori": "Silogisme",
-      "pertanyaan": "Semua kendaraan yang dimiliki perusahaan Y berwarna biru. Warna biru adalah warna yang menenangkan dan dikaitkan dengan perasaan yang damai. Tidak ada mobil yang berwarna biru Kesimpulannya adalah…",
-      "pilihan": {
-        "A": "Perusahaan Y memiliki mobil bukan berwarna biru",
-        "B": "Semua mobil di perusahaan Y berwarna biru",
-        "C": "Tidak ada mobil yang dimiliki oleh perusahaan Y",
-        "D": "Warna biru adalah warna yang menenangkan",
-        "E": "Perusahaan Y mungkin mempunyai mobil warna biru"
-      },
-      "jawaban": "C",
-      "pembahasan": "Jawaban : C. Tidak ada mobil yang dimiliki oleh perusahaan Y. 1) Semua kendaraan yang dimiliki perusahaan Y berwarna biru. ▪ Kendaraan perusahaan Y → berwarna biru. 2) Warna biru adalah warna yang menenangkan dan dikaitkan dengan perasaan yang damai. ▪ Ini hanya informasi tambahan dan tidak berpengaruh pada hubungan kendaraan dan mobil. 3) Tidak ada mobil yang berwarna biru. ▪ Mobil → bukan berwarna biru. Analisis • Jika semua kendaraan perusahaan Y berwarna biru, sedangkan tidak ada mobil yang berwarna biru, maka Tidak ada mobil yang dimiliki oleh perusahaan Y",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/5 - SILOGISME.pdf",
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          25
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-041",
@@ -1245,7 +1409,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-042",
@@ -1274,7 +1438,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-silogisme-043",
@@ -1304,7 +1468,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     }
   ]
 }

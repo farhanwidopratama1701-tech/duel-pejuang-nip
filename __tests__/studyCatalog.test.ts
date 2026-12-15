@@ -127,9 +127,9 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(5392);
-    expect(manifest.total).toBe(5392);
-    expect(manifest.counts).toEqual({ TWK: 1435, TIU: 1922, TKP: 2035 });
+    expect(playable.length).toBe(5424);
+    expect(manifest.total).toBe(5424);
+    expect(manifest.counts).toEqual({ TWK: 1435, TIU: 1954, TKP: 2035 });
     expect(extra.length).toBe(323);
     const optimasiBiayaQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/7 - OPTIMASI BIAYA.pdf'
@@ -147,11 +147,22 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     expect(kecukupanDataQuestions.find((question) => question.id.endsWith('-024'))?.pembahasan).toContain(
       '(12 ( 85 )+𝑛 ( 75))/(12+𝑛)'
     );
+    const silogismeQuestions = playable.filter(
+      (question) => question.source?.pdf === 'TIU/5 - SILOGISME.pdf'
+    );
+    expect(silogismeQuestions).toHaveLength(32);
+    expect(
+      silogismeQuestions.some((question) =>
+        ['003', '019', '021', '023', '024', '025', '027', '028', '029', '031', '040'].some((number) =>
+          question.id.endsWith(`-${number}`)
+        )
+      )
+    ).toBe(false);
     expect(getStudySourceCollections(playable)).toEqual([
       {
         id: 'cpns-by-yudi',
         title: 'CPNS by Yudi',
-        questionCount: 373,
+        questionCount: 405,
         topics: [
           'TIU · Analogi',
           'TIU · Hitung Cepat',
@@ -159,19 +170,21 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
           'TIU · Optimasi Biaya',
           'TIU · Penalaran Induktif',
           'TIU · Perbandingan Kuantitatif',
+          'TIU · Silogisme',
           'TWK · Nasionalisme',
         ],
         models: [
           {
             id: 'model-baru',
             title: 'Model Baru',
-            questionCount: 278,
+            questionCount: 310,
             topics: [
               'TIU · Hitung Cepat',
               'TIU · Kecukupan Data',
               'TIU · Optimasi Biaya',
               'TIU · Penalaran Induktif',
               'TIU · Perbandingan Kuantitatif',
+              'TIU · Silogisme',
               'TWK · Nasionalisme',
             ],
           },
@@ -190,7 +203,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
     expect(twkPack.length).toBe(1435);
-    expect(tiuPack.length).toBe(1922);
+    expect(tiuPack.length).toBe(1954);
     expect(tkpPack.length).toBe(2035);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
 
@@ -204,7 +217,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
     const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
-    expect(countQuestionsForCard(tiuCard, combined)).toBe(1922);
+    expect(countQuestionsForCard(tiuCard, combined)).toBe(1954);
     expect(countQuestionsForCard(twkCard, combined)).toBe(1435);
     expect(countQuestionsForCard(tkpCard, combined)).toBe(2035);
     expect(countQuestionsForCard(stanCard, combined)).toBe(22);
