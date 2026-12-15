@@ -14,8 +14,8 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 52,
-    "excludedQuestions": 42,
+    "questions": 59,
+    "excludedQuestions": 35,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
@@ -105,260 +105,6 @@
           "49. Jawaban : A. 29",
           "• Pola : A² : B² = C",
           "• 9² : 3² = 9"
-        ]
-      }
-    },
-    {
-      "number": 56,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "56. Perhatikan tabel berikut",
-          "6",
-          "7",
-          "X",
-          "2",
-          "9",
-          "83",
-          "8",
-          "5",
-          "33",
-          "Nilai X adalah…",
-          "a. 55",
-          "d. 70",
-          "b. 60",
-          "e. 76",
-          "c. 68"
-        ],
-        "explanationLines": [
-          "56. Jawaban : A. 55",
-          "• Pola : B² + A = C",
-          "7² + 6 = 55"
-        ]
-      }
-    },
-    {
-      "number": 57,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "57. Lengkapi kotak yang kosong !",
-          "4",
-          "5",
-          "41",
-          "8",
-          "X",
-          "100",
-          "7",
-          "3",
-          "58",
-          "Nilai X adalah…",
-          "a. 5",
-          "d. 8",
-          "b. 6",
-          "e. 9",
-          "c. 7"
-        ],
-        "explanationLines": [
-          "57. Jawaban : B. 6",
-          "• Pola : A² + B² = C",
-          "8² + B² = 100 , Nilai B = 6"
-        ]
-      }
-    },
-    {
-      "number": 58,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "58. Perhatikan tabel berikut",
-          "8",
-          "7",
-          "15",
-          "6",
-          "2",
-          "32",
-          "8",
-          "5",
-          "X",
-          "Nilai X adalah…",
-          "a. 28",
-          "d. 40",
-          "b. 33",
-          "e. 43",
-          "c. 39"
-        ],
-        "explanationLines": [
-          "58. Jawaban : C. 39",
-          "• Pola : A² - B² = C",
-          "8² - 5² = 39"
-        ]
-      }
-    },
-    {
-      "number": 59,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "59. Perhatikan tabel berikut",
-          "12",
-          "16",
-          "5",
-          "7",
-          "14",
-          "3",
-          "X",
-          "208",
-          "10",
-          "Nilai X adalah…",
-          "a. 55",
-          "d. 70",
-          "b. 60",
-          "e. 72",
-          "c. 68"
-        ],
-        "explanationLines": [
-          "59. Jawaban : E. 72",
-          "• Pola Menurun : ( A x B ) - A = C",
-          "( 12 x 7 ) – 12 = 72"
-        ]
-      }
-    },
-    {
-      "number": 60,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "60. Perhatikan tabel berikut",
-          "9",
-          "-7",
-          "32",
-          "-9",
-          "3",
-          "28",
-          "0",
-          "-4",
-          "X",
-          "Nilai X adalah…",
-          "a. 40",
-          "d. 70",
-          "b. 45",
-          "e. 60",
-          "c. 50"
-        ],
-        "explanationLines": [
-          "60. Jawaban : E. 60",
-          "• Pola Menurun : A + B = C",
-          "32 + 28 = 60"
-        ]
-      }
-    },
-    {
-      "number": 61,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "61. Perhatikan tabel berikut",
-          "20",
-          "60",
-          "30",
-          "10",
-          "0",
-          "6",
-          "15",
-          "30",
-          "X",
-          "Nilai X adalah…",
-          "a. 12",
-          "d. 18",
-          "b. 14",
-          "e. 20",
-          "c. 16"
-        ],
-        "explanationLines": [
-          "61. Jawaban : D. 18",
-          "• Pola Menurun :",
-          "𝐴+𝐵",
-          "2 = C",
-          "30+6",
-          "2 = 18"
-        ]
-      }
-    },
-    {
-      "number": 62,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          9,
-          10
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "62. Perhatikan tabel berikut",
-          "5",
-          "20",
-          "50",
-          "15",
-          "2",
-          "X",
-          "10",
-          "0",
-          "0",
-          "Nilai X adalah…",
-          "a. 15",
-          "d. 12",
-          "b. 14",
-          "e. 11",
-          "c. 13",
-          "DERET ANGKA ( Model Tabel )"
-        ],
-        "explanationLines": [
-          "62. Jawaban : A. 15",
-          "• Pola Samping :",
-          "𝐴 𝑥 𝐵",
-          "2 = C",
-          "15 𝑥 2",
-          "2",
-          "= 15"
         ]
       }
     },
@@ -3301,6 +3047,209 @@
         "pdf": "TIU/3 - POLA BILANGAN.pdf",
         "questionPages": [
           8
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-056",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n6 | 7 | X\n2 | 9 | 83\n8 | 5 | 33\nNilai X adalah…",
+      "pilihan": {
+        "A": "55",
+        "B": "60",
+        "C": "68",
+        "D": "70",
+        "E": "76"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 55 • Pola : B² + A = C 7² + 6 = 55",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-057",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\n4 | 5 | 41\n8 | X | 100\n7 | 3 | 58\nNilai X adalah…",
+      "pilihan": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 6 • Pola : A² + B² = C 8² + B² = 100 , Nilai B = 6",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-058",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n8 | 7 | 15\n6 | 2 | 32\n8 | 5 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "28",
+        "B": "33",
+        "C": "39",
+        "D": "40",
+        "E": "43"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 39 • Pola : A² - B² = C 8² - 5² = 39",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-059",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n12 | 16 | 5\n7 | 14 | 3\nX | 208 | 10\nNilai X adalah…",
+      "pilihan": {
+        "A": "55",
+        "B": "60",
+        "C": "68",
+        "D": "70",
+        "E": "72"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 72 • Pola Menurun : ( A x B ) - A = C ( 12 x 7 ) – 12 = 72",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-060",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n9 | -7 | 32\n-9 | 3 | 28\n0 | -4 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "40",
+        "B": "45",
+        "C": "50",
+        "D": "70",
+        "E": "60"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 60 • Pola Menurun : A + B = C 32 + 28 = 60",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-061",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n20 | 60 | 30\n10 | 0 | 6\n15 | 30 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "18",
+        "E": "20"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 18 • Pola Menurun : 𝐴+𝐵 2 = C 30+6 2 = 18",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-062",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n5 | 20 | 50\n15 | 2 | X\n10 | 0 | 0\nNilai X adalah…",
+      "pilihan": {
+        "A": "15",
+        "B": "14",
+        "C": "13 DERET ANGKA ( Model Tabel )",
+        "D": "12",
+        "E": "11"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 15 • Pola Samping : 𝐴 𝑥 𝐵 2 = C 15 𝑥 2 2 = 15",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          9
         ],
         "explanationPages": [
           22
