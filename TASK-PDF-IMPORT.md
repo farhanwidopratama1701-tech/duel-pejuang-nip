@@ -105,6 +105,21 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Kolek
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.json`. Koleksi CPNS by Yudi sekarang mencakup 220 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, dan 20 TIU Perbandingan Kuantitatif. Bank seed menjadi 5.239 soal dengan kategori TWK 1.435, TIU 1.769, dan TKP 2.035.
 
+## Status Batch TIU Penalaran Induktif
+
+- [x] Ekstrak 65 soal beserta kunci dan pembahasan dari PDF `9 - PENALARAN INDUKTIF.pdf`.
+- [x] Validasi urutan 1-65, lima opsi, kunci A-E, dan pembahasan yang dapat diparse.
+- [x] Simpan halaman soal dan pembahasan sebagai provenance sumber.
+- [x] Klasifikasikan sebagai Model Baru berdasarkan folder sumber TIU di luar folder `MODEL LAMA`.
+- [x] Pemeriksaan kandidat duplikasi terhadap bank menghasilkan 0 kandidat.
+- [x] Masukkan 65 soal ke bank TIU dan bangun ulang 17 shard pada target 5.000 soal per modul.
+- [x] Jalankan validator strict, ESLint, TypeScript, production build, dan tes fokus.
+- [x] Verifikasi alur pencarian dan filter Model Baru melalui E2E desktop dan mobile.
+- [ ] E2E alur Ruang Belajar penuh masih gagal kemudian saat memuat shard PPPK Teknis Pendidikan; tes fokus Yudi lulus.
+- [ ] Review manusia atas isi, kunci, dan pembahasan.
+
+Ekstraksi staging tersedia di `data/import-staging/tiu-penalaran-induktif.json`. Koleksi CPNS by Yudi sekarang mencakup 285 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, dan 65 TIU Penalaran Induktif. Model Baru berisi 190 soal dan Model Lama 95 soal. Bank seed menjadi 5.304 soal dengan kategori TWK 1.435, TIU 1.834, dan TKP 2.035.
+
 ## Struktur Rumah Koleksi CPNS by Yudi
 
 - [x] Pertahankan satu kartu induk `CPNS by Yudi` di direktori Ruang Belajar.

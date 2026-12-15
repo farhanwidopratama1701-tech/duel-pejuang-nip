@@ -98905,5 +98905,1873 @@
       "modelId": "model-baru"
     },
     "reviewStatus": "pending"
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-001",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Tiga warung makan mulai menyediakan pembayaran QRIS bulan lalu. Bulan ini, omzet ketiganya naik sekitar 20%. Dua warung lain yang hanya menerima tunai memiliki omzet yang tetap. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Pembayaran QRIS kemungkinan membantu menaikkan omzet warung makan",
+      "B": "Semua pembeli pasti tidak pernah membawa uang tunai lagi",
+      "C": "Warung yang menerima tunai pasti akan segera bangkrut",
+      "D": "Harga makanan di ketiga warung QRIS jauh lebih murah",
+      "E": "Pemilik warung tunai tidak ramah melayani pembeli"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. Pembayaran QRIS kemungkinan membantu menaikkan omzet warung makan. Pembahasan : A. Benar. Omzet ketiga warung naik sekitar 20% setelah menyediakan QRIS, sehingga QRIS mungkin ikut membantu. B. Soal tidak menjelaskan kebiasaan pembeli membawa uang tunai. C. Omzet yang tetap belum cukup untuk menyimpulkan warung akan bangkrut. D. Soal tidak membandingkan harga makanan antarwarung. E. Soal tidak membahas keramahan pemilik warung.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        26
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-002",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Empat kelas di sebuah sekolah rutin mengadakan membaca buku 15 menit sebelum pelajaran dimulai. Setelah satu semester, nilai bahasa Indonesia keempat kelas tersebut meningkat. Dua kelas lain yang tidak menerapkan kegiatan itu tidak mengalami kenaikan nilai. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Guru bahasa Indonesia di dua kelas lainnya kurang kompeten",
+      "B": "Rutinitas membaca 15 menit kemungkinan ikut meningkatkan nilai bahasa Indonesia",
+      "C": "Siswa di keempat kelas tersebut pasti gemar membaca semua jenis buku",
+      "D": "Nilai mata pelajaran matematika di keempat kelas itu juga pasti naik",
+      "E": "Membaca buku lebih dari 15 menit akan membuat siswa bosan belajar"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Rutinitas membaca 15 menit kemungkinan ikut meningkatkan nilai bahasa Indonesia. Pembahasan : A. Soal tidak memberikan informasi tentang kompetensi guru. B. Benar. Nilai meningkat di kelas yang rutin membaca dan tetap di kelas pembanding. Ini mendukung kemungkinan bahwa kegiatan membaca ikut membantu. C. Rutinitas membaca tidak menunjukkan bahwa semua siswa menyukai semua jenis buku. D. Soal hanya membahas nilai bahasa Indonesia. E. Soal tidak membahas dampak membaca lebih dari 15 menit.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        26
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-003",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Empat tim futsal mulai berlatih fisik tambahan dua kali seminggu. Dalam turnamen bulan berikutnya, keempat tim tersebut lolos ke babak semifinal. Dua tim yang tidak menambah latihan fisik gugur di penyisihan grup. Kesimpulan yang paling mungkin salah adalah...",
+    "pilihan": {
+      "A": "Latihan fisik tambahan kemungkinan berperan dalam performa keempat tim di turnamen",
+      "B": "Pemain dari dua tim yang gugur pasti tidak pernah berlatih sama sekali sepanjang tahun",
+      "C": "Keempat tim yang menambah latihan fisik sama-sama melaju sampai semifinal",
+      "D": "Hasil turnamen dipengaruhi oleh banyak faktor selain jadwal latihan fisik PENALARAN INDUKTIF TIU – SKD CPNS",
+      "E": "Latihan tambahan pada kelompok tertentu diikuti hasil yang lebih baik dibanding kelompok pembanding"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Pemain dari dua tim yang gugur pasti tidak pernah berlatih sama sekali sepanjang tahun. Pembahasan : A. Lolosnya keempat tim mendukung kemungkinan bahwa latihan tambahan ikut membantu performa mereka. B. Benar sebagai jawaban. Dua tim itu hanya disebut tidak menambah latihan fisik. Mereka masih mungkin menjalani latihan rutin. C. Soal menyebut keempat tim yang menambah latihan lolos ke semifinal. D. Strategi dan kemampuan lawan juga bisa memengaruhi hasil turnamen. E. Tim yang menambah latihan mencapai semifinal, sedangkan tim pembanding gugur di penyisihan. PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        1,
+        2
+      ],
+      "explanationPages": [
+        26,
+        27
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-004",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah kedai minuman menambah pilihan ukuran gelas besar dan kecil. Sejak saat itu, jumlah transaksi harian meningkat 10%. Kedai tetangga yang hanya punya satu ukuran gelas tidak mengalami kenaikan transaksi. Kesimpulan yang paling mungkin salah adalah...",
+    "pilihan": {
+      "A": "Variasi ukuran gelas kemungkinan ikut mendorong kenaikan jumlah transaksi",
+      "B": "Seluruh pelanggan di kota tersebut pasti hanya membeli minuman berukuran besar",
+      "C": "Kedai dengan satu ukuran gelas tidak mencatat kenaikan transaksi pada periode tersebut",
+      "D": "Penambahan variasi ukuran bisa saja menjadi salah satu pemicu kenaikan transaksi",
+      "E": "Kenaikan transaksi 10% terjadi setelah variasi ukuran gelas diperkenalkan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Seluruh pelanggan di kota tersebut pasti hanya membeli minuman berukuran besar. Pembahasan : A. Kenaikan transaksi mendukung kemungkinan bahwa variasi ukuran ikut menarik pembeli. B. Benar sebagai jawaban. Data transaksi satu kedai tidak menunjukkan pilihan ukuran seluruh pelanggan di kota. C. Soal menyebut transaksi kedai dengan satu ukuran gelas tidak meningkat. D. Pilihan ukuran bisa menjadi salah satu alasan pelanggan melakukan pembelian. E. Soal menyebut transaksi naik 10% setelah pilihan ukuran ditambah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        27
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-005",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah kafe mengganti kemasan gelas plastiknya dengan gelas berdesain estetik sejak awal tahun. Dalam tiga bulan, jumlah unggahan foto pelanggan di media sosial kafe naik dua kali lipat dibanding tahun lalu saat masih memakai gelas polos. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Rasa kopi di kafe tersebut berubah menjadi jauh lebih enak",
+      "B": "Desain gelas baru kemungkinan mendorong pelanggan lebih sering mengunggah foto",
+      "C": "Semua pengunjung kafe datang hanya untuk berfoto tanpa membeli minuman",
+      "D": "Kafe lain yang memakai gelas polos tidak memiliki pelanggan sama sekali",
+      "E": "Harga minuman di kafe tersebut turun drastis sejak awal tahun"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Desain gelas baru kemungkinan mendorong pelanggan lebih sering mengunggah foto. Pembahasan : A. Soal tidak membahas perubahan rasa kopi. B. Benar. Jumlah unggahan foto menjadi dua kali lipat setelah desain gelas diganti. Desain baru mungkin ikut mendorong kenaikan itu. C. Unggahan foto tidak menunjukkan tujuan semua pengunjung. D. Soal tidak memberikan data pelanggan kafe lain. E. Soal tidak menyebut perubahan harga minuman.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        27
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-006",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Enam halte bus memasang papan jadwal kedatangan digital. Setelah tiga bulan, keluhan penumpang soal ketidakpastian waktu tunggu di enam halte itu turun drastis. Tiga halte tanpa papan digital masih menerima banyak keluhan serupa. Kesimpulan yang paling mungkin salah adalah...",
+    "pilihan": {
+      "A": "Papan jadwal digital kemungkinan membantu mengurangi keluhan ketidakpastian waktu tunggu",
+      "B": "Bus di enam halte tersebut pasti tidak pernah mengalami macet di jalan raya PENALARAN INDUKTIF TIU – SKD CPNS",
+      "C": "Keluhan penumpang di halte tanpa papan digital masih tinggi selama periode tersebut",
+      "D": "Informasi jadwal yang lebih jelas dapat memengaruhi persepsi waktu tunggu penumpang",
+      "E": "Penurunan keluhan terjadi pada halte yang dipasangi papan jadwal digital"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Bus di enam halte tersebut pasti tidak pernah mengalami macet di jalan raya. Pembahasan : A. Keluhan berkurang setelah papan digital dipasang, sehingga papan itu mungkin ikut membantu. B. Benar sebagai jawaban. Keluhan yang berkurang tidak menunjukkan bahwa bus bebas dari kemacetan. C. Soal menyebut halte tanpa papan digital masih menerima banyak keluhan. D. Jadwal yang lebih jelas bisa mengurangi ketidakpastian saat menunggu. E. Penurunan keluhan memang terjadi di enam halte yang memasang papan digital.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        2,
+        3
+      ],
+      "explanationPages": [
+        27
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-007",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Tiga perpustakaan desa menyediakan pojok baca anak dengan koleksi buku bergambar baru. Setelah dua bulan, rata-rata kunjungan anak di ketiga perpustakaan naik sekitar 30%. Dua perpustakaan desa lain yang tidak menambah koleksi buku anak jumlah kunjungannya tetap. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Semua anak di kecamatan tersebut pasti berhenti bermain di luar rumah",
+      "B": "Koleksi buku bergambar di perpustakaan lain sudah rusak seluruhnya",
+      "C": "Jumlah kunjungan anak di perpustakaan tanpa buku baru tidak mengalami kenaikan",
+      "D": "Penambahan buku bergambar kemungkinan ikut menarik lebih banyak anak berkunjung",
+      "E": "Jam buka perpustakaan di ketiga desa tersebut diperpanjang dua kali lipat"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban : D. Penambahan buku bergambar kemungkinan ikut menarik lebih banyak anak berkunjung. Pembahasan : A. Kunjungan yang meningkat tidak menunjukkan bahwa semua anak berhenti bermain di luar. PENALARAN INDUKTIF TIU – SKD CPNS B. Soal tidak membahas kondisi buku di perpustakaan lain. C. Opsi ini juga bisa benar jika “jumlah kunjungannya tetap” merujuk pada kunjungan anak. D. Benar. Kunjungan anak naik sekitar 30% setelah koleksi buku bergambar ditambah. Hal ini mendukung kemungkinan bahwa koleksi baru ikut menarik pengunjung. E. Soal tidak menyebut perubahan jam buka.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        27,
+        28
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-008",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Empat klinik pratama membuka layanan pendaftaran daring via WhatsApp. Dalam sebulan, rata-rata waktu tunggu pasien di ruang tunggu turun sekitar 20%. Dua klinik lain yang masih mendaftar langsung di meja tidak mencatat perubahan waktu tunggu. Kesimpulan yang paling mungkin salah adalah...",
+    "pilihan": {
+      "A": "Pendaftaran daring kemungkinan membantu mengurangi antrean di ruang tunggu",
+      "B": "Waktu tunggu di dua klinik dengan pendaftaran langsung tidak berubah selama periode tersebut",
+      "C": "Perubahan waktu tunggu terjadi setelah layanan pendaftaran daring diterapkan",
+      "D": "Faktor pengelolaan jadwal dokter juga tetap bisa memengaruhi waktu tunggu pasien",
+      "E": "Seluruh warga di kota tersebut pasti tidak akan pernah sakit lagi di masa depan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban : E. Seluruh warga di kota tersebut pasti tidak akan pernah sakit lagi di masa depan. Pembahasan : A. Waktu tunggu yang turun mendukung kemungkinan bahwa pendaftaran daring membantu memperlancar antrean. B. Soal menyebut waktu tunggu di dua klinik yang masih melayani pendaftaran langsung tetap sama. C. Penurunan waktu tunggu tercatat setelah pendaftaran daring diterapkan. D. Jadwal dokter juga bisa memengaruhi lama pasien menunggu. E. Benar sebagai jawaban. Waktu tunggu yang lebih singkat tidak memberikan informasi tentang kesehatan warga di masa depan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        3
+      ],
+      "explanationPages": [
+        28
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-009",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah kedai bakmi mulai menyediakan opsi porsi hemat untuk makan siang. Selama tiga minggu, jumlah pembeli saat jam makan siang PENALARAN INDUKTIF TIU – SKD CPNS meningkat sekitar 15%. Kedai mi di sebelahnya yang tidak mengubah variasi porsi memiliki jumlah pembeli yang stabil. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Opsi porsi hemat kemungkinan ikut mendorong kenaikan pembeli saat jam makan siang",
+      "B": "Seluruh pembeli di kedai tersebut pasti hanya memesan porsi hemat setiap hari",
+      "C": "Harga bahan baku bakmi di kedai tetangga naik dua kali lipat",
+      "D": "Kedai tetangga tidak memiliki pelanggan saat jam makan siang",
+      "E": "Rasa kuah bakmi berubah total sejak porsi hemat disediakan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. Opsi porsi hemat kemungkinan ikut mendorong kenaikan pembeli saat jam makan siang. Pembahasan : A. Benar. Jumlah pembeli saat makan siang naik sekitar 15% setelah porsi hemat tersedia. B. Soal tidak menyebut porsi yang dipesan setiap pembeli. C. Soal tidak membahas harga bahan baku kedai tetangga. D. Jumlah pembeli yang stabil tidak berarti jumlahnya nol. E. Soal tidak menyebut perubahan rasa kuah.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        3,
+        4
+      ],
+      "explanationPages": [
+        28
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-010",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Tiga kantor mulai menyediakan kopi gratis di ruang tunggu. Sejak saat itu, keluhan tamu soal rasa bosan menunggu berkurang. Satu kantor lain tanpa kopi gratis masih menerima keluhan serupa. Kesimpulan yang paling mungkin salah adalah...",
+    "pilihan": {
+      "A": "Kopi gratis kemungkinan ikut mengurangi keluhan tamu",
+      "B": "Keluhan di kantor tanpa kopi gratis tidak berkurang",
+      "C": "Semua tamu di kota tersebut pasti kecanduan kopi setiap jam",
+      "D": "Ada faktor lain yang juga bisa memengaruhi kenyamanan tamu",
+      "E": "Perubahan terjadi setelah kopi gratis disediakan"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban : C. Semua tamu di kota tersebut pasti kecanduan kopi setiap jam. Pembahasan : A. Keluhan berkurang setelah kopi gratis disediakan, sehingga kopi mungkin ikut membantu. B. Kantor pembanding masih menerima keluhan. Soal tidak menyebut apakah jumlah keluhannya berkurang. C. Benar. Keluhan soal bosan menunggu tidak menunjukkan bahwa semua tamu kecanduan kopi. D. Lama menunggu dan kondisi ruang tunggu juga bisa memengaruhi kenyamanan tamu. E. Soal menyebut keluhan berkurang setelah kopi gratis disediakan. PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        28,
+        29
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-011",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Dua bengkel membuka antrean booking lewat pesan singkat. Waktu tunggu pelanggan di kedua bengkel itu menjadi lebih singkat. Bengkel lain yang hanya melayani datang langsung tidak mengalami perubahan. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Bengkel tanpa booking tidak memiliki pelanggan sama sekali",
+      "B": "Semua mekanik bekerja tanpa istirahat sepanjang hari",
+      "C": "Biaya servis di kedua bengkel tersebut pasti gratis",
+      "D": "Booking lewat pesan singkat kemungkinan membantu mempercepat antrean",
+      "E": "Pelanggan tidak pernah datang ke bengkel lagi"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban : D. Booking lewat pesan singkat kemungkinan membantu mempercepat antrean. Pembahasan : A. Waktu tunggu yang tetap tidak berarti bengkel kehilangan semua pelanggan. B. Soal tidak membahas jam kerja atau waktu istirahat mekanik. C. Waktu tunggu yang lebih singkat tidak menunjukkan bahwa servisnya gratis. D. Benar. Waktu tunggu di kedua bengkel lebih singkat setelah sistem booking diterapkan. E. Booking lewat pesan singkat hanya mengubah cara pelanggan mengambil antrean.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        29
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-012",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Lima kelas mulai menempelkan jadwal piket bergilir di dinding kelas. Kebersihan kelas di lima kelas tersebut membaik. Satu kelas lain tanpa jadwal piket masih terlihat berantakan. Kesimpulan yang paling mungkin salah adalah...",
+    "pilihan": {
+      "A": "Jadwal piket kemungkinan ikut membantu menjaga kebersihan kelas",
+      "B": "Kebersihan di kelas tanpa jadwal piket belum membaik",
+      "C": "Kebersihan kelas bisa dipengaruhi oleh banyak hal selain jadwal piket",
+      "D": "Perubahan kebersihan terlihat pada kelas yang memasang jadwal piket PENALARAN INDUKTIF TIU – SKD CPNS",
+      "E": "Seluruh siswa di sekolah tersebut pasti tidak pernah tidur malam"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban : E. Seluruh siswa di sekolah tersebut pasti tidak pernah tidur malam. Pembahasan : A. Kebersihan kelas membaik setelah jadwal piket dipasang. Jadwal itu mungkin ikut membantu. B. Kelas tanpa jadwal piket masih terlihat berantakan. C. Kebiasaan siswa membuang sampah juga bisa memengaruhi kebersihan kelas. D. Perbaikan kebersihan terlihat di lima kelas yang memasang jadwal piket. E. Benar sebagai jawaban. Kondisi kelas tidak memberikan informasi tentang kebiasaan tidur siswa.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        4,
+        5
+      ],
+      "explanationPages": [
+        29
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-013",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah toko roti mulai menjual roti hangat setiap pagi jam 07.00. Antrean pembeli pagi hari meningkat dibanding bulan lalu. Toko roti lain dengan jam jual yang sama tidak mengalami kenaikan antrean. Kesimpulan yang paling mungkin benar adalah...",
+    "pilihan": {
+      "A": "Menjual roti hangat di pagi hari kemungkinan ikut menarik lebih banyak pembeli pagi",
+      "B": "Semua warga membeli roti hanya pada jam 07.00 pagi",
+      "C": "Bahan baku roti di toko lain sudah habis seluruhnya",
+      "D": "Roti hangat pasti selalu terjual habis dalam satu menit",
+      "E": "Toko tersebut tidak berjualan pada sore hari"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban : A. Menjual roti hangat di pagi hari kemungkinan ikut menarik lebih banyak pembeli pagi. Pembahasan : A. Benar. Antrean pagi meningkat setelah toko mulai menjual roti hangat pukul 07.00. B. Antrean yang bertambah pada pagi hari tidak menunjukkan waktu belanja seluruh warga. C. Soal tidak membahas persediaan bahan baku toko lain. D. Antrean yang bertambah tidak menunjukkan seberapa cepat roti habis. E. Soal hanya membahas penjualan pagi hari.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        29
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-014",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Empat ruang tunggu puskesmas memasang poster alur pelayanan yang mudah dibaca. Keluhan pasien soal kebingungan prosedur berkurang. Dua puskesmas lain tanpa poster serupa masih menerima keluhan yang sama. Pernyataan berikut sesuai dengan pola informasi tersebut, kecuali...",
+    "pilihan": {
+      "A": "Poster alur pelayanan kemungkinan membantu pasien memahami prosedur",
+      "B": "Keluhan pasien di puskesmas tanpa poster tidak berkurang",
+      "C": "Seluruh pasien di kota tersebut pasti langsung sembuh setelah membaca poster",
+      "D": "Pola penurunan keluhan terlihat pada puskesmas yang memasang poster",
+      "E": "Hal lain selain poster juga tetap bisa memengaruhi pengalaman pasien"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban : C. Seluruh pasien di kota tersebut pasti langsung sembuh setelah membaca poster. Pembahasan : PENALARAN INDUKTIF TIU – SKD CPNS A. Keluhan soal prosedur berkurang, sehingga poster mungkin membantu pasien memahami alur pelayanan. B. Puskesmas tanpa poster masih menerima keluhan serupa, tetapi soal tidak menyebut perubahan jumlah keluhannya. C. Benar sebagai jawaban. Poster menjelaskan alur pelayanan. Data yang diberikan hanya membahas keluhan soal prosedur, bukan kesembuhan pasien. D. Penurunan keluhan terjadi di puskesmas yang memasang poster. E. Kejelasan arahan petugas juga bisa memengaruhi pengalaman pasien.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        29,
+        30
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-015",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Lima kelas mulai menempatkan kotak pengumpulan sampah kertas di sudut ruangan. Sampah kertas yang berserakan di lantai berkurang drastis. Satu kelas lain tanpa kotak khusus masih memiliki kertas berserakan. Berikut adalah kesimpulan yang paling mungkin benar, kecuali...",
+    "pilihan": {
+      "A": "Kotak sampah kertas kemungkinan membantu mengurangi sampah berserakan",
+      "B": "Semua siswa pasti tidak pernah lagi membawa buku tulis ke sekolah",
+      "C": "Kelas tanpa kotak khusus belum menunjukkan penurunan kertas berserakan",
+      "D": "Kebiasaan siswa juga bisa dipengaruhi oleh faktor lain di luar kotak sampah",
+      "E": "Perubahan kondisi lantai terjadi setelah kotak sampah ditempatkan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Semua siswa pasti tidak pernah lagi membawa buku tulis ke sekolah. Pembahasan : A. Kertas yang berserakan berkurang setelah kotak pengumpulan disediakan. B. Benar sebagai jawaban. Berkurangnya sampah kertas tidak menunjukkan bahwa siswa berhenti membawa buku tulis. C. Kelas tanpa kotak khusus masih memiliki kertas berserakan, tetapi soal tidak menyebut perubahan jumlahnya. D. Pengawasan guru juga bisa memengaruhi kebiasaan siswa membuang sampah. E. Kondisi lantai membaik setelah kotak pengumpulan sampah kertas ditempatkan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        30
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-016",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola minimarket berpendapat bahwa menambah kasir pada sore hari akan mengurangi waktu antre pelanggan. PENALARAN INDUKTIF TIU – SKD CPNS Pernyataan manakah yang paling memperkuat pendapat tersebut?",
+    "pilihan": {
+      "A": "Pelanggan sore hari biasanya membeli lebih banyak barang.",
+      "B": "Penambahan kasir saat uji coba berhasil memperpendek antrean.",
+      "C": "Kasir yang bertugas sudah mengikuti pelatihan pelayanan.",
+      "D": "Sebagian pelanggan memilih berbelanja pada pagi hari.",
+      "E": "Pembayaran tunai lebih sering digunakan oleh pelanggan."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Penambahan kasir saat uji coba berhasil memperpendek antrean. A. (Kurang Tepat): Pelanggan yang membeli lebih banyak barang mungkin membutuhkan waktu transaksi lebih lama. Namun, hal ini belum membuktikan bahwa penambahan kasir dapat mengurangi waktu antre. B. (SANGAT TEPAT): Memberikan bukti langsung dari uji coba bahwa penambahan kasir berhasil memperpendek antrean. Hal ini memperkuat pendapat pengelola minimarket. C. (Kurang Tepat): Pelatihan pelayanan berkaitan dengan kemampuan kasir, bukan bukti pengaruh penambahan jumlah kasir terhadap waktu antre. D. (Kurang Tepat): Pilihan sebagian pelanggan untuk berbelanja pagi hari tidak menunjukkan efektivitas penambahan kasir pada sore hari. E. (Kurang Tepat): Penggunaan pembayaran tunai tidak memberikan bukti bahwa penambahan kasir akan memperpendek antrean. PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        5,
+        6
+      ],
+      "explanationPages": [
+        30,
+        31
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-017",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemerintah desa berpendapat bahwa pemasangan lampu jalan akan mengurangi kecelakaan pada malam hari secara signifikan. Pernyataan berikut memperlemah pendapat tersebut, kecuali…",
+    "pilihan": {
+      "A": "Lampu sering padam ketika lalu lintas sedang ramai.",
+      "B": "Pepohonan menghalangi cahaya lampu mencapai badan jalan.",
+      "C": "Lampu dipasang terutama di jalan yang jarang dilalui.",
+      "D": "Kecelakaan menurun setelah penerangan jalan diperbaiki.",
+      "E": "Kecelakaan didominasi kerusakan rem meski jalan terang."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Kecelakaan menurun setelah penerangan jalan diperbaiki. A. (MEMPERLEMAH): Lampu yang sering padam saat lalu lintas ramai tidak memberikan penerangan ketika dibutuhkan. Hal ini dapat mengurangi efektivitas pemasangan lampu. B. (MEMPERLEMAH): Pepohonan yang menghalangi cahaya membuat badan jalan tetap kurang terang sehingga manfaat lampu menjadi terbatas. C. (MEMPERLEMAH): Pemasangan lampu terutama di jalan yang jarang dilalui berpotensi memberikan dampak kecil terhadap penurunan jumlah kecelakaan secara keseluruhan. D. (SANGAT TEPAT): Menunjukkan bahwa perbaikan penerangan diikuti penurunan kecelakaan. Pernyataan ini justru memperkuat argumen, sehingga menjadi jawaban untuk pertanyaan “memperlemah, KECUALI”. E. (MEMPERLEMAH): Menunjukkan bahwa penyebab utama kecelakaan adalah kerusakan rem meskipun jalan sudah terang. Pemasangan lampu tidak mengatasi penyebab utama tersebut.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        31
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-018",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola sekolah berpendapat bahwa menyediakan sarapan gratis akan meningkatkan konsentrasi siswa selama pelajaran pagi. Pernyataan berikut memperlemah pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Sebagian besar siswa tidak memakan sarapan yang disediakan sekolah.",
+      "B": "Menu sarapan membuat banyak siswa mengantuk selama pelajaran pagi.",
+      "C": "Uji coba menunjukkan perhatian siswa meningkat setelah mengikuti program sarapan.",
+      "D": "Pembagian sarapan mengganggu pelajaran sehingga perhatian siswa sering terputus.",
+      "E": "Konsentrasi siswa tidak meningkat meskipun rutin menghabiskan sarapan sekolah."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Uji coba menunjukkan perhatian siswa meningkat setelah mengikuti program sarapan. A. (Memperlemah): Sarapan yang tidak dimakan tidak dapat memberikan manfaat yang diharapkan terhadap konsentrasi. B. (Memperlemah): Rasa mengantuk justru dapat menghambat konsentrasi siswa saat pelajaran. C. (Tepat - Memperkuat): Peningkatan perhatian setelah mengikuti program mendukung pendapat pengelola sekolah. Karena pertanyaannya memperlemah, kecuali, opsi ini menjadi jawaban. D. (Memperlemah): Pembagian sarapan menimbulkan gangguan yang dapat mengurangi konsentrasi selama pembelajaran. E. (Memperlemah): Tidak adanya peningkatan konsentrasi meskipun sarapan rutin dikonsumsi meragukan efektivitas program.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        31
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-019",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemilik toko berpendapat bahwa diskon 20% pasti meningkatkan laba karena jumlah barang yang terjual akan bertambah. Pernyataan manakah yang paling memperlemah pendapat tersebut?",
+    "pilihan": {
+      "A": "Toko memperluas promosi melalui beberapa media sosial.",
+      "B": "Jumlah pembeli meningkat selama program diskon berlangsung.",
+      "C": "Produk yang didiskon termasuk barang favorit pelanggan.",
+      "D": "Pelanggan membeli lebih banyak barang dalam sekali transaksi.",
+      "E": "Penjualan bertambah, tetapi total laba selama diskon turun. PENALARAN INDUKTIF TIU – SKD CPNS"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Penjualan bertambah, tetapi total laba selama diskon turun. A. (Kurang Tepat): Perluasan promosi melalui media sosial belum menunjukkan dampak diskon terhadap laba toko. B. (Memperkuat): Bertambahnya pembeli mendukung kemungkinan kenaikan penjualan, tetapi belum menjelaskan apakah laba meningkat atau menurun. C. (Memperkuat): Produk favorit berpotensi menarik pembeli. Namun, popularitas produk tidak membuktikan bahwa diskon menurunkan laba. PENALARAN INDUKTIF TIU – SKD CPNS D. (Memperkuat): Bertambahnya barang yang dibeli per transaksi mendukung kenaikan volume penjualan, tetapi belum menunjukkan perubahan laba. E. (Memperlemah, Sangat Tepat): Memberikan bukti bahwa kenaikan penjualan tidak selalu meningkatkan laba. Turunnya total laba secara langsung membantah klaim pemilik toko bahwa diskon pasti meningkatkan laba.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        6,
+        7
+      ],
+      "explanationPages": [
+        31,
+        32
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-020",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang petani berpendapat bahwa pupuk organik baru dapat meningkatkan hasil panen cabai dibandingkan pupuk lama. Pernyataan manakah yang paling memperkuat pendapat tersebut?",
+    "pilihan": {
+      "A": "Pupuk baru lebih mudah ditemukan di toko pertanian.",
+      "B": "Petani pengguna pupuk baru memiliki pengalaman lebih lama.",
+      "C": "Pada kondisi tanam setara, pupuk baru menghasilkan lebih banyak cabai.",
+      "D": "Pupuk baru mendapat banyak ulasan positif dari pembeli.",
+      "E": "Petani pengguna pupuk baru menambah luas lahan cabainya."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Pada kondisi tanam setara, pupuk baru menghasilkan lebih banyak cabai. A. (Kurang Tepat): Kemudahan menemukan pupuk di toko berkaitan dengan ketersediaan produk, bukan kemampuannya meningkatkan hasil panen. B. (Kurang Tepat): Pengalaman petani dapat menjadi penyebab hasil panen lebih baik. Karena itu, pengaruh pupuk baru belum dapat dipastikan. C. (SANGAT TEPAT): Memberikan perbandingan hasil panen pada kondisi tanam yang setara. Hasil yang lebih banyak mendukung argumen bahwa pupuk baru lebih efektif daripada pupuk lama. D. (Kurang Tepat): Ulasan positif belum tentu membahas peningkatan hasil panen. Penilaian dapat berkaitan dengan harga, kemasan, atau pelayanan penjual. E. (Kurang Tepat): Lahan yang lebih luas dapat menghasilkan lebih banyak cabai tanpa peningkatan efektivitas pupuk. Karena itu, tambahan panen belum tentu disebabkan oleh pupuk baru",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        32
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-021",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Kepala sekolah berpendapat bahwa program membaca selama 15 menit sebelum pelajaran dapat meningkatkan kemampuan memahami bacaan siswa. Pernyataan manakah yang PALING MEMPERKUAT pendapat tersebut?",
+    "pilihan": {
+      "A": "Sebagian siswa merasa lebih terbiasa membaca sejak program dimulai.",
+      "B": "Waktu membaca sering digunakan siswa untuk menyelesaikan pekerjaan rumah.",
+      "C": "Sekolah menyediakan buku cerita dengan beragam warna sampul",
+      "D": "Dalam uji coba terkontrol, peserta program mengalami peningkatan pemahaman bacaan lebih besar.",
+      "E": "Nilai pemahaman bacaan peserta program tetap meskipun kehadirannya tinggi."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Dalam uji coba terkontrol, peserta program mengalami peningkatan pemahaman bacaan lebih besar. A. (Memperkuat, tetapi kurang kuat): Kebiasaan membaca mulai terbentuk, tetapi belum membuktikan peningkatan kemampuan memahami bacaan. B. (Memperlemah): Program tidak dijalankan sesuai tujuan karena waktunya digunakan untuk mengerjakan tugas. C. (Kurang Tepat): Warna sampul tidak menunjukkan pengaruh program terhadap pemahaman bacaan. D. (Memperkuat, Paling Tepat): Uji coba terkontrol memberikan bukti langsung bahwa program membantu meningkatkan pemahaman bacaan. E. (Memperlemah): Kehadiran yang tinggi tidak diikuti peningkatan nilai sehingga manfaat program diragukan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        32
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-022",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola perpustakaan berpendapat bahwa memperpanjang jam buka hingga malam akan meningkatkan jumlah kunjungan harian. Pernyataan manakah yang PALING MEMPERKUAT pendapat tersebut?",
+    "pilihan": {
+      "A": "Sebagian besar warga menghindari kawasan perpustakaan setelah sore karena aksesnya sulit.",
+      "B": "Perpustakaan menambah koleksi buku sejarah pada awal tahun.",
+      "C": "Selama uji coba, total kunjungan harian naik dengan jumlah kegiatan tetap.",
+      "D": "Pengunjung malam merupakan pengunjung pagi yang hanya berpindah waktu.",
+      "E": "Petugas perpustakaan menggunakan seragam baru selama jam pelayanan."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Selama uji coba, total kunjungan harian naik dengan jumlah kegiatan tetap. PENALARAN INDUKTIF TIU – SKD CPNS A. (Memperlemah): Sulitnya akses pada malam hari mengurangi kemungkinan warga memanfaatkan tambahan jam buka. B. (Kurang tepat): Penambahan koleksi tidak menjelaskan pengaruh perpanjangan jam buka terhadap jumlah kunjungan. C. (Tepat - Memperkuat): Total kunjungan harian meningkat selama uji coba. Jumlah kegiatan yang tetap mengurangi kemungkinan kenaikan terjadi karena tambahan acara. D. (Memperlemah): Perpindahan waktu kunjungan tidak menambah total kunjungan harian sehingga meragukan manfaat kebijakan tersebut. E. (Kurang tepat): Seragam petugas tidak memberikan bukti mengenai pengaruh jam buka terhadap kunjungan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        32,
+        33
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-023",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemilik toko berpendapat bahwa menyediakan pembayaran digital akan mempercepat transaksi pelanggan. PENALARAN INDUKTIF TIU – SKD CPNS Pernyataan berikut memperkuat pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Pelanggan dapat membayar tanpa menunggu kasir menyiapkan uang kembalian.",
+      "B": "Pemindai pembayaran sering bermasalah sehingga transaksi harus diulang beberapa kali.",
+      "C": "Uji coba menunjukkan rata-rata durasi transaksi turun setelah pembayaran digital tersedia.",
+      "D": "Toko sejenis mencatat pelayanan lebih cepat setelah memakai pembayaran digital.",
+      "E": "Pembayaran digital mengurangi waktu yang digunakan kasir untuk menghitung uang."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Pemindai pembayaran sering bermasalah sehingga transaksi harus diulang beberapa kali. A. (Memperkuat): Tidak adanya proses menyiapkan uang kembalian dapat mempersingkat transaksi. B. (Tepat - Memperlemah): Gangguan pemindai menyebabkan pengulangan transaksi sehingga pembayaran berpotensi lebih lambat. Opsi ini menjadi pengecualian. C. (Memperkuat): Penurunan durasi transaksi memberikan bukti langsung bahwa pembayaran digital mempercepat pelayanan. D. (Memperkuat): Keberhasilan toko sejenis mendukung kemungkinan manfaat yang sama. E. (Memperkuat): Berkurangnya waktu menghitung uang mendukung transaksi yang lebih cepat",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        7,
+        8
+      ],
+      "explanationPages": [
+        33
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-024",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemilik toko berpendapat bahwa memberikan gratis ongkir akan meningkatkan laba karena jumlah pesanan akan bertambah. Pernyataan manakah yang Memperlemah pendapat tersebut?",
+    "pilihan": {
+      "A": "Toko sejenis memperoleh tambahan laba setelah menerapkan gratis ongkir.",
+      "B": "Pilihan warna kemasan disesuaikan dengan jenis barang yang dipesan.",
+      "C": "Pelanggan dapat melihat status pengiriman melalui aplikasi belanja.",
+      "D": "Uji coba menunjukkan tambahan keuntungan penjualan melebihi biaya subsidi ongkir.",
+      "E": "Biaya subsidi ongkir ternyata melebihi tambahan keuntungan dari pesanan baru."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Biaya subsidi ongkir ternyata melebihi tambahan keuntungan dari pesanan baru. A. (Memperkuat): Keberhasilan toko sejenis mendukung kemungkinan gratis ongkir meningkatkan laba. B. (Kurang tepat): Warna kemasan tidak menunjukkan dampak gratis ongkir terhadap laba. C. (Kurang tepat): Pelacakan pengiriman berkaitan dengan pelayanan, bukan bukti perubahan laba akibat gratis ongkir. D. (Memperkuat): Tambahan keuntungan yang lebih besar daripada biaya subsidi menunjukkan program menghasilkan tambahan laba. E. (Tepat - Memperlemah): Biaya subsidi melampaui tambahan keuntungan sehingga bertambahnya pesanan justru mengurangi laba.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        8
+      ],
+      "explanationPages": [
+        33
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-025",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Kepala sekolah berpendapat bahwa membatasi penggunaan ponsel saat pelajaran akan meningkatkan konsentrasi siswa. Pernyataan manakah yang PALING MEMPERKUAT pendapat tersebut?",
+    "pilihan": {
+      "A": "Dalam uji coba terkontrol, pembatasan ponsel meningkatkan durasi perhatian siswa.",
+      "B": "Siswa tetap sering mengobrol ketika ponsel mereka dikumpulkan.",
+      "C": "Sekolah menyediakan kotak penyimpanan ponsel di setiap kelas.",
+      "D": "Guru menggunakan daftar hadir digital sebelum memulai pelajaran.",
+      "E": "Pengumpulan ponsel berulang kali mengganggu pembelajaran dan memecah perhatian siswa."
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. Dalam uji coba terkontrol, pembatasan ponsel meningkatkan durasi perhatian siswa. PENALARAN INDUKTIF TIU – SKD CPNS A. (Tepat - Memperkuat): Uji coba terkontrol memberikan bukti langsung bahwa pembatasan ponsel membantu siswa mempertahankan perhatian. B. (Memperlemah): Gangguan dari percakapan tetap terjadi sehingga pembatasan ponsel belum tentu cukup meningkatkan konsentrasi. C. (Kurang tepat): Kotak penyimpanan mendukung pelaksanaan kebijakan, tetapi belum membuktikan peningkatan konsentrasi. D. (Kurang tepat): Penggunaan daftar hadir digital tidak menunjukkan dampak pembatasan ponsel terhadap perhatian siswa. E. (Memperlemah): Pelaksanaan kebijakan justru menimbulkan gangguan yang memecah perhatian siswa.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        8
+      ],
+      "explanationPages": [
+        33,
+        34
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-026",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemerintah desa berpendapat bahwa membangun tempat parkir baru di dekat pasar akan mengurangi kemacetan karena kendaraan tidak lagi parkir di tepi jalan. Pernyataan manakah yang PALING MEMPERLEMAH pendapat tersebut? PENALARAN INDUKTIF TIU – SKD CPNS",
+    "pilihan": {
+      "A": "Sebagian besar pengguna kendaraan bersedia memakai tempat parkir baru.",
+      "B": "Kemacetan terutama disebabkan antrean persimpangan, sedangkan parkir tepi jalan sangat sedikit.",
+      "C": "Petugas parkir akan mengenakan rompi dengan warna yang seragam.",
+      "D": "Uji coba pemindahan parkir berhasil memperlancar arus kendaraan di pasar.",
+      "E": "Pasar menyediakan berbagai kebutuhan rumah tangga bagi warga sekitar."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Kemacetan terutama disebabkan antrean persimpangan, sedangkan parkir tepi jalan sangat sedikit. A. (Memperkuat): Kesediaan pengguna kendaraan mendukung kemungkinan berkurangnya parkir di tepi jalan. B. (Tepat — Memperlemah): Tempat parkir baru tidak mengatasi penyebab utama kemacetan, yaitu antrean di persimpangan. C. (Kurang tepat): Keseragaman rompi petugas tidak menunjukkan pengaruh tempat parkir terhadap kemacetan. D. (Memperkuat): Hasil uji coba memberikan bukti bahwa pemindahan parkir dapat memperlancar arus kendaraan. E. (Kurang tepat): Jenis barang yang tersedia di pasar tidak menjelaskan efektivitas pembangunan tempat parkir.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        8,
+        9
+      ],
+      "explanationPages": [
+        34
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-027",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola kantin berpendapat bahwa mengganti piring biasa dengan piring lebih kecil akan mengurangi sisa makanan karena pembeli mengambil porsi lebih sedikit. Pernyataan manakah yang paling Memperlemah pendapat tersebut?",
+    "pilihan": {
+      "A": "Uji coba menunjukkan sisa makanan menurun setelah ukuran piring diperkecil.",
+      "B": "Pembeli mengambil makanan berulang kali sehingga jumlah yang tersisa tetap sama.",
+      "C": "Piring pengganti tersedia dalam beberapa pilihan warna dan motif.",
+      "D": "Kantin lain berhasil mengurangi makanan terbuang dengan memperkecil ukuran piring.",
+      "E": "Petugas menyusun piring pengganti pada rak di dekat meja makan."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Pembeli mengambil makanan berulang kali sehingga jumlah yang tersisa tetap sama. A. (Memperkuat): Penurunan sisa makanan saat uji coba mendukung efektivitas penggunaan piring lebih kecil. B. (Tepat — Memperlemah): Pembeli tetap mengambil makanan dalam jumlah banyak melalui pengambilan berulang. Akibatnya, sisa makanan tidak berkurang. C. (Kurang tepat): Warna dan motif piring tidak menunjukkan pengaruh ukuran piring terhadap sisa makanan. D. (Memperkuat): Keberhasilan kantin lain mendukung kemungkinan bahwa piring lebih kecil dapat mengurangi sisa makanan. E. (Kurang tepat): Letak penyimpanan piring tidak memberikan bukti mengenai perubahan jumlah sisa makanan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        9
+      ],
+      "explanationPages": [
+        34
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-028",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemerintah desa berpendapat bahwa menyediakan tempat sampah terpilah akan meningkatkan pemilahan sampah oleh warga. Pernyataan berikut memperlemah pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Warga kesulitan membedakan kategori karena label tempat sampah tidak jelas.",
+      "B": "Petugas meminta warga memasukkan semua jenis sampah ke wadah yang sama.",
+      "C": "Tempat sampah organik sering penuh sehingga warga mencampurkan sampahnya.",
+      "D": "Warga semakin tepat memilah sampah setelah tempat sampah terpilah disediakan.",
+      "E": "Ketepatan pemilahan sampah warga tidak berubah setelah wadah terpilah disediakan."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Warga semakin tepat memilah sampah setelah tempat sampah terpilah disediakan. A. (Memperlemah): Label yang tidak jelas menyulitkan warga memasukkan sampah sesuai kategorinya. PENALARAN INDUKTIF TIU – SKD CPNS B. (Memperlemah): Arahan petugas justru mendorong pencampuran sampah sehingga menghambat pemilahan. C. (Memperlemah): Wadah yang penuh membuat warga tidak dapat terus memilah sampah dengan benar. D. (Tepat -Memperkuat): Peningkatan ketepatan pemilahan mendukung keberhasilan penyediaan tempat sampah terpilah. Opsi ini menjadi pengecualian. E. (Memperlemah): Tidak adanya perubahan ketepatan pemilahan menunjukkan bahwa penyediaan wadah belum menghasilkan peningkatan yang diharapkan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        9
+      ],
+      "explanationPages": [
+        34,
+        35
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-029",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola perusahaan berpendapat bahwa penggunaan mesin pengemas baru akan mengurangi jumlah produk yang rusak saat dikemas. Pernyataan berikut memperkuat pendapat tersebut, kecuali … PENALARAN INDUKTIF TIU – SKD CPNS",
+    "pilihan": {
+      "A": "Pada volume produksi setara, jumlah produk rusak turun setelah mesin diganti.",
+      "B": "Pengaturan tekanan mesin baru mencegah kemasan menekan produk terlalu kuat.",
+      "C": "Uji coba menemukan lebih sedikit produk pecah dibandingkan penggunaan mesin lama.",
+      "D": "Perusahaan sejenis mencatat penurunan kerusakan setelah menggunakan mesin yang sama.",
+      "E": "Getaran mesin baru menyebabkan lebih banyak produk retak selama pengemasan"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Getaran mesin baru menyebabkan lebih banyak produk retak selama pengemasan. A. (Memperkuat): Penurunan kerusakan pada volume produksi setara mendukung efektivitas mesin baru. B. (Memperkuat): Pengaturan tekanan menjelaskan bagaimana mesin baru dapat mengurangi kerusakan. C. (Memperkuat): Hasil uji coba menunjukkan keunggulan mesin baru dibandingkan mesin lama. D. (Memperkuat): Pengalaman perusahaan sejenis menjadi bukti pendukung manfaat mesin tersebut. E. (Tepat - Memperlemah): Mesin justru menambah produk retak sehingga bertentangan dengan manfaat yang diperkirakan. Opsi ini menjadi pengecualian",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        9,
+        10
+      ],
+      "explanationPages": [
+        35
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-030",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola objek wisata berpendapat bahwa menyediakan pembelian tiket daring akan mengurangi antrean di loket masuk. Pernyataan berikut memperlemah pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Pembeli tiket daring tetap wajib menukarkan bukti pembelian di loket yang sama.",
+      "B": "Antrean loket berkurang setelah pembeli tiket daring dapat langsung memindai tiket.",
+      "C": "Situs pembelian sering gagal sehingga pengunjung kembali membeli tiket di loket.",
+      "D": "Sebagian besar pengunjung kesulitan menggunakan situs dan memilih pembelian langsung.",
+      "E": "Pemeriksaan tiket daring dilakukan di loket dan membutuhkan waktu lebih lama."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Antrean loket berkurang setelah pembeli tiket daring dapat langsung memindai tiket. A. (Memperlemah): Pembeli daring tetap harus mengantre di loket yang sama sehingga penumpukan pengunjung masih dapat terjadi. B. (Tepat - Memperkuat): Pemindaian langsung diikuti berkurangnya antrean loket. Hal ini mendukung pendapat pengelola sehingga menjadi pengecualian. C. (Memperlemah): Kegagalan situs membuat pengunjung kembali menggunakan loket sehingga manfaat pembelian daring berkurang. D. (Memperlemah): Kesulitan menggunakan situs membuat sebagian besar pengunjung tetap mengantre untuk membeli tiket secara langsung. E. (Memperlemah): Pemeriksaan di loket yang membutuhkan waktu lebih lama berpotensi memperpanjang antrean.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        10
+      ],
+      "explanationPages": [
+        35
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-031",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang peneliti pendidikan menyimpulkan bahwa penerapan pembelajaran daring dapat meningkatkan prestasi akademik siswa. Kesimpulan tersebut diperoleh setelah sebuah sekolah mengalami kenaikan rata-rata nilai ujian sebesar 20% dalam satu semester sejak menggunakan sistem pembelajaran daring. Manakah informasi berikut yang paling dapat Melemahkan Argumen peneliti tersebut?",
+    "pilihan": {
+      "A": "Sebagian siswa merasa lebih nyaman mengikuti pembelajaran dari rumah.",
+      "B": "Pembelajaran daring memungkinkan siswa mengakses materi kapan saja.",
+      "C": "Pada semester yang sama, sekolah menerapkan program bimbingan intensif dan memberikan latihan ujian tambahan kepada seluruh siswa.",
+      "D": "Sekolah lain juga mulai menerapkan pembelajaran daring.",
+      "E": "Penggunaan perangkat digital membutuhkan jaringan internet yang stabil. PENALARAN INDUKTIF TIU – SKD CPNS"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban : C. Pada semester yang sama, sekolah menerapkan program bimbingan intensif dan memberikan latihan ujian tambahan kepada seluruh siswa. PENALARAN INDUKTIF TIU – SKD CPNS A. (Kurang Tepat): Membahas kenyamanan siswa, tetapi tidak menjelaskan penyebab kenaikan nilai. B. (Kurang Tepat): Menjelaskan kelebihan pembelajaran daring yang justru dapat mendukung klaim. C. (SANGAT TEPAT): Menunjukkan adanya faktor lain berupa bimbingan intensif dan latihan tambahan yang juga dapat meningkatkan nilai. Hal ini melemahkan kesimpulan bahwa pembelajaran daring merupakan penyebab kenaikan prestasi. D. (Kurang Tepat): Membahas penerapan pembelajaran daring di sekolah lain, bukan pengaruhnya terhadap nilai. E. (Kurang Tepat): Membahas kebutuhan teknis pembelajaran daring, bukan penyebab peningkatan prestasi.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        10,
+        11
+      ],
+      "explanationPages": [
+        35,
+        36
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-032",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang ahli kesehatan berpendapat bahwa berjalan kaki selama 30 menit setiap hari dapat membantu meningkatkan kualitas tidur orang dewasa. Menurutnya, aktivitas fisik ringan yang dilakukan secara teratur membantu tubuh mengatur siklus istirahat secara lebih baik. Temuan manakah yang paling Memperkuat pendapat ahli kesehatan tersebut?",
+    "pilihan": {
+      "A": "Banyak orang memilih berjalan kaki karena tidak membutuhkan peralatan khusus.",
+      "B": "Kelompok yang rutin berjalan kaki selama 30 menit setiap hari mengalami peningkatan kualitas tidur lebih besar dibandingkan kelompok yang tidak melakukan aktivitas tersebut.",
+      "C": "Sebagian orang lebih menyukai olahraga berat dibandingkan berjalan kaki.",
+      "D": "Kualitas tidur seseorang dapat dipengaruhi oleh tingkat stres dan kondisi lingkungan.",
+      "E": "Berjalan kaki juga dapat membantu menjaga kebugaran tubuh."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban : B. Kelompok yang rutin berjalan kaki selama 30 menit setiap hari mengalami peningkatan kualitas tidur lebih besar dibandingkan kelompok yang tidak melakukan aktivitas tersebut. A. (Kurang Tepat): Menjelaskan kemudahan berjalan kaki, bukan pengaruhnya terhadap tidur. B. (SANGAT TEPAT): Memberikan bukti penelitian terkontrol bahwa berjalan kaki secara rutin meningkatkan kualitas tidur dibandingkan kelompok yang tidak melakukannya. C. (Kurang Tepat): Membahas preferensi olahraga, tidak berkaitan dengan kualitas tidur. D. (Kurang Tepat): Menyebutkan faktor lain yang memengaruhi tidur, tetapi tidak menguji manfaat berjalan kaki. E. (Kurang Tepat): Membahas kebugaran tubuh, bukan kualitas tidur secara langsung.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        11
+      ],
+      "explanationPages": [
+        36
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-033",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pengamat ekonomi menyatakan bahwa menurunnya omzet pedagang pasar tradisional pada tahun ini semata-mata disebabkan oleh meningkatnya penggunaan aplikasi belanja daring. Menurutnya, masyarakat mulai meninggalkan pasar tradisional karena lebih memilih berbelanja melalui platform digital. Manakah pernyataan berikut yang paling Memperlemah klaim pengamat ekonomi tersebut?",
+    "pilihan": {
+      "A": "Survei menunjukkan bahwa sebagian konsumen beralih ke aplikasi belanja daring karena menawarkan potongan harga dan layanan pengantaran.",
+      "B": "Jumlah transaksi belanja daring di wilayah tersebut mengalami peningkatan selama dua tahun terakhir.",
+      "C": "Pemerintah daerah berencana melakukan revitalisasi pasar tradisional untuk meningkatkan kenyamanan pembeli.",
+      "D": "Data menunjukkan bahwa pasar tradisional di wilayah dengan penggunaan aplikasi belanja daring yang rendah juga mengalami penurunan omzet serupa akibat melemahnya daya beli masyarakat.",
+      "E": "Sebagian pedagang pasar tradisional mulai memanfaatkan media sosial untuk mempromosikan barang dagangannya."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Data menunjukkan bahwa pasar tradisional di wilayah dengan penggunaan aplikasi belanja daring rendah juga mengalami penurunan omzet serupa akibat melemahnya daya beli masyarakat. A. (Memperkuat): Menunjukkan adanya alasan konsumen beralih ke belanja daring, sehingga mendukung klaim pengamat. B. (Memperkuat): Peningkatan transaksi daring sejalan dengan dugaan peralihan konsumen, meskipun belum membuktikan hubungan sebab-akibat. C. (Kurang Tepat): Membahas rencana revitalisasi pasar, bukan penyebab penurunan omzet. D. (SANGAT TEPAT): Menunjukkan adanya faktor lain berupa melemahnya daya beli masyarakat yang dapat menyebabkan penurunan omzet, bahkan di wilayah dengan penggunaan belanja daring rendah. Hal ini melemahkan klaim penyebab tunggal. E. (Kurang Tepat): Membahas strategi promosi pedagang, bukan penyebab utama penurunan omzet. PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        11
+      ],
+      "explanationPages": [
+        36,
+        37
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-034",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang ahli transportasi mengklaim bahwa meningkatnya kemacetan di pusat kota sepenuhnya disebabkan oleh bertambahnya jumlah kendaraan pribadi. Menurutnya, semakin banyak kendaraan yang digunakan masyarakat, semakin besar kepadatan lalu lintas di jalan utama. PENALARAN INDUKTIF TIU – SKD CPNS Manakah pernyataan berikut yang paling Memperlemah klaim ahli transportasi tersebut?",
+    "pilihan": {
+      "A": "Data menunjukkan bahwa jumlah kendaraan pribadi yang melintasi pusat kota relatif stabil, tetapi kemacetan meningkat setelah beberapa ruas jalan ditutup akibat proyek pembangunan.",
+      "B": "Peningkatan kepemilikan kendaraan pribadi menyebabkan kebutuhan lahan parkir di pusat kota semakin besar.",
+      "C": "Pemerintah kota berencana memperluas layanan transportasi umum untuk mengurangi penggunaan kendaraan pribadi.",
+      "D": "Survei menunjukkan bahwa sebagian masyarakat lebih memilih kendaraan pribadi karena transportasi umum dianggap kurang nyaman.",
+      "E": "Hasil pengamatan menunjukkan bahwa volume kendaraan pribadi meningkat pada jam berangkat dan pulang kerja, bersamaan dengan meningkatnya kepadatan lalu lintas."
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. Jumlah kendaraan pribadi relatif stabil, tetapi kemacetan meningkat setelah beberapa ruas jalan ditutup akibat proyek pembangunan. A. (SANGAT TEPAT): Menunjukkan bahwa kemacetan meningkat meskipun jumlah kendaraan relatif stabil, sementara penutupan jalan mengurangi kapasitas lalu lintas. Hal ini secara langsung melemahkan klaim bahwa pertambahan kendaraan merupakan satu-satunya penyebab. B. (Kurang Tepat): Membahas kebutuhan lahan parkir, bukan penyebab meningkatnya kemacetan. C. (Kurang Tepat): Membahas rencana pengembangan transportasi umum, bukan bukti penyebab kemacetan. D. (Memperkuat): Menunjukkan alasan masyarakat menggunakan kendaraan pribadi, sehingga mendukung dugaan tingginya penggunaan kendaraan pribadi, meskipun tidak membuktikan pertambahan jumlahnya. E. (Memperkuat): Menunjukkan hubungan antara peningkatan volume kendaraan pribadi dan kepadatan lalu lintas pada jam tertentu.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        11,
+        12
+      ],
+      "explanationPages": [
+        37
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-035",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pengamat pertanian menyatakan bahwa penurunan produksi jagung pada musim panen tahun ini sepenuhnya disebabkan oleh serangan hama yang merusak tanaman. Menurutnya, tingginya populasi hama menyebabkan pertumbuhan tanaman terganggu sehingga hasil panen mengalami penurunan signifikan. Manakah pernyataan berikut yang paling Memperlemah klaim pengamat pertanian tersebut?",
+    "pilihan": {
+      "A": "Beberapa petani melaporkan bahwa tanaman jagung yang terserang hama mengalami kerusakan pada daun dan batang.",
+      "B": "Serangan hama pada tanaman jagung dapat menghambat pertumbuhan dan mengurangi pembentukan biji.",
+      "C": "Data menunjukkan bahwa lahan jagung yang tidak mengalami serangan hama juga mengalami penurunan hasil panen yang sebanding akibat kekurangan air selama masa pertumbuhan.",
+      "D": "Pemerintah daerah menyediakan bantuan pestisida untuk membantu petani mengendalikan serangan hama.",
+      "E": "Sebagian petani mulai menggunakan varietas jagung yang lebih tahan terhadap serangan hama."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Lahan jagung yang tidak mengalami serangan hama juga mengalami penurunan hasil panen yang sebanding akibat kekurangan air selama masa pertumbuhan. A. (Memperkuat): Menunjukkan adanya kerusakan tanaman akibat serangan hama, sehingga mendukung klaim pengamat. B. (Memperkuat): Menjelaskan mekanisme bagaimana serangan hama dapat menurunkan hasil panen. C. (SANGAT TEPAT): Menunjukkan bahwa penurunan produksi juga terjadi pada lahan yang bebas hama akibat kekurangan air. Hal ini membuktikan adanya penyebab lain sehingga melemahkan klaim bahwa serangan hama merupakan satu-satunya penyebab. D. (Kurang Tepat): Membahas bantuan pestisida, bukan bukti penyebab penurunan produksi. E. (Kurang Tepat): Membahas penggunaan varietas tahan hama, tetapi tidak menjelaskan penyebab penurunan hasil panen tahun ini.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        12
+      ],
+      "explanationPages": [
+        37
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-036",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pengamat ekonomi menyatakan bahwa pengembangan pasar digital bagi pelaku usaha mikro, kecil, dan menengah (UMKM) dapat meningkatkan pendapatan usaha. Menurutnya, pemasaran melalui platform digital memungkinkan produk menjangkau konsumen lebih luas sehingga peluang transaksi penjualan semakin besar. Manakah informasi berikut yang paling dapat MEMPERKUAT pernyataan pengamat ekonomi tersebut? PENALARAN INDUKTIF TIU – SKD CPNS",
+    "pilihan": {
+      "A": "Sejumlah UMKM yang beralih ke pemasaran digital mengalami penurunan pendapatan karena biaya promosi dan layanan platform lebih besar daripada tambahan keuntungan penjualan.",
+      "B": "Pemerintah daerah menyediakan pelatihan pemasaran digital bagi pelaku UMKM untuk meningkatkan kemampuan penggunaan teknologi.",
+      "C": "Sebagian konsumen lebih menyukai membeli produk secara langsung karena dapat memeriksa kualitas barang sebelum melakukan pembayaran.",
+      "D": "Hasil survei menunjukkan bahwa banyak pelaku UMKM menggunakan media sosial untuk memperkenalkan produk kepada konsumen di luar daerah.",
+      "E": "Studi terhadap UMKM dengan skala usaha dan jenis produk yang sebanding menunjukkan bahwa kelompok yang menggunakan pasar digital mengalami peningkatan pendapatan bersih sebesar 30% lebih tinggi dibandingkan kelompok yang hanya berjualan secara konvensional."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Studi terhadap UMKM dengan skala usaha dan jenis produk yang sebanding menunjukkan bahwa kelompok yang menggunakan pasar digital mengalami peningkatan pendapatan bersih sebesar 30% lebih tinggi dibandingkan kelompok yang hanya berjualan secara konvensional. A. (MEMPERLEMAH): Menunjukkan bahwa biaya pemasaran digital dapat melebihi tambahan keuntungan, sehingga pendapatan bersih justru menurun. Hal ini melemahkan klaim. PENALARAN INDUKTIF TIU – SKD CPNS B. (Kurang Tepat): Membahas dukungan pelatihan digital, tetapi tidak membuktikan adanya peningkatan pendapatan UMKM. C. (MEMPERLEMAH): Menunjukkan adanya konsumen yang tetap memilih pembelian langsung, sehingga dapat membatasi perluasan pasar digital. Namun, bukti ini lebih lemah daripada opsi A karena tidak menunjukkan penurunan pendapatan. D. (Kurang Tepat): Menunjukkan bahwa media sosial digunakan untuk memperluas jangkauan promosi, tetapi belum membuktikan peningkatan pendapatan. E. (SANGAT TEPAT): Memberikan bukti perbandingan pendapatan bersih UMKM dalam kondisi usaha yang sebanding. Hal ini paling kuat mendukung klaim bahwa pasar digital dapat meningkatkan pendapatan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        12,
+        13
+      ],
+      "explanationPages": [
+        37,
+        38
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-037",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pengamat pariwisata mengklaim bahwa menurunnya jumlah kunjungan wisatawan ke sebuah daerah pada tahun ini semata-mata disebabkan oleh kenaikan harga tiket masuk objek wisata. Menurutnya, harga tiket yang semakin mahal membuat wisatawan mengurangi frekuensi kunjungan mereka. Manakah pernyataan berikut yang paling Memperlemah klaim pengamat pariwisata tersebut?",
+    "pilihan": {
+      "A": "Sebagian wisatawan mengeluhkan kenaikan harga tiket masuk yang dianggap tidak sebanding dengan fasilitas yang tersedia.",
+      "B": "Pemerintah daerah berencana memberikan potongan harga tiket pada musim liburan berikutnya.",
+      "C": "Pengelola objek wisata menyatakan bahwa biaya pemeliharaan fasilitas meningkat sehingga penyesuaian harga tiket diperlukan.",
+      "D": "Survei menunjukkan bahwa sebagian wisatawan memilih destinasi alternatif yang menawarkan harga tiket lebih terjangkau.",
+      "E": "Data kunjungan menunjukkan bahwa objek wisata yang tidak menaikkan harga tiket juga mengalami penurunan pengunjung dengan persentase serupa akibat terganggunya akses transportasi menuju daerah tersebut."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Objek wisata yang tidak menaikkan harga tiket juga mengalami penurunan pengunjung dengan persentase serupa akibat terganggunya akses transportasi. A. (Memperkuat): Keluhan wisatawan menunjukkan bahwa kenaikan harga dapat mengurangi daya tarik objek wisata, sehingga mendukung alasan pengamat. B. (Kurang Tepat): Membahas rencana pemberian diskon, bukan penyebab penurunan kunjungan. C. (Kurang Tepat): Menjelaskan alasan kenaikan harga tiket, bukan pengaruhnya terhadap jumlah wisatawan. D. (Memperkuat): Menunjukkan bahwa sebagian wisatawan beralih ke destinasi lebih murah, sehingga mendukung hubungan antara harga tiket dan keputusan berkunjung. E. (SANGAT TEPAT): Menunjukkan bahwa penurunan kunjungan juga terjadi pada objek wisata tanpa kenaikan harga tiket akibat gangguan transportasi. Hal ini melemahkan klaim bahwa kenaikan harga tiket merupakan satu-satunya penyebab.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        13
+      ],
+      "explanationPages": [
+        38
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-038",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pakar pendidikan mengklaim bahwa penerapan program membaca selama 20 menit sebelum pelajaran dimulai dapat meningkatkan kemampuan memahami bacaan siswa. Menurutnya, kebiasaan membaca secara rutin membantu siswa mengenali struktur teks dan memahami informasi secara lebih mendalam. PENALARAN INDUKTIF TIU – SKD CPNS Manakah pernyataan berikut yang paling MEMPERKUAT klaim pakar pendidikan tersebut?",
+    "pilihan": {
+      "A": "Hasil evaluasi menunjukkan bahwa sebagian siswa yang mengikuti program membaca tidak mengalami peningkatan kemampuan memahami bacaan meskipun telah mengikuti program selama satu semester.",
+      "B": "Sekolah yang menerapkan program membaca juga menyediakan koleksi buku dengan berbagai genre untuk meningkatkan minat baca siswa.",
+      "C": "Penelitian terkontrol menunjukkan bahwa siswa yang mengikuti program membaca selama 20 menit setiap hari mengalami peningkatan skor pemahaman bacaan sebesar 25% lebih tinggi dibandingkan kelompok yang tidak mengikuti program, dengan kemampuan awal dan metode pengajaran yang sebanding.",
+      "D": "Beberapa sekolah yang menerapkan program membaca justru mengalami penurunan rata-rata nilai pemahaman bacaan karena waktu pembelajaran utama berkurang.",
+      "E": "Sebagian siswa lebih menyukai membaca buku cerita dibandingkan buku pelajaran karena dianggap lebih menarik."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Penelitian terkontrol menunjukkan bahwa siswa yang mengikuti program membaca selama 20 menit setiap hari mengalami peningkatan skor pemahaman bacaan sebesar 25% lebih tinggi dibandingkan kelompok yang tidak mengikuti program, dengan kemampuan awal dan metode pengajaran yang sebanding. A. (MEMPERLEMAH): Menunjukkan bahwa sebagian siswa tidak mengalami peningkatan kemampuan memahami bacaan meskipun mengikuti program. Hal ini membatasi klaim mengenai efektivitas program. B. (Kurang Tepat): Membahas ketersediaan koleksi buku yang dapat menunjang program, tetapi tidak membuktikan peningkatan kemampuan memahami bacaan. PENALARAN INDUKTIF TIU – SKD CPNS C. (SANGAT TEPAT): Memberikan bukti penelitian terkontrol yang menunjukkan peningkatan kemampuan memahami bacaan sebesar 25% lebih tinggi pada kelompok yang mengikuti program. Hal ini secara langsung memperkuat klaim. D. (MEMPERLEMAH): Menunjukkan bahwa pelaksanaan program justru diikuti penurunan nilai pemahaman bacaan di beberapa sekolah. Hal ini bertentangan dengan manfaat yang diklaim. E. (Kurang Tepat): Membahas jenis bacaan yang disukai siswa, bukan efektivitas program terhadap kemampuan memahami bacaan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        13,
+        14
+      ],
+      "explanationPages": [
+        38,
+        39
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-039",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang ahli transportasi menyatakan bahwa penyediaan jalur khusus bus di kawasan perkotaan dapat meningkatkan minat masyarakat menggunakan transportasi umum. Menurutnya, jalur khusus memungkinkan bus terhindar dari kemacetan sehingga waktu perjalanan menjadi lebih singkat dan dapat diprediksi. Manakah pernyataan berikut yang paling MEMPERKUAT argumen ahli transportasi tersebut?",
+    "pilihan": {
+      "A": "Setelah jalur khusus bus diterapkan, jumlah penumpang justru menurun karena sebagian masyarakat menganggap lokasi halte terlalu jauh dari permukiman.",
+      "B": "Pemerintah kota berencana menambah jumlah armada bus untuk melayani kawasan yang belum terjangkau transportasi umum.",
+      "C": "Sebagian pengguna kendaraan pribadi menyatakan bahwa kenyamanan dan keamanan merupakan faktor penting dalam memilih transportasi.",
+      "D": "Hasil evaluasi menunjukkan bahwa setelah jalur khusus diterapkan, waktu perjalanan bus berkurang 30% dan jumlah penumpang meningkat 25%, sementara tarif, jumlah armada, dan rute pelayanan tetap sama.",
+      "E": "Penelitian di beberapa kota menunjukkan bahwa pembangunan jalur khusus bus tidak meningkatkan jumlah penumpang secara signifikan karena masyarakat tetap memilih kendaraan pribadi. PENALARAN INDUKTIF TIU – SKD CPNS"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Hasil evaluasi menunjukkan bahwa setelah jalur khusus diterapkan, waktu perjalanan bus berkurang 30% dan jumlah penumpang meningkat 25%, sementara tarif, jumlah armada, dan rute pelayanan tetap sama. A. (MEMPERLEMAH): Menunjukkan bahwa jumlah penumpang justru menurun setelah penerapan jalur khusus. Hal ini bertentangan dengan prediksi peningkatan minat masyarakat. B. (Kurang Tepat): Membahas rencana penambahan armada, bukan bukti efektivitas jalur khusus bus. C. (Kurang Tepat): Menjelaskan faktor lain dalam pemilihan transportasi, tetapi tidak membuktikan pengaruh jalur khusus terhadap minat masyarakat. D. (SANGAT TEPAT): Menunjukkan penurunan waktu perjalanan dan peningkatan jumlah penumpang setelah jalur khusus diterapkan, dengan beberapa faktor lain tetap sama. Hal ini memperkuat argumen ahli transportasi. E. (MEMPERLEMAH): Menunjukkan bahwa pembangunan jalur khusus bus tidak selalu meningkatkan jumlah penumpang. Hal ini melemahkan klaim efektivitas jalur khusus.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        14,
+        15
+      ],
+      "explanationPages": [
+        39
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-040",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang peneliti pertanian mengklaim bahwa penggunaan benih padi unggul yang tahan kekeringan dapat meningkatkan ketahanan produksi pangan di wilayah dengan curah hujan rendah. Menurutnya, benih tersebut mampu mempertahankan pertumbuhan tanaman meskipun ketersediaan air terbatas. Manakah informasi berikut yang paling MEMPERKUAT klaim peneliti pertanian tersebut?",
+    "pilihan": {
+      "A": "Sebagian petani menyatakan bahwa benih padi unggul memiliki harga lebih mahal dibandingkan benih padi biasa.",
+      "B": "Percobaan pada lahan dengan kondisi tanah, pemupukan, dan ketersediaan air yang sama menunjukkan bahwa benih tahan kekeringan menghasilkan panen 35% lebih tinggi dibandingkan benih biasa selama musim kemarau.",
+      "C": "Hasil penelitian menunjukkan bahwa beberapa varietas padi tahan kekeringan tetap mengalami gagal panen ketika curah hujan sangat rendah.",
+      "D": "Pemerintah daerah memberikan bantuan benih unggul kepada petani di wilayah yang sering mengalami kekeringan.",
+      "E": "Penelitian lapangan menunjukkan bahwa pada kondisi kekeringan sedang, benih padi unggul tertentu justru menghasilkan panen lebih rendah dibandingkan benih biasa karena kurang sesuai dengan karakteristik tanah setempat."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Percobaan pada lahan dengan kondisi tanah, pemupukan, dan ketersediaan air yang sama menunjukkan bahwa benih tahan kekeringan menghasilkan panen 35% lebih tinggi dibandingkan benih biasa selama musim kemarau. A. (Kurang Tepat): Membahas harga benih, bukan kemampuannya mempertahankan hasil produksi saat kekeringan. B. (SANGAT TEPAT): Memberikan bukti percobaan dalam kondisi yang sebanding bahwa benih tahan kekeringan menghasilkan panen lebih tinggi saat musim kemarau. Hal ini langsung memperkuat klaim. C. (MEMPERLEMAH): Menunjukkan bahwa benih tahan kekeringan tetap dapat mengalami gagal panen dalam kondisi ekstrem. Hal ini membatasi efektivitas benih, meskipun tidak membantah manfaatnya pada semua tingkat kekeringan. PENALARAN INDUKTIF TIU – SKD CPNS D. (Kurang Tepat): Membahas bantuan pemerintah, bukan bukti bahwa benih tersebut meningkatkan ketahanan produksi. E. (MEMPERLEMAH): Menunjukkan bahwa benih unggul tertentu justru menghasilkan panen lebih rendah dalam kondisi kekeringan sedang. Hal ini memberikan bukti yang bertentangan dengan manfaat yang diklaim.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        15
+      ],
+      "explanationPages": [
+        39,
+        40
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-041",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang analis bisnis menyimpulkan bahwa menurunnya jumlah pelanggan sebuah kedai kopi selama tiga bulan terakhir semata-mata disebabkan oleh kenaikan harga minuman. Ia beranggapan bahwa pelanggan mulai beralih ke kedai lain karena harga yang ditawarkan tidak lagi terjangkau. Fakta manakah yang paling kuat MEMBANTAH kesimpulan analis bisnis tersebut?",
+    "pilihan": {
+      "A": "Hasil survei menunjukkan bahwa sebagian pelanggan merasa harga minuman di kedai tersebut lebih mahal dibandingkan kedai pesaing.",
+      "B": "Sejumlah pelanggan mengaku mengurangi frekuensi kunjungan setelah harga minuman dinaikkan.",
+      "C": "Pemilik kedai berencana memberikan diskon khusus kepada pelanggan tetap untuk meningkatkan jumlah kunjungan.",
+      "D": "Data menunjukkan bahwa kedai kopi lain di kawasan yang sama, termasuk yang tidak menaikkan harga, juga mengalami penurunan pelanggan dengan persentase serupa akibat penutupan akses jalan utama selama proyek perbaikan. PENALARAN INDUKTIF TIU – SKD CPNS",
+      "E": "Kedai tersebut mulai memperkenalkan beberapa variasi minuman baru untuk menarik pelanggan."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Data menunjukkan bahwa kedai kopi lain di kawasan yang sama, termasuk yang tidak menaikkan harga, juga mengalami penurunan pelanggan dengan persentase serupa akibat penutupan akses jalan utama selama proyek perbaikan. A. (Memperkuat): Menunjukkan bahwa harga kedai dianggap lebih mahal dibandingkan pesaing, sehingga mendukung dugaan bahwa harga dapat memengaruhi keputusan pelanggan. B. (Memperkuat): Memberikan bukti bahwa sebagian pelanggan mengurangi kunjungan akibat kenaikan harga. Hal ini mendukung hubungan antara harga dan penurunan pelanggan. C. (Kurang Tepat): Membahas rencana promosi untuk menarik pelanggan, bukan penyebab penurunan jumlah pelanggan. D. (SANGAT TEPAT): Menunjukkan bahwa penurunan pelanggan juga terjadi pada kedai yang tidak menaikkan harga karena penutupan akses jalan. Hal ini membuktikan adanya faktor penyebab lain sehingga melemahkan klaim penyebab tunggal. E. (Kurang Tepat): Membahas pengembangan menu baru, bukan penyebab berkurangnya pelanggan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        15,
+        16
+      ],
+      "explanationPages": [
+        40
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-042",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pakar kesehatan masyarakat menyatakan bahwa penyediaan fasilitas olahraga gratis di ruang publik dapat meningkatkan aktivitas fisik masyarakat. Menurutnya, akses fasilitas tanpa biaya akan mengurangi hambatan ekonomi sehingga lebih banyak warga terdorong untuk berolahraga secara rutin. Manakah temuan berikut yang paling MEMPERKUAT pernyataan pakar kesehatan masyarakat tersebut?",
+    "pilihan": {
+      "A": "Sebagian warga tetap tidak menggunakan fasilitas olahraga gratis karena lebih memilih berolahraga di rumah.",
+      "B": "Hasil evaluasi menunjukkan bahwa kawasan yang menyediakan fasilitas olahraga gratis mengalami peningkatan jumlah warga yang berolahraga rutin sebesar 40% dibandingkan kawasan sebanding tanpa fasilitas tersebut, dengan kondisi sosial ekonomi dan akses transportasi yang relatif sama.",
+      "C": "Pemerintah daerah mengalokasikan anggaran untuk pembangunan fasilitas olahraga gratis di sejumlah kawasan permukiman.",
+      "D": "Beberapa fasilitas olahraga gratis yang telah dibangun justru jarang digunakan karena lokasinya jauh dari pusat permukiman.",
+      "E": "Sebagian masyarakat menganggap olahraga sebagai kegiatan penting untuk menjaga kesehatan dan kebugaran tubuh."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Hasil evaluasi menunjukkan bahwa kawasan yang menyediakan fasilitas olahraga gratis mengalami peningkatan jumlah warga yang berolahraga rutin sebesar 40% dibandingkan kawasan sebanding tanpa fasilitas tersebut, dengan kondisi sosial ekonomi dan akses transportasi yang relatif sama. A. (MEMPERLEMAH): Menunjukkan bahwa fasilitas gratis tidak selalu mendorong seluruh warga untuk menggunakannya. Namun, hal ini hanya melemahkan klaim secara terbatas karena olahraga di rumah juga termasuk aktivitas fisik. B. (SANGAT TEPAT): Memberikan bukti perbandingan pada kawasan dengan kondisi yang relatif sebanding bahwa fasilitas gratis berkaitan dengan peningkatan jumlah warga yang rutin berolahraga. Hal ini paling kuat memperkuat argumen. C. (Kurang Tepat): Membahas alokasi anggaran pembangunan, bukan hasil penggunaan fasilitas terhadap aktivitas fisik masyarakat. PENALARAN INDUKTIF TIU – SKD CPNS D. (MEMPERLEMAH): Menunjukkan bahwa fasilitas gratis tidak selalu efektif apabila lokasinya sulit dijangkau. Hal ini melemahkan dugaan bahwa penghapusan biaya saja cukup untuk meningkatkan aktivitas olahraga. E. (Kurang Tepat): Membahas pandangan masyarakat terhadap manfaat olahraga, bukan dampak penyediaan fasilitas gratis.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        16
+      ],
+      "explanationPages": [
+        40,
+        41
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-043",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pakar kesehatan masyarakat mengklaim bahwa meningkatnya kasus obesitas pada remaja di suatu kota sepenuhnya disebabkan oleh tingginya konsumsi makanan cepat saji. Menurutnya, kandungan kalori dan lemak yang tinggi pada makanan tersebut menyebabkan penumpukan energi berlebih dalam tubuh. Pernyataan manakah yang paling dapat MERAGUKAN klaim pakar kesehatan masyarakat tersebut?",
+    "pilihan": {
+      "A": "Penelitian menunjukkan bahwa remaja yang sering mengonsumsi makanan cepat saji cenderung memiliki asupan kalori harian lebih tinggi dibandingkan remaja yang jarang mengonsumsinya.",
+      "B": "Sebagian remaja mengonsumsi makanan cepat saji lebih dari tiga kali seminggu karena mudah diperoleh dan harganya terjangkau.",
+      "C": "Pemerintah kota berencana membatasi penjualan makanan cepat saji di sekitar lingkungan sekolah.",
+      "D": "Sejumlah sekolah mulai mengadakan kegiatan olahraga tambahan untuk meningkatkan aktivitas fisik siswa.",
+      "E": "Hasil penelitian menunjukkan bahwa peningkatan obesitas juga terjadi pada kelompok remaja yang jarang mengonsumsi makanan PENALARAN INDUKTIF TIU – SKD CPNS cepat saji, terutama akibat rendahnya aktivitas fisik dan tingginya konsumsi minuman berpemanis."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Hasil penelitian menunjukkan bahwa peningkatan obesitas juga terjadi pada kelompok remaja yang jarang mengonsumsi makanan cepat saji, terutama akibat rendahnya aktivitas fisik dan tingginya konsumsi minuman berpemanis. A. (Memperkuat): Menunjukkan bahwa konsumsi makanan cepat saji berkaitan dengan asupan kalori yang lebih tinggi, sehingga mendukung mekanisme yang diklaim. B. (Memperkuat): Menunjukkan bahwa makanan cepat saji sering dikonsumsi remaja, sehingga mendukung dugaan tingginya paparan terhadap makanan tersebut. Namun, belum membuktikan hubungan langsung dengan obesitas. C. (Kurang Tepat): Membahas rencana pembatasan penjualan makanan cepat saji, bukan bukti penyebab peningkatan obesitas. D. (Kurang Tepat): Membahas kegiatan olahraga tambahan, tetapi tidak memberikan bukti mengenai penyebab meningkatnya obesitas. E. (SANGAT TEPAT): Menunjukkan adanya faktor lain berupa kurangnya aktivitas fisik dan konsumsi minuman berpemanis yang berkaitan dengan peningkatan obesitas, bahkan pada remaja yang jarang mengonsumsi makanan cepat saji. Hal ini melemahkan klaim bahwa makanan cepat saji merupakan satu-satunya penyebab.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        16,
+        17
+      ],
+      "explanationPages": [
+        41
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-044",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pengamat pelayanan publik menyatakan bahwa penerapan sistem antrean daring di rumah sakit dapat meningkatkan efisiensi pelayanan pasien. Menurutnya, pasien yang memperoleh nomor antrean dan perkiraan waktu pelayanan sebelum datang dapat mengurangi kepadatan ruang tunggu serta mempercepat proses administrasi. Manakah informasi berikut yang paling MEMPERKUAT kesimpulan pengamat tersebut?",
+    "pilihan": {
+      "A": "Sebagian pasien lanjut usia mengalami kesulitan menggunakan sistem antrean daring karena belum terbiasa dengan aplikasi digital.",
+      "B": "Rumah sakit menyediakan layanan bantuan pendaftaran bagi pasien yang tidak memiliki perangkat elektronik.",
+      "C": "Hasil evaluasi menunjukkan bahwa setelah sistem antrean daring diterapkan, waktu tunggu rata-rata pasien menurun dari 90 menit menjadi 40 menit dan kepadatan ruang tunggu berkurang 35%",
+      "D": "Beberapa rumah sakit yang menerapkan sistem antrean daring justru mengalami peningkatan waktu tunggu karena pasien sering datang tidak sesuai jadwal yang telah ditentukan.",
+      "E": "Pemerintah berencana memperluas penerapan sistem antrean daring ke seluruh fasilitas kesehatan milik daerah."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Hasil evaluasi menunjukkan bahwa setelah sistem antrean daring diterapkan, waktu tunggu pasien menurun dari 90 menit menjadi 40 menit dan kepadatan ruang tunggu berkurang 35%. A. (MEMPERLEMAH): Menunjukkan bahwa sebagian pasien mengalami kesulitan mengakses sistem daring, sehingga dapat membatasi efektivitas penerapannya. B. (Kurang Tepat): Membahas bantuan pendaftaran, tetapi tidak membuktikan bahwa sistem antrean daring meningkatkan efisiensi. C. (SANGAT TEPAT): Memberikan bukti penurunan waktu tunggu dan kepadatan ruang tunggu dalam kondisi volume pasien dan tenaga medis yang sebanding. Hal ini paling kuat memperkuat kesimpulan. PENALARAN INDUKTIF TIU – SKD CPNS D. (MEMPERLEMAH): Menunjukkan bahwa penerapan antrean daring justru meningkatkan waktu tunggu di beberapa rumah sakit. Hal ini bertentangan dengan tujuan peningkatan efisiensi. E. (Kurang Tepat): Membahas rencana perluasan program, bukan hasil efektivitas sistem antrean daring.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        17
+      ],
+      "explanationPages": [
+        41,
+        42
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-045",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Seorang pakar lingkungan menyatakan bahwa penggunaan lampu jalan berbasis tenaga surya dapat mengurangi pengeluaran listrik pemerintah daerah. Menurutnya, energi matahari yang dimanfaatkan pada siang hari dapat digunakan untuk penerangan malam hari sehingga ketergantungan pada listrik dari jaringan umum berkurang. Temuan manakah yang paling Memperkuta pernyataan tersebut?",
+    "pilihan": {
+      "A": "Beberapa daerah yang menggunakan lampu jalan tenaga surya mengalami peningkatan biaya pemeliharaan akibat kerusakan baterai dan panel surya.",
+      "B": "Pemerintah daerah berencana memasang lampu jalan tenaga surya di kawasan permukiman yang belum memiliki penerangan memadai.",
+      "C": "Lampu jalan tenaga surya dapat menyimpan energi matahari menggunakan baterai untuk digunakan pada malam hari.",
+      "D": "Hasil audit menunjukkan bahwa penggantian lampu jalan konvensional dengan lampu tenaga surya menurunkan biaya listrik tahunan sebesar 45%, sementara jumlah titik lampu dan durasi penerangan tetap sama. PENALARAN INDUKTIF TIU – SKD CPNS",
+      "E": "Penelitian menunjukkan bahwa pada sejumlah daerah, lampu jalan tenaga surya masih membutuhkan pasokan listrik jaringan karena intensitas sinar matahari tidak mencukupi sepanjang tahun."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Hasil audit menunjukkan bahwa penggantian lampu jalan konvensional dengan lampu tenaga surya menurunkan biaya listrik tahunan sebesar 45%, sementara jumlah titik lampu dan durasi penerangan tetap sama. A. (MEMPERLEMAH): Menunjukkan bahwa biaya pemeliharaan dapat meningkat akibat kerusakan komponen. Hal ini dapat mengurangi manfaat penghematan secara keseluruhan, meskipun tidak langsung membantah penurunan biaya listrik. B. (Kurang Tepat): Membahas rencana pemasangan lampu tenaga surya, bukan bukti pengurangan pengeluaran listrik. C. (Kurang Tepat): Menjelaskan cara kerja lampu tenaga surya, tetapi belum membuktikan besarnya penghematan biaya listrik. D. (SANGAT TEPAT): Memberikan bukti audit bahwa biaya listrik turun 45% dengan jumlah lampu dan durasi penerangan tetap sama. Hal ini secara langsung memperkuat argumen pakar lingkungan. E. (MEMPERLEMAH): Menunjukkan bahwa lampu tenaga surya masih memerlukan listrik jaringan pada kondisi tertentu, sehingga dapat membatasi besarnya penghematan listrik.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        17,
+        18
+      ],
+      "explanationPages": [
+        42
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-046",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Petani berpendapat bahwa menggunakan irigasi tetes akan menghemat air karena air langsung dialirkan ke akar tanaman. Pernyataan berikut memperkuat pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Air yang terbuang ke bagian lahan tanpa tanaman berkurang setelah irigasi tetes digunakan.",
+      "B": "Pengukuran menunjukkan penggunaan air menurun pada luas lahan dan jenis tanaman yang sama.",
+      "C": "Kebocoran selang menyebabkan penggunaan air justru lebih banyak dibandingkan penyiraman biasa.",
+      "D": "Petani lain berhasil mengurangi penggunaan air setelah beralih ke irigasi tetes.",
+      "E": "Penyaluran air langsung ke akar mengurangi air yang menguap sebelum diserap tanaman."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Kebocoran selang menyebabkan penggunaan air justru lebih banyak dibandingkan penyiraman biasa. Pembahasan : A. (Memperkuat): Berkurangnya air yang terbuang mendukung pendapat bahwa irigasi tetes menghemat air. B. (Memperkuat): Penurunan penggunaan air pada kondisi lahan dan tanaman yang sama memberikan bukti langsung adanya penghematan. C. (Tepat - Memperlemah): Kebocoran menyebabkan penggunaan air meningkat. Hal ini bertentangan dengan pendapat petani sehingga menjadi pengecualian. D. (Memperkuat): Keberhasilan petani lain mendukung kemungkinan irigasi tetes memberikan manfaat penghematan yang sama. E. (Memperkuat): Berkurangnya penguapan membuat lebih banyak air mencapai akar sehingga mendukung penghematan air PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        18
+      ],
+      "explanationPages": [
+        42,
+        43
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-047",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemilik peternakan berpendapat bahwa membeli mesin pemerah susu akan meningkatkan laba karena proses pemerahan menjadi lebih murah. Pernyataan manakah yang memperlemah pendapat tersebut?",
+    "pilihan": {
+      "A": "Peternakan lain memperoleh tambahan laba setelah menggunakan mesin pemerah susu.",
+      "B": "Susu hasil pemerahan disimpan dalam wadah berwarna putih.",
+      "C": "Setiap sapi diberi nomor untuk memudahkan pencatatan.",
+      "D": "Uji coba menunjukkan biaya pemerahan per liter menurun setelah mesin digunakan.",
+      "E": "Biaya perawatan dan listrik mesin melebihi penghematan biaya tenaga kerja."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Biaya perawatan dan listrik mesin melebihi penghematan biaya tenaga kerja. Pembahasan : A. (Memperkuat): Tambahan laba pada peternakan lain mendukung kemungkinan penggunaan mesin meningkatkan laba. B. (Kurang tepat): Warna wadah penyimpanan tidak menunjukkan pengaruh mesin terhadap biaya pemerahan atau laba. C. (Kurang tepat): Pemberian nomor sapi membantu pencatatan, tetapi tidak membuktikan perubahan laba akibat penggunaan mesin. D. (Memperkuat): Penurunan biaya pemerahan per liter mendukung alasan bahwa mesin dapat menekan biaya. E. (Tepat - Memperlemah): Biaya tambahan lebih besar daripada penghematan sehingga total biaya justru meningkat dan dapat mengurangi laba.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        18
+      ],
+      "explanationPages": [
+        43
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-048",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pelatih berpendapat bahwa latihan menggunakan rekaman pertandingan akan meningkatkan ketepatan servis pemain bulu tangkis karena kesalahan gerakan lebih mudah dikenali. Pernyataan manakah yang paling memperkuat pendapat tersebut?",
+    "pilihan": {
+      "A": "Pemain tetap mengulangi kesalahan servis meskipun sudah menonton rekamannya.",
+      "B": "Dalam uji coba dengan durasi latihan yang sama, pemain yang mengevaluasi rekaman mengalami peningkatan ketepatan servis lebih besar daripada pemain yang tidak menggunakannya. PENALARAN INDUKTIF TIU – SKD CPNS",
+      "C": "Pelatih menyimpan rekaman pertandingan dalam folder berdasarkan tanggal.",
+      "D": "Kamera dipasang pada tiang di tepi lapangan.",
+      "E": "Waktu menonton rekaman terlalu panjang sehingga pemain kehilangan banyak kesempatan berlatih dan ketepatan servisnya menurun."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Dalam uji coba dengan durasi latihan yang sama, pemain yang mengevaluasi rekaman mengalami peningkatan ketepatan servis lebih besar daripada pemain yang tidak menggunakannya. A. (Memperlemah): Kesalahan yang terus berulang meragukan manfaat evaluasi rekaman dalam membantu pemain memperbaiki servis. B. (Tepat - Memperkuat): Perbandingan dengan durasi latihan yang sama memberikan bukti bahwa evaluasi rekaman membantu meningkatkan ketepatan servis. C. (Kurang tepat): Penyimpanan berdasarkan tanggal berkaitan dengan pengelolaan rekaman, bukan bukti peningkatan ketepatan servis. D. (Kurang tepat): Lokasi pemasangan kamera tidak menunjukkan apakah penggunaan rekaman meningkatkan ketepatan servis. E. (Memperlemah): Penggunaan rekaman justru mengurangi kesempatan berlatih dan diikuti penurunan ketepatan servis.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        18,
+        19
+      ],
+      "explanationPages": [
+        43
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-049",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola tempat wisata berpendapat bahwa menyediakan pembelian tiket secara daring akan mengurangi antrean masuk karena pengunjung tidak perlu membeli tiket di loket. Pernyataan manakah yang paling memperlemah pendapat tersebut?",
+    "pilihan": {
+      "A": "Sebagian besar pengunjung bersedia membeli tiket sebelum tiba di lokasi.",
+      "B": "Uji coba penjualan tiket daring berhasil mengurangi waktu tunggu masuk.",
+      "C": "Tiket daring menampilkan gambar tempat wisata yang dikunjungi.",
+      "D": "Antrean terutama terjadi pada pemeriksaan keamanan yang tetap wajib dilalui semua pengunjung, sedangkan antrean pembelian tiket sangat sedikit.",
+      "E": "Tempat wisata menyediakan beberapa lokasi untuk berfoto."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Antrean terutama terjadi pada pemeriksaan keamanan yang tetap wajib dilalui semua pengunjung, sedangkan antrean pembelian tiket sangat sedikit. A. (Memperkuat): Kesediaan pengunjung membeli tiket lebih awal mendukung berkurangnya kebutuhan mengantre di loket. B. (Memperkuat): Penurunan waktu tunggu selama uji coba memberikan bukti langsung bahwa tiket daring membantu mengurangi antrean. C. (Kurang tepat): Gambar pada tiket tidak menjelaskan pengaruh pembelian tiket daring terhadap antrean masuk. PENALARAN INDUKTIF TIU – SKD CPNS D. (Tepat - Memperlemah): Antrean bersumber dari pemeriksaan keamanan yang tetap harus dilalui sehingga tiket daring tidak mengatasi penyebab utamanya. E. (Kurang tepat): Ketersediaan lokasi berfoto tidak menunjukkan dampak pembelian tiket daring terhadap antrean masuk.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        19
+      ],
+      "explanationPages": [
+        43,
+        44
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-050",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola penginapan berpendapat bahwa memasang jendela kedap suara akan membuat tidur tamu lebih nyenyak karena kebisingan dari luar berkurang. Pernyataan manakah yang paling memperlemah pendapat tersebut?",
+    "pilihan": {
+      "A": "Gangguan tidur tamu terutama berasal dari suara mesin di dalam kamar yang tidak berkurang setelah jendela diganti.",
+      "B": "Penginapan lain menerima lebih sedikit keluhan kebisingan setelah memasang jendela kedap suara.",
+      "C": "Bingkai jendela baru memiliki warna yang sesuai dengan dinding kamar.",
+      "D": "Uji coba menunjukkan tamu lebih jarang terbangun setelah jendela kedap suara dipasang.",
+      "E": "Petugas membersihkan permukaan jendela setiap pagi."
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. Gangguan tidur tamu terutama berasal dari suara mesin di dalam kamar yang tidak berkurang setelah jendela diganti. A. (Tepat - Memperlemah): Sumber utama gangguan berada di dalam kamar sehingga jendela kedap suara tidak mengatasi penyebab tidur tamu terganggu. B. (Memperkuat): Berkurangnya keluhan di penginapan lain mendukung manfaat jendela kedap suara dalam mengurangi gangguan kebisingan. C. (Kurang tepat): Kesesuaian warna bingkai berkaitan dengan tampilan kamar, bukan berkurangnya gangguan tidur. D. (Memperkuat): Tamu yang lebih jarang terbangun memberikan bukti langsung bahwa pemasangan jendela membantu tidur lebih nyenyak. E. (Kurang tepat): Pembersihan jendela tidak menunjukkan pengaruh kemampuan kedap suara terhadap tidur tamu.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        19
+      ],
+      "explanationPages": [
+        44
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-051",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola gedung berpendapat bahwa menyediakan tempat parkir sepeda yang aman akan meningkatkan jumlah pegawai yang bersepeda ke kantor. Pernyataan berikut memperlemah pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Pegawai tetap enggan bersepeda karena jalur menuju kantor dianggap berbahaya. PENALARAN INDUKTIF TIU – SKD CPNS",
+      "B": "Tempat parkir sepeda hanya dibuka setelah sebagian besar pegawai mulai bekerja.",
+      "C": "Setelah tempat parkir aman tersedia, sejumlah pegawai yang sebelumnya khawatir kehilangan sepeda mulai rutin bersepeda ke kantor.",
+      "D": "Lokasi parkir sepeda sulit dijangkau sehingga pegawai memilih tetap menggunakan kendaraan bermotor.",
+      "E": "Uji coba selama tiga bulan menunjukkan tidak ada peningkatan jumlah pegawai yang bersepeda ke kantor."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Setelah tempat parkir aman tersedia, sejumlah pegawai yang sebelumnya khawatir kehilangan sepeda mulai rutin bersepeda ke kantor. A. (Memperlemah): Kekhawatiran terhadap keselamatan perjalanan tetap menghambat pegawai bersepeda meskipun parkir aman tersedia. B. (Memperlemah): Jam buka membuat tempat parkir tidak dapat digunakan saat sebagian besar pegawai tiba sehingga manfaatnya terbatas. C. (Tepat - Memperkuat): Pegawai mulai rutin bersepeda setelah kekhawatiran kehilangan sepeda teratasi. Pernyataan ini mendukung pendapat pengelola sehingga menjadi pengecualian. D. (Memperlemah): Sulitnya akses parkir membuat pegawai tetap memilih kendaraan bermotor sehingga menghambat peningkatan pengguna sepeda. E. (Memperlemah): Tidak adanya peningkatan selama uji coba memberikan bukti bahwa penyediaan parkir belum menghasilkan perubahan yang diharapkan. PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        19,
+        20
+      ],
+      "explanationPages": [
+        44,
+        45
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-052",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola museum berpendapat bahwa menggratiskan tiket pada hari Rabu akan meningkatkan total kunjungan mingguan karena menarik warga yang sebelumnya terkendala biaya. Pernyataan berikut memperlemah pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Kenaikan kunjungan hari Rabu diimbangi penurunan kunjungan pada hari lain dalam jumlah yang sama.",
+      "B": "Sebagian besar pengunjung hari Rabu merupakan pengunjung rutin yang sebelumnya datang pada akhir pekan.",
+      "C": "Dengan jumlah pameran dan hari operasional tetap, total kunjungan mingguan meningkat terutama dari warga yang sebelumnya tidak pernah datang karena harga tiket.",
+      "D": "Keterbatasan kapasitas pada hari Rabu membuat pengunjung baru gagal masuk, sementara total kunjungan mingguan tidak berubah.",
+      "E": "Setelah perubahan musim liburan diperhitungkan, total kunjungan mingguan justru menurun selama program."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Dengan jumlah pameran dan hari operasional tetap, total kunjungan mingguan meningkat terutama dari warga yang sebelumnya tidak pernah datang karena harga tiket. A. (Memperlemah): Program hanya memindahkan waktu kunjungan tanpa meningkatkan total mingguan. B. (Memperlemah): Dominasi pengunjung rutin meragukan alasan bahwa program terutama menarik warga yang sebelumnya terkendala biaya. C. (Tepat - Memperkuat): Total mingguan meningkat dari kelompok yang menjadi sasaran program. Kondisi pameran dan hari operasional yang tetap mengurangi penjelasan alternatif. D. (Memperlemah): Kendala kapasitas menghambat tambahan pengunjung dan total mingguan tidak meningkat. E. (Memperlemah): Penurunan setelah memperhitungkan musim liburan bertentangan dengan hasil yang diharapkan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        20
+      ],
+      "explanationPages": [
+        45
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-053",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pemerintah daerah berpendapat bahwa pelebaran jalan akan mempersingkat waktu perjalanan pada jam sibuk karena kapasitas kendaraan yang dapat melintas bertambah. Pernyataan berikut memperkuat pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Pada volume kendaraan yang sama, uji coba pembukaan lajur tambahan mengurangi waktu tempuh rata-rata.",
+      "B": "Pengamatan pada beberapa bulan dengan kondisi cuaca sebanding menunjukkan waktu perjalanan jam sibuk menurun.",
+      "C": "Antrean kendaraan di ruas yang dilebarkan menjadi lebih pendek tanpa peningkatan waktu tunggu di persimpangan berikutnya.",
+      "D": "Setelah enam bulan, tambahan kendaraan yang beralih ke ruas tersebut membuat waktu perjalanan jam sibuk lebih lama daripada sebelum pelebaran.",
+      "E": "Ruas pembanding yang tidak dilebarkan tidak mengalami penurunan waktu tempuh pada periode yang sama. PENALARAN INDUKTIF TIU – SKD CPNS"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Setelah enam bulan, tambahan kendaraan yang beralih ke ruas tersebut membuat waktu perjalanan jam sibuk lebih lama daripada sebelum pelebaran. A. (Memperkuat): Pada volume yang sama, tambahan kapasitas terbukti mempersingkat waktu perjalanan. B. (Memperkuat): Penurunan waktu perjalanan dalam kondisi cuaca sebanding mendukung manfaat pelebaran. C. (Memperkuat): Antrean berkurang tanpa sekadar memindahkan hambatan ke persimpangan berikutnya. D. (Tepat - Memperlemah): Pertambahan kendaraan menghilangkan manfaat tambahan kapasitas dan membuat perjalanan lebih lama. Opsi ini menjadi pengecualian. E. (Memperkuat): Perbedaan dengan ruas pembanding mendukung kemungkinan pelebaran berperan dalam penurunan waktu tempuh.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        20,
+        21
+      ],
+      "explanationPages": [
+        45
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-054",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola kebun berpendapat bahwa menambah sarang lebah akan meningkatkan hasil panen melon karena penyerbukan menjadi lebih optimal. Pernyataan manakah yang paling memperkuat pendapat tersebut?",
+    "pilihan": {
+      "A": "Petak yang mendapat sarang lebah juga menerima tambahan pupuk, sedangkan pengaruh masing-masing perlakuan belum diketahui.",
+      "B": "Sarang lebah diberi nomor untuk memudahkan pemeriksaan.",
+      "C": "Pada uji coba, lebah hampir tidak mengunjungi bunga melon dan hasil panen tidak berubah.",
+      "D": "Pekerja kebun menggunakan pakaian pelindung saat memeriksa sarang.",
+      "E": "Pada petak dengan varietas, pupuk, dan pengairan setara, penambahan sarang meningkatkan keberhasilan penyerbukan serta berat panen per tanaman"
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Pada petak dengan varietas, pupuk, dan pengairan setara, penambahan sarang meningkatkan keberhasilan penyerbukan serta berat panen per tanaman. A. (Memperlemah): Tambahan pupuk menjadi penjelasan alternatif sehingga pengaruh sarang lebah belum dapat dipastikan. B. (Kurang tepat): Penomoran sarang tidak membuktikan perubahan penyerbukan atau panen. C. (Memperlemah): Tidak adanya kunjungan lebah dan perubahan hasil bertentangan dengan mekanisme yang diajukan. D. (Kurang tepat): Pakaian pelindung berkaitan dengan keselamatan kerja, bukan hasil panen. PENALARAN INDUKTIF TIU – SKD CPNS E. (Tepat - Memperkuat): Kondisi budidaya yang setara membantu menunjukkan pengaruh sarang lebah terhadap penyerbukan dan hasil panen.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        21
+      ],
+      "explanationPages": [
+        45,
+        46
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-055",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola pasar berpendapat bahwa layanan pemesanan melalui aplikasi akan meningkatkan total penjualan pedagang karena dapat menjangkau pembeli yang tidak sempat datang langsung. Pernyataan berikut memperlemah pendapat tersebut, kecuali …",
+    "pilihan": {
+      "A": "Hampir seluruh pesanan aplikasi berasal dari pelanggan lama yang mengurangi pembelian langsung dalam nilai yang sama.",
+      "B": "Banyak pembeli membatalkan pesanan karena aplikasi tidak memperbarui ketersediaan barang, sementara penjualan langsung tidak bertambah.",
+      "C": "Dengan harga dan jumlah pedagang tetap, total penjualan dari seluruh saluran meningkat terutama melalui pembelian warga yang sebelumnya tidak berbelanja di pasar tersebut.",
+      "D": "Nilai penjualan aplikasi meningkat, tetapi penurunan penjualan langsung lebih besar sehingga total penjualan turun.",
+      "E": "Setelah tiga bulan, total penjualan tidak berubah karena kenaikan pesanan aplikasi sepenuhnya menggantikan transaksi melalui telepon"
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Dengan harga dan jumlah pedagang tetap, total penjualan dari seluruh saluran meningkat terutama melalui pembelian warga yang sebelumnya tidak berbelanja di pasar tersebut. A. (Memperlemah): Pesanan aplikasi hanya menggantikan pembelian langsung tanpa menambah total penjualan. B. (Memperlemah): Pembatalan menghambat tambahan transaksi, sementara saluran langsung tidak memberikan kenaikan penjualan. C. (Tepat - Memperkuat): Total penjualan meningkat dari pembeli baru, sesuai alasan yang diajukan pengelola. Opsi ini menjadi pengecualian. D. (Memperlemah): Kenaikan pada aplikasi tidak cukup mengimbangi penurunan saluran langsung sehingga hasil keseluruhan memburuk. E. (Memperlemah): Perubahan hanya terjadi pada saluran pemesanan, sedangkan total penjualan tidak meningkat",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        21
+      ],
+      "explanationPages": [
+        46
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-056",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah maskapai menerapkan sistem naik pesawat berdasarkan kelompok nomor kursi. Setelah satu bulan, rata-rata waktu yang dibutuhkan sejak penumpang pertama masuk hingga seluruh penumpang duduk menjadi lebih singkat. Maskapai menyimpulkan bahwa sistem tersebut mempercepat proses naik pesawat. Pernyataan yang paling memperkuat kesimpulan tersebut adalah .... PENALARAN INDUKTIF TIU – SKD CPNS",
+    "pilihan": {
+      "A": "Selama penerapan sistem baru, jumlah penumpang pada setiap penerbangan turun cukup besar.",
+      "B": "Maskapai mengganti desain kartu naik pesawat dengan warna yang lebih cerah.",
+      "C": "Pada penerbangan dengan tipe pesawat, jumlah penumpang, dan jumlah petugas yang sama, proses naik pesawat berlangsung lebih cepat dengan sistem baru.",
+      "D": "Maskapai mulai menugaskan dua petugas tambahan di setiap pintu keberangkatan bersamaan dengan penerapan sistem baru.",
+      "E": "Pengumuman pembagian kelompok disampaikan dalam dua bahasa."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Pada penerbangan dengan tipe pesawat, jumlah penumpang, dan jumlah petugas yang sama, proses naik pesawat berlangsung lebih cepat dengan sistem baru. Pembahasan: A. (Memperlemah): Jumlah penumpang yang lebih sedikit dapat mempercepat proses naik pesawat sehingga percepatan belum tentu disebabkan oleh sistem baru. B. (Kurang tepat): Warna kartu naik pesawat tidak membuktikan pengaruh pembagian kelompok terhadap waktu naik pesawat. C. (Tepat - Memperkuat): Proses yang lebih cepat pada kondisi setara mendukung bahwa sistem baru berperan dalam mempercepat penumpang naik pesawat. D. (Memperlemah): Tambahan petugas dapat menjadi penyebab lain proses naik pesawat lebih cepat. E. (Kurang tepat): Penggunaan dua bahasa belum membuktikan perubahan waktu akibat sistem pembagian kelompok.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        21,
+        22
+      ],
+      "explanationPages": [
+        46
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-057",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola kereta api memasang mesin pembelian tiket mandiri di sebuah stasiun. Setelah pemasangan, antrean di loket petugas berkurang. Pengelola menyimpulkan bahwa mesin tersebut mengurangi waktu yang dibutuhkan penumpang untuk memperoleh tiket. Pernyataan yang paling memperlemah kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Untuk jenis transaksi yang sama, proses pembelian melalui mesin berlangsung lebih cepat daripada melalui petugas loket.",
+      "B": "Antrean berpindah ke mesin, dan rata-rata waktu sejak penumpang mulai mengantre hingga memperoleh tiket justru meningkat.",
+      "C": "Mesin pembelian tiket ditempatkan di dekat pintu masuk utama stasiun.",
+      "D": "Pada jumlah penumpang yang setara, rata-rata waktu memperoleh tiket turun setelah mesin dipasang.",
+      "E": "Petugas stasiun menggunakan seragam dengan desain baru."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Antrean berpindah ke mesin, dan rata-rata waktu sejak penumpang mulai mengantre hingga memperoleh tiket justru meningkat. Pembahasan: PENALARAN INDUKTIF TIU – SKD CPNS A. (Memperkuat): Proses transaksi yang lebih cepat mendukung kemungkinan mesin mengurangi waktu memperoleh tiket. B. (Tepat - Memperlemah): Antrean loket berkurang karena berpindah ke mesin, sedangkan waktu total memperoleh tiket justru meningkat. C. (Kurang tepat): Lokasi mesin tidak membuktikan bahwa waktu memperoleh tiket berkurang. D. (Memperkuat): Penurunan waktu pada jumlah penumpang setara mendukung keberhasilan penggunaan mesin. E. (Kurang tepat): Desain seragam petugas tidak menunjukkan pengaruh mesin terhadap waktu pelayanan tiket.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        22
+      ],
+      "explanationPages": [
+        46,
+        47
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-058",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah rumah sakit mengirimkan pesan pengingat sehari sebelum jadwal pemeriksaan pasien. Setelah tiga bulan, persentase pasien yang tidak hadir tanpa pemberitahuan menurun. Manajemen menyimpulkan bahwa pesan pengingat membantu mengurangi ketidakhadiran pasien. Pernyataan yang paling memperkuat kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Rumah sakit mulai mengenakan biaya kepada pasien yang tidak hadir tanpa pemberitahuan pada periode yang sama.",
+      "B": "Ruang tunggu rumah sakit dilengkapi televisi baru.",
+      "C": "Sebagian besar jadwal pemeriksaan setelah program berasal dari pasien yang sebelumnya selalu hadir.",
+      "D": "Dalam pembagian pasien secara acak, kelompok yang dikirimi pengingat memiliki tingkat ketidakhadiran lebih rendah daripada kelompok yang tidak dikirimi pengingat.",
+      "E": "Pesan pengingat mencantumkan nama dan logo rumah sakit. PENALARAN INDUKTIF TIU – SKD CPNS"
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Dalam pembagian pasien secara acak, kelompok yang dikirimi pengingat memiliki tingkat ketidakhadiran lebih rendah daripada kelompok yang tidak dikirimi pengingat. Pembahasan: A. (Memperlemah): Pengenaan biaya dapat menjadi penyebab lain pasien lebih disiplin menghadiri pemeriksaan. B. (Kurang tepat): Penambahan televisi tidak membuktikan pengaruh pesan pengingat terhadap kehadiran pasien. C. (Memperlemah): Penurunan ketidakhadiran dapat berasal dari perubahan kelompok pasien yang dijadwalkan. D. (Tepat - Memperkuat): Pembagian acak membantu mengurangi perbedaan awal antarkelompok sehingga tingkat ketidakhadiran yang lebih rendah mendukung manfaat pesan pengingat. E. (Kurang tepat): Pencantuman identitas rumah sakit tidak membuktikan keberhasilan pesan dalam meningkatkan kehadiran.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        22,
+        23
+      ],
+      "explanationPages": [
+        47
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-059",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola bandara menambah alat pemeriksaan keamanan otomatis. Setelah penambahan tersebut, jumlah penumpang yang diperiksa setiap jam meningkat. Pengelola menyimpulkan bahwa waktu antre penumpang menjadi lebih singkat. Pernyataan yang paling memperlemah kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Jumlah penumpang yang datang setiap jam meningkat lebih besar daripada kenaikan kapasitas pemeriksaan sehingga waktu antre rata-rata bertambah.",
+      "B": "Pada jam dengan jumlah kedatangan penumpang yang sama, waktu antre menurun setelah alat ditambahkan.",
+      "C": "Alat pemeriksaan baru diproduksi oleh perusahaan yang juga memasok peralatan bandara lain.",
+      "D": "Catatan waktu menunjukkan bahwa rata-rata durasi sejak masuk antrean hingga mulai diperiksa berkurang.",
+      "E": "Pengelola bandara memasang papan informasi tentang barang yang dilarang dibawa."
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. Jumlah penumpang yang datang setiap jam meningkat lebih besar daripada kenaikan kapasitas pemeriksaan sehingga waktu antre rata-rata bertambah. Pembahasan: A. (Tepat - Memperlemah): Kedatangan penumpang meningkat lebih cepat daripada kemampuan pemeriksaan sehingga waktu antre justru bertambah meskipun lebih banyak penumpang diperiksa. B. (Memperkuat): Penurunan waktu antre pada jumlah kedatangan setara mendukung manfaat penambahan alat. C. (Kurang tepat): Identitas pemasok tidak membuktikan perubahan waktu antre penumpang. D. (Memperkuat): Catatan durasi antrean yang lebih singkat secara langsung mendukung kesimpulan pengelola. E. (Kurang tepat): Keberadaan papan informasi belum menunjukkan perubahan waktu antre akibat penambahan alat. PENALARAN INDUKTIF TIU – SKD CPNS",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        23
+      ],
+      "explanationPages": [
+        47,
+        48
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-060",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah maskapai menerapkan sistem pelacakan bagasi menggunakan label elektronik. Setelah tiga bulan, jumlah laporan bagasi yang tidak tiba bersama penumpang menurun. Manajemen menyimpulkan bahwa sistem tersebut berhasil mengurangi kesalahan pengiriman bagasi. Pernyataan yang paling memperkuat kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Jumlah penumpang yang menitipkan bagasi turun tajam selama tiga bulan tersebut.",
+      "B": "Label elektronik menampilkan logo maskapai dengan desain terbaru.",
+      "C": "Pada rute dengan jumlah bagasi dan prosedur penanganan yang setara, persentase bagasi salah kirim lebih rendah ketika menggunakan sistem elektronik.",
+      "D": "Maskapai menghentikan sementara penerbangan transit yang sebelumnya paling banyak mengalami kesalahan pengiriman bagasi.",
+      "E": "Pengumuman tentang sistem baru dipasang di ruang tunggu keberangkatan."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jawaban: C. Pada rute dengan jumlah bagasi dan prosedur penanganan yang setara, persentase bagasi salah kirim lebih rendah ketika menggunakan sistem elektronik. Pembahasan: A. (Memperlemah): Penurunan jumlah bagasi dapat mengurangi jumlah laporan tanpa membuktikan bahwa sistem baru menekan kesalahan pengiriman.] B. (Kurang tepat): Desain logo tidak menunjukkan pengaruh sistem terhadap ketepatan pengiriman bagasi. C. (Tepat - Memperkuat): Persentase kesalahan yang lebih rendah pada kondisi setara mendukung efektivitas sistem pelacakan elektronik. D. (Memperlemah): Penghentian penerbangan yang paling bermasalah dapat menjelaskan penurunan laporan tanpa pengaruh sistem baru. E. (Kurang tepat): Pemasangan pengumuman tidak membuktikan bahwa kesalahan pengiriman berkurang",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        23
+      ],
+      "explanationPages": [
+        48
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-061",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah perusahaan kereta api menawarkan potongan harga tiket pada jam di luar waktu sibuk. Setelah kebijakan berjalan, jumlah penumpang pada jam tersebut meningkat. Perusahaan menyimpulkan bahwa kebijakan itu berhasil meningkatkan total pendapatan tiket harian. Pernyataan yang paling memperlemah kesimpulan tersebut adalah .... PENALARAN INDUKTIF TIU – SKD CPNS",
+    "pilihan": {
+      "A": "Tambahan pendapatan dari penumpang baru melebihi pengurangan pendapatan akibat potongan harga.",
+      "B": "Sebagian besar pengguna tiket diskon sebelumnya membeli tiket reguler pada jam sibuk, sementara total penumpang harian tetap dan pendapatan tiket harian menurun.",
+      "C": "Informasi potongan harga ditampilkan melalui layar di stasiun.",
+      "D": "Pada hari yang sebanding, total pendapatan tiket lebih tinggi ketika potongan harga diberlakukan.",
+      "E": "Tiket pada jam diskon mencantumkan nama stasiun keberangkatan dan tujuan."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Sebagian besar pengguna tiket diskon sebelumnya membeli tiket reguler pada jam sibuk, sementara total penumpang harian tetap dan pendapatan tiket harian menurun. Pembahasan: A. (Memperkuat): Tambahan pendapatan yang melebihi pengurangan akibat diskon mendukung kenaikan total pendapatan. B. (Tepat - Memperlemah): Kebijakan terutama memindahkan penumpang lama ke tiket lebih murah sehingga total pendapatan justru turun. C. (Kurang tepat): Media penyampaian informasi tidak membuktikan perubahan total pendapatan tiket. D. (Memperkuat): Pendapatan lebih tinggi pada hari yang sebanding mendukung keberhasilan kebijakan. E. (Kurang tepat): Pencantuman stasiun tidak menunjukkan pengaruh potongan harga terhadap pendapatan",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        23,
+        24
+      ],
+      "explanationPages": [
+        48
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-062",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah rumah sakit membuka layanan pengambilan obat melalui loket kendaraan. Setelah dua bulan, antrean di ruang farmasi berkurang. Manajemen menyimpulkan bahwa layanan tersebut mengurangi total waktu yang dibutuhkan pasien sejak resep diterima farmasi hingga obat diserahkan. Pernyataan yang paling memperlemah kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Pada jumlah resep dan jenis obat yang setara, rata-rata waktu sejak resep diterima hingga obat diserahkan menurun.",
+      "B": "Loket kendaraan memiliki papan nama dengan warna yang sama seperti gedung rumah sakit.",
+      "C": "Pasien menerima obat dalam kantong yang mencantumkan identitas rumah sakit.",
+      "D": "Pasien menunggu lebih lama di area kendaraan, dan catatan waktu menunjukkan bahwa rata-rata durasi sejak resep diterima hingga obat diserahkan meningkat.",
+      "E": "Resep yang dialihkan ke loket kendaraan selesai lebih cepat daripada resep sejenis melalui layanan lama pada tingkat kesibukan yang sama."
+    },
+    "jawaban": "D",
+    "pembahasan": "Jawaban: D. Pasien menunggu lebih lama di area kendaraan, dan catatan waktu menunjukkan bahwa rata-rata durasi sejak resep diterima hingga obat diserahkan meningkat. Pembahasan: A. (Memperkuat): Penurunan waktu pada beban pelayanan setara mendukung keberhasilan layanan. B. (Kurang tepat): Warna papan nama tidak menunjukkan perubahan waktu pelayanan obat. PENALARAN INDUKTIF TIU – SKD CPNS C. (Kurang tepat): Identitas pada kantong obat tidak membuktikan percepatan pelayanan. D. (Tepat - Memperlemah): Antrean di ruang farmasi berkurang karena lokasi menunggu berpindah, sementara total waktu pelayanan justru meningkat. E. (Memperkuat): Penyelesaian resep yang lebih cepat pada kondisi setara mendukung manfaat loket kendaraan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        24
+      ],
+      "explanationPages": [
+        48,
+        49
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-063",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah tempat pelelangan ikan menyediakan fasilitas penyimpanan berpendingin bagi nelayan. Setelah fasilitas digunakan, persentase ikan yang ditolak pembeli karena tidak segar menurun. Pengelola menyimpulkan bahwa penyimpanan berpendingin membantu mempertahankan kesegaran ikan. Pernyataan yang paling memperkuat kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Ikan dari tangkapan yang sama dibagi menjadi dua kelompok, dan kelompok yang disimpan dalam fasilitas berpendingin memiliki tingkat penolakan lebih rendah setelah durasi penyimpanan yang sama.",
+      "B": "Sejak fasilitas dibuka, nelayan beralih ke lokasi penangkapan yang lebih dekat sehingga waktu perjalanan jauh lebih singkat. PENALARAN INDUKTIF TIU – SKD CPNS",
+      "C": "Dinding fasilitas penyimpanan dicat dengan gambar berbagai jenis ikan.",
+      "D": "Pembeli mulai menerima ikan dengan tingkat kesegaran lebih rendah karena pasokan sedang berkurang.",
+      "E": "Peresmian fasilitas dihadiri oleh perwakilan kelompok nelayan"
+    },
+    "jawaban": "A",
+    "pembahasan": "Jawaban: A. Ikan dari tangkapan yang sama dibagi menjadi dua kelompok, dan kelompok yang disimpan dalam fasilitas berpendingin memiliki tingkat penolakan lebih rendah setelah durasi penyimpanan yang sama. Pembahasan: A. (Tepat - Memperkuat): Perbandingan ikan dari tangkapan dan durasi penyimpanan yang sama membantu menunjukkan pengaruh fasilitas berpendingin terhadap kesegaran. B. (Memperlemah): Perjalanan yang lebih singkat dapat menjadi penyebab lain ikan lebih segar ketika sampai. C. (Kurang tepat): Gambar pada dinding tidak membuktikan kemampuan fasilitas mempertahankan kesegaran. D. (Memperlemah): Penurunan penolakan dapat terjadi karena standar penerimaan pembeli lebih longgar, bukan karena ikan lebih segar. E. (Kurang tepat): Kehadiran perwakilan nelayan tidak menunjukkan efektivitas penyimpanan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        24,
+        25
+      ],
+      "explanationPages": [
+        49
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-064",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Sebuah bank memasang mesin setor tunai agar nasabah dapat menyetor uang tanpa bantuan teller. Setelah tiga bulan, jumlah transaksi setor tunai melalui teller menurun. Manajemen menyimpulkan bahwa pemasangan mesin tersebut berhasil menurunkan total biaya operasional layanan setor tunai. Pernyataan yang paling memperlemah kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Penghematan biaya tenaga kerja dan perlengkapan lebih besar daripada seluruh biaya pengoperasian mesin.",
+      "B": "Mesin setor tunai dilengkapi pilihan bahasa Indonesia dan bahasa Inggris.",
+      "C": "Audit menunjukkan bahwa total biaya layanan setor tunai turun meskipun jumlah transaksi tetap.",
+      "D": "Bukti transaksi mesin mencantumkan tanggal dan lokasi penyetoran.",
+      "E": "Biaya sewa, perawatan, dan pengamanan mesin melebihi penghematan biaya pelayanan teller sehingga total biaya operasional meningkat."
+    },
+    "jawaban": "E",
+    "pembahasan": "Jawaban: E. Biaya sewa, perawatan, dan pengamanan mesin melebihi penghematan biaya pelayanan teller sehingga total biaya operasional meningkat. Pembahasan: A. (Memperkuat): Penghematan yang melebihi seluruh biaya mesin mendukung penurunan total biaya operasional. B. (Kurang tepat): Pilihan bahasa tidak membuktikan perubahan biaya layanan setor tunai. C. (Memperkuat): Hasil audit secara langsung menunjukkan penurunan biaya pada jumlah transaksi tetap. D. (Kurang tepat): Informasi pada bukti transaksi tidak menunjukkan pengaruh mesin terhadap biaya operasional. E. (Tepat - Memperlemah): Biaya tambahan lebih besar daripada penghematan sehingga total biaya justru meningkat.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        25
+      ],
+      "explanationPages": [
+        49
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-penalaran-induktif-065",
+    "kategori": "TIU",
+    "subkategori": "Penalaran Induktif",
+    "pertanyaan": "Pengelola taman nasional mewajibkan wisatawan didampingi pemandu saat melewati jalur tertentu. Setelah enam bulan, jumlah kejadian wisatawan tersesat menurun. Pengelola menyimpulkan bahwa pendampingan pemandu membantu mengurangi risiko wisatawan tersesat. Pernyataan yang paling memperkuat kesimpulan tersebut adalah ....",
+    "pilihan": {
+      "A": "Jumlah wisatawan yang melewati jalur tersebut turun tajam setelah kewajiban diberlakukan.",
+      "B": "Pada jalur dengan kondisi dan tingkat pengalaman wisatawan yang setara, jumlah kejadian tersesat per seribu pengunjung lebih rendah pada kelompok yang didampingi pemandu.",
+      "C": "Pemandu mengenakan rompi dengan logo taman nasional.",
+      "D": "Jalur yang paling sulit ditutup bersamaan dengan pemberlakuan kewajiban pendampingan.",
+      "E": "Tiket masuk dicetak menggunakan gambar satwa yang hidup di taman nasional."
+    },
+    "jawaban": "B",
+    "pembahasan": "Jawaban: B. Pada jalur dengan kondisi dan tingkat pengalaman wisatawan yang setara, jumlah kejadian tersesat per seribu pengunjung lebih rendah pada kelompok yang didampingi pemandu. Pembahasan: PENALARAN INDUKTIF TIU – SKD CPNS A. (Memperlemah): Jumlah kejadian dapat turun karena pengunjung berkurang tanpa menunjukkan penurunan risiko bagi setiap wisatawan. B. (Tepat - Memperkuat): Tingkat kejadian yang lebih rendah pada kondisi setara mendukung bahwa pendampingan pemandu mengurangi risiko tersesat. C. (Kurang tepat): Logo pada rompi tidak membuktikan pengaruh pendampingan terhadap risiko tersesat. D. (Memperlemah): Penutupan jalur tersulit dapat menjadi penyebab lain berkurangnya kejadian tersesat. E. (Kurang tepat): Gambar pada tiket tidak berkaitan dengan efektivitas pendampingan pemandu.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/9 - PENALARAN INDUKTIF.pdf",
+      "questionPages": [
+        25
+      ],
+      "explanationPages": [
+        49,
+        50
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
   }
 ]

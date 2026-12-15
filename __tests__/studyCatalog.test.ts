@@ -127,22 +127,33 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(5239);
-    expect(manifest.total).toBe(5239);
-    expect(manifest.counts).toEqual({ TWK: 1435, TIU: 1769, TKP: 2035 });
+    expect(playable.length).toBe(5304);
+    expect(manifest.total).toBe(5304);
+    expect(manifest.counts).toEqual({ TWK: 1435, TIU: 1834, TKP: 2035 });
     expect(extra.length).toBe(323);
     expect(getStudySourceCollections(playable)).toEqual([
       {
         id: 'cpns-by-yudi',
         title: 'CPNS by Yudi',
-        questionCount: 220,
-        topics: ['TIU · Analogi', 'TIU · Hitung Cepat', 'TIU · Perbandingan Kuantitatif', 'TWK · Nasionalisme'],
+        questionCount: 285,
+        topics: [
+          'TIU · Analogi',
+          'TIU · Hitung Cepat',
+          'TIU · Penalaran Induktif',
+          'TIU · Perbandingan Kuantitatif',
+          'TWK · Nasionalisme',
+        ],
         models: [
           {
             id: 'model-baru',
             title: 'Model Baru',
-            questionCount: 125,
-            topics: ['TIU · Hitung Cepat', 'TIU · Perbandingan Kuantitatif', 'TWK · Nasionalisme'],
+            questionCount: 190,
+            topics: [
+              'TIU · Hitung Cepat',
+              'TIU · Penalaran Induktif',
+              'TIU · Perbandingan Kuantitatif',
+              'TWK · Nasionalisme',
+            ],
           },
           {
             id: 'model-lama',
@@ -159,7 +170,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
     expect(twkPack.length).toBe(1435);
-    expect(tiuPack.length).toBe(1769);
+    expect(tiuPack.length).toBe(1834);
     expect(tkpPack.length).toBe(2035);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
 
@@ -173,7 +184,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
     const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
-    expect(countQuestionsForCard(tiuCard, combined)).toBe(1769);
+    expect(countQuestionsForCard(tiuCard, combined)).toBe(1834);
     expect(countQuestionsForCard(twkCard, combined)).toBe(1435);
     expect(countQuestionsForCard(tkpCard, combined)).toBe(2035);
     expect(countQuestionsForCard(stanCard, combined)).toBe(22);

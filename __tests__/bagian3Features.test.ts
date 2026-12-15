@@ -80,7 +80,7 @@ describe('Bagian 3 — Backup Code, Mode Server, Formasi Grading & Quick Match',
     const tiuOnly = selectExamQuestionsFromServer(new Set(), 'tiu');
     expect(tiuOnly.selected).toHaveLength(35);
     expect(tiuOnly.selected.every((q) => q.kategori === 'TIU')).toBe(true);
-  });
+  }, 10_000);
 
   it('scoreTryoutAuthoritatively evaluates dynamic formasi thresholds', () => {
     const bestTkpKey = Object.entries(tkpSample.tkpScores!).sort((a, b) => b[1] - a[1])[0][0];

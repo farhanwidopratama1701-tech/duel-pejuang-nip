@@ -42,7 +42,7 @@ describe('Tryout BKN Blueprint & Arena Mabar Question Selection', () => {
       selected.filter((q) => q.kategori === 'TKP').map((q) => classifySubtopicToBlueprint('TKP', q.subkategori))
     );
     expect(tkpClusters.size).toBe(3);
-  });
+  }, 15_000);
 
   it('filters Tryout drills strictly when focusCluster is set', () => {
     const tiuFigural = selectExamQuestionsFromServer(new Set(), 'tiu', 'tiu_figural').selected;

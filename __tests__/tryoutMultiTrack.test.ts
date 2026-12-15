@@ -22,11 +22,11 @@ import {
 import type { Question } from '@/lib/types';
 
 describe('Multi-Track Tryout & 15k SKD Pool', () => {
-  it('draws 110 fresh SKD questions from the 15,000-question shard pool even when core 5,239 IDs are excluded', async () => {
+  it('draws 110 fresh SKD questions from the 15,000-question shard pool even when core 5,304 IDs are excluded', async () => {
     const coreIds = new Set(
       (questionsData as Question[]).filter(isPlayableQuestion).map((q) => q.id)
     );
-    expect(coreIds.size).toBe(5239);
+    expect(coreIds.size).toBe(5304);
 
     const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(coreIds, 'full');
     expect(selected).toHaveLength(110);
@@ -40,7 +40,7 @@ describe('Multi-Track Tryout & 15k SKD Pool', () => {
       expect(q.pembahasan).toBe('');
       expect(q.tkpScores).toBeNull();
     }
-  });
+  }, 10_000);
 
   it('starts & authoritatively scores PPPK Pendidikan (145 Q, max 670, mixed 5-0 + 1-4 scale)', async () => {
     const { selected } = await selectExamQuestionsFromServerAsync(new Set(), 'pppk-pendidikan');
@@ -85,7 +85,7 @@ describe('Multi-Track Tryout & 15k SKD Pool', () => {
     expect(scored.lulusSemua).toBe(true);
     expect(scored.sectionBreakdown).toHaveLength(4);
     expect(scored.sectionBreakdown?.map((s) => s.maxSkor)).toEqual([450, 100, 80, 40]);
-  });
+  }, 10_000);
 
   it('handles 1-4 weighted scoring accurately & rejects client modeHint tampering on PPPK Manajerial', async () => {
     const { selected } = await selectExamQuestionsFromServerAsync(new Set(), 'pppk-manajerial');

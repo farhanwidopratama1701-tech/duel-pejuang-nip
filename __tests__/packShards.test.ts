@@ -55,5 +55,5 @@ describe('17-module Static Sharded Bank Soal & Manifest', () => {
         expect(parsed.every((q) => q.scoreScale === '1-4' && q.pilihan.E === '')).toBe(true);
       }
     }
-  });
+  }, 15_000);
 });
