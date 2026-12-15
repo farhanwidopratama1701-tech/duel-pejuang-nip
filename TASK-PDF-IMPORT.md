@@ -147,7 +147,8 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Pertahankan pangkat dan pecahan bertumpuk ketika mengekstrak teks PDF.
 - [x] Tambahkan 49 soal Kecukupan Data yang lolos review ke bank TIU dan bangun ulang 17 shard.
 - [x] Jalankan validator strict, 12 tes katalog/audit/tryout, dan 10 tes parser.
-- [ ] Verifikasi deployment live dan filter Kecukupan Data pada Model Baru.
+- [x] Verifikasi deployment live: shard TIU berisi 49 soal Kecukupan Data dan soal 10 tidak diterbitkan.
+- [x] Verifikasi filter Model Baru di production desktop/mobile: koleksi 373 soal, Model Baru 278 soal, dan filter Kecukupan Data tampil.
 - [ ] Review isi, kunci, pembahasan, diagram, serta kandidat duplikasi pada 81 soal Silogisme dan Analitis yang masih staging.
 - [ ] Perbaiki sumber atau cara representasi visual untuk 97 soal yang ditahan dan 72 soal Figural.
 
