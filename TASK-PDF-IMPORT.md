@@ -155,7 +155,8 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Review seluruh soal Analitis; terbitkan 34 soal yang lolos dan karantina nomor 5, 8, 17, 31, dan 36. Soal 35 tetap ditahan karena opsi sumber tidak lengkap.
 - [x] Koreksi artefak ekstraksi tabel yang terseret antarhalaman pada soal 22, 37, 39, dan 40 berdasarkan data PDF sumber.
 - [x] Tambahkan 34 soal Analitis yang lolos review ke bank TIU dan bangun ulang 17 shard.
-- [ ] Verifikasi deployment live untuk batch Analitis dan filter Model Baru.
+- [x] Verifikasi shard TIU production memuat 34 soal Analitis dan tidak memuat soal yang dikarantina.
+- [ ] Verifikasi UI production desktop/mobile; saat ini halaman masih menampilkan snapshot katalog lama (220 soal CPNS by Yudi).
 - [ ] Perbaiki sumber atau cara representasi visual untuk 107 soal yang ditahan dan 72 soal Figural.
 
 Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 49 soal yang sudah direview dan diterbitkan; nomor 10 tetap dikarantina untuk koreksi sumber. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina.
