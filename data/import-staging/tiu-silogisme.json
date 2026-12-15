@@ -1,0 +1,1317 @@
+{
+  "schemaVersion": 1,
+  "batch": "TIU Silogisme",
+  "generatedOn": "2026-12-15",
+  "publicationStatus": "staging-only",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/5 - SILOGISME.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 42,
+    "excludedQuestions": 1,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 3,
+      "reason": "Label opsi berulang dan tidak lengkap pada PDF sumber, tahan sampai sumber dikoreksi.",
+      "source": {
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          11
+        ],
+        "questionLines": [
+          "3. Jika proposal layak, estimasi biaya lengkap. Jika estimasi biaya lengkap, register",
+          "risiko tersedia. Register risiko tidak tersedia. Kesimpulan logis adalah ...",
+          "a. Proposal tidak layak.",
+          "b. Proposal layak tetapi belum dinilai.",
+          "a. Estimasi biaya pasti lengkap.",
+          "b. Setiap proposal tidak layak tidak memiliki estimasi biaya.",
+          "c. Register risiko tidak diperlukan."
+        ],
+        "explanationLines": [
+          "3. Jawaban: A. Proposal tidak layak.",
+          "Jika proposal layak, estimasi biaya lengkap. Jika estimasi biaya lengkap, register",
+          "risiko tersedia. Register risiko tidak tersedia. Kesimpulan logis adalah ...",
+          "Premis 1 = Jika proposal layak, maka estimasi biaya lengkap.",
+          "•",
+          "P = Proposal layak",
+          "•",
+          "Q = Estimasi biaya lengkap",
+          "Premis 1 = P → Q",
+          "Premis 2 = Jika estimasi biaya lengkap, maka register risiko tersedia.",
+          "•",
+          "Q = Estimasi biaya lengkap",
+          "•",
+          "R = Register risiko tersedia",
+          "Premis 2 = Q → R",
+          "Karena:",
+          "P → Q",
+          "Q → R",
+          "Maka:",
+          "P → R",
+          "Artinya, jika proposal layak, maka register risiko tersedia.",
+          "Namun, diketahui:",
+          "R tidak terjadi = Register risiko tidak tersedia.",
+          "Maka: proposal tidak layak"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "yudi-tiu-silogisme-001",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika sensor A gagal atau sensor B mengalami drift, alarm berbunyi. Alarm tidak berbunyi. Kesimpulan yang sah adalah ...",
+      "pilihan": {
+        "A": "Sensor A dan B pasti berfungsi sempurna dalam semua aspek.",
+        "B": "Sensor A gagal tetapi sensor B normal.",
+        "C": "Hanya salah satu sensor yang bermasalah.",
+        "D": "Sensor A tidak gagal dan sensor B tidak mengalami drift.",
+        "E": "Alarm rusak."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Sensor A tidak gagal dan sensor B tidak mengalami drift. Jika sensor A gagal atau sensor B mengalami drift, alarm berbunyi. Alarm tidak berbunyi. Penjelasan: Jika sensor A gagal atau sensor B mengalami drift, maka alarm akan berbunyi. Karena faktanya alarm tidak berbunyi, berarti sensor A tidak gagal dan sensor B tidak mengalami drift. Jadi, kesimpulan yang tepat adalah D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-002",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua Peneliti yang menerbitkan artikel menjadi mentor. Sebagian peneliti bukan mentor. Kesimpulan yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Sebagian mentor bukan peneliti.",
+        "B": "Tidak ada peneliti yang menerbitkan artikel.",
+        "C": "Sebagian peneliti tidak menerbitkan artikel.",
+        "D": "Semua mentor menerbitkan artikel.",
+        "E": "Semua peneliti yang bukan mentor tidak pernah menulis."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Sebagian peneliti tidak menerbitkan artikel. Semua Peneliti yang menerbitkan artikel menjadi mentor. Sebagian peneliti bukan mentor. Kesimpulan yang pasti benar adalah ... Penjelasan: Logikanya sederhana: semua peneliti yang menerbitkan artikel pasti menjadi mentor. Sementara itu, diketahui bahwa sebagian peneliti bukan mentor. Jadi, peneliti yang bukan mentor tersebut tidak mungkin merupakan peneliti yang menerbitkan artikel. Dengan demikian, pasti ada sebagian peneliti yang tidak menerbitkan artikel.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-004",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak satu pun berkas terenkripsi dapat dibaca publik. Sebagian log audit merupakan berkas terenkripsi. Kesimpulan yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Semua berkas yang tidak publik pasti terenkripsi.",
+        "B": "Semua log audit terenkripsi.",
+        "C": "Sebagian log audit tidak dapat dibaca publik.",
+        "D": "Tidak ada log audit yang dapat dibaca publik.",
+        "E": "Sebagian berkas publik adalah log audit."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Sebagian log audit tidak dapat dibaca publik. Tidak satu pun berkas terenkripsi dapat dibaca publik. Sebagian log audit merupakan berkas terenkripsi. Kesimpulan yang pasti benar adalah ... Penjelasan: SILOGISME Logikanya sederhana: semua berkas terenkripsi tidak dapat dibaca publik. Sementara itu, sebagian log audit merupakan berkas terenkripsi. Jadi, log audit yang termasuk berkas terenkripsi tersebut pasti tidak dapat dibaca publik. Dengan demikian, sebagian log audit tidak dapat dibaca publik.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-005",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika curah hujan berada di bawah ambang, pompa cadangan aktif. Curah hujan berada di bawah ambang. Kesimpulan yang sah adalah ...",
+      "pilihan": {
+        "A": "Pompa cadangan aktif.",
+        "B": "Curah hujan akan terus menurun",
+        "C": "Pompa utama pasti rusak.",
+        "D": "Pompa cadangan tidak mungkin berhenti.",
+        "E": "Jika pompa aktif, curah hujan pasti rendah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Pompa cadangan aktif. Jika curah hujan berada di bawah ambang, pompa cadangan aktif. Curah hujan berada di bawah ambang. Kesimpulan yang sah adalah ... Penjelasan: Premis 1 = Jika curah hujan berada di bawah ambang, maka pompa cadangan aktif. • P = Curah hujan berada di bawah ambang • Q = Pompa cadangan aktif Premis 1 = P → Q Premis 2 = Curah hujan berada di bawah ambang. • P = Curah hujan berada di bawah ambang Maka P → Q, diperoleh Q. Kesimpulan = Q → Pompa cadangan aktif. Jadi, jawaban yang benar adalah A. Pompa cadangan aktif.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-006",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua kurator adalah peneliti. Sebagian arsiparis adalah kurator. Kesimpulan yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Tidak ada arsiparis yang menjadi peneliti.",
+        "B": "Sebagian arsiparis adalah peneliti.",
+        "C": "Semua peneliti adalah kurator. SILOGISME",
+        "D": "Sebagian peneliti bukan kurator.",
+        "E": "Semua arsiparis adalah peneliti."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Sebagian arsiparis adalah peneliti. Semua kurator adalah peneliti. Sebagian arsiparis adalah kurator. Kesimpulan yang pasti benar adalah ... Penjelasan: Logikanya sederhana: • Semua kurator → peneliti • Sebagian arsiparis → kurator Karena sebagian arsiparis adalah kurator, dan semua kurator adalah peneliti, maka sebagian arsiparis tersebut pasti merupakan peneliti. Jadi: Arsiparis → Kurator → Peneliti Kesimpulan: Sebagian arsiparis adalah peneliti.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-007",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Setiap dataset tersertifikasi bersifat anonim atau aksesnya dibatasi. Tidak ada dataset berakses terbatas yang dapat diunduh publik. Dataset Z tersertifikasi dan dapat diunduh publik. Kesimpulan yang benar adalah ...",
+      "pilihan": {
+        "A": "Dataset Z bersifat anonim.",
+        "B": "Dataset Z tidak tersertifikasi.",
+        "C": "Semua dataset anonim dapat diunduh publik.",
+        "D": "Dataset Z pasti tidak memiliki data sensitif.",
+        "E": "Dataset Z berakses terbatas."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Dataset Z bersifat anonim. Setiap dataset tersertifikasi bersifat anonim atau aksesnya dibatasi. Tidak ada dataset berakses terbatas yang dapat diunduh publik. Dataset Z tersertifikasi dan dapat diunduh publik. Penjelasan: Logikanya sederhana: • Dataset tersertifikasi → anonim ATAU akses dibatasi. • Dataset berakses dibatasi → tidak dapat diunduh publik. • Dataset Z tersertifikasi dan dapat diunduh publik. SILOGISME Karena Dataset Z dapat diunduh publik, maka Dataset Z tidak mungkin berakses dibatasi. Jadi, dari pilihan anonim atau akses dibatasi, yang mungkin adalah anonim. Kesimpulan: Dataset Z bersifat anonim.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-008",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Sebagian tanaman dapat dikomposkan. Semua bahan yang dapat dikomposkan memerlukan kondisi terkendali. Tidak ada bahan yang memerlukan kondisi terkendali yang terurai seketika. Kesimpulan yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Semua tanaman memerlukan kondisi terkendali.",
+        "B": "Sebagian tanaman tidak terurai seketika.",
+        "C": "Sebagian bahan yang terurai seketika dapat dikomposkan.",
+        "D": "Tidak ada tanaman yang dapat terurai.",
+        "E": "Semua bahan terkendali adalah tanaman."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Sebagian tanaman tidak terurai seketika. Sebagian tanaman dapat dikomposkan. Semua bahan yang dapat dikomposkan memerlukan kondisi terkendali. Tidak ada bahan yang memerlukan kondisi terkendali yang terurai seketika. Kesimpulan yang pasti benar adalah ... Penjelasan: Logikanya sederhana: • Sebagian tanaman → dapat dikomposkan • Dapat dikomposkan → memerlukan kondisi terkendali • Memerlukan kondisi terkendali → tidak terurai seketika Jadi, tanaman yang dapat dikomposkan tersebut memerlukan kondisi terkendali dan tidak terurai seketika.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-009",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Beasiswa diperpanjang hanya jika kemajuan studi memuaskan. Kemajuan studi Dina tidak memuaskan. Kesimpulan yang benar adalah ...",
+      "pilihan": {
+        "A": "Tidak ada penerima lain yang diperpanjang.",
+        "B": "Jika kemajuan memuaskan, beasiswa pasti diperpanjang.",
+        "C": "Dina tidak lagi menjadi mahasiswa.",
+        "D": "Beasiswa Dina pasti dihentikan permanen.",
+        "E": "Beasiswa Dina tidak diperpanjang."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Beasiswa Dina tidak diperpanjang. Beasiswa diperpanjang hanya jika kemajuan studi memuaskan. Kemajuan studi Dina tidak memuaskan. Kesimpulan yang benar adalah ... Penjelasan: Logikanya sederhana: • Beasiswa diperpanjang → kemajuan studi memuaskan. • Kemajuan studi Dina tidak memuaskan. Karena beasiswa hanya dapat diperpanjang jika kemajuan studi memuaskan, sedangkan kemajuan studi Dina tidak memuaskan, maka beasiswa Dina tidak diperpanjang. Kesimpulan: Beasiswa Dina tidak diperpanjang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-010",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua perangkat dengan satu daya redundan bertahan dari satu gangguan listrik. Perangkat R tidak bertahan dari satu gangguan listrik. Kesimpulan yang valid adalah ...",
+      "pilihan": {
+        "A": "Perangkat R tidak memiliki satu daya redundan.",
+        "B": "Perangkat R tidak memiliki satu daya sama sekali.",
+        "C": "Semua perangkat tanpa redundansi pasti gagal.",
+        "D": "Perangkat R pasti rusak permanen.",
+        "E": "Gangguan listrik terjadi lebih dari sekali."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Perangkat R tidak memiliki satu daya redundan. Semua perangkat dengan satu daya redundan bertahan dari satu gangguan listrik. Perangkat R tidak bertahan dari satu gangguan listrik. Kesimpulan yang valid adalah ... Penjelasan: Logikanya sederhana: • Satu daya redundan → bertahan dari satu gangguan listrik. • Perangkat R tidak bertahan dari satu gangguan listrik. Kalau perangkat memiliki Satu daya redundan, perangkat tersebut seharusnya mampu bertahan dari satu gangguan listrik. Karena R tidak mampu bertahan, berarti R tidak memiliki Satu daya redundan. Kesimpulan: Perangkat R tidak memiliki Satu daya redundan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-011",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada keputusan sementara yang bersifat final. Sebagian rekomendasi adalah keputusan sementara. Kesimpulan yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Sebagian keputusan final adalah rekomendasi.",
+        "B": "Semua rekomendasi tidak final.",
+        "C": "Semua keputusan tidak final bersifat sementara.",
+        "D": "Tidak ada rekomendasi yang final.",
+        "E": "Sebagian rekomendasi tidak bersifat final. SILOGISME"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Sebagian rekomendasi tidak bersifat final. Tidak ada keputusan sementara yang bersifat final. Sebagian rekomendasi adalah keputusan sementara. Kesimpulan yang pasti benar adalah ... Penjelasan: SILOGISME Logikanya sederhana: • Semua keputusan sementara → bersifat tidak final. • Sebagian rekomendasi → keputusan sementara. Karena sebagian rekomendasi merupakan keputusan sementara, sedangkan keputusan sementara tidak mungkin bersifat final, maka sebagian rekomendasi tidak bersifat final. Kesimpulan: Sebagian rekomendasi tidak bersifat final.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-012",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika kode berhasil dikompilasi, sintaksnya valid. Kode tersebut berhasil dikompilasi. Kesimpulan yang sah adalah ...",
+      "pilihan": {
+        "A": "Sintaks kode valid.",
+        "B": "Kode memiliki performa tinggi.",
+        "C": "Program pasti bebas bug.",
+        "D": "Kompilator tidak mungkin salah.",
+        "E": "Jika sintaks valid maka kode pasti dikompilasi."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Sintaks kode valid. Jika kode berhasil dikompilasi, sintaksnya valid. Kode tersebut berhasil dikompilasi. Kesimpulan yang sah adalah ... Penjelasan: Premis 1: Jika kode berhasil dikompilasi, maka sintaksnya valid. • P = Kode berhasil dikompilasi • Q = Sintaks kode valid Premis 1 = P → Q Premis 2: Kode tersebut berhasil dikompilasi. • P = Benar Karena: P → Q P Maka: Q Kesimpulan = Q → Sintaks kode valid. Jadi, jawaban yang benar adalah A. Sintaks kode valid.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-013",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua lahan basah menyimpan karbon. Sebagian taman kota merupakan lahan basah. Kesimpulan yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Tidak ada taman kota yang menyimpan karbon.",
+        "B": "Semua penyimpan karbon adalah lahan basah.",
+        "C": "Semua taman kota menyimpan karbon.",
+        "D": "Sebagian lahan basah bukan taman kota.",
+        "E": "Sebagian taman kota menyimpan karbon."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Sebagian taman kota menyimpan karbon. Semua lahan basah menyimpan karbon. Sebagian taman kota merupakan lahan basah. Kesimpulan yang pasti benar adalah ... Penjelasan: Logikanya sederhana: • Semua lahan basah → menyimpan karbon. • Sebagian taman kota → lahan basah. Jadi, taman kota yang termasuk lahan basah tersebut pasti menyimpan karbon.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-014",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika suatu program pelatihan dilaksanakan secara terstruktur, maka program tersebut akan menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja. Program pelatihan di lembaga X dilaksanakan secara terstruktur, Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Program pelatihan di lembaga X tidak menghasilkan lulusan yang berkualitas.",
+        "B": "Semua program pelatihan pasti berhasil",
+        "C": "Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja",
+        "D": "Sebagian peserta tidak disiplin",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja Premis 1: • P =Program pelatihan dilaksanakan terstruktur, • Q = Menghasilkan lulusan berkualitas Premis 2: • P = Program pelatihan dilaksanakan terstruktur, Bentuk ini adalah modus ponens: SILOGISME • P → Q • P Jadi kesimpulannya: ( Q ) Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-015",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika suatu perusahaan mampu mengelola keuangan secara transparan, memiliki manajemen yang profesional, maka perusahaan tersebut akan berkembang pesat dan memperoleh kepercayaan dari masyarakat. Perusahaan Maju Jaya mampu mengelola keuangan secara transparan, memiliki manajemen yang profesional Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Perusahaan Maju Jaya tidak berkembang pesat",
+        "B": "Perusahaan Maju Jaya akan berkembang pesat dan memperoleh kepercayaan dari masyarakat",
+        "C": "Semua perusahaan pasti berkembang pesat",
+        "D": "Perusahaan Maju Jaya tidak memiliki manajemen profesional",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Perusahaan tersebut akan berkembang pesat dan memperoleh kepercayaan dari masyarakat Premis 1: • P = Perusahaan mampu mengelola keuangan secara transparan, memiliki manajemen yang profesional, • Q = Perusahaan tersebut akan berkembang pesat dan memperoleh kepercayaan dari masyarakat Premis 2: • P = Perusahaan mampu mengelola keuangan secara transparan, memiliki manajemen yang profesional, Bentuk ini adalah modus ponens: • P → Q • P Jadi kesimpulannya: ( Q ) Perusahaan tersebut akan berkembang pesat dan memperoleh kepercayaan dari masyarakat",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-016",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika suatu sekolah menerapkan sistem pembelajaran yang efektif, didukung oleh fasilitas yang memadai, serta tenaga pengajar yang kompeten, maka sekolah tersebut akan menghasilkan siswa berprestasi tinggi. SILOGISME Sekolah Harapan Bangsa tidak menghasilkan siswa berprestasi tinggi. Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Sekolah Harapan Bangsa memiliki fasilitas yang memadai",
+        "B": "Sekolah Harapan Bangsa menerapkan sistem pembelajaran yang efektif",
+        "C": "Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut",
+        "D": "Semua sekolah tidak menghasilkan siswa berprestasi",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut Premis 1: • P = Sekolah menerapkan sistem pembelajaran yang efektif, didukung oleh fasilitas yang memadai. • Q = Sekolah tersebut akan menghasilkan siswa berprestasi tinggi. Premis 2: • - Q = Sekolah Harapan Bangsa tidak menghasilkan siswa berprestasi tinggi. Bentuk ini adalah modus tollens : • P → Q • - Q Jadi kesimpulannya: ( - P ) Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut SILOGISME",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-017",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika suatu daerah memiliki sistem pengelolaan sampah yang baik,, maka lingkungan di daerah tersebut akan bersih dan sehat. Ternyata lingkungan di daerah tersebut tidak bersih dan sehat. Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Daerah tersebut memiliki sistem pengelolaan sampah yang baik",
+        "B": "Kesadaran masyarakat di daerah tersebut tinggi",
+        "C": "Pengawasan pemerintah di daerah tersebut konsisten",
+        "D": "Daerah tersebut tidak memiliki sistem pengelolaan sampah yang baik",
+        "E": "Semua daerah memiliki lingkungan yang tidak sehat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Daerah tersebut tidak memiliki sistem pengelolaan sampah yang baik Premis 1: • P = Suatu daerah memiliki sistem pengelolaan sampah yang baik, • Q = Lingkungan di daerah tersebut akan bersih dan sehat Premis 2: • - Q = Lingkungan di daerah tersebut tidak bersih dan sehat. Bentuk ini adalah modus tollens : • P → Q • - Q Jadi kesimpulannya: ( - P ) Daerah tersebut tidak memiliki sistem pengelolaan sampah yang baik",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-018",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua Peneliti di laboratorium genetika adalah lulusan program doctoral. Semua lulusan program doctoral telah mempublikasikan setidaknya satu artikel ilmiah. Kesimpulannya adalah….",
+      "pilihan": {
+        "A": "Beberapa peneliti di laboratium genetika telah mempublikasikan setidaknya satu artikel ilmiah.",
+        "B": "Semua peneliti di laboratium genetika telah mempublikasikan setidaknya satu artikel ilmiah.",
+        "C": "Semua peneliti di laboratium genetika merupakan lulusan program doctoral",
+        "D": "Semua lulusan program doctoral telah mempublikasikan setidaknya satu artikel ilmiah",
+        "E": "Beberapa peneliti di laboratium genetika adalah lulusan program doctoral"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Semua peneliti di laboratium genetika telah mempublikasikan setidaknya satu artikel ilmiah Premis 1 = Semua Peneliti di laboratorium genetika adalah lulusan program doctoral • P = Semua Peneliti di laboratorium genetika • Q = Lulusan program doctoral Premis 2 = Semua lulusan program doctoral telah mempublikasikan setidaknya satu artikel ilmiah. • Q = Semua lulusan program doctoral • R = Mempublikasikan setidaknya satu artikel ilmiah. Premis 1 = P → Q Premis 2 = Q → R Kesimpulan = P → R ( Semua peneliti di laboratium genetika telah mempublikasikan setidaknya satu artikel ilmiah )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-019",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur, biasanya mampu memahami materi pelajaran dengan lebih mendalam. Orang yang mampu memahami materi pelajaran dengan lebih mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan. Berdasarkan pernyataan tersebut, manakah kesimpulan yang tepat?",
+      "pilihan": {
+        "A": "Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan",
+        "B": "Semua orang memperoleh hasil ujian yang memuaskan",
+        "C": "Seseorang yang tidak mengatur waktu tidak akan lulus ujian",
+        "D": "Hanya orang tertentu yang bisa memahami materi",
+        "E": "Tidak dapat disimpulkan SILOGISME"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan Premis 1 = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur, biasanya mampu memahami materi pelajaran dengan lebih mendalam. • P = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur SILOGISME • Q = Konsisten dalam menjalankan jadwal yang telah dibuat biasanya mampu memahami materi pelajaran dengan lebih mendalam. Premis 2 = Orang yang mampu memahami materi pelajaran dengan lebih mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan • Q = Orang yang mampu memahami materi pelajaran dengan lebih mendalam • R = Cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan = P → R ( Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-020",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua siswa SMA Bukit Indah yang mengikuti ujian akhir semester membawa pensil dan penghapus sendiri. Sebagian siswa SMA Bukit Indah tidak membawa pensil dan penghapus sendiri. Kesimpulan yang dapat diambil dari pernyataan tersebut adalah ...",
+      "pilihan": {
+        "A": "Sebagian siswa SMA Bukit Indah akan kembali kerumah untuk membawa pensil dan penghapus",
+        "B": "Siswa tersebut tidak bersekolah di SMA Bukit Indah",
+        "C": "Sebagian siswa SMA Bukit Indah mungkin mengikuti ujian akhir semester",
+        "D": "Seluruh siswa SMA Bukit Indah batal mengadakan ujian akhir semester",
+        "E": "Sebagian Siswa SMA Bukit Indah tidak mengikuti ujian akhir semester"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E Sebagian Siswa SMA Bukit Indah tidak mengikuti ujian akhir semester Tips dan Trik : • Eliminasilah kalimat yang sama • Jika ada kata \"Semua\" dan \"sebagian\" maka kesimpulannya \"sebagian\" Premis 1 : Semua siswa SMA Bukit Indah yang mengikuti ujian akhir semester membawa pensil dan penghapus sendiri. Premis 2 : Sebagian siswa SMA Bukit Indah tidak membawa pensil dan penghapus sendiri. Kesimpulan dapat diambil dari kata yang tidak dicoret yaitu \"sebagian Siswa SMA Bukit Indah tidak mengikuti ujian akhir semester\"",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-021",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di laksanakan. Jika laporan kegiatan telah di serahkan, honor karyawan dibayarkan. Honor karyawan tidak dibayarkan. Simpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Laporan kegiatan belum diserahkan",
+        "B": "Kegiatan telah dilaksanakan",
+        "C": "Karyawan menerima honor",
+        "D": "Kegiatan belum dilaksanakan",
+        "E": "Semua karyawan tidak membuat laporan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Kegiatan belum/tidak dilaksanakan Premis 1 = Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di laksanakan. ( Jika kegiatan telah di laksanakan, maka pimpinan meminta karyawan menyerahkan laporan kegiatan ) • P = Kegiatan telah di laksanakan • Q = Karyawan menyerahkan laporan kegiatan Premis 2 = Laporan kegiatan telah di serahkan, honor karyawan dibayarkan. • Q = Laporan kegiatann di serahkan • R = Honor Karyawan dibayarkan Premis 1 = P → Q SILOGISME Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Honor karyawan tidak dibayarkan ( - R ) Kesimpulan : Premis 1&2 = P → R Premis 3 = - R Kesimpulannya = - P ( D. Kegiatan belum/tidak dilaksanakan )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-022",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika seorang pegawai menyelesaikan pekerjaannya tepat waktu dan sesuai prosedur, maka laporan kinerja akan dinilai baik oleh atasan. Jika laporan kinerja dinilai baik, maka pegawai tersebut akan memperoleh bonus tahunan.Ternyata pegawai tersebut memperoleh bonus tahunan. Simpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Pegawai tersebut menyelesaikan pekerjaannya tepat waktu dan sesuai prosedur",
+        "B": "Laporan kinerja pegawai tersebut dinilai baik",
+        "C": "Pegawai tersebut tidak menyelesaikan pekerjaannya tepat waktu",
+        "D": "Laporan kinerja pegawai tersebut tidak dinilai baik",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan Premis 1 = Jika seorang pegawai menyelesaikan pekerjaannya tepat waktu dan sesuai prosedur, maka laporan kinerja akan dinilai baik oleh atasan. • P = Pegawai menyelesaikan pekerjaannya tepat waktu dan sesuai prosedur, • Q = Laporan kinerja akan dinilai baik oleh atasan Premis 2 = Laporan kinerja dinilai baik, maka pegawai tersebut akan memperoleh bonus tahunan • Q = Laporan kinerja dinilai baik • R = Pegawai memperoleh bonus tahunan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Pegawai tersebut memperoleh bonus tahunan ( R ) Kesimpulan : Premis 1 & 2 = P → R Premis 3 = R Kesimpulannya = ttds ( E. Tidak dapat disimpulkan )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-023",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi. Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. Dalam beberapa waktu terakhir, restoran tidak mengikuti standar kebersihan yang ketat. Simpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Restoran tersebut banyak memiliki ulasan negatif dari pelanggan.",
+        "B": "Makanan di restoran tersebut tidak aman dikonsumsi",
+        "C": "Restoran tersebut tidak mengikuti standar kebersihan",
+        "D": "Makanan di restoran tersebut tidak memiliki cita rasa yang baik",
+        "E": "Tidak dapat disimpulkan SILOGISME"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan Premis 1 = Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi • P = Restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat SILOGISME • Q = Makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi Premis 2 = Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. • Q = Makanan memiliki cita rasa yang baik dan aman dikonsumsi • R = Restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Restoran tidak mengikuti standar kebersihan yang ketat ( - P ) Kesimpulan : Premis 1 & 2 = P → R Premis 3 = - P Kesimpulannya = ttds ( E. Tidak dapat disimpulkan )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-024",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua siswa yang secara rajin mengikuti pelajaran dengan baik dan mengerjakan tugas tepat waktu akan memperoleh nilai tinggi. Semua siswa yang memperoleh nilai tinggi berkesempatan mendapatkan penghargaan akademik. Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Semua siswa mendapatkan penghargaan akademik",
+        "B": "Semua siswa yang rajin akan memperoleh penghargaan akademik",
+        "C": "Sebagian siswa tidak mendapatkan nilai tinggi",
+        "D": "Semua siswa mengerjakan tugas tepat waktu",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Semua siswa yang rajin akan memperoleh penghargaan akademik Semua – Semua = Semua a. Semua siswa mendapatkan penghargaan akademik → Tidak disebut semua siswa rajin, jadi tidak bisa disimpulkan b. Semua siswa yang rajin akan memperoleh penghargaan akademik → Siswa rajin → nilai tinggi → penghargaan c. Sebagian siswa tidak mendapatkan nilai tinggi → Tidak ada info tentang “sebagian tidak” d. Semua siswa mengerjakan tugas tepat waktu → Tidak disebut semua siswa rajin e. Tidak dapat disimpulkan → Salah, karena ada kesimpulan yang valid (B)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-025",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua wisatawan asing memiliki paspor. Sebagian wisatawan asing berpaspor Belanda. Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Wisatawan asing yang berpaspor adalah wisatawan Belanda.",
+        "B": "Semua wisatawan asing berpaspor Belanda",
+        "C": "Yang berpaspor Belanda pasti wisatawan",
+        "D": "Sebagian wisatawan asing tidak berpaspor Belanda",
+        "E": "Semua wisatawan Belanda berpaspor asing"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Sebagian wisatawan asing tidak berpaspor Belanda Semua – Sebagian = Sebagian a. Wisatawan asing yang berpaspor adalah wisatawan Belanda → Terlalu luas (semua), padahal hanya sebagian b. Semua wisatawan asing berpaspor Belanda → Salah, hanya sebagian SILOGISME c. Yang berpaspor Belanda pasti wisatawan → Tidak disebut semua pemilik paspor Belanda adalah wisatawan d. Sebagian wisatawan asing tidak berpaspor Belanda → kalau hanya sebagian yang Belanda, berarti ada yang bukan e. Semua wisatawan Belanda berpaspor asing → Tidak relevan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-026",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Sebagian mahasiswa yang aktif dalam kegiatan organisasi kampus juga terlibat dalam kegiatan sosial di masyarakat. Sebagian peserta kegiatan sosial memiliki kemampuan komunikasi yang baik. Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Semua mahasiswa memiliki kemampuan komunikasi yang baik",
+        "B": "Sebagian mahasiswa memiliki kemampuan komunikasi yang baik",
+        "C": "Tidak ada mahasiswa yang memiliki kemampuan komunikasi",
+        "D": "Semua peserta sosial adalah mahasiswa",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Tidak dapat di simpulkann Sebagian – sebagian = tidak dapat disimpulkan a. Semua mahasiswa memiliki kemampuan komunikasi yang baik → Hanya sebagian yang memiliki komunikasi yang baik b. Sebagian mahasiswa memiliki kemampuan komunikasi yang baik → Kelihatannya benar, tapi tidak pasti, Karena belum tentu mahasiswa yang ikut sosial = yang komunikasinya baik c. Tidak ada mahasiswa yang memiliki kemampuan komunikasi → Tidak ada premis menerangkan bahwa tidak ada mahasiswa yang memiliki kemampuan komunikasi d. Semua peserta sosial adalah mahasiswa → Tidak disebutkan premis peserta sosial adalah mahasiswa e. Tidak dapat disimpulkan → Karena tidak ada kepastian irisan antara dua “sebagian”",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-027",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada karyawan yang sering melanggar aturan perusahaan yang akan mendapatkan penghargaan tahunan. Setiap karyawan yang mendapatkan penghargaan tahunan memiliki catatan kinerja yang baik. Kesimpulan yang tepat adalah…",
+      "pilihan": {
+        "A": "Semua karyawan memiliki kinerja baik",
+        "B": "Karyawan yang melanggar aturan tidak memiliki kinerja baik",
+        "C": "Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan",
+        "D": "Semua karyawan melanggar aturan",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan • Premis 1 : Tidak ada karyawan yang sering melanggar aturan akan mendapatkan penghargaan → artinya: karyawan yang mendapat penghargaan pasti tidak melanggar aturan • Premis 2 : Setiap karyawan yang mendapatkan penghargaan memiliki kinerja yang baik → artinya: yang mendapat penghargaan pasti berkinerja baik Kesimpulan: • Karyawan yang mendapat penghargaan → tidak melanggar aturan • Karyawan yang mendapat penghargaan → kinerja baik Jawabannya : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-028",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada pohon yang tidak membutuhkan air. Semua tanaman yang membutuhkan air adalah makhluk hidup. Beberapa makhluk hidup membutuhkan sinar matahari. Kesimpulannnya adalah…",
+      "pilihan": {
+        "A": "Semua pohon membutuhkan sinar matahari",
+        "B": "Beberapa makhluk hidup adalah pohon",
+        "C": "Semua tanaman yang membutuhkan air adalah pohon",
+        "D": "Tidak ada pohon yang merupakan makhluk hidup",
+        "E": "Beberapa pohon mungkin tidak membutuhkan sinar matahari SILOGISME"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Beberapa pohon mungkin tidak membutuhkan sinar matahari Penjelasannya : SILOGISME • Premis 1 : Tidak ada pohon yang tidak membutuhkan air → artinya semua pohon membutuhkan air. • Premis 2 : Semua tanaman yang membutuhkan air adalah makhluk hidup → berarti yang butuh air pasti makhluk hidup. Karena pohon butuh air → pohon termasuk makhluk hidup. • Premis 3 : Beberapa makhluk hidup membutuhkan sinar matahari → hanya sebagian, tidak semua. Sekarang cek opsi: a. Semua pohon membutuhkan sinar matahari Tidak pasti (tidak semua makhluk hidup butuh matahari) b. Beberapa makhluk hidup adalah pohon Tidak pasti (tidak ada info “beberapa” pohon secara khusus) c. Semua tanaman yang membutuhkan air adalah pohon Terbalik (tidak semua tanaman adalah pohon) d. Tidak ada pohon yang merupakan makhluk hidup Salah (justru pohon adalah makhluk hidup) e. Beberapa pohon mungkin tidak membutuhkan sinar matahari Benar (karena tidak semua makhluk hidup butuh matahari, maka mungkin ada pohon yang tidak butuh sinar matahari)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-029",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Seseorang yang disiplin selalu rajin berlatih. Orang yang kemampuannya meningkat biasanya percaya diri. Pernyataan yang tepat adalah …",
+      "pilihan": {
+        "A": "Orang yang rajin berlatih memiliki kemampuan yang meningkat.",
+        "B": "Orang yang memiliki kemampuan yang meningkat pasti disiplin.",
+        "C": "Orang yang disiplin memiliki kemampuan yang meningkat.",
+        "D": "Orang yang percaya diri pasti rajin berlatih.",
+        "E": "Orang yang disiplin pasti percaya diri."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Orang yang disiplin pasti percaya diri. Premis 1 : P → Q Premis 2 : R → P Premis 3 : Q → S P = Orang yang rajin berlatih Q = Kemampuan meningkat R = Seseorang disiplin S = Percaya diri meningkat Simpulkan dulu Premis 1 & 3 Premis 1 : P → Q = Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Premis 3 : Q → S = Orang yang kemampuannya meningkat biasanya percaya diri. Kesimpulan 1 & 3 = Orang yang rajin berlatih biasanya percaya diri Simpulkan Premis 1& 3 dan 2 SILOGISME Premis 1&3 = Orang yang rajin berlatih biasanya percaya diri Premis 2 = Seseorang yang disiplin selalu rajin berlatih Kesimpulan = Seseorang yang disiplin biasanya/pasti percaya diri (Jawaban E )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-030",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Rina akan mengadakan latihan paduan suara hari ini jika dua minggu lagi akan diadakan lomba musik. Jika Rina mengadakan latihan paduan suara hari ini, perlengkapan musik akan segera dipersiapkan. Ternyata perlengkapan musik tidak sedang dipersiapkan. Pernyataan yang tepat adalah …",
+      "pilihan": {
+        "A": "Rina tidak mengadakan latihan paduan suara hari ini.",
+        "B": "Dua minggu lagi tidak akan diadakan lomba musik.",
+        "C": "Jika Rina tidak mengadakan latihan maka tidak akan diadakan lomba musik.",
+        "D": "Jika Rina tidak mengadakan latihan paduan suara maka perlengkapan musik tidak akan dipersiapkan.",
+        "E": "Perlengkapan musik belum dipersiapkan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Dua minggu lagi tidak akan diadakan lomba musik. Premis 1 : P → Q Premis 2 : Q → R Premis 3 : - R P = Dua minggu lagi akan diadakan lomba musik Q = Rina akan mengadakan latihan paduan suara hari ini R = Perlengkapan musik akan segera dipersiapkan Simpulkan dulu Premis 1 & 2 Premis 1 : P → Q = Rina akan mengadakan latihan paduan suara hari ini jika dua minggu lagi akan diadakan lomba musik. Pola premis ini sama dengan ( Jika dua minggu lagi akan diadakan lomba musik, Rina akan mengadakan latihan paduan suara hari.) Premis 3 : Q → R = Jika Rina mengadakan latihan paduan suara hari ini, perlengkapan musik akan segera dipersiapkan Kesimpulan 1 & 2 P → R = Jika dua minggu lagi akan diadakan lomba musik, maka perlengkapan musik akan segera dipersiapkan Simpulkan Premis 1& 2 dan 3 Premis 1&2 : P → R = Jika dua minggu lagi akan diadakan lomba musik, maka perlengkapan musik akan segera dipersiapkan Premis 3 : -R =Ternyata perlengkapan musik tidak sedang dipersiapkan. Kesimpulan : -P = Dua minggu lagi tidak akan diadakan lomba musik ( Jawaban b )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-031",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Dika akan mengadakan latihan teater hari ini jika dua minggu lagi akan diselenggarakan pementasan. Jika Dika mengadakan latihan teater hari ini, properti panggung akan mulai dipersiapkan. Dua minggu lagi akan di selenggarakan pementasan. Pernyataan yang tepat adalah …",
+      "pilihan": {
+        "A": "Dika tidak mengadakan latihan teater hari ini.",
+        "B": "Dua minggu lagi tidak akan diselenggarakan pementasan.",
+        "C": "Dua minggu lagi akan diselenggarakan pementasan.",
+        "D": "Properti panggung akan mulai dipersiapakn",
+        "E": "Properti panggung belum dipersiapakan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Properti panggung akan mulai dipersiapkan Premis 1 : P → Q Premis 2 : Q → R Premis 3 : P P = Dua minggu lagi akan diselenggarakan pementasan Q = Dika mengadakan latihan teater hari ini R = Properti panggung dipersiapkan SILOGISME Simpulkan dulu Premis 1 dan 2 Premis 1 : P → Q = Jika dua minggu lagi ada pementasan, maka Dika latihan hari ini Premis 2 : Q → R = Jika Dika mengadakan latihan teater hari ini, properti panggung akan mulai dipersiapkan Kesimpulan: P → R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Simpulkan Premis 1&2 dan 3 Premis 1&2 : P→R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Premis 3 : P = Dua minggu lagi ada pementasan Kesimpulan : R = Properti panggung akan mulai dipersiapkan ( Jawaban D)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-032",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika Jule rajin belajar di sekolah maka ia akan mendapatkan nilai ujian yang tinggi. Jule tidak rajin belajar. Kesimpulannya adalah …",
+      "pilihan": {
+        "A": "Jule mendapatkan nilai ujian yang tinggi",
+        "B": "Jule mendapatkan nilai tinggi meskipun tidak rajin belajar",
+        "C": "Jule adalah siswa yang cerdas",
+        "D": "Jule tidak mendapatkan nilai ujian yang tinggi",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan P = Jule rajin belajar di sekolah Q = Mendapatkan nilai ujian yang tinggi Premis 1 : P → Q ( Jika Jule rajin belajar di sekolah maka ia akan mendapatkan nilai ujian yang tinggi ) Premis 2 : - P ( Jule tidak rajin belajar Kesimpulan : TDDS Jule rajin belajar akan mendapatkan nilai ujian yang tinggi. Jika jule tidak rajin belajar belum tentu akan mendapatkan nilai yang jelek, makanya jawabannya tidak dapat disimpulkan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-033",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika sebuah sekolah menerapkan sistem belajar disiplin, maka siswa akan lebih mudah memahami materi. Jika siswa lebih mudah memahami materi, maka nilai SILOGISME ujian akan meningkat. Sekolah tersebut tidak menerapkan sistem belajar disiplin secara penuh. Kesimpulan yang tepat adalah …",
+      "pilihan": {
+        "A": "Nilai ujian pasti meningkat",
+        "B": "Siswa pasti tidak memahami materi",
+        "C": "Sekolah tersebut berhasil meningkatkan nilai ujian",
+        "D": "Nilai ujian tidak akan meningkat sama sekali",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Tidak dapat disimpulkan : Premis 1 : P → Q Premis 2 : Q → R Premis 3 : - P P = Sekolah menerapkan sistem belajar disiplin Q = Siswa lebih mudah memahami materi R = Nilai ujian meningkat Simpulkan Premis 1 dan 2 : Premis 1 : P → Q = Jika sebuah sekolah menerapkan sistem belajar disiplin, maka siswa akan lebih mudah memahami materi. SILOGISME Premis 2 : Q → R = Jika siswa lebih mudah memahami materi, maka nilai ujian akan meningkat. Kesimpulan : P → R = Jika sebuah sekolah menerapkan sistem belajar disiplin maka nilai ujian akan meningkat. Simpulkan Ketiga premis : Premis 1 & 2 : P→ R = Jika sebuah sekolah menerapkan sistem belajar disiplin maka nilai ujian akan meningkat. Premis 3 : – P = Sebuah sekolah tidak menerapkan sistem belajar disiplin Kesimpulan = Tidak dapat disimpulkan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-034",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada pegawai perpustakaan yang tidak memiliki kartu anggota Yang memiliki kartu anggota sudah pasti penulis buku Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Semua pegawai perpustakaan adalah penulis buku",
+        "B": "Sebagian pegawai perpustakaan adalah penulis buku",
+        "C": "Semua penulis buku adalah tidak memiliki kartu anggota",
+        "D": "Sebagian pemilik kartu anggota bukan penulis buku",
+        "E": "Tidak ada pegawai perpustakaan yang memiliki kartu anggota"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Semua pegawai perpustakaan adalah penulis buku Premis 1 : Tidak ada pegawai perpustakaan yang tidak memiliki kartu anggota, artinya Semua pegawai perpustakaan memiliki kartu anggota Premis 2 : Yang memiliki kartu anggota sudah pasti penulis buku artinya Semua yang memiliki kartu anggota merupakan penulis buku Kesimpulannya : Semua pegawai perpustakaan adalah penulis buku",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-035",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua pegawai bank memiliki seragam warna biru. Tidak ada orang yang berkacamata yang memiliki seragam warna biru. Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Semua pegawai bank memakai kacamata",
+        "B": "Sebagian yang memakai kacamata merupakan pegawai bank",
+        "C": "Sebagian pegawai bank memiliki seragam warna biru",
+        "D": "Tidak ada orang yang berkacamata yang merupakan pegawai bank",
+        "E": "Semua yang memakai kacamata memiliki seragam warna biru"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Tidak ada orang yang berkacamata yang merupakan pegawai bank. Premis 1 : Semua pegawai bank memiliki seragam warna biru Premis 2 : Tidak ada orang yang berkacamata yang memiliki seragam warna biru, artinya tidak ada yang berkacamata yang merupakan pegawai bank Kesimpulannya : Tidak ada orang yang berkacamata yang merupakan pegawai bank",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-036",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada petani di Desa Sukajati yang menanam semangka. Semua petani pada kelompok tani A memilih menanam semangka Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Semua petani Desa Sukajati menanam semangja",
+        "B": "Sebagian petani Desa Sukjati tidak memiliki keahlian menanam semangja",
+        "C": "Semua petani pada kelompok tani A merupakan warga Desa Sukajati",
+        "D": "Sebagian petani memiliki keahlian menanam semangka",
+        "E": "Tidak ada kelompok tani A yang merupakan warga Desa Sukajati"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Tidak ada kelompok tani A yang merupakan warga Desa Sukajati. Premis 1 : Tidak ada petani di Desa Sukajati yang menanam semangka. Premis 2 : Semua petani pada kelompok tani A memilih menanam semangka Karena semua anggota Kelompok Tani A adalah penanam semangka, sedangkan tidak ada petani Desa Sukajati yang menanam semangka, maka Kesimpulannya adalah Tidak ada kelompok tani A yang merupakan warga Desa Sukajati",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-037",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada satupun mahasiswa baru yang tidak wajib mengikuti OSPEK di kampus. Jule orang yang pintar dan merupakan mahasiswa baru. Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Semua mahasiswa baru wajib tidak wajib mengikuti OSPEK",
+        "B": "Sebagian mahasiswa baru wajib mengikuti OSPEK",
+        "C": "Semua mahasiswa harus pintar",
+        "D": "Jule tidak mengikuti OSPEK di kampus",
+        "E": "Jule wajib mengikuti OSPEK di kampus"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Jule wajib mengikuti OSPEK di kampus Premis 1 : Tidak ada satupun mahasiswa baru yang tidak wajib mengikuti OSPEK di kampus, artinya Semua mahasiswa baru wajib mengikuti OSPEK Premis 2 : Jule orang yang pintar dan merupakan mahasiswa baru, artinya Jule merupakan mahasiswa baru. SILOGISME Karena Jule merupakan mahasiswa baru, maka wajib mengikuti OSPEK, maka kesimpulannya adalah Jule wajib mengikuti OSPEK di kampus",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-038",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Seorang spesialis memiliki sertifikat keahlian khusus, mampu berpikir kritis, teliti dalam bekerja, dan ahli dalam memberikan informasi. SILOGISME Anisa tidak memiliki sertifikat keahlian khusus dan tidak mampu berpikir kritis dan tidak ahli dalam bekerja. Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Anisa ingin menjadi seorang spesialis",
+        "B": "Anisa bukan orang yang disiplin",
+        "C": "Anisa bukan seorang spesialis",
+        "D": "Anisa memiliki sertifikat keahilian khusus",
+        "E": "Anisa seorang spesialis"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Anisa bukan seorang spesialis Premis 1 : Seorang spesialis memiliki sertifikat keahlian khusus, mampu berpikir kritis, teliti dalam bekerja, dan ahli dalam memberikan informasi. Artinya Seorang spesialis pasti memiliki sertifikat keahlian khusus Premis 2 : Anisa tidak memiliki sertifikat keahlian khusus dan tidak mampu berpikir kritis dan tidak ahli dalam bekerja. Karena Anisa tidak memiliki sertifikat keahlian khusus maka ia bukan seorang spesialis, maka kesimpulannya adalah Anisa bukan seorang spesialis",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-039",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Direktur perusahaan menyampaikan bahwa pada hari minggu semua karyawan harus mengikuti pelatihan di kantor atau belajar melalui zoom meeting. Ternyata, pada hari minggu kantor di tutup dan tidak dapat digunakan untuk pelatihan.",
+      "pilihan": {
+        "A": "Pada hari minggu semua karyawan tidak mengikuti pelatihan di kantor",
+        "B": "Pada hari minggu semua karyawan mengikuti pelatihan di kantor",
+        "C": "Pada hari minggu kantor di tutup dan tidak dapat digunakan",
+        "D": "Pada hari minggu semua karyawan harus belajar melalui zoom meeting",
+        "E": "Pada hari minngu sebagian karyawan masuk kantor"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Pada hari minggu semua karyawan harus belajar melalui zoom meeting P= Pada hari minggu semua karyawan harus mengikuti pelatihan di kantor Q = Pada hari minggu semua karyawan harus mengikuti pelatihan belajar melalui zoom meeting. Premis 1 : Pada hari minggu semua karyawan harus mengikuti pelatihan di kantor atau belajar melalui zoom meeting Premis 2 : Pada hari minggu kantor di tutup dan tidak dapat digunakan untuk pelatihan. Premis 1 : P v Q = Ekuivalen/ Setara dengan ̴ P→Q Premis 2 : ̴ P Kesimpulan Q ( Modus Ponens ) = Pada hari minggu semua karyawan harus belajar melalui zoom meeting",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-040",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua kendaraan yang dimiliki perusahaan Y berwarna biru. Warna biru adalah warna yang menenangkan dan dikaitkan dengan perasaan yang damai. Tidak ada mobil yang berwarna biru Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Perusahaan Y memiliki mobil bukan berwarna biru",
+        "B": "Semua mobil di perusahaan Y berwarna biru",
+        "C": "Tidak ada mobil yang dimiliki oleh perusahaan Y",
+        "D": "Warna biru adalah warna yang menenangkan",
+        "E": "Perusahaan Y mungkin mempunyai mobil warna biru"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Tidak ada mobil yang dimiliki oleh perusahaan Y. 1) Semua kendaraan yang dimiliki perusahaan Y berwarna biru. ▪ Kendaraan perusahaan Y → berwarna biru. 2) Warna biru adalah warna yang menenangkan dan dikaitkan dengan perasaan yang damai. ▪ Ini hanya informasi tambahan dan tidak berpengaruh pada hubungan kendaraan dan mobil. 3) Tidak ada mobil yang berwarna biru. ▪ Mobil → bukan berwarna biru. Analisis • Jika semua kendaraan perusahaan Y berwarna biru, sedangkan tidak ada mobil yang berwarna biru, maka Tidak ada mobil yang dimiliki oleh perusahaan Y SILOGISME",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-041",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua Capres Indonesia menggunakan Articical Intelligence (AI) untuk kampanye. Wono tidak menggunakan AI untuk kampanye Kesimpulannya adalah…",
+      "pilihan": {
+        "A": "Salah satu Capres Indonesia adalah Wono",
+        "B": "Wono adalah Capres Indonesia",
+        "C": "Wono mungkin akan menjadi Capres Indonesia",
+        "D": "Sebagian Capres menggunakan AI",
+        "E": "Wono bukan Capres Indonesia"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Wono bukan Capres Indonesia Premis 1 : Semua Capres Indonesia menggunakan Articical Intelligence (AI) untuk kampanye. Premis 2 : Wono tidak menggunakan AI untuk kampanye, artinya karena semua capres menggunakan AI untukk kampanye dan Wono tidak mengguakan AI. Kesimpulannya adalah Wono bukan Capres Indonesia",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-042",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika Jule tidak pergi ke mall, maka Anisa dan Fahri akan berkunjung ke rumah Jule. Jika Anisa dan Fahri akan berkunjung ke rumah Jule, maka Jule akan menyiapkan makanan. Jule tidak menyiapkan makanan. Kesimpulannya adala…",
+      "pilihan": {
+        "A": "Anisa dan Fahri berkunjung ke rumah Jule",
+        "B": "Jule pergi ke mall",
+        "C": "Jule tidak pergi ke mall",
+        "D": "Anisa dan Fahri tidak jadi berkunjung ke rumah Jule",
+        "E": "Jule menyiapkan makanan untuk Anisan dan Fahri SILOGISME"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Jule pergi ke mall Premis 1 : Jika Jule tidak pergi ke mall, maka Anisa dan Fahri akan berkunjung ke rumah Jule. ( ̴ P→ Q ) Premis 2 : Jika Anisa dan Fahri akan berkunjung ke rumah Jule, maka Jule akan menyiapkan makanan. ( Q → R ) Kesimpulan Premis 1 & 2 : ̴ P→ Q Q → R Kesimpulan : ̴ P → R ( Jika Jule tidak pergi ke mall, maka Jule akan menyiapkan makanan ) Premis 3 : Jule tidak menyiapkan makanan ( ̴ R ) Kesimpulan Premis 1&2 dan 3 ̴ P → R ̴ R Kesimpulan : P ( Tollens ), Jule pergi ke mall",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-silogisme-043",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika kerja keras adalah kunci menjadi kaya, maka para petani akan menjadi kaya. Jika para petani kaya, maka hidupnya tidak akan susah. Banyak petani yang hidupnya susah. Kesimpulanya adalah…",
+      "pilihan": {
+        "A": "Kerja keras bukan kunci menjadi kaya",
+        "B": "Petani menjadi kaya karna kerja keras",
+        "C": "Semua petani sudah bekerja keras",
+        "D": "Banyak petani hidupnya susah meskipun sudah kaya",
+        "E": "Semua yang sudah bekerja keras pasti akan menjadi kaya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Kerja keras bukan kunci menjadi kaya Premis 1 : Jika kerja keras adalah kunci menjadi kaya, maka para petani akan menjadi kaya. • P → Q Premis 2 : Jika para petani kaya, maka hidupnya tidak akan susah. • Q → R Kesimpulan Premis 1 & 2 • P → Q • Q → R Kesimpulan : P → R Premis 3 : Banyak petani hidupnya susah ( ̴ R ) Kesimpulan dari premis 1&2 dan 3 • P → R • ̴ R SILOGISME Kesimpulan : ̴ P ( Kerja keras bukan kunci menjadi kaya )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/5 - SILOGISME.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ]
+}

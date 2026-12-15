@@ -173,6 +173,78 @@ def normalize_stem(text):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", text.casefold(), flags=re.UNICODE)).strip()
 
 
+def parse_excluded_question(value):
+    number_text, separator, reason = value.partition("=")
+    if not separator or not number_text.isdecimal() or not reason.strip():
+        raise argparse.ArgumentTypeError("Gunakan format NUMBER=alasan.")
+    number = int(number_text)
+    if number < 1:
+        raise argparse.ArgumentTypeError("Nomor soal yang dikecualikan harus lebih dari 0.")
+    return number, reason.strip()
+
+
+def build_items(
+    questions,
+    explanations,
+    category,
+    subcategory,
+    id_prefix,
+    source_pdf,
+    collection_id,
+    collection_name,
+    model_id,
+    excluded_questions=None,
+):
+    excluded_questions = excluded_questions or {}
+    explanation_by_number = {block["number"]: block for block in explanations}
+    question_numbers = {block["number"] for block in questions}
+    unknown_exclusions = set(excluded_questions) - question_numbers
+    if unknown_exclusions:
+        numbers = ", ".join(str(number) for number in sorted(unknown_exclusions))
+        raise ValueError(f"Nomor pengecualian tidak ditemukan di PDF: {numbers}.")
+
+    items = []
+    excluded_items = []
+    for question_block in questions:
+        number = question_block["number"]
+        explanation_block = explanation_by_number[number]
+        if number in excluded_questions:
+            excluded_items.append({
+                "number": number,
+                "reason": excluded_questions[number],
+                "source": {
+                    "questionPages": question_block["pages"],
+                    "explanationPages": explanation_block["pages"],
+                    "questionLines": question_block["lines"],
+                    "explanationLines": explanation_block["lines"],
+                },
+            })
+            continue
+
+        stem, choices = parse_question(question_block)
+        answer, explanation = parse_explanation(explanation_block, choices)
+        items.append({
+            "id": f"{id_prefix}-{number:03d}",
+            "kategori": category,
+            "subkategori": subcategory,
+            "pertanyaan": stem,
+            "pilihan": choices,
+            "jawaban": answer,
+            "pembahasan": explanation,
+            "tkpScores": None,
+            "source": {
+                "pdf": source_pdf,
+                "questionPages": question_block["pages"],
+                "explanationPages": explanation_block["pages"],
+                "collectionId": collection_id,
+                "collectionName": collection_name,
+                "modelId": model_id,
+            },
+            "reviewStatus": "pending",
+        })
+    return items, excluded_items
+
+
 def token_set(text):
     return {word for word in normalize_stem(text).split() if len(word) >= 2}
 
@@ -226,6 +298,7 @@ def extract_batch(
     collection_id,
     collection_name,
     model_id,
+    excluded_questions=None,
 ):
     try:
         import pymupdf
@@ -249,33 +322,18 @@ def extract_batch(
 
     questions = numbered_blocks(pages[:heading_index], expected_count)
     explanations = numbered_blocks(pages[heading_index:], expected_count)
-    explanation_by_number = {block["number"]: block for block in explanations}
-    items = []
-
-    for question_block in questions:
-        number = question_block["number"]
-        stem, choices = parse_question(question_block)
-        answer, explanation = parse_explanation(explanation_by_number[number], choices)
-        items.append({
-            "id": f"{id_prefix}-{number:03d}",
-            "kategori": category,
-            "subkategori": subcategory,
-            "pertanyaan": stem,
-            "pilihan": choices,
-            "jawaban": answer,
-            "pembahasan": explanation,
-            "tkpScores": None,
-            "source": {
-                "pdf": source_pdf,
-                "questionPages": question_block["pages"],
-                "explanationPages": explanation_by_number[number]["pages"],
-                "collectionId": collection_id,
-                "collectionName": collection_name,
-                "modelId": model_id,
-            },
-            "reviewStatus": "pending",
-        })
-    return items
+    return build_items(
+        questions,
+        explanations,
+        category,
+        subcategory,
+        id_prefix,
+        source_pdf,
+        collection_id,
+        collection_name,
+        model_id,
+        excluded_questions,
+    )
 
 
 def main():
@@ -292,15 +350,26 @@ def main():
     parser.add_argument("--collection-id", required=True)
     parser.add_argument("--collection-name", required=True)
     parser.add_argument("--model-id", choices=("model-baru", "model-lama"), required=True)
+    parser.add_argument(
+        "--exclude-question",
+        action="append",
+        type=parse_excluded_question,
+        default=[],
+        metavar="NUMBER=REASON",
+        help="Keep a source-inconsistent question in excludedItems, not the extracted batch.",
+    )
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
 
     output = args.output.resolve()
     if output.exists() and not args.overwrite:
         parser.error(f"Output sudah ada: {output} (gunakan --overwrite untuk mengganti).")
+    excluded_questions = dict(args.exclude_question)
+    if len(excluded_questions) != len(args.exclude_question):
+        parser.error("--exclude-question tidak boleh memuat nomor yang sama lebih dari sekali.")
 
     try:
-        items = extract_batch(
+        items, excluded_items = extract_batch(
             args.source.resolve(),
             args.expected_count,
             args.category,
@@ -310,6 +379,7 @@ def main():
             args.collection_id,
             args.collection_name,
             args.model_id,
+            excluded_questions,
         )
         duplicate_candidates = find_duplicate_candidates(
             items,
@@ -337,16 +407,19 @@ def main():
         },
         "counts": {
             "questions": len(items),
+            "excludedQuestions": len(excluded_items),
             "duplicateCandidates": len(duplicate_candidates),
             "itemsWithDuplicateCandidates": len(duplicate_candidates),
         },
         "duplicateCandidates": duplicate_candidates,
+        "excludedItems": excluded_items,
         "items": items,
     }
 
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(batch, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[STAGED] {len(items)} soal -> {output}")
+    print(f"[HELD] {len(excluded_items)} soal dikecualikan karena masalah sumber.")
     print(f"[REVIEW] {len(duplicate_candidates)} soal memiliki kandidat duplikasi di data/questions.json.")
     print("[SAFEGUARD] Batch belum dipublikasikan; seluruh soal berstatus pending-human-review.")
     return 0

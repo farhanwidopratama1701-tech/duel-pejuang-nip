@@ -135,6 +135,21 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-penalaran-induktif.json`.
 
 Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soal nomor 32 tidak diterbitkan sebelum sumbernya diperbaiki. Koleksi CPNS by Yudi sekarang mencakup 324 soal aktif: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, 65 TIU Penalaran Induktif, dan 39 TIU Optimasi Biaya. Model Baru berisi 229 soal dan Model Lama 95 soal. Bank seed menjadi 5.343 soal dengan kategori TWK 1.435, TIU 1.873, dan TKP 2.035.
 
+## Status Batch TIU Pola, Kecukupan, Silogisme, Figural, dan Analitis
+
+- [x] Inventarisasi lima PDF: Pola Bilangan 94 soal, Kecukupan Data 50, Silogisme 43, Figural 72, dan Analitis dan Soal Cerita 40.
+- [x] Tambahkan dukungan parser untuk mengarantina nomor soal bermasalah sambil menyimpan teks sumber dan halaman asal di staging.
+- [x] Ekstrak 50 soal Kecukupan Data; tidak ada kandidat duplikasi otomatis.
+- [x] Ekstrak 42 soal Silogisme; soal nomor 3 ditahan karena label opsi berulang dan tidak lengkap pada PDF.
+- [x] Ekstrak 39 soal Analitis dan Soal Cerita; soal nomor 35 ditahan karena PDF hanya memuat opsi A-D. Gambar pembahasan tetap perlu dicocokkan saat review.
+- [x] Tahan seluruh 94 soal Pola Bilangan karena tabel/kotak pada soal tidak ikut terbaca dalam ekstraksi teks; soal 28 juga memiliki label opsi D/D/E/E/F.
+- [x] Catat 72 soal Figural sebagai belum diekstrak terstruktur: PDF memiliki 331 gambar dan format soal saat ini hanya mendukung opsi teks.
+- [x] Validasi jumlah, opsi A-E, kunci, dan provenance halaman pada 131 soal yang berhasil diekstrak.
+- [ ] Review isi, kunci, pembahasan, diagram, serta kandidat duplikasi dari 131 soal staging sebelum publikasi.
+- [ ] Perbaiki sumber atau cara representasi visual untuk 96 soal yang ditahan dan 72 soal Figural.
+
+Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Sebanyak 131 soal masih berstatus `pending-human-review`; tidak ada soal batch ini yang dimasukkan ke bank aktif atau dipublikasikan.
+
 ## Struktur Rumah Koleksi CPNS by Yudi
 
 - [x] Pertahankan satu kartu induk `CPNS by Yudi` di direktori Ruang Belajar.
@@ -143,7 +158,7 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Kelompokkan materi lain yang pengguna konfirmasi sebagai Model Baru.
 - [x] Tampilkan jumlah soal dan subtopik per model sebelum membuka bank soal.
 
-Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada).
+Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada). Untuk menahan soal yang tidak konsisten dengan sumber, tambahkan `--exclude-question "NOMOR=alasan"` untuk setiap nomor; teks mentah dan halaman asalnya disimpan di `excludedItems`.
 
 ## Definisi Batch
 

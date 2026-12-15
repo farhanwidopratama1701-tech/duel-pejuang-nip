@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 1,
+  "batch": "TIU Analitis dan Soal Cerita",
+  "generatedOn": "2026-12-15",
+  "publicationStatus": "staging-only",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 39,
+    "excludedQuestions": 1,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 35,
+      "reason": "PDF sumber hanya memuat opsi A-D, tahan sampai opsi E dikonfirmasi.",
+      "source": {
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "questionLines": [
+          "35. Berikut ini daftar harga paket makan sebuah restoran",
+          "Menu",
+          "( %) Dison",
+          "Harga Awal",
+          "Paket Ayam",
+          "20 %",
+          "Rp50.000",
+          "Paket Nasi Goreng",
+          "15 %",
+          "Rp40.000",
+          "Paket Mie Goreng",
+          "25 %",
+          "Rp30.000",
+          "Paket Sate",
+          "10 %",
+          "Rp60.000",
+          "Paket Ikan Bakar",
+          "30 %",
+          "Rp80.000",
+          "Jika harga paket makanan yang murah terbukti meningkatkan minat pelanggan, menu",
+          "manakah yang paling di minati ?",
+          "a. Paket Ayam",
+          "b. Paket Nasi Goreng",
+          "c. Paket Mie Goreng",
+          "d. Paket Sate"
+        ],
+        "explanationLines": [
+          "35. Jawaban: C. Paket Mie Goreng",
+          "Hitung harga setelah diskon setiap menu.",
+          "Menu",
+          "Harga Awal",
+          "Diskon",
+          "Harga Setelah Diskon",
+          "Paket Ayam",
+          "Rp50.000",
+          "20%",
+          "Rp40.000",
+          "Paket Nasi Goreng",
+          "Rp40.000",
+          "15%",
+          "Rp34.000",
+          "Paket Mie Goreng",
+          "Rp30.000",
+          "25%",
+          "Rp22.500",
+          "Paket Sate",
+          "Rp60.000",
+          "10%",
+          "Rp54.000",
+          "Paket Ikan Bakar",
+          "Rp80.000",
+          "30%",
+          "Rp56.000",
+          "Karena diasumsikan semakin murah harga paket, semakin tinggi minat pelanggan,",
+          "maka menu dengan harga paling murah setelah diskon adalah Paket Mie Goreng."
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-001",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Di sebuah ruang kelas terdapat 5 siswa yang duduk berjajar. Mereka adalah Andi, Beni, Citra, Dodi, dan Eka. Susunan tempat duduk harus memenuhi aturan berikut. • Citra duduk tepat di antara Andi dan Beni. • Dodi duduk di salah satu ujung barisan. • Eka tidak ingin duduk diujung dan berada di sebelah Andi Pertanyaannya adalah, di manakah posisi Beni?",
+      "pilihan": {
+        "A": "Di salah satu ujung barisan",
+        "B": "Di antara Citra dan Dodi",
+        "C": "Di sebelah Eka",
+        "D": "Di antara Andi dan Eka",
+        "E": "Di tengah barisan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Di salah satu ujung barisan Misalkan Dodi berada di ujung kiri. Karena Citra tepat di antara Andi dan Beni, terdapat dua kemungkinan: • Andi – Citra – Beni • Beni – Citra – Andi Karena Eka tepat di sebelah Andi dan tidak mau duduk diujung, susunan yang memenuhi seluruh syarat hanya: Dodi – Eka – Andi – Citra – Beni Maka posisi Beni berada di salah satu ujung barisan. Jawaban: A. Di salah satu ujung barisan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-002",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Lina berlari lebih cepat daripada Sinta. Doni berlari lebih lambat daripada Raka. Lina berlari lebih lambat daripada Nando. Sinta berlari lebih cepat daripada Raka. Urutan yang benar mulai dari yang paling lambat adalah ....",
+      "pilihan": {
+        "A": "Doni, Raka, Sinta, Lina, Nando",
+        "B": "Doni, Sinta, Raka, Lina, Nando",
+        "C": "Raka, Doni, Sinta, Nando, Lina",
+        "D": "Doni, Raka, Lina, Sinta, Nando",
+        "E": "Raka, Doni, Lina, Sinta, Nando"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Doni, Raka, Sinta, Lina, Nando Diketahui • Lina lebih cepat daripada Sinta = Lina > Sinta • Doni lebih lambat daripada Raka = Raka > Doni • Lina lebih lambat daripada Nando = Nando > Lina • Sinta lebih cepat daripada Raka = Sinta > Raka Gabungkan semuanya: Sehingga urutan dari yang paling cepat ke paling lambat adalah: Nando → Lina → Sinta → Raka → Doni Karena yang diminta adalah mulai dari yang paling lambat, urutannya menjadi: Doni → Raka → Sinta → Lina → Nando Jadi, jawaban yang benar adalah: A. Doni, Raka, Sinta, Lina, Nando",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-003",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Seseorang akan melakukan penerbangan dengan aturan berikut. • Check-in harus dilakukan sebelum pemeriksaan keamanan. • Boarding hanya boleh dilakukan setelah pemeriksaan keamanan. • Menitipkan bagasi harus dilakukan sebelum check-in. • Membeli makanan boleh dilakukan sebelum atau sesudah pemeriksaan keamanan, tetapi tidak boleh setelah boarding. Urutan yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Check-in – Titip bagasi – Pemeriksaan keamanan – Boarding",
+        "B": "Pemeriksaan keamanan – Check-in – Titip bagasi – Boarding",
+        "C": "Titip bagasi – Boarding – Check-in – Pemeriksaan keamanan",
+        "D": "Check-in – Pemeriksaan keamanan – Titip bagasi – Boarding",
+        "E": "Titip bagasi – Check-in – Pemeriksaan keamanan – Boarding"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban E. Titip bagasi → Check-in → Pemeriksaan keamanan → Boarding Diketahui: • Titip bagasi sebelum check-in. • Check-in sebelum pemeriksaan keamanan. • Pemeriksaan keamanan sebelum boarding. • Membeli makanan boleh sebelum atau sesudah pemeriksaan keamanan, tetapi harus sebelum boarding (tidak memengaruhi urutan empat kegiatan utama). Sehingga urutan wajibnya adalah: Titip bagasi → Check-in → Pemeriksaan keamanan → Boarding",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-004",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Dalam perjalanan kerja, Sepriyadi diminta untuk menuju kota Bandung, namun sebelum ke kota Bandung Sepriyadi harus mampir ke di Yogyakarta lebih dahulu. Saat ini Sepryidadi sedang berada di Pekan Baru. Kota Medan, Padang, dan Batam dapat dilalui dari Pekan Baru. Untuk sampai ke Bali, Sepriyadi harus berangkat dari Medan atau Padang. DI Yogyakarta hanya dapat dilalui dari Batam. Kota Surabaya dapat dilalui dari Bali atau Yogyakarta. Di Yogyakarta juga dapat menuju Kota Jakarta. Kota Bandung dapat dilalui dari dua kota yaitu Surabaya atau Jakarta. Ada berapa rute perjalanan kerja yang harus dilalui Sepriyadi untuk menuju kota Bandung?",
+      "pilihan": {
+        "A": "1 rute",
+        "B": "2 rute",
+        "C": "3 rute",
+        "D": "4 rute",
+        "E": "5 rute ANALITIS DAN TABEL"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 2 rute • Pekan Baru – Batam - Yogyakarta – Surabaya – Bandung • Pekan Baru – Batam - Yogyakarta – Jakarta – Bandung",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-005",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Dalam suatu meja diskusi, 10 orang sahabat duduk di kursi dengan meja bentuk persegi Panjang dengan 2 sisi masing-masing memiliki 2 kursi dan 2 sisi lagi masing-masing memiliki 3 kursi. Yudi dan Sepri duduk berhadapan. Budi dan Lasma duduk bersampingan dan di depan Lasma ada Sofia. Lisa duduk di sisi yang sama dengan Sepri. Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi. Nita berhadapan dengan Rara.Tata duduk di sudut yang sama dengan Lisa. Adi duduk di bangku yang tersisa. Dimanakah posisi bangku Adi ?",
+      "pilihan": {
+        "A": "Di antara Tata dan Rara",
+        "B": "Di depan Budi",
+        "C": "Di depan Lisa",
+        "D": "Bersebelahan dengan Sepri",
+        "E": "Di antara Yudi dan Lasma"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Di depan Lisa Pekan Medan Padang Batam Yogyakarta Bali Surabaya Jakarta Bandung ANALITIS DAN TABEL Kata kunci : cari yang memiliki posisi duduk yang paling pasti “Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi” Berarti mereka duduk di kursi dengan deretnya 3 baris. Kemudian cari siapa yang duduknya berhubungan dengan mereka.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-006",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Dalam suatu kelas, tiap siswa mengambil beragam ekstrakurikuler. Lia menyukai seni tari, tetapi tidak menyukai bela diri karate. Dian dan Yaya hanya menyukai seni tari dan seni lukis. Gita menyukai semua ekstrakurikuler, kecuali seni lukis. Anto hanya menyukai ektrakurikuler bela diri karate. Siswa yang menyukai bela diri karate adalah…",
+      "pilihan": {
+        "A": "Gita dan Anto",
+        "B": "Dian dan Yaya",
+        "C": "Anto dan Yaya",
+        "D": "Gita dan Yaya",
+        "E": "Dian dan Gita"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Gita dan Anto Kata kuncinya Dian dan Yaya hanya menyukai seni tari dan seni Lukis, berarti mereka berdua tidak menyukai bela diri karate. Opsi b,c,d,e salah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-007",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Sebelum melakukan percobaan, siswa harus mengikuti aturan berikut. • Jas laboratorium harus dipakai sebelum memasuki laboratorium. • Alat praktikum hanya boleh diambil setelah memasuki laboratorium. • Bahan kimia baru boleh digunakan setelah alat praktikum tersedia. • Mencuci tangan boleh dilakukan di awal atau di akhir kegiatan, tetapi hanya sekali. Urutan yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Masuk laboratorium – Pakai jas – Ambil alat – Gunakan bahan kimia",
+        "B": "Pakai jas – Ambil alat – Masuk laboratorium – Gunakan bahan kimia",
+        "C": "Cuci tangan – Pakai jas – Masuk laboratorium – Ambil alat – Gunakan bahan kimia",
+        "D": "Pakai jas – Masuk laboratorium – Gunakan bahan kimia – Ambil alat",
+        "E": "Ambil alat – Masuk laboratorium – Pakai jas – Gunakan bahan kimia"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Cuci tangan → Pakai jas → Masuk laboratorium → Ambil alat → Gunakan bahan kimia Diketahui: • Jas laboratorium harus dipakai sebelum memasuki laboratorium. • Alat praktikum hanya boleh diambil setelah memasuki laboratorium. • Bahan kimia baru boleh digunakan setelah alat praktikum tersedia. • Mencuci tangan boleh dilakukan di awal atau di akhir kegiatan, tetapi hanya sekali. Sehingga urutan wajibnya adalah: Cuci tangan → Pakai jas → Masuk laboratorium → Ambil alat → Gunakan bahan kimia Catatan: Karena mencuci tangan boleh dilakukan di awal atau di akhir, pilihan C memenuhi ketentuan dengan mencuci tangan di awal. Urutan inti kegiatan tetap harus Pakai jas → Masuk laboratorium → Ambil alat → Gunakan bahan kimia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-008",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Ayah ingin membagi harta warisan kepada delapan anaknya dan menyuruh mereka untuk duduk melingkar. Adi duduk berhadapan dengan Firman dan Rudi berhadapan dengan Salsa. Doni duduk di dekat Adi dan berseberangan dengan Hari. Viko duduk di antara Salsa dan Firman dan bersebrangan dengan Sepri. Di antara siapakah posisi Hari ?",
+      "pilihan": {
+        "A": "Salsa dan Adi",
+        "B": "Adi dan Rudi",
+        "C": "Rudi dan Firman",
+        "D": "Salsa dan Firman",
+        "E": "Firman dan Viko"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rudi dan Firman Diketahui : • Adi berhadapan dengan Firman • Rudi berhadapan dengan Salsa • Doni duduk dekat Adi dan bersebrangan dengan Hari • Viko duduk di antara Salsa dan Firman bersebrangan dengan Sepri Sehingga membentuk pola sebagai berikut Maka Hari duduk di antara Rudi dan Firman Budi Lasma Nita Tata Sofia Rara Yudi Adi Sepri Lisa ANALITIS DAN TABEL",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-009",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Lima orang mahasiswa datang ke kampus. Rian memakai kemeja, Dika dan Fajar memakai kaos lengan pendek. Sisanya memakai kaos lengan panjang. Sinta dan Wawan memakai sepatu. Dika memakai sepatu sandal, sisanya memakai sandal. Rian dan Dika tidak berkacamata sedangkan yang lain memakai kacamata. Siapakah mahasiswa yang berkacamata, memakai kaos lengan pendek, dan bersandal? ANALITIS DAN TABEL",
+      "pilihan": {
+        "A": "Dika",
+        "B": "Fajar",
+        "C": "Sinta",
+        "D": "Wawan",
+        "E": "Rian"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Fajar Kata kuncinya adalah “Berkacamata, memakai kaos lengan pendek dan bersandal” • Memakai kaos lengan pendek hanya Dika dan Fajar • Memakai sandal hanya Fajar dan Rian • Memakai kacamata : Sinta, Wawan dan Fajar Sehingga yang memakai kacamata, kemeja pendek dan bersandal adalah fajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-010",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Pada suatu kelompok pertemanan masing-masing memiliki jumlah permen dengan informasi sebagai berikut. • Ari mempunyai permen 3 kali lebih banyak daripada Risma. • Sepri mempunyai peremen 2 kali lebih banyak dibanding Gusti. • Sepri menamai permennya, seperti nama-nama bulan dalam kalender. • Anisa mempunyai jumlah permen yang sama dengan Gusti Jumlah permen yang dimiliki oleh Gusti, Anisa dan Sepri adalah …",
+      "pilihan": {
+        "A": "6, 12, 24",
+        "B": "6, 12, 12",
+        "C": "6, 8, 12",
+        "D": "6, 6, 12",
+        "E": "6, 24, 8"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 6,6,12 Kunci : • Sepri menamai permennya menjadi nama bulan sehingga jumlah permen Sepri adalah 12 buah • Sepri mempunyai permen 2 kali lebih banyak dari gusti, berarti permen gusti adalah 6 buah • Anisa mempunyai jumlah permen sama dengan Gusti, berarti permen anisa 6 buah Sehingga jumlah permen Gusti, Anisa dan Sepri adalah 6,6,12",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-011",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Dalam sebuah acara makan terdapat 8 orang tamu yang duduk dalam dua baris pada kedua sisi meja. Andi berada di antara Lala dan Ari dan berhadapan dengan Budi. Nuri satu baris dengan Budi, namun tidak ingin duduk di sampingnya. Reza berada di sebelah Budi, sedangkan Ari berada duduk berhadapan Anto dan di antara Andi dan Eko. Siapakah yang berada di antara Reza dan Anto?",
+      "pilihan": {
+        "A": "Lala",
+        "B": "Nuri",
+        "C": "Ari",
+        "D": "Budi",
+        "E": "Andi"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Budi Diketahui : • Terdapat 8 orang duduk dalam 2 baris • Andi duduk di antara Lala dan Hari berhadapan dengan Budi • Budi tidak mau duduk di samping Ari • Reza duduk di sebelah Budi • Ari duduk berhadapan Anto dan di antara Andi dan Eko • Nuri duduk Di sebelah Anto Sehingga membentuk pola susunan duduk seperti berikut Maka yang duduk di antara Reza dan Anto adalah Budi",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-012",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Di sebuah sekolah terdapat empat klub, yaitu robotik, musik, fotografi, dan teater. • Rina menyukai robotik, tetapi tidak menyukai fotografi. • Dimas dan Nita hanya menyukai musik dan teater. • Fajar menyukai semua klub, kecuali musik. • Beni hanya menyukai fotografi. Siswa yang menyukai fotografi adalah ....",
+      "pilihan": {
+        "A": "Rina dan Beni",
+        "B": "Fajar dan Beni",
+        "C": "Dimas dan Nita",
+        "D": "Fajar dan Nita",
+        "E": "Rina dan Fajar"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Fajar dan Beni Diketahui: • Rina tidak menyukai fotografi. • Dimas dan Nita hanya menyukai musik dan teater. • Fajar menyukai semua klub kecuali musik, sehingga menyukai fotografi. • Beni hanya menyukai fotografi. Jadi, siswa yang menyukai fotografi adalah Fajar dan Beni.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-013",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Mira duduk di ujung kiri barisan. Ari duduk di antara Sinta dan Ani. Dodo duduk di ujung kanan barisan dan bersebelahan dengan Ani. Dimanakah posisi Sinta duduk ?",
+      "pilihan": {
+        "A": "Di antara Ari dan Mira",
+        "B": "Di antara Ani dan Mira",
+        "C": "Di antara Dodo dan Ani",
+        "D": "Di sebelah Ani ANALITIS DAN TABEL",
+        "E": "Di antara Dodo"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Diantara Ari dan Mira • Mira berada di ujung kiri • Ari duduk diantara Sinta dan Ani Lala Andi Ari Reza Budi Anto Eko Nuri ANALITIS DAN TABEL • Dodo duduk di ujung kanan bersebelahan dengan Ani Sehingga susunan barisan duduknya adalah : Mira → Sinta → Ari → Ani → Dodo Maka posisi duduk Sinta adalah di antara Ari dan Mira",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-014",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Aldi lebih tinggi dari pada Budi. Budi lebih tinggi dari pada Yuli dan Rahman. Joshua lebih tinggi dari pada Budi dan Carmen. Tidak ada yang tingginya sama. Jika Aldi tidak lebih tinggi dari pada Joshua, maka yang tertinggi adalah ...",
+      "pilihan": {
+        "A": "Budi",
+        "B": "Rahman",
+        "C": "Carmen",
+        "D": "Joshua",
+        "E": "Yuli"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Jhosua • Aldi > Budi • Budi > Yuli dan Rahman • Jhosua > Budi dan Carmen • Aldi tidak lebih tinggi dari Jhosua → Jhosua > Aldi Sehingga urutan tertinggi Jhosua → Aldi →Budi/Carmen → Yuli/Rahman Maka yang tertinggi adalah Jhosua",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-015",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Di sebuah ruang tunggu terdapat sebuah kursi panjang dengan 6 tempat duduk yang berurutan.Enam orang yang akan duduk di kursi tersebut adalah Budi, Rendi, Fina, Ari, Nia, dan Edi. Rendi duduk di sebelah Edi. Posisi Fina duduk di antara Ari dan Nia. Sementara Budi tidak ingin duduk di posisi pertama dan Ari tidak mau duduk disamping Budi dan Edi duduk di posisi terakhir. Berdasarkan ketentuan ini, siapakah yang duduk di posisi ketiga?",
+      "pilihan": {
+        "A": "Nia",
+        "B": "Rendi",
+        "C": "Ari",
+        "D": "Budi",
+        "E": "Fina"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Nia Diketahui : • Edi di posisi terakhir • Rendi di sebelah Edi • Fina di antara Ari dan Nia dengan susunan : Ari → Fina → Nia atau Nia → Fina →Ari • Budi tidak mau di posisi 1 • Ari tidak boleh di samping Budi Sehingga membentuk susunan (1) Ari → (2) Fina → (3) Nia → (4) Budi → (5) Rendi → (6) Edi Jadi yang duduk di posisi ke tiga adalah Nia",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-016",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Guru memberikan nilai ujian pada Gina, Cita, Andi, Beni, dan Lolita. Nilai Cita lebih tinggi dari Andi dan nilai Cita tepat di bawah Beni. Nilai Gina lebih tinggi dari Beni tetapi bukan yang paling tinggi. Siapakah yang nilainya berada di urutan ke-3?",
+      "pilihan": {
+        "A": "Gina",
+        "B": "Cita",
+        "C": "Andi",
+        "D": "Beni",
+        "E": "Lolita"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Beni Diketahui • Nilai Cita > Andi • Nilai Beni > Cita • Nilai Gina > Beni, tetapi bukan yang tertinggi Sehingga urutan yang sesuai : (1) Lolita → (2) Gina → (3) Beni → (4) Cita → (5) Andi Jadi yang berada di urutan ke-3 adalah Beni",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-017",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Dalam rangka distribusi logistik, seorang kurir harus berangkat dari Kota Palembang menuju Kota Makassar. Namun, terdapat aturan bahwa kurir tersebut wajib mampir ke Kota Semarang sebelum sampai ke tujuan akhir. Berikut adalah ketentuan rute yang tersedia: • Dari Palembang, kurir dapat menuju ke Lampung, Jakarta, atau Pontianak. • Kota Semarang hanya dapat dicapai jika kurir melewati Kota Pontianak. • Dari Lampung atau Jakarta, kurir hanya bisa menuju ke Kota Bandung. • Dari Bandung, kurir bisa melanjutkan perjalanan ke Kota Surabaya. • Dari Semarang, terdapat dua jalur, yaitu menuju ke Kota Surabaya atau langsung ke Kota Banjarmasin. • Kota Makassar (tujuan akhir) hanya dapat dilalui jika kurir berangkat dari Kota Surabaya atau Kota Banjarmasin Berdasarkan aturan di atas, ada berapa total rute perjalanan yang dapat ditempuh kurir untuk sampai ke Makassar?",
+      "pilihan": {
+        "A": "1 rute",
+        "B": "2 rute",
+        "C": "3 rute ANALITIS DAN TABEL",
+        "D": "4 rute",
+        "E": "5 rute"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 2 Rute Palembang Lampung Jakarta Pontianak Semarang Bandung Surabaya Banjarmasin Makassar ANALITIS DAN TABEL • Palembang, Pontianak, Semarang, Surabaya, Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-018",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Seorang pegawai dinas berangkat dari Kota Medan menuju Kota Balikpapan. Namun, ia wajib mampir ke Kota Surabaya terlebih dahulu. Berikut adalah rute yang tersedia: • Dari Medan, pegawai bisa pergi ke Jakarta atau Palembang. • Surabaya hanya bisa dicapai melalui Jakarta. • Dari Palembang, hanya ada jalan menuju Denpasar. • Dari Surabaya, terdapat dua jalan menuju tujuan akhir, yaitu melalui Banjarmasin atau langsung ke Balikpapan. Berdasarkan aturan di atas, ada berapa rute perjalanan yang bisa dilalui pegawai tersebut?",
+      "pilihan": {
+        "A": "1 rute",
+        "B": "2 rute",
+        "C": "3 rute",
+        "D": "4 rute",
+        "E": "5 rute"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 2 Rute • Medan, Jakarta, Surabaya, Banjarmasin, Balikpapan • Medan, Jakarta, Surabaya, Balikpapan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-019",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Lima orang sahabat (Eka, Dwi, Tri, Catur, dan Panca) mengikuti lomba lari. Hasil kecepatan mereka adalah sebagai berikut: • Eka lebih cepat daripada Dwi. • Panca lebih lambat daripada Tri. • Catur lebih cepat daripada Eka. • Tri lebih lambat daripada Dwi, namun Tri bukan yang paling lambat. Siapakah yang berada di urutan ke-4 ?",
+      "pilihan": {
+        "A": "Eka",
+        "B": "Dwi",
+        "C": "Tri",
+        "D": "Catur",
+        "E": "Panca"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Tri Diketahui • Eka > Dwi • Tri > Panca • Catur > Eka • Dwi > Tri namun tri bukan paling terakhir Sehingga membentuk urutan (1) Catur → (2) Eka → (3) Dwi → (4) Tri → (5) Panca Jadi yang berada di urutan ke 4 adalah Tri",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-020",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Lima orang karyawan (Andi, Budi, Citra, Doni, dan Elga) membawa perlengkapan untuk rapat. • Andi membawa Laptop, Budi dan Citra membawa Tablet. Sisanya membawa Buku Catatan. • Andi dan Budi memakai jam tangan, Doni memakai gelang, Sisanya tidak memakai aksesoris tangan. • Citra dan Doni membawa botol minum, Elga membawa tumbler, Sisanya tidak membawa tempat minum. • Citra dan Elga memakai ID Card, sedangkan yang lain tidak. Siapakah karyawan yang membawa Buku Catatan, memakai ID Card, dan membawa tempat minum (botol/tumbler)?",
+      "pilihan": {
+        "A": "Andi",
+        "B": "Budi",
+        "C": "Citra",
+        "D": "Doni",
+        "E": "Elga"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Elga Kata Kunci : Membawa buku catatan, ID card dan tempat minum • Buku catatan → Doni dan Elga • Memakai ID Card → Citra dan Elga • Membawa tempat minum → Citra, Doni dan Elga Sehingga yang memenuhi ketiga syarat membawa buku catatan, ID card dan tempat minum adalah Elga",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-021",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Sebuah perusahaan ekspedisi akan mengirimkan paket dari Gudang A ke Gudang F.Terdapat jalur langsung dari Gudang A ke Gudang F. Selain itu, tersedia jalur lain, ANALITIS DAN TABEL yaitu dari Gudang A ke Gudang B, kemudian dari Gudang B dapat menuju Gudang C atau Gudang D, dan dari Gudang C maupun Gudang D dapat langsung menuju Gudang F. Selain itu, dari Gudang A juga tersedia jalur menuju Gudang E, lalu dari Gudang E dapat langsung menuju Gudang F. Berapa banyak jalur yang dapat ditempuh dari Gudang A ke Gudang F?",
+      "pilihan": {
+        "A": "5 jalur",
+        "B": "4 jalur",
+        "C": "3 jalur",
+        "D": "2 jalur",
+        "E": "1 jalur"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 4 Jalur Jalur yang mungkin: • A → F • A → B → C → F • A → B → D → F • A → E → F Total 4 jalur.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-022",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Perhatikan Tabel Berikut ! Nama Pegawai Kehadiran Bulanan Nilai Kinerja Andi 22 89 Budi 20 92 Citra 25 85 Dedi 18 78 Evi 23 87 Fina 21 80 Jika penghargaan karyawan teladan akan diberikan kepada pegawai dengan syarat kehadiran bulanan minimal 22 hari dan nilai kinerja di atas 88, maka pegawai yang menerima penghargaan adalah…",
+      "pilihan": {
+        "A": "Andi",
+        "B": "Budi",
+        "C": "Citra",
+        "D": "Evi",
+        "E": "Fina"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Andi Kata Kunci yaitu syarat kehadiran minimal 22 hari dan nilai kinerja di atas 88 Medan Palemban Jakarta Denpasar Surabaya Banjarmasin Balikpapa ANALITIS DAN TABEL",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-023",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Perhatikan tabel berikut ! Bulan Tipe MPV Tipe SUV Januari 200 167 Februari 150 164 Maret 187 170 April 210 160 Mei 176 200 Juni 211 180 Juli 247 210 Agustus 250 213 Tabel di atas menunjukan data rata – rata jumlah penjualan mobil pada tahun 2026. Pada bulan keberapa terdapat selisih terbesar jumlah penjualan antara tipe MPV dan SUV ?",
+      "pilihan": {
+        "A": "April",
+        "B": "Mei",
+        "C": "Juni",
+        "D": "Juli",
+        "E": "Agustus ANALITIS DAN TABEL"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. April Hitung selisih penjualan MPV dan SUV tiap bulan: Bulan Selisih Nilai Januari 200 – 167 33 Februari 164 – 150 14 Maret 187 - 170 17 April 210 – 160 50 Mei 200 – 176 24 Juni 211 – 180 31 Juli 247 – 210 37 Agustus 250 – 213 37 Selisih terbesar adalah 50 pada bulan April",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-024",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Tabel di bawah ini menunjukan besar pendapatan orang tua per bulan dann nilai IPK Yang diperoleh oleh 6 Mahasiswa Nama Nilai IPK Pendapatan Orang Tua Andi 2,95 4.500.000 Rini 3,24 2.450.000 Fani 3,66 3.750.000 Doni 2,75 5.250.000 Toni 3,61 5.750.000 Foni 3,95 2.250.000 Jika pihak kampus memberikan beasiswa kepada mahasiswa bagi yang memperoleh IPK di atas 3,00 dengan pendapatan orang tua dibawah 3.000.000, maka yang berpeluang mendapatkan beasiswa adalah…",
+      "pilihan": {
+        "A": "Andi dan Rini",
+        "B": "Fani dan Doni",
+        "C": "Doni dan Foni",
+        "D": "Rini dan Foni",
+        "E": "Rini dan Toni"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Rini dan Foni Syarat beasiswa yaitu IPK di atas 3,00 dan pendapatan orang tua di bawah 3.000.000 Periksa data: • Andi → IPK 2,95 • Rini → IPK 3,24 dan pendapatan 2.450.000 √ • Fani → IPK 3,66 tetapi pendapatan 3.750.000 • Doni → IPK 2,75 • Toni → IPK 3,61 tetapi pendapatan 5.750.000 • Foni → IPK 3,95 dan pendapatan 2.250.000 √ Jadi yang berpeluang mendapatkan beasiswa adalah d. Rini dan Foni.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-025",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Berikut daftar harga tiket masuk objek wisata melalui agen travel Objek Wisata Diskon Harga Tiket Taman Safari 15 % 200.000 Kebun Raya 20 % 150.000 Museum Sejarah 10 % 110.000 Pantai Indah 15 % 120.000 Waterpark Seru 30 % 180.000 Jika harga tiket yang murah meningkatkan minat pengunjung. Objek Wisata manakah yang paling di minati melalui Agen Travel Wisata ?",
+      "pilihan": {
+        "A": "Taman Safari",
+        "B": "Kebun Raya",
+        "C": "Museum Sejarah",
+        "D": "Pantai Indah",
+        "E": "Waterpark Seru"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C Museum Sejarah Harga Akhir = Harga Tiket × (100% - Diskon) Objek Wisata Diskon Harga Tiket Harga Akhir Taman Safari 15 % 200.000 200.000 × 85 % = 170.000 Kebun Raya 20 % 150.000 150.000 × 80 % = 120.000 Museum Sejarah 10 % 110.000 110.000 × 90 % = 99.000 Pantai Indah 15 % 120.000 120.000 × 85 % = 102.000 Waterpark Seru 30 % 180.000 180.000 × 70 % = 126.000 Tempat wisata dengan harga tiket paling murah setelah diskon adalah museum Sejarah dengan harga 99.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-026",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Tabel berikut menunjukan data peminjaman buku Matematika dan Fisika di Perpustakan di sekolah tahun 2026 Bulan Matematika Fisika Januari 55 25 Februari 28 55 Maret 40 60 April 45 50 Mei 30 65 Juni 60 40 Dari data tersebut, pada bulan apa terdapat selisih terbesar peminjaman buku matematika dan fisika ?",
+      "pilihan": {
+        "A": "Januari",
+        "B": "Februari ANALITIS DAN TABEL",
+        "C": "April",
+        "D": "Mei",
+        "E": "Juni"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Mei Selisih dihitung dengan pengurangan kedua jumlah buku • Januari → 55 – 25 = 30 • Februari → 55 – 28 = 27 • Maret → 60 – 40 = 20 • April → 50 – 45 = 5 • Mei → 65 – 30 = 35 • Juni → 60 – 40 = 20 Jadi selisih terbesar terjadi pada bulan Mei dengan selisih 35 buku ANALITIS DAN TABEL",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-027",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Jule ingin mengunjungi rumah sahabatnya di Jalan E. Ia berangkat dari rumahnya yang berada di Jalan A menggunakan sepeda. Tersedia satu jalan yang langsung menghubungkan Jalan A ke Jalan E, meskipun kondisi jalan tersebut berlubang. Selain itu, terdapat jalur alternatif yang lebih baik. Dari Jalan A, Rafiq dapat menuju Jalan B atau Jalan C. Dari Jalan B, terdapat jalan menuju Jalan D, kemudian dari Jalan D dapat langsung menuju Jalan E. Sementara itu, dari Jalan C terdapat jalan yang langsung menuju Jalan E. Berapa banyak jalur yang dapat ditempuh Jule dari Jalan A menuju Jalan E?",
+      "pilihan": {
+        "A": "2 jalur",
+        "B": "3 jalur",
+        "C": "4 jalur",
+        "D": "5 jalur",
+        "E": "6 jalur"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 3 Jalur Jalur yang mungkin adalah: • A → E • A → B → D → E • A → C → E Jadi terdapat 3 jalur.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-028",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Delapan orang sedang berdiskusi di meja bundar. Mereka adalah Andi, Bima, Citra, Dinda, Eko, Farhan, Gina, dan Hani. Susunannya adalah sebagai berikut. ▪ Citra duduk berhadapan dengan Farhan. ▪ Bima duduk di antara Hani dan Farhan. ▪ Hani tidak mungkin duduk berhadapan dengan Gina dan Andi. ▪ Andi berhadapan dengan Eko dan Eko pasti di samping Hani. ▪ Andi duduk selisih dua bangku dengan Citra. ▪ Dinda duduk di sebelah Andi. Siapakah yang duduk berhadapan dengan Dinda?",
+      "pilihan": {
+        "A": "Eko",
+        "B": "Bima",
+        "C": "Hani",
+        "D": "Andi",
+        "E": "Farhan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Hani Pembahasan: • Tempatkan Citra berhadapan dengan Farhan. • Karena Bima berada di antara Hani dan Farhan, maka urutannya menjadi Hani – Bima – Farhan. • Eko harus duduk di samping Hani dan berhadapan dengan Andi. • Syarat Andi berjarak dua bangku dari Citra membuat posisi Andi dan Eko dapat ditentukan. • Dinda duduk tepat di sebelah Andi. • Kursi yang tersisa ditempati oleh Gina. Jadi yang duduk berhadapan dengan Dinda adalah Hani",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-029",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Seorang diplomat akan melakukan perjalanan ke enam negara, yaitu Indonesia, Malaysia, Singapura, Thailand, Vietnam, dan Jepang. Ia mengunjungi setiap negara tepat satu kali dengan ketentuan berikut. • Perjalanan dimulai dari Indonesia. • Malaysia dikunjungi sebelum Singapura. • Thailand dikunjungi tepat setelah Singapura. • Vietnam dikunjungi setelah Thailand, tetapi sebelum Jepang. • Jepang merupakan negara terakhir yang dikunjungi. Negara manakah yang dikunjungi pada urutan keempat setelah Indonesia ?",
+      "pilihan": {
+        "A": "Thailand",
+        "B": "Malaysia",
+        "C": "Singapura",
+        "D": "Vietnam",
+        "E": "Jepang ANALITIS DAN TABEL"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Vietnam Urutan perjalanan: Indonesia → Malaysia → Singapura → Thailand → Vietnam → Jepang Negara ke empat yang dikunjungi setelah Indonesia adalah Vietnam",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-030",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Rina akan berbelanja di enam toko, yaitu Toko Buku, Toko Sepatu, Toko Pakaian, Toko Elektronik, Apotek, dan Supermarket. Setiap toko dikunjungi tepat satu kali. Diketahui bahwa: • Kunjungan pertama adalah Toko Buku. • Toko Sepatu dikunjungi sebelum Toko Pakaian. • Toko Elektronik dikunjungi tepat setelah Toko Pakaian. • Apotek dikunjungi setelah Toko Elektronik, tetapi sebelum Supermarket. Toko manakah yang dikunjungi pada urutan kelima?",
+      "pilihan": {
+        "A": "Toko Sepatu",
+        "B": "Toko Pakaian",
+        "C": "Toko Elektronik",
+        "D": "Supermarket",
+        "E": "Apotek"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Apotek Urutan kunjungan: Toko Buku → Toko Sepatu → Toko Pakaian → Toko Elektronik → Apotek → Supermarket Jadi toko kelima yang dikunjungi adalah Apotek ANALITIS DAN TABEL",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-031",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Sebuah perusahaan memiliki empat cabang toko yang menjual dua jenis produk, yaitu sepatu dan tas. Data penjualan dalam 1 bulan adalah sebagai berikut: Toko Jumlah Sepatu (Pasang) Jumlah Tas (Pasang) A 90 70 B 75 85 C 100 60 D 80 95 Keuntungan yang diperoleh dari 1 pasang sepatu adalah Rp50.000, sedangkan keuntungan dari 1 buah tas adalah Rp40.000. Berdasarkan informasi ini, urutkan keempat cabang toko berdasarkan keuntungan yang diperoleh, mulai dari yang paling besar.",
+      "pilihan": {
+        "A": "C-D-B-A",
+        "B": "D-C-A-B",
+        "C": "B-D-C-B",
+        "D": "C-A-D-A",
+        "E": "A-C-B-D"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. A–C–B–D Keuntungan = (Jumlah Sepatu × Rp50.000) + (Jumlah Tas × Rp40.000) Hitung satu per satu. Toko A • Sepatu = 90 × Rp50.000 = Rp4.500.000 • Tas = 70 × Rp40.000 = Rp2.800.000 • Total = Rp7.300.000 Toko B • Sepatu = 75 × Rp50.000 = Rp3.750.000 • Tas = 85 × Rp40.000 = Rp3.400.000 • Total = Rp7.150.000 Toko C • Sepatu = 100 × Rp50.000 = Rp5.000.000 • Tas = 60 × Rp40.000 = Rp2.400.000 • Total = Rp7.400.000 Toko D • Sepatu = 80 × Rp50.000 = Rp4.000.000 • Tas = 95 × Rp40.000 = Rp3.800.000 • Total = Rp7.800.000 Sehingga urutan dari keuntungan terbesar ke terkecil adalah: D – C – A – B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-032",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Delapan orang Anne, Bunga, Cyntia, Doni, Ema, Galih, Haikal, dan Keta duduk dalam dua baris kursi, masing-masing empat. Doni duduk di kursi paling kiri pada barisan depan, dan di sebelahnya duduk Ema. Galih juga duduk di barisan depan, tetapi tidak di kursi tepi. Tepat di hadapan Galih duduk Bunga, yang satu baris dengan Anne dan Cyntia. Sementara itu, Haikal menempati kursi persis di belakang Doni. Dengan susunan tersebut, di manakah posisi Keta?",
+      "pilihan": {
+        "A": "Di ujung kanan baris depan",
+        "B": "Di samping Ema",
+        "C": "Di depan Galih",
+        "D": "Dibelakang Doni",
+        "E": "Di antara Anne dan Bunga"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Di ujung kanan baris depan Buat dua baris kursi, masing-masing terdiri dari 4 kursi. Baris Depan Doni Ema Galih Keta Baris Belakang Haikal Anne Bunga Cyntia",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-033",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Dari angka 1 sampai 8 akan dimasukkan ke dalam 3 kotak dengan aturan tertentu. Kotak A berisi angka 2 dan dua angka ganjil. Kotak B berisi angka 4, 6, serta satu angka ganjil terbesar. Kotak C berisi angka terkecil dan angka genap terbesar. Manakah dari pilihan berikut yang merupakan anggota dalam satu kotak?",
+      "pilihan": {
+        "A": "2,3,5",
+        "B": "4,6,8",
+        "C": "1,7,8 ANALITIS DAN TABEL",
+        "D": "2,4,6",
+        "E": "3,6,7"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 2, 3, 5 Angka yang tersedia adalah 1, 2, 3, 4, 5, 6, 7, 8. Aturan setiap kotak: • Kotak A berisi angka 2 dan dua angka ganjil. • Kotak B berisi angka 4, 6, serta satu angka ganjil terbesar. • Kotak C berisi angka terkecil dan angka genap terbesar. Susun isi masing-masing kotak: • Kotak B = 4, 6, 7 (karena angka ganjil terbesar adalah 7) • Kotak C = 1, 8 (angka terkecil dan genap terbesar) • Angka yang tersisa adalah 2, 3, 5, sehingga menjadi isi Kotak A. Jadi: • Kotak A = 2, 3, 5 • Kotak B = 4, 6, 7 • Kotak C = 1, 8 Periksa pilihan jawaban: • A. 2, 3, 5 (anggota dalam satu kotak) • B. 4, 6, 8 (8 berada di Kotak C) • C. 1, 7, 8 (7 berada di Kotak B) ANALITIS DAN TABEL • D. 2, 4, 6 (berasal dari kotak berbeda) • E. 3, 6, 7 (6 dan 7 di Kotak B, 3 di Kotak A) Jawaban: A. 2, 3, 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-034",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Seorang pengemudi berangkat dari kota M menuju kota tujuan akhir kota R. Dari kota M, ia memiliki dua pilihan jalur awal, yaitu melalui kota N atau Kota P. Jika ia memilih lewat kota N, maka dari kota tersebut ia bisa langsung menuju kota R. Namun, jika ia memilih lewat kota P, maka perjalanannya harus melalui kota Q terlebih dahulu sebelum sampai di kota R. Jika pengemudi memilih jalur melalui kota P. berapa banyak kota yang akan dilalui sebelum sampai di kota R?",
+      "pilihan": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 2 Informasi pada soal: • Dari kota M, pengemudi memilih jalur melalui kota P. • Setelah sampai di kota P, ia harus melewati kota Q sebelum tiba di kota R. Urutan perjalanan adalah: M → P → Q → R Yang ditanyakan adalah berapa banyak kota yang dilalui sebelum sampai di kota R. Kota yang dilalui sebelum mencapai R adalah: P dan Q. Jadi, jumlah kota yang dilalui sebelum sampai di kota R adalah 2 kota.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-036",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Berikut ini tabel produksi jagung di 5 Kabupaten di Provinsi Sulawesi Selatan ( dalam ton ) Kabupaten/Kota 2022 2023 2024 2025 Sudiang 602 603 601 602 Maros 601 602 603 602 Pangkep 602 603 604 605 Palopo 602 602 603 604 Parepare 603 602 604 603 Masamba 600 601 603 605 Kabupaten//Kota manakah yang mengalami peningkatan produksi di setiap tahunnya ?",
+      "pilihan": {
+        "A": "Sudiang",
+        "B": "Maros",
+        "C": "Pangkep",
+        "D": "Palopo",
+        "E": "ParePare"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Pangkep Perhatikan perubahan produksi setiap tahun. • Sudiang: 602 → 603 → 601 → 602 (sempat turun) • Maros: 601 → 602 → 603 → 602 (tahun terakhir turun) • Pangkep: 602 → 603 → 604 → 605 (selalu naik) • Palopo: 602 → 602 → 603 → 604 (tahun pertama tidak naik) • Parepare: 603 → 602 → 604 → 603 (naik turun) Kabupaten yang mengalami peningkatan produksi setiap tahun hanya Pangkep. ANALITIS DAN TABEL",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-037",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Tabel berikut menunjukan penjualan lima jenis buah di sebuah toko Nama Buah Harga per kg Jumlah terjual Apel 15.000 80 Jeruk 12.000 100 Anggur 25.000 50 ANALITIS DAN TABEL Buah manakah yang memiliki total penjualan tertinggi ?",
+      "pilihan": {
+        "A": "Apel",
+        "B": "Jeruk",
+        "C": "Anggur",
+        "D": "Mangga",
+        "E": "Pisang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Anggur Total penjualan diperoleh dari: Total Penjualan = Harga per kg × Jumlah Terjual Berdasarkan perhitungan di atas, Anggur memiliki total penjualan tertinggi sebesar Rp1.250.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-038",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Tabel berikut ini adalah data penjualan berbagai peralatan olahraga Toko April Mei Juni Juli A 135 170 140 150 B 145 175 135 150 C 150 165 175 160 D 140 145 180 170 E 145 180 155 140 Toko mana yang memiliki penjualan tertinggi ?",
+      "pilihan": {
+        "A": "E",
+        "B": "D",
+        "C": "C",
+        "D": "B",
+        "E": "A"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. C Jumlahkan penjualan setiap toko selama April–Juli. Toko April Mei Juni Juli Total A 135 170 140 150 595 B 145 175 135 150 605 C 150 165 175 160 650 D 140 145 180 170 635 E 145 180 155 140 620 Total penjualan terbesar adalah Toko C dengan 650.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-039",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Berikut daftar tabel penjualan harian sebuah coffeshop Menu Modal Keuntungan Matcha Rp15.000 10% Americano Rp18.000 10% Matcha Latte Rp15.000 12 % Espresso Rp20.000 12 % Machiato Rp12.000 15 % Berdasarkan data, manakah yang memberikan harga jual terbesar ?",
+      "pilihan": {
+        "A": "Matcha",
+        "B": "Americano",
+        "C": "Matcha latte",
+        "D": "Espresso",
+        "E": "Machiato"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Espresso Harga jual setiap menu dihitung dengan rumus: Harga Jual = Modal + (Keuntungan × Modal) Menu Modal Keuntungan Harga jual Matcha Rp15.000 10% = 1500 Rp16.500 Americano Rp18.000 10% = 1.800 Rp19.800 Matcha Latte Rp15.000 12 % = 1.800 Rp16.800 Espresso Rp20.000 12 % = 2.400 Rp22.400 Machiato Rp12.000 15 % = 1.800 Rp13.800 Harga jual terbesar adalah Espresso, yaitu Rp22.400. Kesimpulan Jawaban yang benar adalah: D. Espresso Buah Harga/kg Terjual Total Penjualan Apel Rp15.000 80 Rp1.200.000 Jeruk Rp12.000 100 Rp1.200.000 Anggur Rp25.000 50 Rp1.250.000 Mangga Rp10.000 120 Rp1.200.000 Pisang Rp8.000 150 Rp1.200.000 ANALITIS DAN TABEL",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-040",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Tebel berikut menunjukan data kunjungan pasien laki-laki dan perempuan pada tahun 2018-2015. Pada tahun berapakah selisih antara kunjungan pasien laki-laki dan perempuan terbesar ?",
+      "pilihan": {
+        "A": "2024",
+        "B": "2018",
+        "C": "2020",
+        "D": "2021",
+        "E": "2022 Mangga 10.000 120 Pisang 8.000 150 Tahun Laki-laki Perempuan 2018 142 159 2019 136 154 2020 123 140 2021 132 171 2022 141 167 2023 149 179 2024 153 174 2025 158 182"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 2021 Hitung selisih jumlah pasien laki-laki dan perempuan setiap tahun. Tahun Laki-laki Perempuan Selisih 2018 142 159 17 2019 136 154 18 2020 123 140 17 2021 132 171 39 2022 141 167 26 2023 149 179 30 2024 153 174 21 2025 158 182 24 Selisih terbesar terjadi pada tahun 2021, yaitu 39 pasien.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ]
+}
