@@ -3,7 +3,7 @@
   "batch": "TIU Analitis dan Soal Cerita",
   "generatedOn": "2026-12-15",
   "publicationStatus": "staging-only",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "partially-human-reviewed",
   "source": {
     "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
     "publisher": "Yudi Pilato",
@@ -14,8 +14,8 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 39,
-    "excludedQuestions": 1,
+    "questions": 34,
+    "excludedQuestions": 6,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
@@ -90,6 +90,124 @@
           "maka menu dengan harga paling murah setelah diskon adalah Paket Mie Goreng."
         ]
       }
+    },
+    {
+      "number": 5,
+      "reason": "Susunan duduk dan petunjuk \"sudut yang sama dengan Lisa\" tidak cukup jelas untuk memverifikasi kunci secara unik.",
+      "source": {
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "questionLines": [
+          "Dalam suatu meja diskusi, 10 orang sahabat duduk di kursi dengan meja bentuk persegi Panjang dengan 2 sisi masing-masing memiliki 2 kursi dan 2 sisi lagi masing-masing memiliki 3 kursi. Yudi dan Sepri duduk berhadapan. Budi dan Lasma duduk bersampingan dan di depan Lasma ada Sofia. Lisa duduk di sisi yang sama dengan Sepri. Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi. Nita berhadapan dengan Rara.Tata duduk di sudut yang sama dengan Lisa. Adi duduk di bangku yang tersisa. Dimanakah posisi bangku Adi ?",
+          "A. Di antara Tata dan Rara",
+          "B. Di depan Budi",
+          "C. Di depan Lisa",
+          "D. Bersebelahan dengan Sepri",
+          "E. Di antara Yudi dan Lasma"
+        ],
+        "explanationLines": [
+          "Jawaban : C. Di depan Lisa Pekan Medan Padang Batam Yogyakarta Bali Surabaya Jakarta Bandung Kata kunci : cari yang memiliki posisi duduk yang paling pasti “Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi” Berarti mereka duduk di kursi dengan deretnya 3 baris. Kemudian cari siapa yang duduknya berhubungan dengan mereka."
+        ]
+      }
+    },
+    {
+      "number": 8,
+      "reason": "Syarat susunan melingkar saling bertentangan; tidak ditemukan susunan yang memenuhi semua premis.",
+      "source": {
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "questionLines": [
+          "Ayah ingin membagi harta warisan kepada delapan anaknya dan menyuruh mereka untuk duduk melingkar. Adi duduk berhadapan dengan Firman dan Rudi berhadapan dengan Salsa. Doni duduk di dekat Adi dan berseberangan dengan Hari. Viko duduk di antara Salsa dan Firman dan bersebrangan dengan Sepri. Di antara siapakah posisi Hari ?",
+          "A. Salsa dan Adi",
+          "B. Adi dan Rudi",
+          "C. Rudi dan Firman",
+          "D. Salsa dan Firman",
+          "E. Firman dan Viko"
+        ],
+        "explanationLines": [
+          "Jawaban: C. Rudi dan Firman Diketahui : • Adi berhadapan dengan Firman • Rudi berhadapan dengan Salsa • Doni duduk dekat Adi dan bersebrangan dengan Hari • Viko duduk di antara Salsa dan Firman bersebrangan dengan Sepri Sehingga membentuk pola sebagai berikut Maka Hari duduk di antara Rudi dan Firman Budi Lasma Nita Tata Sofia Rara Yudi Adi Sepri Lisa"
+        ]
+      }
+    },
+    {
+      "number": 17,
+      "reason": "Pembahasan sumber menggandakan rute yang sama sehingga tidak mendukung kunci dua rute.",
+      "source": {
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "questionLines": [
+          "Dalam rangka distribusi logistik, seorang kurir harus berangkat dari Kota Palembang menuju Kota Makassar. Namun, terdapat aturan bahwa kurir tersebut wajib mampir ke Kota Semarang sebelum sampai ke tujuan akhir. Berikut adalah ketentuan rute yang tersedia: • Dari Palembang, kurir dapat menuju ke Lampung, Jakarta, atau Pontianak. • Kota Semarang hanya dapat dicapai jika kurir melewati Kota Pontianak. • Dari Lampung atau Jakarta, kurir hanya bisa menuju ke Kota Bandung. • Dari Bandung, kurir bisa melanjutkan perjalanan ke Kota Surabaya. • Dari Semarang, terdapat dua jalur, yaitu menuju ke Kota Surabaya atau langsung ke Kota Banjarmasin. • Kota Makassar (tujuan akhir) hanya dapat dilalui jika kurir berangkat dari Kota Surabaya atau Kota Banjarmasin Berdasarkan aturan di atas, ada berapa total rute perjalanan yang dapat ditempuh kurir untuk sampai ke Makassar?",
+          "A. 1 rute",
+          "B. 2 rute",
+          "C. 3 rute",
+          "D. 4 rute",
+          "E. 5 rute"
+        ],
+        "explanationLines": [
+          "Jawaban : B. 2 Rute Palembang Lampung Jakarta Pontianak Semarang Bandung Surabaya Banjarmasin Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar"
+        ]
+      }
+    },
+    {
+      "number": 31,
+      "reason": "Urutan keuntungan tertinggi yang dihitung adalah D-C-A-B, tetapi tidak tersedia pada pilihan; kunci sumber E juga salah.",
+      "source": {
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "questionLines": [
+          "Sebuah perusahaan memiliki empat cabang toko yang menjual dua jenis produk, yaitu sepatu dan tas. Data penjualan dalam 1 bulan adalah sebagai berikut: Toko Jumlah Sepatu (Pasang) Jumlah Tas (Pasang) A 90 70 B 75 85 C 100 60 D 80 95 Keuntungan yang diperoleh dari 1 pasang sepatu adalah Rp50.000, sedangkan keuntungan dari 1 buah tas adalah Rp40.000. Berdasarkan informasi ini, urutkan keempat cabang toko berdasarkan keuntungan yang diperoleh, mulai dari yang paling besar.",
+          "A. C-D-B-A",
+          "B. D-C-A-B",
+          "C. B-D-C-B",
+          "D. C-A-D-A",
+          "E. A-C-B-D"
+        ],
+        "explanationLines": [
+          "Jawaban: E. A–C–B–D Keuntungan = (Jumlah Sepatu × Rp50.000) + (Jumlah Tas × Rp40.000) Hitung satu per satu. Toko A • Sepatu = 90 × Rp50.000 = Rp4.500.000 • Tas = 70 × Rp40.000 = Rp2.800.000 • Total = Rp7.300.000 Toko B • Sepatu = 75 × Rp50.000 = Rp3.750.000 • Tas = 85 × Rp40.000 = Rp3.400.000 • Total = Rp7.150.000 Toko C • Sepatu = 100 × Rp50.000 = Rp5.000.000 • Tas = 60 × Rp40.000 = Rp2.400.000 • Total = Rp7.400.000 Toko D • Sepatu = 80 × Rp50.000 = Rp4.000.000 • Tas = 95 × Rp40.000 = Rp3.800.000 • Total = Rp7.800.000 Sehingga urutan dari keuntungan terbesar ke terkecil adalah: D – C – A – B"
+        ]
+      }
+    },
+    {
+      "number": 36,
+      "reason": "Tabel berisi Masamba yang juga meningkat setiap tahun tetapi tidak ada di pilihan; jumlah wilayah dan kesimpulan sumber tidak konsisten.",
+      "source": {
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "questionLines": [
+          "Berikut ini tabel produksi jagung di 5 Kabupaten di Provinsi Sulawesi Selatan ( dalam ton ) Kabupaten/Kota 2022 2023 2024 2025 Sudiang 602 603 601 602 Maros 601 602 603 602 Pangkep 602 603 604 605 Palopo 602 602 603 604 Parepare 603 602 604 603 Masamba 600 601 603 605 Kabupaten//Kota manakah yang mengalami peningkatan produksi di setiap tahunnya ?",
+          "A. Sudiang",
+          "B. Maros",
+          "C. Pangkep",
+          "D. Palopo",
+          "E. ParePare"
+        ],
+        "explanationLines": [
+          "Jawaban: C. Pangkep Pembahasan Perhatikan perubahan produksi setiap tahun. • Sudiang: 602 → 603 → 601 → 602 (sempat turun) • Maros: 601 → 602 → 603 → 602 (tahun terakhir turun) • Pangkep: 602 → 603 → 604 → 605 (selalu naik) • Palopo: 602 → 602 → 603 → 604 (tahun pertama tidak naik) • Parepare: 603 → 602 → 604 → 603 (naik turun) Kabupaten yang mengalami peningkatan produksi setiap tahun hanya Pangkep."
+        ]
+      }
     }
   ],
   "items": [
@@ -120,7 +238,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-002",
@@ -149,7 +267,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-003",
@@ -178,7 +296,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-004",
@@ -207,37 +325,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-analitis-soal-cerita-005",
-      "kategori": "TIU",
-      "subkategori": "Analitis dan Soal Cerita",
-      "pertanyaan": "Dalam suatu meja diskusi, 10 orang sahabat duduk di kursi dengan meja bentuk persegi Panjang dengan 2 sisi masing-masing memiliki 2 kursi dan 2 sisi lagi masing-masing memiliki 3 kursi. Yudi dan Sepri duduk berhadapan. Budi dan Lasma duduk bersampingan dan di depan Lasma ada Sofia. Lisa duduk di sisi yang sama dengan Sepri. Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi. Nita berhadapan dengan Rara.Tata duduk di sudut yang sama dengan Lisa. Adi duduk di bangku yang tersisa. Dimanakah posisi bangku Adi ?",
-      "pilihan": {
-        "A": "Di antara Tata dan Rara",
-        "B": "Di depan Budi",
-        "C": "Di depan Lisa",
-        "D": "Bersebelahan dengan Sepri",
-        "E": "Di antara Yudi dan Lasma"
-      },
-      "jawaban": "C",
-      "pembahasan": "Jawaban : C. Di depan Lisa Pekan Medan Padang Batam Yogyakarta Bali Surabaya Jakarta Bandung Kata kunci : cari yang memiliki posisi duduk yang paling pasti “Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi” Berarti mereka duduk di kursi dengan deretnya 3 baris. Kemudian cari siapa yang duduknya berhubungan dengan mereka.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
-        "questionPages": [
-          2
-        ],
-        "explanationPages": [
-          12,
-          13
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-006",
@@ -266,7 +354,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-007",
@@ -295,36 +383,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-analitis-soal-cerita-008",
-      "kategori": "TIU",
-      "subkategori": "Analitis dan Soal Cerita",
-      "pertanyaan": "Ayah ingin membagi harta warisan kepada delapan anaknya dan menyuruh mereka untuk duduk melingkar. Adi duduk berhadapan dengan Firman dan Rudi berhadapan dengan Salsa. Doni duduk di dekat Adi dan berseberangan dengan Hari. Viko duduk di antara Salsa dan Firman dan bersebrangan dengan Sepri. Di antara siapakah posisi Hari ?",
-      "pilihan": {
-        "A": "Salsa dan Adi",
-        "B": "Adi dan Rudi",
-        "C": "Rudi dan Firman",
-        "D": "Salsa dan Firman",
-        "E": "Firman dan Viko"
-      },
-      "jawaban": "C",
-      "pembahasan": "Jawaban: C. Rudi dan Firman Diketahui : • Adi berhadapan dengan Firman • Rudi berhadapan dengan Salsa • Doni duduk dekat Adi dan bersebrangan dengan Hari • Viko duduk di antara Salsa dan Firman bersebrangan dengan Sepri Sehingga membentuk pola sebagai berikut Maka Hari duduk di antara Rudi dan Firman Budi Lasma Nita Tata Sofia Rara Yudi Adi Sepri Lisa",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
-        "questionPages": [
-          2
-        ],
-        "explanationPages": [
-          13
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-009",
@@ -354,7 +413,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-010",
@@ -383,7 +442,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-011",
@@ -412,7 +471,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-012",
@@ -441,7 +500,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-013",
@@ -472,7 +531,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-014",
@@ -501,7 +560,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-015",
@@ -530,7 +589,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-016",
@@ -559,38 +618,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-analitis-soal-cerita-017",
-      "kategori": "TIU",
-      "subkategori": "Analitis dan Soal Cerita",
-      "pertanyaan": "Dalam rangka distribusi logistik, seorang kurir harus berangkat dari Kota Palembang menuju Kota Makassar. Namun, terdapat aturan bahwa kurir tersebut wajib mampir ke Kota Semarang sebelum sampai ke tujuan akhir. Berikut adalah ketentuan rute yang tersedia: • Dari Palembang, kurir dapat menuju ke Lampung, Jakarta, atau Pontianak. • Kota Semarang hanya dapat dicapai jika kurir melewati Kota Pontianak. • Dari Lampung atau Jakarta, kurir hanya bisa menuju ke Kota Bandung. • Dari Bandung, kurir bisa melanjutkan perjalanan ke Kota Surabaya. • Dari Semarang, terdapat dua jalur, yaitu menuju ke Kota Surabaya atau langsung ke Kota Banjarmasin. • Kota Makassar (tujuan akhir) hanya dapat dilalui jika kurir berangkat dari Kota Surabaya atau Kota Banjarmasin Berdasarkan aturan di atas, ada berapa total rute perjalanan yang dapat ditempuh kurir untuk sampai ke Makassar?",
-      "pilihan": {
-        "A": "1 rute",
-        "B": "2 rute",
-        "C": "3 rute",
-        "D": "4 rute",
-        "E": "5 rute"
-      },
-      "jawaban": "B",
-      "pembahasan": "Jawaban : B. 2 Rute Palembang Lampung Jakarta Pontianak Semarang Bandung Surabaya Banjarmasin Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
-        "questionPages": [
-          4,
-          5
-        ],
-        "explanationPages": [
-          15,
-          16
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-018",
@@ -619,7 +647,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-019",
@@ -648,7 +676,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-020",
@@ -677,7 +705,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-021",
@@ -707,7 +735,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-022",
@@ -722,7 +750,7 @@
         "E": "Fina"
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban : A. Andi Kata Kunci yaitu syarat kehadiran minimal 22 hari dan nilai kinerja di atas 88 Medan Palemban Jakarta Denpasar Surabaya Banjarmasin Balikpapa",
+      "pembahasan": "Jawaban : A. Andi Kata Kunci yaitu syarat kehadiran minimal 22 hari dan nilai kinerja di atas 88",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
@@ -736,7 +764,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-023",
@@ -765,7 +793,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-024",
@@ -794,7 +822,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-025",
@@ -823,7 +851,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-026",
@@ -853,7 +881,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-027",
@@ -882,7 +910,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-028",
@@ -911,7 +939,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-029",
@@ -940,7 +968,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-030",
@@ -969,36 +997,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-analitis-soal-cerita-031",
-      "kategori": "TIU",
-      "subkategori": "Analitis dan Soal Cerita",
-      "pertanyaan": "Sebuah perusahaan memiliki empat cabang toko yang menjual dua jenis produk, yaitu sepatu dan tas. Data penjualan dalam 1 bulan adalah sebagai berikut: Toko Jumlah Sepatu (Pasang) Jumlah Tas (Pasang) A 90 70 B 75 85 C 100 60 D 80 95 Keuntungan yang diperoleh dari 1 pasang sepatu adalah Rp50.000, sedangkan keuntungan dari 1 buah tas adalah Rp40.000. Berdasarkan informasi ini, urutkan keempat cabang toko berdasarkan keuntungan yang diperoleh, mulai dari yang paling besar.",
-      "pilihan": {
-        "A": "C-D-B-A",
-        "B": "D-C-A-B",
-        "C": "B-D-C-B",
-        "D": "C-A-D-A",
-        "E": "A-C-B-D"
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban: E. A–C–B–D Keuntungan = (Jumlah Sepatu × Rp50.000) + (Jumlah Tas × Rp40.000) Hitung satu per satu. Toko A • Sepatu = 90 × Rp50.000 = Rp4.500.000 • Tas = 70 × Rp40.000 = Rp2.800.000 • Total = Rp7.300.000 Toko B • Sepatu = 75 × Rp50.000 = Rp3.750.000 • Tas = 85 × Rp40.000 = Rp3.400.000 • Total = Rp7.150.000 Toko C • Sepatu = 100 × Rp50.000 = Rp5.000.000 • Tas = 60 × Rp40.000 = Rp2.400.000 • Total = Rp7.400.000 Toko D • Sepatu = 80 × Rp50.000 = Rp4.000.000 • Tas = 95 × Rp40.000 = Rp3.800.000 • Total = Rp7.800.000 Sehingga urutan dari keuntungan terbesar ke terkecil adalah: D – C – A – B",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          19
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-032",
@@ -1027,7 +1026,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-033",
@@ -1058,7 +1057,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-034",
@@ -1087,42 +1086,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-analitis-soal-cerita-036",
-      "kategori": "TIU",
-      "subkategori": "Analitis dan Soal Cerita",
-      "pertanyaan": "Berikut ini tabel produksi jagung di 5 Kabupaten di Provinsi Sulawesi Selatan ( dalam ton ) Kabupaten/Kota 2022 2023 2024 2025 Sudiang 602 603 601 602 Maros 601 602 603 602 Pangkep 602 603 604 605 Palopo 602 602 603 604 Parepare 603 602 604 603 Masamba 600 601 603 605 Kabupaten//Kota manakah yang mengalami peningkatan produksi di setiap tahunnya ?",
-      "pilihan": {
-        "A": "Sudiang",
-        "B": "Maros",
-        "C": "Pangkep",
-        "D": "Palopo",
-        "E": "ParePare"
-      },
-      "jawaban": "C",
-      "pembahasan": "Jawaban: C. Pangkep Pembahasan Perhatikan perubahan produksi setiap tahun. • Sudiang: 602 → 603 → 601 → 602 (sempat turun) • Maros: 601 → 602 → 603 → 602 (tahun terakhir turun) • Pangkep: 602 → 603 → 604 → 605 (selalu naik) • Palopo: 602 → 602 → 603 → 604 (tahun pertama tidak naik) • Parepare: 603 → 602 → 604 → 603 (naik turun) Kabupaten yang mengalami peningkatan produksi setiap tahun hanya Pangkep.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          20
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-037",
       "kategori": "TIU",
       "subkategori": "Analitis dan Soal Cerita",
-      "pertanyaan": "Tabel berikut menunjukan penjualan lima jenis buah di sebuah toko Nama Buah Harga per kg Jumlah terjual Apel 15.000 80 Jeruk 12.000 100 Anggur 25.000 50 Buah manakah yang memiliki total penjualan tertinggi ?",
+      "pertanyaan": "Tabel berikut menunjukan penjualan lima jenis buah di sebuah toko Nama Buah Harga per kg Jumlah terjual Apel 15.000 80 Jeruk 12.000 100 Anggur 25.000 50 Buah manakah yang memiliki total penjualan tertinggi ? Mangga 10.000 120 Pisang 8.000 150",
       "pilihan": {
         "A": "Apel",
         "B": "Jeruk",
@@ -1146,7 +1116,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-038",
@@ -1175,7 +1145,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-039",
@@ -1190,7 +1160,7 @@
         "E": "Machiato"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban: D. Espresso Pembahasan Harga jual setiap menu dihitung dengan rumus: Harga Jual = Modal + (Keuntungan × Modal) Menu Modal Keuntungan Harga jual Matcha Rp15.000 10% = 1500 Rp16.500 Americano Rp18.000 10% = 1.800 Rp19.800 Matcha Latte Rp15.000 12 % = 1.800 Rp16.800 Espresso Rp20.000 12 % = 2.400 Rp22.400 Machiato Rp12.000 15 % = 1.800 Rp13.800 Harga jual terbesar adalah Espresso, yaitu Rp22.400. Kesimpulan Jawaban yang benar adalah: D. Espresso Buah Harga/kg Terjual Total Penjualan Apel Rp15.000 80 Rp1.200.000 Jeruk Rp12.000 100 Rp1.200.000 Anggur Rp25.000 50 Rp1.250.000 Mangga Rp10.000 120 Rp1.200.000 Pisang Rp8.000 150 Rp1.200.000",
+      "pembahasan": "Jawaban: D. Espresso Pembahasan Harga jual setiap menu dihitung dengan rumus: Harga Jual = Modal + (Keuntungan × Modal) Menu Modal Keuntungan Harga jual Matcha Rp15.000 10% = 1500 Rp16.500 Americano Rp18.000 10% = 1.800 Rp19.800 Matcha Latte Rp15.000 12 % = 1.800 Rp16.800 Espresso Rp20.000 12 % = 2.400 Rp22.400 Machiato Rp12.000 15 % = 1.800 Rp13.800 Harga jual terbesar adalah Espresso, yaitu Rp22.400. Kesimpulan Jawaban yang benar adalah: D. Espresso",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
@@ -1204,7 +1174,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-analitis-soal-cerita-040",
@@ -1233,7 +1203,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     }
   ]
 }
