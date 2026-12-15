@@ -14,8 +14,8 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 59,
-    "excludedQuestions": 35,
+    "questions": 64,
+    "excludedQuestions": 30,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
@@ -109,63 +109,8 @@
       }
     },
     {
-      "number": 63,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          22
-        ],
-        "questionLines": [
-          "63. Perhatikan tabel berikut !",
-          "Suku",
-          "ke-",
-          "Nilai",
-          "8",
-          "31",
-          "10",
-          "37",
-          "15",
-          "52",
-          "Berapakah selisih antara nilai",
-          "suku ke-12 dan suku ke-18?",
-          "a. 12",
-          "d. 21",
-          "b. 15",
-          "e. 24",
-          "c. 18"
-        ],
-        "explanationLines": [
-          "63. Jawaban: C. 18",
-          "Pembahasan:",
-          "•",
-          "Cari dulu Selisih ( b )",
-          "𝑏= 37 −31/(10 −8)",
-          "= 6",
-          "2 = 3",
-          "Pola : 3n + 7",
-          "•",
-          "Cari nilai setiap suku yg ditanya",
-          "Suku ke 12 :",
-          "𝑈𝑛= 12 ( 3 ) + 7",
-          "36 + 7 = 43",
-          "Suku ke 18 :",
-          "𝑈𝑛= 18 ( 3 ) + 7",
-          "54 + 7 = 61",
-          "Jadi selisihnya adalah 61 – 43 = 18",
-          "•",
-          "Cara cepat",
-          "S = ( N2 – N2 ) x B",
-          "= ( 18 – 12 ) x 3",
-          "= 18"
-        ]
-      }
-    },
-    {
       "number": 64,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
+      "reason": "Pembahasan memulai dengan Jawaban C.18, sedangkan perhitungan menghasilkan selisih 35 dan opsi C pada soal bernilai 32; kunci serta pemetaan opsi tidak konsisten.",
       "source": {
         "questionPages": [
           10
@@ -217,230 +162,6 @@
           "S = ( N2 – N2 ) x B",
           "= ( 16 – 9 ) x 5",
           "= 35"
-        ]
-      }
-    },
-    {
-      "number": 65,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          23
-        ],
-        "questionLines": [
-          "65. Perhatikan tabel berikut !",
-          "Suku",
-          "ke-",
-          "Nilai",
-          "6",
-          "172",
-          "9",
-          "160",
-          "16",
-          "132",
-          "Berapakah selisih antara nilai",
-          "suku ke-8 dan suku ke-17?",
-          "a. 36",
-          "d. 40",
-          "b. 32",
-          "e. 44",
-          "c. 28"
-        ],
-        "explanationLines": [
-          "65. Jawaban: A. 36",
-          "Pembahasan:",
-          "•",
-          "Cari dulu Selisih ( b )",
-          "𝑏= 160 −172/(9 −6)",
-          "= −12/3",
-          "= − 4",
-          "Pola : 196 – 4n",
-          "•",
-          "Cari nilai setiap suku yg ditanya",
-          "Suku ke 8 :",
-          "𝑈𝑛= 196 −4 ( 8 )",
-          "196 −32 = 164",
-          "Suku ke 17 :",
-          "𝑈𝑛= 196 −4 ( 17 )",
-          "196 −68 = 128",
-          "Jadi selisihnya adalah 164 – 128 = 36",
-          "•",
-          "Cara cepat",
-          "S = ( N2 – N2 ) x B",
-          "= ( 17 – 8 ) x 4",
-          "= 36"
-        ]
-      }
-    },
-    {
-      "number": 66,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          23
-        ],
-        "questionLines": [
-          "66. Perhatikan tabel berikut !",
-          "Suku",
-          "ke-",
-          "Nilai",
-          "13",
-          "225",
-          "17",
-          "197",
-          "23",
-          "155",
-          "Berapakah selisih antara nilai",
-          "suku ke-8 dan suku ke-17?",
-          "a. 42",
-          "d. 63",
-          "b. 49",
-          "e. 56",
-          "c. 54"
-        ],
-        "explanationLines": [
-          "66. Jawaban: D. 63",
-          "Pembahasan:",
-          "•",
-          "Cari dulu Selisih ( b )",
-          "𝑏= 197 −225/(17 −13)",
-          "= −28/4",
-          "= − 7",
-          "Pola : 316 – 7n",
-          "•",
-          "Cari nilai setiap suku yg ditanya",
-          "Suku ke 8 :",
-          "𝑈𝑛= 316 −7 ( 8)",
-          "316 −56 = 260",
-          "Suku ke 17 :",
-          "𝑈𝑛= 316 −7 ( 17 )",
-          "316 −119 = 197",
-          "Jadi selisihnya adalah 260 – 197 = 63",
-          "•",
-          "Cara cepat",
-          "S = ( N2 – N2 ) x B",
-          "= ( 17 – 8 ) x 7",
-          "= 63"
-        ]
-      }
-    },
-    {
-      "number": 67,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          23,
-          24
-        ],
-        "questionLines": [
-          "67. Perhatikan tabel berikut !",
-          "Suku",
-          "ke-",
-          "Nilai",
-          "5",
-          "28",
-          "8",
-          "40",
-          "13",
-          "60",
-          "Berapakah selisih antara nilai",
-          "suku ke-9 dan suku ke-16?",
-          "a. 20",
-          "d. 32",
-          "b. 24",
-          "e. 36",
-          "c. 28"
-        ],
-        "explanationLines": [
-          "67. Jawaban: C.28",
-          "Pembahasan:",
-          "•",
-          "Cari dulu Selisih ( b )",
-          "𝑏= 40 −28/(8 −5)",
-          "= 12/3",
-          "= 4",
-          "Pola : 4n + 8",
-          "•",
-          "Cari nilai setiap suku yg ditanya",
-          "Suku ke 9 :",
-          "𝑈𝑛= 4 ( 9 ) + 8",
-          "36 + 8 = 44",
-          "Suku ke 16 :",
-          "𝑈𝑛= 4 ( 16 ) + 8",
-          "64 + 8 = 72",
-          "Jadi selisihnya adalah 72 – 44 = 28",
-          "•",
-          "Cara cepat",
-          "S = ( N2 – N2 ) x B",
-          "= ( 16 – 9 ) x 4",
-          "= 28",
-          "DERET ANGKA ( Model Tabel )"
-        ]
-      }
-    },
-    {
-      "number": 68,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          10,
-          11
-        ],
-        "explanationPages": [
-          24
-        ],
-        "questionLines": [
-          "68. Perhatikan tabel berikut !",
-          "Suku",
-          "ke-",
-          "Nilai",
-          "6",
-          "47",
-          "11",
-          "77",
-          "14",
-          "95",
-          "Berapakah selisih antara nilai",
-          "suku ke-8 dan suku ke-17?",
-          "a. 42",
-          "d. 54",
-          "b. 48",
-          "e. 60",
-          "c. 50",
-          "DERET ANGKA ( Model Tabel )"
-        ],
-        "explanationLines": [
-          "68. Jawaban: D.54",
-          "Pembahasan:",
-          "•",
-          "Cari dulu Selisih ( b )",
-          "𝑏= 77 −47/(11 −6)",
-          "= 30",
-          "5 = 6",
-          "Pola : 6n + 11",
-          "•",
-          "Cari nilai setiap suku yg ditanya",
-          "Suku ke 8 :",
-          "𝑈𝑛= 6 ( 8 ) + 11",
-          "48 + 11 = 59",
-          "Suku ke 17 :",
-          "𝑈𝑛= 6 ( 17 ) + 11",
-          "102 + 11 = 113",
-          "Jadi selisihnya adalah 113 – 59 = 54",
-          "•",
-          "Cara cepat",
-          "S = ( 17 – 8 ) x 6",
-          "= 9 x 6",
-          "= 54"
         ]
       }
     },
@@ -3253,6 +2974,152 @@
         ],
         "explanationPages": [
           22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-063",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n8 | 31\n10 | 37\n15 | 52\nBerapakah selisih antara nilai suku ke-12 dan suku ke-18?",
+      "pilihan": {
+        "A": "12",
+        "B": "15",
+        "C": "18",
+        "D": "21",
+        "E": "24"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 18 Pembahasan: • Cari dulu Selisih ( b ) 𝑏= (37 −31)/(10 −8) = 6 2 = 3 Pola : 3n + 7 • Cari nilai setiap suku yg ditanya Suku ke 12 : 𝑈𝑛= 12 ( 3 ) + 7 36 + 7 = 43 Suku ke 18 : 𝑈𝑛= 18 ( 3 ) + 7 54 + 7 = 61 Jadi selisihnya adalah 61 – 43 = 18 • Cara cepat S = ( N2 – N2 ) x B = ( 18 – 12 ) x 3 = 18",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-065",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n6 | 172\n9 | 160\n16 | 132\nBerapakah selisih antara nilai suku ke-8 dan suku ke-17?",
+      "pilihan": {
+        "A": "36",
+        "B": "32",
+        "C": "28",
+        "D": "40",
+        "E": "44"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 36 Pembahasan: • Cari dulu Selisih ( b ) 𝑏= (160 −172)/(9 −6) = (−12)/3 = − 4 Pola : 196 – 4n • Cari nilai setiap suku yg ditanya Suku ke 8 : 𝑈𝑛= 196 −4 ( 8 ) 196 −32 = 164 Suku ke 17 : 𝑈𝑛= 196 −4 ( 17 ) 196 −68 = 128 Jadi selisihnya adalah 164 – 128 = 36 • Cara cepat S = ( N2 – N2 ) x B = ( 17 – 8 ) x 4 = 36",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-066",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n13 | 225\n17 | 197\n23 | 155\nBerapakah selisih antara nilai suku ke-8 dan suku ke-17?",
+      "pilihan": {
+        "A": "42",
+        "B": "49",
+        "C": "54",
+        "D": "63",
+        "E": "56"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 63 Pembahasan: • Cari dulu Selisih ( b ) 𝑏= (197 −225)/(17 −13) = (−28)/4 = − 7 Pola : 316 – 7n • Cari nilai setiap suku yg ditanya Suku ke 8 : 𝑈𝑛= 316 −7 ( 8) 316 −56 = 260 Suku ke 17 : 𝑈𝑛= 316 −7 ( 17 ) 316 −119 = 197 Jadi selisihnya adalah 260 – 197 = 63 • Cara cepat S = ( N2 – N2 ) x B = ( 17 – 8 ) x 7 = 63",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-067",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n5 | 28\n8 | 40\n13 | 60\nBerapakah selisih antara nilai suku ke-9 dan suku ke-16?",
+      "pilihan": {
+        "A": "20",
+        "B": "24",
+        "C": "28",
+        "D": "32",
+        "E": "36"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C.28 Pembahasan: • Cari dulu Selisih ( b ) 𝑏= (40 −28)/(8 −5) = 12/3 = 4 Pola : 4n + 8 • Cari nilai setiap suku yg ditanya Suku ke 9 : 𝑈𝑛= 4 ( 9 ) + 8 36 + 8 = 44 Suku ke 16 : 𝑈𝑛= 4 ( 16 ) + 8 64 + 8 = 72 Jadi selisihnya adalah 72 – 44 = 28 • Cara cepat S = ( N2 – N2 ) x B = ( 16 – 9 ) x 4 = 28 DERET ANGKA ( Model Tabel )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-068",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\nSuku ke- | Nilai\n6 | 47\n11 | 77\n14 | 95\nBerapakah selisih antara nilai suku ke-8 dan suku ke-17?",
+      "pilihan": {
+        "A": "42",
+        "B": "48",
+        "C": "50 DERET ANGKA ( Model Tabel )",
+        "D": "54",
+        "E": "60"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D.54 Pembahasan: • Cari dulu Selisih ( b ) 𝑏= (77 −47)/(11 −6) = 30 5 = 6 Pola : 6n + 11 • Cari nilai setiap suku yg ditanya Suku ke 8 : 𝑈𝑛= 6 ( 8 ) + 11 48 + 11 = 59 Suku ke 17 : 𝑈𝑛= 6 ( 17 ) + 11 102 + 11 = 113 Jadi selisihnya adalah 113 – 59 = 54 • Cara cepat S = ( 17 – 8 ) x 6 = 9 x 6 = 54",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          24
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
