@@ -29,7 +29,7 @@ export default function TryoutSubmitModal({
   const unanswered = total - answered;
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+    <div className="fixed inset-0 z-tooltip flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
       <motion.div
         role="dialog"
         aria-modal="true"

@@ -351,6 +351,8 @@ export default function ArenaView({
   const [emoteCooldownUntil, setEmoteCooldownUntil] = useState(0);
   const [emoteCooldownLeftMs, setEmoteCooldownLeftMs] = useState(0);
   const emoteSeqRef = useRef(0);
+  const [isBotThinking, setIsBotThinking] = useState(false);
+  const botThinkingTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     if (emoteCooldownUntil <= 0) {
@@ -822,8 +824,29 @@ export default function ArenaView({
         const rawDelay = botCfg.minDelayMs + Math.random() * (botCfg.maxDelayMs - botCfg.minDelayMs);
         const delay = customDelay ?? Math.round(rawDelay * modeTuning.delayMultiplier);
 
+        // Show bot thinking indicator for enemy bots
+        if (!isAllyBot && isBot && delay > 800) {
+          setIsBotThinking(true);
+          if (botThinkingTimerRef.current) {
+            clearTimeout(botThinkingTimerRef.current);
+          }
+          botThinkingTimerRef.current = setTimeout(() => {
+            setIsBotThinking(false);
+            botThinkingTimerRef.current = null;
+          }, delay);
+        }
+
         const timer = setTimeout(() => {
           if (cancelled || gameOverRef.current) return;
+
+          // Clear bot thinking indicator when bot acts
+          if (!isAllyBot && isBot) {
+            setIsBotThinking(false);
+            if (botThinkingTimerRef.current) {
+              clearTimeout(botThinkingTimerRef.current);
+              botThinkingTimerRef.current = null;
+            }
+          }
 
           if (!isAllyBot) {
             const now = Date.now();
@@ -936,6 +959,11 @@ export default function ArenaView({
       cancelled = true;
       botTimersRef.current.forEach(clearTimeout);
       botTimersRef.current = [];
+      if (botThinkingTimerRef.current) {
+        clearTimeout(botThinkingTimerRef.current);
+        botThinkingTimerRef.current = null;
+      }
+      setIsBotThinking(false);
     };
   }, [
     isBot,
@@ -1400,6 +1428,25 @@ export default function ArenaView({
               Menyerah
             </button>
             <div className="flex items-center gap-2">
+              {/* Bot Thinking Indicator */}
+              <AnimatePresence>
+                {isBot && isBotThinking && introPhase === 'done' && !state.gameOver && (
+                  <motion.div
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.9 }}
+                    className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider px-2.5 py-1 rounded-xl bg-rose-500/15 border border-rose-400/35 text-rose-300"
+                  >
+                    <span>Bot sedang berpikir</span>
+                    <motion.span
+                      animate={{ opacity: [0.3, 1, 0.3] }}
+                      transition={{ repeat: Infinity, duration: 1.2, ease: 'easeInOut' }}
+                    >
+                      •••
+                    </motion.span>
+                  </motion.div>
+                )}
+              </AnimatePresence>
               {arenaFocus !== 'all' && (
                 <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-1 rounded-xl bg-emerald-500/15 border border-emerald-400/35 text-emerald-300">
                   Fokus: {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.short ?? arenaFocus}
@@ -1529,22 +1576,24 @@ export default function ArenaView({
             />
           </div>
 
-          {/* Skill Dock */}
-          <SkillDock
-            energy={state.myEnergy}
-            formasi={myState.profile.selectedFormasi}
-            onSkill1={handleSkill1}
-            onSkill2={handleSkill2}
-            onUltimate={handleUltimate}
-            disabled={state.gameOver || isStunned || introPhase !== 'done'}
-            alreadyHidden={state.hiddenOptions.length > 0}
-          />
+          {/* Skill Dock with Safe Area Insets */}
+          <div className="pb-[env(safe-area-inset-bottom,0px)]">
+            <SkillDock
+              energy={state.myEnergy}
+              formasi={myState.profile.selectedFormasi}
+              onSkill1={handleSkill1}
+              onSkill2={handleSkill2}
+              onUltimate={handleUltimate}
+              disabled={state.gameOver || isStunned || introPhase !== 'done'}
+              alreadyHidden={state.hiddenOptions.length > 0}
+            />
+          </div>
         </div>
       </div>
 
       {/* Quit confirmation modal */}
       {showQuitModal && (
-        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-[60] flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-tooltip flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
           <motion.div
             initial={{ scale: 0.92, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}

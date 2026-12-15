@@ -467,7 +467,7 @@ export default function TryoutRoomExamView({
         <TryoutSubmitModal answers={state.answers} timeLeftSeconds={timeLeft} onConfirm={handleSubmit} onCancel={() => setShowSubmitModal(false)} />
       )}
       {showExitModal && (
-        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-[60] flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-tooltip flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
           <div
             role="dialog"
             aria-modal="true"

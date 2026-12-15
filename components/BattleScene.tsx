@@ -379,7 +379,7 @@ function BattleSceneCanvas({
         renderer.toneMapping = THREE.ACESFilmicToneMapping;
         renderer.toneMappingExposure = 1.15;
         renderer.domElement.className = 'block h-full w-full';
-        renderer.domElement.setAttribute('aria-hidden', 'true');
+        renderer.domElement.setAttribute('aria-label', 'Battle arena 3D scene');
         container.appendChild(renderer.domElement);
         disposeEnv = await applySceneEnvironment(THREE, renderer, scene, 0.72);
         if (cancelled) {

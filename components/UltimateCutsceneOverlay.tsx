@@ -39,7 +39,7 @@ export default function UltimateCutsceneOverlay({ cutscene }: UltimateCutsceneOv
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.16 }}
-      className="fixed inset-0 z-[60] flex items-center justify-center overflow-hidden bg-slate-950/92 backdrop-blur-sm select-none pointer-events-none"
+      className="fixed inset-0 z-tooltip flex items-center justify-center overflow-hidden bg-slate-950/92 backdrop-blur-sm select-none pointer-events-none"
     >
       {/* Top & bottom cinematic 2.39:1 letterbox bars */}
       <motion.div
@@ -47,7 +47,7 @@ export default function UltimateCutsceneOverlay({ cutscene }: UltimateCutsceneOv
         animate={{ y: 0 }}
         exit={{ y: '-100%' }}
         transition={{ duration: 0.22, ease: 'easeOut' }}
-        className="absolute inset-x-0 top-0 h-12 sm:h-16 bg-black border-b border-white/10 z-20 flex items-center justify-between px-5"
+        className="absolute inset-x-0 top-0 h-12 sm:h-16 bg-black border-b border-white/10 z-sticky flex items-center justify-between px-5"
       >
         <span className="font-display text-[11px] font-black uppercase tracking-[0.28em] text-slate-300">
           ULTIMATE BURST
@@ -68,7 +68,7 @@ export default function UltimateCutsceneOverlay({ cutscene }: UltimateCutsceneOv
         animate={{ y: 0 }}
         exit={{ y: '100%' }}
         transition={{ duration: 0.22, ease: 'easeOut' }}
-        className="absolute inset-x-0 bottom-0 h-12 sm:h-16 bg-black border-t border-white/10 z-20 flex items-center justify-center gap-3 px-4"
+        className="absolute inset-x-0 bottom-0 h-12 sm:h-16 bg-black border-t border-white/10 z-sticky flex items-center justify-center gap-3 px-4"
       >
         <span className="font-display font-black text-base sm:text-xl text-amber-300">
           -{cutscene.damage} HP LAWAN
@@ -111,7 +111,7 @@ export default function UltimateCutsceneOverlay({ cutscene }: UltimateCutsceneOv
       </div>
 
       {/* Center stage 3D Cut-in Camera + Skill Title Slam */}
-      <div className="relative z-10 flex w-full max-w-2xl flex-col items-center justify-center px-4">
+      <div className="relative z-dropdown flex w-full max-w-2xl flex-col items-center justify-center px-4">
         <motion.div
           initial={{ scale: 0.82, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}

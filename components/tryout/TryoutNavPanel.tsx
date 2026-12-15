@@ -158,7 +158,7 @@ export default function TryoutNavPanel({
         <>
           {/* Backdrop */}
           <motion.div
-            className="fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-[55]"
+            className="fixed inset-0 bg-slate-950/75 backdrop-blur-sm z-popover"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -170,7 +170,7 @@ export default function TryoutNavPanel({
             role="dialog"
             aria-modal="true"
             aria-labelledby="tryout-nav-panel-title"
-            className="fixed bottom-0 left-0 right-0 md:bottom-auto md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 md:w-[min(92vw,36rem)] md:rounded-3xl z-[60] flex max-h-[min(82vh,calc(100dvh-1rem))] md:max-h-[85vh] flex-col overflow-hidden rounded-t-3xl border-t md:border border-slate-700 bg-[#131c31] pb-[env(safe-area-inset-bottom)] md:pb-0 shadow-2xl"
+            className="fixed bottom-0 left-0 right-0 md:bottom-auto md:left-1/2 md:top-1/2 md:-translate-x-1/2 md:-translate-y-1/2 md:w-[min(92vw,36rem)] md:rounded-3xl z-tooltip flex max-h-[min(82vh,calc(100dvh-1rem))] md:max-h-[85vh] flex-col overflow-hidden rounded-t-3xl border-t md:border border-slate-700 bg-[#131c31] pb-[env(safe-area-inset-bottom)] md:pb-0 shadow-2xl"
             initial={{ y: 24, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 24, opacity: 0 }}

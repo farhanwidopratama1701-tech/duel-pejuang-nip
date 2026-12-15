@@ -9,6 +9,7 @@
     "lint": "eslint",
     "test": "vitest run",
     "test:e2e": "playwright test",
+    "test:supabase": "node --env-file=.env.local scripts/test-supabase-connection.mjs",
     "validate:questions": "node scripts/validate-questions.mjs --strict",
     "optimize:mobile-heroes": "gltf-transform optimize assets/models-src/assassin-animated.glb public/models/heroes/mobile/assassin-animated.glb --compress meshopt --meshopt-level medium --simplify false --texture-compress webp --texture-size 512 && gltf-transform optimize assets/models-src/healer-animated.glb public/models/heroes/mobile/healer-animated.glb --compress meshopt --meshopt-level medium --simplify false --texture-compress webp --texture-size 512 && gltf-transform optimize assets/models-src/tank-animated.glb public/models/heroes/mobile/tank-animated.glb --compress meshopt --meshopt-level medium --simplify false --texture-compress webp --texture-size 512"
   },

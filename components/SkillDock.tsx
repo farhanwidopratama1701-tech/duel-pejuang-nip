@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { Scissors, WifiOff, Shield, HeartHandshake, Crown, Zap } from 'lucide-react';
 import type { Formasi } from '@/lib/types';
+import { useReducedMotion } from '@/lib/useReducedMotion';
 
 interface SkillDockProps {
   energy: number;
@@ -49,6 +50,7 @@ export default function SkillDock({
   disabled,
   alreadyHidden = false,
 }: SkillDockProps) {
+  const prefersReducedMotion = useReducedMotion();
   const canSkill1 = energy >= 1 && !disabled && !alreadyHidden;
   const canSkill2 = energy >= 2 && !disabled;
   const canUltimate = energy >= 4 && !disabled;
@@ -67,14 +69,14 @@ export default function SkillDock({
           {Array.from({ length: MAX_ENERGY }).map((_, i) => (
             <motion.div
               key={i}
-              className={`w-4 h-4 rounded-full border-2 ${
+              className={`w-5 h-5 sm:w-4 sm:h-4 rounded-full border-2 ${
                 i < energy
                   ? 'bg-amber-400 border-amber-200'
                   : 'bg-slate-900 border-slate-700'
               }`}
-              animate={i < energy ? { scale: [1, 1.12, 1] } : { scale: 1 }}
+              animate={i < energy && !prefersReducedMotion ? { scale: [1, 1.12, 1] } : { scale: 1 }}
               transition={
-                i < energy
+                i < energy && !prefersReducedMotion
                   ? { repeat: Infinity, duration: 1.4, ease: 'easeInOut', delay: i * 0.12 }
                   : {}
               }
@@ -126,8 +128,8 @@ export default function SkillDock({
           disabled={!canUltimate}
           aria-disabled={!canUltimate}
           whileTap={canUltimate ? { y: 3 } : undefined}
-          animate={canUltimate ? { scale: [1, 1.03, 1] } : { scale: 1 }}
-          transition={canUltimate ? { repeat: Infinity, duration: 1.5, ease: 'easeInOut' } : {}}
+          animate={canUltimate && !prefersReducedMotion ? { scale: [1, 1.03, 1] } : { scale: 1 }}
+          transition={canUltimate && !prefersReducedMotion ? { repeat: Infinity, duration: 1.5, ease: 'easeInOut' } : {}}
           className={`relative overflow-hidden flex flex-col items-center gap-0.5 py-2.5 px-2 rounded-xl border-b-4 font-display font-black text-xs transition-all ${
             canUltimate
               ? 'bg-gradient-to-b from-amber-300 to-amber-500 hover:from-amber-200 hover:to-amber-400 border-amber-700 text-slate-950 shadow-[0_0_18px_rgba(251,191,36,0.45)] cursor-pointer active:border-b-0'

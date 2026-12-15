@@ -405,7 +405,7 @@ export default function TryoutExamView({
 
       {/* Submit in-progress overlay while server grades & hydrates pembahasan */}
       {state.isSubmitted && (
-        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
+        <div className="fixed inset-0 z-tooltip flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
           <div className="w-full max-w-xs rounded-2xl border border-slate-700 bg-[#131c31] p-5 text-center shadow-2xl">
             <Loader2 className="mx-auto mb-2.5 h-8 w-8 animate-spin text-sky-400" />
             <p className="font-display font-black text-white text-base">Menilai Jawaban Tryout…</p>
@@ -428,7 +428,7 @@ export default function TryoutExamView({
 
       {/* Exit confirmation modal */}
       {showExitModal && (
-        <div className="fixed inset-0 z-[60] flex items-center justify-center overflow-y-auto bg-slate-950/80 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm">
+        <div className="fixed inset-0 z-tooltip flex items-center justify-center overflow-y-auto bg-slate-950/80 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm">
           <div
             role="dialog"
             aria-modal="true"

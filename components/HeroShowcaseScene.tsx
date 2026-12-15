@@ -218,7 +218,8 @@ function HeroShowcaseCanvas({
         renderer.toneMappingExposure = 1.18;
         renderer.domElement.className = `block h-full w-full ${mode === 'showcase' ? 'cursor-grab active:cursor-grabbing' : ''}`;
         renderer.domElement.style.touchAction = 'pan-y';
-        renderer.domElement.setAttribute('aria-hidden', 'true');
+        const roleName = role === 'assassin' ? 'Assassin' : role === 'tank' ? 'Tank' : 'Healer';
+        renderer.domElement.setAttribute('aria-label', `Hero 3D preview - ${roleName} character`);
         handleContextLost = (e: Event) => {
           e.preventDefault();
           cancelled = true;

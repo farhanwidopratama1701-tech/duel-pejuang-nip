@@ -6,6 +6,14 @@
   --color-surface: #131c31;
   --color-text: #f1f5f9;
   --color-muted: #94a3b8;
+  --z-below: -1;
+  --z-normal: 0;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-modal-backdrop: 30;
+  --z-modal: 40;
+  --z-popover: 50;
+  --z-tooltip: 60;
 }
 
 * { box-sizing: border-box; }
@@ -90,3 +98,13 @@ h1, h2, .font-display, .font-syne {
 .hp-bar-fill {
   transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease;
 }
+
+/* Z-index utility classes */
+.z-below { z-index: var(--z-below); }
+.z-normal { z-index: var(--z-normal); }
+.z-dropdown { z-index: var(--z-dropdown); }
+.z-sticky { z-index: var(--z-sticky); }
+.z-modal-backdrop { z-index: var(--z-modal-backdrop); }
+.z-modal { z-index: var(--z-modal); }
+.z-popover { z-index: var(--z-popover); }
+.z-tooltip { z-index: var(--z-tooltip); }

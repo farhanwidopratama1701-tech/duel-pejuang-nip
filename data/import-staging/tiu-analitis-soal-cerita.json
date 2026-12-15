@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "batch": "TIU Analitis dan Soal Cerita",
   "generatedOn": "2026-12-15",
-  "publicationStatus": "staging-only",
-  "reviewStatus": "partially-human-reviewed",
+  "publicationStatus": "imported-to-public-shard",
+  "reviewStatus": "human-reviewed-with-editorial-corrections",
   "source": {
     "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
     "publisher": "Yudi Pilato",
@@ -14,202 +14,13 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 34,
-    "excludedQuestions": 6,
+    "questions": 40,
+    "excludedQuestions": 0,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
   "duplicateCandidates": {},
-  "excludedItems": [
-    {
-      "number": 35,
-      "reason": "PDF sumber hanya memuat opsi A-D, tahan sampai opsi E dikonfirmasi.",
-      "source": {
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          20
-        ],
-        "questionLines": [
-          "35. Berikut ini daftar harga paket makan sebuah restoran",
-          "Menu",
-          "( %) Dison",
-          "Harga Awal",
-          "Paket Ayam",
-          "20 %",
-          "Rp50.000",
-          "Paket Nasi Goreng",
-          "15 %",
-          "Rp40.000",
-          "Paket Mie Goreng",
-          "25 %",
-          "Rp30.000",
-          "Paket Sate",
-          "10 %",
-          "Rp60.000",
-          "Paket Ikan Bakar",
-          "30 %",
-          "Rp80.000",
-          "Jika harga paket makanan yang murah terbukti meningkatkan minat pelanggan, menu",
-          "manakah yang paling di minati ?",
-          "a. Paket Ayam",
-          "b. Paket Nasi Goreng",
-          "c. Paket Mie Goreng",
-          "d. Paket Sate"
-        ],
-        "explanationLines": [
-          "35. Jawaban: C. Paket Mie Goreng",
-          "Pembahasan",
-          "Hitung harga setelah diskon setiap menu.",
-          "Menu",
-          "Harga Awal",
-          "Diskon",
-          "Harga Setelah Diskon",
-          "Paket Ayam",
-          "Rp50.000",
-          "20%",
-          "Rp40.000",
-          "Paket Nasi Goreng",
-          "Rp40.000",
-          "15%",
-          "Rp34.000",
-          "Paket Mie Goreng",
-          "Rp30.000",
-          "25%",
-          "Rp22.500",
-          "Paket Sate",
-          "Rp60.000",
-          "10%",
-          "Rp54.000",
-          "Paket Ikan Bakar",
-          "Rp80.000",
-          "30%",
-          "Rp56.000",
-          "Karena diasumsikan semakin murah harga paket, semakin tinggi minat pelanggan,",
-          "maka menu dengan harga paling murah setelah diskon adalah Paket Mie Goreng."
-        ]
-      }
-    },
-    {
-      "number": 5,
-      "reason": "Susunan duduk dan petunjuk \"sudut yang sama dengan Lisa\" tidak cukup jelas untuk memverifikasi kunci secara unik.",
-      "source": {
-        "questionPages": [
-          2
-        ],
-        "explanationPages": [
-          12,
-          13
-        ],
-        "questionLines": [
-          "Dalam suatu meja diskusi, 10 orang sahabat duduk di kursi dengan meja bentuk persegi Panjang dengan 2 sisi masing-masing memiliki 2 kursi dan 2 sisi lagi masing-masing memiliki 3 kursi. Yudi dan Sepri duduk berhadapan. Budi dan Lasma duduk bersampingan dan di depan Lasma ada Sofia. Lisa duduk di sisi yang sama dengan Sepri. Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi. Nita berhadapan dengan Rara.Tata duduk di sudut yang sama dengan Lisa. Adi duduk di bangku yang tersisa. Dimanakah posisi bangku Adi ?",
-          "A. Di antara Tata dan Rara",
-          "B. Di depan Budi",
-          "C. Di depan Lisa",
-          "D. Bersebelahan dengan Sepri",
-          "E. Di antara Yudi dan Lasma"
-        ],
-        "explanationLines": [
-          "Jawaban : C. Di depan Lisa Pekan Medan Padang Batam Yogyakarta Bali Surabaya Jakarta Bandung Kata kunci : cari yang memiliki posisi duduk yang paling pasti “Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi” Berarti mereka duduk di kursi dengan deretnya 3 baris. Kemudian cari siapa yang duduknya berhubungan dengan mereka."
-        ]
-      }
-    },
-    {
-      "number": 8,
-      "reason": "Syarat susunan melingkar saling bertentangan; tidak ditemukan susunan yang memenuhi semua premis.",
-      "source": {
-        "questionPages": [
-          2
-        ],
-        "explanationPages": [
-          13
-        ],
-        "questionLines": [
-          "Ayah ingin membagi harta warisan kepada delapan anaknya dan menyuruh mereka untuk duduk melingkar. Adi duduk berhadapan dengan Firman dan Rudi berhadapan dengan Salsa. Doni duduk di dekat Adi dan berseberangan dengan Hari. Viko duduk di antara Salsa dan Firman dan bersebrangan dengan Sepri. Di antara siapakah posisi Hari ?",
-          "A. Salsa dan Adi",
-          "B. Adi dan Rudi",
-          "C. Rudi dan Firman",
-          "D. Salsa dan Firman",
-          "E. Firman dan Viko"
-        ],
-        "explanationLines": [
-          "Jawaban: C. Rudi dan Firman Diketahui : • Adi berhadapan dengan Firman • Rudi berhadapan dengan Salsa • Doni duduk dekat Adi dan bersebrangan dengan Hari • Viko duduk di antara Salsa dan Firman bersebrangan dengan Sepri Sehingga membentuk pola sebagai berikut Maka Hari duduk di antara Rudi dan Firman Budi Lasma Nita Tata Sofia Rara Yudi Adi Sepri Lisa"
-        ]
-      }
-    },
-    {
-      "number": 17,
-      "reason": "Pembahasan sumber menggandakan rute yang sama sehingga tidak mendukung kunci dua rute.",
-      "source": {
-        "questionPages": [
-          4,
-          5
-        ],
-        "explanationPages": [
-          15,
-          16
-        ],
-        "questionLines": [
-          "Dalam rangka distribusi logistik, seorang kurir harus berangkat dari Kota Palembang menuju Kota Makassar. Namun, terdapat aturan bahwa kurir tersebut wajib mampir ke Kota Semarang sebelum sampai ke tujuan akhir. Berikut adalah ketentuan rute yang tersedia: • Dari Palembang, kurir dapat menuju ke Lampung, Jakarta, atau Pontianak. • Kota Semarang hanya dapat dicapai jika kurir melewati Kota Pontianak. • Dari Lampung atau Jakarta, kurir hanya bisa menuju ke Kota Bandung. • Dari Bandung, kurir bisa melanjutkan perjalanan ke Kota Surabaya. • Dari Semarang, terdapat dua jalur, yaitu menuju ke Kota Surabaya atau langsung ke Kota Banjarmasin. • Kota Makassar (tujuan akhir) hanya dapat dilalui jika kurir berangkat dari Kota Surabaya atau Kota Banjarmasin Berdasarkan aturan di atas, ada berapa total rute perjalanan yang dapat ditempuh kurir untuk sampai ke Makassar?",
-          "A. 1 rute",
-          "B. 2 rute",
-          "C. 3 rute",
-          "D. 4 rute",
-          "E. 5 rute"
-        ],
-        "explanationLines": [
-          "Jawaban : B. 2 Rute Palembang Lampung Jakarta Pontianak Semarang Bandung Surabaya Banjarmasin Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar"
-        ]
-      }
-    },
-    {
-      "number": 31,
-      "reason": "Urutan keuntungan tertinggi yang dihitung adalah D-C-A-B, tetapi tidak tersedia pada pilihan; kunci sumber E juga salah.",
-      "source": {
-        "questionPages": [
-          9
-        ],
-        "explanationPages": [
-          19
-        ],
-        "questionLines": [
-          "Sebuah perusahaan memiliki empat cabang toko yang menjual dua jenis produk, yaitu sepatu dan tas. Data penjualan dalam 1 bulan adalah sebagai berikut: Toko Jumlah Sepatu (Pasang) Jumlah Tas (Pasang) A 90 70 B 75 85 C 100 60 D 80 95 Keuntungan yang diperoleh dari 1 pasang sepatu adalah Rp50.000, sedangkan keuntungan dari 1 buah tas adalah Rp40.000. Berdasarkan informasi ini, urutkan keempat cabang toko berdasarkan keuntungan yang diperoleh, mulai dari yang paling besar.",
-          "A. C-D-B-A",
-          "B. D-C-A-B",
-          "C. B-D-C-B",
-          "D. C-A-D-A",
-          "E. A-C-B-D"
-        ],
-        "explanationLines": [
-          "Jawaban: E. A–C–B–D Keuntungan = (Jumlah Sepatu × Rp50.000) + (Jumlah Tas × Rp40.000) Hitung satu per satu. Toko A • Sepatu = 90 × Rp50.000 = Rp4.500.000 • Tas = 70 × Rp40.000 = Rp2.800.000 • Total = Rp7.300.000 Toko B • Sepatu = 75 × Rp50.000 = Rp3.750.000 • Tas = 85 × Rp40.000 = Rp3.400.000 • Total = Rp7.150.000 Toko C • Sepatu = 100 × Rp50.000 = Rp5.000.000 • Tas = 60 × Rp40.000 = Rp2.400.000 • Total = Rp7.400.000 Toko D • Sepatu = 80 × Rp50.000 = Rp4.000.000 • Tas = 95 × Rp40.000 = Rp3.800.000 • Total = Rp7.800.000 Sehingga urutan dari keuntungan terbesar ke terkecil adalah: D – C – A – B"
-        ]
-      }
-    },
-    {
-      "number": 36,
-      "reason": "Tabel berisi Masamba yang juga meningkat setiap tahun tetapi tidak ada di pilihan; jumlah wilayah dan kesimpulan sumber tidak konsisten.",
-      "source": {
-        "questionPages": [
-          10
-        ],
-        "explanationPages": [
-          20
-        ],
-        "questionLines": [
-          "Berikut ini tabel produksi jagung di 5 Kabupaten di Provinsi Sulawesi Selatan ( dalam ton ) Kabupaten/Kota 2022 2023 2024 2025 Sudiang 602 603 601 602 Maros 601 602 603 602 Pangkep 602 603 604 605 Palopo 602 602 603 604 Parepare 603 602 604 603 Masamba 600 601 603 605 Kabupaten//Kota manakah yang mengalami peningkatan produksi di setiap tahunnya ?",
-          "A. Sudiang",
-          "B. Maros",
-          "C. Pangkep",
-          "D. Palopo",
-          "E. ParePare"
-        ],
-        "explanationLines": [
-          "Jawaban: C. Pangkep Pembahasan Perhatikan perubahan produksi setiap tahun. • Sudiang: 602 → 603 → 601 → 602 (sempat turun) • Maros: 601 → 602 → 603 → 602 (tahun terakhir turun) • Pangkep: 602 → 603 → 604 → 605 (selalu naik) • Palopo: 602 → 602 → 603 → 604 (tahun pertama tidak naik) • Parepare: 603 → 602 → 604 → 603 (naik turun) Kabupaten yang mengalami peningkatan produksi setiap tahun hanya Pangkep."
-        ]
-      }
-    }
-  ],
+  "excludedItems": [],
   "items": [
     {
       "id": "yudi-tiu-analitis-soal-cerita-001",
@@ -328,6 +139,36 @@
       "reviewStatus": "human-reviewed"
     },
     {
+      "id": "yudi-tiu-analitis-soal-cerita-005",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Sepuluh sahabat duduk mengelilingi meja persegi panjang: dua sisi memiliki masing-masing 2 kursi dan dua sisi lainnya masing-masing 3 kursi. Yudi dan Sepri berhadapan. Budi dan Lasma berdampingan, dan Sofia duduk berhadapan dengan Lasma. Lisa berada di sisi yang sama dengan Sepri. Tata dan Rara berada pada sisi yang sama dengan satu kursi di antara mereka. Budi dan Nita terpisah satu kursi. Nita berhadapan dengan Rara. Tata menempati sudut yang sama dengan Lisa. Adi duduk di kursi tersisa. Di mana posisi Adi?",
+      "pilihan": {
+        "A": "Di antara Tata dan Rara.",
+        "B": "Di depan Budi.",
+        "C": "Di depan Lisa.",
+        "D": "Bersebelahan dengan Sepri.",
+        "E": "Di antara Yudi dan Lasma."
+      },
+      "jawaban": "C",
+      "pembahasan": "Susunan pada diagram pembahasan sumber: sisi atas Budi–Lasma–Nita; sisi bawah Tata–Sofia–Rara; sisi kiri Sepri–Lisa; sisi kanan Yudi–Adi. Susunan ini memenuhi pasangan berhadapan (Yudi–Sepri, Lasma–Sofia, Nita–Rara), Budi dan Nita dipisahkan Lasma, serta Tata–Rara dipisahkan Sofia. Kursi tersisa untuk Adi berada tepat di seberang Lisa. Jawaban C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
       "id": "yudi-tiu-analitis-soal-cerita-006",
       "kategori": "TIU",
       "subkategori": "Analitis dan Soal Cerita",
@@ -370,6 +211,35 @@
       },
       "jawaban": "C",
       "pembahasan": "Jawaban : C. Cuci tangan → Pakai jas → Masuk laboratorium → Ambil alat → Gunakan bahan kimia Diketahui: • Jas laboratorium harus dipakai sebelum memasuki laboratorium. • Alat praktikum hanya boleh diambil setelah memasuki laboratorium. • Bahan kimia baru boleh digunakan setelah alat praktikum tersedia. • Mencuci tangan boleh dilakukan di awal atau di akhir kegiatan, tetapi hanya sekali. Sehingga urutan wajibnya adalah: Cuci tangan → Pakai jas → Masuk laboratorium → Ambil alat → Gunakan bahan kimia Catatan: Karena mencuci tangan boleh dilakukan di awal atau di akhir, pilihan C memenuhi ketentuan dengan mencuci tangan di awal. Urutan inti kegiatan tetap harus Pakai jas → Masuk laboratorium → Ambil alat → Gunakan bahan kimia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-008",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Delapan anak duduk melingkar. Adi berhadapan dengan Firman, dan Rudi berhadapan dengan Salsa. Doni duduk di sebelah Adi dan berhadapan dengan Hari. Viko duduk di antara Salsa dan Firman, serta berhadapan dengan Sepri. Di antara siapa Hari duduk?",
+      "pilihan": {
+        "A": "Salsa dan Adi.",
+        "B": "Adi dan Rudi.",
+        "C": "Rudi dan Firman.",
+        "D": "Salsa dan Firman.",
+        "E": "Firman dan Viko."
+      },
+      "jawaban": "C",
+      "pembahasan": "Tetapkan Adi di satu posisi dan Firman tepat berhadapan. Tempatkan Viko di antara Firman dan Salsa; Rudi harus berhadapan dengan Salsa, dan Sepri berhadapan dengan Viko. Doni berada di kursi sebelah Adi yang tersisa, sehingga Hari menempati kursi yang berhadapan dengan Doni. Susunan (searah jarum jam) Adi–Sepri–Rudi–Hari–Firman–Viko–Salsa–Doni memenuhi seluruh syarat. Hari berada di antara Rudi dan Firman. Jawaban C.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
@@ -613,6 +483,37 @@
         ],
         "explanationPages": [
           15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-017",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Kurir harus berangkat dari Palembang ke Makassar dan wajib singgah di Semarang. Dari Palembang, kurir dapat menuju Lampung, Jakarta, atau Pontianak. Semarang hanya dapat dicapai melalui Pontianak. Dari Lampung atau Jakarta, kurir hanya dapat menuju Bandung; dari Bandung dapat menuju Surabaya. Dari Semarang tersedia jalur ke Surabaya atau langsung ke Banjarmasin. Makassar hanya dapat dicapai dari Surabaya atau Banjarmasin. Berapa rute yang memenuhi semua aturan?",
+      "pilihan": {
+        "A": "1 rute.",
+        "B": "2 rute.",
+        "C": "3 rute.",
+        "D": "4 rute.",
+        "E": "5 rute."
+      },
+      "jawaban": "B",
+      "pembahasan": "Karena wajib singgah di Semarang dan Semarang hanya dapat dicapai melalui Pontianak, bagian awal rute harus Palembang → Pontianak → Semarang. Dari Semarang ada tepat dua pilihan yang dapat berakhir di Makassar: (1) Surabaya → Makassar; (2) Banjarmasin → Makassar. Jadi ada 2 rute. Pembahasan PDF menuliskan rute Surabaya dua kali; daftar kedua yang benar adalah melalui Banjarmasin.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
@@ -1000,6 +901,35 @@
       "reviewStatus": "human-reviewed"
     },
     {
+      "id": "yudi-tiu-analitis-soal-cerita-031",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Empat cabang toko menjual sepatu dan tas. Penjualan bulanan: A = 90 sepatu dan 70 tas; B = 75 sepatu dan 85 tas; C = 100 sepatu dan 60 tas; D = 80 sepatu dan 95 tas. Keuntungan per sepatu Rp50.000 dan per tas Rp40.000. Urutkan cabang dari keuntungan terbesar ke terkecil.",
+      "pilihan": {
+        "A": "C–D–B–A.",
+        "B": "D–C–A–B.",
+        "C": "B–D–C–B.",
+        "D": "C–A–D–A.",
+        "E": "A–C–B–D."
+      },
+      "jawaban": "B",
+      "pembahasan": "Hitung keuntungan tiap cabang: A = 90×50.000 + 70×40.000 = Rp7.300.000; B = 75×50.000 + 85×40.000 = Rp7.150.000; C = 100×50.000 + 60×40.000 = Rp7.400.000; D = 80×50.000 + 95×40.000 = Rp7.800.000. Urutan terbesar ke terkecil adalah D–C–A–B, yaitu opsi B. Kunci E pada PDF tidak sesuai dengan perhitungan; urutan yang benar memang tersedia pada opsi B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
       "id": "yudi-tiu-analitis-soal-cerita-032",
       "kategori": "TIU",
       "subkategori": "Analitis dan Soal Cerita",
@@ -1073,6 +1003,64 @@
       },
       "jawaban": "A",
       "pembahasan": "Jawaban: A. 2 Pembahasan Informasi pada soal: • Dari kota M, pengemudi memilih jalur melalui kota P. • Setelah sampai di kota P, ia harus melewati kota Q sebelum tiba di kota R. Urutan perjalanan adalah: M → P → Q → R Yang ditanyakan adalah berapa banyak kota yang dilalui sebelum sampai di kota R. Kota yang dilalui sebelum mencapai R adalah: P dan Q. Jadi, jumlah kota yang dilalui sebelum sampai di kota R adalah 2 kota.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-035",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Restoran memberi diskon pada menu berikut: Paket Ayam Rp50.000 (20%); Nasi Goreng Rp40.000 (15%); Mie Goreng Rp30.000 (25%); Sate Rp60.000 (10%); Ikan Bakar Rp80.000 (30%). Jika harga setelah diskon yang lebih murah meningkatkan minat pelanggan, menu mana yang paling diminati?",
+      "pilihan": {
+        "A": "Paket Ayam.",
+        "B": "Paket Nasi Goreng.",
+        "C": "Paket Mie Goreng.",
+        "D": "Paket Sate.",
+        "E": "Paket Ikan Bakar."
+      },
+      "jawaban": "C",
+      "pembahasan": "Harga setelah diskon: Ayam Rp50.000×80% = Rp40.000; Nasi Goreng Rp40.000×85% = Rp34.000; Mie Goreng Rp30.000×75% = Rp22.500; Sate Rp60.000×90% = Rp54.000; Ikan Bakar Rp80.000×70% = Rp56.000. Harga termurah adalah Paket Mie Goreng, jadi jawabannya C. Opsi E ditambahkan karena pilihan pada PDF hanya A–D meskipun tabel memuat lima menu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-analitis-soal-cerita-036",
+      "kategori": "TIU",
+      "subkategori": "Analitis dan Soal Cerita",
+      "pertanyaan": "Data produksi jagung (ton) di lima kabupaten/kota, 2022–2025: Sudiang 602, 603, 601, 602; Maros 601, 602, 603, 602; Pangkep 602, 603, 604, 605; Palopo 602, 602, 603, 604; Parepare 603, 602, 604, 603. Kabupaten/kota manakah yang produksinya meningkat setiap tahun?",
+      "pilihan": {
+        "A": "Sudiang.",
+        "B": "Maros.",
+        "C": "Pangkep.",
+        "D": "Palopo.",
+        "E": "Parepare."
+      },
+      "jawaban": "C",
+      "pembahasan": "Periksa perubahan tiap tahun: Sudiang turun pada 2024; Maros turun pada 2025; Palopo tidak meningkat dari 2022 ke 2023; Parepare turun pada 2023 dan 2025. Pangkep meningkat terus: 602 → 603 → 604 → 605. Jadi jawabannya C. PDF menyebut lima wilayah tetapi tabelnya memuat baris keenam, Masamba (600 → 601 → 603 → 605), yang juga memenuhi syarat namun tidak tersedia sebagai opsi. Baris Masamba dikeluarkan dari versi belajar agar stem dan opsi memiliki satu jawaban yang benar.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
@@ -1204,6 +1192,208 @@
         "modelId": "model-baru"
       },
       "reviewStatus": "human-reviewed"
+    }
+  ],
+  "resolvedItems": [
+    {
+      "number": 5,
+      "reason": "Susunan duduk dan petunjuk \"sudut yang sama dengan Lisa\" tidak cukup jelas untuk memverifikasi kunci secara unik.",
+      "source": {
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "questionLines": [
+          "Dalam suatu meja diskusi, 10 orang sahabat duduk di kursi dengan meja bentuk persegi Panjang dengan 2 sisi masing-masing memiliki 2 kursi dan 2 sisi lagi masing-masing memiliki 3 kursi. Yudi dan Sepri duduk berhadapan. Budi dan Lasma duduk bersampingan dan di depan Lasma ada Sofia. Lisa duduk di sisi yang sama dengan Sepri. Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi. Nita berhadapan dengan Rara.Tata duduk di sudut yang sama dengan Lisa. Adi duduk di bangku yang tersisa. Dimanakah posisi bangku Adi ?",
+          "A. Di antara Tata dan Rara",
+          "B. Di depan Budi",
+          "C. Di depan Lisa",
+          "D. Bersebelahan dengan Sepri",
+          "E. Di antara Yudi dan Lasma"
+        ],
+        "explanationLines": [
+          "Jawaban : C. Di depan Lisa Pekan Medan Padang Batam Yogyakarta Bali Surabaya Jakarta Bandung Kata kunci : cari yang memiliki posisi duduk yang paling pasti “Tata dan Rara di pisahkan oleh satu kursi dan duduk di sisi yang sama. Budi dan Nita dipisahkan oleh satu kursi” Berarti mereka duduk di kursi dengan deretnya 3 baris. Kemudian cari siapa yang duduknya berhubungan dengan mereka."
+        ]
+      },
+      "resolvedQuestionId": "yudi-tiu-analitis-soal-cerita-005",
+      "resolutionNote": "Susunan pada diagram pembahasan sumber: sisi atas Budi–Lasma–Nita; sisi bawah Tata–Sofia–Rara; sisi kiri Sepri–Lisa; sisi kanan Yudi–Adi. Susunan ini memenuhi pasangan berhadapan (Yudi–Sepri, Lasma–Sofia, Nita–Rara), Budi dan Nita dipisahkan Lasma, serta Tata–Rara dipisahkan Sofia. Kursi tersisa untuk Adi berada tepat di seberang Lisa. Jawaban C."
+    },
+    {
+      "number": 8,
+      "reason": "Syarat susunan melingkar saling bertentangan; tidak ditemukan susunan yang memenuhi semua premis.",
+      "source": {
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13
+        ],
+        "questionLines": [
+          "Ayah ingin membagi harta warisan kepada delapan anaknya dan menyuruh mereka untuk duduk melingkar. Adi duduk berhadapan dengan Firman dan Rudi berhadapan dengan Salsa. Doni duduk di dekat Adi dan berseberangan dengan Hari. Viko duduk di antara Salsa dan Firman dan bersebrangan dengan Sepri. Di antara siapakah posisi Hari ?",
+          "A. Salsa dan Adi",
+          "B. Adi dan Rudi",
+          "C. Rudi dan Firman",
+          "D. Salsa dan Firman",
+          "E. Firman dan Viko"
+        ],
+        "explanationLines": [
+          "Jawaban: C. Rudi dan Firman Diketahui : • Adi berhadapan dengan Firman • Rudi berhadapan dengan Salsa • Doni duduk dekat Adi dan bersebrangan dengan Hari • Viko duduk di antara Salsa dan Firman bersebrangan dengan Sepri Sehingga membentuk pola sebagai berikut Maka Hari duduk di antara Rudi dan Firman Budi Lasma Nita Tata Sofia Rara Yudi Adi Sepri Lisa"
+        ]
+      },
+      "resolvedQuestionId": "yudi-tiu-analitis-soal-cerita-008",
+      "resolutionNote": "Tetapkan Adi di satu posisi dan Firman tepat berhadapan. Tempatkan Viko di antara Firman dan Salsa; Rudi harus berhadapan dengan Salsa, dan Sepri berhadapan dengan Viko. Doni berada di kursi sebelah Adi yang tersisa, sehingga Hari menempati kursi yang berhadapan dengan Doni. Susunan (searah jarum jam) Adi–Sepri–Rudi–Hari–Firman–Viko–Salsa–Doni memenuhi seluruh syarat. Hari berada di antara Rudi dan Firman. Jawaban C."
+    },
+    {
+      "number": 17,
+      "reason": "Pembahasan sumber menggandakan rute yang sama sehingga tidak mendukung kunci dua rute.",
+      "source": {
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "questionLines": [
+          "Dalam rangka distribusi logistik, seorang kurir harus berangkat dari Kota Palembang menuju Kota Makassar. Namun, terdapat aturan bahwa kurir tersebut wajib mampir ke Kota Semarang sebelum sampai ke tujuan akhir. Berikut adalah ketentuan rute yang tersedia: • Dari Palembang, kurir dapat menuju ke Lampung, Jakarta, atau Pontianak. • Kota Semarang hanya dapat dicapai jika kurir melewati Kota Pontianak. • Dari Lampung atau Jakarta, kurir hanya bisa menuju ke Kota Bandung. • Dari Bandung, kurir bisa melanjutkan perjalanan ke Kota Surabaya. • Dari Semarang, terdapat dua jalur, yaitu menuju ke Kota Surabaya atau langsung ke Kota Banjarmasin. • Kota Makassar (tujuan akhir) hanya dapat dilalui jika kurir berangkat dari Kota Surabaya atau Kota Banjarmasin Berdasarkan aturan di atas, ada berapa total rute perjalanan yang dapat ditempuh kurir untuk sampai ke Makassar?",
+          "A. 1 rute",
+          "B. 2 rute",
+          "C. 3 rute",
+          "D. 4 rute",
+          "E. 5 rute"
+        ],
+        "explanationLines": [
+          "Jawaban : B. 2 Rute Palembang Lampung Jakarta Pontianak Semarang Bandung Surabaya Banjarmasin Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar • Palembang, Pontianak, Semarang, Surabaya, Makassar"
+        ]
+      },
+      "resolvedQuestionId": "yudi-tiu-analitis-soal-cerita-017",
+      "resolutionNote": "Karena wajib singgah di Semarang dan Semarang hanya dapat dicapai melalui Pontianak, bagian awal rute harus Palembang → Pontianak → Semarang. Dari Semarang ada tepat dua pilihan yang dapat berakhir di Makassar: (1) Surabaya → Makassar; (2) Banjarmasin → Makassar. Jadi ada 2 rute. Pembahasan PDF menuliskan rute Surabaya dua kali; daftar kedua yang benar adalah melalui Banjarmasin."
+    },
+    {
+      "number": 31,
+      "reason": "Urutan keuntungan tertinggi yang dihitung adalah D-C-A-B, tetapi tidak tersedia pada pilihan; kunci sumber E juga salah.",
+      "source": {
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "questionLines": [
+          "Sebuah perusahaan memiliki empat cabang toko yang menjual dua jenis produk, yaitu sepatu dan tas. Data penjualan dalam 1 bulan adalah sebagai berikut: Toko Jumlah Sepatu (Pasang) Jumlah Tas (Pasang) A 90 70 B 75 85 C 100 60 D 80 95 Keuntungan yang diperoleh dari 1 pasang sepatu adalah Rp50.000, sedangkan keuntungan dari 1 buah tas adalah Rp40.000. Berdasarkan informasi ini, urutkan keempat cabang toko berdasarkan keuntungan yang diperoleh, mulai dari yang paling besar.",
+          "A. C-D-B-A",
+          "B. D-C-A-B",
+          "C. B-D-C-B",
+          "D. C-A-D-A",
+          "E. A-C-B-D"
+        ],
+        "explanationLines": [
+          "Jawaban: E. A–C–B–D Keuntungan = (Jumlah Sepatu × Rp50.000) + (Jumlah Tas × Rp40.000) Hitung satu per satu. Toko A • Sepatu = 90 × Rp50.000 = Rp4.500.000 • Tas = 70 × Rp40.000 = Rp2.800.000 • Total = Rp7.300.000 Toko B • Sepatu = 75 × Rp50.000 = Rp3.750.000 • Tas = 85 × Rp40.000 = Rp3.400.000 • Total = Rp7.150.000 Toko C • Sepatu = 100 × Rp50.000 = Rp5.000.000 • Tas = 60 × Rp40.000 = Rp2.400.000 • Total = Rp7.400.000 Toko D • Sepatu = 80 × Rp50.000 = Rp4.000.000 • Tas = 95 × Rp40.000 = Rp3.800.000 • Total = Rp7.800.000 Sehingga urutan dari keuntungan terbesar ke terkecil adalah: D – C – A – B"
+        ]
+      },
+      "resolvedQuestionId": "yudi-tiu-analitis-soal-cerita-031",
+      "resolutionNote": "Hitung keuntungan tiap cabang: A = 90×50.000 + 70×40.000 = Rp7.300.000; B = 75×50.000 + 85×40.000 = Rp7.150.000; C = 100×50.000 + 60×40.000 = Rp7.400.000; D = 80×50.000 + 95×40.000 = Rp7.800.000. Urutan terbesar ke terkecil adalah D–C–A–B, yaitu opsi B. Kunci E pada PDF tidak sesuai dengan perhitungan; urutan yang benar memang tersedia pada opsi B."
+    },
+    {
+      "number": 35,
+      "reason": "PDF sumber hanya memuat opsi A-D, tahan sampai opsi E dikonfirmasi.",
+      "source": {
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "questionLines": [
+          "35. Berikut ini daftar harga paket makan sebuah restoran",
+          "Menu",
+          "( %) Dison",
+          "Harga Awal",
+          "Paket Ayam",
+          "20 %",
+          "Rp50.000",
+          "Paket Nasi Goreng",
+          "15 %",
+          "Rp40.000",
+          "Paket Mie Goreng",
+          "25 %",
+          "Rp30.000",
+          "Paket Sate",
+          "10 %",
+          "Rp60.000",
+          "Paket Ikan Bakar",
+          "30 %",
+          "Rp80.000",
+          "Jika harga paket makanan yang murah terbukti meningkatkan minat pelanggan, menu",
+          "manakah yang paling di minati ?",
+          "a. Paket Ayam",
+          "b. Paket Nasi Goreng",
+          "c. Paket Mie Goreng",
+          "d. Paket Sate"
+        ],
+        "explanationLines": [
+          "35. Jawaban: C. Paket Mie Goreng",
+          "Pembahasan",
+          "Hitung harga setelah diskon setiap menu.",
+          "Menu",
+          "Harga Awal",
+          "Diskon",
+          "Harga Setelah Diskon",
+          "Paket Ayam",
+          "Rp50.000",
+          "20%",
+          "Rp40.000",
+          "Paket Nasi Goreng",
+          "Rp40.000",
+          "15%",
+          "Rp34.000",
+          "Paket Mie Goreng",
+          "Rp30.000",
+          "25%",
+          "Rp22.500",
+          "Paket Sate",
+          "Rp60.000",
+          "10%",
+          "Rp54.000",
+          "Paket Ikan Bakar",
+          "Rp80.000",
+          "30%",
+          "Rp56.000",
+          "Karena diasumsikan semakin murah harga paket, semakin tinggi minat pelanggan,",
+          "maka menu dengan harga paling murah setelah diskon adalah Paket Mie Goreng."
+        ]
+      },
+      "resolvedQuestionId": "yudi-tiu-analitis-soal-cerita-035",
+      "resolutionNote": "Harga setelah diskon: Ayam Rp50.000×80% = Rp40.000; Nasi Goreng Rp40.000×85% = Rp34.000; Mie Goreng Rp30.000×75% = Rp22.500; Sate Rp60.000×90% = Rp54.000; Ikan Bakar Rp80.000×70% = Rp56.000. Harga termurah adalah Paket Mie Goreng, jadi jawabannya C. Opsi E ditambahkan karena pilihan pada PDF hanya A–D meskipun tabel memuat lima menu."
+    },
+    {
+      "number": 36,
+      "reason": "Tabel berisi Masamba yang juga meningkat setiap tahun tetapi tidak ada di pilihan; jumlah wilayah dan kesimpulan sumber tidak konsisten.",
+      "source": {
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          20
+        ],
+        "questionLines": [
+          "Berikut ini tabel produksi jagung di 5 Kabupaten di Provinsi Sulawesi Selatan ( dalam ton ) Kabupaten/Kota 2022 2023 2024 2025 Sudiang 602 603 601 602 Maros 601 602 603 602 Pangkep 602 603 604 605 Palopo 602 602 603 604 Parepare 603 602 604 603 Masamba 600 601 603 605 Kabupaten//Kota manakah yang mengalami peningkatan produksi di setiap tahunnya ?",
+          "A. Sudiang",
+          "B. Maros",
+          "C. Pangkep",
+          "D. Palopo",
+          "E. ParePare"
+        ],
+        "explanationLines": [
+          "Jawaban: C. Pangkep Pembahasan Perhatikan perubahan produksi setiap tahun. • Sudiang: 602 → 603 → 601 → 602 (sempat turun) • Maros: 601 → 602 → 603 → 602 (tahun terakhir turun) • Pangkep: 602 → 603 → 604 → 605 (selalu naik) • Palopo: 602 → 602 → 603 → 604 (tahun pertama tidak naik) • Parepare: 603 → 602 → 604 → 603 (naik turun) Kabupaten yang mengalami peningkatan produksi setiap tahun hanya Pangkep."
+        ]
+      },
+      "resolvedQuestionId": "yudi-tiu-analitis-soal-cerita-036",
+      "resolutionNote": "Periksa perubahan tiap tahun: Sudiang turun pada 2024; Maros turun pada 2025; Palopo tidak meningkat dari 2022 ke 2023; Parepare turun pada 2023 dan 2025. Pangkep meningkat terus: 602 → 603 → 604 → 605. Jadi jawabannya C. PDF menyebut lima wilayah tetapi tabelnya memuat baris keenam, Masamba (600 → 601 → 603 → 605), yang juga memenuhi syarat namun tidak tersedia sebagai opsi. Baris Masamba dikeluarkan dari versi belajar agar stem dan opsi memiliki satu jawaban yang benar."
     }
   ]
 }

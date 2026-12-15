@@ -109968,5 +109968,632 @@
       "modelId": "model-baru"
     },
     "reviewStatus": "human-reviewed"
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-005",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Perhatikan tabel berikut. Baris 1: 20 | 15 | 5 | 25. Baris 2: 8 | 2 | 4 | 24. Baris 3: 10 | 7 | 5 | X. Nilai X adalah ...",
+    "pilihan": {
+      "A": "10",
+      "B": "15",
+      "C": "20",
+      "D": "25",
+      "E": "30"
+    },
+    "jawaban": "B",
+    "pembahasan": "Pola setiap baris adalah (angka pertama − angka kedua) × angka ketiga = angka keempat. Baris 1: (20 − 15) × 5 = 25. Baris 2: (8 − 2) × 4 = 24. Maka X = (10 − 7) × 5 = 15. Jawaban B.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        15
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-028",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Perhatikan tabel berikut: 10 | 4 | 38; 6 | 9 | 52; 8 | 3 | X. Nilai X adalah ...",
+    "pilihan": {
+      "A": "43",
+      "B": "25",
+      "C": "30",
+      "D": "35",
+      "E": "22"
+    },
+    "jawaban": "E",
+    "pembahasan": "Pola setiap baris adalah angka pertama × angka kedua − 2. Cek: 10 × 4 − 2 = 38 dan 6 × 9 − 2 = 52. Jadi X = 8 × 3 − 2 = 22. Label opsi pada PDF berulang/tidak berurutan; untuk versi belajar ini label dinormalisasi A–E, dengan nilai 22 tetap dipasangkan ke kunci sumber E.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        18
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-049",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Perhatikan tabel berikut: 8 | 4 | 4; 6 | 2 | 9; 9 | 3 | X. Nilai X adalah ... (Angka 25 pada baris kedua di PDF dikoreksi menjadi 9 agar konsisten dengan pola dan pembahasan.)",
+    "pilihan": {
+      "A": "9",
+      "B": "10",
+      "C": "15",
+      "D": "20",
+      "E": "30"
+    },
+    "jawaban": "A",
+    "pembahasan": "Pola yang ditunjukkan pembahasan sumber adalah kolom pertama kuadrat dibagi kolom kedua kuadrat. Baris 1: 8² ÷ 4² = 4. Baris 2 seharusnya 6² ÷ 2² = 9; angka 25 pada PDF tidak cocok dengan pola. Maka X = 9² ÷ 3² = 9. Jawaban A. Ini koreksi editorial atas angka tabel sumber.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        8
+      ],
+      "explanationPages": [
+        22
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-064",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Tabel menunjukkan suku ke-7 bernilai 44, suku ke-12 bernilai 69, dan suku ke-14 bernilai 79. Berapakah selisih nilai suku ke-9 dan suku ke-16?",
+    "pilihan": {
+      "A": "25",
+      "B": "30",
+      "C": "32",
+      "D": "35",
+      "E": "40"
+    },
+    "jawaban": "D",
+    "pembahasan": "Selisih nilai per indeks adalah (69 − 44) ÷ (12 − 7) = 5, sehingga rumus suku Uₙ = 5n + 9. Cek: U₁₄ = 79. U₉ = 5 × 9 + 9 = 54 dan U₁₆ = 5 × 16 + 9 = 89. Selisihnya 89 − 54 = 35, yaitu opsi D. Pembuka kunci sumber “C.18” keliru; hitungan rinci sumber dan opsi menunjukkan D.35.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        10
+      ],
+      "explanationPages": [
+        22,
+        23
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-pola-bilangan-070",
+    "kategori": "TIU",
+    "subkategori": "Pola Bilangan",
+    "pertanyaan": "Tabel menunjukkan suku ke-12 bernilai 254, suku ke-16 bernilai 222, dan suku ke-23 bernilai 166. Berapakah selisih nilai suku ke-14 dan suku ke-25?",
+    "pilihan": {
+      "A": "64",
+      "B": "72",
+      "C": "80",
+      "D": "96",
+      "E": "88"
+    },
+    "jawaban": "E",
+    "pembahasan": "Selisih nilai per indeks adalah (222 − 254) ÷ (16 − 12) = −8, sehingga rumus suku Uₙ = 350 − 8n. Cek: U₂₃ = 166. U₁₄ = 350 − 8 × 14 = 238 dan U₂₅ = 350 − 8 × 25 = 150. Selisihnya 238 − 150 = 88, yaitu opsi E. Pembuka kunci sumber “A.40” keliru; hitungan rinci sumber menunjukkan E.88.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/3 - POLA BILANGAN.pdf",
+      "questionPages": [
+        11
+      ],
+      "explanationPages": [
+        24
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-003",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Jika proposal layak, estimasi biaya lengkap. Jika estimasi biaya lengkap, register risiko tersedia. Register risiko tidak tersedia. Kesimpulan logis adalah ...",
+    "pilihan": {
+      "A": "Proposal tidak layak.",
+      "B": "Proposal layak tetapi belum dinilai.",
+      "C": "Estimasi biaya pasti lengkap.",
+      "D": "Setiap proposal tidak layak tidak memiliki estimasi biaya.",
+      "E": "Register risiko tidak diperlukan."
+    },
+    "jawaban": "A",
+    "pembahasan": "Misalkan P = proposal layak, Q = estimasi biaya lengkap, dan R = register risiko tersedia. Premis memberi P → Q dan Q → R, sehingga P → R. Karena R tidak tersedia (¬R), dengan modus tollens diperoleh ¬P: proposal tidak layak. Label opsi pada PDF berulang; versi belajar menormalkan lima pilihan sesuai urutannya. Jawaban A.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        1
+      ],
+      "explanationPages": [
+        11
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-019",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Seseorang yang terbiasa mengatur waktu dengan baik dan menyusun rencana belajar secara teratur biasanya mampu memahami materi lebih mendalam. Orang yang memahami materi lebih mendalam cenderung mengerjakan ujian lebih baik dan memperoleh hasil memuaskan. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Seseorang yang mengatur waktu dengan baik sekaligus menyusun rencana belajar teratur cenderung memperoleh hasil ujian yang memuaskan.",
+      "B": "Semua orang memperoleh hasil ujian yang memuaskan.",
+      "C": "Seseorang yang tidak mengatur waktu tidak akan lulus ujian.",
+      "D": "Hanya orang tertentu yang bisa memahami materi.",
+      "E": "Tidak dapat disimpulkan."
+    },
+    "jawaban": "A",
+    "pembahasan": "Premis pertama mensyaratkan dua hal sekaligus: mengatur waktu dengan baik DAN menyusun rencana belajar teratur. Kelompok dengan kedua kebiasaan itu biasanya memahami materi lebih mendalam; pemahaman mendalam selanjutnya cenderung mendukung hasil ujian yang memuaskan. Karena itu kesimpulan A mempertahankan kedua syarat dan tingkat kepastian “cenderung”. Opsi A versi PDF menghilangkan syarat menyusun rencana belajar; redaksinya diperbaiki agar sesuai premis.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        4
+      ],
+      "explanationPages": [
+        16,
+        17
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-021",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Pimpinan meminta karyawan menyerahkan laporan jika kegiatan telah dilaksanakan. Jika laporan telah diserahkan, honor dibayarkan. Faktanya, honor tidak dibayarkan. Simpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Laporan kegiatan belum diserahkan.",
+      "B": "Kegiatan telah dilaksanakan.",
+      "C": "Karyawan menerima honor.",
+      "D": "Kegiatan belum dilaksanakan.",
+      "E": "Tidak dapat disimpulkan apakah kegiatan telah dilaksanakan."
+    },
+    "jawaban": "E",
+    "pembahasan": "Honor tidak dibayarkan berarti laporan belum diserahkan (kontraposisi dari “laporan diserahkan → honor dibayar”). Namun premis pertama hanya menyatakan pimpinan MEMINTA laporan jika kegiatan dilaksanakan; permintaan tidak membuktikan laporan benar-benar diserahkan, dan tidak ada aturan yang menyatakan laporan hanya diminta jika kegiatan berlangsung. Jadi status kegiatan tidak dapat dipastikan. Kunci D pada PDF melompat dari “diminta” menjadi “diserahkan”; jawaban yang sah adalah E.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        17,
+        18
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-023",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Jika restoran memakai bahan segar dan berkualitas serta menjaga kebersihan dengan ketat, makanannya bercita rasa baik dan aman. Jika makanan bercita rasa baik dan aman, restoran mendapat banyak ulasan positif. Diketahui restoran belakangan ini tidak menjaga kebersihan dengan ketat. Simpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Restoran tersebut banyak memiliki ulasan negatif dari pelanggan.",
+      "B": "Makanan di restoran tersebut tidak aman dikonsumsi.",
+      "C": "Restoran tersebut tidak menggunakan bahan makanan yang segar dan berkualitas.",
+      "D": "Makanan di restoran tersebut tidak memiliki cita rasa yang baik.",
+      "E": "Tidak dapat disimpulkan."
+    },
+    "jawaban": "E",
+    "pembahasan": "Premis pertama berbentuk (bahan segar DAN kebersihan ketat) → (rasa baik DAN aman). Fakta bahwa kebersihan tidak ketat hanya meniadakan salah satu syarat pada anteseden; itu tidak membuktikan makanan tidak aman, tidak enak, atau ulasan negatif. Karena itu simpulan tentang hasil makanan/pelanggan tidak dapat ditarik. Opsi C pada PDF mengulang fakta premis, sehingga redaksinya diganti agar pilihan E menjadi satu-satunya jawaban.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        5
+      ],
+      "explanationPages": [
+        18,
+        19
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-024",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua siswa yang rajin mengikuti pelajaran dengan baik DAN mengerjakan tugas tepat waktu akan memperoleh nilai tinggi. Semua siswa bernilai tinggi berkesempatan mendapatkan penghargaan akademik. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Semua siswa mendapatkan penghargaan akademik.",
+      "B": "Siswa yang rajin mengikuti pelajaran dengan baik dan mengerjakan tugas tepat waktu berkesempatan mendapatkan penghargaan akademik.",
+      "C": "Sebagian siswa tidak mendapatkan nilai tinggi.",
+      "D": "Semua siswa mengerjakan tugas tepat waktu.",
+      "E": "Tidak dapat disimpulkan."
+    },
+    "jawaban": "B",
+    "pembahasan": "Gabungkan implikasi: siswa yang memenuhi kedua syarat (rajin mengikuti pelajaran dengan baik dan mengerjakan tugas tepat waktu) → nilai tinggi → berkesempatan memperoleh penghargaan. Kata “berkesempatan” dipertahankan karena premis tidak menjamin penghargaan pasti diberikan. Opsi B pada PDF menghilangkan syarat mengikuti pelajaran dan mengerjakan tugas; redaksinya diperbaiki agar kesimpulan valid.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        19
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-025",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua wisatawan asing memiliki paspor. Sebagian wisatawan asing memiliki paspor Belanda. Kesimpulan tambahan yang pasti benar adalah ...",
+    "pilihan": {
+      "A": "Semua wisatawan asing yang memiliki paspor adalah wisatawan Belanda.",
+      "B": "Semua wisatawan asing berpaspor Belanda.",
+      "C": "Setiap pemegang paspor Belanda pasti wisatawan.",
+      "D": "Sebagian wisatawan asing tidak berpaspor Belanda.",
+      "E": "Tidak dapat disimpulkan bahwa ada wisatawan asing yang tidak berpaspor Belanda."
+    },
+    "jawaban": "E",
+    "pembahasan": "Premis memastikan bahwa sebagian wisatawan asing berpaspor Belanda, tetapi tidak menyatakan apakah ada wisatawan asing lain yang paspornya bukan Belanda. Jadi opsi D tidak terbukti. Opsi A–C juga memperluas informasi melebihi premis. Kesimpulan tambahan yang pasti benar adalah E. Pembahasan PDF menyimpulkan “sebagian bukan Belanda” tanpa dasar.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        19,
+        20
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-027",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada karyawan yang sering melanggar aturan perusahaan yang mendapat penghargaan tahunan. Setiap karyawan yang mendapat penghargaan tahunan memiliki catatan kinerja baik. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Semua karyawan memiliki kinerja baik.",
+      "B": "Karyawan yang pernah melanggar aturan tidak memiliki kinerja baik.",
+      "C": "Karyawan yang mendapat penghargaan tahunan tidak sering melanggar aturan.",
+      "D": "Semua karyawan melanggar aturan.",
+      "E": "Tidak dapat disimpulkan."
+    },
+    "jawaban": "C",
+    "pembahasan": "Premis pertama menyatakan: sering melanggar aturan → tidak mendapat penghargaan. Kontraposisinya: mendapat penghargaan → tidak sering melanggar aturan. Premis kedua juga memberi informasi bahwa penerima penghargaan memiliki catatan kinerja baik, tetapi tidak menyatakan bahwa mereka “tidak pernah” melanggar. Karena itu redaksi C diperbaiki dari “tidak pernah” menjadi “tidak sering”, sesuai premis.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        20
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-028",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Tidak ada pohon yang tidak membutuhkan air. Semua tanaman yang membutuhkan air adalah makhluk hidup. Beberapa makhluk hidup membutuhkan sinar matahari. Kesimpulan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Semua pohon membutuhkan sinar matahari.",
+      "B": "Beberapa makhluk hidup pasti merupakan pohon.",
+      "C": "Semua tanaman yang membutuhkan air adalah pohon.",
+      "D": "Tidak ada pohon yang merupakan makhluk hidup.",
+      "E": "Dari premis yang diberikan, kebutuhan pohon terhadap sinar matahari tidak dapat dipastikan."
+    },
+    "jawaban": "E",
+    "pembahasan": "Premis memberi informasi tentang kebutuhan air dan bahwa beberapa makhluk hidup membutuhkan sinar matahari, tetapi tidak menghubungkan pohon secara spesifik dengan kebutuhan sinar matahari. “Beberapa makhluk hidup” tidak berarti semua makhluk hidup atau pohon. Maka kita tidak dapat memastikan apakah pohon membutuhkan sinar matahari. Opsi E pada PDF menyatakan kemungkinan pohon tidak membutuhkan sinar matahari, yang juga tidak dipastikan; opsi itu diperbaiki menjadi pernyataan ketidakpastian.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        6
+      ],
+      "explanationPages": [
+        20,
+        21
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-029",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Seseorang yang disiplin selalu rajin berlatih. Orang yang kemampuannya meningkat biasanya percaya diri. Pernyataan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Orang yang memiliki kemampuan meningkat pasti rajin berlatih.",
+      "B": "Orang yang memiliki kemampuan meningkat pasti disiplin.",
+      "C": "Orang yang disiplin pasti memiliki kemampuan yang meningkat.",
+      "D": "Orang yang percaya diri pasti rajin berlatih.",
+      "E": "Orang yang disiplin pasti percaya diri."
+    },
+    "jawaban": "C",
+    "pembahasan": "Disiplin → selalu rajin berlatih → pasti memiliki kemampuan yang meningkat. Jadi C mengikuti dua premis pertama. Premis ketiga hanya mengatakan orang yang kemampuannya meningkat biasanya percaya diri, bukan pasti; karena itu E terlalu kuat. Opsi A pada PDF mengulang premis pertama sehingga menimbulkan jawaban ganda; versi belajar menggantinya dengan kebalikan yang tidak dapat disimpulkan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        21,
+        22
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-031",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Dika akan mengadakan latihan teater hari ini jika dua minggu lagi akan diselenggarakan pementasan. Jika Dika mengadakan latihan teater hari ini, properti panggung mulai dipersiapkan. Dua minggu lagi pementasan akan diselenggarakan. Pernyataan yang tepat adalah ...",
+    "pilihan": {
+      "A": "Dika tidak mengadakan latihan teater hari ini.",
+      "B": "Dua minggu lagi tidak akan diselenggarakan pementasan.",
+      "C": "Dua minggu lagi tidak akan ada pementasan.",
+      "D": "Properti panggung akan mulai dipersiapkan.",
+      "E": "Properti panggung belum dipersiapkan."
+    },
+    "jawaban": "D",
+    "pembahasan": "Misalkan P = pementasan dua minggu lagi, L = Dika berlatih hari ini, dan R = properti mulai disiapkan. Premis memberi P → L dan L → R. Karena P benar, modus ponens menghasilkan L; dari L → R diperoleh R. Jadi properti panggung akan mulai dipersiapkan (D). Opsi C pada PDF mengulang fakta premis sehingga membuat jawaban ganda; redaksinya diubah menjadi pernyataan yang berlawanan.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        7
+      ],
+      "explanationPages": [
+        22,
+        23
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-silogisme-040",
+    "kategori": "TIU",
+    "subkategori": "Silogisme",
+    "pertanyaan": "Semua kendaraan milik perusahaan Y berwarna biru. Warna biru menenangkan dan dikaitkan dengan perasaan damai. Tidak ada mobil yang berwarna biru. Kesimpulannya adalah ...",
+    "pilihan": {
+      "A": "Perusahaan Y memiliki mobil yang bukan berwarna biru.",
+      "B": "Semua mobil di perusahaan Y berwarna biru.",
+      "C": "Tidak ada mobil yang dimiliki oleh perusahaan Y.",
+      "D": "Semua kendaraan berwarna biru pasti dimiliki perusahaan Y.",
+      "E": "Perusahaan Y mungkin mempunyai mobil berwarna biru."
+    },
+    "jawaban": "C",
+    "pembahasan": "Jika sebuah mobil dimiliki perusahaan Y, mobil itu termasuk kendaraan perusahaan dan karena itu harus berwarna biru. Namun premis menyatakan tidak ada mobil berwarna biru. Maka tidak ada mobil yang dimiliki perusahaan Y. Opsi D adalah kekeliruan membalik implikasi (semua kendaraan Y biru tidak berarti semua yang biru milik Y). Opsi D pada PDF mengulang premis tentang warna biru dan membuat jawaban ganda; versi belajar menggantinya.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/5 - SILOGISME.pdf",
+      "questionPages": [
+        9
+      ],
+      "explanationPages": [
+        25
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-analitis-soal-cerita-005",
+    "kategori": "TIU",
+    "subkategori": "Analitis dan Soal Cerita",
+    "pertanyaan": "Sepuluh sahabat duduk mengelilingi meja persegi panjang: dua sisi memiliki masing-masing 2 kursi dan dua sisi lainnya masing-masing 3 kursi. Yudi dan Sepri berhadapan. Budi dan Lasma berdampingan, dan Sofia duduk berhadapan dengan Lasma. Lisa berada di sisi yang sama dengan Sepri. Tata dan Rara berada pada sisi yang sama dengan satu kursi di antara mereka. Budi dan Nita terpisah satu kursi. Nita berhadapan dengan Rara. Tata menempati sudut yang sama dengan Lisa. Adi duduk di kursi tersisa. Di mana posisi Adi?",
+    "pilihan": {
+      "A": "Di antara Tata dan Rara.",
+      "B": "Di depan Budi.",
+      "C": "Di depan Lisa.",
+      "D": "Bersebelahan dengan Sepri.",
+      "E": "Di antara Yudi dan Lasma."
+    },
+    "jawaban": "C",
+    "pembahasan": "Susunan pada diagram pembahasan sumber: sisi atas Budi–Lasma–Nita; sisi bawah Tata–Sofia–Rara; sisi kiri Sepri–Lisa; sisi kanan Yudi–Adi. Susunan ini memenuhi pasangan berhadapan (Yudi–Sepri, Lasma–Sofia, Nita–Rara), Budi dan Nita dipisahkan Lasma, serta Tata–Rara dipisahkan Sofia. Kursi tersisa untuk Adi berada tepat di seberang Lisa. Jawaban C.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        12,
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-analitis-soal-cerita-008",
+    "kategori": "TIU",
+    "subkategori": "Analitis dan Soal Cerita",
+    "pertanyaan": "Delapan anak duduk melingkar. Adi berhadapan dengan Firman, dan Rudi berhadapan dengan Salsa. Doni duduk di sebelah Adi dan berhadapan dengan Hari. Viko duduk di antara Salsa dan Firman, serta berhadapan dengan Sepri. Di antara siapa Hari duduk?",
+    "pilihan": {
+      "A": "Salsa dan Adi.",
+      "B": "Adi dan Rudi.",
+      "C": "Rudi dan Firman.",
+      "D": "Salsa dan Firman.",
+      "E": "Firman dan Viko."
+    },
+    "jawaban": "C",
+    "pembahasan": "Tetapkan Adi di satu posisi dan Firman tepat berhadapan. Tempatkan Viko di antara Firman dan Salsa; Rudi harus berhadapan dengan Salsa, dan Sepri berhadapan dengan Viko. Doni berada di kursi sebelah Adi yang tersisa, sehingga Hari menempati kursi yang berhadapan dengan Doni. Susunan (searah jarum jam) Adi–Sepri–Rudi–Hari–Firman–Viko–Salsa–Doni memenuhi seluruh syarat. Hari berada di antara Rudi dan Firman. Jawaban C.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+      "questionPages": [
+        2
+      ],
+      "explanationPages": [
+        13
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-analitis-soal-cerita-017",
+    "kategori": "TIU",
+    "subkategori": "Analitis dan Soal Cerita",
+    "pertanyaan": "Kurir harus berangkat dari Palembang ke Makassar dan wajib singgah di Semarang. Dari Palembang, kurir dapat menuju Lampung, Jakarta, atau Pontianak. Semarang hanya dapat dicapai melalui Pontianak. Dari Lampung atau Jakarta, kurir hanya dapat menuju Bandung; dari Bandung dapat menuju Surabaya. Dari Semarang tersedia jalur ke Surabaya atau langsung ke Banjarmasin. Makassar hanya dapat dicapai dari Surabaya atau Banjarmasin. Berapa rute yang memenuhi semua aturan?",
+    "pilihan": {
+      "A": "1 rute.",
+      "B": "2 rute.",
+      "C": "3 rute.",
+      "D": "4 rute.",
+      "E": "5 rute."
+    },
+    "jawaban": "B",
+    "pembahasan": "Karena wajib singgah di Semarang dan Semarang hanya dapat dicapai melalui Pontianak, bagian awal rute harus Palembang → Pontianak → Semarang. Dari Semarang ada tepat dua pilihan yang dapat berakhir di Makassar: (1) Surabaya → Makassar; (2) Banjarmasin → Makassar. Jadi ada 2 rute. Pembahasan PDF menuliskan rute Surabaya dua kali; daftar kedua yang benar adalah melalui Banjarmasin.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+      "questionPages": [
+        4,
+        5
+      ],
+      "explanationPages": [
+        15,
+        16
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-analitis-soal-cerita-031",
+    "kategori": "TIU",
+    "subkategori": "Analitis dan Soal Cerita",
+    "pertanyaan": "Empat cabang toko menjual sepatu dan tas. Penjualan bulanan: A = 90 sepatu dan 70 tas; B = 75 sepatu dan 85 tas; C = 100 sepatu dan 60 tas; D = 80 sepatu dan 95 tas. Keuntungan per sepatu Rp50.000 dan per tas Rp40.000. Urutkan cabang dari keuntungan terbesar ke terkecil.",
+    "pilihan": {
+      "A": "C–D–B–A.",
+      "B": "D–C–A–B.",
+      "C": "B–D–C–B.",
+      "D": "C–A–D–A.",
+      "E": "A–C–B–D."
+    },
+    "jawaban": "B",
+    "pembahasan": "Hitung keuntungan tiap cabang: A = 90×50.000 + 70×40.000 = Rp7.300.000; B = 75×50.000 + 85×40.000 = Rp7.150.000; C = 100×50.000 + 60×40.000 = Rp7.400.000; D = 80×50.000 + 95×40.000 = Rp7.800.000. Urutan terbesar ke terkecil adalah D–C–A–B, yaitu opsi B. Kunci E pada PDF tidak sesuai dengan perhitungan; urutan yang benar memang tersedia pada opsi B.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+      "questionPages": [
+        9
+      ],
+      "explanationPages": [
+        19
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-analitis-soal-cerita-035",
+    "kategori": "TIU",
+    "subkategori": "Analitis dan Soal Cerita",
+    "pertanyaan": "Restoran memberi diskon pada menu berikut: Paket Ayam Rp50.000 (20%); Nasi Goreng Rp40.000 (15%); Mie Goreng Rp30.000 (25%); Sate Rp60.000 (10%); Ikan Bakar Rp80.000 (30%). Jika harga setelah diskon yang lebih murah meningkatkan minat pelanggan, menu mana yang paling diminati?",
+    "pilihan": {
+      "A": "Paket Ayam.",
+      "B": "Paket Nasi Goreng.",
+      "C": "Paket Mie Goreng.",
+      "D": "Paket Sate.",
+      "E": "Paket Ikan Bakar."
+    },
+    "jawaban": "C",
+    "pembahasan": "Harga setelah diskon: Ayam Rp50.000×80% = Rp40.000; Nasi Goreng Rp40.000×85% = Rp34.000; Mie Goreng Rp30.000×75% = Rp22.500; Sate Rp60.000×90% = Rp54.000; Ikan Bakar Rp80.000×70% = Rp56.000. Harga termurah adalah Paket Mie Goreng, jadi jawabannya C. Opsi E ditambahkan karena pilihan pada PDF hanya A–D meskipun tabel memuat lima menu.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+      "questionPages": [
+        10
+      ],
+      "explanationPages": [
+        20
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
+  },
+  {
+    "id": "yudi-tiu-analitis-soal-cerita-036",
+    "kategori": "TIU",
+    "subkategori": "Analitis dan Soal Cerita",
+    "pertanyaan": "Data produksi jagung (ton) di lima kabupaten/kota, 2022–2025: Sudiang 602, 603, 601, 602; Maros 601, 602, 603, 602; Pangkep 602, 603, 604, 605; Palopo 602, 602, 603, 604; Parepare 603, 602, 604, 603. Kabupaten/kota manakah yang produksinya meningkat setiap tahun?",
+    "pilihan": {
+      "A": "Sudiang.",
+      "B": "Maros.",
+      "C": "Pangkep.",
+      "D": "Palopo.",
+      "E": "Parepare."
+    },
+    "jawaban": "C",
+    "pembahasan": "Periksa perubahan tiap tahun: Sudiang turun pada 2024; Maros turun pada 2025; Palopo tidak meningkat dari 2022 ke 2023; Parepare turun pada 2023 dan 2025. Pangkep meningkat terus: 602 → 603 → 604 → 605. Jadi jawabannya C. PDF menyebut lima wilayah tetapi tabelnya memuat baris keenam, Masamba (600 → 601 → 603 → 605), yang juga memenuhi syarat namun tidak tersedia sebagai opsi. Baris Masamba dikeluarkan dari versi belajar agar stem dan opsi memiliki satu jawaban yang benar.",
+    "tkpScores": null,
+    "source": {
+      "pdf": "TIU/8 - Analitis dan Soal Cerita .pdf",
+      "questionPages": [
+        10
+      ],
+      "explanationPages": [
+        20
+      ],
+      "collectionId": "cpns-by-yudi",
+      "collectionName": "CPNS by Yudi",
+      "modelId": "model-baru"
+    }
   }
 ]
