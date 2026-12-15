@@ -163,16 +163,16 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Tambahkan 10 soal Pola Bilangan yang lolos ke bank TIU.
 - [x] Bangun ulang 17 shard setelah tambahan Kecukupan Data dan Pola Bilangan.
 - [x] Verifikasi deployment terbaru setelah reload penuh di browser production: bank 5.469 soal, koleksi Yudi 450 soal, dan filter Pola Bilangan tampil.
-- [x] Render halaman soal 2–5 dan pembahasan 16–19; transkripsikan dan cocokkan soal Pola Bilangan nomor 12–27 dan 29–36 dengan tabel dan kunci sumber.
-- [x] Koreksi salah ketik yang dapat dipastikan pada nomor 14 (hasil 67, bukan 47) dan nomor 19 (indeks U88, bukan U18); bersihkan header PDF yang terseret ke opsi nomor 17, 23, 30, dan 36.
+- [x] Render halaman soal 2–7 dan pembahasan 16–22; transkripsikan dan cocokkan soal Pola Bilangan nomor 12–27 dan 29–48 dengan tabel dan kunci sumber.
+- [x] Koreksi salah ketik yang dapat dipastikan pada nomor 14 (hasil 67, bukan 47) dan nomor 19 (indeks U88, bukan U18); bersihkan header PDF yang terseret ke opsi nomor 17, 23, 30, 36, 42, dan 48.
 - [x] Tahan nomor 28 setelah pemeriksaan visual memastikan label opsinya ganda (D/D, E/E, dan F), sehingga kunci E.22 tidak dapat dipetakan secara unik.
 - [x] Tinjau kandidat kemiripan nomor 13/16 serta 24/25/30; pertahankan karena target/pola dan tabel sumbernya berbeda.
-- [x] Simpan 24 soal yang baru direview ke staging saja; batch Pola Bilangan belum diterbitkan ulang karena masih ada soal yang belum direview.
-- [ ] Lanjutkan review 60 soal Pola Bilangan dan strukturkan 72 soal Figural; bersama 11 Silogisme dan 6 Analitis, masih ada 149 soal tertahan/belum terstruktur.
+- [x] Simpan 36 soal yang baru direview ke staging saja; batch Pola Bilangan belum diterbitkan ulang karena masih ada soal yang belum direview.
+- [ ] Lanjutkan review 48 soal Pola Bilangan dan strukturkan 72 soal Figural; bersama 11 Silogisme dan 6 Analitis, masih ada 137 soal tertahan/belum terstruktur.
 
-Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 50 soal yang lolos review. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina. Staging Pola Bilangan kini memuat 34 soal yang direview (10 sudah diterbitkan, 24 tambahan masih staging-only); 60 soal masih ditahan, termasuk nomor 5 yang pembahasannya tidak cukup dan nomor 28 yang label opsinya ambigu. Figural belum terstruktur 72 soal karena diagram/gambarnya.
+Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 50 soal yang lolos review. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina. Staging Pola Bilangan kini memuat 46 soal yang direview (10 sudah diterbitkan, 36 tambahan masih staging-only); 48 soal masih ditahan, termasuk nomor 5 yang pembahasannya tidak cukup dan nomor 28 yang label opsinya ambigu. Figural belum terstruktur 72 soal karena diagram/gambarnya.
 
-Koleksi CPNS by Yudi masih berisi 450 soal aktif (Model Baru 355, Model Lama 95); 24 soal Pola Bilangan tambahan belum masuk bank aktif sampai review PDF tersebut selesai. Bank seed berjumlah 5.469 soal: TWK 1.435, TIU 1.999, dan TKP 2.035.
+Koleksi CPNS by Yudi masih berisi 450 soal aktif (Model Baru 355, Model Lama 95); 36 soal Pola Bilangan tambahan belum masuk bank aktif sampai review PDF tersebut selesai. Bank seed berjumlah 5.469 soal: TWK 1.435, TIU 1.999, dan TKP 2.035.
 
 ## Struktur Rumah Koleksi CPNS by Yudi
 
