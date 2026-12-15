@@ -150,7 +150,8 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Verifikasi deployment live: shard TIU berisi 49 soal Kecukupan Data dan soal 10 tidak diterbitkan.
 - [x] Verifikasi filter Model Baru di production desktop/mobile: koleksi 373 soal, Model Baru 278 soal, dan filter Kecukupan Data tampil.
 - [x] Tambahkan 32 soal Silogisme yang lolos review ke bank TIU dan bangun ulang 17 shard.
-- [ ] Verifikasi deployment live dan filter Silogisme pada Model Baru.
+- [x] Verifikasi deployment live: shard TIU berisi 32 soal Silogisme; 11 soal bermasalah tidak diterbitkan.
+- [x] Verifikasi filter Model Baru di production desktop/mobile: koleksi 405 soal, Model Baru 310 soal, dan filter Silogisme tampil.
 - [ ] Review isi, kunci, pembahasan, gambar tabel, serta kandidat duplikasi pada 39 soal Analitis yang masih staging.
 - [ ] Perbaiki sumber atau cara representasi visual untuk 107 soal yang ditahan dan 72 soal Figural.
 
