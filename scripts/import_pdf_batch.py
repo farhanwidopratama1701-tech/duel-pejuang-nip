@@ -16,6 +16,11 @@ HEADER_LINES = {
     "pembahasan",
     "twk – skd cpns",
     "twk - skd cpns",
+    "optimasi biaya tiu – skd cpns",
+    "optimasi biaya tiu - skd cpns",
+    "optimasi biaya",
+    "tiu – skd cpns",
+    "tiu - skd cpns",
 }
 OPTIONS = ("A", "B", "C", "D", "E")
 
@@ -53,13 +58,11 @@ def numbered_blocks(pages, expected_count):
     expected = 1
 
     for page_number, text in pages:
-        visible_line_number = 0
         for raw_line in text.splitlines():
             line = clean_line(raw_line)
             if not line:
                 continue
-            visible_line_number += 1
-            if visible_line_number <= 4 and is_header(line):
+            if is_header(line):
                 continue
             match = NUMBERED_LINE.match(line)
             if match and int(match.group(1)) == expected:
@@ -94,7 +97,7 @@ def parse_question(block):
     active_option = None
 
     for line in lines[1:]:
-        if clean_line(line).casefold() == "perbandingan kuantitatif":
+        if is_header(line):
             continue
         match = OPTION_LINE.match(line)
         if match:

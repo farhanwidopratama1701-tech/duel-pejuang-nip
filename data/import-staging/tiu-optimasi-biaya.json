@@ -1,0 +1,1216 @@
+{
+  "schemaVersion": 1,
+  "batch": "TIU Optimasi Biaya",
+  "generatedOn": "2026-12-15",
+  "publicationStatus": "staging-only",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 40,
+    "duplicateCandidates": 3,
+    "itemsWithDuplicateCandidates": 3
+  },
+  "duplicateCandidates": {
+    "yudi-tiu-optimasi-biaya-016": [
+      {
+        "id": "yudi-tiu-optimasi-biaya-013",
+        "matchSource": "same-batch",
+        "similarity": 0.809,
+        "pertanyaan": "Sebuah toko elektronik memberikan potongan harga berdasarkan metode pembayaran yang digunakan. Berikut ketentuannya. Metode Pembayaran Diskon Biaya Administrasi Transfer Bank 10% Rp5.000 Dompet Digital 15% Rp20.000 Kartu Debit 12% Rp10.000 Tunai 8% Gratis Seorang pelanggan ingin membeli sebuah printer seharga Rp2.000.000 dan memiliki voucher tambahan senilai Rp50.000 yang hanya dapat digunakan untuk pembayaran melalui transfer bank. Jika diskon dihitung dari harga awal, kemudian dikurangi voucher dan ditambahkan biaya administrasi, metode pembayaran manakah yang menghasilkan total pembayaran paling murah?"
+      }
+    ],
+    "yudi-tiu-optimasi-biaya-032": [
+      {
+        "id": "yudi-tiu-optimasi-biaya-031",
+        "matchSource": "same-batch",
+        "similarity": 0.833,
+        "pertanyaan": "Seorang mahasiswa akan bepergian dengan kereta api dari Kota Aruna ke Kota Sentosa. Tersedia 4 rute perjalanan berikut. Setiap kali berganti kereta di kota transit, mahasiswa dikenai biaya tambahan Rp25.000. Rute kereta api Tarif Aruna – Bima Rp120.000 Bima – Sentosa Rp180.000 Aruna – Cakra Rp150.000 Cakra – Sentosa Rp135.000 Biaya perjalanan paling hemat dari Kota Aruna ke Kota Sentosa, termasuk biaya transit, adalah ...."
+      }
+    ],
+    "yudi-tiu-optimasi-biaya-033": [
+      {
+        "id": "yudi-tiu-optimasi-biaya-031",
+        "matchSource": "same-batch",
+        "similarity": 0.829,
+        "pertanyaan": "Seorang mahasiswa akan bepergian dengan kereta api dari Kota Aruna ke Kota Sentosa. Tersedia 4 rute perjalanan berikut. Setiap kali berganti kereta di kota transit, mahasiswa dikenai biaya tambahan Rp25.000. Rute kereta api Tarif Aruna – Bima Rp120.000 Bima – Sentosa Rp180.000 Aruna – Cakra Rp150.000 Cakra – Sentosa Rp135.000 Biaya perjalanan paling hemat dari Kota Aruna ke Kota Sentosa, termasuk biaya transit, adalah ...."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "yudi-tiu-optimasi-biaya-001",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah sekolah akan mengadakan kegiatan studi wisata. Untuk mengangkut seluruh siswa, tersedia beberapa jenis bus dengan ketentuan sebagai berikut: Jenis Bus Jumlah Kursi Tarif Bus A 30 Kursi Rp8.000.000 Bus B 60 Kursi Rp7.000.000 Bus C 90 Kursi Rp6.000.000 Ketentuan: 1) Jumlah siswa yang mengikuti studi wisata sekurang-kurangnya 180 orang. 2) Total kapasitas bus yang disewa harus mencukupi seluruh siswa. 3) Sekolah akan memilih susunan bus dengan pengeluaran seminimal mungkin. Berdasarkan ketentuan, susunan bus dengan biaya paling rendah adalah ....",
+      "pilihan": {
+        "A": "5 bus A",
+        "B": "4 bus B",
+        "C": "2 bus C",
+        "D": "2 bus A dan 1 bus C",
+        "E": "1 bus A, 1 bus B, dan 1 bus C"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 2 Bus C Opsi Jumlah Kursi Tarif Tarif A 5 x 30 = 150 8.000.000 40 juta B 4 x 60 = 240 7.000.000 28 juta C 2 x 90 = 180 6.000.000 12 juta D ( 2 x 30 ) + 90 = 150 16 juta + 6 juta 22 juta E 30 + 60 + 90 = 180 8 + 7 + 6 juta 21 juta Tips : langsung hitung yang memiiliki jumlah kursi yang sesuai dgn ketentuan yaitu 180. Kesimpulan: Opsi C paling hemat dengan biaya Rp12.000.000 dan kapasitas 180 orang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-002",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Pada sebuah pelatihan, panitia menyediakan beberapa jenis ruangan yang dapat digunakan untuk menampung seluruh peserta, ditunjukkan pada tabel berikut. Ruangan Kapasitas Biaya A 40 Kursi Rp500.000 B 60 Kursi Rp700.000 C 100 Kursi Rp1.000.000 1) Jumlah peserta pelatihan adalah 200 orang. 2) Seluruh peserta harus memperoleh tempat. 3) Panitia ingin menggunakan biaya seminimal mungkin. Berdasarkan informasi tersebut, kombinasi yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "4 ruangan A dan 1 ruangan B",
+        "B": "2 ruangan B dan 1 ruangan C",
+        "C": "2 ruangan C",
+        "D": "1 ruangan A dan 2 ruangan B",
+        "E": "1 ruangan A dan 1 ruangan B dan 1 Ruangan C"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban C. 2 Ruangan C Opsi Jumlah kursi Total Biaya A 220 kursi Rp2.700.000 B 220 Kursi Rp2.400.000 C 200 Kursi Rp2.000.000 D 160 Kursi Rp1.900.000 E 200 Kursi Rp2.200.000 Tips : Eliminasi jumlah kursi yang tidak sesuai dengan ketentuan ( Harus 200 kursi ), sehingga jawaban paling tepat adalah C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-003",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah penerbit akan mengirim maksimal 240 kotak buku ke beberapa sekolah. Tersedia tiga jenis kendaraan dengan kapasitas dan biaya sewa sebagai berikut: Jenis Kendaraan Kapasitas Biaya Sewa Mobil boks A 40 Kotak Rp500.000 Mobil boks B 70 Kotak Rp750.000 Mobill boks C 100 Kotak Rp1.100.000 Ketentuan: • Semua kotak buku harus dikirim dalam satu kali perjalanan. • Setiap kendaraan hanya boleh membawa muatan sesuai kapasitasnya. • Truk C yang tersedia hanya 1 unit, sedangkan kendaraan A dan B tersedia sesuai kebutuhan. Susunan kendaraan yang dapat mengangkut maksimal kotak buku dengan biaya paling rendah adalah ....",
+      "pilihan": {
+        "A": "6 mobil boks A",
+        "B": "4 mobil boks B",
+        "C": "1 truk C dan 4 mobil boks A",
+        "D": "1 truk C dan 2 mobil boks B",
+        "E": "3 mobil boks B dan 1 mobil boks A"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban D. 1 truk C dan 2 mobil boks B Opsi Jumlah kursi Total Biaya A 240 kotak Rp3.000.000 B 280 kotak Rp3.000.000 C 260 kotak Rp3.100.000 D 240 kotak Rp2.600.000 E 250 kotak Rp2.750.000 Tips : Eliminasi jumlah kursi yang tidak sesuai dengan ketentuan (harus maksimal 240) jadi antara opsi A dan C. Pilihan C mampu mengangkut seluruh 240 kotak dengan biaya paling rendah, yaitu Rp2.600.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-004",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia kegiatan literasi memiliki anggaran Rp180.000 untuk membeli buku tulis. Sebuah toko menyediakan tiga pilihan paket berikut: Jenis Paket Jumlah Buku Tulis Harga per Paket Paket A 5 buku Rp30.000 Paket B 8 buku Rp44.000 Paket C 12 buku Rp60.000 Ketentuan: • Pembelian harus dalam bentuk paket utuh. • Jumlah maksimal buku adalah 30 • Total biaya tidak boleh melebihi anggaran. Agar memperoleh buku tulis sebanyak mungkin sesuai dengan ketentuan, susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "6 paket A",
+        "B": "3 paket B",
+        "C": "2 paket C dan 1 paket B",
+        "D": "3 paket C",
+        "E": "1 paket C, 2 paket B, dan 1 paket A"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban A. 6 paket A Pilihan Jumlah Buku Total Biaya A 6 × 5 = 30 buku Rp180.000 B 3 × 8 = 24 buku Rp132.000 C (2 × 12) + 8 = 32 buku Rp164.000 D 3 × 12 = 36 buku Rp180.000 E 12 + (2 × 8) + 5 = 33 buku Rp178.000 Tips : Eliminasi jumlah buku yang tidak sesuai dengan ketentuan (harus maksimal 30), kemudian kata kunci : agar memperoleh buku sebanyak namun tidak melebihi anggaran. Jadi jawabanya A. dengan total buku 30 dengan harga tidak melebihi anggaran",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-005",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia seminar membutuhkan 100 kotak makanan. Tersedia tiga pilihan paket berikut: Jenis Paket Jumlah Kotak Harga per Paket Paket A 20 kotak Rp400.000 Paket B 25 kotak Rp450.000 Paket C 50 kotak Rp800.000 Panitia harus membeli minimal 100 kotak makanan dengan biaya paling murah. Pilihan yang tepat adalah ....",
+      "pilihan": {
+        "A": "5 paket A",
+        "B": "4 paket B",
+        "C": "3 paket A dan 2 paket B",
+        "D": "1 paket C dan 2 paket B",
+        "E": "2 paket C"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban E. 2 Paket C Pilihan Jumlah Kotak Total Biaya A 100 Rp2.000.000 B 100 Rp1.800.000 C 110 Rp2.100.000 D 100 Rp1.700.000 E 100 Rp1.600.000 Jadi, 2 paket C memenuhi kebutuhan 100 kotak dengan biaya paling murah, yaitu Rp1.600.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-006",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia kegiatan sekolah membutuhkan 60 kursi. Sebuah tempat penyewaan menyediakan paket berikut: Jenis Paket Jumlah Kursi Harga Sewa Paket A 10 kursi Rp50.000 Paket B 20 kursi Rp80.000 Paket C 30 kursi Rp150.000 Panitia ingin menyewa minimal 60 kursi dengan biaya paling murah. Pilihan yang tepat adalah ....",
+      "pilihan": {
+        "A": "6 paket A",
+        "B": "3 paket B",
+        "C": "2 paket C",
+        "D": "1 paket C, 1 paket B, dan 1 paket A",
+        "E": "2 paket B dan 2 paket A"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban B. 3 Paket B Pilihan Jumlah Kursi Total Biaya A 6 × 10 = 60 Rp300.000 B 3 × 20 = 60 Rp240.000 C 2 × 30 = 60 Rp300.000 D 30 + 20 + 10 = 60 Rp280.000 E (2 × 20) + (2 × 10) = 60 Rp260.000 Jadi, 3 paket B memenuhi kebutuhan 60 kursi dengan biaya paling murah, yaitu Rp240.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-007",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah sekolah membutuhkan 80 botol air mineral untuk kegiatan olahraga. Toko menyediakan tiga jenis paket berikut: Jenis Paket Jumlah Botol Harga per Paket Paket A 10 botol Rp30.000 Paket B 20 botol Rp50.000 Paket C 40 botol Rp90.000 Sekolah ingin membeli minimal 80 botol dengan biaya paling murah. Pilihan yang tepat adalah ....",
+      "pilihan": {
+        "A": "5 paket A",
+        "B": "4 paket B",
+        "C": "1 paket C dan 1 paket B",
+        "D": "2 paket C",
+        "E": "2 paket B dan 4 paket A"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban D. 2 paket C Pilihan Jumlah Botol Total Biaya A 5 × 10 = 50 Rp150.000 B 4 × 20 = 80 Rp200.000 C 40 + 20 = 60 Rp140.000 D 2 × 40 = 80 Rp180.000 E (2 × 20) + (4 × 10) = 80 Rp220.000 Jadi, 2 paket C memenuhi kebutuhan 80 botol dengan biaya paling murah, yaitu Rp180.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-008",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah toko memberikan diskon untuk tiga jenis tas berikut: Jenis Tas Harga Awal Diskon Tas A Rp200.000 20% Tas B Rp180.000 10% Tas C Rp250.000 40% Rina ingin membeli satu tas dengan harga paling murah setelah diskon. Tas yang harus dipilih Rina adalah ....",
+      "pilihan": {
+        "A": "Tas A, seharga Rp160.000",
+        "B": "Tas B, seharga Rp162.000",
+        "C": "Tas C, seharga Rp150.000",
+        "D": "Tas A, seharga Rp180.000",
+        "E": "Tas C, seharga Rp200.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban C. Tas C, seharga Rp150.000 Jenis Tas Besar Diskon Harga Setelah Diskon Tas A 20% × Rp200.000 = Rp40.000 Rp160.000 Tas B 10% × Rp180.000 = Rp18.000 Rp162.000 Tas C 40% × Rp250.000 = Rp100.000 Rp150.000 Jadi, Rina memilih Tas C karena harganya setelah diskon paling murah, yaitu Rp150.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-009",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Dina ingin membeli sebuah buku yang dijual di tiga toko. Harga buku dan ongkos kirimnya sebagai berikut: Toko Harga Buku Ongkos Kirim Toko A Rp75.000 Rp10.000 Toko B Rp85.000 Gratis Toko C Rp70.000 Rp10.000 Jika Dina ingin membeli buku dengan total biaya paling murah, pilihan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Toko A dengan total biaya Rp75.000",
+        "B": "Toko B dengan total biaya Rp80.000",
+        "C": "Toko C dengan total biaya Rp90.000",
+        "D": "Toko A dengan total biaya Rp85.000",
+        "E": "Toko C dengan total biaya Rp80.000"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Toko C dengan total biaya Rp80.000 Pembahasan: Total biaya = harga buku + ongkos kirim. Toko Perhitungan Total Biaya Toko A Rp75.000 + Rp10.000 Rp85.000 Toko B Rp85.000 + Rp0 Rp85.000 Toko C Rp70.000 + Rp10.000 Rp80.000 Jadi, Dina memilih Toko C karena total biayanya paling murah, yaitu Rp80.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-010",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia perkemahan membutuhkan tenda untuk menampung 120 peserta. Tersedia tiga jenis tenda dengan kapasitas dan harga sewa berikut: Jenis Tenda Kapasitas Harga Sewa Tenda A 10 orang Rp100.000 Tenda B 20 orang Rp150.000 Tenda C 30 orang Rp250.000 Ketentuan: 1) Seluruh peserta harus mendapat tempat di dalam tenda. 2) Jumlah peserta dalam setiap tenda tidak boleh melebihi kapasitasnya. 3) Panitia memilih susunan tenda dengan biaya sewa paling rendah. Susunan tenda yang tepat adalah ....",
+      "pilihan": {
+        "A": "12 tenda A",
+        "B": "4 tenda C",
+        "C": "3 tenda C dan 2 tenda A",
+        "D": "2 tenda C dan 2 tenda B",
+        "E": "6 tenda B"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. 6 tenda B Pembahasan: Pilihan Total Kapasitas Total Biaya A 12 × 10 = 120 orang Rp1.200.000 B 4 × 30 = 120 orang Rp1.000.000 C (3 × 30) + (2 × 10) = 110 orang Rp950.000 D (2 × 30) + (2 × 20) = 100 orang Rp800.000 E 6 × 20 = 120 orang Rp900.000 Jadi, 6 tenda B dapat menampung seluruh 120 peserta dengan biaya paling rendah, yaitu Rp900.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-011",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia kegiatan sekolah memiliki anggaran Rp220.000 untuk membeli alat tulis. Sebuah toko menyediakan tiga pilihan paket berikut: Jenis Paket Jumlah Alat Tulis Harga per Paket Paket A 6 buah Rp36.000 Paket B 10 buah Rp55.000 Paket C 14 buah Rp76.000 Ketentuan: • Pembelian harus dalam bentuk paket utuh. • Jumlah maksimal alat tulis adalah 40 buah. • Total biaya tidak boleh melebihi anggaran. Agar memperoleh alat tulis sebanyak mungkin sesuai dengan ketentuan, susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "6 paket A",
+        "B": "4 paket B",
+        "C": "2 paket C dan 1 paket B",
+        "D": "3 paket C",
+        "E": "1 paket C, 2 paket B, dan 1 paket A"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban B. 4 paket B Pembahasan: Opsi Jumlah Alat Tulis Total Biaya A 36 buah Rp216.000 B 40 buah Rp220.000 C 38 buah Rp186.000 D 42 buah Rp228.000 E 40 buah Rp222.000 Tips: Eliminasi jumlah alat tulis yang melebihi batas maksimal 40 buah, yaitu opsi D. Kemudian periksa opsi yang berjumlah 40 buah. Opsi E melebihi anggaran, sedangkan opsi B tepat 40 buah dengan biaya Rp220.000, sehingga menjadi pilihan yang paling sesuai dengan seluruh ketentuan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          44
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-012",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah sekolah akan mengadakan kegiatan pelatihan yang membutuhkan minimal 120 kursi. Terdapat tiga penyedia jasa penyewaan kursi dengan rincian berikut. Jenis Paket Jumlah Kursi Harga per Paket Paket A 20 kursi Rp300.000 Paket B 30 kursi Rp420.000 Paket C 40 kursi Rp520.000 Panitia ingin menyewa minimal 120 kursi dengan total biaya paling rendah. Kombinasi paket yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "6 paket A",
+        "B": "4 paket B",
+        "C": "3 paket C",
+        "D": "2 paket A dan 2 paket C",
+        "E": "2 paket B dan 2 paket C"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 3 paket C Pembahasan: Pilihan Total Kursi Total Biaya A 120 Rp1.800.000 B 120 Rp1.680.000 C 120 Rp1.560.000 D 120 Rp1.640.000 E 140 Rp1.880.000 Jadi, pilihan paling hemat adalah 3 paket C dengan total biaya Rp1.560.000 untuk 120 kursi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          44
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-013",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah toko elektronik memberikan potongan harga berdasarkan metode pembayaran yang digunakan. Berikut ketentuannya. Metode Pembayaran Diskon Biaya Administrasi Transfer Bank 10% Rp5.000 Dompet Digital 15% Rp20.000 Kartu Debit 12% Rp10.000 Tunai 8% Gratis Seorang pelanggan ingin membeli sebuah printer seharga Rp2.000.000 dan memiliki voucher tambahan senilai Rp50.000 yang hanya dapat digunakan untuk pembayaran melalui transfer bank. Jika diskon dihitung dari harga awal, kemudian dikurangi voucher dan ditambahkan biaya administrasi, metode pembayaran manakah yang menghasilkan total pembayaran paling murah?",
+      "pilihan": {
+        "A": "Transfer bank",
+        "B": "Dompet digital",
+        "C": "Kartu debit",
+        "D": "Tunai",
+        "E": "Semua metode menghasilkan biaya yang sama"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kunci Jawaban: B. Dompet Digital Pembahasan: Metode Perhitungan Total Bayar Transfer Bank 2.000.000 − 200.000 − 50.000 + 5.000 Rp1.755.000 Dompet Digital 2.000.000 − 300.000 + 20.000 Rp1.720.000 Kartu Debit 2.000.000 − 240.000 + 10.000 Rp1.770.000 Tunai 2.000.000 − 160.000 Rp1.840.000 Kesimpulan: Metode pembayaran paling hemat adalah dompet digital, dengan total pembayaran Rp1.720.000. Untuk Opsi E. Semua metode menghasilkan biaya yang sama merupakan pilihan pengecoh dalam soal. Artinya, peserta harus memeriksa apakah keempat metode pembayaran menghasilkan total biaya yang sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-014",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah perusahaan akan mengadakan kegiatan pelatihan yang diikuti oleh 240 karyawan. Panitia menyediakan tiga pilihan kendaraan untuk mengangkut seluruh peserta dengan rincian sebagai berikut. Jenis Kendaraan Kapasitas Biaya Sewa Bus A 30 orang Rp1.200.000 Bus B 40 orang Rp1.500.000 Bus C 60 orang Rp2.100.000 Pernyataan: • Jumlah peserta pelatihan sebanyak 240 orang. • Seluruh peserta harus mendapatkan tempat duduk. • Perusahaan ingin mengeluarkan biaya sewa paling rendah. Kombinasi kendaraan yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "8 bus A",
+        "B": "6 bus B",
+        "C": "4 bus C",
+        "D": "2 bus C dan 3 bus B",
+        "E": "3 bus C dan 2 bus A"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 4 Bus C Pilihan Total Kapasitas Total Biaya A 240 orang Rp9.600.000 B 240 orang Rp9.000.000 C 240 orang Rp8.400.000 D 240 orang Rp8.700.000 E 240 orang Rp8.700.000 Kesimpulan: Berdasarkan perhitungan, pilihan C memiliki biaya sewa paling rendah, yaitu Rp8.400.000. Dengan menyewa 4 bus C, seluruh 240 peserta mendapatkan tempat duduk tanpa ada kapasitas yang terbuang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          45
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-015",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah sekolah akan mengadakan kegiatan wisata yang diikuti oleh 100 siswa. Panitia menyediakan tiga pilihan kendaraan dengan rincian berikut. Jenis Bus Kapasitas Biaya Sewa Bus A 20 orang Rp600.000 Bus B 30 orang Rp600.000 Bus C 40 orang Rp700.000 Pernyataan: • Jumlah peserta harus sebanyak 100 siswa. • Seluruh siswa harus mendapatkan tempat duduk. • Sekolah ingin mengeluarkan biaya sewa paling rendah. Kombinasi bus yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "5 bus A",
+        "B": "4 bus B",
+        "C": "3 bus C",
+        "D": "2 bus C dan 1 bus A",
+        "E": "1 bus C dan 2 bus B"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 1 bus C dan 2 bus B Pilihan Kapasitas Total Biaya A 100 orang Rp3.000.000 B 120 orang Rp2.400.000 C 120 orang Rp1.800.000 D 100 orang Rp2.000.000 E 100 orang Rp1.900.000 Kesimpulan: Kombinasi paling hemat adalah 1 Bus C dan 2 Bus B dengan total biaya Rp1.900.000 untuk 100 siswa. Opsi C memiliki harga hemat tetapi tidak memenuhi syarat 100 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          45
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-016",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah toko perlengkapan komputer memberikan potongan harga berdasarkan metode pembayaran yang digunakan. Berikut ketentuannya. Metode Pembayaran Diskon Biaya Administrasi Transfer Bank 15% Rp10.000 Dompet Digital 20% Rp30.000 Kartu Debit 10% Rp5.000 Tunai 12% Gratis • Seorang pelanggan ingin membeli sebuah laptop seharga Rp4.000.000 dan memiliki voucher tambahan senilai Rp100.000 yang hanya dapat digunakan untuk pembayaran melalui transfer bank. • Jika diskon dihitung dari harga awal, kemudian dikurangi voucher (jika berlaku) dan ditambahkan biaya administrasi Metode pembayaran manakah yang menghasilkan total pembayaran paling murah?",
+      "pilihan": {
+        "A": "Transfer bank",
+        "B": "Dompet digital",
+        "C": "Kartu debit",
+        "D": "Tunai",
+        "E": "Transfer bank dan dompet digital menghasilkan biaya yang sama"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kunci Jawaban: B. Dompet Digital Pembahasan: Metode Perhitungan Total Bayar Transfer Bank 4.000.000 − 600.000 − 100.000 + 10.000 Rp3.310.000 Dompet Digital 4.000.000 − 800.000 + 30.000 Rp3.230.000 Kartu Debit 4.000.000 − 400.000 + 5.000 Rp3.605.000 Tunai 4.000.000 − 480.000 Rp3.520.000 Kesimpulan: Metode pembayaran paling hemat adalah dompet digital, dengan total pembayaran Rp3.230.000. Meskipun memiliki biaya administrasi lebih tinggi, diskon 20% memberikan potongan harga terbesar sehingga total pembayaran menjadi paling rendah. Opsi E merupakan pilihan pengecoh karena transfer bank dan dompet digital menghasilkan total pembayaran yang berbeda.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          46
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-017",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Pada suatu kegiatan kunjungan industri, panitia menyediakan beberapa pilihan paket transportasi. Setiap paket memiliki kapasitas penumpang dan biaya sewa yang berbeda seperti ditunjukkan pada tabel berikut. Paket Kapasitas Harga Paket A 20 orang Rp1.000.000 Paket B 40 orang Rp1.600.000 Paket C 60 orang Rp2.100.000 Pernyataan: • Minimal terdapat 120 peserta yang harus diangkut. • Seluruh peserta harus mendapatkan tempat duduk. • Panitia ingin memilih kombinasi paket dengan biaya paling hemat. Berdasarkan informasi tersebut, kombinasi paket yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "6 paket A",
+        "B": "3 paket B",
+        "C": "2 paket A dan 2 paket B",
+        "D": "2 paket C",
+        "E": "1 paket A, 1 paket B, dan 1 paket C"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 2 Paket C Opsi Jumlah Penumpang Total Biaya A 120 orang Rp6.000.000 B 120 orang Rp4.800.000 C 120 orang Rp5.200.000 D 120 orang Rp4.200.000 E 120 orang Rp4.700.000 Opsi D memiliki biaya paling rendah, yaitu Rp4.200.000, dengan kapasitas tepat 120 orang sehingga menjadi pilihan yang paling hemat dan sesuai dengan seluruh ketentuan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          46
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-018",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia kegiatan sosial memiliki anggaran Rp300.000 untuk membeli paket sembako. Sebuah toko menyediakan tiga pilihan paket berikut: Jenis Paket Jumlah Sembako Harga per Paket Paket A 5 buah Rp30.000 Paket B 10 buah Rp55.000 Paket C 15 buah Rp75.000 Ketentuan: • Pembelian harus dalam bentuk paket utuh. • Jumlah maksimal sembako adalah 60 buah. • Total biaya tidak boleh melebihi anggaran. Agar memperoleh jumlah sembako sebanyak mungkin sesuai dengan ketentuan, susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "4 paket C",
+        "B": "10 paket A",
+        "C": "5 paket B",
+        "D": "3 paket C dan 1 paket B",
+        "E": "2 paket C, 2 paket B, dan 1 paket A"
+      },
+      "jawaban": "A",
+      "pembahasan": "Kunci Jawaban: A. 4 Paket C Opsi Jumlah Sembako Total Biaya A 60 buah Rp300.000 B 50 buah Rp300.000 C 50 buah Rp275.000 D 55 buah Rp280.000 E 55 buah Rp290.000 Tips: Periksa terlebih dahulu jumlah sembako pada setiap opsi dan pastikan tidak melebihi batas maksimal 60 buah. Kemudian, periksa total biaya agar tidak melebihi anggaran Rp300.000. Opsi D menghasilkan jumlah sembako terbanyak, yaitu 60 buah, dengan biaya tepat Rp300.000 sehingga menjadi pilihan yang paling sesuai dengan seluruh ketentuan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-019",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah toko perlengkapan kantor menawarkan berbagai promo pembelian berdasarkan jenis keanggotaan pelanggan. Setiap jenis keanggotaan memiliki potongan harga dan biaya layanan yang berbeda seperti ditunjukkan pada tabel berikut. Jenis Keanggotaan Diskon Biaya Layanan Reguler 10% Rp5.000 Silver 20% Rp15.000 Gold 15% Rp20.000 Platinum 12% Gratis Seorang pelanggan ingin membeli perlengkapan kantor dengan total harga Rp1.000.000. Pelanggan juga memiliki voucher tambahan sebesar Rp50.000 yang hanya berlaku untuk keanggotaan Gold. Jika diskon dihitung dari harga awal, kemudian dikurangi voucher yang berlaku dan ditambahkan biaya layanan, jenis keanggotaan manakah yang menghasilkan total pembayaran paling murah?",
+      "pilihan": {
+        "A": "Reguler",
+        "B": "Silver",
+        "C": "Gold",
+        "D": "Platinum",
+        "E": "Silver dan Gold menghasilkan biaya yang sama"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Silver Jenis Keanggotaan Perhitungan Total Bayar Reguler 1.000.000 − 100.000 + 5.000 Rp905.000 Silver 1.000.000 − 200.000 + 15.000 Rp815.000 Gold 1.000.000 − 150.000 − 50.000 + 20.000 Rp820.000 Platinum 1.000.000 − 120.000 Rp880.000 Tips: Bandingkan total pembayaran setelah memperhitungkan diskon, voucher, dan biaya layanan. Meskipun Gold memiliki voucher tambahan, total pembayarannya tetap lebih tinggi daripada Silver. Dengan demikian, pilihan paling hemat adalah B. Silver, yaitu Rp815.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          47
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-020",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah perusahaan percetakan menawarkan empat pilihan layanan pencetakan buku dengan ketentuan harga dan potongan biaya yang berbeda seperti ditunjukkan pada tabel berikut. Jenis Layanan Diskon Biaya Tambahan Cetak Standar 10% Rp10.000 Cetak Kilat 15% Rp30.000 Cetak Premium 20% Rp80.000 Cetak Ekonomis 12% Gratis Seorang pelanggan ingin mencetak sejumlah buku dengan total harga awal Rp1.000.000. Percetakan juga memberikan voucher tambahan sebesar Rp50.000 yang hanya berlaku untuk layanan Cetak Kilat dan Cetak Premium. Jika diskon dihitung dari harga awal, kemudian dikurangi voucher yang berlaku dan ditambahkan biaya tambahan, layanan manakah yang menghasilkan total pembayaran paling murah?",
+      "pilihan": {
+        "A": "Cetak Standar",
+        "B": "Cetak Kilat",
+        "C": "Cetak Premium",
+        "D": "Cetak Ekonomis",
+        "E": "Cetak Kilat dan Cetak Premium menghasilkan biaya yang sama"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Cetak Kilat dan Cetak Premium Jenis Layanan Perhitungan Total Bayar Cetak Standar 1.000.000 − 100.000 + 10.000 Rp910.000 Cetak Kilat 1.000.000 − 150.000 − 50.000 + 30.000 Rp830.000 Cetak Premium 1.000.000 − 200.000 − 50.000 + 80.000 Rp830.000 Cetak Ekonomis 1.000.000 − 120.000 Rp880.000 Tips: Hitung total pembayaran masing-masing layanan setelah memperhitungkan diskon, voucher, dan biaya tambahan. Cetak Kilat dan Cetak Premium sama-sama menghasilkan biaya paling rendah, yaitu Rp830.000. Meskipun diskon Cetak Premium lebih besar, biaya tambahannya juga lebih tinggi sehingga total pembayaran kedua layanan menjadi sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          47
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-021",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia perkemahan membutuhkan tenda untuk menampung 100 peserta. Berikut pilihan tenda yang tersedia: Jenis tenda Kapasitas Harga sewa per unit Tenda A 10 orang Rp100.000 Tenda B 20 orang Rp150.000 Tenda C 30 orang Rp260.000 Seluruh peserta harus tertampung tanpa melebihi kapasitas, dengan biaya sewa paling murah. Susunan tenda yang tepat adalah ....",
+      "pilihan": {
+        "A": "10 tenda A",
+        "B": "2 tenda B dan 2 tenda C",
+        "C": "5 tenda B",
+        "D": "1 tenda A, 3 tenda B, dan 1 tenda C",
+        "E": "2 tenda A dan 4 tenda B"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 5 tenda B Pilihan Susunan tenda Kapasitas Total biaya A 10 tenda A 100 orang Rp1.000.000 B 2 tenda B dan 2 tenda C 100 orang Rp820.000 C 5 tenda B 100 orang Rp750.000 D 1 tenda A, 3 tenda B, dan 1 tenda C 100 orang Rp810.000 Pilihan Susunan tenda Kapasitas Total biaya E 2 tenda A dan 4 tenda B 100 orang Rp800.000 Kesimpulan: Seluruh pilihan dapat menampung 100 peserta. Susunan paling hemat adalah 5 tenda B dengan total biaya Rp750.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-022",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia bakti sosial akan mengangkut 85 relawan dalam satu perjalanan. Berikut pilihan kendaraan yang tersedia: Jenis kendaraan Kapasitas Harga sewa per unit Kendaraan A 10 orang Rp800.000 Kendaraan B 25 orang Rp1.700.000 Kendaraan C 40 orang Rp3.000.000 Seluruh relawan harus terangkut tanpa melebihi kapasitas, dengan biaya sewa paling murah. Susunan kendaraan yang tepat adalah ....",
+      "pilihan": {
+        "A": "2 kendaraan C",
+        "B": "2 kendaraan A, 1 kendaraan B, dan 1 kendaraan C",
+        "C": "2 kendaraan B dan 1 kendaraan C",
+        "D": "1 kendaraan A dan 3 kendaraan B",
+        "E": "6 kendaraan A dan 1 kendaraan B"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 1 Kendaraan A dan 3 Kendaraan B Pilihan Susunan kendaraan Kapasitas Total biaya A 2 kendaraan C 80 orang Rp6.000.000 B 2 kendaraan A, 1 kendaraan B, dan 1 kendaraan C 85 orang Rp6.300.000 C 2 kendaraan B dan 1 kendaraan C 90 orang Rp6.400.000 D 1 kendaraan A dan 3 kendaraan B 85 orang Rp5.900.000 E 6 kendaraan A dan 1 kendaraan B 85 orang Rp6.500.000 Kesimpulan: Susunan paling hemat adalah 1 kendaraan A dan 3 kendaraan B dengan total biaya Rp5.900.000 untuk 85 relawan. Pilihan A tidak memenuhi kebutuhan karena hanya dapat mengangkut 80 orang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          48
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-023",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang perangkai bunga membutuhkan 85 tangkai mawar untuk membuat dekorasi. Berikut pilihan paket bunga yang tersedia: Jenis paket Jumlah bunga Harga per paket Paket A 10 tangkai Rp40.000 Paket B 25 tangkai Rp90.000 Paket C 40 tangkai Rp152.000 Jumlah bunga yang dibeli harus mencukupi kebutuhan, dengan biaya paling murah. Kombinasi paket yang tepat adalah ....",
+      "pilihan": {
+        "A": "2 paket C",
+        "B": "2 paket A, 1 paket B, dan 1 paket C",
+        "C": "1 paket A dan 3 paket B",
+        "D": "2 paket B dan 1 paket C",
+        "E": "6 paket A dan 1 paket B"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 1 paket A dan 3 paket B Kesimpulan: Kombinasi paling hemat adalah 1 paket A dan 3 paket B dengan total biaya Rp310.000 untuk memperoleh 85 tangkai bunga. Pilihan A tidak memenuhi kebutuhan karena hanya menghasilkan 80 tangkai bunga. Pilihan Susunan paket bunga Jumlah bunga Total biaya A 2 paket C 80 tangkai Rp304.000 B 2 paket A, 1 paket B, dan 1 paket C 85 tangkai Rp322.000 C 1 paket A dan 3 paket B 85 tangkai Rp310.000 D 2 paket B dan 1 paket C 90 tangkai Rp332.000 E 6 paket A dan 1 paket B 85 tangkai Rp330.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          48
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-024",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Pak Rudi membutuhkan 17 liter bensin untuk mengoperasikan mesin pemotong rumput. Sebuah kios menjual bensin dengan jenis yang sama dalam pilihan paket berikut Jenis paket Volume bensin Harga per paket Paket A 2 liter Rp26.000 Paket B 5 liter Rp60.000 Paket C 8 liter Rp104.000 Bensin hanya dijual dalam paket utuh. Agar kebutuhan bensin terpenuhi dengan biaya paling murah, kombinasi pembelian yang tepat adalah ....",
+      "pilihan": {
+        "A": "2 paket C",
+        "B": "2 paket A, 1 paket B, dan 1 paket C",
+        "C": "2 paket B dan 1 paket C",
+        "D": "6 paket A dan 1 paket B",
+        "E": "1 paket A dan 3 paket B"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. 1 paket A dan 3 paket B Kesimpulan: Kombinasi paling hemat adalah 1 paket A dan 3 paket B dengan total biaya Rp206.000 untuk memperoleh 17 liter bensin. Pilihan A tidak memenuhi kebutuhan karena hanya menghasilkan 16 liter bensin.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          49
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-025",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Pelatihan membutuhkan kamar untuk 95 peserta selama satu malam. Berikut pilihan kamar yang tersedia: Jenis paket Jumlah kotak kado Harga per paket Paket A 15 kotak Rp60.000 Paket B 30 kotak Rp110.000 Paket C 50 kotak Rp180.000 Seluruh peserta harus mendapat tempat menginap tanpa melebihi kapasitas, dengan biaya sewa paling murah. Susunan kamar yang tepat adalah ....",
+      "pilihan": {
+        "A": "3 paket B",
+        "B": "1 paket A, 1 paket B, dan 1 paket C",
+        "C": "2 paket C",
+        "D": "1 paket A dan 3 paket B",
+        "E": "3 paket A dan 1 paket C"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 1 paket A, 1 paket B, dan 1 paket C Kesimpulan: Kombinasi paling hemat adalah 1 paket A, 1 paket B, dan 1 paket C dengan total biaya Rp350.000. Pilihan A tidak memenuhi kebutuhan karena hanya menghasilkan 90 kotak kado.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          49
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-026",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor membutuhkan paling sedikit 26 buah tas seminar. Tiga toko memberikan penawaran berikut. Pembelian boleh melebihi kebutuhan. Toko Penawaran Toko Maju Harga Rp140.000 per buah, tetapi menjadi Rp130.000 per buah untuk pembelian minimal 12 buah. Toko Mitra Harga Rp145.000 per buah. Setiap membeli 4 buah mendapat 1 buah gratis, berlaku kelipatan. Toko Sejahtera Harga Rp150.000 per buah dengan diskon 25% untuk setiap pembelian. Biaya paling hemat untuk memenuhi kebutuhan tas seminar tersebut adalah ....",
+      "pilihan": {
+        "A": "Rp2.825.000",
+        "B": "Rp2.925.000",
+        "C": "Rp3.045.000",
+        "D": "Rp3.250.000",
+        "E": "Rp3.380.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: b. Rp2.925.000 Pembahasan: • Toko Maju: 26 × Rp130.000 = Rp3.380.000. • Toko Mitra: Membayar 21 tas mendapatkan bonus 5 tas, sehingga totalnya 26 tas. 21 × Rp145.000 = Rp3.045.000. Pilihan Susunan paket bensin Volume bensin Total biaya A 2 paket C 16 liter Rp208.000 B 2 paket A, 1 paket B, dan 1 paket C 17 liter Rp216.000 C 2 paket B dan 1 paket C 18 liter Rp224.000 D 6 paket A dan 1 paket B 17 liter Rp216.000 E 1 paket A dan 3 paket B 17 liter Rp206.000 Pilihan Susunan paket kotak kado Jumlah kotak kado Total biaya A 3 paket B 90 kotak Rp330.000 B 1 paket A, 1 paket B, dan 1 paket C 95 kotak Rp350.000 C 2 paket C 100 kotak Rp360.000 D 1 paket A dan 3 paket B 105 kotak Rp390.000 E 3 paket A dan 1 paket C 95 kotak Rp360.000 • Toko Sejahtera: Harga setelah diskon = 75% × Rp150.000 = Rp112.500. 26 × Rp112.500 = Rp2.925.000. Jadi, biaya paling hemat adalah Rp2.925.000 di Toko Sejahtera.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-027",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor membutuhkan paling sedikit 18 kotak tinta printer. Tiga toko memberikan penawaran berikut. Pembelian boleh melebihi kebutuhan. Toko Penawaran Toko Sumber Rezeki Harga Rp140.000 per kotak, dengan potongan total Rp160.000 jika nilai pembelian sebelum potongan minimal Rp2.000.000. Toko Mitra Harga Rp80.000 per kotak. Setiap membeli 3 kotak mendapat 1 kotak gratis, berlaku kelipatan. Toko Harapan Harga Rp125.000 per kotak, tetapi menjadi Rp110.000 per kotak untuk pembelian minimal 20 kotak. Selisih biaya minimum yang diperlukan di toko termahal dan toko termurah untuk memenuhi kebutuhan tersebut adalah ....",
+      "pilihan": {
+        "A": "Rp1.080.000",
+        "B": "Rp1.130.000",
+        "C": "Rp1.200.000",
+        "D": "Rp1.240.000",
+        "E": "Rp1.400.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: d. Rp1.240.000 Pembahasan: • Toko Sumber Rezeki: Nilai pembelian = 18 × Rp140.000 = Rp2.520.000, sehingga mendapat potongan. Biaya = Rp2.520.000 − Rp160.000 = Rp2.360.000. • Toko Mitra: Membayar 14 kotak mendapatkan bonus 4 kotak, sehingga totalnya 18 kotak. Biaya = 14 × Rp80.000 = Rp1.120.000. • Toko Harapan: Membeli 18 kotak = 18 × Rp125.000 = Rp2.250.000. Membeli 20 kotak = 20 × Rp110.000 = Rp2.200.000. Jadi, biaya minimumnya Rp2.200.000. Selisih biaya termahal dan termurah: = Rp2.360.000 − Rp1.120.000 = Rp1.240.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          27
+        ],
+        "explanationPages": [
+          50
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-028",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia acara membutuhkan paling sedikit 23 tangkai bunga untuk dekorasi. Tiga toko memberikan penawaran berikut. Pembelian boleh melebihi kebutuhan. Toko Penawaran Toko Melati Harga Rp21.000 per tangkai, tetapi menjadi Rp19.000 per tangkai untuk pembelian minimal 18 tangkai. Toko Mawar Harga Rp22.000 per tangkai. Setiap membeli 4 tangkai mendapat 1 tangkai gratis, berlaku kelipatan. Toko Anggrek Harga Rp24.000 per tangkai dengan diskon 25% untuk setiap pembelian. Biaya paling hemat untuk memenuhi kebutuhan bunga tersebut adalah ....",
+      "pilihan": {
+        "A": "Rp396.000",
+        "B": "Rp414.000",
+        "C": "Rp418.000",
+        "D": "Rp437.000",
+        "E": "Rp456.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: b. Rp414.000 Pembahasan: • Toko Melati: 23 × Rp19.000 = Rp437.000. • Toko Mawar: Membayar 19 tangkai mendapat bonus 4 tangkai, sehingga totalnya 23 tangkai. Biaya = 19 × Rp22.000 = Rp418.000. • Toko Anggrek: Harga setelah diskon = 75% × Rp24.000 = Rp18.000. Biaya = 23 × Rp18.000 = Rp414.000. Jadi, biaya paling hemat adalah Rp414.000 di Toko Anggrek.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          28
+        ],
+        "explanationPages": [
+          50
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-029",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pengusaha membutuhkan paling sedikit 30 paket kado untuk pelanggan. Tiga toko memberikan penawaran berikut. Pembelian boleh melebihi kebutuhan. Toko Penawaran Toko Pelangi Harga Rp60.000 per paket, tetapi menjadi Rp54.000 per paket untuk pembelian minimal 35 paket. Toko Ceria Harga Rp65.000 per paket. Setiap membeli 5 paket mendapat 1 paket gratis, berlaku kelipatan. Toko Bahagia Harga Rp70.000 per paket dengan diskon 25% untuk setiap pembelian. Biaya paling hemat untuk memenuhi kebutuhan paket kado tersebut adalah ....",
+      "pilihan": {
+        "A": "Rp1.575.000",
+        "B": "Rp1.620.000",
+        "C": "Rp1.674.000",
+        "D": "Rp1.627.500",
+        "E": "Rp1.690.000"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Rp1.575.000 Pembahasan: • Toko Pelangi: Membeli 30 paket = 30 × Rp60.000 = Rp1.800.000. • Toko Ceria: Membayar 25 paket mendapat bonus 5 paket, sehingga totalnya 30 paket. Biaya = 25 × Rp65.000 = Rp1.625.000. • Toko Bahagia: Harga setelah diskon = 75% × Rp70.000 = Rp52.500. Biaya = 30 × Rp52.500 = Rp1.575.000. Jadi, biaya paling hemat adalah Rp1.575.000 di Toko Bahagia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          29
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-030",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan bepergian dengan pesawat dari Makassar ke Jakarta. Tersedia 4 rute penerbangan berikut. Rute yang tidak tercantum tidak tersedia.Setiap kali transit, pegawai dikenai biaya tambahan Rp100.000. Pegawai tidak boleh melewati kota yang sama dua kali. Rute penerbangan Tarif Makassar – Denpasar Rp450.000 Denpasar – Jakarta Rp700.000 Makassar – Surabaya Rp550.000 Surabaya – Jakarta Rp650.000 Biaya perjalanan paling hemat dari Makassar ke Jakarta, termasuk biaya transit, adalah ....",
+      "pilihan": {
+        "A": "Rp1.150.000",
+        "B": "Rp1.200.000",
+        "C": "Rp1.250.000",
+        "D": "Rp1.300.000",
+        "E": "Rp1.350.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp1.250.000 Pembahasan: • Rute 1: Makassar → Denpasar → Jakarta Biaya = Rp450.000 + Rp700.000 + Rp100.000 = Rp1.250.000. • Rute 2: Makassar → Surabaya → Jakarta Biaya = Rp550.000 + Rp650.000 + Rp100.000 = Rp1.300.000. Jadi, perjalanan paling hemat melalui Denpasar, dengan total biaya Rp1.250.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          30
+        ],
+        "explanationPages": [
+          51
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-031",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang mahasiswa akan bepergian dengan kereta api dari Kota Aruna ke Kota Sentosa. Tersedia 4 rute perjalanan berikut. Setiap kali berganti kereta di kota transit, mahasiswa dikenai biaya tambahan Rp25.000. Rute kereta api Tarif Aruna – Bima Rp120.000 Bima – Sentosa Rp180.000 Aruna – Cakra Rp150.000 Cakra – Sentosa Rp135.000 Biaya perjalanan paling hemat dari Kota Aruna ke Kota Sentosa, termasuk biaya transit, adalah ....",
+      "pilihan": {
+        "A": "Rp285.000",
+        "B": "Rp300.000",
+        "C": "Rp310.000",
+        "D": "Rp325.000",
+        "E": "Rp335.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp310.000 Pembahasan: • Melalui Kota Bima: Rp120.000 + Rp180.000 + Rp25.000 = Rp325.000 • Melalui Kota Cakra: Rp150.000 + Rp135.000 + Rp25.000 = Rp310.000 Jadi, biaya paling hemat adalah Rp310.000, melalui Kota Cakra.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          31
+        ],
+        "explanationPages": [
+          51
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-032",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang wisatawan akan bepergian dengan bus dari Kota Puspa ke Kota Nusa. Tersedia 4 rute perjalanan berikut.Setiap kali berganti bus di kota transit, wisatawan dikenai biaya tambahan Rp15.000. Rute kereta api Tarif Aruna – Bima Rp120.000 Bima – Sentosa Rp180.000 Aruna – Cakra Rp150.000 Cakra – Sentosa Rp135.000 Biaya perjalanan paling hemat dari Kota Puspa ke Kota Nusa, termasuk biaya transit, adalah ....",
+      "pilihan": {
+        "A": "Rp210.000",
+        "B": "Rp215.000",
+        "C": "Rp220.000",
+        "D": "Rp225.000",
+        "E": "Rp240.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Rp225.000 Pembahasan: • Melalui Kota Rimba: Rp85.000 + Rp125.000 + Rp15.000 = Rp225.000 • Melalui Kota Tirta: Rp110.000 + Rp115.000 + Rp15.000 = Rp240.000 Jadi, biaya paling hemat adalah Rp225.000, melalui Kota Rimba.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          32
+        ],
+        "explanationPages": [
+          51
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-033",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang mahasiswa akan bepergian dengan kereta api dari Kota Aruna ke Kota Sentosa. Tersedia 5 rute berikut. Setiap kali berganti kereta di kota transit, mahasiswa dikenai biaya tambahan Rp25.000. Rute kereta api Tarif Aruna → Bima Rp100.000 Bima → Sentosa Rp230.000 Aruna → Cakra Rp180.000 Cakra → Sentosa Rp140.000 Bima → Cakra Rp30.000 Biaya perjalanan paling hemat dari Kota Aruna ke Kota Sentosa, termasuk biaya transit, adalah ....",
+      "pilihan": {
+        "A": "Rp270.000",
+        "B": "Rp295.000",
+        "C": "Rp320.000",
+        "D": "Rp345.000",
+        "E": "Rp355.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp320.000 Pembahasan: • Aruna → Bima → Sentosa, dengan 1 kali transit: Rp100.000 + Rp230.000 + Rp25.000 = Rp355.000 • Aruna → Cakra → Sentosa, dengan 1 kali transit: Rp180.000 + Rp140.000 + Rp25.000 = Rp345.000 • Aruna → Bima → Cakra → Sentosa, dengan 2 kali transit: Rp100.000 + Rp30.000 + Rp140.000 + (2 × Rp25.000) = Rp320.000 Jadi, biaya paling hemat adalah Rp320.000, dengan 2 kali transit di Kota Bima dan Kota Cakra.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          33
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-034",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pedagang akan bepergian dengan kapal dari Pulau Karang ke Pulau Mutiara. Tersedia 5 rute berikut. Rute hanya berlaku sesuai arah yang tercantum. Setiap kali berganti kapal di pulau transit, pedagang dikenai biaya tambahan Rp40.000. Pedagang tidak boleh melewati pulau yang sama dua kali. Rute kapal Tarif Karang → Cemara Rp120.000 Cemara → Mutiara Rp280.000 Karang → Kelapa Rp210.000 Kelapa → Mutiara Rp150.000 Cemara → Kelapa Rp30.000 Biaya perjalanan paling hemat dari Pulau Karang ke Pulau Mutiara, termasuk biaya transit, adalah ....",
+      "pilihan": {
+        "A": "Rp300.000",
+        "B": "Rp340.000",
+        "C": "Rp360.000",
+        "D": "Rp380.000",
+        "E": "Rp400.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Rp380.000 Pembahasan: • Karang → Cemara → Mutiara, dengan 1 kali transit: Rp120.000 + Rp280.000 + Rp40.000 = Rp440.000 • Karang → Kelapa → Mutiara, dengan 1 kali transit: Rp210.000 + Rp150.000 + Rp40.000 = Rp400.000 • Karang → Cemara → Kelapa → Mutiara, dengan 2 kali transit: Rp120.000 + Rp30.000 + Rp150.000 + (2 × Rp40.000) = Rp380.000 Jadi, biaya paling hemat adalah Rp380.000, dengan 2 kali transit di Pulau Cemara dan Pulau Kelapa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          34
+        ],
+        "explanationPages": [
+          52
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-035",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan bepergian dengan bus dari Kota Angkasa ke Kota Bahari. Tersedia 5 rute berikut. Rute hanya berlaku sesuai arah yang tercantum. Setiap kali berganti bus di kota transit, pegawai dikenai biaya tambahan Rp20.000. Rute bus Tarif Angkasa → Melati Rp90.000 Melati → Bahari Rp220.000 Angkasa → Kenanga Rp170.000 Kenanga → Bahari Rp120.000 Melati → Kenanga Rp35.000 Biaya perjalanan paling hemat dari Kota Angkasa ke Kota Bahari, termasuk biaya transit, adalah ....",
+      "pilihan": {
+        "A": "Rp245.000",
+        "B": "Rp265.000",
+        "C": "Rp285.000",
+        "D": "Rp310.000",
+        "E": "Rp330.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp285.000 Pembahasan: • Angkasa → Melati → Bahari, dengan 1 kali transit: Rp90.000 + Rp220.000 + Rp20.000 = Rp330.000 • Angkasa → Kenanga → Bahari, dengan 1 kali transit: Rp170.000 + Rp120.000 + Rp20.000 = Rp310.000 • Angkasa → Melati → Kenanga → Bahari, dengan 2 kali transit: Rp90.000 + Rp35.000 + Rp120.000 + (2 × Rp20.000) = Rp285.000 Jadi, biaya paling hemat adalah Rp285.000, dengan 2 kali transit di Kota Melati dan Kota Kenanga.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          35
+        ],
+        "explanationPages": [
+          52
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-036",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah laundry menawarkan tiga paket dengan biaya tetap per bulan ditambah biaya per kilogram seperti pada tabel berikut. Seorang pelanggan mencuci 18 kg pakaian dalam sebulan. Paket Biaya tetap Biaya Per KG Paket Hemat Rp0 Rp9.000 Paket Reguler Rp30.000 Rp6.000 Paket Premium Rp65.000 Rp4.000 Biaya terendah yang harus dibayar pelanggan tersebut dalam sebulan adalah ....",
+      "pilihan": {
+        "A": "Rp108.000",
+        "B": "Rp132.000",
+        "C": "Rp137.000",
+        "D": "Rp138.000",
+        "E": "Rp162.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp137.000 Pembahasan: • Paket Hemat: Rp0 + (18 × Rp9.000) = Rp162.000 • Paket Reguler: Rp30.000 + (18 × Rp6.000) = Rp138.000 • Paket Premium: Rp65.000 + (18 × Rp4.000) = Rp137.000 Jadi, biaya terendah adalah Rp137.000, menggunakan Paket Premium.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          36
+        ],
+        "explanationPages": [
+          52
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-037",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah komunitas akan menyewa 8 tenda selama satu malam. Tiga penyedia menawarkan biaya pengantaran tetap dan biaya sewa per tenda sebagai berikut. Penyedia Biaya pengantaran Biaya sewa per tenda Rimba Camp Rp40.000 Rp55.000 Alam Terbuka Rp75.000 Rp48.000 Puncak Adventure Rp110.000 Rp45.000 Total biaya paling rendah untuk menyewa seluruh tenda, termasuk pengantaran, adalah ....",
+      "pilihan": {
+        "A": "Rp384.000",
+        "B": "Rp440.000",
+        "C": "Rp459.000",
+        "D": "Rp470.000",
+        "E": "Rp480.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp459.000 Pembahasan: • Rimba Camp: Rp40.000 + (8 × Rp55.000) = Rp480.000 • Alam Terbuka: Rp75.000 + (8 × Rp48.000) = Rp459.000 • Puncak Adventure: Rp110.000 + (8 × Rp45.000) = Rp470.000 Jadi, biaya paling rendah adalah Rp459.000, dengan menyewa di Alam Terbuka.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          37
+        ],
+        "explanationPages": [
+          53
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-038",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia pelatihan akan memesan 35 kotak makanan dari salah satu jasa katering. Setiap katering mengenakan biaya pengiriman tetap dan harga per kotak sebagai berikut. Katering Biaya pengiriman Harga per kotak Dapur Sari Rp25.000 Rp28.000 Selera Nusantara Rp60.000 Rp26.000 Rasa Ibu Rp100.000 Rp25.000 Total biaya paling rendah untuk memesan seluruh makanan, termasuk pengiriman, adalah ....",
+      "pilihan": {
+        "A": "Rp910.000",
+        "B": "Rp935.000",
+        "C": "Rp960.000",
+        "D": "Rp970.000",
+        "E": "Rp975.000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Rp970.000 Pembahasan: • Dapur Sari: Rp25.000 + (35 × Rp28.000) = Rp1.005.000 • Selera Nusantara: Rp60.000 + (35 × Rp26.000) = Rp970.000 • Rasa Ibu: Rp100.000 + (35 × Rp25.000) = Rp975.000 Jadi, biaya paling rendah adalah Rp970.000, dengan memesan di Selera Nusantara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          38
+        ],
+        "explanationPages": [
+          53
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-039",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pemilik rumah ingin membersihkan 6 unit AC. Tiga penyedia jasa mengenakan biaya kedatangan tetap dan biaya pembersihan per unit sebagai berikut. Penyedia jasa Biaya kedatangan Biaya per unit Jasa A Rp30.000 Rp75.000 Jasa B Rp90.000 Rp60.000 Jasa C Rp150.000 Rp40.000 Total biaya paling rendah untuk membersihkan seluruh AC, termasuk biaya kedatangan, adalah ....",
+      "pilihan": {
+        "A": "Rp360.000",
+        "B": "Rp390.000",
+        "C": "Rp450.000",
+        "D": "Rp455.000",
+        "E": "Rp480.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Rp390.000 Pembahasan: • Jasa A: Rp30.000 + (6 × Rp75.000) = Rp480.000 • Jasa B: Rp90.000 + (6 × Rp60.000) = Rp450.000 • Jasa C: Rp150.000 + (6 × Rp40.000) = Rp390.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          39
+        ],
+        "explanationPages": [
+          53
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "yudi-tiu-optimasi-biaya-040",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia perpisahan sekolah memiliki anggaran Rp200.000 untuk membeli bunga hias. Sebuah toko menyediakan tiga pilihan paket berikut: Jenis paket Jumlah bunga Harga per paket Paket A 6 tangkai Rp36.000 Paket B 10 tangkai Rp55.000 Paket C 15 tangkai Rp75.000 Ketentuan: • Pembelian harus dalam bentuk paket utuh. • Jumlah bunga yang dibeli maksimal 35 tangkai. • Total biaya tidak boleh melebihi anggaran. Agar memperoleh bunga sebanyak mungkin sesuai dengan ketentuan, susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "5 paket A",
+        "B": "3 paket B",
+        "C": "2 paket C",
+        "D": "1 paket C dan 2 paket B",
+        "E": "2 paket C dan 1 paket A"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 1 paket C dan 2 paket B Pembahasan: Opsi Jumlah bunga Total biaya A 5 × 6 = 30 tangkai Rp180.000 B 3 × 10 = 30 tangkai Rp165.000 C 2 × 15 = 30 tangkai Rp150.000 D 15 + (2 × 10) = 35 tangkai Rp185.000 E (2 × 15) + 6 = 36 tangkai Rp186.000 Tips: Eliminasi jumlah bunga yang melebihi batas 35 tangkai atau biaya yang melebihi Rp200.000. Kemudian pilih jumlah bunga terbanyak yang memenuhi ketentuan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
+        "questionPages": [
+          40
+        ],
+        "explanationPages": [
+          54
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ]
+}

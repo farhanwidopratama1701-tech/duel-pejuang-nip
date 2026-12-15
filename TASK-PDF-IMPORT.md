@@ -120,6 +120,21 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-penalaran-induktif.json`. Koleksi CPNS by Yudi sekarang mencakup 285 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, dan 65 TIU Penalaran Induktif. Model Baru berisi 190 soal dan Model Lama 95 soal. Bank seed menjadi 5.304 soal dengan kategori TWK 1.435, TIU 1.834, dan TKP 2.035.
 
+## Status Batch TIU Optimasi Biaya
+
+- [x] Ekstrak 40 soal dari PDF `7 - OPTIMASI BIAYA.pdf` beserta kunci, pembahasan, dan halaman sumber.
+- [x] Bersihkan running header/footer PDF yang sempat terbaca sebagai bagian opsi.
+- [x] Periksa 3 kandidat kemiripan dalam batch; variasi angka/konteks berbeda sehingga bukan duplikat persis.
+- [x] Masukkan 39 soal yang konsisten dengan isi sumber ke Model Baru dan bangun ulang 17 shard.
+- [x] Keluarkan soal nomor 32 dari bank aktif: tabel rute pada PDF mengulang data soal 31, sedangkan pembahasannya memakai tarif/rute berbeda yang tidak tercantum di tabel. Simpan ekstraksi aslinya di staging untuk koreksi sumber.
+- [x] Jalankan validator strict, tes fokus data/katalog, dan ESLint pada berkas TypeScript terkait.
+- [ ] Verifikasi deployment live dan pencarian/filter koleksi Model Baru di desktop/mobile.
+- [ ] E2E alur Ruang Belajar penuh masih gagal kemudian saat memuat shard PPPK Teknis Pendidikan; tes fokus Yudi lulus.
+- [ ] TypeScript/build terhalang error `@ts-expect-error` di `lib/useReducedMotion.ts` yang tidak terkait batch.
+- [ ] Review manusia atas isi, kunci, dan pembahasan 39 soal yang diterbitkan.
+
+Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soal nomor 32 tidak diterbitkan sebelum sumbernya diperbaiki. Koleksi CPNS by Yudi sekarang mencakup 324 soal aktif: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, 65 TIU Penalaran Induktif, dan 39 TIU Optimasi Biaya. Model Baru berisi 229 soal dan Model Lama 95 soal. Bank seed menjadi 5.343 soal dengan kategori TWK 1.435, TIU 1.873, dan TKP 2.035.
+
 ## Struktur Rumah Koleksi CPNS by Yudi
 
 - [x] Pertahankan satu kartu induk `CPNS by Yudi` di direktori Ruang Belajar.
