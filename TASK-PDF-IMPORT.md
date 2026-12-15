@@ -100,7 +100,8 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Kolek
 - [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
 - [x] Jalankan validasi data, 85 unit tes, ESLint terarah, dan production build.
 - [ ] Selesaikan E2E desktop penuh; rerun desktop melewati koleksi dan gagal pada timeout workspace PPPK Teknis Pendidikan, sedangkan mobile full pass.
-- [ ] Commit, push, dan verifikasi deployment.
+- [x] Commit dan push implementasi (`b6a65ea`).
+- [x] Verifikasi deployment: shard TIU live berisi 5.000 soal, termasuk 20 soal sumber `CPNS by Yudi` dengan subtopik `Perbandingan Kuantitatif`.
 
 Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.json`. Koleksi CPNS by Yudi sekarang mencakup 220 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, dan 20 TIU Perbandingan Kuantitatif. Bank seed menjadi 5.239 soal dengan kategori TWK 1.435, TIU 1.769, dan TKP 2.035.
 
