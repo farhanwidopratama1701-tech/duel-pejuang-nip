@@ -163,19 +163,19 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Tambahkan 10 soal Pola Bilangan yang lolos ke bank TIU.
 - [x] Bangun ulang 17 shard setelah tambahan Kecukupan Data dan Pola Bilangan.
 - [x] Verifikasi deployment terbaru setelah reload penuh di browser production: bank 5.469 soal, koleksi Yudi 450 soal, dan filter Pola Bilangan tampil.
-- [x] Render halaman soal 2–12 dan pembahasan 16–26; transkripsikan dan cocokkan soal Pola Bilangan nomor 12–27, 29–69, dan 71–80 dengan tabel dan kunci sumber.
-- [x] Koreksi salah ketik yang dapat dipastikan pada nomor 14 (hasil 67, bukan 47), nomor 19 (indeks U88, bukan U18), dan nomor 74 (nilai 96, bukan 98); bersihkan header PDF yang terseret ke opsi nomor 17, 23, 30, 36, 42, 48, 55, 62, 68, dan 80.
+- [x] Render seluruh halaman soal dan pembahasan Pola Bilangan; transkripsikan dan cocokkan 89 soal yang dapat dipastikan serta catat asal halaman untuk setiap soal.
+- [x] Koreksi salah ketik yang dapat dipastikan pada nomor 14 (hasil 67, bukan 47), nomor 19 (indeks U88, bukan U18), nomor 74 (nilai 96, bukan 98), dan nomor 88 (hasil -18); bersihkan header PDF yang terseret ke opsi lintas halaman.
 - [x] Tahan nomor 28 setelah pemeriksaan visual memastikan label opsinya ganda (D/D, E/E, dan F), sehingga kunci E.22 tidak dapat dipetakan secara unik.
 - [x] Tinjau kandidat kemiripan nomor 13/16 serta 24/25/30; pertahankan karena target/pola dan tabel sumbernya berbeda.
 - [x] Tahan nomor 49 karena pembahasan menyebut kunci A.29 sementara tabel dan opsi memuat A.9 dengan pola yang menghasilkan 9.
 - [x] Tahan nomor 64 karena pembahasan memulai dengan Jawaban C.18, sedangkan perhitungan menghasilkan selisih 35 dan opsi C bernilai 32.
 - [x] Tahan nomor 70 karena pembahasan memulai dengan Jawaban A.40, sedangkan perhitungan menghasilkan selisih 88 yang sesuai opsi E.
 - [x] Simpan 65 soal yang baru direview ke staging saja; batch Pola Bilangan belum diterbitkan ulang karena masih ada soal yang belum direview.
-- [ ] Lanjutkan review 19 soal Pola Bilangan dan strukturkan 72 soal Figural; bersama 11 Silogisme dan 6 Analitis, masih ada 108 soal tertahan/belum terstruktur.
+- [ ] Strukturkan 72 soal Figural; bersama 11 Silogisme, 6 Analitis, dan 5 Pola yang dikarantina, masih ada 94 soal tertahan/belum terstruktur.
 
-Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 50 soal yang lolos review. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina. Staging Pola Bilangan kini memuat 75 soal yang direview (10 sudah diterbitkan, 65 tambahan masih staging-only); 19 soal masih ditahan, termasuk nomor 5, 28, 49, 64, dan 70. Figural belum terstruktur 72 soal karena diagram/gambarnya.
+Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, dan `data/import-staging/tiu-pola-bilangan.json`. Kecukupan Data memuat 50 soal yang lolos review. Silogisme memuat 32 soal yang direview dan diterbitkan; 11 soal yang sumber atau logikanya bermasalah tetap dikarantina. Analitis memuat 34 soal yang direview dan diterbitkan; nomor 5, 8, 17, 31, 36, serta 35 yang opsinya tidak lengkap tetap dikarantina. Seluruh 94 soal Pola Bilangan sudah dipetakan: 89 soal direview ke staging dan 5 soal dikarantina (nomor 5, 28, 49, 64, dan 70). Figural belum terstruktur 72 soal karena diagram/gambarnya.
 
-Koleksi CPNS by Yudi masih berisi 450 soal aktif (Model Baru 355, Model Lama 95); 65 soal Pola Bilangan tambahan belum masuk bank aktif sampai review PDF tersebut selesai. Bank seed berjumlah 5.469 soal: TWK 1.435, TIU 1.999, dan TKP 2.035.
+Koleksi CPNS by Yudi masih berisi 450 soal aktif (Model Baru 355, Model Lama 95); 79 soal Pola Bilangan yang lolos review belum masuk bank aktif sampai batch diterbitkan bersama. Bank seed berjumlah 5.469 soal: TWK 1.435, TIU 1.999, dan TKP 2.035.
 
 ## Struktur Rumah Koleksi CPNS by Yudi
 

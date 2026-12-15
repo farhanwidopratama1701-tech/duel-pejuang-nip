@@ -14,8 +14,8 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 75,
-    "excludedQuestions": 19,
+    "questions": 89,
+    "excludedQuestions": 5,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
@@ -216,499 +216,6 @@
           "Cara cepat",
           "S = ( N2 – N2 ) x B",
           "= ( 25 – 14 ) x 8 = 88"
-        ]
-      }
-    },
-    {
-      "number": 81,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "81. Perhatikan tabel berikut",
-          "Nilai X adalah…",
-          "a. 20",
-          "d. 9",
-          "b. 15",
-          "e. 0",
-          "c. 17"
-        ],
-        "explanationLines": [
-          "81. Jawaban : D.9",
-          "• Pola : ( A x B ) + 9 = C",
-          "• ( 0 x 100 ) + 9 = 9"
-        ]
-      }
-    },
-    {
-      "number": 82,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "82. Perhatikan tabel berikut",
-          "7",
-          "9",
-          "2",
-          "1",
-          "9",
-          "0",
-          "50",
-          "90",
-          "?",
-          "Nilai X adalah…",
-          "a. 4",
-          "d. 32",
-          "b. 8",
-          "e. 64",
-          "c. 16"
-        ],
-        "explanationLines": [
-          "82. Jawaban : A.4",
-          "• Pola Menurun",
-          "• A² + B = C",
-          "• 2² ⁺ 0 = 4"
-        ]
-      }
-    },
-    {
-      "number": 83,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "83. Lengkapi kotak yang kosong !",
-          "1",
-          "1",
-          "3",
-          "3",
-          "3",
-          "15",
-          "5",
-          "5",
-          "?",
-          "Nilai X adalah…",
-          "a. 0",
-          "d. 30",
-          "b. 15",
-          "e. 35",
-          "c. 25"
-        ],
-        "explanationLines": [
-          "83. Jawaban : E. 35",
-          "• Pola : ( A x B ) + ( A + B ) = C",
-          "• ( 5 x 5 ) + ( 5 + 5 ) = 35"
-        ]
-      }
-    },
-    {
-      "number": 84,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "84. Perhatikan tabel berikut",
-          "0",
-          "0",
-          "0",
-          "5",
-          "4",
-          "25",
-          "10",
-          "2",
-          "X",
-          "Nilai X adalah…",
-          "a. 0",
-          "d. 30",
-          "b. 10",
-          "e. 40",
-          "c. 20"
-        ],
-        "explanationLines": [
-          "84. Jawaban : D. 30",
-          "• Pola : ( A X B ) + A = C",
-          "( 10 x 2 ) + 10 = 30"
-        ]
-      }
-    },
-    {
-      "number": 85,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "85. Perhatikan tabel berikut",
-          "4",
-          "9",
-          "10",
-          "100",
-          "15",
-          "16",
-          "99",
-          "5",
-          "X",
-          "Nilai X adalah…",
-          "a. 5",
-          "d. 8",
-          "b. 6",
-          "e. 9",
-          "c. 7"
-        ],
-        "explanationLines": [
-          "85. Jawaban : B. 6",
-          "• Pola : ( A : A ) + B = C",
-          "( 99 : 99 ) + 5 = 6"
-        ]
-      }
-    },
-    {
-      "number": 86,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "86. Perhatikan tabel berikut",
-          "11",
-          "22",
-          "33",
-          "9",
-          "3",
-          "50",
-          "2",
-          "19",
-          "X",
-          "Nilai X adalah…",
-          "a. 0",
-          "d. - 33",
-          "b. -17",
-          "e. - 47",
-          "c. - 23"
-        ],
-        "explanationLines": [
-          "86. Jawaban : B. -17",
-          "• Pola Vertikal A – B = C",
-          "33 – 50 = - 17"
-        ]
-      }
-    },
-    {
-      "number": 87,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          13,
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "87. Perhatikan tabel berikut",
-          "Nilai X adalah…",
-          "a. 100",
-          "d. 129",
-          "b. 115",
-          "e. 133",
-          "c. 120",
-          "15",
-          "10",
-          "159",
-          "8",
-          "8",
-          "73",
-          "0",
-          "100",
-          "X",
-          "2",
-          "5",
-          "X",
-          "6",
-          "6",
-          "432",
-          "3",
-          "3",
-          "54",
-          "DERET ANGKA ( Model Tabel )"
-        ],
-        "explanationLines": [
-          "87. Jawaban : E. 133",
-          "• Pola Horizontal A³ – B³ = C",
-          "2³ + 5³ = 133"
-        ]
-      }
-    },
-    {
-      "number": 88,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "88. Perhatikan tabel berikut",
-          "Nilai X adalah…",
-          "a. - 18",
-          "d. - 40",
-          "b. - 27",
-          "e. - 50",
-          "c. - 35"
-        ],
-        "explanationLines": [
-          "88. Jawaban : A. - 18",
-          "• Pola : ( A + B ) + 5 = C",
-          "( - 33 + 10 ) + 5 = 18"
-        ]
-      }
-    },
-    {
-      "number": 89,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "89. Perhatikan tabel berikut",
-          "-1",
-          "0",
-          "9",
-          "20",
-          "4",
-          "X",
-          "-10",
-          "5",
-          "5",
-          "Nilai X adalah…",
-          "a. 14",
-          "d. 47",
-          "b. 20",
-          "e. 50",
-          "c. 34"
-        ],
-        "explanationLines": [
-          "89. Jawaban : C. 34",
-          "• Pola : ( A + B ) + 10 = C",
-          "( 20 + 4 ) + 10 = 34"
-        ]
-      }
-    },
-    {
-      "number": 90,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "90. Lengkapi kotak yang kosong !",
-          "15",
-          "9",
-          "27",
-          "2",
-          "25",
-          "10",
-          "4",
-          "100",
-          "?",
-          "Nilai X adalah…",
-          "a. 40",
-          "d. 90",
-          "b. 80",
-          "e. 50",
-          "c. 60"
-        ],
-        "explanationLines": [
-          "90. Jawaban : B. 80",
-          "• Pola ( A x B ) : 5 = C",
-          "( 4 x 100 ) : 5 = 80"
-        ]
-      }
-    },
-    {
-      "number": 91,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "91. Perhatikan tabel berikut",
-          "1",
-          "1",
-          "0",
-          "2",
-          "3",
-          "36",
-          "100",
-          "0",
-          "0",
-          "Nilai X adalah…",
-          "a. 1",
-          "d. 4",
-          "b. 2",
-          "e. 0",
-          "c. 3"
-        ],
-        "explanationLines": [
-          "91. Jawaban : A. 1",
-          "• Pola A² x B² = C",
-          "1² x 1² = 1"
-        ]
-      }
-    },
-    {
-      "number": 92,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "92. Perhatikan tabel berikut",
-          "3",
-          "10",
-          "5",
-          "7",
-          "6",
-          "7",
-          "2",
-          "9",
-          "X",
-          "Nilai X adalah…",
-          "a. 0",
-          "d. - 5",
-          "b. - 4",
-          "e. 3",
-          "c. 2"
-        ],
-        "explanationLines": [
-          "92. Jawaban : E. 3",
-          "• Pola : ( A x B ) : 6 = C",
-          "( 2 x 9 ) : 6 = 3"
-        ]
-      }
-    },
-    {
-      "number": 93,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "93. Perhatikan tabel berikut",
-          "8",
-          "2",
-          "18",
-          "9",
-          "3",
-          "20",
-          "3",
-          "19",
-          "X",
-          "Nilai X adalah…",
-          "a. 10",
-          "d. 40",
-          "b. 20",
-          "e. 50",
-          "c. 30"
-        ],
-        "explanationLines": [
-          "93. Jawaban : C. 30",
-          "• Pola ( A + B ) + 8 = C",
-          "( 3 + 19 ) + 8 = 30"
-        ]
-      }
-    },
-    {
-      "number": 94,
-      "reason": "Diagram tabel/kotak pada soal tidak terbaca sebagai teks; perlu ekstraksi visual yang dapat ditampilkan.",
-      "source": {
-        "questionPages": [
-          14
-        ],
-        "explanationPages": [
-          26
-        ],
-        "questionLines": [
-          "94. Perhatikan tabel berikut",
-          "Nilai X adalah…",
-          "a. 0",
-          "d. 20",
-          "b. 5",
-          "e. 25",
-          "c. 10",
-          "10",
-          "8",
-          "23",
-          "0",
-          "-16",
-          "-11",
-          "-33",
-          "10",
-          "X",
-          "10",
-          "2",
-          "X",
-          "1",
-          "1",
-          "1",
-          "50",
-          "10",
-          "5"
-        ],
-        "explanationLines": [
-          "94. Jawaban : B. 5",
-          "• Pola A : B = C",
-          "10 : 2 = 5"
         ]
       }
     }
@@ -2889,6 +2396,412 @@
         "pdf": "TIU/3 - POLA BILANGAN.pdf",
         "questionPages": [
           12
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-081",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n15 | 10 | 159\n8 | 8 | 73\n0 | 100 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "20",
+        "B": "15",
+        "C": "17",
+        "D": "9",
+        "E": "0"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D.9 • Pola : ( A x B ) + 9 = C • ( 0 x 100 ) + 9 = 9",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-082",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n7 | 9 | 2\n1 | 9 | 0\n50 | 90 | ?\nNilai X adalah…",
+      "pilihan": {
+        "A": "4",
+        "B": "8",
+        "C": "16",
+        "D": "32",
+        "E": "64"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A.4 • Pola Menurun • A² + B = C • 2² ⁺ 0 = 4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-083",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\n1 | 1 | 3\n3 | 3 | 15\n5 | 5 | ?\nNilai X adalah…",
+      "pilihan": {
+        "A": "0",
+        "B": "15",
+        "C": "25",
+        "D": "30",
+        "E": "35"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 35 • Pola : ( A x B ) + ( A + B ) = C • ( 5 x 5 ) + ( 5 + 5 ) = 35",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-084",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n0 | 0 | 0\n5 | 4 | 25\n10 | 2 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "0",
+        "B": "10",
+        "C": "20",
+        "D": "30",
+        "E": "40"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 30 • Pola : ( A X B ) + A = C ( 10 x 2 ) + 10 = 30",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-085",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n4 | 9 | 10\n100 | 15 | 16\n99 | 5 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 6 • Pola : ( A : A ) + B = C ( 99 : 99 ) + 5 = 6",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-086",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n11 | 22 | 33\n9 | 3 | 50\n2 | 19 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "0",
+        "B": "-17",
+        "C": "- 23",
+        "D": "- 33",
+        "E": "- 47"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. -17 • Pola Vertikal A – B = C 33 – 50 = - 17",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-087",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n2 | 5 | X\n6 | 6 | 432\n3 | 3 | 54\nNilai X adalah…",
+      "pilihan": {
+        "A": "100",
+        "B": "115",
+        "C": "120",
+        "D": "129",
+        "E": "133"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 133 • Pola Horizontal A³ – B³ = C 2³ + 5³ = 133",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-088",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n10 | 8 | 23\n0 | -16 | -11\n-33 | 10 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "- 18",
+        "B": "- 27",
+        "C": "- 35",
+        "D": "- 40",
+        "E": "- 50"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. - 18 • Pola : ( A + B ) + 5 = C ( -33 + 10 ) + 5 = -18",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-089",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n-1 | 0 | 9\n20 | 4 | X\n-10 | 5 | 5\nNilai X adalah…",
+      "pilihan": {
+        "A": "14",
+        "B": "20",
+        "C": "34",
+        "D": "47",
+        "E": "50"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 34 • Pola : ( A + B ) + 10 = C ( 20 + 4 ) + 10 = 34",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-090",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Lengkapi kotak yang kosong.\n15 | 9 | 27\n2 | 25 | 10\n4 | 100 | ?\nNilai X adalah…",
+      "pilihan": {
+        "A": "40",
+        "B": "80",
+        "C": "60",
+        "D": "90",
+        "E": "50"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 80 • Pola ( A x B ) : 5 = C ( 4 x 100 ) : 5 = 80",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-091",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n1 | 1 | 0\n2 | 3 | 36\n100 | 0 | 0\nNilai X adalah…",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "0"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 1 • Pola A² x B² = C 1² x 1² = 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-092",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n3 | 10 | 5\n7 | 6 | 7\n2 | 9 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "0",
+        "B": "- 4",
+        "C": "2",
+        "D": "- 5",
+        "E": "3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 3 • Pola : ( A x B ) : 6 = C ( 2 x 9 ) : 6 = 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-093",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n8 | 2 | 18\n9 | 3 | 20\n3 | 19 | X\nNilai X adalah…",
+      "pilihan": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40",
+        "E": "50"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 30 • Pola ( A + B ) + 8 = C ( 3 + 19 ) + 8 = 30",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "human-reviewed"
+    },
+    {
+      "id": "yudi-tiu-pola-bilangan-094",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan",
+      "pertanyaan": "Perhatikan tabel berikut.\n10 | 2 | X\n1 | 1 | 1\n50 | 10 | 5\nNilai X adalah…",
+      "pilihan": {
+        "A": "0",
+        "B": "5",
+        "C": "10",
+        "D": "20",
+        "E": "25"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 5 • Pola A : B = C 10 : 2 = 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/3 - POLA BILANGAN.pdf",
+        "questionPages": [
+          14
         ],
         "explanationPages": [
           26
