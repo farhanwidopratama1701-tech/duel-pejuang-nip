@@ -6,6 +6,7 @@ from pathlib import Path
 
 from scripts.import_pdf_batch import (
     build_items,
+    extract_page_text,
     find_duplicate_candidates,
     numbered_blocks,
     parse_excluded_question,
@@ -26,6 +27,91 @@ class ImportPdfBatchTests(unittest.TestCase):
         self.assertEqual(stem, "Stem soal baris lanjutan")
         self.assertEqual(choices["A"], "Pilihan satu baris opsi")
 
+    def test_decimal_values_are_not_mistaken_for_question_numbers(self):
+        blocks = numbered_blocks([
+            (1, "1. Apakah waktu tiba sebelum pukul 17.00?\n12.30 + 3 jam 15 menit = 15.45\n15.45 < 17.00\n2. Soal berikutnya"),
+        ], 2)
+
+        self.assertIn("15.45 < 17.00", blocks[0]["lines"])
+        self.assertEqual(blocks[1]["lines"], ["2. Soal berikutnya"])
+
+    def test_pdf_superscript_spans_remain_superscript_in_extracted_text(self):
+        class FakePage:
+            def get_text(self, mode):
+                self.assert_mode = mode
+                return {
+                    "blocks": [{
+                        "lines": [{
+                            "spans": [
+                                {"text": "y", "flags": 0, "size": 11},
+                                {"text": "2", "flags": 1, "size": 7},
+                                {"text": " = 25", "flags": 0, "size": 11},
+                            ],
+                        }],
+                    }],
+                }
+
+        page = FakePage()
+        self.assertEqual(extract_page_text(page), "y² = 25")
+        self.assertEqual(page.assert_mode, "dict")
+
+    def test_stacked_fraction_is_rendered_inline_from_source_geometry(self):
+        class FakePage:
+            def get_text(self, mode):
+                return {
+                    "blocks": [{
+                        "lines": [
+                            {
+                                "spans": [{
+                                    "text": "Rata-rata =",
+                                    "flags": 0,
+                                    "size": 11,
+                                    "bbox": (0, 0, 70, 12),
+                                }],
+                            },
+                            {
+                                "spans": [{
+                                    "text": "12(85)+n(75)",
+                                    "flags": 4,
+                                    "size": 8,
+                                    "bbox": (100, 10, 160, 18),
+                                }],
+                            },
+                            {
+                                "spans": [
+                                    {
+                                        "text": "12+n",
+                                        "flags": 4,
+                                        "size": 8,
+                                        "bbox": (115, 22, 145, 30),
+                                    },
+                                    {
+                                        "text": " x 35",
+                                        "flags": 0,
+                                        "size": 11,
+                                        "bbox": (145, 20, 180, 32),
+                                    },
+                                ],
+                            },
+                            {
+                                "spans": [
+                                    {
+                                        "text": " = 75",
+                                        "flags": 0,
+                                        "size": 11,
+                                        "bbox": (145, 20, 180, 32),
+                                    },
+                                ],
+                            },
+                        ],
+                    }],
+                }
+
+        self.assertEqual(
+            extract_page_text(FakePage()),
+            "Rata-rata =\n(12(85)+n(75))/(12+n)\n x 35\n = 75",
+        )
+
     def test_header_filter_preserves_nationalism_term_in_question_text(self):
         blocks = numbered_blocks([
             (1, "BY : YUDI PILATO\nNASIONALISME\nTWK – SKD CPNS\nNASIONALISME\n1. Makna nasionalisme\nNASIONALISME\nadalah persatuan.\na. Satu\nb. Dua\nc. Tiga\nd. Empat\ne. Lima"),
@@ -33,6 +119,15 @@ class ImportPdfBatchTests(unittest.TestCase):
 
         stem, _ = parse_question(blocks[0])
         self.assertEqual(stem, "Makna nasionalisme NASIONALISME adalah persatuan.")
+
+    def test_topic_headers_are_removed_only_at_page_margins(self):
+        blocks = numbered_blocks([
+            (1, "BY : YUDI PILATO\nKECUKUPAN DATA\nTIU – SKD CPNS\n1. Pertanyaan\nKECUKUPAN DATA\nlanjutan\nA. Satu\nB. Dua\nC. Tiga\nD. Empat\nE. Lima\nKECUKUPAN DATA"),
+        ], 1)
+
+        stem, choices = parse_question(blocks[0])
+        self.assertEqual(stem, "Pertanyaan KECUKUPAN DATA lanjutan")
+        self.assertEqual(choices["A"], "Satu")
 
     def test_question_and_explanation_preserve_answer_key(self):
         question = numbered_blocks([

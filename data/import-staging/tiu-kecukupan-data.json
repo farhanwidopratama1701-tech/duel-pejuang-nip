@@ -3,7 +3,7 @@
   "batch": "TIU Kecukupan Data",
   "generatedOn": "2026-12-15",
   "publicationStatus": "staging-only",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "partially-human-reviewed",
   "source": {
     "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
     "publisher": "Yudi Pilato",
@@ -14,13 +14,53 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 50,
-    "excludedQuestions": 0,
+    "questions": 49,
+    "excludedQuestions": 1,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
   "duplicateCandidates": {},
-  "excludedItems": [],
+  "excludedItems": [
+    {
+      "number": 10,
+      "reason": "Rumus pernyataan (2) di pembahasan menyebut Rian, padahal pernyataan sumber menyebut Adi; tahan sampai sumber dikoreksi.",
+      "source": {
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          16
+        ],
+        "questionLines": [
+          "10. Tiga Peserta SKD yaitu Yudi, Rian & Adi adalah dengan skor berupa bilangan",
+          "bulat pada rentang 350 sampai dengan 500. Berapakah skor individu yang",
+          "diperoleh Yudi ?",
+          "Pernyataan (1) : Rata – rata skor SKD Rian dan Yudi adalah 400",
+          "Pernyataan (2) : Rata – rata skor SKD Yudi dan Adi adalah 420",
+          "a. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+          "b. Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+          "c. Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
+          "d. Masing-masing pernyataan cukup.",
+          "e. Kedua pernyataan bersama-sama tidak cukup."
+        ],
+        "explanationLines": [
+          "10. Jawaban : E. Kedua pernyataan bersama-sama tidak cukup.",
+          "•",
+          "Pernyataan (1) Rata-rata Rian dan Yudi = 400",
+          "𝑅𝑖𝑎𝑛+ 𝑌𝑢𝑑𝑖",
+          "2",
+          "= 400",
+          "Rian + Yudi= 800, Nilai keduanya tidak dapat diketahui. Jadi tidak cukup.",
+          "•",
+          "Pernyataan (2) Rata-rata Yudi dan Adi = 420",
+          "𝑌𝑢𝑑𝑖 + 𝑅𝑖𝑎𝑛",
+          "2",
+          "= 420",
+          "Yudi + Rian = 840, Nilai keduanya tidak dapat diketahui. Jadi tidak cukup"
+        ]
+      }
+    }
+  ],
   "items": [
     {
       "id": "yudi-tiu-kecukupan-data-001",
@@ -49,13 +89,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-002",
       "kategori": "TIU",
       "subkategori": "Kecukupan Data",
-      "pertanyaan": "Berapakah nilai y? Pernyataan (1) : Y2 = 25. Pernyataan (2) : Y < 0.",
+      "pertanyaan": "Berapakah nilai y? Pernyataan (1) : Y² = 25. Pernyataan (2) : Y < 0.",
       "pilihan": {
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
@@ -64,7 +104,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup. • Pernyataan 1 : Y2 = 25 Ada 2 kemungkinan nilai Y yaitu : 5 dan -5 , artinya pernyataan ini tidak cukup menjadi jawaban tunggal • Y < 0. Hanya memberi tanda, artinya pernyataan ini tidak cukup Namun, apabila kedua pernyataan digabung maka bisa bersama-sama mengetahui nilai y, yaitu – 5.",
+      "pembahasan": "Jawaban : C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup. • Pernyataan 1 : Y² = 25 Ada 2 kemungkinan nilai Y yaitu : 5 dan -5 , artinya pernyataan ini tidak cukup menjadi jawaban tunggal • Y < 0. Hanya memberi tanda, artinya pernyataan ini tidak cukup Namun, apabila kedua pernyataan digabung maka bisa bersama-sama mengetahui nilai y, yaitu – 5.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -78,7 +118,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-003",
@@ -107,7 +147,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-004",
@@ -122,7 +162,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Pernyataan (1) langsung memberikan: KECUKUPAN DATA 𝑝= 12 Jadi, cukup. Pernyataan (2) hanya menyatakan 𝑝> 0. Banyak kemungkinan nilai 𝑝, sehingga tidak cukup.",
+      "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Pernyataan (1) langsung memberikan: 𝑝= 12 Jadi, cukup. Pernyataan (2) hanya menyatakan 𝑝> 0. Banyak kemungkinan nilai 𝑝, sehingga tidak cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -137,7 +177,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-005",
@@ -145,7 +185,7 @@
       "subkategori": "Kecukupan Data",
       "pertanyaan": "Berapakah nilai k? Pernyataan (1) : k - 3 = 5. Pernyataan (2) : 2k = 16.",
       "pilihan": {
-        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. KECUKUPAN DATA",
+        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
@@ -167,7 +207,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-006",
@@ -196,7 +236,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-007",
@@ -225,7 +265,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-008",
@@ -254,7 +294,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-009",
@@ -265,11 +305,11 @@
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
-        "D": "Masing-masing pernyataan cukup. KECUKUPAN DATA",
+        "D": "Masing-masing pernyataan cukup.",
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban : D. Masing-masing pernyataan cukup. KECUKUPAN DATA Total Anggaran Gabungan: 500+600=1.100 juta Target Realisasi Gabungan (80%): Target Realisasi = 80%×1.100=880 juta Pengujian Pernyataan (1): X=480 juta, Total Realisasi = 400 + 480 = 880 juta, Karena memberikan jawaban yang pasti, Pernyataan (1) CUKUP. Pengujian Pernyataan (2): Selisih antara anggaran dan realisasi Kepegawaian adalah kurang Rp120 juta. Sehingga 600 – 120 = 480 juta, karena memberikan jaweaban pasti maka Pernyataan (2) CUKUP. Dari kedua kemungkinan tersebut, total realisasi gabungan sama-sama mencapai minimal 80% (880 juta )",
+      "pembahasan": "Jawaban : D. Masing-masing pernyataan cukup. Total Anggaran Gabungan: 500+600=1.100 juta Target Realisasi Gabungan (80%): Target Realisasi = 80%×1.100=880 juta Pengujian Pernyataan (1): X=480 juta, Total Realisasi = 400 + 480 = 880 juta, Karena memberikan jawaban yang pasti, Pernyataan (1) CUKUP. Pengujian Pernyataan (2): Selisih antara anggaran dan realisasi Kepegawaian adalah kurang Rp120 juta. Sehingga 600 – 120 = 480 juta, karena memberikan jaweaban pasti maka Pernyataan (2) CUKUP. Dari kedua kemungkinan tersebut, total realisasi gabungan sama-sama mencapai minimal 80% (880 juta )",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -285,36 +325,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "yudi-tiu-kecukupan-data-010",
-      "kategori": "TIU",
-      "subkategori": "Kecukupan Data",
-      "pertanyaan": "Tiga Peserta SKD yaitu Yudi, Rian & Adi adalah dengan skor berupa bilangan bulat pada rentang 350 sampai dengan 500. Berapakah skor individu yang diperoleh Yudi ? Pernyataan (1) : Rata – rata skor SKD Rian dan Yudi adalah 400 Pernyataan (2) : Rata – rata skor SKD Yudi dan Adi adalah 420",
-      "pilihan": {
-        "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
-        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
-        "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
-        "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup."
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban : E. Kedua pernyataan bersama-sama tidak cukup. • Pernyataan (1) Rata-rata Rian dan Yudi = 400 𝑅𝑖𝑎𝑛+ 𝑌𝑢𝑑𝑖 2 = 400 Rian + Yudi= 800, Nilai keduanya tidak dapat diketahui. Jadi tidak cukup. • Pernyataan (2) Rata-rata Yudi dan Adi = 420 𝑌𝑢𝑑𝑖 + 𝑅𝑖𝑎𝑛 2 = 420 Yudi + Rian = 840, Nilai keduanya tidak dapat diketahui. Jadi tidak cukup",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
-        "questionPages": [
-          3
-        ],
-        "explanationPages": [
-          16
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-011",
@@ -329,7 +340,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban: C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing tidak cukup Pembahasan: Ditanyakan: apakah harga setelah diskon kurang dari Rp200.000? Pernyataan (1): Harga awal = Rp250.000. Belum diketahui besar diskon, sehingga belum cukup. Pernyataan (2): Diskon = 20%. Belum diketahui harga awal, sehingga belum cukup. Jika digabungkan: Harga diskon: 20% × 𝑅𝑝250.000 = 𝑅𝑝50.000 Harga setelah diskon: 𝑅𝑝250.000 −𝑅𝑝50.000 = 𝑅𝑝200.000 Karena harga akhirnya Rp200.000, bukan kurang dari Rp200.000, maka pertanyaan dapat dijawab. KECUKUPAN DATA Jadi, dua pernyataan bersama-sama cukup.",
+      "pembahasan": "Jawaban: C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing tidak cukup Pembahasan: Ditanyakan: apakah harga setelah diskon kurang dari Rp200.000? Pernyataan (1): Harga awal = Rp250.000. Belum diketahui besar diskon, sehingga belum cukup. Pernyataan (2): Diskon = 20%. Belum diketahui harga awal, sehingga belum cukup. Jika digabungkan: Harga diskon: 20% × 𝑅𝑝250.000 = 𝑅𝑝50.000 Harga setelah diskon: 𝑅𝑝250.000 −𝑅𝑝50.000 = 𝑅𝑝200.000 Karena harga akhirnya Rp200.000, bukan kurang dari Rp200.000, maka pertanyaan dapat dijawab. Jadi, dua pernyataan bersama-sama cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -344,7 +355,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-012",
@@ -359,7 +370,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. . Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Rumus: 𝑉= 𝐽 𝑊 Pernyataan (1): Jarak = 180 km. Waktu belum diketahui → tidak cukup. Pernyataan (2): Waktu = 3 jam. Jarak belum diketahui → tidak cukup. Jika digabungkan: 𝑉= 180 3 = 60 km/jam Kecepatannya 60 km/jam, bukan lebih dari 60 km/jam. Jadi, dua pernyataan bersama-sama cukup.",
+      "pembahasan": "Jawaban : C. . Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Rumus: 𝑉= 𝐽/𝑊 Pernyataan (1): Jarak = 180 km. Waktu belum diketahui → tidak cukup. Pernyataan (2): Waktu = 3 jam. Jarak belum diketahui → tidak cukup. Jika digabungkan: 𝑉= 180/3 = 60 km/jam Kecepatannya 60 km/jam, bukan lebih dari 60 km/jam. Jadi, dua pernyataan bersama-sama cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -373,7 +384,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-013",
@@ -385,7 +396,7 @@
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup. KECUKUPAN DATA"
+        "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "A",
       "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Yang ditanyakan adalah apakah harga tas lebih dari Rp200.000. Pernyataan (1): Harga tas = Rp250.000. Karena: 𝑅𝑝250.000 > 𝑅𝑝200.000 Maka pertanyaan dapat dijawab. Pernyataan (1) saja cukup. Pernyataan (2): Tas mendapat diskon 20%. Namun, harga awal tas tidak diketahui. Jadi, belum dapat diketahui apakah harga tas lebih dari Rp200.000 atau tidak. Pernyataan (2) saja tidak cukup. Jadi, jawaban A.",
@@ -393,8 +404,7 @@
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
         "questionPages": [
-          3,
-          4
+          3
         ],
         "explanationPages": [
           17
@@ -403,7 +413,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-014",
@@ -418,7 +428,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Ditanyakan: apakah bus tiba sebelum pukul 17.00? Pernyataan (1): Bus berangkat pukul 12.30. Lama perjalanan belum diketahui, sehingga tidak cukup. KECUKUPAN DATA Pernyataan (2): Lama perjalanan 3 jam 15 menit. Waktu keberangkatan belum diketahui, sehingga tidak cukup. Jika kedua pernyataan digabungkan: 12.30 + 3 jam 15 menit = 15.45 Bus tiba pukul 15.45. Karena:",
+      "pembahasan": "Jawaban : C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Ditanyakan: apakah bus tiba sebelum pukul 17.00? Pernyataan (1): Bus berangkat pukul 12.30. Lama perjalanan belum diketahui, sehingga tidak cukup. Pernyataan (2): Lama perjalanan 3 jam 15 menit. Waktu keberangkatan belum diketahui, sehingga tidak cukup. Jika kedua pernyataan digabungkan: 12.30 + 3 jam 15 menit = 15.45 Bus tiba pukul 15.45. Karena: 15.45 < 17.00 Maka bus tiba sebelum pukul 17.00.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -433,7 +443,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-015",
@@ -448,7 +458,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "45 < 17.00 Maka bus tiba sebelum pukul 17.00. 15. Jawaban: C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Ditanyakan: apakah total biaya pembelian buku melebihi Rp300.000? Pernyataan (1): Harga setiap buku = Rp65.000. Jumlah buku belum diketahui, sehingga belum cukup. Pernyataan (2): Jumlah buku = 5 buku. Harga setiap buku belum diketahui, sehingga belum cukup. Pernyataan (1) dan (2) bersama-sama: 5 × 𝑅𝑝65.000 = 𝑅𝑝325.000 Total biaya = Rp325.000. Karena: 𝑅𝑝325.000 > 𝑅𝑝300.000 Maka dapat diketahui bahwa total biaya melebihi Rp300.000. Jadi, kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+      "pembahasan": "Jawaban: C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Ditanyakan: apakah total biaya pembelian buku melebihi Rp300.000? Pernyataan (1): Harga setiap buku = Rp65.000. Jumlah buku belum diketahui, sehingga belum cukup. Pernyataan (2): Jumlah buku = 5 buku. Harga setiap buku belum diketahui, sehingga belum cukup. Pernyataan (1) dan (2) bersama-sama: 5 × 𝑅𝑝65.000 = 𝑅𝑝325.000 Total biaya = Rp325.000. Karena: 𝑅𝑝325.000 > 𝑅𝑝300.000 Maka dapat diketahui bahwa total biaya melebihi Rp300.000. Jadi, kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -462,7 +472,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-016",
@@ -477,7 +487,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "B",
-      "pembahasan": "Jawaban: B. Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup. Pembahasan: Pernyataan (1) hanya mengetahui jumlah siswa yang memperoleh nilai di atas 75. Nilai siswa lainnya belum diketahui, sehingga rata-rata kelas belum dapat ditentukan. Pernyataan (2) menyatakan: Rata-rata = 78 Karena: 78 > 75 Maka pertanyaan dapat dijawab. KECUKUPAN DATA Jadi, (2) saja cukup, sedangkan (1) saja tidak cukup.",
+      "pembahasan": "Jawaban: B. Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup. Pembahasan: Pernyataan (1) hanya mengetahui jumlah siswa yang memperoleh nilai di atas 75. Nilai siswa lainnya belum diketahui, sehingga rata-rata kelas belum dapat ditentukan. Pernyataan (2) menyatakan: Rata-rata = 78 Karena: 78 > 75 Maka pertanyaan dapat dijawab. Jadi, (2) saja cukup, sedangkan (1) saja tidak cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -492,7 +502,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-017",
@@ -504,16 +514,15 @@
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup. KECUKUPAN DATA"
+        "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban: D. Masing-masing pernyataan cukup. Pembahasan: Rasio putra : putri = 3 : 2. • Pernyataan (1): Putra berjumlah 21 orang, sehingga putri = 2 3 x 21 = 14 orang. Cukup. • Pernyataan (2): Total siswa 35 orang, sehingga putri = 2 3+2 x 35 = 14 orang. Cukup. Jadi, setiap pernyataan secara terpisah dapat menentukan jumlah putri, yaitu 14 orang.",
+      "pembahasan": "Jawaban: D. Masing-masing pernyataan cukup. Pembahasan: Rasio putra : putri = 3 : 2. • Pernyataan (1): Putra berjumlah 21 orang, sehingga putri = 2/3 x 21 = 14 orang. Cukup. • Pernyataan (2): Total siswa 35 orang, sehingga putri = 2/(3+2) x 35 = 14 orang. Cukup. Jadi, setiap pernyataan secara terpisah dapat menentukan jumlah putri, yaitu 14 orang.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
         "questionPages": [
-          4,
-          5
+          4
         ],
         "explanationPages": [
           19
@@ -522,13 +531,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-018",
       "kategori": "TIU",
       "subkategori": "Kecukupan Data",
-      "pertanyaan": "Berapakah nilai 𝑥? Pernyataan (1) 𝑥2 = 49 Pernyataan (2) 𝑥< 0",
+      "pertanyaan": "Berapakah nilai 𝑥? Pernyataan (1) 𝑥² = 49 Pernyataan (2) 𝑥< 0",
       "pilihan": {
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
@@ -537,7 +546,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Pernyataan (1): 𝑥2 = 49 Maka: 𝑥= 7 atau 𝑥= −7 Jadi, belum dapat menentukan nilai 𝑥. Pernyataan (1) saja tidak cukup. Pernyataan (2): 𝑥< 0 Ada banyak kemungkinan nilai 𝑥, sehingga tidak cukup. Jika kedua pernyataan digabungkan, karena 𝑥2 = 49 dan 𝑥< 0, maka: 𝑥= −7 Jadi, kedua pernyataan bersama-sama cukup.",
+      "pembahasan": "Jawaban C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Pembahasan: Pernyataan (1): 𝑥² = 49 Maka: 𝑥= 7 atau 𝑥= −7 Jadi, belum dapat menentukan nilai 𝑥. Pernyataan (1) saja tidak cukup. Pernyataan (2): 𝑥< 0 Ada banyak kemungkinan nilai 𝑥, sehingga tidak cukup. Jika kedua pernyataan digabungkan, karena 𝑥² = 49 dan 𝑥< 0, maka: 𝑥= −7 Jadi, kedua pernyataan bersama-sama cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -551,7 +560,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-019",
@@ -580,7 +589,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-020",
@@ -595,7 +604,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban : A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Pernyataan (1): Lima tahun yang lalu, umur Rina adalah 15 tahun. KECUKUPAN DATA Umur Rina sekarang: 15 + 5 = 20 tahun Jadi, umur Rina dapat diketahui dengan pasti, yaitu 20 tahun. Pernyataan (1) saja cukup. Pernyataan (2): Umur Rina sekarang lebih dari 10 tahun. Informasi ini tidak dapat menentukan umur Rina secara pasti. Umurnya bisa 11, 12, 13, 14, dan seterusnya. Pernyataan (2) saja tidak cukup.",
+      "pembahasan": "Jawaban : A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Pernyataan (1): Lima tahun yang lalu, umur Rina adalah 15 tahun. Umur Rina sekarang: 15 + 5 = 20 tahun Jadi, umur Rina dapat diketahui dengan pasti, yaitu 20 tahun. Pernyataan (1) saja cukup. Pernyataan (2): Umur Rina sekarang lebih dari 10 tahun. Informasi ini tidak dapat menentukan umur Rina secara pasti. Umurnya bisa 11, 12, 13, 14, dan seterusnya. Pernyataan (2) saja tidak cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -610,7 +619,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-021",
@@ -622,7 +631,7 @@
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup. KECUKUPAN DATA"
+        "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "D",
       "pembahasan": "Jawaban : D. Masing-masing pernyataan cukup. Pernyataan : Berapa waktu tempuh mobil ? Kendaraan Jarak Kecepatan Motor 120 km 40 km/ jam Mobil 150 km Pernyataan (1) : Kecepatan mobil 50 km/jam W = 150/50 = 3 Jam, pernyataan 1 cukup mengetahui waktu tempuh mobil Pernyataan (2) : Kecepatan mobil 10 km/jam lebih tinggi dari pada motor Kecepatan mobil = Kecepatan motor + 10 = 40 + 10 km/jam = 50 km/jam Maka waktu tempuh mobil = 150/50 = 3 Jam, pernyataan 2 juga cukup Maka kedua pernyataan ini cukup untuk mengetahui waktu tempuh",
@@ -630,8 +639,7 @@
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
         "questionPages": [
-          5,
-          6
+          5
         ],
         "explanationPages": [
           20
@@ -640,7 +648,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-022",
@@ -655,7 +663,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Analisis Pernyataan: 1. Pernyataan (1): Anggaran Makan Minum Rapat = Rp5.000.000 o Dari pernyataan ini, kita mengetahui nilai 𝑋= Rp5.000.000. o Namun, nilai 𝑌 belum diketahui, sehingga jumlah total anggaran (𝑋+ 𝑌) belum bisa dihitung. o Pernyataan (1) saja tidak cukup. 2. Pernyataan (2): Anggaran Pemeliharaan Gedung 25% lebih besar daripada anggaran Makan Minum Rapat. o Hanya menerangkan persen kebesaran anggaran o Pernyataan (2) saja tidak cukup. 3. Penggabungan Pernyataan (1) dan (2): o Dari Pernyataan (1): 𝑋= Rp5.000.000 o Dari Pernyataan (2): 𝑌= 5.000.000 + ( 25 % × 5.000.000 ) = Rp6.250.000 o Jumlah total anggaran: 𝑋+ 𝑌= Rp5.000.000 + Rp6.250.000 = Rp11.250.000. KECUKUPAN DATA Kedua pernyataan secara bersama-sama cukup untuk menjawab pertanyaan.",
+      "pembahasan": "Jawaban : C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup. Analisis Pernyataan: 1. Pernyataan (1): Anggaran Makan Minum Rapat = Rp5.000.000 o Dari pernyataan ini, kita mengetahui nilai 𝑋= Rp5.000.000. o Namun, nilai 𝑌 belum diketahui, sehingga jumlah total anggaran (𝑋+ 𝑌) belum bisa dihitung. o Pernyataan (1) saja tidak cukup. 2. Pernyataan (2): Anggaran Pemeliharaan Gedung 25% lebih besar daripada anggaran Makan Minum Rapat. o Hanya menerangkan persen kebesaran anggaran o Pernyataan (2) saja tidak cukup. 3. Penggabungan Pernyataan (1) dan (2): o Dari Pernyataan (1): 𝑋= Rp5.000.000 o Dari Pernyataan (2): 𝑌= 5.000.000 + ( 25 % × 5.000.000 ) = Rp6.250.000 o Jumlah total anggaran: 𝑋+ 𝑌= Rp5.000.000 + Rp6.250.000 = Rp11.250.000. Kedua pernyataan secara bersama-sama cukup untuk menjawab pertanyaan.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -670,7 +678,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-023",
@@ -699,13 +707,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-024",
       "kategori": "TIU",
       "subkategori": "Kecukupan Data",
-      "pertanyaan": "Data nilai ulangan siswa dari dua kelas adalah sebagai berikut. Kelas Jumlah siswa Rata – rata nilai A 12 siswa 85 B N siswa 75 Pertanyaan: Berapakah rata-rata nilai seluruh siswa dari kedua kelas tersebut? KECUKUPAN DATA Pernyataan (1): Jumlah siswa Kelas B lebih banyak daripada Kelas A. Pernyataan (2): Jumlah seluruh siswa dari kedua kelas kurang dari 30 orang.",
+      "pertanyaan": "Data nilai ulangan siswa dari dua kelas adalah sebagai berikut. Kelas Jumlah siswa Rata – rata nilai A 12 siswa 85 B N siswa 75 Pertanyaan: Berapakah rata-rata nilai seluruh siswa dari kedua kelas tersebut? Pernyataan (1): Jumlah siswa Kelas B lebih banyak daripada Kelas A. Pernyataan (2): Jumlah seluruh siswa dari kedua kelas kurang dari 30 orang.",
       "pilihan": {
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
@@ -714,7 +722,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : E. Kedua pernyataan bersama-sama tidak cukup. Pembahasan: Rata-rata gabungan = 12 ( 85 )+𝑛 ( 75) 12+𝑛 Jadi, nilai n perlu diketahui secara pasti. Pernyataan (1): Jumlah siswa Kelas B lebih dari 12, tetapi nilai n belum pasti → tidak cukup. Pernyataan (2): Jumlah seluruh siswa kurang dari 30, sehingga 12 + n < 30 atau n< 18. Nilai n belum pasti → tidak cukup. Kedua pernyataan digabungkan: Diperoleh 12 < n < 18. Nilai n masih bisa 13, 14, 15, 16, atau 17. Karena rata-rata gabungannya berbeda untuk tiap nilai n, jawabannya tetap belum dapat ditentukan → tidak cukup.",
+      "pembahasan": "Jawaban : E. Kedua pernyataan bersama-sama tidak cukup. Pembahasan: Rata-rata gabungan = (12 ( 85 )+𝑛 ( 75))/(12+𝑛) Jadi, nilai n perlu diketahui secara pasti. Pernyataan (1): Jumlah siswa Kelas B lebih dari 12, tetapi nilai n belum pasti → tidak cukup. Pernyataan (2): Jumlah seluruh siswa kurang dari 30, sehingga 12 + n < 30 atau n< 18. Nilai n belum pasti → tidak cukup. Kedua pernyataan digabungkan: Diperoleh 12 < n < 18. Nilai n masih bisa 13, 14, 15, 16, atau 17. Karena rata-rata gabungannya berbeda untuk tiap nilai n, jawabannya tetap belum dapat ditentukan → tidak cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -729,7 +737,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-025",
@@ -744,7 +752,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban: C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing tidak cukup. Pembahasan: Pernyataan (1): x + y =20. Jumlah pegawai tiap divisi belum diketahui → tidak cukup. Pernyataan (2): x – y = 4. Jumlah pegawai tiap divisi juga belum diketahui → tidak cukup. Kedua pernyataan digabungkan: Dari x + y = 20 dan x – y = 4, diperoleh x = 12 dan y = 8. Sehingga Total gaji ( 12 x Rp5.000.000 ) + ( 8 x Rp4.000.000 ) = 60.000.000 + 32.000.000 = 92.000.000 KECUKUPAN DATA",
+      "pembahasan": "Jawaban: C. Kedua pernyataan bersama-sama cukup, tetapi masing-masing tidak cukup. Pembahasan: Pernyataan (1): x + y =20. Jumlah pegawai tiap divisi belum diketahui → tidak cukup. Pernyataan (2): x – y = 4. Jumlah pegawai tiap divisi juga belum diketahui → tidak cukup. Kedua pernyataan digabungkan: Dari x + y = 20 dan x – y = 4, diperoleh x = 12 dan y = 8. Sehingga Total gaji ( 12 x Rp5.000.000 ) + ( 8 x Rp4.000.000 ) = 60.000.000 + 32.000.000 = 92.000.000",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -752,14 +760,13 @@
           7
         ],
         "explanationPages": [
-          21,
-          22
+          21
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-026",
@@ -788,7 +795,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-027",
@@ -800,7 +807,7 @@
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup KECUKUPAN DATA"
+        "E": "Kedua pernyataan bersama-sama tidak cukup"
       },
       "jawaban": "D",
       "pembahasan": "Jawaban: D. Masing-masing pernyataan cukup. Penjelasan: • Pernyataan (1) n = 2k + 1 → cukup, karena dua kali bilangan bulat ditambah satu selalu menghasilkan bilangan ganjil. • Pernyataan (2) n + 3 merupakan bilangan genap → cukup, karena bilangan genap dikurangi 3 menghasilkan bilangan ganjil. Masing-masing pernyataan dapat memastikan bahwa n merupakan bilangan ganjil.",
@@ -808,8 +815,7 @@
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
         "questionPages": [
-          7,
-          8
+          7
         ],
         "explanationPages": [
           22
@@ -818,7 +824,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-028",
@@ -847,7 +853,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-029",
@@ -876,7 +882,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-030",
@@ -891,7 +897,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup"
       },
       "jawaban": "B",
-      "pembahasan": "Jawaban: B. Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup. Penjelasan: • Pernyataan (1) x² = 81 → tidak cukup, karena x dapat bernilai 9 atau −9. • Pernyataan (2) 2x + 6 = 24 → cukup, karena 2x = 18, sehingga x = 9. Jadi, hanya pernyataan (2) yang dapat menentukan nilai x secara tunggal KECUKUPAN DATA",
+      "pembahasan": "Jawaban: B. Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup. Penjelasan: • Pernyataan (1) x² = 81 → tidak cukup, karena x dapat bernilai 9 atau −9. • Pernyataan (2) 2x + 6 = 24 → cukup, karena 2x = 18, sehingga x = 9. Jadi, hanya pernyataan (2) yang dapat menentukan nilai x secara tunggal",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -899,14 +905,13 @@
           8
         ],
         "explanationPages": [
-          22,
-          23
+          22
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-031",
@@ -935,7 +940,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-032",
@@ -947,7 +952,7 @@
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup KECUKUPAN DATA"
+        "E": "Kedua pernyataan bersama-sama tidak cukup"
       },
       "jawaban": "C",
       "pembahasan": "Jawaban: C. Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup. Penjelasan: • Pernyataan (1) dari 40 peserta, 20 peserta memperoleh nilai di atas 80 → tidak cukup, karena nilai peserta lainnya dan jumlah seluruh nilai belum diketahui. • Pernyataan (2) jumlah nilai seluruh peserta adalah 3.280 → tidak cukup, karena jumlah peserta belum diketahui dari pernyataan ini. Bersama-sama, diketahui terdapat 40 peserta dengan jumlah nilai 3.280. Rata-rata = 3.280 ÷ 40 = 82, sehingga dapat dipastikan rata-rata lebih dari 80.",
@@ -955,8 +960,7 @@
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
         "questionPages": [
-          8,
-          9
+          8
         ],
         "explanationPages": [
           23
@@ -965,7 +969,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-033",
@@ -994,7 +998,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-034",
@@ -1023,7 +1027,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-035",
@@ -1038,7 +1042,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban: C. Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup. Penjelasan: • Pernyataan (1) harga setiap kaus Rp85.000 → tidak cukup, karena jumlah kaus yang dibeli belum diketahui. • Pernyataan (2) jumlah kaus yang dibeli 6 buah → tidak cukup, karena harga kaus belum diketahui. Bersama-sama, total biaya = Rp85.000 × 6 = Rp510.000. Jadi, total biaya pembelian kaus melebihi Rp400.000. KECUKUPAN DATA",
+      "pembahasan": "Jawaban: C. Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup. Penjelasan: • Pernyataan (1) harga setiap kaus Rp85.000 → tidak cukup, karena jumlah kaus yang dibeli belum diketahui. • Pernyataan (2) jumlah kaus yang dibeli 6 buah → tidak cukup, karena harga kaus belum diketahui. Bersama-sama, total biaya = Rp85.000 × 6 = Rp510.000. Jadi, total biaya pembelian kaus melebihi Rp400.000.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -1046,14 +1050,13 @@
           9
         ],
         "explanationPages": [
-          23,
-          24
+          23
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-036",
@@ -1082,7 +1085,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-037",
@@ -1091,7 +1094,7 @@
       "pertanyaan": "Berapakah nilai x + y? Pernyataan (1): x = 8. Pernyataan (2): y lebih kecil daripada x.",
       "pilihan": {
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
-        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup. KECUKUPAN DATA",
+        "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
         "E": "Kedua pernyataan bersama-sama tidak cukup"
@@ -1112,7 +1115,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-038",
@@ -1141,7 +1144,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-039",
@@ -1170,7 +1173,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-040",
@@ -1199,7 +1202,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-041",
@@ -1211,16 +1214,15 @@
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
         "C": "Kedua pernyataan bersama cukup, tetapi masing-masing tidak cukup.",
         "D": "Masing-masing pernyataan cukup.",
-        "E": "Kedua pernyataan bersama-sama tidak cukup KECUKUPAN DATA"
+        "E": "Kedua pernyataan bersama-sama tidak cukup"
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: • Pernyataan (1): 3x + 6y = 63 Faktoran, yaitu mengeluarkan faktor persekutuan 3 dari 3x + 6y: 3x + 6y = 3(x + 2y). Kemudian, kedua ruas dibagi 3: KECUKUPAN DATA 3(x + 2y) = 63 x + 2y = 21 Nilai yang ditanyakan langsung diperoleh, yaitu 21. Jadi, pernyataan (1) saja cukup. • Pernyataan (2): x = 7 Nilai y belum diketahui sehingga: x + 2y = 7 + 2y. Jadi pernyataan ini tidak cukup",
+      "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: • Pernyataan (1): 3x + 6y = 63 Faktoran, yaitu mengeluarkan faktor persekutuan 3 dari 3x + 6y: 3x + 6y = 3(x + 2y). Kemudian, kedua ruas dibagi 3: 3(x + 2y) = 63 x + 2y = 21 Nilai yang ditanyakan langsung diperoleh, yaitu 21. Jadi, pernyataan (1) saja cukup. • Pernyataan (2): x = 7 Nilai y belum diketahui sehingga: x + 2y = 7 + 2y. Jadi pernyataan ini tidak cukup",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
         "questionPages": [
-          10,
-          11
+          10
         ],
         "explanationPages": [
           24,
@@ -1230,7 +1232,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-042",
@@ -1259,7 +1261,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-043",
@@ -1288,7 +1290,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-044",
@@ -1317,7 +1319,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-045",
@@ -1332,7 +1334,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban: D. Masing-masing pernyataan cukup. Pembahasan: KECUKUPAN DATA • Pernyataan (1): 4x + 8y = 72 4(x + 2y) = 72 x + 2y = 18. Jadi, pernyataan (1) saja cukup. • Pernyataan (2): 3x + 6y = 54 3(x + 2y) = 54 x + 2y = 18. Jadi, pernyataan (2) saja cukup.",
+      "pembahasan": "Jawaban: D. Masing-masing pernyataan cukup. Pembahasan: • Pernyataan (1): 4x + 8y = 72 4(x + 2y) = 72 x + 2y = 18. Jadi, pernyataan (1) saja cukup. • Pernyataan (2): 3x + 6y = 54 3(x + 2y) = 54 x + 2y = 18. Jadi, pernyataan (2) saja cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -1347,13 +1349,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-046",
       "kategori": "TIU",
       "subkategori": "Kecukupan Data",
-      "pertanyaan": "Berapakah nilai x + y ? Pernyataan (1): x – y = 4 Pernyataan (2): 2x – 2y = 8 KECUKUPAN DATA",
+      "pertanyaan": "Berapakah nilai x + y ? Pernyataan (1): x – y = 4 Pernyataan (2): 2x – 2y = 8",
       "pilihan": {
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
@@ -1377,7 +1379,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-047",
@@ -1406,7 +1408,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-048",
@@ -1421,7 +1423,7 @@
         "E": "Kedua pernyataan bersama-sama tidak cukup."
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Dari tabel, pendapatan tiket dewasa: 15 × Rp20.000 = Rp300.000. KECUKUPAN DATA • Pernyataan (1): Pendapatan tiket anak-anak sama dengan pendapatan tiket dewasa, yaitu Rp300.000. Total pendapatan = Rp300.000 + Rp300.000 = Rp600.000. Jadi, pernyataan (1) saja cukup. • Pernyataan (2): Jumlah tiket anak-anak lebih dari 15, tetapi jumlah pastinya belum diketahui. Akibatnya, total pendapatan belum dapat ditentukan. Jadi, pernyataan (2) saja tidak cukup.",
+      "pembahasan": "Jawaban: A. Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup. Pembahasan: Dari tabel, pendapatan tiket dewasa: 15 × Rp20.000 = Rp300.000. • Pernyataan (1): Pendapatan tiket anak-anak sama dengan pendapatan tiket dewasa, yaitu Rp300.000. Total pendapatan = Rp300.000 + Rp300.000 = Rp600.000. Jadi, pernyataan (1) saja cukup. • Pernyataan (2): Jumlah tiket anak-anak lebih dari 15, tetapi jumlah pastinya belum diketahui. Akibatnya, total pendapatan belum dapat ditentukan. Jadi, pernyataan (2) saja tidak cukup.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/4 - KECUKUPAN DATA.pdf",
@@ -1436,13 +1438,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-049",
       "kategori": "TIU",
       "subkategori": "Kecukupan Data",
-      "pertanyaan": "Sebuah toko roti mencatat penjualan berikut dalam satu hari: Jenis Roti Harga Satuan Jumlah Terjual Roti cokelat Rp6.000 X buah Roti keju Rp4.000 Y buah KECUKUPAN DATA Berapa total pendapatan penjualan roti hari itu? Pernyataan (1): Jumlah seluruh roti yang terjual adalah 30 buah. Pernyataan (2): Jumlah roti cokelat yang terjual dua kali jumlah roti keju.",
+      "pertanyaan": "Sebuah toko roti mencatat penjualan berikut dalam satu hari: Jenis Roti Harga Satuan Jumlah Terjual Roti cokelat Rp6.000 X buah Roti keju Rp4.000 Y buah Berapa total pendapatan penjualan roti hari itu? Pernyataan (1): Jumlah seluruh roti yang terjual adalah 30 buah. Pernyataan (2): Jumlah roti cokelat yang terjual dua kali jumlah roti keju.",
       "pilihan": {
         "A": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup",
         "B": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
@@ -1466,7 +1468,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-kecukupan-data-050",
@@ -1495,7 +1497,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     }
   ]
 }

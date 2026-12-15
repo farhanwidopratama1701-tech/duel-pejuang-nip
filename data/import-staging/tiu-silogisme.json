@@ -141,7 +141,7 @@
         "E": "Sebagian berkas publik adalah log audit."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban: C. Sebagian log audit tidak dapat dibaca publik. Tidak satu pun berkas terenkripsi dapat dibaca publik. Sebagian log audit merupakan berkas terenkripsi. Kesimpulan yang pasti benar adalah ... Penjelasan: SILOGISME Logikanya sederhana: semua berkas terenkripsi tidak dapat dibaca publik. Sementara itu, sebagian log audit merupakan berkas terenkripsi. Jadi, log audit yang termasuk berkas terenkripsi tersebut pasti tidak dapat dibaca publik. Dengan demikian, sebagian log audit tidak dapat dibaca publik.",
+      "pembahasan": "Jawaban: C. Sebagian log audit tidak dapat dibaca publik. Tidak satu pun berkas terenkripsi dapat dibaca publik. Sebagian log audit merupakan berkas terenkripsi. Kesimpulan yang pasti benar adalah ... Penjelasan: Logikanya sederhana: semua berkas terenkripsi tidak dapat dibaca publik. Sementara itu, sebagian log audit merupakan berkas terenkripsi. Jadi, log audit yang termasuk berkas terenkripsi tersebut pasti tidak dapat dibaca publik. Dengan demikian, sebagian log audit tidak dapat dibaca publik.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -195,7 +195,7 @@
       "pilihan": {
         "A": "Tidak ada arsiparis yang menjadi peneliti.",
         "B": "Sebagian arsiparis adalah peneliti.",
-        "C": "Semua peneliti adalah kurator. SILOGISME",
+        "C": "Semua peneliti adalah kurator.",
         "D": "Sebagian peneliti bukan kurator.",
         "E": "Semua arsiparis adalah peneliti."
       },
@@ -230,7 +230,7 @@
         "E": "Dataset Z berakses terbatas."
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban: A. Dataset Z bersifat anonim. Setiap dataset tersertifikasi bersifat anonim atau aksesnya dibatasi. Tidak ada dataset berakses terbatas yang dapat diunduh publik. Dataset Z tersertifikasi dan dapat diunduh publik. Penjelasan: Logikanya sederhana: • Dataset tersertifikasi → anonim ATAU akses dibatasi. • Dataset berakses dibatasi → tidak dapat diunduh publik. • Dataset Z tersertifikasi dan dapat diunduh publik. SILOGISME Karena Dataset Z dapat diunduh publik, maka Dataset Z tidak mungkin berakses dibatasi. Jadi, dari pilihan anonim atau akses dibatasi, yang mungkin adalah anonim. Kesimpulan: Dataset Z bersifat anonim.",
+      "pembahasan": "Jawaban: A. Dataset Z bersifat anonim. Setiap dataset tersertifikasi bersifat anonim atau aksesnya dibatasi. Tidak ada dataset berakses terbatas yang dapat diunduh publik. Dataset Z tersertifikasi dan dapat diunduh publik. Penjelasan: Logikanya sederhana: • Dataset tersertifikasi → anonim ATAU akses dibatasi. • Dataset berakses dibatasi → tidak dapat diunduh publik. • Dataset Z tersertifikasi dan dapat diunduh publik. Karena Dataset Z dapat diunduh publik, maka Dataset Z tidak mungkin berakses dibatasi. Jadi, dari pilihan anonim atau akses dibatasi, yang mungkin adalah anonim. Kesimpulan: Dataset Z bersifat anonim.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -344,16 +344,15 @@
         "B": "Semua rekomendasi tidak final.",
         "C": "Semua keputusan tidak final bersifat sementara.",
         "D": "Tidak ada rekomendasi yang final.",
-        "E": "Sebagian rekomendasi tidak bersifat final. SILOGISME"
+        "E": "Sebagian rekomendasi tidak bersifat final."
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban: E. Sebagian rekomendasi tidak bersifat final. Tidak ada keputusan sementara yang bersifat final. Sebagian rekomendasi adalah keputusan sementara. Kesimpulan yang pasti benar adalah ... Penjelasan: SILOGISME Logikanya sederhana: • Semua keputusan sementara → bersifat tidak final. • Sebagian rekomendasi → keputusan sementara. Karena sebagian rekomendasi merupakan keputusan sementara, sedangkan keputusan sementara tidak mungkin bersifat final, maka sebagian rekomendasi tidak bersifat final. Kesimpulan: Sebagian rekomendasi tidak bersifat final.",
+      "pembahasan": "Jawaban: E. Sebagian rekomendasi tidak bersifat final. Tidak ada keputusan sementara yang bersifat final. Sebagian rekomendasi adalah keputusan sementara. Kesimpulan yang pasti benar adalah ... Penjelasan: Logikanya sederhana: • Semua keputusan sementara → bersifat tidak final. • Sebagian rekomendasi → keputusan sementara. Karena sebagian rekomendasi merupakan keputusan sementara, sedangkan keputusan sementara tidak mungkin bersifat final, maka sebagian rekomendasi tidak bersifat final. Kesimpulan: Sebagian rekomendasi tidak bersifat final.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
         "questionPages": [
-          2,
-          3
+          2
         ],
         "explanationPages": [
           13,
@@ -436,7 +435,7 @@
         "E": "Tidak dapat disimpulkan"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja Premis 1: • P =Program pelatihan dilaksanakan terstruktur, • Q = Menghasilkan lulusan berkualitas Premis 2: • P = Program pelatihan dilaksanakan terstruktur, Bentuk ini adalah modus ponens: SILOGISME • P → Q • P Jadi kesimpulannya: ( Q ) Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja",
+      "pembahasan": "Jawaban : C. Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja Premis 1: • P =Program pelatihan dilaksanakan terstruktur, • Q = Menghasilkan lulusan berkualitas Premis 2: • P = Program pelatihan dilaksanakan terstruktur, Bentuk ini adalah modus ponens: • P → Q • P Jadi kesimpulannya: ( Q ) Program pelatihan di lembaga X menghasilkan lulusan yang berkualitas dan siap bersaing di dunia kerja",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -486,7 +485,7 @@
       "id": "yudi-tiu-silogisme-016",
       "kategori": "TIU",
       "subkategori": "Silogisme",
-      "pertanyaan": "Jika suatu sekolah menerapkan sistem pembelajaran yang efektif, didukung oleh fasilitas yang memadai, serta tenaga pengajar yang kompeten, maka sekolah tersebut akan menghasilkan siswa berprestasi tinggi. SILOGISME Sekolah Harapan Bangsa tidak menghasilkan siswa berprestasi tinggi. Kesimpulan yang tepat adalah…",
+      "pertanyaan": "Jika suatu sekolah menerapkan sistem pembelajaran yang efektif, didukung oleh fasilitas yang memadai, serta tenaga pengajar yang kompeten, maka sekolah tersebut akan menghasilkan siswa berprestasi tinggi. Sekolah Harapan Bangsa tidak menghasilkan siswa berprestasi tinggi. Kesimpulan yang tepat adalah…",
       "pilihan": {
         "A": "Sekolah Harapan Bangsa memiliki fasilitas yang memadai",
         "B": "Sekolah Harapan Bangsa menerapkan sistem pembelajaran yang efektif",
@@ -495,7 +494,7 @@
         "E": "Tidak dapat disimpulkan"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut Premis 1: • P = Sekolah menerapkan sistem pembelajaran yang efektif, didukung oleh fasilitas yang memadai. • Q = Sekolah tersebut akan menghasilkan siswa berprestasi tinggi. Premis 2: • - Q = Sekolah Harapan Bangsa tidak menghasilkan siswa berprestasi tinggi. Bentuk ini adalah modus tollens : • P → Q • - Q Jadi kesimpulannya: ( - P ) Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut SILOGISME",
+      "pembahasan": "Jawaban : C. Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut Premis 1: • P = Sekolah menerapkan sistem pembelajaran yang efektif, didukung oleh fasilitas yang memadai. • Q = Sekolah tersebut akan menghasilkan siswa berprestasi tinggi. Premis 2: • - Q = Sekolah Harapan Bangsa tidak menghasilkan siswa berprestasi tinggi. Bentuk ini adalah modus tollens : • P → Q • - Q Jadi kesimpulannya: ( - P ) Sekolah Harapan Bangsa tidak memenuhi salah satu atau lebih dari syarat tersebut",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -504,8 +503,7 @@
           4
         ],
         "explanationPages": [
-          15,
-          16
+          15
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
@@ -581,16 +579,15 @@
         "B": "Semua orang memperoleh hasil ujian yang memuaskan",
         "C": "Seseorang yang tidak mengatur waktu tidak akan lulus ujian",
         "D": "Hanya orang tertentu yang bisa memahami materi",
-        "E": "Tidak dapat disimpulkan SILOGISME"
+        "E": "Tidak dapat disimpulkan"
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban : A. Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan Premis 1 = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur, biasanya mampu memahami materi pelajaran dengan lebih mendalam. • P = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur SILOGISME • Q = Konsisten dalam menjalankan jadwal yang telah dibuat biasanya mampu memahami materi pelajaran dengan lebih mendalam. Premis 2 = Orang yang mampu memahami materi pelajaran dengan lebih mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan • Q = Orang yang mampu memahami materi pelajaran dengan lebih mendalam • R = Cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan = P → R ( Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan )",
+      "pembahasan": "Jawaban : A. Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan Pembahasan Premis 1 = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur, biasanya mampu memahami materi pelajaran dengan lebih mendalam. • P = Seseorang yang terbiasa mengatur waktu dengan baik, menyusun rencana belajar secara teratur • Q = Konsisten dalam menjalankan jadwal yang telah dibuat biasanya mampu memahami materi pelajaran dengan lebih mendalam. Premis 2 = Orang yang mampu memahami materi pelajaran dengan lebih mendalam cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan • Q = Orang yang mampu memahami materi pelajaran dengan lebih mendalam • R = Cenderung dapat mengerjakan soal-soal ujian dengan lebih baik dan memperoleh hasil yang memuaskan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan = P → R ( Seseorang yang terbiasa mengatur waktu dengan baik cenderung memperoleh hasil ujian yang memuaskan )",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
         "questionPages": [
-          4,
-          5
+          4
         ],
         "explanationPages": [
           16,
@@ -644,7 +641,7 @@
         "E": "Semua karyawan tidak membuat laporan"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban : D. Kegiatan belum/tidak dilaksanakan Premis 1 = Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di laksanakan. ( Jika kegiatan telah di laksanakan, maka pimpinan meminta karyawan menyerahkan laporan kegiatan ) • P = Kegiatan telah di laksanakan • Q = Karyawan menyerahkan laporan kegiatan Premis 2 = Laporan kegiatan telah di serahkan, honor karyawan dibayarkan. • Q = Laporan kegiatann di serahkan • R = Honor Karyawan dibayarkan Premis 1 = P → Q SILOGISME Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Honor karyawan tidak dibayarkan ( - R ) Kesimpulan : Premis 1&2 = P → R Premis 3 = - R Kesimpulannya = - P ( D. Kegiatan belum/tidak dilaksanakan )",
+      "pembahasan": "Jawaban : D. Kegiatan belum/tidak dilaksanakan Pembahasan Premis 1 = Pimpinan meminta karyawan menyerahkan laporan kegiatan jika kegiatan telah di laksanakan. ( Jika kegiatan telah di laksanakan, maka pimpinan meminta karyawan menyerahkan laporan kegiatan ) • P = Kegiatan telah di laksanakan • Q = Karyawan menyerahkan laporan kegiatan Premis 2 = Laporan kegiatan telah di serahkan, honor karyawan dibayarkan. • Q = Laporan kegiatann di serahkan • R = Honor Karyawan dibayarkan Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Honor karyawan tidak dibayarkan ( - R ) Kesimpulan : Premis 1&2 = P → R Premis 3 = - R Kesimpulannya = - P ( D. Kegiatan belum/tidak dilaksanakan )",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -700,16 +697,15 @@
         "B": "Makanan di restoran tersebut tidak aman dikonsumsi",
         "C": "Restoran tersebut tidak mengikuti standar kebersihan",
         "D": "Makanan di restoran tersebut tidak memiliki cita rasa yang baik",
-        "E": "Tidak dapat disimpulkan SILOGISME"
+        "E": "Tidak dapat disimpulkan"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan Premis 1 = Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi • P = Restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat SILOGISME • Q = Makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi Premis 2 = Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. • Q = Makanan memiliki cita rasa yang baik dan aman dikonsumsi • R = Restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Restoran tidak mengikuti standar kebersihan yang ketat ( - P ) Kesimpulan : Premis 1 & 2 = P → R Premis 3 = - P Kesimpulannya = ttds ( E. Tidak dapat disimpulkan )",
+      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan Premis 1 = Jika sebuah restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat, maka makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi • P = Restoran menggunakan bahan makanan yang segar dan berkualitas serta mengikuti standar kebersihan yang ketat • Q = Makanan yang disajikan akan memiliki cita rasa yang baik dan aman dikonsumsi Premis 2 = Jika makanan memiliki cita rasa yang baik dan aman dikonsumsi, maka restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. • Q = Makanan memiliki cita rasa yang baik dan aman dikonsumsi • R = Restoran tersebut akan mendapatkan banyak ulasan positif dari pelanggan. Premis 1 = P → Q Premis 2 = Q → R Kesimpulan 1 & 2 = P → R Premis 3 : Restoran tidak mengikuti standar kebersihan yang ketat ( - P ) Kesimpulan : Premis 1 & 2 = P → R Premis 3 = - P Kesimpulannya = ttds ( E. Tidak dapat disimpulkan )",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
         "questionPages": [
-          5,
-          6
+          5
         ],
         "explanationPages": [
           18,
@@ -763,7 +759,7 @@
         "E": "Semua wisatawan Belanda berpaspor asing"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban : D. Sebagian wisatawan asing tidak berpaspor Belanda Semua – Sebagian = Sebagian a. Wisatawan asing yang berpaspor adalah wisatawan Belanda → Terlalu luas (semua), padahal hanya sebagian b. Semua wisatawan asing berpaspor Belanda → Salah, hanya sebagian SILOGISME c. Yang berpaspor Belanda pasti wisatawan → Tidak disebut semua pemilik paspor Belanda adalah wisatawan d. Sebagian wisatawan asing tidak berpaspor Belanda → kalau hanya sebagian yang Belanda, berarti ada yang bukan e. Semua wisatawan Belanda berpaspor asing → Tidak relevan",
+      "pembahasan": "Jawaban : D. Sebagian wisatawan asing tidak berpaspor Belanda Semua – Sebagian = Sebagian a. Wisatawan asing yang berpaspor adalah wisatawan Belanda → Terlalu luas (semua), padahal hanya sebagian b. Semua wisatawan asing berpaspor Belanda → Salah, hanya sebagian c. Yang berpaspor Belanda pasti wisatawan → Tidak disebut semua pemilik paspor Belanda adalah wisatawan d. Sebagian wisatawan asing tidak berpaspor Belanda → kalau hanya sebagian yang Belanda, berarti ada yang bukan e. Semua wisatawan Belanda berpaspor asing → Tidak relevan",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -822,7 +818,7 @@
         "E": "Tidak dapat disimpulkan"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan • Premis 1 : Tidak ada karyawan yang sering melanggar aturan akan mendapatkan penghargaan → artinya: karyawan yang mendapat penghargaan pasti tidak melanggar aturan • Premis 2 : Setiap karyawan yang mendapatkan penghargaan memiliki kinerja yang baik → artinya: yang mendapat penghargaan pasti berkinerja baik Kesimpulan: • Karyawan yang mendapat penghargaan → tidak melanggar aturan • Karyawan yang mendapat penghargaan → kinerja baik Jawabannya : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan.",
+      "pembahasan": "Jawaban : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan Pembahasan • Premis 1 : Tidak ada karyawan yang sering melanggar aturan akan mendapatkan penghargaan → artinya: karyawan yang mendapat penghargaan pasti tidak melanggar aturan • Premis 2 : Setiap karyawan yang mendapatkan penghargaan memiliki kinerja yang baik → artinya: yang mendapat penghargaan pasti berkinerja baik Kesimpulan: • Karyawan yang mendapat penghargaan → tidak melanggar aturan • Karyawan yang mendapat penghargaan → kinerja baik Jawabannya : C. Karyawan yang mendapatkan penghargaan tidak pernah melanggar aturan.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -848,16 +844,15 @@
         "B": "Beberapa makhluk hidup adalah pohon",
         "C": "Semua tanaman yang membutuhkan air adalah pohon",
         "D": "Tidak ada pohon yang merupakan makhluk hidup",
-        "E": "Beberapa pohon mungkin tidak membutuhkan sinar matahari SILOGISME"
+        "E": "Beberapa pohon mungkin tidak membutuhkan sinar matahari"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : E. Beberapa pohon mungkin tidak membutuhkan sinar matahari Penjelasannya : SILOGISME • Premis 1 : Tidak ada pohon yang tidak membutuhkan air → artinya semua pohon membutuhkan air. • Premis 2 : Semua tanaman yang membutuhkan air adalah makhluk hidup → berarti yang butuh air pasti makhluk hidup. Karena pohon butuh air → pohon termasuk makhluk hidup. • Premis 3 : Beberapa makhluk hidup membutuhkan sinar matahari → hanya sebagian, tidak semua. Sekarang cek opsi: a. Semua pohon membutuhkan sinar matahari Tidak pasti (tidak semua makhluk hidup butuh matahari) b. Beberapa makhluk hidup adalah pohon Tidak pasti (tidak ada info “beberapa” pohon secara khusus) c. Semua tanaman yang membutuhkan air adalah pohon Terbalik (tidak semua tanaman adalah pohon) d. Tidak ada pohon yang merupakan makhluk hidup Salah (justru pohon adalah makhluk hidup) e. Beberapa pohon mungkin tidak membutuhkan sinar matahari Benar (karena tidak semua makhluk hidup butuh matahari, maka mungkin ada pohon yang tidak butuh sinar matahari)",
+      "pembahasan": "Jawaban : E. Beberapa pohon mungkin tidak membutuhkan sinar matahari Penjelasannya : • Premis 1 : Tidak ada pohon yang tidak membutuhkan air → artinya semua pohon membutuhkan air. • Premis 2 : Semua tanaman yang membutuhkan air adalah makhluk hidup → berarti yang butuh air pasti makhluk hidup. Karena pohon butuh air → pohon termasuk makhluk hidup. • Premis 3 : Beberapa makhluk hidup membutuhkan sinar matahari → hanya sebagian, tidak semua. Sekarang cek opsi: a. Semua pohon membutuhkan sinar matahari Tidak pasti (tidak semua makhluk hidup butuh matahari) b. Beberapa makhluk hidup adalah pohon Tidak pasti (tidak ada info “beberapa” pohon secara khusus) c. Semua tanaman yang membutuhkan air adalah pohon Terbalik (tidak semua tanaman adalah pohon) d. Tidak ada pohon yang merupakan makhluk hidup Salah (justru pohon adalah makhluk hidup) e. Beberapa pohon mungkin tidak membutuhkan sinar matahari Benar (karena tidak semua makhluk hidup butuh matahari, maka mungkin ada pohon yang tidak butuh sinar matahari)",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
         "questionPages": [
-          6,
-          7
+          6
         ],
         "explanationPages": [
           20,
@@ -882,7 +877,7 @@
         "E": "Orang yang disiplin pasti percaya diri."
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : E. Orang yang disiplin pasti percaya diri. Premis 1 : P → Q Premis 2 : R → P Premis 3 : Q → S P = Orang yang rajin berlatih Q = Kemampuan meningkat R = Seseorang disiplin S = Percaya diri meningkat Simpulkan dulu Premis 1 & 3 Premis 1 : P → Q = Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Premis 3 : Q → S = Orang yang kemampuannya meningkat biasanya percaya diri. Kesimpulan 1 & 3 = Orang yang rajin berlatih biasanya percaya diri Simpulkan Premis 1& 3 dan 2 SILOGISME Premis 1&3 = Orang yang rajin berlatih biasanya percaya diri Premis 2 = Seseorang yang disiplin selalu rajin berlatih Kesimpulan = Seseorang yang disiplin biasanya/pasti percaya diri (Jawaban E )",
+      "pembahasan": "Jawaban : E. Orang yang disiplin pasti percaya diri. Premis 1 : P → Q Premis 2 : R → P Premis 3 : Q → S P = Orang yang rajin berlatih Q = Kemampuan meningkat R = Seseorang disiplin S = Percaya diri meningkat Simpulkan dulu Premis 1 & 3 Premis 1 : P → Q = Orang yang rajin berlatih pasti memiliki kemampuan yang meningkat. Premis 3 : Q → S = Orang yang kemampuannya meningkat biasanya percaya diri. Kesimpulan 1 & 3 = Orang yang rajin berlatih biasanya percaya diri Simpulkan Premis 1& 3 dan 2 Premis 1&3 = Orang yang rajin berlatih biasanya percaya diri Premis 2 = Seseorang yang disiplin selalu rajin berlatih Kesimpulan = Seseorang yang disiplin biasanya/pasti percaya diri (Jawaban E )",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -941,7 +936,7 @@
         "E": "Properti panggung belum dipersiapakan"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban: D. Properti panggung akan mulai dipersiapkan Premis 1 : P → Q Premis 2 : Q → R Premis 3 : P P = Dua minggu lagi akan diselenggarakan pementasan Q = Dika mengadakan latihan teater hari ini R = Properti panggung dipersiapkan SILOGISME Simpulkan dulu Premis 1 dan 2 Premis 1 : P → Q = Jika dua minggu lagi ada pementasan, maka Dika latihan hari ini Premis 2 : Q → R = Jika Dika mengadakan latihan teater hari ini, properti panggung akan mulai dipersiapkan Kesimpulan: P → R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Simpulkan Premis 1&2 dan 3 Premis 1&2 : P→R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Premis 3 : P = Dua minggu lagi ada pementasan Kesimpulan : R = Properti panggung akan mulai dipersiapkan ( Jawaban D)",
+      "pembahasan": "Jawaban: D. Properti panggung akan mulai dipersiapkan Premis 1 : P → Q Premis 2 : Q → R Premis 3 : P P = Dua minggu lagi akan diselenggarakan pementasan Q = Dika mengadakan latihan teater hari ini R = Properti panggung dipersiapkan Simpulkan dulu Premis 1 dan 2 Premis 1 : P → Q = Jika dua minggu lagi ada pementasan, maka Dika latihan hari ini Premis 2 : Q → R = Jika Dika mengadakan latihan teater hari ini, properti panggung akan mulai dipersiapkan Kesimpulan: P → R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Simpulkan Premis 1&2 dan 3 Premis 1&2 : P→R = Jika dua minggu lagi ada pementasan, properti panggung akan mulai dipersiapkan Premis 3 : P = Dua minggu lagi ada pementasan Kesimpulan : R = Properti panggung akan mulai dipersiapkan ( Jawaban D)",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -991,7 +986,7 @@
       "id": "yudi-tiu-silogisme-033",
       "kategori": "TIU",
       "subkategori": "Silogisme",
-      "pertanyaan": "Jika sebuah sekolah menerapkan sistem belajar disiplin, maka siswa akan lebih mudah memahami materi. Jika siswa lebih mudah memahami materi, maka nilai SILOGISME ujian akan meningkat. Sekolah tersebut tidak menerapkan sistem belajar disiplin secara penuh. Kesimpulan yang tepat adalah …",
+      "pertanyaan": "Jika sebuah sekolah menerapkan sistem belajar disiplin, maka siswa akan lebih mudah memahami materi. Jika siswa lebih mudah memahami materi, maka nilai ujian akan meningkat. Sekolah tersebut tidak menerapkan sistem belajar disiplin secara penuh. Kesimpulan yang tepat adalah …",
       "pilihan": {
         "A": "Nilai ujian pasti meningkat",
         "B": "Siswa pasti tidak memahami materi",
@@ -1000,7 +995,7 @@
         "E": "Tidak dapat disimpulkan"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban: E. Tidak dapat disimpulkan : Premis 1 : P → Q Premis 2 : Q → R Premis 3 : - P P = Sekolah menerapkan sistem belajar disiplin Q = Siswa lebih mudah memahami materi R = Nilai ujian meningkat Simpulkan Premis 1 dan 2 : Premis 1 : P → Q = Jika sebuah sekolah menerapkan sistem belajar disiplin, maka siswa akan lebih mudah memahami materi. SILOGISME Premis 2 : Q → R = Jika siswa lebih mudah memahami materi, maka nilai ujian akan meningkat. Kesimpulan : P → R = Jika sebuah sekolah menerapkan sistem belajar disiplin maka nilai ujian akan meningkat. Simpulkan Ketiga premis : Premis 1 & 2 : P→ R = Jika sebuah sekolah menerapkan sistem belajar disiplin maka nilai ujian akan meningkat. Premis 3 : – P = Sebuah sekolah tidak menerapkan sistem belajar disiplin Kesimpulan = Tidak dapat disimpulkan",
+      "pembahasan": "Jawaban: E. Tidak dapat disimpulkan Pembahasan : Premis 1 : P → Q Premis 2 : Q → R Premis 3 : - P P = Sekolah menerapkan sistem belajar disiplin Q = Siswa lebih mudah memahami materi R = Nilai ujian meningkat Simpulkan Premis 1 dan 2 : Premis 1 : P → Q = Jika sebuah sekolah menerapkan sistem belajar disiplin, maka siswa akan lebih mudah memahami materi. Premis 2 : Q → R = Jika siswa lebih mudah memahami materi, maka nilai ujian akan meningkat. Kesimpulan : P → R = Jika sebuah sekolah menerapkan sistem belajar disiplin maka nilai ujian akan meningkat. Simpulkan Ketiga premis : Premis 1 & 2 : P→ R = Jika sebuah sekolah menerapkan sistem belajar disiplin maka nilai ujian akan meningkat. Premis 3 : – P = Sebuah sekolah tidak menerapkan sistem belajar disiplin Kesimpulan = Tidak dapat disimpulkan",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -1118,7 +1113,7 @@
         "E": "Jule wajib mengikuti OSPEK di kampus"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : E. Jule wajib mengikuti OSPEK di kampus Premis 1 : Tidak ada satupun mahasiswa baru yang tidak wajib mengikuti OSPEK di kampus, artinya Semua mahasiswa baru wajib mengikuti OSPEK Premis 2 : Jule orang yang pintar dan merupakan mahasiswa baru, artinya Jule merupakan mahasiswa baru. SILOGISME Karena Jule merupakan mahasiswa baru, maka wajib mengikuti OSPEK, maka kesimpulannya adalah Jule wajib mengikuti OSPEK di kampus",
+      "pembahasan": "Jawaban : E. Jule wajib mengikuti OSPEK di kampus Premis 1 : Tidak ada satupun mahasiswa baru yang tidak wajib mengikuti OSPEK di kampus, artinya Semua mahasiswa baru wajib mengikuti OSPEK Premis 2 : Jule orang yang pintar dan merupakan mahasiswa baru, artinya Jule merupakan mahasiswa baru. Karena Jule merupakan mahasiswa baru, maka wajib mengikuti OSPEK, maka kesimpulannya adalah Jule wajib mengikuti OSPEK di kampus",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -1139,7 +1134,7 @@
       "id": "yudi-tiu-silogisme-038",
       "kategori": "TIU",
       "subkategori": "Silogisme",
-      "pertanyaan": "Seorang spesialis memiliki sertifikat keahlian khusus, mampu berpikir kritis, teliti dalam bekerja, dan ahli dalam memberikan informasi. SILOGISME Anisa tidak memiliki sertifikat keahlian khusus dan tidak mampu berpikir kritis dan tidak ahli dalam bekerja. Kesimpulannya adalah…",
+      "pertanyaan": "Seorang spesialis memiliki sertifikat keahlian khusus, mampu berpikir kritis, teliti dalam bekerja, dan ahli dalam memberikan informasi. Anisa tidak memiliki sertifikat keahlian khusus dan tidak mampu berpikir kritis dan tidak ahli dalam bekerja. Kesimpulannya adalah…",
       "pilihan": {
         "A": "Anisa ingin menjadi seorang spesialis",
         "B": "Anisa bukan orang yang disiplin",
@@ -1207,7 +1202,7 @@
         "E": "Perusahaan Y mungkin mempunyai mobil warna biru"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. Tidak ada mobil yang dimiliki oleh perusahaan Y. 1) Semua kendaraan yang dimiliki perusahaan Y berwarna biru. ▪ Kendaraan perusahaan Y → berwarna biru. 2) Warna biru adalah warna yang menenangkan dan dikaitkan dengan perasaan yang damai. ▪ Ini hanya informasi tambahan dan tidak berpengaruh pada hubungan kendaraan dan mobil. 3) Tidak ada mobil yang berwarna biru. ▪ Mobil → bukan berwarna biru. Analisis • Jika semua kendaraan perusahaan Y berwarna biru, sedangkan tidak ada mobil yang berwarna biru, maka Tidak ada mobil yang dimiliki oleh perusahaan Y SILOGISME",
+      "pembahasan": "Jawaban : C. Tidak ada mobil yang dimiliki oleh perusahaan Y. 1) Semua kendaraan yang dimiliki perusahaan Y berwarna biru. ▪ Kendaraan perusahaan Y → berwarna biru. 2) Warna biru adalah warna yang menenangkan dan dikaitkan dengan perasaan yang damai. ▪ Ini hanya informasi tambahan dan tidak berpengaruh pada hubungan kendaraan dan mobil. 3) Tidak ada mobil yang berwarna biru. ▪ Mobil → bukan berwarna biru. Analisis • Jika semua kendaraan perusahaan Y berwarna biru, sedangkan tidak ada mobil yang berwarna biru, maka Tidak ada mobil yang dimiliki oleh perusahaan Y",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
@@ -1215,8 +1210,7 @@
           9
         ],
         "explanationPages": [
-          25,
-          26
+          25
         ],
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
@@ -1263,7 +1257,7 @@
         "B": "Jule pergi ke mall",
         "C": "Jule tidak pergi ke mall",
         "D": "Anisa dan Fahri tidak jadi berkunjung ke rumah Jule",
-        "E": "Jule menyiapkan makanan untuk Anisan dan Fahri SILOGISME"
+        "E": "Jule menyiapkan makanan untuk Anisan dan Fahri"
       },
       "jawaban": "B",
       "pembahasan": "Jawaban : B. Jule pergi ke mall Premis 1 : Jika Jule tidak pergi ke mall, maka Anisa dan Fahri akan berkunjung ke rumah Jule. ( ̴ P→ Q ) Premis 2 : Jika Anisa dan Fahri akan berkunjung ke rumah Jule, maka Jule akan menyiapkan makanan. ( Q → R ) Kesimpulan Premis 1 & 2 : ̴ P→ Q Q → R Kesimpulan : ̴ P → R ( Jika Jule tidak pergi ke mall, maka Jule akan menyiapkan makanan ) Premis 3 : Jule tidak menyiapkan makanan ( ̴ R ) Kesimpulan Premis 1&2 dan 3 ̴ P → R ̴ R Kesimpulan : P ( Tollens ), Jule pergi ke mall",
@@ -1271,8 +1265,7 @@
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",
         "questionPages": [
-          9,
-          10
+          9
         ],
         "explanationPages": [
           26
@@ -1296,7 +1289,7 @@
         "E": "Semua yang sudah bekerja keras pasti akan menjadi kaya"
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban : A. Kerja keras bukan kunci menjadi kaya Premis 1 : Jika kerja keras adalah kunci menjadi kaya, maka para petani akan menjadi kaya. • P → Q Premis 2 : Jika para petani kaya, maka hidupnya tidak akan susah. • Q → R Kesimpulan Premis 1 & 2 • P → Q • Q → R Kesimpulan : P → R Premis 3 : Banyak petani hidupnya susah ( ̴ R ) Kesimpulan dari premis 1&2 dan 3 • P → R • ̴ R SILOGISME Kesimpulan : ̴ P ( Kerja keras bukan kunci menjadi kaya )",
+      "pembahasan": "Jawaban : A. Kerja keras bukan kunci menjadi kaya Premis 1 : Jika kerja keras adalah kunci menjadi kaya, maka para petani akan menjadi kaya. • P → Q Premis 2 : Jika para petani kaya, maka hidupnya tidak akan susah. • Q → R Kesimpulan Premis 1 & 2 • P → Q • Q → R Kesimpulan : P → R Premis 3 : Banyak petani hidupnya susah ( ̴ R ) Kesimpulan dari premis 1&2 dan 3 • P → R • ̴ R Kesimpulan : ̴ P ( Kerja keras bukan kunci menjadi kaya )",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/5 - SILOGISME.pdf",

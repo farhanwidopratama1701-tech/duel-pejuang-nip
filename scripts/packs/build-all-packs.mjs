@@ -70,6 +70,21 @@ const GENERATORS = {
   'pppk-teknis-administrasi': fillPppkAdministrasiPack,
 };
 
+function writeFileWithRetry(filePath, contents) {
+  const retrySignal = new Int32Array(new SharedArrayBuffer(4));
+  for (let attempt = 0; ; attempt++) {
+    try {
+      fs.writeFileSync(filePath, contents, 'utf8');
+      return;
+    } catch (error) {
+      if (attempt >= 3 || !['EBUSY', 'EPERM', 'UNKNOWN'].includes(error?.code)) {
+        throw error;
+      }
+      Atomics.wait(retrySignal, 0, 0, 100 * (attempt + 1));
+    }
+  }
+}
+
 function main() {
   const startMs = Date.now();
   ensureDirs();
@@ -147,7 +162,7 @@ function main() {
 
     const outFile = path.join(PACKS_DIR, `${slug}.json`);
     const payload = JSON.stringify(items);
-    fs.writeFileSync(outFile, payload, 'utf8');
+    writeFileWithRetry(outFile, payload);
 
     const sizeMb = (Buffer.byteLength(payload, 'utf8') / (1024 * 1024)).toFixed(2);
     console.log(`[PACK] ${slug.padEnd(25)} : ${items.length} soal (${sizeMb} MB, seed ${rawSeeds.length})`);
@@ -182,7 +197,7 @@ function main() {
     sampleByModule,
   };
 
-  fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest), 'utf8');
+  writeFileWithRetry(MANIFEST_PATH, JSON.stringify(manifest));
   const manSizeKb = (Buffer.byteLength(JSON.stringify(manifest), 'utf8') / 1024).toFixed(1);
   console.log(`\n[DONE] Total ${totalWritten.toLocaleString('id-ID')} soal pada ${ALL_ACTIVE_PACK_SLUGS.length} shard dalam ${((Date.now() - startMs) / 1000).toFixed(2)}s (manifest: ${manSizeKb} KB).`);
 }

@@ -8,14 +8,23 @@ import sys
 from datetime import date
 from pathlib import Path
 
-NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})\.\s*(.*)$")
+NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})\.(?!\d)\s*(.*)$")
 OPTION_LINE = re.compile(r"^\s*([A-Ea-e])\s*[.)]\s*(.*)$")
 ANSWER_LINE = re.compile(r"^\s*\d{1,3}\.\s*Jawaban(?:\s+Tepat)?\s*:\s*([A-E])\b", re.I)
+SUPERSCRIPT_FLAG = 1
+SUPERSCRIPT_TRANSLATION = str.maketrans("0123456789+-=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾")
 HEADER_LINES = {
     "nasionalisme",
     "pembahasan",
     "twk – skd cpns",
     "twk - skd cpns",
+    "pola bilangan",
+    "pola bilangan (model tabel)",
+    "kecukupan data",
+    "silogisme",
+    "figural",
+    "analitis dan tabel",
+    "analitis dan soal cerita",
     "optimasi biaya tiu – skd cpns",
     "optimasi biaya tiu - skd cpns",
     "optimasi biaya",
@@ -27,6 +36,96 @@ OPTIONS = ("A", "B", "C", "D", "E")
 
 def clean_line(line):
     return re.sub(r"\s+", " ", line).strip()
+
+
+def extract_page_text(page):
+    lines = []
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", []):
+            lines.append(line["spans"])
+
+    skipped_spans = set()
+    fraction_spans = {}
+    for numerator_line_index, spans in enumerate(lines):
+        for numerator_span_index, numerator_span in enumerate(spans):
+            numerator = numerator_span["text"].strip()
+            if not re.fullmatch(r"[\w\s()+\-−×.]+", numerator, re.UNICODE):
+                continue
+            prefix = "".join(
+                span["text"] for span in spans[:numerator_span_index]
+            ).strip()
+            if not prefix.endswith("="):
+                if numerator_span_index != 0 or numerator_line_index == 0:
+                    continue
+                prefix = "".join(
+                    span["text"] for span in lines[numerator_line_index - 1]
+                ).strip()
+                if not prefix.endswith("="):
+                    continue
+
+            numerator_center = (
+                numerator_span["bbox"][0] + numerator_span["bbox"][2]
+            ) / 2
+            fraction_found = False
+            for denominator_line_index in range(
+                numerator_line_index + 1,
+                min(numerator_line_index + 3, len(lines)),
+            ):
+                denominator_spans = lines[denominator_line_index]
+                for denominator_span_index, denominator_span in enumerate(denominator_spans):
+                    denominator = denominator_span["text"].strip()
+                    denominator_center = (
+                        denominator_span["bbox"][0] + denominator_span["bbox"][2]
+                    ) / 2
+                    vertical_gap = (
+                        denominator_span["bbox"][1] - numerator_span["bbox"][1]
+                    )
+                    if (
+                        abs(denominator_center - numerator_center) <= 4
+                        and 0 < vertical_gap <= 20
+                        and re.fullmatch(
+                            r"[\w\s()+\-−×.]+", denominator, re.UNICODE
+                        )
+                    ):
+                        fraction_numerator = (
+                            f"({numerator})"
+                            if re.search(r"[+\-−]", numerator)
+                            else numerator
+                        )
+                        fraction_denominator = (
+                            f"({denominator})"
+                            if re.search(r"[+\-−]", denominator)
+                            else denominator
+                        )
+                        fraction_spans[
+                            (numerator_line_index, numerator_span_index)
+                        ] = f"{fraction_numerator}/{fraction_denominator}"
+                        skipped_spans.add(
+                            (denominator_line_index, denominator_span_index)
+                        )
+                        fraction_found = True
+                        break
+                if fraction_found:
+                    break
+            if fraction_found:
+                break
+
+    rendered_lines = []
+    for line_index, spans in enumerate(lines):
+        fragments = []
+        baseline_size = max((span["size"] for span in spans), default=0)
+        for span_index, span in enumerate(spans):
+            if (line_index, span_index) in skipped_spans:
+                continue
+            text = fraction_spans.get((line_index, span_index), span["text"])
+            if (
+                (span["flags"] & SUPERSCRIPT_FLAG)
+                and span["size"] < baseline_size * 0.85
+            ):
+                text = text.translate(SUPERSCRIPT_TRANSLATION)
+            fragments.append(text)
+        rendered_lines.append("".join(fragments))
+    return "\n".join(rendered_lines)
 
 
 def normalized_text(lines):
@@ -58,11 +157,20 @@ def numbered_blocks(pages, expected_count):
     expected = 1
 
     for page_number, text in pages:
-        for raw_line in text.splitlines():
+        raw_lines = text.splitlines()
+        nonempty_indexes = [
+            index for index, raw_line in enumerate(raw_lines)
+            if clean_line(raw_line)
+        ]
+        margin_indexes = set(nonempty_indexes[:4] + nonempty_indexes[-4:])
+        for line_index, raw_line in enumerate(raw_lines):
             line = clean_line(raw_line)
             if not line:
                 continue
-            if is_header(line):
+            if is_header(line) and (
+                line_index in margin_indexes
+                or line.casefold().startswith("pembahasan ")
+            ):
                 continue
             match = NUMBERED_LINE.match(line)
             if match and int(match.group(1)) == expected:
@@ -97,8 +205,6 @@ def parse_question(block):
     active_option = None
 
     for line in lines[1:]:
-        if is_header(line):
-            continue
         match = OPTION_LINE.match(line)
         if match:
             key = match.group(1).upper()
@@ -306,7 +412,7 @@ def extract_batch(
         raise RuntimeError("PyMuPDF dibutuhkan. Pasang pada Python lokal dengan `python -m pip install pymupdf`.") from exc
 
     with pymupdf.open(source_path) as document:
-        pages = [(index + 1, page.get_text("text")) for index, page in enumerate(document)]
+        pages = [(index + 1, extract_page_text(page)) for index, page in enumerate(document)]
 
     heading_index = None
     for page_index, (_, text) in enumerate(pages):
