@@ -1322,7 +1322,7 @@ export default function ArenaView({
       <AnimatePresence>
         {introPhase !== 'done' && (
           <motion.div
-            className={`fixed inset-0 z-[60] flex flex-col items-center justify-center overflow-hidden px-6 text-center ${
+            className={`fixed inset-0 z-tooltip flex flex-col items-center justify-center overflow-hidden px-6 text-center ${
               introPhase === 'fight' ? 'bg-emerald-500' : 'bg-[#070b16]/96 backdrop-blur-md'
             }`}
             initial={{ opacity: 0 }}
@@ -1404,7 +1404,7 @@ export default function ArenaView({
       <AnimatePresence>
         {ultimateFlash && (
           <motion.div
-            className="fixed inset-0 pointer-events-none z-[60] bg-amber-400"
+            className="fixed inset-0 pointer-events-none z-tooltip bg-amber-400"
             initial={{ opacity: 0.85 }}
             animate={{ opacity: 0 }}
             exit={{ opacity: 0 }}
