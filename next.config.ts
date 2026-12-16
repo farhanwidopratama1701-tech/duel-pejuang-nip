@@ -34,13 +34,13 @@ const nextConfig: NextConfig = {
       {
         source: '/data/packs/:path*',
         headers: [
-          { key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' },
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
         ],
       },
       {
         source: '/data/catalog-manifest.json',
         headers: [
-          { key: 'Cache-Control', value: 'public, max-age=300, stale-while-revalidate=86400' },
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
         ],
       },
       {

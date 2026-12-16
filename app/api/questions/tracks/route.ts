@@ -1,11 +1,12 @@
-import { NextResponse } from 'next/server';
+import { connection, NextResponse } from 'next/server';
 import {
   getExtraTrackCountsByModule,
   getExtraTrackQuestions,
   getQuestionBankManifest,
 } from '@/lib/server/questionBank';
 
-export function GET() {
+export async function GET() {
+  await connection();
   const questions = getExtraTrackQuestions();
   const countsByModule = getExtraTrackCountsByModule();
   const manifest = getQuestionBankManifest();
@@ -20,7 +21,7 @@ export function GET() {
     },
     {
       headers: {
-        'Cache-Control': 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400',
+        'Cache-Control': 'no-store, max-age=0, must-revalidate',
       },
     }
   );

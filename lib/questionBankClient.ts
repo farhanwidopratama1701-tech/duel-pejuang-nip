@@ -149,7 +149,11 @@ async function fetchManifestWithTimeout(timeoutMs = 3_000): Promise<QuestionBank
   const controller = new AbortController();
   const id = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const res = await fetch('/api/questions/meta', { method: 'GET', signal: controller.signal });
+    const res = await fetch('/api/questions/meta', {
+      method: 'GET',
+      cache: 'no-store',
+      signal: controller.signal,
+    });
     if (!res.ok) return null;
     const json = (await res.json()) as QuestionBankManifest;
     return json?.ok && typeof json.version === 'string' ? json : null;
@@ -164,7 +168,11 @@ export async function loadQuestionPack(
   pack: QuestionPackSlug,
   signal?: AbortSignal
 ): Promise<{ questions: Question[]; version?: string }> {
-  const res = await fetch(`/api/questions/${pack}`, { method: 'GET', signal });
+  const res = await fetch(`/api/questions/${pack}`, {
+    method: 'GET',
+    cache: 'no-store',
+    signal,
+  });
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} saat memuat pack ${pack}`);
   }
@@ -231,6 +239,7 @@ export async function loadQuestionBank(): Promise<Question[]> {
         // Fallback aman ke endpoint agregat /api/questions
         const res = await fetch('/api/questions', {
           method: 'GET',
+          cache: 'no-store',
           signal: controller.signal,
         });
         if (!res.ok) {
@@ -296,6 +305,7 @@ export async function loadExtraTrackQuestions(): Promise<Question[]> {
 
       const res = await fetch('/api/questions/tracks', {
         method: 'GET',
+        cache: 'no-store',
         signal: controller.signal,
       });
       if (!res.ok) {
@@ -394,6 +404,7 @@ export async function loadCatalogManifest(): Promise<StudyCatalogManifest | null
     try {
       const res = await fetch('/data/catalog-manifest.json', {
         method: 'GET',
+        cache: 'no-store',
         signal: controller.signal,
       });
       if (res.ok) {
@@ -457,6 +468,7 @@ export async function loadModulePackQuestions(slug: string): Promise<Question[]>
 
       const res = await fetch(`/data/packs/${encodeURIComponent(slug)}.json`, {
         method: 'GET',
+        cache: 'no-store',
         signal: controller.signal,
       });
       if (!res.ok) {

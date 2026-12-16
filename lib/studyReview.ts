@@ -9,6 +9,7 @@ import {
 } from './tryoutTypes';
 import type { DuelStats } from '@/components/ArenaView';
 import { formatSubkategori, getBestTkpOption, hasWeightedOptionScores } from './gameLogic';
+import { scheduleAccountProgressSync } from './accountProgress';
 
 export const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
 export type OptionKey = (typeof OPTION_KEYS)[number];
@@ -125,6 +126,7 @@ export function toggleBookmarkedQuestionId(questionId: string): string[] {
   if (typeof window !== 'undefined') {
     try {
       localStorage.setItem(BOOKMARK_STORAGE_KEY, JSON.stringify(next));
+      scheduleAccountProgressSync();
     } catch {
       // ignore storage quota errors
     }
@@ -338,6 +340,7 @@ export function recordStudyOutcomes(
     localStorage.setItem(WRONG_HISTORY_STORAGE_KEY, JSON.stringify(wrongArr));
     localStorage.setItem(SRS_QUEUE_STORAGE_KEY, JSON.stringify(Object.fromEntries(trimmedSrsEntries)));
     localStorage.setItem(TOPIC_MASTERY_STORAGE_KEY, JSON.stringify(masteryMap));
+    scheduleAccountProgressSync();
   } catch {
     // ignore storage quota errors
   }
@@ -481,6 +484,9 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
   const text = (raw ?? '').trim();
   if (!text) return [];
 
+  const legacyAnswerSections = parseInlineAnswerExplanation(text);
+  if (legacyAnswerSections) return legacyAnswerSections;
+
   // Mendukung format terstruktur berlabel santai maupun label baku serta paragraf standar.
   const structuredPattern =
     /(?:^|\n)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Kunci\s+Jawaban|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Prinsip\s+ASN|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
@@ -511,6 +517,62 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
   }
 
   return [{ title: 'Penjelasan & Alasan Jawaban', body: text }];
+}
+
+function parseInlineAnswerExplanation(text: string): ExplanationSection[] | null {
+  const answerMatch = text.match(
+    /^(?:Jawaban(?:\s+Tepat)?|Kunci\s+Jawaban)\s*:\s*([A-E])(?:[.)]\s*|\s+)/i
+  );
+  if (!answerMatch) return null;
+
+  const remaining = text.slice(answerMatch[0].length);
+  const detailMatch = /\bPenjelasan\s*:?\s*(?=[A-E](?:[.)]|\s))/i.exec(remaining);
+  const answerText = (detailMatch ? remaining.slice(0, detailMatch.index) : remaining).trim();
+  const detailText = detailMatch ? remaining.slice(detailMatch.index + detailMatch[0].length).trim() : '';
+  const sections: ExplanationSection[] = [];
+
+  if (answerText) {
+    sections.push({
+      title: `Jawaban ${answerMatch[1].toUpperCase()}`,
+      body: answerText,
+    });
+  }
+
+  const analysisText = detailMatch ? detailText : answerText;
+  const optionSections = parseInlineOptionAnalyses(analysisText);
+  if (optionSections) {
+    if (!detailMatch && optionSections.preamble) {
+      sections[0].body = optionSections.preamble;
+    } else if (!detailMatch && !optionSections.preamble) {
+      sections.shift();
+    }
+    sections.push(...optionSections.sections);
+  } else if (detailText) {
+    sections.push({ title: 'Penjelasan', body: detailText });
+  }
+
+  return sections.length > 0 ? sections : null;
+}
+
+function parseInlineOptionAnalyses(
+  text: string
+): { preamble: string; sections: ExplanationSection[] } | null {
+  const markerPattern = /(^|[.!?;…]\s+)(?:opsi\s+)?([A-E])(?:[.):]\s+|\s+(?=[A-Za-z]))/gim;
+  const markers = [...text.matchAll(markerPattern)].map((match) => ({
+    start: (match.index ?? 0) + match[1].length,
+    bodyStart: (match.index ?? 0) + match[0].length,
+    option: match[2].toUpperCase(),
+  }));
+  const uniqueOptions = new Set(markers.map((marker) => marker.option));
+  if (uniqueOptions.size < 3) return null;
+
+  const preamble = text.slice(0, markers[0].start).trim();
+  const sections = markers.map((marker, index) => ({
+    title: `Opsi ${marker.option}`,
+    body: text.slice(marker.bodyStart, markers[index + 1]?.start ?? text.length).trim(),
+  })).filter((section) => section.body.length > 0);
+
+  return sections.length >= 3 ? { preamble, sections } : null;
 }
 
 /**

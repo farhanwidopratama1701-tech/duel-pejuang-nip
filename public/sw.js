@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pejuang-nip-v11';
+const CACHE_NAME = 'pejuang-nip-v12';
 const APP_SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/data/catalog-manifest.json'];
 
 self.addEventListener('install', (event) => {
@@ -44,43 +44,24 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Endpoint /api/questions/meta selalu network-first dengan fallback cache offline
-  if (url.pathname === '/api/questions/meta') {
+  // Selalu cek versi online dahulu agar perubahan deployment tidak tertahan cache lokal.
+  // Cache lama tetap menjadi fallback jika jaringan benar-benar offline.
+  if (
+    url.pathname === '/api/questions' ||
+    url.pathname.startsWith('/api/questions/') ||
+    url.pathname === '/data/catalog-manifest.json' ||
+    url.pathname.startsWith('/data/packs/')
+  ) {
     event.respondWith(
       fetch(request)
         .then((res) => {
           if (res.ok) {
             const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+            event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.put(request, copy)));
           }
           return res;
         })
-        .catch(() => caches.match(request))
-    );
-    return;
-  }
-
-  // Cache bank soal inti & manifest katalog (/api/questions*, /data/catalog-manifest.json).
-  // Shard /data/packs/* (5-12 MB per modul) disimpan via IndexedDB + HTTP Cache-Control agar
-  // tidak membebani stream cloning SW saat modul dibuka pertama kali.
-  if (
-    url.pathname === '/api/questions' ||
-    url.pathname.startsWith('/api/questions/') ||
-    url.pathname === '/data/catalog-manifest.json'
-  ) {
-    event.respondWith(
-      caches.match(request).then((cached) => {
-        const networkFetch = fetch(request)
-          .then((res) => {
-            if (res.ok) {
-              const copy = res.clone();
-              event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.put(request, copy)));
-            }
-            return res;
-          })
-          .catch(() => cached);
-        return cached || networkFetch;
-      })
+        .catch(async () => (await caches.match(request)) ?? Response.error())
     );
     return;
   }

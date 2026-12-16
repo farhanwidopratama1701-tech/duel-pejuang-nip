@@ -14,13 +14,26 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 72,
-    "excludedQuestions": 0,
+    "questions": 71,
+    "excludedQuestions": 1,
     "duplicateCandidates": 0,
     "itemsWithDuplicateCandidates": 0
   },
   "duplicateCandidates": {},
-  "excludedItems": [],
+  "excludedItems": [
+    {
+      "number": 38,
+      "reason": "The six-segment pattern fits both answer choices 9 and 0, so the source does not establish a unique answer.",
+      "source": {
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ]
+      }
+    }
+  ],
   "items": [
     {
       "id": "yudi-tiu-figural-001",
@@ -499,8 +512,8 @@
         "D": "Gambar D",
         "E": "Gambar E"
       },
-      "jawaban": "C",
-      "pembahasan": "16. Jawaban : C. Perhatikan lingkaran merah, semua opsi kedua panahnya saling ketemu, hanya opsi d yang tidak",
+      "jawaban": "D",
+      "pembahasan": "16. Jawaban: D. Pada opsi A, B, C, dan E, kedua panah saling bertemu; hanya pada opsi D kedua panah tidak bertemu. Jadi, D adalah gambar yang berbeda.",
       "tkpScores": null,
       "imageSrc": "/data/figural/yudi-figural-016.png",
       "imageAlt": "Soal Figural Yudi nomor 16",
@@ -1155,37 +1168,6 @@
       "tkpScores": null,
       "imageSrc": "/data/figural/yudi-figural-037.png",
       "imageAlt": "Soal Figural Yudi nomor 37",
-      "source": {
-        "pdf": "TIU/6 - FIGURAL.pdf",
-        "questionPages": [
-          3
-        ],
-        "explanationPages": [
-          12
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "human-reviewed"
-    },
-    {
-      "id": "yudi-tiu-figural-038",
-      "kategori": "TIU",
-      "subkategori": "Figural",
-      "pertanyaan": "Figural Yudi nomor 38. Perhatikan gambar berikut. Lihat gambar dan pilih opsi yang tepat.",
-      "pilihan": {
-        "A": "Gambar A",
-        "B": "Gambar B",
-        "C": "Gambar C",
-        "D": "Gambar D",
-        "E": "Gambar E"
-      },
-      "jawaban": "B",
-      "pembahasan": "38. Jawaban : B. Angka 1 : Terbentuk dari 2 garis Angka 7 : Terbentuk dari 3 garis Angka 4 : Terbentuk dari 4 garis Angka 2 : Terbentuk dari 5 garis Maka pada gambar berikutnya merupakan angka yang terbentuk dari 6 garis",
-      "tkpScores": null,
-      "imageSrc": "/data/figural/yudi-figural-038.png",
-      "imageAlt": "Soal Figural Yudi nomor 38",
       "source": {
         "pdf": "TIU/6 - FIGURAL.pdf",
         "questionPages": [
@@ -2143,7 +2125,7 @@
         "E": "Gambar E"
       },
       "jawaban": "B",
-      "pembahasan": "69. Jawaban : B. Sembilan huruf setelah huruf C adalah huruf M.",
+      "pembahasan": "69. Jawaban: B. Polanya adalah huruf awal ditambah jumlah pada kotak tengah, lalu ditambah satu: B (2) + 3 + 1 = F (6), dan N (14) + 6 + 1 = U (21). Karena C bernilai 3, 3 + 9 + 1 = 13, yaitu M.",
       "tkpScores": null,
       "imageSrc": "/data/figural/yudi-figural-069.png",
       "imageAlt": "Soal Figural Yudi nomor 69",

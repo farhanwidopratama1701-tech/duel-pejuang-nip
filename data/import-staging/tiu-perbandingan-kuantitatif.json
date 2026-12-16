@@ -3,7 +3,7 @@
   "batch": "yudi-pdf-tiu-perbandingan-kuantitatif",
   "generatedOn": "2026-12-15",
   "publicationStatus": "imported-to-public-shard",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "human-reviewed-with-editorial-corrections",
   "source": {
     "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
     "publisher": "Yudi Pilato",
@@ -24,16 +24,16 @@
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-001",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui: P Q R √225 + 33 = … 72 − √64 = ⋯ √169 × 3 + 2 = ⋯. Hubungan P, Q,R yang benar adalah…",
+      "pertanyaan": "Diketahui P = √225 + 3^3, Q = 7^2 − √64, dan R = √169 × 3 + 2. Hubungan P, Q, dan R yang benar adalah …",
       "pilihan": {
         "A": "P > Q = R",
-        "B": "Q > R > F",
+        "B": "Q = R > P",
         "C": "P > R > Q",
         "D": "R > P > Q",
         "E": "P = Q > R"
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban : A. P > Q = R Pembahasan: hitung akar dan pangkat terlebih dahulu • P = √225 + 33 = 15 +27 =42 • Q = 72 − √64 = 49 – 8 = 41 • R = √169 × 3 + 2 = 13 × 3 + 2 = 41 Jadi 42 > 41 = 41 sehingga P > Q = R",
+      "pembahasan": "Jawaban: A. P > Q = R. Hitung akar dan pangkat terlebih dahulu: P = √225 + 3^3 = 15 + 27 = 42; Q = 7^2 − √64 = 49 − 8 = 41; R = √169 × 3 + 2 = 13 × 3 + 2 = 41. Jadi, P > Q = R.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
@@ -47,7 +47,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-002",
@@ -61,8 +61,8 @@
         "D": "R > P > Q",
         "E": "P = R > Q"
       },
-      "jawaban": "A",
-      "pembahasan": "Jawaban : A. P = Q = R Pembahasan: diskon mengurangi persentas harga awal, sedangkan kenaikan menambahnya • P = 𝑅𝑝. 120.000 × (100% −25%) = 𝑅𝑝. 120.000 × 75% = 𝑅𝑝. 90.000 • Q = 𝑅𝑝. 75.000 × (100% + 20%) = 𝑅𝑝. 75.000 × 120% = 𝑅𝑝. 90.000 • R = 𝑃𝑝. 150.000 × (100% −40%) = 𝑃𝑟. 150.000 × 60% 𝑅𝑝. 90.000 Harga akhir ketiganya sama, sehingga P = Q = R",
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. P = Q = R. P = Rp120.000 × 75% = Rp90.000; Q = Rp75.000 × 120% = Rp90.000; R = Rp150.000 × 60% = Rp90.000. Harga akhir ketiganya sama, sehingga P = Q = R.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
@@ -76,7 +76,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-003",
@@ -105,7 +105,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-004",
@@ -134,7 +134,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-005",
@@ -163,7 +163,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-006",
@@ -193,7 +193,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-007",
@@ -222,7 +222,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-008",
@@ -251,13 +251,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-009",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui P Q R 3 3 4 × 12 + 7 = ⋯ 156 2 −0,25 × 16 = ⋯ 4,5 × 14 −11 = ⋯ Hubungan P,Q,R yang benar adalah…",
+      "pertanyaan": "Diketahui P = 3¾ × 12 + 7, Q = 156 ÷ 2 − 0,25 × 16, dan R = 4,5 × 14 − 11. Hubungan P, Q, dan R yang benar adalah …",
       "pilihan": {
         "A": "P > Q > R",
         "B": "P = R > Q",
@@ -280,7 +280,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-010",
@@ -310,13 +310,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-011",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui: P Q R 2 1 2 × 4 −6 = ⋯ 45 5 −0,5 × 6 = … 25% 𝑑𝑎𝑟𝑖 32 + 4 = ⋯ Hubungan P,Q,R yang benar adalah…",
+      "pertanyaan": "Diketahui P = 2½ × 4 − 6, Q = 45 ÷ 5 − 0,5 × 6, dan R = 25% dari 32 + 4. Hubungan P, Q, dan R yang benar adalah …",
       "pilihan": {
         "A": "2P = R×Q",
         "B": "2R = P×Q",
@@ -325,7 +325,7 @@
         "E": "R > Q > P"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : R > Q > P Pembahasan : • P = 2 1 2 × 4 −6 = 10 −6 −4 • Q = 45 ÷ 5 −0,5 × 6 = 9 −3 = 6 • R = 25% × 32 + 4 = 8 + 4 = 12 Karena 12 > 6 > 4, hubungan yang benar adalah R > Q > P",
+      "pembahasan": "Jawaban: E. R > Q > P. P = 2½ × 4 − 6 = 10 − 6 = 4; Q = 45 ÷ 5 − 0,5 × 6 = 9 − 3 = 6; R = 25% × 32 + 4 = 8 + 4 = 12. Karena 12 > 6 > 4, hubungan yang benar adalah R > Q > P.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
@@ -339,13 +339,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-012",
       "kategori": "TIU",
       "subkategori": "Perbandingan Kuantitatif",
-      "pertanyaan": "Diketahui : P Q R 18 ÷ 3 2 −9 = ⋯ 20% 𝑑𝑎𝑟𝑖 35 𝑘𝑒𝑚𝑢𝑑𝑖𝑎𝑛 𝑑𝑖 𝑘𝑢𝑟𝑎𝑛𝑔 2 = … 1,5 × 8 + 3 = ⋯ Hubungan P,Q,R yang benar adalah…",
+      "pertanyaan": "Diketahui P = 18 ÷ ³⁄₂ − 9, Q = 20% dari 35 kemudian dikurangi 2, dan R = 1,5 × 8 + 3. Hubungan P, Q, dan R yang benar adalah …",
       "pilihan": {
         "A": "2𝑅= 𝑃× 𝑄",
         "B": "3𝑃= 𝑄× 𝑅",
@@ -354,7 +354,7 @@
         "E": "𝑃× 𝑅= 5𝑄"
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban : C. 𝑹= 𝑷× 𝑸 Pembahasan : • P = 18 ÷ 3 2 −9 = 18 × 2 3 −9 = 12 −9 = 3 • Q = 20% × 35 −2 = 7 −2 = 5 • R = 1,5 × 8 + 3 = 12 + 3 = 15 Hasil perkalian 𝑃× 𝑄= 3 × 5 = 15, sama dengan nilai R. jadi, hubungan yang benar adalah 𝑅= 𝑃× 𝑄",
+      "pembahasan": "Jawaban: C. R = P × Q. P = 18 ÷ ³⁄₂ − 9 = 18 × ⅔ − 9 = 12 − 9 = 3. Q = 20% × 35 − 2 = 7 − 2 = 5. R = 1,5 × 8 + 3 = 12 + 3 = 15. Karena P × Q = 3 × 5 = 15 = R, hubungan yang benar adalah R = P × Q.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
@@ -368,7 +368,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-013",
@@ -397,7 +397,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-014",
@@ -409,10 +409,10 @@
         "B": "Wawan membayar lebih murah Rp10.000 daripada Tari setelah mendapat potongan",
         "C": "Tari dan Wawan membayar dalam jumlah yang sama persis",
         "D": "Selisih uang yang dibayar Tari dan Wawan adalah Rp20.000 dengan Tari lebih hemat",
-        "E": "Jika Wawan mendapat tambahan potongan Rp10.000, ia akan membayar lebih murah dari Tari"
+        "E": "Jika Wawan mendapat tambahan potongan Rp10.000, ia akan membayar Rp30.000 lebih murah daripada Tari"
       },
       "jawaban": "B",
-      "pembahasan": "Jawaban B. Wawan membayar Rp.10.000 lebih murah daripada Tari Pembahasan : • 𝑇𝑎𝑟𝑖= 𝑅𝑝. 300.000 × 80 = 𝑅𝑝. 240.000 • 𝑊𝑎𝑤𝑎𝑛= 𝑅𝑝. 260.000 −𝑅𝑝. 30.000 = 𝑅𝑝. 230.000 Selisih pembayaran mereka adalah 𝑅𝑝. 240.000 −𝑅𝑝. 230.000 = 𝑅𝑝. 10.000. Opsi E juga benar jika Wawan mendapat tambahan potongan Rp.10.000 Dalam kondisi itu, Wawan membayar Rp.220.000.",
+      "pembahasan": "Jawaban: B. Wawan membayar Rp10.000 lebih murah daripada Tari. Tari membayar Rp300.000 × 80% = Rp240.000, sedangkan Wawan membayar Rp260.000 − Rp30.000 = Rp230.000. Selisihnya Rp10.000. Jika mendapat tambahan potongan Rp10.000, Wawan membayar Rp220.000, yaitu Rp20.000 lebih murah daripada Tari; jadi opsi E yang menyebut selisih Rp30.000 tidak tepat.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/2 - PERBANDINGAN KUANTITATIF BARU.pdf",
@@ -426,7 +426,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-015",
@@ -455,7 +455,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-016",
@@ -484,7 +484,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-017",
@@ -513,7 +513,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-018",
@@ -542,7 +542,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-019",
@@ -572,7 +572,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-020",
@@ -601,7 +601,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     }
   ]
 }

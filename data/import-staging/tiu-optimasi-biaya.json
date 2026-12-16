@@ -3,7 +3,7 @@
   "batch": "TIU Optimasi Biaya",
   "generatedOn": "2026-12-15",
   "publicationStatus": "staging-only",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "human-reviewed-with-editorial-corrections",
   "source": {
     "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
     "publisher": "Yudi Pilato",
@@ -72,7 +72,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-002",
@@ -101,7 +101,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-003",
@@ -116,7 +116,7 @@
         "E": "3 mobil boks B dan 1 mobil boks A"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban D. 1 truk C dan 2 mobil boks B Opsi Jumlah kursi Total Biaya A 240 kotak Rp3.000.000 B 280 kotak Rp3.000.000 C 260 kotak Rp3.100.000 D 240 kotak Rp2.600.000 E 250 kotak Rp2.750.000 Tips : Eliminasi jumlah kursi yang tidak sesuai dengan ketentuan (harus maksimal 240) jadi antara opsi A dan C. Pilihan C mampu mengangkut seluruh 240 kotak dengan biaya paling rendah, yaitu Rp2.600.000.",
+      "pembahasan": "Jawaban: D. Satu truk C dan dua mobil boks B. Kapasitas dan biaya tiap opsi: A = 240 kotak, Rp3.000.000; B = 280 kotak, Rp3.000.000; C = 260 kotak, Rp3.100.000; D = 240 kotak, Rp2.600.000; E = 250 kotak, Rp2.750.000. Karena muatan maksimal 240 kotak, opsi B, C, dan E melebihi batas. Opsi D mengangkut 240 kotak dengan biaya lebih rendah daripada A, yaitu Rp2.600.000.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -130,7 +130,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-004",
@@ -159,7 +159,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-005",
@@ -188,7 +188,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-006",
@@ -217,7 +217,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-007",
@@ -246,7 +246,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-008",
@@ -275,7 +275,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-009",
@@ -304,7 +304,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-010",
@@ -319,7 +319,7 @@
         "E": "6 tenda B"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban: E. 6 tenda B Pembahasan: Pilihan Total Kapasitas Total Biaya A 12 × 10 = 120 orang Rp1.200.000 B 4 × 30 = 120 orang Rp1.000.000 C (3 × 30) + (2 × 10) = 110 orang Rp950.000 D (2 × 30) + (2 × 20) = 100 orang Rp800.000 E 6 × 20 = 120 orang Rp900.000 Jadi, 6 tenda B dapat menampung seluruh 120 peserta dengan biaya paling rendah, yaitu Rp900.000.",
+      "pembahasan": "Jawaban: E. Enam tenda B. Kapasitas dan biaya tiap opsi: A = 12 × 10 = 120 orang, Rp1.200.000; B = 4 × 30 = 120 orang, Rp1.000.000; C = (3 × 30) + (2 × 10) = 110 orang, Rp950.000; D = (2 × 30) + (2 × 20) = 100 orang, Rp800.000; E = 6 × 20 = 120 orang, Rp900.000. Opsi A, B, dan E memenuhi kapasitas 120 orang; opsi E paling murah dengan biaya Rp900.000.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -334,7 +334,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-011",
@@ -363,7 +363,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-012",
@@ -392,7 +392,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-013",
@@ -422,7 +422,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-014",
@@ -451,7 +451,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-015",
@@ -466,7 +466,7 @@
         "E": "1 bus C dan 2 bus B"
       },
       "jawaban": "E",
-      "pembahasan": "Jawaban : E. 1 bus C dan 2 bus B Pilihan Kapasitas Total Biaya A 100 orang Rp3.000.000 B 120 orang Rp2.400.000 C 120 orang Rp1.800.000 D 100 orang Rp2.000.000 E 100 orang Rp1.900.000 Kesimpulan: Kombinasi paling hemat adalah 1 Bus C dan 2 Bus B dengan total biaya Rp1.900.000 untuk 100 siswa. Opsi C memiliki harga hemat tetapi tidak memenuhi syarat 100 orang",
+      "pembahasan": "Jawaban: E. Satu bus C dan dua bus B. Biaya tiap opsi: A = 5 × Rp600.000 = Rp3.000.000; B = 4 × Rp600.000 = Rp2.400.000; C = 3 × Rp700.000 = Rp2.100.000; D = (2 × Rp700.000) + Rp600.000 = Rp2.000.000; E = Rp700.000 + (2 × Rp600.000) = Rp1.900.000. Opsi E memenuhi kapasitas tepat 100 siswa dan biayanya paling rendah.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -480,7 +480,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-016",
@@ -509,7 +509,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-017",
@@ -538,7 +538,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-018",
@@ -553,7 +553,7 @@
         "E": "2 paket C, 2 paket B, dan 1 paket A"
       },
       "jawaban": "A",
-      "pembahasan": "Kunci Jawaban: A. 4 Paket C Opsi Jumlah Sembako Total Biaya A 60 buah Rp300.000 B 50 buah Rp300.000 C 50 buah Rp275.000 D 55 buah Rp280.000 E 55 buah Rp290.000 Tips: Periksa terlebih dahulu jumlah sembako pada setiap opsi dan pastikan tidak melebihi batas maksimal 60 buah. Kemudian, periksa total biaya agar tidak melebihi anggaran Rp300.000. Opsi D menghasilkan jumlah sembako terbanyak, yaitu 60 buah, dengan biaya tepat Rp300.000 sehingga menjadi pilihan yang paling sesuai dengan seluruh ketentuan.",
+      "pembahasan": "Jawaban: A. Empat paket C. Opsi A menghasilkan 4 × 15 = 60 buah dengan biaya 4 × Rp75.000 = Rp300.000. Opsi B menghasilkan 50 buah seharga Rp300.000; opsi C menghasilkan 50 buah seharga Rp275.000; opsi D dan E masing-masing menghasilkan 55 buah. Jadi, opsi A memberikan jumlah terbanyak tanpa melampaui batas 60 buah atau anggaran Rp300.000.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -568,7 +568,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-019",
@@ -597,7 +597,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-020",
@@ -626,7 +626,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-021",
@@ -656,7 +656,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-022",
@@ -685,7 +685,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-023",
@@ -714,7 +714,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-024",
@@ -743,13 +743,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-025",
       "kategori": "TIU",
       "subkategori": "Optimasi Biaya",
-      "pertanyaan": "Pelatihan membutuhkan kamar untuk 95 peserta selama satu malam. Berikut pilihan kamar yang tersedia: Jenis paket Jumlah kotak kado Harga per paket Paket A 15 kotak Rp60.000 Paket B 30 kotak Rp110.000 Paket C 50 kotak Rp180.000 Seluruh peserta harus mendapat tempat menginap tanpa melebihi kapasitas, dengan biaya sewa paling murah. Susunan kamar yang tepat adalah ....",
+      "pertanyaan": "Panitia pelatihan membutuhkan sedikitnya 95 kotak kado. Kotak hanya dijual dalam paket utuh dengan pilihan berikut: Paket A berisi 15 kotak seharga Rp60.000, Paket B berisi 30 kotak seharga Rp110.000, dan Paket C berisi 50 kotak seharga Rp180.000. Kombinasi paket yang memenuhi kebutuhan dengan biaya paling murah adalah ....",
       "pilihan": {
         "A": "3 paket B",
         "B": "1 paket A, 1 paket B, dan 1 paket C",
@@ -772,7 +772,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-026",
@@ -787,7 +787,7 @@
         "E": "Rp3.380.000"
       },
       "jawaban": "B",
-      "pembahasan": "Jawaban: b. Rp2.925.000 Pembahasan: • Toko Maju: 26 × Rp130.000 = Rp3.380.000. • Toko Mitra: Membayar 21 tas mendapatkan bonus 5 tas, sehingga totalnya 26 tas. 21 × Rp145.000 = Rp3.045.000. Pilihan Susunan paket bensin Volume bensin Total biaya A 2 paket C 16 liter Rp208.000 B 2 paket A, 1 paket B, dan 1 paket C 17 liter Rp216.000 C 2 paket B dan 1 paket C 18 liter Rp224.000 D 6 paket A dan 1 paket B 17 liter Rp216.000 E 1 paket A dan 3 paket B 17 liter Rp206.000 Pilihan Susunan paket kotak kado Jumlah kotak kado Total biaya A 3 paket B 90 kotak Rp330.000 B 1 paket A, 1 paket B, dan 1 paket C 95 kotak Rp350.000 C 2 paket C 100 kotak Rp360.000 D 1 paket A dan 3 paket B 105 kotak Rp390.000 E 3 paket A dan 1 paket C 95 kotak Rp360.000 • Toko Sejahtera: Harga setelah diskon = 75% × Rp150.000 = Rp112.500. 26 × Rp112.500 = Rp2.925.000. Jadi, biaya paling hemat adalah Rp2.925.000 di Toko Sejahtera.",
+      "pembahasan": "Jawaban: B. Rp2.925.000. Toko Maju: 26 × Rp130.000 = Rp3.380.000. Toko Mitra: membayar 21 tas mendapat 5 tas gratis, sehingga memperoleh 26 tas dengan biaya 21 × Rp145.000 = Rp3.045.000. Toko Sejahtera: harga setelah diskon adalah 75% × Rp150.000 = Rp112.500 per tas; 26 × Rp112.500 = Rp2.925.000. Jadi, Toko Sejahtera paling hemat.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -802,7 +802,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-027",
@@ -831,7 +831,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-028",
@@ -860,7 +860,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-029",
@@ -875,7 +875,7 @@
         "E": "Rp1.690.000"
       },
       "jawaban": "A",
-      "pembahasan": "Jawaban: A. Rp1.575.000 Pembahasan: • Toko Pelangi: Membeli 30 paket = 30 × Rp60.000 = Rp1.800.000. • Toko Ceria: Membayar 25 paket mendapat bonus 5 paket, sehingga totalnya 30 paket. Biaya = 25 × Rp65.000 = Rp1.625.000. • Toko Bahagia: Harga setelah diskon = 75% × Rp70.000 = Rp52.500. Biaya = 30 × Rp52.500 = Rp1.575.000. Jadi, biaya paling hemat adalah Rp1.575.000 di Toko Bahagia.",
+      "pembahasan": "Jawaban: A. Rp1.575.000. Toko Pelangi: membeli 30 paket seharga 30 × Rp60.000 = Rp1.800.000; jika membeli 35 paket untuk memperoleh harga Rp54.000 per paket, biayanya 35 × Rp54.000 = Rp1.890.000. Toko Ceria: membayar 25 paket mendapat 5 gratis, sehingga memperoleh 30 paket dengan biaya 25 × Rp65.000 = Rp1.625.000. Toko Bahagia: harga setelah diskon 25% adalah Rp52.500 per paket; 30 × Rp52.500 = Rp1.575.000. Jadi, biaya paling hemat adalah di Toko Bahagia.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -890,7 +890,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-030",
@@ -919,7 +919,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-031",
@@ -948,13 +948,13 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-032",
       "kategori": "TIU",
       "subkategori": "Optimasi Biaya",
-      "pertanyaan": "Seorang wisatawan akan bepergian dengan bus dari Kota Puspa ke Kota Nusa. Tersedia 4 rute perjalanan berikut.Setiap kali berganti bus di kota transit, wisatawan dikenai biaya tambahan Rp15.000. Rute kereta api Tarif Aruna – Bima Rp120.000 Bima – Sentosa Rp180.000 Aruna – Cakra Rp150.000 Cakra – Sentosa Rp135.000 Biaya perjalanan paling hemat dari Kota Puspa ke Kota Nusa, termasuk biaya transit, adalah ....",
+      "pertanyaan": "Seorang wisatawan akan bepergian dengan bus dari Kota Puspa ke Kota Nusa. Rute yang tersedia adalah Puspa–Rimba seharga Rp85.000, Rimba–Nusa seharga Rp125.000, Puspa–Tirta seharga Rp110.000, dan Tirta–Nusa seharga Rp115.000. Setiap kali berganti bus di kota transit, wisatawan dikenai biaya tambahan Rp15.000. Biaya perjalanan paling hemat, termasuk biaya transit, adalah ....",
       "pilihan": {
         "A": "Rp210.000",
         "B": "Rp215.000",
@@ -963,7 +963,7 @@
         "E": "Rp240.000"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban: D. Rp225.000 Pembahasan: • Melalui Kota Rimba: Rp85.000 + Rp125.000 + Rp15.000 = Rp225.000 • Melalui Kota Tirta: Rp110.000 + Rp115.000 + Rp15.000 = Rp240.000 Jadi, biaya paling hemat adalah Rp225.000, melalui Kota Rimba.",
+      "pembahasan": "Jawaban: D. Rp225.000. Melalui Rimba, biayanya Rp85.000 + Rp125.000 + Rp15.000 = Rp225.000. Melalui Tirta, biayanya Rp110.000 + Rp115.000 + Rp15.000 = Rp240.000. Jadi, perjalanan paling hemat melalui Rimba. Catatan editorial: tabel rute pada PDF sumber mengulang data soal sebelumnya; rute dan tarif pada soal ini diselaraskan dengan pembahasan sumber.",
       "tkpScores": null,
       "source": {
         "pdf": "TIU/7 - OPTIMASI BIAYA.pdf",
@@ -977,7 +977,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-033",
@@ -1007,7 +1007,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-034",
@@ -1036,7 +1036,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-035",
@@ -1065,7 +1065,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-036",
@@ -1094,7 +1094,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-037",
@@ -1123,7 +1123,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-038",
@@ -1152,7 +1152,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-039",
@@ -1181,7 +1181,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "yudi-tiu-optimasi-biaya-040",
@@ -1210,7 +1210,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     }
   ]
 }

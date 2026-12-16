@@ -3,7 +3,7 @@
   "batch": "yudi-pdf-twk-nationalisme",
   "generatedOn": "2026-12-14",
   "publicationStatus": "imported-to-public-shard",
-  "reviewStatus": "pending-human-review",
+  "reviewStatus": "human-reviewed-with-editorial-corrections",
   "source": {
     "pdf": "TWK/1 - Nasionalisme.pdf",
     "publisher": "Yudi Pilato",
@@ -14,9 +14,10 @@
     "modelId": "model-baru"
   },
   "counts": {
-    "questions": 50,
+    "questions": 41,
     "duplicateCandidates": 0,
-    "itemsWithDuplicateCandidates": 0
+    "itemsWithDuplicateCandidates": 0,
+    "excludedQuestions": 9
   },
   "duplicateCandidates": {},
   "items": [
@@ -47,7 +48,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-002",
@@ -57,12 +58,12 @@
       "pilihan": {
         "A": "Memilih menjadi penonton pasif dan langsung swipe up agar tidak ikutan pusing.",
         "B": "Ikut berkomentar menyerang balik akun tersebut dengan membawa-bawa kekurangan suku asalnya.",
-        "C": "Melaporkan (report) akun tersebut secara massal serta membuat konten tandingan yang mengedukasi tentang indahnya toleransi budaya.",
+        "C": "Melaporkan konten melalui mekanisme platform jika melanggar aturan serta membuat konten tandingan yang mengedukasi tentang toleransi budaya.",
         "D": "Menyebarkan konten tersebut ke grup WhatsApp keluarga agar semua orang waspada.",
         "E": "Meminta pemerintah untuk mematikan jaringan internet di seluruh wilayah yang berkonflik."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban: C. Melaporkan (report) akun tersebut secara massal serta membuat konten tandingan yang mengedukasi tentang indahnya toleransi budaya. Penjelasan: a. Penonton pasif... Apatis. Tidak menunjukkan kepedulian terhadap integrasi bangsa. b. Ikut menyerang balik... Sikap destruktif. Justru menambah besar emosi dan polarisasi SARA. c. Melaporkan (report) serta membuat konten edukasi... Solutif & Konstruktif. Menghentikan penyebaran kejahatan sekaligus memberikan literasi positif. d. Menyebarkan ke grup WA... Memperluas kepanikan. Malah mempercepat penyebaran hoaks/konten provokatif. e. Meminta pemerintah mematikan jaringan... Reaksi berlebihan (berdampak buruk pada sektor lain).",
+      "pembahasan": "Jawaban: C. Laporkan konten melalui mekanisme platform jika melanggar aturan dan buat konten tandingan yang mengedukasi tentang toleransi budaya. A bersikap apatis; B membalas dengan serangan berbasis suku dapat memperuncing konflik; D memperluas penyebaran konten; E tidak proporsional.",
       "tkpScores": null,
       "source": {
         "pdf": "TWK/1 - Nasionalisme.pdf",
@@ -76,7 +77,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-003",
@@ -106,7 +107,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-004",
@@ -135,7 +136,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-005",
@@ -164,7 +165,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-006",
@@ -194,7 +195,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-007",
@@ -224,7 +225,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-008",
@@ -234,12 +235,12 @@
       "pilihan": {
         "A": "Melakukan serangan siber (hacking) ke situs-situs resmi milik negara tetangga tersebut.",
         "B": "Meminta pemerintah memutuskan hubungan diplomatik dan menyatakan perang dengan negara tersebut.",
-        "C": "Aktif mempelajari, melestarikan, mendokumentasikan, dan mendaftarkan hak paten/kekayaan intelektual kebudayaan tersebut ke UNESCO.",
+        "C": "Aktif mempelajari, melestarikan, dan mendokumentasikan kesenian tersebut, serta mendorong pemerintah mengusulkannya sebagai Warisan Budaya Takbenda UNESCO.",
         "D": "Melarang kesenian tersebut dipentaskan di luar negeri agar tidak dicontek orang lain.",
         "E": "Membuat petisi online yang berisi makian kepada warga negara tetangga tersebut."
       },
       "jawaban": "C",
-      "pembahasan": "Jawaban Tepat: C. Aktif mempelajari, melestarikan, mendokumentasikan, dan mendaftarkan hak paten/kekayaan intelektual kebudayaan tersebut ke UNESCO Penjelasan: a. Serangan siber (hacking)... Tindakan ilegal/kriminal. b. Memutuskan hubungan diplomatik & perang... Reaksi destruktif dan berlebihan. c. Pelestarian, dokumentasi, dan paten resmi (UNESCO)... Langkah hukum dan kebudayaan jangka panjang yang paling valid secara hukum internasional. d. Melarang dipentaskan di luar negeri... Membatasi promosi budaya. e. Petisi makian... Tidak beradab dan tidak memiliki kekuatan hukum.",
+      "pembahasan": "Jawaban: C. Aktif mempelajari, melestarikan, dan mendokumentasikan kesenian tersebut, serta mendorong pemerintah mengusulkannya sebagai Warisan Budaya Takbenda UNESCO. Pencatatan UNESCO bukan pendaftaran paten atau klaim kepemilikan; pelestarian dan dokumentasi yang konsisten membantu menjaga serta mengenalkan warisan budaya. A berupa tindakan ilegal; B tidak proporsional; D menghambat pertukaran budaya; E tidak konstruktif.",
       "tkpScores": null,
       "source": {
         "pdf": "TWK/1 - Nasionalisme.pdf",
@@ -253,7 +254,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-009",
@@ -283,7 +284,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-010",
@@ -312,7 +313,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-011",
@@ -342,7 +343,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-012",
@@ -373,7 +374,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-013",
@@ -402,7 +403,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-014",
@@ -432,7 +433,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-015",
@@ -462,7 +463,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-016",
@@ -492,7 +493,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-017",
@@ -521,7 +522,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-018",
@@ -552,7 +553,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-019",
@@ -581,7 +582,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-020",
@@ -610,7 +611,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-021",
@@ -641,7 +642,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-022",
@@ -671,7 +672,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-023",
@@ -700,7 +701,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-024",
@@ -731,7 +732,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-025",
@@ -760,7 +761,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-026",
@@ -775,7 +776,7 @@
         "E": "Menghargai jasa para pahlawan"
       },
       "jawaban": "D",
-      "pembahasan": "Jawaban: d. Mementingkan kepentingan pribadi di atas kepentingan bangsa Pembahasan: a. Rela berkorban demi kepentingan bangsa dan negara merupakan nilai nasionalisme yang tercermin dari perjuangan para pahlawan. b. Mengutamakan persatuan dan kesatuan bangsa adalah inti dari semangat kemerdekaan. c. Bangga terhadap identitas dan kedaulatan bangsa menunjukkan sikap nasionalisme yang kuat. d. Mementingkan kepentingan pribadi di atas kepentingan bangsa bertentangan dengan nilai nasionalisme, sehingga menjadi jawaban yang tepat. e. Menghargai jasa para pahlawan merupakan bentuk penghormatan terhadap perjuangan bangsa.",
+      "pembahasan": "Jawaban: D. Mementingkan kepentingan pribadi di atas kepentingan bangsa Pembahasan: a. Rela berkorban demi kepentingan bangsa dan negara merupakan nilai nasionalisme yang tercermin dari perjuangan para pahlawan. b. Mengutamakan persatuan dan kesatuan bangsa adalah inti dari semangat kemerdekaan. c. Bangga terhadap identitas dan kedaulatan bangsa menunjukkan sikap nasionalisme yang kuat. d. Mementingkan kepentingan pribadi di atas kepentingan bangsa bertentangan dengan nilai nasionalisme, sehingga menjadi jawaban yang tepat. e. Menghargai jasa para pahlawan merupakan bentuk penghormatan terhadap perjuangan bangsa.",
       "tkpScores": null,
       "source": {
         "pdf": "TWK/1 - Nasionalisme.pdf",
@@ -790,7 +791,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-027",
@@ -820,7 +821,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-028",
@@ -834,8 +835,8 @@
         "D": "Mengikuti strategi organisasi yang paling kuat agar mendapatkan keuntungan",
         "E": "Menjalin kerja sama antarorganisasi dengan mengesampingkan perbedaan demi kemerdekaan"
       },
-      "jawaban": "C",
-      "pembahasan": "Jawaban: C. Menjalin kerja sama antarorganisasi dengan mengesampingkan perbedaan demi kemerdekaan Pembahasan: a. Mempertahankan identitas organisasi masing-masing tanpa memperhatikan tujuan bersama. Kurang mencerminkan nasionalisme karena mengabaikan kepentingan bangsa yang lebih luas. b. Mengutamakan kepentingan kelompok agar organisasi tetap eksis dalam perjuangan. Ini menunjukkan sikap golongan, bukan nasionalisme. c. Menjalin kerja sama antarorganisasi dengan mengesampingkan perbedaan demi kemerdekaan. Jawaban tepat. Sikap ini mencerminkan persatuan, toleransi, dan orientasi pada kepentingan bangsa. d. Menghindari interaksi dengan organisasi lain untuk mencegah konflik. Tampak positif, tetapi justru menghambat persatuan dan kolaborasi. e. Mengikuti strategi organisasi yang paling kuat agar mendapatkan keuntungan. Lebih berorientasi pada keuntungan, bukan pada kepentingan bangsa.",
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Menjalin kerja sama antarorganisasi dengan mengesampingkan perbedaan demi kemerdekaan. Opsi ini mencerminkan persatuan, toleransi, dan orientasi pada kepentingan bangsa. A mengabaikan tujuan bersama; B mengutamakan kepentingan golongan; C menghambat persatuan; D berorientasi pada keuntungan pribadi/kelompok.",
       "tkpScores": null,
       "source": {
         "pdf": "TWK/1 - Nasionalisme.pdf",
@@ -849,7 +850,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-029",
@@ -879,7 +880,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-030",
@@ -909,7 +910,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-031",
@@ -939,7 +940,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-032",
@@ -968,7 +969,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-033",
@@ -997,7 +998,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-034",
@@ -1027,7 +1028,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-035",
@@ -1057,7 +1058,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-036",
@@ -1086,7 +1087,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-037",
@@ -1116,7 +1117,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-038",
@@ -1146,7 +1147,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-039",
@@ -1175,7 +1176,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-040",
@@ -1204,244 +1205,7 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-041",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Semangat organisasi nasional seperti Budi Utomo, Sarekat Islam, dan Indische Partij mengajarkan pentingnya persatuan. Sikap yang paling tepat untuk meneladani semangat tersebut adalah...",
-      "pilihan": {
-        "A": "Menggalang kegiatan sosial agar masyarakat lebih peduli satu sama lain.",
-        "B": "Membangun kerja sama lintas komunitas untuk menjaga kerukunan.",
-        "C": "Membangun koordinasi antar pemuda Indonesia dalam berbagai kegiatan sosial.",
-        "D": "Menyuarakan aspirasi bangsa secara terorganisir demi kepentingan bersama.",
-        "E": "Mengembangkan potensi-potensi daerah agar semakin dikenal luas."
-      },
-      "jawaban": "D",
-      "pembahasan": "Jawaban : D A. Menggalang kegiatan sosial agar masyarakat lebih peduli satu sama lain. Salah: Hanya berupa aksi sosial biasa, bukan esensi perjuangan politik organisasi pergerakan nasional. B. Membangun kerja sama lintas komunitas untuk menjaga kerukunan. Salah: Berfokus pada kerukunan lokal, belum mencakup cita-cita politik kebangsaan. C. Membangun koordinasi antar pemuda Indonesia dalam berbagai kegiatan sosial. Salah: Terlalu sempit karena hanya membatasi pada kelompok pemuda dan bidang sosial. D. Menyuarakan aspirasi bangsa secara terorganisir demi kepentingan bersama. (BENAR). Tepat: Perjuangan 1908 beralih dari kedaerahan menjadi terorganisir modern untuk menyuarakan aspirasi seluruh bangsa. E. Mengembangkan potensi-potensi daerah agar semakin dikenal luas. Salah: Berisiko menghidupkan kembali semangat kedaerahan (provinsialisme).",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          14,
-          15
-        ],
-        "explanationPages": [
-          36
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-042",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Dalam sejarah perjuangan bangsa, para pendiri negara kerap mengesampingkan ego golongan demi tercapainya kemerdekaan Indonesia. Sikap nasionalisme yang paling esensial dalam konteks kehidupan bernegara saat ini adalah...",
-      "pilihan": {
-        "A": "Menempatkan kepentingan bangsa dan negara di atas kepentingan pribadi dan golongan tanpa syarat.",
-        "B": "Mengutamakan kepentingan bersama di atas kepentingan pribadi dengan tetap menghargai hak individu.",
-        "C": "Menyelaraskan antara kepentingan pribadi, golongan, dan kepentingan nasional secara proporsional.",
-        "D": "Mendahulukan kepentingan negara dalam setiap pengambilan keputusan yang menyangkut hajat hidup orang banyak.",
-        "E": "Mengorbankan kepentingan pribadi dan golongan secara total demi tercapainya kesejahteraan nasional."
-      },
-      "jawaban": "B",
-      "pembahasan": "Jawaban : B A. Menempatkan kepentingan bangsa dan negara di atas kepentingan pribadi dan golongan tanpa syarat. Salah: Frasa \"tanpa syarat\" melanggar hak asasi warga negara yang dijamin UUD 1945. B. Mengutamakan kepentingan bersama di atas kepentingan pribadi dengan tetap menghargai hak individu. (BENAR). Tepat: Definisi konstitusional: mendahulukan kepentingan bangsa tanpa menghapus hak dasar individu. C. Menyelaraskan antara kepentingan pribadi, golongan, dan kepentingan nasional secara proporsional. Salah: Kurang tegas. Jika terjadi benturan, kepentingan negara harus tetap diprioritaskan. D. Mendahulukan kepentingan negara dalam setiap pengambilan keputusan yang menyangkut hajat hidup orang banyak. Salah: Terlalu sempit, hanya membatasi pada kebijakan ekonomi/publik tertentu. E. Mengorbankan kepentingan pribadi dan golongan secara total demi tercapainya kesejahteraan nasional. Salah: Kata \"secara total\" terlalu ekstrem dan mengarah pada ideologi otoriter/fasisme.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          15
-        ],
-        "explanationPages": [
-          36
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-043",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Di tengah arus globalisasi dan penetrasi budaya asing yang masif, seorang ASN dihadapkan pada dilema antara modernitas global dan pelestarian identitas nasional. Tindakan paling tepat yang mencerminkan nasionalisme sejati adalah...",
-      "pilihan": {
-        "A": "Menyaring setiap budaya asing yang masuk agar sesuai dengan kepribadian bangsa Indonesia.",
-        "B": "Menerima kemajuan teknologi global sambil aktif melestarikan nilai-nilai budaya lokal.",
-        "C": "Menjadikan Pancasila sebagai filter kritis terhadap masuknya unsur-unsur kebudayaan asing.",
-        "D": "Membatasi pengaruh asing dengan memperkuat nasionalisme kultural di lingkungan kerja.",
-        "E": "Mengadopsi nilai-nilai modernisasi yang sejalan dengan esensi kebangsaan Indonesia."
-      },
-      "jawaban": "C",
-      "pembahasan": "Jawaban : C A. Menyaring setiap budaya asing yang masuk agar sesuai dengan kepribadian bangsa Indonesia. Salah: Pernyataan umum dan tidak menyebutkan alat/pedoman utamanya. B. Menerima kemajuan teknologi global sambil aktif melestarikan nilai-nilai budaya lokal. Salah: Bagus untuk pelestarian budaya, namun tidak menekankan fungsi ideologi Negara. C. Menjadikan Pancasila sebagai filter kritis terhadap masuknya unsur-unsur kebudayaan asing. (BENAR). Tepat: Pancasila adalah satu-satunya filter (penyaring) ideologis utama bangsa terhadap pengaruh asing. D. Membatasi pengaruh asing dengan memperkuat nasionalisme kultural di lingkungan kerja. Salah: Kata \"membatasi\" mencerminkan sikap tertutup (xenofobia), padahal Indonesia bersifat terbuka selektif. E. Mengadopsi nilai-nilai modernisasi yang sejalan dengan esensi kebangsaan Indonesia. Salah: Kalimatnya abstrak dan tidak secara tegas menyebut peran Pancasila.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          15
-        ],
-        "explanationPages": [
-          36,
-          37
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-044",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Kecintaan terhadap produk dalam negeri sering kali dihadapkan pada kenyataan bahwa kualitas produk impor lebih unggul. Sebagai wujud nasionalisme ekonomi, sikap seorang warga negara yang paling tepat adalah...",
-      "pilihan": {
-        "A": "Membeli produk lokal sebagai bentuk dukungan nyata terhadap perekonomian nasional.",
-        "B": "Menggunakan produk dalam negeri secara konsisten sembari memberikan masukan konstruktif bagi produsen lokal.",
-        "C": "Memprioritaskan penggunaan produk lokal demi mengurangi ketergantungan pada pasar internasional.",
-        "D": "Mengutamakan produk buatan dalam negeri dalam rangka membangun kemandirian ekonomi bangsa.",
-        "E": "Mendukung gerakan cinta produk lokal untuk memperkuat daya saing industri dalam negeri."
-      },
-      "jawaban": "B",
-      "pembahasan": "Jawaban : B A. Membeli produk lokal sebagai bentuk dukungan nyata terhadap perekonomian nasional. Salah: Sekadar membeli adalah tindakan pasif yang tidak mendorong peningkatan kualitas. B. Menggunakan produk dalam negeri secara konsisten sembari memberikan masukan konstruktif bagi produsen lokal. (BENAR). Tepat: Solutif: menggunakan secara konsisten + memberikan masukan membangun agar mutu produk lokal meningkat C. Memprioritaskan penggunaan produk lokal demi mengurangi ketergantungan pada pasar internasional. Salah: Terlalu defensif, tidak menawarkan solusi perbaikan industri local. D. Mengutamakan produk buatan dalam negeri dalam rangka membangun kemandirian ekonomi bangsa. Salah: Hanya berupa slogan/kalimat umum tanpa aksi nyata sebagai konsumen. E. Mendukung gerakan cinta produk lokal untuk memperkuat daya saing industri dalam negeri. Salah: Bersifat imbauan/wacana publik, bukan tindakan langsung.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          15,
-          16
-        ],
-        "explanationPages": [
-          37
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-045",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Konflik horizontal antar-kelompok yang kerap terjadi di masyarakat majemuk menunjukkan rapuhnya integrasi nasional. Upaya preventif yang paling mendasar untuk meredam potensi disintegrasi tersebut adalah...",
-      "pilihan": {
-        "A": "Menumbuhkan sikap toleransi aktif dan saling menghormati antarsuku, agama, dan ras.",
-        "B": "Membangun kesadaran kolektif bahwa keragaman adalah kekayaan utama bangsa Indonesia.",
-        "C": "Mengembangkan dialog interaktif lintas identitas guna memperkuat kohesi sosial.",
-        "D": "Menanamkan nilai-nilai Bhinneka Tunggal Ika sejak dini melalui sistem pendidikan nasional.",
-        "E": "Memperkuat semangat persatuan dan kesatuan di atas ikatan primordialisme sempit."
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban : E A. Menumbuhkan sikap toleransi aktif dan saling menghormati antarsuku, agama, dan ras. Salah: Toleransi itu baik, tetapi belum menyelesaikan akar penyebab konflik. B. Membangun kesadaran kolektif bahwa keragaman adalah kekayaan utama bangsa Indonesia. Salah: Masih sebatas pemahaman konsep/wacana teori. C. Mengembangkan dialog interaktif lintas identitas guna memperkuat kohesi sosial. Salah: Berfokus pada metode teknis, bukan nilai mendasar pencegah konflik. D. Menanamkan nilai-nilai Bhinneka Tunggal Ika sejak dini melalui sistem pendidikan nasional. Salah: Hanya menyentuh jalur formal (sektoral), tidak menjangkau seluruh masyarakat secara luas E. Memperkuat semangat persatuan dan kesatuan di atas ikatan primordialisme sempit. (BENAR) Tepat: Mengatasi akar masalah konflik horizontal dengan menempatkan persatuan bangsa di atas ikatan kesukuan/golongan.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          16
-        ],
-        "explanationPages": [
-          37
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-046",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Karakter utama seorang nasionalis sejati dalam memandang kedaulatan wilayah Negara Kesatuan Republik Indonesia (NKRI) adalah...",
-      "pilihan": {
-        "A": "Siap sedia membela kedaulatan negara dari segala bentuk ancaman militer maupun nir-militer.",
-        "B": "Menjaga keutuhan wilayah NKRI dari Sabang sampai Merauke dengan mengorbankan jiwa dan raga.",
-        "C": "Menempatkan keutuhan dan kedaulatan wilayah negara sebagai hukum tertinggi dalam berbangsa.",
-        "D": "Memelihara persatuan wilayah nasional dari Sabang sampai Merauke melalui kesadaran bela negara.",
-        "E": "Mempertahankan setiap jengkal tanah air dari ancaman disintegrasi bangsa dengan penuh tanggung jawab."
-      },
-      "jawaban": "D",
-      "pembahasan": "Jawaban : D A. Siap sedia membela kedaulatan negara dari segala bentuk ancaman militer maupun nir-militer. Salah: Hanya berfokus pada ancaman/pertahanan luar, kurang menekankan pemeliharaan wilayah secara utuh. B. Menjaga keutuhan wilayah NKRI dari Sabang sampai Merauke dengan mengorbankan jiwa dan raga. Salah: Frasa \"korban jiwa raga\" lebih tepat saat kondisi perang, bukan kondisi damai sehari-hari. C. Menempatkan keutuhan dan kedaulatan wilayah negara sebagai hukum tertinggi dalam berbangsa. Salah: Secara hukum kenegaraan salah; hukum tertinggi Indonesia adalah UUD 1945. D. Memelihara persatuan wilayah nasional dari Sabang sampai Merauke melalui kesadaran bela negara. (BENAR) Menjaga keutuhan wilayah melalui instrumen konstitusional, yaitu kesadaran bela Negara. E. Mempertahankan setiap jengkal tanah air dari ancaman disintegrasi bangsa dengan penuh tanggung jawab. Salah: Bersifat reaktif/defensif saja terhadap ancaman disintegrasi.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          16
-        ],
-        "explanationPages": [
-          37,
-          38
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-047",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Sebagai aparatur sipil negara (ASN), wujud nyata dari sikap nasionalisme dalam menjalankan tugas pelayanan publik adalah...",
-      "pilihan": {
-        "A": "Memberikan pelayanan yang adil dan merata tanpa membedakan latar belakang suku, agama, dan ras.",
-        "B": "Mengutamakan kepentingan masyarakat umum di atas kepentingan pribadi maupun instansi tempat bekerja.",
-        "C": "Menjalankan kebijakan pemerintah dengan penuh tanggung jawab demi tercapainya tujuan nasional.",
-        "D": "Menjunjung tinggi integritas, profesionalisme, dan netralitas dalam setiap pengambilan keputusan.",
-        "E": "Menempatkan kepentingan bangsa dan negara di atas kepentingan sektoral dan golongan."
-      },
-      "jawaban": "E",
-      "pembahasan": "Jawaban: E A. Memberikan pelayanan yang adil dan merata tanpa membedakan latar belakang suku, agama, dan rasa. Salah: Merupakan wujud pelayanan publik (Sila 5), bukan indikator khusus nasionalisme ASN. B. Mengutamakan kepentingan masyarakat umum di atas kepentingan pribadi maupun instansi tempat bekerja. Salah: Istilah \"masyarakat umum\" masih terlalu luas dan belum mencakup aspek kebangsaan secara makro. C. Menjalankan kebijakan pemerintah dengan penuh tanggung jawab demi tercapainya tujuan nasional. Salah: Menunjukkan kepatuhan dan profesionalitas tugas, bukan penolakan ego sektoral. D. Menjunjung tinggi integritas, profesionalisme, dan netralitas dalam setiap pengambilan keputusan. Salah: Merupakan nilai dasar ASN (BerAKHLAK) secara umum. E. Menempatkan kepentingan bangsa dan negara di atas kepentingan sektoral dan golongan. (BENAR) Tepat: Mengikis penyakit utama birokrasi, yaitu ego sektoral (mengutamakan instansi sendiri dibanding bangsa).",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          16
-        ],
-        "explanationPages": [
-          38
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
-    },
-    {
-      "id": "SRC-YUDI-TWK-NAS-048",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Perbedaan mendasar antara nasionalisme dan patriotisme sering kali kabur dalam praktik sehari-hari. Pernyataan yang paling tepat menggambarkan hubungan keduanya dalam konteks bela negara adalah...",
-      "pilihan": {
-        "A": "Nasionalisme adalah landasan jiwa, sedangkan patriotisme adalah bentuk pengamalan nyata dalam tindakan.",
-        "B": "Nasionalisme merupakan wujud kesadaran berbangsa, sementara patriotisme adalah kesiapan berkorban untuk bangsa.",
-        "C": "Nasionalisme mendasari cara pandang cinta tanah air, sedangkan patriotisme merupakan aksi pembelaan fisik maupun non-fisik.",
-        "D": "Nasionalisme adalah ideologi persatuan, dan patriotisme adalah keberanian menegakkan ideologi tersebut.",
-        "E": "Nasionalisme memelihara ikatan kebangsaan, sedangkan patriotisme menggerakkan aksi nyata demi kehormatan bangsa."
-      },
-      "jawaban": "A",
-      "pembahasan": "Jawaban : A A. Nasionalisme adalah landasan jiwa, sedangkan patriotisme adalah bentuk pengamalan nyata dalam tindakan. (BENAR), Dalam konsep TWK: nasionalisme = paham/jiwa (sebab), patriotisme = aksi/pengorbanan nyata (akibat). B. Nasionalisme merupakan wujud kesadaran berbangsa, sementara patriotisme adalah kesiapan berkorban untuk bangsa. Salah: Kata \"kesiapan\" masih berupa niat/potensi, belum berupa aksi nyata. C. Nasionalisme mendasari cara pandang cinta tanah air, sedangkan patriotisme merupakan aksi pembelaan fisik maupun non-fisik. Salah: Terlalu sempit karena membatasi patriotisme hanya pada kata \"pembelaan\". D. Nasionalisme adalah ideologi persatuan, dan patriotisme adalah keberanian menegakkan ideologi tersebut. Salah: Patriotisme bukan sekadar keberanian menegakkan ideologi semata. E. Nasionalisme memelihara ikatan kebangsaan, sedangkan patriotisme menggerakkan aksi nyata demi kehormatan bangsa. Salah: Kalimatnya kurang mendasar dalam menjelaskan hubungan sebab-akibat antara jiwa dan tindakan.",
-      "tkpScores": null,
-      "source": {
-        "pdf": "TWK/1 - Nasionalisme.pdf",
-        "questionPages": [
-          17
-        ],
-        "explanationPages": [
-          38,
-          39
-        ],
-        "collectionId": "cpns-by-yudi",
-        "collectionName": "CPNS by Yudi",
-        "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
     },
     {
       "id": "SRC-YUDI-TWK-NAS-049",
@@ -1470,23 +1234,146 @@
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
       },
-      "reviewStatus": "pending"
+      "reviewStatus": "human-reviewed"
+    }
+  ],
+  "excludedItems": [
+    {
+      "number": 41,
+      "reason": "Opsi A-D sama-sama menggambarkan tindakan nasionalistis; rumusan soal terlalu umum untuk menetapkan D secara unik.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
     },
     {
-      "id": "SRC-YUDI-TWK-NAS-050",
-      "kategori": "TWK",
-      "subkategori": "Nasionalisme",
-      "pertanyaan": "Dalam kehidupan berdemokrasi saat ini, kebebasan berpendapat dijamin oleh undang-undang. Namun, kebebasan tersebut kerap disalahgunakan untuk menyebarkan kebencian antarkelompok. Sikap nasionalisme yang paling tepat dalam menyikapi dinamika tersebut adalah...",
-      "pilihan": {
-        "A": "Menjaga kebebasan berpendapat agar tetap selaras dengan nilai-nilai Pancasila dan persatuan bangsa.",
-        "B": "Menggunakan hak kebebasan berbicara secara bertanggung jawab dengan menjunjung tinggi etika publik.",
-        "C": "Membatasi kebebasan berpendapat yang berpotensi memecah belah kerukunan antarwarga negara.",
-        "D": "Mengedepankan dialog dan musyawarah dalam menyampaikan kritik demi keutuhan nasional.",
-        "E": "Menolak segala bentuk ujaran kebencian yang dapat merusak disintegrasi sosial masyarakat."
-      },
-      "jawaban": "A",
-      "pembahasan": "Jawaban : A A. Menjaga kebebasan berpendapat agar tetap selaras dengan nilai-nilai Pancasila dan persatuan bangsa. (BENAR). Demokrasi Indonesia adalah Demokrasi Pancasila, sehingga kebebasan berpendapat dibatasi oleh nilai Pancasila dan persatuan. B. Menggunakan hak kebebasan berbicara secara bertanggung jawab dengan menjunjung tinggi etika publik. Salah: \"Etika publik\" bersifat umum dan belum tentu berlandaskan ideologi negara C. Membatasi kebebasan berpendapat yang berpotensi memecah belah kerukunan antarwarga negara. Salah: Kata \"membatasi kebebasan\" berkonotasi represif/otoriter. D. Mengedepankan dialog dan musyawarah dalam menyampaikan kritik demi keutuhan nasional. Salah: Hanya sebatas teknis/cara penyampaian kritik. E. Menolak segala bentuk ujaran kebencian yang dapat merusak disintegrasi sosial masyarakat. Salah: Hanya berupa tindakan penolakan pasif/reaktif.",
-      "tkpScores": null,
+      "number": 42,
+      "reason": "Opsi B dan C sama-sama dapat menggambarkan prioritas kepentingan bersama sambil menghormati hak; kunci tidak unik.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 43,
+      "reason": "Opsi A dan C sama-sama menyatakan penyaringan budaya asing; C lebih spesifik, tetapi A juga benar.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 44,
+      "reason": "Opsi A, C, D, dan E merupakan tindakan yang dapat dibenarkan sebagai nasionalisme ekonomi; B tidak unik.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 45,
+      "reason": "Opsi A-D merupakan langkah preventif yang valid, sedangkan E adalah prinsip umum; soal tidak menetapkan satu jawaban unik.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 46,
+      "reason": "Opsi A, B, D, dan E sama-sama menyatakan pembelaan/pemeliharaan wilayah; D tidak unik.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 47,
+      "reason": "Opsi A-D merupakan contoh nasionalisme dalam pelayanan publik; E tidak dapat ditetapkan sebagai satu-satunya jawaban.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 48,
+      "reason": "Opsi A, B, C, dan E memberi pembedaan nasionalisme-patriotisme yang dapat dipertahankan; definisi yang diminta tidak cukup spesifik.",
+      "source": {
+        "pdf": "TWK/1 - Nasionalisme.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      }
+    },
+    {
+      "number": 50,
+      "reason": "Opsi A, B, D, dan E merupakan sikap yang dapat dibenarkan untuk menjaga kebebasan dan persatuan; A tidak unik.",
       "source": {
         "pdf": "TWK/1 - Nasionalisme.pdf",
         "questionPages": [
@@ -1499,8 +1386,8 @@
         "collectionId": "cpns-by-yudi",
         "collectionName": "CPNS by Yudi",
         "modelId": "model-baru"
-      },
-      "reviewStatus": "pending"
+      }
     }
-  ]
+  ],
+  "duplicateReviewNote": "Tidak ada kandidat duplikasi otomatis; nomor 22 dan 23 berdekatan pada tema pertahanan/kedaulatan, tetapi stem dan opsi berbeda."
 }

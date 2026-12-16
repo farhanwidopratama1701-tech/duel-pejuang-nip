@@ -3,6 +3,7 @@ import path from 'node:path';
 import questionsData from '@/data/questions.json';
 import extraTracksData from '@/data/extraTracks.json';
 import { isPlayableQuestion } from '@/lib/gameLogic';
+import { createQuestionBankVersion } from '@/lib/questionBankVersion';
 import {
   evaluateTryoutSessionScores,
   inferPackSlugsFromQuestionIds,
@@ -176,7 +177,10 @@ function getServerQuestionFromLoadedPacks(id: string): Question | undefined {
   return QUESTION_MAP.get(id);
 }
 
-const QUESTION_BANK_VERSION = `skd-${PLAYABLE_QUESTIONS.length}-${PLAYABLE_BY_PACK.twk.length}-${PLAYABLE_BY_PACK.tiu.length}-${PLAYABLE_BY_PACK.tkp.length}-ext-${EXTRA_TRACK_QUESTIONS.length}`;
+const QUESTION_BANK_VERSION = createQuestionBankVersion([
+  ...PLAYABLE_QUESTIONS,
+  ...EXTRA_TRACK_QUESTIONS,
+]);
 
 export function getPlayableQuestionBank(): Question[] {
   return PLAYABLE_QUESTIONS;

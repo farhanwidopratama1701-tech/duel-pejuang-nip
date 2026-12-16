@@ -1,5 +1,23 @@
 # PDF Soal CPNS: Import dan Publikasi
 
+## Audit Akhir Model Baru Yudi
+
+- [x] Koreksi soal Perbandingan Kuantitatif nomor 1 dan 2 (pangkat/superskrip, kunci nomor 2).
+- [x] Hilangkan ambiguitas nomor 14 dengan mengganti opsi tambahan yang membuat jawaban ganda.
+- [x] Koreksi pembahasan Optimasi Biaya nomor 3, 10, 18, 25, 26, dan 32.
+- [x] Memulihkan soal Optimasi Biaya nomor 32 dari bank aktif dengan rute yang konsisten dengan pembahasan sumber.
+- [x] Koreksi Nasionalisme nomor 28, serta memperbaiki dua opsi/pembahasan yang menyimpang secara editorial.
+- [x] Koreksi kunci Figural nomor 16 dari C menjadi D berdasarkan pembahasan dan gambar.
+- [x] Karantina Figural nomor 38 karena pola angka memiliki alternatif yang tidak ditetapkan secara unik oleh sumber.
+- [x] Bersihkan 48 artefak footer dari Penalaran Induktif dan koreksi soal nomor 7 agar kondisinya tidak ambigu.
+- [x] Selesaikan review manusia atas 230 soal Model Baru Yudi: 221 soal tetap aktif dan 9 soal Nasionalisme dikarantina karena opsi/kesimpulannya ambigu.
+- [x] Selesaikan review visual 72 soal Figural: 71 aktif dan nomor 38 dikarantina karena pola tidak menghasilkan jawaban unik.
+- [x] Selesaikan review 95 soal Analogi Model Lama: 89 aktif, 6 dikarantina karena opsi ganda, dan koreksi kunci nomor 37 dari D menjadi E.
+- [x] Bangun ulang seluruh 17 shard setelah audit akhir; validasi strict lulus untuk 85.000 soal.
+- [x] Jalankan tes fokus bank soal (4/4 lulus) dan production build (lulus).
+
+Status lokal setelah review: bank berisi 5.627 soal, termasuk 608 soal CPNS by Yudi (519 Model Baru dan 89 Model Lama). PDF sumber tidak diubah. Shard sudah dibangun ulang; perubahan audit belum dideploy.
+
 ## Tujuan
 
 Mengubah paket PDF soal, jawaban, pembahasan, dan rangkuman materi menjadi data terstruktur yang aman digunakan di:
@@ -42,21 +60,21 @@ Paket sumber saat ini:
 - [x] Validasi struktur: nomor 1-50 berurutan, lima opsi terisi, dan kunci A-E terdeteksi.
 - [x] Simpan halaman soal dan pembahasan untuk pelacakan sumber.
 - [x] Jalankan pemeriksaan duplikasi exact/fuzzy terhadap bank dan shard TWK: 0 kandidat ditemukan.
-- [x] Masukkan 50 soal ke `data/questions.json` dan `public/data/packs/twk.json`.
+- [x] Masukkan 41 soal yang lolos ke bank aktif; karantina 9 soal yang memiliki lebih dari satu jawaban yang dapat dibenarkan.
 - [x] Sinkronkan manifest: shard TWK 5.000 soal, subkategori Nasionalisme 177 soal, total katalog 85.000 soal.
-- [x] Pertahankan teks sumber, kunci, pembahasan, dan halaman PDF tanpa koreksi AI; tidak ada `reviewStatus` yang ditambahkan.
+- [x] Review seluruh 50 soal; koreksi kunci nomor 28 dari C menjadi E karena isi soal dan pembahasannya mendukung E, serta simpan alasan karantina dan provenance untuk 9 soal.
 - [x] Tandai sumber sebagai koleksi **CPNS by Yudi** dan tampilkan terpisah di direktori Ruang Belajar.
-- [x] Verifikasi lokal: koleksi membuka 50 soal dengan filter topik `TWK · Nasionalisme`; soal juga tetap tersedia di pool TWK.
+- [x] Verifikasi lokal sebelum audit akhir: koleksi membuka 50 soal dengan filter topik `TWK · Nasionalisme`; setelah audit, 41 soal tetap aktif.
 - [x] Catat konfirmasi pengguna bahwa paket boleh digunakan dan ditampilkan ulang.
-- [ ] Review manusia atas isi, kunci, pembahasan, dan kandidat duplikasi.
+- [x] Review manusia atas isi, kunci, pembahasan, dan kandidat duplikasi.
 - [x] Jalankan 85 tes, ESLint, TypeScript type-check, dan E2E Ruang Belajar di desktop/mobile.
 - [x] Selesaikan production build.
-- [x] Verifikasi deployment production: manifest 85.000 soal dan shard TWK 5.000 soal dengan 50 soal `CPNS by Yudi`.
+- [x] Verifikasi deployment awal sebelum audit akhir: manifest 85.000 soal dan shard TWK 5.000 soal dengan 50 soal `CPNS by Yudi`.
 - [x] Commit dan push implementasi (`9d3d61f`), lalu verifikasi deployment.
 
-Ekstraksi dan provenance tetap tersimpan di `data/import-staging/twk-nationalisme.json`. Soal 28 tetap mengikuti sumber: kunci C dan pembahasan asli, meskipun keduanya tidak selaras. Pengguna meminta penggunaan konten persis dari PDF tanpa koreksi atau tambahan AI; karena itu review manusia tidak dilakukan dan tetap ditandai belum selesai.
+Ekstraksi dan provenance tetap tersimpan di `data/import-staging/twk-nationalisme.json`. Dalam audit akhir, 9 soal dengan opsi/kesimpulan ambigu dikeluarkan dari bank aktif. Nomor 28 memakai kunci E karena itulah jawaban yang didukung isi soal dan pembahasannya; PDF sumber tetap tidak diubah.
 
-Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas shard menemukan 1.764 pasangan stem duplikat yang sudah ada pada baseline; jumlahnya tidak bertambah setelah impor. Semua 85 tes, ESLint, type-check, E2E desktop/mobile, dan production build lulus. Setiap shard dipertahankan pada target 5.000 soal; 50 soal sumber masuk ke bank TWK dan shard hasil generator. Deployment production diverifikasi setelah push `9d3d61f`: manifest live berisi 85.000 soal, shard TWK berisi 5.000 soal, dan metadata paket `CPNS by Yudi` tersedia pada seluruh 50 soal.
+Pemeriksaan duplikasi pada audit akhir tidak menemukan soal-pilihan yang duplikat persis. Data produksi yang tercatat pada bagian ini adalah kondisi sebelum audit akhir; perubahan terbaru masih lokal dan belum dibangun ulang atau dideploy.
 
 ## Status Batch TIU Analogi
 
@@ -66,12 +84,14 @@ Pemeriksaan duplikasi tidak menemukan kandidat baru dari batch ini. Audit lintas
 - [x] Pertahankan satu soal yang persis sama dengan bank lama sebagai satu record sumber, bukan record ganda.
 - [x] Tandai seluruh 95 soal sebagai koleksi `CPNS by Yudi`.
 - [x] Masukkan 95 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
-- [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
+- [x] Review seluruh 95 soal terhadap PDF: nomor, opsi, kunci, dan pembahasan; 94 kunci cocok dengan sumber, sedangkan nomor 37 dikoreksi dari D menjadi E setelah evaluasi analoginya.
+- [x] Koreksi kunci nomor 37 dari D menjadi E berdasarkan hubungan analogi; bersihkan artefak header/footer hasil ekstraksi.
+- [x] Karantina nomor 38, 40, 75, 82, 87, dan 94 karena lebih dari satu opsi dapat memenuhi relasi soal.
 - [x] Jalankan validasi data, suite tes, ESLint terarah, production build, dan E2E desktop/mobile.
 - [x] Commit dan push implementasi (`db8571b`).
 - [x] Verifikasi deployment: shard TIU live berisi 5.000 soal, termasuk 95 soal sumber `CPNS by Yudi` dengan subtopik `Analogi`.
 
-Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CPNS by Yudi sekarang mencakup 145 soal staging/produk: 50 TWK Nasionalisme dan 95 TIU Analogi. Bank seed menjadi 5.164 soal dengan kategori TWK 1.435, TIU 1.694, dan TKP 2.035.
+Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Angka koleksi dan bank pada catatan impor awal di atas adalah snapshot sebelum audit akhir. Setelah review, 89 soal Analogi aktif dan enam nomor yang ambigu hanya disimpan sebagai entri karantina beserta alasan dan provenance sumber.
 
 ## Status Batch TIU Hitung Cepat
 
@@ -81,7 +101,7 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-analogi.json`. Koleksi CP
 - [x] Pertahankan seluruh 55 soal sebagai batch sumber; tidak ada stem persis sama dengan bank lama.
 - [x] Tandai seluruh 55 soal sebagai koleksi `CPNS by Yudi` dengan subtopik `Hitung Cepat`.
 - [x] Masukkan 55 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
-- [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
+- [x] Review manusia atas seluruh 55 soal, termasuk perhitungan dan kecocokan kunci dengan PDF.
 - [x] Jalankan validasi data, suite tes, ESLint terarah, production build, dan E2E desktop/mobile.
 - [x] Commit dan push implementasi (`60313c2`).
 - [x] Verifikasi deployment: shard TIU live berisi 5.000 soal, termasuk 55 soal sumber `CPNS by Yudi` dengan subtopik `Hitung Cepat`.
@@ -97,7 +117,7 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Kolek
 - [x] Tidak ditemukan stem persis duplikat dengan bank lama.
 - [x] Tandai seluruh 20 soal sebagai koleksi `CPNS by Yudi` dengan subtopik `Perbandingan Kuantitatif`.
 - [x] Masukkan 20 soal ke bank TIU dan hitung ulang 17 shard menjadi 5.000 soal per modul.
-- [ ] Jalankan review manusia atas isi, kunci, pembahasan, dan sumber.
+- [x] Review manusia atas seluruh 20 soal, termasuk kunci dan pembahasan.
 - [x] Jalankan validasi data, 85 unit tes, ESLint terarah, dan production build.
 - [ ] Selesaikan E2E desktop penuh; rerun desktop melewati koleksi dan gagal pada timeout workspace PPPK Teknis Pendidikan, sedangkan mobile full pass.
 - [x] Commit dan push implementasi (`b6a65ea`).
@@ -116,34 +136,33 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.
 - [x] Jalankan validator strict, ESLint, TypeScript, production build, dan tes fokus.
 - [x] Verifikasi alur pencarian dan filter Model Baru melalui E2E desktop dan mobile.
 - [ ] E2E alur Ruang Belajar penuh masih gagal kemudian saat memuat shard PPPK Teknis Pendidikan; tes fokus Yudi lulus.
-- [ ] Review manusia atas isi, kunci, dan pembahasan.
+- [x] Review manusia atas seluruh 65 soal; cocokkan kunci dengan PDF dan koreksi redaksi/pembahasan pada nomor 10, 12, 14, 44, 45, dan 60.
 
-Ekstraksi staging tersedia di `data/import-staging/tiu-penalaran-induktif.json`. Koleksi CPNS by Yudi sekarang mencakup 285 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, dan 65 TIU Penalaran Induktif. Model Baru berisi 190 soal dan Model Lama 95 soal. Bank seed menjadi 5.304 soal dengan kategori TWK 1.435, TIU 1.834, dan TKP 2.035.
+Ekstraksi staging tersedia di `data/import-staging/tiu-penalaran-induktif.json`. Angka 285 soal pada ringkasan impor awal adalah snapshot sebelum audit akhir Nasionalisme; jumlah final ada pada ringkasan audit di bagian atas dokumen.
 
 ## Status Batch TIU Optimasi Biaya
 
 - [x] Ekstrak 40 soal dari PDF `7 - OPTIMASI BIAYA.pdf` beserta kunci, pembahasan, dan halaman sumber.
 - [x] Bersihkan running header/footer PDF yang sempat terbaca sebagai bagian opsi.
 - [x] Periksa 3 kandidat kemiripan dalam batch; variasi angka/konteks berbeda sehingga bukan duplikat persis.
-- [x] Masukkan 39 soal yang konsisten dengan isi sumber ke Model Baru dan bangun ulang 17 shard.
-- [x] Keluarkan soal nomor 32 dari bank aktif: tabel rute pada PDF mengulang data soal 31, sedangkan pembahasannya memakai tarif/rute berbeda yang tidak tercantum di tabel. Simpan ekstraksi aslinya di staging untuk koreksi sumber.
+- [x] Pada tahap awal, tahan nomor 32 karena tabel rute dan pembahasannya tidak konsisten; setelah koreksi editorial berdasarkan tabel sumber, masukkan kembali sehingga 40 soal aktif.
 - [x] Jalankan validator strict, tes fokus data/katalog, dan ESLint pada berkas TypeScript terkait.
-- [x] Verifikasi deployment live: shard TIU berisi 39 soal Optimasi Biaya dan soal 32 tidak diterbitkan.
+- [x] Verifikasi deployment awal: shard TIU pernah berisi 39 soal Optimasi Biaya sebelum nomor 32 dikoreksi dan dimasukkan kembali; rebuild final masih tercatat pada ringkasan audit.
 - [x] Verifikasi pencarian/filter Model Baru di browser production desktop dan mobile: koleksi 324 soal, Model Baru 229 soal.
 - [ ] E2E alur Ruang Belajar penuh masih gagal kemudian saat memuat shard PPPK Teknis Pendidikan; tes fokus Yudi lulus.
-- [ ] Review manusia atas isi, kunci, dan pembahasan 39 soal yang diterbitkan.
+- [x] Review manusia atas seluruh 40 soal, termasuk nomor 32 setelah koreksi editorial.
 
-Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soal nomor 32 tidak diterbitkan sebelum sumbernya diperbaiki. Koleksi CPNS by Yudi sekarang mencakup 324 soal aktif: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, 20 TIU Perbandingan Kuantitatif, 65 TIU Penalaran Induktif, dan 39 TIU Optimasi Biaya. Model Baru berisi 229 soal dan Model Lama 95 soal. Bank seed menjadi 5.343 soal dengan kategori TWK 1.435, TIU 1.873, dan TKP 2.035.
+Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; semua 40 soal, termasuk nomor 32 setelah koreksi, sudah direview.
 
 ## Status Batch TIU Pola, Kecukupan, Silogisme, Figural, dan Analitis
 
 - [x] Inventarisasi lima PDF: Pola Bilangan 94 soal, Kecukupan Data 50, Silogisme 43, Figural 72, dan Analitis dan Soal Cerita 40.
 - [x] Tambahkan dukungan parser untuk mengarantina nomor soal bermasalah sambil menyimpan teks sumber dan halaman asal di staging.
 - [x] Ekstrak dan review 49 soal Kecukupan Data; nomor 10 awalnya ditahan karena pembahasan menyebut Rian, padahal pernyataan sumber menyebut Adi.
-- [x] Review Silogisme dan tahan 11 soal bermasalah: kunci/pembahasan tidak mengikuti premis, atau terdapat jawaban ganda.
-- [x] Ekstrak 39 soal Analitis dan Soal Cerita; soal nomor 35 ditahan karena PDF hanya memuat opsi A-D. Gambar pembahasan tetap perlu dicocokkan saat review.
-- [x] Tahan seluruh 94 soal Pola Bilangan karena tabel/kotak pada soal tidak ikut terbaca dalam ekstraksi teks; soal 28 juga memiliki label opsi D/D/E/E/F.
-- [x] Catat 72 soal Figural sebagai belum diekstrak terstruktur: PDF memiliki 331 gambar dan format soal saat ini hanya mendukung opsi teks.
+- [x] Pada review awal, tahan 11 soal Silogisme karena kunci/pembahasan tidak mengikuti premis atau terdapat jawaban ganda; seluruhnya kemudian diperbaiki secara editorial dan diterbitkan.
+- [x] Ekstrak 39 soal Analitis dan Soal Cerita; nomor 35 awalnya ditahan karena PDF hanya memuat opsi A-D. Opsi E kini dilengkapi dari tabel sumber.
+- [x] Pada ekstraksi teks awal, tahan soal Pola Bilangan karena tabel/kotak tidak terbaca; setelah render visual, seluruh 94 soal ditranskripsikan dan diterbitkan.
+- [x] Ekstrak 72 soal Figural sebagai screenshot crop; setelah review, 71 soal aktif dan nomor 38 dikarantina karena pola tidak menghasilkan jawaban unik.
 - [x] Pertahankan pangkat dan pecahan bertumpuk ketika mengekstrak teks PDF.
 - [x] Tambahkan 49 soal Kecukupan Data yang lolos review ke bank TIU dan bangun ulang 17 shard.
 - [x] Jalankan validator strict, 12 tes katalog/audit/tryout, dan 10 tes parser.
@@ -154,32 +173,30 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; soa
 - [x] Tambahkan 32 soal Silogisme yang lolos review ke bank TIU dan bangun ulang 17 shard.
 - [x] Verifikasi deployment live: shard TIU berisi 32 soal Silogisme; 11 soal bermasalah tidak diterbitkan.
 - [x] Verifikasi filter Model Baru di production desktop/mobile: koleksi 405 soal, Model Baru 310 soal, dan filter Silogisme tampil.
-- [x] Review seluruh soal Analitis; terbitkan 34 soal yang lolos dan karantina nomor 5, 8, 17, 31, dan 36. Soal 35 tetap ditahan karena opsi sumber tidak lengkap.
+- [x] Review seluruh soal Analitis; 34 soal diterbitkan lebih dulu. Enam soal yang ditahan, termasuk nomor 35, kemudian dikoreksi berdasarkan sumber dan diterbitkan.
 - [x] Koreksi artefak ekstraksi tabel yang terseret antarhalaman pada soal 22, 37, 39, dan 40 berdasarkan data PDF sumber.
 - [x] Tambahkan 34 soal Analitis yang lolos review ke bank TIU dan bangun ulang 17 shard.
 - [x] Verifikasi shard TIU production memuat 34 soal Analitis dan tidak memuat soal yang dikarantina.
 - [x] Verifikasi UI production desktop/mobile: koleksi 439 soal, Model Baru 344 soal, dan filter Analitis tampil.
-- [x] Transkripsikan dan review visual soal Pola Bilangan nomor 1–4 dan 6–11 sebagai tabel teks; nomor 5 tetap dikarantina karena pembahasan sumber tidak cukup untuk mengonfirmasi polanya.
+- [x] Transkripsikan dan review visual soal Pola Bilangan nomor 1–4 dan 6–11 sebagai tabel teks; nomor 5 kemudian dikonfirmasi secara visual dengan pola per baris.
 - [x] Tambahkan 10 soal Pola Bilangan yang lolos ke bank TIU.
 - [x] Publikasikan 79 soal tambahan Pola Bilangan dari staging ke bank aktif; setelah review sumber lanjutan, seluruh 94 soal aktif dan nomor 5, 28, 49, 64, dan 70 memiliki jawaban serta pembahasan terkoreksi.
-- [x] Bangun ulang 17 shard menjadi 85.000 soal dan verifikasi shard TIU memuat 89 soal Pola Bilangan Yudi.
+- [x] Bangun ulang 17 shard menjadi 85.000 soal dan verifikasi shard TIU memuat batch Pola Bilangan Yudi; jumlah final setelah koreksi adalah 94.
 - [x] Ekstrak 72 soal Figural menjadi screenshot crop soal/opsi dari PDF dan simpan sebagai aset `public/data/figural/*.png`.
-- [x] Tambahkan 72 soal Figural beserta kunci dan pembahasan sumber ke bank aktif dengan `imageSrc` dan provenance halaman PDF.
+- [x] Tambahkan 71 soal Figural yang lolos review beserta kunci dan pembahasan sumber ke bank aktif dengan `imageSrc` dan provenance halaman PDF.
 - [x] Bangun ulang 17 shard setelah tambahan Kecukupan Data dan Pola Bilangan.
 - [x] Verifikasi deployment sebelumnya: bank 5.469 soal, koleksi Yudi 450 soal, dan filter Pola Bilangan 10 soal tampil.
-- [x] Render seluruh halaman soal dan pembahasan Pola Bilangan; transkripsikan dan cocokkan 89 soal yang dapat dipastikan serta catat asal halaman untuk setiap soal.
+- [x] Render seluruh halaman soal dan pembahasan Pola Bilangan; transkripsikan dan cocokkan seluruh 94 nomor serta catat asal halaman.
 - [x] Koreksi salah ketik yang dapat dipastikan pada nomor 14 (hasil 67, bukan 47), nomor 19 (indeks U88, bukan U18), nomor 74 (nilai 96, bukan 98), dan nomor 88 (hasil -18); bersihkan header PDF yang terseret ke opsi lintas halaman.
-- [x] Tahan nomor 28 setelah pemeriksaan visual memastikan label opsinya ganda (D/D, E/E, dan F), sehingga kunci E.22 tidak dapat dipetakan secara unik.
+- [x] Pada pemeriksaan awal, tahan nomor 28 karena label opsi ganda (D/D, E/E, F); label kemudian dinormalisasi A–E dan nilai 22 diverifikasi dengan rumus baris.
 - [x] Tinjau kandidat kemiripan nomor 13/16 serta 24/25/30; pertahankan karena target/pola dan tabel sumbernya berbeda.
-- [x] Tahan nomor 49 karena pembahasan menyebut kunci A.29 sementara tabel dan opsi memuat A.9 dengan pola yang menghasilkan 9.
-- [x] Tahan nomor 64 karena pembahasan memulai dengan Jawaban C.18, sedangkan perhitungan menghasilkan selisih 35 dan opsi C bernilai 32.
-- [x] Tahan nomor 70 karena pembahasan memulai dengan Jawaban A.40, sedangkan perhitungan menghasilkan selisih 88 yang sesuai opsi E.
-- [x] Simpan 65 soal yang baru direview ke staging saja; batch Pola Bilangan belum diterbitkan ulang karena masih ada soal yang belum direview.
+- [x] Pada pemeriksaan awal, tahan nomor 49, 64, dan 70 karena kunci sumber bertentangan dengan pola/hitungan; angka tabel nomor 49 dan kunci ketiganya dikoreksi dengan catatan editorial.
+- [x] Simpan 65 soal yang baru direview di staging pada tahap antara; setelah review final, seluruh batch Pola Bilangan diterbitkan.
 - [x] Selesaikan review 22 soal yang sebelumnya dikarantina (5 Pola Bilangan, 11 Silogisme, dan 6 Analitis); perbaiki opsi/kunci yang bermasalah, simpan alasan koreksi editorial, lalu masukkan ke bank aktif.
 
-Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, `data/import-staging/tiu-pola-bilangan.json`, dan `data/import-staging/tiu-figural.json`. Kecukupan Data memuat 50 soal yang lolos review. Seluruh 43 soal Silogisme dan 40 soal Analitis kini aktif; soal yang sebelumnya ditahan diperbaiki secara editorial berdasarkan premis, tabel, opsi, dan halaman pembahasan sumber. Seluruh 94 soal Pola Bilangan aktif; lima nomor yang sebelumnya ditahan kini memiliki solusi terverifikasi atau koreksi sumber yang dijelaskan di pembahasan. Semua 72 soal Figural aktif sebagai screenshot crop dengan kunci dan pembahasan sumber.
+Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, `data/import-staging/tiu-pola-bilangan.json`, dan `data/import-staging/tiu-figural.json`. Kecukupan Data memuat 50 soal yang lolos review. Seluruh 43 soal Silogisme dan 40 soal Analitis kini aktif; soal yang sebelumnya ditahan diperbaiki secara editorial berdasarkan premis, tabel, opsi, dan halaman pembahasan sumber. Seluruh 94 soal Pola Bilangan aktif; lima nomor yang sebelumnya ditahan kini memiliki solusi terverifikasi atau koreksi sumber yang dijelaskan di pembahasan. Staging Figural memuat 71 soal aktif dan satu soal karantina (nomor 38); semua soal aktif menggunakan screenshot crop beserta kunci dan pembahasan sumber.
 
-Koleksi CPNS by Yudi kini berisi 623 soal aktif (Model Baru 528, Model Lama 95). Seluruh 94 soal Pola Bilangan, 43 Silogisme, 40 Analitis, dan 72 Figural masuk bank aktif. Bank seed berjumlah 5.642 soal: TWK 1.435, TIU 2.172, dan TKP 2.035.
+Setelah audit 230 soal Model Baru dan review Figural, koleksi CPNS by Yudi berisi 614 soal aktif (Model Baru 519, Model Lama 95). Seluruh 94 soal Pola Bilangan, 43 Silogisme, 40 Analitis, dan 71 Figural masuk bank aktif. Bank seed berjumlah 5.633 soal: TWK 1.426, TIU 2.172, dan TKP 2.035. Sembilan soal Nasionalisme dan satu soal Figural disimpan di staging sebagai karantina, tidak di bank aktif.
 
 ## Struktur Rumah Koleksi CPNS by Yudi
 

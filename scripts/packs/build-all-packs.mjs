@@ -9,6 +9,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import {
   ALL_ACTIVE_PACK_SLUGS,
   EXTRA_PATH,
@@ -125,6 +126,7 @@ function main() {
   const moduleCounts = {};
   const subStatsByModule = {};
   const sampleByModule = {};
+  const contentHash = createHash('sha256');
   let totalWritten = 0;
 
   for (const slug of ALL_ACTIVE_PACK_SLUGS) {
@@ -163,6 +165,9 @@ function main() {
     const outFile = path.join(PACKS_DIR, `${slug}.json`);
     const payload = JSON.stringify(items);
     writeFileWithRetry(outFile, payload);
+    contentHash.update(slug);
+    contentHash.update('\0');
+    contentHash.update(payload);
 
     const sizeMb = (Buffer.byteLength(payload, 'utf8') / (1024 * 1024)).toFixed(2);
     console.log(`[PACK] ${slug.padEnd(25)} : ${items.length} soal (${sizeMb} MB, seed ${rawSeeds.length})`);
@@ -187,7 +192,7 @@ function main() {
 
   const manifest = {
     ok: true,
-    version: `catalog-v1-${totalWritten}`,
+    version: `catalog-v2-${contentHash.digest('hex').slice(0, 20)}`,
     total: totalWritten,
     skdTotal: (moduleCounts.twk ?? 0) + (moduleCounts.tiu ?? 0) + (moduleCounts.tkp ?? 0),
     perModuleTarget: TARGET_PER_MODULE,
