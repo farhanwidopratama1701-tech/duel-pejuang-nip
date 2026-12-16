@@ -37,6 +37,8 @@ interface ArcadeViewProps {
   questions: Question[];
   nickname: string;
   formasi: Formasi;
+  initialBossRaidRoomCode?: string;
+  onInitialBossRaidRoomCodeConsumed?: () => void;
   onBack: () => void;
   onComplete: (completion: ArcadeCompletion) => void;
 }
@@ -199,13 +201,22 @@ function todayLabel(): string {
   }).format(new Date());
 }
 
-export default function ArcadeView({ questions, nickname, formasi, onBack, onComplete }: ArcadeViewProps) {
+export default function ArcadeView({
+  questions,
+  nickname,
+  formasi,
+  initialBossRaidRoomCode = '',
+  onInitialBossRaidRoomCodeConsumed,
+  onBack,
+  onComplete,
+}: ArcadeViewProps) {
   const [session, setSession] = useState<ArcadeSession | null>(null);
   const [completion, setCompletion] = useState<ArcadeCompletion | null>(null);
-  const [bossRaidOpen, setBossRaidOpen] = useState(false);
+  const [bossRaidOpen, setBossRaidOpen] = useState(() => Boolean(initialBossRaidRoomCode));
   const [error, setError] = useState('');
   const completionSentRef = useRef(false);
   const runTokenRef = useRef(0);
+
   const sessionRef = useRef<ArcadeSession | null>(null);
 
   useEffect(() => {
@@ -443,6 +454,8 @@ export default function ArcadeView({ questions, nickname, formasi, onBack, onCom
         questions={questions}
         nickname={nickname}
         formasi={formasi}
+        initialRoomCode={initialBossRaidRoomCode}
+        onInitialRoomCodeConsumed={onInitialBossRaidRoomCodeConsumed}
         onBack={() => setBossRaidOpen(false)}
         onComplete={(result) => {
           setBossRaidOpen(false);

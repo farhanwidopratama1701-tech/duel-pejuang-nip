@@ -16,6 +16,7 @@ import {
 } from './tryoutTypes';
 import type { Formasi, Kategori } from './types';
 import { formatSubkategori, hasWeightedOptionScores, isPlayableQuestion } from './gameLogic';
+import { scheduleAccountProgressSync } from './accountProgress';
 
 /** Fisher-Yates unbiased shuffle */
 export function shuffleArray<T>(items: readonly T[], rng: () => number = Math.random): T[] {
@@ -777,6 +778,7 @@ export function selectQuestionsLocal(
   const newHistory = [...new Set([...historySet, ...selected.map((q) => q.id)])];
   try {
     localStorage.setItem(historyKey, JSON.stringify(newHistory));
+    scheduleAccountProgressSync();
   } catch { /* ignore */ }
 
   return selected;
@@ -832,6 +834,7 @@ export function saveSesiToLocal(result: TryoutResult): void {
     );
     const updated = [ringkas, ...filtered].slice(0, 15);
     localStorage.setItem(key, JSON.stringify(updated));
+    scheduleAccountProgressSync();
   } catch { /* ignore */ }
 }
 

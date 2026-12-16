@@ -1,3 +1,5 @@
+import { scheduleAccountProgressSync } from './accountProgress';
+
 export type DailyMissionId = 'play_1' | 'correct_10' | 'win_2';
 
 export interface DailyMissionDef {
@@ -98,6 +100,7 @@ function saveStudyStreak(state: StudyStreakState): void {
   if (typeof window === 'undefined') return;
   try {
     localStorage.setItem(STREAK_STORAGE_KEY, JSON.stringify(state));
+    scheduleAccountProgressSync();
   } catch {
     // ignore storage quota errors
   }
@@ -190,6 +193,7 @@ function saveDailyMissions(state: DailyMissionState): void {
   if (typeof window === 'undefined') return;
   try {
     localStorage.setItem(`${STORAGE_PREFIX}${state.date}`, JSON.stringify(state));
+    scheduleAccountProgressSync();
   } catch {
     // ignore storage quota errors
   }

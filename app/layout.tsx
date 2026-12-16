@@ -3,6 +3,7 @@ import { Nunito, Outfit } from 'next/font/google';
 import './globals.css';
 import PwaRegister from '@/components/PwaRegister';
 import MotionProvider from '@/components/MotionProvider';
+import RoomInvitationInbox from '@/components/RoomInvitationInbox';
 
 const nunito = Nunito({
   subsets: ['latin'],
@@ -85,7 +86,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
         />
         <PwaRegister />
-        <MotionProvider>{children}</MotionProvider>
+        <MotionProvider>
+          {children}
+          <RoomInvitationInbox />
+        </MotionProvider>
       </body>
     </html>
   );

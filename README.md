@@ -20,6 +20,29 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## ID + PIN account and progress sync
+
+The app uses the existing Supabase URL and anon key environment variables. Apply
+migrations `008_account_identity_and_progress.sql`,
+`009_friend_network.sql`, `010_id_pin_accounts.sql`, and
+`011_room_invitations.sql` to enable linked progress, unique account IDs,
+friend requests, and direct room invitations.
+
+In Supabase Auth, enable the Email provider with password sign-in and turn off
+email confirmations. The app creates an internal, non-deliverable `.invalid`
+email alias from each account ID so users can register and sign in with their
+chosen ID and numeric PIN without entering an email address. Account IDs are
+3–20 characters (`a-z`, `0-9`, `_`, `-`) and must be unique. PINs are 6–12
+digits; users cannot recover a forgotten PIN, so they should choose one they
+can remember.
+
+Users can link guest progress and find friends by account ID from the profile
+dialog. Profile, bookmarks, learning history, mastery, streaks, daily
+missions, and local tryout history are synced; the legacy progress ID remains
+stable so existing server-side scores and match history remain available.
+Room hosts can invite existing friends directly to Arena, Tryout, Study, and
+Boss Raid rooms; invitations expire and can be accepted or declined in-app.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

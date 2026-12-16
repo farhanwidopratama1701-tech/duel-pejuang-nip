@@ -11,9 +11,12 @@ import { detectDevice } from '@/lib/presenceSupabase';
 import { SOAL_COMPOSITION, type TryoutParticipant, type TryoutQuestion } from '@/lib/tryoutTypes';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import PlayerAvatar from '../PlayerAvatar';
+import RoomInvitePicker from '../RoomInvitePicker';
 
 interface TryoutRoomLobbyProps {
   nickname: string;
+  initialJoinCode?: string;
+  onInitialJoinCodeConsumed?: () => void;
   onStartExam: (
     questions: TryoutQuestion[],
     roomCode: string,
@@ -32,6 +35,8 @@ type LobbyMode = 'choose' | 'waiting' | 'joining';
 
 export default function TryoutRoomLobby({
   nickname,
+  initialJoinCode = '',
+  onInitialJoinCodeConsumed,
   onStartExam,
   onBack,
   allQuestions,
@@ -59,6 +64,7 @@ export default function TryoutRoomLobby({
   const allQuestionsRef = useRef(allQuestions);
   const handingOffChannelRef = useRef(false);
   const actionLockRef = useRef(false);
+  const autoJoinCodeRef = useRef('');
 
   useEffect(() => {
     allQuestionsRef.current = allQuestions;
@@ -431,6 +437,18 @@ export default function TryoutRoomLobby({
       });
   };
 
+  useEffect(() => {
+    const code = initialJoinCode.trim().toUpperCase();
+    if (!code || autoJoinCodeRef.current === code) return;
+    const timer = window.setTimeout(() => {
+      autoJoinCodeRef.current = code;
+      setJoinInput(code);
+      handleJoinRoom(code);
+      onInitialJoinCodeConsumed?.();
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [initialJoinCode, handleJoinRoom, onInitialJoinCodeConsumed]);
+
   // ── Toggle Siap ────────────────────────────────────────
   const handleToggleReady = () => {
     const uid = ensureClientUserId();
@@ -773,6 +791,16 @@ export default function TryoutRoomLobby({
             </button>
           )}
         </motion.div>
+
+        {isHost && (
+          <RoomInvitePicker
+            roomKind="tryout"
+            roomCode={roomCode}
+            isHost={isHost}
+            playerCount={participants.length}
+            maxPlayers={maxP}
+          />
+        )}
 
         {/* Daftar peserta */}
         <div className="bg-[#131c31] rounded-2xl border border-slate-800 overflow-hidden">

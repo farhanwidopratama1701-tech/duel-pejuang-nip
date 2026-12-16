@@ -1,8 +1,8 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { AlertCircle, CheckCircle2, Copy, Download, Heart, KeyRound, Loader2, Shield, Upload, UserCheck, X, Zap } from 'lucide-react';
+import { AlertCircle, CheckCircle2, Copy, Download, Heart, KeyRound, Loader2, LogOut, Shield, Upload, UserCheck, UserPlus, Users, X, Zap } from 'lucide-react';
 import {
   FORMASI_INFO,
   type Formasi,
@@ -19,6 +19,23 @@ import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
 import { checkNicknameAvailability, upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
 import { exportProfileBackupCode, importProfileBackupCode } from '@/lib/profileTransfer';
 import { playSound } from '@/lib/soundEffects';
+import { supabase } from '@/lib/supabase';
+import { linkGuestIdentity, syncLinkedAccountProgress } from '@/lib/accountProgress';
+import {
+  createInternalAuthEmail,
+  isValidAccountId,
+  isValidAccountPin,
+  normalizeAccountId,
+} from '@/lib/accountIdentity';
+import {
+  loadFriendNetwork,
+  lookupFriendById,
+  respondToFriendRequest,
+  sendFriendRequest,
+  type FriendLookupResult,
+  type FriendNetwork,
+} from '@/lib/friendsSupabase';
+import type { User } from '@supabase/supabase-js';
 import PlayerAvatar from './PlayerAvatar';
 import RankBadge from './RankBadge';
 
@@ -61,6 +78,22 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
   const [importCodeInput, setImportCodeInput] = useState('');
   const [importError, setImportError] = useState('');
   const [isRestoring, setIsRestoring] = useState(false);
+  const [authUser, setAuthUser] = useState<User | null>(null);
+  const [authLoading, setAuthLoading] = useState(Boolean(supabase));
+  const [authBusy, setAuthBusy] = useState(false);
+  const [authMode, setAuthMode] = useState<'login' | 'register'>('login');
+  const [authAccountId, setAuthAccountId] = useState('');
+  const [authPin, setAuthPin] = useState('');
+  const [confirmAuthPin, setConfirmAuthPin] = useState('');
+  const [authError, setAuthError] = useState('');
+  const [authMessage, setAuthMessage] = useState('');
+  const [friendNetwork, setFriendNetwork] = useState<(FriendNetwork & { accountId: string }) | null>(null);
+  const [friendNetworkError, setFriendNetworkError] = useState<{ accountId: string; message: string } | null>(null);
+  const [friendAccountId, setFriendAccountId] = useState('');
+  const [friendLookupResult, setFriendLookupResult] = useState<FriendLookupResult | null>(null);
+  const [friendBusy, setFriendBusy] = useState(false);
+  const [friendError, setFriendError] = useState('');
+  const [friendMessage, setFriendMessage] = useState('');
   const savingLockRef = useRef(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -81,6 +114,253 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
       window.removeEventListener('keydown', onKeyDown);
     };
   }, [onClose]);
+
+  useEffect(() => {
+    if (!supabase) return;
+
+    let active = true;
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (active) setAuthUser(session?.user ?? null);
+    });
+    void supabase.auth.getSession().then(({ data, error }) => {
+      if (!active) return;
+      if (error) setAuthError(`Gagal membaca status akun: ${error.message}`);
+      setAuthUser(data.session?.user ?? null);
+      setAuthLoading(false);
+    });
+
+    return () => {
+      active = false;
+      subscription.unsubscribe();
+    };
+  }, []);
+
+  const refreshFriendNetwork = useCallback(async (accountId: string): Promise<boolean> => {
+    try {
+      const network = await loadFriendNetwork();
+      setFriendNetwork({ accountId, ...network });
+      setFriendNetworkError(null);
+      return true;
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Gagal memuat jaringan teman.';
+      setFriendNetworkError({ accountId, message });
+      return false;
+    }
+  }, []);
+
+  const authenticatedUserId = authUser?.id;
+  useEffect(() => {
+    if (!authenticatedUserId) return;
+    let active = true;
+    const loadNetwork = async () => {
+      try {
+        const network = await loadFriendNetwork();
+        if (active) {
+          setFriendNetwork({ accountId: authenticatedUserId, ...network });
+          setFriendNetworkError(null);
+        }
+      } catch (error) {
+        const message = error instanceof Error ? error.message : 'Gagal memuat jaringan teman.';
+        if (active) setFriendNetworkError({ accountId: authenticatedUserId, message });
+      }
+    };
+    void loadNetwork();
+    return () => {
+      active = false;
+    };
+  }, [authenticatedUserId]);
+
+  const handleFriendLookup = async (event: React.FormEvent) => {
+    event.preventDefault();
+    if (!authUser || friendBusy) return;
+    setFriendBusy(true);
+    setFriendError('');
+    setFriendMessage('');
+    setFriendLookupResult(null);
+    try {
+      const result = await lookupFriendById(friendAccountId);
+      setFriendLookupResult(result);
+      if (!result) setFriendMessage('Akun dengan ID tersebut tidak ditemukan.');
+    } catch (error) {
+      setFriendError(error instanceof Error ? error.message : 'Pencarian akun gagal.');
+    } finally {
+      setFriendBusy(false);
+    }
+  };
+
+  const handleSendFriendRequest = async () => {
+    if (!authUser || !friendLookupResult || friendBusy) return;
+    setFriendBusy(true);
+    setFriendError('');
+    setFriendMessage('');
+    try {
+      await sendFriendRequest(friendLookupResult.userId);
+      setFriendMessage(`Permintaan teman dikirim ke ${friendLookupResult.nickname}.`);
+      setFriendLookupResult(null);
+      setFriendAccountId('');
+      await refreshFriendNetwork(authUser.id);
+    } catch (error) {
+      setFriendError(error instanceof Error ? error.message : 'Permintaan teman gagal dikirim.');
+    } finally {
+      setFriendBusy(false);
+    }
+  };
+
+  const handleFriendRequestResponse = async (requestId: string, accept: boolean) => {
+    if (!authUser || friendBusy) return;
+    setFriendBusy(true);
+    setFriendError('');
+    setFriendMessage('');
+    try {
+      await respondToFriendRequest(requestId, accept);
+      setFriendMessage(accept ? 'Permintaan diterima. Teman ditambahkan.' : 'Permintaan ditolak.');
+      await refreshFriendNetwork(authUser.id);
+    } catch (error) {
+      setFriendError(error instanceof Error ? error.message : 'Permintaan teman gagal diproses.');
+    } finally {
+      setFriendBusy(false);
+    }
+  };
+
+  const handleAccountAuth = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!supabase || authBusy) return;
+    const accountId = normalizeAccountId(authAccountId);
+    if (!isValidAccountId(accountId)) {
+      setAuthError('ID akun harus 3–20 karakter: huruf, angka, _ atau -.');
+      return;
+    }
+    if (!isValidAccountPin(authPin)) {
+      setAuthError('PIN harus terdiri dari 6–12 angka.');
+      return;
+    }
+    if (authMode === 'register' && authPin !== confirmAuthPin) {
+      setAuthError('Konfirmasi PIN belum cocok.');
+      return;
+    }
+
+    setAuthBusy(true);
+    setAuthError('');
+    setAuthMessage('');
+    try {
+      const email = createInternalAuthEmail(accountId);
+      let user: User;
+      if (authMode === 'register') {
+        const { data, error } = await supabase.auth.signUp({
+          email,
+          password: authPin,
+          options: { data: { account_id: accountId } },
+        });
+        if (error) {
+          const errorMessage = error.message.toLowerCase();
+          if (
+            error.code === 'user_already_exists'
+            || error.code === 'email_exists'
+            || errorMessage.includes('already registered')
+            || errorMessage.includes('duplicate key')
+            || errorMessage.includes('unique constraint')
+          ) {
+            throw new Error('ID tersebut sudah digunakan. Pilih ID lain.');
+          }
+          throw new Error(`Pendaftaran gagal: ${error.message}`);
+        }
+        if (!data.user) throw new Error('Pendaftaran berhasil tetapi data akun tidak ditemukan.');
+        if (!data.session) {
+          throw new Error(
+            'Akun dibuat, tetapi belum bisa langsung masuk. Nonaktifkan konfirmasi email di pengaturan Supabase Auth.'
+          );
+        }
+        user = data.user;
+      } else {
+        const { data, error } = await supabase.auth.signInWithPassword({
+          email,
+          password: authPin,
+        });
+        if (error) {
+          if (error.code === 'invalid_credentials' || error.message.toLowerCase().includes('invalid login credentials')) {
+            throw new Error('ID atau PIN salah.');
+          }
+          throw new Error(`Login gagal: ${error.message}`);
+        }
+        if (!data.user) throw new Error('Login berhasil tetapi data akun tidak ditemukan.');
+        user = data.user;
+      }
+
+      const currentGuestId = getOrCreateUserId();
+      const linkedGuestId = await linkGuestIdentity(currentGuestId);
+      if (linkedGuestId !== currentGuestId) {
+        localStorage.setItem('dpn_user_id', linkedGuestId);
+      }
+      await syncLinkedAccountProgress(true, [currentGuestId]);
+      setAuthUser(user);
+      setAuthPin('');
+      setConfirmAuthPin('');
+      setAuthAccountId('');
+      setAuthMessage('Akun berhasil masuk dan progres ditautkan. Memuat ulang profil…');
+      window.setTimeout(() => window.location.reload(), 700);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Gagal menautkan akun.';
+      setAuthError(message);
+      if (message.includes('sudah tertaut ke akun lain')) {
+        try {
+          const { error: signOutError } = await supabase.auth.signOut();
+          if (signOutError) {
+            setAuthError(`${message} Sesi akun juga gagal ditutup: ${signOutError.message}`);
+          } else {
+            setAuthUser(null);
+          }
+        } catch (signOutError) {
+          const signOutMessage =
+            signOutError instanceof Error ? signOutError.message : 'kesalahan tidak diketahui';
+          setAuthError(`${message} Sesi akun juga gagal ditutup: ${signOutMessage}`);
+        }
+      }
+    } finally {
+      setAuthBusy(false);
+    }
+  };
+
+  const handleSignOut = async () => {
+    if (!supabase || authBusy) return;
+    setAuthBusy(true);
+    setAuthError('');
+    try {
+      const { error } = await supabase.auth.signOut();
+      if (error) throw new Error(error.message);
+      setAuthUser(null);
+      setAuthAccountId('');
+      setAuthPin('');
+      setConfirmAuthPin('');
+      setAuthMessage('Anda keluar. Progres yang sudah tersinkron tetap tersimpan di akun.');
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Terjadi kesalahan saat keluar.';
+      setAuthError(`Gagal keluar dari akun: ${message}`);
+    } finally {
+      setAuthBusy(false);
+    }
+  };
+
+  const handleRetryAccountSync = async () => {
+    if (!authUser || authBusy) return;
+    setAuthBusy(true);
+    setAuthError('');
+    setAuthMessage('');
+    try {
+      const currentGuestId = getOrCreateUserId();
+      const linkedGuestId = await linkGuestIdentity(currentGuestId);
+      if (linkedGuestId !== currentGuestId) {
+        localStorage.setItem('dpn_user_id', linkedGuestId);
+      }
+      await syncLinkedAccountProgress(true, [currentGuestId]);
+      setAuthMessage('Progres berhasil disinkronkan. Memuat ulang profil…');
+      window.setTimeout(() => window.location.reload(), 700);
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Gagal menyinkronkan progres.';
+      setAuthError(message);
+    } finally {
+      setAuthBusy(false);
+    }
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -123,6 +403,26 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
   const selectedRoleInfo = FORMASI_INFO[draftFormasi];
   const selectedRoleMeta = HERO_ROLE_META[FORMASI_TO_ROLE[draftFormasi]];
   const selectedHp = getInitialHp(draftFormasi);
+  const activeFriendNetwork =
+    authUser && friendNetwork?.accountId === authUser.id ? friendNetwork : null;
+  const activeFriendNetworkError =
+    authUser && friendNetworkError?.accountId === authUser.id ? friendNetworkError.message : '';
+  const incomingFriendRequests =
+    activeFriendNetwork?.requests.filter((request) => request.recipientId === authUser?.id) ?? [];
+  const outgoingFriendRequests =
+    activeFriendNetwork?.requests.filter((request) => request.senderId === authUser?.id) ?? [];
+  const lookupResultIsFriend = Boolean(
+    friendLookupResult &&
+      activeFriendNetwork?.friends.some((friend) => friend.userId === friendLookupResult.userId)
+  );
+  const lookupResultHasRequest = Boolean(
+    friendLookupResult &&
+      activeFriendNetwork?.requests.some(
+        (request) =>
+          request.senderId === friendLookupResult.userId ||
+          request.recipientId === friendLookupResult.userId
+      )
+  );
 
   return (
     <div
@@ -197,9 +497,331 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             </div>
           </div>
           <p className="text-[11px] text-slate-400 mt-2.5 leading-snug">
-            Nilai RP ({profile.rankPoints} RP) terikat pada sesi browser ini dan tidak akan hilang saat mengganti nama.
+            Nilai RP ({profile.rankPoints} RP) terikat pada sesi ini. Buat akun ID + PIN untuk membawa progres ke perangkat lain.
           </p>
         </div>
+
+        <section aria-labelledby="account-link-title" className="mb-4 rounded-2xl bg-[#0b1120] border border-slate-800 p-3.5">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <h3 id="account-link-title" className="text-xs font-display font-extrabold text-white">
+                Akun &amp; Sinkronisasi Progres
+              </h3>
+              <p className="mt-1 text-[11px] leading-snug text-slate-400">
+                Gunakan ID dan PIN untuk masuk atau membuat akun. Tidak perlu email.
+              </p>
+            </div>
+            {authUser && (
+              <span className="flex-shrink-0 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-1 text-[10px] font-bold text-emerald-300">
+                Akun aktif
+              </span>
+            )}
+          </div>
+
+          {!supabase ? (
+            <p role="alert" className="mt-3 text-[11px] font-bold text-amber-200">
+              Fitur akun belum tersedia karena konfigurasi Supabase belum dipasang.
+            </p>
+          ) : authLoading ? (
+            <p className="mt-3 flex items-center gap-2 text-[11px] text-slate-400">
+              <Loader2 className="h-3.5 w-3.5 animate-spin" /> Memeriksa sesi akun…
+            </p>
+          ) : authUser ? (
+            <div className="mt-3">
+              <p className="text-[11px] font-bold text-slate-200">
+                ID akun: {typeof authUser.user_metadata.account_id === 'string' ? authUser.user_metadata.account_id : 'tidak tersedia'}
+              </p>
+              <button
+                type="button"
+                onClick={() => void handleRetryAccountSync()}
+                disabled={authBusy}
+                className="mt-2 inline-flex min-h-[38px] items-center gap-2 rounded-xl border border-sky-400/40 bg-sky-500/15 px-3 py-2 text-xs font-bold text-sky-100 hover:bg-sky-500/25 disabled:opacity-50"
+              >
+                {authBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <CheckCircle2 className="h-3.5 w-3.5" />}
+                Sinkronkan progres sekarang
+              </button>
+              <button
+                type="button"
+                onClick={() => void handleSignOut()}
+                disabled={authBusy}
+                className="mt-2 inline-flex min-h-[38px] items-center gap-2 rounded-xl border border-slate-700 bg-[#18233d] px-3 py-2 text-xs font-bold text-slate-200 hover:text-white disabled:opacity-50"
+              >
+                {authBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <LogOut className="h-3.5 w-3.5" />}
+                Keluar dari akun
+              </button>
+            </div>
+          ) : (
+            <form onSubmit={handleAccountAuth} className="mt-3 flex flex-col gap-2">
+              <div className="grid grid-cols-2 gap-2 rounded-xl bg-[#11192c] p-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAuthMode('login');
+                    setAuthError('');
+                    setAuthMessage('');
+                    setConfirmAuthPin('');
+                  }}
+                  className={`min-h-[36px] rounded-lg text-xs font-bold ${
+                    authMode === 'login' ? 'bg-sky-500/20 text-sky-100' : 'text-slate-400 hover:text-white'
+                  }`}
+                >
+                  Masuk
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setAuthMode('register');
+                    setAuthError('');
+                    setAuthMessage('');
+                  }}
+                  className={`min-h-[36px] rounded-lg text-xs font-bold ${
+                    authMode === 'register' ? 'bg-sky-500/20 text-sky-100' : 'text-slate-400 hover:text-white'
+                  }`}
+                >
+                  Daftar
+                </button>
+              </div>
+              <label htmlFor="account-id" className="text-[11px] font-bold text-slate-300">ID akun</label>
+              <input
+                id="account-id"
+                type="text"
+                autoComplete="username"
+                required
+                maxLength={20}
+                value={authAccountId}
+                onChange={(event) => setAuthAccountId(event.target.value)}
+                disabled={authBusy}
+                placeholder="contoh: pejuang_123"
+                className="w-full rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+              />
+              <label htmlFor="account-pin" className="text-[11px] font-bold text-slate-300">PIN (6–12 angka)</label>
+              <input
+                id="account-pin"
+                type="password"
+                inputMode="numeric"
+                autoComplete={authMode === 'register' ? 'new-password' : 'current-password'}
+                required
+                minLength={6}
+                maxLength={12}
+                value={authPin}
+                onChange={(event) => setAuthPin(event.target.value)}
+                disabled={authBusy}
+                placeholder="Masukkan PIN"
+                className="w-full rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-sm tracking-[0.2em] text-white placeholder:tracking-normal placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+              />
+              {authMode === 'register' && (
+                <>
+                  <label htmlFor="confirm-account-pin" className="text-[11px] font-bold text-slate-300">Ulangi PIN</label>
+                  <input
+                    id="confirm-account-pin"
+                    type="password"
+                    inputMode="numeric"
+                    autoComplete="new-password"
+                    required
+                    minLength={6}
+                    maxLength={12}
+                    value={confirmAuthPin}
+                    onChange={(event) => setConfirmAuthPin(event.target.value)}
+                    disabled={authBusy}
+                    placeholder="Ulangi PIN"
+                    className="w-full rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-sm tracking-[0.2em] text-white placeholder:tracking-normal placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+                  />
+                </>
+              )}
+              <p className="text-[10px] leading-snug text-slate-500">
+                ID 3–20 karakter (huruf, angka, _ atau -). PIN hanya untuk masuk dan tidak bisa dipulihkan.
+              </p>
+              {authError && (
+                <p role="alert" className="flex items-start gap-1.5 text-[11px] font-bold text-rose-300">
+                  <AlertCircle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" /> {authError}
+                </p>
+              )}
+              {authMessage && (
+                <p role="status" className="text-[11px] font-bold text-emerald-300">{authMessage}</p>
+              )}
+              <button
+                type="submit"
+                disabled={authBusy}
+                className="mt-1 flex min-h-[40px] items-center justify-center gap-2 rounded-xl border border-sky-400/40 bg-sky-500/20 px-3 py-2 text-xs font-display font-extrabold text-sky-100 hover:bg-sky-500/30 disabled:opacity-50"
+              >
+                {authBusy ? <Loader2 className="h-4 w-4 animate-spin" /> : authMode === 'register' ? <UserPlus className="h-4 w-4" /> : <KeyRound className="h-4 w-4" />}
+                {authBusy ? 'Memproses…' : authMode === 'register' ? 'Daftar & tautkan progres' : 'Masuk & sinkronkan progres'}
+              </button>
+            </form>
+          )}
+          {authError && authUser && (
+            <p role="alert" className="mt-2 flex items-start gap-1.5 text-[11px] font-bold text-rose-300">
+              <AlertCircle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" /> {authError}
+            </p>
+          )}
+          {authMessage && authUser && (
+            <p role="status" className="mt-2 text-[11px] font-bold text-emerald-300">{authMessage}</p>
+          )}
+        </section>
+
+        {authUser && supabase && (
+          <section aria-labelledby="friends-title" className="mb-4 rounded-2xl bg-[#0b1120] border border-slate-800 p-3.5">
+            <div className="flex items-center justify-between gap-2">
+              <h3 id="friends-title" className="flex items-center gap-2 text-xs font-display font-extrabold text-white">
+                <Users className="h-4 w-4 text-sky-300" />
+                Teman
+              </h3>
+              <span className="text-[10px] font-bold text-slate-400">
+                {activeFriendNetwork?.friends.length ?? 0} teman
+              </span>
+            </div>
+            <p className="mt-1 text-[11px] leading-snug text-slate-400">
+              Cari teman menggunakan ID akun yang mereka pilih saat mendaftar.
+            </p>
+
+            <form onSubmit={handleFriendLookup} className="mt-3 flex gap-2">
+              <input
+                type="text"
+                required
+                autoComplete="off"
+                maxLength={20}
+                value={friendAccountId}
+                onChange={(event) => setFriendAccountId(event.target.value)}
+                disabled={friendBusy}
+                aria-label="ID teman"
+                placeholder="ID teman"
+                className="min-w-0 flex-1 rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-xs text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+              />
+              <button
+                type="submit"
+                disabled={friendBusy}
+                className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-sky-400/40 bg-sky-500/20 px-3 py-2 text-xs font-bold text-sky-100 hover:bg-sky-500/30 disabled:opacity-50"
+              >
+                {friendBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Users className="h-3.5 w-3.5" />}
+                Cari
+              </button>
+            </form>
+
+            {friendLookupResult && (
+              <div className="mt-2 flex items-center justify-between gap-2 rounded-xl border border-slate-800 bg-[#131c31] px-3 py-2.5">
+                <span className="min-w-0 truncate text-xs font-bold text-white">{friendLookupResult.nickname}</span>
+                <button
+                  type="button"
+                  onClick={() => void handleSendFriendRequest()}
+                  disabled={friendBusy || lookupResultIsFriend || lookupResultHasRequest}
+                  className="inline-flex min-h-[36px] flex-shrink-0 items-center gap-1.5 rounded-lg bg-emerald-500/15 px-2.5 py-1.5 text-[11px] font-bold text-emerald-200 hover:bg-emerald-500/25 disabled:opacity-50"
+                >
+                  {friendBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <UserPlus className="h-3.5 w-3.5" />}
+                  {lookupResultIsFriend ? 'Sudah teman' : lookupResultHasRequest ? 'Ada permintaan' : 'Tambah'}
+                </button>
+              </div>
+            )}
+
+            {friendError && (
+              <p role="alert" className="mt-2 flex items-start gap-1.5 text-[11px] font-bold text-rose-300">
+                <AlertCircle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" /> {friendError}
+              </p>
+            )}
+            {friendMessage && (
+              <p role="status" className="mt-2 text-[11px] font-bold text-emerald-300">{friendMessage}</p>
+            )}
+            {activeFriendNetwork && activeFriendNetworkError && (
+              <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-rose-200">
+                <p role="alert">{activeFriendNetworkError}</p>
+                <button
+                  type="button"
+                  onClick={() => void refreshFriendNetwork(authUser.id)}
+                  className="flex-shrink-0 font-bold underline underline-offset-2"
+                >
+                  Muat ulang
+                </button>
+              </div>
+            )}
+
+            {!activeFriendNetwork ? (
+              activeFriendNetworkError ? (
+                <div className="mt-3 rounded-xl border border-rose-500/30 bg-rose-500/10 p-2.5">
+                  <p role="alert" className="text-[11px] text-rose-200">{activeFriendNetworkError}</p>
+                  <button
+                    type="button"
+                    onClick={() => void refreshFriendNetwork(authUser.id)}
+                    className="mt-1 text-[11px] font-bold text-rose-100 underline underline-offset-2"
+                  >
+                    Coba muat ulang
+                  </button>
+                </div>
+              ) : (
+                <p className="mt-3 text-[11px] text-slate-400">Memuat daftar teman…</p>
+              )
+            ) : (
+              <div className="mt-3 flex flex-col gap-3">
+                {incomingFriendRequests.length > 0 && (
+                  <div>
+                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-amber-300">
+                      Permintaan masuk
+                    </p>
+                    <ul className="flex flex-col gap-1.5">
+                      {incomingFriendRequests.map((request) => (
+                        <li key={request.requestId} className="flex items-center justify-between gap-2 rounded-xl bg-[#131c31] px-2.5 py-2">
+                          <span className="min-w-0 truncate text-xs font-bold text-white">{request.peerNickname}</span>
+                          <div className="flex flex-shrink-0 gap-1.5">
+                            <button
+                              type="button"
+                              disabled={friendBusy}
+                              onClick={() => void handleFriendRequestResponse(request.requestId, true)}
+                              aria-label={`Terima permintaan dari ${request.peerNickname}`}
+                              className="min-h-[34px] rounded-lg bg-emerald-500/20 px-2 text-[10px] font-bold text-emerald-200 disabled:opacity-50"
+                            >
+                              Terima
+                            </button>
+                            <button
+                              type="button"
+                              disabled={friendBusy}
+                              onClick={() => void handleFriendRequestResponse(request.requestId, false)}
+                              aria-label={`Tolak permintaan dari ${request.peerNickname}`}
+                              className="min-h-[34px] rounded-lg bg-rose-500/15 px-2 text-[10px] font-bold text-rose-200 disabled:opacity-50"
+                            >
+                              Tolak
+                            </button>
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {activeFriendNetwork.friends.length > 0 && (
+                  <div>
+                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-slate-400">Daftar teman</p>
+                    <ul className="flex flex-col gap-1.5">
+                      {activeFriendNetwork.friends.map((friend) => (
+                        <li key={friend.userId} className="rounded-xl bg-[#131c31] px-2.5 py-2 text-xs font-bold text-white">
+                          {friend.nickname}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {outgoingFriendRequests.length > 0 && (
+                  <div>
+                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-slate-400">
+                      Menunggu jawaban
+                    </p>
+                    <ul className="flex flex-col gap-1.5">
+                      {outgoingFriendRequests.map((request) => (
+                        <li key={request.requestId} className="rounded-xl bg-[#131c31] px-2.5 py-2 text-xs text-slate-300">
+                          {request.peerNickname}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {activeFriendNetwork.friends.length === 0 &&
+                  incomingFriendRequests.length === 0 &&
+                  outgoingFriendRequests.length === 0 && (
+                    <p className="text-[11px] text-slate-500">Belum ada teman atau permintaan.</p>
+                  )}
+              </div>
+            )}
+          </section>
+        )}
 
         <form onSubmit={handleSubmit} className="flex flex-col gap-4">
           {/* Nickname Input */}
@@ -431,6 +1053,9 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                           setImportError(res.error);
                           setIsRestoring(false);
                           return;
+                        }
+                        if (authUser) {
+                          localStorage.setItem('dpn_user_id', sessionId);
                         }
                         playSound('correct');
                         if (onRestoreProfile) {

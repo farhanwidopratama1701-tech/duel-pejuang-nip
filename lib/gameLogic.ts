@@ -14,6 +14,7 @@ import {
   type TeamId,
   type RoomMember,
 } from './types';
+import { scheduleAccountProgressSync } from './accountProgress';
 
 export function sanitizeArenaQuestionSeconds(raw: unknown): number {
   const n = typeof raw === 'number' ? raw : Number(raw);
@@ -512,6 +513,7 @@ export function loadProfile(): PlayerProfile {
 export function saveProfile(profile: PlayerProfile): void {
   if (typeof window === 'undefined') return;
   localStorage.setItem('dpn_profile', JSON.stringify(profile));
+  scheduleAccountProgressSync();
 }
 
 /**

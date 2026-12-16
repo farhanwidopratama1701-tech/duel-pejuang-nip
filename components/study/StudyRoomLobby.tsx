@@ -11,10 +11,13 @@ import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import { isPlayableQuestion } from '@/lib/gameLogic';
 import { subscribeOpenRooms, startOpenRoomPublisher, type OpenRoomListing } from '@/lib/openRoomsSupabase';
 import PlayerAvatar from '../PlayerAvatar';
+import RoomInvitePicker from '../RoomInvitePicker';
 
 interface StudyRoomLobbyProps {
   nickname: string;
   questions: Question[];
+  initialJoinCode?: string;
+  onInitialJoinCodeConsumed?: () => void;
   onBack: () => void;
 }
 
@@ -38,6 +41,8 @@ type ChatMessage = {
 export default function StudyRoomLobby({
   nickname,
   questions,
+  initialJoinCode = '',
+  onInitialJoinCodeConsumed,
   onBack,
 }: StudyRoomLobbyProps) {
   const [mode, setMode] = useState<'choose' | 'waiting' | 'exam'>('choose');
@@ -70,6 +75,7 @@ export default function StudyRoomLobby({
   const participantsRef = useRef<Participant[]>([]);
   const modeRef = useRef(mode);
   const hostIdRef = useRef('');
+  const autoJoinCodeRef = useRef('');
 
   const playableQuestions = questions.filter(isPlayableQuestion);
   const currentQuestion = playableQuestions[currentIndex] ?? null;
@@ -389,6 +395,18 @@ export default function StudyRoomLobby({
     });
   };
 
+  useEffect(() => {
+    const code = initialJoinCode.trim().toUpperCase();
+    if (!code || autoJoinCodeRef.current === code) return;
+    const timer = window.setTimeout(() => {
+      autoJoinCodeRef.current = code;
+      setJoinInput(code);
+      handleJoin(code);
+      onInitialJoinCodeConsumed?.();
+    }, 0);
+    return () => window.clearTimeout(timer);
+  }, [initialJoinCode, handleJoin, onInitialJoinCodeConsumed]);
+
   const handleAnswer = (option: string) => {
     if (!currentQuestion || revealed) return;
     setSelectedOption(option);
@@ -535,6 +553,15 @@ export default function StudyRoomLobby({
               <div><p className="text-xs font-black uppercase tracking-[0.14em] text-emerald-300">Lobby peserta</p><p className="text-xs text-slate-400">Peserta bisa bergabung kapan saja.</p></div>
               <button type="button" onClick={copyCode} className="flex min-h-10 items-center gap-2 rounded-xl border border-slate-700 px-3 text-xs font-black text-slate-200">{copied ? <Check className="h-4 w-4 text-emerald-300" /> : <Copy className="h-4 w-4" />}{copied ? 'Tersalin' : roomCode}</button>
             </div>
+            {isHost && (
+              <RoomInvitePicker
+                roomKind="study"
+                roomCode={roomCode}
+                isHost={isHost}
+                playerCount={participants.length}
+                maxPlayers={maxParticipants}
+              />
+            )}
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
               {participants.map((p) => (
                 <div key={p.userId} className="flex min-w-0 items-center gap-2 rounded-xl border border-slate-700 bg-[#18233d] p-2">

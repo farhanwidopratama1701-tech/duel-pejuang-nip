@@ -6,6 +6,7 @@ import { useState, useEffect, useRef } from 'react';
 import { startOpenRoomPublisher } from '@/lib/openRoomsSupabase';
 import { getArenaRoomReadySummary } from '@/lib/gameLogic';
 import { playSound } from '@/lib/soundEffects';
+import RoomInvitePicker from './RoomInvitePicker';
 import PlayerAvatar from './PlayerAvatar';
 import {
   BattleMode,
@@ -290,6 +291,16 @@ export default function WaitingRoom({
             </span>
             <span className="text-[10px] underline">{isPublicRoom ? 'Ubah Privat' : 'Buka ke Publik'}</span>
           </button>
+        )}
+
+        {isHost && (
+          <RoomInvitePicker
+            roomKind="arena"
+            roomCode={roomCode}
+            isHost={isHost}
+            playerCount={totalHuman}
+            maxPlayers={totalSlots}
+          />
         )}
 
         {/* Pengaturan Waktu Soal (Host bisa atur, Guest melihat info sync) */}

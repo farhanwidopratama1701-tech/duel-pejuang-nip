@@ -74,6 +74,11 @@ import {
 import { upsertPresence, detectDevice, removePresence } from '@/lib/presenceSupabase';
 import { setBgmTrack } from '@/lib/soundEffects';
 import { recordDailyMatch, recordDailyTryout } from '@/lib/dailyMissions';
+import {
+  accountProgressSyncErrorEvent,
+  linkGuestIdentity,
+  syncLinkedAccountProgress,
+} from '@/lib/accountProgress';
 
 import LobbyView from '@/components/LobbyView';
 import ArenaView, { type DuelStats } from '@/components/ArenaView';
@@ -148,6 +153,9 @@ export default function Home() {
   const [isProfileModalOpen, setIsProfileModalOpen] = useState(false);
   const [profileNotice, setProfileNotice] = useState<{ text: string; tone: 'success' | 'info' } | null>(null);
   const [invitedRoomCode, setInvitedRoomCode] = useState('');
+  const [invitedStudyRoomCode, setInvitedStudyRoomCode] = useState('');
+  const [invitedTryoutRoomCode, setInvitedTryoutRoomCode] = useState('');
+  const [invitedBossRaidRoomCode, setInvitedBossRaidRoomCode] = useState('');
   const [studyDeepLink, setStudyDeepLink] = useState<{ module?: string; materi?: string } | null>(null);
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
   const questionBankRef = useRef<Question[]>([]);
@@ -738,81 +746,124 @@ export default function Home() {
     [attachCombatListeners, ensureQuestionBank, subscribeArenaReconnectChannel]
   );
 
-  // Load saved profile, sync safely by strict userId, & detect ?room= invite link on mount
+  // Restore account identity before loading server progress or handling room invite links.
   useEffect(() => {
     let active = true;
-    const loaded = loadProfile();
-    profileRef.current = loaded;
-    dispatch({ type: 'SET_PROFILE', profile: loaded });
-    const savedMabar = loadActiveMabarSession();
-    if (savedMabar) {
-      Promise.resolve().then(() => {
-        if (active) setResumableMabar(savedMabar);
-      });
-    }
-
-    if (isSupabaseConfigured) {
-      const myUid = getOrCreateUserId();
-      void fetchArenaProfileByUserId(myUid).then((serverRow) => {
-        if (!active || !serverRow) return;
-        const current = profileRef.current ?? loaded;
-        const reconciled = reconcileRemoteProfile(current, myUid, serverRow);
-        if (reconciled) {
-          profileRef.current = reconciled;
-          saveProfile(reconciled);
-          dispatch({ type: 'SET_PROFILE', profile: reconciled });
+    const initialize = async () => {
+      if (supabase) {
+        try {
+          const { data, error } = await supabase.auth.getSession();
+          if (error) throw new Error(error.message);
+          if (data.session) {
+            const currentGuestId = getOrCreateUserId();
+            const linkedGuestId = await linkGuestIdentity(currentGuestId);
+            if (linkedGuestId !== currentGuestId) {
+              localStorage.setItem('dpn_user_id', linkedGuestId);
+            }
+            await syncLinkedAccountProgress(true, [currentGuestId]);
+          }
+        } catch (error) {
+          const message = error instanceof Error ? error.message : 'Akun gagal disinkronkan.';
+          let signOutWarning = '';
+          if (message.includes('sudah tertaut ke akun lain')) {
+            try {
+              const { error: signOutError } = await supabase.auth.signOut();
+              if (signOutError) signOutWarning = ` Sesi akun juga gagal ditutup: ${signOutError.message}`;
+            } catch (signOutError) {
+              const signOutMessage =
+                signOutError instanceof Error ? signOutError.message : 'kesalahan tidak diketahui';
+              signOutWarning = ` Sesi akun juga gagal ditutup: ${signOutMessage}`;
+            }
+          }
+          showProfileNotice(`Progres akun belum tersinkron: ${message}${signOutWarning}`, 'info');
         }
-      });
-    }
+      }
 
-    if (typeof window !== 'undefined') {
+      if (!active) return;
+      const loaded = loadProfile();
+      profileRef.current = loaded;
+      dispatch({ type: 'SET_PROFILE', profile: loaded });
+      const savedMabar = loadActiveMabarSession();
+      if (savedMabar) setResumableMabar(savedMabar);
+
+      if (isSupabaseConfigured) {
+        const myUid = getOrCreateUserId();
+        void fetchArenaProfileByUserId(myUid).then((serverRow) => {
+          if (!active || !serverRow) return;
+          const current = profileRef.current ?? loaded;
+          const reconciled = reconcileRemoteProfile(current, myUid, serverRow);
+          if (reconciled) {
+            profileRef.current = reconciled;
+            saveProfile(reconciled);
+            dispatch({ type: 'SET_PROFILE', profile: reconciled });
+          }
+        });
+      }
+
       const params = new URLSearchParams(window.location.search);
       const roomParam = params.get('room')?.trim().toUpperCase();
+      const roomKindParam = params.get('room_kind')?.trim().toLowerCase();
       const viewParam = params.get('view')?.trim().toLowerCase();
       const moduleParam = params.get('module')?.trim().toLowerCase() || undefined;
       const materiParam = params.get('materi')?.trim().toLowerCase() || undefined;
 
       if (roomParam) {
         window.history.replaceState({}, '', window.location.pathname);
-        Promise.resolve().then(() => {
-          if (!active) return;
+        if (!roomKindParam || roomKindParam === 'arena') {
           setInvitedRoomCode(roomParam);
           if (loaded.nickname?.trim() && isSupabaseConfigured) {
             handleJoinRoom(roomParam);
           } else {
             dispatch({ type: 'GOTO', view: 'lobby' });
           }
-        });
-      } else if (viewParam === 'study' || moduleParam || materiParam) {
-        Promise.resolve().then(() => {
-          if (!active) return;
-          setStudyDeepLink({ module: moduleParam, materi: materiParam });
+        } else if (roomKindParam === 'study') {
+          setInvitedStudyRoomCode(roomParam);
           void ensureQuestionBank();
-          dispatch({ type: 'GOTO', view: 'study' });
-        });
-      } else if (viewParam === 'tryout') {
-        Promise.resolve().then(() => {
-          if (!active) return;
+          dispatch({ type: 'GOTO', view: 'study-room' });
+        } else if (roomKindParam === 'tryout') {
+          setInvitedTryoutRoomCode(roomParam);
           void ensureQuestionBank();
-          dispatch({ type: 'GOTO', view: 'tryout-menu' });
-        });
-      } else if (viewParam === 'lobby') {
-        Promise.resolve().then(() => {
-          if (!active) return;
+          dispatch({ type: 'GOTO', view: 'tryout-room' });
+        } else if (roomKindParam === 'boss-raid') {
+          setInvitedBossRaidRoomCode(roomParam);
+          void ensureQuestionBank();
+          dispatch({ type: 'GOTO', view: 'arcade' });
+        } else {
+          setJoinRoomError('Jenis undangan room tidak dikenal.');
           dispatch({ type: 'GOTO', view: 'lobby' });
-        });
+        }
+      } else if (viewParam === 'study' || moduleParam || materiParam) {
+        setStudyDeepLink({ module: moduleParam, materi: materiParam });
+        void ensureQuestionBank();
+        dispatch({ type: 'GOTO', view: 'study' });
+      } else if (viewParam === 'tryout') {
+        void ensureQuestionBank();
+        dispatch({ type: 'GOTO', view: 'tryout-menu' });
+      } else if (viewParam === 'lobby') {
+        dispatch({ type: 'GOTO', view: 'lobby' });
       } else if (viewParam === 'leaderboard') {
-        Promise.resolve().then(() => {
-          if (!active) return;
-          dispatch({ type: 'GOTO', view: 'leaderboard' });
-        });
+        dispatch({ type: 'GOTO', view: 'leaderboard' });
       }
-    }
+    };
+
+    void initialize();
 
     return () => {
       active = false;
     };
-  }, [handleJoinRoom, ensureQuestionBank]);
+  }, [handleJoinRoom, ensureQuestionBank, showProfileNotice]);
+
+  useEffect(() => {
+    const handleSyncError = (event: Event) => {
+      const detail = (event as CustomEvent<{ message?: string }>).detail;
+      showProfileNotice(
+        detail?.message ?? 'Progres akun gagal disinkronkan. Periksa koneksi lalu coba lagi.',
+        'info'
+      );
+    };
+    window.addEventListener(accountProgressSyncErrorEvent, handleSyncError);
+    return () => window.removeEventListener(accountProgressSyncErrorEvent, handleSyncError);
+  }, [showProfileNotice]);
 
   // ── Presence: upsert saat mount & saat view berubah ──────────
   useEffect(() => {
@@ -1826,6 +1877,8 @@ export default function Home() {
             questions={questionBank}
             nickname={gameState.profile.nickname}
             formasi={gameState.profile.selectedFormasi}
+            initialBossRaidRoomCode={invitedBossRaidRoomCode}
+            onInitialBossRaidRoomCodeConsumed={() => setInvitedBossRaidRoomCode('')}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
             onComplete={handleArcadeComplete}
           />
@@ -1887,6 +1940,8 @@ export default function Home() {
           <StudyRoomLobby
             nickname={profile.nickname || 'Pejuang'}
             questions={questionBank}
+            initialJoinCode={invitedStudyRoomCode}
+            onInitialJoinCodeConsumed={() => setInvitedStudyRoomCode('')}
             onBack={() => dispatch({ type: 'GOTO', view: 'study' })}
           />
         </PageTransition>
@@ -1932,6 +1987,8 @@ export default function Home() {
         <PageTransition key="tryout-room">
           <TryoutRoomLobby
             nickname={profile.nickname || 'Pejuang'}
+            initialJoinCode={invitedTryoutRoomCode}
+            onInitialJoinCodeConsumed={() => setInvitedTryoutRoomCode('')}
             allQuestions={allTryoutQuestions}
             onStartExam={handleStartRoomExam}
             onBack={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
@@ -2254,9 +2311,17 @@ export default function Home() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-5 left-1/2 -translate-x-1/2 lg:left-auto lg:right-5 lg:translate-x-0 z-[60] w-[min(92vw,26rem)] rounded-2xl border border-emerald-500/40 bg-[#131c31]/95 px-4 py-2.5 text-xs font-bold text-emerald-200 shadow-2xl backdrop-blur-md flex items-center gap-2"
+          className={`fixed bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-5 left-1/2 -translate-x-1/2 lg:left-auto lg:right-5 lg:translate-x-0 z-[60] w-[min(92vw,26rem)] rounded-2xl border bg-[#131c31]/95 px-4 py-2.5 text-xs font-bold shadow-2xl backdrop-blur-md flex items-center gap-2 ${
+            profileNotice.tone === 'success'
+              ? 'border-emerald-500/40 text-emerald-200'
+              : 'border-amber-500/40 text-amber-200'
+          }`}
         >
-          <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+          {profileNotice.tone === 'success' ? (
+            <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
+          ) : (
+            <AlertCircle className="w-4 h-4 text-amber-400 flex-shrink-0" />
+          )}
           <span className="flex-1">{profileNotice.text}</span>
         </div>
       )}

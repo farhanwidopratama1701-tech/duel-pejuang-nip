@@ -27,6 +27,7 @@ import { getOrCreateUserId } from '@/lib/gameLogic';
 import { FORMASI_TO_ROLE } from '@/lib/heroModels';
 import type { Formasi } from '@/lib/types';
 import { startOpenRoomPublisher, subscribeOpenRooms, type OpenRoomListing } from '@/lib/openRoomsSupabase';
+import RoomInvitePicker from './RoomInvitePicker';
 import { supabase } from '@/lib/supabase';
 import type { Question } from '@/lib/types';
 import type { SceneEventType, SceneFighter } from './BattleScene';
@@ -76,6 +77,8 @@ interface BossRaidViewProps {
   questions: Question[];
   nickname: string;
   formasi: Formasi;
+  initialRoomCode?: string;
+  onInitialRoomCodeConsumed?: () => void;
   onBack: () => void;
   onComplete: (completion: ArcadeCompletion) => void;
 }
@@ -202,6 +205,8 @@ export default function BossRaidView({
   questions,
   nickname,
   formasi,
+  initialRoomCode = '',
+  onInitialRoomCodeConsumed,
   onBack,
   onComplete,
 }: BossRaidViewProps) {
@@ -230,6 +235,7 @@ export default function BossRaidView({
   const raidStateRef = useRef<RaidSnapshot | null>(null);
   const draftAnswersRef = useRef<Record<string, string>>({});
   const completedRef = useRef(false);
+  const autoJoinCodeRef = useRef('');
   const progressRef = useRef(progress);
   const raidModeRef = useRef<RaidMode>('solo');
   const onCompleteRef = useRef(onComplete);
@@ -594,6 +600,14 @@ export default function BossRaidView({
   ]);
 
   useEffect(() => {
+    const code = initialRoomCode.trim().toUpperCase();
+    if (!code || autoJoinCodeRef.current === code) return;
+    autoJoinCodeRef.current = code;
+    connectToRoom(code, false);
+    onInitialRoomCodeConsumed?.();
+  }, [connectToRoom, initialRoomCode, onInitialRoomCodeConsumed]);
+
+  useEffect(() => {
     return () => {
       publisherRef.current?.stop();
       publisherRef.current = null;
@@ -852,6 +866,15 @@ export default function BossRaidView({
           <p className="mt-4 text-xs font-semibold leading-relaxed text-slate-400">
             Jawab soal masing-masing. Serangan benar mengurangi HP boss bersama; jawaban salah memicu serangan balik ke hero-mu.
           </p>
+          {isHost && (
+            <RoomInvitePicker
+              roomKind="boss-raid"
+              roomCode={roomCode}
+              isHost={isHost}
+              playerCount={members.length}
+              maxPlayers={BOSS_RAID_MAX_PLAYERS}
+            />
+          )}
           {isHost ? (
             <button type="button" onClick={startCoopRaid} disabled={members.length < 2 || members.length > BOSS_RAID_MAX_PLAYERS} className="mt-5 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border-b-4 border-rose-700 bg-rose-500 px-4 font-display text-sm font-black text-white disabled:cursor-not-allowed disabled:opacity-50">
               <Swords className="h-4 w-4" /> {members.length < 2 ? 'Menunggu teman bergabung…' : 'Mulai Boss Raid'}
