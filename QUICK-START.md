@@ -75,7 +75,7 @@ duel-pejuang-nip/
 Already configured in `.env.local`:
 ```env
 NEXT_PUBLIC_SUPABASE_URL=https://lmfemrgroxkrxpuzxxob.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGci...
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your-publishable-key
 ```
 
 **Auto-synced to Vercel via Supabase Integration** ✅

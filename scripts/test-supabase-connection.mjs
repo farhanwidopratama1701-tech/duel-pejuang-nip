@@ -8,7 +8,9 @@ import { createClient } from '@supabase/supabase-js';
 
 // Load from environment (make sure .env.local is loaded)
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const supabaseKey =
+  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ??
+  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
 console.log('🔍 Testing Supabase Connection...\n');
 
@@ -17,7 +19,7 @@ if (!supabaseUrl || !supabaseKey) {
   console.error('❌ ERROR: Supabase credentials not found!');
   console.error('   Make sure .env.local exists with:');
   console.error('   - NEXT_PUBLIC_SUPABASE_URL');
-  console.error('   - NEXT_PUBLIC_SUPABASE_ANON_KEY\n');
+  console.error('   - NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY (or legacy NEXT_PUBLIC_SUPABASE_ANON_KEY)\n');
   process.exit(1);
 }
 

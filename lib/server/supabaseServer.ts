@@ -1,7 +1,10 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? '';
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? '';
+const supabasePublicKey =
+  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ??
+  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ??
+  '';
 const supabaseServiceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY ?? '';
 
 export interface ServerSupabaseContext {
@@ -12,7 +15,7 @@ export interface ServerSupabaseContext {
 /**
  * Ambil Supabase client di sisi server.
  * Menggunakan SUPABASE_SERVICE_ROLE_KEY jika tersedia; jika belum dikonfigurasi,
- * jatuh ke NEXT_PUBLIC_SUPABASE_ANON_KEY dan berkomunikasi lewat RPC SECURITY DEFINER.
+ * jatuh ke publishable key (atau anon key lama) dan berkomunikasi lewat RPC SECURITY DEFINER.
  */
 export function getServerSupabase(): ServerSupabaseContext | null {
   if (!supabaseUrl) return null;
@@ -24,9 +27,9 @@ export function getServerSupabase(): ServerSupabaseContext | null {
       isAdmin: true,
     };
   }
-  if (supabaseAnonKey) {
+  if (supabasePublicKey) {
     return {
-      client: createClient(supabaseUrl, supabaseAnonKey, {
+      client: createClient(supabaseUrl, supabasePublicKey, {
         auth: { persistSession: false, autoRefreshToken: false },
       }),
       isAdmin: false,

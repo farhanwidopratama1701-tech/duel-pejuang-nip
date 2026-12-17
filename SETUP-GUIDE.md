@@ -19,7 +19,7 @@
 4. Klik **API**
 5. Copy dua nilai ini:
    - **Project URL** (contoh: `https://abcdefgh.supabase.co`)
-   - **anon public** key (panjang, dimulai dengan `eyJ...`)
+   - **publishable** key (atau legacy **anon public** key)
 
 ### 1.2 Update `.env.local`
 
@@ -27,8 +27,10 @@ Buka file `d:\gamecpns\duel-pejuang-nip\.env.local` dan ganti:
 
 ```bash
 NEXT_PUBLIC_SUPABASE_URL=https://your-actual-project-id.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGc...your-actual-key-here
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your-publishable-key
 ```
+
+`NEXT_PUBLIC_SUPABASE_ANON_KEY` lama tetap didukung sebagai fallback.
 
 ### 1.3 Test Koneksi
 
@@ -79,8 +81,8 @@ vercel --prod
      Key: NEXT_PUBLIC_SUPABASE_URL
      Value: https://your-project-id.supabase.co
      
-     Key: NEXT_PUBLIC_SUPABASE_ANON_KEY
-     Value: eyJhbGc...your-anon-key
+     Key: NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+     Value: your-publishable-key
      ```
    - Environment: **Production, Preview, Development** (all three)
 6. Klik **"Deploy"**
@@ -93,15 +95,15 @@ Jika pakai CLI, set env vars:
 vercel env add NEXT_PUBLIC_SUPABASE_URL production
 # Paste: https://your-project-id.supabase.co
 
-vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY production
-# Paste: eyJhbGc...your-anon-key
+vercel env add NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY production
+# Paste: your-publishable-key
 
 # Repeat untuk preview dan development
 vercel env add NEXT_PUBLIC_SUPABASE_URL preview
-vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY preview
+vercel env add NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY preview
 
 vercel env add NEXT_PUBLIC_SUPABASE_URL development
-vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY development
+vercel env add NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY development
 ```
 
 ---
