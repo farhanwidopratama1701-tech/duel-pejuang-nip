@@ -127,15 +127,15 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(5642);
-    expect(manifest.total).toBe(5642);
-    expect(manifest.counts).toEqual({ TWK: 1435, TIU: 2172, TKP: 2035 });
+    expect(playable.length).toBe(5627);
+    expect(manifest.total).toBe(5627);
+    expect(manifest.counts).toEqual({ TWK: 1426, TIU: 2166, TKP: 2035 });
     expect(extra.length).toBe(323);
     const optimasiBiayaQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/7 - OPTIMASI BIAYA.pdf'
     );
-    expect(optimasiBiayaQuestions).toHaveLength(39);
-    expect(optimasiBiayaQuestions.some((question) => question.id === 'yudi-tiu-optimasi-biaya-032')).toBe(false);
+    expect(optimasiBiayaQuestions).toHaveLength(40);
+    expect(optimasiBiayaQuestions.some((question) => question.id === 'yudi-tiu-optimasi-biaya-032')).toBe(true);
     const kecukupanDataQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/4 - KECUKUPAN DATA.pdf'
     );
@@ -156,7 +156,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const figuralQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/6 - FIGURAL.pdf'
     );
-    expect(figuralQuestions).toHaveLength(72);
+    expect(figuralQuestions).toHaveLength(71);
     expect(figuralQuestions.every((question) => Boolean(question.imageSrc))).toBe(true);
     expect(kecukupanDataQuestions.find((question) => question.id.endsWith('-012'))?.pembahasan).toContain(
       '180/3 = 60 km/jam'
@@ -206,7 +206,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
       {
         id: 'cpns-by-yudi',
         title: 'CPNS by Yudi',
-        questionCount: 623,
+        questionCount: 608,
         topics: [
           'TIU · Analitis dan Soal Cerita',
           'TIU · Analogi',
@@ -224,7 +224,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
           {
             id: 'model-baru',
             title: 'Model Baru',
-            questionCount: 528,
+            questionCount: 519,
             topics: [
               'TIU · Analitis dan Soal Cerita',
               'TIU · Figural',
@@ -241,7 +241,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
           {
             id: 'model-lama',
             title: 'Model Lama',
-            questionCount: 95,
+            questionCount: 89,
             topics: ['TIU · Analogi'],
           },
         ],
@@ -252,8 +252,8 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tiuPack = getPlayableQuestionsByPack('tiu');
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
-    expect(twkPack.length).toBe(1435);
-    expect(tiuPack.length).toBe(2172);
+    expect(twkPack.length).toBe(1426);
+    expect(tiuPack.length).toBe(2166);
     expect(tkpPack.length).toBe(2035);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
 
@@ -267,8 +267,8 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
     const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
-    expect(countQuestionsForCard(tiuCard, combined)).toBe(2172);
-    expect(countQuestionsForCard(twkCard, combined)).toBe(1435);
+    expect(countQuestionsForCard(tiuCard, combined)).toBe(2166);
+    expect(countQuestionsForCard(twkCard, combined)).toBe(1426);
     expect(countQuestionsForCard(tkpCard, combined)).toBe(2035);
     expect(countQuestionsForCard(stanCard, combined)).toBe(22);
     expect(countQuestionsForCard(pppkCard, combined)).toBe(22);

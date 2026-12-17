@@ -150,6 +150,10 @@ function pickPracticeSet(pool: Question[], limit = 10): Question[] {
   return copy.slice(0, Math.min(limit, copy.length));
 }
 
+function getReviewSnapshotTime(): number {
+  return Date.now();
+}
+
 function StudyPracticeRunner({
   title,
   sessionQuestions,
@@ -814,11 +818,11 @@ export default function StudySpaceView({
     [playableQuestions, wrongIds, dueQueueIds, masteryList]
   );
 
-  const refreshSavedState = () => {
+  const handleRefreshSavedState = () => {
     setBookmarkedIds(loadBookmarkedQuestionIds());
     setWrongIds(loadWrongHistoryIds());
     setReviewQueue(loadReviewQueue());
-    setReviewSnapshotAt(Date.now());
+    setReviewSnapshotAt(getReviewSnapshotTime());
     setMasteryList(loadTopicMastery());
     setStudyStreak(loadStudyStreak());
     setLatestTryout(loadSesiFromLocal(nickname)[0] ?? null);
@@ -829,8 +833,8 @@ export default function StudySpaceView({
     setBookmarkedIds(toggleBookmarkedQuestionId(id));
   };
 
-  const openWorkspace = (scope: WorkspaceScope, tab: StudyTab = 'materi') => {
-    refreshSavedState();
+  const handleOpenWorkspace = (scope: WorkspaceScope, tab: StudyTab = 'materi') => {
+    handleRefreshSavedState();
     setPilarFilter(scope.pilar);
     setActiveTab(tab);
     setSubView({ kind: 'workspace', scope });
@@ -878,7 +882,7 @@ export default function StudySpaceView({
         subtitle={`${subView.entries.length} soal tersimpan siap dipelajari`}
         entries={subView.entries}
         onBack={() => {
-          refreshSavedState();
+          handleRefreshSavedState();
           if (subView.returnTo === 'module' && subView.mod) {
             setSubView({ kind: 'module', mod: subView.mod, returnScope: subView.scope });
           } else if (subView.returnTo === 'workspace' && subView.scope) {
@@ -932,7 +936,7 @@ export default function StudySpaceView({
           );
         }}
         onBack={() => {
-          refreshSavedState();
+          handleRefreshSavedState();
           if (subView.returnTo === 'module' && subView.mod) {
             setSubView({ kind: 'module', mod: subView.mod, returnScope: subView.scope });
           } else if (subView.returnTo === 'workspace' && subView.scope) {
@@ -1040,7 +1044,7 @@ export default function StudySpaceView({
                   startPractice('Mode Kecermatan Psikotes SKB', modQuestions, 'module', subView.returnScope, mod, 60);
                 } else {
                   const scope = resolveInitialScope(mod.moduleSlug);
-                  if (scope) openWorkspace(scope, 'bank');
+                  if (scope) handleOpenWorkspace(scope, 'bank');
                 }
               }}
               className="py-3 px-4 rounded-2xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-4 border-sky-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer"
@@ -1151,7 +1155,7 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                openWorkspace({ slug: 'all-bank', title: 'Semua Bank & Pembahasan SKD', pilar: 'ALL' }, 'bank');
+                handleOpenWorkspace({ slug: 'all-bank', title: 'Semua Bank & Pembahasan SKD', pilar: 'ALL' }, 'bank');
               }}
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-sky-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
@@ -1165,7 +1169,7 @@ export default function StudySpaceView({
                 if (dueQueueQuestions.length > 0) {
                   startPractice('Ulangi Soal Salah & Ragu', dueQueueQuestions, 'directory');
                 } else {
-                  openWorkspace({ slug: 'all-pr', title: 'PR Soal Salah & Tersimpan ★', pilar: 'ALL' }, 'bank');
+                  handleOpenWorkspace({ slug: 'all-pr', title: 'PR Soal Salah & Tersimpan ★', pilar: 'ALL' }, 'bank');
                 }
               }}
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-rose-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
@@ -1177,7 +1181,7 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                openWorkspace({ slug: 'all-bookmark', title: 'Soal Tersimpan ★', pilar: 'ALL' }, 'bank');
+                handleOpenWorkspace({ slug: 'all-bookmark', title: 'Soal Tersimpan ★', pilar: 'ALL' }, 'bank');
               }}
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-amber-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
@@ -1188,7 +1192,7 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                openWorkspace({ slug: 'all-rapor', title: 'Rapor Kelemahan Topik SKD', pilar: 'ALL' }, 'rapor');
+                handleOpenWorkspace({ slug: 'all-rapor', title: 'Rapor Kelemahan Topik SKD', pilar: 'ALL' }, 'rapor');
               }}
               className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-emerald-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
@@ -1386,7 +1390,7 @@ export default function StudySpaceView({
                         onClick={() => {
                           playSound('click');
                           if (isActive && card.kategoriFilter) {
-                            openWorkspace(
+                            handleOpenWorkspace(
                               {
                                 slug: card.slug,
                                 title: card.title,
@@ -1395,7 +1399,7 @@ export default function StudySpaceView({
                               'materi'
                             );
                           } else if (isActive) {
-                            openWorkspace(
+                            handleOpenWorkspace(
                               {
                                 slug: card.slug,
                                 title: card.title,
@@ -1576,7 +1580,7 @@ export default function StudySpaceView({
                       TKP: 'Tes Karakteristik Pribadi',
                     };
                     setComingSoonCard(null);
-                    openWorkspace({ slug: targetSlug, title: titleMap[fallbackPilar], pilar: fallbackPilar }, 'materi');
+                    handleOpenWorkspace({ slug: targetSlug, title: titleMap[fallbackPilar], pilar: fallbackPilar }, 'materi');
                   }}
                   className="min-h-[40px] px-3 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
@@ -1633,7 +1637,7 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                openWorkspace(
+                handleOpenWorkspace(
                   {
                     slug: `source-${collection.id}-${model.id}`,
                     title: `${collection.title} · ${model.title}`,
@@ -1914,7 +1918,7 @@ export default function StudySpaceView({
               type="button"
               onClick={() => {
                 playSound('click');
-                refreshSavedState();
+                handleRefreshSavedState();
                 setActiveTab(key);
               }}
               className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
