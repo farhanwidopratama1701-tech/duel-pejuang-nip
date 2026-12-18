@@ -3,7 +3,7 @@
 import { useReducer, useCallback, useRef, useEffect, useState, useMemo } from 'react';
 import React from 'react';
 import { motion } from 'framer-motion';
-import { AlertCircle, CheckCircle2, Loader2 } from 'lucide-react';
+import { AlertCircle, CheckCircle2, Swords } from 'lucide-react';
 import {
   loadProfile,
   saveProfile,
@@ -97,6 +97,7 @@ import TryoutRoomLobby from '@/components/tryout/TryoutRoomLobby';
 import TryoutRoomExamView from '@/components/tryout/TryoutRoomExamView';
 import TryoutRoomResult from '@/components/tryout/TryoutRoomResult';
 import AppShell from '@/components/shell/AppShell';
+import AppIntro from '@/components/AppIntro';
 import PhotoboothView from '@/components/photobooth/PhotoboothView';
 import PhotoboothWall from '@/components/photobooth/PhotoboothWall';
 import StudySpaceView from '@/components/StudySpaceView';
@@ -2307,6 +2308,7 @@ export default function Home() {
       onNavigate={handleShellNavigate}
       onOpenProfile={() => setIsProfileModalOpen(true)}
     >
+      <AppIntro />
       {profileNotice && (
         <div
           role="status"
@@ -2342,9 +2344,9 @@ export default function Home() {
 function PageTransition({ children }: { children: React.ReactNode }) {
   return (
     <motion.div
-      initial={false}
+      initial={{ opacity: 0, y: 10, scale: 0.995 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.18, ease: 'easeOut' }}
+      transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
     </motion.div>
@@ -2365,7 +2367,14 @@ function QuestionBankGate({
   onBack: () => void;
 }) {
   return (
-    <div className="min-h-[60dvh] md:rounded-3xl bg-[#11192c] border border-slate-800 p-6 flex flex-col items-center justify-center text-center gap-3">
+    <motion.div
+      className="min-h-[60dvh] md:rounded-3xl bg-[#11192c] border border-slate-800 p-6 flex flex-col items-center justify-center text-center gap-3"
+      initial={{ opacity: 0, scale: 0.985 }}
+      animate={{ opacity: 1, scale: 1 }}
+      transition={{ duration: 0.3, ease: 'easeOut' }}
+      role={isLoading ? 'status' : undefined}
+      aria-live={isLoading ? 'polite' : undefined}
+    >
       {error && !isLoading ? (
         <>
           <AlertCircle className="w-8 h-8 text-rose-400" />
@@ -2390,11 +2399,32 @@ function QuestionBankGate({
         </>
       ) : (
         <>
-          <Loader2 className="w-8 h-8 text-sky-400 animate-spin" />
+          <div className="relative flex h-16 w-16 items-center justify-center">
+            <motion.span
+              aria-hidden="true"
+              className="absolute inset-0 rounded-full border-2 border-slate-700 border-t-emerald-300"
+              animate={{ rotate: 360 }}
+              transition={{ duration: 1.1, repeat: Infinity, ease: 'linear' }}
+            />
+            <motion.span
+              aria-hidden="true"
+              className="absolute inset-2 rounded-full border border-sky-400/30"
+              animate={{ scale: [0.88, 1, 0.88], opacity: [0.35, 0.8, 0.35] }}
+              transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+            />
+            <Swords aria-hidden="true" className="relative h-6 w-6 text-emerald-200" />
+          </div>
           <p className="font-display font-black text-sm text-white">{title}</p>
           <p className="text-xs text-slate-400">Mengunduh paket bank soal SKD (sekali muat per sesi)…</p>
+          <div aria-hidden="true" className="mt-1 h-1 w-44 overflow-hidden rounded-full bg-slate-800">
+            <motion.div
+              className="h-full w-1/3 rounded-full bg-gradient-to-r from-emerald-400 to-sky-300"
+              animate={{ x: ['-110%', '310%'] }}
+              transition={{ duration: 1.3, repeat: Infinity, ease: 'easeInOut' }}
+            />
+          </div>
         </>
       )}
-    </div>
+    </motion.div>
   );
 }
