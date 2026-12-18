@@ -39,7 +39,7 @@ export default defineConfig({
   webServer: {
     command: `node ./node_modules/next/dist/bin/next start -p ${PORT}`,
     url: BASE_URL,
-    reuseExistingServer: !process.env.CI,
+    reuseExistingServer: false,
     timeout: 60_000,
   },
 });

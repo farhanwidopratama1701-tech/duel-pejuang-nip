@@ -1,4 +1,98 @@
-# Laporan Audit UI/UX — Duel Pejuang NIP
+# Audit Live UI/UX — Duel Pejuang NIP
+
+**Tanggal:** 18 Desember 2026 (WIB)<br>
+**Production:** https://duel-pejuang-nip.vercel.app/<br>
+**Preview lokal yang dibagikan:** http://localhost:3001/<br>
+**Cakupan:** Tampilan desktop dan mobile, aplikasi interaktif, halaman publik, responsivitas dasar, dan error browser yang dapat diamati.
+
+## Ringkasan Eksekutif
+
+Tidak ditemukan bug P0/P1 atau kegagalan runtime yang terkonfirmasi pada alur production yang diperiksa. Alur baca dan navigasi utama bekerja, halaman publik yang diuji merespons HTTP 200, dan halaman beranda tidak menunjukkan overflow horizontal pada viewport 320, 390, maupun 1280 piksel.
+
+Temuan konten P2 sudah diklarifikasi melalui verifikasi bank dan pembaruan copy, sedangkan isolasi server E2E sudah diperbaiki. Peringatan preload font yang pernah terlihat tidak muncul pada pemeriksaan production ulang; belum ada dasar untuk mengubah konfigurasi font atau melakukan redesign besar.
+
+| ID | Prioritas | Temuan |
+|---|---|---|
+| LIVE-01 | P2 (diklarifikasi) | Copy belum membedakan bank sumber TKP dan paket aktif |
+| LIVE-02 | P3 (tidak terulang) | Peringatan preload font lama tidak muncul pada pemeriksaan ulang |
+| ENV-01 | Lingkungan lokal | Prefetch beberapa route pada `localhost:3001` gagal dengan `ERR_CONNECTION_REFUSED`; bukan error production |
+| MAINT-01 | Ditangani | Playwright kini memulai server production baru dan menghindari reuse server lama |
+
+## Hasil Audit Langsung
+
+### Cakupan yang diuji
+
+- Beranda dan intro aplikasi.
+- Ruang Belajar, koleksi CPNS by Yudi, Model Baru, serta membuka preview soal dan pembahasannya.
+- Game Center (daftar mode saja; tidak memulai permainan).
+- Arena Mabar, pergantian mode 1v1 ke 3v3, dan keadaan room kosong.
+- Menu Tryout, paket Full/Mini/per-pilar, serta halaman Tryout Bareng tanpa membuat room.
+- Leaderboard dan identitas profil secara baca-saja.
+- Wall Pejuang dan keadaan kosong tanpa memulai upload.
+- Halaman publik `/latihan-soal`, `/latihan-soal/twk`, `/latihan-soal/tiu`, `/latihan-soal/tkp`, `/materi`, `/panduan`, dan `/tryout-cat-cpns`.
+
+Pergantian mode Mabar 3v3 memperbarui tombol menjadi `MAIN CEPAT (3v3)` dan `BUAT ROOM TRIO 3V3`. Menu Tryout menampilkan Mini 37 soal/35 menit, konsisten dengan FAQ publik yang diperiksa. Halaman room dan Wall menampilkan keadaan kosong yang informatif. Tidak ada room dibuat, tryout/duel dimulai, foto diunggah, profil disimpan, atau skor dikirim.
+
+Pada pemeriksaan awal dan navigasi yang dicoba di production, tidak ada error console/request yang terkonfirmasi. Halaman publik yang diuji merespons HTTP 200. Ini bukan uji menyeluruh atas autentikasi, penyimpanan progres, transaksi room, mic/audio, atau pengiriman hasil.
+
+### LIVE-01 — Label bank sumber dan paket aktif TKP belum jelas
+
+**Prioritas:** P2 — kepercayaan pengguna dan akurasi informasi. **Status:** diklarifikasi di copy publik.
+
+**Verifikasi lanjutan:**
+
+- Strict validator menghitung 2.035 soal TKP pada bank sumber `data/questions.json`.
+- `scripts/packs/build-all-packs.mjs` membangun paket aktif hingga 5.000 soal per modul; manifest mencatat 85.000 soal pada 17 modul.
+- `npm run validate:questions` lulus dalam strict mode, termasuk pemeriksaan ID dan stem duplikat lintas shard.
+- Sebelumnya `/panduan` menyebut angka sumber tanpa label, sedangkan direktori menampilkan jumlah paket aktif. Deskripsi Schema.org global di `app/layout.tsx` juga menyebut 5.000 tanpa konteks modul.
+
+Angka 2.035 adalah jumlah soal sumber TKP; angka 5.000 adalah jumlah soal dalam paket TKP aktif setelah generator melengkapinya. Keduanya mengukur lapisan data yang berbeda, bukan jumlah yang saling bertentangan. Copy panduan kini menjelaskan perbedaan tersebut, dan metadata global menyebut total 85.000 soal dalam 17 modul.
+
+**Tindak lanjut:** pertahankan label berbeda untuk jumlah bank sumber dan paket aktif. Saat angka katalog berubah, perbarui copy dari manifest/validator agar metadata, panduan, dan direktori tetap sejalan.
+
+### LIVE-02 — Peringatan preload font tidak terulang pada pemeriksaan ulang
+
+**Prioritas:** P3 — catatan performa, bukan kegagalan tampilan.
+
+Audit awal mencatat peringatan preload untuk dua resource `.woff2`. Pada kunjungan production ulang, peringatan tersebut tidak muncul; kedua font dipreload dan resource berhasil dimuat. Keduanya memang dipakai oleh tampilan global (Nunito untuk teks, Outfit untuk judul), jadi konfigurasi font tidak diubah tanpa reproduksi.
+
+### ENV-01 — Preview localhost menolak prefetch
+
+Saat menggunakan halaman yang dibagikan di `http://localhost:3001/`, browser melaporkan `ERR_CONNECTION_REFUSED` untuk prefetch route `/latihan-soal`, `/materi`, `/panduan`, dan `/tryout-cat-cpns`. Production Vercel tidak menunjukkan kegagalan serupa pada route yang diuji. Ini tampak sebagai masalah server/preview lokal yang tidak menerima koneksi, bukan bukti bahwa route production rusak. Preview lokal perlu dijalankan ulang sebelum dipakai untuk validasi.
+
+## Pemeliharaan Besar yang Disarankan
+
+1. **Satu sumber kebenaran untuk angka dan klaim produk.** Sentralisasikan jumlah soal, modul, durasi, passing grade, dan label “unik” agar aplikasi, direktori, artikel, metadata SEO, dan FAQ tidak menyimpang.
+2. **Pemuatan berbasis route untuk aset berat.** Satu kunjungan dengan browser Chromium baru (cache browser kosong) mencatat DCL sekitar 341 ms, load event 890 ms, transfer JavaScript sekitar 469 KB, font sekitar 72 KB, dan tidak ada request gagal. Chunk JavaScript terbesar yang terukur sekitar 188 KB. Ini hanya satu sampel, bukan Core Web Vitals atau ukuran cold-cache CDN; belum ada bukti yang cukup untuk memecah bundle atau menunda aset. Jadikan angka ini baseline dan ukur beberapa kali/perangkat sebelum optimasi.
+3. **Server E2E yang deterministik.** `playwright.config.ts` kini memakai `reuseExistingServer: false`, sehingga tes selalu memulai proses `next start` sendiri dan tidak tersambung diam-diam ke server lama. Tes memakai hasil build lokal; CI membangun aplikasi sebelum menjalankan E2E. Port 3100 yang sedang terpakai akan menghasilkan kegagalan startup yang jelas.
+
+## Hal yang Berjalan Baik
+
+- Aksi utama Belajar dan Tryout mudah ditemukan dari beranda.
+- Model Baru/Lama CPNS by Yudi dibedakan dan menunjukkan total 519/89 soal pada production yang dilihat.
+- Kartu soal menyediakan filter topik, pencarian, bookmark, pagination, dan pembahasan saat kartu dibuka.
+- Mode 3v3 mengubah CTA Mabar sesuai pilihan.
+- Menu Tryout menjelaskan paket, jumlah soal, durasi, ambang batas, dan room terpisah.
+- Empty state Wall dan room menjelaskan apa yang belum tersedia dan tindakan berikutnya.
+- Pemeriksaan dasar DOM beranda: satu H1 terlihat, tombol punya nama aksesibel, gambar memiliki atribut alt, dan tidak ada input tanpa label.
+- Tidak ada overflow horizontal terukur pada halaman yang diuji di viewport 320/390 piksel; halaman utama desktop juga tidak overflow pada 1280 piksel.
+
+## Prioritas Tindak Lanjut
+
+- **P2 — diklarifikasi:** bank sumber TKP 2.035 soal dibedakan dari paket TKP aktif 5.000 soal; verifikasi strict lulus.
+- **P2 teknis — ditangani:** Playwright selalu memulai server production baru; jika port sedang dipakai, tes gagal dengan jelas alih-alih memakai server stale.
+- **P3 — tidak terulang pada pemeriksaan ulang:** browser memuat kedua font preload tanpa peringatan. Jangan ubah preload tanpa reproduksi.
+- **Eksplorasi performa:** ukur cold load dan pecah pemuatan 3D/shard jika metrik mengonfirmasi manfaat.
+
+Tindak lanjut audit memperjelas jumlah bank sumber dan paket aktif TKP pada panduan serta metadata global. Perubahan kerja yang sudah ada pada file lain tidak disentuh.
+
+## Batasan Audit
+
+Pemeriksaan ini adalah audit UI/UX langsung dan non-destruktif, bukan sertifikasi bebas bug. Alur yang dapat mengubah data sengaja tidak dijalankan: tryout sampai submit, duel sampai menyimpan skor, membuat/bergabung room, upload foto, menyimpan profil, serta menguji mic/audio pada perangkat fisik. Keyboard-only, screen reader, seluruh browser/perangkat, dan performa cold-cache juga belum diuji. Jumlah bank sumber dan paket aktif TKP sudah diverifikasi terpisah melalui validator dan manifest.
+
+---
+
+## Riwayat Audit: 12 Desember 2026
 
 **Tanggal:** 12 Desember 2026 (WIB)
 **Aplikasi:** https://duel-pejuang-nip.vercel.app/

@@ -90,14 +90,14 @@ export const STRATEGY_GUIDES: StrategyGuide[] = [
     title: 'Bedah pola jawaban skor 5 TKP pelayanan publik & jejaring kerja',
     metaTitle: 'Pola jawaban skor 5 TKP CPNS pelayanan publik',
     description:
-      'Cara mengidentifikasi opsi skor 5 pada soal TKP Pelayanan Publik dan Jejaring Kerja dari 2.035 soal TKP berbobot unik 1 sampai 5.',
+      'Cara mengidentifikasi opsi skor 5 TKP Pelayanan Publik dan Jejaring Kerja dari bank sumber 2.035 soal TKP. Paket TKP aktif di direktori berisi 5.000 soal.',
     kategori: 'TKP',
     targetSubcategory: 'Pelayanan Publik',
     studySlug: 'tkp',
     materiSlug: 'tkp-pelayanan-publik',
     readMinutes: 5,
     leadAnswer:
-      'Opsi bernilai 5 pada TKP Pelayanan Publik selalu langsung menuntaskan kebutuhan masyarakat sesuai SOP saat itu juga tanpa melempar tanggung jawab. Di bank 2.035 soal TKP unik, kata kunci proaktif, empati, dan solusi konkret membedakan poin 5 dari poin 4.',
+      'Bank sumber memuat 2.035 soal TKP; paket belajar aktif dilengkapi hingga 5.000 butir. Pada soal Pelayanan Publik, kata kunci proaktif, empati, dan solusi konkret membantu membedakan opsi skor 5 dari skor 4, dengan tetap mengikuti SOP.',
     table: {
       caption: 'Matriks pembeda bobot skor 5 vs skor 1-4 pada TKP ASN',
       headers: ['Rentang skor', 'Ciri tindakan di opsi', 'Contoh sikap pelayanan', 'Tindakan saat ragu'],

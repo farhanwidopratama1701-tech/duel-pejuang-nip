@@ -65,7 +65,7 @@ const softwareSchema = {
   operatingSystem: 'Web',
   url: 'https://duel-pejuang-nip.vercel.app/',
   description:
-    'Platform simulasi duel SKD CPNS interaktif, Tryout CAT BKN 110 soal, dan Ruang Belajar berbasis 5.000 soal unik lengkap dengan pembahasan.',
+    'Platform simulasi duel SKD CPNS interaktif, Tryout CAT BKN 110 soal, dan Ruang Belajar dengan 85.000 soal dalam 17 modul, lengkap dengan pembahasan.',
   offers: {
     '@type': 'Offer',
     price: '0',
