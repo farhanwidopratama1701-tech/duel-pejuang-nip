@@ -94,7 +94,10 @@ const TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
 
 function extractAccountIdFromEmail(email?: string | null): string | null {
   if (!email) return null;
-  const match = /^player-([a-z0-9_-]{3,20})@accounts\.duel-pejuang-nip\.invalid$/i.exec(email);
+  const match =
+    /^player-([a-z0-9_-]{3,20})@(?:duel-pejuang-nip\.vercel\.app|accounts\.duel-pejuang-nip\.invalid)$/i.exec(
+      email
+    );
   return match ? match[1].toLowerCase() : null;
 }
 

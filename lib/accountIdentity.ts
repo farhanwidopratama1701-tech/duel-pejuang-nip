@@ -1,6 +1,6 @@
 const ACCOUNT_ID_PATTERN = /^[a-z0-9_-]{3,20}$/;
 const PIN_PATTERN = /^\d{6,12}$/;
-const INTERNAL_AUTH_DOMAIN = 'accounts.duel-pejuang-nip.invalid';
+const INTERNAL_AUTH_DOMAIN = 'duel-pejuang-nip.vercel.app';
 
 export function normalizeAccountId(value: string): string {
   return value.trim().toLowerCase();
