@@ -473,6 +473,7 @@ export default function TryoutMenuView({
                       setSelectedTrack(group.track);
                       setSelectedMode(group.modes[0]);
                       setSelectedFocus('all');
+                      setSelectedSource('all');
                     }}
                     className={`min-h-[44px] rounded-xl border px-2.5 py-2 text-left transition-all cursor-pointer min-w-0 ${
                       isTrackActive
@@ -509,6 +510,7 @@ export default function TryoutMenuView({
                       onClearStartError?.();
                       setSelectedMode(modeKey);
                       setSelectedFocus('all');
+                      setSelectedSource('all');
                     }}
                     className={`min-h-[46px] rounded-xl border px-3 py-2 text-left transition-all cursor-pointer min-w-0 ${spanClass} ${
                       isActive
@@ -525,6 +527,57 @@ export default function TryoutMenuView({
               })}
             </div>
             <p className="text-[11px] text-ink-2 mt-2.5 leading-relaxed">{activeModeCfg.description}</p>
+
+            {/* Sumber Soal SKB Prakom: Bank SKB vs Irit Tech ID */}
+            {selectedMode === 'skb-komputer' && (
+              <div className="mt-3 pt-3 border-t border-line">
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <p className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-wider text-ink-2">
+                    <Layers className="w-3.5 h-3.5 text-primary" />
+                    Sumber Soal SKB Prakom
+                  </p>
+                  <span className="text-[10px] font-bold text-primary bg-primary-soft px-2 py-0.5 rounded-full">
+                    Tetap {activeModeCfg.composition.TOTAL} soal
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-1.5">
+                  {([
+                    { id: 'all' as TryoutSourcePool, label: 'Bank SKB (5.000)' },
+                    { id: 'irittech' as TryoutSourcePool, label: 'Irit Tech ID (90)' },
+                  ]).map((opt) => {
+                    const isSrcActive = selectedSource === opt.id;
+                    return (
+                      <button
+                        key={opt.id}
+                        type="button"
+                        aria-pressed={isSrcActive}
+                        onClick={() => {
+                          playSound('click');
+                          onClearStartError?.();
+                          setSelectedSource(opt.id);
+                        }}
+                        className={`min-h-[40px] rounded-xl border px-2.5 py-2 text-center transition-all cursor-pointer ${
+                          isSrcActive
+                            ? opt.id === 'irittech'
+                              ? 'border-warning bg-warning-soft text-on-warning-soft shadow-sm'
+                              : 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
+                            : 'border-line bg-surface-2 text-ink-2 hover:bg-primary-soft/60'
+                        }`}
+                      >
+                        <p className="font-display font-extrabold text-[11px] leading-tight truncate">
+                          {opt.label}
+                        </p>
+                      </button>
+                    );
+                  })}
+                </div>
+                <p className="text-[10px] text-ink-2 mt-1.5 leading-snug">
+                  {selectedSource === 'irittech'
+                    ? TRYOUT_SOURCE_INFO.irittech.hint
+                    : 'Pool lengkap 5.000+ soal SKB Kekomputeran (termasuk SPBE, SQL, Jaringan, OWASP).'}
+                </p>
+              </div>
+            )}
 
             {/* Sumber Soal SKD: Model Lama vs CPNS by Yudi vs Campuran */}
             {isSkdSelected && (
@@ -689,7 +742,11 @@ export default function TryoutMenuView({
                   type="button"
                   onClick={() => {
                     onClearStartError?.();
-                    onStartSolo(selectedMode, activeFocusOption?.id ?? 'all', isSkdSelected ? selectedSource : 'all');
+                    onStartSolo(
+                      selectedMode,
+                      activeFocusOption?.id ?? 'all',
+                      isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all'
+                    );
                   }}
                   className="px-2.5 py-1 rounded-lg bg-red-500/25 hover:bg-red-500/40 text-red-100 font-display font-black text-[11px] flex-shrink-0 cursor-pointer"
                 >
@@ -704,7 +761,11 @@ export default function TryoutMenuView({
               onClick={() => {
                 if (isStartingSolo) return;
                 playSound('click');
-                onStartSolo(selectedMode, activeFocusOption?.id ?? 'all', isSkdSelected ? selectedSource : 'all');
+                onStartSolo(
+                  selectedMode,
+                  activeFocusOption?.id ?? 'all',
+                  isSkdSelected || selectedMode === 'skb-komputer' ? selectedSource : 'all'
+                );
               }}
               whileTap={!isStartingSolo ? { y: 4 } : undefined}
               className="flex w-full cursor-pointer items-center gap-3.5 rounded-2xl bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 px-4 sm:px-5 py-3.5 sm:py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"
@@ -874,7 +935,7 @@ export default function TryoutMenuView({
                         {srcTag && (
                           <span
                             className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded ${
-                              sesi.sourcePool === 'yudi'
+                              sesi.sourcePool === 'yudi' || sesi.sourcePool === 'irittech'
                                 ? 'bg-warning-soft text-on-warning-soft'
                                 : 'bg-primary-soft text-on-primary-soft'
                             }`}

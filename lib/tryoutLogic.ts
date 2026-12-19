@@ -728,6 +728,15 @@ export function isYudiTryoutQuestion(
   return q.id.toUpperCase().includes('YUDI') || q.sourceCollection === 'cpns-by-yudi';
 }
 
+export function isIritTechTryoutQuestion(
+  q: Pick<TryoutQuestion, 'id' | 'sourceCollection'>
+): boolean {
+  return (
+    q.id.toUpperCase().includes('IRITTECH') ||
+    q.sourceCollection === 'irit-tech-id-skb-prakom'
+  );
+}
+
 /** Return questions that were wrong (0 score on TWK/TIU) or unanswered in a completed tryout. */
 export function getWrongOrUnansweredQuestions(result: TryoutResult): TryoutQuestion[] {
   const answerByIndex = new Map<number, string | null>();
@@ -764,11 +773,20 @@ export function selectQuestionsLocal(
 
   let selected: TryoutQuestion[] = [];
   if (!isSkdTryoutMode(mode)) {
-    const multi = selectMultiTrackQuestions(playable, mode, { usedIds: historySet });
+    const filteredPlayable =
+      sourcePool === 'irittech' && mode === 'skb-komputer'
+        ? (() => {
+            const irit = playable.filter(isIritTechTryoutQuestion);
+            return irit.length > 0 ? irit : playable;
+          })()
+        : playable;
+    const multi = selectMultiTrackQuestions(filteredPlayable, mode, { usedIds: historySet });
     selected = multi.picked;
     if (multi.resetPackSlugs.length > 0) {
       const resetIds = new Set(
-        playable.filter((q) => q.moduleSlug && multi.resetPackSlugs.includes(q.moduleSlug)).map((q) => q.id)
+        filteredPlayable
+          .filter((q) => q.moduleSlug && multi.resetPackSlugs.includes(q.moduleSlug))
+          .map((q) => q.id)
       );
       historySet = new Set([...historySet].filter((id) => !resetIds.has(id)));
     }

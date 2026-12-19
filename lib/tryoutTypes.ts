@@ -35,7 +35,7 @@ export type TryoutFocusCluster =
   | 'tkp_pelayanan'
   | 'tkp_profesional'
   | 'tkp_sosbud';
-export type TryoutSourcePool = 'all' | 'yudi' | 'mixed';
+export type TryoutSourcePool = 'all' | 'yudi' | 'mixed' | 'irittech';
 export type AnswerStatus = 'unanswered' | 'answered' | 'flagged';
 
 export const TRYOUT_SOURCE_INFO: Record<
@@ -56,6 +56,11 @@ export const TRYOUT_SOURCE_INFO: Record<
     label: 'Campuran (Lama + Yudi)',
     shortLabel: 'Campuran',
     hint: 'Gabungan 50% soal CPNS by Yudi + 50% soal Model Lama dalam 1 paket 110 soal.',
+  },
+  irittech: {
+    label: 'Irit Tech ID · SKB Prakom',
+    shortLabel: 'Irit Tech ID',
+    hint: '100% soal SKB Pranata Komputer dari Irit Tech ID (50 dari 90 soal, otomatis berganti tiap sesi).',
   },
 };
 
