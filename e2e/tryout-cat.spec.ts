@@ -33,6 +33,18 @@ test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
     const calculator = page.getByRole('dialog', { name: 'Kalkulator' });
     await expect(calculator).toBeVisible();
     const expression = calculator.getByRole('textbox', { name: 'Ekspresi kalkulator' });
+    await expression.fill('1/5');
+    await calculator.locator('math mn').filter({ hasText: '5' }).click();
+    await calculator.getByRole('button', { name: '2', exact: true }).click();
+    await expect(expression).toHaveValue('1/2');
+    await expression.fill('1/5');
+    await calculator.locator('math mn').filter({ hasText: '5' }).click();
+    await calculator.getByRole('button', { name: '+' }).click();
+    await calculator.getByRole('button', { name: '2', exact: true }).click();
+    await expect(expression).toHaveValue('1/5+2');
+    await calculator.locator('math mn').filter({ hasText: '1' }).click();
+    await calculator.getByRole('button', { name: 'x²' }).click();
+    await expect(expression).toHaveValue('(1)^2/5+2');
     await expression.fill('(123 + 456) / 789');
     await expect(calculator.locator('math mfrac')).toBeVisible();
     await expression.fill('2^5');

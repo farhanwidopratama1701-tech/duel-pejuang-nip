@@ -1,16 +1,17 @@
 const TOKEN_PATTERN = /(?:\d+(?:\.\d*)?|\.\d+)|[()+\-*/%^√]/g;
 
 export type CalculatorExpressionNode =
-  | { kind: 'number'; value: string }
-  | { kind: 'group'; value: CalculatorExpressionNode }
-  | { kind: 'unary'; operator: '+' | '-' | '√'; value: CalculatorExpressionNode }
-  | { kind: 'percent'; value: CalculatorExpressionNode }
-  | { kind: 'binary'; operator: '+' | '-' | '*' | '/' | '^'; left: CalculatorExpressionNode; right: CalculatorExpressionNode };
+  | { kind: 'number'; value: string; start: number; end: number }
+  | { kind: 'group'; value: CalculatorExpressionNode; start: number; end: number }
+  | { kind: 'unary'; operator: '+' | '-' | '√'; value: CalculatorExpressionNode; start: number; end: number }
+  | { kind: 'percent'; value: CalculatorExpressionNode; start: number; end: number }
+  | { kind: 'binary'; operator: '+' | '-' | '*' | '/' | '^'; left: CalculatorExpressionNode; right: CalculatorExpressionNode; start: number; end: number };
 
 /** Parse arithmetic into a safe expression tree, shared by evaluation and MathML rendering. */
 export function parseCalculatorExpression(expression: string): CalculatorExpressionNode {
   const normalized = expression.replace(/[×x]/gi, '*').replace(/÷/g, '/').replace(/−/g, '-');
   const tokens = normalized.match(TOKEN_PATTERN) ?? [];
+  const tokenPositions = [...normalized.matchAll(TOKEN_PATTERN)].map((match) => ({ start: match.index ?? 0, end: (match.index ?? 0) + match[0].length }));
   const compact = normalized.replace(/\s/g, '');
 
   if (!tokens.length || tokens.join('') !== compact) {
@@ -19,48 +20,57 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
 
   let cursor = 0;
   const peek = () => tokens[cursor];
-  const take = () => tokens[cursor++];
+  const take = () => {
+    const index = cursor++;
+    return { token: tokens[index], ...tokenPositions[index] };
+  };
 
   const parsePrimary = (): CalculatorExpressionNode => {
-    const token = take();
+    const item = take();
+    const token = item.token;
     if (!token) throw new Error('Angka belum lengkap');
 
     if (token === '(') {
       const value = parseAddSub();
-      if (take() !== ')') throw new Error('Kurung belum lengkap');
-      return { kind: 'group', value };
+      const close = take();
+      if (close.token !== ')') throw new Error('Kurung belum lengkap');
+      return { kind: 'group', value, start: item.start, end: close.end };
     }
 
     if (!Number.isFinite(Number(token))) throw new Error('Angka tidak valid');
-    return { kind: 'number', value: token };
+    return { kind: 'number', value: token, start: item.start, end: item.end };
   };
 
   const parsePower = (): CalculatorExpressionNode => {
     const base = parsePrimary();
     if (peek() !== '^') return base;
     take();
-    return { kind: 'binary', operator: '^', left: base, right: parseUnary() };
+    const right = parseUnary();
+    return { kind: 'binary', operator: '^', left: base, right, start: base.start, end: right.end };
   };
 
   const parseUnary = (): CalculatorExpressionNode => {
     const token = peek();
     if (token === '+') {
-      take();
-      return { kind: 'unary', operator: '+', value: parseUnary() };
+      const op = take();
+      const value = parseUnary();
+      return { kind: 'unary', operator: '+', value, start: op.start, end: value.end };
     }
     if (token === '-') {
-      take();
-      return { kind: 'unary', operator: '-', value: parseUnary() };
+      const op = take();
+      const value = parseUnary();
+      return { kind: 'unary', operator: '-', value, start: op.start, end: value.end };
     }
     if (token === '√') {
-      take();
-      return { kind: 'unary', operator: '√', value: parseUnary() };
+      const op = take();
+      const value = parseUnary();
+      return { kind: 'unary', operator: '√', value, start: op.start, end: value.end };
     }
 
     let value = parsePower();
     if (peek() === '%') {
-      take();
-      value = { kind: 'percent', value };
+      const op = take();
+      value = { kind: 'percent', value, start: value.start, end: op.end };
     }
     return value;
   };
@@ -70,7 +80,7 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
     while (peek() === '*' || peek() === '/') {
       const operator = take();
       const right = parseUnary();
-      value = { kind: 'binary', operator: operator as '*' | '/', left: value, right };
+      value = { kind: 'binary', operator: operator.token as '*' | '/', left: value, right, start: value.start, end: right.end };
     }
     return value;
   };
@@ -80,7 +90,7 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
     while (peek() === '+' || peek() === '-') {
       const operator = take();
       const right = parseMultiplyDivide();
-      value = { kind: 'binary', operator: operator as '+' | '-', left: value, right };
+      value = { kind: 'binary', operator: operator.token as '+' | '-', left: value, right, start: value.start, end: right.end };
     }
     return value;
   };

@@ -51,8 +51,9 @@ const KEYS = [
   { label: '.', value: '.', kind: 'number' },
   { label: '+', value: '+', kind: 'operator' },
   { label: '√', value: '√', kind: 'utility' },
+  { label: 'x²', value: 'square', kind: 'utility' },
   { label: 'xʸ', value: '^', kind: 'utility' },
-  { label: '1/x', value: 'reciprocal', kind: 'utility' },
+  { label: '±', value: 'sign', kind: 'utility' },
   { label: '=', value: 'equals', kind: 'equals' },
 ] as const;
 
@@ -76,23 +77,28 @@ function clamp(value: number, min: number, max: number) {
 }
 
 function renderMathNode(node: CalculatorExpressionNode): React.ReactNode {
-  if (node.kind === 'number') return createElement('mn', null, node.value.replace('.', ','));
-  if (node.kind === 'group') return createElement('mrow', null, createElement('mo', null, '('), renderMathNode(node.value), createElement('mo', null, ')'));
-  if (node.kind === 'percent') return createElement('mrow', null, renderMathNode(node.value), createElement('mo', null, '%'));
+  const selectable = (tag: string, children: React.ReactNode, start = node.start, end = node.end) => createElement(tag, {
+    'data-expression-start': start,
+    'data-expression-end': end,
+    style: { cursor: 'text' },
+  }, children);
+  if (node.kind === 'number') return selectable('mn', node.value.replace('.', ','));
+  if (node.kind === 'group') return selectable('mrow', [createElement('mo', { key: 'open' }, '('), renderMathNode(node.value), createElement('mo', { key: 'close' }, ')')]);
+  if (node.kind === 'percent') return selectable('mrow', [renderMathNode(node.value), createElement('mo', { key: 'percent' }, '%')]);
   if (node.kind === 'unary') {
-    if (node.operator === '√') return createElement('msqrt', null, createElement('mrow', null, renderMathNode(node.value)));
-    if (node.operator === '+') return createElement('mrow', null, createElement('mo', null, '+'), renderMathNode(node.value));
-    return createElement('mrow', null, createElement('mo', null, '−'), renderMathNode(node.value));
+    if (node.operator === '√') return selectable('msqrt', createElement('mrow', null, renderMathNode(node.value)));
+    if (node.operator === '+') return selectable('mrow', [createElement('mo', { key: 'sign' }, '+'), renderMathNode(node.value)]);
+    return selectable('mrow', [createElement('mo', { key: 'sign' }, '−'), renderMathNode(node.value)]);
   }
 
   if (node.operator === '/') {
-    return createElement('mfrac', null, createElement('mrow', null, renderMathNode(node.left)), createElement('mrow', null, renderMathNode(node.right)));
+    return selectable('mfrac', [createElement('mrow', { key: 'numerator' }, renderMathNode(node.left)), createElement('mrow', { key: 'denominator' }, renderMathNode(node.right))]);
   }
   if (node.operator === '^') {
-    return createElement('msup', null, createElement('mrow', null, renderMathNode(node.left)), createElement('mrow', null, renderMathNode(node.right)));
+    return selectable('msup', [createElement('mrow', { key: 'base' }, renderMathNode(node.left)), createElement('mrow', { key: 'exponent' }, renderMathNode(node.right))]);
   }
   const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : '+';
-  return createElement('mrow', null, renderMathNode(node.left), createElement('mo', null, symbol), renderMathNode(node.right));
+  return selectable('mrow', [renderMathNode(node.left), createElement('mo', { key: 'operator' }, symbol), renderMathNode(node.right)]);
 }
 
 export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
@@ -115,6 +121,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [percentB, setPercentB] = useState('');
   const [position, setPosition] = useState<Point | null>(null);
   const expressionInputRef = useRef<HTMLInputElement>(null);
+  const editRangeRef = useRef<{ start: number; end: number } | null>(null);
 
   const preview = useMemo(() => {
     if (!expression.trim()) return '';
@@ -187,6 +194,23 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     }
   }, [expression]);
 
+  const selectMathRange = useCallback((start: number, end: number, event: React.MouseEvent) => {
+    const range = { start, end };
+    editRangeRef.current = range;
+    const input = expressionInputRef.current;
+    input?.focus();
+    input?.setSelectionRange(event.clientX > event.currentTarget.getBoundingClientRect().left + event.currentTarget.getBoundingClientRect().width / 2 ? end : start, event.clientX > event.currentTarget.getBoundingClientRect().left + event.currentTarget.getBoundingClientRect().width / 2 ? end : start);
+  }, []);
+
+  const onMathDisplayClick = (event: React.MouseEvent<HTMLDivElement>) => {
+    const target = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-expression-start]') : null;
+    if (!target) {
+      expressionInputRef.current?.focus();
+      return;
+    }
+    selectMathRange(Number(target.dataset.expressionStart), Number(target.dataset.expressionEnd), event);
+  };
+
   const pressKey = useCallback((key: string) => {
     setError('');
     if (key !== 'equals') setLastResult('');
@@ -196,7 +220,12 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       return;
     }
     if (key === 'backspace') {
-      setExpression((current) => current.slice(0, -1));
+      setExpression((current) => {
+        const input = expressionInputRef.current;
+        const start = input?.selectionStart ?? editRangeRef.current?.end ?? current.length;
+        const end = input?.selectionEnd ?? start;
+        return start === end ? current.slice(0, Math.max(0, start - 1)) + current.slice(end) : current.slice(0, start) + current.slice(end);
+      });
       return;
     }
     if (key === 'equals') {
@@ -215,11 +244,19 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       });
       return;
     }
-    if (key === '√') {
+    if (key === '√' || key === 'square' || key === 'sign') {
       setExpression((current) => {
-        const match = current.match(/(\d*\.?\d+)$/);
-        if (!match || match.index === undefined) return `${current}√`;
-        return `${current.slice(0, match.index)}√(${match[0]})`;
+        const input = expressionInputRef.current;
+        const range = editRangeRef.current;
+        const start = range?.start ?? input?.selectionStart ?? current.length;
+        const end = range?.end ?? input?.selectionEnd ?? current.length;
+        const selected = current.slice(start, end);
+        const target = selected || current.slice(0, start).match(/(?:\d*\.?\d+|\([^()]*\))$/)?.[0] || '';
+        if (!target) return key === '√' ? `${current.slice(0, start)}√(${current.slice(start)})` : `${current.slice(0, start)}${key === 'square' ? '^2' : '−'}${current.slice(start)}`;
+        const targetStart = selected ? start : start - target.length;
+        const transformed = key === '√' ? `√(${target})` : key === 'square' ? `(${target})^2` : `−(${target})`;
+        editRangeRef.current = { start: targetStart, end: targetStart + transformed.length };
+        return current.slice(0, targetStart) + transformed + current.slice(targetStart + target.length);
       });
       return;
     }
@@ -227,7 +264,17 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       setExpression((current) => current ? `1/(${current})` : '1/');
       return;
     }
-    setExpression((current) => `${current}${key}`);
+    setExpression((current) => {
+      const input = expressionInputRef.current;
+      const range = editRangeRef.current;
+      const replacesSelection = Boolean(range && range.end > range.start && /^[\d.]$/.test(key));
+      const start = replacesSelection ? range!.start : range?.end ?? input?.selectionStart ?? current.length;
+      const end = replacesSelection ? range!.end : input?.selectionEnd ?? start;
+      const next = current.slice(0, start) + key + current.slice(Math.max(start, end));
+      const caret = start + key.length;
+      editRangeRef.current = { start: caret, end: caret };
+      return next;
+    });
   }, [calculate]);
 
   const onDragStart = (event: React.PointerEvent<HTMLDivElement>) => {
@@ -340,7 +387,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                 <div
                   aria-hidden="true"
                   className="flex min-h-10 max-w-full items-center justify-end overflow-x-auto whitespace-nowrap text-right text-[1.45rem] font-semibold text-slate-900"
-                  onClick={() => expressionInputRef.current?.focus()}
+                  onClick={onMathDisplayClick}
                 >
                   {mathExpression ? (
                     createElement('math', { display: 'block' }, renderMathNode(mathExpression))
@@ -360,6 +407,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                     const next = event.target.value;
                     if (/^[\d\s.+\-−×÷*/%^()√]*$/.test(next)) {
                       setExpression(next);
+                      editRangeRef.current = null;
                       setLastResult('');
                       setError('');
                     }
@@ -371,10 +419,13 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
                     }
                     if (event.key === 'Escape') onDisable();
                   }}
+                  onKeyUp={(event) => {
+                    editRangeRef.current = { start: event.currentTarget.selectionStart ?? 0, end: event.currentTarget.selectionEnd ?? 0 };
+                  }}
                   inputMode="decimal"
                   autoComplete="off"
                   spellCheck={false}
-                  className="absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right font-mono-tabular text-2xl font-black text-transparent caret-transparent outline-none selection:bg-transparent"
+                  className="pointer-events-none absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right font-mono-tabular text-2xl font-black text-transparent caret-transparent outline-none selection:bg-transparent"
                 />
               </div>
               <div className="mt-1 flex min-h-5 items-center justify-between gap-2">
