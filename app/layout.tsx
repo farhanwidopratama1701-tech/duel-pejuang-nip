@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Bricolage_Grotesque, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import PwaRegister from '@/components/PwaRegister';
+import AuthSessionRefreshManager from '@/components/AuthSessionRefreshManager';
 import MotionProvider from '@/components/MotionProvider';
 import RoomInvitationInbox from '@/components/RoomInvitationInbox';
 
@@ -92,6 +93,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
         />
         <PwaRegister />
+        <AuthSessionRefreshManager />
         <MotionProvider>
           {children}
           <RoomInvitationInbox />

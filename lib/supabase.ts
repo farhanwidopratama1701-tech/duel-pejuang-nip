@@ -18,6 +18,28 @@ export const supabase =
 
 export const isSupabaseConfigured = Boolean(supabaseUrl && supabaseKey);
 
+let inactivityRefreshPromise: Promise<void> | null = null;
+
+/** Refresh a persisted session when a returning user has been away from the app. */
+export function refreshAuthSessionAfterInactivity(): Promise<void> {
+  if (!supabase) return Promise.resolve();
+  if (inactivityRefreshPromise) return inactivityRefreshPromise;
+
+  inactivityRefreshPromise = (async () => {
+    const { data, error } = await supabase.auth.getSession();
+    if (error || !data.session) return;
+
+    const { error: refreshError } = await supabase.auth.refreshSession();
+    if (refreshError && /expired|invalid.*refresh|refresh.*token|session/i.test(refreshError.message)) {
+      await supabase.auth.signOut({ scope: 'local' }).catch(() => {});
+    }
+  })().finally(() => {
+    inactivityRefreshPromise = null;
+  });
+
+  return inactivityRefreshPromise;
+}
+
 /**
  * Verifies the active Supabase auth user, automatically refreshing an expired JWT
  * once before failing. Clears stale local sessions if refresh is no longer possible.

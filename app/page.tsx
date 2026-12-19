@@ -100,9 +100,11 @@ import TryoutRoomExamView from '@/components/tryout/TryoutRoomExamView';
 import TryoutRoomResult from '@/components/tryout/TryoutRoomResult';
 import AppShell from '@/components/shell/AppShell';
 import AppIntro from '@/components/AppIntro';
+import AppUpdateManager from '@/components/AppUpdateManager';
 import PhotoboothView from '@/components/photobooth/PhotoboothView';
 import PhotoboothWall from '@/components/photobooth/PhotoboothWall';
 import StudySpaceView from '@/components/StudySpaceView';
+import type { StudyResumeLocation } from '@/components/StudySpaceView';
 import StudyRoomLobby from '@/components/study/StudyRoomLobby';
 import {
   buildDuelReviewEntries,
@@ -111,6 +113,7 @@ import {
   recordReviewEntriesToHistory,
 } from '@/lib/studyReview';
 import { DEFAULT_PROFILE, INITIAL_GAME_STATE, gameReducer, type View } from '@/lib/gameState';
+import { clearUpdateResumeSnapshot, readUpdateResumeSnapshot } from '@/lib/appUpdate';
 import type { ArcadeCompletion } from '@/lib/arcadeGames';
 
 export default function Home() {
@@ -161,6 +164,9 @@ export default function Home() {
   const [invitedTryoutRoomCode, setInvitedTryoutRoomCode] = useState('');
   const [invitedBossRaidRoomCode, setInvitedBossRaidRoomCode] = useState('');
   const [studyDeepLink, setStudyDeepLink] = useState<{ module?: string; materi?: string } | null>(null);
+  const [studyResumeLocation, setStudyResumeLocation] = useState<StudyResumeLocation | null>(null);
+  const [resumeScrollY, setResumeScrollY] = useState<number | null>(null);
+  const resumeScrollHandledRef = useRef(false);
   const [activeTryoutAutosave, setActiveTryoutAutosave] = useState<TryoutAutosave | null>(null);
   const questionBankRef = useRef<Question[]>([]);
   const [questionBank, setQuestionBank] = useState<Question[]>([]);
@@ -810,6 +816,9 @@ export default function Home() {
       const viewParam = params.get('view')?.trim().toLowerCase();
       const moduleParam = params.get('module')?.trim().toLowerCase() || undefined;
       const materiParam = params.get('materi')?.trim().toLowerCase() || undefined;
+      if (roomParam) clearUpdateResumeSnapshot();
+      const updateResume = roomParam ? null : readUpdateResumeSnapshot();
+      if (updateResume) clearUpdateResumeSnapshot();
 
       if (roomParam) {
         window.history.replaceState({}, '', window.location.pathname);
@@ -836,6 +845,15 @@ export default function Home() {
           setJoinRoomError('Jenis undangan room tidak dikenal.');
           dispatch({ type: 'GOTO', view: 'lobby' });
         }
+      } else if (updateResume?.view === 'study') {
+        setStudyResumeLocation(updateResume.study ?? null);
+        setResumeScrollY(Number.isFinite(updateResume.scrollY) ? Math.max(0, updateResume.scrollY ?? 0) : null);
+        void ensureQuestionBank();
+        dispatch({ type: 'GOTO', view: 'study' });
+      } else if (updateResume?.view === 'tryout-menu') {
+        dispatch({ type: 'GOTO', view: 'tryout-menu' });
+      } else if (updateResume?.view === 'lobby' || updateResume?.view === 'leaderboard' || updateResume?.view === 'guide' || updateResume?.view === 'photobooth-wall') {
+        dispatch({ type: 'GOTO', view: updateResume.view });
       } else if (viewParam === 'study' || moduleParam || materiParam) {
         setStudyDeepLink({ module: moduleParam, materi: materiParam });
         void ensureQuestionBank();
@@ -856,6 +874,22 @@ export default function Home() {
       active = false;
     };
   }, [handleJoinRoom, ensureQuestionBank, showProfileNotice]);
+
+  useEffect(() => {
+    if (gameState.view !== 'study' || questionBank.length === 0 || resumeScrollY === null || resumeScrollHandledRef.current) return;
+    resumeScrollHandledRef.current = true;
+    const firstFrame = window.requestAnimationFrame(() => {
+      const main = document.querySelector('main');
+      if (main) main.scrollTop = resumeScrollY;
+      window.scrollTo({ top: resumeScrollY, behavior: 'instant' });
+      window.setTimeout(() => {
+        const currentMain = document.querySelector('main');
+        if (currentMain) currentMain.scrollTop = resumeScrollY;
+        window.scrollTo({ top: resumeScrollY, behavior: 'instant' });
+      }, 250);
+    });
+    return () => window.cancelAnimationFrame(firstFrame);
+  }, [gameState.view, questionBank.length, resumeScrollY]);
 
   useEffect(() => {
     const handleSyncError = (event: Event) => {
@@ -1998,14 +2032,16 @@ export default function Home() {
       return (
         <PageTransition key="study">
           <StudySpaceView
-            key={`${studyDeepLink?.module ?? 'dir'}-${studyDeepLink?.materi ?? ''}`}
+            key={`${studyDeepLink?.module ?? 'dir'}-${studyDeepLink?.materi ?? ''}-${studyResumeLocation?.kind ?? ''}-${studyResumeLocation?.moduleId ?? ''}-${studyResumeLocation?.scope?.slug ?? ''}-${studyResumeLocation?.collectionId ?? ''}`}
             questions={questionBank}
             initialModuleSlug={studyDeepLink?.module}
             initialMateriId={studyDeepLink?.materi}
+            initialResumeLocation={studyResumeLocation}
             selectedFormasi={profile.selectedFormasi}
             nickname={profile.nickname}
             onBack={() => {
               setStudyDeepLink(null);
+              setStudyResumeLocation(null);
               dispatch({ type: 'GOTO', view: 'menu' });
             }}
             onOpenRoom={() => dispatch({ type: 'GOTO', view: 'study-room' })}
@@ -2434,6 +2470,7 @@ export default function Home() {
         </div>
       )}
       {renderContent()}
+      <AppUpdateManager view={view} />
       {isProfileModalOpen && (
         <ProfileModal
           profile={profile}

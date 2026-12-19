@@ -83,6 +83,18 @@ import IritTechModules from './study/IritTechModules';
 import RichMathText from './RichMathText';
 import { playSound } from '@/lib/soundEffects';
 
+export interface StudyResumeLocation {
+  kind: 'directory' | 'source-models' | 'workspace' | 'module';
+  safe: boolean;
+  tab: StudyTab;
+  pilarFilter: 'ALL' | Kategori;
+  scope?: WorkspaceScope;
+  moduleId?: string;
+  collectionId?: string;
+}
+
+export const STUDY_RESUME_LOCATION_KEY = 'dpn_study_resume_location_v1';
+
 interface StudySpaceViewProps {
   questions: Question[];
   onBack: () => void;
@@ -90,12 +102,13 @@ interface StudySpaceViewProps {
   onPracticeInDuel: (questionIds: string[]) => void;
   initialModuleSlug?: string;
   initialMateriId?: string;
+  initialResumeLocation?: StudyResumeLocation | null;
   selectedFormasi?: Formasi;
   nickname?: string;
 }
 
 type StudyTab = 'materi' | 'bank' | 'rapor';
-type WorkspaceScope = {
+export type WorkspaceScope = {
   slug: string;
   title: string;
   pilar: 'ALL' | Kategori;
@@ -578,21 +591,35 @@ export default function StudySpaceView({
   onPracticeInDuel,
   initialModuleSlug,
   initialMateriId,
+  initialResumeLocation,
   selectedFormasi = 'umum',
   nickname = '',
 }: StudySpaceViewProps) {
-  const initialScope = resolveInitialScope(initialModuleSlug);
-  const initialMateri = initialMateriId
-    ? STUDY_MATERIALS.find((m) => m.id === initialMateriId)
+  const initialScope = initialResumeLocation?.kind === 'workspace'
+    ? initialResumeLocation.scope
+    : resolveInitialScope(initialModuleSlug);
+  const initialMateri = initialResumeLocation?.kind === 'module'
+    ? STUDY_MATERIALS.find((m) => m.id === initialResumeLocation.moduleId)
+    : initialMateriId
+      ? STUDY_MATERIALS.find((m) => m.id === initialMateriId)
     : undefined;
 
   const [activeTab, setActiveTab] = useState<StudyTab>(() =>
-    initialModuleSlug === 'all-bank' ? 'bank' : 'materi'
+    initialResumeLocation?.tab ?? (initialModuleSlug === 'all-bank' ? 'bank' : 'materi')
   );
-  const [pilarFilter, setPilarFilter] = useState<'ALL' | Kategori>(() => initialScope?.pilar ?? 'ALL');
+  const [pilarFilter, setPilarFilter] = useState<'ALL' | Kategori>(
+    () => initialResumeLocation?.pilarFilter ?? initialScope?.pilar ?? 'ALL'
+  );
   const [directoryQuery, setDirectoryQuery] = useState('');
   const [comingSoonCard, setComingSoonCard] = useState<StudyCatalogCard | null>(null);
   const [subView, setSubView] = useState<SubView>(() => {
+    if (initialResumeLocation?.kind === 'source-models' && initialResumeLocation.collectionId) {
+      return { kind: 'source-models', collectionId: initialResumeLocation.collectionId };
+    }
+    if (initialResumeLocation?.kind === 'directory') return { kind: 'directory' };
+    if (initialResumeLocation?.kind === 'workspace' && initialResumeLocation.scope) {
+      return { kind: 'workspace', scope: initialResumeLocation.scope };
+    }
     if (initialMateri) {
       const scopeByModule = initialMateri.moduleSlug
         ? resolveInitialScope(initialMateri.moduleSlug)
@@ -617,6 +644,31 @@ export default function StudySpaceView({
     }
     return { kind: 'directory' };
   });
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    let location: StudyResumeLocation;
+    if (subView.kind === 'workspace') {
+      location = { kind: 'workspace', safe: true, tab: activeTab, pilarFilter, scope: subView.scope };
+    } else if (subView.kind === 'module') {
+      location = { kind: 'module', safe: true, tab: activeTab, pilarFilter, moduleId: subView.mod.id };
+    } else if (subView.kind === 'source-models') {
+      location = { kind: 'source-models', safe: true, tab: activeTab, pilarFilter, collectionId: subView.collectionId };
+    } else if (subView.kind === 'practice' || subView.kind === 'review') {
+      location = subView.mod
+        ? { kind: 'module', safe: false, tab: activeTab, pilarFilter, moduleId: subView.mod.id }
+        : subView.scope
+          ? { kind: 'workspace', safe: false, tab: activeTab, pilarFilter, scope: subView.scope }
+          : { kind: 'directory', safe: false, tab: activeTab, pilarFilter };
+    } else {
+      location = { kind: 'directory', safe: true, tab: activeTab, pilarFilter };
+    }
+    try {
+      window.sessionStorage.setItem(STUDY_RESUME_LOCATION_KEY, JSON.stringify(location));
+    } catch {
+      // Resume location is a convenience; keep the study screen usable if storage is unavailable.
+    }
+  }, [subView, activeTab, pilarFilter]);
   const [practiceNonce, setPracticeNonce] = useState(0);
   const [catalogManifest, setCatalogManifest] = useState<StudyCatalogManifest | null>(null);
   const [manifestLoading, setManifestLoading] = useState(true);
