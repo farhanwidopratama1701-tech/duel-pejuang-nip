@@ -171,6 +171,7 @@ export default function StudyRoomLobby({
   const [lookupEmpty, setLookupEmpty] = useState(false);
   const [sendingRequest, setSendingRequest] = useState(false);
   const [busyRequestId, setBusyRequestId] = useState('');
+  const [roomRealtimeStatus, setRoomRealtimeStatus] = useState<'connecting' | 'connected' | 'error'>('connecting');
 
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
@@ -689,6 +690,42 @@ export default function StudyRoomLobby({
 
   const attachRoomEvents = (channel: RealtimeChannel, uid: string) => {
     channel
+      .on('presence', { event: 'sync' }, () => {
+        const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
+        const onlineParticipants = Object.values(presence).flatMap((metas) => metas.map((meta) => ({
+          userId: typeof meta.userId === 'string' ? meta.userId : '',
+          nickname: typeof meta.nickname === 'string' ? meta.nickname : 'Pejuang',
+          isHost: typeof meta.isHost === 'boolean' ? meta.isHost : meta.userId === hostIdRef.current,
+          isReady: Boolean(meta.isReady),
+        }))).filter((participant) => participant.userId);
+        if (onlineParticipants.length) {
+          participantsRef.current = onlineParticipants;
+          setParticipants(onlineParticipants);
+        }
+      })
+      .on('presence', { event: 'join' }, () => {
+        window.setTimeout(() => {
+          const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
+          const onlineParticipants = Object.values(presence).flatMap((metas) => metas.map((meta) => ({
+            userId: typeof meta.userId === 'string' ? meta.userId : '',
+            nickname: typeof meta.nickname === 'string' ? meta.nickname : 'Pejuang',
+            isHost: typeof meta.isHost === 'boolean' ? meta.isHost : meta.userId === hostIdRef.current,
+            isReady: Boolean(meta.isReady),
+          }))).filter((participant) => participant.userId);
+          if (onlineParticipants.length) {
+            participantsRef.current = onlineParticipants;
+            setParticipants(onlineParticipants);
+          }
+        }, 0);
+      })
+      .on('presence', { event: 'leave' }, () => {
+        window.setTimeout(() => {
+          const presence = channel.presenceState() as Record<string, Array<Record<string, unknown>>>;
+          const onlineIds = new Set(Object.values(presence).flatMap((metas) => metas.map((meta) => meta.userId).filter((id): id is string => typeof id === 'string')));
+          participantsRef.current = participantsRef.current.filter((participant) => onlineIds.has(participant.userId));
+          setParticipants(participantsRef.current);
+        }, 0);
+      })
       .on('broadcast', { event: 'room_state' }, ({ payload }) => {
         const state = payload as {
           hostId: string;
@@ -703,6 +740,7 @@ export default function StudyRoomLobby({
         setIsCoHost(amHost);
         participantsRef.current = state.participants;
         setParticipants(state.participants);
+        setRoomRealtimeStatus('connected');
         setCurrentIndex(state.currentIndex ?? 0);
         setRevealed(Boolean(state.revealed));
         if (state.topicFilter) setTopicFilter(state.topicFilter);
@@ -768,22 +806,20 @@ export default function StudyRoomLobby({
       .on('broadcast', { event: 'participant_join' }, ({ payload }) => {
         const participant = payload as Participant;
         const alreadyIn = participantsRef.current.some((p) => p.userId === participant.userId);
-        setParticipants((prev) => {
-          const next = prev.some((p) => p.userId === participant.userId)
-            ? prev.map((p) => (p.userId === participant.userId ? { ...p, ...participant } : p))
-            : [...prev, participant];
-          participantsRef.current = next;
-          if (participant.userId !== uid && uid === hostIdRef.current) {
-            send('room_state', {
-              hostId: hostIdRef.current,
-              participants: next,
-              currentIndex,
-              revealed,
-              topicFilter,
-            });
-          }
-          return next;
-        });
+        const nextParticipants = alreadyIn
+          ? participantsRef.current.map((p) => (p.userId === participant.userId ? { ...p, ...participant } : p))
+          : [...participantsRef.current, participant];
+        participantsRef.current = nextParticipants;
+        setParticipants(nextParticipants);
+        if (participant.userId !== uid && uid === hostIdRef.current) {
+          send('room_state', {
+            hostId: hostIdRef.current,
+            participants: nextParticipants,
+            currentIndex,
+            revealed,
+            topicFilter,
+          });
+        }
         if (!alreadyIn && participant.userId !== uid) {
           setChat((prev) =>
             [
@@ -806,6 +842,18 @@ export default function StudyRoomLobby({
           if (isSharingRef.current && localScreenRef.current) {
             ensureScreenPeer(participant.userId, true);
           }
+        }
+      })
+      .on('broadcast', { event: 'room_sync_request' }, ({ payload }) => {
+        const request = payload as { userId?: string };
+        if (uid === hostIdRef.current && request.userId) {
+          send('room_state', {
+            hostId: hostIdRef.current,
+            participants: participantsRef.current,
+            currentIndex,
+            revealed,
+            topicFilter,
+          });
         }
       })
       .on('broadcast', { event: 'participant_leave' }, ({ payload }) => {
@@ -1033,6 +1081,7 @@ export default function StudyRoomLobby({
     };
     hostIdRef.current = uid;
     setRoomCode(code);
+    setRoomRealtimeStatus('connecting');
     setIsHost(true);
     setIsCoHost(true);
     setParticipants([me]);
@@ -1047,12 +1096,19 @@ export default function StudyRoomLobby({
     attachRoomEvents(channel, uid);
     channel.subscribe((status) => {
       if (status === 'SUBSCRIBED') {
+        setRoomRealtimeStatus('connected');
+        void channel.track(me).catch(() => setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.'));
         send('room_state', {
           hostId: uid,
           participants: [me],
           currentIndex: 0,
           revealed: false,
         });
+      } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+        setRoomRealtimeStatus('error');
+        setError(`Koneksi realtime room terputus (${status}). Periksa koneksi internet lalu coba masuk lagi.`);
+      } else {
+        setRoomRealtimeStatus('connecting');
       }
     });
 
@@ -1086,6 +1142,7 @@ export default function StudyRoomLobby({
         isReady: false,
       };
       setRoomCode(code);
+      setRoomRealtimeStatus('connecting');
       setIsHost(false);
       setIsCoHost(false);
       setMyReady(false);
@@ -1093,13 +1150,22 @@ export default function StudyRoomLobby({
       setMode('waiting');
       joinPartyAsMember(code, nickname || 'Pejuang', uid);
 
-      const channel = supabase.channel(`study-room-${code}`);
+      const channel = supabase.channel(`study-room-${code}`, {
+        config: { presence: { key: uid } },
+      });
       channelRef.current = channel;
       attachRoomEvents(channel, uid);
       channel.subscribe((status) => {
         if (status === 'SUBSCRIBED') {
+          setRoomRealtimeStatus('connected');
+          void channel.track(me).catch(() => setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.'));
           send('participant_join', me);
           send('room_sync_request', { userId: uid });
+        } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
+          setRoomRealtimeStatus('error');
+          setError(`Gagal tersambung ke room (${status}). Periksa kode room dan koneksi internet, lalu coba lagi.`);
+        } else {
+          setRoomRealtimeStatus('connecting');
         }
       });
     },
@@ -1894,6 +1960,11 @@ export default function StudyRoomLobby({
               {participants.length}/{maxParticipants} peserta · Soal {currentIndex + 1}/
               {playableQuestions.length}
             </p>
+            {roomRealtimeStatus !== 'connected' && (
+              <p role="status" className={`text-[10px] font-semibold ${roomRealtimeStatus === 'error' ? 'text-danger' : 'text-amber-700'}`}>
+                {roomRealtimeStatus === 'error' ? 'Koneksi room bermasalah' : 'Menghubungkan peserta…'}
+              </p>
+            )}
           </div>
         </div>
 
