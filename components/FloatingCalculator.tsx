@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createElement, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Calculator as CalculatorIcon,
   Delete,
@@ -12,7 +12,14 @@ import {
   MousePointer2,
   X,
 } from 'lucide-react';
-import { calculatePercentage, evaluateCalculatorExpression, formatCalculatorNumber, type PercentageMode } from '@/lib/calculator';
+import {
+  calculatePercentage,
+  evaluateCalculatorExpression,
+  formatCalculatorNumber,
+  parseCalculatorExpression,
+  type CalculatorExpressionNode,
+  type PercentageMode,
+} from '@/lib/calculator';
 
 type SizePreset = 'small' | 'medium' | 'large' | 'custom';
 
@@ -68,6 +75,26 @@ function clamp(value: number, min: number, max: number) {
   return Math.max(min, Math.min(max, value));
 }
 
+function renderMathNode(node: CalculatorExpressionNode): React.ReactNode {
+  if (node.kind === 'number') return createElement('mn', null, node.value.replace('.', ','));
+  if (node.kind === 'group') return createElement('mrow', null, createElement('mo', null, '('), renderMathNode(node.value), createElement('mo', null, ')'));
+  if (node.kind === 'percent') return createElement('mrow', null, renderMathNode(node.value), createElement('mo', null, '%'));
+  if (node.kind === 'unary') {
+    if (node.operator === '√') return createElement('msqrt', null, createElement('mrow', null, renderMathNode(node.value)));
+    if (node.operator === '+') return createElement('mrow', null, createElement('mo', null, '+'), renderMathNode(node.value));
+    return createElement('mrow', null, createElement('mo', null, '−'), renderMathNode(node.value));
+  }
+
+  if (node.operator === '/') {
+    return createElement('mfrac', null, createElement('mrow', null, renderMathNode(node.left)), createElement('mrow', null, renderMathNode(node.right)));
+  }
+  if (node.operator === '^') {
+    return createElement('msup', null, createElement('mrow', null, renderMathNode(node.left)), createElement('mrow', null, renderMathNode(node.right)));
+  }
+  const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : '+';
+  return createElement('mrow', null, renderMathNode(node.left), createElement('mo', null, symbol), renderMathNode(node.right));
+}
+
 export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
   const panelRef = useRef<HTMLElement>(null);
   const dragStartRef = useRef<{ pointer: Point; origin: Point } | null>(null);
@@ -87,6 +114,7 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
   const [percentA, setPercentA] = useState('');
   const [percentB, setPercentB] = useState('');
   const [position, setPosition] = useState<Point | null>(null);
+  const expressionInputRef = useRef<HTMLInputElement>(null);
 
   const preview = useMemo(() => {
     if (!expression.trim()) return '';
@@ -94,6 +122,14 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
       return formatCalculatorNumber(evaluateCalculatorExpression(expression));
     } catch {
       return '';
+    }
+  }, [expression]);
+  const mathExpression = useMemo(() => {
+    if (!expression.trim()) return null;
+    try {
+      return parseCalculatorExpression(expression);
+    } catch {
+      return null;
     }
   }, [expression]);
 
@@ -299,29 +335,48 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
           </button>
         ) : (
           <div className={`min-h-0 flex-1 overflow-y-auto ${minimized ? 'hidden' : 'flex max-h-[min(76dvh,760px)] flex-col gap-3 p-3'} ${clickThrough ? 'pointer-events-none' : 'pointer-events-auto'}`}>
-            <div className="rounded-2xl border border-amber-200 bg-white/75 p-3 shadow-inner shadow-amber-900/5 pointer-events-auto">
-              <input
-                aria-label="Ekspresi kalkulator"
-                value={expression}
-                onChange={(event) => {
-                  const next = event.target.value;
-                  if (/^[\d\s.+\-−×÷*/%^()√]*$/.test(next)) {
-                    setExpression(next);
-                    setLastResult('');
-                    setError('');
-                  }
-                }}
-                onKeyDown={(event) => {
-                  if (event.key === 'Enter') {
-                    event.preventDefault();
-                    calculate();
-                  }
-                  if (event.key === 'Escape') onDisable();
-                }}
-                inputMode="decimal"
-                placeholder="0"
-                className="w-full bg-transparent text-right font-mono-tabular text-2xl font-black text-slate-900 outline-none placeholder:text-slate-400"
-              />
+            <div className="relative rounded-2xl border border-amber-200 bg-white/75 p-3 shadow-inner shadow-amber-900/5 transition-shadow focus-within:ring-2 focus-within:ring-amber-700 pointer-events-auto">
+              <div className="relative min-h-10">
+                <div
+                  aria-hidden="true"
+                  className="flex min-h-10 max-w-full items-center justify-end overflow-x-auto whitespace-nowrap text-right text-[1.45rem] font-semibold text-slate-900"
+                  onClick={() => expressionInputRef.current?.focus()}
+                >
+                  {mathExpression ? (
+                    createElement('math', { display: 'block' }, renderMathNode(mathExpression))
+                  ) : expression.trim() ? (
+                    createElement('math', { display: 'block' }, createElement('mtext', null, expression))
+                  ) : (
+                    createElement('math', { display: 'block' }, createElement('mn', null, '0'))
+                  )}
+                  {expression && createElement('mspace', { width: '0.14em' })}
+                  <span className="ml-0.5 inline-block h-6 w-px shrink-0 animate-pulse bg-amber-700" />
+                </div>
+                <input
+                  ref={expressionInputRef}
+                  aria-label="Ekspresi kalkulator"
+                  value={expression}
+                  onChange={(event) => {
+                    const next = event.target.value;
+                    if (/^[\d\s.+\-−×÷*/%^()√]*$/.test(next)) {
+                      setExpression(next);
+                      setLastResult('');
+                      setError('');
+                    }
+                  }}
+                  onKeyDown={(event) => {
+                    if (event.key === 'Enter') {
+                      event.preventDefault();
+                      calculate();
+                    }
+                    if (event.key === 'Escape') onDisable();
+                  }}
+                  inputMode="decimal"
+                  autoComplete="off"
+                  spellCheck={false}
+                  className="absolute inset-0 z-10 h-full w-full cursor-text rounded-lg bg-transparent px-1 text-right font-mono-tabular text-2xl font-black text-transparent caret-transparent outline-none selection:bg-transparent"
+                />
+              </div>
               <div className="mt-1 flex min-h-5 items-center justify-between gap-2">
                 {error ? (
                   <span role="alert" className="truncate text-[11px] font-bold text-rose-700">{error}</span>

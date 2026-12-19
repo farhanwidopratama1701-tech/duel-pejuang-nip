@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calculatePercentage, evaluateCalculatorExpression, formatCalculatorNumber } from '@/lib/calculator';
+import { calculatePercentage, evaluateCalculatorExpression, formatCalculatorNumber, parseCalculatorExpression } from '@/lib/calculator';
 
 describe('floating calculator arithmetic', () => {
   it('evaluates precedence, brackets, division, and powers', () => {
@@ -22,6 +22,17 @@ describe('floating calculator arithmetic', () => {
 
   it('formats results with Indonesian separators', () => {
     expect(formatCalculatorNumber(1234.5)).toBe('1.234,5');
+  });
+
+  it('preserves fraction, exponent, and square-root structure for math display', () => {
+    expect(parseCalculatorExpression('(1 + 2) / (3 + 4)')).toMatchObject({
+      kind: 'binary', operator: '/',
+      left: { kind: 'group' }, right: { kind: 'group' },
+    });
+    expect(parseCalculatorExpression('2^5')).toMatchObject({ kind: 'binary', operator: '^' });
+    expect(parseCalculatorExpression('√(2^5)')).toMatchObject({
+      kind: 'unary', operator: '√', value: { kind: 'group', value: { kind: 'binary', operator: '^' } },
+    });
   });
 
   it('calculates percent-of, ratio, and increase/decrease', () => {
