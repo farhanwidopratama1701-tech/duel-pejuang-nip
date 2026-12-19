@@ -12,6 +12,7 @@ import OfflineStatusBar from './OfflineStatusBar';
 import PartyBar from './PartyBar';
 import AmbientArenaBackdrop from '../AmbientArenaBackdrop';
 import FloatingCalculator from '../FloatingCalculator';
+import FloatingMusicPlayer from './FloatingMusicPlayer';
 
 type View =
   | 'menu' | 'study' | 'lobby' | 'waiting' | 'arena' | 'result' | 'guide' | 'leaderboard'
@@ -82,6 +83,7 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
         </main>
         <BottomNav currentView={currentView} onNavigate={onNavigate} />
       </div>
+      <FloatingMusicPlayer fullscreen={isFullscreen} />
       {supportsCalculator && (
         calculatorEnabled ? (
           <FloatingCalculator fullscreen={isFullscreen} onDisable={() => setCalculatorEnabled(false)} />
