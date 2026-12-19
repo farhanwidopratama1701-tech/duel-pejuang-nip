@@ -4,6 +4,10 @@ import { calculatePercentage, evaluateCalculatorExpression, formatCalculatorNumb
 describe('floating calculator arithmetic', () => {
   it('evaluates precedence, brackets, division, and powers', () => {
     expect(evaluateCalculatorExpression('(18 + 6) ÷ 3 × 2')).toBe(16);
+    expect(evaluateCalculatorExpression('8÷2')).toBe(4);
+    expect(evaluateCalculatorExpression('8/2')).toBe(4);
+    expect(parseCalculatorExpression('8÷2')).toMatchObject({ kind: 'binary', operator: '÷' });
+    expect(parseCalculatorExpression('8/2')).toMatchObject({ kind: 'binary', operator: '/' });
     expect(evaluateCalculatorExpression('2^3^2')).toBe(512);
     expect(evaluateCalculatorExpression('-2^2')).toBe(-4);
   });

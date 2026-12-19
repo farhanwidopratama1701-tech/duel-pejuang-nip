@@ -1,15 +1,15 @@
-const TOKEN_PATTERN = /(?:\d+(?:\.\d*)?|\.\d+)|[()+\-*/%^√]/g;
+const TOKEN_PATTERN = /(?:\d+(?:\.\d*)?|\.\d+)|[()+\-*/÷%^√]/g;
 
 export type CalculatorExpressionNode =
   | { kind: 'number'; value: string; start: number; end: number }
   | { kind: 'group'; value: CalculatorExpressionNode; start: number; end: number }
   | { kind: 'unary'; operator: '+' | '-' | '√'; value: CalculatorExpressionNode; start: number; end: number }
   | { kind: 'percent'; value: CalculatorExpressionNode; start: number; end: number }
-  | { kind: 'binary'; operator: '+' | '-' | '*' | '/' | '^'; left: CalculatorExpressionNode; right: CalculatorExpressionNode; start: number; end: number };
+  | { kind: 'binary'; operator: '+' | '-' | '*' | '/' | '÷' | '^'; left: CalculatorExpressionNode; right: CalculatorExpressionNode; start: number; end: number };
 
 /** Parse arithmetic into a safe expression tree, shared by evaluation and MathML rendering. */
 export function parseCalculatorExpression(expression: string): CalculatorExpressionNode {
-  const normalized = expression.replace(/[×x]/gi, '*').replace(/÷/g, '/').replace(/−/g, '-');
+  const normalized = expression.replace(/[×x]/gi, '*').replace(/−/g, '-');
   const tokens = normalized.match(TOKEN_PATTERN) ?? [];
   const tokenPositions = [...normalized.matchAll(TOKEN_PATTERN)].map((match) => ({ start: match.index ?? 0, end: (match.index ?? 0) + match[0].length }));
   const compact = normalized.replace(/\s/g, '');
@@ -77,10 +77,10 @@ export function parseCalculatorExpression(expression: string): CalculatorExpress
 
   const parseMultiplyDivide = (): CalculatorExpressionNode => {
     let value = parseUnary();
-    while (peek() === '*' || peek() === '/') {
+    while (peek() === '*' || peek() === '/' || peek() === '÷') {
       const operator = take();
       const right = parseUnary();
-      value = { kind: 'binary', operator: operator.token as '*' | '/', left: value, right, start: value.start, end: right.end };
+      value = { kind: 'binary', operator: operator.token as '*' | '/' | '÷', left: value, right, start: value.start, end: right.end };
     }
     return value;
   };
@@ -113,11 +113,11 @@ function evaluateNode(node: CalculatorExpressionNode): number {
 
   const left = evaluateNode(node.left);
   const right = evaluateNode(node.right);
-  if (node.operator === '/' && right === 0) throw new Error('Tidak bisa membagi dengan nol');
+  if ((node.operator === '/' || node.operator === '÷') && right === 0) throw new Error('Tidak bisa membagi dengan nol');
   if (node.operator === '+') return left + right;
   if (node.operator === '-') return left - right;
   if (node.operator === '*') return left * right;
-  if (node.operator === '/') return left / right;
+  if (node.operator === '/' || node.operator === '÷') return left / right;
   return left ** right;
 }
 

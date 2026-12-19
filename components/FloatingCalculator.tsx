@@ -38,6 +38,7 @@ const KEYS = [
   { label: '8', value: '8', kind: 'number' },
   { label: '9', value: '9', kind: 'number' },
   { label: '÷', value: '÷', kind: 'operator' },
+  { label: 'a/b', value: 'fraction', kind: 'utility' },
   { label: '4', value: '4', kind: 'number' },
   { label: '5', value: '5', kind: 'number' },
   { label: '6', value: '6', kind: 'number' },
@@ -77,28 +78,40 @@ function clamp(value: number, min: number, max: number) {
 }
 
 function renderMathNode(node: CalculatorExpressionNode): React.ReactNode {
-  const selectable = (tag: string, children: React.ReactNode, start = node.start, end = node.end) => createElement(tag, {
+  const selectable = (children: React.ReactNode, start = node.start, end = node.end, className = '', kind = '') => createElement('span', {
     'data-expression-start': start,
     'data-expression-end': end,
-    style: { cursor: 'text' },
+    ...(kind ? { 'data-expression-kind': kind } : {}),
+    className: `cursor-text ${className}`,
   }, children);
-  if (node.kind === 'number') return selectable('mn', node.value.replace('.', ','));
-  if (node.kind === 'group') return selectable('mrow', [createElement('mo', { key: 'open' }, '('), renderMathNode(node.value), createElement('mo', { key: 'close' }, ')')]);
-  if (node.kind === 'percent') return selectable('mrow', [renderMathNode(node.value), createElement('mo', { key: 'percent' }, '%')]);
+  if (node.kind === 'number') return selectable(node.value.replace('.', ','));
+  if (node.kind === 'group') return selectable([createElement('span', { key: 'open' }, '('), renderMathNode(node.value), createElement('span', { key: 'close' }, ')')]);
+  if (node.kind === 'percent') return selectable([renderMathNode(node.value), createElement('span', { key: 'percent' }, '%')]);
   if (node.kind === 'unary') {
-    if (node.operator === '√') return selectable('msqrt', createElement('mrow', null, renderMathNode(node.value)));
-    if (node.operator === '+') return selectable('mrow', [createElement('mo', { key: 'sign' }, '+'), renderMathNode(node.value)]);
-    return selectable('mrow', [createElement('mo', { key: 'sign' }, '−'), renderMathNode(node.value)]);
+    if (node.operator === '√') {
+      return selectable([
+        createElement('span', { key: 'root', className: 'self-end text-[1.15em] leading-none' }, '√'),
+        createElement('span', { key: 'radicand', className: 'border-t border-current px-0.5 pt-px' }, renderMathNode(node.value)),
+      ], node.start, node.end, 'inline-flex items-center align-middle', 'sqrt');
+    }
+    if (node.operator === '+') return selectable([createElement('span', { key: 'sign' }, '+'), renderMathNode(node.value)]);
+    return selectable([createElement('span', { key: 'sign' }, '−'), renderMathNode(node.value)]);
   }
 
   if (node.operator === '/') {
-    return selectable('mfrac', [createElement('mrow', { key: 'numerator' }, renderMathNode(node.left)), createElement('mrow', { key: 'denominator' }, renderMathNode(node.right))]);
+    return selectable([
+      createElement('span', { key: 'numerator', className: 'border-b border-current px-1 pb-px leading-tight' }, renderMathNode(node.left)),
+      createElement('span', { key: 'denominator', className: 'px-1 pt-px leading-tight' }, renderMathNode(node.right)),
+    ], node.start, node.end, 'mx-0.5 inline-flex flex-col items-stretch text-center align-middle text-[0.72em]', 'fraction');
   }
   if (node.operator === '^') {
-    return selectable('msup', [createElement('mrow', { key: 'base' }, renderMathNode(node.left)), createElement('mrow', { key: 'exponent' }, renderMathNode(node.right))]);
+    return selectable([
+      renderMathNode(node.left),
+      createElement('sup', { key: 'exponent', className: 'relative -top-[0.12em] ml-px self-start text-[0.62em] leading-none' }, renderMathNode(node.right)),
+    ], node.start, node.end, 'inline-flex items-start align-top', 'power');
   }
-  const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : '+';
-  return selectable('mrow', [renderMathNode(node.left), createElement('mo', { key: 'operator' }, symbol), renderMathNode(node.right)]);
+  const symbol = node.operator === '*' ? '×' : node.operator === '-' ? '−' : node.operator === '÷' ? '÷' : '+';
+  return selectable([renderMathNode(node.left), createElement('span', { key: 'operator', className: 'mx-1' }, symbol), renderMathNode(node.right)]);
 }
 
 export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
@@ -230,6 +243,21 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
     }
     if (key === 'equals') {
       calculate();
+      return;
+    }
+    if (key === 'fraction') {
+      setExpression((current) => {
+        const input = expressionInputRef.current;
+        const range = editRangeRef.current;
+        const start = range?.start ?? input?.selectionStart ?? current.length;
+        const end = range?.end ?? input?.selectionEnd ?? start;
+        const selected = current.slice(start, end);
+        const fraction = `${selected || '1'}/1`;
+        const next = current.slice(0, start) + fraction + current.slice(end);
+        const numeratorEnd = start + (selected || '1').length;
+        editRangeRef.current = { start, end: numeratorEnd };
+        return next;
+      });
       return;
     }
     if (key === 'sign') {
@@ -386,17 +414,16 @@ export default function FloatingCalculator({ onDisable, fullscreen = false }: Fl
               <div className="relative min-h-10">
                 <div
                   aria-hidden="true"
-                  className="flex min-h-10 max-w-full items-center justify-end overflow-x-auto whitespace-nowrap text-right text-[1.45rem] font-semibold text-slate-900"
+                  className="flex min-h-10 max-w-full items-center justify-end overflow-x-auto whitespace-nowrap text-right text-[1.1rem] font-semibold text-slate-900"
                   onClick={onMathDisplayClick}
                 >
                   {mathExpression ? (
-                    createElement('math', { display: 'block' }, renderMathNode(mathExpression))
+                    renderMathNode(mathExpression)
                   ) : expression.trim() ? (
-                    createElement('math', { display: 'block' }, createElement('mtext', null, expression))
+                    createElement('span', null, expression)
                   ) : (
-                    createElement('math', { display: 'block' }, createElement('mn', null, '0'))
+                    createElement('span', null, '0')
                   )}
-                  {expression && createElement('mspace', { width: '0.14em' })}
                   <span className="ml-0.5 inline-block h-6 w-px shrink-0 animate-pulse bg-amber-700" />
                 </div>
                 <input

@@ -178,6 +178,7 @@ export default function StudyRoomLobby({
   const localScreenRef = useRef<MediaStream | null>(null);
   const screenVideoRef = useRef<HTMLVideoElement | null>(null);
   const peerConnectionsRef = useRef<Map<string, RTCPeerConnection>>(new Map());
+  const pendingVoiceIceRef = useRef<Map<string, RTCIceCandidateInit[]>>(new Map());
   const screenPeersRef = useRef<Map<string, RTCPeerConnection>>(new Map());
   const audioElementsRef = useRef<Map<string, HTMLAudioElement>>(new Map());
   const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
@@ -336,6 +337,7 @@ export default function StudyRoomLobby({
     localScreenRef.current = null;
     peerConnectionsRef.current.forEach((pc) => pc.close());
     peerConnectionsRef.current.clear();
+    pendingVoiceIceRef.current.clear();
     screenPeersRef.current.forEach((pc) => pc.close());
     screenPeersRef.current.clear();
     audioElementsRef.current.forEach((audio) => audio.remove());
@@ -420,6 +422,18 @@ export default function StudyRoomLobby({
   const send = (event: string, payload: unknown) =>
     channelRef.current?.send({ type: 'broadcast', event, payload });
 
+  const flushVoiceIce = async (peerUserId: string, pc: RTCPeerConnection) => {
+    const pending = pendingVoiceIceRef.current.get(peerUserId) ?? [];
+    pendingVoiceIceRef.current.delete(peerUserId);
+    for (const candidate of pending) {
+      try {
+        await pc.addIceCandidate(candidate);
+      } catch {
+        // Ignore stale ICE candidates from a connection that was replaced.
+      }
+    }
+  };
+
   // =========================================================
   // VOICE WEBRTC (Supports RECEIVE-ONLY listeners without mic!)
   // =========================================================
@@ -487,8 +501,12 @@ export default function StudyRoomLobby({
       send('voice_left', { userId: userIdRef.current });
       return;
     }
+    if (!window.isSecureContext) {
+      setError('Mikrofon hanya bisa dibuka lewat koneksi aman HTTPS. Buka ulang aplikasi dari alamat https://duel-pejuang-nip.vercel.app.');
+      return;
+    }
     if (!navigator.mediaDevices?.getUserMedia) {
-      setError('Browser tidak mendukung microphone room.');
+      setError('Browser ini tidak menyediakan akses mikrofon. Coba buka aplikasi di Chrome atau Edge versi terbaru.');
       return;
     }
     setMicLoading(true);
@@ -879,7 +897,8 @@ export default function StudyRoomLobby({
         if (offer.targetUserId !== uid) return;
         const pc = ensureVoicePeer(offer.fromUserId, false);
         if (!pc) return;
-        void pc.setRemoteDescription(offer.offer).then(() => {
+        void pc.setRemoteDescription(offer.offer).then(async () => {
+          await flushVoiceIce(offer.fromUserId, pc);
           void pc.createAnswer().then((answer) => {
             void pc.setLocalDescription(answer).then(() => {
               send('voice_answer', {
@@ -899,7 +918,7 @@ export default function StudyRoomLobby({
         };
         if (answer.targetUserId !== uid) return;
         const pc = peerConnectionsRef.current.get(answer.fromUserId);
-        if (pc) void pc.setRemoteDescription(answer.answer);
+        if (pc) void pc.setRemoteDescription(answer.answer).then(() => flushVoiceIce(answer.fromUserId, pc));
       })
       .on('broadcast', { event: 'voice_ice' }, ({ payload }) => {
         const ice = payload as {
@@ -909,7 +928,13 @@ export default function StudyRoomLobby({
         };
         if (ice.targetUserId !== uid) return;
         const pc = peerConnectionsRef.current.get(ice.fromUserId);
-        if (pc) void pc.addIceCandidate(ice.candidate);
+        if (pc?.remoteDescription) {
+          void pc.addIceCandidate(ice.candidate).catch(() => undefined);
+        } else {
+          const pending = pendingVoiceIceRef.current.get(ice.fromUserId) ?? [];
+          pending.push(ice.candidate);
+          pendingVoiceIceRef.current.set(ice.fromUserId, pending);
+        }
       })
       .on('broadcast', { event: 'voice_left' }, ({ payload }) => {
         const peer = payload as { userId: string };
@@ -917,6 +942,7 @@ export default function StudyRoomLobby({
         const pc = peerConnectionsRef.current.get(peer.userId);
         pc?.close();
         peerConnectionsRef.current.delete(peer.userId);
+        pendingVoiceIceRef.current.delete(peer.userId);
         audioElementsRef.current.get(peer.userId)?.remove();
         audioElementsRef.current.delete(peer.userId);
       })
