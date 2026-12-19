@@ -51,8 +51,14 @@ interface YTPlayerInstance {
   setVolume: (volume: number) => void;
   mute: () => void;
   unMute: () => void;
-  loadVideoById: (videoId: string) => void;
-  cueVideoById: (videoId: string) => void;
+  loadVideoById: (
+    videoIdOrOpts: string | { videoId: string; startSeconds?: number }
+  ) => void;
+  cueVideoById: (
+    videoIdOrOpts: string | { videoId: string; startSeconds?: number }
+  ) => void;
+  getCurrentTime?: () => number;
+  seekTo?: (seconds: number, allowSeekAhead?: boolean) => void;
   destroy: () => void;
   getPlayerState?: () => number;
 }
@@ -218,10 +224,11 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
 
   const iframeHostRef = useRef<HTMLDivElement | null>(null);
   const playerRef = useRef<YTPlayerInstance | null>(null);
-  const pendingVideoRef = useRef<{ videoId: string; autoplay: boolean } | null>(null);
+  const pendingVideoRef = useRef<{ videoId: string; autoplay: boolean; startSeconds?: number } | null>(null);
   const playerReadyRef = useRef(false);
   const currentTrackRef = useRef<SavedTrack | null>(null);
   const isPlayingRef = useRef(false);
+  const isListenerModeRef = useRef(false);
 
   useEffect(() => {
     playerReadyRef.current = playerReady;
@@ -264,7 +271,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     return () => window.removeEventListener('dpn-toggle-yt-music', onToggle);
   }, []);
 
-  // Listen for music shared over Sound Public (no mic required!)
+  // Listen for music shared over Sound Public (no mic required!) — syncs live timestamp!
   useEffect(() => {
     return subscribePublicMusic((payload) => {
       const track: SavedTrack = {
@@ -274,8 +281,16 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
         thumbnail: payload.thumbnail,
         url: `https://www.youtube.com/watch?v=${payload.videoId}`,
       };
+      const elapsed =
+        payload.updatedAt && payload.isPlaying
+          ? Math.max(0, (Date.now() - payload.updatedAt) / 1000)
+          : 0;
+      const targetSeconds = Math.max(0, (payload.currentTime ?? 0) + elapsed);
+
+      isListenerModeRef.current = true;
       setErrorMsg('');
       setSharedByLabel(`Dari ${payload.senderName} (Sound Public)`);
+      const sameVideo = currentTrackRef.current?.videoId === track.videoId;
       setCurrentTrack(track);
       setRecentTracks((prev) => {
         const filtered = prev.filter((item) => item.videoId !== track.videoId);
@@ -283,22 +298,32 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
       });
       const p = playerRef.current;
       if (p && playerReadyRef.current) {
-        if (payload.isPlaying) {
-          p.loadVideoById(track.videoId);
-        } else {
+        if (!payload.isPlaying) {
           p.pauseVideo();
+        } else if (sameVideo) {
+          const cur = p.getCurrentTime?.() ?? 0;
+          if (Math.abs(cur - targetSeconds) > 3.5) {
+            p.seekTo?.(targetSeconds, true);
+          }
+          p.playVideo();
+        } else {
+          p.loadVideoById({ videoId: track.videoId, startSeconds: Math.floor(targetSeconds) });
         }
       } else {
-        pendingVideoRef.current = { videoId: track.videoId, autoplay: payload.isPlaying };
+        pendingVideoRef.current = {
+          videoId: track.videoId,
+          autoplay: payload.isPlaying,
+          startSeconds: Math.floor(targetSeconds),
+        };
       }
     });
   }, []);
 
-  // Re-broadcast active track when a new listener turns on Sound Public later
+  // Re-broadcast active track + live timestamp when a new listener turns on Sound Public later
   useEffect(() => {
     return subscribePublicMusicRequest(() => {
       const track = currentTrackRef.current;
-      if (!track || !isPlayingRef.current) return;
+      if (!track || !isPlayingRef.current || isListenerModeRef.current) return;
       broadcastPublicMusic(
         {
           videoId: track.videoId,
@@ -306,11 +331,33 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
           author: track.author,
           thumbnail: track.thumbnail,
           isPlaying: true,
+          currentTime: playerRef.current?.getCurrentTime?.() ?? 0,
         },
         nickname || 'Pejuang'
       );
     });
   }, [nickname]);
+
+  // Keep shared playback timestamp fresh every 5s while acting as the host DJ
+  useEffect(() => {
+    if (!isPlaying || !currentTrack || sharedByLabel) return;
+    const timer = window.setInterval(() => {
+      const track = currentTrackRef.current;
+      if (!track || !isPlayingRef.current || isListenerModeRef.current) return;
+      broadcastPublicMusic(
+        {
+          videoId: track.videoId,
+          title: track.title,
+          author: track.author,
+          thumbnail: track.thumbnail,
+          isPlaying: true,
+          currentTime: playerRef.current?.getCurrentTime?.() ?? 0,
+        },
+        nickname || 'Pejuang'
+      );
+    }, 5000);
+    return () => window.clearInterval(timer);
+  }, [isPlaying, currentTrack, sharedByLabel, nickname]);
 
   // Persist changes
   useEffect(() => {
@@ -346,12 +393,13 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
             setPlayerReady(true);
             playerRef.current?.setVolume(muted ? 0 : volume);
             if (pendingVideoRef.current) {
-              const { videoId, autoplay } = pendingVideoRef.current;
+              const { videoId, autoplay, startSeconds } = pendingVideoRef.current;
               pendingVideoRef.current = null;
+              const opts = { videoId, startSeconds: startSeconds ?? 0 };
               if (autoplay) {
-                playerRef.current?.loadVideoById(videoId);
+                playerRef.current?.loadVideoById(opts);
               } else {
-                playerRef.current?.cueVideoById(videoId);
+                playerRef.current?.cueVideoById(opts);
               }
             }
           },
@@ -361,7 +409,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
               setIsPlaying(true);
               setErrorMsg('');
               const active = currentTrackRef.current;
-              if (active) {
+              if (active && !isListenerModeRef.current) {
                 setMyPlayingTitle(active.title);
                 broadcastPublicMusic(
                   {
@@ -370,14 +418,17 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                     author: active.author,
                     thumbnail: active.thumbnail,
                     isPlaying: true,
+                    currentTime: playerRef.current?.getCurrentTime?.() ?? 0,
                   },
                   nickname || 'Pejuang'
                 );
               }
             } else if (e.data === 2 || e.data === 0) {
               setIsPlaying(false);
-              setMyPlayingTitle('');
-              clearMySharedMusic();
+              if (!isListenerModeRef.current) {
+                setMyPlayingTitle('');
+                clearMySharedMusic();
+              }
             }
           },
           onError: (e) => {
@@ -424,6 +475,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
       const track = await fetchYouTubeMeta(videoId);
       setIsLoadingMeta(false);
 
+      isListenerModeRef.current = false;
       setCurrentTrack(track);
       setSharedByLabel('');
       setRecentTracks((prev) => {
@@ -435,7 +487,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
       if (playerRef.current && playerReady) {
         playerRef.current.loadVideoById(track.videoId);
       } else {
-        pendingVideoRef.current = { videoId: track.videoId, autoplay: true };
+        pendingVideoRef.current = { videoId: track.videoId, autoplay: true, startSeconds: 0 };
       }
 
       broadcastPublicMusic(
@@ -445,11 +497,53 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
           author: track.author,
           thumbnail: track.thumbnail,
           isPlaying: true,
+          currentTime: 0,
         },
         nickname || 'Pejuang'
       );
     },
     [nickname, playerReady]
+  );
+
+  const tuneInToSharedUser = useCallback(
+    (u: PublicAudioState['onlineUsers'][number]) => {
+      const st = u.sharedTrack;
+      if (!st?.videoId) return;
+      const elapsed = st.isPlaying && st.updatedAt ? Math.max(0, (Date.now() - st.updatedAt) / 1000) : 0;
+      const targetSeconds = Math.max(0, (st.currentTime ?? 0) + elapsed);
+      const track: SavedTrack = {
+        videoId: st.videoId,
+        title: st.title,
+        author: st.author,
+        thumbnail: st.thumbnail,
+        url: `https://www.youtube.com/watch?v=${st.videoId}`,
+      };
+      isListenerModeRef.current = true;
+      setErrorMsg('');
+      setSharedByLabel(`Dari ${u.nickname} (Sound Public)`);
+      const sameVideo = currentTrackRef.current?.videoId === track.videoId;
+      setCurrentTrack(track);
+      setRecentTracks((prev) => {
+        const filtered = prev.filter((item) => item.videoId !== track.videoId);
+        return [track, ...filtered].slice(0, 6);
+      });
+      const p = playerRef.current;
+      if (p && playerReadyRef.current) {
+        if (sameVideo) {
+          p.seekTo?.(targetSeconds, true);
+          p.playVideo();
+        } else {
+          p.loadVideoById({ videoId: track.videoId, startSeconds: Math.floor(targetSeconds) });
+        }
+      } else {
+        pendingVideoRef.current = {
+          videoId: track.videoId,
+          autoplay: true,
+          startSeconds: Math.floor(targetSeconds),
+        };
+      }
+    },
+    []
   );
 
   const togglePlayPause = () => {
@@ -458,21 +552,26 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     const nextPlaying = !isPlaying;
     if (isPlaying) {
       p.pauseVideo();
-      clearMySharedMusic();
+      if (!isListenerModeRef.current) {
+        clearMySharedMusic();
+      }
     } else {
       setErrorMsg('');
       p.playVideo();
     }
-    broadcastPublicMusic(
-      {
-        videoId: currentTrack.videoId,
-        title: currentTrack.title,
-        author: currentTrack.author,
-        thumbnail: currentTrack.thumbnail,
-        isPlaying: nextPlaying,
-      },
-      nickname || 'Pejuang'
-    );
+    if (!isListenerModeRef.current) {
+      broadcastPublicMusic(
+        {
+          videoId: currentTrack.videoId,
+          title: currentTrack.title,
+          author: currentTrack.author,
+          thumbnail: currentTrack.thumbnail,
+          isPlaying: nextPlaying,
+          currentTime: p.getCurrentTime?.() ?? 0,
+        },
+        nickname || 'Pejuang'
+      );
+    }
   };
 
   const handleStopAndClear = () => {
@@ -503,8 +602,8 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     >
       {/* Keep YouTube player mounted so music never stops when navigating or minimizing */}
       <div
-        className={`w-[320px] sm:w-[356px] max-w-[calc(100vw-2rem)] rounded-[24px] border border-line bg-surface shadow-2xl shadow-slate-950/20 overflow-hidden ${
-          expanded ? 'block' : 'pointer-events-none fixed -left-[9999px] top-0 opacity-0 w-px h-px'
+        className={`w-[320px] sm:w-[356px] max-w-[calc(100vw-2rem)] max-h-[calc(100dvh-5.5rem)] overflow-y-auto rounded-[24px] border border-line bg-surface shadow-2xl shadow-slate-950/20 ${
+          expanded ? 'block' : 'pointer-events-none fixed -left-[9999px] top-0 opacity-0 w-px h-px overflow-hidden'
         }`}
         aria-hidden={!expanded}
       >
@@ -758,7 +857,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                       {!isMe && u.sharedTrack?.videoId ? (
                         <button
                           type="button"
-                          onClick={() => void handleLoadTrack(u.sharedTrack!.videoId)}
+                          onClick={() => tuneInToSharedUser(u)}
                           className="text-[10px] font-bold text-primary hover:underline flex-shrink-0 cursor-pointer"
                         >
                           Dengar
@@ -817,7 +916,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                       onClick={() => {
                         setShowOnline(false);
                         setExpanded(true);
-                        void handleLoadTrack(u.sharedTrack!.videoId);
+                        tuneInToSharedUser(u);
                       }}
                       className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary text-on-primary flex-shrink-0 cursor-pointer hover:bg-inverse"
                     >

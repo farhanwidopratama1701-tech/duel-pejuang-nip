@@ -10,6 +10,8 @@ export interface PublicMusicPayload {
   author: string;
   thumbnail: string;
   isPlaying: boolean;
+  currentTime?: number;
+  updatedAt?: number;
   senderName: string;
   senderId: string;
 }
@@ -26,6 +28,7 @@ export interface OnlineUser {
     author: string;
     thumbnail: string;
     isPlaying: boolean;
+    currentTime?: number;
     updatedAt: number;
   };
 }
@@ -127,12 +130,15 @@ function getLatestSharedTrackFromPresence(): PublicMusicPayload | null {
       const at = m.sharedTrack.updatedAt || 0;
       if (at >= bestAt) {
         bestAt = at;
+        const elapsedSec = at > 0 ? Math.max(0, (Date.now() - at) / 1000) : 0;
         best = {
           videoId: m.sharedTrack.videoId,
           title: m.sharedTrack.title,
           author: m.sharedTrack.author,
           thumbnail: m.sharedTrack.thumbnail,
           isPlaying: true,
+          currentTime: (m.sharedTrack.currentTime ?? 0) + elapsedSec,
+          updatedAt: Date.now(),
           senderId: m.userId,
           senderName:
             typeof m.nickname === 'string' && m.nickname.trim() ? m.nickname.trim() : 'Pejuang',
@@ -483,6 +489,7 @@ export function broadcastPublicMusic(
   senderName?: string
 ): void {
   ensureChannel();
+  const now = Date.now();
   myPlayingTitle = track.isPlaying ? track.title : '';
   mySharedTrack = track.videoId
     ? {
@@ -491,12 +498,17 @@ export function broadcastPublicMusic(
         author: track.author,
         thumbnail: track.thumbnail,
         isPlaying: track.isPlaying,
-        updatedAt: Date.now(),
+        currentTime: typeof track.currentTime === 'number' && Number.isFinite(track.currentTime)
+          ? Math.max(0, track.currentTime)
+          : 0,
+        updatedAt: now,
       }
     : undefined;
   trackMyPresence();
   sendSignal('pub_music', {
     ...track,
+    currentTime: mySharedTrack?.currentTime ?? 0,
+    updatedAt: now,
     senderName: senderName || myNickname || 'Pejuang',
     senderId: getPeerId(),
   });
