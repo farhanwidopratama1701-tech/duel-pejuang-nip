@@ -1490,7 +1490,17 @@ export default function StudySpaceView({
                             {isActive
                               ? manifestLoading && count === 0
                                 ? 'Memuat paket jalur…'
-                                : `${count.toLocaleString('id-ID')} soal tersedia`
+                                : (() => {
+                                    const baseMods = card.kategoriFilter
+                                      ? STUDY_MATERIALS.filter(
+                                          (m) => !m.moduleSlug && m.kategori === card.kategoriFilter
+                                        ).length
+                                      : STUDY_MATERIALS.filter((m) => m.moduleSlug === card.slug).length;
+                                    const totalMods = baseMods + (card.slug === 'skb-komputer' ? 6 : 0);
+                                    return totalMods > 0
+                                      ? `${totalMods} modul · ${count.toLocaleString('id-ID')} soal`
+                                      : `${count.toLocaleString('id-ID')} soal tersedia`;
+                                  })()
                               : '0 soal tersedia · Roadmap'}
                           </span>
                           {isActive ? (
@@ -1943,11 +1953,13 @@ export default function StudySpaceView({
         {[
           {
             key: 'materi' as const,
-            label: activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom'
-              ? `Modul (${filteredModules.length + 6})`
-              : activeScope.sourceCollectionId === 'cpns-by-yudi'
-                ? `Modul (${filteredModules.length})`
-                : `Materi (${filteredModules.length})`,
+            label:
+              activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom' ||
+              activeScope.moduleSlug === 'skb-komputer'
+                ? `Modul (${filteredModules.length + 6})`
+                : activeScope.sourceCollectionId === 'cpns-by-yudi'
+                  ? `Modul (${filteredModules.length})`
+                  : `Materi (${filteredModules.length})`,
             icon: BookOpen,
           },
           { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
@@ -1999,7 +2011,8 @@ export default function StudySpaceView({
           )}
 
           {activeScope.sourceCollectionId === 'cpns-by-yudi' && <YudiSummaryGallery />}
-          {activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom' && <IritTechModules />}
+          {(activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom' ||
+            activeScope.moduleSlug === 'skb-komputer') && <IritTechModules />}
 
           {activeScope.pilar === 'ALL' && !activeScope.moduleSlug && activeScope.sourceCollectionId !== 'irit-tech-id-skb-prakom' && (
             <div className="flex flex-wrap gap-1.5">
