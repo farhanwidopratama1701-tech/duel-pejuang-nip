@@ -39,9 +39,12 @@ export default function PwaRegister() {
 
     const register = () => {
       if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('/sw.js').catch(() => {
-          // ignore registration errors in unsupported environments
-        });
+        navigator.serviceWorker
+          .register('/sw.js', { updateViaCache: 'none' })
+          .then((registration) => registration.update())
+          .catch(() => {
+            // Ignore registration errors in unsupported environments.
+          });
       }
       if ('requestIdleCallback' in window) {
         (window as Window & { requestIdleCallback: (cb: () => void, opts?: { timeout: number }) => number })
