@@ -128,6 +128,7 @@ export default function StudyRoomLobby({
   const [maxParticipants, setMaxParticipants] = useState(20);
   const [isPublic, setIsPublic] = useState(true);
   const [topicFilter, setTopicFilter] = useState<TopicFilter>('ALL');
+  const [subtopicFilter, setSubtopicFilter] = useState<string | null>(null);
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [openRooms, setOpenRooms] = useState<OpenRoomListing[]>([]);
   const [error, setError] = useState('');
@@ -186,7 +187,7 @@ export default function StudyRoomLobby({
   const micEnabledRef = useRef(false);
   const isSharingRef = useRef(false);
 
-  const playableQuestions = useMemo(() => {
+  const topicPool = useMemo(() => {
     const base = questions.filter(isPlayableQuestion);
     if (topicFilter === 'ALL') return base;
     if (topicFilter === 'YUDI') {
@@ -196,6 +197,33 @@ export default function StudyRoomLobby({
     const filtered = base.filter((q) => q.kategori === topicFilter);
     return filtered.length > 0 ? filtered : base;
   }, [questions, topicFilter]);
+
+  const subtopicGroups = useMemo(() => {
+    const map = new Map<string, { key: string; kategori: Kategori; label: string; count: number }>();
+    for (const q of topicPool) {
+      const label = (q.subkategori || q.kategori).trim();
+      const key = `${q.kategori}::${label}`;
+      const existing = map.get(key);
+      if (existing) {
+        existing.count += 1;
+      } else {
+        map.set(key, { key, kategori: q.kategori, label, count: 1 });
+      }
+    }
+    const all = Array.from(map.values()).sort((a, b) => a.label.localeCompare(b.label, 'id'));
+    return (['TWK', 'TIU', 'TKP'] as const)
+      .map((kat) => ({ kategori: kat, items: all.filter((i) => i.kategori === kat) }))
+      .filter((g) => g.items.length > 0);
+  }, [topicPool]);
+
+  const playableQuestions = useMemo(() => {
+    if (!subtopicFilter || subtopicFilter === 'ALL') return topicPool;
+    const filtered = topicPool.filter((q) => {
+      const label = (q.subkategori || q.kategori).trim();
+      return `${q.kategori}::${label}` === subtopicFilter;
+    });
+    return filtered.length > 0 ? filtered : topicPool;
+  }, [topicPool, subtopicFilter]);
 
   const currentQuestion = playableQuestions[currentIndex] ?? null;
 
@@ -636,10 +664,20 @@ export default function StudyRoomLobby({
       .on('broadcast', { event: 'topic_change' }, ({ payload }) => {
         const { topic } = payload as { topic: TopicFilter };
         setTopicFilter(topic);
+        setSubtopicFilter(null);
         setCurrentIndex(0);
         setSelectedOption(null);
         setRevealed(false);
         setAnswerState({});
+      })
+      .on('broadcast', { event: 'subtopic_change' }, ({ payload }) => {
+        const { subtopic } = payload as { subtopic: string | null };
+        setSubtopicFilter(subtopic);
+        setCurrentIndex(0);
+        setSelectedOption(null);
+        setRevealed(false);
+        setAnswerState({});
+        setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
       .on('broadcast', { event: 'arena_team' }, ({ payload }) => {
         const { userId, team } = payload as { userId: string; team: 'A' | 'B' | null };
@@ -708,7 +746,14 @@ export default function StudyRoomLobby({
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
       .on('broadcast', { event: 'study_reveal' }, () => setRevealed(true))
-      .on('broadcast', { event: 'study_started' }, () => setMode('exam'))
+      .on('broadcast', { event: 'study_started' }, () => {
+        setSubtopicFilter(null);
+        setCurrentIndex(0);
+        setSelectedOption(null);
+        setRevealed(false);
+        setAnswerState({});
+        setMode('exam');
+      })
       .on('broadcast', { event: 'chat_message' }, ({ payload }) => {
         setChat((prev) => [...prev, payload as ChatMessage].slice(-100));
       })
@@ -984,11 +1029,23 @@ export default function StudyRoomLobby({
   const handleChangeTopicInLobby = (nextTopic: TopicFilter) => {
     if (!canControlRoom) return;
     setTopicFilter(nextTopic);
+    setSubtopicFilter(null);
     setCurrentIndex(0);
     setSelectedOption(null);
     setRevealed(false);
     setAnswerState({});
     send('topic_change', { topic: nextTopic });
+  };
+
+  const handleSelectSubtopic = (nextSubtopic: string | null) => {
+    if (!canControlRoom) return;
+    setSubtopicFilter(nextSubtopic);
+    setCurrentIndex(0);
+    setSelectedOption(null);
+    setRevealed(false);
+    setAnswerState({});
+    setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
+    send('subtopic_change', { subtopic: nextSubtopic });
   };
 
   const handleAssignTeam = (userId: string, team: 'A' | 'B' | null) => {
@@ -1972,6 +2029,11 @@ export default function StudyRoomLobby({
                     <button
                       type="button"
                       onClick={() => {
+                        setSubtopicFilter(null);
+                        setCurrentIndex(0);
+                        setSelectedOption(null);
+                        setRevealed(false);
+                        setAnswerState({});
                         setMode('exam');
                         send('study_started', { currentIndex: 0 });
                       }}
@@ -2027,12 +2089,94 @@ export default function StudyRoomLobby({
               </div>
             )}
           </div>
+        ) : subtopicFilter === null ? (
+          <div className="flex flex-col gap-4 rounded-[24px] border border-line bg-surface p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                  {TOPIC_OPTIONS.find((t) => t.id === topicFilter)?.label ?? 'Paket Soal'}
+                </p>
+                <h2 className="font-display text-lg font-bold text-ink mt-0.5">
+                  Pilih Materi &amp; Subtopik Diskusi
+                </h2>
+                <p className="text-xs text-ink-2 mt-0.5">
+                  {canControlRoom
+                    ? 'Pilih salah satu subtopik di bawah untuk menampilkan soal ke semua peserta.'
+                    : 'Menunggu Host memilih materi & subtopik diskusi…'}
+                </p>
+              </div>
+              {canControlRoom && (
+                <button
+                  type="button"
+                  onClick={() => handleSelectSubtopic('ALL')}
+                  className="px-4 py-2 rounded-full bg-primary-soft hover:bg-primary hover:text-on-primary text-xs font-semibold text-on-primary-soft transition-colors cursor-pointer"
+                >
+                  Campuran ({topicPool.length.toLocaleString('id-ID')})
+                </button>
+              )}
+            </div>
+
+            {canControlRoom ? (
+              <div className="flex flex-col gap-3">
+                {subtopicGroups.map((group) => (
+                  <div
+                    key={group.kategori}
+                    className="rounded-[18px] border border-line bg-background p-3.5 flex flex-col gap-2"
+                  >
+                    <span
+                      className={`w-fit px-2.5 py-0.5 rounded-full text-[11px] font-bold ${
+                        group.kategori === 'TWK'
+                          ? 'bg-primary-soft text-on-primary-soft'
+                          : group.kategori === 'TIU'
+                            ? 'bg-warning-soft text-on-warning-soft'
+                            : 'bg-success-soft text-on-success-soft'
+                      }`}
+                    >
+                      {group.kategori} ({group.items.reduce((s, i) => s + i.count, 0)})
+                    </span>
+                    <div className="flex flex-wrap gap-2">
+                      {group.items.map((item) => (
+                        <button
+                          key={item.key}
+                          type="button"
+                          onClick={() => handleSelectSubtopic(item.key)}
+                          className="px-3.5 py-2 rounded-full border border-line bg-surface hover:bg-primary hover:text-on-primary hover:border-primary text-xs font-semibold text-ink transition-colors cursor-pointer"
+                        >
+                          {item.label}{' '}
+                          <span className="tabular-nums opacity-75">({item.count})</span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="rounded-[18px] border border-dashed border-line bg-background py-10 px-4 text-center">
+                <Loader2 className="w-6 h-6 animate-spin text-primary mx-auto mb-2" />
+                <p className="text-sm font-semibold text-ink">Host sedang memilih subtopik…</p>
+                <p className="text-xs text-ink-2 mt-1">
+                  Soal akan otomatis tampil begitu Host selesai memilih.
+                </p>
+              </div>
+            )}
+          </div>
         ) : currentQuestion ? (
           <div className="flex flex-col gap-4 rounded-[24px] border border-line bg-surface p-4 sm:p-6">
             <div className="flex items-center justify-between gap-2 text-xs font-semibold flex-wrap">
-              <span className="px-2.5 py-1 rounded-full bg-primary-soft text-on-primary-soft">
-                {currentQuestion.kategori} · {currentQuestion.subkategori}
-              </span>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="px-2.5 py-1 rounded-full bg-primary-soft text-on-primary-soft">
+                  {currentQuestion.kategori} · {currentQuestion.subkategori}
+                </span>
+                {canControlRoom && (
+                  <button
+                    type="button"
+                    onClick={() => handleSelectSubtopic(null)}
+                    className="px-2.5 py-1 rounded-full border border-line bg-background hover:bg-surface-2 text-[11px] font-semibold text-ink-2 hover:text-ink transition-colors cursor-pointer"
+                  >
+                    Ganti Materi
+                  </button>
+                )}
+              </div>
               <span
                 className={`tabular-nums ${allAnswered ? 'text-success' : 'text-warning'}`}
               >
