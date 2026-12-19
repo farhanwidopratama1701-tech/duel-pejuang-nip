@@ -24,6 +24,8 @@ import {
   type BossRaidProgress,
 } from '@/lib/bossRaid';
 import { getOrCreateUserId } from '@/lib/gameLogic';
+import { parseExplanationSections } from '@/lib/studyReview';
+import RichMathText from './RichMathText';
 import { FORMASI_TO_ROLE } from '@/lib/heroModels';
 import type { Formasi } from '@/lib/types';
 import { startOpenRoomPublisher, subscribeOpenRooms, type OpenRoomListing } from '@/lib/openRoomsSupabase';
@@ -241,6 +243,10 @@ export default function BossRaidView({
   const onCompleteRef = useRef(onComplete);
   const questionsById = useMemo(() => new Map(questions.map((question) => [question.id, question])), [questions]);
   const activeQuestion = raidState ? questionsById.get(raidState.questionIds[raidState.questionIndex]) : undefined;
+  const explanationSections = useMemo(
+    () => activeQuestion?.pembahasan ? parseExplanationSections(activeQuestion.pembahasan) : [],
+    [activeQuestion?.pembahasan],
+  );
   const myMember = members.find((member) => member.userId === myUserId);
   const myHp = raidState?.hpByPlayer[myUserId] ?? 100;
   const currentAnswer = raidState?.answersByPlayer[myUserId];
@@ -973,7 +979,18 @@ export default function BossRaidView({
           {isResolved && (
             <div className="mt-4 rounded-xl border border-amber-400/30 bg-amber-500/10 p-3 text-xs text-amber-50">
               <p className="font-black">{raidState.answersByPlayer[myUserId]?.correct ? 'Tebasan tepat!' : `Serangan balik! Jawaban: ${correctKeys.join(' / ')}`}</p>
-              {activeQuestion.pembahasan && <p className="mt-1 leading-relaxed text-amber-100/85">{activeQuestion.pembahasan}</p>}
+              {activeQuestion.pembahasan && (
+                <div className="mt-2 flex min-w-0 flex-col gap-2">
+                  {explanationSections.map((section, index) => (
+                    <section key={`${section.title}-${index}`} className="min-w-0 rounded-lg border border-amber-200/15 bg-black/10 px-3 py-2">
+                      <h3 className="mb-1 text-[11px] font-black text-amber-100">{section.title}</h3>
+                      <div className="break-words text-xs leading-6 text-amber-100/85 [overflow-wrap:anywhere]">
+                        <RichMathText text={section.body} />
+                      </div>
+                    </section>
+                  ))}
+                </div>
+              )}
             </div>
           )}
           {raidState.phase === 'question' && raidMode === 'coop' && selectedOption && (

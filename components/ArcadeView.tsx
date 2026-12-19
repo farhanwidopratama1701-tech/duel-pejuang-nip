@@ -19,6 +19,8 @@ import {
   Zap,
 } from 'lucide-react';
 import type { Formasi, Question } from '@/lib/types';
+import { parseExplanationSections } from '@/lib/studyReview';
+import RichMathText from './RichMathText';
 import BossRaidView from './BossRaidView';
 import {
   ARCADE_GAME_INFO,
@@ -447,6 +449,10 @@ export default function ArcadeView({
     if (session?.kind !== 'questions') return null;
     return session.prompts[session.index] ?? null;
   }, [session]);
+  const explanationSections = useMemo(
+    () => currentPrompt?.explanation ? parseExplanationSections(currentPrompt.explanation) : [],
+    [currentPrompt?.explanation],
+  );
 
   if (bossRaidOpen) {
     return (
@@ -797,7 +803,16 @@ export default function ArcadeView({
           }`}>
             <p className="font-black">{selectedIsCorrect ? 'Tepat!' : `Belum tepat · Jawaban: ${correctAnswers.join(' / ')}`}</p>
             {currentPrompt.explanation && (
-              <p className="mt-1 text-xs font-semibold leading-relaxed opacity-90">{currentPrompt.explanation}</p>
+              <div className="mt-2 flex min-w-0 flex-col gap-2">
+                {explanationSections.map((section, index) => (
+                  <section key={`${section.title}-${index}`} className="min-w-0 rounded-lg border border-current/15 bg-black/10 px-3 py-2">
+                    <h3 className="mb-1 text-[11px] font-black">{section.title}</h3>
+                    <div className="break-words text-xs font-semibold leading-6 opacity-90 [overflow-wrap:anywhere]">
+                      <RichMathText text={section.body} />
+                    </div>
+                  </section>
+                ))}
+              </div>
             )}
           </div>
         )}

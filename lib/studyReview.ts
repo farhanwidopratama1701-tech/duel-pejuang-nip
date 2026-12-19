@@ -485,23 +485,59 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
   if (!text) return [];
 
   const legacyAnswerSections = parseInlineAnswerExplanation(text);
-  if (legacyAnswerSections) return legacyAnswerSections;
+  if (legacyAnswerSections && legacyAnswerSections.length > 1) return legacyAnswerSections;
 
-  // Mendukung format terstruktur berlabel santai maupun label baku serta paragraf standar.
+  // Bank soal memakai label yang sama dengan atau tanpa baris baru/colon.
+  // Kenali juga format Tegar: "Konsep kunci ... Cek opsi ... Unsur terkait ...".
   const structuredPattern =
-    /(?:^|\n)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Kunci\s+Jawaban|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Prinsip\s+ASN|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:\s*/gi;
+    /(^|[\n.!?;…]\s+|[✓✗✔✘☑☒]\s+|Mudah\s+)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Maksud\s+Soal|Pola\s+Data|Kunci\s+Jawaban|Jawaban|Pembahasan|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Penyelesaian|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Cek\s+Opsi|Unsur\s+Terkait|Jebakan(?:\s+(?:TWK|TIU|TKP))?|Prinsip\s+ASN|Gampangnya|Kesimpulan|Metode\s+Perhitungan|Penjelasan|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:?\s*/gim;
   const matches = [...text.matchAll(structuredPattern)];
 
   if (matches.length >= 2) {
     const sections: ExplanationSection[] = [];
+    const first = matches[0];
+    const firstStart = (first.index ?? 0) + first[1].length;
+    const intro = text.slice(0, firstStart).trim().replace(/^Nomor\s+\d+\s*[·-].*?\b(?:Mudah|Sedang|Sulit)\s*[·-]?\s*$/i, '').trim();
+    if (intro) sections.push({ title: 'Konteks Soal', body: intro });
+
     for (let i = 0; i < matches.length; i++) {
       const m = matches[i];
       const start = (m.index ?? 0) + m[0].length;
-      const end = i + 1 < matches.length ? (matches[i + 1].index ?? text.length) : text.length;
+      const next = matches[i + 1];
+      const end = next ? (next.index ?? text.length) + next[1].length : text.length;
       const body = text.slice(start, end).trim();
-      if (body) sections.push({ title: m[1].trim(), body });
+      if (!body) continue;
+      const title = m[2].trim();
+      const optionNotes = parseInlineOptionAnalyses(body);
+      if (optionNotes) {
+        const notesIntro = optionNotes.preamble.trim();
+        if (notesIntro) sections.push({ title: `${title} · Inti`, body: notesIntro });
+        sections.push(...optionNotes.sections);
+      } else {
+        sections.push({ title, body });
+      }
     }
     if (sections.length > 0) return sections;
+  }
+
+  if (legacyAnswerSections) return legacyAnswerSections;
+
+  // Some source explanations omit a "Jawaban:" prefix and flatten all option
+  // notes after "Penjelasan:" or "Cek opsi" into a single paragraph.
+  const inlineNotesLabel = /\b(?:Penjelasan|Cek\s+opsi|Analisis\s+opsi)\s*:?\s*/i.exec(text);
+  if (inlineNotesLabel) {
+    const notesStart = inlineNotesLabel.index + inlineNotesLabel[0].length;
+    const parsedNotes = parseInlineOptionAnalyses(text.slice(notesStart));
+    if (parsedNotes) {
+      const intro = [text.slice(0, inlineNotesLabel.index), parsedNotes.preamble]
+        .map((part) => part.trim().replace(/[\s:;,.]+$/, ''))
+        .filter(Boolean)
+        .join('\n\n');
+      return [
+        ...(intro ? [{ title: 'Inti Pembahasan', body: intro }] : []),
+        ...parsedNotes.sections,
+      ];
+    }
   }
 
   const paragraphs = text
@@ -526,7 +562,7 @@ function parseInlineAnswerExplanation(text: string): ExplanationSection[] | null
   if (!answerMatch) return null;
 
   const remaining = text.slice(answerMatch[0].length);
-  const detailMatch = /\bPenjelasan\s*:?\s*(?=[A-E](?:[.)]|\s))/i.exec(remaining);
+  const detailMatch = /\bPenjelasan\s*:?\s*(?=[✓✗✔✘☑☒]?\s*[A-E](?:[.)]|\s))/i.exec(remaining);
   const answerText = (detailMatch ? remaining.slice(0, detailMatch.index) : remaining).trim();
   const detailText = detailMatch ? remaining.slice(detailMatch.index + detailMatch[0].length).trim() : '';
   const sections: ExplanationSection[] = [];
@@ -560,7 +596,7 @@ function parseInlineOptionAnalyses(
   // Explanation banks commonly flatten option notes into one paragraph, e.g.
   // "Penjelasan: a. ... b. ... c. ...". Split those markers into readable
   // sections as well as the uppercase A-E format used by other providers.
-  const markerPattern = /(^|[.!?;…:]\s+)(?:opsi\s+)?([A-E])(?:[.):]\s+|\s+(?=[A-Za-z]))/gim;
+  const markerPattern = /(^|[.!?;…:]\s+)(?:[•✓✗✔✘☑☒]\s*)?(?:opsi\s+)?([A-E])(?:[.):]\s+|\s+(?=[A-Za-z]))/gim;
   const markers = [...text.matchAll(markerPattern)].map((match) => ({
     start: (match.index ?? 0) + match[1].length,
     bodyStart: (match.index ?? 0) + match[0].length,
