@@ -95,10 +95,16 @@ function main() {
   const extraBank = JSON.parse(fs.readFileSync(EXTRA_PATH, 'utf8'));
 
   const seedsBySlug = new Map(ALL_ACTIVE_PACK_SLUGS.map((slug) => [slug, []]));
+  const sourceAdditionsBySlug = new Map(ALL_ACTIVE_PACK_SLUGS.map((slug) => [slug, []]));
   for (const q of skdBank) {
     const slug = String(q.kategori || '').toLowerCase();
     if (seedsBySlug.has(slug)) {
-      seedsBySlug.get(slug).push(q);
+      const collectionId = String(q.source?.collectionId ?? q.sourceCollection ?? '').toLowerCase();
+      if (collectionId.startsWith('sahatu-')) {
+        sourceAdditionsBySlug.get(slug).push(q);
+      } else {
+        seedsBySlug.get(slug).push(q);
+      }
     }
   }
   for (const q of extraBank) {
@@ -163,6 +169,21 @@ function main() {
       throw new Error(`Modul '${slug}' berhenti di ${items.length}/${TARGET_PER_MODULE} soal!`);
     }
 
+    // Keep the standard 5,000-question generated pool intact, then append all
+    // licensed Sahatu source questions as additional playable questions.
+    const packIds = new Set(items.map((q) => q.id));
+    const packStems = new Set(items.map(normalizeQuestionIdentity));
+    for (const q of sourceAdditionsBySlug.get(slug) ?? []) {
+      const stem = normalizeQuestionIdentity(q);
+      if (!q?.id || !stem || packIds.has(q.id) || packStems.has(stem)) continue;
+      if (!q.jawaban && !(q.kategori === 'TKP' && q.tkpScores)) continue;
+      items.push(q);
+      packIds.add(q.id);
+      packStems.add(stem);
+      cleanIds.add(q.id);
+      cleanStems.add(stem);
+    }
+
     const outFile = path.join(PACKS_DIR, `${slug}.json`);
     const payload = JSON.stringify(items);
     writeFileWithRetry(outFile, payload);
@@ -171,7 +192,8 @@ function main() {
     contentHash.update(payload);
 
     const sizeMb = (Buffer.byteLength(payload, 'utf8') / (1024 * 1024)).toFixed(2);
-    console.log(`[PACK] ${slug.padEnd(25)} : ${items.length} soal (${sizeMb} MB, seed ${rawSeeds.length})`);
+    const additions = items.length - TARGET_PER_MODULE;
+    console.log(`[PACK] ${slug.padEnd(25)} : ${items.length} soal (${sizeMb} MB, seed ${rawSeeds.length}${additions ? `, tambahan sumber ${additions}` : ''})`);
 
     moduleCounts[slug] = items.length;
     totalWritten += items.length;

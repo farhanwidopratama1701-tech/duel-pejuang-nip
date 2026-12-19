@@ -307,7 +307,7 @@ function main() {
     }
   }
 
-  // Validasi 17 Shard Publik (public/data/packs/<slug>.json) + catalog-manifest.json (target 17 x 5.000 = 85.000)
+  // Validasi 17 shard publik dengan minimal 5.000 soal per modul + tambahan soal sumber.
   const PACKS_DIR = path.resolve(process.cwd(), 'public', 'data', 'packs');
   const MANIFEST_PATH = path.resolve(process.cwd(), 'public', 'data', 'catalog-manifest.json');
   const ALL_SHARD_SLUGS = ['twk', 'tiu', 'tkp', ...EXTRA_ACTIVE_MODULES];
@@ -432,7 +432,7 @@ function main() {
     );
   }
   if (totalShardQuestions > 0) {
-    console.log(`Shard 17 Modul    : ${totalShardQuestions.toLocaleString('id-ID')} soal (${ALL_SHARD_SLUGS.length} x 5.000)`);
+    console.log(`Shard 17 Modul    : ${totalShardQuestions.toLocaleString('id-ID')} soal (minimal 5.000 per modul + tambahan sumber)`);
   }
 
   if (warnings.length > 0) {
