@@ -192,6 +192,12 @@ export default function StudyRoomLobby({
   const speakerMutedRef = useRef(false);
   const micEnabledRef = useRef(false);
   const isSharingRef = useRef(false);
+  const currentIndexRef = useRef(0);
+  const revealedRef = useRef(false);
+  const topicFilterRef = useRef<TopicFilter>('ALL');
+  const subtopicFilterRef = useRef<string | null>(null);
+  const answerStateRef = useRef<Record<string, string>>({});
+  const nicknameRef = useRef(nickname);
 
   const topicPool = useMemo(() => {
     const base = questions.filter(isPlayableQuestion);
@@ -273,6 +279,30 @@ export default function StudyRoomLobby({
   useEffect(() => {
     isSharingRef.current = isSharingScreen;
   }, [isSharingScreen]);
+
+  useEffect(() => {
+    currentIndexRef.current = currentIndex;
+  }, [currentIndex]);
+
+  useEffect(() => {
+    revealedRef.current = revealed;
+  }, [revealed]);
+
+  useEffect(() => {
+    topicFilterRef.current = topicFilter;
+  }, [topicFilter]);
+
+  useEffect(() => {
+    subtopicFilterRef.current = subtopicFilter;
+  }, [subtopicFilter]);
+
+  useEffect(() => {
+    answerStateRef.current = answerState;
+  }, [answerState]);
+
+  useEffect(() => {
+    nicknameRef.current = nickname;
+  }, [nickname]);
 
   // Keep screen share <video> srcObject synced
   useEffect(() => {
@@ -731,9 +761,13 @@ export default function StudyRoomLobby({
         const state = payload as {
           hostId: string;
           participants: Participant[];
+          mode?: 'waiting' | 'exam';
           currentIndex: number;
           revealed: boolean;
           topicFilter?: TopicFilter;
+          subtopicFilter?: string | null;
+          answerState?: Record<string, string>;
+          screenPresenter?: string | null;
         };
         hostIdRef.current = state.hostId;
         const amHost = state.hostId === uid;
@@ -742,9 +776,17 @@ export default function StudyRoomLobby({
         participantsRef.current = state.participants;
         setParticipants(state.participants);
         setRoomRealtimeStatus('connected');
+        if (state.topicFilter) setTopicFilter(state.topicFilter);
+        if (state.subtopicFilter !== undefined) setSubtopicFilter(state.subtopicFilter);
         setCurrentIndex(state.currentIndex ?? 0);
         setRevealed(Boolean(state.revealed));
-        if (state.topicFilter) setTopicFilter(state.topicFilter);
+        if (state.answerState) setAnswerState(state.answerState);
+        if (state.mode === 'exam' || state.mode === 'waiting') {
+          setMode(state.mode);
+        }
+        if (state.screenPresenter && state.hostId !== uid) {
+          setRemoteScreenPresenter(state.screenPresenter);
+        }
       })
       .on('broadcast', { event: 'ready_toggle' }, ({ payload }) => {
         const { userId, isReady } = payload as { userId: string; isReady: boolean };
@@ -816,9 +858,13 @@ export default function StudyRoomLobby({
           send('room_state', {
             hostId: hostIdRef.current,
             participants: nextParticipants,
-            currentIndex,
-            revealed,
-            topicFilter,
+            mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
+            currentIndex: currentIndexRef.current,
+            revealed: revealedRef.current,
+            topicFilter: topicFilterRef.current,
+            subtopicFilter: subtopicFilterRef.current,
+            answerState: answerStateRef.current,
+            screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
         }
         if (!alreadyIn && participant.userId !== uid) {
@@ -841,6 +887,7 @@ export default function StudyRoomLobby({
             ensureVoicePeer(participant.userId, true);
           }
           if (isSharingRef.current && localScreenRef.current) {
+            send('screen_start', { userId: uid, presenterName: nicknameRef.current });
             ensureScreenPeer(participant.userId, true);
           }
         }
@@ -851,10 +898,21 @@ export default function StudyRoomLobby({
           send('room_state', {
             hostId: hostIdRef.current,
             participants: participantsRef.current,
-            currentIndex,
-            revealed,
-            topicFilter,
+            mode: modeRef.current === 'exam' ? 'exam' : 'waiting',
+            currentIndex: currentIndexRef.current,
+            revealed: revealedRef.current,
+            topicFilter: topicFilterRef.current,
+            subtopicFilter: subtopicFilterRef.current,
+            answerState: answerStateRef.current,
+            screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
+          if (micEnabledRef.current && localStreamRef.current) {
+            ensureVoicePeer(request.userId, true);
+          }
+          if (isSharingRef.current && localScreenRef.current) {
+            send('screen_start', { userId: uid, presenterName: nicknameRef.current });
+            ensureScreenPeer(request.userId, true);
+          }
         }
       })
       .on('broadcast', { event: 'participant_leave' }, ({ payload }) => {
