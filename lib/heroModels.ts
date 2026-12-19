@@ -4,12 +4,18 @@ import type { Formasi } from './types';
 export type HeroRole = 'assassin' | 'healer' | 'tank';
 
 export const HERO_MODEL_URLS: Record<HeroRole, string> = {
-  assassin: '/models/heroes/mobile/assassin-animated.glb',
-  healer: '/models/heroes/mobile/healer-animated.glb',
-  tank: '/models/heroes/mobile/tank-animated.glb',
+  assassin: '/models/heroes/mobile/assassin-costume-v2.glb',
+  healer: '/models/heroes/mobile/healer-costume-v2.glb',
+  tank: '/models/heroes/mobile/tank-costume-v2.glb',
 };
 
 export const HERO_SHOWCASE_MODEL_URLS: Record<HeroRole, string> = {
+  assassin: '/models/heroes/showcase/assassin-costume-v2.glb',
+  healer: '/models/heroes/showcase/healer-costume-v2.glb',
+  tank: '/models/heroes/showcase/tank-costume-v2.glb',
+};
+
+export const HERO_ORIGINAL_MODEL_URLS: Record<HeroRole, string> = {
   assassin: '/models/heroes/showcase/assassin-animated.glb',
   healer: '/models/heroes/showcase/healer-animated.glb',
   tank: '/models/heroes/showcase/tank-animated.glb',

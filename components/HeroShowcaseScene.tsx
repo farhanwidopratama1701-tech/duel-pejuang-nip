@@ -16,6 +16,7 @@ import { useLite3dMode } from '@/lib/displayPrefs';
 import {
   FORMASI_TO_ROLE,
   HERO_SHOWCASE_MODEL_URLS,
+  HERO_ORIGINAL_MODEL_URLS,
   HERO_MODEL_URLS,
   HERO_ROLE_COLORS,
   HERO_ROLE_META,
@@ -239,9 +240,11 @@ function HeroShowcaseCanvas({
           return;
         }
 
-        const modelUrl = mode === 'showcase' && !compact
-          ? HERO_SHOWCASE_MODEL_URLS[role]
-          : HERO_MODEL_URLS[role];
+        const modelUrl = !enhanceAppearance
+          ? HERO_ORIGINAL_MODEL_URLS[role]
+          : mode === 'showcase' && !compact
+            ? HERO_SHOWCASE_MODEL_URLS[role]
+            : HERO_MODEL_URLS[role];
         const modelPromise = loader.loadAsync(modelUrl);
         const timeoutPromise = new Promise<never>((_, reject) => {
           setTimeout(() => reject(new Error('GLB load timeout')), 12_000);
