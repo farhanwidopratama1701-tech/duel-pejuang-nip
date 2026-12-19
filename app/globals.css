@@ -1,11 +1,57 @@
 @import "tailwindcss";
 
+@theme {
+  /* Zest — Duel Pejuang NIP Color Tokens */
+  --color-primary: #2966ff;
+  --color-on-primary: #ffffff;
+  --color-primary-soft: #dde9ff;
+  --color-on-primary-soft: #142958;
+  --color-secondary: #ff8c67;
+  --color-on-secondary: #162137;
+  --color-tertiary: #00aab6;
+  --color-on-tertiary: #162137;
+  --color-background: #f2f7ff;
+  --color-on-background: #162137;
+  --color-surface: #fdfeff;
+  --color-on-surface: #162137;
+  --color-surface-2: #e6eeff;
+  --color-on-surface-2: #162137;
+  --color-ink: #162137;
+  --color-ink-2: #565f70;
+  --color-line: #d5ddec;
+  --color-inverse: #142958;
+  --color-on-inverse: #ffffff;
+  --color-success: #217b44;
+  --color-on-success: #ffffff;
+  --color-success-soft: #e3f5ea;
+  --color-on-success-soft: #14532d;
+  --color-warning: #ab6c00;
+  --color-on-warning: #0d0d0d;
+  --color-warning-soft: #fef3c7;
+  --color-on-warning-soft: #78350f;
+  --color-danger: #be423f;
+  --color-on-danger: #ffffff;
+  --color-danger-soft: #fee2e2;
+  --color-on-danger-soft: #7f1d1d;
+
+  /* Zest Typography */
+  --font-display: var(--font-bricolage), var(--font-jakarta), system-ui, sans-serif;
+  --font-headline: var(--font-bricolage), var(--font-jakarta), system-ui, sans-serif;
+  --font-title: var(--font-jakarta), system-ui, sans-serif;
+  --font-body: var(--font-jakarta), system-ui, sans-serif;
+  --font-label: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
 :root {
-  --color-brand: #0b1120;
-  --color-accent: #f59e0b;
-  --color-surface: #131c31;
-  --color-text: #f1f5f9;
-  --color-muted: #94a3b8;
+  --color-brand: #f2f7ff;
+  --color-accent: #ff8c67;
+  --color-surface: #fdfeff;
+  --color-text: #162137;
+  --color-muted: #565f70;
+  /* Legacy variable aliases so existing views inherit Zest fonts automatically */
+  --font-nunito: var(--font-jakarta);
+  --font-syne: var(--font-bricolage);
   --z-below: -1;
   --z-normal: 0;
   --z-dropdown: 10;
@@ -19,12 +65,12 @@
 * { box-sizing: border-box; }
 
 body {
-  font-family: var(--font-nunito), system-ui, sans-serif;
+  font-family: var(--font-jakarta), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   color: var(--color-text);
-  background-color: #0b1120;
+  background-color: #f2f7ff;
 }
 
 @media (max-width: 767px) {
@@ -33,29 +79,38 @@ body {
   }
 }
 
-/* Display headings — Outfit for crisp game typography */
+/* Display headings — Bricolage Grotesque for Zest personality */
 h1, h2, .font-display, .font-syne {
-  font-family: var(--font-syne), var(--font-nunito), system-ui, sans-serif;
+  font-family: var(--font-bricolage), var(--font-jakarta), system-ui, sans-serif;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #0b1120; }
-::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #475569; }
+.font-nunito {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+}
 
-/* Neo-brutalism button base */
+.font-mono-tabular {
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom scrollbar — light Zest style */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f2f7ff; }
+::-webkit-scrollbar-thumb { background: #c5d1e5; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* Tactile button base — softened Zest hybrid replacing harsh brutal shadows */
 .btn-brutal {
-  border: 2px solid #0f172a;
-  box-shadow: 4px 4px 0px 0px #0f172a;
-  border-radius: 1rem;
-  font-weight: 900;
-  transition: box-shadow 0.1s ease, transform 0.1s ease;
+  border: 1px solid #d5ddec;
+  box-shadow: 0 2px 0 0 rgba(20, 41, 88, 0.14);
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: box-shadow 0.12s ease-out, transform 0.12s ease-out, background-color 0.12s ease-out;
   cursor: pointer;
 }
 .btn-brutal:active {
-  transform: translateY(2px);
-  box-shadow: 2px 2px 0px 0px #0f172a;
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 0 rgba(20, 41, 88, 0.14);
 }
 
 /* Animations */

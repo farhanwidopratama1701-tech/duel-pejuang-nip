@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
@@ -70,32 +70,32 @@ function PilarBar({ label, skor, max, passing, lulus, color, delay, noThresholdN
     <motion.div
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ delay, type: 'spring' }}
-      className="bg-[#131c31] rounded-2xl border border-slate-800 p-4"
+      transition={{ delay, duration: 0.22, ease: [0.2, 0, 0, 1] }}
+      className="bg-surface rounded-[20px] border border-line p-4 sm:p-5"
     >
       <div className="flex items-center justify-between mb-2">
         <div className="flex items-center gap-2">
-          <span className={`text-xs font-black px-2 py-0.5 rounded-lg text-white ${color}`}>{label}</span>
+          <span className={`text-xs font-semibold px-2.5 py-0.5 rounded-full text-ink ${color}`}>{label}</span>
           {passing !== null && (
             lulus
-              ? <CheckCircle className="w-4 h-4 text-emerald-400" />
-              : <XCircle className="w-4 h-4 text-rose-400" />
+              ? <CheckCircle className="w-4 h-4 text-success" />
+              : <XCircle className="w-4 h-4 text-danger" />
           )}
         </div>
-        <span className="font-display font-black text-white text-lg tabular-nums">
-          {skor}<span className="text-slate-400 text-sm font-semibold">/{max}</span>
+        <span className="font-display font-bold text-ink text-lg tabular-nums">
+          {skor}<span className="text-ink-2 text-sm font-medium">/{max}</span>
         </span>
       </div>
 
       {/* Bar */}
-      <div className="relative w-full h-4 bg-slate-800 rounded-full border border-slate-700 overflow-visible mt-4">
+      <div className="relative w-full h-3.5 bg-surface-2 rounded-full overflow-visible mt-5">
         {passing !== null && passingPct !== null && (
           <div
-            className="absolute top-0 bottom-0 w-0.5 bg-rose-400 z-10"
+            className="absolute top-0 bottom-0 w-0.5 bg-danger z-10"
             style={{ left: `${passingPct}%` }}
           >
             <span
-              className={`absolute -top-5 text-[11px] font-bold text-rose-300 whitespace-nowrap ${
+              className={`absolute -top-5 text-[11px] font-semibold text-danger whitespace-nowrap ${
                 passingPct > 75 ? 'right-0' : passingPct < 20 ? 'left-0' : '-translate-x-1/2 left-0'
               }`}
             >
@@ -106,24 +106,24 @@ function PilarBar({ label, skor, max, passing, lulus, color, delay, noThresholdN
         {/* Score bar */}
         <motion.div
           className={`h-full rounded-full ${
-            passing === null ? 'bg-sky-400' : lulus ? 'bg-emerald-400' : 'bg-rose-400'
+            passing === null ? 'bg-primary' : lulus ? 'bg-success' : 'bg-danger'
           }`}
           initial={{ width: 0 }}
           animate={{ width: `${pct}%` }}
-          transition={{ delay: delay + 0.2, duration: 0.8, ease: 'easeOut' }}
+          transition={{ delay: delay + 0.15, duration: 0.7, ease: 'easeOut' }}
         />
       </div>
 
       <p
-        className={`text-xs font-bold mt-2 ${
-          passing === null ? 'text-slate-300' : lulus ? 'text-emerald-300' : 'text-rose-300'
+        className={`text-xs font-semibold mt-2.5 ${
+          passing === null ? 'text-ink-2' : lulus ? 'text-on-success-soft' : 'text-danger'
         }`}
       >
         {passing === null
           ? (noThresholdNote ?? 'Tanpa ambang pilar (masuk target total formasi)')
           : lulus
-          ? '✅ LULUS ambang batas'
-          : `❌ Kurang ${passing - skor} poin dari ambang batas`}
+          ? 'Lulus ambang batas'
+          : `Kurang ${passing - skor} poin dari ambang batas`}
       </p>
     </motion.div>
   );
@@ -208,9 +208,9 @@ export default function TryoutResultView({
   };
 
   return (
-    <div className="md:rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
+    <div className="md:rounded-[24px] bg-background md:bg-surface md:border md:border-line overflow-hidden">
       {/* Header */}
-      <div className={`py-6 sm:py-8 px-4 text-center border-b border-slate-800 ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-950/90 to-[#11192c]' : 'bg-gradient-to-b from-slate-900 to-[#11192c]'}`}>
+      <div className={`py-6 sm:py-8 px-4 text-center border-b border-line ${result.lulusSemua ? 'bg-gradient-to-b from-emerald-950/90 to-[#11192c]' : 'bg-gradient-to-b from-slate-900 to-[#11192c]'}`}>
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
@@ -235,7 +235,7 @@ export default function TryoutResultView({
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="text-3xl font-display font-black text-white"
+          className="text-3xl font-display font-black text-ink"
         >
           {result.lulusSemua ? 'SELAMAT! LULUS!' : 'Hasil Tryout'}
         </motion.h1>
@@ -243,7 +243,7 @@ export default function TryoutResultView({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.35 }}
-          className="text-slate-300 font-semibold mt-1 text-sm"
+          className="text-ink-2 font-semibold mt-1 text-sm"
         >
           {result.nickname} · {new Date(result.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
         </motion.p>
@@ -253,16 +253,16 @@ export default function TryoutResultView({
           initial={{ scale: 0.7, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ delay: 0.4, type: 'spring' }}
-          className="mt-4 inline-block bg-[#131c31] border border-slate-700 rounded-2xl px-8 py-4 shadow-xl"
+          className="mt-4 inline-block bg-surface border border-line rounded-2xl px-8 py-4 shadow-xl"
         >
-          <p className="text-slate-400 text-xs uppercase tracking-wider font-bold">TOTAL SKOR</p>
-          <p className="text-5xl font-display font-black text-white tabular-nums mt-0.5">
+          <p className="text-ink-2 text-xs uppercase tracking-wider font-bold">TOTAL SKOR</p>
+          <p className="text-5xl font-display font-black text-ink tabular-nums mt-0.5">
             <CountUp target={result.skorTotal} />
-            <span className="text-2xl text-slate-400">/{totalMaxSkor}</span>
+            <span className="text-2xl text-ink-2">/{totalMaxSkor}</span>
           </p>
-          <p className="text-sky-300 text-sm font-bold mt-1">{totalPct}% dari skor maksimal</p>
+          <p className="text-sky-700 text-sm font-bold mt-1">{totalPct}% dari skor maksimal</p>
           {passingTotal !== null && (
-            <p className={`text-xs font-extrabold mt-1 ${result.lulusTotal !== false ? 'text-emerald-300' : 'text-rose-300'}`}>
+            <p className={`text-xs font-extrabold mt-1 ${result.lulusTotal !== false ? 'text-emerald-700' : 'text-rose-700'}`}>
               Target Total {isSkdMode ? formasiInfo.label : modeInfo.shortLabel}: ≥ {passingTotal}
             </p>
           )}
@@ -280,11 +280,11 @@ export default function TryoutResultView({
           {[
             { label: 'Benar', val: result.totalBenar, color: 'text-emerald-300', bg: 'bg-emerald-500/15 border-emerald-500/35' },
             { label: 'Salah', val: result.totalSalah, color: 'text-rose-300', bg: 'bg-rose-500/15 border-rose-500/35' },
-            { label: 'Kosong', val: result.totalKosong, color: 'text-slate-300', bg: 'bg-[#131c31] border-slate-800' },
+            { label: 'Kosong', val: result.totalKosong, color: 'text-ink-2', bg: 'bg-surface border-line' },
           ].map((s) => (
             <div key={s.label} className={`rounded-2xl border p-3 text-center ${s.bg}`}>
               <p className={`text-2xl font-display font-black tabular-nums ${s.color}`}>{s.val}</p>
-              <p className="text-xs font-bold text-slate-400">{s.label}</p>
+              <p className="text-xs font-bold text-ink-2">{s.label}</p>
             </div>
           ))}
         </motion.div>
@@ -323,16 +323,16 @@ export default function TryoutResultView({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.7 }}
-          className="text-center text-sm text-slate-400 font-semibold"
+          className="text-center text-sm text-ink-2 font-semibold"
         >
           ⏱ Waktu pengerjaan: {Math.floor(result.durasiDetik / 60)} menit {result.durasiDetik % 60} detik · rata-rata {avgSecPerQ} detik/soal
         </motion.p>
 
         {/* Topik Prioritas Evaluasi + Antrean Spaced Repetition */}
         {(weakTopics.length > 0 || flaggedCount > 0 || result.totalSalah > 0) && (
-          <div className="rounded-2xl border border-indigo-500/35 bg-[#131c31] p-3.5 flex flex-col gap-2.5">
+          <div className="rounded-2xl border border-indigo-500/35 bg-surface p-3.5 flex flex-col gap-2.5">
             <div className="flex items-center justify-between gap-2 flex-wrap">
-              <span className="inline-flex items-center gap-1.5 text-xs font-display font-black text-amber-300">
+              <span className="inline-flex items-center gap-1.5 text-xs font-display font-black text-amber-800">
                 <Target className="w-4 h-4 text-amber-400" />
                 Topik Prioritas Evaluasi
               </span>
@@ -346,13 +346,13 @@ export default function TryoutResultView({
                 {weakTopics.map((topic) => (
                   <div
                     key={topic.key}
-                    className="flex items-center justify-between gap-2 rounded-xl bg-[#0b1120]/80 border border-slate-800 px-3 py-2"
+                    className="flex items-center justify-between gap-2 rounded-xl bg-background border border-line px-3 py-2"
                   >
                     <div className="min-w-0">
-                      <p className="text-xs font-extrabold text-white truncate">
+                      <p className="text-xs font-extrabold text-ink truncate">
                         {topic.kategori} · {topic.label}
                       </p>
-                      <p className="text-[10px] font-semibold text-slate-400">
+                      <p className="text-[10px] font-semibold text-ink-2">
                         Akurasi {topic.accuracyPct}% ({topic.needsReviewCount} perlu diulang)
                       </p>
                     </div>
@@ -428,7 +428,7 @@ export default function TryoutResultView({
               className={`flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 rounded-2xl border font-display font-extrabold text-sm transition-colors cursor-pointer disabled:opacity-50 ${
                 shareCopied
                   ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
-                  : 'bg-[#131c31] hover:bg-[#18233d] border-sky-500/40 text-sky-300'
+                  : 'bg-surface hover:bg-surface-2 border-sky-500/40 text-sky-700'
               }`}
               whileTap={{ y: 2 }}
             >
@@ -442,7 +442,7 @@ export default function TryoutResultView({
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.95 }}
-              className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-sm rounded-2xl border border-slate-700 transition-all disabled:opacity-50 cursor-pointer"
+              className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 bg-surface-2 hover:bg-primary-soft text-ink font-display font-black text-sm rounded-2xl border border-line transition-all disabled:opacity-50 cursor-pointer"
               whileTap={{ y: 2 }}
             >
               <Home className="w-4 h-4 flex-shrink-0" /> Kembali ke Menu

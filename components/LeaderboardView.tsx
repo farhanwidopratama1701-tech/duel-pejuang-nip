@@ -58,7 +58,7 @@ interface LeaderboardEntry {
 
 type ArenaFilter = 'all' | 'real' | 'bot';
 
-const RANK_MEDAL_COLOR = ['text-amber-400', 'text-slate-300', 'text-amber-600'];
+const RANK_MEDAL_COLOR = ['text-amber-500', 'text-slate-400', 'text-amber-700'];
 
 const emptySubscribe = () => () => {};
 
@@ -182,10 +182,10 @@ export default function LeaderboardView({
   });
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-5 sm:gap-6">
       {/* Header */}
-      <div className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
+      <header className="flex items-center justify-between gap-3">
+        <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
             onClick={() => {
@@ -193,17 +193,19 @@ export default function LeaderboardView({
               onBack();
             }}
             aria-label="Kembali"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-surface border border-line flex items-center justify-center text-ink hover:bg-surface-2 transition-colors cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
-          <div>
-            <h1 className="font-display font-black text-lg text-white leading-none">Leaderboard</h1>
-            <p className="text-[11px] font-bold text-slate-400 mt-0.5">Peringkat Global Pejuang NIP</p>
+          <div className="min-w-0">
+            <h1 className="font-display font-bold text-2xl sm:text-[32px] text-ink leading-tight truncate">
+              Peringkat
+            </h1>
+            <p className="text-xs sm:text-sm text-ink-2 truncate mt-0.5">Klasemen Global Pejuang NIP</p>
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 flex-shrink-0">
           <button
             type="button"
             onClick={() => {
@@ -212,32 +214,32 @@ export default function LeaderboardView({
               void loadTryout();
             }}
             aria-label="Muat ulang leaderboard"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"
+            className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-surface border border-line flex items-center justify-center text-ink-2 hover:bg-surface-2 hover:text-ink transition-colors cursor-pointer"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${loadingArena || loadingTryout ? 'animate-spin' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${loadingArena || loadingTryout ? 'animate-spin' : ''}`} />
           </button>
           {isLive && (
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 px-2.5 py-1 rounded-full">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-on-success-soft bg-success-soft px-3 py-1.5 rounded-full">
+              <span className="w-2 h-2 rounded-full bg-success animate-pulse" />
               Live
             </span>
           )}
         </div>
-      </div>
+      </header>
 
       {/* Tabs */}
-      <div className="grid grid-cols-2 gap-1.5 bg-[#0b1120] p-1 rounded-xl border border-slate-800">
+      <div className="inline-grid grid-cols-2 gap-1.5 bg-surface-2 p-1.5 rounded-full border border-line w-full sm:max-w-md">
         <button
           type="button"
           onClick={() => {
             playSound('click');
             setTab('arena');
           }}
-          className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer ${
-            tab === 'arena' ? 'bg-amber-500 text-slate-950' : 'text-slate-400 hover:text-white'
+          className={`flex items-center justify-center gap-2 py-2.5 rounded-full font-semibold text-sm transition-colors cursor-pointer ${
+            tab === 'arena' ? 'bg-primary text-on-primary' : 'text-ink-2 hover:text-ink'
           }`}
         >
-          <Swords className="w-3.5 h-3.5" />
+          <Swords className="w-4 h-4" />
           Arena Rank
         </button>
         <button
@@ -246,91 +248,93 @@ export default function LeaderboardView({
             playSound('click');
             setTab('tryout');
           }}
-          className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer ${
-            tab === 'tryout' ? 'bg-sky-500 text-white' : 'text-slate-400 hover:text-white'
+          className={`flex items-center justify-center gap-2 py-2.5 rounded-full font-semibold text-sm transition-colors cursor-pointer ${
+            tab === 'tryout' ? 'bg-primary text-on-primary' : 'text-ink-2 hover:text-ink'
           }`}
         >
-          <Target className="w-3.5 h-3.5" />
+          <Target className="w-4 h-4" />
           Skor Tryout
         </button>
       </div>
 
       {/* Tryout Tab */}
       {tab === 'tryout' && (
-        <div className="flex flex-col gap-2.5">
+        <div className="flex flex-col gap-3">
           {akbarInfo && (
-            <div className="rounded-2xl bg-gradient-to-r from-amber-500/12 via-[#131c31] to-sky-950/40 border border-amber-400/35 p-3.5 flex flex-col gap-1.5">
+            <div className="rounded-[20px] bg-surface border border-line p-4 sm:p-5 flex flex-col gap-2">
               <div className="flex items-center justify-between gap-2 flex-wrap">
-                <span className="inline-flex items-center gap-1.5 text-xs font-display font-black text-amber-300">
-                  <Calendar className="w-3.5 h-3.5 text-amber-400" />
+                <span className="inline-flex items-center gap-2 text-sm font-display font-bold text-ink">
+                  <Calendar className="w-4 h-4 text-primary" />
                   Tryout Akbar Mingguan · {akbarInfo.editionLabel}
                 </span>
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-900/80 border border-slate-700 text-sky-300">
+                <span className="text-xs font-semibold px-3 py-1 rounded-full bg-primary-soft text-on-primary-soft">
                   {akbarInfo.countdownText}
                 </span>
               </div>
-              <p className="text-[11px] text-slate-300">
+              <p className="text-xs sm:text-sm text-ink-2">
                 {akbarRecord
                   ? `Partisipasi tercatat: Skor ${akbarRecord.skorTotal}/550 (TWK ${akbarRecord.skorTWK} · TIU ${akbarRecord.skorTIU} · TKP ${akbarRecord.skorTKP})`
-                  : 'Paket 110 soal serentak dibuka tiap Sabtu 08:00 – Minggu 22:00 WIB. Ikuti lewat menu Tryout SKD!'}
+                  : 'Paket 110 soal serentak dibuka tiap Sabtu 08:00 – Minggu 22:00 WIB. Ikuti lewat menu Tryout CAT!'}
               </p>
             </div>
           )}
-          <div className="rounded-xl bg-[#131c31] border border-slate-800 px-3 py-2.5 flex items-start gap-2 text-[11px] text-slate-300">
-            <Info className="w-4 h-4 text-sky-400 flex-shrink-0 mt-0.5" />
+          <div className="rounded-[16px] bg-surface-2/70 border border-line px-4 py-3 flex items-start gap-2.5 text-xs text-ink-2">
+            <Info className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
             <span>
               Menampilkan skor terbaik Tryout CAT SKD (maks 550: TWK 150 · TIU 175 · TKP 225) dari seluruh peserta.
             </span>
           </div>
 
           {loadingTryout ? (
-            <p className="text-center text-xs font-bold text-slate-400 py-10">Memuat skor tryout…</p>
+            <p className="text-center text-sm font-medium text-ink-2 py-12">Memuat skor tryout…</p>
           ) : tryoutTop.length === 0 ? (
-            <div className="text-center py-12 bg-[#131c31] rounded-2xl border border-slate-800 p-5">
-              <Target className="w-8 h-8 text-sky-400 mx-auto mb-2" />
-              <p className="font-display font-extrabold text-white text-sm">Belum ada skor tryout global</p>
-              <p className="text-xs text-slate-400 mt-1">Selesaikan Tryout SKD untuk mencatat rekormu!</p>
+            <div className="text-center py-12 bg-surface rounded-[24px] border border-line p-6">
+              <Target className="w-8 h-8 text-primary mx-auto mb-2.5" />
+              <p className="font-display font-bold text-ink text-base">Belum ada skor tryout global</p>
+              <p className="text-sm text-ink-2 mt-1">Selesaikan Tryout CAT untuk mencatat rekormu!</p>
             </div>
           ) : (
-            tryoutTop.map((row, idx) => {
-              const isMine = Boolean(row.user_id && row.user_id === myUid);
-              return (
-                <div
-                  key={`${row.user_id ?? row.nickname}-${idx}`}
-                  className={`flex items-center gap-3 p-3 rounded-2xl border ${
-                    isMine ? 'border-sky-400 bg-sky-500/10' : 'border-slate-800 bg-[#131c31]'
-                  }`}
-                >
-                  <div className="w-8 text-center flex-shrink-0">
-                    {idx < 3 ? (
-                      <Trophy className={`w-5 h-5 mx-auto ${RANK_MEDAL_COLOR[idx]}`} />
-                    ) : (
-                      <span className="font-display font-black text-slate-500 text-sm">#{idx + 1}</span>
-                    )}
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <p className="font-display font-extrabold text-white text-sm truncate flex items-center gap-1.5">
-                      <span className="truncate">{row.nickname}</span>
-                      {isMine && (
-                        <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-300 flex-shrink-0">
-                          Kamu
-                        </span>
+            <div className="bg-surface border border-line rounded-[24px] overflow-hidden divide-y divide-line">
+              {tryoutTop.map((row, idx) => {
+                const isMine = Boolean(row.user_id && row.user_id === myUid);
+                return (
+                  <div
+                    key={`${row.user_id ?? row.nickname}-${idx}`}
+                    className={`flex items-center gap-3.5 px-4 py-3.5 transition-colors ${
+                      isMine ? 'bg-primary-soft/50' : 'hover:bg-surface-2/40'
+                    }`}
+                  >
+                    <div className="w-8 text-center flex-shrink-0">
+                      {idx < 3 ? (
+                        <Trophy className={`w-5 h-5 mx-auto ${RANK_MEDAL_COLOR[idx]}`} />
+                      ) : (
+                        <span className="font-mono-tabular font-semibold text-ink-2 text-sm">#{idx + 1}</span>
                       )}
-                      {row.lulus_semua && <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />}
-                    </p>
-                    <p className="text-[11px] text-slate-400 font-semibold mt-0.5">
-                      TWK {row.skor_twk} · TIU {row.skor_tiu} · TKP {row.skor_tkp}
-                    </p>
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <p className="font-semibold text-ink text-sm truncate flex items-center gap-2">
+                        <span className="truncate">{row.nickname}</span>
+                        {isMine && (
+                          <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-primary text-on-primary flex-shrink-0">
+                            Kamu
+                          </span>
+                        )}
+                        {row.lulus_semua && <CheckCircle2 className="w-4 h-4 text-success flex-shrink-0" />}
+                      </p>
+                      <p className="text-xs text-ink-2 mt-0.5 tabular-nums">
+                        TWK {row.skor_twk} · TIU {row.skor_tiu} · TKP {row.skor_tkp}
+                      </p>
+                    </div>
+                    <div className="text-right flex-shrink-0">
+                      <p className="font-display text-lg font-bold text-primary tabular-nums leading-none">
+                        {row.skor_total}
+                      </p>
+                      <p className="text-[11px] font-medium text-ink-2 mt-0.5">/550</p>
+                    </div>
                   </div>
-                  <div className="text-right flex-shrink-0">
-                    <p className="font-display text-lg font-black text-sky-400 tabular-nums leading-none">
-                      {row.skor_total}
-                    </p>
-                    <p className="text-[10px] font-bold text-slate-500">/550</p>
-                  </div>
-                </div>
-              );
-            })
+                );
+              })}
+            </div>
           )}
         </div>
       )}
@@ -338,63 +342,57 @@ export default function LeaderboardView({
       {/* Arena Tab */}
       {tab === 'arena' && (
         <>
-          {/* Identitas Sesi Aktif (selalu konsisten dengan Beranda, termasuk mode Tamu / 0 RP) */}
+          {/* Identitas Sesi Aktif — Zest Inverse Banner */}
           <motion.div
             initial={false}
             animate={{ opacity: 1, y: 0 }}
-            className={`rounded-2xl p-4 border ${
-              myRank > 0
-                ? 'bg-gradient-to-br from-sky-500/20 via-[#15223d] to-indigo-950/60 border-sky-400/60 text-white'
-                : 'bg-[#131c31] border-slate-700 text-slate-100'
-            }`}
+            className="rounded-[24px] p-5 bg-inverse text-on-inverse"
           >
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-3.5">
               {myRank > 0 ? (
-                <div className="font-display text-3xl font-black w-12 text-center flex-shrink-0">#{myRank}</div>
+                <div className="font-display text-3xl sm:text-4xl font-bold w-14 text-center flex-shrink-0 tabular-nums">
+                  #{myRank}
+                </div>
               ) : (
                 <PlayerAvatar nickname={currentProfile.nickname} size="md" />
               )}
 
               <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-1.5 flex-wrap">
-                  <p className="font-display font-black text-sm leading-tight truncate">
+                <div className="flex items-center gap-2 flex-wrap">
+                  <p className="font-display font-bold text-base leading-tight truncate">
                     {hasNickname ? currentProfile.nickname : 'Pejuang Tamu'}
                   </p>
                   {!hasNickname && (
-                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/15 border border-amber-500/30 text-amber-300">
+                    <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-white/15 text-white">
                       Belum atur nickname
                     </span>
                   )}
-                  <span
-                    className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
-                      myRank > 0 ? 'bg-black/20 text-white/90' : 'bg-slate-800 text-slate-400'
-                    }`}
-                  >
+                  <span className="text-[11px] font-mono-tabular px-2 py-0.5 rounded-full bg-white/10 text-white/80">
                     Sesi {shortSessionId}
                   </span>
                 </div>
-                <div className="mt-1.5 flex items-center gap-2 flex-wrap">
+                <div className="mt-2 flex items-center gap-2 flex-wrap">
                   <RankBadge points={currentProfile.rankPoints} size="sm" showPoints />
-                  <span className={`text-[11px] font-bold ${myRank > 0 ? 'text-sky-100' : 'text-slate-400'}`}>
+                  <span className="text-xs font-medium text-white/80">
                     {FORMASI_INFO[currentProfile.selectedFormasi]?.label ?? 'Umum'}
                   </span>
                 </div>
                 {mounted && !hasNickname && (
-                  <p className="text-[11px] text-slate-400 mt-1.5">
-                    Profil ini terikat ke perangkatmu. Atur nickname untuk masuk ke daftar peringkat global.
+                  <p className="text-xs text-white/75 mt-2">
+                    Atur nickname untuk masuk ke daftar peringkat global.
                   </p>
                 )}
                 {mounted && hasNickname && myRank === 0 && !loadingArena && (
-                  <p className="text-[11px] text-slate-400 mt-1.5">
-                    Mainkan Duel Mabar atau Latihan Bot untuk mencatatkan skor pertamamu di peringkat global.
+                  <p className="text-xs text-white/75 mt-2">
+                    Mainkan Duel Arena atau Latihan Bot untuk mencatatkan skor pertamamu.
                   </p>
                 )}
               </div>
 
-              <div className="flex flex-col items-end gap-1.5 flex-shrink-0">
+              <div className="flex flex-col items-end gap-2 flex-shrink-0">
                 {mounted && currentProfile.winStreak >= 2 && (
-                  <span className="inline-flex items-center gap-1 text-xs font-black bg-black/20 px-2.5 py-1 rounded-full">
-                    <Flame className="w-3.5 h-3.5 text-amber-300" />
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold bg-secondary text-on-secondary px-2.5 py-1 rounded-full">
+                    <Flame className="w-3.5 h-3.5" />
                     {currentProfile.winStreak}
                   </span>
                 )}
@@ -405,68 +403,61 @@ export default function LeaderboardView({
                       playSound('click');
                       onOpenProfile();
                     }}
-                    className={`inline-flex items-center gap-1 text-[11px] font-display font-extrabold px-2.5 py-1 rounded-lg border cursor-pointer ${
-                      myRank > 0
-                        ? 'bg-white/15 hover:bg-white/25 border-white/30 text-white'
-                        : 'bg-amber-400 hover:bg-amber-300 border-amber-500 text-slate-950'
-                    }`}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-2 rounded-full bg-white text-inverse hover:bg-primary-soft transition-colors cursor-pointer"
                   >
-                    <Pencil className="w-3 h-3" />
-                    {hasNickname ? 'Ubah' : 'Atur Nickname'}
+                    <Pencil className="w-3.5 h-3.5" />
+                    {hasNickname ? 'Ubah' : 'Atur Profil'}
                   </button>
                 )}
               </div>
             </div>
           </motion.div>
 
-          {/* Filter & Penjelasan Sumber Data / RP */}
-          <div className="flex flex-col gap-2">
-            <div className="flex items-center justify-between gap-2 flex-wrap">
-              <div className="flex items-center gap-1.5">
-                {[
-                  { id: 'all' as const, label: `Semua (${entries.length})` },
-                  { id: 'real' as const, label: `Pemain (${entries.filter((e) => !e.isBot).length})` },
-                  { id: 'bot' as const, label: `Bot/Contoh (${entries.filter((e) => e.isBot).length})` },
-                ].map((f) => (
-                  <button
-                    key={f.id}
-                    type="button"
-                    onClick={() => {
-                      playSound('click');
-                      setArenaFilter(f.id);
-                    }}
-                    className={`px-2.5 py-1 rounded-lg border text-[11px] font-display font-extrabold cursor-pointer transition-colors ${
-                      arenaFilter === f.id
-                        ? 'bg-amber-500/20 border-amber-400 text-amber-200'
-                        : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
-                    }`}
-                  >
-                    {f.label}
-                  </button>
-                ))}
-              </div>
+          {/* Filter & Penjelasan Sumber Data */}
+          <div className="flex flex-col gap-3">
+            <div className="flex items-center gap-2 flex-wrap">
+              {[
+                { id: 'all' as const, label: `Semua (${entries.length})` },
+                { id: 'real' as const, label: `Pemain (${entries.filter((e) => !e.isBot).length})` },
+                { id: 'bot' as const, label: `Bot/Contoh (${entries.filter((e) => e.isBot).length})` },
+              ].map((f) => (
+                <button
+                  key={f.id}
+                  type="button"
+                  onClick={() => {
+                    playSound('click');
+                    setArenaFilter(f.id);
+                  }}
+                  className={`px-3.5 py-1.5 rounded-full border text-xs font-semibold cursor-pointer transition-colors ${
+                    arenaFilter === f.id
+                      ? 'bg-primary-soft border-primary/40 text-on-primary-soft'
+                      : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
+                  }`}
+                >
+                  {f.label}
+                </button>
+              ))}
             </div>
 
-            <div className="rounded-xl bg-[#131c31]/90 border border-slate-800 px-3 py-2 flex items-start gap-2 text-[11px] text-slate-400 leading-snug">
-              <Info className="w-3.5 h-3.5 text-amber-400 flex-shrink-0 mt-0.5" />
+            <div className="rounded-[16px] bg-surface-2/70 border border-line px-4 py-2.5 flex items-start gap-2.5 text-xs text-ink-2 leading-relaxed">
+              <Info className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
               <span>
-                Entri berlabel <strong className="text-slate-200">Bot/Contoh</strong> adalah rival AI simulasi bawaan.
-                Entri lainnya berasal dari pemain di berbagai perangkat. RP diperoleh dari Duel Mabar (+25 / +50 streak),
-                Latihan Bot (+10/+18/+30), dan Misi Harian.
+                Entri berlabel <strong className="text-ink">Bot/Contoh</strong> adalah rival AI simulasi bawaan.
+                RP diperoleh dari Duel Mabar (+25 / +50 streak), Latihan Bot (+10/+18/+30), dan Misi Harian.
               </span>
             </div>
           </div>
 
           {/* Daftar Entri */}
           {loadingArena && entries.length === 0 ? (
-            <p className="text-center text-xs font-bold text-slate-400 py-8">Memuat peringkat arena…</p>
+            <p className="text-center text-sm font-medium text-ink-2 py-10">Memuat peringkat arena…</p>
           ) : filteredEntries.length === 0 ? (
-            <div className="text-center py-10 bg-[#131c31] rounded-2xl border border-slate-800 p-5">
-              <p className="font-display font-extrabold text-white text-sm">Belum ada entri pada filter ini</p>
-              <p className="text-xs text-slate-400 mt-1">Atur nickname dan menangkan duel untuk tampil di peringkat pemain.</p>
+            <div className="text-center py-12 bg-surface rounded-[24px] border border-line p-6">
+              <p className="font-display font-bold text-ink text-base">Belum ada entri pada filter ini</p>
+              <p className="text-sm text-ink-2 mt-1">Atur nickname dan menangkan duel untuk tampil di peringkat pemain.</p>
             </div>
           ) : (
-            <div className="flex flex-col gap-2">
+            <div className="bg-surface border border-line rounded-[24px] overflow-hidden divide-y divide-line">
               {filteredEntries.map((entry, idx) => {
                 const isMe = !entry.isBot && entry.userId === myUid;
                 const tier = getTierRank(entry.rankPoints);
@@ -476,20 +467,18 @@ export default function LeaderboardView({
                 return (
                   <motion.div
                     key={`${entry.userId}-${idx}`}
-                    initial={{ opacity: 0, y: 6 }}
+                    initial={{ opacity: 0, y: 4 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: Math.min(idx * 0.03, 0.3) }}
-                    className={`flex items-center gap-3 p-3 rounded-2xl border ${
-                      isMe
-                        ? 'border-sky-400 bg-sky-500/10'
-                        : 'border-slate-800 bg-[#131c31]'
+                    transition={{ delay: Math.min(idx * 0.02, 0.25) }}
+                    className={`flex items-center gap-3 px-4 py-3 transition-colors ${
+                      isMe ? 'bg-primary-soft/50' : 'hover:bg-surface-2/40'
                     }`}
                   >
-                    <div className="w-7 text-center flex-shrink-0">
+                    <div className="w-8 text-center flex-shrink-0">
                       {idx < 3 && arenaFilter === 'all' ? (
                         <Trophy className={`w-5 h-5 mx-auto ${RANK_MEDAL_COLOR[idx]}`} />
                       ) : (
-                        <span className="font-display font-black text-slate-500 text-xs">#{idx + 1}</span>
+                        <span className="font-mono-tabular font-semibold text-ink-2 text-xs">#{idx + 1}</span>
                       )}
                     </div>
 
@@ -502,42 +491,42 @@ export default function LeaderboardView({
 
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-1.5 flex-wrap">
-                        <p className={`font-display font-extrabold text-sm truncate ${isMe ? 'text-sky-300' : 'text-white'}`}>
+                        <p className={`font-semibold text-sm truncate ${isMe ? 'text-primary' : 'text-ink'}`}>
                           {entry.nickname}
                         </p>
                         {isMe && (
-                          <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-sky-500/20 border border-sky-400/40 text-sky-200 flex-shrink-0">
+                          <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-primary text-on-primary flex-shrink-0">
                             Kamu
                           </span>
                         )}
                         {entry.isBot && (
-                          <span className="inline-flex items-center gap-0.5 text-[10px] font-black px-1.5 py-0.5 rounded bg-slate-800 border border-slate-600 text-slate-300 flex-shrink-0">
-                            <Bot className="w-2.5 h-2.5" />
-                            Bot/Contoh
+                          <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-surface-2 text-ink-2 flex-shrink-0">
+                            <Bot className="w-3 h-3" />
+                            Bot
                           </span>
                         )}
                       </div>
                       <div className="flex items-center gap-1.5 mt-0.5 flex-wrap">
                         <RankEmblem tier={tier} size={14} />
-                        <span className="text-[11px] font-bold text-slate-400">{tierInfo.label}</span>
+                        <span className="text-xs font-medium text-ink-2">{tierInfo.label}</span>
                         {formasiLabel && (
-                          <span className="text-[10px] font-semibold text-slate-500">· {formasiLabel}</span>
+                          <span className="text-xs text-ink-2/75">· {formasiLabel}</span>
                         )}
                         {entry.winStreak >= 2 && (
-                          <span className="inline-flex items-center gap-0.5 text-[10px] font-black text-amber-400">
-                            <Flame className="w-3 h-3" />
+                          <span className="inline-flex items-center gap-0.5 text-xs font-semibold text-ink">
+                            <Flame className="w-3.5 h-3.5 text-secondary" />
                             {entry.winStreak}
                           </span>
                         )}
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-2 flex-shrink-0">
+                    <div className="flex items-center gap-3 flex-shrink-0">
                       <div className="text-right">
-                        <span className={`font-display font-black text-base tabular-nums ${isMe ? 'text-sky-300' : 'text-amber-400'}`}>
-                          {entry.rankPoints}
+                        <span className="font-display font-bold text-base tabular-nums text-ink">
+                          {entry.rankPoints.toLocaleString('id-ID')}
                         </span>
-                        <p className="text-[10px] text-slate-500 font-bold">RP</p>
+                        <p className="text-[11px] text-ink-2 font-medium">RP</p>
                       </div>
                       {onChallengeGhost && !isMe && !entry.isBot && (
                         <button
@@ -558,7 +547,7 @@ export default function LeaderboardView({
                             });
                           }}
                           title={`Tantang Ghost ${entry.nickname}`}
-                          className="min-h-[40px] px-3 py-1.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/40 text-rose-200 font-display font-black text-[11px] flex items-center gap-1 cursor-pointer"
+                          className="min-h-[38px] px-3.5 py-1.5 rounded-full bg-secondary/25 hover:bg-secondary/40 text-ink font-semibold text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
                         >
                           <Swords className="w-3.5 h-3.5" />
                           Lawan

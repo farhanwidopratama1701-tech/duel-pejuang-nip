@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 // components/photobooth/PhotoboothWall.tsx
 // Galeri foto komunitas — Duolingo × MLBB dark navy style
@@ -100,7 +100,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
   };
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* Header */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-3 min-w-0">
@@ -110,15 +110,15 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
               onBack();
             }}
             aria-label="Kembali"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div className="min-w-0">
-            <h1 className="font-display font-black text-lg text-white leading-none truncate">
+            <h1 className="font-display font-black text-lg text-ink leading-none truncate">
               Wall Pejuang
             </h1>
-            <p className="text-[11px] font-bold text-slate-400 mt-0.5 truncate">
+            <p className="text-[11px] font-bold text-ink-2 mt-0.5 truncate">
               Galeri foto {nickname ? `@${nickname}` : 'komunitas CPNS'}
             </p>
           </div>
@@ -127,7 +127,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
         <div className="flex gap-2 flex-shrink-0">
           <button
             onClick={fetchPhotos}
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink-2 hover:text-ink cursor-pointer"
             aria-label="Refresh"
           >
             <RefreshCw size={15} className={loading ? 'animate-spin' : ''} />
@@ -150,16 +150,16 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
       {loading ? (
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
           {Array.from({ length: 6 }).map((_, i) => (
-            <div key={i} className="aspect-square rounded-2xl bg-[#18233d] animate-pulse border border-slate-800" />
+            <div key={i} className="aspect-square rounded-2xl bg-surface-2 animate-pulse border border-line" />
           ))}
         </div>
       ) : photos.length === 0 ? (
-        <div className="py-16 flex flex-col items-center gap-3 text-center bg-[#131c31] rounded-2xl border border-slate-800 p-6">
+        <div className="py-16 flex flex-col items-center gap-3 text-center bg-surface rounded-2xl border border-line p-6">
           <div className="w-14 h-14 rounded-2xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400">
             <Camera size={28} />
           </div>
-          <p className="font-display font-black text-white text-base">Wall masih kosong!</p>
-          <p className="text-xs text-slate-400">Jadilah pejuang NIP pertama yang upload foto.</p>
+          <p className="font-display font-black text-ink text-base">Wall masih kosong!</p>
+          <p className="text-xs text-ink-2">Jadilah pejuang NIP pertama yang upload foto.</p>
           <motion.button
             whileTap={{ y: 3 }}
             onClick={() => {
@@ -180,7 +180,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: Math.min(idx * 0.03, 0.25) }}
-                className="flex flex-col rounded-2xl border border-slate-800 overflow-hidden bg-[#131c31]"
+                className="flex flex-col rounded-2xl border border-line overflow-hidden bg-surface"
               >
                 <div className="relative aspect-square">
                   <Image
@@ -193,7 +193,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
                   {myUserId && photo.user_id === myUserId && (
                     <div className="absolute top-2 right-2 z-10">
                       {confirmDeleteId === photo.id ? (
-                        <div className="flex items-center gap-1 bg-slate-900/95 border border-slate-700 rounded-lg px-1.5 py-1">
+                        <div className="flex items-center gap-1 bg-surface-2/95 border border-line rounded-lg px-1.5 py-1">
                           <button
                             onClick={() => handleDelete(photo)}
                             disabled={deletingId === photo.id}
@@ -203,7 +203,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
                           </button>
                           <button
                             onClick={() => setConfirmDeleteId(null)}
-                            className="px-1.5 py-0.5 text-[10px] font-bold bg-slate-700 text-slate-200 rounded hover:bg-slate-600 cursor-pointer"
+                            className="px-1.5 py-0.5 text-[10px] font-bold bg-line text-ink rounded hover:bg-slate-600 cursor-pointer"
                           >
                             Batal
                           </button>
@@ -213,7 +213,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
                           onClick={() => setConfirmDeleteId(photo.id)}
                           aria-label="Hapus foto"
                           title="Hapus foto"
-                          className="p-1.5 bg-slate-900/80 hover:bg-red-500 text-slate-200 hover:text-white rounded-lg border border-slate-700 transition-colors cursor-pointer"
+                          className="p-1.5 bg-surface-2 hover:bg-red-500 text-ink hover:text-white rounded-lg border border-line transition-colors cursor-pointer"
                         >
                           <Trash2 size={13} />
                         </button>
@@ -224,8 +224,8 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
 
                 <div className="p-2.5 space-y-1.5">
                   <div className="flex items-center justify-between gap-1">
-                    <p className="font-display font-extrabold text-xs text-white truncate">@{photo.nickname}</p>
-                    <p className="text-[10px] text-slate-500 flex-shrink-0">{timeAgo(photo.created_at)}</p>
+                    <p className="font-display font-extrabold text-xs text-ink truncate">@{photo.nickname}</p>
+                    <p className="text-[10px] text-ink-2/75 flex-shrink-0">{timeAgo(photo.created_at)}</p>
                   </div>
 
                   <div className="flex flex-wrap gap-1">
@@ -240,7 +240,7 @@ export default function PhotoboothWall({ nickname, onGoPhotobooth, onBack }: Pho
                           className={`flex items-center gap-0.5 px-1.5 py-0.5 rounded-full text-[11px] border transition-all cursor-pointer ${
                             count > 0
                               ? 'bg-sky-500/20 border-sky-400/50 text-sky-300 font-bold'
-                              : 'bg-slate-800/80 border-slate-700 text-slate-400 hover:text-white'
+                              : 'bg-surface-2/80 border-line text-ink-2 hover:text-ink'
                           }`}
                         >
                           <span>{emoji}</span>

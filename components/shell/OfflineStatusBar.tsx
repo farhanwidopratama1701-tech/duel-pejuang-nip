@@ -26,9 +26,9 @@ export default function OfflineStatusBar() {
     <div
       role="status"
       aria-live="polite"
-      className="mx-3 mt-2 mb-1 md:mx-4 rounded-xl border border-amber-500/40 bg-amber-500/15 px-3 py-2 flex items-center gap-2 text-xs font-bold text-amber-200"
+      className="mb-3 rounded-xl border border-warning/30 bg-warning-soft px-3.5 py-2.5 flex items-center gap-2 text-xs font-semibold text-on-warning-soft"
     >
-      <WifiOff className="w-4 h-4 text-amber-400 flex-shrink-0" />
+      <WifiOff className="w-4 h-4 text-warning flex-shrink-0" />
       <span>Mode Offline aktif — Ruang Belajar &amp; paket soal tersimpan tetap bisa diakses.</span>
     </div>
   );

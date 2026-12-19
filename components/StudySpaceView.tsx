@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
@@ -127,18 +127,18 @@ type SubView =
     };
 
 const ACCENT_ICON_STYLE: Record<StudyCatalogCard['accent'], string> = {
-  sky: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
-  amber: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
-  emerald: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
-  violet: 'bg-violet-500/20 border-violet-400/40 text-violet-300',
-  rose: 'bg-rose-500/20 border-rose-400/40 text-rose-300',
-  teal: 'bg-teal-500/20 border-teal-400/40 text-teal-300',
+  sky: 'bg-sky-500/20 border-sky-400/40 text-sky-700',
+  amber: 'bg-amber-500/20 border-amber-400/40 text-amber-800',
+  emerald: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-700',
+  violet: 'bg-violet-500/20 border-violet-400/40 text-violet-700',
+  rose: 'bg-rose-500/20 border-rose-400/40 text-rose-700',
+  teal: 'bg-teal-500/20 border-teal-400/40 text-teal-700',
 };
 
 const KATEGORI_BADGE: Record<Kategori, string> = {
-  TWK: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
-  TIU: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
-  TKP: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+  TWK: 'bg-sky-500/20 border-sky-400/40 text-sky-700',
+  TIU: 'bg-amber-500/20 border-amber-400/40 text-amber-800',
+  TKP: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-700',
 };
 
 function pickPracticeSet(pool: Question[], limit = 10): Question[] {
@@ -224,33 +224,33 @@ function StudyPracticeRunner({
     const pct = total > 0 ? Math.round((perfectCount / total) * 100) : 0;
 
     return (
-      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-6 md:p-5 md:pb-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 flex flex-col gap-4 p-4 pb-6 md:p-5 md:pb-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
         <div className="flex items-center gap-2.5">
           <button
             type="button"
             onClick={onBack}
             aria-label="Kembali"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div>
-            <h2 className="font-display font-black text-base text-white">
+            <h2 className="font-display font-black text-base text-ink">
               {timedSeconds > 0 ? `Selesai Mode Kecermatan (${timedSeconds}s)` : 'Selesai Latihan Santai'}
             </h2>
-            <p className="text-[11px] font-bold text-slate-400">{title}</p>
+            <p className="text-[11px] font-bold text-ink-2">{title}</p>
           </div>
         </div>
 
-        <div className="rounded-2xl border border-emerald-500/30 bg-[#131c31] p-5 text-center">
-          <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-300">
+        <div className="rounded-2xl border border-emerald-500/30 bg-surface p-5 text-center">
+          <p className="text-xs font-extrabold uppercase tracking-wider text-emerald-700">
             {timedSeconds > 0 ? 'Skor Kecermatan & Ketelitian' : 'Skor Penguasaan Set'}
           </p>
-          <p className="font-display font-black text-4xl text-white mt-1 tabular-nums">
+          <p className="font-display font-black text-4xl text-ink mt-1 tabular-nums">
             {perfectCount}
-            <span className="text-lg text-slate-400">/{total}</span>
+            <span className="text-lg text-ink-2">/{total}</span>
           </p>
-          <p className="text-xs font-bold text-slate-300 mt-1">
+          <p className="text-xs font-bold text-ink-2 mt-1">
             {timedSeconds > 0
               ? `Terjawab ${answeredEntries.length} soal dalam ${timedSeconds - secondsLeft} detik · Akurasi ${pct}%`
               : `${pct}% tepat / maksimal · Hasil otomatis tercatat ke Rapor Topik`}
@@ -283,7 +283,7 @@ function StudyPracticeRunner({
           <button
             type="button"
             onClick={onBack}
-            className="w-full py-2.5 rounded-xl bg-[#18233d] border border-slate-700 text-slate-200 font-display font-extrabold text-xs cursor-pointer"
+            className="w-full py-2.5 rounded-xl bg-surface-2 border border-line text-ink font-display font-extrabold text-xs cursor-pointer"
           >
             Kembali ke Materi
           </button>
@@ -309,7 +309,7 @@ function StudyPracticeRunner({
   };
 
   return (
-    <div ref={topRef} className="scroll-mt-4 flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div ref={topRef} className="scroll-mt-4 flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* Header */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-2.5 min-w-0">
@@ -317,13 +317,13 @@ function StudyPracticeRunner({
             type="button"
             onClick={onBack}
             aria-label="Kembali"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div className="min-w-0">
-            <h2 className="font-display font-black text-sm sm:text-base text-white truncate">{title}</h2>
-            <p className={`text-[11px] font-bold ${timedSeconds > 0 ? 'text-amber-300 tabular-nums' : 'text-emerald-400'}`}>
+            <h2 className="font-display font-black text-sm sm:text-base text-ink truncate">{title}</h2>
+            <p className={`text-[11px] font-bold ${timedSeconds > 0 ? 'text-amber-800 tabular-nums' : 'text-emerald-400'}`}>
               {timedSeconds > 0
                 ? `Mode Kecermatan · Sisa ${secondsLeft}s · Soal ${idx + 1}/${sessionQuestions.length}`
                 : `Mode Santai Tanpa Timer · Soal ${idx + 1} dari ${sessionQuestions.length}`}
@@ -337,8 +337,8 @@ function StudyPracticeRunner({
           aria-label="Simpan soal sulit"
           className={`p-2 rounded-xl border cursor-pointer flex-shrink-0 ${
             isBookmarked
-              ? 'bg-amber-500/20 border-amber-400/50 text-amber-300'
-              : 'bg-[#18233d] border-slate-700 text-slate-400 hover:text-amber-300'
+              ? 'bg-amber-500/20 border-amber-400/50 text-amber-800'
+              : 'bg-surface-2 border-line text-ink-2 hover:text-amber-800'
           }`}
         >
           <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-amber-400' : ''}`} />
@@ -346,7 +346,7 @@ function StudyPracticeRunner({
       </div>
 
       {/* Progress Bar */}
-      <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+      <div className="w-full h-1.5 bg-surface-2 rounded-full overflow-hidden">
         <div
           className="h-full bg-emerald-400 transition-all duration-300"
           style={{ width: `${Math.round(((idx + (chosen ? 1 : 0)) / sessionQuestions.length) * 100)}%` }}
@@ -354,23 +354,23 @@ function StudyPracticeRunner({
       </div>
 
       {/* Question Card */}
-      <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-3">
+      <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-3">
         <div className="flex items-center gap-2 flex-wrap">
           <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[current.kategori]}`}>
             {getQuestionBadgeLabel(current)}
           </span>
-          <span className="text-[11px] font-bold text-slate-400">{subLabel}</span>
+          <span className="text-[11px] font-bold text-ink-2">{subLabel}</span>
           {current.scoreScale === '1-4' && (
-            <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded border border-amber-400/35 bg-amber-500/15 text-amber-300">
+            <span className="text-[10px] font-extrabold px-1.5 py-0.5 rounded border border-amber-400/35 bg-amber-500/15 text-amber-800">
               Skala 1–4
             </span>
           )}
         </div>
 
-        <p className="text-sm sm:text-base font-semibold text-white leading-relaxed whitespace-pre-line">
+        <p className="text-sm sm:text-base font-semibold text-ink leading-relaxed whitespace-pre-line">
           {current.pertanyaan}
         </p>
-        <FiguralDiagram questionId={current.id} theme="dark" />
+        <FiguralDiagram questionId={current.id} theme="light" />
 
         <div className="flex flex-col gap-2">
           {OPTION_KEYS.filter((k) => Boolean(current.pilihan[k])).map((k) => {
@@ -378,13 +378,13 @@ function StudyPracticeRunner({
             const isBest = evalResult ? k === evalResult.bestKey : false;
             const tkpScore = hasWeightedOptionScores(current) ? (current.tkpScores?.[k] ?? 0) : null;
 
-            let cls = 'border-slate-700 bg-[#18233d] hover:border-sky-400 text-slate-100';
+            let cls = 'border-line bg-surface-2 hover:border-sky-400 text-ink';
             if (chosen) {
-              if (isBest) cls = 'border-emerald-400 bg-emerald-500/15 text-emerald-100';
+              if (isBest) cls = 'border-emerald-400 bg-emerald-500/15 text-emerald-900';
               else if (isPicked && evalResult?.status === 'suboptimal')
-                cls = 'border-amber-400 bg-amber-500/15 text-amber-100';
-              else if (isPicked) cls = 'border-rose-400 bg-rose-500/15 text-rose-100';
-              else cls = 'border-slate-800 bg-[#0d1527] text-slate-400';
+                cls = 'border-amber-400 bg-amber-500/15 text-amber-900';
+              else if (isPicked) cls = 'border-rose-400 bg-rose-500/15 text-rose-900';
+              else cls = 'border-line bg-surface-2/70 text-ink-2';
             }
 
             return (
@@ -399,10 +399,10 @@ function StudyPracticeRunner({
               >
                 <span className="font-display font-black w-5 flex-shrink-0">{k}.</span>
                 <span className="flex-1 leading-relaxed">
-                  <FiguralOptionText text={current.pilihan[k]} subkategori={current.subkategori} theme="dark" />
+                  <FiguralOptionText text={current.pilihan[k]} subkategori={current.subkategori} theme="light" />
                 </span>
                 {chosen && tkpScore !== null && (
-                  <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-slate-900/80 text-slate-200 flex-shrink-0">
+                  <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-surface-2 text-ink flex-shrink-0">
                     {tkpScore} poin
                   </span>
                 )}
@@ -420,7 +420,7 @@ function StudyPracticeRunner({
           className="rounded-2xl border border-indigo-500/35 bg-indigo-950/35 p-4 flex flex-col gap-2.5"
         >
           <div className="flex items-center justify-between gap-2 flex-wrap">
-            <span className="inline-flex items-center gap-1.5 text-xs font-display font-extrabold text-white">
+            <span className="inline-flex items-center gap-1.5 text-xs font-display font-extrabold text-ink">
               {evalResult.status === 'perfect' ? (
                 <>
                   <CheckCircle className="w-4 h-4 text-emerald-400" />
@@ -447,11 +447,11 @@ function StudyPracticeRunner({
 
           <div className="flex flex-col gap-2">
             {sections.map((sec, sIdx) => (
-              <div key={sIdx} className="rounded-xl bg-[#0b1120]/85 border border-slate-800 px-3 py-2">
-                <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300 mb-0.5">
+              <div key={sIdx} className="rounded-xl bg-surface-2/80 border border-line px-3 py-2">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-700 mb-0.5">
                   {sec.title}
                 </p>
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">
+                <p className="text-xs sm:text-sm text-ink leading-relaxed whitespace-pre-line">
                   {sec.body}
                 </p>
               </div>
@@ -466,7 +466,7 @@ function StudyPracticeRunner({
                   playSound('click');
                   goToIdx(idx - 1);
                 }}
-                className="px-3.5 py-3 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-200 font-display font-bold text-xs sm:text-sm flex items-center justify-center gap-1 cursor-pointer flex-shrink-0"
+                className="px-3.5 py-3 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-ink font-display font-bold text-xs sm:text-sm flex items-center justify-center gap-1 cursor-pointer flex-shrink-0"
               >
                 <ChevronLeft className="w-4 h-4" />
                 Sebelumnya
@@ -498,7 +498,7 @@ function StudyPracticeRunner({
             playSound('click');
             goToIdx(idx - 1);
           }}
-          className="self-start px-3.5 py-2 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-300 font-display font-bold text-xs flex items-center gap-1.5 cursor-pointer"
+          className="self-start px-3.5 py-2 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-ink-2 font-display font-bold text-xs flex items-center gap-1.5 cursor-pointer"
         >
           <ChevronLeft className="w-4 h-4" />
           Kembali ke Soal No. {idx}
@@ -956,7 +956,7 @@ export default function StudySpaceView({
     const modIds = modQuestions.map((q) => q.id);
 
     return (
-      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
         <div className="flex items-center gap-2.5">
           <button
             type="button"
@@ -969,7 +969,7 @@ export default function StudySpaceView({
               }
             }}
             aria-label="Kembali ke daftar materi"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
@@ -978,11 +978,11 @@ export default function StudySpaceView({
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[mod.kategori]}`}>
                 {mod.trackLabel ?? mod.kategori}
               </span>
-              <span className="inline-flex items-center gap-1 text-[10px] font-bold text-slate-400">
+              <span className="inline-flex items-center gap-1 text-[10px] font-bold text-ink-2">
                 <Clock className="w-3 h-3" /> Baca {mod.readMinutes} mnt · {modQuestions.length} soal latihan
               </span>
             </div>
-            <h1 className="font-display font-black text-base sm:text-lg text-white mt-0.5 leading-snug">
+            <h1 className="font-display font-black text-base sm:text-lg text-ink mt-0.5 leading-snug">
               {mod.title}
             </h1>
           </div>
@@ -991,14 +991,14 @@ export default function StudySpaceView({
         {/* Material Sections */}
         <div className="flex flex-col gap-3">
           {mod.sections.map((sec, sIdx) => (
-            <div key={sIdx} className="rounded-2xl border border-slate-800 bg-[#131c31] p-4">
-              <h2 className="font-display font-black text-sm text-sky-300 mb-2.5 flex items-center gap-1.5">
+            <div key={sIdx} className="rounded-2xl border border-line bg-surface p-4">
+              <h2 className="font-display font-black text-sm text-sky-700 mb-2.5 flex items-center gap-1.5">
                 <BookOpen className="w-4 h-4 flex-shrink-0" />
                 {sec.heading}
               </h2>
               <ul className="space-y-2">
                 {sec.points.map((pt, pIdx) => (
-                  <li key={pIdx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-200 leading-relaxed">
+                  <li key={pIdx} className="flex items-start gap-2 text-xs sm:text-sm text-ink leading-relaxed">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2 flex-shrink-0" />
                     <span>{pt}</span>
                   </li>
@@ -1011,10 +1011,10 @@ export default function StudySpaceView({
           <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-3.5 flex items-start gap-2.5">
             <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
             <div>
-              <p className="text-[11px] font-display font-extrabold uppercase tracking-wider text-amber-300">
+              <p className="text-[11px] font-display font-extrabold uppercase tracking-wider text-amber-800">
                 Jebakan yang Sering Muncul
               </p>
-              <p className="text-xs sm:text-sm text-amber-100 leading-relaxed mt-0.5">{mod.trapWarning}</p>
+              <p className="text-xs sm:text-sm text-amber-900 leading-relaxed mt-0.5">{mod.trapWarning}</p>
             </div>
           </div>
         </div>
@@ -1097,7 +1097,7 @@ export default function StudySpaceView({
     );
 
     return (
-      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
         {/* Header */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
@@ -1108,16 +1108,16 @@ export default function StudySpaceView({
                 onBack();
               }}
               aria-label="Kembali ke Beranda"
-              className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+              className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
             >
               <ArrowLeft className="w-4 h-4" />
             </button>
             <div className="min-w-0">
-              <h1 className="font-display font-black text-lg sm:text-xl text-white leading-tight flex items-center gap-2">
+              <h1 className="font-display font-black text-lg sm:text-xl text-ink leading-tight flex items-center gap-2">
                 <GraduationCap className="w-5 h-5 text-emerald-400 flex-shrink-0" />
                 Direktori Ruang Belajar CASN
               </h1>
-              <p className="text-[11px] sm:text-xs font-bold text-slate-400 mt-0.5">
+              <p className="text-[11px] sm:text-xs font-bold text-ink-2 mt-0.5">
                 {catalogManifest
                   ? `${catalogManifest.total.toLocaleString('id-ID')} soal aktif di ${catalogManifest.moduleCount} modul`
                   : `${playableQuestions.length.toLocaleString('id-ID')} soal SKD aktif · Materi & Peta Jalur CASN`}
@@ -1130,7 +1130,7 @@ export default function StudySpaceView({
               <Flame className="w-3.5 h-3.5 text-orange-400" />
               Streak {studyStreak.streakDays} Hari · {Math.min(studyStreak.todaySolved, studyStreak.dailyGoal)}/{studyStreak.dailyGoal} soal
             </span>
-            <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider px-2.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider px-2.5 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-emerald-700">
               <Layers className="w-3.5 h-3.5" />
               SKD 2026 Aktif
             </span>
@@ -1140,13 +1140,13 @@ export default function StudySpaceView({
         {/* Search + Shortcut Pills */}
         <div className="flex flex-col gap-2.5">
           <div className="relative">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="w-4 h-4 text-ink-2 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="search"
               value={directoryQuery}
               onChange={(e) => setDirectoryQuery(e.target.value)}
               placeholder="Cari modul atau paket sumber: TWK, TIU, TKP, CPNS by Yudi..."
-              className="w-full min-h-[42px] pl-10 pr-4 rounded-xl bg-[#0d1527] border border-slate-700/80 focus:border-sky-400 focus:outline-none text-xs sm:text-sm text-white placeholder:text-slate-500"
+              className="w-full min-h-[42px] pl-10 pr-4 rounded-xl bg-surface-2/70 border border-line focus:border-sky-400 focus:outline-none text-xs sm:text-sm text-ink placeholder:text-ink-2/75"
             />
           </div>
 
@@ -1157,7 +1157,7 @@ export default function StudySpaceView({
                 playSound('click');
                 handleOpenWorkspace({ slug: 'all-bank', title: 'Semua Bank & Pembahasan SKD', pilar: 'ALL' }, 'bank');
               }}
-              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-sky-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-sky-700 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <BookOpen className="w-3.5 h-3.5" />
               Semua Bank ({playableQuestions.length.toLocaleString('id-ID')})
@@ -1172,7 +1172,7 @@ export default function StudySpaceView({
                   handleOpenWorkspace({ slug: 'all-pr', title: 'PR Soal Salah & Tersimpan ★', pilar: 'ALL' }, 'bank');
                 }
               }}
-              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-rose-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-rose-700 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <AlertTriangle className="w-3.5 h-3.5" />
               Ulangi Salah &amp; Ragu ({dueQueueIds.length})
@@ -1183,7 +1183,7 @@ export default function StudySpaceView({
                 playSound('click');
                 handleOpenWorkspace({ slug: 'all-bookmark', title: 'Soal Tersimpan ★', pilar: 'ALL' }, 'bank');
               }}
-              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-amber-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-amber-800 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <Bookmark className="w-3.5 h-3.5" />
               Tersimpan ★ ({bookmarkedQuestions.length})
@@ -1194,7 +1194,7 @@ export default function StudySpaceView({
                 playSound('click');
                 handleOpenWorkspace({ slug: 'all-rapor', title: 'Rapor Kelemahan Topik SKD', pilar: 'ALL' }, 'rapor');
               }}
-              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-emerald-300 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
+              className="min-h-[36px] px-3 py-1.5 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-emerald-700 font-display font-extrabold text-[11px] flex items-center gap-1.5 cursor-pointer"
             >
               <BarChart3 className="w-3.5 h-3.5" />
               Rapor Topik
@@ -1205,10 +1205,10 @@ export default function StudySpaceView({
         {filteredSourceCollections.length > 0 && (
           <section className="flex flex-col gap-2.5">
             <div>
-              <h2 className="font-display font-black text-base text-white tracking-tight">
+              <h2 className="font-display font-black text-base text-ink tracking-tight">
                 Paket Sumber
               </h2>
-              <p className="text-[11px] text-slate-400 leading-snug">
+              <p className="text-[11px] text-ink-2 leading-snug">
                 Jelajahi soal berdasarkan paket dan subtopik asal.
               </p>
             </div>
@@ -1224,26 +1224,26 @@ export default function StudySpaceView({
                   className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
                 >
                   <div className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-200 flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-800 flex items-center justify-center flex-shrink-0">
                       <BookOpen className="w-5 h-5" />
                     </div>
                     <div className="min-w-0 flex-1">
-                      <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-200">
+                      <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-800">
                         PAKET SUMBER
                       </span>
-                      <h3 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
+                      <h3 className="font-display font-black text-sm text-ink mt-1.5 leading-snug">
                         {collection.title}
                       </h3>
-                      <p className="text-xs text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                      <p className="text-xs text-ink-2 mt-1 line-clamp-2 leading-relaxed">
                         {collection.topics.join(' · ')}
                       </p>
                     </div>
                   </div>
                   <div className="flex items-center justify-between pt-2 border-t border-violet-400/15">
-                    <span className="text-xs font-display font-extrabold tabular-nums text-violet-200">
+                    <span className="text-xs font-display font-extrabold tabular-nums text-violet-800">
                       {collection.questionCount.toLocaleString('id-ID')} soal tersedia
                     </span>
-                    <ChevronRight className="w-4 h-4 text-violet-300 flex-shrink-0" />
+                    <ChevronRight className="w-4 h-4 text-violet-700 flex-shrink-0" />
                   </div>
                 </button>
               ))}
@@ -1254,10 +1254,10 @@ export default function StudySpaceView({
         {/* Offline PWA Strip + Smart Drill */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 items-stretch">
           {/* Paket Belajar Offline PWA */}
-          <details className="self-start rounded-2xl border border-slate-800 bg-[#131c31]">
-            <summary className="min-h-[44px] cursor-pointer px-3.5 py-2.5 text-xs font-display font-extrabold text-white marker:text-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
+          <details className="self-start rounded-2xl border border-line bg-surface">
+            <summary className="min-h-[44px] cursor-pointer px-3.5 py-2.5 text-xs font-display font-extrabold text-ink marker:text-sky-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-400">
               Paket soal offline
-              <span className="ml-2 text-[10px] font-sans font-medium text-slate-400">
+              <span className="ml-2 text-[10px] font-sans font-medium text-ink-2">
                 {offlinePackState === 'ready'
                   ? 'Tersimpan'
                   : offlinePackState === 'error'
@@ -1266,20 +1266,20 @@ export default function StudySpaceView({
               </span>
             </summary>
             <div className="px-3.5 pb-3.5">
-              <div className="flex items-center justify-between gap-2.5 border-t border-slate-800 pt-3">
+              <div className="flex items-center justify-between gap-2.5 border-t border-line pt-3">
                 <div className="flex items-center gap-2.5 min-w-0">
                   <div
                     className={`w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${
-                      offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/15 text-sky-300'
+                      offlinePackState === 'ready' ? 'bg-emerald-500/20 text-emerald-700' : 'bg-sky-500/15 text-sky-700'
                     }`}
                   >
                     {offlinePackState === 'ready' ? <Wifi className="w-4 h-4" /> : <Download className="w-4 h-4" />}
                   </div>
                   <div className="min-w-0">
-                    <p className="text-xs font-display font-extrabold text-white">
+                    <p className="text-xs font-display font-extrabold text-ink">
                       {offlinePackState === 'ready' ? 'Paket Bank Soal Tersimpan Offline' : 'Simpan Paket Soal Offline'}
                     </p>
-                    <p className="text-[10px] text-slate-400 truncate">
+                    <p className="text-[10px] text-ink-2 truncate">
                       {offlinePackState === 'ready'
                         ? offlineSavedAt
                           ? `${playableQuestions.length.toLocaleString('id-ID')} soal siap offline · ${new Date(offlineSavedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}`
@@ -1296,7 +1296,7 @@ export default function StudySpaceView({
                   onClick={handleSaveOfflinePack}
                   className={`min-h-[36px] px-3 py-1.5 rounded-xl border text-[11px] font-display font-black flex items-center gap-1.5 flex-shrink-0 cursor-pointer disabled:opacity-60 ${
                     offlinePackState === 'ready'
-                      ? 'bg-[#18233d] hover:bg-[#1f2d4f] border-slate-700 text-emerald-300'
+                      ? 'bg-surface-2 hover:bg-primary-soft border-line text-emerald-700'
                       : 'bg-sky-500 hover:bg-sky-400 border-sky-400/50 text-white'
                   }`}
                 >
@@ -1323,10 +1323,10 @@ export default function StudySpaceView({
 
           {/* Smart Drill Adaptif */}
           {smartDrill.questions.length > 0 && (
-            <div className="rounded-2xl border border-indigo-500/40 bg-gradient-to-br from-indigo-950/70 via-[#131c31] to-sky-950/40 px-3.5 py-2 flex items-center justify-between gap-2.5">
+            <div className="rounded-2xl border border-primary/30 bg-primary-soft/50 px-3.5 py-2.5 flex items-center justify-between gap-2.5">
               <div className="flex min-w-0 items-center gap-1.5">
                 <Target className="w-3.5 h-3.5 flex-shrink-0 text-amber-400" />
-                <p className="font-display font-black text-xs text-white truncate">
+                <p className="font-display font-black text-xs text-ink truncate">
                   {smartDrill.title} · {smartDrill.questions.length} soal
                 </p>
               </div>
@@ -1358,8 +1358,8 @@ export default function StudySpaceView({
 
         {/* Grouped Track Cards */}
         {filteredGroups.length === 0 && filteredSourceCollections.length === 0 ? (
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-10 px-4 text-center">
-            <p className="font-display font-bold text-sm text-slate-300">
+          <div className="rounded-2xl border border-line bg-surface py-10 px-4 text-center">
+            <p className="font-display font-bold text-sm text-ink-2">
               Tidak ada modul yang cocok dengan pencarian &ldquo;{directoryQuery}&rdquo;
             </p>
           </div>
@@ -1368,10 +1368,10 @@ export default function StudySpaceView({
             {filteredGroups.map((group) => (
               <section key={group.track} className="flex flex-col gap-2.5">
                 <div>
-                  <h2 className="font-display font-black text-base text-white tracking-tight">
+                  <h2 className="font-display font-black text-base text-ink tracking-tight">
                     {group.heading}
                   </h2>
-                  <p className="text-[11px] text-slate-400 leading-snug">{group.subtitle}</p>
+                  <p className="text-[11px] text-ink-2 leading-snug">{group.subtitle}</p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-3">
@@ -1417,8 +1417,8 @@ export default function StudySpaceView({
                         }}
                         className={`text-left rounded-2xl border p-4 flex flex-col justify-between gap-3 transition-all cursor-pointer ${
                           isActive
-                            ? 'border-slate-700/90 hover:border-sky-400/70 bg-[#131c31] hover:bg-[#17233d] shadow-sm'
-                            : 'border-slate-800/80 hover:border-slate-700 bg-[#101829]/80 hover:bg-[#131c31]'
+                            ? 'border-line hover:border-sky-400/70 bg-surface hover:bg-surface-2 shadow-sm'
+                            : 'border-line hover:border-line bg-surface-2/70 hover:bg-surface'
                         }`}
                       >
                         <div className="flex items-start gap-3">
@@ -1434,8 +1434,8 @@ export default function StudySpaceView({
                               <span
                                 className={`text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border ${
                                   isActive
-                                    ? 'bg-emerald-500/15 border-emerald-400/40 text-emerald-300'
-                                    : 'bg-slate-800 border-slate-700 text-slate-400'
+                                    ? 'bg-emerald-500/15 border-emerald-400/40 text-emerald-700'
+                                    : 'bg-surface-2 border-line text-ink-2'
                                 }`}
                               >
                                 {isActive
@@ -1447,19 +1447,19 @@ export default function StudySpaceView({
                                   : 'SEGERA HADIR'}
                               </span>
                             </div>
-                            <h3 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
+                            <h3 className="font-display font-black text-sm text-ink mt-1.5 leading-snug">
                               {card.title}
                             </h3>
-                            <p className="text-xs text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                            <p className="text-xs text-ink-2 mt-1 line-clamp-2 leading-relaxed">
                               {card.description}
                             </p>
                           </div>
                         </div>
 
-                        <div className="flex items-center justify-between pt-2 border-t border-slate-800/80">
+                        <div className="flex items-center justify-between pt-2 border-t border-line">
                           <span
                             className={`text-xs font-display font-extrabold tabular-nums ${
-                              isActive ? 'text-sky-300' : 'text-slate-500'
+                              isActive ? 'text-sky-700' : 'text-ink-2/75'
                             }`}
                           >
                             {isActive
@@ -1469,9 +1469,9 @@ export default function StudySpaceView({
                               : '0 soal tersedia · Roadmap'}
                           </span>
                           {isActive ? (
-                            <ChevronRight className="w-4 h-4 text-sky-400 flex-shrink-0" />
+                            <ChevronRight className="w-4 h-4 text-sky-600 flex-shrink-0" />
                           ) : (
-                            <Lock className="w-3.5 h-3.5 text-slate-500 flex-shrink-0" />
+                            <Lock className="w-3.5 h-3.5 text-ink-2/75 flex-shrink-0" />
                           )}
                         </div>
                       </button>
@@ -1486,11 +1486,11 @@ export default function StudySpaceView({
         {/* Bottom Readiness CTA Banner */}
         <div className="rounded-2xl border border-sky-500/40 bg-gradient-to-r from-sky-600/20 via-indigo-600/20 to-emerald-600/20 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <p className="font-display font-black text-sm sm:text-base text-white flex items-center gap-1.5">
-              <Sparkles className="w-4 h-4 text-amber-300" />
+            <p className="font-display font-black text-sm sm:text-base text-ink flex items-center gap-1.5">
+              <Sparkles className="w-4 h-4 text-amber-800" />
               Siap Menguji Ketajaman SKD Sekarang?
             </p>
-            <p className="text-xs text-slate-300 mt-0.5">
+            <p className="text-xs text-ink-2 mt-0.5">
               Terapkan materi ke sesi Latihan Santai bebas timer atau langsung tantang Duel Bot interaktif.
             </p>
           </div>
@@ -1521,11 +1521,11 @@ export default function StudySpaceView({
         {/* Roadmap Transparency Modal for Segera Hadir Cards */}
         {comingSoonCard && (
           <div
-            className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4"
+            className="fixed inset-0 z-50 bg-inverse/50 backdrop-blur-sm flex items-center justify-center p-4"
             role="dialog"
             aria-modal="true"
           >
-            <div className="w-full max-w-md rounded-2xl border border-slate-700 bg-[#131c31] p-5 shadow-2xl flex flex-col gap-3">
+            <div className="w-full max-w-md rounded-2xl border border-line bg-surface p-5 shadow-2xl flex flex-col gap-3">
               <div className="flex items-start justify-between gap-2">
                 <div className="flex items-center gap-2.5">
                   <div
@@ -1534,10 +1534,10 @@ export default function StudySpaceView({
                     {comingSoonCard.emoji}
                   </div>
                   <div>
-                    <span className="text-[10px] font-display font-black uppercase tracking-wider text-amber-300">
+                    <span className="text-[10px] font-display font-black uppercase tracking-wider text-amber-800">
                       SEGERA HADIR · {comingSoonCard.trackLabel}
                     </span>
-                    <h3 className="font-display font-black text-base text-white leading-tight">
+                    <h3 className="font-display font-black text-base text-ink leading-tight">
                       {comingSoonCard.title}
                     </h3>
                   </div>
@@ -1546,18 +1546,18 @@ export default function StudySpaceView({
                   type="button"
                   aria-label="Tutup dialog roadmap"
                   onClick={() => setComingSoonCard(null)}
-                  className="w-9 h-9 rounded-lg bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer"
+                  className="w-9 h-9 rounded-lg bg-surface-2 border border-line flex items-center justify-center text-ink-2 hover:text-ink cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>
               </div>
 
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-sm text-ink-2 leading-relaxed">
                 {comingSoonCard.description}
               </p>
 
-              <div className="rounded-xl bg-[#0d1527] border border-slate-800 p-3 text-xs text-sky-200 leading-relaxed">
-                <strong className="text-sky-300 block mb-0.5">Info Roadmap &amp; Transparansi Bank:</strong>
+              <div className="rounded-xl bg-surface-2/70 border border-line p-3 text-xs text-sky-800 leading-relaxed">
+                <strong className="text-sky-700 block mb-0.5">Info Roadmap &amp; Transparansi Bank:</strong>
                 {comingSoonCard.roadmapNote ||
                   'Modul ini masih dalam tahap kurasi bank soal bersih bebas duplikat agar standar pembahasan tetap tinggi.'}
               </div>
@@ -1589,7 +1589,7 @@ export default function StudySpaceView({
                 <button
                   type="button"
                   onClick={() => setComingSoonCard(null)}
-                  className="min-h-[40px] px-3 py-2 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-200 font-display font-extrabold text-xs cursor-pointer"
+                  className="min-h-[40px] px-3 py-2 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-ink font-display font-extrabold text-xs cursor-pointer"
                 >
                   Mengerti, Kembali
                 </button>
@@ -1606,7 +1606,7 @@ export default function StudySpaceView({
     if (!collection) return null;
 
     return (
-      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+      <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
         <div className="flex items-center gap-3">
           <button
             type="button"
@@ -1615,16 +1615,16 @@ export default function StudySpaceView({
               setSubView({ kind: 'directory' });
             }}
             aria-label="Kembali ke Direktori Ruang Belajar"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div className="min-w-0">
-            <p className="text-[11px] font-bold text-violet-300">Paket Sumber</p>
-            <h1 className="font-display font-black text-lg sm:text-xl text-white leading-tight">
+            <p className="text-[11px] font-bold text-violet-700">Paket Sumber</p>
+            <h1 className="font-display font-black text-lg sm:text-xl text-ink leading-tight">
               {collection.title}
             </h1>
-            <p className="text-xs text-slate-400 mt-0.5">
+            <p className="text-xs text-ink-2 mt-0.5">
               Pilih model paket untuk melihat kumpulan soalnya.
             </p>
           </div>
@@ -1651,26 +1651,26 @@ export default function StudySpaceView({
               className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
             >
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-200 flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-800 flex items-center justify-center flex-shrink-0">
                   <BookOpen className="w-5 h-5" />
                 </div>
                 <div className="min-w-0 flex-1">
-                  <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-200">
+                  <span className="text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-md border bg-violet-500/15 border-violet-400/35 text-violet-800">
                     MODEL PAKET
                   </span>
-                  <h2 className="font-display font-black text-sm text-white mt-1.5 leading-snug">
+                  <h2 className="font-display font-black text-sm text-ink mt-1.5 leading-snug">
                     {model.title}
                   </h2>
-                  <p className="text-xs text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                  <p className="text-xs text-ink-2 mt-1 line-clamp-2 leading-relaxed">
                     {model.topics.join(' · ')}
                   </p>
                 </div>
               </div>
               <div className="flex items-center justify-between pt-2 border-t border-violet-400/15">
-                <span className="text-xs font-display font-extrabold tabular-nums text-violet-200">
+                <span className="text-xs font-display font-extrabold tabular-nums text-violet-800">
                   {model.questionCount.toLocaleString('id-ID')} soal tersedia
                 </span>
-                <ChevronRight className="w-4 h-4 text-violet-300 flex-shrink-0" />
+                <ChevronRight className="w-4 h-4 text-violet-700 flex-shrink-0" />
               </div>
             </button>
           ))}
@@ -1772,7 +1772,7 @@ export default function StudySpaceView({
   });
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* Header Breadcrumb Workspace */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3 min-w-0">
@@ -1787,7 +1787,7 @@ export default function StudySpaceView({
                 ? `Kembali ke pilihan model ${activeSourceCollection?.title ?? 'paket sumber'}`
                 : 'Kembali ke Direktori Ruang Belajar'
             }
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
@@ -1798,17 +1798,17 @@ export default function StudySpaceView({
                 playSound('click');
                 returnToSourceModels();
               }}
-              className="text-[11px] font-bold text-sky-400 hover:text-sky-300 cursor-pointer flex items-center gap-1"
+              className="text-[11px] font-bold text-sky-600 hover:text-sky-700 cursor-pointer flex items-center gap-1"
             >
               Direktori Ruang Belajar / {activeSourceCollection?.title ?? (activeScope.trackLabel ?? (activeScope.pilar === 'ALL' ? 'Semua SKD' : activeScope.pilar))}
             </button>
-            <h1 className="font-display font-black text-base sm:text-lg text-white leading-tight truncate mt-0.5">
+            <h1 className="font-display font-black text-base sm:text-lg text-ink leading-tight truncate mt-0.5">
               {activeScope.title}
             </h1>
           </div>
         </div>
 
-        <span className="text-[11px] font-display font-black px-2.5 py-1 rounded-xl bg-[#18233d] border border-slate-700 text-sky-300 tabular-nums">
+        <span className="text-[11px] font-display font-black px-2.5 py-1 rounded-xl bg-surface-2 border border-line text-sky-700 tabular-nums">
           {activeRequestedPackSlug &&
           activePackHasFailed &&
           scopedQuestions.length === 0
@@ -1822,13 +1822,13 @@ export default function StudySpaceView({
       {activeRequestedPackSlug && activePackHasFailed && (
         <div
           role="alert"
-          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-sm font-bold text-rose-200"
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-rose-400/40 bg-rose-500/10 px-4 py-3 text-sm font-bold text-rose-800"
         >
           <p>Gagal memuat paket soal modul. Periksa koneksi, lalu coba lagi.</p>
           <button
             type="button"
             onClick={retryActivePack}
-            className="min-h-9 rounded-lg border border-rose-300/40 px-3 text-xs font-black text-rose-100 transition hover:bg-rose-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-200"
+            className="min-h-9 rounded-lg border border-rose-300/40 px-3 text-xs font-black text-rose-900 transition hover:bg-rose-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-200"
           >
             Coba lagi
           </button>
@@ -1845,10 +1845,10 @@ export default function StudySpaceView({
           className="flex min-h-12 items-center justify-between rounded-2xl border border-sky-400/30 bg-sky-500/15 px-4 text-left transition hover:border-sky-300/60 hover:bg-sky-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
         >
           <span>
-            <span className="block font-display text-sm font-black text-sky-100">Belajar Bareng Room</span>
-            <span className="block text-[10px] font-bold text-sky-300/80">Satu soal, jawaban bersama, diskusi realtime</span>
+            <span className="block font-display text-sm font-black text-sky-800">Belajar Bareng Room</span>
+            <span className="block text-[10px] font-bold text-sky-700/80">Satu soal, jawaban bersama, diskusi realtime</span>
           </span>
-          <Swords className="h-5 w-5 text-sky-300" />
+          <Swords className="h-5 w-5 text-sky-700" />
         </button>
       )}
 
@@ -1907,7 +1907,7 @@ export default function StudySpaceView({
 
       {/* Tabs inside Workspace */}
       {!activeScope.sourceCollectionId && (
-        <div className="grid grid-cols-3 gap-1.5 bg-[#0d1527] p-1.5 rounded-2xl border border-slate-800">
+        <div className="grid grid-cols-3 gap-1.5 bg-surface-2/70 p-1.5 rounded-2xl border border-line">
           {[
             { key: 'materi' as const, label: `Materi (${filteredModules.length})`, icon: BookOpen },
             { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
@@ -1922,7 +1922,7 @@ export default function StudySpaceView({
                 setActiveTab(key);
               }}
               className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
-                activeTab === key ? 'bg-sky-500 text-white' : 'text-slate-400 hover:text-slate-200'
+                activeTab === key ? 'bg-sky-500 text-white' : 'text-ink-2 hover:text-ink'
               }`}
             >
               <Icon className="w-3.5 h-3.5 flex-shrink-0" />
@@ -1947,8 +1947,8 @@ export default function StudySpaceView({
                   }}
                   className={`px-3 py-1.5 rounded-xl border text-xs font-display font-black cursor-pointer transition-colors ${
                     pilarFilter === kat
-                      ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
-                      : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-slate-200'
+                      ? 'bg-emerald-500/20 border-emerald-400 text-emerald-800'
+                      : 'bg-surface border-line text-ink-2 hover:text-ink'
                   }`}
                 >
                   {kat === 'ALL' ? `Semua (${STUDY_MATERIALS.filter((m) => !m.moduleSlug).length})` : kat}
@@ -1968,21 +1968,21 @@ export default function StudySpaceView({
                     playSound('click');
                     setSubView({ kind: 'module', mod, returnScope: activeScope });
                   }}
-                  className="w-full text-left rounded-2xl border border-slate-800 hover:border-sky-500/50 bg-[#131c31] hover:bg-[#17223b] p-3.5 flex items-center gap-3 transition-colors cursor-pointer"
+                  className="w-full text-left rounded-2xl border border-line hover:border-sky-500/50 bg-surface hover:bg-surface-2 p-3.5 flex items-center gap-3 transition-colors cursor-pointer"
                 >
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 flex-wrap mb-1">
                       <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[mod.kategori]}`}>
                         {mod.trackLabel ?? mod.kategori}
                       </span>
-                      <span className="text-[10px] font-bold text-slate-400">
+                      <span className="text-[10px] font-bold text-ink-2">
                         {mod.readMinutes} mnt baca · {count} soal
                       </span>
                     </div>
-                    <p className="font-display font-black text-sm text-white leading-snug">{mod.title}</p>
-                    <p className="text-xs text-slate-400 mt-0.5 line-clamp-2">{mod.tagline}</p>
+                    <p className="font-display font-black text-sm text-ink leading-snug">{mod.title}</p>
+                    <p className="text-xs text-ink-2 mt-0.5 line-clamp-2">{mod.tagline}</p>
                   </div>
-                  <ChevronRight className="w-5 h-5 text-slate-400 flex-shrink-0" />
+                  <ChevronRight className="w-5 h-5 text-ink-2 flex-shrink-0" />
                 </button>
               );
             })}
@@ -1994,11 +1994,11 @@ export default function StudySpaceView({
       {activeTab === 'bank' && (
         <div className="flex flex-col gap-3">
           {/* PR Soal Salah */}
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-2.5">
+          <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2.5">
             <div className="flex items-center justify-between gap-2">
               <div>
-                <p className="font-display font-black text-sm text-white">PR Soal Salah / Belum Maks</p>
-                <p className="text-xs text-slate-400 mt-0.5">
+                <p className="font-display font-black text-sm text-ink">PR Soal Salah / Belum Maks</p>
+                <p className="text-xs text-ink-2 mt-0.5">
                   Otomatis terkumpul dari Duel, Tryout, &amp; Latihan. Terhapus bila sudah terjawab benar!
                 </p>
               </div>
@@ -2030,7 +2030,7 @@ export default function StudySpaceView({
                       activeScope
                     );
                   }}
-                  className="py-2 px-3 rounded-xl bg-[#18233d] border border-slate-700 hover:border-sky-400 text-sky-300 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="py-2 px-3 rounded-xl bg-surface-2 border border-line hover:border-sky-400 text-sky-700 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <BookOpen className="w-3.5 h-3.5" /> Bedah Soal
                 </button>
@@ -2040,24 +2040,24 @@ export default function StudySpaceView({
                     playSound('click');
                     onPracticeInDuel(scopedWrongQuestions.map((q) => q.id));
                   }}
-                  className="py-2 px-3 rounded-xl bg-amber-400/15 border border-amber-400/40 hover:bg-amber-400/25 text-amber-300 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="py-2 px-3 rounded-xl bg-amber-400/15 border border-amber-400/40 hover:bg-amber-400/25 text-amber-800 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <Swords className="w-3.5 h-3.5" /> Duel Bot
                 </button>
               </div>
             ) : (
-              <p className="text-xs text-slate-400 bg-[#0d1527] border border-slate-800 rounded-xl p-3">
+              <p className="text-xs text-ink-2 bg-surface-2/70 border border-line rounded-xl p-3">
                 Belum ada PR soal salah di topik ini — mainkan Duel, Tryout, atau Latihan Santai terlebih dahulu!
               </p>
             )}
           </div>
 
           {/* Soal Tersimpan ★ */}
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-2.5">
+          <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2.5">
             <div className="flex items-center justify-between gap-2">
               <div>
-                <p className="font-display font-black text-sm text-white">Soal Tersimpan (Bookmark ★)</p>
-                <p className="text-xs text-slate-400 mt-0.5">
+                <p className="font-display font-black text-sm text-ink">Soal Tersimpan (Bookmark ★)</p>
+                <p className="text-xs text-ink-2 mt-0.5">
                   Soal sulit yang kamu tandai saat membaca pembahasan atau latihan.
                 </p>
               </div>
@@ -2089,13 +2089,13 @@ export default function StudySpaceView({
                     playSound('click');
                     startPractice('Latihan Soal Tersimpan ★', scopedBookmarkedQuestions, 'workspace', activeScope);
                   }}
-                  className="py-2 px-3 rounded-xl bg-[#18233d] border border-slate-700 hover:border-emerald-400 text-emerald-300 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  className="py-2 px-3 rounded-xl bg-surface-2 border border-line hover:border-emerald-400 text-emerald-700 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
                 >
                   <Play className="w-3.5 h-3.5" /> Latihan Santai
                 </button>
               </div>
             ) : (
-              <p className="text-xs text-slate-400 bg-[#0d1527] border border-slate-800 rounded-xl p-3">
+              <p className="text-xs text-ink-2 bg-surface-2/70 border border-line rounded-xl p-3">
                 Belum ada soal disimpan pada topik ini. Tekan ikon pita (Bookmark) pada soal mana pun untuk menyimpannya di sini.
               </p>
             )}
@@ -2133,17 +2133,17 @@ export default function StudySpaceView({
       {activeTab === 'rapor' && (
         <div className="flex flex-col gap-3">
           {activeScope.moduleSlug ? (
-            <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-2">
+            <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2">
               <div className="flex items-center justify-between gap-2 flex-wrap">
-                <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
+                <p className="font-display font-black text-sm text-ink flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-amber-400" />
                   Rapor Penguasaan Jalur {activeScope.trackLabel ?? activeScope.title}
                 </p>
-                <span className="text-[10px] font-display font-black px-2 py-0.5 rounded-full bg-sky-500/15 border border-sky-400/35 text-sky-300">
+                <span className="text-[10px] font-display font-black px-2 py-0.5 rounded-full bg-sky-500/15 border border-sky-400/35 text-sky-700">
                   {activeScope.scoreScale === '1-4' ? 'Penilaian Bobot 1–4' : 'Penilaian Jawaban Benar'}
                 </span>
               </div>
-              <p className="text-xs text-slate-400 leading-relaxed">
+              <p className="text-xs text-ink-2 leading-relaxed">
                 {activeScope.scoreScale === '1-4'
                   ? 'Pada jalur PPPK (Manajerial, Sosiokultural, & Wawancara), opsi A–D bernilai bertingkat 1 sampai 4. Latih kepekaan memilih respons skor 4 secara konsisten.'
                   : 'Tingkatkan akurasi dan kecepatan baca pola soal agar statistik subtopik pada peta penguasaan di bawah menembus 80%+.'}
@@ -2152,19 +2152,19 @@ export default function StudySpaceView({
           ) : (
           <>
           {/* Meteran Kesiapan Passing Grade Resmi BKN */}
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-3">
+          <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
+                <p className="font-display font-black text-sm text-ink flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-amber-400" />
                   Meteran Kesiapan Passing Grade SKD
                 </p>
-                <p className="text-[11px] font-semibold text-slate-400 mt-0.5">
+                <p className="text-[11px] font-semibold text-ink-2 mt-0.5">
                   {readiness.formasiLabel} ({readiness.ruleSummary})
                 </p>
               </div>
               <div className="flex items-center gap-1.5 flex-wrap">
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-800 border border-slate-700 text-slate-300">
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-2 border border-line text-ink-2">
                   {readiness.source === 'tryout'
                     ? 'Basis: Tryout Terakhir'
                     : readiness.source === 'estimasi'
@@ -2174,8 +2174,8 @@ export default function StudySpaceView({
                 <span
                   className={`text-[10px] font-display font-black px-2 py-0.5 rounded-full border ${
                     readiness.overallReady
-                      ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300'
-                      : 'bg-amber-500/15 border-amber-400/40 text-amber-300'
+                      ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-700'
+                      : 'bg-amber-500/15 border-amber-400/40 text-amber-800'
                   }`}
                 >
                   {readiness.overallReady ? 'Lolos PG' : `Total ${readiness.totalScore}/${readiness.totalMax}`}
@@ -2187,17 +2187,17 @@ export default function StudySpaceView({
               {readiness.pilars.map((p) => {
                 const pgPct = p.threshold !== null ? Math.round((p.threshold / p.maxSkor) * 100) : null;
                 return (
-                  <div key={p.kategori} className="rounded-xl border border-slate-800 bg-[#0d1527] p-3">
+                  <div key={p.kategori} className="rounded-xl border border-line bg-surface-2/70 p-3">
                     <div className="flex items-center justify-between gap-1 mb-1.5">
                       <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${KATEGORI_BADGE[p.kategori]}`}>
                         {p.kategori}
                       </span>
-                      <span className="font-display font-black text-sm text-white tabular-nums">
+                      <span className="font-display font-black text-sm text-ink tabular-nums">
                         {p.score}
-                        <span className="text-[11px] font-semibold text-slate-400">/{p.maxSkor}</span>
+                        <span className="text-[11px] font-semibold text-ink-2">/{p.maxSkor}</span>
                       </span>
                     </div>
-                    <div className="relative h-2 bg-slate-800 rounded-full overflow-visible my-2">
+                    <div className="relative h-2 bg-surface-2 rounded-full overflow-visible my-2">
                       {pgPct !== null && (
                         <div
                           className="absolute -top-0.5 -bottom-0.5 w-0.5 bg-amber-400 z-10"
@@ -2207,7 +2207,7 @@ export default function StudySpaceView({
                       )}
                       <motion.div
                         className={`h-full rounded-full ${
-                          !p.hasData ? 'bg-slate-700' : p.met ? 'bg-emerald-400' : 'bg-rose-400'
+                          !p.hasData ? 'bg-line' : p.met ? 'bg-emerald-400' : 'bg-rose-400'
                         }`}
                         initial={{ width: 0 }}
                         animate={{ width: `${Math.min(100, Math.max(p.hasData ? 4 : 0, p.pct))}%` }}
@@ -2217,12 +2217,12 @@ export default function StudySpaceView({
                     <p
                       className={`text-[10px] font-bold ${
                         !p.hasData
-                          ? 'text-slate-400'
+                          ? 'text-ink-2'
                           : p.threshold === null
-                            ? 'text-sky-300'
+                            ? 'text-sky-700'
                             : p.met
-                              ? 'text-emerald-300'
-                              : 'text-rose-300'
+                              ? 'text-emerald-700'
+                              : 'text-rose-700'
                       }`}
                     >
                       {p.threshold === null
@@ -2240,9 +2240,9 @@ export default function StudySpaceView({
           </div>
 
           {/* 3 Topik Prioritas Pekan Ini + 1-Klik Latih Topik Lemah */}
-          <div className="rounded-2xl border border-indigo-500/35 bg-[#131c31] p-4 flex flex-col gap-2.5">
+          <div className="rounded-2xl border border-indigo-500/35 bg-surface p-4 flex flex-col gap-2.5">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
+              <p className="font-display font-black text-sm text-ink flex items-center gap-1.5">
                 <Target className="w-4 h-4 text-amber-400" />
                 3 Topik Prioritas Pekan Ini
               </p>
@@ -2262,17 +2262,17 @@ export default function StudySpaceView({
                   return (
                     <div
                       key={item.key}
-                      className="rounded-xl bg-[#0d1527] border border-slate-800 px-3 py-2.5 flex items-center justify-between gap-2"
+                      className="rounded-xl bg-surface-2/70 border border-line px-3 py-2.5 flex items-center justify-between gap-2"
                     >
                       <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="text-[10px] font-black text-amber-300 tabular-nums">#{rank + 1}</span>
+                          <span className="text-[10px] font-black text-amber-800 tabular-nums">#{rank + 1}</span>
                           <span className={`text-[9px] font-extrabold px-1.5 py-0.5 rounded border ${KATEGORI_BADGE[item.kategori]}`}>
                             {item.kategori}
                           </span>
-                          <span className="text-xs font-extrabold text-white truncate">{item.label}</span>
+                          <span className="text-xs font-extrabold text-ink truncate">{item.label}</span>
                         </div>
-                        <p className="text-[10px] font-semibold text-slate-400 mt-0.5">
+                        <p className="text-[10px] font-semibold text-ink-2 mt-0.5">
                           Akurasi {item.accuracyPct}% ({item.perfectCount}/{item.total})
                           {item.dueCount > 0 ? ` · ${item.dueCount} PR jatuh tempo` : ''}
                         </p>
@@ -2293,8 +2293,8 @@ export default function StudySpaceView({
                 })}
               </div>
             ) : (
-              <div className="rounded-xl bg-[#0d1527] border border-slate-800 px-3 py-2.5 flex flex-wrap items-center justify-between gap-2">
-                <p className="text-xs text-slate-300">
+              <div className="rounded-xl bg-surface-2/70 border border-line px-3 py-2.5 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs text-ink-2">
                   Belum ada riwayat salah/latihan — mulai 10 soal adaptif untuk memetakan 3 topik prioritasmu.
                 </p>
                 <button
@@ -2313,12 +2313,12 @@ export default function StudySpaceView({
 
           <div className={`grid gap-2 ${pilarSummary.length === 1 ? 'grid-cols-1' : 'grid-cols-3'}`}>
             {pilarSummary.map((p) => (
-              <div key={p.kategori} className="rounded-2xl border border-slate-800 bg-[#131c31] p-3 text-center">
+              <div key={p.kategori} className="rounded-2xl border border-line bg-surface p-3 text-center">
                 <span className={`inline-block text-[10px] font-extrabold px-2 py-0.5 rounded-md border mb-1 ${KATEGORI_BADGE[p.kategori]}`}>
                   {p.kategori}
                 </span>
-                <p className="font-display font-black text-xl text-white tabular-nums">{p.pct}%</p>
-                <p className="text-[10px] font-bold text-slate-400">
+                <p className="font-display font-black text-xl text-ink tabular-nums">{p.pct}%</p>
+                <p className="text-[10px] font-bold text-ink-2">
                   {p.perfect}/{p.total} tepat
                 </p>
               </div>
@@ -2328,18 +2328,18 @@ export default function StudySpaceView({
           )}
 
           {scopedMasteryList.length === 0 ? (
-            <div className="rounded-2xl border border-slate-800 bg-[#131c31] py-10 px-4 text-center">
-              <BarChart3 className="w-8 h-8 text-slate-500 mx-auto mb-2" />
-              <p className="font-display font-extrabold text-sm text-slate-200">
+            <div className="rounded-2xl border border-line bg-surface py-10 px-4 text-center">
+              <BarChart3 className="w-8 h-8 text-ink-2/75 mx-auto mb-2" />
+              <p className="font-display font-extrabold text-sm text-ink">
                 Rapor kelemahan topik masih kosong
               </p>
-              <p className="text-xs text-slate-400 mt-1">
+              <p className="text-xs text-ink-2 mt-1">
                 Selesaikan minimal 1 sesi Latihan Santai, Duel, atau Tryout agar sistem memetakan topik terlemahmu.
               </p>
             </div>
           ) : (
-            <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5 flex flex-col gap-2.5">
-              <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+            <div className="rounded-2xl border border-line bg-surface p-3.5 flex flex-col gap-2.5">
+              <p className="text-[10px] font-extrabold uppercase tracking-wider text-ink-2">
                 Peta Penguasaan Topik (Terlemah → Terkuat)
               </p>
               {scopedMasteryList.map((item) => {
@@ -2351,17 +2351,17 @@ export default function StudySpaceView({
                 return (
                   <div
                     key={item.key}
-                    className="rounded-xl bg-[#0d1527] border border-slate-800 p-2.5 flex items-center justify-between gap-2.5"
+                    className="rounded-xl bg-surface-2/70 border border-line p-2.5 flex items-center justify-between gap-2.5"
                   >
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-1.5 mb-1">
                         <span className={`text-[9px] font-extrabold px-1.5 py-0.5 rounded border ${KATEGORI_BADGE[item.kategori]}`}>
                           {item.kategori}
                         </span>
-                        <span className="text-xs font-bold text-white truncate">{item.label}</span>
+                        <span className="text-xs font-bold text-ink truncate">{item.label}</span>
                       </div>
                       <div className="flex items-center gap-2">
-                        <div className="flex-1 h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                        <div className="flex-1 h-1.5 bg-surface-2 rounded-full overflow-hidden">
                           <div
                             className={`h-full rounded-full ${
                               item.accuracyPct >= 75
@@ -2373,7 +2373,7 @@ export default function StudySpaceView({
                             style={{ width: `${Math.max(4, item.accuracyPct)}%` }}
                           />
                         </div>
-                        <span className="text-[11px] font-extrabold text-slate-300 tabular-nums">
+                        <span className="text-[11px] font-extrabold text-ink-2 tabular-nums">
                           {item.perfectCount}/{item.total} ({item.accuracyPct}%)
                         </span>
                       </div>
@@ -2386,7 +2386,7 @@ export default function StudySpaceView({
                           playSound('click');
                           setSubView({ kind: 'module', mod: matchedMod, returnScope: activeScope });
                         }}
-                        className="flex-shrink-0 px-2.5 py-1.5 rounded-lg bg-[#18233d] border border-slate-700 hover:border-sky-400 text-[10px] font-display font-extrabold text-sky-300 cursor-pointer"
+                        className="flex-shrink-0 px-2.5 py-1.5 rounded-lg bg-surface-2 border border-line hover:border-sky-400 text-[10px] font-display font-extrabold text-sky-700 cursor-pointer"
                       >
                         Pelajari
                       </button>

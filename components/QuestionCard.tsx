@@ -27,9 +27,9 @@ interface QuestionCardProps {
 const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E'] as const;
 
 const KATEGORI_BADGE: Record<string, string> = {
-  TWK: 'bg-sky-500 text-white',
-  TIU: 'bg-amber-500 text-slate-950',
-  TKP: 'bg-emerald-500 text-white',
+  TWK: 'bg-primary-soft text-on-primary-soft',
+  TIU: 'bg-warning-soft text-on-warning-soft',
+  TKP: 'bg-success-soft text-on-success-soft',
 };
 
 export default function QuestionCard({
@@ -63,8 +63,8 @@ export default function QuestionCard({
   return (
     <motion.div
       key={question.id}
-      className={`relative bg-white rounded-2xl border-2 border-b-4 p-3 sm:p-3.5 w-full overflow-hidden shadow-xl ${
-        isPanic || isSuddenDeath ? 'border-red-400 border-b-red-600' : 'border-slate-200 border-b-slate-300'
+      className={`relative bg-surface rounded-[24px] border p-3.5 sm:p-5 w-full overflow-hidden shadow-lg ${
+        isPanic || isSuddenDeath ? 'border-2 border-danger' : 'border-line'
       }`}
       initial={{ opacity: 0.72, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
@@ -105,22 +105,22 @@ export default function QuestionCard({
         <div className="relative z-10 flex items-center justify-between mb-2.5 gap-2">
           <div className="flex items-center gap-2 min-w-0">
             <span
-              className={`font-display text-[11px] font-black px-2 py-0.5 rounded-lg flex-shrink-0 ${
-                KATEGORI_BADGE[question.kategori] ?? 'bg-slate-800 text-white'
+              className={`font-semibold text-[11px] px-2.5 py-0.5 rounded-full flex-shrink-0 ${
+                KATEGORI_BADGE[question.kategori] ?? 'bg-surface-2 text-ink'
               }`}
             >
               {question.kategori}
             </span>
             {isSuddenDeath && (
-              <span className="font-display text-[10px] font-black px-2 py-0.5 rounded-lg bg-red-500 text-white flex-shrink-0">
+              <span className="font-semibold text-[10px] px-2.5 py-0.5 rounded-full bg-danger text-on-danger flex-shrink-0">
                 SUDDEN DEATH
               </span>
             )}
-            <span className="text-xs font-bold text-muted-safe truncate">
+            <span className="text-xs font-medium text-ink-2 truncate">
               {formatSubkategori(question.subkategori)}
             </span>
           </div>
-          <span className="font-display text-xs font-black text-slate-700 tabular-nums flex-shrink-0">
+          <span className="font-mono-tabular text-xs font-semibold text-ink-2 flex-shrink-0">
             {questionNumber}/{totalQuestions}
           </span>
         </div>
@@ -128,12 +128,12 @@ export default function QuestionCard({
         {/* Timer */}
         <div className="mb-3 relative z-10">
           <div className="flex justify-between items-baseline mb-1">
-            <span className="text-[11px] font-bold text-muted-safe">Sisa Waktu</span>
+            <span className="text-[11px] font-semibold text-ink-2">Sisa Waktu</span>
             <AnimatePresence mode="popLayout">
               <motion.span
                 key={timeLeft}
-                className={`font-display font-black tabular-nums leading-none ${
-                  isPanic ? 'text-red-600 text-xl' : isWarn ? 'text-amber-600 text-sm' : 'text-emerald-600 text-sm'
+                className={`font-mono-tabular font-bold leading-none ${
+                  isPanic ? 'text-danger text-xl' : isWarn ? 'text-warning text-sm' : 'text-success text-sm'
                 }`}
                 initial={isPanic && !prefersReducedMotion ? { scale: 1.3, opacity: 0.6 } : { scale: 1 }}
                 animate={{ scale: 1, opacity: 1 }}
@@ -144,7 +144,7 @@ export default function QuestionCard({
               </motion.span>
             </AnimatePresence>
           </div>
-          <div className="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
+          <div className="w-full h-2 bg-surface-2 rounded-full overflow-hidden">
             <motion.div
               className={`h-full rounded-full transition-colors duration-300 ${timerBarColor}`}
               animate={{ width: `${timerPct}%` }}

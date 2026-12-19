@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState, useRef, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -30,7 +30,7 @@ interface ResultViewProps {
 function AnimatedBar({ value, max, colorClass }: { value: number; max: number; colorClass: string }) {
   const pct = max > 0 ? Math.round((value / max) * 100) : 0;
   return (
-    <div className="w-full h-3 rounded-full bg-slate-800 overflow-hidden">
+    <div className="w-full h-3 rounded-full bg-surface-2 overflow-hidden">
       <motion.div
         className={`h-full rounded-full ${colorClass}`}
         initial={{ width: 0 }}
@@ -245,7 +245,7 @@ export default function ResultView({
   }
 
   return (
-    <div className="flex flex-col items-center justify-start bg-[#0b1120]/85 md:bg-[#11192c]/90 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="flex flex-col items-center justify-start bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* Victory / Defeat Splash */}
       <AnimatePresence>
         {bannerPhase === 'title' && (
@@ -262,14 +262,14 @@ export default function ResultView({
               initial={{ scale: 0.6, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ type: 'spring', stiffness: 360, damping: 20 }}
-              className="w-20 h-20 rounded-3xl bg-white/20 flex items-center justify-center mb-4 text-white"
+              className="w-20 h-20 rounded-3xl bg-white/20 flex items-center justify-center mb-4 text-ink"
             >
               {won ? <Trophy className="w-10 h-10" /> : <Skull className="w-10 h-10" />}
             </motion.div>
-            <h1 className="font-display font-black text-5xl text-white tracking-tight">
+            <h1 className="font-display font-black text-5xl text-ink tracking-tight">
               {won ? 'VICTORY!' : 'DEFEAT'}
             </h1>
-            <p className="text-white/90 font-bold text-sm mt-2">
+            <p className="text-ink/90 font-bold text-sm mt-2">
               {won ? 'Jalurmu terbuka, Pejuang!' : 'Evaluasi salahnya, balas di match berikutnya!'}
             </p>
           </motion.div>
@@ -287,13 +287,13 @@ export default function ResultView({
           >
             {/* Header Result Card */}
             <div
-              className={`rounded-3xl p-5 border-b-4 text-white ${
+              className={`rounded-3xl p-5 border-b-4 text-ink ${
                 won ? 'bg-emerald-500 border-emerald-700' : 'bg-rose-500 border-rose-700'
               }`}
             >
               <div className="flex items-start justify-between">
                 <div>
-                  <p className="text-xs font-extrabold uppercase tracking-wider text-white/80">
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-ink/80">
                     {won ? 'Duel Selesai · Menang' : 'Duel Selesai · Kalah'}
                   </p>
                   <h1 className="font-display font-black text-3xl leading-none mt-1">
@@ -301,7 +301,7 @@ export default function ResultView({
                   </h1>
                 </div>
                 <div className="text-right">
-                  <p className="text-[10px] font-bold uppercase text-white/80">Rank Points</p>
+                  <p className="text-[10px] font-bold uppercase text-ink/80">Rank Points</p>
                   <p className="font-display font-black text-3xl leading-none tabular-nums mt-0.5">
                     {pointsChange >= 0 ? '+' : ''}{pointsChange}
                   </p>
@@ -309,7 +309,7 @@ export default function ResultView({
               </div>
 
               <div className="mt-4 pt-3 border-t border-white/20 flex items-center justify-between gap-2">
-                <span className="text-xs font-bold text-white/90">
+                <span className="text-xs font-bold text-ink/90">
                   {pointsChange >= 50 ? 'Win Streak Bonus x2!' : won ? 'Mantap, lanjutkan!' : 'Tetap semangat!'}
                 </span>
                 <RankBadge points={newRankPoints} size="sm" />
@@ -317,35 +317,35 @@ export default function ResultView({
             </div>
 
             {/* HP Comparison */}
-            <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-4">
-              <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
+            <div className="bg-surface border border-line rounded-2xl p-4">
+              <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-3">
                 Perbandingan HP Akhir
               </p>
               <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3">
                 <div>
                   <div className="flex items-baseline justify-between mb-1.5">
-                    <span className="text-xs font-bold text-slate-300">Kamu</span>
+                    <span className="text-xs font-bold text-ink-2">Kamu</span>
                     <span className={`font-display text-xl font-black tabular-nums ${myHp > 0 ? 'text-emerald-400' : 'text-red-400'}`}>
                       {myHp}
                       {myMaxHp ? (
-                        <span className="text-[11px] font-bold text-slate-500 ml-0.5">/{myMaxHp}</span>
+                        <span className="text-[11px] font-bold text-ink-2/75 ml-0.5">/{myMaxHp}</span>
                       ) : null}
                     </span>
                   </div>
                   <AnimatedBar value={myHp} max={myBarMax} colorClass={myHp > 0 ? 'bg-emerald-500' : 'bg-red-500'} />
                 </div>
 
-                <span className="font-display text-[10px] font-black px-2 py-1 rounded-lg bg-slate-800 text-slate-400">
+                <span className="font-display text-[10px] font-black px-2 py-1 rounded-lg bg-surface-2 text-ink-2">
                   VS
                 </span>
 
                 <div>
                   <div className="flex items-baseline justify-between mb-1.5">
-                    <span className="text-xs font-bold text-slate-300">Lawan</span>
+                    <span className="text-xs font-bold text-ink-2">Lawan</span>
                     <span className={`font-display text-xl font-black tabular-nums ${opponentHp > 0 ? 'text-amber-400' : 'text-red-400'}`}>
                       {opponentHp}
                       {opponentMaxHp ? (
-                        <span className="text-[11px] font-bold text-slate-500 ml-0.5">/{opponentMaxHp}</span>
+                        <span className="text-[11px] font-bold text-ink-2/75 ml-0.5">/{opponentMaxHp}</span>
                       ) : null}
                     </span>
                   </div>
@@ -356,8 +356,8 @@ export default function ResultView({
 
             {/* Stats */}
             {stats && (
-              <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-4">
-                <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
+              <div className="bg-surface border border-line rounded-2xl p-4">
+                <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-3">
                   Statistik Duel
                 </p>
                 <div className="grid grid-cols-4 gap-2 text-center">
@@ -367,11 +367,11 @@ export default function ResultView({
                     { label: 'Akurasi', value: `${accuracy}%`, color: 'text-sky-400' },
                     { label: 'Damage', value: stats.totalDamage, color: 'text-amber-400' },
                   ].map((s) => (
-                    <div key={s.label} className="bg-[#18233d] border border-slate-800 rounded-xl py-2.5 px-1">
+                    <div key={s.label} className="bg-surface-2 border border-line rounded-xl py-2.5 px-1">
                       <p className={`font-display text-lg font-black tabular-nums leading-tight ${s.color}`}>
                         {s.value}
                       </p>
-                      <p className="text-[10px] font-bold text-slate-400 mt-0.5">{s.label}</p>
+                      <p className="text-[10px] font-bold text-ink-2 mt-0.5">{s.label}</p>
                     </div>
                   ))}
                 </div>
@@ -380,25 +380,25 @@ export default function ResultView({
 
             {/* Full Study Review CTA & Weak Topic Preview */}
             {reviewEntries.length > 0 && (
-              <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-2.5">
+              <div className="bg-surface border border-line rounded-2xl p-3.5 flex flex-col gap-2.5">
                 <button
                   type="button"
                   onClick={() => {
                     playSound('click');
                     setShowReview(true);
                   }}
-                  className="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 bg-[#18233d] hover:bg-[#1f2d4f] border border-sky-500/40 rounded-xl text-left cursor-pointer transition-colors"
+                  className="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 bg-surface-2 hover:bg-primary-soft border border-sky-500/40 rounded-xl text-left cursor-pointer transition-colors"
                 >
                   <div className="min-w-0">
-                    <span className="flex items-center gap-2 font-display font-extrabold text-sm text-white">
+                    <span className="flex items-center gap-2 font-display font-extrabold text-sm text-ink">
                       <BookOpen className="w-4 h-4 text-amber-400 flex-shrink-0" />
                       Bedah Soal &amp; Pembahasan
                     </span>
-                    <p className="text-[11px] text-slate-400 mt-0.5">
+                    <p className="text-[11px] text-ink-2 mt-0.5">
                       {reviewEntries.length} soal terjawab · {weakQuestionIds.length > 0 ? `${weakQuestionIds.length} perlu evaluasi` : 'Semua tepat/maksimal!'}
                     </p>
                   </div>
-                  <ChevronRight className="w-4 h-4 text-sky-300 flex-shrink-0" />
+                  <ChevronRight className="w-4 h-4 text-sky-700 flex-shrink-0" />
                 </button>
 
                 {topicBreakdown.some((t) => t.needsReviewCount > 0) && (
@@ -409,9 +409,9 @@ export default function ResultView({
                       .map((topic) => (
                         <span
                           key={topic.key}
-                          className="text-[10px] font-bold px-2 py-0.5 rounded-lg bg-[#0b1120] border border-slate-800 text-slate-300"
+                          className="text-[10px] font-bold px-2 py-0.5 rounded-lg bg-background border border-line text-ink-2"
                         >
-                          <span className="text-amber-300 font-extrabold mr-1">{topic.kategori}</span>
+                          <span className="text-amber-800 font-extrabold mr-1">{topic.kategori}</span>
                           {topic.label}: {topic.perfectCount}/{topic.total}
                         </span>
                       ))}
@@ -425,7 +425,7 @@ export default function ResultView({
                       playSound('click');
                       onPracticeQuestions(weakQuestionIds);
                     }}
-                    className="w-full py-2 px-3 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-amber-300 font-display font-extrabold text-xs cursor-pointer transition-colors"
+                    className="w-full py-2 px-3 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-amber-800 font-display font-extrabold text-xs cursor-pointer transition-colors"
                   >
                     Latih Ulang {weakQuestionIds.length} Soal yang Perlu Evaluasi →
                   </button>
@@ -453,7 +453,7 @@ export default function ResultView({
                   onBackToLobby();
                 }}
                 whileTap={{ y: 2 }}
-                className="flex items-center justify-center gap-2 w-full py-3 bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 border-b-4 border-b-slate-900 active:border-b rounded-2xl text-slate-200 font-display font-extrabold text-sm cursor-pointer"
+                className="flex items-center justify-center gap-2 w-full py-3 bg-surface-2 hover:bg-primary-soft border border-line border-b-4 border-b-slate-900 active:border-b rounded-2xl text-ink font-display font-extrabold text-sm cursor-pointer"
               >
                 <Home className="w-4 h-4" />
                 Kembali ke Beranda
@@ -467,7 +467,7 @@ export default function ResultView({
               className={`flex items-center justify-center gap-2 w-full py-2.5 rounded-2xl border font-display font-extrabold text-xs cursor-pointer transition-colors ${
                 shareState === 'shared'
                   ? 'bg-emerald-500/20 border-emerald-400/50 text-emerald-300'
-                  : 'bg-[#131c31] hover:bg-[#18233d] border-sky-500/40 text-sky-300'
+                  : 'bg-surface hover:bg-surface-2 border-sky-500/40 text-sky-700'
               }`}
             >
               {shareState === 'shared' ? <Check className="w-4 h-4" /> : <Share2 className="w-4 h-4" />}

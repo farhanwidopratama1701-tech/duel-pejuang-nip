@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState, useRef } from 'react';
 import dynamic from 'next/dynamic';
@@ -245,7 +245,7 @@ export default function LobbyView({
   const selectedInitialHp = getInitialHp(profile.selectedFormasi);
 
   return (
-    <div className="flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-[#0b1120]/80 backdrop-blur-[2px] md:bg-[#11192c]/88 md:rounded-3xl md:border md:border-slate-800/90">
+    <div className="flex flex-col gap-3.5 p-4 pb-5 md:p-6 bg-background backdrop-blur-[2px] md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* ── Header ── */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-3">
@@ -256,13 +256,13 @@ export default function LobbyView({
               onBack();
             }}
             aria-label="Kembali"
-            className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
           <div>
-            <h1 className="font-display font-black text-lg text-white leading-none">Arena Mabar</h1>
-            <p className="text-[11px] font-bold text-slate-400 mt-0.5">Pilih mode tim &amp; mulai pertandingan</p>
+            <h1 className="font-display font-black text-lg text-ink leading-none">Arena Mabar</h1>
+            <p className="text-[11px] font-bold text-ink-2 mt-0.5">Pilih mode tim &amp; mulai pertandingan</p>
           </div>
         </div>
         <RankBadge points={profile.rankPoints} size="sm" />
@@ -272,9 +272,9 @@ export default function LobbyView({
       <div className="flex flex-col gap-3.5 lg:grid lg:grid-cols-2 lg:gap-4 lg:items-start">
         {/* Left column: Active Player & Role Summary (editing is separated into ProfileModal) */}
         <div className="flex flex-col gap-3.5 min-w-0">
-          <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-3">
+          <div className="bg-surface border border-line rounded-2xl p-3.5 flex flex-col gap-3">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+              <span className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2">
                 Identitas &amp; Role Aktif
               </span>
               <button
@@ -284,7 +284,7 @@ export default function LobbyView({
                   playSound('click');
                   onOpenProfile();
                 }}
-                className="inline-flex items-center gap-1 text-[11px] font-display font-extrabold px-2.5 py-1 rounded-lg bg-[#18233d] hover:bg-[#223052] border border-slate-700 text-sky-300 cursor-pointer disabled:opacity-40"
+                className="inline-flex items-center gap-1 text-[11px] font-display font-extrabold px-2.5 py-1 rounded-lg bg-surface-2 hover:bg-primary-soft border border-line text-sky-700 cursor-pointer disabled:opacity-40"
               >
                 <Pencil className="w-3 h-3" />
                 Ubah Profil &amp; Role
@@ -292,17 +292,17 @@ export default function LobbyView({
             </div>
 
             {hasSavedNickname ? (
-              <div className="flex items-center gap-3 rounded-xl bg-[#0b1120]/80 border border-slate-800 p-3">
+              <div className="flex items-center gap-3 rounded-xl bg-background border border-line p-3">
                 <PlayerAvatar nickname={profile.nickname} size="md" />
                 <div className="flex-1 min-w-0">
-                  <p className="font-display font-black text-sm text-white truncate">{profile.nickname}</p>
+                  <p className="font-display font-black text-sm text-ink truncate">{profile.nickname}</p>
                   <p className="text-xs font-black text-amber-400 tabular-nums mt-0.5">{profile.rankPoints} RP</p>
                 </div>
               </div>
             ) : (
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                  <label htmlFor="lobby-nickname" className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                  <label htmlFor="lobby-nickname" className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2">
                     Nickname Pejuang
                   </label>
                   <span className="text-xs font-black text-amber-400 tabular-nums whitespace-nowrap flex-shrink-0">
@@ -320,11 +320,11 @@ export default function LobbyView({
                   placeholder="Tulis nickname kamu..."
                   maxLength={NICKNAME_MAX_LENGTH}
                   disabled={isBusy}
-                  className={`w-full px-3.5 py-2 rounded-xl bg-[#0b1120] text-white font-bold text-sm border focus:outline-none transition-colors ${
-                    nicknameError ? 'border-red-500' : 'border-slate-700 focus:border-sky-400'
+                  className={`w-full px-3.5 py-2 rounded-xl bg-background text-ink font-bold text-sm border focus:outline-none transition-colors ${
+                    nicknameError ? 'border-red-500' : 'border-line focus:border-sky-400'
                   }`}
                 />
-                <p className="text-[11px] text-slate-400 mt-1">
+                <p className="text-[11px] text-ink-2 mt-1">
                   Opsional untuk Latihan Bot · wajib untuk Mabar Online
                 </p>
                 {nicknameError && (
@@ -336,25 +336,25 @@ export default function LobbyView({
             )}
 
             {/* Active Role Read-Only Preview */}
-            <div className="flex items-center gap-3 rounded-xl bg-[#0b1120]/80 border border-slate-800 p-2.5">
+            <div className="flex items-center gap-3 rounded-xl bg-background border border-line p-2.5">
               <HeroShowcaseScene
                 formasi={profile.selectedFormasi}
                 compact
-                className="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-[#111a2e] border border-slate-700/70 flex-shrink-0"
+                className="w-20 h-20 sm:w-24 sm:h-24 rounded-lg bg-surface-2/60 border border-line/70 flex-shrink-0"
               />
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-1.5 flex-wrap mb-1">
                   <span className={`text-[10px] font-black uppercase px-2 py-0.5 rounded-md border ${selectedRoleMeta.badgeClass}`}>
                     {selectedRoleMeta.codename}
                   </span>
-                  <span className="text-[10px] font-extrabold text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded-md tabular-nums">
+                  <span className="text-[10px] font-extrabold text-emerald-700 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded-md tabular-nums">
                     {selectedInitialHp} HP
                   </span>
                 </div>
-                <p className="font-display font-extrabold text-xs text-white leading-tight">
+                <p className="font-display font-extrabold text-xs text-ink leading-tight">
                   Formasi {selectedRoleInfo.label}
                 </p>
-                <p className="text-[11px] font-semibold text-slate-300 mt-0.5 leading-snug">
+                <p className="text-[11px] font-semibold text-ink-2 mt-0.5 leading-snug">
                   {selectedRoleInfo.detailDesc}
                 </p>
               </div>
@@ -362,8 +362,8 @@ export default function LobbyView({
           </div>
 
           {/* ── Ukuran Tim (1v1 / Duo 2v2 / Trio 3v3) di kolom kiri agar tinggi kiri/kanan seimbang ── */}
-          <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
-            <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
+          <div className="bg-surface border border-line rounded-2xl p-3.5">
+            <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-2">
               Mode Pertandingan
             </p>
             <div className="grid grid-cols-3 gap-2">
@@ -382,16 +382,16 @@ export default function LobbyView({
                     className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer disabled:opacity-60 min-w-0 ${
                       active
                         ? 'bg-sky-500/15 border-sky-400'
-                        : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
+                        : 'bg-surface-2/70 border-line hover:border-line'
                     }`}
                   >
-                    <p className={`font-display font-black text-sm ${active ? 'text-sky-400' : 'text-white'}`}>
+                    <p className={`font-display font-black text-sm ${active ? 'text-sky-400' : 'text-ink'}`}>
                       {info.short}
                     </p>
-                    <p className="text-[11px] font-bold text-slate-300 leading-tight mt-0.5 truncate">
+                    <p className="text-[11px] font-bold text-ink-2 leading-tight mt-0.5 truncate">
                       {info.label.replace(`${info.short} `, '').replace(` ${info.short}`, '')}
                     </p>
-                    <p className="text-[10px] text-slate-400 mt-0.5 leading-snug">{info.desc}</p>
+                    <p className="text-[10px] text-ink-2 mt-0.5 leading-snug">{info.desc}</p>
                   </button>
                 );
               })}
@@ -403,12 +403,12 @@ export default function LobbyView({
         <div className="flex flex-col gap-3.5 min-w-0">
 
           {/* ── Fokus Soal Duel ── */}
-          <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5">
+          <div className="bg-surface border border-line rounded-2xl p-3.5">
             <div className="flex items-center justify-between gap-2 mb-2">
-              <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+              <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2">
                 Fokus Materi Soal
               </p>
-              <span className="text-[10px] font-bold text-sky-300">
+              <span className="text-[10px] font-bold text-sky-700">
                 {ARENA_FOCUS_OPTIONS.find((f) => f.id === arenaFocus)?.desc}
               </span>
             </div>
@@ -426,8 +426,8 @@ export default function LobbyView({
                     }}
                     className={`min-h-[38px] px-2 py-1.5 rounded-xl border text-center transition-colors cursor-pointer disabled:opacity-60 ${
                       active
-                        ? 'bg-emerald-500/20 border-emerald-400 text-emerald-200'
-                        : 'bg-[#18233d]/60 border-slate-800 text-slate-300 hover:border-slate-700'
+                        ? 'bg-emerald-500/15 border-emerald-500 text-emerald-900'
+                        : 'bg-surface-2/70 border-line text-ink-2 hover:border-line'
                     }`}
                   >
                     <p className="font-display font-extrabold text-[11px] leading-tight">
@@ -439,13 +439,13 @@ export default function LobbyView({
               })}
             </div>
 
-            <div className="mt-3 pt-2.5 border-t border-slate-800/80">
+            <div className="mt-3 pt-2.5 border-t border-line">
               <div className="flex items-center justify-between gap-2 mb-1.5">
-                <span className="inline-flex items-center gap-1 text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                <span className="inline-flex items-center gap-1 text-[11px] font-extrabold uppercase tracking-wider text-ink-2">
                   <Clock className="w-3.5 h-3.5 text-sky-400" />
                   Waktu per Soal
                 </span>
-                <span className="text-[10px] font-bold text-amber-300 tabular-nums">
+                <span className="text-[10px] font-bold text-amber-800 tabular-nums">
                   {questionSeconds} detik / soal
                 </span>
               </div>
@@ -464,8 +464,8 @@ export default function LobbyView({
                       }}
                       className={`min-h-[36px] py-1.5 rounded-xl border font-display font-black text-xs tabular-nums transition-colors cursor-pointer disabled:opacity-60 ${
                         active
-                          ? 'bg-sky-500/20 border-sky-400 text-sky-200'
-                          : 'bg-[#18233d]/60 border-slate-800 text-slate-300 hover:border-slate-700'
+                          ? 'bg-sky-500/15 border-sky-500 text-sky-900'
+                          : 'bg-surface-2/70 border-line text-ink-2 hover:border-line'
                       }`}
                     >
                       {sec}d
@@ -477,7 +477,7 @@ export default function LobbyView({
           </div>
 
           {/* ── Quick Match (1-Tap) + Tab Switcher ── */}
-          <div className="bg-[#131c31] border border-slate-800 rounded-2xl p-3.5 flex flex-col gap-3">
+          <div className="bg-surface border border-line rounded-2xl p-3.5 flex flex-col gap-3">
             {onQuickMatch && (
               <motion.button
                 type="button"
@@ -500,7 +500,7 @@ export default function LobbyView({
               </motion.button>
             )}
 
-            <div className="grid grid-cols-2 gap-1.5 bg-[#0b1120] p-1 rounded-xl border border-slate-800">
+            <div className="grid grid-cols-2 gap-1.5 bg-background p-1 rounded-xl border border-line">
               <button
                 type="button"
                 disabled={isBusy}
@@ -509,7 +509,7 @@ export default function LobbyView({
                   setModeTab('pvp');
                 }}
                 className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer disabled:opacity-60 ${
-                  modeTab === 'pvp' ? 'bg-sky-500 text-white shadow-sm' : 'text-slate-400 hover:text-white'
+                  modeTab === 'pvp' ? 'bg-sky-500 text-white shadow-sm' : 'text-ink-2 hover:text-ink'
                 }`}
               >
                 <Users className="w-4 h-4" />
@@ -523,7 +523,7 @@ export default function LobbyView({
                   setModeTab('bot');
                 }}
                 className={`flex items-center justify-center gap-1.5 py-2 rounded-lg font-display font-extrabold text-xs transition-all cursor-pointer disabled:opacity-60 ${
-                  modeTab === 'bot' ? 'bg-emerald-500 text-white shadow-sm' : 'text-slate-400 hover:text-white'
+                  modeTab === 'bot' ? 'bg-emerald-500 text-white shadow-sm' : 'text-ink-2 hover:text-ink'
                 }`}
               >
                 <Bot className="w-4 h-4" />
@@ -540,11 +540,11 @@ export default function LobbyView({
                   >
                     <div className="flex items-start justify-between gap-2">
                       <div className="min-w-0">
-                        <p className="font-display text-[11px] font-black uppercase tracking-wider text-emerald-300">
+                        <p className="font-display text-[11px] font-black uppercase tracking-wider text-emerald-700">
                           Duel Mabar Sedang Berjalan
                         </p>
-                        <p className="text-xs text-slate-200 font-bold mt-0.5">
-                          Room <span className="font-black text-amber-300">{resumableMabarSession.roomCode}</span> ·{' '}
+                        <p className="text-xs text-ink font-bold mt-0.5">
+                          Room <span className="font-black text-amber-800">{resumableMabarSession.roomCode}</span> ·{' '}
                           {BATTLE_MODE_INFO[resumableMabarSession.mode]?.short ?? resumableMabarSession.mode} · Soal{' '}
                           {resumableMabarSession.currentQIndex + 1}/{resumableMabarSession.questionOrder.length}
                         </p>
@@ -554,7 +554,7 @@ export default function LobbyView({
                           type="button"
                           onClick={onDismissResumableMabar}
                           disabled={isBusy}
-                          className="text-[11px] font-bold text-slate-400 hover:text-slate-200 underline flex-shrink-0 cursor-pointer disabled:opacity-50"
+                          className="text-[11px] font-bold text-ink-2 hover:text-ink underline flex-shrink-0 cursor-pointer disabled:opacity-50"
                         >
                           Abaikan
                         </button>
@@ -625,7 +625,7 @@ export default function LobbyView({
                     placeholder="Kode (mis: NIP8)"
                     maxLength={6}
                     disabled={isBusy || !isSupabaseConfigured}
-                    className="min-w-0 flex-1 px-3 py-2.5 rounded-xl bg-[#0b1120] text-white font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider sm:tracking-widest border border-slate-700 focus:outline-none focus:border-amber-400 disabled:opacity-50"
+                    className="min-w-0 flex-1 px-3 py-2.5 rounded-xl bg-background text-ink font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider sm:tracking-widest border border-line focus:outline-none focus:border-amber-400 disabled:opacity-50"
                   />
                   <motion.button
                     type="button"
@@ -640,23 +640,23 @@ export default function LobbyView({
                 </div>
 
                 {initialJoinCode && (
-                  <p className="text-[11px] font-bold text-sky-300 bg-sky-500/10 border border-sky-500/30 rounded-xl px-3 py-2">
-                    Undangan Room <span className="font-black text-amber-300">{initialJoinCode}</span> siap — pastikan nickname terisi lalu tekan Gabung!
+                  <p className="text-[11px] font-bold text-sky-800 bg-sky-500/10 border border-sky-500/30 rounded-xl px-3 py-2">
+                    Undangan Room <span className="font-black text-amber-800">{initialJoinCode}</span> siap — pastikan nickname terisi lalu tekan Gabung!
                   </p>
                 )}
 
                 {/* Direktori Room Terbuka */}
                 {isSupabaseConfigured && (
-                  <div className="rounded-xl border border-slate-800 bg-[#0b1120] p-3">
+                  <div className="rounded-xl border border-line bg-background p-3">
                     <div className="flex items-center justify-between gap-2 mb-2">
-                      <span className="flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-300">
+                      <span className="flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-700">
                         <Globe className="w-3.5 h-3.5" />
                         Room Terbuka ({openRooms.length})
                       </span>
-                      <span className="text-[10px] font-bold text-slate-500">Realtime</span>
+                      <span className="text-[10px] font-bold text-ink-2/75">Realtime</span>
                     </div>
                     {openRooms.length === 0 ? (
-                      <p className="text-[11px] text-slate-400">
+                      <p className="text-[11px] text-ink-2">
                         Belum ada room terbuka aktif. Buat room baru atau tekan Main Cepat!
                       </p>
                     ) : (
@@ -664,16 +664,16 @@ export default function LobbyView({
                         {openRooms.slice(0, 6).map((room) => (
                           <div
                             key={room.roomCode}
-                            className="flex items-center justify-between gap-2 rounded-lg bg-[#131c31] border border-slate-800 px-2.5 py-2"
+                            className="flex items-center justify-between gap-2 rounded-lg bg-surface border border-line px-2.5 py-2"
                           >
                             <div className="min-w-0">
-                              <p className="text-xs font-display font-extrabold text-white truncate">
+                              <p className="text-xs font-display font-extrabold text-ink truncate">
                                 {room.hostName}{' '}
-                                <span className="text-[10px] font-black text-amber-300">
+                                <span className="text-[10px] font-black text-amber-800">
                                   ({room.battleMode ?? '1v1'})
                                 </span>
                               </p>
-                              <p className="text-[10px] text-slate-400">
+                              <p className="text-[10px] text-ink-2">
                                 Kode {room.roomCode} · {room.playerCount}/{room.maxPlayers} pemain
                               </p>
                             </div>
@@ -730,13 +730,13 @@ export default function LobbyView({
                         className={`p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer disabled:opacity-60 ${
                           active
                             ? 'bg-amber-500/15 border-amber-400'
-                            : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
+                            : 'bg-surface-2/70 border-line hover:border-line'
                         }`}
                       >
-                        <p className={`text-[10px] font-black ${active ? 'text-amber-400' : 'text-slate-400'}`}>
+                        <p className={`text-[10px] font-black ${active ? 'text-amber-400' : 'text-ink-2'}`}>
                           {info.tag}
                         </p>
-                        <p className="font-display font-extrabold text-xs text-white mt-0.5">
+                        <p className="font-display font-extrabold text-xs text-ink mt-0.5">
                           {info.label.replace('Bot ', '')}
                         </p>
                         <p className="text-[11px] font-bold text-emerald-400 mt-0.5">+{info.rewardRp} RP</p>

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
@@ -19,6 +19,8 @@ import {
   TRYOUT_MODE_INFO,
   TRYOUT_TRACK_GROUPS,
   FORMASI_PASSING_RULES,
+  PASSING_GRADE,
+  MAX_SKOR,
   isSkdTryoutMode,
 } from '@/lib/tryoutTypes';
 import { loadSesiFromDB } from '@/lib/tryoutSupabase';
@@ -42,6 +44,26 @@ interface TryoutMenuViewProps {
   isStartingSolo?: boolean;
   startError?: string;
   onClearStartError?: () => void;
+}
+
+// Warna pilar konsisten dengan TryoutResultView: TWK=sky, TIU=amber, TKP=emerald
+const PILLAR_META = [
+  { key: 'TWK' as const, max: MAX_SKOR.TWK, passing: PASSING_GRADE.TWK, line: '#38bdf8', text: 'text-sky-400', bar: 'bg-sky-500' },
+  { key: 'TIU' as const, max: MAX_SKOR.TIU, passing: PASSING_GRADE.TIU, line: '#fbbf24', text: 'text-amber-400', bar: 'bg-amber-500' },
+  { key: 'TKP' as const, max: MAX_SKOR.TKP, passing: PASSING_GRADE.TKP, line: '#34d399', text: 'text-emerald-400', bar: 'bg-emerald-500' },
+] as const;
+
+type PillarKey = (typeof PILLAR_META)[number]['key'];
+
+function pillarSkor(sesi: TryoutSesiRingkas, pillar: PillarKey): number {
+  return sesi[`skor${pillar}`];
+}
+
+// Sesi yang benar-benar memuat pilar ini (drill SKD per pilar & tryout tanpa mode dianggap full)
+function sessionIncludesPillar(sesi: TryoutSesiRingkas, pillar: PillarKey): boolean {
+  if (sesi.mode && !isSkdTryoutMode(sesi.mode)) return false;
+  const cfg = sesi.mode ? TRYOUT_MODE_INFO[sesi.mode] : TRYOUT_MODE_INFO.full;
+  return cfg.composition[pillar] > 0;
 }
 
 function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
@@ -83,11 +105,31 @@ function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
       ? `${points[0].x.toFixed(1)},${height - padY} ${polylinePts} ${points[points.length - 1].x.toFixed(1)},${height - padY}`
       : '';
 
+  // Tren per pilar (% dari skor maks pilar), hanya sesi SKD yang memuat pilar tsb.
+  const pillarLines = PILLAR_META.map((meta) => {
+    const pts = chronological
+      .map((sesi, idx) => {
+        if (!sessionIncludesPillar(sesi, meta.key)) return null;
+        const pct = Math.max(
+          0,
+          Math.min(100, Math.round((pillarSkor(sesi, meta.key) / meta.max) * 100))
+        );
+        const x =
+          chronological.length === 1
+            ? width / 2
+            : padX + (idx / (chronological.length - 1)) * plotW;
+        const y = padY + ((100 - pct) / 100) * plotH;
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      })
+      .filter((v): v is string => v !== null);
+    return { ...meta, pts };
+  }).filter((l) => l.pts.length > 1);
+
   return (
-    <div className="mb-3 rounded-xl border border-slate-800 bg-[#0b1120] p-3">
-      <div className="flex items-center justify-between text-[10px] font-bold text-slate-400 mb-1.5">
+    <div className="mb-3 rounded-xl border border-line bg-background p-3">
+      <div className="flex items-center justify-between text-[10px] font-bold text-ink-2 mb-1.5">
         <span>Tren Persentase Skor ({chronological.length} sesi terakhir)</span>
-        <span className="text-sky-300">0% – 100%</span>
+        <span className="text-sky-700">0% – 100%</span>
       </div>
       <svg
         viewBox={`0 0 ${width} ${height}`}
@@ -97,8 +139,8 @@ function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
       >
         <defs>
           <linearGradient id="dpnTrendGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#38bdf8" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#38bdf8" stopOpacity="0.02" />
+            <stop offset="0%" stopColor="#e2e8f0" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#e2e8f0" stopOpacity="0.02" />
           </linearGradient>
         </defs>
         {/* Guide lines */}
@@ -121,13 +163,25 @@ function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
         {points.length > 1 && (
           <polyline
             fill="none"
-            stroke="#38bdf8"
+            stroke="#e2e8f0"
             strokeWidth="2.5"
             strokeLinecap="round"
             strokeLinejoin="round"
             points={polylinePts}
           />
         )}
+        {pillarLines.map((line) => (
+          <polyline
+            key={line.key}
+            fill="none"
+            stroke={line.line}
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            opacity="0.9"
+            points={line.pts.join(' ')}
+          />
+        ))}
         {points.map((p, idx) => (
           <g key={idx}>
             <circle
@@ -143,9 +197,104 @@ function ScoreTrendChart({ sessions }: { sessions: TryoutSesiRingkas[] }) {
           </g>
         ))}
       </svg>
+      <div className="flex items-center justify-center gap-3 flex-wrap mt-1">
+        <span className="inline-flex items-center gap-1 text-[10px] font-bold text-ink-2">
+          <span className="w-3 h-[2.5px] rounded-full bg-slate-200 inline-block" /> Total
+        </span>
+        {pillarLines.map((line) => (
+          <span
+            key={line.key}
+            className="inline-flex items-center gap-1 text-[10px] font-bold text-ink-2"
+          >
+            <span
+              className="w-3 h-[2px] rounded-full inline-block"
+              style={{ backgroundColor: line.line }}
+            />
+            {line.key}
+          </span>
+        ))}
+      </div>
       {points.length === 1 && (
-        <p className="text-[11px] text-slate-400 text-center mt-1">
+        <p className="text-[11px] text-ink-2 text-center mt-1">
           Selesaikan 1 sesi lagi untuk menampilkan garis tren perkembangan.
+        </p>
+      )}
+    </div>
+  );
+}
+
+// Rata-rata skor per pilar (maks 5 sesi terakhir) dibanding ambang batas BKN
+function PillarProgressRows({ sessions }: { sessions: TryoutSesiRingkas[] }) {
+  const rows = PILLAR_META.map((meta) => {
+    const withPillar = sessions.filter((s) => sessionIncludesPillar(s, meta.key));
+    const recent = withPillar.slice(0, 5);
+    if (recent.length === 0) return null;
+
+    const avg = Math.round(
+      recent.reduce((sum, s) => sum + pillarSkor(s, meta.key), 0) / recent.length
+    );
+    const newest = pillarSkor(recent[0], meta.key);
+    const prevAvg =
+      recent.length > 1
+        ? Math.round(
+            recent.slice(1).reduce((sum, s) => sum + pillarSkor(s, meta.key), 0) /
+              (recent.length - 1)
+          )
+        : null;
+    const delta = prevAvg !== null ? newest - prevAvg : null;
+    const pct = Math.max(0, Math.min(100, Math.round((avg / meta.max) * 100)));
+    const passingPct = Math.max(0, Math.min(100, Math.round((meta.passing / meta.max) * 100)));
+    const lulus = avg >= meta.passing;
+    return { ...meta, count: recent.length, avg, delta, pct, passingPct, lulus };
+  }).filter((r): r is NonNullable<typeof r> => r !== null);
+
+  if (rows.length === 0) return null;
+
+  // Pilar terlemah = paling jauh (dalam persen) di bawah ambangnya
+  const weakest = rows
+    .filter((r) => !r.lulus)
+    .sort((a, b) => b.passingPct - b.pct - (a.passingPct - a.pct))[0];
+
+  return (
+    <div className="mb-3 rounded-xl border border-line bg-background p-3">
+      <div className="flex items-center justify-between text-[10px] font-bold text-ink-2 mb-2">
+        <span>Rata-rata per Pilar ({rows[0].count} sesi terakhir) vs Ambang BKN</span>
+        <span className="text-ink-2/75">garis putih = ambang</span>
+      </div>
+      <div className="flex flex-col gap-2.5">
+        {rows.map((r) => (
+          <div key={r.key}>
+            <div className="flex items-center justify-between mb-1">
+              <span className={`text-[11px] font-extrabold ${r.text}`}>{r.key}</span>
+              <span className="text-[11px] font-bold text-ink-2 tabular-nums">
+                {r.avg}/{r.max}
+                {r.delta !== null && r.delta !== 0 && (
+                  <span className={r.delta > 0 ? 'text-emerald-400' : 'text-rose-400'}>
+                    {' '}
+                    {r.delta > 0 ? '▲' : '▼'} {Math.abs(r.delta)}
+                  </span>
+                )}
+              </span>
+            </div>
+            <div className="relative h-2.5 rounded-full bg-surface-2">
+              <div
+                className={`h-full rounded-full ${r.bar} ${r.lulus ? '' : 'opacity-70'}`}
+                style={{ width: `${r.pct}%` }}
+              />
+              <div
+                className="absolute top-[-3px] h-[16px] w-[2px] bg-slate-100 rounded"
+                style={{ left: `${r.passingPct}%` }}
+                title={`Ambang ${r.key}: ${r.passing}`}
+              />
+            </div>
+          </div>
+        ))}
+      </div>
+      {weakest && (
+        <p className="text-[10px] text-ink-2 mt-2.5 leading-snug">
+          Fokus latihan{' '}
+          <span className={`font-extrabold ${weakest.text}`}>{weakest.key}</span> — rata-rata{' '}
+          {weakest.passing - weakest.avg} poin di bawah ambang batasnya.
         </p>
       )}
     </div>
@@ -231,7 +380,7 @@ export default function TryoutMenuView({
   const modeGridClass = visibleModes.length === 4 ? 'grid-cols-2' : 'grid-cols-2 sm:grid-cols-3';
 
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -240,12 +389,12 @@ export default function TryoutMenuView({
             onBack();
           }}
           aria-label="Kembali"
-          className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+          className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
         >
           <ArrowLeft className="w-4 h-4" />
         </button>
         <div>
-          <h1 className="font-display font-black text-lg text-white leading-none">Tryout CAT BKN</h1>
+          <h1 className="font-display font-black text-lg text-ink leading-none">Tryout CAT BKN</h1>
           <p className="text-[11px] font-bold text-amber-400 mt-0.5">
             {activeModeCfg.label} · {activeModeCfg.composition.TOTAL} soal · {durationMinutes} menit
           </p>
@@ -261,8 +410,8 @@ export default function TryoutMenuView({
         >
           <div className="flex items-start justify-between gap-2 mb-3">
             <div>
-              <p className="font-display font-black text-amber-300 text-sm">Sesi Tryout Tersimpan</p>
-              <p className="text-xs text-slate-300 mt-0.5">
+              <p className="font-display font-black text-amber-800 text-sm">Sesi Tryout Tersimpan</p>
+              <p className="text-xs text-ink-2 mt-0.5">
                 {autosave.answers.filter((a) => a.answer !== null).length}/{autosave.questions.length} terjawab · sisa{' '}
                 {Math.max(1, Math.ceil(autosave.timeLeftSeconds / 60))} menit
               </p>
@@ -300,8 +449,8 @@ export default function TryoutMenuView({
         {/* Kolom kiri: Pemilih Track/Paket & Event Tryout Akbar */}
         <div className="flex flex-col gap-4 min-w-0">
           {/* Pemilih Track & Mode Tryout */}
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5 sm:p-4">
-            <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
+          <div className="rounded-2xl border border-line bg-surface p-3.5 sm:p-4">
+            <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-2">
               Pilih Jalur Seleksi CASN &amp; Kedinasan
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 mb-3.5">
@@ -321,18 +470,18 @@ export default function TryoutMenuView({
                     }}
                     className={`min-h-[44px] rounded-xl border px-2.5 py-2 text-left transition-all cursor-pointer min-w-0 ${
                       isTrackActive
-                        ? 'border-amber-400/80 bg-amber-500/15 text-amber-100 shadow-sm'
-                        : 'border-slate-700/70 bg-[#0f172a] text-slate-300 hover:bg-[#18233d]'
+                        ? 'border-amber-500 bg-amber-500/15 text-amber-900 shadow-sm'
+                        : 'border-line/70 bg-surface-2 text-ink-2 hover:bg-surface-2'
                     }`}
                   >
                     <p className="font-display font-black text-xs leading-tight truncate">{group.label}</p>
-                    <p className="text-[10px] font-bold text-slate-400 mt-0.5 truncate">{group.badge}</p>
+                    <p className="text-[10px] font-bold text-ink-2 mt-0.5 truncate">{group.badge}</p>
                   </button>
                 );
               })}
             </div>
 
-            <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2">
+            <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-2">
               Pilih Paket Tryout · {activeTrackGroup.poolLabel}
             </p>
             <div className={`grid ${modeGridClass} gap-2`}>
@@ -357,23 +506,23 @@ export default function TryoutMenuView({
                     }}
                     className={`min-h-[46px] rounded-xl border px-3 py-2 text-left transition-all cursor-pointer min-w-0 ${spanClass} ${
                       isActive
-                        ? 'border-sky-400 bg-sky-500/20 text-white shadow-sm'
-                        : 'border-slate-700/80 bg-[#18233d] text-slate-300 hover:bg-[#1e2c4c]'
+                        ? 'border-sky-500 bg-sky-500/15 text-sky-900 shadow-sm'
+                        : 'border-line bg-surface-2 text-ink-2 hover:bg-primary-soft'
                     }`}
                   >
                     <p className="font-display font-black text-xs leading-tight truncate">{cfg.shortLabel}</p>
-                    <p className="text-[10px] text-slate-400 mt-0.5 truncate">
+                    <p className="text-[10px] text-ink-2 mt-0.5 truncate">
                       {cfg.composition.TOTAL} soal · {Math.round(cfg.durationSeconds / 60)} menit
                     </p>
                   </button>
                 );
               })}
             </div>
-            <p className="text-[11px] text-slate-300 mt-2.5 leading-relaxed">{activeModeCfg.description}</p>
+            <p className="text-[11px] text-ink-2 mt-2.5 leading-relaxed">{activeModeCfg.description}</p>
 
             {focusOptions.length > 0 ? (
-              <div className="mt-3 pt-3 border-t border-slate-800/80">
-                <p className="text-[10px] font-extrabold uppercase tracking-wider text-amber-300 mb-2">
+              <div className="mt-3 pt-3 border-t border-line">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-amber-800 mb-2">
                   Fokus Rumpun Materi Soal
                 </p>
                 <div className="grid grid-cols-2 gap-1.5">
@@ -391,20 +540,20 @@ export default function TryoutMenuView({
                         }}
                         className={`min-h-[42px] rounded-xl border px-2.5 py-2 text-left transition-colors cursor-pointer min-w-0 ${focusSpan} ${
                           isOptActive
-                            ? 'border-amber-400/75 bg-amber-500/15 text-amber-100'
-                            : 'border-slate-800 bg-[#0b1120]/80 text-slate-300 hover:border-slate-700'
+                            ? 'border-amber-500 bg-amber-500/15 text-amber-900'
+                            : 'border-line bg-background text-ink-2 hover:border-line'
                         }`}
                       >
                         <p className="font-display font-extrabold text-[11px] leading-tight truncate">{opt.label}</p>
-                        <p className="text-[10px] text-slate-400 mt-0.5 line-clamp-1">{opt.hint}</p>
+                        <p className="text-[10px] text-ink-2 mt-0.5 line-clamp-1">{opt.hint}</p>
                       </button>
                     );
                   })}
                 </div>
               </div>
             ) : (
-              <div className="mt-2.5 rounded-xl bg-[#0b1120]/70 border border-slate-800/90 px-3 py-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold text-slate-300">
-                <span className="font-display font-extrabold text-sky-300">
+              <div className="mt-2.5 rounded-xl bg-surface-2/60 border border-line/90 px-3 py-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-semibold text-ink-2">
+                <span className="font-display font-extrabold text-sky-700">
                   {isSkdSelected ? 'Sebaran Kisi-Kisi BKN:' : 'Struktur Modul Paket:'}
                 </span>
                 <span>
@@ -427,9 +576,9 @@ export default function TryoutMenuView({
 
           {/* Tryout Akbar Nasional Akhir Pekan (hanya di track SKD CPNS) */}
           {selectedTrack === 'skd-cpns' && akbarInfo && onStartAkbar && (
-            <div className="rounded-2xl border border-amber-400/40 bg-gradient-to-br from-amber-500/12 via-[#131c31] to-indigo-950/50 p-4 flex flex-col gap-2.5">
+            <div className="rounded-2xl border border-amber-500/40 bg-warning-soft/50 p-4 flex flex-col gap-2.5">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-black uppercase tracking-wider text-amber-300">
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-black uppercase tracking-wider text-amber-800">
                   <Trophy className="w-3.5 h-3.5 text-amber-400" />
                   Tryout Akbar Nasional · {akbarInfo.editionLabel}
                 </span>
@@ -437,14 +586,14 @@ export default function TryoutMenuView({
                   className={`text-[10px] font-display font-black px-2 py-0.5 rounded-full border ${
                     akbarInfo.isWeekendWindowOpen
                       ? 'bg-emerald-500/20 border-emerald-400/45 text-emerald-300'
-                      : 'bg-sky-500/15 border-sky-400/35 text-sky-300'
+                      : 'bg-primary-soft border-primary/30 text-on-primary-soft'
                   }`}
                 >
                   {akbarInfo.countdownText}
                 </span>
               </div>
-              <p className="text-xs text-slate-300 leading-relaxed flex items-start gap-1.5">
-                <Calendar className="w-3.5 h-3.5 text-amber-300 flex-shrink-0 mt-0.5" />
+              <p className="text-xs text-ink-2 leading-relaxed flex items-start gap-1.5">
+                <Calendar className="w-3.5 h-3.5 text-amber-800 flex-shrink-0 mt-0.5" />
                 <span>{akbarInfo.scheduleSummary}</span>
               </p>
               {akbarRecord && (
@@ -532,21 +681,21 @@ export default function TryoutMenuView({
               }}
               disabled={!isSupabaseConfigured || isStartingSolo}
               whileTap={isSupabaseConfigured && !isStartingSolo ? { y: 3 } : undefined}
-              className="flex w-full cursor-pointer items-center gap-3.5 rounded-2xl bg-[#18233d] hover:bg-[#1e2c4c] border border-slate-700 border-b-4 border-b-slate-900 active:border-b px-4 sm:px-5 py-3 text-left text-white disabled:cursor-not-allowed disabled:opacity-40"
+              className="flex w-full cursor-pointer items-center gap-3.5 rounded-2xl bg-surface hover:bg-surface-2 border border-line px-4 sm:px-5 py-3 text-left text-ink transition-colors disabled:cursor-not-allowed disabled:opacity-40"
             >
-              <div className="w-10 h-10 rounded-xl bg-amber-400/15 flex items-center justify-center text-amber-400 flex-shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-warning-soft flex items-center justify-center text-warning flex-shrink-0">
                 <Users className="w-5 h-5" />
               </div>
               <div className="flex-1 min-w-0">
                 <p className="font-display font-extrabold text-sm leading-tight">Tryout Bareng (Room)</p>
-                <p className="text-[11px] font-semibold text-slate-400 mt-0.5">Ujian serentak &amp; ranking bersama</p>
+                <p className="text-[11px] font-semibold text-ink-2 mt-0.5">Ujian serentak &amp; ranking bersama</p>
               </div>
             </motion.button>
           </div>
 
           {/* Info Simulasi */}
-          <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4">
-            <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
+          <div className="rounded-2xl border border-line bg-surface p-4">
+            <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-3">
               Spesifikasi Ujian
             </p>
             <div className="grid grid-cols-2 gap-2">
@@ -568,31 +717,31 @@ export default function TryoutMenuView({
               ].map((item, i) => {
                 const Icon = item.icon;
                 return (
-                  <div key={i} className="bg-[#18233d] border border-slate-800 rounded-xl p-2.5 min-w-0">
-                    <div className="flex items-center gap-1.5 text-white mb-0.5">
+                  <div key={i} className="bg-surface-2 border border-line rounded-xl p-2.5 min-w-0">
+                    <div className="flex items-center gap-1.5 text-ink mb-0.5">
                       <Icon className={`w-4 h-4 flex-shrink-0 ${item.color}`} />
                       <span className="font-display font-extrabold text-xs truncate">{item.label}</span>
                     </div>
-                    <p className="text-slate-400 text-[11px] leading-snug">{item.sub}</p>
+                    <p className="text-ink-2 text-[11px] leading-snug">{item.sub}</p>
                   </div>
                 );
               })}
             </div>
 
             {/* Dynamic Formasi / Track Passing Grade */}
-            <div className="mt-3 bg-[#0b1120] border border-slate-800 rounded-xl p-3">
+            <div className="mt-3 bg-background border border-line rounded-xl p-3">
               <div className="flex items-center justify-between gap-2 mb-1.5">
-                <p className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-ink-2">
                   {isSkdSelected
                     ? `Ambang Batas (${formasiRule.label})`
                     : `Ambang Batas (${activeModeCfg.shortLabel})`}
                 </p>
                 {isSkdSelected && selectedMode !== 'full' && (
-                  <span className="text-[10px] font-bold text-amber-300">Skala proporsional</span>
+                  <span className="text-[10px] font-bold text-amber-800">Skala proporsional</span>
                 )}
               </div>
               {isSkdSelected ? (
-                <div className="flex flex-wrap gap-x-3.5 gap-y-1 text-xs font-display font-black text-white">
+                <div className="flex flex-wrap gap-x-3.5 gap-y-1 text-xs font-display font-black text-ink">
                   {scaledThresholds.passingGradeTWK !== null && (
                     <span className="text-sky-400">TWK ≥ {scaledThresholds.passingGradeTWK}</span>
                   )}
@@ -607,7 +756,7 @@ export default function TryoutMenuView({
                   )}
                 </div>
               ) : (
-                <p className="text-xs font-display font-black text-emerald-300">
+                <p className="text-xs font-display font-black text-emerald-700">
                   {activeModeCfg.passingSummary ?? 'Standar kelulusan resmi paket'}
                 </p>
               )}
@@ -618,23 +767,24 @@ export default function TryoutMenuView({
 
       {/* Statistik + Tren + Bedah Soal */}
       {riwayat.length > 0 && (
-        <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-4">
-          <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-3">
+        <div className="rounded-2xl border border-line bg-surface p-4">
+          <p className="text-[11px] font-extrabold uppercase tracking-wider text-ink-2 mb-3">
             Riwayat & Statistik Kamu
           </p>
           <ScoreTrendChart sessions={riwayat} />
+          <PillarProgressRows sessions={riwayat} />
           <div className="grid grid-cols-3 gap-2 mb-3">
-            <div className="bg-[#18233d] rounded-xl p-2 text-center">
+            <div className="bg-surface-2 rounded-xl p-2 text-center">
               <p className="font-display text-xl font-black text-sky-400">{riwayat.length}</p>
-              <p className="text-[10px] text-slate-400 font-bold">Sesi</p>
+              <p className="text-[10px] text-ink-2 font-bold">Sesi</p>
             </div>
-            <div className="bg-[#18233d] rounded-xl p-2 text-center">
+            <div className="bg-surface-2 rounded-xl p-2 text-center">
               <p className="font-display text-xl font-black text-emerald-400">{bestScore}</p>
-              <p className="text-[10px] text-slate-400 font-bold">Terbaik</p>
+              <p className="text-[10px] text-ink-2 font-bold">Terbaik</p>
             </div>
-            <div className="bg-[#18233d] rounded-xl p-2 text-center">
+            <div className="bg-surface-2 rounded-xl p-2 text-center">
               <p className="font-display text-xl font-black text-amber-400">{avgScore}</p>
-              <p className="text-[10px] text-slate-400 font-bold">Rata-rata</p>
+              <p className="text-[10px] text-ink-2 font-bold">Rata-rata</p>
             </div>
           </div>
 
@@ -648,25 +798,25 @@ export default function TryoutMenuView({
               return (
                 <div
                   key={sesi.id ?? `${sesi.tanggal}-${i}`}
-                  className="flex flex-wrap items-center justify-between gap-2 py-2 border-b border-slate-800 last:border-0"
+                  className="flex flex-wrap items-center justify-between gap-2 py-2 border-b border-line last:border-0"
                 >
                   <div>
                     <div className="flex items-center gap-1.5">
-                      <p className="text-xs text-slate-200 font-bold">
+                      <p className="text-xs text-ink font-bold">
                         {new Date(sesi.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}
                       </p>
-                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-800 text-slate-300">
+                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-surface-2 text-ink-2">
                         {modeTag}
                       </span>
                     </div>
-                    <p className="text-[11px] text-slate-400 mt-0.5">
+                    <p className="text-[11px] text-ink-2 mt-0.5">
                       {!sesi.mode || isSkdTryoutMode(sesi.mode)
                         ? `TWK ${sesi.skorTWK} · TIU ${sesi.skorTIU} · TKP ${sesi.skorTKP}`
                         : `Skor ${sesi.skorTotal}/${sesi.totalMaxSkor ?? TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL * 5} · ${TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL} soal`}
                     </p>
                   </div>
                   <div className="flex items-center gap-2">
-                    <span className="font-display font-black text-white tabular-nums">{sesi.skorTotal}</span>
+                    <span className="font-display font-black text-ink tabular-nums">{sesi.skorTotal}</span>
                     <span
                       className={`text-[10px] font-black px-2 py-0.5 rounded-md ${
                         sesi.lulusSemua ? 'bg-emerald-500/20 text-emerald-300' : 'bg-rose-500/20 text-rose-300'
@@ -688,7 +838,7 @@ export default function TryoutMenuView({
                             setOpeningHistoryIdx(null);
                           }
                         }}
-                        className="inline-flex items-center gap-1 min-h-[36px] px-2.5 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-400/35 text-sky-300 text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
+                        className="inline-flex items-center gap-1 min-h-[36px] px-2.5 py-1.5 rounded-lg bg-primary-soft hover:bg-primary/20 border border-primary/30 text-on-primary-soft text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
                       >
                         {isOpening ? (
                           <Loader2 className="w-3.5 h-3.5 animate-spin" />

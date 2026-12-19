@@ -29,49 +29,50 @@ export default function TryoutSubmitModal({
   const unanswered = total - answered;
 
   return (
-    <div className="fixed inset-0 z-tooltip flex items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+    <div className="fixed inset-0 z-tooltip flex items-center justify-center bg-inverse/50 backdrop-blur-sm p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
       <motion.div
         role="dialog"
         aria-modal="true"
         aria-labelledby="tryout-submit-modal-title"
-        className="bg-[#131c31] rounded-3xl border border-slate-700 shadow-2xl w-full max-w-sm max-h-[calc(100dvh-2rem)] overflow-y-auto"
-        initial={{ y: 40, opacity: 0 }}
+        className="bg-surface rounded-[24px] border border-line shadow-2xl w-full max-w-sm max-h-[calc(100dvh-2rem)] overflow-y-auto"
+        initial={{ y: 24, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ type: 'spring', stiffness: 320, damping: 26 }}
+        transition={{ duration: 0.2, ease: [0.2, 0, 0, 1] }}
       >
         {/* Header */}
-        <div className="p-5 border-b border-slate-800">
-          <h2 id="tryout-submit-modal-title" className="font-display font-black text-white text-xl">
+        <div className="p-5 border-b border-line">
+          <h2 id="tryout-submit-modal-title" className="font-display font-bold text-ink text-xl">
             Konfirmasi Kirim Jawaban
           </h2>
-          <p className="text-slate-400 text-sm mt-1">
-            Waktu tersisa: <span className="font-display font-black text-sky-400 tabular-nums">{fmt(timeLeftSeconds)}</span>
+          <p className="text-ink-2 text-sm mt-1">
+            Waktu tersisa:{' '}
+            <span className="font-mono-tabular font-semibold text-primary">{fmt(timeLeftSeconds)}</span>
           </p>
         </div>
 
         {/* Ringkasan */}
         <div className="p-5 grid grid-cols-3 gap-2.5">
-          <div className="bg-emerald-500/15 border border-emerald-500/35 rounded-2xl p-3 text-center">
-            <CheckCircle className="w-5 h-5 text-emerald-400 mx-auto mb-1" />
-            <p className="text-2xl font-display font-black text-emerald-300 tabular-nums">{answered}</p>
-            <p className="text-xs font-bold text-emerald-200/80">Dijawab</p>
+          <div className="bg-success-soft border border-success/20 rounded-[16px] p-3 text-center">
+            <CheckCircle className="w-5 h-5 text-success mx-auto mb-1" />
+            <p className="text-2xl font-display font-bold text-on-success-soft tabular-nums">{answered}</p>
+            <p className="text-xs font-semibold text-on-success-soft/80">Dijawab</p>
           </div>
-          <div className="bg-amber-500/15 border border-amber-500/35 rounded-2xl p-3 text-center">
-            <Flag className="w-5 h-5 text-amber-400 mx-auto mb-1" />
-            <p className="text-2xl font-display font-black text-amber-300 tabular-nums">{flagged}</p>
-            <p className="text-xs font-bold text-amber-200/80">Ragu-ragu</p>
+          <div className="bg-warning-soft border border-warning/20 rounded-[16px] p-3 text-center">
+            <Flag className="w-5 h-5 text-warning mx-auto mb-1" />
+            <p className="text-2xl font-display font-bold text-on-warning-soft tabular-nums">{flagged}</p>
+            <p className="text-xs font-semibold text-on-warning-soft/80">Ragu-ragu</p>
           </div>
-          <div className="bg-rose-500/15 border border-rose-500/35 rounded-2xl p-3 text-center">
-            <AlertCircle className="w-5 h-5 text-rose-400 mx-auto mb-1" />
-            <p className="text-2xl font-display font-black text-rose-300 tabular-nums">{unanswered}</p>
-            <p className="text-xs font-bold text-rose-200/80">Belum</p>
+          <div className="bg-danger-soft border border-danger/20 rounded-[16px] p-3 text-center">
+            <AlertCircle className="w-5 h-5 text-danger mx-auto mb-1" />
+            <p className="text-2xl font-display font-bold text-on-danger-soft tabular-nums">{unanswered}</p>
+            <p className="text-xs font-semibold text-on-danger-soft/80">Belum</p>
           </div>
         </div>
 
         {unanswered > 0 && (
-          <div className="px-5 pb-2">
-            <div className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-3 text-xs text-amber-200 font-semibold">
-              ⚠️ Masih ada <strong>{unanswered} soal</strong> yang belum dijawab. Soal kosong tidak mendapat poin.
+          <div className="px-5 pb-1">
+            <div className="bg-warning-soft border border-warning/30 rounded-[14px] p-3 text-xs text-on-warning-soft font-medium">
+              Masih ada <strong>{unanswered} soal</strong> yang belum dijawab. Soal kosong tidak mendapat poin.
             </div>
           </div>
         )}
@@ -81,16 +82,16 @@ export default function TryoutSubmitModal({
           <motion.button
             type="button"
             onClick={onConfirm}
-            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-base rounded-2xl border-b-4 border-emerald-700 active:border-b-0 transition-all cursor-pointer"
-            whileTap={{ y: 3 }}
+            className="flex items-center justify-center gap-2 w-full min-h-[46px] py-3 bg-primary hover:bg-inverse text-on-primary font-semibold text-sm rounded-full transition-colors cursor-pointer"
+            whileTap={{ scale: 0.98 }}
           >
-            <Send className="w-5 h-5" />
+            <Send className="w-4 h-4" />
             Ya, Kirim Sekarang
           </motion.button>
           <button
             type="button"
             onClick={onCancel}
-            className="w-full min-h-[44px] py-3 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 font-display font-extrabold text-slate-200 transition-colors text-sm cursor-pointer"
+            className="w-full min-h-[44px] py-2.5 rounded-full bg-surface-2 hover:bg-primary-soft font-semibold text-ink transition-colors text-sm cursor-pointer"
           >
             Batal, Kembali ke Soal
           </button>

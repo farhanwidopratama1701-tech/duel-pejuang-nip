@@ -1,10 +1,10 @@
 'use client';
 
 // components/shell/BottomNav.tsx
-// Navigasi bawah untuk tampilan Mobile (<768px) — Duolingo × MLBB style
+// Navigasi bawah Mobile (<1024px) — Zest (5 menu inti agar lega dan rapi)
 
 import { motion } from 'framer-motion';
-import { Swords, BookOpen, Trophy, Camera, Home, GraduationCap, Gamepad2 } from 'lucide-react';
+import { Swords, BookOpen, Trophy, Home, GraduationCap } from 'lucide-react';
 import { playSound } from '@/lib/soundEffects';
 
 type View =
@@ -21,15 +21,13 @@ interface BottomNavProps {
 
 const NAV_ITEMS = [
   { view: 'menu' as View, icon: Home, label: 'Beranda' },
-  { view: 'study' as View, icon: GraduationCap, label: 'Belajar' },
-  { view: 'arcade' as View, icon: Gamepad2, label: 'Game' },
-  { view: 'lobby' as View, icon: Swords, label: 'Mabar' },
+  { view: 'lobby' as View, icon: Swords, label: 'Arena' },
   { view: 'tryout-menu' as View, icon: BookOpen, label: 'Tryout' },
-  { view: 'leaderboard' as View, icon: Trophy, label: 'Rank' },
-  { view: 'photobooth-wall' as View, icon: Camera, label: 'Wall' },
+  { view: 'study' as View, icon: GraduationCap, label: 'Belajar' },
+  { view: 'leaderboard' as View, icon: Trophy, label: 'Peringkat' },
 ];
 
-// View yang menyembunyikan BottomNav (layar penuh game)
+// View yang menyembunyikan BottomNav (layar penuh game / ujian)
 const HIDDEN_VIEWS: View[] = ['arena', 'tryout-exam', 'tryout-room-exam', 'waiting', 'arcade'];
 
 export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
@@ -38,15 +36,14 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
   return (
     <nav
       aria-label="Navigasi utama"
-      className="fixed bottom-0 left-0 right-0 z-40 bg-[#11192c]/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-slate-800 lg:hidden"
+      className="fixed bottom-0 left-0 right-0 z-40 bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md border-t border-line lg:hidden"
     >
-      <div className="mx-auto flex h-16 max-w-xl md:max-w-3xl items-stretch px-1 sm:px-3">
+      <div className="mx-auto flex h-16 max-w-xl md:max-w-3xl items-stretch px-2 sm:px-4">
         {NAV_ITEMS.map(({ view, icon: Icon, label }) => {
           const isActive =
             currentView === view ||
             (view === 'tryout-menu' && currentView.startsWith('tryout')) ||
-            (view === 'lobby' && ['lobby', 'waiting', 'arena', 'result'].includes(currentView)) ||
-            (view === 'photobooth-wall' && currentView === 'photobooth');
+            (view === 'lobby' && ['lobby', 'waiting', 'arena', 'result'].includes(currentView));
 
           return (
             <button
@@ -56,21 +53,20 @@ export default function BottomNav({ currentView, onNavigate }: BottomNavProps) {
                 playSound('click');
                 onNavigate(view);
               }}
-              className="relative flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center gap-0.5 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-amber-300"
+              className="relative flex min-w-0 flex-1 cursor-pointer flex-col items-center justify-center focus-visible:z-10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-inset"
               aria-label={label}
               aria-current={isActive ? 'page' : undefined}
             >
-              {isActive && (
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-1 bg-amber-400 rounded-b-full transition-all duration-150" />
-              )}
               <motion.div
-                whileTap={{ scale: 0.9 }}
-                className={`flex min-w-0 flex-col items-center gap-1 rounded-xl px-1.5 py-1.5 transition-colors sm:px-3 ${
-                  isActive ? 'bg-amber-400/10 text-amber-300' : 'text-slate-400 hover:text-slate-200'
+                whileTap={{ scale: 0.92 }}
+                className={`flex min-w-0 flex-col items-center gap-0.5 rounded-full px-3.5 py-1.5 transition-colors duration-150 ${
+                  isActive ? 'bg-primary-soft text-on-primary-soft' : 'text-ink-2 hover:text-ink'
                 }`}
               >
-                <Icon size={19} strokeWidth={isActive ? 2.5 : 1.9} />
-                <span className="max-w-full truncate text-[10px] leading-none font-extrabold font-display tracking-tight">{label}</span>
+                <Icon size={20} strokeWidth={isActive ? 2.4 : 1.9} />
+                <span className="max-w-full truncate text-[11px] leading-none font-semibold">
+                  {label}
+                </span>
               </motion.div>
             </button>
           );

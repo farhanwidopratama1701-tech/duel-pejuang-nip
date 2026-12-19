@@ -1,27 +1,33 @@
 import type { Metadata, Viewport } from 'next';
-import { Nunito, Outfit } from 'next/font/google';
+import { Bricolage_Grotesque, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import PwaRegister from '@/components/PwaRegister';
 import MotionProvider from '@/components/MotionProvider';
 import RoomInvitationInbox from '@/components/RoomInvitationInbox';
 
-const nunito = Nunito({
+const bricolage = Bricolage_Grotesque({
   subsets: ['latin'],
-  weight: ['400', '600', '700', '800', '900'],
-  variable: '--font-nunito',
+  weight: ['500', '600', '700', '800'],
+  variable: '--font-bricolage',
   display: 'swap',
 });
 
-// Display face — Outfit: crisp geometric game headings at every size.
-const outfit = Outfit({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  weight: ['600', '700', '800', '900'],
-  variable: '--font-syne',
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-jakarta',
+  display: 'swap',
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  variable: '--font-jetbrains-mono',
   display: 'swap',
 });
 
 export const viewport: Viewport = {
-  themeColor: '#0b1120',
+  themeColor: '#f2f7ff',
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
@@ -65,7 +71,7 @@ const softwareSchema = {
   operatingSystem: 'Web',
   url: 'https://duel-pejuang-nip.vercel.app/',
   description:
-    'Platform simulasi duel SKD CPNS interaktif, Tryout CAT BKN 110 soal, dan Ruang Belajar berbasis 5.000 soal unik lengkap dengan pembahasan.',
+    'Platform simulasi duel SKD CPNS interaktif, Tryout CAT BKN 110 soal, dan Ruang Belajar dengan 85.000 soal dalam 17 modul, lengkap dengan pembahasan.',
   offers: {
     '@type': 'Offer',
     price: '0',
@@ -79,8 +85,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="id" className={`${nunito.variable} ${outfit.variable}`}>
-      <body className="font-nunito antialiased bg-[#0b1120] text-slate-100">
+    <html lang="id" className={`${bricolage.variable} ${jakarta.variable} ${jetbrainsMono.variable}`}>
+      <body className="font-body antialiased bg-background text-ink">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}

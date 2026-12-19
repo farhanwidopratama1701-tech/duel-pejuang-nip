@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
@@ -429,7 +429,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
       role="dialog"
       aria-modal="true"
       aria-labelledby="profile-modal-title"
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/80 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-inverse/50 p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] backdrop-blur-sm"
       onClick={(e) => {
         if (e.target === e.currentTarget && !isSaving) {
           onClose();
@@ -439,7 +439,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
       <motion.div
         initial={{ opacity: 0, scale: 0.96, y: 12 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
-        className="w-full max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-3xl border border-slate-700 bg-[#131c31] p-5 shadow-2xl"
+        className="w-full max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-3xl border border-line bg-surface p-5 shadow-2xl"
       >
         {/* Header */}
         <div className="flex items-start justify-between gap-3 mb-4">
@@ -448,10 +448,10 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
               <UserCheck className="w-3 h-3" />
               Pengaturan Profil
             </span>
-            <h2 id="profile-modal-title" className="font-display font-black text-xl text-white mt-1.5 leading-tight">
+            <h2 id="profile-modal-title" className="font-display font-black text-xl text-ink mt-1.5 leading-tight">
               Atur Nickname &amp; Role
             </h2>
-            <p className="text-xs text-slate-400 mt-0.5">
+            <p className="text-xs text-ink-2 mt-0.5">
               Perubahan berlaku konsisten di Beranda, Arena, Tryout, dan Leaderboard.
             </p>
           </div>
@@ -465,26 +465,26 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             }}
             disabled={isSaving}
             aria-label="Tutup dialog profil"
-            className="w-9 h-9 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-300 hover:text-white cursor-pointer disabled:opacity-40 flex-shrink-0"
+            className="w-9 h-9 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink-2 hover:text-ink cursor-pointer disabled:opacity-40 flex-shrink-0"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Identity Preview Card */}
-        <div className="rounded-2xl bg-[#0b1120] border border-slate-800 p-3.5 mb-4">
+        <div className="rounded-2xl bg-background border border-line p-3.5 mb-4">
           <div className="flex items-center gap-3">
             <PlayerAvatar nickname={draftNickname} size="md" />
             <div className="flex-1 min-w-0">
               <div className="flex items-center gap-1.5 flex-wrap">
-                <p className="font-display font-black text-sm text-white truncate">
+                <p className="font-display font-black text-sm text-ink truncate">
                   {draftNickname.trim() || 'Pejuang Tamu'}
                 </p>
                 <span
                   className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${
                     hasExistingNickname
                       ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300'
-                      : 'bg-slate-800 border-slate-700 text-slate-300'
+                      : 'bg-surface-2 border-line text-ink-2'
                   }`}
                 >
                   {hasExistingNickname ? 'Profil Tersimpan' : 'Mode Tamu'}
@@ -492,22 +492,22 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
               </div>
               <div className="flex items-center gap-2 mt-1 flex-wrap">
                 <RankBadge points={profile.rankPoints} size="sm" showPoints />
-                <span className="text-[10px] font-bold text-slate-500">Sesi: {shortSessionId}</span>
+                <span className="text-[10px] font-bold text-ink-2/75">Sesi: {shortSessionId}</span>
               </div>
             </div>
           </div>
-          <p className="text-[11px] text-slate-400 mt-2.5 leading-snug">
+          <p className="text-[11px] text-ink-2 mt-2.5 leading-snug">
             Nilai RP ({profile.rankPoints} RP) terikat pada sesi ini. Buat akun ID + PIN untuk membawa progres ke perangkat lain.
           </p>
         </div>
 
-        <section aria-labelledby="account-link-title" className="mb-4 rounded-2xl bg-[#0b1120] border border-slate-800 p-3.5">
+        <section aria-labelledby="account-link-title" className="mb-4 rounded-2xl bg-background border border-line p-3.5">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <h3 id="account-link-title" className="text-xs font-display font-extrabold text-white">
+              <h3 id="account-link-title" className="text-xs font-display font-extrabold text-ink">
                 Akun &amp; Sinkronisasi Progres
               </h3>
-              <p className="mt-1 text-[11px] leading-snug text-slate-400">
+              <p className="mt-1 text-[11px] leading-snug text-ink-2">
                 Gunakan ID dan PIN untuk masuk atau membuat akun. Tidak perlu email.
               </p>
             </div>
@@ -519,16 +519,16 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
           </div>
 
           {!supabase ? (
-            <p role="alert" className="mt-3 text-[11px] font-bold text-amber-200">
+            <p role="alert" className="mt-3 text-[11px] font-bold text-amber-800">
               Fitur akun belum tersedia karena konfigurasi Supabase belum dipasang.
             </p>
           ) : authLoading ? (
-            <p className="mt-3 flex items-center gap-2 text-[11px] text-slate-400">
+            <p className="mt-3 flex items-center gap-2 text-[11px] text-ink-2">
               <Loader2 className="h-3.5 w-3.5 animate-spin" /> Memeriksa sesi akun…
             </p>
           ) : authUser ? (
             <div className="mt-3">
-              <p className="text-[11px] font-bold text-slate-200">
+              <p className="text-[11px] font-bold text-ink">
                 ID akun: {typeof authUser.user_metadata.account_id === 'string' ? authUser.user_metadata.account_id : 'tidak tersedia'}
               </p>
               <button
@@ -544,7 +544,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 type="button"
                 onClick={() => void handleSignOut()}
                 disabled={authBusy}
-                className="mt-2 inline-flex min-h-[38px] items-center gap-2 rounded-xl border border-slate-700 bg-[#18233d] px-3 py-2 text-xs font-bold text-slate-200 hover:text-white disabled:opacity-50"
+                className="mt-2 inline-flex min-h-[38px] items-center gap-2 rounded-xl border border-line bg-surface-2 px-3 py-2 text-xs font-bold text-ink hover:text-ink disabled:opacity-50"
               >
                 {authBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <LogOut className="h-3.5 w-3.5" />}
                 Keluar dari akun
@@ -552,7 +552,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             </div>
           ) : (
             <form onSubmit={handleAccountAuth} className="mt-3 flex flex-col gap-2">
-              <div className="grid grid-cols-2 gap-2 rounded-xl bg-[#11192c] p-1">
+              <div className="grid grid-cols-2 gap-2 rounded-xl bg-surface p-1">
                 <button
                   type="button"
                   onClick={() => {
@@ -562,7 +562,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     setConfirmAuthPin('');
                   }}
                   className={`min-h-[36px] rounded-lg text-xs font-bold ${
-                    authMode === 'login' ? 'bg-sky-500/20 text-sky-100' : 'text-slate-400 hover:text-white'
+                    authMode === 'login' ? 'bg-sky-500/20 text-sky-100' : 'text-ink-2 hover:text-white'
                   }`}
                 >
                   Masuk
@@ -575,13 +575,13 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     setAuthMessage('');
                   }}
                   className={`min-h-[36px] rounded-lg text-xs font-bold ${
-                    authMode === 'register' ? 'bg-sky-500/20 text-sky-100' : 'text-slate-400 hover:text-white'
+                    authMode === 'register' ? 'bg-sky-500/20 text-sky-100' : 'text-ink-2 hover:text-white'
                   }`}
                 >
                   Daftar
                 </button>
               </div>
-              <label htmlFor="account-id" className="text-[11px] font-bold text-slate-300">ID akun</label>
+              <label htmlFor="account-id" className="text-[11px] font-bold text-ink-2">ID akun</label>
               <input
                 id="account-id"
                 type="text"
@@ -592,9 +592,9 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 onChange={(event) => setAuthAccountId(event.target.value)}
                 disabled={authBusy}
                 placeholder="contoh: pejuang_123"
-                className="w-full rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-sm text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+                className="w-full rounded-xl border border-line bg-surface px-3 py-2.5 text-sm text-ink placeholder:text-ink-2/75 focus:border-sky-400 focus:outline-none disabled:opacity-60"
               />
-              <label htmlFor="account-pin" className="text-[11px] font-bold text-slate-300">PIN (6–12 angka)</label>
+              <label htmlFor="account-pin" className="text-[11px] font-bold text-ink-2">PIN (6–12 angka)</label>
               <input
                 id="account-pin"
                 type="password"
@@ -607,11 +607,11 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 onChange={(event) => setAuthPin(event.target.value)}
                 disabled={authBusy}
                 placeholder="Masukkan PIN"
-                className="w-full rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-sm tracking-[0.2em] text-white placeholder:tracking-normal placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+                className="w-full rounded-xl border border-line bg-surface px-3 py-2.5 text-sm tracking-[0.2em] text-ink placeholder:tracking-normal placeholder:text-ink-2/75 focus:border-sky-400 focus:outline-none disabled:opacity-60"
               />
               {authMode === 'register' && (
                 <>
-                  <label htmlFor="confirm-account-pin" className="text-[11px] font-bold text-slate-300">Ulangi PIN</label>
+                  <label htmlFor="confirm-account-pin" className="text-[11px] font-bold text-ink-2">Ulangi PIN</label>
                   <input
                     id="confirm-account-pin"
                     type="password"
@@ -624,20 +624,20 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     onChange={(event) => setConfirmAuthPin(event.target.value)}
                     disabled={authBusy}
                     placeholder="Ulangi PIN"
-                    className="w-full rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-sm tracking-[0.2em] text-white placeholder:tracking-normal placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+                    className="w-full rounded-xl border border-line bg-surface px-3 py-2.5 text-sm tracking-[0.2em] text-ink placeholder:tracking-normal placeholder:text-ink-2/75 focus:border-sky-400 focus:outline-none disabled:opacity-60"
                   />
                 </>
               )}
-              <p className="text-[10px] leading-snug text-slate-500">
+              <p className="text-[10px] leading-snug text-ink-2/75">
                 ID 3–20 karakter (huruf, angka, _ atau -). PIN hanya untuk masuk dan tidak bisa dipulihkan.
               </p>
               {authError && (
-                <p role="alert" className="flex items-start gap-1.5 text-[11px] font-bold text-rose-300">
+                <p role="alert" className="flex items-start gap-1.5 text-[11px] font-bold text-rose-700">
                   <AlertCircle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" /> {authError}
                 </p>
               )}
               {authMessage && (
-                <p role="status" className="text-[11px] font-bold text-emerald-300">{authMessage}</p>
+                <p role="status" className="text-[11px] font-bold text-emerald-700">{authMessage}</p>
               )}
               <button
                 type="submit"
@@ -650,27 +650,27 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             </form>
           )}
           {authError && authUser && (
-            <p role="alert" className="mt-2 flex items-start gap-1.5 text-[11px] font-bold text-rose-300">
+            <p role="alert" className="mt-2 flex items-start gap-1.5 text-[11px] font-bold text-rose-700">
               <AlertCircle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" /> {authError}
             </p>
           )}
           {authMessage && authUser && (
-            <p role="status" className="mt-2 text-[11px] font-bold text-emerald-300">{authMessage}</p>
+            <p role="status" className="mt-2 text-[11px] font-bold text-emerald-700">{authMessage}</p>
           )}
         </section>
 
         {authUser && supabase && (
-          <section aria-labelledby="friends-title" className="mb-4 rounded-2xl bg-[#0b1120] border border-slate-800 p-3.5">
+          <section aria-labelledby="friends-title" className="mb-4 rounded-2xl bg-background border border-line p-3.5">
             <div className="flex items-center justify-between gap-2">
-              <h3 id="friends-title" className="flex items-center gap-2 text-xs font-display font-extrabold text-white">
-                <Users className="h-4 w-4 text-sky-300" />
+              <h3 id="friends-title" className="flex items-center gap-2 text-xs font-display font-extrabold text-ink">
+                <Users className="h-4 w-4 text-sky-700" />
                 Teman
               </h3>
-              <span className="text-[10px] font-bold text-slate-400">
+              <span className="text-[10px] font-bold text-ink-2">
                 {activeFriendNetwork?.friends.length ?? 0} teman
               </span>
             </div>
-            <p className="mt-1 text-[11px] leading-snug text-slate-400">
+            <p className="mt-1 text-[11px] leading-snug text-ink-2">
               Cari teman menggunakan ID akun yang mereka pilih saat mendaftar.
             </p>
 
@@ -685,7 +685,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 disabled={friendBusy}
                 aria-label="ID teman"
                 placeholder="ID teman"
-                className="min-w-0 flex-1 rounded-xl border border-slate-700 bg-[#11192c] px-3 py-2.5 text-xs text-white placeholder:text-slate-500 focus:border-sky-400 focus:outline-none disabled:opacity-60"
+                className="min-w-0 flex-1 rounded-xl border border-line bg-surface px-3 py-2.5 text-xs text-ink placeholder:text-ink-2/75 focus:border-sky-400 focus:outline-none disabled:opacity-60"
               />
               <button
                 type="submit"
@@ -698,8 +698,8 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             </form>
 
             {friendLookupResult && (
-              <div className="mt-2 flex items-center justify-between gap-2 rounded-xl border border-slate-800 bg-[#131c31] px-3 py-2.5">
-                <span className="min-w-0 truncate text-xs font-bold text-white">{friendLookupResult.nickname}</span>
+              <div className="mt-2 flex items-center justify-between gap-2 rounded-xl border border-line bg-surface px-3 py-2.5">
+                <span className="min-w-0 truncate text-xs font-bold text-ink">{friendLookupResult.nickname}</span>
                 <button
                   type="button"
                   onClick={() => void handleSendFriendRequest()}
@@ -713,15 +713,15 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             )}
 
             {friendError && (
-              <p role="alert" className="mt-2 flex items-start gap-1.5 text-[11px] font-bold text-rose-300">
+              <p role="alert" className="mt-2 flex items-start gap-1.5 text-[11px] font-bold text-rose-700">
                 <AlertCircle className="mt-0.5 h-3.5 w-3.5 flex-shrink-0" /> {friendError}
               </p>
             )}
             {friendMessage && (
-              <p role="status" className="mt-2 text-[11px] font-bold text-emerald-300">{friendMessage}</p>
+              <p role="status" className="mt-2 text-[11px] font-bold text-emerald-700">{friendMessage}</p>
             )}
             {activeFriendNetwork && activeFriendNetworkError && (
-              <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-rose-200">
+              <div className="mt-2 flex items-center justify-between gap-2 text-[11px] text-rose-800">
                 <p role="alert">{activeFriendNetworkError}</p>
                 <button
                   type="button"
@@ -736,29 +736,29 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
             {!activeFriendNetwork ? (
               activeFriendNetworkError ? (
                 <div className="mt-3 rounded-xl border border-rose-500/30 bg-rose-500/10 p-2.5">
-                  <p role="alert" className="text-[11px] text-rose-200">{activeFriendNetworkError}</p>
+                  <p role="alert" className="text-[11px] text-rose-800">{activeFriendNetworkError}</p>
                   <button
                     type="button"
                     onClick={() => void refreshFriendNetwork(authUser.id)}
-                    className="mt-1 text-[11px] font-bold text-rose-100 underline underline-offset-2"
+                    className="mt-1 text-[11px] font-bold text-rose-900 underline underline-offset-2"
                   >
                     Coba muat ulang
                   </button>
                 </div>
               ) : (
-                <p className="mt-3 text-[11px] text-slate-400">Memuat daftar teman…</p>
+                <p className="mt-3 text-[11px] text-ink-2">Memuat daftar teman…</p>
               )
             ) : (
               <div className="mt-3 flex flex-col gap-3">
                 {incomingFriendRequests.length > 0 && (
                   <div>
-                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-amber-300">
+                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-amber-800">
                       Permintaan masuk
                     </p>
                     <ul className="flex flex-col gap-1.5">
                       {incomingFriendRequests.map((request) => (
-                        <li key={request.requestId} className="flex items-center justify-between gap-2 rounded-xl bg-[#131c31] px-2.5 py-2">
-                          <span className="min-w-0 truncate text-xs font-bold text-white">{request.peerNickname}</span>
+                        <li key={request.requestId} className="flex items-center justify-between gap-2 rounded-xl bg-surface px-2.5 py-2">
+                          <span className="min-w-0 truncate text-xs font-bold text-ink">{request.peerNickname}</span>
                           <div className="flex flex-shrink-0 gap-1.5">
                             <button
                               type="button"
@@ -787,10 +787,10 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
 
                 {activeFriendNetwork.friends.length > 0 && (
                   <div>
-                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-slate-400">Daftar teman</p>
+                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-ink-2">Daftar teman</p>
                     <ul className="flex flex-col gap-1.5">
                       {activeFriendNetwork.friends.map((friend) => (
-                        <li key={friend.userId} className="rounded-xl bg-[#131c31] px-2.5 py-2 text-xs font-bold text-white">
+                        <li key={friend.userId} className="rounded-xl bg-surface px-2.5 py-2 text-xs font-bold text-ink">
                           {friend.nickname}
                         </li>
                       ))}
@@ -800,12 +800,12 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
 
                 {outgoingFriendRequests.length > 0 && (
                   <div>
-                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-slate-400">
+                    <p className="mb-1.5 text-[10px] font-black uppercase tracking-wider text-ink-2">
                       Menunggu jawaban
                     </p>
                     <ul className="flex flex-col gap-1.5">
                       {outgoingFriendRequests.map((request) => (
-                        <li key={request.requestId} className="rounded-xl bg-[#131c31] px-2.5 py-2 text-xs text-slate-300">
+                        <li key={request.requestId} className="rounded-xl bg-surface px-2.5 py-2 text-xs text-ink-2">
                           {request.peerNickname}
                         </li>
                       ))}
@@ -816,7 +816,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 {activeFriendNetwork.friends.length === 0 &&
                   incomingFriendRequests.length === 0 &&
                   outgoingFriendRequests.length === 0 && (
-                    <p className="text-[11px] text-slate-500">Belum ada teman atau permintaan.</p>
+                    <p className="text-[11px] text-ink-2/75">Belum ada teman atau permintaan.</p>
                   )}
               </div>
             )}
@@ -827,10 +827,10 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
           {/* Nickname Input */}
           <div>
             <div className="flex items-center justify-between mb-1.5">
-              <label htmlFor="profile-nickname-input" className="text-xs font-display font-extrabold uppercase tracking-wider text-slate-300">
+              <label htmlFor="profile-nickname-input" className="text-xs font-display font-extrabold uppercase tracking-wider text-ink-2">
                 Nickname Pejuang
               </label>
-              <span className="text-[11px] font-bold text-slate-400 tabular-nums">
+              <span className="text-[11px] font-bold text-ink-2 tabular-nums">
                 {draftNickname.trim().length}/{NICKNAME_MAX_LENGTH}
               </span>
             </div>
@@ -846,11 +846,11 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
               placeholder="Contoh: pejuang_nip26"
               maxLength={NICKNAME_MAX_LENGTH}
               disabled={isSaving}
-              className={`w-full px-3.5 py-2.5 rounded-xl bg-[#0b1120] text-white font-bold text-sm border focus:outline-none transition-colors ${
-                errorMsg ? 'border-red-500' : 'border-slate-700 focus:border-sky-400'
+              className={`w-full px-3.5 py-2.5 rounded-xl bg-background text-ink font-bold text-sm border focus:outline-none transition-colors ${
+                errorMsg ? 'border-red-500' : 'border-line focus:border-sky-400'
               }`}
             />
-            <p className="text-[11px] text-slate-400 mt-1.5">
+            <p className="text-[11px] text-ink-2 mt-1.5">
               Aturan: {NICKNAME_MIN_LENGTH}–{NICKNAME_MAX_LENGTH} karakter (huruf, angka, spasi, titik, _, atau -).
               {hasExistingNickname ? ` Saat ini: "${profile.nickname}".` : ''}
             </p>
@@ -859,10 +859,10 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
           {/* Role / Formasi Picker */}
           <div>
             <div className="flex items-center justify-between mb-2">
-              <span className="text-xs font-display font-extrabold uppercase tracking-wider text-slate-300">
+              <span className="text-xs font-display font-extrabold uppercase tracking-wider text-ink-2">
                 Formasi (Role Duel)
               </span>
-              <span className="text-[11px] font-bold text-emerald-300 tabular-nums">{selectedHp} HP</span>
+              <span className="text-[11px] font-bold text-emerald-700 tabular-nums">{selectedHp} HP</span>
             </div>
             <div className="grid grid-cols-3 gap-2">
               {(Object.entries(FORMASI_INFO) as [Formasi, (typeof FORMASI_INFO)[Formasi]][]).map(([key, info]) => {
@@ -881,28 +881,28 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     className={`min-w-0 px-2 py-2 sm:p-2.5 rounded-xl border-2 text-left transition-all cursor-pointer flex flex-col gap-1 ${
                       isSelected
                         ? ui.activeBg
-                        : 'bg-[#18233d]/60 border-slate-800 hover:border-slate-700'
+                        : 'bg-surface-2/70 border-line hover:border-line'
                     }`}
                   >
                     <div className="flex items-center justify-between">
                       <Icon className={`w-4 h-4 ${ui.color}`} strokeWidth={2.5} />
                       <span className={`text-[10px] font-black uppercase ${ui.color}`}>{ui.tag}</span>
                     </div>
-                    <p className="font-display font-extrabold text-xs text-white leading-tight truncate">
+                    <p className="font-display font-extrabold text-xs text-ink leading-tight truncate">
                       {key === 'daerah' ? 'Daerah' : info.label}
                     </p>
                   </button>
                 );
               })}
             </div>
-            <div className="mt-2 rounded-xl bg-[#0b1120]/80 border border-slate-800 px-3 py-2">
+            <div className="mt-2 rounded-xl bg-background border border-line px-3 py-2">
               <div className="flex items-center gap-2 mb-0.5">
                 <span className={`text-[10px] font-black uppercase px-1.5 py-0.5 rounded border ${selectedRoleMeta.badgeClass}`}>
                   {selectedRoleMeta.codename}
                 </span>
-                <span className="text-xs font-display font-extrabold text-white">{selectedRoleInfo.label}</span>
+                <span className="text-xs font-display font-extrabold text-ink">{selectedRoleInfo.label}</span>
               </div>
-              <p className="text-[11px] text-slate-300 leading-snug">{selectedRoleInfo.detailDesc}</p>
+              <p className="text-[11px] text-ink-2 leading-snug">{selectedRoleInfo.detailDesc}</p>
             </div>
           </div>
 
@@ -926,7 +926,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 playSound('click');
                 onClose();
               }}
-              className="flex-1 py-3 rounded-xl bg-[#18233d] hover:bg-[#1f2d4f] border border-slate-700 text-slate-200 font-display font-extrabold text-sm cursor-pointer disabled:opacity-40"
+              className="flex-1 py-3 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-ink font-display font-extrabold text-sm cursor-pointer disabled:opacity-40"
             >
               Batal
             </button>
@@ -951,28 +951,28 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
         </form>
 
         {/* Backup & Pindah Perangkat */}
-        <div className="mt-4 pt-4 border-t border-slate-800">
+        <div className="mt-4 pt-4 border-t border-line">
           <button
             type="button"
             onClick={() => {
               playSound('click');
               setShowTransferPanel((v) => !v);
             }}
-            className="w-full min-h-[44px] flex items-center justify-between rounded-xl bg-[#0b1120] hover:bg-[#10192f] border border-slate-800 px-3.5 py-2.5 text-left cursor-pointer"
+            className="w-full min-h-[44px] flex items-center justify-between rounded-xl bg-background hover:bg-surface-2 border border-line px-3.5 py-2.5 text-left cursor-pointer"
           >
-            <span className="flex items-center gap-2 text-xs font-display font-extrabold text-sky-300">
+            <span className="flex items-center gap-2 text-xs font-display font-extrabold text-sky-700">
               <KeyRound className="w-4 h-4" />
               Backup &amp; Pindah Perangkat (Kode Sesi)
             </span>
-            <span className="text-[11px] font-bold text-slate-400">
+            <span className="text-[11px] font-bold text-ink-2">
               {showTransferPanel ? 'Tutup' : 'Buka'}
             </span>
           </button>
 
           {showTransferPanel && (
-            <div className="mt-2.5 rounded-2xl bg-[#0b1120] border border-slate-800 p-3.5 flex flex-col gap-3">
+            <div className="mt-2.5 rounded-2xl bg-background border border-line p-3.5 flex flex-col gap-3">
               <div>
-                <p className="text-[11px] font-bold text-slate-300 mb-2">
+                <p className="text-[11px] font-bold text-ink-2 mb-2">
                   Simpan progres (RP, nickname, formasi, bookmark, materi lemah) ke kode untuk dipulihkan di HP/browser lain.
                 </p>
                 <div className="flex items-center gap-2">
@@ -1003,7 +1003,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                           navigator.clipboard.writeText(exportedCode).then(() => setCopySuccess(true)).catch(() => {});
                         }
                       }}
-                      className="flex items-center gap-1 min-h-[40px] px-2.5 py-2 rounded-xl bg-[#18233d] border border-slate-700 text-slate-200 font-bold text-xs cursor-pointer"
+                      className="flex items-center gap-1 min-h-[40px] px-2.5 py-2 rounded-xl bg-surface-2 border border-line text-ink font-bold text-xs cursor-pointer"
                     >
                       <Copy className="w-3.5 h-3.5" />
                       {copySuccess ? 'Tersalin!' : 'Salin'}
@@ -1017,13 +1017,13 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     rows={2}
                     aria-label="Kode backup profil"
                     onClick={(e) => (e.target as HTMLTextAreaElement).select()}
-                    className="mt-2 w-full rounded-xl bg-[#11192c] border border-slate-700 px-2.5 py-2 text-[11px] font-mono text-emerald-300 select-all focus:outline-none"
+                    className="mt-2 w-full rounded-xl bg-surface border border-line px-2.5 py-2 text-[11px] font-mono text-emerald-700 select-all focus:outline-none"
                   />
                 )}
               </div>
 
-              <div className="pt-2.5 border-t border-slate-800">
-                <label htmlFor="profile-restore-code" className="block text-[11px] font-display font-extrabold uppercase tracking-wider text-slate-300 mb-1.5">
+              <div className="pt-2.5 border-t border-line">
+                <label htmlFor="profile-restore-code" className="block text-[11px] font-display font-extrabold uppercase tracking-wider text-ink-2 mb-1.5">
                   Pulihkan dari Kode Backup
                 </label>
                 <div className="flex gap-2">
@@ -1037,7 +1037,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     }}
                     placeholder="Tempel kode DPN1-..."
                     disabled={isRestoring}
-                    className="flex-1 min-w-0 rounded-xl bg-[#11192c] border border-slate-700 px-3 py-2 text-xs font-mono text-white placeholder:text-slate-500 focus:border-amber-400 focus:outline-none"
+                    className="flex-1 min-w-0 rounded-xl bg-surface border border-line px-3 py-2 text-xs font-mono text-ink placeholder:text-ink-2/75 focus:border-amber-400 focus:outline-none"
                   />
                   <button
                     type="button"
@@ -1076,7 +1076,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                   </button>
                 </div>
                 {importError && (
-                  <p role="alert" className="mt-1.5 text-[11px] font-bold text-rose-300">
+                  <p role="alert" className="mt-1.5 text-[11px] font-bold text-rose-700">
                     {importError}
                   </p>
                 )}

@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { motion } from 'framer-motion';
 import { ArrowLeft, Swords, Flame, Shield, Zap, Trophy } from 'lucide-react';
@@ -66,7 +66,7 @@ const SECTIONS = [
 
 export default function GuideView({ onBack }: GuideViewProps) {
   return (
-    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800">
+    <div className="flex flex-col gap-4 p-4 pb-5 md:p-6 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line">
       {/* Header */}
       <div className="flex items-center gap-3">
         <button
@@ -75,13 +75,13 @@ export default function GuideView({ onBack }: GuideViewProps) {
             onBack();
           }}
           aria-label="Kembali"
-          className="w-11 h-11 rounded-xl bg-[#18233d] border border-slate-700 flex items-center justify-center text-slate-200 hover:bg-slate-800 cursor-pointer flex-shrink-0"
+          className="w-11 h-11 rounded-xl bg-surface-2 border border-line flex items-center justify-center text-ink hover:bg-surface-2 cursor-pointer flex-shrink-0"
         >
           <ArrowLeft className="w-4 h-4" />
         </button>
         <div>
-          <h1 className="font-display font-black text-lg text-white leading-none">Panduan Main</h1>
-          <p className="text-[11px] font-bold text-slate-400 mt-0.5">Mekanik, role, dan skill arena</p>
+          <h1 className="font-display font-black text-lg text-ink leading-none">Panduan Main</h1>
+          <p className="text-[11px] font-bold text-ink-2 mt-0.5">Mekanik, role, dan skill arena</p>
         </div>
       </div>
 
@@ -95,15 +95,15 @@ export default function GuideView({ onBack }: GuideViewProps) {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: si * 0.04, duration: 0.25 }}
-              className="bg-[#131c31] border border-slate-800 rounded-2xl p-4"
+              className="bg-surface border border-line rounded-2xl p-4"
             >
               <div className="flex items-center gap-2 mb-2.5">
                 <Icon className={`w-4 h-4 ${sec.color} flex-shrink-0`} />
-                <h2 className="font-display font-extrabold text-sm text-white">{sec.title}</h2>
+                <h2 className="font-display font-extrabold text-sm text-ink">{sec.title}</h2>
               </div>
               <ul className="flex flex-col gap-1.5">
                 {sec.items.map((item, ii) => (
-                  <li key={ii} className="flex items-start gap-2 text-xs font-semibold text-slate-300 leading-relaxed">
+                  <li key={ii} className="flex items-start gap-2 text-xs font-semibold text-ink-2 leading-relaxed">
                     <span className={`font-black mt-0.5 flex-shrink-0 ${sec.color}`}>•</span>
                     <span>{item}</span>
                   </li>
