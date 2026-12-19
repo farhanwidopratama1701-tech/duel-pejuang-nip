@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Check, Loader2, X } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { supabase } from '@/lib/supabase';
+import { getVerifiedAuthUser, supabase } from '@/lib/supabase';
 import {
   listIncomingRoomInvitations,
   respondToRoomInvitation,
@@ -28,9 +28,9 @@ export default function RoomInvitationInbox() {
   const refreshInvitations = useCallback(async () => {
     if (!supabase) return;
     try {
-      const { data, error: userError } = await supabase.auth.getUser();
-      if (userError) throw new Error(`Sesi akun tidak dapat diverifikasi: ${userError.message}`);
-      const nextUserId = data.user?.id ?? null;
+      const { user, error: userError } = await getVerifiedAuthUser();
+      if (userError) throw userError;
+      const nextUserId = user?.id ?? null;
       userIdRef.current = nextUserId;
       setUserId(nextUserId);
       if (!nextUserId) {
