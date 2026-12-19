@@ -78,6 +78,7 @@ import {
 import QuestionReviewExplorer from './QuestionReviewExplorer';
 import StudyBankBrowser from './StudyBankBrowser';
 import YudiSummaryGallery from './study/YudiSummaryGallery';
+import IritTechModules from './study/IritTechModules';
 import RichMathText from './RichMathText';
 import { playSound } from '@/lib/soundEffects';
 
@@ -1669,7 +1670,7 @@ export default function StudySpaceView({
                     sourceCollectionId: collection.id,
                     sourceModelId: model.id,
                   },
-                  'bank'
+                  'materi'
                 );
               }}
               className="text-left rounded-2xl border border-violet-300 p-4 flex flex-col gap-3 transition-colors cursor-pointer bg-violet-50 hover:border-violet-400 hover:bg-violet-100/70"
@@ -1757,13 +1758,19 @@ export default function StudySpaceView({
         ? bookmarkedQuestions
         : bookmarkedQuestions.filter((q) => q.kategori === activeScope.pilar);
 
-  const filteredModules = activeScope.sourceCollectionId
-    ? []
-    : activeScope.moduleSlug
-      ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
-      : STUDY_MATERIALS.filter(
-          (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
-        );
+  const filteredModules = activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom'
+    ? STUDY_MATERIALS.filter((m) => m.moduleSlug === 'skb-komputer')
+    : activeScope.sourceCollectionId === 'cpns-by-yudi'
+      ? STUDY_MATERIALS.filter(
+          (m) => !m.moduleSlug && (pilarFilter === 'ALL' || m.kategori === pilarFilter)
+        )
+      : activeScope.sourceCollectionId
+        ? []
+        : activeScope.moduleSlug
+          ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
+          : STUDY_MATERIALS.filter(
+              (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL' ? m.kategori === activeScope.pilar : pilarFilter === 'ALL' || m.kategori === pilarFilter)
+            );
 
   const scopedMasteryList = activeScope.sourceCollectionId
     ? masteryList.filter((item) =>
@@ -1932,36 +1939,69 @@ export default function StudySpaceView({
       </div>
 
       {/* Tabs inside Workspace */}
-      {!activeScope.sourceCollectionId && (
-        <div className="grid grid-cols-3 gap-1.5 bg-surface-2/70 p-1.5 rounded-2xl border border-line">
-          {[
-            { key: 'materi' as const, label: `Materi (${filteredModules.length})`, icon: BookOpen },
-            { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
-            { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
-          ].map(({ key, label, icon: Icon }) => (
-            <button
-              key={key}
-              type="button"
-              onClick={() => {
-                playSound('click');
-                handleRefreshSavedState();
-                setActiveTab(key);
-              }}
-              className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
-                activeTab === key ? 'bg-sky-500 text-white' : 'text-ink-2 hover:text-ink'
-              }`}
-            >
-              <Icon className="w-3.5 h-3.5 flex-shrink-0" />
-              <span className="truncate">{label}</span>
-            </button>
-          ))}
-        </div>
-      )}
+      <div className="grid grid-cols-3 gap-1.5 bg-surface-2/70 p-1.5 rounded-2xl border border-line">
+        {[
+          {
+            key: 'materi' as const,
+            label: activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom'
+              ? `Modul (${filteredModules.length + 6})`
+              : activeScope.sourceCollectionId === 'cpns-by-yudi'
+                ? `Modul (${filteredModules.length})`
+                : `Materi (${filteredModules.length})`,
+            icon: BookOpen,
+          },
+          { key: 'bank' as const, label: `Bank (${scopedQuestions.length.toLocaleString('id-ID')})`, icon: Bookmark },
+          { key: 'rapor' as const, label: 'Rapor', icon: BarChart3 },
+        ].map(({ key, label, icon: Icon }) => (
+          <button
+            key={key}
+            type="button"
+            onClick={() => {
+              playSound('click');
+              handleRefreshSavedState();
+              setActiveTab(key);
+            }}
+            className={`py-2 px-2 rounded-xl font-display font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-colors ${
+              activeTab === key ? 'bg-sky-500 text-white' : 'text-ink-2 hover:text-ink'
+            }`}
+          >
+            <Icon className="w-3.5 h-3.5 flex-shrink-0" />
+            <span className="truncate">{label}</span>
+          </button>
+        ))}
+      </div>
 
       {/* TAB 1: MATERI & SUBTOPIK */}
       {activeTab === 'materi' && (
         <div className="flex flex-col gap-3">
-          {activeScope.pilar === 'ALL' && !activeScope.moduleSlug && (
+          {activeScope.sourceCollectionId && (
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-surface-2/70 px-4 py-3">
+              <div className="min-w-0">
+                <p className="font-display font-extrabold text-sm text-ink">
+                  Pelajari modulnya dulu sebelum latihan soal
+                </p>
+                <p className="text-[11px] text-ink-2">
+                  Kalau sudah paham konsepnya, langsung lanjut ke bank soal &amp; pembahasan.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  playSound('click');
+                  setActiveTab('bank');
+                }}
+                className="min-h-[38px] px-4 py-2 rounded-full bg-primary hover:bg-inverse text-on-primary font-display font-bold text-xs flex items-center gap-1.5 cursor-pointer flex-shrink-0"
+              >
+                Buka Bank Soal ({scopedQuestions.length.toLocaleString('id-ID')})
+                <ChevronRight className="w-3.5 h-3.5" />
+              </button>
+            </div>
+          )}
+
+          {activeScope.sourceCollectionId === 'cpns-by-yudi' && <YudiSummaryGallery />}
+          {activeScope.sourceCollectionId === 'irit-tech-id-skb-prakom' && <IritTechModules />}
+
+          {activeScope.pilar === 'ALL' && !activeScope.moduleSlug && activeScope.sourceCollectionId !== 'irit-tech-id-skb-prakom' && (
             <div className="flex flex-wrap gap-1.5">
               {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
                 <button
