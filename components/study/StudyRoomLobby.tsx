@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
+import Image from 'next/image';
 import {
   ArrowLeft,
   Check,
@@ -2524,6 +2525,18 @@ export default function StudyRoomLobby({
             <div className="text-sm sm:text-base font-medium leading-relaxed text-ink">
               <RichMathText text={currentQuestion.pertanyaan} />
             </div>
+            {currentQuestion.imageSrc && (
+              <div className="overflow-hidden rounded-xl border border-line bg-surface-2/40">
+                <Image
+                  src={currentQuestion.imageSrc}
+                  alt={currentQuestion.imageAlt || `Gambar soal ${currentQuestion.id}`}
+                  width={960}
+                  height={432}
+                  sizes="(max-width: 768px) 100vw, 960px"
+                  className="block h-auto max-h-[480px] w-full object-contain"
+                />
+              </div>
+            )}
 
             <div className="flex flex-col gap-2">
               {(['A', 'B', 'C', 'D', 'E'] as const).map((key) => {

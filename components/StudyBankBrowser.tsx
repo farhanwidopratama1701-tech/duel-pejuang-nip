@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
+import Image from 'next/image';
 import {
   Bookmark,
   BookOpen,
@@ -374,11 +375,13 @@ export default function StudyBankBrowser({
                   <div className="px-3.5 pb-3.5 pt-3 border-t border-line bg-surface flex flex-col gap-3">
                     {q.imageSrc && (
                       <div className="overflow-hidden rounded-xl border border-line bg-surface-2/40">
-                        <img
+                        <Image
                           src={q.imageSrc}
                           alt={q.imageAlt || `Gambar soal ${q.id}`}
+                          width={960}
+                          height={432}
+                          sizes="(max-width: 768px) 100vw, 960px"
                           className="block h-auto w-full max-h-[420px] object-contain"
-                          loading="lazy"
                         />
                       </div>
                     )}

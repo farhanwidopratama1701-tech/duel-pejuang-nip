@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
@@ -8,6 +9,7 @@ import { getPlayableQuestionBank } from '@/lib/server/questionBank';
 import { formatSubkategori } from '@/lib/gameLogic';
 import { evaluateReviewEntry, parseExplanationSections } from '@/lib/studyReview';
 import { FiguralDiagram, FiguralOptionText } from '@/components/FiguralVisual';
+import RichMathText from '@/components/RichMathText';
 
 export function generateStaticParams() {
   return STRATEGY_GUIDES.map((g) => ({ slug: g.slug }));
@@ -189,7 +191,21 @@ export default async function PanduanDetailPage({
                     <span className="font-display font-black text-amber-300">Contoh #{qIdx + 1} · {q.id}</span>
                     <span className="text-slate-400 font-bold">{formatSubkategori(q.subkategori)}</span>
                   </div>
-                  <p className="text-sm font-semibold text-white leading-relaxed whitespace-pre-line">{q.pertanyaan}</p>
+                  <div className="text-sm font-semibold text-white leading-relaxed">
+                    <RichMathText text={q.pertanyaan} />
+                  </div>
+                  {q.imageSrc && (
+                    <div className="overflow-hidden rounded-xl border border-slate-700 bg-white">
+                      <Image
+                        src={q.imageSrc}
+                        alt={q.imageAlt || `Gambar soal ${q.id}`}
+                        width={960}
+                        height={432}
+                        sizes="(max-width: 768px) 100vw, 960px"
+                        className="block h-auto max-h-[420px] w-full object-contain"
+                      />
+                    </div>
+                  )}
                   <FiguralDiagram questionId={q.id} theme="dark" />
                   <div className="space-y-1.5">
                     {(['A', 'B', 'C', 'D', 'E'] as const).map((k) => {
@@ -220,7 +236,9 @@ export default async function PanduanDetailPage({
                     {explSections.slice(0, 3).map((es, eIdx) => (
                       <div key={eIdx}>
                         <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300">{es.title}</p>
-                        <p className="text-xs text-slate-300 leading-relaxed whitespace-pre-line">{es.body}</p>
+                        <div className="text-xs text-slate-300 leading-relaxed">
+                          <RichMathText text={es.body} />
+                        </div>
                       </div>
                     ))}
                   </div>

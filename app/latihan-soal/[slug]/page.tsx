@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, BookOpen, CheckCircle2, Lock, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
@@ -18,6 +19,7 @@ import {
 import { STUDY_MATERIALS } from '@/lib/studyMaterials';
 import { formatSubkategori, getBestTkpOption, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { OPTION_KEYS, parseExplanationSections } from '@/lib/studyReview';
+import RichMathText from '@/components/RichMathText';
 
 export function generateStaticParams() {
   return ALL_STUDY_CATALOG_CARDS.map((card) => ({ slug: card.slug }));
@@ -322,9 +324,21 @@ export default async function LatihanSoalDetailPage({
                     )}
                     <span className="text-slate-500">{q.id}</span>
                   </div>
-                  <p className="mt-2.5 whitespace-pre-line text-sm font-semibold leading-relaxed text-white">
-                    {q.pertanyaan}
-                  </p>
+                  <div className="mt-2.5 text-sm font-semibold leading-relaxed text-white">
+                    <RichMathText text={q.pertanyaan} />
+                  </div>
+                  {q.imageSrc && (
+                    <div className="mt-3 overflow-hidden rounded-xl border border-slate-700 bg-white">
+                      <Image
+                        src={q.imageSrc}
+                        alt={q.imageAlt || `Gambar soal ${q.id}`}
+                        width={960}
+                        height={432}
+                        sizes="(max-width: 768px) 100vw, 960px"
+                        className="block h-auto max-h-[420px] w-full object-contain"
+                      />
+                    </div>
+                  )}
                   <ul className="mt-3 grid grid-cols-1 gap-1.5 text-xs sm:grid-cols-2 sm:text-sm">
                     {OPTION_KEYS.filter((key) => Boolean(q.pilihan[key]?.trim())).map((key) => {
                       const isBest = key === bestKey;
@@ -337,7 +351,8 @@ export default async function LatihanSoalDetailPage({
                               : 'border-slate-800 bg-[#0d1527] text-slate-300'
                           }`}
                         >
-                          <strong className="font-display">{key}.</strong> {q.pilihan[key]}
+                          <strong className="font-display">{key}.</strong>{' '}
+                          <RichMathText text={q.pilihan[key]} />
                           {isWeighted && q.tkpScores?.[key] != null && q.tkpScores[key] > 0 && (
                             <span className="ml-2 text-[11px] font-bold text-emerald-300">
                               (Skor {q.tkpScores[key]})
@@ -353,9 +368,10 @@ export default async function LatihanSoalDetailPage({
                       Kunci Jawaban Terbaik: {bestKey}
                     </p>
                     {sections.slice(0, 2).map((sec, sIdx) => (
-                      <p key={sIdx}>
-                        <strong className="text-white">{sec.title}:</strong> {sec.body}
-                      </p>
+                      <div key={sIdx}>
+                        <strong className="text-white">{sec.title}:</strong>{' '}
+                        <RichMathText text={sec.body} />
+                      </div>
                     ))}
                   </div>
                 </article>

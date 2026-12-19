@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import Image from 'next/image';
 import {
   ArrowLeft,
   Bookmark,
@@ -21,6 +22,7 @@ import {
 import type { Kategori } from '@/lib/types';
 import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
+import RichMathText from './RichMathText';
 import {
   OPTION_KEYS,
   type ReviewEntry,
@@ -172,9 +174,9 @@ function QuestionStudyCard({
               )}
             </div>
 
-            <p className={`text-sm font-semibold text-slate-100 leading-snug ${expanded ? '' : 'line-clamp-2'}`}>
-              {question.pertanyaan}
-            </p>
+            <div className={`text-sm font-semibold text-slate-100 leading-snug ${expanded ? '' : 'line-clamp-2'}`}>
+              <RichMathText text={question.pertanyaan} compact={!expanded} />
+            </div>
           </div>
 
           <span className="flex-shrink-0 text-slate-400 mt-1">
@@ -208,6 +210,18 @@ function QuestionStudyCard({
             className="overflow-hidden"
           >
             <div className="px-3.5 sm:px-4 pb-4 pt-2 border-t border-slate-800/90 bg-[#0d1527] flex flex-col gap-3">
+              {question.imageSrc && (
+                <div className="overflow-hidden rounded-xl border border-slate-700 bg-white">
+                  <Image
+                    src={question.imageSrc}
+                    alt={question.imageAlt || `Gambar soal ${question.id}`}
+                    width={960}
+                    height={432}
+                    sizes="(max-width: 768px) 100vw, 960px"
+                    className="block h-auto max-h-[420px] w-full object-contain"
+                  />
+                </div>
+              )}
               <FiguralDiagram questionId={question.id} theme="dark" />
               {/* Pilihan Jawaban A-E */}
               <div className="flex flex-col gap-1.5">
@@ -309,9 +323,7 @@ function QuestionStudyCard({
                         <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300 mb-0.5">
                           {sec.title}
                         </p>
-                        <p className="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line">
-                          {sec.body}
-                        </p>
+                        <RichMathText text={sec.body} className="text-xs sm:text-sm text-slate-200 leading-relaxed" />
                       </div>
                     ))}
                   </div>
