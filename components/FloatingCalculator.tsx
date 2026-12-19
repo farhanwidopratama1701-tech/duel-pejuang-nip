@@ -1,0 +1,511 @@
+'use client';
+
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Calculator as CalculatorIcon,
+  Delete,
+  Eye,
+  Grip,
+  History,
+  Maximize2,
+  Minimize2,
+  MousePointer2,
+  X,
+} from 'lucide-react';
+import { calculatePercentage, evaluateCalculatorExpression, formatCalculatorNumber, type PercentageMode } from '@/lib/calculator';
+
+type SizePreset = 'small' | 'medium' | 'large' | 'custom';
+
+const PRESET_WIDTH: Record<Exclude<SizePreset, 'custom'>, number> = {
+  small: 280,
+  medium: 328,
+  large: 376,
+};
+
+const KEYS = [
+  { label: 'AC', value: 'clear', kind: 'utility' },
+  { label: '⌫', value: 'backspace', kind: 'utility' },
+  { label: '(', value: '(', kind: 'utility' },
+  { label: ')', value: ')', kind: 'utility' },
+  { label: '7', value: '7', kind: 'number' },
+  { label: '8', value: '8', kind: 'number' },
+  { label: '9', value: '9', kind: 'number' },
+  { label: '÷', value: '÷', kind: 'operator' },
+  { label: '4', value: '4', kind: 'number' },
+  { label: '5', value: '5', kind: 'number' },
+  { label: '6', value: '6', kind: 'number' },
+  { label: '×', value: '×', kind: 'operator' },
+  { label: '1', value: '1', kind: 'number' },
+  { label: '2', value: '2', kind: 'number' },
+  { label: '3', value: '3', kind: 'number' },
+  { label: '−', value: '−', kind: 'operator' },
+  { label: '%', value: '%', kind: 'utility' },
+  { label: '0', value: '0', kind: 'number' },
+  { label: '.', value: '.', kind: 'number' },
+  { label: '+', value: '+', kind: 'operator' },
+  { label: '√', value: '√', kind: 'utility' },
+  { label: 'xʸ', value: '^', kind: 'utility' },
+  { label: '1/x', value: 'reciprocal', kind: 'utility' },
+  { label: '=', value: 'equals', kind: 'equals' },
+] as const;
+
+interface FloatingCalculatorProps {
+  onDisable: () => void;
+  fullscreen?: boolean;
+}
+
+interface Point {
+  x: number;
+  y: number;
+}
+
+interface Dimensions {
+  width: number;
+  height: number;
+}
+
+function clamp(value: number, min: number, max: number) {
+  return Math.max(min, Math.min(max, value));
+}
+
+export default function FloatingCalculator({ onDisable, fullscreen = false }: FloatingCalculatorProps) {
+  const panelRef = useRef<HTMLElement>(null);
+  const dragStartRef = useRef<{ pointer: Point; origin: Point } | null>(null);
+  const resizeStartRef = useRef<{ pointer: Point; size: Dimensions } | null>(null);
+  const [expression, setExpression] = useState('');
+  const [lastResult, setLastResult] = useState('');
+  const [error, setError] = useState('');
+  const [minimized, setMinimized] = useState(false);
+  const [sizePreset, setSizePreset] = useState<SizePreset>('medium');
+  const [customSize, setCustomSize] = useState<Dimensions | null>(null);
+  const [opacity, setOpacity] = useState(94);
+  const [clickThrough, setClickThrough] = useState(false);
+  const [history, setHistory] = useState<Array<{ expression: string; result: string }>>([]);
+  const [showHistory, setShowHistory] = useState(false);
+  const [showPercent, setShowPercent] = useState(false);
+  const [percentMode, setPercentMode] = useState<PercentageMode>('of');
+  const [percentA, setPercentA] = useState('');
+  const [percentB, setPercentB] = useState('');
+  const [position, setPosition] = useState<Point | null>(null);
+
+  const preview = useMemo(() => {
+    if (!expression.trim()) return '';
+    try {
+      return formatCalculatorNumber(evaluateCalculatorExpression(expression));
+    } catch {
+      return '';
+    }
+  }, [expression]);
+
+  const percentResult = useMemo(() => {
+    const left = Number(percentA.replace(',', '.'));
+    const right = Number(percentB.replace(',', '.'));
+    if (!percentA.trim() || !percentB.trim() || !Number.isFinite(left) || !Number.isFinite(right)) return '';
+    try {
+      const value = calculatePercentage(percentMode, left, right);
+      return `${formatCalculatorNumber(value)}${percentMode === 'of' ? '' : '%'}`;
+    } catch (reason) {
+      return reason instanceof Error ? reason.message : 'Persentase tidak valid';
+    }
+  }, [percentA, percentB, percentMode]);
+
+  const getPanelSize = useCallback((): Dimensions => {
+    if (sizePreset === 'custom' && customSize) return customSize;
+    return { width: PRESET_WIDTH[sizePreset === 'custom' ? 'medium' : sizePreset], height: 0 };
+  }, [customSize, sizePreset]);
+
+  const clampPosition = useCallback((next: Point) => {
+    const rect = panelRef.current?.getBoundingClientRect();
+    const width = rect?.width ?? getPanelSize().width;
+    const height = rect?.height ?? 480;
+    return {
+      x: clamp(next.x, 8, Math.max(8, window.innerWidth - width - 8)),
+      y: clamp(next.y, 8, Math.max(8, window.innerHeight - height - 8)),
+    };
+  }, [getPanelSize]);
+
+  useEffect(() => {
+    const resize = () => {
+      setPosition((current) => (current ? clampPosition(current) : current));
+      setCustomSize((current) => current
+        ? {
+            width: clamp(current.width, 260, Math.max(260, window.innerWidth - 16)),
+            height: clamp(current.height, 380, Math.max(380, window.innerHeight - 16)),
+          }
+        : current);
+    };
+    window.addEventListener('resize', resize);
+    return () => window.removeEventListener('resize', resize);
+  }, [clampPosition]);
+
+  const calculate = useCallback(() => {
+    if (!expression.trim()) return;
+    try {
+      const value = evaluateCalculatorExpression(expression);
+      const result = formatCalculatorNumber(value);
+      setLastResult(result);
+      setHistory((current) => [{ expression, result }, ...current].slice(0, 12));
+      setError('');
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : 'Ekspresi tidak valid');
+    }
+  }, [expression]);
+
+  const pressKey = useCallback((key: string) => {
+    setError('');
+    if (key !== 'equals') setLastResult('');
+    if (key === 'clear') {
+      setExpression('');
+      setLastResult('');
+      return;
+    }
+    if (key === 'backspace') {
+      setExpression((current) => current.slice(0, -1));
+      return;
+    }
+    if (key === 'equals') {
+      calculate();
+      return;
+    }
+    if (key === 'sign') {
+      setExpression((current) => {
+        if (!current) return '-';
+        const match = current.match(/(-?\d*\.?\d+)$/);
+        if (!match || match.index === undefined) return current.startsWith('-') ? current.slice(1) : `-${current}`;
+        const start = match.index;
+        const before = current.slice(0, start);
+        const number = match[0];
+        return `${before}${number.startsWith('-') ? number.slice(1) : `-${number}`}`;
+      });
+      return;
+    }
+    if (key === '√') {
+      setExpression((current) => {
+        const match = current.match(/(\d*\.?\d+)$/);
+        if (!match || match.index === undefined) return `${current}√`;
+        return `${current.slice(0, match.index)}√(${match[0]})`;
+      });
+      return;
+    }
+    if (key === 'reciprocal') {
+      setExpression((current) => current ? `1/(${current})` : '1/');
+      return;
+    }
+    setExpression((current) => `${current}${key}`);
+  }, [calculate]);
+
+  const onDragStart = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (event.button !== 0) return;
+    const rect = panelRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    event.preventDefault();
+    event.currentTarget.setPointerCapture(event.pointerId);
+    const origin = position ?? { x: rect.left, y: rect.top };
+    dragStartRef.current = { pointer: { x: event.clientX, y: event.clientY }, origin };
+    setPosition(origin);
+  };
+
+  const onDragMove = (event: React.PointerEvent<HTMLDivElement>) => {
+    const start = dragStartRef.current;
+    if (!start) return;
+    setPosition(clampPosition({
+      x: start.origin.x + event.clientX - start.pointer.x,
+      y: start.origin.y + event.clientY - start.pointer.y,
+    }));
+  };
+
+  const onResizeStart = (event: React.PointerEvent<HTMLButtonElement>) => {
+    event.preventDefault();
+    event.stopPropagation();
+    event.currentTarget.setPointerCapture(event.pointerId);
+    const rect = panelRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    resizeStartRef.current = {
+      pointer: { x: event.clientX, y: event.clientY },
+      size: { width: rect.width, height: rect.height },
+    };
+  };
+
+  const onResizeMove = (event: React.PointerEvent<HTMLButtonElement>) => {
+    const start = resizeStartRef.current;
+    if (!start) return;
+    const width = clamp(start.size.width + event.clientX - start.pointer.x, 260, Math.min(520, window.innerWidth - 16));
+    const height = clamp(start.size.height + event.clientY - start.pointer.y, 380, Math.min(760, window.innerHeight - 16));
+    setCustomSize({ width, height });
+    setSizePreset('custom');
+    setPosition((current) => current ? clampPosition(current) : current);
+  };
+
+  const dimensions = sizePreset === 'custom' && customSize ? customSize : null;
+  const panelStyle: React.CSSProperties = {
+    ...(position ? { left: position.x, top: position.y } : {}),
+    ...(dimensions && !minimized ? { width: dimensions.width, height: dimensions.height } : {}),
+    maxHeight: 'calc(100dvh - 16px)',
+    backgroundColor: `rgba(255, 250, 231, ${opacity / 100})`,
+  };
+
+  return (
+    <div aria-label="Kalkulator melayang" className="pointer-events-none fixed inset-0 z-50">
+      <section
+        ref={panelRef}
+        role="dialog"
+        aria-label="Kalkulator"
+        className={`absolute flex flex-col ${position ? '' : `${fullscreen ? 'bottom-[calc(7rem+env(safe-area-inset-bottom))]' : 'bottom-[calc(5.5rem+env(safe-area-inset-bottom))]'} right-4 lg:bottom-4`} ${clickThrough ? 'pointer-events-none' : 'pointer-events-auto'} ${minimized ? 'w-52' : sizePreset === 'custom' ? '' : sizePreset === 'small' ? 'w-[280px]' : sizePreset === 'large' ? 'w-[376px]' : 'w-[328px]'} max-w-[calc(100vw-1rem)] overflow-hidden rounded-[24px] border border-amber-300/80 text-slate-900 shadow-2xl shadow-slate-950/25 backdrop-blur-md`}
+        style={panelStyle}
+      >
+        <header className={`flex shrink-0 items-center justify-between gap-2 border-b border-amber-200/80 bg-gradient-to-r from-amber-200/80 to-orange-100/75 px-3 py-2.5 ${clickThrough ? 'pointer-events-none' : 'pointer-events-auto'}`}>
+          <div
+            onPointerDown={onDragStart}
+            onPointerMove={onDragMove}
+            onPointerUp={() => { dragStartRef.current = null; }}
+            onPointerCancel={() => { dragStartRef.current = null; }}
+            className={`flex min-w-0 flex-1 items-center gap-2 ${clickThrough ? 'pointer-events-auto' : 'cursor-move'}`}
+            style={{ touchAction: 'none' }}
+          >
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-amber-300 bg-amber-50 text-amber-800 shadow-sm">
+              <CalculatorIcon className="h-4 w-4" aria-hidden="true" />
+            </span>
+            <span className="truncate text-sm font-black tracking-tight">Kalkulator TIU</span>
+            <Grip className="h-4 w-4 shrink-0 text-amber-800/55" aria-hidden="true" />
+          </div>
+          <div className="flex shrink-0 items-center gap-1 pointer-events-auto">
+            <button
+              type="button"
+              onClick={() => setMinimized((current) => !current)}
+              aria-label={minimized ? 'Perbesar kalkulator' : 'Minimalkan kalkulator'}
+              className="flex h-8 w-8 items-center justify-center rounded-lg text-amber-950 transition hover:bg-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+            >
+              {minimized ? <Maximize2 className="h-4 w-4" /> : <Minimize2 className="h-4 w-4" />}
+            </button>
+            <button
+              type="button"
+              onClick={onDisable}
+              aria-label="Nonaktifkan kalkulator"
+              className="flex h-8 w-8 items-center justify-center rounded-lg text-amber-950 transition hover:bg-rose-100 hover:text-rose-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          </div>
+        </header>
+
+        {minimized ? (
+          <button
+            type="button"
+            onClick={() => setMinimized(false)}
+            className="flex w-full items-center justify-between gap-3 px-3 py-2.5 text-left text-sm font-bold text-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-amber-700"
+          >
+            <span className="truncate">{lastResult || 'Ketuk untuk membuka'}</span>
+            <Maximize2 className="h-4 w-4 shrink-0 text-amber-800" />
+          </button>
+        ) : (
+          <div className={`min-h-0 flex-1 overflow-y-auto ${minimized ? 'hidden' : 'flex max-h-[min(76dvh,760px)] flex-col gap-3 p-3'} ${clickThrough ? 'pointer-events-none' : 'pointer-events-auto'}`}>
+            <div className="rounded-2xl border border-amber-200 bg-white/75 p-3 shadow-inner shadow-amber-900/5 pointer-events-auto">
+              <input
+                aria-label="Ekspresi kalkulator"
+                value={expression}
+                onChange={(event) => {
+                  const next = event.target.value;
+                  if (/^[\d\s.+\-−×÷*/%^()√]*$/.test(next)) {
+                    setExpression(next);
+                    setLastResult('');
+                    setError('');
+                  }
+                }}
+                onKeyDown={(event) => {
+                  if (event.key === 'Enter') {
+                    event.preventDefault();
+                    calculate();
+                  }
+                  if (event.key === 'Escape') onDisable();
+                }}
+                inputMode="decimal"
+                placeholder="0"
+                className="w-full bg-transparent text-right font-mono-tabular text-2xl font-black text-slate-900 outline-none placeholder:text-slate-400"
+              />
+              <div className="mt-1 flex min-h-5 items-center justify-between gap-2">
+                {error ? (
+                  <span role="alert" className="truncate text-[11px] font-bold text-rose-700">{error}</span>
+                ) : (
+                  <span className="text-[10px] font-semibold text-slate-500">Hasil sementara</span>
+                )}
+                <span aria-live="polite" className="truncate text-sm font-black text-amber-800">
+                  {lastResult || preview || ' '}
+                </span>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-4 gap-1.5 pointer-events-auto">
+              {KEYS.map(({ label, value, kind }) => (
+                <button
+                  key={`${label}-${value}`}
+                  type="button"
+                  onClick={() => pressKey(value)}
+                  aria-label={value === 'backspace' ? 'Hapus satu karakter' : value === 'equals' ? 'Hitung hasil' : label}
+                  className={`min-h-11 rounded-xl border text-sm font-black shadow-sm transition active:translate-y-px focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700 focus-visible:ring-offset-1 ${
+                    kind === 'equals'
+                      ? 'border-amber-700 bg-amber-500 text-slate-950 hover:bg-amber-400'
+                      : kind === 'operator'
+                        ? 'border-orange-200 bg-orange-100 text-orange-950 hover:bg-orange-200'
+                        : kind === 'utility'
+                          ? 'border-amber-200 bg-amber-50 text-amber-950 hover:bg-amber-100'
+                          : 'border-white/80 bg-white/85 text-slate-900 hover:bg-white'
+                  }`}
+                >
+                  {value === 'backspace' ? <Delete className="mx-auto h-4 w-4" /> : label}
+                </button>
+              ))}
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-amber-200/80 pt-2 pointer-events-auto">
+              <button
+                type="button"
+                onClick={() => setShowHistory((current) => !current)}
+                aria-expanded={showHistory}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-slate-700 transition hover:bg-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+              >
+                <History className="h-3.5 w-3.5" /> Riwayat
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowPercent((current) => !current)}
+                aria-expanded={showPercent}
+                className="inline-flex min-h-9 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+              >
+                % Persen
+              </button>
+              <label className="flex min-h-9 items-center gap-2 text-[11px] font-bold text-slate-700">
+                <span>Ukuran</span>
+                <select
+                  aria-label="Ukuran kalkulator"
+                  value={sizePreset === 'custom' ? 'medium' : sizePreset}
+                  onChange={(event) => {
+                    const preset = event.target.value as Exclude<SizePreset, 'custom'>;
+                    setSizePreset(preset);
+                    setCustomSize(null);
+                    setPosition((current) => current ? clampPosition(current) : current);
+                  }}
+                  className="rounded-lg border border-amber-200 bg-white/80 px-2 py-1 text-[11px] font-bold text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                >
+                  <option value="small">Kecil</option>
+                  <option value="medium">Sedang</option>
+                  <option value="large">Besar</option>
+                </select>
+              </label>
+            </div>
+
+            {showPercent && (
+              <div className="rounded-2xl border border-amber-200 bg-white/70 p-3 pointer-events-auto">
+                <p className="text-xs font-black text-slate-800">Alat hitung persentase</p>
+                <div className="mt-2 grid grid-cols-3 gap-1 rounded-xl bg-amber-100/80 p-1">
+                  {([
+                    ['of', '% dari'],
+                    ['ratio', 'A dari B'],
+                    ['change', 'Naik/turun'],
+                  ] as const).map(([mode, label]) => (
+                    <button
+                      key={mode}
+                      type="button"
+                      onClick={() => setPercentMode(mode)}
+                      aria-pressed={percentMode === mode}
+                      className={`min-h-8 rounded-lg px-1 text-[10px] font-black transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700 ${percentMode === mode ? 'bg-amber-500 text-slate-950 shadow-sm' : 'text-slate-700 hover:bg-white/70'}`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+                <div className="mt-2 grid grid-cols-[1fr_auto_1fr] items-center gap-2">
+                  <label className="min-w-0">
+                    <span className="sr-only">{percentMode === 'change' ? 'Nilai awal' : percentMode === 'ratio' ? 'Nilai bagian' : 'Persentase'}</span>
+                    <input
+                      value={percentA}
+                      onChange={(event) => setPercentA(event.target.value.replace(/[^\d.,+-]/g, ''))}
+                      inputMode="decimal"
+                      placeholder={percentMode === 'change' ? 'Nilai awal' : percentMode === 'ratio' ? 'Bagian' : 'Persen'}
+                      className="min-h-10 w-full min-w-0 rounded-xl border border-amber-200 bg-white px-2 text-center text-sm font-bold text-slate-900 outline-none placeholder:text-[10px] placeholder:text-slate-400 focus-visible:ring-2 focus-visible:ring-amber-700"
+                    />
+                  </label>
+                  <span aria-hidden="true" className="text-xs font-black text-amber-900">{percentMode === 'of' ? '% dari' : percentMode === 'ratio' ? 'dari' : 'ke'}</span>
+                  <label className="min-w-0">
+                    <span className="sr-only">{percentMode === 'change' ? 'Nilai akhir' : 'Nilai total'}</span>
+                    <input
+                      value={percentB}
+                      onChange={(event) => setPercentB(event.target.value.replace(/[^\d.,+-]/g, ''))}
+                      inputMode="decimal"
+                      placeholder={percentMode === 'change' ? 'Nilai akhir' : 'Total'}
+                      className="min-h-10 w-full min-w-0 rounded-xl border border-amber-200 bg-white px-2 text-center text-sm font-bold text-slate-900 outline-none placeholder:text-[10px] placeholder:text-slate-400 focus-visible:ring-2 focus-visible:ring-amber-700"
+                    />
+                  </label>
+                </div>
+                <div className="mt-2 flex items-center justify-between gap-2 rounded-xl bg-amber-50 px-3 py-2">
+                  <span className="text-[10px] font-bold text-slate-600">
+                    {percentMode === 'of' ? 'Hasil' : percentMode === 'ratio' ? 'Persentase bagian' : 'Persentase perubahan'}
+                  </span>
+                  <output aria-live="polite" className="text-sm font-black tabular-nums text-amber-950">{percentResult || '—'}</output>
+                </div>
+              </div>
+            )}
+
+            <div className="flex items-center gap-2 px-1 pointer-events-auto">
+              <Eye className="h-3.5 w-3.5 shrink-0 text-slate-600" aria-hidden="true" />
+              <label htmlFor="calculator-opacity" className="shrink-0 text-[10px] font-bold text-slate-700">Transparansi</label>
+              <input
+                id="calculator-opacity"
+                type="range"
+                min={45}
+                max={100}
+                value={opacity}
+                onChange={(event) => setOpacity(Number(event.target.value))}
+                aria-label="Transparansi kalkulator"
+                className="h-2 min-w-0 flex-1 accent-amber-600"
+              />
+              <span className="w-8 text-right text-[10px] font-bold tabular-nums text-slate-600">{opacity}%</span>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setClickThrough((current) => !current)}
+              aria-pressed={clickThrough}
+              className={`flex min-h-10 items-center justify-between gap-2 rounded-xl border px-3 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700 ${clickThrough ? 'border-amber-500 bg-amber-100 text-amber-950' : 'border-amber-200/80 bg-white/50 text-slate-700 hover:bg-white/75'}`}
+            >
+              <span className="inline-flex items-center gap-2">
+                <MousePointer2 className="h-3.5 w-3.5" /> Tembus layar
+              </span>
+              <span className="text-[10px] font-semibold opacity-75">{clickThrough ? 'Aktif · area kosong tembus' : 'Nonaktif'}</span>
+            </button>
+
+            {showHistory && (
+              <div className="max-h-28 overflow-y-auto rounded-xl border border-amber-200/80 bg-white/55 p-2 pointer-events-auto">
+                {history.length ? history.map((item, index) => (
+                  <button
+                    key={`${item.expression}-${index}`}
+                    type="button"
+                    onClick={() => {
+                      setExpression(item.expression);
+                      setLastResult(item.result);
+                    }}
+                    className="flex w-full items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-left text-[11px] font-semibold text-slate-700 hover:bg-amber-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700"
+                  >
+                    <span className="truncate">{item.expression}</span>
+                    <span className="shrink-0 font-black text-amber-900">{item.result}</span>
+                  </button>
+                )) : <p className="px-2 py-1 text-[11px] font-semibold text-slate-500">Hasil yang dihitung akan muncul di sini.</p>}
+              </div>
+            )}
+            <button
+              type="button"
+              aria-label="Ubah ukuran panel kalkulator"
+              title="Tarik untuk mengubah ukuran"
+              onPointerDown={onResizeStart}
+              onPointerMove={onResizeMove}
+              onPointerUp={() => { resizeStartRef.current = null; }}
+              onPointerCancel={() => { resizeStartRef.current = null; }}
+              className="ml-auto flex h-6 w-6 touch-none cursor-nwse-resize items-center justify-center rounded-md text-amber-900/65 hover:bg-amber-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-700 pointer-events-auto"
+            >
+              <Grip className="h-4 w-4 rotate-45" />
+            </button>
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}

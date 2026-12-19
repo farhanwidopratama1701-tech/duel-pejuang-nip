@@ -28,6 +28,26 @@ test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
     await expect(page.getByText('No. 1', { exact: true })).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
+    // Floating calculator is optional, transparent, and usable without leaving a tryout.
+    await page.getByRole('button', { name: 'Aktifkan kalkulator melayang' }).click();
+    const calculator = page.getByRole('dialog', { name: 'Kalkulator' });
+    await expect(calculator).toBeVisible();
+    const expression = calculator.getByRole('textbox', { name: 'Ekspresi kalkulator' });
+    await expression.fill('20% × 150');
+    await expression.press('Enter');
+    await expect(calculator.getByText('30', { exact: true })).toBeVisible();
+    await calculator.getByRole('button', { name: '% Persen' }).click();
+    await calculator.getByLabel('Persen').fill('25');
+    await calculator.getByLabel('Total').fill('240');
+    await expect(calculator.getByText('60', { exact: true })).toBeVisible();
+    await calculator.getByRole('button', { name: 'Tembus layar' }).click();
+    await expect(calculator.getByRole('button', { name: 'Tembus layar' })).toHaveAttribute('aria-pressed', 'true');
+    await calculator.getByRole('button', { name: 'Minimalkan kalkulator' }).click();
+    await calculator.getByRole('button', { name: 'Perbesar kalkulator' }).click();
+    await calculator.getByRole('combobox', { name: 'Ukuran kalkulator' }).selectOption('large');
+    await calculator.getByRole('button', { name: 'Nonaktifkan kalkulator' }).click();
+    await expect(page.getByRole('button', { name: 'Aktifkan kalkulator melayang' })).toBeVisible();
+
     if (testInfo.project.name === 'desktop') {
       const panelHeading = page.getByText('Panel Nomor Soal');
       await expect(panelHeading).toBeVisible();
