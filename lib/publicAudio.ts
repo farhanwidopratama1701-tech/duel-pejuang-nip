@@ -3,18 +3,7 @@
 import { supabase } from './supabase';
 import { getOrCreateUserId } from './gameLogic';
 import { createCleanMicStream, type CleanMicResult } from './voiceAudioFilter';
-
-export interface PublicMusicPayload {
-  videoId: string;
-  title: string;
-  author: string;
-  thumbnail: string;
-  isPlaying: boolean;
-  currentTime?: number;
-  updatedAt?: number;
-  senderName: string;
-  senderId: string;
-}
+import { claimAudioShareRoute, releaseAudioShareRoute } from './audioShareRoute';
 
 export interface OnlineUser {
   userId: string;
@@ -22,29 +11,19 @@ export interface OnlineUser {
   micOn: boolean;
   speakerOn: boolean;
   playingTitle?: string;
-  sharedTrack?: {
-    videoId: string;
-    title: string;
-    author: string;
-    thumbnail: string;
-    isPlaying: boolean;
-    currentTime?: number;
-    updatedAt: number;
-  };
 }
 
 export interface PublicAudioState {
   speakerOn: boolean;
   micOn: boolean;
   micLoading: boolean;
+  musicSharingOn: boolean;
   activeSpeakers: number;
   onlineUsers: OnlineUser[];
   error: string;
 }
 
 type StateListener = (state: PublicAudioState) => void;
-type MusicListener = (payload: PublicMusicPayload) => void;
-type MusicRequestListener = () => void;
 
 const CHANNEL_NAME = 'dpn-public-audio';
 const RTC_CONFIG: RTCConfiguration = {
@@ -55,21 +34,21 @@ let initialized = false;
 let myPeerId = '';
 let myNickname = 'Pejuang';
 let myPlayingTitle = '';
-let mySharedTrack: OnlineUser['sharedTrack'] = undefined;
 let channel: ReturnType<NonNullable<typeof supabase>['channel']> | null = null;
 let subscribed = false;
 let cleanMic: CleanMicResult | null = null;
+let sharedAudioStream: MediaStream | null = null;
 const peerConnections = new Map<string, RTCPeerConnection>();
 const audioEls = new Map<string, HTMLAudioElement>();
+const sharedAudioTracks = new Set<MediaStreamTrack>();
 const remoteSpeakerIds = new Set<string>();
 const stateListeners = new Set<StateListener>();
-const musicListeners = new Set<MusicListener>();
-const musicRequestListeners = new Set<MusicRequestListener>();
 
 const state: PublicAudioState = {
   speakerOn: false,
   micOn: false,
   micLoading: false,
+  musicSharingOn: false,
   activeSpeakers: 0,
   onlineUsers: [],
   error: '',
@@ -105,49 +84,12 @@ function trackMyPresence() {
       micOn: state.micOn,
       speakerOn: state.speakerOn,
       playingTitle: myPlayingTitle || undefined,
-      sharedTrack: mySharedTrack,
     })
     .catch(() => {});
 }
 
 export function getMyPublicPeerId(): string {
   return getPeerId();
-}
-
-function getLatestSharedTrackFromPresence(): PublicMusicPayload | null {
-  if (!channel) return null;
-  const uid = getPeerId();
-  const raw = channel.presenceState() as Record<string, Array<Partial<OnlineUser>>>;
-  let best: PublicMusicPayload | null = null;
-  let bestAt = 0;
-
-  Object.values(raw).forEach((metas) => {
-    if (!Array.isArray(metas)) return;
-    metas.forEach((m) => {
-      if (!m?.userId || m.userId === uid || !m.sharedTrack?.videoId || !m.sharedTrack.isPlaying) {
-        return;
-      }
-      const at = m.sharedTrack.updatedAt || 0;
-      if (at >= bestAt) {
-        bestAt = at;
-        const elapsedSec = at > 0 ? Math.max(0, (Date.now() - at) / 1000) : 0;
-        best = {
-          videoId: m.sharedTrack.videoId,
-          title: m.sharedTrack.title,
-          author: m.sharedTrack.author,
-          thumbnail: m.sharedTrack.thumbnail,
-          isPlaying: true,
-          currentTime: (m.sharedTrack.currentTime ?? 0) + elapsedSec,
-          updatedAt: Date.now(),
-          senderId: m.userId,
-          senderName:
-            typeof m.nickname === 'string' && m.nickname.trim() ? m.nickname.trim() : 'Pejuang',
-        };
-      }
-    });
-  });
-
-  return best;
 }
 
 function syncOnlineUsersFromPresence() {
@@ -164,7 +106,6 @@ function syncOnlineUsersFromPresence() {
         micOn: Boolean(m.micOn),
         speakerOn: Boolean(m.speakerOn),
         playingTitle: typeof m.playingTitle === 'string' && m.playingTitle ? m.playingTitle : undefined,
-        sharedTrack: m.sharedTrack,
       });
     });
   });
@@ -211,6 +152,9 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
       pc.addTrack(track, cleanMic!.stream);
     });
   }
+  if (sharedAudioStream) {
+    sharedAudioStream.getAudioTracks().forEach((track) => pc.addTrack(track, sharedAudioStream!));
+  }
 
   pc.onicecandidate = (e) => {
     if (e.candidate) {
@@ -223,7 +167,6 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
   };
 
   pc.ontrack = (e) => {
-    if (!state.speakerOn) return;
     const stream = e.streams[0];
     if (!stream) return;
     let el = audioEls.get(remoteId);
@@ -236,8 +179,19 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
       audioEls.set(remoteId, el);
     }
     el.srcObject = stream;
-    el.muted = !state.speakerOn;
-    void el.play().catch(() => {});
+    // Start silently first so mobile browsers can attach the remote stream before
+    // the listener unmutes it with the Sound button.
+    el.muted = true;
+    void el.play().then(() => {
+      el!.muted = !state.speakerOn;
+      if (state.speakerOn) {
+        state.error = '';
+        notifyState();
+      }
+    }).catch(() => {
+      state.error = 'Browser memblokir audio. Tekan Sound Public sekali lagi untuk mengaktifkannya.';
+      notifyState();
+    });
     remoteSpeakerIds.add(remoteId);
     notifyState();
   };
@@ -253,10 +207,17 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
 }
 
 async function sendOfferTo(remoteId: string) {
-  if (!cleanMic?.stream || remoteId === getPeerId()) return;
+  if ((!cleanMic?.stream && !sharedAudioStream) || remoteId === getPeerId()) return;
   try {
     const pc = getOrCreatePeerConnection(remoteId);
     if (pc.signalingState !== 'stable') return;
+    const senders = pc.getSenders();
+    cleanMic?.stream.getTracks().forEach((track) => {
+      if (!senders.some((sender) => sender.track?.id === track.id)) pc.addTrack(track, cleanMic!.stream);
+    });
+    sharedAudioStream?.getAudioTracks().forEach((track) => {
+      if (!senders.some((sender) => sender.track?.id === track.id)) pc.addTrack(track, sharedAudioStream!);
+    });
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
     sendSignal('pub_offer', {
@@ -287,11 +248,9 @@ function ensureChannel() {
     .on('broadcast', { event: 'pub_listener_join' }, ({ payload }) => {
       const p = payload as { userId?: string };
       if (p?.userId && p.userId !== uid) {
-        if (state.micOn && cleanMic?.stream) {
+        if ((state.micOn && cleanMic?.stream) || sharedAudioStream) {
           void sendOfferTo(p.userId);
         }
-        // Re-broadcast currently playing YT music so late joiners receive it!
-        musicRequestListeners.forEach((fn) => fn());
       }
     })
     .on('broadcast', { event: 'pub_speaker_join' }, ({ payload }) => {
@@ -302,7 +261,7 @@ function ensureChannel() {
     })
     .on('broadcast', { event: 'pub_offer' }, async ({ payload }) => {
       const p = payload as { targetId?: string; fromId?: string; sdp?: RTCSessionDescriptionInit };
-      if (!state.speakerOn || p?.targetId !== uid || !p.fromId || !p.sdp) return;
+      if (p?.targetId !== uid || !p.fromId || !p.sdp) return;
       try {
         const pc = getOrCreatePeerConnection(p.fromId);
         await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
@@ -343,12 +302,6 @@ function ensureChannel() {
       const p = payload as { userId?: string };
       if (p?.userId) cleanupPeer(p.userId);
     })
-    .on('broadcast', { event: 'pub_music' }, ({ payload }) => {
-      const p = payload as PublicMusicPayload;
-      if (!p?.videoId || p.senderId === uid) return;
-      if (!state.speakerOn) return;
-      musicListeners.forEach((fn) => fn(p));
-    })
     .subscribe((status) => {
       if (status === 'SUBSCRIBED') {
         subscribed = true;
@@ -370,8 +323,9 @@ export function ensurePublicPresence(nickname?: string): void {
   trackMyPresence();
 }
 
+/** Publishes only a text status. It never sends a video ID or playback command. */
 export function setMyPlayingTitle(title: string): void {
-  myPlayingTitle = title;
+  myPlayingTitle = title.trim().slice(0, 120);
   trackMyPresence();
 }
 
@@ -383,16 +337,6 @@ export function subscribePublicAudioState(fn: StateListener): () => void {
   stateListeners.add(fn);
   fn({ ...state, onlineUsers: [...state.onlineUsers] });
   return () => stateListeners.delete(fn);
-}
-
-export function subscribePublicMusic(fn: MusicListener): () => void {
-  musicListeners.add(fn);
-  return () => musicListeners.delete(fn);
-}
-
-export function subscribePublicMusicRequest(fn: MusicRequestListener): () => void {
-  musicRequestListeners.add(fn);
-  return () => musicRequestListeners.delete(fn);
 }
 
 export function togglePublicSpeaker(nickname?: string): void {
@@ -416,14 +360,16 @@ export function togglePublicSpeaker(nickname?: string): void {
   state.speakerOn = true;
   audioEls.forEach((el) => {
     el.muted = false;
-    void el.play().catch(() => {});
+    void el.play().then(() => {
+      state.error = '';
+      notifyState();
+    }).catch(() => {
+      state.error = 'Browser memblokir audio. Tekan Sound Public sekali lagi untuk mengizinkan suara.';
+      notifyState();
+    });
   });
   trackMyPresence();
   sendSignal('pub_listener_join', { userId: getPeerId(), nickname: myNickname });
-  const latestTrack = getLatestSharedTrackFromPresence();
-  if (latestTrack) {
-    musicListeners.forEach((fn) => fn(latestTrack));
-  }
   notifyState();
 }
 
@@ -484,38 +430,70 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
   }
 }
 
-export function broadcastPublicMusic(
-  track: Omit<PublicMusicPayload, 'senderId' | 'senderName'>,
-  senderName?: string
-): void {
-  ensureChannel();
-  const now = Date.now();
-  myPlayingTitle = track.isPlaying ? track.title : '';
-  mySharedTrack = track.videoId
-    ? {
-        videoId: track.videoId,
-        title: track.title,
-        author: track.author,
-        thumbnail: track.thumbnail,
-        isPlaying: track.isPlaying,
-        currentTime: typeof track.currentTime === 'number' && Number.isFinite(track.currentTime)
-          ? Math.max(0, track.currentTime)
-          : 0,
-        updatedAt: now,
-      }
-    : undefined;
-  trackMyPresence();
-  sendSignal('pub_music', {
-    ...track,
-    currentTime: mySharedTrack?.currentTime ?? 0,
-    updatedAt: now,
-    senderName: senderName || myNickname || 'Pejuang',
-    senderId: getPeerId(),
-  });
-}
-
-export function clearMySharedMusic(): void {
-  myPlayingTitle = '';
-  mySharedTrack = undefined;
-  trackMyPresence();
+/** Captures the current browser tab/system audio after an explicit user gesture. */
+export async function togglePublicMusicShare(): Promise<void> {
+  state.error = '';
+  if (sharedAudioStream) {
+    const stoppedTracks = [...sharedAudioTracks];
+    sharedAudioStream.getTracks().forEach((track) => track.stop());
+    sharedAudioStream = null;
+    sharedAudioTracks.clear();
+    releaseAudioShareRoute('public');
+    state.musicSharingOn = false;
+    peerConnections.forEach((pc, remoteId) => {
+      pc.getSenders().filter((sender) => sender.track && stoppedTracks.some((track) => track.id === sender.track?.id)).forEach((sender) => pc.removeTrack(sender));
+      if (state.micOn) void sendOfferTo(remoteId);
+    });
+    if (!state.micOn) sendSignal('pub_speaker_leave', { userId: getPeerId() });
+    trackMyPresence();
+    notifyState();
+    return;
+  }
+  if (!navigator.mediaDevices?.getDisplayMedia) {
+    state.error = 'Browser tidak mendukung berbagi audio tab. Gunakan Chrome atau Edge terbaru.';
+    notifyState();
+    return;
+  }
+  if (!claimAudioShareRoute('public')) {
+    state.error = 'Audio sedang dibagikan ke Sound Room. Hentikan pembagian Room dulu untuk memakai Sound Public.';
+    notifyState();
+    return;
+  }
+  try {
+    const captured = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true });
+    captured.getVideoTracks().forEach((track) => track.stop());
+    const audioTracks = captured.getAudioTracks();
+    if (!audioTracks.length) {
+      captured.getTracks().forEach((track) => track.stop());
+      releaseAudioShareRoute('public');
+      state.error = 'Pilih tab YouTube dan aktifkan “Bagikan audio tab” pada dialog browser.';
+      notifyState();
+      return;
+    }
+    sharedAudioStream = new MediaStream(audioTracks);
+    audioTracks.forEach((track) => sharedAudioTracks.add(track));
+    state.musicSharingOn = true;
+    audioTracks[0].addEventListener('ended', () => {
+      const endedTracks = [...sharedAudioTracks];
+      sharedAudioStream = null;
+      sharedAudioTracks.clear();
+      releaseAudioShareRoute('public');
+      state.musicSharingOn = false;
+      peerConnections.forEach((pc, remoteId) => {
+        pc.getSenders().filter((sender) => sender.track && endedTracks.some((track) => track.id === sender.track?.id)).forEach((sender) => pc.removeTrack(sender));
+        if (state.micOn) void sendOfferTo(remoteId);
+      });
+      if (!state.micOn) sendSignal('pub_speaker_leave', { userId: getPeerId() });
+      trackMyPresence();
+      notifyState();
+    }, { once: true });
+    trackMyPresence();
+    sendSignal('pub_speaker_join', { userId: getPeerId(), nickname: myNickname });
+    peerConnections.forEach((_pc, remoteId) => void sendOfferTo(remoteId));
+  } catch (err) {
+    releaseAudioShareRoute('public');
+    const name = err instanceof Error ? err.name : '';
+    state.error = name === 'NotAllowedError' ? 'Berbagi audio dibatalkan.' : 'Gagal mengambil audio tab.';
+  }
+  notifyState();
 }

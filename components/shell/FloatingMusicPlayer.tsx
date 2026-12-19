@@ -17,16 +17,13 @@ import {
   X,
 } from 'lucide-react';
 import {
-  broadcastPublicMusic,
-  clearMySharedMusic,
   ensurePublicPresence,
   getMyPublicPeerId,
   getPublicAudioState,
   setMyPlayingTitle,
   subscribePublicAudioState,
-  subscribePublicMusic,
-  subscribePublicMusicRequest,
   togglePublicMic,
+  togglePublicMusicShare,
   togglePublicSpeaker,
   type PublicAudioState,
 } from '@/lib/publicAudio';
@@ -83,7 +80,7 @@ interface YTWindow extends Window {
   onYouTubeIframeAPIReady?: () => void;
 }
 
-const STORAGE_KEY = 'dpn_music_player_v1';
+const STORAGE_KEY = 'dpn_music_player_v2';
 
 export function extractYouTubeVideoId(input: string): string | null {
   const raw = input.trim();
@@ -116,12 +113,17 @@ export function extractYouTubeVideoId(input: string): string | null {
   return null;
 }
 
-function readStoredMusicState(): StoredMusicState {
+function getMusicStorageKey(nickname: string): string {
+  const accountKey = nickname.trim().toLocaleLowerCase('id-ID').replace(/[^\p{L}\p{N}_-]+/gu, '_') || 'guest';
+  return `${STORAGE_KEY}_${accountKey}`;
+}
+
+function readStoredMusicState(storageKey: string): StoredMusicState {
   if (typeof window === 'undefined') {
     return { currentTrack: null, recentTracks: [], volume: 65 };
   }
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(storageKey);
     if (!raw) return { currentTrack: null, recentTracks: [], volume: 65 };
     const parsed = JSON.parse(raw) as Partial<StoredMusicState>;
     return {
@@ -134,10 +136,10 @@ function readStoredMusicState(): StoredMusicState {
   }
 }
 
-function writeStoredMusicState(state: StoredMusicState): void {
+function writeStoredMusicState(state: StoredMusicState, storageKey: string): void {
   if (typeof window === 'undefined') return;
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    window.localStorage.setItem(storageKey, JSON.stringify(state));
   } catch {
     // ignore quota errors
   }
@@ -204,9 +206,10 @@ async function fetchYouTubeMeta(videoId: string): Promise<SavedTrack> {
 interface FloatingMusicPlayerProps {
   fullscreen?: boolean;
   nickname?: string;
+  roomContext?: boolean;
 }
 
-export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pejuang' }: FloatingMusicPlayerProps) {
+export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pejuang', roomContext = false }: FloatingMusicPlayerProps) {
   const [expanded, setExpanded] = useState(false);
   const [urlInput, setUrlInput] = useState('');
   const [currentTrack, setCurrentTrack] = useState<SavedTrack | null>(null);
@@ -216,10 +219,14 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
   const [volume, setVolume] = useState(65);
   const [muted, setMuted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
-  const [sharedByLabel, setSharedByLabel] = useState('');
   const [playerReady, setPlayerReady] = useState(false);
-  const [hydrated, setHydrated] = useState(false);
+  const [hydratedForNickname, setHydratedForNickname] = useState('');
   const [showOnline, setShowOnline] = useState(false);
+  const [roomAudioCode, setRoomAudioCode] = useState('');
+  const [roomAudioShareActive, setRoomAudioShareActive] = useState(false);
+  const [roomAudioShareMessage, setRoomAudioShareMessage] = useState('');
+  const [audioShareAudience, setAudioShareAudience] = useState<'public' | 'room'>('public');
+  const roomContextWasActiveRef = useRef(false);
   const [pubAudio, setPubAudio] = useState<PublicAudioState>(() => getPublicAudioState());
 
   const iframeHostRef = useRef<HTMLDivElement | null>(null);
@@ -227,8 +234,6 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
   const pendingVideoRef = useRef<{ videoId: string; autoplay: boolean; startSeconds?: number } | null>(null);
   const playerReadyRef = useRef(false);
   const currentTrackRef = useRef<SavedTrack | null>(null);
-  const isPlayingRef = useRef(false);
-  const isListenerModeRef = useRef(false);
 
   useEffect(() => {
     playerReadyRef.current = playerReady;
@@ -238,31 +243,92 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     currentTrackRef.current = currentTrack;
   }, [currentTrack]);
 
-  useEffect(() => {
-    isPlayingRef.current = isPlaying;
-  }, [isPlaying]);
-
   // Auto-join global online presence so everyone can see who is online realtime
   useEffect(() => {
     ensurePublicPresence(nickname || 'Pejuang');
     return subscribePublicAudioState(setPubAudio);
   }, [nickname]);
 
+  // Entering a private room shuts down public audio controls to prevent accidental public routing.
+  useEffect(() => {
+    if (!roomContext) {
+      roomContextWasActiveRef.current = false;
+      return;
+    }
+    if (roomContextWasActiveRef.current) return;
+    roomContextWasActiveRef.current = true;
+    setShowOnline(false);
+    if (pubAudio.speakerOn) togglePublicSpeaker(nickname || 'Pejuang');
+    if (pubAudio.micOn) void togglePublicMic(nickname || 'Pejuang');
+    if (pubAudio.musicSharingOn) void togglePublicMusicShare();
+  }, [roomContext, nickname, pubAudio.speakerOn, pubAudio.micOn, pubAudio.musicSharingOn]);
+
+  useEffect(() => {
+    const handleRoomAudioResult = (event: Event) => {
+      const detail = (event as CustomEvent<{ active?: boolean; message?: string }>).detail;
+      setRoomAudioShareActive(Boolean(detail?.active));
+      setRoomAudioShareMessage(detail?.message || '');
+    };
+    window.addEventListener('dpn-room-audio-share-result', handleRoomAudioResult);
+    return () => window.removeEventListener('dpn-room-audio-share-result', handleRoomAudioResult);
+  }, []);
+
+  const requestRoomAudioShare = () => {
+    const code = roomAudioCode.trim().toUpperCase();
+    if (!code) {
+      setRoomAudioShareMessage('Masukkan kode room tujuan dulu.');
+      return;
+    }
+    if (!roomContext) {
+      setRoomAudioShareMessage('Masuk ke Teman & Ruang dan buka lobby dengan kode itu dulu.');
+      return;
+    }
+    setRoomAudioShareMessage('Memproses audio untuk room…');
+    window.dispatchEvent(new CustomEvent('dpn-room-audio-share-request', {
+      detail: { roomCode: code, requestId: `room-audio-${Date.now()}` },
+    }));
+  };
+
+  const changeAudioShareAudience = (audience: 'public' | 'room') => {
+    setAudioShareAudience(audience);
+    if (audience === 'room' && pubAudio.musicSharingOn) {
+      void togglePublicMusicShare();
+    }
+    if (audience === 'public' && roomAudioShareActive && roomAudioCode.trim()) {
+      window.dispatchEvent(new CustomEvent('dpn-room-audio-share-request', {
+        detail: { roomCode: roomAudioCode.trim().toUpperCase(), requestId: `room-audio-${Date.now()}` },
+      }));
+    }
+  };
+
   // Hydrate saved state on mount
   useEffect(() => {
     let cancelled = false;
+    setHydratedForNickname('');
+    setIsPlaying(false);
+    try {
+      playerRef.current?.pauseVideo();
+      playerRef.current?.destroy();
+    } catch {
+      // The old user's player may already have been closed by YouTube.
+    }
+    playerRef.current = null;
+    setPlayerReady(false);
+    setCurrentTrack(null);
+    setRecentTracks([]);
+    setMyPlayingTitle('');
     Promise.resolve().then(() => {
       if (cancelled) return;
-      const saved = readStoredMusicState();
+      const saved = readStoredMusicState(getMusicStorageKey(nickname));
       setCurrentTrack(saved.currentTrack);
       setRecentTracks(saved.recentTracks);
       setVolume(saved.volume);
-      setHydrated(true);
+      setHydratedForNickname(nickname);
     });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [nickname]);
 
   // Allow header Musik YT button to toggle the floating panel
   useEffect(() => {
@@ -271,99 +337,11 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     return () => window.removeEventListener('dpn-toggle-yt-music', onToggle);
   }, []);
 
-  // Listen for music shared over Sound Public (no mic required!) — syncs live timestamp!
-  useEffect(() => {
-    return subscribePublicMusic((payload) => {
-      const track: SavedTrack = {
-        videoId: payload.videoId,
-        title: payload.title,
-        author: payload.author,
-        thumbnail: payload.thumbnail,
-        url: `https://www.youtube.com/watch?v=${payload.videoId}`,
-      };
-      const elapsed =
-        payload.updatedAt && payload.isPlaying
-          ? Math.max(0, (Date.now() - payload.updatedAt) / 1000)
-          : 0;
-      const targetSeconds = Math.max(0, (payload.currentTime ?? 0) + elapsed);
-
-      isListenerModeRef.current = true;
-      setErrorMsg('');
-      setSharedByLabel(`Dari ${payload.senderName} (Sound Public)`);
-      const sameVideo = currentTrackRef.current?.videoId === track.videoId;
-      setCurrentTrack(track);
-      setRecentTracks((prev) => {
-        const filtered = prev.filter((item) => item.videoId !== track.videoId);
-        return [track, ...filtered].slice(0, 6);
-      });
-      const p = playerRef.current;
-      if (p && playerReadyRef.current) {
-        if (!payload.isPlaying) {
-          p.pauseVideo();
-        } else if (sameVideo) {
-          const cur = p.getCurrentTime?.() ?? 0;
-          if (Math.abs(cur - targetSeconds) > 3.5) {
-            p.seekTo?.(targetSeconds, true);
-          }
-          p.playVideo();
-        } else {
-          p.loadVideoById({ videoId: track.videoId, startSeconds: Math.floor(targetSeconds) });
-        }
-      } else {
-        pendingVideoRef.current = {
-          videoId: track.videoId,
-          autoplay: payload.isPlaying,
-          startSeconds: Math.floor(targetSeconds),
-        };
-      }
-    });
-  }, []);
-
-  // Re-broadcast active track + live timestamp when a new listener turns on Sound Public later
-  useEffect(() => {
-    return subscribePublicMusicRequest(() => {
-      const track = currentTrackRef.current;
-      if (!track || !isPlayingRef.current || isListenerModeRef.current) return;
-      broadcastPublicMusic(
-        {
-          videoId: track.videoId,
-          title: track.title,
-          author: track.author,
-          thumbnail: track.thumbnail,
-          isPlaying: true,
-          currentTime: playerRef.current?.getCurrentTime?.() ?? 0,
-        },
-        nickname || 'Pejuang'
-      );
-    });
-  }, [nickname]);
-
-  // Keep shared playback timestamp fresh every 5s while acting as the host DJ
-  useEffect(() => {
-    if (!isPlaying || !currentTrack || sharedByLabel) return;
-    const timer = window.setInterval(() => {
-      const track = currentTrackRef.current;
-      if (!track || !isPlayingRef.current || isListenerModeRef.current) return;
-      broadcastPublicMusic(
-        {
-          videoId: track.videoId,
-          title: track.title,
-          author: track.author,
-          thumbnail: track.thumbnail,
-          isPlaying: true,
-          currentTime: playerRef.current?.getCurrentTime?.() ?? 0,
-        },
-        nickname || 'Pejuang'
-      );
-    }, 5000);
-    return () => window.clearInterval(timer);
-  }, [isPlaying, currentTrack, sharedByLabel, nickname]);
-
   // Persist changes
   useEffect(() => {
-    if (!hydrated) return;
-    writeStoredMusicState({ currentTrack, recentTracks, volume });
-  }, [currentTrack, recentTracks, volume, hydrated]);
+    if (hydratedForNickname !== nickname) return;
+    writeStoredMusicState({ currentTrack, recentTracks, volume }, getMusicStorageKey(nickname));
+  }, [currentTrack, recentTracks, volume, hydratedForNickname, nickname]);
 
   // Mount YouTube IFrame Player once a track exists
   useEffect(() => {
@@ -409,30 +387,15 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
               setIsPlaying(true);
               setErrorMsg('');
               const active = currentTrackRef.current;
-              if (active && !isListenerModeRef.current) {
-                setMyPlayingTitle(active.title);
-                broadcastPublicMusic(
-                  {
-                    videoId: active.videoId,
-                    title: active.title,
-                    author: active.author,
-                    thumbnail: active.thumbnail,
-                    isPlaying: true,
-                    currentTime: playerRef.current?.getCurrentTime?.() ?? 0,
-                  },
-                  nickname || 'Pejuang'
-                );
-              }
+              setMyPlayingTitle(active?.title ?? '');
             } else if (e.data === 2 || e.data === 0) {
               setIsPlaying(false);
-              if (!isListenerModeRef.current) {
-                setMyPlayingTitle('');
-                clearMySharedMusic();
-              }
+              setMyPlayingTitle('');
             }
           },
           onError: (e) => {
             setIsPlaying(false);
+            setMyPlayingTitle('');
             if (e.data === 101 || e.data === 150) {
               setErrorMsg('Video ini tidak mengizinkan diputar di luar YouTube. Coba link lain ya.');
             } else if (e.data === 100) {
@@ -475,9 +438,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
       const track = await fetchYouTubeMeta(videoId);
       setIsLoadingMeta(false);
 
-      isListenerModeRef.current = false;
       setCurrentTrack(track);
-      setSharedByLabel('');
       setRecentTracks((prev) => {
         const filtered = prev.filter((item) => item.videoId !== track.videoId);
         return [track, ...filtered].slice(0, 6);
@@ -490,87 +451,19 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
         pendingVideoRef.current = { videoId: track.videoId, autoplay: true, startSeconds: 0 };
       }
 
-      broadcastPublicMusic(
-        {
-          videoId: track.videoId,
-          title: track.title,
-          author: track.author,
-          thumbnail: track.thumbnail,
-          isPlaying: true,
-          currentTime: 0,
-        },
-        nickname || 'Pejuang'
-      );
-    },
-    [nickname, playerReady]
-  );
 
-  const tuneInToSharedUser = useCallback(
-    (u: PublicAudioState['onlineUsers'][number]) => {
-      const st = u.sharedTrack;
-      if (!st?.videoId) return;
-      const elapsed = st.isPlaying && st.updatedAt ? Math.max(0, (Date.now() - st.updatedAt) / 1000) : 0;
-      const targetSeconds = Math.max(0, (st.currentTime ?? 0) + elapsed);
-      const track: SavedTrack = {
-        videoId: st.videoId,
-        title: st.title,
-        author: st.author,
-        thumbnail: st.thumbnail,
-        url: `https://www.youtube.com/watch?v=${st.videoId}`,
-      };
-      isListenerModeRef.current = true;
-      setErrorMsg('');
-      setSharedByLabel(`Dari ${u.nickname} (Sound Public)`);
-      const sameVideo = currentTrackRef.current?.videoId === track.videoId;
-      setCurrentTrack(track);
-      setRecentTracks((prev) => {
-        const filtered = prev.filter((item) => item.videoId !== track.videoId);
-        return [track, ...filtered].slice(0, 6);
-      });
-      const p = playerRef.current;
-      if (p && playerReadyRef.current) {
-        if (sameVideo) {
-          p.seekTo?.(targetSeconds, true);
-          p.playVideo();
-        } else {
-          p.loadVideoById({ videoId: track.videoId, startSeconds: Math.floor(targetSeconds) });
-        }
-      } else {
-        pendingVideoRef.current = {
-          videoId: track.videoId,
-          autoplay: true,
-          startSeconds: Math.floor(targetSeconds),
-        };
-      }
     },
-    []
+    [playerReady]
   );
 
   const togglePlayPause = () => {
     const p = playerRef.current;
     if (!p || !currentTrack) return;
-    const nextPlaying = !isPlaying;
     if (isPlaying) {
       p.pauseVideo();
-      if (!isListenerModeRef.current) {
-        clearMySharedMusic();
-      }
     } else {
       setErrorMsg('');
       p.playVideo();
-    }
-    if (!isListenerModeRef.current) {
-      broadcastPublicMusic(
-        {
-          videoId: currentTrack.videoId,
-          title: currentTrack.title,
-          author: currentTrack.author,
-          thumbnail: currentTrack.thumbnail,
-          isPlaying: nextPlaying,
-          currentTime: p.getCurrentTime?.() ?? 0,
-        },
-        nickname || 'Pejuang'
-      );
     }
   };
 
@@ -585,14 +478,47 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     setPlayerReady(false);
     setIsPlaying(false);
     setCurrentTrack(null);
-    setSharedByLabel('');
-    clearMySharedMusic();
+    setMyPlayingTitle('');
     setErrorMsg('');
   };
 
   const bottomOffsetClass = fullscreen
     ? 'bottom-[calc(7rem+env(safe-area-inset-bottom))] lg:bottom-5'
     : 'bottom-[calc(5.25rem+env(safe-area-inset-bottom))] lg:bottom-5';
+
+  const audioShareRouteControl = (
+    <div className="flex flex-col gap-1.5 rounded-xl border border-line bg-surface-2/60 p-2">
+      <p className="text-[10px] font-bold text-ink">Pilih tujuan musik</p>
+      <div className="flex gap-1">
+        <button type="button" onClick={() => changeAudioShareAudience('public')} aria-pressed={audioShareAudience === 'public'} className={`flex-1 rounded-lg px-2 py-1.5 text-[10px] font-bold ${audioShareAudience === 'public' ? 'bg-primary text-on-primary' : 'bg-surface text-ink-2'}`}>Sound Public</button>
+        <button type="button" onClick={() => changeAudioShareAudience('room')} aria-pressed={audioShareAudience === 'room'} className={`flex-1 rounded-lg px-2 py-1.5 text-[10px] font-bold ${audioShareAudience === 'room' ? 'bg-primary text-on-primary' : 'bg-surface text-ink-2'}`}>Sound Room</button>
+      </div>
+      {audioShareAudience === 'room' ? (
+        <div className="flex gap-1.5">
+          <input
+            value={roomAudioCode}
+            onChange={(event) => setRoomAudioCode(event.target.value.toUpperCase())}
+            placeholder="Masukkan kode room"
+            aria-label="Kode room tujuan musik"
+            className="min-w-0 flex-1 rounded-lg border border-line bg-surface px-2.5 py-1.5 text-xs text-ink uppercase placeholder:normal-case"
+          />
+          <button type="button" onClick={requestRoomAudioShare} className="shrink-0 rounded-lg bg-primary px-2.5 py-1.5 text-[10px] font-bold text-on-primary hover:bg-inverse">
+            {roomAudioShareActive ? 'Hentikan' : 'Bagikan'}
+          </button>
+        </div>
+      ) : (
+        <button
+          type="button"
+          onClick={() => void togglePublicMusicShare()}
+          aria-pressed={pubAudio.musicSharingOn}
+          className={`w-full rounded-lg px-2 py-1.5 text-[10px] font-bold ${pubAudio.musicSharingOn ? 'bg-emerald-600 text-white' : 'bg-surface text-ink-2'}`}
+        >
+          {pubAudio.musicSharingOn ? 'Hentikan Sound Public' : 'Bagikan ke Sound Public'}
+        </button>
+      )}
+      {roomAudioShareMessage && <p role="status" className="text-[10px] leading-snug text-ink-2">{roomAudioShareMessage}</p>}
+    </div>
+  );
 
   return (
     <div
@@ -672,12 +598,6 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
             </p>
           )}
 
-          {sharedByLabel && !isPlaying && (
-            <p className="text-[11px] font-semibold text-on-primary-soft bg-primary-soft border border-primary/25 rounded-xl px-2.5 py-1.5 leading-snug">
-              Lagu masuk dari Sound Public. Jika belum berbunyi di HP, tekan tombol <strong>Putar</strong>.
-            </p>
-          )}
-
           {/* Embedded YouTube Player (required by YouTube ToS) */}
           {currentTrack && (
             <div className="flex flex-col gap-2">
@@ -691,7 +611,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                     {currentTrack.title}
                   </p>
                   <p className="text-[11px] text-ink-2 truncate">
-                    {sharedByLabel ? `${currentTrack.author} · ${sharedByLabel}` : currentTrack.author}
+                    {currentTrack.author}
                   </p>
                 </div>
                 <button
@@ -788,8 +708,8 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
             </p>
           )}
 
-          {/* Public Audio & Realtime Online Users */}
-          <div className="flex flex-col gap-2 pt-2 border-t border-line/70">
+          {/* Public audio is hidden in private rooms; the room toolbar owns room audio. */}
+          {!roomContext && <div className="flex flex-col gap-2 pt-2 border-t border-line/70">
             <div className="flex items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-ink-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
@@ -832,6 +752,8 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
               </div>
             </div>
 
+            {audioShareRouteControl}
+
             {pubAudio.error && (
               <p className="text-[10px] font-semibold text-danger bg-danger-soft border border-danger/20 rounded-lg px-2 py-1">
                 {pubAudio.error}
@@ -845,34 +767,35 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                   return (
                     <div
                       key={u.userId}
-                      className="flex items-center justify-between gap-2 rounded-lg bg-surface-2/50 px-2 py-1 text-[11px]"
+                      className="flex flex-col gap-0.5 rounded-lg bg-surface-2/50 px-2 py-1 text-[11px]"
                     >
-                      <div className="min-w-0 flex items-center gap-1.5">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
-                        <span className="font-semibold text-ink truncate">
-                          {u.nickname}
-                          {isMe ? ' (Kamu)' : ''}
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="min-w-0 flex items-center gap-1.5">
+                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
+                          <span className="font-semibold text-ink truncate">
+                            {u.nickname}
+                            {isMe ? ' (Kamu)' : ''}
+                          </span>
+                        </div>
+                        <span className="text-[10px] font-semibold text-ink-2 flex-shrink-0">
+                          {u.micOn ? 'Mic Aktif' : u.speakerOn ? 'Mendengar' : u.playingTitle ? 'Mendengarkan' : 'Online'}
                         </span>
                       </div>
-                      {!isMe && u.sharedTrack?.videoId ? (
-                        <button
-                          type="button"
-                          onClick={() => tuneInToSharedUser(u)}
-                          className="text-[10px] font-bold text-primary hover:underline flex-shrink-0 cursor-pointer"
-                        >
-                          Dengar
-                        </button>
-                      ) : (
-                        <span className="text-[10px] font-semibold text-ink-2 flex-shrink-0">
-                          {u.micOn ? 'Mic Aktif' : u.speakerOn ? 'Mendengar' : u.playingTitle ? 'Putar lagu' : 'Online'}
-                        </span>
-                      )}
+                      {u.playingTitle && <p className="ml-3.5 truncate text-[10px] text-ink-2">♪ {u.playingTitle}</p>}
                     </div>
                   );
                 })}
               </div>
             )}
-          </div>
+          </div>}
+          {roomContext && (
+            <div className="flex flex-col gap-2 pt-2 border-t border-line/70">
+              <p className="text-[10px] leading-snug text-ink-2">
+                <strong>Sound Room</strong> dan <strong>Mic Room</strong> ada di toolbar. Masukkan kode room yang sama agar musik hanya masuk ke room itu.
+              </p>
+              {audioShareRouteControl}
+            </div>
+          )}
         </div>
       </div>
 
@@ -893,7 +816,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
               <X className="w-3.5 h-3.5" />
             </button>
           </div>
-          <div className="max-h-36 overflow-y-auto flex flex-col gap-1">
+          {!roomContext && <div className="max-h-36 overflow-y-auto flex flex-col gap-1">
             {pubAudio.onlineUsers.map((u) => {
               const isMe = u.userId === getMyPublicPeerId();
               return (
@@ -906,24 +829,9 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                       {u.nickname}
                       {isMe ? ' (Kamu)' : ''}
                     </p>
-                    {u.playingTitle && (
-                      <p className="text-[10px] text-ink-2 truncate">♪ {u.playingTitle}</p>
-                    )}
+                    {u.playingTitle && <p className="truncate text-[10px] text-ink-2">♪ {u.playingTitle}</p>}
                   </div>
-                  {!isMe && u.sharedTrack?.videoId ? (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setShowOnline(false);
-                        setExpanded(true);
-                        tuneInToSharedUser(u);
-                      }}
-                      className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary text-on-primary flex-shrink-0 cursor-pointer hover:bg-inverse"
-                    >
-                      Dengar
-                    </button>
-                  ) : (
-                    <span
+                  <span
                       className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full flex-shrink-0 ${
                         u.micOn
                           ? 'bg-emerald-100 text-emerald-800'
@@ -934,12 +842,11 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
                     >
                       {u.micOn ? 'Mic' : u.speakerOn ? 'Dengar' : 'Online'}
                     </span>
-                  )}
                 </div>
               );
             })}
-          </div>
-          <div className="flex items-center gap-1.5 pt-1 border-t border-line">
+          </div>}
+          {!roomContext && <div className="flex items-center gap-1.5 pt-1 border-t border-line">
             <button
               type="button"
               onClick={() => togglePublicSpeaker(nickname || 'Pejuang')}
@@ -967,7 +874,8 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
               {pubAudio.micOn ? <Mic className="w-3.5 h-3.5" /> : <MicOff className="w-3.5 h-3.5" />}
               {pubAudio.micOn ? 'Mic Aktif' : 'Mic Public'}
             </button>
-          </div>
+          </div>}
+          {audioShareRouteControl}
         </div>
       )}
 

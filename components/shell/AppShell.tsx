@@ -83,7 +83,11 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
         </main>
         <BottomNav currentView={currentView} onNavigate={onNavigate} />
       </div>
-      <FloatingMusicPlayer fullscreen={isFullscreen} nickname={profile.nickname || 'Pejuang'} />
+      <FloatingMusicPlayer
+        fullscreen={isFullscreen}
+        nickname={profile.nickname || 'Pejuang'}
+        roomContext={currentView === 'study-room'}
+      />
       {supportsCalculator && (
         calculatorEnabled ? (
           <FloatingCalculator fullscreen={isFullscreen} onDisable={() => setCalculatorEnabled(false)} />

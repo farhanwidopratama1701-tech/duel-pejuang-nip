@@ -35,6 +35,7 @@ import type { Kategori, Question } from '@/lib/types';
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
+import { claimAudioShareRoute, releaseAudioShareRoute } from '@/lib/audioShareRoute';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import { parseExplanationSections } from '@/lib/studyReview';
 import {
@@ -155,7 +156,7 @@ export default function StudyRoomLobby({
   // Voice & Speaker state (supports listening WITHOUT turning on mic!)
   const [micEnabled, setMicEnabled] = useState(false);
   const [micLoading, setMicLoading] = useState(false);
-  const [speakerMuted, setSpeakerMuted] = useState(false);
+  const [speakerMuted, setSpeakerMuted] = useState(true);
   const [activeSpeakers, setActiveSpeakers] = useState<string[]>([]);
 
   // Screen share state (Zoom-like screen sharing via WebRTC)
@@ -183,6 +184,8 @@ export default function StudyRoomLobby({
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
   const localStreamRef = useRef<MediaStream | null>(null);
+  const roomAudioStreamRef = useRef<MediaStream | null>(null);
+  const roomAudioRouteRef = useRef('');
   const cleanMicRef = useRef<CleanMicResult | null>(null);
   const localScreenRef = useRef<MediaStream | null>(null);
   const screenVideoRef = useRef<HTMLVideoElement | null>(null);
@@ -196,7 +199,7 @@ export default function StudyRoomLobby({
   const modeRef = useRef(mode);
   const hostIdRef = useRef('');
   const autoJoinCodeRef = useRef('');
-  const speakerMutedRef = useRef(false);
+  const speakerMutedRef = useRef(true);
   const micEnabledRef = useRef(false);
   const isSharingRef = useRef(false);
   const currentIndexRef = useRef(0);
@@ -299,17 +302,6 @@ export default function StudyRoomLobby({
     () => currentQuestion?.pembahasan ? parseExplanationSections(currentQuestion.pembahasan) : [],
     [currentQuestion],
   );
-
-  const topicCounts = useMemo(() => {
-    const base = questions.filter(isPlayableQuestion);
-    return {
-      ALL: base.length,
-      YUDI: base.filter(isYudiQuestion).length,
-      TWK: base.filter((q) => q.kategori === 'TWK').length,
-      TIU: base.filter((q) => q.kategori === 'TIU').length,
-      TKP: base.filter((q) => q.kategori === 'TKP').length,
-    };
-  }, [questions]);
 
   useEffect(() => {
     userIdRef.current = `${getOrCreateUserId()}-${Math.random().toString(36).slice(2, 6)}`;
@@ -428,6 +420,10 @@ export default function StudyRoomLobby({
     cleanMicRef.current = null;
     localStreamRef.current?.getTracks().forEach((track) => track.stop());
     localStreamRef.current = null;
+    roomAudioStreamRef.current?.getTracks().forEach((track) => track.stop());
+    roomAudioStreamRef.current = null;
+    if (roomAudioRouteRef.current) releaseAudioShareRoute(roomAudioRouteRef.current);
+    roomAudioRouteRef.current = '';
     localScreenRef.current?.getTracks().forEach((track) => track.stop());
     localScreenRef.current = null;
     peerConnectionsRef.current.forEach((pc) => pc.close());
@@ -557,7 +553,23 @@ export default function StudyRoomLobby({
   const ensureVoicePeer = (peerUserId: string, initiator: boolean) => {
     if (!channelRef.current) return null;
     const existing = peerConnectionsRef.current.get(peerUserId);
-    if (existing) return existing;
+    if (existing) {
+      if (initiator) {
+        const senders = existing.getSenders();
+        localStreamRef.current?.getTracks().forEach((track) => {
+          if (!senders.some((sender) => sender.track?.id === track.id)) existing.addTrack(track, localStreamRef.current!);
+        });
+        roomAudioStreamRef.current?.getAudioTracks().forEach((track) => {
+          if (!senders.some((sender) => sender.track?.id === track.id)) existing.addTrack(track, roomAudioStreamRef.current!);
+        });
+        if (existing.signalingState === 'stable') {
+          void existing.createOffer().then((offer) => existing.setLocalDescription(offer).then(() => {
+            send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
+          }));
+        }
+      }
+      return existing;
+    }
 
     const pc = new RTCPeerConnection(RTC_CONFIG);
     peerConnectionsRef.current.set(peerUserId, pc);
@@ -565,6 +577,9 @@ export default function StudyRoomLobby({
     // Attach local mic track ONLY if the user has turned on their mic
     if (localStreamRef.current) {
       localStreamRef.current.getTracks().forEach((track) => pc.addTrack(track, localStreamRef.current!));
+    }
+    if (roomAudioStreamRef.current) {
+      roomAudioStreamRef.current.getAudioTracks().forEach((track) => pc.addTrack(track, roomAudioStreamRef.current!));
     }
 
     pc.ontrack = (event) => {
@@ -608,6 +623,91 @@ export default function StudyRoomLobby({
     }
     return pc;
   };
+
+  const stopRoomAudioShare = () => {
+    const stream = roomAudioStreamRef.current;
+    if (!stream) return;
+    const trackIds = stream.getAudioTracks().map((track) => track.id);
+    roomAudioStreamRef.current = null;
+    stream.getTracks().forEach((track) => track.stop());
+    if (roomAudioRouteRef.current) releaseAudioShareRoute(roomAudioRouteRef.current);
+    roomAudioRouteRef.current = '';
+    peerConnectionsRef.current.forEach((pc, peerUserId) => {
+      pc.getSenders().filter((sender) => sender.track && trackIds.includes(sender.track.id)).forEach((sender) => pc.removeTrack(sender));
+      if (pc.signalingState === 'stable') {
+        void pc.createOffer().then((offer) => pc.setLocalDescription(offer).then(() => {
+          send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
+        }));
+      }
+    });
+    send('room_audio_leave', { userId: userIdRef.current });
+  };
+
+  const toggleRoomAudioShare = async () => {
+    if (roomAudioStreamRef.current) {
+      stopRoomAudioShare();
+      return;
+    }
+    if (!window.isSecureContext || !navigator.mediaDevices?.getDisplayMedia) {
+      setError('Berbagi audio room memerlukan browser Chrome/Edge terbaru dan koneksi HTTPS.');
+      return;
+    }
+    const route = `room:${roomCode}`;
+    if (!claimAudioShareRoute(route)) {
+      setError('Audio sedang dibagikan ke Sound Public atau room lain. Hentikan pembagian audio itu dulu.');
+      return;
+    }
+    setError('');
+    try {
+      const captured = await navigator.mediaDevices.getDisplayMedia({ video: true, audio: true });
+      captured.getVideoTracks().forEach((track) => track.stop());
+      const audioTracks = captured.getAudioTracks();
+      if (!audioTracks.length) {
+        captured.getTracks().forEach((track) => track.stop());
+        releaseAudioShareRoute(route);
+        setError('Pilih tab YouTube dan aktifkan “Bagikan audio tab” pada dialog browser.');
+        return;
+      }
+      roomAudioStreamRef.current = new MediaStream(audioTracks);
+      roomAudioRouteRef.current = route;
+      audioTracks[0].addEventListener('ended', stopRoomAudioShare, { once: true });
+      send('room_audio_join', { userId: userIdRef.current, nickname: nicknameRef.current });
+      participantsRef.current.forEach((participant) => {
+        if (participant.userId !== userIdRef.current) ensureVoicePeer(participant.userId, true);
+      });
+    } catch (err) {
+      releaseAudioShareRoute(route);
+      const name = err instanceof Error ? err.name : '';
+      setError(name === 'NotAllowedError' ? 'Berbagi audio room dibatalkan.' : 'Gagal mengambil audio tab untuk room.');
+    }
+  };
+
+  useEffect(() => {
+    const handleRoomAudioRequest = (event: Event) => {
+      const detail = (event as CustomEvent<{ roomCode?: string; requestId?: string }>).detail;
+      const requestedCode = detail?.roomCode?.trim().toUpperCase();
+      const respond = (active: boolean, message: string) => {
+        window.dispatchEvent(new CustomEvent('dpn-room-audio-share-result', {
+          detail: { requestId: detail?.requestId, active, message },
+        }));
+      };
+      if (!requestedCode || modeRef.current === 'choose' || !roomCode) {
+        respond(false, 'Masuk ke lobby room dulu sebelum membagikan musik ke room.');
+        return;
+      }
+      if (requestedCode !== roomCode.trim().toUpperCase()) {
+        respond(false, 'Kode tidak cocok dengan room yang sedang dibuka. Masuk ke room tujuan dulu.');
+        return;
+      }
+      void toggleRoomAudioShare().then(() => {
+        respond(Boolean(roomAudioStreamRef.current), roomAudioStreamRef.current
+          ? `Musik dibagikan ke room ${roomCode}.`
+          : 'Pembagian musik room dihentikan atau tidak berhasil dimulai.');
+      });
+    };
+    window.addEventListener('dpn-room-audio-share-request', handleRoomAudioRequest);
+    return () => window.removeEventListener('dpn-room-audio-share-request', handleRoomAudioRequest);
+  }, [roomCode]);
 
   const toggleMicrophone = async () => {
     if (micLoading) return;
@@ -1008,7 +1108,7 @@ export default function StudyRoomLobby({
         }
         // If I am currently speaking or sharing screen, push my stream to the newly joined listener!
         if (participant.userId !== uid) {
-          if (micEnabledRef.current && localStreamRef.current) {
+        if ((micEnabledRef.current && localStreamRef.current) || roomAudioStreamRef.current) {
             ensureVoicePeer(participant.userId, true);
           }
           if (isSharingRef.current && localScreenRef.current) {
@@ -1018,7 +1118,7 @@ export default function StudyRoomLobby({
         }
       })
       .on('broadcast', { event: 'room_sync_request' }, ({ payload }) => {
-        const request = payload as { userId?: string; micEnabled?: boolean };
+        const request = payload as { userId?: string; micEnabled?: boolean; roomAudioSharing?: boolean };
         if (uid === hostIdRef.current && request.userId) {
           send('room_state', {
             hostId: hostIdRef.current,
@@ -1031,7 +1131,7 @@ export default function StudyRoomLobby({
             answerState: answerStateRef.current,
             screenPresenter: isSharingRef.current ? nicknameRef.current : null,
           });
-          if (micEnabledRef.current && localStreamRef.current && !request.micEnabled) {
+          if ((micEnabledRef.current && localStreamRef.current) || roomAudioStreamRef.current) {
             ensureVoicePeer(request.userId, true);
           }
           if (isSharingRef.current && localScreenRef.current) {
@@ -1341,7 +1441,7 @@ export default function StudyRoomLobby({
           setRoomRealtimeStatus('connected');
           void channel.track(me).catch(() => setError('Room tersambung, tetapi daftar peserta gagal disinkronkan. Coba keluar lalu masuk lagi.'));
           send('participant_join', me);
-          send('room_sync_request', { userId: uid, micEnabled: micEnabledRef.current });
+          send('room_sync_request', { userId: uid, micEnabled: micEnabledRef.current, roomAudioSharing: Boolean(roomAudioStreamRef.current) });
         } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
           setRoomRealtimeStatus('error');
           setError(`Gagal tersambung ke room (${status}). Periksa kode room dan koneksi internet, lalu coba lagi.`);
@@ -2175,7 +2275,7 @@ export default function StudyRoomLobby({
             type="button"
             onClick={toggleRoomSpeaker}
             aria-pressed={speakerMuted}
-            title="Audio khusus room/lobby ini (bisa dengar tanpa menyalakan mic)"
+            title="Dengarkan audio yang dibagikan khusus di room ini; mic tetap terpisah"
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
               speakerMuted
                 ? 'bg-danger-soft text-on-danger-soft'
@@ -2183,7 +2283,7 @@ export default function StudyRoomLobby({
             }`}
           >
             {speakerMuted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
-            <span className="hidden sm:inline">{speakerMuted ? 'Speaker Off' : 'Speaker Room'}</span>
+            <span className="hidden sm:inline">{speakerMuted ? 'Sound Room' : 'Sound Room Aktif'}</span>
           </button>
 
           {/* Mic Toggle */}
@@ -2191,7 +2291,7 @@ export default function StudyRoomLobby({
             type="button"
             disabled={micLoading}
             onClick={() => void toggleMicrophone()}
-            title="Mic khusus room/lobby ini — terdengar oleh sesama peserta room"
+            title="Mic Room hanya terdengar oleh peserta room ini"
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors disabled:opacity-70 ${
               micEnabled
                 ? 'bg-emerald-600 text-white hover:bg-emerald-700'
@@ -2206,7 +2306,7 @@ export default function StudyRoomLobby({
               <MicOff className="h-3.5 w-3.5" />
             )}
             <span className="hidden sm:inline">
-              {micLoading ? 'Membuka...' : micEnabled ? 'Mic Aktif' : 'Buka Mic'}
+              {micLoading ? 'Membuka Mic Room...' : micEnabled ? 'Mic Room Aktif' : 'Mic Room'}
             </span>
           </button>
 
