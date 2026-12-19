@@ -15,6 +15,7 @@ import {
   Users,
   HelpCircle,
   Shield,
+  Calendar,
 } from 'lucide-react';
 import { PlayerProfile, TIER_RANKS } from '@/lib/types';
 import { getTierRank } from '@/lib/gameLogic';
@@ -27,7 +28,7 @@ type View =
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
   | 'study-room'
-  | 'photobooth' | 'photobooth-wall' | 'arcade';
+  | 'photobooth' | 'photobooth-wall' | 'arcade' | 'jadwal';
 
 interface SideNavProps {
   currentView: View;
@@ -46,6 +47,7 @@ const PRIMARY_NAV = [
 ];
 
 const SECONDARY_NAV = [
+  { view: 'jadwal' as View, icon: Calendar, label: 'Jadwal CPNS' },
   { view: 'study-room' as View, icon: Users, label: 'Teman & Ruang' },
   { view: 'photobooth-wall' as View, icon: Camera, label: 'Photobooth' },
   { view: 'guide' as View, icon: HelpCircle, label: 'Panduan' },

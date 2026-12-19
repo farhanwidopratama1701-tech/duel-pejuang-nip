@@ -89,6 +89,7 @@ import WaitingRoom from '@/components/WaitingRoom';
 import MainMenu from '@/components/MainMenu';
 import ArcadeView from '@/components/ArcadeView';
 import GuideView from '@/components/GuideView';
+import JadwalSeleksiView from '@/components/JadwalSeleksiView';
 import LeaderboardView from '@/components/LeaderboardView';
 import ProfileModal from '@/components/ProfileModal';
 import TryoutMenuView from '@/components/tryout/TryoutMenuView';
@@ -2237,6 +2238,14 @@ export default function Home() {
     }
 
     // ── Guide ──
+    if (view === 'jadwal') {
+      return (
+        <PageTransition key="jadwal">
+          <JadwalSeleksiView onBack={() => dispatch({ type: 'GOTO', view: 'menu' })} />
+        </PageTransition>
+      );
+    }
+
     if (view === 'guide') {
       return (
         <PageTransition key="guide">

@@ -13,7 +13,7 @@ type View =
   | 'tryout-menu' | 'tryout-exam' | 'tryout-result' | 'tryout-review'
   | 'tryout-room' | 'tryout-room-exam' | 'tryout-room-result'
   | 'study-room'
-  | 'photobooth' | 'photobooth-wall' | 'arcade';
+  | 'photobooth' | 'photobooth-wall' | 'arcade' | 'jadwal';
 
 interface BottomNavProps {
   currentView: View;
