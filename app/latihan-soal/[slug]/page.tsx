@@ -362,14 +362,14 @@ export default async function LatihanSoalDetailPage({
                       );
                     })}
                   </ul>
-                  <div className="mt-3 rounded-xl border border-slate-800 bg-[#0d1527] p-3.5 text-xs leading-relaxed text-slate-300 space-y-1.5">
+                  <div className="mt-3 min-w-0 rounded-xl border border-slate-800 bg-[#0d1527] p-3.5 text-sm leading-7 text-slate-300 space-y-3 break-words [overflow-wrap:anywhere]">
                     <p className="flex items-center gap-1.5 font-display font-black text-emerald-300">
                       <CheckCircle2 className="h-3.5 w-3.5" />
                       Kunci Jawaban Terbaik: {bestKey}
                     </p>
                     {sections.slice(0, 2).map((sec, sIdx) => (
-                      <div key={sIdx}>
-                        <strong className="text-white">{sec.title}:</strong>{' '}
+                      <div key={sIdx} className="min-w-0">
+                        <strong className="block text-xs text-white mb-1">{sec.title}</strong>
                         <RichMathText text={sec.body} />
                       </div>
                     ))}

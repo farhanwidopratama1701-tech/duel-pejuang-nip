@@ -318,12 +318,14 @@ function QuestionStudyCard({
                     {sections.map((sec, idx) => (
                       <div
                         key={idx}
-                        className="rounded-lg bg-[#0b1120]/80 border border-slate-800 px-3 py-2"
+                        className="min-w-0 rounded-xl bg-[#0b1120]/80 border border-slate-800 px-3.5 py-3 sm:px-4"
                       >
-                        <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300 mb-0.5">
+                        <p className="text-xs font-bold text-sky-300 mb-1">
                           {sec.title}
                         </p>
-                        <RichMathText text={sec.body} className="text-xs sm:text-sm text-slate-200 leading-relaxed" />
+                        <div className="min-w-0 max-w-full text-sm text-slate-200 leading-7 break-words [overflow-wrap:anywhere]">
+                          <RichMathText text={sec.body} />
+                        </div>
                       </div>
                     ))}
                   </div>

@@ -232,11 +232,11 @@ export default async function PanduanDetailPage({
                       );
                     })}
                   </div>
-                  <div className="rounded-xl border border-indigo-500/30 bg-[#0b1120] p-3.5 space-y-2">
+                  <div className="min-w-0 rounded-xl border border-indigo-500/30 bg-[#0b1120] p-3.5 space-y-3 text-sm leading-7 break-words [overflow-wrap:anywhere]">
                     {explSections.slice(0, 3).map((es, eIdx) => (
-                      <div key={eIdx}>
-                        <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300">{es.title}</p>
-                        <div className="text-xs text-slate-300 leading-relaxed">
+                      <div key={eIdx} className="min-w-0">
+                        <p className="text-xs font-bold text-sky-300 mb-1">{es.title}</p>
+                        <div className="text-sm text-slate-300 leading-7">
                           <RichMathText text={es.body} />
                         </div>
                       </div>

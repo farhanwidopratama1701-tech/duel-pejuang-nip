@@ -464,11 +464,11 @@ function StudyPracticeRunner({
 
           <div className="flex flex-col gap-2">
             {sections.map((sec, sIdx) => (
-              <div key={sIdx} className="rounded-xl bg-surface-2/80 border border-line px-3 py-2">
-                <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-700 mb-0.5">
+              <div key={sIdx} className="min-w-0 rounded-xl bg-surface-2/80 border border-line px-3.5 py-3 sm:px-4">
+                <p className="text-xs font-bold text-sky-700 mb-1">
                   {sec.title}
                 </p>
-                <div className="text-xs sm:text-sm text-ink leading-relaxed">
+                <div className="min-w-0 max-w-full text-sm text-ink leading-7 break-words [overflow-wrap:anywhere]">
                   <RichMathText text={sec.body} />
                 </div>
               </div>

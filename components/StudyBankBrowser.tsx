@@ -429,11 +429,11 @@ export default function StudyBankBrowser({
                         Pembahasan ({ev.bestKey ? (hasWeightedOptionScores(q) ? `Terbaik: ${ev.bestKey}` : `Kunci: ${ev.bestKey}`) : '-'})
                       </span>
                       {sections.map((sec, sIdx) => (
-                        <div key={sIdx} className="rounded-xl bg-surface border border-line px-3 py-2">
-                          <p className="text-[10px] font-bold uppercase tracking-wider text-primary mb-0.5">
+                        <div key={sIdx} className="min-w-0 rounded-xl bg-surface border border-line px-3.5 py-3 sm:px-4">
+                          <p className="text-xs font-bold text-primary mb-1">
                             {sec.title}
                           </p>
-                          <div className="text-xs text-ink leading-relaxed">
+                          <div className="min-w-0 max-w-full text-sm text-ink leading-7 break-words [overflow-wrap:anywhere]">
                             <RichMathText text={sec.body} />
                           </div>
                         </div>

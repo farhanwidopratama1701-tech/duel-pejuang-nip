@@ -2623,8 +2623,8 @@ export default function StudyRoomLobby({
             )}
 
             {revealed && currentQuestion.pembahasan && (
-              <div className="rounded-[16px] border border-success/30 bg-success-soft/60 p-4 text-xs sm:text-sm leading-relaxed text-on-success-soft">
-                <span className="font-bold block mb-1">Pembahasan:</span>
+              <div className="min-w-0 rounded-[16px] border border-success/30 bg-success-soft/60 p-3.5 sm:p-4 text-sm leading-7 text-on-success-soft break-words [overflow-wrap:anywhere]">
+                <span className="font-bold block mb-1.5">Pembahasan:</span>
                 <RichMathText text={currentQuestion.pembahasan} />
               </div>
             )}
