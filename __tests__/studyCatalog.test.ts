@@ -127,9 +127,9 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const combined = [...playable, ...extra];
     const manifest = getQuestionBankManifest();
 
-    expect(playable.length).toBe(5627);
-    expect(manifest.total).toBe(5627);
-    expect(manifest.counts).toEqual({ TWK: 1426, TIU: 2166, TKP: 2035 });
+    expect(playable.length).toBe(6156);
+    expect(manifest.total).toBe(6156);
+    expect(manifest.counts).toEqual({ TWK: 1623, TIU: 2241, TKP: 2292 });
     expect(extra.length).toBe(323);
     const optimasiBiayaQuestions = playable.filter(
       (question) => question.source?.pdf === 'TIU/7 - OPTIMASI BIAYA.pdf'
@@ -206,7 +206,7 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
       {
         id: 'cpns-by-yudi',
         title: 'CPNS by Yudi',
-        questionCount: 608,
+        questionCount: 1137,
         topics: [
           'TIU · Analitis dan Soal Cerita',
           'TIU · Analogi',
@@ -218,13 +218,23 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
           'TIU · Perbandingan Kuantitatif',
           'TIU · Pola Bilangan',
           'TIU · Silogisme',
+          'TKP · Anti Radikalisme',
+          'TKP · Jejaring Kerja',
+          'TKP · Pelayanan Publik',
+          'TKP · Profesionalisme',
+          'TKP · Sosial Budaya',
+          'TKP · Teknologi Informasi',
+          'TWK · Bahasa Indonesia',
+          'TWK · Bela Negara',
+          'TWK · Integritas',
           'TWK · Nasionalisme',
+          'TWK · Pilar Negara',
         ],
         models: [
           {
             id: 'model-baru',
             title: 'Model Baru',
-            questionCount: 519,
+            questionCount: 973,
             topics: [
               'TIU · Analitis dan Soal Cerita',
               'TIU · Figural',
@@ -235,14 +245,24 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
               'TIU · Perbandingan Kuantitatif',
               'TIU · Pola Bilangan',
               'TIU · Silogisme',
+              'TKP · Anti Radikalisme',
+              'TKP · Jejaring Kerja',
+              'TKP · Pelayanan Publik',
+              'TKP · Profesionalisme',
+              'TKP · Sosial Budaya',
+              'TKP · Teknologi Informasi',
+              'TWK · Bahasa Indonesia',
+              'TWK · Bela Negara',
+              'TWK · Integritas',
               'TWK · Nasionalisme',
+              'TWK · Pilar Negara',
             ],
           },
           {
             id: 'model-lama',
             title: 'Model Lama',
-            questionCount: 89,
-            topics: ['TIU · Analogi'],
+            questionCount: 164,
+            topics: ['TIU · Analogi', 'TIU · Perbandingan Kuantitatif'],
           },
         ],
       },
@@ -252,9 +272,9 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tiuPack = getPlayableQuestionsByPack('tiu');
     const tkpPack = getPlayableQuestionsByPack('tkp');
 
-    expect(twkPack.length).toBe(1426);
-    expect(tiuPack.length).toBe(2166);
-    expect(tkpPack.length).toBe(2035);
+    expect(twkPack.length).toBe(1623);
+    expect(tiuPack.length).toBe(2241);
+    expect(tkpPack.length).toBe(2292);
     expect(twkPack.length + tiuPack.length + tkpPack.length).toBe(playable.length);
 
     const tiuCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'tiu')!;
@@ -267,9 +287,9 @@ describe('Ruang Belajar 2.0 catalog & sharded question bank', () => {
     const tekPendCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'pppk-teknis-pendidikan')!;
     const matstatCard = ALL_STUDY_CATALOG_CARDS.find((c) => c.slug === 'skb-matstat')!;
 
-    expect(countQuestionsForCard(tiuCard, combined)).toBe(2166);
-    expect(countQuestionsForCard(twkCard, combined)).toBe(1426);
-    expect(countQuestionsForCard(tkpCard, combined)).toBe(2035);
+    expect(countQuestionsForCard(tiuCard, combined)).toBe(2241);
+    expect(countQuestionsForCard(twkCard, combined)).toBe(1623);
+    expect(countQuestionsForCard(tkpCard, combined)).toBe(2292);
     expect(countQuestionsForCard(stanCard, combined)).toBe(22);
     expect(countQuestionsForCard(pppkCard, combined)).toBe(22);
     expect(countQuestionsForCard(psiCard, combined)).toBe(27);

@@ -13,7 +13,7 @@ describe('account ID and PIN rules', () => {
     expect(isValidAccountId('ab')).toBe(false);
     expect(isValidAccountId('pejuang nip')).toBe(false);
     expect(createInternalAuthEmail('Pejuang_123')).toBe(
-      'player-pejuang_123@accounts.duel-pejuang-nip.invalid'
+      'player-pejuang_123@duel-pejuang-nip.vercel.app'
     );
   });
 

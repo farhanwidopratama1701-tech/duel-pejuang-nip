@@ -19,7 +19,7 @@ import { FORMASI_TO_ROLE, HERO_ROLE_META } from '@/lib/heroModels';
 import { checkNicknameAvailability, upsertArenaLeaderboard } from '@/lib/leaderboardSupabase';
 import { exportProfileBackupCode, importProfileBackupCode } from '@/lib/profileTransfer';
 import { playSound } from '@/lib/soundEffects';
-import { supabase } from '@/lib/supabase';
+import { getInternalAccountAuthStatus, supabase } from '@/lib/supabase';
 import { linkGuestIdentity, syncLinkedAccountProgress } from '@/lib/accountProgress';
 import {
   createInternalAuthEmail,
@@ -243,6 +243,18 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
     setAuthError('');
     setAuthMessage('');
     try {
+      if (authMode === 'register') {
+        const authStatus = await getInternalAccountAuthStatus();
+        if (authStatus === 'confirmation-required') {
+          throw new Error(
+            'Pendaftaran ID/PIN belum tersedia: Supabase masih mewajibkan konfirmasi email, sementara email akun internal tidak memiliki kotak masuk. Admin perlu mengaktifkan auto-confirm email di Supabase Auth sebelum pendaftaran dapat digunakan.'
+          );
+        }
+        if (authStatus !== 'ready') {
+          throw new Error('Konfigurasi pendaftaran belum bisa diverifikasi. Coba lagi beberapa saat lagi.');
+        }
+      }
+
       const email = createInternalAuthEmail(accountId);
       let user: User;
       if (authMode === 'register') {
@@ -267,7 +279,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
         if (!data.user) throw new Error('Pendaftaran berhasil tetapi data akun tidak ditemukan.');
         if (!data.session) {
           throw new Error(
-            'Akun dibuat, tetapi belum bisa langsung masuk. Nonaktifkan konfirmasi email di pengaturan Supabase Auth.'
+            'Supabase tidak memberikan sesi login. Akun belum bisa dipakai; hubungi admin untuk memeriksa konfirmasi email.'
           );
         }
         user = data.user;

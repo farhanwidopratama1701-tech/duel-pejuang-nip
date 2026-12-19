@@ -6,13 +6,16 @@ import { SkipForward, Swords } from 'lucide-react';
 import { useReducedMotion } from '@/lib/useReducedMotion';
 
 const subscribe = () => () => {};
-const getClientSnapshot = () => true;
+const getClientSnapshot = () => {
+  const requestedView = new URLSearchParams(window.location.search).get('view');
+  return !requestedView || requestedView === 'menu';
+};
 const getServerSnapshot = () => false;
 
 export default function AppIntro() {
   const [visible, setVisible] = useState(true);
   const reducedMotion = useReducedMotion();
-  const hydrated = useSyncExternalStore(subscribe, getClientSnapshot, getServerSnapshot);
+  const showIntroForRoute = useSyncExternalStore(subscribe, getClientSnapshot, getServerSnapshot);
 
   useEffect(() => {
     if (reducedMotion) return;
@@ -23,7 +26,7 @@ export default function AppIntro() {
 
   return (
     <AnimatePresence>
-      {visible && hydrated && !reducedMotion && (
+      {visible && showIntroForRoute && !reducedMotion && (
         <motion.div
           className="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden bg-[#080d19] px-6 text-center"
           initial={{ opacity: 0 }}

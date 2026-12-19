@@ -322,9 +322,11 @@ export default function StudyRoomLobby({
   }, []);
 
   useEffect(() => {
-    if (mode === 'choose' && lobbyTab === 'friends') {
+    if (mode !== 'choose' || lobbyTab !== 'friends') return;
+    const refreshTimer = window.setTimeout(() => {
       void refreshFriends();
-    }
+    }, 0);
+    return () => window.clearTimeout(refreshTimer);
   }, [mode, lobbyTab, refreshFriends]);
 
   const cleanupMedia = useCallback(() => {
@@ -598,7 +600,7 @@ export default function StudyRoomLobby({
     screenPeersRef.current.forEach((pc) => pc.close());
     screenPeersRef.current.clear();
     send('screen_stop', { userId: userIdRef.current });
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, []);
 
   const toggleScreenShare = async () => {
     if (isSharingScreen) {

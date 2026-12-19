@@ -1,0 +1,2132 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tkp-profesionalisme",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TKP/2 - Profesionalisme.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 39,
+    "excludedQuestions": 11,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 11,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=1, C=5, D=3, E=1.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "11. Anda adalah seorang pegawai di instansi pelayanan publik. Suatu hari,",
+          "rekan kerja Anda meminta bantuan untuk menyelesaikan pekerjaannya",
+          "karena ia harus pulang lebih awal, sementara Anda sendiri memiliki tugas",
+          "yang harus segera diselesaikan. Sikap Anda adalah…",
+          "a. Menolak membantu karena setiap pegawai bertanggung jawab",
+          "atas pekerjaannya masing-masing.",
+          "b. Membantu rekan kerja tersebut sepenuhnya meskipun pekerjaan",
+          "Anda sendiri menjadi tertunda.",
+          "c. Membantu",
+          "sebagian",
+          "pekerjaan",
+          "rekan",
+          "kerja",
+          "setelah",
+          "menyelesaikan tugas utama Anda.",
+          "d. Meminta rekan kerja tersebut untuk menyelesaikan sendiri",
+          "pekerjaannya meskipun harus lembur.",
+          "e. Langsung melaporkan kepada atasan agar rekan kerja diberi",
+          "sanksi."
+        ],
+        "explanationLines": [
+          "11. Jawaban : C. Membantu sebagian pekerjaan rekan kerja setelah",
+          "menyelesaikan tugas utama Anda.",
+          "a. Pembahasan",
+          ":",
+          "Menolak membantu karena setiap pegawai bertanggung jawab",
+          "atas pekerjaannya masing-masing. Kurang tepat, Terlalu kaku",
+          "dan tidak menunjukkan kerja sama tim. (Skor: 2)",
+          "b. Membantu rekan kerja tersebut sepenuhnya meskipun pekerjaan",
+          "Anda sendiri menjadi tertunda. Tidak tepat, Mengorbankan tugas",
+          "utama menunjukkan kurangnya tanggung jawab terhadap",
+          "pekerjaan sendiri. (Skor: 1)",
+          "c. Membantu",
+          "sebagian",
+          "pekerjaan",
+          "rekan",
+          "kerja",
+          "setelah",
+          "menyelesaikan tugas utama Anda. Paling tepat, Menunjukkan",
+          "profesionalisme, tanggung jawab, dan kerja sama tanpa",
+          "mengabaikan tugas utama. (Skor: 5)",
+          "d. Meminta rekan kerja tersebut untuk menyelesaikan sendiri",
+          "pekerjaannya meskipun harus lembur. Cukup, tetapi kurang",
+          "empati. Tidak menunjukkan semangat kerja sama. (Skor: 3)",
+          "e. Langsung melaporkan kepada atasan agar rekan kerja diberi",
+          "sanksi",
+          "Tidak tepat. Terlalu berlebihan dan tidak mencerminkan",
+          "penyelesaian masalah secara bijak. (Skor: 1)"
+        ]
+      }
+    },
+    {
+      "number": 13,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=4, B=2, C=5, D=3, E=2.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "13. Anda sedang menyelesaikan laporan penting yang harus dikumpulkan",
+          "hari ini. Di saat yang sama, atasan meminta Anda membantu pekerjaan",
+          "lain yang juga mendesak, namun bukan tanggung jawab utama Anda.",
+          "Sikap Anda adalah…",
+          "a. Menyelesaikan laporan terlebih dahulu karena itu tugas utama",
+          "Anda, lalu membantu jika masih ada waktu",
+          "b. Langsung mengerjakan tugas dari atasan karena itu perintah,",
+          "meskipun laporan Anda tertunda.",
+          "c. Menyampaikan kondisi pekerjaan Anda saat ini kepada atasan",
+          "dan meminta arahan prioritas.",
+          "d. Membagi waktu untuk mengerjakan kedua tugas secara",
+          "bersamaan agar semuanya selesai.",
+          "e. Meminta rekan kerja lain untuk menggantikan Anda mengerjakan",
+          "salah satu tugas"
+        ],
+        "explanationLines": [
+          "13. Jawaban : C. Menyampaikan kondisi pekerjaan Anda saat ini",
+          "kepada atasan dan meminta arahan prioritas",
+          "Pembahasan :",
+          "a. Menyelesaikan laporan terlebih dahulu karena itu tugas utama",
+          "Anda, lalu membantu jika masih ada waktu. Cukup baik, tetapi",
+          "berisiko tidak sesuai dengan prioritas organisasi karena tidak ada",
+          "koordinasi dengan atasan. (Skor: 4)",
+          "b. Langsung mengerjakan tugas dari atasan karena itu perintah,",
+          "meskipun",
+          "laporan",
+          "Anda",
+          "tertunda.",
+          "Kurang",
+          "tepat,",
+          "Tidak",
+          "mempertimbangkan tanggung jawab yang sedang berjalan",
+          "sehingga berpotensi menimbulkan masalah baru. (Skor: 2)",
+          "c. Menyampaikan kondisi pekerjaan Anda saat ini kepada atasan",
+          "dan meminta arahan prioritas. Paling tepat, Menunjukkan",
+          "profesionalisme, komunikasi efektif, dan memastikan pekerjaan",
+          "sesuai prioritas organisasi. (Skor: 5)",
+          "d. Membagi waktu untuk mengerjakan kedua tugas secara",
+          "bersamaan agar semuanya selesai. Terlihat baik, tetapi kurang",
+          "realistis dan berisiko menurunkan kualitas pekerjaan. Ini opsi",
+          "yang mengecoh. (Skor: 3)",
+          "e. Meminta rekan kerja lain untuk menggantikan Anda mengerjakan",
+          "salah satu tugas. Kurang tepat, Mengalihkan tanggung jawab",
+          "tanpa koordinasi yang jelas bukan sikap profesional. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 14,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=3, C=2, D=5, E=3.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "14. Anda mengetahui bahwa rekan kerja Anda melakukan kesalahan dalam",
+          "laporan yang sudah hampir dikirim ke atasan. Jika tidak segera",
+          "diperbaiki, hal tersebut dapat berdampak pada keputusan penting.",
+          "Namun, rekan Anda sedang tidak berada di tempat. Sikap Anda",
+          "adalah…",
+          "a. Membiarkannya karena itu bukan tanggung jawab Anda",
+          "b. Memperbaiki kesalahan tersebut tanpa memberi tahu rekan kerja",
+          "Anda",
+          "c. Menunggu rekan kerja kembali agar ia sendiri yang memperbaiki",
+          "kesalahannya",
+          "d. Segera memperbaiki kesalahan tersebut dan menginformasikan",
+          "kepada rekan kerja serta atasan",
+          "e. Melaporkan kesalahan tersebut kepada atasan tanpa melakukan",
+          "perbaikan"
+        ],
+        "explanationLines": [
+          "14. Jawaban : D. Segera memperbaiki kesalahan tersebut dan",
+          "menginformasikan kepada rekan kerja serta atasan",
+          "Pembahasan :",
+          "a. Membiarkannya karena itu bukan tanggung jawab Anda",
+          "Tidak tepat. Mengabaikan kesalahan dapat merugikan organisasi",
+          "dan menunjukkan kurangnya profesionalisme. (Skor: 1)",
+          "b. Memperbaiki kesalahan tersebut tanpa memberi tahu rekan kerja",
+          "Anda",
+          "Kurang tepat. Memang membantu, tetapi tidak transparan dan",
+          "bisa menimbulkan kesalahpahaman. (Skor: 3)",
+          "c. Menunggu rekan kerja kembali agar ia sendiri yang memperbaiki",
+          "kesalahannya",
+          "Kurang tepat. Berisiko keterlambatan dan dampak yang lebih",
+          "besar terhadap organisasi. (Skor: 2)",
+          "d. Segera memperbaiki kesalahan tersebut dan menginformasikan",
+          "kepada",
+          "rekan",
+          "kerja",
+          "serta",
+          "atasan",
+          "Paling tepat. Menunjukkan tanggung jawab, inisiatif, serta",
+          "transparansi dalam bekerja. (Skor: 5)",
+          "e. Melaporkan kesalahan tersebut kepada atasan tanpa melakukan",
+          "perbaikan",
+          "Cukup, tetapi kurang solutif. Hanya melaporkan tanpa tindakan",
+          "cepat dapat memperburuk situasi. (Skor: 3)"
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=3, C=4, D=5, E=3.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "15. Anda mengetahui bahwa atasan Anda meminta tim untuk mempercepat",
+          "penyelesaian laporan dengan cara menyederhanakan beberapa",
+          "prosedur yang sebenarnya penting. Di sisi lain, jika prosedur tersebut",
+          "diabaikan, kualitas laporan bisa menurun. Sikap Anda adalah…",
+          "a. Mengikuti arahan atasan agar pekerjaan selesai cepat meskipun",
+          "prosedur tidak dijalankan sepenuhnya",
+          "b. Tetap menjalankan seluruh prosedur sesuai aturan meskipun",
+          "pekerjaan menjadi lebih lama",
+          "c. Mengikuti sebagian arahan atasan dengan tetap menjaga",
+          "prosedur yang dianggap paling penting",
+          "d. Mengkomunikasikan kepada atasan mengenai risiko yang",
+          "mungkin terjadi dan memberikan alternatif solusi",
+          "e. Mendiskusikan dengan rekan kerja untuk menyepakati langkah",
+          "terbaik tanpa melibatkan atasan"
+        ],
+        "explanationLines": [
+          "15. Jawaban : D. Mengkomunikasikan kepada atasan mengenai risiko",
+          "yang mungkin terjadi dan memberikan alternatif solusi",
+          "Pembahasan :",
+          "a. Mengikuti arahan atasan agar pekerjaan selesai cepat meskipun",
+          "prosedur tidak dijalankan sepenuhnya. Kurang tepat, Terlihat",
+          "patuh, tetapi mengabaikan kualitas dan standar kerja. Ini opsi",
+          "yang sering mengecoh. (Skor: 2)",
+          "b. Tetap menjalankan seluruh prosedur sesuai aturan meskipun",
+          "pekerjaan menjadi lebih lama. Cukup baik dari sisi aturan, tetapi",
+          "kurang fleksibel dan tidak mempertimbangkan kebutuhan",
+          "organisasi. (Skor: 3)",
+          "c. Mengikuti sebagian arahan atasan dengan tetap menjaga",
+          "prosedur yang dianggap paling penting. Terlihat bijak, namun",
+          "keputusan",
+          "sepihak",
+          "tanpa",
+          "komunikasi",
+          "bisa",
+          "menimbulkan",
+          "kesalahpahaman. (Skor: 4)",
+          "d. Mengkomunikasikan kepada atasan mengenai risiko yang",
+          "mungkin terjadi dan memberikan alternatif solusi. Paling tepat,",
+          "Menunjukkan profesionalisme, integritas, serta kemampuan",
+          "komunikasi dan problem solving. (Skor: 5)",
+          "e. Mendiskusikan dengan rekan kerja untuk menyepakati langkah",
+          "terbaik",
+          "tanpa",
+          "melibatkan",
+          "atasan.",
+          "Kurang",
+          "tepat,",
+          "Tidak",
+          "menghormati jalur koordinasi dan berpotensi menimbulkan",
+          "keputusan yang tidak selaras dengan pimpinan. (Skor: 3)"
+        ]
+      }
+    },
+    {
+      "number": 16,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=4, B=3, C=4, D=5, E=1.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "16. Instansi Anda sedang mengalami penumpukan berkas pelayanan akibat",
+          "sistem online yang sempat mengalami gangguan selama dua hari.",
+          "Atasan meminta seluruh pegawai di unit Anda untuk lembur malam ini",
+          "agar antrean berkas selesai. Namun, Anda sudah berjanji kepada anak",
+          "Anda untuk datang ke acara performa sekolahnya malam ini. Sikap",
+          "Anda adalah…",
+          "a. Tetap mengikuti lembur karena itu merupakan tanggung jawab",
+          "sebagai pegawai",
+          "b. Meminta izin kepada atasan untuk tidak lembur karena memiliki",
+          "kepentingan keluarga yang penting",
+          "c. Menghadiri acara anak terlebih dahulu, lalu kembali untuk ikut",
+          "lembur setelahnya",
+          "d. Berkomunikasi dengan atasan untuk mencari solusi terbaik,",
+          "seperti pengaturan waktu atau penggantian jadwal lembur",
+          "e. Meminta rekan kerja untuk menggantikan Anda lembur tanpa",
+          "melapor kepada atasan"
+        ],
+        "explanationLines": [
+          "16. Jawaban : D. Berkomunikasi dengan atasan untuk mencari solusi",
+          "terbaik, seperti pengaturan waktu atau penggantian jadwal lembur",
+          "a. Pembahasan",
+          ":",
+          "Tetap mengikuti lembur karena itu merupakan tanggung jawab",
+          "sebagai",
+          "pegawai",
+          "Baik dari sisi komitmen kerja, tetapi kurang memperhatikan",
+          "keseimbangan kehidupan pribadi. (Skor: 4)",
+          "b. Meminta izin kepada atasan untuk tidak lembur karena memiliki",
+          "kepentingan keluarga yang penting.",
+          "Cukup baik, namun kurang menunjukkan upaya mencari solusi",
+          "bagi kepentingan organisasi. (Skor: 3)",
+          "c. Menghadiri acara anak terlebih dahulu, lalu kembali untuk ikut",
+          "lembur setelahnya.",
+          "Terlihat ideal, tetapi belum tentu realistis tergantung waktu dan",
+          "kondisi. Ini opsi yang mengecoh. (Skor: 4)",
+          "d. Berkomunikasi dengan atasan untuk mencari solusi terbaik,",
+          "seperti pengaturan waktu atau penggantian jadwal lembur.",
+          "Paling tepat. Menunjukkan profesionalisme, komunikasi, serta",
+          "keseimbangan antara tanggung jawab kerja dan pribadi. (Skor: 5)",
+          "e. Meminta rekan kerja untuk menggantikan Anda lembur tanpa",
+          "melapor kepada atasan.",
+          "Tidak tepat. Tidak profesional karena tidak melalui koordinasi",
+          "yang semestinya. (Skor: 1)"
+        ]
+      }
+    },
+    {
+      "number": 19,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=5, B=3, C=4, D=2, E=4.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "19. Anda bekerja sebagai petugas pemadam kebakaran. Saat tim akan",
+          "segera berangkat menangani kebakaran besar, Anda melihat rekan kerja",
+          "Anda kurang fokus sehingga ada kesalahan dalam menyiapkan",
+          "peralatan. Waktu sangat terbatas dan keterlambatan dapat berdampak",
+          "besar. Sikap Anda adalah…",
+          "a. Segera membantu memperbaiki kesalahan rekan agar tim bisa",
+          "berangkat tepat waktu, lalu mengingatkannya secara singkat",
+          "b. Tetap fokus pada tugas masing-masing agar tidak terjadi",
+          "kekacauan, karena setiap anggota sudah memiliki tanggung",
+          "jawab",
+          "c. Mengingatkan rekan dengan tegas agar segera memperbaiki",
+          "kesalahannya sendiri sebelum tim berangkat",
+          "d. Melaporkan",
+          "kondisi",
+          "rekan",
+          "kepada",
+          "atasan",
+          "sambil",
+          "tetap",
+          "melanjutkan persiapan pribadi",
+          "e. Mengambil alih sebagian tugas rekan agar lebih cepat selesai,",
+          "tanpa perlu membahas kesalahannya saat itu"
+        ],
+        "explanationLines": [
+          "19. Jawaban : A. Segera membantu memperbaiki kesalahan rekan agar",
+          "tim bisa berangkat tepat waktu, lalu mengingatkannya secara",
+          "singkat",
+          "Pembahasan :",
+          "a. Segera membantu memperbaiki kesalahan rekan agar tim bisa",
+          "berangkat tepat waktu, lalu mengingatkannya secara singkat.",
+          "Paling tepat, Menunjukkan profesionalisme, kerja sama tim, serta",
+          "tetap menjaga efektivitas dalam situasi darurat. (Skor: 5)",
+          "b. Tetap fokus pada tugas masing-masing agar tidak terjadi",
+          "kekacauan, karena setiap anggota sudah memiliki tanggung",
+          "jawab.",
+          "Kurang tepat, Terlihat disiplin, tetapi kurang menunjukkan",
+          "kepedulian terhadap tim dalam situasi kritis. (Skor: 3)",
+          "c. Mengingatkan rekan dengan tegas agar segera memperbaiki",
+          "kesalahannya sendiri sebelum tim berangkatCukup tepat. Ada",
+          "kepedulian, namun kurang efektif karena tidak membantu",
+          "langsung dalam kondisi mendesak. (Skor: 4)",
+          "d. Melaporkan",
+          "kondisi",
+          "rekan",
+          "kepada",
+          "atasan",
+          "sambil",
+          "tetap",
+          "melanjutkan persiapan pribadi.",
+          "Kurang tepat, Terlihat prosedural, tetapi tidak menyelesaikan",
+          "masalah secara cepat di lapangan. (Skor: 2)",
+          "e. Mengambil alih sebagian tugas rekan agar lebih cepat selesai,",
+          "tanpa perlu membahas kesalahannya saat itu.",
+          "Cukup tepat, Membantu tetapi kurang memberikan pembelajaran",
+          "dan komunikasi yang baik kepada rekan. (Skor: 4)"
+        ]
+      }
+    },
+    {
+      "number": 20,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=5, B=4, C=2, D=4, E=3.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "20. Anda adalah anggota polisi lalu lintas. Saat bertugas, Anda",
+          "menghentikan seorang pelanggar dan ternyata ia adalah kerabat dekat",
+          "Anda. Ia meminta keringanan karena hubungan keluarga, sementara",
+          "situasi di sekitar cukup ramai dan menjadi perhatian masyarakat. Sikap",
+          "Anda adalah…",
+          "a. Tetap",
+          "memproses",
+          "penilangan",
+          "sesuai",
+          "prosedur",
+          "sambil",
+          "menjelaskan secara sopan agar tidak menimbulkan kesan pilih",
+          "kasih",
+          "b. Meminta rekan sesama petugas untuk menangani penilangan",
+          "agar menghindari konflik kepentingan",
+          "c. Memberikan sanksi berupa teguran tertulis sebagai bentuk",
+          "pembinaan, mengingat masih ada hubungan keluarga",
+          "d. Menjelaskan pelanggaran yang dilakukan dan tetap menindak,",
+          "namun berusaha mempercepat proses agar tidak menjadi",
+          "sorotan",
+          "e. Menunda penindakan di tempat dan meminta kerabat datang ke",
+          "kantor untuk menyelesaikan secara administratif"
+        ],
+        "explanationLines": [
+          "20. Jawaban : A. Tetap memproses penilangan sesuai prosedur sambil",
+          "menjelaskan secara sopan agar tidak menimbulkan kesan pilih",
+          "kasih",
+          "Pembahasan :",
+          "a. Tetap",
+          "memproses",
+          "penilangan",
+          "sesuai",
+          "prosedur",
+          "sambil",
+          "menjelaskan secara sopan agar tidak menimbulkan kesan pilih",
+          "kasih.",
+          "Paling tepat, Menunjukkan profesionalisme, integritas, serta",
+          "menjaga kepercayaan publik tanpa terpengaruh hubungan",
+          "pribadi. (Skor: 5)",
+          "b. Meminta rekan sesama petugas untuk menangani penilangan",
+          "agar menghindari konflik kepentingan.",
+          "Cukup tepat, Menghindari konflik kepentingan, namun terkesan",
+          "mengalihkan tanggung jawab yang seharusnya bisa diselesaikan",
+          "secara profesional. (Skor: 4)",
+          "c. Memberikan sanksi berupa teguran tertulis sebagai bentuk",
+          "pembinaan, mengingat masih ada hubungan keluarga.",
+          "Kurang tepat, Terlihat bijak tetapi tidak adil dan berpotensi",
+          "melanggar aturan yang berlaku. (Skor: 2)",
+          "d. Menjelaskan pelanggaran yang dilakukan dan tetap menindak,",
+          "namun berusaha mempercepat proses agar tidak menjadi",
+          "sorotan.",
+          "Cukup tepat, Tetap menegakkan aturan, tetapi motivasi",
+          "menghindari sorotan publik kurang mencerminkan integritas",
+          "penuh. (Skor: 4)",
+          "e. Menunda penindakan di tempat dan meminta kerabat datang ke",
+          "kantor untuk menyelesaikan secara administratif.",
+          "Kurang tepat, Berpotensi menimbulkan kesan tidak transparan",
+          "dan tidak efisien dalam penegakan aturan. (Skor: 3)"
+        ]
+      }
+    },
+    {
+      "number": 21,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=3, B=4, C=4, D=5, E=2.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "21. Anda adalah anggota polisi lalu lintas. Saat melakukan razia, Anda",
+          "melihat seorang pengendara yang melanggar aturan, namun ia terlihat",
+          "sangat terburu-buru karena mengaku sedang menuju rumah sakit untuk",
+          "mengantar keluarganya yang sakit. Di sisi lain, aturan harus tetap",
+          "ditegakkan. Sikap Anda adalah…",
+          "a. Mengizinkan pengendara tersebut melanjutkan perjalanan tanpa",
+          "penindakan karena situasi darurat yang disampaikan",
+          "b. Meminta pengendara menunggu sambil Anda memastikan",
+          "kebenaran alasan tersebut sebelum mengambil tindakan",
+          "c. Memberikan teguran lisan dan mengawal pengendara menuju",
+          "rumah sakit agar lebih cepat sampai",
+          "d. Tetap menilang sesuai prosedur, sambil memastikan kondisi",
+          "yang bersangkutan dan memberikan arahan tercepat menuju",
+          "rumah sakit",
+          "e. Menyarankan pengendara mencari kendaraan lain, sementara",
+          "Anda tetap menjalankan prosedur penilangan"
+        ],
+        "explanationLines": [
+          "21. Jawaban : D. Tetap menilang sesuai prosedur, sambil memastikan",
+          "kondisi yang bersangkutan dan memberikan arahan tercepat",
+          "menuju rumah sakit",
+          "a. Mengizinkan pengendara tersebut melanjutkan perjalanan tanpa",
+          "penindakan karena situasi darurat yang disampaikan.",
+          "Kurang tepat, Terlihat empati tetapi berpotensi melanggar aturan",
+          "dan tidak dapat dipertanggungjawabkan. (Skor: 3)",
+          "b. Meminta pengendara menunggu sambil Anda memastikan",
+          "kebenaran alasan tersebut sebelum mengambil tindakan.",
+          "Cukup tepat, Berhati-hati namun berisiko memperlambat",
+          "penanganan kondisi darurat. (Skor: 4)",
+          "c. Memberikan teguran lisan dan mengawal pengendara menuju",
+          "rumah sakit agar lebih cepat sampai.",
+          "Cukup tepat, Menunjukkan kepedulian tinggi, tetapi tidak",
+          "sepenuhnya menegakkan aturan yang berlaku. (Skor: 4)",
+          "d. Tetap menilang sesuai prosedur, sambil memastikan kondisi",
+          "yang bersangkutan dan memberikan arahan tercepat menuju",
+          "rumah sakit.",
+          "Paling tepat, Menunjukkan profesionalisme dengan tetap",
+          "menegakkan aturan, namun tetap mempertimbangkan sisi",
+          "kemanusiaan secara proporsional. (Skor: 5)",
+          "e. Menyarankan pengendara mencari kendaraan lain, sementara",
+          "Anda tetap menjalankan prosedur penilangan.",
+          "Tidak",
+          "tepat,",
+          "Kurang",
+          "menunjukkan",
+          "empati",
+          "dan",
+          "dapat",
+          "memperburuk kondisi darurat. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 40,
+      "reason": "Opsi E tidak tercetak pada blok soal PDF sumber (hanya opsi A-D); pecahan awal opsi E menyatu ke awal soal 41.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "40. Anda menyadari telah melakukan kesalahan input data pada Laporan",
+          "Capaian Kinerja yang sudah terlanjur dikirimkan ke tingkat kementerian",
+          "pusat. Apabila kesalahan tersebut tidak dikoreksi, instansi Anda dapat",
+          "menerima alokasi anggaran yang keliru. Sikap Anda adalah...",
+          "A. Melakukan perbaikan data secara mandiri dan menirim ulang",
+          "perbaikan tersebut tanpa harus merepotkan atasan.",
+          "B. Menyalahkan sistem aplikasi input data yang Anda anggap sering",
+          "mengalami eror/glitch.",
+          "C. Mengubah data di aplikasi secara diam-diam tanpa memberitahu",
+          "atasan atau pihak pusat.",
+          "D. Segera melaporkan kekeliruan tersebut kepada atasan langsung,",
+          "menyampaikan permohonan maaf, dan berkoordinasi dengan tim",
+          "pusat untuk mengirimkan berkas revisi data yang valid."
+        ],
+        "explanationLines": [
+          "40. Jawaban : D. Segera melaporkan kekeliruan tersebut kepada atasan",
+          "langsung, menyampaikan permohonan maaf, dan berkoordinasi",
+          "dengan tim pusat untuk mengirimkan berkas revisi data yang valid.",
+          "Pembobotan Nilai & Pembahasan:",
+          "D = 5 Point (Akuntabel, Jujur, Tanggung Jawab Risk Management):",
+          "Berani mengakui kesalahan (accountability), berorientasi pada",
+          "penyelesaian dampak (risk mitigation), dan menjaga transparansi.",
+          "A = 4 Point: Mencoba menyelesaikan masalah secara mandiri,",
+          "namun tidak memberitahu atasan akan berpotensi menghasilkan",
+          "konflik leih besar jika perbaikan tidak diterima.",
+          "C = 3 Point: Menutupi prosedur dan bertindak tanpa koordinasi dapat",
+          "menimbulkan ketidakcocokan data di kemudian hari.",
+          "B = 2 Point: Mencarikan alasan/kambing hitam atas kelalaian pribadi.",
+          "E = 1 Point: Tindakan tidak terpuji dengan melempar kesalahan"
+        ]
+      }
+    },
+    {
+      "number": 41,
+      "reason": "Teks sumber soal 41 diawali potongan kalimat yang tampaknya sisa opsi E soal 40 ('Meminta rekan kerja Anda...'), sehingga batas/stem soal rusak.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "41. Meminta rekan kerja Anda untuk mengakui bahwa kekeliruan input t",
+          "Anda adalah seorang analis kebijakan muda yang dijadwalkan menjadi",
+          "pemapar utama dalam rapat pleno strategis bersama Direktur Jenderal",
+          "pada hari Selasa pagi. Di waktu yang sama, instansi Anda mewajibkan",
+          "seluruh pegawai untuk mengikuti ujian sertifikasi keahlian profesional",
+          "yang menjadi syarat mutlak kenaikan pangkat struktural tahun ini.",
+          "Tindakan paling profesional yang harus Anda ambil adalah...",
+          "A. Mengikuti ujian sertifikasi tepat waktu karena kenaikan pangkat",
+          "adalah hak pengembangan karier mandiri yang diatur oleh",
+          "kepegawaian.",
+          "B. Meminta izin kepada penyelenggara ujian sertifikasi untuk mengubah",
+          "jadwal ujian khusus bagi diri Anda demi menjalankan tugas dari",
+          "Dirjen.",
+          "C. Meminta pimpinan rapat pleno menunda jadwal pertemuan selama",
+          "beberapa jam agar Anda dapat menuntaskan ujian sertifikasi terlebih",
+          "dahulu.",
+          "D. Memaparkan materi rapat pleno terlebih dahulu di hadapan Dirjen",
+          "secara cepat, lalu berlari menyusul ke tempat ujian sertifikasi",
+          "meskipun terlambat.",
+          "E. Menyiapkan seluruh bahan paparan secara mendalam, melimpahkan",
+          "presentasi kepada rekan setim yang kompeten, lalu mengikuti ujian",
+          "sertifikasi."
+        ],
+        "explanationLines": [
+          "41. Jawaban :E. Menyiapkan seluruh bahan paparan secara mendalam,",
+          "melimpahkan presentasi kepada rekan setim yang kompeten, lalu",
+          "mengikuti ujian sertifikasi.",
+          "Pembahasan :",
+          "A. (Kurang tepat): Mengabaikan tugas penting di hadapan Dirjen demi",
+          "ujian sertifikasi menunjukkan kurangnya skala prioritas terhadap",
+          "tugas kedinasan yang mendesak. (Poin 3)",
+          "B. (Kurang tepat): Mengubah jadwal ujian sertifikasi nasional demi",
+          "kepentingan pribadi/individu biasanya tidak dimungkinkan dan tidak",
+          "menunjukkan fleksibilitas profesional. (Poin 2)",
+          "C. (Kurang tepat): Meminta pimpinan rapat pleno (Direktur Jenderal)",
+          "menunda jadwal pertemuan demi kepentingan pribadi adalah",
+          "tindakan yang tidak tahu menempatkan diri (egois). (Poin 1)",
+          "D. (Kurang tepat): Terburu-buru dan berisiko merusak kualitas paparan",
+          "di depan Dirjen serta berpotensi terlambat datang ke ujian. (Poin 4)",
+          "E. (Paling Tepat): Sangat solutif dan menunjukkan manajemen kerja",
+          "tim yang baik; tugas utama disiapkan dengan matang, diwakilkan",
+          "secara tepat, dan ujian kenaikan pangkat tetap bisa diikuti. (Poin 5)"
+        ]
+      }
+    },
+    {
+      "number": 47,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=3, C=5, D=1, E=2.",
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "47. Setelah laporan tahunan kinerja instansi didistribusikan secara luas",
+          "kepada publik dan DPR, Anda menyadari adanya kesalahan ketik pada",
+          "data statistik anggaran yang cukup krusial di halaman tengah laporan",
+          "tersebut, meskipun tidak mengubah kesimpulan utama. Tindakan paling",
+          "profesional dan bertanggung jawab yang harus Anda lakukan adalah...",
+          "A. Mendiamkan kesalahan tersebut karena data tersebut tidak",
+          "mengubah substansi kesimpulan laporan secara keseluruhan di",
+          "mata publik.",
+          "B. Menunggu hingga ada pihak luar atau media yang menemukan",
+          "kesalahan tersebut, baru kemudian menerbitkan hak jawab resmi.",
+          "C. Melaporkan kesalahan tersebut kepada atasan, lalu segera",
+          "menyusun ralat resmi dan mempublikasikannya secara transparan",
+          "kepada publik.",
+          "D. Mengganti file digital laporan di website instansi secara diam-diam",
+          "tanpa memberikan catatan pemberitahuan ralat kepada publik.",
+          "E. Menyusun ralat resmi dan mempublikasikannya kepada publik."
+        ],
+        "explanationLines": [
+          "47. Jawaban :C. Melaporkan kesalahan tersebut kepada atasan, lalu",
+          "segera menyusun ralat resmi dan mempublikasikannya secara",
+          "transparan kepada publik.",
+          "Pembahasan :",
+          "A. (Kurang",
+          "tepat):",
+          "Mendiamkan",
+          "kesalahan",
+          "data",
+          "statistik",
+          "menunjukkan sikap tidak transparan dan menurunkan kredibilitas",
+          "instansi jika nanti ditemukan pihak lain. (Poin 2)",
+          "B. (Kurang tepat): Bersikap pasif menunggu ditegur media atau",
+          "pihak luar baru memberikan klarifikasi adalah bentuk manajemen",
+          "krisis yang buruk. (Poin 3)",
+          "C. (Paling Tepat): Menunjukkan sikap transparan, bertanggung",
+          "jawab penuh, proaktif meralat kesalahan, serta menjaga",
+          "kepercayaan publik dan pimpinan. (Poin 5)",
+          "D. (Kurang tepat): Mengganti file website secara diam-diam tanpa",
+          "pengumuman ralat adalah tindakan tidak transparan yang",
+          "mencurigakan. (Poin 1)",
+          "E. (Kurang tepat): Menyalahkan bagian pencetakan menunjukkan",
+          "sikap lempar tanggung jawab (blaming culture) alih-alih mencari",
+          "solusi korektif. (Poin 2)"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-001",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda baru saja menyelesaikan draf laporan tahunan yang harus diserahkan sore ini. Tiba-tiba terjadi gangguan listrik di kantor yang menyebabkan komputer mati dan sebagian file yang belum tersimpan hilang. Waktu pengerjaan ulang tinggal 2 jam. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Meminta perpanjangan waktu pengumpulan kepada atasan karena kejadian tersebut merupakan keadaan darurat di luar kendali Anda",
+        "B": "Menyusun kembali laporan tersebut dari file cadangan awal secepat dan seoptimal mungkin tanpa menyalahkan keadaan",
+        "C": "Mengeluhkan fasilitas kantor yang tidak memadai kepada bagian IT sebelum mulai mengerjakan kembali laporan.",
+        "D": "Meminta bantuan rekan kerja lain untuk membagi tugas menyusun kembali bagian-bagian draf yang hilang agar selesai tepat waktu.",
+        "E": "Mengerjakan seadanya sesuai bagian yang masih tersimpan agar tetap bisa mengumpulkan tepat waktu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Menyusun kembali laporan tersebut dari file cadangan awal secepat dan seoptimal mungkin tanpa menyalahkan keadaan Pembahasan: B (Skor 5): Menyusun kembali laporan tersebut dari file cadangan awal secepat dan seoptimal mungkin tanpa menyalahkan keadaan. (Sangat profesional: fokus pada solusi, tenang, memanfaatkan sumber daya yang ada, dan tidak membuang waktu menyalahkan keadaan). D (Skor 4): Meminta bantuan rekan kerja lain untuk membagi tugas menyusun kembali bagian-bagian draf yang hilang agar selesai tepat waktu. (Bagus karena berorientasi pada target selesai tepat waktu melalui kerja sama, namun B lebih menunjukkan kemandirian dan tanggung jawab pribadi). A (Skor 3): Meminta perpanjangan waktu pengumpulan kepada atasan karena kejadian tersebut merupakan keadaan darurat di luar kendali Anda.(Masih wajar karena mengomunikasikan kendala, namun menunjukkan ketidaksiapan menghadapi situasi darurat sebelum berusaha penuh). E (Skor 2): Mengerjakan seadanya sesuai bagian yang masih tersimpan agar tetap bisa mengumpulkan tepat waktu.(Mengorbankan kualitas demi ketepatan waktu). C (Skor 1): Mengeluhkan fasilitas kantor yang tidak memadai kepada bagian IT sebelum mulai mengerjakan kembali laporan.(Sikap mengeluh dan membuang-buang waktu yang sangat krusial).",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-002",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda ditunjuk sebagai ketua tim dalam sebuah proyek dinas. Salah satu anggota tim Anda menunjukkan penurunan kinerja secara signifikan karena sedang menghadapi masalah pribadi yang cukup berat, sehingga mengancam deadline tim. Tindakan Anda adalah…",
+      "pilihan": {
+        "A": "Mengajaknya berdiskusi secara pribadi, memberikan empati, dan mencari solusi bersama agar tanggung jawab pekerjaannya tetap dapat diselesaikan.",
+        "B": "Memindahkan porsi pekerjaannya kepada anggota tim lain agar target proyek tidak terganggu.",
+        "C": "Melaporkan kondisi anggota tersebut kepada atasan agar posisinya digantikan oleh pegawai lain yang lebih siap.",
+        "D": "Memberikan teguran tegas bahwa masalah pribadi tidak boleh dicampuradukkan dengan urusan pekerjaan di kantor.",
+        "E": "Mengambil alih seluruh pekerjaannya secara mandiri demi menjaga kualitas dan kepastian deadline proyek."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Mengajaknya berdiskusi secara pribadi, memberikan empati, dan mencari solusi bersama agar tanggung jawab pekerjaannya tetap dapat diselesaikan. Pembahasan: A (Skor 5): Mengajaknya berdiskusi secara pribadi, memberikan empati, dan mencari solusi bersama agar tanggung jawab pekerjaannya tetap dapat diselesaikan. (Menunjukkan kepemimpinan yang berempati sekaligus profesionalism, yaitu membantu mencari solusi tanpa menghilangkan tanggung jawab anggota). B (Skor 4): Memindahkan porsi pekerjaannya kepada anggota tim lain agar target proyek tidak terganggu. (Solutif untuk menjaga deadline, namun kurang menyentuh akar masalah anggota dan bisa berisiko membebani anggota lain). E (Skor 3): Mengambil alih seluruh pekerjaannya secara mandiri demi menjaga kualitas dan kepastian deadline proyek. (Bertanggung jawab atas target tim, namun kepemimpinannya kurang baik karena memanjakan anggota dan berpotensi memicu burnout). D (Skor 2): Memberikan teguran tegas bahwa masalah pribadi tidak boleh dicampuradukkan dengan urusan pekerjaan di kantor. (Tegas, namun tidak memiliki empati dan tidak memberikan bantuan solusi). C (Skor 1): Melaporkan kondisi anggota tersebut kepada atasan agar posisinya digantikan oleh pegawai lain yang lebih siap. (Menyerah terlalu cepat sebagai ketua tim tanpa berusaha membina bawahannya terlebih dahulu).",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-003",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda diminta oleh atasan untuk menyelesaikan tugas analisis data yang menggunakan aplikasi perangkat lunak baru yang belum pernah Anda operasikan sebelumnya. Deadline pengerjaan tugas tersebut sangat ketat. Sikap Anda adalah",
+      "pilihan": {
+        "A": "Menolak tugas tersebut secara halus dan menyarankan atasan untuk menyerahkannya kepada rekan kerja yang lebih mahir.",
+        "B": "Menerima tugas tersebut dan meminta waktu tambahan yang lebih longgar untuk proses belajar aplikasi terlebih dahulu.",
+        "C": "Meminta rekan kerja yang paham aplikasi untuk mengerjakan tugas tersebut, sementara Anda fokus pada pembuatan laporannya.",
+        "D": "Mengerjakan tugas tersebut menggunakan metode manual yang sudah biasa Anda kuasai agar hasilnya pasti akurat.",
+        "E": "Menerima tugas tersebut, lalu mempelajari cara penggunaan aplikasi secara mandiri maupun bertanya kepada rekan kerja sambil langsung mempraktikkannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Menerima tugas tersebut, lalu mempelajari cara penggunaan aplikasi secara mandiri maupun bertanya kepada rekan kerja sambil langsung mempraktikkannya. Pembahasan: E (Skor 5): Menerima tugas tersebut, lalu mempelajari cara penggunaan aplikasi secara mandiri maupun bertanya kepada rekan kerja sambil langsung mempraktikkannya. (Menunjukkan integritas, kemauan belajar (growth mindset), cepat beradaptasi, dan siap menghadapi tantangan baru). B (Skor 3): Menerima tugas tersebut dan meminta waktu tambahan yang lebih longgar untuk proses belajar aplikasi terlebih dahulu. (Bertanggung jawab mau menerima, namun kurang responsif terhadap deadline ketat yang diberikan). D (Skor 4): Mengerjakan tugas tersebut menggunakan metode manual yang sudah biasa Anda kuasai agar hasilnya pasti akurat. (Memastikan pekerjaan selesai dan akurat, namun menolak inovasi dan efisiensi teknologi baru). C (Skor 2): Meminta rekan kerja yang paham aplikasi untuk mengerjakan tugas tersebut, sementara Anda fokus pada pembuatan laporannya. (Menghindari tanggung jawab utama dan melemparkan beban pekerjaan inti ke orang lain). A (Skor 1): Menolak tugas tersebut secara halus dan menyarankan atasan untuk menyerahkannya kepada rekan kerja yang lebih mahir. (Sikap pesimis, menolak tugas dari pimpinan, dan tidak mau berkembang)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-004",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Saat Anda sedang fokus menyelesaikan pekerjaan yang mendesak, seorang rekan kerja datang ke meja Anda untuk berkonsultasi mengenai kendala pekerjaan yang dihadapinya dan butuh masukan segera. Tindakan Anda adalah",
+      "pilihan": {
+        "A": "Meminta rekan kerja tersebut untuk datang kembali nanti setelah Anda selesai mengerjakan tugas utama Anda.",
+        "B": "Menghentikan pekerjaan Anda sepenuhnya dan fokus membantu menyelesaikan masalah rekan kerja tersebut hingga tuntas.",
+        "C": "Mendengarkan poin kendalanya secara singkat, memberikan petunjuk dasar/arahannya, lalu kembali melanjutkan pekerjaan Anda.",
+        "D": "Mengarahkan rekan kerja tersebut untuk berkonsultasi dengan rekan lain yang sedang tidak memiliki beban pengerjaan mendesak.",
+        "E": "Meminta izin kepada atasan untuk membantu rekan kerja tersebut terlebih dahulu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Mendengarkan poin kendalanya secara singkat, memberikan petunjuk dasar/arahannya, lalu kembali melanjutkan pekerjaan Anda. Pembahasan: C (Skor 5): Mendengarkan poin kendalanya secara singkat, memberikan petunjuk dasar/arahannya, lalu kembali melanjutkan pekerjaan Anda. (Solusi paling seimbang: tetap membantu rekan kerja secara efisien tanpa mengabaikan tugas mendesak milik pribadi). A (Skor 4): Meminta rekan kerja tersebut untuk datang kembali nanti setelah Anda selesai mengerjakan tugas utama Anda. (Prioritas pada tugas sendiri sangat baik, namun sedikit melupakan bahwa rekan tersebut butuh masukan mendesak). D (Skor 3): Mengarahkan rekan kerja tersebut untuk berkonsultasi dengan rekan lain yang sedang tidak memiliki beban pengerjaan mendesak. (Inisiatif yang cukup baik untuk membantu mengarahkan, meskipun Anda tidak memberikan bantuan masukan secara langsung). E (Skor 2): Meminta izin kepada atasan untuk membantu rekan kerja tersebut terlebih dahulu. (Terlalu berbelit-belit untuk hal konsultasi singkat dan bisa mengganggu kinerja mendesak Anda). B (Skor 1): Menghentikan pekerjaan Anda sepenuhnya dan fokus membantu menyelesaikan masalah rekan kerja tersebut hingga tuntas. (Sangat berisiko membuat pekerjaan mendesak Anda sendiri terbengkalai).",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-005",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda merupakan anggota tim yang bertugas menyusun standar pelayanan baru di instansi Anda. Rekan tim Anda mengajukan usulan metode baru yang menurut Anda kurang efektif dan berisiko menambah birokrasi. Sikap Anda dalam rapat adalah…",
+      "pilihan": {
+        "A": "Menolak usulan tersebut secara langsung dan menyampaikan usulan milik Anda yang jauh lebih efektif.",
+        "B": "Menghargai usulan tersebut, lalu menyampaikan tanggapan kritis beserta alasan dan data pendukung secara santun saat sesi diskusi.",
+        "C": "Mengikuti keputusan mayoritas anggota rapat agar suasana kerja tim tetap harmonis dan tidak terjadi perselisihan.",
+        "D": "Menyampaikan ketidaksetujuan Anda secara pribadi kepada pimpinan rapat setelah sesi diskusi selesai.",
+        "E": "Membiarkan usulan tersebut berjalan terlebih dahulu untuk membuktikan kepada tim apakah metode tersebut berhasil atau tidak."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Menghargai usulan tersebut, lalu menyampaikan tanggapan kritis beserta alasan dan data pendukung secara santun saat sesi diskusi. Pembahasan: B (Skor 5): Menghargai usulan tersebut, lalu menyampaikan tanggapan kritis beserta alasan dan data pendukung secara santun saat sesi diskusi. (Sangat profesional: menghargai orang lain, berani menyampaikan argumentasi berbasis data, etis, dan komunikatif dalam forum). A (Skor 4): Menolak usulan tersebut secara langsung dan menyampaikan usulan milik Anda yang jauh lebih efektif. (Tegas dan berorientasi pada keefektifan, namun penyampaian secara langsung tanpa argumen santun/data bisa terkesan konfrontatif). D (Skor 3): Menyampaikan ketidaksetujuan Anda secara pribadi kepada pimpinan rapat setelah sesi diskusi selesai. (Sopan, namun kurang profesional karena tidak memanfaatkan forum diskusi resmi yang terbuka) E (Skor 2): Membiarkan usulan tersebut berjalan terlebih dahulu untuk membuktikan kepada tim apakah metode tersebut berhasil atau tidak. (Pasif dan membiarkan risiko kerugian/birokrasi terjadi padahal sudah tahu kekurangannya). C (Skor 1): Mengikuti keputusan mayoritas anggota rapat agar suasana kerja tim tetap harmonis dan tidak terjadi perselisihan. (Sikap \"asal bapak senang\"/ikut-ikutan yang mengorbankan kualitas pelayanan publik).",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-006",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Saat waktu jam kerja kantor telah usai dan Anda bersiap untuk pulang karena ada urusan keluarga, atasan mendadak memberikan tugas revisi berkas yang harus segera dikirimkan malam ini juga. Tindakan yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Menolak tugas revisi tersebut dengan sopan dan berjanji akan mengedepankannya besok pagi-pagi sekali.",
+        "B": "Menyelesaikan revisi berkas tersebut terlebih dahulu hingga tuntas baru kemudian mengurus kepentingan pribadi Anda",
+        "C": "Meminta izin kepada atasan untuk membawa pulang berkas tersebut dan mengerjakannya dari rumah agar urusan keluarga tetap berjalan.",
+        "D": "Meminta bantuan rekan kerja yang masih ada di kantor untuk mengerjakan revisi tersebut atas nama Anda.",
+        "E": "Mengkomunikasikan situasi Anda secara terbuka kepada atasan dan meminta petunjuk apakah tugas bisa dilimpahkan atau dikerjakan secara fleksibel."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Mengkomunikasikan situasi Anda secara terbuka kepada atasan dan meminta petunjuk apakah tugas bisa dilimpahkan atau dikerjakan secara fleksibel. Pembahasan: E (Skor 5): Mengkomunikasikan situasi Anda secara terbuka kepada atasan dan meminta petunjuk apakah tugas bisa dilimpahkan atau dikerjakan secara fleksibel. (Sangat bijak: melakukan komunikasi dua arah secara transparan untuk menemukan jalan keluar terbaik antara urusan dinas dan pribadi). C (Skor 4): Meminta izin kepada atasan untuk membawa pulang berkas tersebut dan mengerjakannya dari rumah agar urusan keluarga tetap berjalan. (Bagus karena berusaha menyelesaikan kedua kewajiban, namun E lebih fleksibel jika berkas tersebut tidak memungkinkan dikerjakan mandiri/di rumah). B (Skor 3): Menyelesaikan revisi berkas tersebut terlebih dahulu hingga tuntas baru kemudian mengurus kepentingan pribadi Anda. (Menunjukkan dedikasi kerja tinggi, namun mengorbankan urusan keluarga yang mungkin sama mendesaknya). D (Skor 2): Meminta bantuan rekan kerja yang masih ada di kantor untuk mengerjakan revisi tersebut atas nama Anda. (Melempar tanggung jawab pribadi kepada orang lain secara sepihak). A (Skor 1): Menolak tugas revisi tersebut dengan sopan dan berjanji akan mengedepankannya besok pagi-pagi sekali. (Arogan/menolak perintah mendesak pimpinan padahal harus dikirimkan malam itu juga).",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-007",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Instansi tempat Anda bekerja menetapkan target capaian baru yang jauh lebih tinggi dari tahun sebelumnya. Banyak rekan kerja merasa pesimis dan mengeluhkan target tersebut. Sikap Anda menghadapi perubahan target ini adalah…",
+      "pilihan": {
+        "A": "Ikut menyampaikan kekhawatiran bersama rekan-rekan agar pimpinan mempertimbangkan kembali penetapan target.",
+        "B": "Memahami dan menerima target tersebut sebagai tantangan profesional, lalu menyusun strategi kerja yang lebih efisien untuk mencapainya.",
+        "C": "Bekerja sesuai dengan ritme biasa dan melihat sejauh mana target tersebut dapat terealisasi di akhir periode.",
+        "D": "Meminta arahan khusus dari atasan mengenai toleransi penyesuaian jika target tersebut nantinya tidak tercapai.",
+        "E": "Menyarankan kepada pimpinan untuk menurunkan target secara bertahap agar tidak memicu stres pada pegawai."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Memahami dan menerima target tersebut sebagai tantangan profesional, lalu menyusun strategi kerja yang lebih efisien untuk mencapainya. Pembahasan: B (Skor 5): Memahami dan menerima target tersebut sebagai tantangan profesional, lalu menyusun strategi kerja yang lebih efisien untuk mencapainya. (Sikap ASN ideal: berpikir positif, siap beradaptasi dengan tuntutan kinerja tinggi, dan langsung menyusun rencana aksi). C (Skor 4): Bekerja sesuai dengan ritme biasa dan melihat sejauh mana target tersebut dapat terealisasi di akhir periode. (Cukup tenang, namun kurang ada dorongan inovasi atau perbaikan strategi pengerjaan). D (Skor 3): Meminta arahan khusus dari atasan mengenai toleransi penyesuaian jika target tersebut nantinya tidak tercapai. (Antisipatif, tetapi berkesan sudah bersiap-siap untuk gagal sebelum berusaha). E (Skor 2): Menyarankan kepada pimpinan untuk menurunkan target secara bertahap agar tidak memicu stres pada pegawai. (Menunjukkan ketidaksiapan menghadapi beban dan perubahan sistem). A (Skor 1): Ikut menyampaikan kekhawatiran bersama rekan-rekan agar pimpinan mempertimbangkan kembali penetapan target. (Terprovokasi lingkungan pesimis dan ikut menyebarkan aura negatif di tempat kerja).",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-008",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda menemukan adanya kekeliruan dalam data laporan yang telah disusun oleh atasan Anda sebelum laporan tersebut dipresentasikan dalam rapat eksternal instansi. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menyampaikan temuan kekeliruan data tersebut secara sopan dan pribadi kepada atasan sebelum rapat berlangsung beserta data pembandingnya.",
+        "B": "Membiarkan hal tersebut karena laporan tersebut merupakan wewenang dan tanggung jawab penuh dari atasan.",
+        "C": "Mengoreksi kekeliruan data tersebut secara langsung pada slide presentasi tanpa perlu memberitahu atasan agar tidak membuat beliau cemas.",
+        "D": "Menyampaikan koreksi tersebut saat rapat berlangsung agar data yang disajikan kepada pihak eksternal tetap akurat.",
+        "E": "Memberitahukan kekeliruan tersebut kepada rekan kerja lain untuk meminta pendapat bagaimana cara menyampaikannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Menyampaikan temuan kekeliruan data tersebut secara sopan dan pribadi kepada atasan sebelum rapat berlangsung beserta data pembandingnya. Pembahasan: A (Skor 5): Menyampaikan temuan kekeliruan data tersebut secara sopan dan pribadi kepada atasan sebelum rapat berlangsung beserta data pembandingnya. (Sangat tepat: menjaga nama baik instansi dan atasan, mengoreksi kekeliruan secara etis/pribadi, serta menyiapkan solusi berupa data valid). C (Skor 4): Mengoreksi kekeliruan data tersebut secara langsung pada slide presentasi tanpa perlu memberitahu atasan agar tidak membuat beliau cemas. (Solutif dan cepat, namun kurang santun karena mengubah dokumen atasan tanpa izin/konfirmasi). E (Skor 3): Memberitahukan kekeliruan tersebut kepada rekan kerja lain untuk meminta pendapat bagaimana cara menyampaikannya. (Berhati-hati, tetapi membuang waktu dan berisiko memperluas kabar kekeliruan pimpinan). D (Skor 2): Menyampaikan koreksi tersebut saat rapat berlangsung agar data yang disajikan kepada pihak eksternal tetap akurat. (Memperbaiki data, tetapi dapat mempermalukan atasan di depan pihak luar). B (Skor 1): Membiarkan hal tersebut karena laporan tersebut merupakan wewenang dan tanggung jawab penuh dari atasan. (Apatis, tidak peduli pada dampak buruk kekeliruan data bagi nama baik instansi).",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-009",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda sedang menjalankan tugas dinas luar kota yang sangat padat. Di saat bersamaan, Anda mendapatkan kabar bahwa ada evaluasi kinerja rutin pegawai yang mewajibkan pengisian dokumen online mandiri malam ini. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Mengisi dokumen online seadanya agar tidak melewati tenggat waktu sistem.",
+        "B": "Meminta izin kepada bagian kepegawaian untuk memberikan perpanjangan waktu khusus karena Anda sedang dinas luar.",
+        "C": "Meminta bantuan rekan kerja di kantor asal untuk mengisikan dokumen online tersebut menggunakan data Anda.",
+        "D": "Mengabaikan pengisian dokumen sementara waktu dan baru mengisinya setelah Anda kembali dari tugas dinas.",
+        "E": "Mengatur waktu di sela jam istirahat malam untuk mengisi dokumen online secara cermat dan bertanggung jawab"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Mengatur waktu di sela jam istirahat malam untuk mengisi dokumen online secara cermat dan bertanggung jawab. Pembahasan: E (Skor 5): Mengatur waktu di sela jam istirahat malam untuk mengisi dokumen online secara cermat dan bertanggung jawab. (Menunjukkan manajemen waktu yang baik, akuntabel, dan disiplin menyelesaikan kewajiban administrasi). B (Skor 4): Meminta izin kepada bagian kepegawaian untuk memberikan perpanjangan waktu khusus karena Anda sedang dinas luar. (Cukup bertanggung jawab dengan meminta izin prosedural, tetapi berada di bawah B yang mampu mengelola waktu mandiri). A (Skor 3): Mengisi dokumen online seadanya agar tidak melewati tenggat waktu sistem. (Patuh pada tenggat waktu, namun mengabaikan mutu/kualitas pengisian). C (Skor 2): Meminta bantuan rekan kerja di kantor asal untuk mengisikan dokumen online tersebut menggunakan data Anda. (Melanggar kewajiban pengisian mandiri dan berisiko penyalahgunaan akses/data). D (Skor 1): Mengabaikan pengisian dokumen sementara waktu dan baru mengisinya setelah Anda kembali dari tugas dinas. (Lalai dan meremehkan prosedur serta tenggat waktu administrasi).",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-010",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Dalam sebuah proyek kerja kelompok, ide yang Anda ajukan setelah melalui riset mendalam ditolak oleh tim, dan tim lebih memilih ide rekan lain yang menurut analisis Anda memiliki beberapa kelemahan teknis. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menerima keputusan tim dengan lapang dada dan tetap berkontribusi maksimal menjalankan ide yang telah disepakati bersama.",
+        "B": "Tetap bertahan pada ide Anda dan terus meyakinkan anggota tim sampai mereka menerima alasan Anda.",
+        "C": "Menjalankan keputusan tim sekadarnya karena merasa ide Anda sebenarnya jauh lebih baik.",
+        "D": "Menerima keputusan tersebut namun tidak bersedia terlibat aktif dalam tahap eksekusi teknisnya.",
+        "E": "Melaporkan perbedaan pendapat ini kepada atasan untuk meminta keputusan terbaik secara objektif."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Menerima keputusan tim dengan lapang dada dan tetap berkontribusi maksimal menjalankan ide yang telah disepakati bersama. Pembahasan: A (Skor 5): Menerima keputusan tim dengan lapang dada dan tetap berkontribusi maksimal menjalankan ide yang telah disepakati bersama. (Sangat profesional: menjunjung tinggi keputusan bersama (legowo), tidak egois, serta berkomitmen pada kesuksesan tim). B (Skor 4): Tetap bertahan pada ide Anda dan terus meyakinkan anggota tim sampai mereka menerima alasan Anda. (Gigih dan yakin pada risetnya, namun kurang menghargai dinamika/konsensus tim jika disampaikan secara berlebihan). E (Skor 3): Melaporkan perbedaan pendapat ini kepada atasan untuk meminta keputusan terbaik secara objektif. (Mencari kepastian, tetapi memperpanjang jalur penyelesaian masalah internal tim). C (Skor 2): Menjalankan keputusan tim sekadarnya karena merasa ide Anda sebenarnya jauh lebih baik. (Bekerja setengah hati dan memelihara ego pribadi). D (Skor 1): Menerima keputusan tersebut namun tidak bersedia terlibat aktif dalam tahap eksekusi teknisnya. (Mogok/mogok berkontribusi, sangat tidak menunjukkan sikap kerja sama dan kepemimpinan).",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-012",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda bertugas sebagai petugas gate. Saat proses boarding hampir selesai, atasan Anda tiba-tiba meminta Anda segera mengirimkan data penumpang VIP yang harus dilaporkan dalam beberapa menit. Di sisi lain, masih ada penumpang yang belum naik pesawat dan terus berdatangan. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Segera mengirim data VIP agar memenuhi instruksi atasan, lalu kembali ke boarding.",
+        "B": "Menyelesaikan boarding terlebih dahulu karena menyangkut jadwal penerbangan, sambil menunda laporan.",
+        "C": "Berkoordinasi dengan rekan kerja untuk melanjutkan boarding, sementara Anda fokus mengirim data VIP tepat waktu.",
+        "D": "Mencoba mengerjakan laporan sambil tetap mengawasi boarding secara bersamaan.",
+        "E": "Meminta atasan menunggu sampai boarding selesai."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Berkoordinasi dengan rekan kerja untuk melanjutkan boarding, sementara Anda fokus mengirim data VIP tepat waktu Pembahasan : a. Segera mengirim data VIP agar memenuhi instruksi atasan, lalu kembali ke boarding. Kurang tepat. Memenuhi instruksi, tetapi berisiko mengganggu proses boarding yang masih berlangsung. (Skor: 2) b. Menyelesaikan boarding terlebih dahulu karena menyangkut jadwal penerbangan, sambil menunda laporan. Cukup. Memprioritaskan operasional, namun mengabaikan instruksi atasan yang bersifat mendesak. (Skor: 3) c. Berkoordinasi dengan rekan kerja untuk melanjutkan boarding, sementara Anda fokus mengirim data VIP tepat waktu. Paling tepat. Menunjukkan kerja sama, manajemen waktu, dan mampu menyelesaikan dua tugas penting tanpa mengorbankan salah satunya. (Skor: 5) d. Mencoba mengerjakan laporan sambil tetap mengawasi boarding secara bersamaan. Cukup baik tetapi berisiko. Terlihat multitasking, namun berpotensi menurunkan fokus dan menyebabkan kesalahan. (Skor: 4) e. Meminta atasan menunggu sampai boarding selesai Tidak tepat. Kurang profesional karena menunda instruksi penting dari atasan tanpa solusi alternatif. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-017",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Sebagai pramugari/pramugara, Anda sedang melayani penumpang yang membutuhkan bantuan khusus. Pada saat yang sama, pilot menginstruksikan agar kabin segera dipastikan siap untuk lepas landas. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menyampaikan kepada penumpang bahwa Anda akan kembali, lalu segera memastikan kesiapan kabin sesuai instruksi pilot.",
+        "B": "Tetap fokus menyelesaikan pelayanan penumpang secara optimal agar tidak menimbulkan keluhan, kemudian bergegas menyiapkan kabin.",
+        "C": "Mengalihkan pelayanan penumpang kepada kru lain yang tersedia sambil memastikan instruksi pilot tetap dijalankan tepat waktu.",
+        "D": "Menyelesaikan bagian terpenting dari kebutuhan penumpang terlebih dahulu, kemudian segera menjalankan instruksi pilot.",
+        "E": "Berkoordinasi singkat dengan kru lain untuk membagi tugas secara cepat agar pelayanan penumpang tetap berjalan dan kesiapan kabin terpenuhi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Berkoordinasi singkat dengan kru lain untuk membagi tugas secara cepat agar pelayanan penumpang tetap berjalan dan kesiapan kabin terpenuhi Pembahasan : a. Menyampaikan kepada penumpang bahwa Anda akan kembali, lalu segera memastikan kesiapan kabin sesuai instruksi pilot. Cukup. Mengutamakan keselamatan, namun pelayanan kepada penumpang menjadi terhenti tanpa solusi lanjutan. (Skor: 3) b. Tetap fokus menyelesaikan pelayanan penumpang secara optimal agar tidak menimbulkan keluhan, kemudian bergegas menyiapkan kabin. Kurang tepat. Mengabaikan instruksi pilot yang bersifat prioritas keselamatan. (Skor: 2) c. Mengalihkan pelayanan penumpang kepada kru lain yang tersedia sambil memastikan instruksi pilot tetap dijalankan tepat waktu. Cukup baik. Ada kerja sama dan prioritas keselamatan, namun kurang adanya koordinasi yang jelas dalam pembagian tugas. (Skor: 4) d. Menyelesaikan bagian terpenting dari kebutuhan penumpang terlebih dahulu, kemudian segera menjalankan instruksi pilot. Tidak tepat. Tetap menunda instruksi penting yang berkaitan dengan keselamatan penerbangan. (Skor: 1) e. Berkoordinasi singkat dengan kru lain untuk membagi tugas secara cepat agar pelayanan penumpang tetap berjalan dan kesiapan kabin terpenuhi. Paling tepat. Menunjukkan kerja sama, manajemen prioritas, dan memastikan keselamatan serta pelayanan tetap berjalan optimal. (Skor: 5)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-018",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda ditugaskan mengantar berkas gaji PNS ke BKAD dengan batas waktu tertentu. Dalam perjalanan, teman dekat Anda meminta bantuan karena ada keperluan mendesak dan tidak ada orang lain yang bisa menolongnya. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Mengantar teman terlebih dahulu karena kondisinya mendesak, kemudian segera melanjutkan tugas ke BKAD agar tetap selesai",
+        "B": "Tetap mengantar berkas ke BKAD tepat waktu, sambil membantu mencarikan solusi lain untuk teman melalui telepon",
+        "C": "Menghubungi atasan untuk meminta arahan apakah boleh membantu teman terlebih dahulu atau tetap melanjutkan tugas",
+        "D": "Mengajak teman ikut bersama ke BKAD agar kedua kepentingan bisa diselesaikan sekaligus",
+        "E": "Menunda pengantaran berkas sebentar untuk memastikan kondisi teman aman, lalu melanjutkan tugas dengan cepat"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Tetap mengantar berkas ke BKAD tepat waktu, sambil membantu mencarikan solusi lain untuk teman melalui telepon Pembahasan : a. Mengantar teman terlebih dahulu karena kondisinya mendesak, kemudian segera melanjutkan tugas ke BKAD agar tetap selesai. Tidak tepat, Mengutamakan kepentingan pribadi dapat mengganggu tanggung jawab utama dan berisiko melewati batas waktu yang telah ditentukan. (Skor: 1) b. Tetap mengantar berkas ke BKAD tepat waktu, sambil membantu mencarikan solusi lain untuk teman melalui telepon. Paling tepat, Menunjukkan profesionalisme dengan mengutamakan tugas, sekaligus tetap peduli dengan membantu secara proporsional. (Skor: 5) c. Menghubungi atasan untuk meminta arahan apakah boleh membantu teman terlebih dahulu atau tetap melanjutkan tugas. Cukup tepat, Menunjukkan sikap koordinatif, namun kurang efektif karena situasi mendesak dan keputusan dapat diambil sendiri sesuai prioritas tugas. (Skor: 4) d. Mengajak teman ikut bersama ke BKAD agar kedua kepentingan bisa diselesaikan sekaligus. Kurang tepat, Berpotensi mengganggu fokus pekerjaan dan tidak menjamin permasalahan teman terselesaikan dengan baik. (Skor: 3) e. Menunda pengantaran berkas sebentar untuk memastikan kondisi teman aman, lalu melanjutkan tugas dengan cepat. Kurang tepat, Meskipun menunjukkan kepedulian, tetap berisiko menghambat tugas utama yang memiliki batas waktu. (Skor: 2)",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-022",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah seorang guru. Saat ujian berlangsung, Anda melihat salah satu siswa yang berprestasi melakukan kecurangan. Siswa tersebut dikenal memiliki sikap baik dan selalu mendapat nilai tinggi. Di sisi lain, jika ditindak tegas, hal ini dapat memengaruhi reputasinya. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Memberikan peringatan secara diam-diam agar siswa menghentikan kecurangan tanpa menjatuhkan sanksi.",
+        "B": "Membiarkan karena siswa tersebut biasanya jujur dan kemungkinan hanya tertekan,",
+        "C": "Menegur langsung di depan kelas agar menjadi pelajaran bagi siswa lain",
+        "D": "Tetap menindak sesuai aturan ujian dan memberikan penjelasan kepada siswa secara bijak setelah ujian selesai.",
+        "E": "Melaporkan kepada pihak sekolah tanpa menindak langsung saat ujian berlangsung,"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Tetap menindak sesuai aturan ujian dan memberikan penjelasan kepada siswa secara bijak setelah ujian selesai a. Pembahasan : Memberikan peringatan secara diam-diam agar siswa menghentikan kecurangan tanpa menjatuhkan sanksi. Kurang tepat, Terlihat bijak tetapi tidak menegakkan aturan secara konsisten. (Skor: 3) b. Membiarkan karena siswa tersebut biasanya jujur dan kemungkinan hanya tertekan. Tidak tepat, Mengabaikan pelanggaran dan tidak adil bagi siswa lain. (Skor: 1) c. Menegur langsung di depan kelas agar menjadi pelajaran bagi siswa lain Kurang tepat, Menegakkan aturan, tetapi berpotensi mempermalukan siswa dan tidak mendidik secara baik. (Skor: 2) d. Tetap menindak sesuai aturan ujian dan memberikan penjelasan kepada siswa secara bijak setelah ujian selesai. Paling tepat, Menunjukkan profesionalisme, keadilan, dan tetap menjaga pembinaan terhadap siswa secara proporsional. (Skor: 5) e. Melaporkan kepada pihak sekolah tanpa menindak langsung saat ujian berlangsung. Cukup tepat, Ada upaya penegakan aturan, tetapi kurang responsif terhadap pelanggaran yang sedang terjadi. (Skor: 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-023",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Sebagai petugas check-in, sistem tiba-tiba mengalami gangguan sehingga antrean mengular. Pada saat yang sama, Anda diminta supervisor untuk segera membantu menangani komplain penumpang prioritas di counter lain. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Tetap di counter untuk menyelesaikan antrean karena jumlahnya lebih banyak.",
+        "B": "Langsung menuju penumpang prioritas karena diminta supervisor.",
+        "C": "Membagi fokus antara antrean dan komplain agar keduanya tetap tertangani.",
+        "D": "Meminta penumpang dalam antrean menunggu lebih lama tanpa penjelasan.",
+        "E": "Menginformasikan kondisi antrean kepada supervisor dan meminta arahan sambil mengupayakan bantuan rekan kerja."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Menginformasikan kondisi antrean kepada supervisor dan meminta arahan sambil mengupayakan bantuan rekan kerja Pembahasan : a. Tetap di counter untuk menyelesaikan antrean karena jumlahnya lebih banyak. Cukup. Memperhatikan jumlah penumpang, namun mengabaikan instruksi langsung dari supervisor. (Skor: 3). b. Langsung menuju penumpang prioritas karena diminta supervisor. Kurang tepat. Mengikuti instruksi, tetapi berisiko memperparah antrean tanpa ada koordinasi. (Skor: 2) c. Membagi fokus antara antrean dan komplain agar keduanya tetap tertangani. Cukup baik tetapi berisiko. Terlihat multitasking, namun berpotensi menurunkan kualitas pelayanan pada keduanya. (Skor: 4) d. Meminta penumpang dalam antrean menunggu lebih lama tanpa penjelasan. Tidak tepat. Tidak komunikatif dan dapat menimbulkan ketidakpuasan penumpang. (Skor: 1). e. Menginformasikan kondisi antrean kepada supervisor dan meminta arahan sambil mengupayakan bantuan rekan kerja. Paling tepat. Menunjukkan komunikasi, koordinasi, dan solusi yang seimbang antara dua kepentingan. (Skor: 5",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-024",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah seorang mahasiswa yang sedang mengerjakan tugas kelompok yang harus dikumpulkan besok. Namun, salah satu anggota kelompok belum menyelesaikan bagiannya, sementara anggota lain mulai merasa kesal. Di sisi lain, Anda juga memiliki tugas individu yang belum selesai. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Menyelesaikan bagian anggota tersebut agar tugas kelompok tetap terkumpul tepat waktu.",
+        "B": "Menegur anggota tersebut dengan keras agar segera menyelesaikan tugasnya.",
+        "C": "Fokus pada tugas individu Anda dan membiarkan kelompok menyelesaikan masalahnya sendiri.",
+        "D": "Menghubungi anggota tersebut untuk mengetahui kendala, lalu mengatur pembagian tugas ulang bersama anggota lain.",
+        "E": "Melaporkan anggota tersebut kepada dosen agar diberikan sanksi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Menghubungi anggota tersebut untuk mengetahui kendala, lalu mengatur pembagian tugas ulang bersama anggota lain Pembahasan : a. Menyelesaikan bagian anggota tersebut agar tugas kelompok tetap terkumpul tepat waktu. Cukup baik tetapi mengecoh. Tugas selesai tepat waktu, namun tidak mendidik tanggung jawab anggota lain dan berpotensi membebani diri sendiri. (Skor: 4) b. Menegur anggota tersebut dengan keras agar segera menyelesaikan tugasnya. Kurang tepat. Ada upaya menyelesaikan masalah, tetapi cara yang digunakan tidak efektif dan dapat menimbulkan konflik. (Skor: 2) c. Fokus pada tugas individu Anda dan membiarkan kelompok menyelesaikan masalahnya sendiri. Tidak tepat. Mengabaikan tanggung jawab sebagai bagian dari tim. (Skor: 1) d. Menghubungi anggota tersebut untuk mengetahui kendala, lalu mengatur pembagian tugas ulang bersama anggota lain. Paling tepat. Menunjukkan komunikasi, empati, dan kerja sama untuk mencari solusi tanpa mengabaikan tanggung jawab kelompok. (Skor: 5) e. Melaporkan anggota tersebut kepada dosen agar diberikan sanksi. Cukup. Bisa menjadi solusi terakhir, namun terlalu cepat tanpa upaya penyelesaian internal dalam kelompok. (Skor: 3",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-025",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah mahasiswa yang sedang mengikuti perkuliahan penting. Di tengah penjelasan dosen, teman di sebelah Anda terus mengajak berbicara sehingga mengganggu konsentrasi. Di sisi lain, Anda tidak ingin menyinggung perasaannya. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Mengabaikan teman tersebut dan tetap fokus pada penjelasan dosen.",
+        "B": "Menegur teman tersebut dengan tegas agar berhenti berbicara.",
+        "C": "Memberi isyarat secara sopan agar teman tersebut berhenti berbicara.",
+        "D": "Ikut berbicara sebentar agar tidak dianggap tidak menghargai teman.",
+        "E": "Pindah tempat duduk tanpa memberi penjelasan kepada teman tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Memberi isyarat secara sopan agar teman tersebut berhenti berbicara Pembahasan : a. Mengabaikan teman tersebut dan tetap fokus pada penjelasan dosen. Cukup. Menjaga fokus belajar, namun tidak menyelesaikan sumber gangguan. (Skor: 3). b. Menegur teman tersebut dengan tegas agar berhenti berbicara. Kurang tepat. Tujuannya baik, tetapi cara yang digunakan berpotensi menyinggung perasaan teman. (Skor: 2). c. Memberi isyarat secara sopan agar teman tersebut berhenti berbicara. Paling tepat. Menjaga fokus belajar sekaligus tetap menghargai perasaan teman dengan cara yang santun. (Skor: 5) d. Ikut berbicara sebentar agar tidak dianggap tidak menghargai teman. Tidak tepat. Mengganggu proses belajar dan tidak menunjukkan sikap yang bertanggung jawab. (Skor: 1) e. Pindah tempat duduk tanpa memberi penjelasan kepada teman tersebut. Cukup baik tetapi kurang tepat. Menghindari gangguan, namun tidak menyelesaikan masalah komunikasi dan bisa menimbulkan kesalahpahaman. (Skor: 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-026",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda bekerja sebagai pelayan di sebuah restoran yang sedang ramai pengunjung. Seorang pelanggan mengeluh karena pesanannya datang lebih lama dibanding meja lain. Di sisi lain, Anda juga harus melayani beberapa pelanggan lain yang baru datang. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Meminta maaf dan menjelaskan kondisi restoran yang sedang ramai, lalu melanjutkan pelayanan ke pelanggan lain.",
+        "B": "Mengabaikan keluhan tersebut karena semua pelanggan mengalami kondisi yang sama.",
+        "C": "Meminta maaf, mendengarkan keluhan dengan empati, lalu mengecek pesanan dan mengupayakan percepatan penyajian.",
+        "D": "Menenangkan pelanggan dan meminta mereka menunggu tanpa memberikan penjelasan lebih lanjut.",
+        "E": "Langsung fokus pada pelanggan tersebut hingga masalah selesai, meskipun pelanggan lain menunggu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Meminta maaf, mendengarkan keluhan dengan empati, lalu mengecek pesanan dan mengupayakan percepatan penyajian Pembahasan : a. Meminta maaf dan menjelaskan kondisi restoran yang sedang ramai, lalu melanjutkan pelayanan ke pelanggan lain. Cukup. Sudah ada empati dan penjelasan, tetapi belum ada tindakan nyata untuk menyelesaikan keluhan. (Skor: 3) b. Mengabaikan keluhan tersebut karena semua pelanggan mengalami kondisi yang sama. Tidak tepat. Mengabaikan keluhan menunjukkan pelayanan yang buruk dan tidak profesional. (Skor: 1). c. Meminta maaf, mendengarkan keluhan dengan empati, lalu mengecek pesanan dan mengupayakan percepatan penyajian Paling tepat. Menunjukkan empati, komunikasi, serta tindakan konkret untuk menyelesaikan masalah pelanggan. (Skor: 5) d. Menenangkan pelanggan dan meminta mereka menunggu tanpa memberikan penjelasan lebih lanjut. Kurang tepat. Ada upaya menenangkan, tetapi tidak memberikan solusi atau kejelasan. (Skor: 2). e. Langsung fokus pada pelanggan tersebut hingga masalah selesai, meskipun pelanggan lain menunggu. Cukup baik tetapi mengecoh. Terlihat responsif, namun mengabaikan pelanggan lain sehingga pelayanan tidak seimbang. (Skor: 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-027",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah seorang dosen yang sedang mengajar di kelas. Di tengah perkuliahan, beberapa mahasiswa terlihat tidak memperhatikan dan sibuk bermain ponsel, sementara materi yang disampaikan cukup penting. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Menghentikan penjelasan sejenak dan mengingatkan mahasiswa secara umum agar kembali fokus pada pembelajaran.",
+        "B": "Mendekati mahasiswa yang tidak memperhatikan sambil tetap melanjutkan penjelasan agar kelas tetap kondusif.",
+        "C": "Memberikan teguran secara santun kepada mahasiswa yang bersangkutan tanpa mempermalukan di depan kelas.",
+        "D": "Mengombinasikan penjelasan dengan metode interaktif agar mahasiswa kembali terlibat dalam pembelajaran.",
+        "E": "Menegaskan aturan penggunaan ponsel di kelas sambil tetap melanjutkan materi perkuliahan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Mengombinasikan penjelasan dengan metode interaktif agar mahasiswa kembali terlibat dalam pembelajaran Pembahasan : a. Menghentikan penjelasan sejenak dan mengingatkan mahasiswa secara umum agar kembali fokus pada pembelajaran. Cukup baik. Ada upaya mengingatkan, namun masih bersifat umum dan belum menyentuh akar masalah keterlibatan mahasiswa. (Skor: 3) b. Mendekati mahasiswa yang tidak memperhatikan sambil tetap melanjutkan penjelasan agar kelas tetap kondusif. Cukup baik tetapi terbatas. Ada tindakan langsung tanpa mengganggu kelas, namun belum tentu efektif meningkatkan keterlibatan seluruh mahasiswa. (Skor: 4) c. Memberikan teguran secara santun kepada mahasiswa yang bersangkutan tanpa mempermalukan di depan kelas. Baik, namun kurang optimal. Menyelesaikan perilaku individu, tetapi belum meningkatkan kualitas pembelajaran secara keseluruhan. (Skor: 2) d. Mengombinasikan penjelasan dengan metode interaktif agar mahasiswa kembali terlibat dalam pembelajaran. Paling tepat. Tidak hanya mengatasi masalah, tetapi juga meningkatkan keterlibatan, suasana kelas, dan efektivitas pembelajaran secara menyeluruh. (Skor: 5) e. Menegaskan aturan penggunaan ponsel di kelas sambil tetap melanjutkan materi perkuliahan. Terlihat baik (mengecoh). Ada penegasan aturan, namun cenderung satu arah dan belum tentu membuat mahasiswa lebih aktif terlibat. (Skor: 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-028",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah seorang dosen yang sedang membimbing skripsi. Salah satu mahasiswa bimbingan Anda sering terlambat mengumpulkan revisi, padahal waktu sidang semakin dekat. Di sisi lain, mahasiswa tersebut terlihat memiliki kesulitan dalam memahami arahan. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Memberikan peringatan tegas agar mahasiswa lebih disiplin dalam mengumpulkan revisi.",
+        "B": "Tetap memberikan arahan seperti biasa dan menunggu mahasiswa mengikuti ritme bimbingan.",
+        "C": "Menanyakan kendala yang dihadapi mahasiswa, lalu memberikan arahan yang lebih jelas dan terstruktur.",
+        "D": "Membatasi waktu bimbingan agar mahasiswa terdorong untuk lebih mandiri.",
+        "E": "Membantu memperbaiki sebagian revisi agar proses penyelesaian skripsi lebih cepat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menanyakan kendala yang dihadapi mahasiswa, lalu memberikan arahan yang lebih jelas dan terstruktur a. Memberikan peringatan tegas agar mahasiswa lebih disiplin dalam mengumpulkan revisi. Cukup baik tetapi kurang tepat. Mendorong kedisiplinan, namun tidak menyelesaikan akar masalah yaitu kesulitan memahami arahan. (Skor: 3) b. Tetap memberikan arahan seperti biasa dan menunggu mahasiswa mengikuti ritme bimbingan. Kurang tepat. Tidak ada penyesuaian terhadap kondisi mahasiswa sehingga masalah berpotensi berulang. (Skor: 2) c. Menanyakan kendala yang dihadapi mahasiswa, lalu memberikan arahan yang lebih jelas dan terstruktur. Paling tepat. Menunjukkan empati, komunikasi, dan solusi yang langsung menyasar akar permasalahan. (Skor: 5) d. Membatasi waktu bimbingan agar mahasiswa terdorong untuk lebih mandiri Cukup, tetapi kurang bijak. Tujuannya baik, namun berpotensi memperburuk kondisi mahasiswa yang memang sedang kesulitan. (Skor: 4) e. Membantu memperbaiki sebagian revisi agar proses penyelesaian skripsi lebih cepat. Tidak tepat. Terlihat membantu, tetapi mengurangi tanggung jawab dan kemandirian mahasiswa. (Skor: 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-029",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah seorang ajudan yang bertugas mendampingi pimpinan dalam sebuah kunjungan resmi. Di tengah perjalanan, pimpinan meminta Anda segera menyiapkan dokumen penting untuk rapat, sementara di saat yang sama Anda juga harus memastikan kesiapan lokasi acara berikutnya yang waktunya sudah sangat dekat. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Fokus menyiapkan dokumen terlebih dahulu karena merupakan permintaan langsung dari pimpinan.",
+        "B": "Tetap mengecek kesiapan lokasi agar acara berjalan lancar, lalu menyiapkan dokumen setelahnya.",
+        "C": "Mencoba menyelesaikan kedua tugas secara bersamaan agar semuanya tetap berjalan.",
+        "D": "Berkoordinasi dengan tim untuk membagi tugas, memastikan dokumen disiapkan dan lokasi tetap siap tepat waktu.",
+        "E": "Meminta pimpinan menunggu hingga Anda selesai memastikan kesiapan lokasi acara."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Berkoordinasi dengan tim untuk membagi tugas, memastikan dokumen disiapkan dan lokasi tetap siap tepat waktu Pembahasan : a. Fokus menyiapkan dokumen terlebih dahulu karena merupakan permintaan langsung dari pimpinan. Cukup. Memenuhi instruksi, namun berisiko mengabaikan kesiapan acara yang juga penting. (Skor: 3) b. Tetap mengecek kesiapan lokasi agar acara berjalan lancar, lalu menyiapkan dokumen setelahnya. Kurang tepat. Mengabaikan instruksi langsung pimpinan yang bersifat mendesak. (Skor: 2). c. Mencoba menyelesaikan kedua tugas secara bersamaan agar semuanya tetap berjalan. Cukup baik tetapi berisiko. Terlihat multitasking, namun berpotensi menurunkan kualitas hasil. (Skor: 4). d. Berkoordinasi dengan tim untuk membagi tugas, memastikan dokumen disiapkan dan lokasi tetap siap tepat waktu. Paling tepat. Menunjukkan kerja sama, manajemen waktu, dan penyelesaian dua tugas penting secara efektif. (Skor: 5) e. Meminta pimpinan menunggu hingga Anda selesai memastikan kesiapan lokasi acara. Tidak tepat. Kurang profesional karena menunda instruksi pimpinan tanpa solusi. (Skor: 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-030",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda adalah seorang ASN yang bertugas di bagian pelayanan publik. Suatu hari, seorang rekan kerja meminta Anda membantunya menyelesaikan pekerjaannya karena ia harus pulang lebih awal, sementara Anda sendiri masih memiliki tugas yang harus diselesaikan tepat waktu. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Menolak membantu karena Anda memiliki tanggung jawab pekerjaan sendiri.",
+        "B": "Membantu seluruh pekerjaan rekan agar hubungan kerja tetap baik.",
+        "C": "Membantu sebagian pekerjaan rekan setelah memastikan tugas Anda tetap selesai tepat waktu.",
+        "D": "Meminta rekan tetap menyelesaikan pekerjaannya meskipun ia harus pulang lebih awal.",
+        "E": "Melaporkan rekan tersebut kepada atasan karena tidak menyelesaikan tugasnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Membantu sebagian pekerjaan rekan setelah memastikan tugas Anda tetap selesai tepat waktu Pembahasan : a. Menolak membantu karena Anda memiliki tanggung jawab pekerjaan sendiri. Kurang tepat. Fokus pada tugas sendiri memang penting, tetapi kurang menunjukkan kerja sama tim. (Skor: 2) b. Membantu seluruh pekerjaan rekan agar hubungan kerja tetap baik. Cukup baik tetapi mengecoh. Terlihat solidaritas tinggi, namun berisiko mengabaikan tanggung jawab sendiri. (Skor: 4) c. Membantu sebagian pekerjaan rekan setelah memastikan tugas Anda tetap selesai tepat waktu. Paling tepat. Menunjukkan keseimbangan antara tanggung jawab pribadi dan kerja sama tim. (Skor: 5) d. Meminta rekan tetap menyelesaikan pekerjaannya meskipun ia harus pulang lebih awal. Cukup. Menjaga tanggung jawab, namun kurang empati terhadap kondisi rekan. (Skor: 3). e. Melaporkan rekan tersebut kepada atasan karena tidak menyelesaikan tugasnya Tidak tepat. Terlalu reaktif dan tidak mengedepankan penyelesaian secara internal terlebih dahulu. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-031",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda sedang memimpin rapat finalisasi penyusunan Laporan Keuangan Kementerian yang berbatas waktu (deadline) malam ini pukul 23.99 WIB. Tiba-tiba, kerabat dekat Anda menelepon dan mengabarkan bahwa mobilnya mogok di jalan raya serta meminta Anda segera datang membantunya. Sikap paling profesional yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menyampaikan pada kerabat bahwa harus menyelesaikan pekerjaan yang deadline sembari mengarahkannya untuk menghubungi derek/bengkel mobil langganan untuk mendatangi lokasinya.",
+        "B": "Mengabaikan telepon dari kerabat tersebut dan mematikan ponsel agar fokus menyelesaikan pekerjaan tanpa terganggu.",
+        "C": "Menghentikan rapat finalisasi dan melimpahkan kepemimpinan rapat serta penyelesaian laporan sepenuhnya kepada bawahan.",
+        "D": "Meminta maaf kepada kerabat secara baik-baik karena sedang ada tenggat waktu pekerjaan penting, lalu membantunya dengan mengontak layanan derek/bengkel mobil langganan untuk mendatangi lokasinya.",
+        "E": "Menyuruh seluruh anggota tim rapat untuk ikut mendatangi lokasi kerabat Anda agar masalahnya cepat selesai bersama."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Meminta maaf kepada kerabat secara baik-baik karena sedang ada tenggat waktu pekerjaan penting, lalu membantunya dengan mengontak layanan derek/bengkel mobil langganan untuk mendatangi lokasinya. Pembobotan Nilai & Pembahasan: D = 5 Point (Profesional, Tanggung Jawab, Solutif): Menunjukkan komitmen pada tugas dinas (prioritas pekerjaan), namun tetap memberikan solusi praktis bagi masalah pribadi tanpa meninggalkan tanggung jawab kantor. A = 4 Point: Menunjukkan komitmen pada tugas dinas (prioritas pekerjaan), dan memberikan solusi pada kerabatnya namun ia tidak langsung membantu menghubungi bengkel langganannya itu. B = 3 Point: Berfokus pada pekerjaan, tetapi cara mengabaikan/mematikan telepon menunjukkan ketiadaan empati dan komunikasi yang baik. C = 2 Point: Mengabaikan tanggung jawab kepemimpinan pada tugas dinas berisiko tinggi. E = 1 Point: Menyalahgunakan wewenang dan melibatkan tim kerja untuk urusan pribadi (sangat tidak profesional).",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-032",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Instansi tempat Anda bekerja tiba-tiba menerapkan sistem pengarsipan digital berbasis aplikasi baru yang belum pernah Anda pelajari. Penerapan sistem baru ini menyebabkan beban kerja harian Anda melambat dan sebagian pekerjaan menjadi menumpuk. Rekan-rekan kerja Anda mulai mengeluh dan meminta pimpinan kembali ke sistem manual lama. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Mengatur ulang waktu kerja, mempelajari panduan sistem aplikasi secara mandiri maupun berdiskusi dengan tim IT, serta berlatih menggunakannya hingga lancar demi meningkatkan efisiensi.",
+        "B": "Mengikuti langkah rekan-rekan untuk mengusulkan kembali ke sistem manual agar pekerjaan cepat selesai.",
+        "C": "Mengerjakan pekerjaan yang mudah dengan aplikasi baru, sedangkan pekerjaan yang rumit tetap menggunakan sistem manual.",
+        "D": "Mengusahakan secara mandiri penyesuaian dengan system aplikasi tersebut serta segera mengerjakan pekerjaan dengan cepat",
+        "E": "Meminta staf magang untuk mengoperasikan aplikasi baru tersebut atas nama Anda."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Mengatur ulang waktu kerja, mempelajari panduan sistem aplikasi secara mandiri maupun berdiskusi dengan tim IT, serta berlatih menggunakannya hingga lancar demi meningkatkan efisiensi. Pembobotan Nilai & Pembahasan: A = 5 Point (Adaptif, Kinerja Tinggi, Growth Mindset): Menunjukkan kemampuan adaptasi (adaptability) terhadap perubahan teknologi dan komitmen meningkatkan kompetensi profesional. D = 4 Point: Berusaha adaptasi pada teknologi baru dan menuntaskan pekerjaan, namun dengan pengerjaan yang di cepat-cepatkan berpotensi untuk tidak akurat pengerjaannya. C = 3 Point: Tidak konsisten pada standar sistem yang ditetapkan instansi. B = 2 Point: Menolak perubahan (resist to change) dan memilih zona nyaman yang membatasi modernisasi birokrasi. E = 1 Point: Lempar tanggung jawab dan melakukan manipulasi pengerjaan tugas.",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-033",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Unit kerja Anda ditugaskan menyelesaikan proyek pemetaan data publik dalam waktu satu bulan. Di tengah jalan, anggaran operasional lapangan dipotong hingga 40% akibat kebijakan efisiensi pemerintah pusat. Tim Anda mulai patah semangat dan mengusulkan pembatalan proyek. Tindakan Anda sebagai ketua tim adalah...",
+      "pilihan": {
+        "A": "Menyetujui pembatalan proyek dan mengembalikan sisa anggaran ke kas negara.",
+        "B": "Melakukan perancangan ulang metode kerja (seperti mengoptimalkan survei digital/online dan pemanfaatan data sekunder) agar target pemetaan tetap tercapai secara akurat sesuai anggaran yang ada.",
+        "C": "Mengerjakan pemetaan seadanya sesuai dengan sisa anggaran 60% tanpa memedulikan kualitas data.",
+        "D": "Menyemangati tim untuk menuntaskan pekerjaan dan menjalankan proyek sesuai dengan perencanaan awal",
+        "E": "Mengajukan surat protes keras kepada Kementerian Keuangan atas pemotongan anggaran tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Melakukan perancangan ulang metode kerja (seperti mengoptimalkan survei digital/online dan pemanfaatan data sekunder) agar target pemetaan tetap tercapai secara akurat sesuai anggaran yang ada. Pembobotan Nilai & Pembahasan: B = 5 Point (Solutif, Efisien, Berorientasi Hasil): Menunjukkan profesionalisme tinggi dengan melakukan inovasi strategi di tengah keterbatasan (resourcefulness) tanpa mengorbankan mutu output. D = 4 Point: Suportif terhadap tim, namun mengabaikan adanya efesiensi anggaran. C = 3 Point: Bekerja sekadar menggugurkan kewajiban (asal selesai) dengan merusak standar kualitas data. A = 2 Point: Menyerah pada keadaan tanpa berupaya mencari jalan keluar alternatif. E = 1 Point: Reaktif dan tidak menunjukkan kapasitas pemecahan masalah di tingkat operasional.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-034",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Pada akhir tahun anggaran, unit kerja Anda mengalami penumpukan berkas verifikasi proyek. Atasan meminta Anda menyelesaikan 50 berkas per hari dari standar normal 20 berkas per hari. Beberapa rekan Anda menyarankan untuk melompati tahap pengecekan detail dokumen agar target kuantitas harian tercapai. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Mengerjakan berkas-berkas tersebut dan memastikannya dapat terselesaikan sesuai waktu yang ditentukan.",
+        "B": "Menolak permintaan atasan dan tetap bekerja sesuai target normal 20 berkas per hari.",
+        "C": "Meminta atasan menambah jumlah pegawai baru sebelum Anda mengerjakan tugas tersebut.",
+        "D": "Mengerjakan 20 berkas dengan teliti di kantor, sisanya dikerjakan secara asal-asalan di rumah.",
+        "E": "Menyusun skala prioritas kerja, mengoptimalkan teknik verifikasi secara fokus dan cepat, serta tetap mempertahankan ketelitian verifikasi tanpa mengorbankan akurasi dokumen."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Menyusun skala prioritas kerja, mengoptimalkan teknik verifikasi secara fokus dan cepat, serta tetap mempertahankan ketelitian verifikasi tanpa mengorbankan akurasi dokumen. Pembobotan Nilai & Pembahasan: E = 5 Point (Manajemen Waktu & Akuntabilitas Mutu): Mampu mengelola stres dan tenggat waktu (working under pressure) sekaligus menjaga standar mutu/SOP kerja secara konsisten. A = 4 Point: Sudah bagus menyelesaikan tugas tepat waktu, namun masih terlalu umum tanpa ada penjabaran apakah pekerjaan tersebut dikakukan dengan mengutamakan keakuratan datau sekedar kerja tuntas. B = 3 Point: Kaku dan tidak memiliki dorongan kontribusi ekstra di masa krisis operasional. D = 2 Point: Kompromi mutu pengerjaan tugas secara tidak bertanggung jawab. C = 1 Point: Menuntut syarat yang tidak realistis di tengah krisis tenggat waktu akhir tahun.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-035",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Seorang pegawai senior yang menjadi mentor Anda di kantor sering meminta Anda mengerjakan laporan tugas pribadinya pada saat jam kerja dinas. Akibatnya, tugas utama Anda sendiri sering kali tertunda. Langkah paling tepat yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menolak secara langsung dengan nada kasar agar pegawai senior tersebut tidak berani lagi menyuruh Anda.",
+        "B": "Menjelaskan dengan baik pada senior bahwa anda memiliki tugas yang harus diselesaikan, sembari anda tetap mendahulukan menyelesaikan tugas senior dengan cepat agar tugas anda juga dapat terselesaikan dengan cepat juga.",
+        "C": "Menyampaikan secara santun dan profesional kepada pegawai senior tersebut bahwa Anda harus memprioritaskan penyelesaian tugas utama dinas Anda, serta menawarkan bantuan di luar jam kerja jika memungkinkan.",
+        "D": "Mengerjakan tugas senior tersebut tetapi menyelesaikannya secara asal-asalan agar ia kecewa.",
+        "E": "Melaporkan pegawai senior tersebut ke Komisi Kepegawaian tanpa membicarakannya secara pribadi terlebih dahulu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menyampaikan secara santun dan profesional kepada pegawai senior tersebut bahwa Anda harus memprioritaskan penyelesaian tugas utama dinas Anda, serta menawarkan bantuan di luar jam kerja jika memungkinkan. Pembobotan Nilai & Pembahasan: C = 5 Point (Ketegasan Profesional & Santun / Assertive): Mampu menetapkan batas profesionalisme (boundary management) dengan menyantuni hubungan kerja tanpa mengorbankan tanggung jawab dinas utama. B = 4 Point: Mengomunikasikan dengan baik, tapi mengerjakan tugas senior dan tugas peribadi dengan cepat beresiko ada kesalahan, dan beresiko kehabisan waktu. E = 3 Point: Menggunakan jalur formal, tetapi ketiadaan komunikasi awal secara personal menunjukkan ketidakmatangan penyelesaian konflik kerja. A = 2 Point: Reaktif dan merusak etika komunikasi antardinas. D = 1 Point: Tindakan pasif-agresif yang tidak profesional.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-036",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Instansi Anda mengeluarkan instruksi baru terkait alur kerja pelayanan publik yang menurut analisis pribadi Anda kurang efisien dibanding alur lama. Pimpinan menginstruksikan agar alur baru tersebut dilaksanakan mulai minggu depan. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Menolak melaksanakan alur baru tersebut dan tetap menggunakan alur lama yang Anda anggap lebih efisien.",
+        "B": "Fokus membuat analisis berdasarkan data yang akurat mengenai kurang evektifnya alur pelayanan public yang baru, agar instansi dapat mempertimbangkan dengan logis alur yang paling efektif.",
+        "C": "Mengkritik kebijakan baru tersebut di hadapan para pemohon layanan publik di ruang tunggu.",
+        "D": "Mempengaruhi rekan kerja lain untuk mogok menjalankan instruksi baru tersebut.",
+        "E": "Menjalankan alur baru tersebut dengan penuh tanggung jawab, sambil mengumpulkan data dan bukti efektivitasnya untuk kemudian menyusun usulan perbaikan (revisi SOP) secara terstruktur kepada pimpinan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Menjalankan alur baru tersebut dengan penuh tanggung jawab, sambil mengumpulkan data dan bukti efektivitasnya untuk kemudian menyusun usulan perbaikan (revisi SOP) secara terstruktur kepada pimpinan. Pembobotan Nilai & Pembahasan: E = 5 Point (Taat Aturan, Objektif, Evaluatif): Menunjukkan kepatuhan pada komando birokrasi (loyalitas sistem) sambil tetap bersikap kritis-konstruktif berbasis data faktual. B = 4 Point: Bersikap kritis-konstruktif berbasis data faktual. Namun tidak tidak menjelaskan alur apa yang dia gunakan sementara menunggu usulannya di respon. A = 3 Point: Pembangkangan tugas terhadap instruksi pimpinan yang sah. C = 2 Point: Sikap kerja destruktif yang merugikan pelayanan publik. D = 1 Point: Merusak citra instansi di depan masyarakat.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-037",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Di era transformasi digital birokrasi, instansi Anda belum menyediakan anggaran pelatihan khusus untuk penguasaan perangkat lunak analisis data terbaru. Padahal, perangkat lunak tersebut sangat dibutuhkan untuk meningkatkan kualitas analisis kerja Anda. Langkah yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menunggu hingga instansi mengalokasikan anggaran pelatihan resmi pada tahun-tahun mendatang.",
+        "B": "Mencari dan mengikuti modul pembelajaran mandiri (self-learning), kursus daring gratis/terjangkau di luar jam kerja untuk meningkatkan kompetensi pribadi demi kelancaran tugas.",
+        "C": "Meminta pimpinan memindahkan Anda ke unit kerja lain yang tidak membutuhkan analisis data.",
+        "D": "Mengikuti kelas pelatihan daring maupun luring yang gratis di jam kerja untuk meningkatkan kompetensi pribadi untuk memudahkan penyelesaian pekerjaan.",
+        "E": "Meminta vendor swasta untuk mengisikan analisis data kantor Anda secara informal."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Mencari dan mengikuti modul pembelajaran mandiri (self-learning), kursus daring gratis/terjangkau di luar jam kerja untuk meningkatkan kompetensi pribadi demi kelancaran tugas. Pembobotan Nilai & Pembahasan: B = 5 Point (Pengembangan Diri / Continuous Learning): Memiliki growth mindset dan inisiatif tinggi untuk mengasah kapasitas profesional secara mandiri tanpa menggantungkan fasilitas kantor. D = 4 Point: inisiatif tinggi untuk mengasah kapasitas profesional secara mandiri, namun dilakukan di jam kerja yang berpotensi terlantarnya pekerjaan A = 3 Point: Pasif dan membiarkan kapasitas diri stagnan di tengah arus perubahan birokrasi. C = 2 Point: Menghindari tantangan kerja demi bertahan di zona nyaman. E = 1 Point: Melanggar kerahasiaan data dan melempar fungsi utama jabatan kepada pihak ketiga.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-038",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Saat pekerjaan harian Anda telah selesai seluruhnya pada pukul 14.00 WIB (jam kerja kantor berakhir pukul 17.00 WIB), rekan-rekan di sekitar meja Anda masih tampak sangat sibuk menyelesaikan pengerjaan laporan mereka masing-masing. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Langsung berkemas dan pulang ke rumah lebih awal karena target pekerjaan pribadi sudah selesai.",
+        "B": "Berinisiatif langsung membantu rekan kerja mengerjakan pekerjaannya.",
+        "C": "Menginformasikan kepada atasan bahwa tugas Anda telah selesai, lalu menawarkan bantuan kepada rekan kerja yang membutuhkan dukungan pengerjaan tugas atau mempelajari materi kerja lain.",
+        "D": "Meminta atasan untuk memberikan bonus atau tunjangan tambahan jika Anda membantu rekan kerja.",
+        "E": "Mengganggu rekan kerja yang sedang sibuk dengan mengajak mereka mengobrol santai."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menginformasikan kepada atasan bahwa tugas Anda telah selesai, lalu menawarkan bantuan kepada rekan kerja yang membutuhkan dukungan pengerjaan tugas atau mempelajari materi kerja lain. Pembobotan Nilai & Pembahasan: C = 5 Point (Inisiatif, Orientasi Tim, Tanggung Jawab Jam Kerja): Menggunakan jam kerja publik secara produktif, berinisiatif, dan memiliki kepedulian tinggi terhadap pencapaian kinerja tim. B = 4 Point: Inisiatif untuk membantu, namun tidak melakukan koordinasi terlebih dahulu pada atasan bahwa tugasnya telah selesai, jika tanpa konfirmasi dikhawatirkan atasannya menganggap bahwa anda mengabaikan kerjaan pribadi demi membantu rekan. A = 3 Point: Melanggar aturan ketentuan jam kerja dinas (mangkir/pulang cepat). D = 2 Point: Transaksional dan tidak tulus dalam mendukung iklim kerja sama tim. E = 1 Point: Merusak konsentrasi dan produktivitas kerja pegawai lain.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-039",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Hasil rancangan modul kebijakan publik yang telah Anda susun selama satu bulan dikritik secara tajam oleh pimpinan rapat karena dinilai tidak aplikatif di lapangan. Kritik tersebut disampaikan dengan bahasa yang cukup keras di depan tim rapat. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Menjelaskan latar belakang penyusunan secara tenang, menerima masukan teknis pimpinan dengan lapang dada, serta segera melakukan revisi perbaikan berdasarkan fakta lapangan.",
+        "B": "Membalas kritik pimpinan dengan nada keras untuk mempertahankan harga diri dan argumen Anda.",
+        "C": "Meminta maaf atas ketidak sesuaian modul yang telah disusun.",
+        "D": "Menyalahkan staf bawahan Anda yang memberikan data awal yang tidak akurat saat rapat berlangsung.",
+        "E": "Diam saja saat rapat lalu mengajukan surat pengunduran diri dari instansi besok paginya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Menjelaskan latar belakang penyusunan secara tenang, menerima masukan teknis pimpinan dengan lapang dada, serta segera melakukan revisi perbaikan berdasarkan fakta lapangan. Pembobotan Nilai & Pembahasan: A = 5 Point (Kematangan Emosi & Ketahanan Kerja / Resilience): Mampu mengontrol emosi (self-regulation), memisahkan kritik profesional dari ego pribadi, dan berfokus pada perbaikan output. C = 4 Point: Ada sikap baik meminta maaf namun tidak ada upaya penjelasan lainnya dan solusi yang ditawarkan. B = 3 Point: Reaktif dan menunjukkan kontrol emosi yang buruk di hadapan forum dinas. D = 2 Point: Melempar kesalahan ke bawahan (lack of leadership). E = 1 Point: Menyerah dan tidak bertanggung jawab atas tugas yang diamanahkan.",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-042",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Sebagai ketua tim proyek digitalisasi arsip negara, Anda bertanggung jawab penuh atas penyelesaian laporan akhir yang harus diserahkan kepada instansi pengawas tepat pada hari Jumat pukul 15.00. Pada hari yang sama pukul 10.00 pagi, orang tua Anda harus menjalani operasi medis darurat di rumah sakit luar kota yang mengharuskan kehadiran Anda. Sikap profesional Anda adalah...",
+      "pilihan": {
+        "A": "Menyerahkan kepemimpinan tim secara penuh kepada wakil ketua proyek, lalu segera berangkat mendampingi operasi orang tua di luar kota.",
+        "B": "Menyelesaikan seluruh draf final laporan hingga tuntas lebih cepat sebelum hari Jumat pagi, kemudian langsung menyusul ke rumah sakit.",
+        "C": "Meminta pimpinan instansi untuk memperpanjang tenggat waktu penyerahan laporan proyek demi mendampingi keluarga yang sedang sakit darurat.",
+        "D": "Meminta anggota tim untuk menyelesaikan bagian akhir laporan secara mandiri sambil Anda memantau progresnya dari ruang tunggu rumah sakit.",
+        "E": "Menunda keberangkatan ke rumah sakit hingga pukul 15.00 tepat setelah laporan resmi diserahkan ke instansi pengawas."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :B. Menyelesaikan seluruh draf final laporan hingga tuntas lebih cepat sebelum hari Jumat pagi, kemudian langsung menyusul ke rumah sakit. Pembahasan : A. (Kurang tepat): Melempar tanggung jawab kepemimpinan penuh di detik-detik terakhir penyerahan laporan berisiko menurunkan kualitas hasil akhir proyek. (Poin 3) B. (Paling Tepat): Menunjukkan dedikasi ganda yang luar biasa; target instansi tuntas tepat waktu melalui manajemen waktu proaktif, dan kewajiban anak kepada orang tua yang sakit darurat tetap terpenuhi. (Poin 5) C. (Kurang tepat): Meminta perpanjangan tenggat waktu instansi pengawas menunjukkan manajemen waktu yang buruk dan kurang mandiri. (Poin 2) D. (Kurang tepat): Memantau dari rumah sakit menunjukkan konsentrasi yang terbelah dan berisiko hasil akhir laporan tidak maksimal di bawah kendali jarak jauh yang darurat. (Poin 4) E. (Kurang tepat): Menunda keberangkatan hingga pukul 15.00 padahal operasi darurat orang tua butuh kehadiran anak menunjukkan kurangnya empati dan prioritas kemanusiaan. (Poin 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-043",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda menemukan selisih anggaran perjalanan dinas senilai puluhan juta rupiah dalam laporan pertanggungjawaban divisi yang disusun atas instruksi langsung dari atasan langsung Anda demi menutupi defisit operasional kantor. Atasan tersebut meminta Anda untuk segera menandatangani laporan tersebut tanpa banyak bertanya demi menjaga nama baik instansi. Tindakan profesional yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Menandatangani laporan tersebut demi menjaga keharmonisan hubungan kerja dengan atasan dan menyelamatkan instansi dari skandal.",
+        "B": "Menolak menandatangani laporan secara tegas dan melaporkan temuan selisih anggaran tersebut kepada unit pengawasan internal (Inspectorate).",
+        "C": "Mengembalikan laporan kepada atasan dan meminta beliau merevisi sendiri nominal anggaran yang berselisih tanpa melibatkan tanda tangan Anda.",
+        "D": "Menandatangani laporan dengan catatan kaki rahasia di lembar terpisah bahwa Anda tidak bertanggung jawab penuh atas nominal tersebut.",
+        "E": "Meminta waktu untuk memperbaiki laporan secara mandiri dengan cara mengalihkan pos anggaran lain yang tidak terpakai secara diam-diam."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :D. Menolak menandatangani laporan secara tegas dan melaporkan temuan selisih anggaran tersebut kepada unit pengawasan internal (Inspectorate). Pembahasan : A. (Kurang tepat): Menandatangani laporan fiktif demi keharmonisan adalah bentuk pelanggaran hukum serius dan bentuk korupsi/kolusi. (Poin 1) B. (Kurang tepat): Catatan kaki rahasia tidak melepaskan tanggung jawab hukum Anda sebagai pihak yang ikut memproses dokumen tersebut. (Poin 3) C. (Kurang tepat): Mengembalikan laporan agar direvisi atasan secara diam-diam tanpa tanda tangan Anda tetap membiarkan potensi kecurangan terjadi tanpa koreksi pengawasan. (Poin 4) D. (Paling Tepat): Menjunjung tinggi integritas, menolak perintah yang menyimpang secara tegas, dan melaporkan secara prosedural kepada pengawas internal. (Poin 5) E. (Kurang tepat): Mengalihkan pos anggaran lain secara diam-diam adalah tindakan melanggar hukum keuangan negara (maladministrasi/fraud). (Poin 2)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-044",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Menjelang akhir tahun anggaran, beban kerja harian Anda meningkat hingga tiga kali lipat. Di tengah kondisi kelelahan fisik yang parah dan potensi risiko burnout, Anda menerima tugas tambahan mendadak dari kepala bagian untuk menyusun evaluasi kinerja instansi yang harus selesai dalam waktu 24 jam. Sikap profesional yang mencerminkan tanggung jawab kerja adalah...",
+      "pilihan": {
+        "A": "Menerima tugas tersebut dan mengerjakannya sepanjang malam tanpa tidur demi membuktikan loyalitas mutlak kepada pimpinan instansi.",
+        "B": "Menolak tugas tambahan tersebut secara jujur dan terbuka karena kondisi fisik Anda sudah melewati batas ambang kelelahan kerja yang wajar.",
+        "C": "Mengomunikasikan kondisi fisik Anda secara transparan kepada pimpinan, lalu menawarkan opsi pendelegasian tugas kepada rekan tim yang lebih bugar.",
+        "D": "Mengerjakan tugas tersebut seadanya dan sekadar gugur kewajiban agar bisa segera beristirahat demi memulihkan kesehatan fisik.",
+        "E": "Meminta bantuan rekan kerja sekantor untuk mengerjakan tugas tersebut secara sukarela di luar jam kerja resmi kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :C. Mengomunikasikan kondisi fisik Anda secara transparan kepada pimpinan, lalu menawarkan opsi pendelegasian tugas kepada rekan tim yang lebih bugar. Pembahasan : A. (Kurang tepat): Bekerja semalaman tanpa tidur demi loyalitas buta justru berbahaya bagi kesehatan dan berisiko menurunkan kualitas hasil kerja secara drastis. (Poin 3) B. (Kurang tepat): Menolak secara kaku tanpa menawarkan solusi atau komunikasi yang baik mencerminkan kurangnya komitmen kerja. (Poin 2) C. (Paling Tepat): Profesional, asertif, jujur mengenai kapasitas diri, namun tetap solutif dengan menawarkan opsi pendelegasian tugas kepada tim. (Poin 5) D. (Kurang tepat): Mengerjakan tugas asal-asalan hanya demi \"gugur kewajiban\" merusak mutu pelayanan dan kredibilitas instansi. (Poin 1) E. (Kurang tepat): Meminta bantuan rekan kerja lain secara sukarela di luar jam resmi tidak menyelesaikan akar masalah beban kerja tim yang berlebihan secara struktural. (Poin 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-045",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda memergoki rekan kerja sekantor sekaligus sahabat akrab Anda sengaja memanipulasi data absensi kehadiran digital beberapa pegawai lain dengan imbalan materi tertentu. Tindakan pelanggaran ini sudah berlangsung lama dan merugikan disiplin instansi. Sebagai ASN yang menjunjung tinggi profesionalisme, langkah Anda adalah...",
+      "pilihan": {
+        "A": "Menegur sahabat Anda secara personal di luar jam kantor dan memintanya segera mengembalikan situasi absensi seperti semula secara diam-diam.",
+        "B": "Mengabaikan tindakan tersebut demi menjaga persahabatan yang sudah terjalin lama dan menghindari konflik internal di lingkungan kantor.",
+        "C": "Melaporkan pelanggaran disiplin tersebut secara berjenjang kepada atasan langsung atau unit pengawasan internal secara objektif dan prosedural.",
+        "D": "Mengancam akan ikut melakukan tindakan serupa jika sahabat Anda tidak membagikan hasil imbalan materi dari manipulasi tersebut.",
+        "E": "Menghapus data absensi yang dimanipulasi tersebut secara diam-diam menggunakan hak akses akun sistem milik Anda sendiri."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :A. Melaporkan pelanggaran disiplin tersebut secara berjenjang kepada atasan langsung atau unit pengawasan internal secara objektif dan prosedural. Pembahasan : A. (Paling Tepat): Menjunjung tinggi netralitas, objektivitas, dan penegakan aturan kedisiplinan instansi tanpa memandang hubungan personal. (Poin 5) B. (Kurang tepat): Mengabaikan pelanggaran demi menjaga persahabatan menunjukkan lemahnya integritas dan rusaknya budaya kerja instansi. (Poin 2) C. (Kurang tepat): Menegur secara personal dan membiarkannya diam-diam menyelesaikan sendiri adalah bentuk pembiaran pelanggaran hukum dan melindungi pelaku KKN. (Poin 4) D. (Kurang tepat): Mengancam ikut melakukan kecurangan adalah tindakan kriminal dan pelanggaran etik terberat. (Poin 1) E. (Kurang tepat): Menghapus data absensi secara diam-diam menggunakan hak akses Anda justru membuat Anda ikut terseret sebagai pelaku manipulasi data sistem. (Poin 3)",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-046",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda terpilih sebagai pengurus inti organisasi profesi nasional yang mengadakan musyawarah besar pada hari kerja penting di mana instansi Anda sedang menyelenggarakan audit tahunan Badan Pemeriksa Keuangan (BPK) di mana kehadiran Anda selaku pengelola keuangan sangat krusial. Keputusan profesional yang harus Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menghadiri musyawarah besar organisasi profesi karena kegiatan tersebut membawa nama baik dan pengembangan jejaring instansi secara luas.",
+        "B": "Menghadiri audit BPK di kantor instansi secara penuh, lalu mengirimkan surat permohonan maaf dan ketidakhadiran secara resmi kepada pengurus organisasi.",
+        "C": "Membagi waktu dengan menghadiri pembukaan musyawarah besar di pagi hari lalu langsung kembali ke kantor untuk mengikuti audit BPK di siang hari.",
+        "D": "Meminta rekan kerja lain mewakili kehadiran Anda dalam proses audit BPK agar Anda bisa fokus mengikuti musyawarah besar secara utuh.",
+        "E": "Mengajukan cuti tahunan resmi kepada pimpinan instansi agar ketidakhadiran Anda dalam audit BPK memiliki landasan administratif yang sah."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :B. Menghadiri audit BPK di kantor instansi secara penuh, lalu mengirimkan surat permohonan maaf dan ketidakhadiran secara resmi kepada pengurus organisasi. Pembahasan : A. (Kurang tepat): Mengabaikan audit BPK demi menghadiri acara organisasi profesi menunjukkan prioritas kerja yang salah dan mengabaikan tanggung jawab kedinasan utama. (Poin 2) B. (Paling Tepat): Menempatkan tugas instansi utama sebagai prioritas mutlak, bersikap profesional dengan memberikan pemberitahuan resmi yang santun kepada pihak organisasi. (Poin 5) C. (Kurang tepat): Membagi waktu di hari yang sama untuk dua agenda krusial yang berjauhan tempat justru membuat konsentrasi pecah dan hasil keduanya tidak maksimal. (Poin 3) D. (Kurang tepat): Menunjuk rekan lain mewakili audit keuangan BPK padahal kehadiran Anda selaku pengelola keuangan sangat krusial adalah bentuk pelepasan tanggung jawab. (Poin 4) E. (Kurang tepat): Mengajukan cuti tahunan saat instansi sedang menghadapi audit BPK yang krusial menunjukkan sikap lari dari tanggung jawab. (Poin 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-048",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Komputer kerja utama Anda di kantor mengalami kerusakan total tepat tiga jam sebelum batas akhir pengunggahan dokumen perencanaan strategis instansi ke server pusat. Tidak ada komputer cadangan di ruang kerja Anda, sementara teknisi kantor sedang bertugas di luar kota. Sikap profesional dalam mengatasi situasi ini adalah...",
+      "pilihan": {
+        "A": "Mengirimkan surat pemberitahuan resmi kepada pusat bahwa instansi Anda mengalami kendala teknis perangkat keras di luar kendali.",
+        "B": "Meminjam komputer milik rekan kerja lain yang sedang tidak menggunakannya atau menggunakan perangkat pribadi untuk menyelesaikan unggahan.",
+        "C": "Menunggu hingga perbaikan komputer selesai dilakukan oleh teknisi kantor meskipun melewati batas waktu tenggat pengunggahan.",
+        "D": "Meminta perpanjangan waktu tenggat pengunggahan dokumen kepada panitia pusat melalui jalur khusus pimpinan instansi.",
+        "E": "Menyerahkan berkas dokumen secara manual dalam bentuk cetak fisik ke kantor pusat keesokan harinya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :E. Meminjam komputer milik rekan kerja lain yang sedang tidak menggunakannya atau menggunakan perangkat pribadi untuk menyelesaikan unggahan. Pembahasan : A. (Kurang tepat): Mengirim surat pemberitahuan kendala teknis tanpa berupaya mencari solusi alternatif terlebih dahulu menunjukkan sikap mudah menyerah. (Poin 3) B. (Kurang tepat): Menyelesaikan masalah, namun tindak menempuh jalur koordinasi dengan atasan padahal hal ini krusial. (Poin 4) C. (Kurang tepat): Menunggu teknisi datang padahal batas waktu tinggal beberapa jam lagi adalah tindakan pasif yang menyebabkan kegagalan tugas. (Poin 1) D. (Kurang tepat): Meminta perpanjangan waktu ke pusat sebelum memaksimalkan sumber daya yang ada di kantor mencerminkan kurangnya kemandirian kerja. (Poin 2) E. (Paling Tepat): Proaktif, kreatif, dan berorientasi pada penyelesaian masalah (problem solving) di saat-saat kritis. (Poin 5)",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-049",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Anda ditunjuk sebagai ketua tim penyusun modul pelatihan baru bagi pegawai daerah. Salah satu anggota tim yang ditugaskan menyusun bab teknis hukum terbukti lambat dan sering melakukan kesalahan format dasar. Tenggat waktu pengumpulan modul tersisa dua hari lagi. Langkah profesional yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Mengambil alih seluruh pekerjaan anggota tim tersebut dan mengerjakannya seorang diri hingga malam hari agar selesai tepat waktu.",
+        "B": "Mencoret nama anggota tim tersebut dari daftar kontributor modul dan melaporkan kinerjanya yang buruk kepada kepala bagian kepegawaian.",
+        "C": "Memberikan bimbingan intensif singkat, membagi tugas bab tersebut menjadi bagian lebih kecil, serta mendampingi penyusunannya hingga tuntas bersama.",
+        "D": "Membiarkan bagian bab tersebut kosong saat pengumpulan modul agar atasan mengetahui kinerja buruk dari anggota tim tersebut.",
+        "E": "Mendampingi dan membantunya dalam memerbaiki kesalahannya,"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :C. Memberikan bimbingan intensif singkat, membagi tugas bab tersebut menjadi bagian lebih kecil, serta mendampingi penyusunannya hingga tuntas bersama. Pembahasan : A. (Kurang tepat): Mengambil alih seluruh pekerjaan anggota tim menunjukkan kegagalan dalam fungsi kepemimpinan dan manajemen pendelegasian. (Poin 3) B. (Kurang tepat): Mencoret nama dan langsung melapor ke kepegawaian tanpa memberikan bimbingan atau kesempatan perbaikan mencerminkan kepemimpinan yang otoriter dan kurang suportif. (Poin 2) C. (Paling Tepat): Mencerminkan kepemimpinan yang kolaboratif, suportif, membimbing (coaching), serta berorientasi pada penyelesaian target tim secara bersama. (Poin 5) D. (Kurang tepat): Membiarkan bagian bab kosong sengaja untuk menjatuhkan anggota tim adalah tindakan tidak sportif dan merusak kerja sama tim. (Poin 1) E. (Kurang tepat): Inisiatif membantu, namun menimbulkan ketergantungan jika kta yang membantunya terus menerus. (Poin 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PROFESIONALISME-050",
+      "kategori": "TKP",
+      "subkategori": "Profesionalisme",
+      "pertanyaan": "Pimpinan instansi mengeluarkan kebijakan baru mengenai pengetatan jam kerja dan penghapusan fasilitas uang lembur demi efisiensi anggaran negara. Kebijakan ini memicu gelombang protes dan penurunan motivasi kerja yang masif di kalangan pegawai staf bawahan. Sebagai pejabat pengawas lini menengah yang profesional, sikap Anda adalah...",
+      "pilihan": {
+        "A": "Ikut menyuarakan protes bersama para staf bawahan untuk menuntut pimpinan membatalkan kebijakan efisiensi anggaran tersebut.",
+        "B": "Melaksanakan kebijakan pimpinan secara pasif sambil membiarkan para staf meluapkan kekecewaan mereka di lingkungan kantor.",
+        "C": "Mendengarkan protesnya dengan sabar, lalu memberikan pemahaman mendalam mengenai alas an dan urgensi efisiensi anggaran tersebut",
+        "D": "Mengabaikan aturan pengetatan jam kerja tersebut secara diam-diam demi menjaga moral dan kenyamanan kerja rekan-rekan setim.",
+        "E": "Memberikan penjelasan logis mengenai urgensi efisiensi anggaran kepada staf, serta memastikan pelayanan publik tetap berjalan prima tanpa penurunan kualitas."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :E. Memberikan penjelasan logis mengenai urgensi efisiensi anggaran kepada staf, serta memastikan pelayanan publik tetap berjalan prima tanpa penurunan kualitas. Pembahasan : A. (Kurang tepat): Ikut memprotes kebijakan pimpinan bersama staf adalah bentuk insubordinasi dan merusak rantai komando instansi. (Poin 3) B. (Kurang tepat): Melaksanakan secara pasif sambil membiarkan staf meluapkan kekecewaan menunjukkan kegagalan fungsi kepemimpinan dalam meredam konflik. (Poin 2) C. (Kurang tepat): Mengundurkan diri karena tidak sanggup menghadapi kebijakan efisiensi adalah bentuk sikap lari dari tanggung jawab kepemimpinan (cengeng). (Poin 4) D. (Kurang tepat): Mengabaikan aturan jam kerja secara diam-diam adalah bentuk pelanggaran disiplin pegawai. (Poin 1) E. (Paling Tepat): Menjalankan peran manajerial dengan sangat baik: komunikatif, mampu menjelaskan alasan kebijakan secara logis, dan menjaga profesionalisme pelayanan publik. (Poin 5)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/2 - Profesionalisme.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          44
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 39,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

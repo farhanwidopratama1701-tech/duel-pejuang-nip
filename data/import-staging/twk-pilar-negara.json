@@ -1,0 +1,1554 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-twk-pilar-negara",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TWK/4 - Pilar Negara.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 49,
+    "excludedQuestions": 1,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 17,
+      "reason": "Opsi E tidak tercetak pada blok soal PDF sumber (hanya opsi A-D) dan teks opsi C/D bercampur; perlu verifikasi/koreksi manusia.",
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "17. Pendidikan dan Kebudayaan merupakan salah satu bidang penting yang",
+          "diatur dalam UUD Negara RI Tahun 1945 pasal 31. Alasan pentingnya",
+          "bidang Pendidikan dan Kebudayaan diatur dalam konstitusi adalah…",
+          "a. Pendidikan menjadi pilar utama terlaksananya pembangunan di",
+          "indonsia menuju negara maju",
+          "b. Kebudayaan di indonesia sangat beragam dan harus di kelola",
+          "agar berkembang dan maju",
+          "c. Pendidikan dan kebudayaan memegang peran penting dalam",
+          "membangun peradaban suatu negara",
+          "Tanpa",
+          "campur",
+          "tangan",
+          "negara",
+          "makna",
+          "Pendidikan",
+          "dan",
+          "Kebudayaan akan maju di bidang tertentu saja",
+          "d. Kemajuan peradaban suatu negara sangat di tentukan oleh",
+          "perkembangan teknologi pendidikan."
+        ],
+        "explanationLines": [
+          "17. Jawaban: C. Pendidikan dan kebudayaan memegang peran penting dalam",
+          "membangun peradaban suatu negara.",
+          "Pembahasan :",
+          "a. Pendidikan menjadi pilar utama terlaksananya pembangunan di",
+          "Indonesia menuju negara maju. Opsi ini benar, tetapi hanya",
+          "menekankan aspek pendidikan dan belum mencakup peran",
+          "kebudayaan secara menyeluruh.",
+          "b. Kebudayaan di Indonesia sangat beragam dan harus dikelola",
+          "agar berkembang dan maju. Pernyataan ini tepat, namun hanya",
+          "fokus pada kebudayaan tanpa mengaitkan dengan pendidikan",
+          "sebagai satu kesatuan.",
+          "c. Pendidikan dan kebudayaan memegang peran penting dalam",
+          "membangun peradaban suatu negara. Inilah jawaban yang paling",
+          "tepat. Pendidikan dan kebudayaan merupakan fondasi utama",
+          "peradaban bangsa, sehingga perlu diatur dalam konstitusi agar",
+          "negara menjamin pengembangannya secara menyeluruh dan",
+          "merata.",
+          "d. Tanpa campur tangan negara, pendidikan dan kebudayaan akan",
+          "maju di bidang tertentu saja. Opsi ini kurang tepat dan tidak",
+          "disusun sebagai alasan utama yang komprehensif.",
+          "e. Kemajuan peradaban suatu negara sangat ditentukan oleh",
+          "perkembangan teknologi pendidikan. Terlalu sempit karena hanya",
+          "menitikberatkan pada teknologi, bukan keseluruhan aspek",
+          "pendidikan dan kebudayaan."
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-001",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Menjelang pilkada serentak, ruang komentar di media sosial dipenuhi debat kusir antar-pendukung calon kepala daerah. Banyak yang menggunakan strategi black campaign (kampanye hitam) dengan memotong video pidato lawan politik agar terlihat buruk. Aktualisasi nilai musyawarah dan demokrasi Pancasila yang paling tepat untuk menghadapi situasi ini adalah...",
+      "pilihan": {
+        "A": "Menghapus akun media sosial secara permanen agar terhindar dari konflik politik.",
+        "B": "Melaporkan semua akun pendukung lawan ke pihak kepolisian secara massal.",
+        "C": "Melakukan tabayun (verifikasi data), berargumen secara sehat berbasis visi-misi, serta tidak menyebarkan potongan video manipulatif.",
+        "D": "Membela mati-matian paslon pilihan dengan cara membalas hujatan lewat kata-kata yang sama kasarnya.",
+        "E": "Memilih menjadi golongan putih (golput) karena menganggap politik selalu kotor."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Melakukan tabayun (verifikasi data), berargumen secara sehat berbasis visi-misi, serta tidak menyebarkan potongan video manipulatif. Penjelasan: a. Menghapus akun... Lari dari kewajiban berdemokrasi. b. Melaporkan semua akun lawan... Reaksi emosional dan represif. c. Tabayun, argumen sehat berbasis visi-misi, & tidak sebar video manipulatif... Aktualisasi Sila ke-4 (Demokrasi yang Bijaksana, Jujur, dan Beradab). d. Membalas hujatan... Memperkeruh perpecahan. e. Golput... Menolak hak dan kewajiban politik.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-002",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pemerintah daerah menerima anggaran dana bantuan sosial (bansos) untuk warga terdampak krisis ekonomi. Kepala Dinas Sosial bersikeras bahwa pembagian bansos harus didasarkan pada data terpadu kesejahteraan sosial yang valid, sehingga hanya keluarga yang benar-benar miskin dan rentan yang mendapatkannya, bukan dibagi rata ke seluruh warga desa. Kebijakan ini mencerminkan pengamalan Sila ke-5 karena...",
+      "pilihan": {
+        "A": "Membagi secara sama rata tanpa pandang bulu adalah definisi keadilan yang mutlak",
+        "B": "Keadilan sosial berarti memberikan hak secara proporsional sesuai dengan tingkat kebutuhan dan kondisi riil objeknya.",
+        "C": "Mengutamakan efisiensi birokrasi agar anggaran cepat habis sebelum akhir tahun.",
+        "D": "Menghindari protes dari warga kaya yang juga ingin mendapatkan bantuan gratis.",
+        "E": "Menunjukkan kekuatan mutlak pemerintah daerah dalam mengatur kehidupan warga."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Keadilan sosial berarti memberikan hak secara proporsional sesuai dengan tingkat kebutuhan dan kondisi riil objeknya. Penjelasan: a. Membagi sama rata adalah keadilan mutlak Salah konsep (Sama rata = Sama rasa / Komunisme, bukan Keadilan Proporsional Pancasila). b. Keadilan sosial berarti memberikan hak secara proporsional... Makna Keadilan Sosial Sila ke-5 (Keadilan Proporsional sesuai kebutuhan). c. Mengutamakan efisiensi anggaran cepat habis... Menyalahi prinsip tata kelola. d. Menghindari protes warga kaya... Bukan pertimbangan keadilan. e. Menunjukkan kekuatan mutlak... Otoriter.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-003",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Di sebuah kompleks perumahan multietnis, mayoritas warga ingin mengadakan acara festival budaya keagamaan skala besar yang menggunakan fasilitas fasilitas umum (fasum) selama satu minggu penuh. Namun, jadwal acara tersebut bertepatan dengan hari raya suci umat minoritas di kompleks tersebut yang membutuhkan ketenangan untuk beribadah. Sikap yang mencerminkan pilar Pancasila adalah...",
+      "pilihan": {
+        "A": "Tetap melaksanakan festival karena suara mayoritas harus selalu dimenangkan dalam sistem demokrasi.",
+        "B": "Membatalkan total festival budaya demi menjaga perasaan umat minoritas sepenuhnya.",
+        "C": "Mengadakan musyawarah untuk menyesuaikan rundown dan konsep festival agar tidak mengganggu kekhusyukan ibadah umat minoritas.",
+        "D": "Menyuruh umat minoritas untuk beribadah di hotel atau tempat lain di luar kompleksperumahan.",
+        "E": "Melaporkan kasus ini ke kementerian agama agar diambil alih secara hokum"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Mengadakan musyawarah untuk menyesuaikan rundown dan konsep festival agar tidak mengganggu kekhusyukan ibadah umat minoritas. Penjelasan: a. Tetap melaksanakan karena suara mayoritas... Tirani mayoritas (salah dalam Pancasila). b. Membatalkan total festival... Mengabaikan hak kelompok mayoritas secara sepihak. c. Mengadakan musyawarah untuk penyesuaian rundown... Pengamalan Sila ke-4 (Musyawarah) & Sila ke-1/ke-3 (Toleransi & Harmoni Sosial). d. Menyuruh minoritas beribadah di luar... Diskriminatif dan tidak memiliki rasa toleransi. e. Melaporkan ke Kemenag... Tidak mengutamakan musyawarah warga internal terlebih dahulu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-004",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Seorang manajer di sebuah instansi pemerintah mendapati salah satu stafnya sering telat mengumpulkan laporan akhir-akhir ini. Setelah diselidiki secara personal, ternyata staf tersebut sedang merawat ibunya yang sakit sakral di rumah sakit. Tindakan manajer yang paling mencerminkan aktualisasi Sila ke-2 adalah...",
+      "pilihan": {
+        "A": "Memberikan kelonggaran waktu (flexibility) kerja dan membantunya membagi beban tugas dengan tim lain atas dasar kemanusiaan.",
+        "B": "Langsung memberikan Surat Peringatan (SP) tertulis sesuai SOP tanpa mau mendengar alasan apa pun.",
+        "C": "Membiarkan kinerja staf tersebut menurun terus-menerus demi menjaga suasana damai di kantor.",
+        "D": "Memotong gaji staf tersebut secara sepihak untuk diberikan kepada karyawan yang rajin.",
+        "E": "Menyarankan staf tersebut untuk langsung mengundurkan diri agar fokus merawat ibunya."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Memberikan kelonggaran waktu (flexibility) kerja dan membantunya membagi beban tugas dengan tim lain atas dasar kemanusiaan. Penjelasan: a. Memberikan kelonggaran kerja & membagi tugas atas dasar kemanusiaan... Pengamalan Sila ke-2 (Kemanusiaan yang Adil dan Beradab). b. Langsung memberikan SP tanpa mendengar... Tidak berperikemanusiaan (kaku) c. Membiarkan kinerja menurun... Pembiaran yang merusak organisasi. d. Memotong gaji secara sepihak... Sewenang-wenang / melanggar aturan. e. Menyarankan langsung resign... Kurang berempati.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-005",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasca-pemilu, masyarakat terbelah menjadi kelompok-kelompok yang saling mengejek dengan sebutan \"kaum gagal move on\" dan \"kaum pemenang instan\" di lingkungan kantor. Hubungan kerja antar-divisi pun menjadi kaku karena perbedaan pilihan politik tersebut. Sebagai ASN yang menjunjung pilar Persatuan Indonesia, sikap kamu adalah...",
+      "pilihan": {
+        "A": "Ikut bergabung dengan kelompok yang memenangkan pemilu agar posisi karier aman.",
+        "B": "Menjauhi kedua kelompok tersebut dan memilih bekerja sendirian di ruang kubikal.",
+        "C": "Membuat forum diskusi baru untuk mendebat kembali hasil pemilu secara lebih tajam.",
+        "D": "Menjadi mediator yang netral, mencairkan suasana lewat topik profesional, dan mengingatkan rekan kerja bahwa pemilu sudah selesai",
+        "E": "Mengajukan mutasi ke instansi lain yang dinamika politiknya lebih tenang."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban Tepat: D. Menjadi mediator yang netral, mencairkan suasana lewat topik profesional, dan mengingatkan rekan kerja bahwa pemilu sudah selesai. Penjelasan: a. Ikut bergabung dengan kelompok pemenang... Memelihara kubu-kubuan. b. Menjauhi dan bekerja sendiri... Individualis. c. Mendebat kembali hasil pemilu... Memperkeruh konflik. d. Menjadi mediator netral & mengingatkan pemilu telah usai... Pengamalan Sila ke-3 (Persatuan Indonesia & Netralitas ASN). e. Mengajukan mutasi... Lari dari tanggung jawab perekat bangsa",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-006",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pemerintah kota melakukan penertiban terhadap pedagang kaki lima (PKL) yang berjualan di atas trotoar karena mengganggu hak pejalan kaki. Namun, penertiban tersebut dilakukan dengan memberikan lokasi relokasi baru yang strategis dan gratis agar para pedagang tetap bisa mencari nafkah. Kebijakan ini merupakan bentuk harmonisasi pasal-pasal UUD 1945 karena...",
+      "pilihan": {
+        "A": "Mengutamakan hak pejalan kaki dan mengabaikan hak ekonomi para PKL",
+        "B": "Memenuhi hak atas penghidupan yang layak (Pasal 27 ayat 2) sekaligus menegakkan ketertiban umum.",
+        "C": "Memperlihatkan ketegasan aparat dalam menggusur rakyat kecil demi estetika kota.",
+        "D": "Memberikan keistimewaan berlebihan kepada PKL agar tidak melakukan aksi demonstrasi.",
+        "E": "Membiarkan trotoar beralih fungsi secara permanen demi pertumbuhan ekonomi mikro."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Memenuhi hak atas penghidupan yang layak (Pasal 27 ayat 2) sekaligus menegakkan ketertiban umum. Penjelasan: a. Mengutamakan pejalan kaki & mengabaikan PKL... Berat sebelah. b. Memenuhi hak penghidupan layak (Pasal 27 ayat 2) sekaligus ketertiban umum... Harmonisasi antara penegakan aturan hukum dan pemenuhan HAM warga negara. c. Memperlihatkan ketegasan penggusuran... Konotasi represif. d. Memberikan keistimewaan berlebihan... Salah persepsi. e. Membiarkan trotoar beralih fungsi... Melanggar hak pejalan kaki.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-007",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam rangka menyukseskan program digitalisasi sekolah, Kemendikbudristek mendistribusikan bantuan laptop dan kuota internet gratis. Kebijakan distribusi diprioritaskan untuk sekolah-sekolah di wilayah 3T (Tertinggal, Terdepan, dan Terluar) yang sarana digitalnya masih nol besar, baru kemudian ke wilayah perkotaan. Kebijakan ini selaras dengan pilar Pancasila Sila ke-5 karena...",
+      "pilihan": {
+        "A": "Menghapus diskriminasi kualitas pendidikan dengan memberikan afirmasi nyata bagi wilayah yang tertinggal.",
+        "B": "Wilayah perkotaan dianggap sudah kaya sehingga tidak memerlukan bantuan dari pemerintah pusat.",
+        "C": "Menghemat anggaran negara dengan membatasi jumlah penerima bantuan social",
+        "D": "Menuruti tuntutan para aktivis daerah agar tidak terjadi gejolak separatisme.",
+        "E": "Menyeragamkan semua standar nilai kelulusan tanpa melihat perbedaan fasilitas daerah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Menghapus diskriminasi kualitas pendidikan dengan memberikan afirmasi nyata bagi wilayah yang tertinggal. Penjelasan: a. Menghapus diskriminasi dengan memberikan afirmasi nyata bagi wilayah 3T... Kebijakan Afirmasi (Affirmative Action) demi Keadilan Sosial (Sila ke-5). b. dianggap sudah kaya... Persepsi diskriminatif. c. Menghemat anggaran... Bukan alasan utama keadilan sosial. d. Menuruti tuntutan aktivis... Politik ketakutan (salah). e. Menyeragamkan standar tanpa lihat fasilitas... Kebijakan yang justru tidak adil.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-008",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam proses pembentukan Undang-Undang, DPR memiliki kekuasaan membentuk UU, namun rancangan UU tersebut harus dibahas dan mendapat persetujuan bersama Presiden. Jika salah satu pihak tidak memberikan persetujuan, maka rancangan tersebut tidak boleh diajukan lagi dalam persidangan masa itu. Sistem check and balances ini bertujuan untuk...",
+      "pilihan": {
+        "A": "Memperlama proses birokrasi agar produk hukum yang dihasilkan tidak terlalu banyak.",
+        "B": "Menghindari adanya dominasi kekuasaan absolut (abuse of power) oleh salah satu lembaga negara.",
+        "C": "Menunjukkan bahwa lembaga eksekutif memiliki posisi yang lebih tinggi daripada legislatif.",
+        "D": "Memastikan semua keinginan partai mayoritas di DPR diakomodasi oleh Presiden.",
+        "E": "Membatasi hak rakyat dalam mengkritik produk undang-undang yang sedang dibuat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Menghindari adanya dominasi kekuasaan absolut (abuse of power) oleh salah satu lembaga negara. Penjelasan: a. Memperlama birokrasi... Asumsi negatif terhadap proses hukum. b. Menghindari dominasi kekuasaan absolut (abuse of power)... Tujuan utama doktrin Check and Balances dalam hukum tata negara. c. Menunjukkan eksekutif lebih tinggi... Salah, posisi DPR dan Presiden dalam pembuatan UU adalah sejajar (persetujuan bersama). d. Memastikan keinginan partai mayoritas... Terlalu politis. e. Membatasi hak rakyat... Bertentangan dengan prinsip demokrasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-009",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Seorang anak dari pejabat tinggi negara terbukti melakukan pelanggaran lalu lintas berat yang menyebabkan kecelakaan. Pihak kepolisian tetap memproses hukum anak pejabat tersebut sesuai dengan undang-undang yang berlaku tanpa mengurangi bobot sanksi sedikit pun, meskipun ada tekanan dari pihak keluarga pejabat. Tindakan kepolisian ini merupakan perwujudan dari...",
+      "pilihan": {
+        "A": "Pengamalan Pasal 27 ayat (1) UUD 1945 tentang kesamaan kedudukan di dalam hukum (equality before the law).",
+        "B": "Sikap tidak menghormati jasa-jasa pejabat negara yang sudah mengabdi pada bangsa.",
+        "C": "Upaya mencari sensasi agar instansi kepolisian viral dan mendapat pujian netizen.",
+        "D": "Tindakan kaku yang tidak melihat sisi kemanusiaan dan masa depan anak muda.",
+        "E": "Penerapan hukum yang tajam ke bawah tetapi tumpul ke atas dalam sistem peradilan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Pengamalan Pasal 27 ayat (1) UUD 1945 tentang kesamaan kedudukan di dalam hukum (equality before the law). Penjelasan: a. Pasal 27 ayat (1) tentang Equality Before the Law... Sesuai bunyi konstitusi: Semua warga negara bersamaan kedudukannya di dalam hukum. b. Sikap tidak menghormati jasa pejabat... Hukum tidak mengenal keistimewaan tindak pidana berdasarkan jasa orang tua. c. Upaya mencari sensasi... Asumsi buruk pada kepolisian. d. Tindakan kaku... Penegakan hukum harus tegas tanpa memandang bulu. e. Tajam ke bawah tumpul ke atas... Justru tindakan ini menepis stigma tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-010",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Di tengah gempuran tren gaya hidup ala barat yang serbamewah dan konsumtif (flexing), seorang pemuda memilih untuk menerapkan gaya hidup minimalis berbasis kearifan lokal. Ia rajin mengonsumsi pangan lokal, memakai pakaian batik/tenun buatan perajin daerah dalam aktivitas sehari-hari, dan aktif mengenalkan nilai kesederhanaan tersebut di media sosialnya. Esensi Pilar Negara yang ditunjukkan pemuda ini adalah...",
+      "pilihan": {
+        "A": "Ketidakmampuan finansial untuk mengikuti tren global yang sedang hits.",
+        "B": "Wujud nyata cinta tanah air (nasionalisme) dengan menjaga identitas budaya dan ketahanan ekonomi kreatif bangsa.",
+        "C": "Sikap kolot yang menolak modernisasi dan perkembangan teknologi zaman sekarang.",
+        "D": "Strategi marketing terselubung untuk menjual produk-produk konveksi miliknya pribadi.",
+        "E": "Upaya mengisolasi diri dari pergaulan internasional agar dianggap unik."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Wujud nyata cinta tanah air (nasionalisme) dengan menjaga identitas budaya dan ketahanan ekonomi kreatif bangsa. Penjelasan: a. Ketidakmampuan finansial... Asumsi salah tentang gaya hidup minimalis. b. Wujud nyata cinta tanah air dengan menjaga identitas budaya... Sikap mengutamakan kearifan lokal, pangan, dan busana daerah sebagai identitas nasional. c. Sikap kolot... Memakai produk lokal bukan berarti menolak teknologi. d. Strategi marketing terselubung... Tidak ada fakta pendukung bisnis pribadi. e. Mengisolasi diri... Pandangan sempit",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-011",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Sarekat Dagang Islam yang berdiri pada 1911 awalnya berfokus pada kepentingan pedagang pribumi. Namun, pada 1912 organisasi ini bewrubah nama menjadi Sarekat Islam. Perubahan nama tersebut mencerminkan perubahan strategi perjuangan organisasi. Alasan perubahan nama tersebut adalah…",
+      "pilihan": {
+        "A": "Memberi ruang lebih besar pada kegiatan sosial-ekonomi agar organisasi semakin dekat dengan masyarakat kecil.",
+        "B": "Mengubah fokus organisasi menjadi gerakan politik yang lebih luas untuk memperjuangkan kepentingan rakyat.",
+        "C": "Menyesuaikan diri dengan perkembangan pergerakan nasional agar dapat berperan lebih strategis.",
+        "D": "Memperkuat simbol keislaman agar menjadi identitas pemersatu perlawanan terhadap kolonial.",
+        "E": "Memperluas keanggotaan sehingga tidak terbatas hanya pada pedagang muslim, melainkan semua lapisan rakyat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Memperluas keanggotaan sehingga tidak terbatas hanya pada pedagang muslim, melainkan semua lapisan rakyat. Pembahasan : a. Memberi ruang lebih besar pada kegiatan sosial-ekonomi agar organisasi semakin dekat dengan masyarakat kecil. Opsi ini kurang tepat karena sejak awal SDI memang bergerak di bidang ekonomi, bukan alasan utama perubahan nama. b. Mengubah fokus organisasi menjadi gerakan politik yang lebih luas untuk memperjuangkan kepentingan rakyat. Perubahan ke arah politik memang terjadi, namun bukan alasan utama perubahan nama dari SDI ke SI. c. Menyesuaikan diri dengan perkembangan pergerakan nasional agar dapat berperan lebih strategis. Ini bersifat umum dan tidak secara spesifik menjelaskan tujuan utama perubahan nama. d. Memperkuat simbol keislaman agar menjadi identitas pemersatu perlawanan terhadap kolonial. Unsur keislaman memang ada, tetapi bukan faktor utama perubahan nama organisasi. e. Memperluas keanggotaan sehingga tidak terbatas hanya pada pedagang muslim, melainkan semua lapisan rakyat. Inilah jawaban yang paling tepat. Perubahan dari Sarekat Dagang Islam menjadi Sarekat Islam bertujuan memperluas basis keanggotaan, sehingga tidak hanya pedagang, tetapi seluruh umat dan masyarakat dapat bergabung dalam perjuangan melawan penjajahan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-012",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Bhineka Tunggal Ika merupakan semboyan dari negara Indonesia. Makna yang terkandung pada semboyan ini adalah meskipun berbeda-beda, tetapi hakikatnya bangsa Indonesia tetap satu kesatuan. Namun, dalam penerapannya terdapat beberapa sikap yang tidak sesuai dengan konsep tersebut, seperti …",
+      "pilihan": {
+        "A": "Adanya kasus tindak pidana korupsi yang dilakukan oleh beberapa pejabat berwenang",
+        "B": "Mengabaikan tetangga yang kelaparan dan menderita sakit langka",
+        "C": "Adanya perilaku perundungan yang dilakukan oleh sebagian oknum",
+        "D": "Adanya kasus pembunuhan berencana yang dilakukan oleh pihak kepolisian",
+        "E": "Kasus pelecehan seksual yang terjadi pada anak di bawah umur"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Adanya perilaku perundungan yang dilakukan oleh sebagian oknum. Pembahasan : a. Adanya kasus tindak pidana korupsi yang dilakukan oleh beberapa pejabat berwenang. Ini merupakan pelanggaran hukum dan moral b. Mengabaikan tetangga yang kelaparan dan menderita sakit langka. Opsi ini menunjukkan kurangnya kepedulian sosial, tetapi tidak spesifik mencerminkan kegagalan dalam menghargai perbedaan. c. Adanya perilaku perundungan yang dilakukan oleh sebagian oknum. Inilah jawaban yang paling tepat. Perundungan sering terjadi karena adanya perbedaan (suku, agama, ras, atau kondisi tertentu) dan mencerminkan sikap tidak menghargai keberagaman, sehingga bertentangan dengan makna Bhinneka Tunggal Ika. d. Adanya kasus pembunuhan berencana yang dilakukan oleh pihak kepolisian. Ini merupakan pelanggaran hukum berat, tetapi tidak secara spesifik menunjukkan masalah dalam keberagaman. e. Kasus pelecehan seksual yang terjadi pada anak di bawah umur. Ini juga pelanggaran serius, namun tidak berkaitan langsung dengan nilai persatuan dalam keberagaman.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-013",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pelaksanaan kampanye akbar yang dilakukan oleh pasangan calon presiden dan wakil presiden, baik petahana maupun penantang, harus dilaksanakan dengan menjunjung tinggi nilai Pancasila. Bentuk nyata dari pengamalan nilai tersebut dalam berdemokrasi adalah ….",
+      "pilihan": {
+        "A": "Memastikan seluruh massa pendukung tidak melakukan tindakan anarkis demi menjaga stabilitas nasional.",
+        "B": "Menyampaikan visi dan misi secara jujur serta objektif tanpa memanipulasi fakta demi menarik simpati publik.",
+        "C": "Memberikan bantuan logistik dan materi kepada masyarakat sebagai wujud kepedulian sosial di masa kampanye.",
+        "D": "Mengutamakan kesepakatan damai dengan lawan politik agar proses pemilihan berjalan tanpa adanya perdebatan.",
+        "E": "Menjaga citra positif pasangan calon dengan cara menghindari pembahasan isu-isu sensitif yang sedang terjadi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Menyampaikan visi dan misi secara jujur serta objektif tanpa memanipulasi fakta demi menarik simpati publik. a. Memastikan seluruh massa pendukung tidak melakukan tindakan anarkis demi menjaga stabilitas nasional. Ini penting dan mencerminkan ketertiban, namun lebih pada aspek keamanan, bukan inti nilai Pancasila dalam etika berdemokrasi. b. Menyampaikan visi dan misi secara jujur serta objektif tanpa memanipulasi fakta demi menarik simpati publik. Inilah jawaban yang paling tepat. Sikap jujur dan bertanggung jawab mencerminkan nilai kejujuran, keadilan, dan kemanusiaan dalam Pancasila, serta mendukung demokrasi yang sehat. c. Memberikan bantuan logistik dan materi kepada masyarakat sebagai wujud kepedulian sosial di masa kampanye. Berpotensi menjadi politik uang, sehingga bertentangan dengan nilai keadilan dan kejujuran. d. Mengutamakan kesepakatan damai dengan lawan politik agar proses pemilihan berjalan tanpa adanya perdebatan. Demokrasi justru membutuhkan perbedaan pendapat yang sehat, bukan menghindari perdebatan. e. Menjaga citra positif pasangan calon dengan cara menghindari pembahasan isu-isu sensitif yang sedang terjadi. Tidak sepenuhnya mencerminkan nilai keterbukaan dan tanggung jawab dalam demokrasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-014",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam kehidupan berbangsa dan bernegara, aktualisasi nilai “keadilan sosial bagi seluruh rakyat Indonesia” yang paling tepat tercermin dalam kebijakan pemerintah berupa …",
+      "pilihan": {
+        "A": "Pemberian subsidi BBM yang sama rata untuk semua golongan masyarakat",
+        "B": "Penerapan sistem pajak progresif, di mana masyarakat berpenghasilan lebih tinggi membayar pajak lebih besar",
+        "C": "Pembatasan jumlah anak melalui program Keluarga Berencana bagi seluruh keluarga.",
+        "D": "Penetapan kuota khusus bagi putra daerah dalam penerimaan pegawai negeri sipil di seluruh Indonesia.",
+        "E": "Penyeragaman kurikulum pendidikan di seluruh wilayah Indonesia tanpa memperhatikan kekhasan daerah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Penerapan sistem pajak progresif, di mana masyarakat berpenghasilan lebih tinggi membayar pajak lebih besar. Pembahasan : a. Pemberian subsidi BBM yang sama rata untuk semua golongan masyarakat. Opsi ini kurang tepat karena tidak mencerminkan keadilan yang setara. kelompok mampu justru ikut menerima manfaat yang sama dengan kelompok kurang mampu. b. Penerapan sistem pajak progresif, di mana masyarakat berpenghasilan lebih tinggi membayar pajak lebih besar. Inilah jawaban yang paling tepat. Kebijakan ini mencerminkan keadilan distributif, yaitu pembagian beban dan manfaat secara proporsional sesuai kemampuan, sehingga kesejahteraan dapat dirasakan lebih merata. c. Pembatasan jumlah anak melalui program Keluarga Berencana bagi seluruh keluarga. Kebijakan ini lebih berkaitan dengan pengendalian penduduk, bukan langsung pada prinsip keadilan sosial. d. Penetapan kuota khusus bagi putra daerah dalam penerimaan pegawai negeri sipil di seluruh Indonesia. Berpotensi menimbulkan ketidakadilan karena tidak berbasis pada kemampuan atau merit. e. Penyeragaman kurikulum pendidikan di seluruh wilayah Indonesia tanpa memperhatikan kekhasan daerah. Ini mengabaikan keberagaman dan kebutuhan lokal, sehingga tidak mencerminkan keadilan sosial.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-015",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam sidang PPKI, para tokoh sepakat bahwa warga negara Indonesia bukan hanya orang Indonesia asli, tetapi bangsa lain juga berhak menjadi warga negara yang disahkan oleh undang-undang. Hal ini tertulis dalam Pasal 26 UUD 1945. Bagaimana nilai persatuan terlihat dari keputusan tersebut?",
+      "pilihan": {
+        "A": "Menunjukkan bahwa persatuan hanya bisa terwujud jika seluruh aturan hukum disesuaikan dengan keinginan bangsa asing.",
+        "B": "Membuktikan bahwa syarat menjadi warga negara hanya diberikan kepada mereka yang memiliki jasa besar dalam perang kemerdekaan.",
+        "C": "Menegaskan bahwa negara lebih mengutamakan kepentingan orang Indonesia asli dibandingkan warga keturunan asing.",
+        "D": "Menunjukkan bahwa Indonesia adalah bangsa yang terbuka dan mau merangkul semua golongan tanpa membeda-bedakan asal-usulnya.",
+        "E": "Merupakan strategi politik agar Indonesia mendapatkan pengakuan dan bantuan dari negara-negara lain di dunia."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Menunjukkan bahwa Indonesia adalah bangsa yang terbuka dan mau merangkul semua golongan tanpa membeda-bedakan asal-usulnya. Pembahasan : a. Menunjukkan bahwa persatuan hanya bisa terwujud jika seluruh aturan hukum disesuaikan dengan keinginan bangsa asing. Opsi ini tidak tepat karena persatuan bangsa tidak berarti tunduk pada kepentingan pihak asing. b. Membuktikan bahwa syarat menjadi warga negara hanya diberikan kepada mereka yang memiliki jasa besar dalam perang kemerdekaan. Tidak sesuai dengan isi Pasal 26, karena kewarganegaraan tidak dibatasi pada jasa tertentu. c. Menegaskan bahwa negara lebih mengutamakan kepentingan orang Indonesia asli dibandingkan warga keturunan asing. Ini bertentangan dengan semangat persatuan yang inklusif. d. Menunjukkan bahwa Indonesia adalah bangsa yang terbuka dan mau merangkul semua golongan tanpa membeda-bedakan asal-usulnya. Inilah jawaban yang paling tepat. Keputusan tersebut mencerminkan nilai persatuan dan inklusivitas, bahwa semua golongan dapat menjadi bagian dari bangsa Indonesia. e. Merupakan strategi politik agar Indonesia mendapatkan pengakuan dan bantuan dari negara-negara lain di dunia. Opsi ini tidak mencerminkan nilai persatuan, melainkan lebih pada kepentingan politik luar negeri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-016",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Nilai-nilai Pancasila sudah ada sejak zaman dahulu dan telah melekat dalam kehidupan bangsa Indonesia sebelum Indonesia meraih kemerdekaan yang diproklamasikan pada tanggal 17 Agustus 1945. Hal tersebut menunjukkan bahwa …",
+      "pilihan": {
+        "A": "Pancasila merupakan kebanggaan para leluhur bangsa",
+        "B": "Pancasila merupakan karakter bangsa yang telah tertanam dalam kehidupan masyarakat",
+        "C": "Pancasila sudah menjadi dasar negara sejak zaman dahulu",
+        "D": "Pancasila merupakan hasil kesepakatan dan perjanjian para leluhur",
+        "E": "Pancasila sudah dirumuskan sebelum kemerdekaan Indonesia"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Pancasila merupakan karakter bangsa yang telah tertanam dalam kehidupan masyarakat. Pembahasan : a. Pancasila merupakan kebanggaan para leluhur bangsa. Opsi ini kurang tepat karena hanya menekankan rasa bangga, bukan makna bahwa nilai-nilainya sudah hidup dalam masyarakat. b. Pancasila merupakan karakter bangsa yang telah tertanam dalam kehidupan masyarakat. Inilah jawaban yang paling tepat. Pernyataan pada soal menunjukkan bahwa nilai-nilai Pancasila sudah ada dan dipraktikkan dalam kehidupan masyarakat sebelum dirumuskan secara resmi, sehingga mencerminkan jati diri bangsa. c. Pancasila sudah menjadi dasar negara sejak zaman dahulu. Tidak tepat, karena Pancasila secara resmi menjadi dasar negara setelah kemerdekaan. d. Pancasila merupakan hasil kesepakatan dan perjanjian para leluhur. Kurang tepat, karena Pancasila dirumuskan oleh para pendiri bangsa menjelang kemerdekaan, bukan perjanjian leluhur di masa lampau.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-018",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam sistem ketatanegaraan Indonesia, terdapat empat pilar kebangsaan yang menjadi dasar dalam kehidupan berbangsa dan bernegara, yaitu Pancasila, UUD Negara Republik Indonesia Tahun 1945, Negara Kesatuan Republik Indonesia (NKRI), dan Bhinneka Tunggal Ika. UUD Negara Republik Indonesia Tahun 1945 memiliki peran penting dalam mengatur jalannya pemerintahan serta menjamin hak dan kewajiban warga negara. Berdasarkan hal tersebut, fungsi utama UUD Negara Republik Indonesia Tahun 1945 adalah …",
+      "pilihan": {
+        "A": "Dasar falsafah bangsa",
+        "B": "Pedoman hidup bangsa",
+        "C": "Konstitusi yang mengatur kehidupan bernegara",
+        "D": "Lambang persatuan bangsa",
+        "E": "Ideologi terbuka bangsa"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Konstitusi yang mengatur kehidupan bernegara. Pembahasan : a. Dasar falsafah bangsa. Ini merupakan fungsi Pancasila, bukan UUD 1945. b. Pedoman hidup bangsa. Opsi ini juga merujuk pada Pancasila sebagai pandangan hidup, bukan fungsi UUD 1945. c. Konstitusi yang mengatur kehidupan bernegara. Inilah jawaban yang paling tepat. UUD 1945 berfungsi sebagai hukum dasar tertulis yang mengatur sistem pemerintahan, lembaga negara, serta hak dan kewajiban warga negara. d. Lambang persatuan bangsa. Ini berkaitan dengan Bhinneka Tunggal Ika, bukan UUD 1945. e. Ideologi terbuka bangsa. Ini adalah karakteristik Pancasila, bukan UUD 1945.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-019",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Semboyan Bhinneka Tunggal Ika menjadi jembatan pemersatu dalam membentuk negara yang berdaulat. Prinsip Bhinneka Tunggal Ika berkaitan dengan sikap toleransi terhadap berbagai perbedaan, seperti ras, bahasa, suku, dan budaya. Dalam penerapan prinsip tersebut, sikap yang dapat ditunjukkan adalah …",
+      "pilihan": {
+        "A": "Menghargai dan menghormati bahasa serta budaya daerah, termasuk daerah pelosok dan perbatasan.",
+        "B": "Bekerja sama membangun bangsa Indonesia menjadi bangsa yang berdaulat, adil, dan makmur.",
+        "C": "Beribadah sesuai dengan agama dan kepercayaan masing-masing.",
+        "D": "Ikut serta dalam menjaga pertahanan dan ketahanan negara.",
+        "E": "Menjunjung tinggi nilai-nilai integritas dalam kehidupan berbangsa dan bernegara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Menghargai dan menghormati bahasa serta budaya daerah, termasuk daerah pelosok dan perbatasan. Pembahasan : a. Menghargai dan menghormati bahasa serta budaya daerah, termasuk daerah pelosok dan perbatasan. Inilah jawaban yang paling tepat. Sikap ini secara langsung mencerminkan prinsip Bhinneka Tunggal Ika, yaitu menghargai keberagaman (suku, bahasa, budaya) dalam satu kesatuan bangsa. b. Bekerja sama membangun bangsa Indonesia menjadi bangsa yang berdaulat, adil, dan makmur. Ini merupakan sikap baik, namun lebih umum dan tidak secara spesifik menekankan pada keberagaman. c. Beribadah sesuai dengan agama dan kepercayaan masing-masing. Ini berkaitan dengan kebebasan beragama, tetapi tidak langsung menunjukkan sikap toleransi terhadap perbedaan budaya dan suku. d. Ikut serta dalam menjaga pertahanan dan ketahanan negara. Ini lebih terkait dengan bela negara, bukan langsung pada keberagaman. e. Menjunjung tinggi nilai-nilai integritas dalam kehidupan berbangsa dan bernegara. Ini bersifat umum dan tidak spesifik pada penerapan prinsip Bhinneka Tunggal Ika.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-020",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pancasila sebagai dasar negara memiliki peran penting dalam mengatur kehidupan berbangsa dan bernegara di Indonesia. Nilai-nilai yang terkandung dalam Pancasila harus dijadikan pedoman dalam bersikap dan bertindak oleh seluruh warga negara. Salah satu bentuk penerapan nilai Pancasila dalam kehidupan sehari-hari adalah …",
+      "pilihan": {
+        "A": "Mengutamakan kepentingan pribadi di atas kepentingan bersama demi mencapai tujuan individu",
+        "B": "Menghargai perbedaan pendapat dalam musyawarah untuk mencapai mufakat",
+        "C": "Menghindari interaksi dengan masyarakat yang memiliki latar belakang berbeda",
+        "D": "Memaksakan kehendak kepada orang lain agar sesuai dengan keinginan sendiri",
+        "E": "Mengabaikan aturan hukum selama tidak merugikan diri sendiri"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Menghargai perbedaan pendapat dalam musyawarah untuk mencapai mufakat. Pembahasan : a. Mengutamakan kepentingan pribadi di atas kepentingan bersama demi mencapai tujuan individu. Bertentangan dengan nilai Pancasila, khususnya sila ke-3 dan ke-5 yang menekankan kepentingan bersama dan keadilan sosial. b. Menghargai perbedaan pendapat dalam musyawarah untuk mencapai mufakat. Inilah jawaban yang paling tepat. Sikap ini mencerminkan nilai demokrasi dan kebersamaan dalam Pancasila, khususnya sila ke-4. c. Menghindari interaksi dengan masyarakat yang memiliki latar belakang berbeda. Bertentangan dengan nilai persatuan dan toleransi dalam Pancasila. d. Memaksakan kehendak kepada orang lain agar sesuai dengan keinginan sendiri. Tidak sesuai dengan prinsip musyawarah dan menghargai pendapat orang lain. e. Mengabaikan aturan hukum selama tidak merugikan diri sendiri. Bertentangan dengan nilai keadilan dan ketaatan hukum dalam kehidupan bernegara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-021",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pada awal perumusan dasar negara, terjadi perbedaan pandangan antara golongan nasionalis dan golongan agama mengenai rumusan sila pertama Pancasila. Namun, para tokoh pendiri bangsa sepakat mengubah rumusan tersebut demi menjaga persatuan bangsa. Keputusan ini mencerminkan makna Pancasila sebagai…",
+      "pilihan": {
+        "A": "Ideologi terbuka yang dapat berubah sesuai kepentingan politik sesaat.",
+        "B": "Dasar negara yang mengutamakan kepentingan kelompok tertentu.",
+        "C": "Sistem nilai yang hanya berlaku bagi sebagian masyarakat Indonesia.",
+        "D": "Alat untuk memperkuat dominasi golongan mayoritas.",
+        "E": "Kesepakatan luhur bangsa yang mengutamakan persatuan dan kesatuan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Kesepakatan luhur bangsa yang mengutamakan persatuan dan kesatuan. Pembahasan: a. Ideologi terbuka yang dapat berubah sesuai kepentingan politik sesaat. Opsi ini kurang tepat karena perubahan rumusan sila pertama bukan untuk kepentingan politik sesaat, melainkan demi persatuan bangsa. b. Dasar negara yang mengutamakan kepentingan kelompok tertentu. Hal ini justru bertentangan dengan semangat perubahan tersebut. c. Sistem nilai yang hanya berlaku bagi sebagian masyarakat Indonesia. Tidak sesuai karena Pancasila berlaku untuk seluruh rakyat Indonesia. d. Alat untuk memperkuat dominasi golongan mayoritas. Salah, karena keputusan tersebut justru menghindari dominasi kelompok tertentu. e. Kesepakatan luhur bangsa yang mengutamakan persatuan dan kesatuan. Inilah jawaban yang paling tepat karena perubahan dilakukan melalui musyawarah demi menjaga keutuhan bangsa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-022",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "UUD 1945 mengalami beberapa kali perubahan (amandemen) setelah reformasi tahun 1998. Perubahan tersebut dilakukan tanpa mengubah Pembukaan UUD 1945. Hal ini menunjukkan bahwa…",
+      "pilihan": {
+        "A": "Pembukaan UUD 1945 tidak memiliki kedudukan hukum yang kuat.",
+        "B": "Pembukaan UUD 1945 merupakan pokok kaidah negara yang fundamental.",
+        "C": "Batang tubuh UUD lebih penting dibandingkan Pembukaan.",
+        "D": "Amandemen hanya berlaku untuk kepentingan politik jangka pendek.",
+        "E": "Seluruh isi UUD 1945 dapat diubah sesuai kehendak pemerintah."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Pembukaan UUD 1945 merupakan pokok kaidah negara yang fundamental. Pembahasan : a. Pembukaan UUD 1945 tidak memiliki kedudukan hukum yang kuat. Opsi ini salah karena justru memiliki kedudukan yang sangat kuat. b. Pembukaan UUD 1945 merupakan pokok kaidah negara yang fundamental. Inilah jawaban yang paling tepat karena Pembukaan tidak dapat diubah c. Batang tubuh UUD lebih penting dibandingkan Pembukaan. Tidak tepat karena keduanya penting, namun Pembukaan memiliki kedudukan fundamental. d. Amandemen hanya berlaku untuk kepentingan politik jangka pendek. Ini tidak tepat karena amandemen bertujuan memperbaiki sistem ketatanegaraan. e. Seluruh isi UUD 1945 dapat diubah sesuai kehendak pemerintah. Salah, karena ada bagian yang tidak dapat diubah, yaitu Pembukaan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-023",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Indonesia dikenal sebagai negara dengan keberagaman suku, agama, ras, dan budaya. Meskipun demikian, bangsa Indonesia tetap bersatu dalam satu negara. Kondisi ini mencerminkan penerapan semboyan Bhinneka Tunggal Ika yang berarti…",
+      "pilihan": {
+        "A": "Perbedaan harus dihilangkan demi terciptanya keseragaman.",
+        "B": "Keberagaman merupakan hambatan dalam persatuan bangsa.",
+        "C": "Persatuan hanya dapat dicapai jika semua budaya disatukan.",
+        "D": "Berbeda-beda tetapi tetap satu dalam kesatuan bangsa.",
+        "E": "Keberagaman hanya berlaku dalam aspek budaya saja."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Berbeda-beda tetapi tetap satu dalam kesatuan bangsa. Pembahasan : a. Perbedaan harus dihilangkan demi terciptanya keseragaman. Tidak sesuai dengan makna Bhinneka Tunggal Ika. b. Keberagaman merupakan hambatan dalam persatuan bangsa. Salah karena justru menjadi kekayaan bangsa. c. Persatuan hanya dapat dicapai jika semua budaya disatukan. Tidak tepat karena persatuan tidak harus menghilangkan perbedaan. d. Berbeda-beda tetapi tetap satu dalam kesatuan bangsa. Inilah jawaban yang paling tepat sesuai makna semboyan tersebut. e. Keberagaman hanya berlaku dalam aspek budaya saja. Salah karena keberagaman mencakup banyak aspek.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-024",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam sistem ketatanegaraan Indonesia, Presiden memiliki kekuasaan sebagai kepala negara sekaligus kepala pemerintahan. Namun, dalam menjalankan kekuasaannya, Presiden tetap dibatasi oleh UUD 1945. Hal ini menunjukkan bahwa Indonesia menganut prinsip…",
+      "pilihan": {
+        "A": "Negara hukum yang menjunjung supremasi konstitusi.",
+        "B": "Kekuasaan absolut di tangan Presiden.",
+        "C": "Negara kekuasaan tanpa batas hukum.",
+        "D": "Kedaulatan berada sepenuhnya pada pemerintah.",
+        "E": "Sistem pemerintahan otoriter."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Negara hukum yang menjunjung supremasi konstitusi. Pembahasan : a. Negara hukum yang menjunjung supremasi konstitusi. Inilah jawaban yang paling tepat karena semua kekuasaan dibatasi oleh hukum. b. Kekuasaan absolut di tangan Presiden. Tidak tepat karena kekuasaan Presiden dibatasi oleh UUD 1945. c. Negara kekuasaan tanpa batas hukum. Salah karena Indonesia adalah negara hukum. d. Kedaulatan berada sepenuhnya pada pemerintah. Tidak tepat karena kedaulatan berada di tangan rakyat. e. Sistem pemerintahan otoriter. Salah karena Indonesia menganut sistem demokrasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-025",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Upaya menjaga keutuhan Negara Kesatuan Republik Indonesia (NKRI) tidak hanya menjadi tanggung jawab pemerintah, tetapi juga seluruh warga negara. Sikap yang mencerminkan peran tersebut adalah…",
+      "pilihan": {
+        "A": "Mengutamakan kepentingan daerah dibandingkan kepentingan nasional.",
+        "B": "Menolak kebijakan pemerintah tanpa mempertimbangkan alasan.",
+        "C": "Aktif menjaga persatuan dan menghargai perbedaan di lingkungan masyarakat.",
+        "D": "Menghindari keterlibatan dalam kegiatan sosial kemasyarakatan.",
+        "E": "Mengikuti budaya asing tanpa mempertimbangkan nilai nasional."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Aktif menjaga persatuan dan menghargai perbedaan di lingkungan masyarakat. Pembahasan: a. Mengutamakan kepentingan daerah dibandingkan kepentingan nasional. Tidak tepat karena dapat mengancam persatuan NKRI. b. Aktif menjaga persatuan dan menghargai perbedaan di lingkungan masyarakat. Inilah jawaban yang paling tepat sebagai bentuk nyata menjaga keutuhan NKRI. c. Menolak kebijakan pemerintah tanpa mempertimbangkan alasan. Kurang tepat karena tidak mencerminkan sikap tanggung jawab warga negara. d. Menghindari keterlibatan dalam kegiatan sosial kemasyarakatan. Salah karena justru diperlukan partisipasi aktif warga negara. e. Mengikuti budaya asing tanpa mempertimbangkan nilai nasional. Tidak tepat karena dapat mengikis jati diri bangsa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-026",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam kehidupan berbangsa dan bernegara, Pancasila memiliki kedudukan sebagai dasar negara sekaligus ideologi nasional. Hal ini menunjukkan bahwa Pancasila berfungsi sebagai…",
+      "pilihan": {
+        "A": "Pedoman dalam penyusunan kebijakan luar negeri agar sesuai dengan kepentingan global.",
+        "B": "Landasan dalam mengatur kehidupan bernegara serta menjadi sumber dari segala sumber hukum.",
+        "C": "Alat untuk memperkuat kekuasaan pemerintah dalam menjalankan sistem politik nasional.",
+        "D": "Sarana untuk menyesuaikan nilai-nilai bangsa dengan perkembangan ideologi asing.",
+        "E": "Instrumen untuk membatasi peran masyarakat dalam kehidupan politik negara."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Landasan dalam mengatur kehidupan bernegara serta menjadi sumber dari segala sumber hukum. Pembahasan: a. Pedoman dalam penyusunan kebijakan luar negeri agar sesuai dengan kepentingan global. Opsi ini kurang tepat karena hanya mencerminkan sebagian kecil fungsi Pancasila, bukan sebagai dasar negara secara menyeluruh. b. Landasan dalam mengatur kehidupan bernegara serta menjadi sumber dari segala sumber hukum. Inilah jawaban yang paling tepat karena Pancasila berkedudukan sebagai dasar negara yang menjadi acuan utama dalam penyelenggaraan negara dan sumber hukum. c. Alat untuk memperkuat kekuasaan pemerintah dalam menjalankan sistem politik nasional. Opsi ini keliru karena Pancasila bukan alat kekuasaan, melainkan pedoman nilai yang membatasi kekuasaan agar tidak sewenang-wenang. d. Sarana untuk menyesuaikan nilai-nilai bangsa dengan perkembangan ideologi asing. Opsi ini tidak tepat karena Pancasila justru menjadi filter terhadap pengaruh ideologi asing, bukan menyesuaikan diri secara bebas. e. Instrumen untuk membatasi peran masyarakat dalam kehidupan politik negara. Opsi ini salah karena Pancasila menjunjung tinggi partisipasi rakyat dalam kehidupan berbangsa dan bernegara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-027",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 memiliki sifat yang dinamis, artinya…",
+      "pilihan": {
+        "A": "Mudah diubah sesuai dengan keinginan pemerintah yang sedang berkuasa.",
+        "B": "Selalu mengikuti sistem hukum negara lain yang dianggap lebih maju.",
+        "C": "Tidak memiliki aturan yang tetap karena menyesuaikan kondisi masyarakat.",
+        "D": "Hanya berlaku dalam kondisi tertentu sesuai kebutuhan negara.",
+        "E": "Dapat disesuaikan dengan perkembangan zaman tanpa menghilangkan nilai dasarnya."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Dapat disesuaikan dengan perkembangan zaman tanpa menghilangkan nilai dasarnya. Pembahasan: a. Mudah diubah sesuai dengan keinginan pemerintah yang sedang berkuasa. Opsi ini keliru karena perubahan UUD 1945 tidak dapat dilakukan sembarangan dan harus melalui mekanisme yang ketat. b. Selalu mengikuti sistem hukum negara lain yang dianggap lebih maju. Opsi ini tidak tepat karena UUD 1945 disusun berdasarkan nilai dan kebutuhan bangsa Indonesia. c. Tidak memiliki aturan yang tetap karena menyesuaikan kondisi masyarakat. Opsi ini salah karena UUD 1945 tetap memiliki aturan yang mengikat dan tidak berubah-ubah secara bebas. d. Hanya berlaku dalam kondisi tertentu sesuai kebutuhan negara. Opsi ini keliru karena UUD 1945 berlaku secara tetap sebagai konstitusi negara. e. Dapat disesuaikan dengan perkembangan zaman tanpa menghilangkan nilai dasarnya. Inilah jawaban yang paling tepat karena UUD 1945 bersifat fleksibel (luwes) namun tetap mempertahankan prinsip dasar negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-028",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Bhinneka Tunggal Ika sebagai salah satu pilar negara memiliki makna penting dalam kehidupan masyarakat Indonesia, yaitu…",
+      "pilihan": {
+        "A": "Menyatukan perbedaan dengan cara menghilangkan keberagaman yang ada.",
+        "B": "Menjadikan budaya mayoritas sebagai identitas utama bangsa.",
+        "C": "Mendorong persatuan dalam keberagaman suku, agama, dan budaya.",
+        "D": "Membatasi interaksi antar kelompok masyarakat agar tidak terjadi konflik.",
+        "E": "Mengutamakan keseragaman dalam seluruh aspek kehidupan masyarakat."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Mendorong persatuan dalam keberagaman suku, agama, dan budaya. Pembahasan: a. Menyatukan perbedaan dengan cara menghilangkan keberagaman yang ada. Opsi ini salah karena Bhinneka Tunggal Ika justru mengakui dan menghargai keberagaman. b. Menjadikan budaya mayoritas sebagai identitas utama bangsa. Opsi ini tidak tepat karena prinsipnya adalah kesetaraan, bukan dominasi mayoritas. c. Mendorong persatuan dalam keberagaman suku, agama, dan budaya. Inilah jawaban yang paling tepat karena mencerminkan makna “berbeda-beda tetapi tetap satu”. d. Membatasi interaksi antar kelompok masyarakat agar tidak terjadi konflik. Opsi ini keliru karena justru interaksi diperlukan untuk memperkuat persatuan. e. Mengutamakan keseragaman dalam seluruh aspek kehidupan masyarakat. Opsi ini salah karena bertentangan dengan semangat keberagaman.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-029",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Negara Kesatuan Republik Indonesia (NKRI) dipilih sebagai bentuk negara Indonesia karena…",
+      "pilihan": {
+        "A": "Memudahkan pemerintah pusat untuk menguasai seluruh wilayah tanpa perlawanan.",
+        "B": "Menghindari adanya perbedaan kebijakan antar daerah yang dapat menghambat pembangunan.",
+        "C": "Menjamin persatuan dan kesatuan bangsa di tengah keberagaman wilayah dan budaya.",
+        "D": "Menyesuaikan dengan sistem pemerintahan negara-negara Barat yang sudah maju.",
+        "E": "Memberikan kekuasaan penuh kepada pemerintah pusat tanpa melibatkan daerah."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Menjamin persatuan dan kesatuan bangsa di tengah keberagaman wilayah dan budaya. Pembahasan: a. Memudahkan pemerintah pusat untuk menguasai seluruh wilayah tanpa perlawanan. Opsi ini tidak tepat karena tujuan NKRI bukan untuk kekuasaan semata, melainkan persatuan. b. Menghindari adanya perbedaan kebijakan antar daerah yang dapat menghambat pembangunan. Opsi ini kurang tepat karena dalam NKRI tetap ada otonomi daerah. c. Menjamin persatuan dan kesatuan bangsa di tengah keberagaman wilayah dan budaya. Inilah jawaban yang paling tepat karena bentuk negara kesatuan dipilih untuk menjaga keutuhan bangsa Indonesia. d. Menyesuaikan dengan sistem pemerintahan negara-negara Barat yang sudah maju. Opsi ini keliru karena pilihan NKRI didasarkan pada kondisi dan kebutuhan bangsa Indonesia. e. Memberikan kekuasaan penuh kepada pemerintah pusat tanpa melibatkan daerah. Opsi ini salah karena NKRI tetap menerapkan prinsip desentralisasi melalui otonomi daerah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-030",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam sistem Negara Kesatuan Republik Indonesia (NKRI), pemerintah pusat memberikan otonomi kepada daerah. Pemberian otonomi daerah tersebut bertujuan untuk…",
+      "pilihan": {
+        "A": "Mengurangi tanggung jawab pemerintah pusat dalam mengelola negara.",
+        "B": "Memberikan kebebasan penuh kepada daerah untuk memisahkan diri dari NKRI.",
+        "C": "Meningkatkan efisiensi dan efektivitas pelayanan publik serta kesejahteraan masyarakat.",
+        "D": "Menghilangkan peran pemerintah pusat dalam pembangunan daerah.",
+        "E": "Menciptakan persaingan antar daerah agar menjadi yang paling unggul."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Meningkatkan efisiensi dan efektivitas pelayanan publik serta kesejahteraan masyarakat. Pembahasan: a. Mengurangi tanggung jawab pemerintah pusat dalam mengelola negara. Opsi ini keliru karena otonomi daerah bukan berarti pusat melepas tanggung jawab, melainkan membagi kewenangan agar pengelolaan lebih optimal. b. Memberikan kebebasan penuh kepada daerah untuk memisahkan diri dari NKRI. Ini jelas salah karena bertentangan dengan prinsip negara kesatuan. Otonomi diberikan dalam kerangka NKRI, bukan untuk disintegrasi. c. Meningkatkan efisiensi dan efektivitas pelayanan publik serta kesejahteraan masyarakat. Inilah jawaban yang paling tepat. Otonomi daerah bertujuan mendekatkan pelayanan kepada masyarakat agar lebih cepat, tepat, dan sesuai kebutuhan lokal, sehingga meningkatkan kesejahteraan. d. Menghilangkan peran pemerintah pusat dalam pembangunan daerah. Opsi ini tidak tepat karena pemerintah pusat tetap memiliki peran strategis, seperti dalam kebijakan nasional dan pengawasan. e. Menciptakan persaingan antar daerah agar menjadi yang paling unggul. Meskipun kompetisi bisa terjadi, ini bukan tujuan utama otonomi daerah. Fokus utamanya adalah pelayanan dan kesejahteraan masyarakat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-031",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasal 28J ayat (2) UUD NRI Tahun 1945 menyatakan bahwa dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang. Tujuan utama pembatasan ini adalah untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain. Bentuk sikap warga negara yang paling tepat dalam mencerminkan amanat pasal tersebut adalah ...",
+      "pilihan": {
+        "A": "Mengutamakan pemenuhan hak pribadi selama tidak merugikan kepentingan umum.",
+        "B": "Menghormati pelaksanaan hak orang lain walaupun bertentangan dengan norma hukum yang berlaku.",
+        "C": "Menolak segala bentuk pembatasan hak kebebasan berpendapat demi menjaga asas kebebasan yang hakiki.",
+        "D": "Membatasi kebebasan diri sendiri secara sukarela demi mengakomodasi seluruh tuntutan kelompok mayoritas.",
+        "E": "Menjaga keseimbangan antara pelaksanaan hak pribadi dengan kepatuhan terhadap aturan demi ketertiban bersama."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban :E Pembahasan : a. Mengutamakan pemenuhan hak pribadi selama tidak merugikan kepentingan umum. Pilihan ini kurang tepat karena hanya berfokus pada \"tidak merugikan\", padahal kewajiban warga negara bukan hanya menghindari kerugian, melainkan secara aktif mematuhi aturan hukum yang berlaku. b. Menghormati pelaksanaan hak orang lain walaupun bertentangan dengan norma hukum yang berlaku. Pernyataan ini keliru. Hak seseorang tidak boleh dilaksanakan jika melanggar norma hukum. Hukum dibuat justru untuk membatasi agar hak satu orang tidak bertabrakan dengan hak orang lain. c. Menolak segala bentuk pembatasan hak kebebasan berpendapat demi menjaga asas kebebasan yang hakiki. Ini adalah pemikiran yang salah. Kebebasan di Indonesia bukanlah kebebasan tanpa batas (absolut). Semua kebebasan tetap ada batasnya sesuai undang-undang. d. Membatasi kebebasan diri sendiri secara sukarela demi mengakomodasi seluruh tuntutan kelompok mayoritas. Hak asasi tidak boleh dikalahkan hanya oleh kehendak kelompok mayoritas. Pembatasan hak harus berdasarkan undang-undang negara, bukan tekanan kelompok tertentu. e. Menjaga keseimbangan antara pelaksanaan hak pribadi dengan kepatuhan terhadap aturan demi ketertiban bersama. Ini adalah jawaban yang paling tepat. Prinsip Pasal 28J ayat (2) adalah keseimbangan: kita bebas menikmati hak kita, tetapi kita juga wajib taat aturan hukum agar kehidupan bermasyarakat tetap tertib dan damai.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-032",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Sila kedua (Kemanusiaan yang Adil dan Beradab) dan Sila ketiga (Persatuan Indonesia) mendasari hubungan antarwarga negara dalam kehidupan berbangsa. Tindakan berikut yang merupakan cerminan pengamalan Sila Kedua Pancasila secara murni dalam kehidupan bermasyarakat adalah, kecuali ...",
+      "pilihan": {
+        "A": "Menolong korban bencana alam tanpa memandang latar belakang suku, agama, maupun status sosial.",
+        "B": "Menghargai hasil karya orang lain sebagai bentuk apresiasi terhadap martabat dan kemanusiaan sesama.",
+        "C": "Menolak perlakuan sewenang-wenang dan perundungan (bullying) di lingkungan kerja maupun sekolah.",
+        "D": "Menjaga kerukunan warga dengan mengutamakan kepentingan kelompok lokal di atas kepentingan pendatang.",
+        "E": "Mengakui persamaan derajat, hak, dan kewajiban asasi setiap manusia tanpa membeda-bedakan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban :D Pembahasan : a. Menolong korban bencana alam tanpa memandang latar belakang suku, agama, maupun status sosial. Ini adalah cerminan murni Sila Ke-2 (menolong sesama manusia tanpa beda-bedakan). b. Menghargai hasil karya orang lain sebagai bentuk apresiasi terhadap martabat dan kemanusiaan sesama. Menghargai karya orang lain berarti menghormati usaha dan martabat kemanusiaannya. c. Menolak perlakuan sewenang-wenang dan perundungan (bullying) di lingkungan kerja maupun sekolah. Mencegah bullying dan tindakan sewenang-wenang adalah inti dari memperlakukan manusia secara beradab. d. Menjaga kerukunan warga dengan mengutamakan kepentingan kelompok lokal di atas kepentingan pendatang. Mendorong keutamaan kelompok lokal di atas pendatang adalah bentuk pembedaan/pilih kasih (diskriminasi). Ini bertentangan dengan nilai kemanusiaan yang adil dan setara. e. Mengakui persamaan derajat, hak, dan kewajiban asasi setiap manusia tanpa membeda-bedakan. Ini adalah butir utama pengamalan Sila Ke-2 Pancasila.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-033",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasal 18 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa NKRI dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas kabupaten dan kota. Penerapan prinsip otonomi daerah yang tetap menjaga keutuhan NKRI tecermin dalam sikap ...",
+      "pilihan": {
+        "A": "Pemerintah daerah berhak membuat kebijakan khusus yang memprioritaskan putra daerah dalam seluruh regulasi publik.",
+        "B": "Pemerintah daerah mengelola potensi daerah secara mandiri tanpa perlu berkoordinasi dengan pemerintah pusat.",
+        "C": "Pemerintah daerah menjalankan kewenangannya berdasarkan regulasi daerah yang selaras dengan hukum nasional.",
+        "D": "Masyarakat daerah menolak pemberlakuan undang-undang pusat yang dianggap tidak sesuai dengan adat setempat.",
+        "E": "Daerah yang berprestasi berhak membatasi kontribusi pendapatan daerahnya kepada pemerintah pusat."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban :C Pembahasan : a. Pemerintah daerah berhak membuat kebijakan khusus yang memprioritaskan putra daerah dalam seluruh regulasi publik. Kebijakan yang mementingkan putra daerah secara berlebihan dapat merusak rasa persatuan nasional dan memicu ketidakadilan bagi warga negara lainnya. b. Pemerintah daerah mengelola potensi daerah secara mandiri tanpa perlu berkoordinasi dengan pemerintah pusat. Otonomi daerah bukan berarti daerah menjadi negara sendiri. Daerah wajib tetap berkoordinasi dengan pemerintah pusat. c. Pemerintah daerah menjalankan kewenangannya berdasarkan regulasi daerah yang selaras dengan hukum nasional. Ini adalah penerapan otonomi daerah yang paling tepat. Daerah diberi wewenang mengatur rumah tangganya sendiri, tetapi aturannya tidak boleh bertentangan dengan hukum pusat/nasional. d. Masyarakat daerah menolak pemberlakuan undang-undang pusat yang dianggap tidak sesuai dengan adat setempat. Dalam negara kesatuan, hukum nasional berlaku di seluruh wilayah NKRI. Hukum adat dihormati selama tidak bertentangan dengan undang-undang negara. e. Daerah yang berprestasi berhak membatasi kontribusi pendapatan daerahnya kepada pemerintah pusat. Pembagian keuangan antara pusat dan daerah sudah diatur oleh undang-undang demi pemerataan pembangunan di seluruh Indonesia, bukan atas kehendak daerah sendiri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-034",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Bhinneka Tunggal Ika menekankan persatuan dalam keberagaman. Namun, dalam masyarakat multikultural, konflik sering timbul akibat stereotip dan prasangka. Sikap yang paling tepat untuk memperkokoh Bhinneka Tunggal Ika di tengah dinamika sosial adalah ...",
+      "pilihan": {
+        "A": "Menggeneralisasi perilaku individu sebagai cerminan utama dari sifat kelompok atau sukunya.",
+        "B": "Mengadopsi budaya asing agar tercipta kebudayaan universal yang seragam bagi seluruh warga.",
+        "C": "Bersikap kritis dan selektif terhadap budaya lokal orang lain demi mempertahankan murninya nilai budaya sendiri.",
+        "D": "Mengembangkan sikap empati kultural serta mengutamakan dialog dialogis dalam menyelesaikan perbedaan.",
+        "E": "Menyerahkan seluruh penyelesaian konflik antarsuku sepenuhnya kepada instansi kepolisian tanpa keterlibatan warga."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban :D Pembahasan : a. Menggeneralisasi perilaku individu sebagai cerminan utama dari sifat kelompok atau sukunya. Ini dinamakan stereotip (mencap satu suku hanya karena ulah satu orang). Hal ini justru merusak persatuan. b. Mengadopsi budaya asing agar tercipta kebudayaan universal yang seragam bagi seluruh warga. Menyeragamkan budaya menghilangkan keberagaman. Bhinneka Tunggal Ika mengajarkan untuk merayakan perbedaan budaya lokal, bukan menghilangkannya. c. Bersikap kritis dan selektif terhadap budaya lokal orang lain demi mempertahankan murninya nilai budaya sendiri. Terlalu mengagungkan budaya sendiri dan mengkritik budaya orang lain disebut chauvinisme atau etnosentrisme yang berpotensi memicu bentrokan. d. Mengembangkan sikap empati kultural serta mengutamakan dialog dialogis dalam menyelesaikan perbedaan. Empati kultural (berusaha memahami budaya orang lain) dan dialog terbuka adalah kunci utama menjaga perdamaian di tengah keberagaman suku dan agama. e. Menyerahkan seluruh penyelesaian konflik antarsuku sepenuhnya kepada instansi kepolisian tanpa keterlibatan warga. Penanganan konflik sosial membutuhkan peran aktif warga (tokoh masyarakat/adat), tidak bisa hanya mengandalkan polisi saja.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-035",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasal 24 ayat (1) UUD NRI Tahun 1945 menegaskan bahwa kekuasaan kehakiman merupakan kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan. Wujud penerapan asas kemerdekaan kekuasaan kehakiman yang paling tepat adalah ...",
+      "pilihan": {
+        "A": "Hakim bebas mengambil keputusan tanpa harus terikat pada undang-undang yang berlaku.",
+        "B": "Putusan hakim tidak dapat dipengaruhi oleh tekanan publik, media massa, maupun intervensi lembaga negara lain.",
+        "C": "Lembaga peradilan dapat menetapkan sanksi pidana secara subjektif sesuai kehendak hakim demi keadilan.",
+        "D": "Masyarakat berhak membatalkan putusan peradilan jika dinilai tidak memenuhi rasa keadilan publik.",
+        "E": "Pemerintah pusat berhak meninjau ulang putusan hakim yang dianggap merugikan keuangan negara."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban :B Pembahasan : a. Hakim bebas mengambil keputusan tanpa harus terikat pada undang-undang yang berlaku. Hakim memang bebas dari intervensi luar, tetapi keputusan hakim wajib terikat dan berdasar pada undang-undang, bukan asal keputusannya sendiri. b. Putusan hakim tidak dapat dipengaruhi oleh tekanan publik, media massa, maupun intervensi lembaga negara lain. Inilah arti dari \"kekuasaan kehakiman yang merdeka\". Hakim harus bersikap netral dan jujur berdasarkan fakta persidangan tanpa takut ditekan oleh siapa pun. c. Lembaga peradilan dapat menetapkan sanksi pidana secara subjektif sesuai kehendak hakim demi keadilan. Hukum bersifat objektif. Kehendak subjektif (selera pribadi hakim) dapat memicu kesewenang-wenangan. d. Masyarakat berhak membatalkan putusan peradilan jika dinilai tidak memenuhi rasa keadilan publik. Putusan hakim tidak bisa dibatalkan langsung oleh masyarakat. Pembatalan putusan hanya bisa dilakukan lewat jalur hukum resmi (seperti banding atau kasasi ke Mahkamah Agung). e. Pemerintah pusat berhak meninjau ulang putusan hakim yang dianggap merugikan keuangan negara. Pemerintah (eksekutif) tidak boleh mengintervensi putusan peradilan (yudikatif).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-036",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pancasila Sila Ke-5 menekankan pentingnya keadilan sosial bagi seluruh rakyat Indonesia. Salah satu bentuk pengamalan sila ini dalam kehidupan ekonomi nasional adalah ...",
+      "pilihan": {
+        "A": "Mengatur agar seluruh modal usaha dimiliki dan dikelola sepenuhnya oleh pemerintah pusat.",
+        "B": "Menjamin bahwa setiap warga negara mendapatkan jumlah penghasilan yang persis sama tanpa memandang kualifikasi.",
+        "C": "Menjaga keseimbangan antara pemenuhan hak-hak ekonomi individu dengan kewajiban sosial kepada masyarakat.",
+        "D": "Membiarkan mekanisme pasar bebas bekerja tanpa campur tangan pemerintah agar ekonomi efisien.",
+        "E": "Mengutamakan bantuan sosial finansial secara terus-menerus daripada pemberdayaan kapasitas kerja masyarakat."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban :C a. Mengatur agar seluruh modal usaha dimiliki dan dikelola sepenuhnya oleh pemerintah pusat. Ini adalah sistem komunisme/etatisme yang tidak sesuai dengan Indonesia. Indonesia mengakui hak milik swasta dan usaha masyarakat. b. Menjamin bahwa setiap warga negara mendapatkan jumlah penghasilan yang persis sama tanpa memandang kualifikasi. Menggeneralisasi gaji sama rata tanpa melihat keahlian dan kerja keras bukanlah keadilan, melainkan ketidakadilan bagi yang bekerja keras. c. Menjaga keseimbangan antara pemenuhan hak-hak ekonomi individu dengan kewajiban sosial kepada masyarakat. Esensi Sila Ke-5 adalah keseimbangan. Setiap orang berhak mencari rezeki dan kaya, tetapi juga punya kewajiban sosial (seperti membayar pajak dan berbagi) untuk menolong yang lemah. d. Membiarkan mekanisme pasar bebas bekerja tanpa campur tangan pemerintah agar ekonomi efisien. Pasar bebas tanpa kendali (kapitalisme murni) akan membuat yang kaya makin kaya dan yang miskin makin tertindas. e. Mengutamakan bantuan sosial finansial secara terus-menerus daripada pemberdayaan kapasitas kerja masyarakat. Menyuapi bantuan uang terus-menerus membuat masyarakat ketergantungan. Keadilan sosial dicapai dengan pemberdayaan agar masyarakat bisa mandiri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-037",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasal 27 ayat (3) UUD NRI Tahun 1945 menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Implementasi hak dan kewajiban bela negara yang paling relevan bagi seorang ASN di era digital adalah ...",
+      "pilihan": {
+        "A": "Mengikuti latihan militer secara berkala di luar jam kerja utama.",
+        "B": "Menangkal penyebaran berita bohong (hoaks) dan radikalisme di media sosial serta menjaga integritas pelayanan publik.",
+        "C": "Melaporkan setiap kritik masyarakat terhadap pemerintah kepada pihak berwajib.",
+        "D": "Mengabaikan isu-isu internasional dan fokus sepenuhnya pada urusan domestik instansi.",
+        "E": "Menggunakan produk luar negeri demi efisiensi operasional kantor pemerintahan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban :B Pembahasan : a. Mengikuti latihan militer secara berkala di luar jam kerja utama. Latihan fisik/militer bukanlah tugas utama pembelaan negara bagi seorang ASN sehari-hari. b. Menangkal penyebaran berita bohong (hoaks) dan radikalisme di media sosial serta menjaga integritas pelayanan publik. Di era digital, ancaman bangsa berupa hoaks, perpecahan, dan korupsi. Melawan hoaks serta bekerja jujur adalah bentuk konkret bela negara seorang ASN. c. Melaporkan setiap kritik masyarakat terhadap pemerintah kepada pihak berwajib. Kritik masyarakat yang membangun adalah bagian dari demokrasi dan tidak boleh dimusuhi atau dilaporkan ke polisi. d. Mengabaikan isu-isu internasional dan fokus sepenuhnya pada urusan domestik instansi. ASN juga perlu memahami isu global karena ancaman atau perkembangan dunia luar dapat berdampak pada stabilitas nasional. e. Menggunakan produk luar negeri demi efisiensi operasional kantor pemerintahan. Bela negara justru diwujudkan dengan mencintai dan bangga menggunakan produk dalam negeri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-038",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pancasila Sila Ke-4 mengajarkan pentingnya hikmat kebijaksanaan dalam musyawarah/perwakilan. Dalam suatu pengambilan keputusan di lembaga umum, sikap yang paling sesuai dengan nilai sila keempat ketika pendapat pribadi tidak terpilih adalah ...",
+      "pilihan": {
+        "A": "Menerima keputusan musyawarah dengan syarat pendapat pribadi tetap dimasukkan sebagai catatan khusus.",
+        "B": "Melaksanakan keputusan musyawarah dengan iktikad baik dan rasa tanggung jawab bersama.",
+        "C": "Mengalah dalam rapat namun menyuarakan keberatan di media sosial sebagai bentuk kebebasan berpendapat.",
+        "D": "Meminta pemungutan suara ulang (voting) sampai pendapat pribadi mendapatkan porsi yang memadai.",
+        "E": "Menolak menjalankan hasil keputusan sampai ada kompromi baru yang mengakomodasi seluruh pihak."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban :B Pembahasan : a. Menerima keputusan musyawarah dengan syarat pendapat pribadi tetap dimasukkan sebagai catatan khusus. Menerima hasil keputusan dengan memberi syarat/tuntutan menunjukkan sikap kurang lapang dada. b. Melaksanakan keputusan musyawarah dengan iktikad baik dan rasa tanggung jawab bersama. Ini adalah wujud jiwa besar dalam demokrasi Pancasila. Apapun keputusan yang disepakati bersama wajib dijalankan dengan tulus dan penuh tanggung jawab. c. Mengalah dalam rapat namun menyuarakan keberatan di media sosial sebagai bentuk kebebasan berpendapat. Menyindir atau memprotes hasil keputusan di luar forum rapat adalah sikap yang tidak beretika dan tidak bertanggung jawab. d. Meminta pemungutan suara ulang (voting) sampai pendapat pribadi mendapatkan porsi yang memadai. Memaksa kehendak agar pendapat sendiri diterima melanggar nilai utama Sila Ke-4. e. Menolak menjalankan hasil keputusan sampai ada kompromi baru yang mengakomodasi seluruh pihak. Menolak keputusan rapat akan membuat organisasi/lembaga menjadi macet dan tidak berjalan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-039",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Di era globalisasi, tantangan terhadap nilai-nilai Bhinneka Tunggal Ika semakin kompleks akibat derasnya arus budaya asing. Sikap yang mencerminkan ketahanan budaya nasional berdasarkan prinsip Bhinneka Tunggal Ika adalah ...",
+      "pilihan": {
+        "A": "Menutup diri dari seluruh pengaruh budaya luar untuk menjaga kemurnian budaya asli bangsa.",
+        "B": "Menerima seluruh budaya asing yang masuk agar bangsa Indonesia dinilai modern dan terbuka.",
+        "C": "Menyaring budaya asing berdasarkan nilai-nilai Pancasila serta memperkuat kearifan lokal.",
+        "D": "Mengganti tradisi-tradisi lokal yang dianggap kuno dengan norma-norma global modern.",
+        "E": "Membiarkan kebudayaan lokal berkembang sendiri tanpa bantuan fasilitasi dari pemerintah."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban :C Pembahasan : a. Menutup diri dari seluruh pengaruh budaya luar untuk menjaga kemurnian budaya asli bangsa. Sikap menutup diri (isolasi) membuat suatu bangsa menjadi tertinggal dari kemajuan zaman. b. Menerima seluruh budaya asing yang masuk agar bangsa Indonesia dinilai modern dan terbuka. Menerima budaya luar tanpa filter bisa merusak moral dan meruntuhkan jati diri bangsa. c. Menyaring budaya asing berdasarkan nilai-nilai Pancasila serta memperkuat kearifan lokal. Ini adalah sikap yang tepat (selektif). Kita mengambil hal-hal positif dari budaya asing (seperti ilmu pengetahuan dan teknologi) tetapi menyaring hal negatifnya dengan nilai Pancasila. d. Mengganti tradisi-tradisi lokal yang dianggap kuno dengan norma-norma global modern. Mengganti tradisi lokal berarti membuang kekayaan jati diri bangsa Indonesia. e. Membiarkan kebudayaan lokal berkembang sendiri tanpa bantuan fasilitasi dari pemerintah. Pemerintah justru punya kewajiban aktif untuk melestarikan dan memfasilitasi kebudayaan nasional.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-040",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasal 1 ayat (2) UUD NRI Tahun 1945 menegaskan bahwa Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Konsep kedaulatan rakyat ini dijalankan dalam bingkai negara hukum (Rechtsstaat). Sikap warga negara yang mencerminkan keterkaitan antara kedaulatan rakyat dan negara hukum adalah ...",
+      "pilihan": {
+        "A": "Menolak setiap kebijakan pemerintah yang tidak sesuai dengan keinginan mayoritas warga, meskipun kebijakan tersebut sah secara hukum.",
+        "B": "Menggunakan hak pilih dalam pemilu serta mematuhi seluruh hukum dan peraturan perundang-undangan yang berlaku.",
+        "C": "Mengambil tindakan hukum sendiri (vigilante) demi menegakkan keadilan rakyat secara cepat.",
+        "D": "Menuntut agar seluruh undang-undang dibentuk melalui mekanisme referendum langsung oleh rakyat.",
+        "E": "Mengutamakan norma adat di atas undang-undang nasional dalam seluruh aspek hukum pidana."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban :B Pembahasan : a. Menolak setiap kebijakan pemerintah yang tidak sesuai dengan keinginan mayoritas warga, meskipun kebijakan tersebut sah secara hukum. Kebijakan yang sudah sah secara hukum wajib dipatuhi. Jika tidak setuju, ada jalur hukum resmi (seperti judicial review ke Mahkamah Agung/MK), bukan main menolak begitu saja. b. Menggunakan hak pilih dalam pemilu serta mematuhi seluruh hukum dan peraturan perundang-undangan yang berlaku. Ini adalah kombinasi sempurna antara Kedaulatan Rakyat (ikut Pemilu) dan Negara Hukum (taat pada peraturan perundang-undangan). c. Mengambil tindakan hukum sendiri (vigilante) demi menegakkan keadilan rakyat secara cepat. Main hakim sendiri (vigilante) sangat melanggar prinsip negara hukum. d. Menuntut agar seluruh undang-undang dibentuk melalui mekanisme referendum langsung oleh rakyat. Indonesia menganut sistem demokrasi perwakilan (lewat DPR/DPD). Tidak semua undang-undang harus lewat referendum langsung karena tidak efisien. e. Mengutamakan norma adat di atas undang-undang nasional dalam seluruh aspek hukum pidana. Dalam hukum pidana di Indonesia, hukum nasional tetap memegang posisi tertinggi di atas aturan adat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-041",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam kedudukannya sebagai norma hukum dasar, Pembukaan UUD NRI Tahun 1945 memuat pokok-pokok pikiran yang diciptakan dan dijelmakan dalam pasal-pasal UUD. Ketika terjadi dinamika amandemen konstitusi yang mengubah sistem ketatanegaraan, muncul perdebatan mengenai sejauh mana pasal-pasal baru tersebut dapat memperluas atau mempersempit jiwa Pancasila. Hubungan hakikat antara Pancasila dan Batang Tubuh UUD NRI Tahun 1945 yang paling tepat dan esensial adalah...",
+      "pilihan": {
+        "A": "Pancasila merupakan kaidah negara yang fundamental yang menjabarkan dirinya secara mutlak ke dalam pasal-pasal operasional tanpa boleh mengalami pergeseran penafsiran historis.",
+        "B": "Pembukaan UUD NRI Tahun 1945 adalah penjabaran langsung dari Pancasila, di mana Batang Tubuh berfungsi sebagai instrumen hukum positif yang mewujudkan nilai-nilai dasar tersebut secara kontekstual.",
+        "C": "Pancasila dan UUD NRI Tahun 1945 memiliki kedudukan hukum yang sejajar, di mana keduanya saling melengkapi dalam mengarahkan arah kebijakan politik luar negeri dan dalam negeri negara.",
+        "D": "Batang Tubuh UUD NRI Tahun 1945 merupakan hukum dasar tertulis yang mandiri, sedangkan Pancasila hanya berfungsi sebagai sumber inspirasi moral etis di luar sistem norma hukum positif.",
+        "E": "Pancasila merupakan norma dasar statis yang membatasi materi muatan pasal-pasal konstitusi agar tidak menyimpang dari konsensus filosofis pendiri bangsa saat sidang BPUPK."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan: a. Salah. Pancasila bisa dijabarkan secara dinamis mengikuti perkembangan zaman tanpa melanggar nilai dasarnya. b. [SANGAT TEPAT] Menjelaskan bahwa Pembukaan adalah sumber penjabaran Pancasila, dan pasal-pasal adalah aturan operasionalnya. c. Salah. Kedudukan Pancasila dan UUD 1945 tidak sejajar; Pancasila adalah norma dasar yang lebih tinggi (sumber dari segala sumber hukum). d. Salah. Pancasila bukan sekadar inspirasi moral di luar sistem hukum, melainkan sumber hukum itu sendiri. e. Salah. Pancasila bukan norma statis yang kaku, melainkan ideologi terbuka yang dinamis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-042",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam penyusunan suatu kebijakan strategis nasional mengenai tata ruang wilayah adat, terjadi perbedaan pandangan yang tajam antara aspirasi masyarakat hukum adat yang mempertahankan hak ulayat dengan percepatan pembangunan infrastruktur nasional oleh pemerintah pusat. Sesuai dengan hakikat sila keempat Pancasila, penyelesaian yang paling tepat melalui mekanisme demokrasi Pancasila adalah...",
+      "pilihan": {
+        "A": "Mengutamakan keputusan pemerintah pusat sebagai representasi kedaulatan rakyat secara nasional melalui mekanisme musyawarah mufakat yang melibatkan perwakilan masyarakat adat secara proporsional.",
+        "B": "Melakukan pemungutan suara terbanyak di tingkat parlemen nasional untuk menghindari kebuntuan birokrasi, karena suara mayoritas merupakan wujud tertinggi kedaulatan rakyat.",
+        "C": "Menyerahkan sepenuhnya penyelesaian sengketa kepada keputusan pengadilan tata usaha negara agar tercapai kepastian hukum yang objektif dan mengikat.",
+        "D": "Mengakomodasi kepentingan masyarakat adat melalui kompromi politik tingkat tinggi yang diputuskan oleh pimpinan tertinggi eksekutif demi stabilitas nasional.",
+        "E": "Menghentikan sementara proyek pembangunan nasional tersebut secara permanen untuk menghormati hak otonomi penuh dari masyarakat hukum adat setempat."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A Pembahasan: a. [SANGAT TEPAT] Menggabungkan kepentingan pembangunan nasional melalui jalur musyawarah mufakat yang melibatkan pihak adat b. Salah. Voting (suara mayoritas) di parlemen bukan ciri utama utama musyawarah mufakat Demokrasi Pancasila. c. Salah. Menyerahkan ke pengadilan adalah jalur hukum formal, bukan mekanisme utama demokrasi Pancasila yang mengutamakan musyawarah. d. Salah. Keputusan sepihak eksekutif tanpa pelibatan masyarakat mencederai asas kerakyatan. e. Salah. Menghentikan proyek secara permanen mengabaikan kepentingan pembangunan nasional.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-043",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Alinea keempat Pembukaan UUD NRI Tahun 1945 memuat tujuan negara dan dasar falsafah negara. Apabila dikaji secara mendalam dari sudut pandang ilmu hukum tata negara, rumusan \"kemandirian bangsa\" dalam alinea tersebut tidak hanya bermakna kedaulatan teritorial secara fisik, melainkan juga mencakup...",
+      "pilihan": {
+        "A": "Kebebasan mutlak bagi setiap warga negara untuk menentukan sistem hukum positif tanpa terikat oleh perjanjian internasional apa pun.",
+        "B": "Kemampuan negara untuk melepaskan diri dari segala bentuk ketergantungan ekonomi global demi melindungi hak-hak produsen domestik secara proteksionis.",
+        "C": "Kedaulatan penuh dalam mengatur kehidupan berbangsa dan bernegara berdasarkan kepribadian bangsa sendiri tanpa intervensi kekuatan asing",
+        "D": "Kewajiban moral negara untuk menjadi pelopor gerakan anti-kolonialisme di kancah internasional melalui politik luar negeri bebas aktif.",
+        "E": "Supremasi hukum nasional yang mengunggulkan produk perundang-undangan lokal di atas ratifikasi konvensi internasional yang berlaku universal."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan: a. Salah. Negara tetap terikat hukum internasional yang sah selama tidak merugikan kedaulatan. b. Salah. Terlalu menyempitkan arti kemandirian hanya pada perlindungan ekonomi proteksionis. c. [SANGAT TEPAT] Sesuai dengan esensi kedaulatan dan kemandirian bernegara secara utuh. d. Salah. Bukan sekadar menjadi pelopor anti-kolonialisme semata. e. Salah. Hukum nasional tetap harus menghormati konvensi internasional yang disepakati bersama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-044",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Dalam menghadapi penetrasi budaya global dan menguatnya identitas primordial di era digital, integrasi nasional Indonesia tidak lagi cukup hanya dipahami sebagai proses asimilasi budaya, melainkan sebagai proses integrasi fungsional. Hal ini mengimplikasikan bahwa persatuan Indonesia dalam kerangka Bhinneka Tunggal Ika terwujud melalui...",
+      "pilihan": {
+        "A": "Peleburan seluruh perbedaan suku dan budaya lokal menjadi satu kebudayaan nasional yang seragam demi menghilangkan potensi konflik horizontal.",
+        "B": "Kesadaran bersama untuk mengutamakan loyalitas kepada negara di atas kepentingan kelompok, diiringi dengan jaminan hak hidup bagi ekspresi kultural lokal yang selaras dengan konstitusi.",
+        "C": "Penyerahan seluruh kewenangan pengaturan kebudayaan daerah kepada pemerintah pusat agar tercipta standardisasi identitas nasional yang kokoh.",
+        "D": "Pengakuan mutsal antarkelompok budaya yang berdiri sendiri secara otonom tanpa memerlukan adanya payung ideologi pemersatu yang mengikat.",
+        "E": "Dominasi kebudayaan mayoritas yang dipadukan dengan nilai-nilai modernisasi global untuk membentuk identitas baru warga negara Indonesia."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan: a. Salah. Asimilasi total yang menyeragamkan budaya justru bertentangan dengan semangat Bhinneka Tunggal Ika. b. [SANGAT TEPAT] Menjaga loyalitas nasional sekaligus melindungi keragaman budaya lokal secara konstitusional. c. Salah. Penyerahan seluruh kewenangan ke pusat mematikan kreativitas dan otonomi daerah. d. Salah. Kelompok budaya tidak boleh berdiri sendiri tanpa payung ideologi pemersatu (Pancasila). e. Salah. Integrasi bukan berarti mendominasi budaya satu sama lain.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-045",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pancasila sebagai ideologi terbuka memiliki dimensi idealitas, dimensi normatif, dan dimensi praksis. Ketika dihadapkan pada adopsi sistem ekonomi digital global yang berbasis kapitalisme liberal, batas kritis penyerapan nilai luar agar tidak melanggar dimensi normatif Pancasila terletak pada...",
+      "pilihan": {
+        "A": "Kemampuan sistem ekonomi tersebut untuk menghasilkan pertumbuhan PDB yang tinggi bagi pemerataan kesejahteraan seluruh rakyat Indonesia tanpa terkecuali.",
+        "B": "Penggunaan teknologi digital asing asalkan dikelola dan dioperasikan sepenuhnya oleh tenaga kerja berkebangsaan Indonesia.",
+        "C": "Adanya regulasi undang-undang yang ketat dari pemerintah untuk membatasi kepemilikan asing pada sektor-sektor strategis ekonomi nasional.",
+        "D": "Kebebasan mutlak pelaku usaha lokal untuk bersaing secara terbuka di pasar internasional tanpa proteksi negara.",
+        "E": "Kesesuaian operasional pasar bebas dengan nilai-nilai dasar kemanusiaan yang adil dan beradab serta keadilan sosial bagi seluruh rakyat Indonesia."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan: a. Salah. Pertumbuhan PDB tinggi tidak otomatis menjamin keadilan sosial jika distribusinya timpang. b. Salah. Penggunaan tenaga kerja lokal saja belum cukup menyaring nilai liberalisme ekonomi. c. Salah. Regulasi ketat adalah alat hukumnya, namun batas filosofis utamanya ada pada nilai Pancasila itu sendiri d. Salah. Kebebasan mutlak tanpa batas justru bertentangan dengan sistem ekonomi Pancasila. e. [SANGAT TEPAT] Menjaga agar sistem pasar bebas tidak melanggar prinsip kemanusiaan dan keadilan sosial (Sila ke-2 dan ke-5).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-046",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pasal 27 hingga Pasal 34 UUD NRI Tahun 1945 menjabarkan hak dan kewajiban warga negara secara komprehensif. Dalam perspektif hukum tata negara modern, doktrin yang mendasari hubungan antara hak asasi dan kewajiban konstitusional warga negara di Indonesia adalah...",
+      "pilihan": {
+        "A": "Hak warga negara mendahului kewajiban konstitusional, sehingga pemenuhan hak tidak boleh dikurangi oleh alasan kewajiban apa pun.",
+        "B": "Kewajiban konstitusional adalah syarat mutlak yang harus dipenuhi terlebih dahulu sebelum negara memberikan perlindungan atas hak-hak warga negara.",
+        "C": "Negara memiliki hak prerogatif penuh untuk mencabut hak asasi warga negara apabila dianggap mengancam stabilitas politik nasional.",
+        "D": "Hak dan kewajiban warga negara bersifat timbal balik dan saling mengandaikan, di mana batas hak seseorang dibatasi oleh hak dan kewajiban orang lain serta kepentingan umum.",
+        "E": "Kewajiban warga negara hanya bersifat moral-etis, sedangkan hak warga negara dijamin secara ketat melalui sanksi hukum positif."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D Pembahasan: a. Salah. Hak tidak boleh berjalan tanpa memedulikan kewajiban. b. Salah. Perlindungan hak asasi adalah kewajiban negara yang melekat tanpa syarat mutlak harus didahului kewajiban individu tertentu. c. Salah. Negara tidak memiliki hak prerogatif penuh untuk mencabut HAM secara semena-mena. d. [SANGAT TEPAT] Mencerminkan doktrin konstitusional modern bahwa hak dibatasi oleh hak orang lain dan kepentingan umum. e. Salah. Kewajiban warga negara diatur secara tegas melalui sanksi hukum positif (konstitusi), bukan sekadar moral-etis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-047",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Bentuk negara Indonesia adalah Republik Kesatuan dengan sistem desentralisasi yang luas sebagaimana diamanatkan dalam konstitusi. Konsekuensi hukum yang paling fundamental dari pilihan bentuk negara kesatuan terhadap kedudukan peraturan daerah adalah...",
+      "pilihan": {
+        "A": "Peraturan daerah memiliki kedudukan yang setingkat dengan undang-undang pusat asalkan disetujui oleh DPRD dan kepala daerah setempat.",
+        "B": "Pemerintah pusat memiliki kewenangan legislatif penuh untuk membatalkan peraturan daerah yang bertentangan dengan peraturan perundang-undangan yang lebih tinggi atau kepentingan umum.",
+        "C": "Daerah otonom memiliki kedaulatan penuh untuk mengatur urusan rumah tangganya sendiri tanpa intervensi dari kementerian dalam negeri.",
+        "D": "Peraturan daerah tidak memerlukan pengesahan dari pemerintah pusat selama substansinya mencerminkan kearifan lokal masyarakat setempat.",
+        "E": "Setiap provinsi berhak menetapkan konstitusi lokal sendiri selama tidak bertentangan dengan Pembukaan UUD NRI Tahun 1945."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan: a. Salah. Perda tidak pernah setingkat dengan Undang-Undang. b. [SANGAT TEPAT] Merupakan hak uji materiil (executive review) pusat terhadap produk hukum daerah dalam negara kesatuan. c. Salah. Daerah otonom tidak berdaulat penuh karena kedaulatan tetap berada di tangan negara kesatuan. d. Salah. Perda tetap harus melalui mekanisme evaluasi dan pengesahan sesuai ketentuan perundang-undangan. e. Salah. Daerah di Indonesia tidak berhak membuat konstitusi sendiri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-048",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Sekelompok mahasiswa dari berbagai daerah tetap menggunakan bahasa daerah dan mempertahankan kebudayaan masing-masing. Namun, ketika terjadi persoalan yang menyangkut kepentingan nasional, mereka menempatkan dirinya sebagai bagian dari bangsa Indonesia dan bekerja bersama tanpa membedakan asal daerah. Sikap tersebut paling tepat menggambarkan hubungan antara Sumpah Pemuda dan Bhinneka Tunggal Ika, yaitu ....",
+      "pilihan": {
+        "A": "Sumpah Pemuda menempatkan kepentingan nasional di atas kebudayaan daerah, sedangkan Bhinneka Tunggal Ika menjamin kebebasan mempertahankan identitas kelompok",
+        "B": "Sumpah Pemuda membentuk kesadaran identitas kebangsaan, sedangkan Bhinneka Tunggal Ika memungkinkan keberagaman tetap hidup dalam persatuan tersebut",
+        "C": "Sumpah Pemuda menyatukan tujuan politik bangsa, sedangkan Bhinneka Tunggal Ika mengatur hubungan sosial antarkelompok yang berbeda",
+        "D": "Sumpah Pemuda mengurangi pentingnya identitas daerah, sedangkan Bhinneka Tunggal Ika mengembalikan kedudukan identitas daerah dalam kehidupan nasional",
+        "E": "Sumpah Pemuda menekankan persamaan sebagai bangsa, sedangkan Bhinneka Tunggal Ika lebih menekankan penghormatan terhadap perbedaan daripada persatuan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan: a. Kurang tepat karena terkesan mempertentangkan, seolah Sumpah Pemuda menyingkirkan kebudayaan daerah. b. [Tepat] Sempurna merangkum hubungan fungsional keduanya: identitas nasional terbentuk, dan keragaman tetap terawat dalam persatuan. c. Kurang tepat karena mendefinisikan Sumpah Pemuda terlalu sempit hanya sebatas ranah \"politik\". d. Salah karena Sumpah Pemuda tidak bertujuan mengurangi arti penting identitas daerah. e. Salah karena frasa akhir pada opsi ini keliru; Bhinneka Tunggal Ika justru menekankan persatuan di tengah perbedaan, bukan mengabaikan persatuan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-049",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Setelah amandemen UUD NRI Tahun 1945, sistem pemerintahan Indonesia mengalami pergeseran dari pembagian kekuasaan yang terpusat pada MPR menjadi pemisahan kekuasaan (separation of powers) yang lebih tegas antarlembaga negara. Karakteristik utama sistem presidensial yang dianut Indonesia saat ini adalah...",
+      "pilihan": {
+        "A": "Presiden bertanggung jawab penuh kepada Dewan Perwakilan Rakyat dan dapat dijatuhkan sewaktu-waktu melalui mosi tidak percaya.",
+        "B": "Keputusan Mahkamah Konstitusi mengenai pengujian undang-undang dapat dianulir oleh keputusan bersama Presiden dan MPR.",
+        "C": "Presiden merangkap sebagai pemegang kekuasaan legislatif tertinggi bersama-sama dengan Dewan Perwakilan Rakyat melalui hak darurat.",
+        "D": "Menteri-menteri kabinet bertanggung jawab secara langsung kepada parlemen dan bukan kepada Presiden selaku kepala eksekutif.",
+        "E": "Presiden memiliki kedudukan yang independen dari parlemen dalam hal masa jabatan, namun tetap tunduk pada pengawasan konstitusional oleh lembaga yudikatif dan legislatif."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan: a. Salah. Presiden tidak bertanggung jawab kepada DPR dan tidak bisa dijatuhkan lewat mosi tidak percaya. b. Salah. Putusan MK bersifat final dan tidak bisa dianulir oleh Presiden bersama MPR. c. Salah. Pemegang kekuasaan membentuk undang-undang adalah DPR, bukan Presiden bersama hak darurat. d. Salah. Menteri bertanggung jawab kepada Presiden, bukan kepada parlemen. e. [SANGAT TEPAT] Sesuai dengan prinsip pemisahan kekuasaan dalam sistem presidensial murni/modifikasi di Indonesia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-PILAR-NEGARA-050",
+      "kategori": "TWK",
+      "subkategori": "Pilar Negara",
+      "pertanyaan": "Pancasila sebagai dasar negara merupakan sumber dari segala sumber hukum negara. Dalam pembentukan peraturan perundang-undangan nasional, pengujian materi muatan undang-undang terhadap Pancasila secara filosofis diuji melalui ketaatan undang-undang tersebut terhadap...",
+      "pilihan": {
+        "A": "Kepentingan politik partai koalisi pendukung pemerintah yang sedang berkuasa di parlemen saat undang-undang tersebut disahkan.",
+        "B": "Nilai-nilai ketuhanan, kemanusiaan, persatuan, kerakyatan, dan keadilan yang terkandung dalam Pembukaan dan Batang Tubuh UUD NRI Tahun 1945.",
+        "C": "Kesesuaian teks undang-undang dengan konvensi internasional dan standar instrumen hak asasi manusia universal.",
+        "D": "Tuntutan pertumbuhan ekonomi makro dan efisiensi birokrasi investasi asing di tingkat nasional maupun regional.",
+        "E": "Keputusan presiden yang dikeluarkan melalui peraturan pemerintah pengganti undang-undang dalam keadaan krisis."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan: a. Salah. Pengujian undang-undang didasarkan pada konstitusi, bukan kepentingan politik koalisi. b. [SANGAT TEPAT] Nilai-nilai Pancasila termaktub secara operasional dalam Pembukaan dan Pasal-pasal UUD 1945 sebagai dasar pengujian materiil. c. Salah. Standar utama hukum nasional adalah Pancasila dan UUD 1945, bukan konvensi internasional. d. Salah. Pertumbuhan ekonomi bukan tolok berpijak pengujian filosofis hukum dasar negara. e. Salah. Perpu bukan alat uji filosofis undang-undang terhadap Pancasila",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/4 - Pilar Negara.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 49,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

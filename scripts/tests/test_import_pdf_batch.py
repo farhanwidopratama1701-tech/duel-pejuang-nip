@@ -12,6 +12,7 @@ from scripts.import_pdf_batch import (
     parse_excluded_question,
     parse_explanation,
     parse_question,
+    parse_tkp_scores,
 )
 
 
@@ -197,6 +198,180 @@ class ImportPdfBatchTests(unittest.TestCase):
         self.assertEqual(excluded[0]["source"]["questionPages"], [2])
         self.assertEqual(excluded[0]["source"]["explanationPages"], [5])
         self.assertEqual(excluded[0]["source"]["questionLines"], question["lines"])
+
+    def test_parenthesis_question_numbers_are_supported(self):
+        blocks = numbered_blocks([
+            (1, "1) Deret berikutnya adalah ...\na. Satu\nb. Dua\nc. Tiga\nd. Empat\ne. Lima"),
+        ], 1)
+
+        stem, choices = parse_question(blocks[0])
+        self.assertEqual(stem, "Deret berikutnya adalah ...")
+        self.assertEqual(choices["E"], "Lima")
+
+    def test_tkp_rubric_keeps_scores_and_does_not_force_answer_letter(self):
+        question = {
+            "number": 1,
+            "pages": [1],
+            "lines": [
+                "1. Anda melihat rekan kerja kesulitan. Apa tindakan Anda?",
+                "a. Membantu sambil menjelaskan.",
+                "b. Mengerjakan sendiri.",
+                "c. Menunda.",
+                "d. Melapor.",
+                "e. Mengabaikan.",
+            ],
+        }
+        explanation = {
+            "number": 1,
+            "pages": [5],
+            "lines": [
+                "1. Jawaban : A. Membantu sambil menjelaskan.",
+                "Pembahasan: Utamakan kolaborasi.",
+                "Bobot Nilai: Poin 5 (A) Membantu sambil menjelaskan.",
+                "(B) Mengerjakan sendiri. Poin 4",
+                "Poin 3 (C) Menunda.",
+                "(D) Melapor. (Skor: 2)",
+                "(E) Mengabaikan. (Poin 1)",
+            ],
+        }
+
+        _, choices = parse_question(question)
+        scores = parse_tkp_scores(explanation, choices)
+        self.assertEqual(scores, {"A": 5, "B": 4, "C": 3, "D": 2, "E": 1})
+
+        items, excluded = build_items(
+            [question],
+            [explanation],
+            "TKP",
+            "Pelayanan Publik",
+            "SRC-YUDI-TKP-UJI",
+            "TKP/uji.pdf",
+            "cpns-by-yudi",
+            "CPNS by Yudi",
+            "model-baru",
+        )
+        self.assertEqual(excluded, [])
+        self.assertIsNone(items[0]["jawaban"])
+        self.assertEqual(items[0]["tkpScores"], scores)
+        self.assertEqual(
+            items[0]["pembahasan"],
+            "Jawaban : A. Membantu sambil menjelaskan. Pembahasan: Utamakan kolaborasi. "
+            "Bobot Nilai: Poin 5 (A) Membantu sambil menjelaskan. "
+            "(B) Mengerjakan sendiri. Poin 4 Poin 3 (C) Menunda. "
+            "(D) Melapor. (Skor: 2) (E) Mengabaikan. (Poin 1)",
+        )
+
+    def test_tkp_mislabeled_rubric_is_resolved_by_option_text(self):
+        _, choices = parse_question({
+            "number": 1,
+            "pages": [1],
+            "lines": [
+                "1. Pilih langkah terbaik.",
+                "a. Alpha langkah pertama",
+                "b. Beta langkah kedua",
+                "c. Gamma langkah ketiga",
+                "d. Delta langkah keempat",
+                "e. Epsilon langkah kelima",
+            ],
+        })
+        explanation = {
+            "number": 1,
+            "pages": [5],
+            "lines": [
+                "1. Jawaban : E. Pilih langkah terbaik.",
+                "Pembahasan: a. Alpha langkah pertama (Skor: 1) "
+                "b. Beta langkah kedua (Skor: 2) "
+                "c. Gamma langkah ketiga (Skor: 3) "
+                "a. Delta langkah keempat (Skor: 5) "
+                "b. Epsilon langkah kelima (Skor: 4)",
+            ],
+        }
+
+        self.assertEqual(
+            parse_tkp_scores(explanation, choices),
+            {"A": 1, "B": 2, "C": 3, "D": 5, "E": 4},
+        )
+
+    def test_tkp_duplicate_scores_are_excluded_with_full_source_provenance(self):
+        question = {
+            "number": 2,
+            "pages": [2],
+            "lines": [
+                "2. Pilih tindakan terbaik.",
+                "a. Satu",
+                "b. Dua",
+                "c. Tiga",
+                "d. Empat",
+                "e. Lima",
+            ],
+        }
+        explanation = {
+            "number": 2,
+            "pages": [6],
+            "lines": [
+                "2. Jawaban : A. Satu",
+                "Pembahasan: Poin 5 (A) Satu Poin 4 (B) Dua Poin 5 (C) Tiga "
+                "Poin 2 (D) Empat Poin 1 (E) Lima",
+            ],
+        }
+
+        items, excluded = build_items(
+            [question],
+            [explanation],
+            "TKP",
+            "Pelayanan Publik",
+            "SRC-YUDI-TKP-UJI",
+            "TKP/uji.pdf",
+            "cpns-by-yudi",
+            "CPNS by Yudi",
+            "model-baru",
+        )
+
+        self.assertEqual(items, [])
+        self.assertEqual(len(excluded), 1)
+        self.assertIn("tidak unik", excluded[0]["reason"])
+        self.assertEqual(excluded[0]["source"]["pdf"], "TKP/uji.pdf")
+        self.assertEqual(excluded[0]["source"]["collectionId"], "cpns-by-yudi")
+        self.assertEqual(excluded[0]["source"]["collectionName"], "CPNS by Yudi")
+        self.assertEqual(excluded[0]["source"]["modelId"], "model-baru")
+        self.assertEqual(excluded[0]["source"]["questionLines"], question["lines"])
+        self.assertEqual(excluded[0]["source"]["explanationLines"], explanation["lines"])
+
+    def test_hold_all_excludes_every_question_and_keeps_explanation_pages(self):
+        questions = [
+            {
+                "number": 1,
+                "pages": [1],
+                "lines": ["1. Soal pertama", "a. Satu", "b. Dua", "c. Tiga", "d. Empat", "e. Lima"],
+            },
+            {
+                "number": 2,
+                "pages": [2],
+                "lines": ["2. Soal kedua", "a. Satu", "b. Dua", "c. Tiga", "d. Empat", "e. Lima"],
+            },
+        ]
+
+        items, excluded = build_items(
+            questions,
+            None,
+            "TIU",
+            "Deret Angka",
+            "SRC-YUDI-TIU-DERET",
+            "TIU/deret.pdf",
+            "cpns-by-yudi",
+            "CPNS by Yudi",
+            "model-lama",
+            held_reason="Pembahasan hanya berupa gambar tulisan tangan.",
+            explanation_pages=[6, 7, 8, 9],
+        )
+
+        self.assertEqual(items, [])
+        self.assertEqual([entry["number"] for entry in excluded], [1, 2])
+        for entry in excluded:
+            self.assertEqual(entry["reason"], "Pembahasan hanya berupa gambar tulisan tangan.")
+            self.assertEqual(entry["source"]["explanationPages"], [6, 7, 8, 9])
+            self.assertEqual(entry["source"]["explanationLines"], [])
+            self.assertEqual(entry["source"]["pdf"], "TIU/deret.pdf")
 
     def test_excluded_question_argument_requires_number_and_reason(self):
         self.assertEqual(

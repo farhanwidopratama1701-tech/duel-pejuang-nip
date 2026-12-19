@@ -10,13 +10,13 @@ test.describe('Suite 1 — Home Shell, SideNav 85.000 & SEO SSR Routes', () => {
     const monitor = attachStrictMonitors(page);
 
     await page.goto('/');
-    await expect(page.getByRole('button', { name: /MULAI MABAR/i })).toBeVisible();
+    await expect(page.getByRole('main').getByRole('button', { name: /Duel Arena/i })).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     if (testInfo.project.name === 'desktop') {
-      const sideFooter = page.getByText('85.000 Soal Aktif · Live');
-      await expect(sideFooter).toBeVisible();
-      const box = await sideFooter.boundingBox();
+      const sideProfile = page.getByRole('complementary').getByRole('button', { name: 'Atur profil PejuangUji' });
+      await expect(sideProfile).toBeVisible();
+      const box = await sideProfile.boundingBox();
       expect(box).not.toBeNull();
       expect((box?.y ?? 9999) + (box?.height ?? 0)).toBeLessThanOrEqual(800);
     }

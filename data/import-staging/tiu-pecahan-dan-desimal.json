@@ -1,0 +1,1822 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tiu-pecahan-dan-desimal",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "staging-only",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-lama"
+  },
+  "counts": {
+    "questions": 0,
+    "excludedQuestions": 56,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 1,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "1. Hasil dari",
+          "7",
+          "8 ×",
+          "8",
+          "7 + 5 ÷",
+          "25",
+          "10 – 200% = …",
+          "a. 1",
+          "b. 1,5",
+          "c. 2",
+          "d. 2,25",
+          "e. 2,5"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 2,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "2. Hasil dari",
+          "2",
+          "3 :",
+          "1",
+          "6 -",
+          "1",
+          "4 + 1,5 :",
+          "3",
+          "8 =",
+          "a. 7,25",
+          "b. 8,25",
+          "c. 9,25",
+          "d. 7,75",
+          "e. 8,75"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 3,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "3. Hasil dari ⁵",
+          "6 x 4 - 3 + 0,75 : ¹",
+          "8 × ¹",
+          "9 = …",
+          "a. 5",
+          "b. 4",
+          "c. 3",
+          "d. 2",
+          "e. 1"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 4,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "4. Hasil dari 19,5 x 23 ÷ 3 ¹",
+          "4 =…",
+          "a. 126",
+          "b. 138",
+          "c. 176",
+          "d. 192",
+          "e. 204"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 5,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "5. Hasil dari 3 ¹",
+          "4 x 2 – 5,25 ÷ 3 ¹",
+          "2 = ….",
+          "a. 0,350",
+          "b. 1,625",
+          "c. 3,450",
+          "d. 5,000",
+          "e. 5,280"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 6,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "6. Hasil dari 2,5 +",
+          "2",
+          "5 x 1,5 ÷ 2 – 0,8 = ….",
+          "a. 10",
+          "b. 8",
+          "c. 6",
+          "d. 4",
+          "e. 2"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 7,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "7. Hasil dari 10 - ¹²",
+          "3 x 0,75 + 2 =…",
+          "a. 7",
+          "b. 9",
+          "c. 11",
+          "d. 12",
+          "e. 13"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 8,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "8. Hasil dari 85 % - 25 % + 1,25 + 3",
+          "1",
+          "4 =…",
+          "a. 5,10",
+          "b. 5,50",
+          "c. 4",
+          "d. 4,5",
+          "e. 5,20"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 9,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "9.",
+          "1",
+          "50 % + 3 +",
+          "7",
+          "8 ×",
+          "8",
+          "7 - 200 % = …",
+          "a. 1,25",
+          "b. 2",
+          "c. 2,5",
+          "d. 4",
+          "e. 4,25"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 10,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "10. 3",
+          "1",
+          "4 × 2 −2,25 ÷",
+          "1",
+          "2 =…",
+          "a. 2,00",
+          "b. 4,50",
+          "c. 5,00",
+          "d. 5,25",
+          "e. 6,25"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 11,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "11. Hasil dari 25% × 0,8 +",
+          "5",
+          "10 + 0,3 =…..",
+          "a. 1",
+          "b. 1,5",
+          "c. 2",
+          "d. 2,25",
+          "e. 2,5"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 12,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "12. Hasil dari 5",
+          "1",
+          "2 + 20 % ×",
+          "1",
+          "2 – 160 % = ….",
+          "a.",
+          "2",
+          "b.",
+          "3",
+          "c.",
+          "4",
+          "d.",
+          "5",
+          "e.",
+          "6"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 13,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "13. Hasil 200 % + 16 : 4 × ( 2",
+          "1",
+          "2 + 3",
+          "1",
+          "2 ) =…",
+          "a.",
+          "18",
+          "b.",
+          "20",
+          "c.",
+          "26",
+          "d.",
+          "32",
+          "e.",
+          "34"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 14,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "14. Hasil dari 0,54 ×",
+          "15",
+          "100 + 15 % × 0,46 =…",
+          "a.",
+          "0,15",
+          "b.",
+          "0,10",
+          "c.",
+          "0,20",
+          "d.",
+          "0,50",
+          "e.",
+          "0,75"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 15,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "15. Hasil dari 3",
+          "3",
+          "4 ∶2,5 + 2 ×",
+          "1",
+          "4 =…",
+          "a.",
+          "1,875",
+          "b.",
+          "2,000",
+          "c.",
+          "4,500",
+          "d.",
+          "6,000",
+          "e.",
+          "8,250"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 16,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "16. Hasil dari 2,7 ÷",
+          "3",
+          "4 + 3",
+          "3",
+          "5 x",
+          "2",
+          "3 =…",
+          "a.",
+          "1",
+          "b.",
+          "2 ¹",
+          "3",
+          "c.",
+          "4",
+          "1",
+          "2",
+          "d.",
+          "6 ¹",
+          "4",
+          "e.",
+          "6"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 17,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "17. 9,6 ÷ 2",
+          "2",
+          "5 + 3",
+          "1",
+          "3 x 1,5 – 4",
+          "3",
+          "4 + 2,25 = …",
+          "a.",
+          "5,00",
+          "b.",
+          "5,50",
+          "c.",
+          "6,25",
+          "d.",
+          "6,50",
+          "e.",
+          "7,75"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 18,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "18. Hasil dari 2",
+          "3",
+          "4 + 1,5 x 3",
+          "1",
+          "3 – 2,25 =…",
+          "a. 4,25",
+          "b. 5,50",
+          "c. 5,75",
+          "d. 6,50",
+          "e. 7,25"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 19,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "19. Hasil dari",
+          "2",
+          "3 +",
+          "1",
+          "4 x 5 -",
+          "3",
+          "8 ÷",
+          "1",
+          "2 =…",
+          "a. 1",
+          "1",
+          "6",
+          "d. 1",
+          "4",
+          "6",
+          "b. 1²",
+          "6",
+          "e. 1⁵",
+          "6",
+          "c. 1",
+          "3",
+          "6"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 20,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "20. Hasil dari 3 ¹",
+          "4 + 0,75 x ²",
+          "3 - ¹",
+          "2 ÷ 5 =…",
+          "a. 3",
+          "b. 3,10",
+          "c. 3,25",
+          "d. 3,50",
+          "e. 3,65"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 21,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "21. Hasil dari ( ¹",
+          "4 ÷ ¹",
+          "4 ) – ( ¹",
+          "3 x ¹",
+          "3 ) = …",
+          "a.",
+          "8",
+          "9",
+          "b. 1",
+          "c. ⁹",
+          "8",
+          "d. 0",
+          "e.",
+          "2",
+          "9"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 22,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "22. Hasil dari 3",
+          "1",
+          "4 x",
+          "9",
+          "10 ÷ 0,8 =…",
+          "a. 1",
+          "23",
+          "32",
+          "d. 4",
+          "13",
+          "14",
+          "b. 2",
+          "12",
+          "21",
+          "e. 5",
+          "11",
+          "23",
+          "c. 3",
+          "21",
+          "32"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 23,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "23. Hasil dari",
+          "5",
+          "8 ÷ 2,5 x 3",
+          "1",
+          "2 ÷",
+          "1",
+          "8 =…",
+          "a. 1",
+          "b. 3",
+          "c. 5",
+          "d. 7",
+          "e. 9"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 24,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "24. ( 3245 ) ² - ( 3245 x 3243 ) =",
+          "a. 3.245/b. 6.490",
+          "c. 9.735",
+          "d. 12.980",
+          "e. 15.225"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 25,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "25. Hasil dari ⁰,⁴⁵",
+          "0,332 ÷ ⁰,²²⁵",
+          "0,166 =…",
+          "a. 1",
+          "b. 2",
+          "c. 2,5",
+          "d. 4",
+          "e. 6"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 26,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "26. Hasil dari ¹⁵",
+          "20 + ( ⁴",
+          "6 x ¹²",
+          "16 ) – ( ⁸",
+          "5 × ¹⁵",
+          "32 ) =…",
+          "a. ¹",
+          "2",
+          "d. ³",
+          "4",
+          "b. ¹",
+          "4",
+          "e. ¹",
+          "5",
+          "c. ¹",
+          "8"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 27,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "27. Hasil dari 65432 x 65432 – 65432 x 65430 =…",
+          "a. 130.862",
+          "b. 130.864",
+          "c. 130.866",
+          "d. 130.872",
+          "e. 130.884"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 28,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "28. Hasil dari (234 – 13)² – (161 + 59)² =…",
+          "a. 224",
+          "b. 441",
+          "c. 525",
+          "d. 641",
+          "e. 831"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 29,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "29. Hasil dari 0,005 x 0,003 = …",
+          "a. 0,15",
+          "b. 0,015",
+          "c. 0,0015",
+          "d. 0,00015",
+          "e. 0,000015"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 30,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "30. Hasil dari 0,12 ÷ 0,6 = …",
+          "a. 2",
+          "b. 0,2",
+          "c. 0,02",
+          "d. 0,002",
+          "e. 0,0002"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 31,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "31. Hasil dari 0,24 × 0,2 = …",
+          "a. 0,48",
+          "b. 0,048",
+          "c. 0,0048",
+          "d. 0,00048",
+          "e. 0,000048"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 32,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "32. Hasil dari 18 : 0,9 = …",
+          "a. 20",
+          "b. 0,20",
+          "c. 0,020",
+          "d. 0,0020",
+          "e. 0,00020"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 33,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "33. Hasil dari 36 : 0,06 =",
+          "a. 0,006",
+          "b. 0,06",
+          "c. 0,6",
+          "d. 60",
+          "e. 600"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 34,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "34. Hasil dari 2",
+          "1",
+          "4 × 0,15 + 15 % ×",
+          "75",
+          "100 = ….",
+          "a. 0,15",
+          "b. 0,45",
+          "c. 0,50",
+          "d. 0,75",
+          "e. 1,00"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 35,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "35. Hasil dari 64 % ÷",
+          "16",
+          "2 + 0,12 × 2 = …",
+          "a. 32",
+          "b. 0,32",
+          "c. 0.032",
+          "d. 0,0032",
+          "e. 0,00032"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 36,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "36. Hasil dari 75% − 25 % + 2,5 + 1 1/2 =",
+          "a. 4,05",
+          "d. 5,05",
+          "b. 4,50",
+          "e. 5,25",
+          "c. 4,75"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 37,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "37. Hasil 60% + 35% + 1,75 + 2 1/4 = …",
+          "a. 4,60",
+          "b. 4,95",
+          "c. 5,00",
+          "d. 5,35",
+          "e. 5,75"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 38,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "38. Hasil dari 3 + 5 ×",
+          "1",
+          "2 + 2",
+          "1",
+          "2 = ….",
+          "a. 8",
+          "b. 9",
+          "c. 10",
+          "d. 11",
+          "e. 12"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 39,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "39. Hasil dari",
+          "10 % × 30 %",
+          "0,1",
+          "+",
+          "70 % × 0,1",
+          "10 %",
+          "= …",
+          "a. 0,3",
+          "b. 0,7",
+          "c. 1",
+          "d. 1,3",
+          "e. 1,7"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 40,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "40. Hasil dari 5 + ⁴",
+          "7 + ⁵",
+          "4 × ⁸",
+          "7 = …",
+          "a. 4",
+          "b. 5",
+          "c. 6",
+          "d. 7",
+          "e. 8"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 41,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "41. Hasil dari 3",
+          "1",
+          "4 + 2",
+          "1",
+          "4 – 4",
+          "1",
+          "4 = …",
+          "a. 1",
+          "b. 1,25",
+          "c. 1,50",
+          "d. 1,75",
+          "e. 2"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 42,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "42. Hasil dari 5",
+          "1",
+          "2 + 3",
+          "2",
+          "4 -",
+          "14",
+          "4 = …",
+          "a. 4",
+          "b. 4,25",
+          "c. 4,5",
+          "d. 5",
+          "e. 5,5"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 43,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "43. Hasil dari",
+          "20 % × 40 %",
+          "0,2",
+          "+",
+          "60 % × 0,5",
+          "30 %",
+          "= …",
+          "a. 1,2",
+          "b. 1,4",
+          "c. 1,6",
+          "d. 1,8",
+          "e. 2"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 44,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "44. Hasil dari ⁵",
+          "9 × ⁹",
+          "5 + 8 ÷ ¹⁶",
+          "5 – 250 % = …",
+          "a. 0,5",
+          "b. 1",
+          "c. 1,5",
+          "d. 2",
+          "e. 2,5"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 45,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "45. Hasil dari",
+          "2",
+          "3 ×",
+          "9",
+          "2 + 4 ÷",
+          "8",
+          "5 −300% = ⋯",
+          "a. 1",
+          "b. 1,5",
+          "c. 2",
+          "d. 2,5",
+          "e. 3"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 46,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "46. Hasil dari 50% + 2,5 + 1½ − 25% = ...",
+          "a. 3,75",
+          "b. 4,00",
+          "c. 4,25",
+          "d. 4,50",
+          "e. 4,75"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 47,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "47. Hasil dari 150% + 2,5 − 50% + 1½ = ...",
+          "a. 4,00",
+          "b. 4,50",
+          "c. 5,00",
+          "d. 5,25",
+          "e. 5,50"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 48,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "48. Hasil dari",
+          "1",
+          "2 + (",
+          "3",
+          "5 ×",
+          "5",
+          "6) −(",
+          "2",
+          "3 ×",
+          "3",
+          "8) = ⋯",
+          "a. 1/4",
+          "b. 1/2",
+          "c. 3/4",
+          "d. 1",
+          "e. 5/4"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 49,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "49. Hasil dari ¹",
+          "25% + 2 + ³",
+          "5 × ⁵",
+          "3 −300% = ⋯",
+          "a. 2",
+          "b. 3",
+          "c. 4",
+          "d. 5",
+          "e. 6"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 50,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "50. Hasil dari 2",
+          "1",
+          "2 × 2 −1,5 ÷",
+          "1",
+          "2 = ⋯",
+          "a. 1,50",
+          "b. 2,00",
+          "c. 2,50",
+          "d. 3,00",
+          "e. 3,50"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 51,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "51. Hasil dari :",
+          "(40% × 50%)",
+          "0,5",
+          "+ (20, % × 05)",
+          "50%",
+          "= ⋯",
+          "a. 0,5",
+          "b. 0,6",
+          "c. 0,7",
+          "d. 0,8",
+          "e. 0,9"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 52,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "52. Hasil dari 0,004 × 0,02 = ⋯",
+          "a. 0,00008",
+          "b. 0,0008",
+          "c. 0,000008",
+          "d. 0,008",
+          "e. 0,08"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 53,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "53. Hasil dari 0,18 ÷ 0,9 = ⋯",
+          "a. 2",
+          "b. 0,2",
+          "c. 0,02",
+          "d. 0,002",
+          "e. 0,0002"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 54,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "54. Hasil dari 0,35 × 0,4 = ⋯",
+          "a. 1,4",
+          "b. 0,14",
+          "c. 0,014",
+          "d. 0,0014",
+          "e. 0,00014"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 55,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "55. Hasil dari 24 ÷ 0,8 = ⋯",
+          "a. 3",
+          "b. 0,03",
+          "c. 300",
+          "d. 0,3",
+          "e. 30"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 56,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 5-8 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "56. Hasil dari 48 ÷ 0,08 = ⋯",
+          "a. 6",
+          "b. 60",
+          "c. 600",
+          "d. 6.000",
+          "e. 0,6"
+        ],
+        "explanationLines": []
+      }
+    }
+  ],
+  "items": []
+}

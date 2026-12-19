@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tiu-perbandingan-kuantitatif-cerita",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-lama"
+  },
+  "counts": {
+    "questions": 45,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-001",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dengan uang Rp15.000, Ibu Ani dapat membeli 6 buku tulis. Jika ia hendak membeli 4 buku lagi, banyak tambahan uang yang di perlukan….",
+      "pilihan": {
+        "A": "Rp2.500",
+        "B": "Rp5.000",
+        "C": "Rp7.500",
+        "D": "Rp10.000",
+        "E": "Rp12.500"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Rp10.000 Perbandingan senilai : Semakin sedikit buku tulis yang dibeli, semakin murah harga yang harus dibayar. 15.000 → 6 buku X → 4 buku X = 15.000 × 4/6 = 60.000/6 = 10.000 Atau : Harga 1 buku tulis = 15.000 ÷ 6 = 2.500 Tambahan 4 buku = 4 × 2.500 = 10.000 Jadi, tambahan uang yang diperlukan adalah Rp10.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-002",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dengan kayu sepanjang 54 meter dapat dibuat pagar dengan panjang 18 meter. Apabila terdapat kayu sepanjang 36 meter, Panjang pagar yang dapat dibuat adalah…",
+      "pilihan": {
+        "A": "8 meter",
+        "B": "10 meter",
+        "C": "12 meter",
+        "D": "14 meter",
+        "E": "16 meter"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 12 meter Perbandingan senilai : Semakin sedikit kayu yang digunakan, semakin pendek pagar yang dapat dibuat. 54 m → 18 m 36 m → X X = 36 × 18/54 = 648/54 = 12 meter Atau: 1 m kayu = 18 ÷ 54 = 1/3 m pagar 36 m kayu = 36 × 1/3 = 12 meter Jadi, panjang pagar yang dapat dibuat adalah 12 meter",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-003",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Jarak rumah Andi ke sekolah sejauh 120 km. Setiap hari ia mengendarai sepeda motor dengan kecepatan rata- rata 60 km/jam dalam waktu 2 jam. Berapa kecepatan rata-ratanya jika ia menempuhnya selama 3 jam ?",
+      "pilihan": {
+        "A": "20 km/jam",
+        "B": "30 km/jam",
+        "C": "40 km/jam",
+        "D": "50 km/jam",
+        "E": "60 km/jam"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 40 km/jam Perbandingan Tidak senilai : Semakin lama waktu yang digunakan, semakin kecil kecepatan yang diperlukan. 2 jam → 60 km/jam 3 jam → X X = 2 × 60/3 = 120/3 = 40 km/jam Atau: Jarak = 120 km Waktu = 3 jam Kecepatan = 120 ÷ 3 = 40 km/jam Jadi, kecepatan rata-ratanya adalah 40 km/jam",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-004",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek dapat diselesaikan oleh 8 pekerja dalam 24 hari. Setelah proyek berjalan salam 6 hari, 4 pekerja mengundurkan diri. Berapa hari lagi proyek tersebut akan selesai, jika dilanjutkan oleh pekerja sisanya ?",
+      "pilihan": {
+        "A": "24 hari",
+        "B": "28 hari",
+        "C": "30 hari",
+        "D": "32 hari",
+        "E": "36 hari"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 36 hari Hitung Total beban kerja 8 × 24 = 192 satuan kerja Note : Jarak = Kecepatan x Waktu Kecepatan = 𝐽𝑎𝑟𝑎𝑘/𝑊𝑎𝑘𝑡𝑢 Waktu = 𝐽𝑎𝑟𝑎𝑘/𝐾𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 Hitung Total sudah bekerja 6 × 8 = 48 satuan kerja Sisa beban kerja = 144 satuan kerja Sisa pekerja 8 – 4 = 4 orang Sisa hari yang dibutuhkan = 144 𝑆𝑎𝑡𝑢𝑎𝑛 𝑘𝑒𝑟𝑗𝑎/4 𝑜𝑟𝑎𝑛𝑔 = 36 hari",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-005",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Untuk membangun sebuah gedung memerlukan warktu 100 hari, dengan jumlah pekerja yang dibutuhkan 8 orang. Jika pembangunan ingin selesai dalam waktu 80 hari saja, maka berapa tambahan pekerja yang di butuhkan ?",
+      "pilihan": {
+        "A": "2 orang",
+        "B": "4 orang",
+        "C": "6 orang",
+        "D": "8 orang",
+        "E": "10 orang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 2 orang Perbandingan berbalik nilai : Semakin singkat waktu yang tersedia, semakin banyak pekerja yang dibutuhkan. 8 orang → 100 hari X orang → 80 hari 𝑋= 8 × 100/80 = 800/80 = 10 orang Tambahan pekerja = 10 − 8 = 2 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-006",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Untuk membuat 7 kue dibutuhkan 1 2 kg tepung terigu. Jika terdapat 4 kg tepung terigu, maka berapa banyak kue yang dapat dibuat ?",
+      "pilihan": {
+        "A": "28 kue",
+        "B": "32 kue",
+        "C": "42 kue",
+        "D": "56 kue",
+        "E": "60 kue"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 56 kue Perbandingan senilai : Semakin banyak tepung terigu yang digunakan, semakin banyak kue yang dapat dibuat. 1/2 kg → 7 kue 4 kg → X kue 𝑋= 4 × 7 1/2 = 4 × 7 × 2 = 56 kue Jadi, banyak kue yang dapat dibuat adalah 56 kue",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-007",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dua orang yang bekerja sama dapat memotong rumput sebuah lapangan bola dalam waktu 12 hari. Jika rumput lapangan bola harus terpotong dalam waktu 4 hari. Berapa banyak tambahan orang menyelesaikan pemotongan rumput?",
+      "pilihan": {
+        "A": "3 orang",
+        "B": "4 orang",
+        "C": "5 orang",
+        "D": "6 orang",
+        "E": "8 orang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 4 orang Perbandingan berbalik nilai : Semakin singkat waktu yang tersedia, semakin banyak pekerja yang dibutuhkan. 2 orang → 12 hari X orang → 4 hari 𝑋= 2 × 12/4 = 24/4 = 6 orang Tambahan orang = 6 − 2 = 4 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-008",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Terdapat pakan 45kg yang dapat dihabiskan oleh 120 ekor ayam. Jika terdapat 160 ekor ayam, maka berapa pakan yang harus disediakan?",
+      "pilihan": {
+        "A": "55kg",
+        "B": "60kg",
+        "C": "68kg",
+        "D": "70kg",
+        "E": "80kg"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 60 kg Pembahasan: Perbandingan senilai : Semakin banyak jumlah ayam, semakin banyak pakan yang dibutuhkan. 120 ekor → 45 kg 160 ekor → X 𝑋= 160 × 45/120 = 7200/120 = 60 kg",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-009",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Empat orang mengangkut pasir ke dalam truk dalam waktu 8 jam. Berapa orang yang diperlukan untuk menyelesaikan pekerjaan dalam waktu 30 menit?",
+      "pilihan": {
+        "A": "70 orang",
+        "B": "65 orang",
+        "C": "64 orang",
+        "D": "55 orang",
+        "E": "50 orang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 64 orang Perbandingan berbalik nilai : Semakin singkat waktu, semakin banyak pekerja yang dibutuhkan. 4 orang → 8 jam ( 480 menit ) X orang → 30 menit 𝑋= 4 × 480/30 = 1920/30 = 64 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-010",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Untuk mengisi 3 7 bagian sebuah kolam renang dengan air di perlukan waktu 3 jam. Berapa waktu yang di perlukan untuk mengisi sisanya ?",
+      "pilihan": {
+        "A": "4 jam",
+        "B": "4,5 jam",
+        "C": "5 jam",
+        "D": "5,5 jam",
+        "E": "6 jam"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 4 jam Pembahasan: Perbandingan senilai : Semakin banyak bagian kolam yang diisi, semakin lama waktu yang dibutuhkan. 3/7 bagian → 3 jam Sisa = 4/7 bagian → X jam 𝑋= 4/7 × 3 3 7 = 12/7 3 7 = 12/7 X 7 3 = 4 𝑗𝑎𝑚",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-011",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Terdapat 6 Orang dapat menjahit 8 baju dalam waktu 5 hari. Berapa baju yang dapat di jahit oleh 10 orang dalam waktu 6 hari ?",
+      "pilihan": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "18",
+        "E": "20"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 16 Diketahui 8 Baju → 6 Orang → 5 Hari x Baju → 10 Orang → 6 Hari Pakai rumus 3 variable : H = O × W 8 𝑋= 6/10 × 5 6 8 𝑋= 1 2 𝑋= 16 Jadi, jumlah baju yang dapat di jahit adalah 16",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-012",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Lima pegawai mampu menghasilkan 20 sarung tenun selama 2 hari. Berapa sarung tenun yang di hasilkan oleh 2 pegawai selama 3 hari?",
+      "pilihan": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 12 Diketahui 20 Sarung → 5 Pegawai → 2 Hari X Sarung → 2 Pegawai → 3 Hari Pakai rumus 3 variabel : H = O × W 20 𝑋= 5 2 × 2 3 20 𝑋= 5 3 𝑋= 20 × 3/5 = 12 Jadi, jumlah sarung yang dihasilkan adalah 12",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-013",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek di rencanakan selesai dalam 100 hari oleh 25 pekerja. Setelah berjalan 40 hari, proyek dihentikan selama 10 hari. Jika Proyek tetap harus selesai tepat waktu, berapa pekerja tambahan yang dibutuhkan setelah proyek dilanjutkan?",
+      "pilihan": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "20",
+        "E": "30"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawabannya : A. 5 Total pekerjaan • Direncanakan selesai 100 hari oleh 25 pekerja • Total beban kerja = 25 × 100 = 2500 satuan pekerja-hari Pekerjaan yang sudah dikerjakan • Sudah bekerja 40 hari dengan 25 pekerja • Pekerjaan selesai = 25 × 40 = 1000 Sisa pekerjaan • Sisa pekerjaan = 2500 −1000 = 1500 Sisa waktu • Total waktu tersedia = 100 hari • Waktu terpakai = 40 hari kerja + 10 hari berhenti = 50 hari • Sisa waktu = 100 −50 = 50hari Jumlah pekerja yang dibutuhkan • Agar 1500 satuan selesai dalam 50 hari: Pekerja = 1500/50 = 30 pekerja Pekerja tambahan • Pekerja awal = 25 • Tambahan = 30 −25 = 5 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-014",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Terdapat 4 unit mesin cetak dapat mencetak 1.200 brosur dalam waktu 2 jam. Jika perusahaan menambah mesin sehingga total menjadi 6 unit mesin cetak, berapa banyak brosur yang dapat dicetak dalam waktu 3 jam?",
+      "pilihan": {
+        "A": "1800",
+        "B": "2000",
+        "C": "2300",
+        "D": "2700",
+        "E": "3000"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 2700 Diketahui 1200 brosur → 4 mesin → 2 jam X brosur → 6 mesin → 3 jam Pakai rumus 3 variabel : H = M × W 1200 𝑋 = 4/6 × 2 3 1200 𝑋 = 4/9 𝑋= 1200 × 9/4 = 2700 Jadi, jumlah brosur yang dihasilkan adalah 2700",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-015",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Terdapat 6 orang yang dapat mengecat rumah dalam 12 hari. Jika setelah 4 hari bekerja, 2 orang berhenti. Berapa total hari yang dibutuhkan untuk menyelesaikan pengecetan ?",
+      "pilihan": {
+        "A": "12 hari",
+        "B": "14 hari",
+        "C": "16 hari",
+        "D": "18 hari",
+        "E": "20 hari"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 16 hari Total pekerjaan • Direncanakan: 6 orang selama 12 hari • Total beban kerja = 6 × 12 = 72 satuan kerja Pekerjaan yang sudah dikerjakan • Sudah bekerja 4 hari dengan 6 orang • Pekerjaan selesai = 6 × 4 = 24 satuan kerja Sisa pekerjaan • 72 − 24 = 48 satuan kerja Sisa pekerja • 6 − 2 = 4 orang Sisa hari yang dibutuhkan • (48 satuan kerja) / (4 orang) = 12 hari Total hari • 4 + 12 = 16 hari",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-016",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Suatu pembangunan di kerjakan oleh 40 pekerja dengan target selesai dalam 90 hari. Setelah berjalan selama 50 hari, terdapat 15 pekerja libur selama 4 hari. Agar pembangunan selesai tepat waktu, berapa pekerja tambahan yang diperlukan ?",
+      "pilihan": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 2 Total pekerjaan • Direncanakan: 40 pekerja selama 90 hari • Total beban kerja = 40 × 90 = 3600 satuan kerja Pekerjaan yang sudah dikerjakan (50 hari pertama) • Sudah di kerjakan = 40 × 50 = 2000 satuan kerja Pekerjaan saat 15 pekerja libur 4 hari • Sisa pekerja = 40 − 15 = 25 orang • Pekerjaan = 25 × 4 = 100 satuan kerja Total pekerjaan yang sudah dikerjakan • 2000 + 100 = 2100 satuan kerja Sisa pekerjaan • 3600 − 2100 = 1500 satuan kerja Sisa waktu • 90 − (50 + 4) = 36 hari Pekerja yang di perlukan menyelesaikan sisanya • 1500 ÷ 36 = 41,67 = 42 orang Tambahan pekerja • 42 − 40 = 2 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-017",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Suatu proyek dapat di selesaikan dalam waktu 90 hari dengan 60 pekerja. Setelah 30 hari, proyek di hentikan 15 hari. Berapa tambahan pekerja untuk menyelesaikan proyek tepat waktu ?",
+      "pilihan": {
+        "A": "15",
+        "B": "20",
+        "C": "25",
+        "D": "30",
+        "E": "35"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 20 Total pekerjaan • Direncanakan: 60 pekerja selama 90 hari • Total beban kerja = 60 × 90 = 5400 satuan kerja Pekerjaan yang sudah dikerjakan • Sudah bekerja 30 hari dengan 60 pekerja • Pekerjaan selesai = 60 × 30 = 1800 satuan kerja Sisa pekerjaan • 5400 − 1800 = 3600 satuan kerja Sisa waktu (karena berhenti 15 hari) • 90 − (30 + 15) = 45 hari Pekerja yang di perlukan menyelesaikan sisanya • 3600 ÷ 45 = 80 pekerja Tambahan pekerja • 80 − 60 = 20 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-018",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Suatu pembangunan ingin diselesaikan dalam 120 hari dengan 80 pekerja. Setelah dikerjakan selama 40 hari, proyek tersebut terhenti selama 20 hari. Agar proyek tetap selesai tepat waktu, berapa tambahan pekerja yang diperlukan?",
+      "pilihan": {
+        "A": "25",
+        "B": "27",
+        "C": "30",
+        "D": "33",
+        "E": "35"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 27 Total pekerjaan • Direncanakan: 80 pekerja selama 120 hari • Total beban kerja = 80 × 120 = 9600 satuan kerja Pekerjaan yang sudah dikerjakan • Sudah bekerja 40 hari dengan 80 pekerja • Pekerjaan selesai = 80 × 40 = 3200 satuan kerja Sisa pekerjaan • 9600 − 3200 = 6400 satuan kerja Sisa waktu (karena berhenti 20 hari) • 120 − (40 + 20) = 60 hari Kebutuhan pekerja • 6400 ÷ 60 = 106,67 = 107 pekerja Tambahan pekerja • 107 − 80 = 27 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-019",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Terdapat 5 mesin fotokopi dapat mencetak 2.000 lembar dokumen dalam waktu 4 jam. Jika mesin ditambah menjadi 7 unit, berapa lembar dokumen yang dapat dicetak dalam waktu 6 jam?",
+      "pilihan": {
+        "A": "3.200 lembar",
+        "B": "3.600 lembar",
+        "C": "4.000 lembar",
+        "D": "4.200 lembar",
+        "E": "4.500 lembar"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: d. 4.200 lembar Diketahui 5 Mesin → 4 Jam → 2.000 Lembar 7 Mesin → 6 Jam → ? Pakai rumus 3 variabel: H = M × W 2000 𝑥 = 5/7 × 4 6 = 2000 𝑥 =20/42 2000 𝑥 = 10/21 10𝑥= 2000 × 21 𝑥= 4200",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-020",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Suatu pekerjaan dapat di selesaikan oleh 30 pekerja dengan target selesai dalam 24 hari, namun di hari ke-13 terdapat 10 pekerja berhenti. Berapa hari pekerjaan tersebut akan selesai ?",
+      "pilihan": {
+        "A": "25 hari",
+        "B": "30 hari",
+        "C": "35 hari",
+        "D": "40 hari",
+        "E": "45 hari"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 30 hari Total pekerjaan • Direncanakan: 30 pekerja selama 24 hari • Total beban kerja = 30 × 24 = 720 satuan kerja Pekerjaan yang sudah dikerjakan • Sudah bekerja 12 hari dengan 30 pekerja (karena di hari ke-13 baru berhenti ) • Pekerjaan selesai = 30 × 12 = 360 satuan kerja Sisa pekerjaan • 720 − 360 = 360 satuan kerja Sisa pekerja (setelah hari ke-13) • Sisa pekerja = 30 − 10 = 20 pekerja Sisa waktu • 360 ÷ 20 = 18 hari Total waktu penyelesaian • 12 + 18 = 30 hari",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-021",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah pekerjaan ditargetkan selesai dalam 25 hari dengan 10 pekerja. Pekerjaan mulai dikerjakan sesuai rencana. Pada hari ke-7, pekerja ditambah 5 orang dan kondisi tersebut berlangsung selama 4 hari. Setelah itu, jumlah pekerja kembali menjadi 10 orang sampai pekerjaan selesai. Berapa total waktu pekerjaan tersebut selesai?",
+      "pilihan": {
+        "A": "20 hari",
+        "B": "21 hari",
+        "C": "22 hari",
+        "D": "23 hari",
+        "E": "24 hari"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D.23 hari Total pekerjaan • Direncanakan: 10 pekerja selama 25 hari • Total beban kerja = 10 × 25 = 250 satuan kerja Pekerjaan yang sudah dikerjakan • 10 pekerja × 6 hari = 60 satuan kerja Penambahan pekerja (hari ke-7 sampai ke-10 = 4 hari) • Pekerja menjadi 15 orang, 15 × 4 = 60 satuan kerja Total pekerjaan yang sudah selesai • 60 + 60 = 120 satuan kerja Sisa pekerjaan • 250 − 120 = 130 satuan kerja Sisa pekerja setelah hari ke-11 Kembali ke 10 • Sisa waktu 130 ÷ 10 = 13 hari Total waktu penyelesaian • 6 + 4 + 13 = 23 hari",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-022",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Enam orang pekerja dapat menyelesaikan pengecatan sebuah dinding berukuran panjang 20 m dan lebar 30 m dalam waktu yang sama. Pada proyek berikutnya, mereka diminta mengecat dinding lain dengan luas 800 m² dengan kondisi dan waktu kerja yang sama. Berapa jumlah pekerja yang dibutuhkan?",
+      "pilihan": {
+        "A": "6 orang",
+        "B": "7 orang",
+        "C": "8 orang",
+        "D": "9 orang",
+        "E": "10 orang"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 8 orang Perbandingan senilai: Semakin besar luas dinding yang dicat, semakin banyak orang yang dibutuhkan (dengan waktu dan kemampuan kerja yang sama). 6 orang → 600 m² (20 × 30) x orang → 800 m² 𝑥= 800 × 6/600 𝑥= 6 × 800 600 𝑥= 6 × 4 3 = 8 Jadi, banyak orang yang dibutuhkan adalah 8 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-023",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Proyek pembangunan jalan sepanjang 120 Meter dapat dikerjakan oleh 12 orang dan membutuhkan biaya Rp. 36.000.000. Berapa biaya yang dibutuhkan untuk membangun jalan sepanjang 200 meter ?",
+      "pilihan": {
+        "A": "Rp40.000.000",
+        "B": "Rp50.000.000",
+        "C": "Rp60.000.000",
+        "D": "Rp65.000.000",
+        "E": "Rp70.000.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp60.000.000 Perbandingan senilai: Semakin panjang jalan yang dibangun, semakin besar biaya yang dibutuhkan (dengan jumlah pekerja, 12 orang hanya pengecoh ) 120 m → Rp36.000.000 200 m → x 𝑥= 200 × 36.000.000/120 𝑥= 200 𝑥 300.000 𝑥= 𝑅𝑝. 60.000.000 Jadi, biaya yang dibutuhkan adalah Rp60.000.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-024",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Untuk membuat 8 gelas jus jeruk, diperlukan 400 ml air. Jika ingin membuat 20 gelas jus jeruk, berapa banyak air yang diperlukan?",
+      "pilihan": {
+        "A": "900 ml",
+        "B": "1.000 ml",
+        "C": "1.500 ml",
+        "D": "1.200 ml",
+        "E": "1.400 ml"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 1.000 ml Perbandingan senilai: Semakin banyak gelas jus yang dibuat, semakin banyak air yang dibutuhkan. 8 gelas → 400 ml 20 gelas → x 𝑥= 20 × 400/8 𝑥= 20 × 50 𝑥= 1.000 𝑚𝑙 Jadi, air yang diperlukan adalah 1.000 ml",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-025",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah kolam renang yang berada di sekolah dapat dikuras dalam waktu 3,5 jam melalui 6 pipa pembuangan. Jika terdapat 2 pipa yang rusak, maka waktu yang dibutuhkan untuk menguras kolam tersebut adalah ….",
+      "pilihan": {
+        "A": "5 Jam",
+        "B": "5,25 Jam",
+        "C": "6 Jam",
+        "D": "6,5 Jam",
+        "E": "7 Jam"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 5,25 jam Perbandingan tidak senilai: Semakin sedikit jumlah pipa, semakin lama waktu yang dibutuhkan. 6 pipa → 3,5 jam 4 pipa → x jam (karena 2 pipa rusak) 𝑥= 6 × 3,5 4 𝑥= 21/4 𝑥= 5,25 Jadi, waktu yang dibutuhkan adalah 5,25 jam",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-026",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Seorang penjahit menerima pesanan baju untuk 300 anak sekolah, yang jika dikerjakan sendiri membutuhkan waktu 42 hari. Berapa tambahan karyawan yang di perlukan untuk menyelesaikan pesanan dalam waktu 2 minggu ?",
+      "pilihan": {
+        "A": "2 karyawan",
+        "B": "3 karyawan",
+        "C": "4 karyawan",
+        "D": "5 karyawan",
+        "E": "6 karyawan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 2 orang Perbandingan tidak senilai: Semakin banyak pekerja, semakin cepat waktu yang dibutuhkan. 1 penjahit → 42 hari x penjahit → 14 hari (2 minggu) 𝑥= 1 × 42/14 𝑥= 42/14 𝑥= 3 Artinya, dibutuhkan 3 penjahit untuk menyelesaikan dalam 14 hari. Karena sudah ada 1 penjahit, maka tambahan karyawan = 3 − 1 = 2 orang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-027",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah pekerjaan dapat diselesaikan oleh 8 orang dalam waktu 15 hari. Setelah bekerja selama 5 hari, pekerjaan dihentikan sementara selama 3 hari. Agar pekerjaan selesai tepat waktu sesuai rencana semula, berapa jumlah pekerja yang harus ditambah ?",
+      "pilihan": {
+        "A": "2 orang",
+        "B": "4 orang",
+        "C": "6 orang",
+        "D": "8 orang",
+        "E": "10 orang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 4 orang Total pekerjaan • Direncanakan: 8 pekerja selama 15 hari • Total beban kerja = 8 × 15 = 120 satuan kerja Pekerjaan yang sudah dikerjakan • Sudah bekerja 5 hari dengan 8 pekerja • Pekerjaan selesai = 8 × 5 = 40 satuan kerja Sisa pekerjaan • 120 − 40 = 80 satuan kerja Sisa waktu (karena berhenti 3 hari) • 15 − (5 + 3) = 7 hari Pekerja yang diperlukan menyelesaikan sisanya • 80 ÷ 7 = 11,43 dibulatkan menjadi 12 pekerja Tambahan pekerja • 12 − 8 = 4 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-028",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek dapat diselesaikan oleh 15 pekerja dalam waktu 12 hari. Setelah bekerja selama 4 hari, proyek dihentikan selama 2 hari. Agar proyek tetap selesai tepat waktu, berapa jumlah pekerja yang harus ditambahkan setelah pekerjaan dilanjutkan?",
+      "pilihan": {
+        "A": "3 orang",
+        "B": "5 orang",
+        "C": "7 orang",
+        "D": "9 orang",
+        "E": "11 orang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 5 orang Total pekerjaan • Direncanakan: 15 pekerja selama 12 hari • beban kerja = 15 × 12 = 180 satuan kerja Pekerjaan yang sudah dikerjakan • Sudah bekerja 4 hari dengan 15 pekerja • Pekerjaan selesai = 15 × 4 = 60 satuan kerja Sisa pekerjaan • 180 − 60 = 120 satuan kerja Sisa waktu (karena berhenti 2 hari) • 12 − (4 + 2) = 6 hari Pekerja yang diperlukan menyelesaikan sisanya • 120 ÷ 6 = 20 pekerja Tambahan pekerja • 20 − 15 = 5 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-029",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Hari libur Adi berkendara dari rumahnya menuju Kota. Ia berangkat dari rumah pukul 05.30 WIB dengan kecepatan 40 km/jam sehingga untuk sampai ke kota membutuhkan waktu 6 jam. Jika Adi berangkat dengan kecepatan 60 km/jam. Maka Adi akan tiba di kota pada pukul ?",
+      "pilihan": {
+        "A": "08.30",
+        "B": "09.30",
+        "C": "10.00",
+        "D": "10.30",
+        "E": "11.00"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 09.30 WIB Perbandingan tidak senilai: Semakin besar kecepatan, semakin singkat waktu yang dibutuhkan. 40 km/jam → 6 jam 60 km/jam → X 𝑥= 40 × 6/60 𝑥= 40/10 𝑥= 4 Artinya, waktu tempuh menjadi 4 jam. Adi berangkat pukul 05.30 WIB, maka waktu tiba = 05.30 + 4 jam = 09.30 WIB",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-030",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Untuk membuat 3 4 liter larutan diperlukan 150 gram bahan kimia. Jika ingin membuat 2 1 2 liter larutan dengan konsentrasi yang sama, berapa gram bahan kimia yang dibutuhkan?",
+      "pilihan": {
+        "A": "300 gram",
+        "B": "350 gram",
+        "C": "400 gram",
+        "D": "450 gram",
+        "E": "500 gram"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. 500 gram Perbandingan senilai: Semakin banyak volume larutan, semakin banyak bahan yang dibutuhkan. 3 4 liter → 150 gram 2 ¹ 2 liter → x 𝑥= 5/2 × 150 3 4 𝑥= 5/2 × 150 × 4 3 𝑥= 5 × 75 × 4 3 𝑥= 375 × 4 3 𝑥= 125 × 4 𝑥= 500 Artinya, diperlukan 500 gram bahan kimia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-031",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah pabrik roti mampu memproduksi 360 roti dalam waktu 12 menit. Jika pabrik tersebut beroperasi selama 1/3 jam, maka jumlah roti yang dapat di produksi adalah…",
+      "pilihan": {
+        "A": "480",
+        "B": "510",
+        "C": "540",
+        "D": "580",
+        "E": "600"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 600 Roti Perbandingan senilai: Semakin lama waktu produksi, semakin banyak roti yang dihasilkan. 12 menit → 360 roti 1/3 jam = 20 menit → x roti 𝑥= 20 × 360/12 𝑥= 20 × 30 𝑥= 600 roti Jadi, jumlah roti yang dapat diproduksi selama 20 menit adalah 600 roti.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-032",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah mesin fotokopi mampu mencetak 480 lembar dalam waktu 16 menit. Jika mesin tersebut beroperasi selama ¾ jam, maka jumlah lembar yang dapat dicetak adalah....",
+      "pilihan": {
+        "A": "1.250",
+        "B": "1.300",
+        "C": "1.350",
+        "D": "1.400",
+        "E": "1.450"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 1.350 lembar Perbandingan senilai: Semakin lama mesin fotokopi beroperasi, semakin banyak lembar yang dapat dicetak. 16 menit → 480 lembar 45 menit (¾ jam) → x lembar 𝑥= 45 × 480/16 𝑥= 45 × 30 𝑥= 1.350 lembar Jadi, jumlah lembar yang dapat dicetak selama 45 menit adalah 1.350 lembar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-033",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Pada hari Minggu, Adi berangkat menuju Kota A pukul 06.30 WIB. Dengan kecepatan 48 km/jam, ia tiba tepat pukul 12.30 WIB. Pada perjalanan berikutnya, Adi memilih jalan yang sama, tetapi dapat melaju dengan kecepatan 72 km/jam tanpa berhenti. Adi akan tiba di Kota A pada pukul...",
+      "pilihan": {
+        "A": "09.00 WIB",
+        "B": "09.15 WIB",
+        "C": "09.30 WIB",
+        "D": "09.45 WIB",
+        "E": "10.30 WIB"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. 10.30 WIB Perbandingan berbalik nilai: Semakin besar kecepatan, semakin singkat waktu tempuh. Kecepatan 48 km/jam → 6 jam (06.30 –12.30) Kecepatan 72 km/jam → x jam x = 48 × 6/72 x = 4 jam Waktu keberangkatan = 06.30 WIB Waktu tiba: 06.30 + 4 jam = 10.30 WIB Jadi, Adi akan tiba di Kota A pada pukul 10.30 WIB.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-034",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Bima berangkat dari rumah pukul 06.20 WIB menuju kota A. Selama perjalanan ia sempat berhenti 20 menit untuk sarapan. Dengan kecepatan 50 km/jam, ia tiba di kota pukul 11.40 WIB. Jika pada hari berikutnya Bima tidak berhenti sama sekali dan melaju dengan kecepatan 75 km/jam, maka ia akan tiba di kota pada pukul...",
+      "pilihan": {
+        "A": "09.20 WIB",
+        "B": "09.40 WIB",
+        "C": "10.00 WIB",
+        "D": "10.20 WIB",
+        "E": "10.40 WIB"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 09.40 WIB Perbandingan berbalik nilai: Semakin besar kecepatan, semakin singkat waktu tempuh. Waktu perjalanan dari 06.20–11.40 = 5 jam 20 menit. Karena Bima berhenti 20 menit, maka waktu berkendara sebenarnya: 5 jam 20 menit − 20 menit = 5 jam Kecepatan 50 km/jam → 5 jam Kecepatan 75 km/jam → x jam 𝑥= 50 × 5/75 𝑥= 250/75 = 3 1 3 jam = 3 jam 20 menit Waktu keberangkatan = 06.20 WIB Waktu tiba: 06.20 + 3 jam 20 menit = 09.40 WIB Jadi, Bima akan tiba di kota pada pukul 09.40 WIB.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-035",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah perjalanan biasanya ditempuh dalam waktu 6 jam dengan kecepatan 60 km/jam. Karena kondisi jalan lebih baik, kecepatan kendaraan meningkat menjadi 80 km/jam. Jika kendaraan berangkat pukul 07.15 WIB, maka waktu tiba adalah...",
+      "pilihan": {
+        "A": "11.30 WIB",
+        "B": "11.45 WIB",
+        "C": "12.00 WIB",
+        "D": "12.15 WIB",
+        "E": "12.30 WIB"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 11.45 WIB Perbandingan berbalik nilai: Semakin besar kecepatan kendaraan, semakin singkat waktu yang dibutuhkan. Kecepatan 60 km/jam → 6 jam Kecepatan 80 km/jam → x jam 𝑥= 60 × 6/80 𝑥= 360/80 = 4,5 jam = 4 jam 30 menit Waktu keberangkatan = 07.15 WIB Waktu tiba: 07.15 + 4 jam 30 menit = 11.45 WIB Jadi, kendaraan akan tiba pada pukul 11.45 WIB.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-036",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek direncanakan selesai dalam 18 hari oleh 20 pekerja. Setelah bekerja selama 6 hari, proyek dihentikan selama 3 hari karena cuaca buruk. Agar proyek tetap selesai tepat waktu, berapa pekerja tambahan yang harus direkrut?",
+      "pilihan": {
+        "A": "3 orang",
+        "B": "4 orang",
+        "C": "5 orang",
+        "D": "6 orang",
+        "E": "7 orang"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. 7 orang Pembahasan Total beban pekerjaan : 20 pekerja × 18 hari = 360 satuan kerja Pekerjaan yang telah diselesaikan : 20 pekerja × 6 hari = 120 satuan kerja Sisa pekerjaan : 240 satuan kerja Karena proyek berhenti 3 hari, waktu yang tersisa : 18 −6 −3 = 9 hari Jumlah pekerja yang dibutuhkan agar sisa pekerjaan selesai dalam 9 hari: 240 9 = 26,67 ≈27 pekerja Tambahan pekerja yang harus direkrut: 27 −20 = 7 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-037",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Delapan pegawai mampu menghasilkan 48 tas anyaman selama 4 hari. Berapa tas anyaman yang dapat dihasilkan oleh 6 pegawai selama 5 hari?",
+      "pilihan": {
+        "A": "42",
+        "B": "45",
+        "C": "48",
+        "D": "50",
+        "E": "54"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. 45 tas Diketahui : 48 Tas → 8 Pegawai → 4 Hari X Tas → 6 Pegawai → 5 Hari Pakai rumus 3 variabel: H = O × W (Hasil = Orang × Waktu) 48 𝑋= 8 6 × 4 5 48 𝑋= 16 15 𝑋= 48 × 15/16 𝑋= 45 Jadi, jumlah tas anyaman yang dapat dihasilkan adalah 45 tas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-038",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebanyak 8 printer mampu mencetak 4.800 lembar dokumen dalam waktu 5 jam. Jika jumlah printer ditambah menjadi 10 unit, berapa lembar dokumen yang dapat dicetak dalam waktu 6 jam?",
+      "pilihan": {
+        "A": "6.000 lembar",
+        "B": "6.600 lembar",
+        "C": "7.000 lembar",
+        "D": "7.200 lembar",
+        "E": "7.500 lembar"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. 7.200 lembar Diketahui 4.800 lembar → 8 Printer → 5 Jam X lembar → 10 Printer → 6 Jam Pakai rumus 3 variabel: H = O × W (Hasil = Jumlah Printer × Waktu) 4800 𝑋 = 8/10 × 5 6 4800 𝑋 = 2/3 𝑋= 4800 × 3/2 𝑋= 7.200 Jadi, jumlah dokumen yang dapat dicetak adalah 7.200 lembar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-039",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dengan uang Rp36.000, Rani dapat membeli 9 buah bolpoin. Jika ia ingin membeli 15 bolpoin dengan harga yang sama, maka uang yang harus disiapkan adalah...",
+      "pilihan": {
+        "A": "Rp48.000",
+        "B": "Rp54.000",
+        "C": "Rp60.000",
+        "D": "Rp66.000",
+        "E": "Rp72.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Rp60.000 Perbandingan senilai: Semakin banyak bolpoin yang dibeli, semakin besar uang yang harus disiapkan. Rp36.000 → 9 bolpoin X → 15 bolpoin 𝑋= 36.000 × 15/9 = 540.000/9 = 60.000 Atau: Harga 1 bolpoin = Rp36.000 ÷ 9 = Rp4.000 Harga 15 bolpoin = 15 × Rp4.000 = Rp60.000 Jadi, uang yang harus disiapkan adalah Rp60.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-040",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebanyak 12 pekerja dapat menyelesaikan suatu pekerjaan dalam 15 hari. Jika jumlah pekerja menjadi 20 orang, maka pekerjaan tersebut akan selesai dalam...",
+      "pilihan": {
+        "A": "9 hari",
+        "B": "8 hari",
+        "C": "7 hari",
+        "D": "6 hari",
+        "E": "5 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 9 Hari Perbandingan tidak senilai: Semakin banyak jumlah pekerja, semakin sedikit waktu yang dibutuhkan. 12 pekerja → 15 hari 20 pekerja → X hari 𝑋= 12 × 15/20 = 180/20 = 9 hari Jadi, pekerjaan tersebut akan selesai dalam 9 hari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-041",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah truk pengangkut pasir menghabiskan 2 liter bahan bakar untuk menempuh 36 km perjalanan. Jika truk tersebut memiliki 15 liter bahan bakar, berapa kilometerkah jarak maksimum yang bisa ditempuh?",
+      "pilihan": {
+        "A": "210 km",
+        "B": "235 km",
+        "C": "245 km",
+        "D": "250 km",
+        "E": "270 km"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 270 km Perbandingan senilai: Semakin banyak bahan bakar yang dimiliki, semakin jauh jarak yang dapat ditempuh. 2 liter → 36 km 15 liter → X km 𝑋= 15 × 36/2 = 540/2 = 270 km Jadi, jarak maksimum yang dapat ditempuh truk adalah 270 km.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-042",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah kolam memiliki persediaan pakan yang cukup untuk memberi makan 90 ekor ikan selama 40 hari. Jika jumlah ikan dikurangi menjadi 60 ekor, berapa lama persediaan pakan akan habis?",
+      "pilihan": {
+        "A": "60 hari",
+        "B": "80 hari",
+        "C": "100 hari",
+        "D": "120 hari",
+        "E": "140 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 60 hari Perbandingan berbalik nilai: Semakin sedikit jumlah ikan, semakin lama persediaan pakan dapat digunakan. 90 ekor ikan → 40 hari 60 ekor ikan → X hari 𝑋= 90 × 40/60 = 3600/60 = 60 hari Jadi, persediaan pakan akan habis dalam 60 hari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-043",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Fajar mengendarai motor selama 7 jam dengan kecepatan rata-rata 40 km/jam. Berapa kecepatan yang harus ditambah agar ia bisa sampai pada jarak yang sama dalam waktu 4 jam?",
+      "pilihan": {
+        "A": "22,5 km/jam",
+        "B": "30 km/jam",
+        "C": "37,5 km/jam",
+        "D": "45 km/jam",
+        "E": "70 km/jam"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 30 km/jam Perbandingan berbalik nilai: Semakin singkat waktu yang tersedia, semakin besar kecepatan yang dibutuhkan. 40 km/jam → 7 jam X km/jam → 4 jam 𝑋= 40 × 7/4 = 280/4 = 70 km/jam Tambahan kecepatan = 70 − 40 = 30 km/jam.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-044",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek jalan raya direncanakan selesai dalam waktu 150 hari dengan 60 pekerja. Setelah berjalan 40 hari, terdapat 10 pekerja yang cuti selama 6 hari, lalu kembali bekerja seperti semula. Jika jumlah pekerja tetap sama setelah mereka kembali, berapa hari tambahan yang diperlukan agar proyek tersebut bisa selesai?",
+      "pilihan": {
+        "A": "1 hari",
+        "B": "2 hari",
+        "C": "3 hari",
+        "D": "4 hari",
+        "E": "5 hari"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. 1 hari Total pekerjaan • Direncanakan: 60 pekerja selama 150 hari • Beban kerja = 60 × 150 = 9.000 satuan kerja Pekerjaan yang sudah dikerjakan sebelum cuti • Bekerja 40 hari dengan 60 pekerja • Pekerjaan selesai = 60 × 40 = 2.400 satuan kerja Dampak 10 orang cuti selama 6 hari, sehingga yang bekerja hanya 50 org • Bekerja 50 x 6 = 300 satuan kerja Sisa Beban Kerja • 9.000 – 2.400 – 300 = 6.300 Satuan Kerja Waktu yang diperlukan menyelesaikan sisanya • Setelah pekerja kembali, jumlah pekerja menjadi 60 orang. • Waktu untuk menyelesaikan kekurangan pekerjaan: 6.300 ÷ 60 = 105 hari Total Hari , 40 + 6 + 105 = 151 hari Jadi, proyek memerlukan tambahan waktu selama : 151 – 150 hari = 1 hari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-PERBANDINGAN-KUANTITATIF-CERITA-045",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah bus menempuh perjalanan dalam waktu 4 jam dengan kecepatan 70 km/jam. Jika kecepatan bus ditingkatkan menjadi 80 km/jam, dan bus berangkat pukul 09.00 WIB, maka waktu tiba adalah...",
+      "pilihan": {
+        "A": "12.00 WIB",
+        "B": "12.15 WIB",
+        "C": "12.30 WIB",
+        "D": "12.45 WIB",
+        "E": "13.00 WIB"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. 12.30 WIB Perbandingan berbalik nilai: Semakin besar kecepatan, semakin singkat waktu tempuh. Kecepatan 70 km/jam → 4 jam Kecepatan 80 km/jam → x jam 𝑋= 70 × 4/80 = 280/80 = 3, 5 𝑗𝑎𝑚 3,5 jam = 3 jam 30 menit Waktu keberangkatan = 09.00 WIB Waktu tiba: 09.00 + 3 jam 30 menit = 12.30 WIB Jadi, bus akan tiba pada pukul 12.30 WIB.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 45,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,1534 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-twk-integritas",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TWK/2 - Integritas.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 49,
+    "excludedQuestions": 1,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 30,
+      "reason": "Opsi E tidak tercetak pada blok soal PDF sumber (hanya opsi A-D); pembahasan menyebut opsi e yang tidak ada di soal, sehingga soal perlu verifikasi/koreksi manusia.",
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "30. Dalam rangka memperkuat persatuan di tengah keberagaman, sekolah",
+          "mengadakan kegiatan pentas budaya yang melibatkan seluruh siswa dari",
+          "berbagai latar belakang daerah. Seorang siswa yang berasal dari luar daerah",
+          "berinisiatif membantu teman-temannya memahami tarian daerah setempat",
+          "meskipun itu bukan budayanya sendiri.",
+          "Apakah bukti adanya hubungan integritas dengan Bhinneka Tunggal Ika pada",
+          "ilustrasi tersebut?",
+          "a. Sekolah melaksanakan program pelestarian budaya daerah secara rutin",
+          "b. Siswa menunjukkan tanggung jawab dalam mengikuti kegiatan sekolah",
+          "c. Siswa membantu temannya agar kegiatan berjalan lancar",
+          "d. Siswa menunjukkan kepedulian terhadap perbedaan budaya dalam",
+          "semangat persatuan"
+        ],
+        "explanationLines": [
+          "30. Jawaban: D. Siswa menunjukkan kepedulian terhadap perbedaan budaya dalam",
+          "semangat persatuan",
+          "Pembahasan:",
+          "a. Sekolah melaksanakan program pelestarian budaya daerah secara",
+          "rutin",
+          "Benar secara umum, tetapi tidak secara langsung menunjukkan",
+          "integritas individu dalam konteks keberagaman.",
+          "b. Siswa menunjukkan tanggung jawab dalam mengikuti kegiatan",
+          "sekolah",
+          "Ada unsur tanggung jawab, namun belum mencerminkan nilai",
+          "Bhinneka Tunggal Ika.",
+          "c. Siswa membantu temannya agar kegiatan berjalan lancar",
+          "Tampak benar, tetapi masih umum dan belum menekankan aspek",
+          "keberagaman budaya.",
+          "d. Siswa menunjukkan kepedulian terhadap perbedaan budaya dalam",
+          "semangat persatuan",
+          "Jawaban paling tepat. Ini mencerminkan integritas (peduli) yang",
+          "selaras dengan nilai Bhinneka Tunggal Ika.",
+          "e. Kegiatan budaya menjadi sarana hiburan bagi seluruh warga",
+          "sekolah.",
+          "Tidak relevan dengan integritas maupun nilai persatuan dalam",
+          "keberagaman."
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-001",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Mohammad Hatta (Bung Hatta) dikenal sangat disiplin memisahkan urusan pribadi dengan fasilitas negara. Beliau bahkan melarang istrinya menggunakan kertas dinas untuk keperluan surat-menyurat pribadi. Tindakan Bung Hatta ini merupakan manifestasi dari nilai integritas yaitu...",
+      "pilihan": {
+        "A": "Kejujuran dalam melaporkan setiap pengeluaran anggaran dinas kepada publik.",
+        "B": "Tanggung jawab penuh terhadap tugas-tugas kenegaraan yang diembannya.",
+        "C": "Kesederhanaan hidup agar tidak menimbulkan kecemburuan sosial di masyarakat.",
+        "D": "Penolakan menyalahgunakan wewenang dan fasilitas jabatan untuk kepentingan personal.",
+        "E": "Keadilan dalam membagi fasilitas negara kepada seluruh anggota keluarganya."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban Tepat: D. Penolakan menyalahgunakan wewenang dan fasilitas jabatan untuk kepentingan personal Penjelasan: a. Kejujuran dalam melaporkan pengeluaran dinas... Relevan, tetapi konteks soal spesifik pada larangan penggunaan kertas dinas untuk surat pribadi. b. Tanggung jawab penuh... Terlalu umum. c. Kesederhanaan hidup... Memang Bung Hatta sederhana, tetapi tindakan memisahkan alat tulis dinas dengan pribadi difokuskan pada penolakan penyalahgunaan fasilitas negara. d. Penolakan menyalahgunakan wewenang dan fasilitas jabatan untuk kepentingan personal. Definisi eksplisit dari integritas Bung Hatta dalam kasus ini. e. Keadilan dalam membagi fasilitas... Salah, fasilitas negara tidak boleh dibagi ke keluarga.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-002",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang ASN di kementerian agama ditugaskan untuk menyusun program bantuan rumah ibadah. Meskipun mayoritas warga di wilayah kerjanya memeluk agama A, ia tetap mengalokasikan anggaran secara proporsional untuk renovasi rumah ibadah umat minoritas B dan C yang kondisinya jauh lebih memprihatinkan. Hubungan antara integritas dan nilai Bhineka Tunggal Ika pada tindakan ASN tersebut adalah...",
+      "pilihan": {
+        "A": "Keberanian ASN dalam menentang kemauan warga mayoritas demi popularitas.",
+        "B": "Keadilan objektif yang memprioritaskan urgensi kebutuhan tanpa memandang latar belakang SARA.",
+        "C": "Kepedulian sosial yang didasarkan pada rasa kasihan terhadap kaum minoritas.",
+        "D": "Transparansi penggunaan anggaran negara agar kementeriannya mendapat penghargaan.",
+        "E": "Upaya asimilasi budaya lewat jalur pembagian bantuan sosial secara merata."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Keadilan objektif yang memprioritaskan urgensi kebutuhan tanpa memandang latar belakang SARA. Penjelasan: a. Menentang kemauan warga mayoritas demi popularitas Asumsi negatif. b. Keadilan objektif yang memprioritaskan urgensi kebutuhan... Integrasi nilai integritas (profesionalitas/objektivitas) dan Bhinneka Tunggal Ika (tanpa diskriminasi SARA). c. Rasa kasihan... Kebijakan publik berdasarkan aturan dan objektivitas, bukan sekadar belas kasihan emosional. d. Transparansi agar mendapat penghargaan Berorientasi reward (salah). e. Upaya asimilasi budaya... Konsep tidak relevan dengan renovasi rumah ibadah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-003",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang ASN muda yang aktif sebagai influencer pendidikan sering membagikan tips lolos CPNS di media sosialnya. Suatu hari, ia mendapatkan draf bocoran soal ujian kedinasan tahun depan dari rekannya. Ia tahu jika ia menjadikannya konten spill di TikTok, akunnya bakal langsung FYP besar-besaran. Tindakan berintegritas yang harus diambil adalah...",
+      "pilihan": {
+        "A": "Mengunggahnya dengan akun anonim agar tidak ketahuan oleh instansinya.",
+        "B": "Membagikannya hanya lewat Close Friend Instagram yang bisa dipercaya.",
+        "C": "Menolak menyebarkannya dan melaporkan temuan bocoran tersebut ke pihak berwenang.",
+        "D": "Menyimpan draf tersebut untuk dipelajari sendiri demi menaikkan kompetensi pribadi.",
+        "E": "Membuat konten tebak-tebakan yang mirip dengan draf tanpa menyebutkan itu bocoran."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Menolak menyebarkannya dan melaporkan temuan bocoran tersebut ke pihak berwenang. Penjelasan: a. Mengunggah dengan akun anonim... Tetap merupakan pelanggaran integritas (pembocoran rahasia). b. Membagikan lewat Close Friend... Membocorkan rahasia negara terbatas. c. Menolak menyebarkan & melaporkan ke pihak berwenang... Langkah integritas sempurna (Jujur, Berani, Taat Hukum). d. Menyimpan untuk dipelajari sendiri... Kecurangan individual. e. Membuat konten tebak-tebakan... Memanfaatkan bocoran secara tidak sah demi engagement.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-004",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang Kepala Desa yang baru menjabat mendapati adanya selisih dana sisa anggaran tahun lalu. Daripada menutup-nutupi demi menjaga \"nama baik\" perangkat desa lama, ia memilih membeberkan laporan keuangan tersebut secara terbuka pada mading desa dan akun Instagram resmi desa. Tindakan ini mencerminkan integritas dalam hal...",
+      "pilihan": {
+        "A": "Mencari kesalahan kepemimpinan demi menaikkan citra politiknya sendiri.",
+        "B": "Mengutamakan transparansi publik guna membangun kepercayaan (trust) masyarakat.",
+        "C": "Sikap berani karena siap menghadapi konflik horizontal antarwarga.",
+        "D": "Kesederhanaan karena tidak mau menggunakan dana sisa untuk bonus perangkat.",
+        "E": "Kepatuhan hukum formal agar desa terhindar dari sanksi administratif pusat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Mengutamakan transparansi publik guna membangun kepercayaan (trust) masyarakat. Penjelasan: a. Mencari kesalahan demi citra politik... Niat buruk (salah). b. Mengutamakan transparansi publik guna membangun trust... Integritas kepemimpinan tercermin dari keterbukaan laporan keuangan. c. Sikap berani karena siap menghadapi konflik... Bukan mencari konflik, tapi mencari kebenaran. d. Kesederhanaan... Kurang tepat untuk kasus laporan keuangan sisa anggaran. e. Kepatuhan formal... Terlalu sempit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-005",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Kamu adalah ketua tim seleksi pengadaan vendor IT di instansi pemerintah. Sepupu dekatmu ikut mendaftar dan secara kualitas perusahaannya memang lumayan bagus. Namun, ada vendor lain yang punya portofolio jauh lebih unggul dengan harga lebih efisien. Sikap integritasmu diuji untuk...",
+      "pilihan": {
+        "A": "Memberikan nilai secara objektif berdasarkan indikator performa dan memenangkan vendor terbaik.",
+        "B": "Meloloskan perusahaan sepupu karena faktor kedekatan keluarga (family first).",
+        "C": "Mengeliminasi sepupu sejak awal agar tidak memicu kecurigaan dari tim lain.",
+        "D": "Mengundurkan diri dari ketua tim agar tidak perlu mengambil keputusan yang rumit.",
+        "E": "Membocorkan strategi penawaran vendor saingan kepada sepupu agar ia bisa menang secara sah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Memberikan nilai secara objektif berdasarkan indikator performa dan memenangkan vendor terbaik. Penjelasan: a. Memberikan nilai secara objektif berdasarkan indikator performa... Sikap profesional paling tepat dalam mencegah Benturan Kepentingan (Conflict of Interest). b. Meloloskan sepupu... Praktik Nepotisme (Korupsi, Kolusi, Nepotisme). c. Mengeliminasi sepupu sejak awal... Diskriminatif secara tidak adil jika sepupu sebenarnya memenuhi syarat untuk ikut seleksi, namun yang terpenting adalah objektivitas penilaian akhir. d. Mengundurkan diri... Menghindar dari tanggung jawab (lepas tangan) e. Membocorkan strategi penawaran saingan... Pembocoran rahasia / kecurangan fatal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-006",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Jaksa Agung Baharuddin Lopa dikenal sangat ditakuti koruptor karena tidak pandang bulu. Beliau bahkan pernah mengembalikan mobil sewaan yang diisi bensin oleh orang lain karena menganggap hal tersebut berpotensi menjadi gratifikasi yang mengikat dirinya. Nilai utama yang ditunjukkan oleh beliau adalah...",
+      "pilihan": {
+        "A": "Keberanian dalam melawan arus kebiasaan pejabat pada masanya.",
+        "B": "Kemandirian karena tidak mau merepotkan orang lain dalam urusan sepele.",
+        "C": "Sikap mawas diri (kehati-hatian) yang tinggi terhadap potensi pelemahan integritas.",
+        "D": "Kedisiplinan waktu dalam menjalankan tugas-tugas penegakan hukum.",
+        "E": "Tanggung jawab materiil terhadap barang-barang yang bukan milik pribadinya."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Sikap mawas diri (kehati-hatian) yang tinggi terhadap potensi pelemahan integritas. Penjelasan: a. Keberanian melawan arus... Kurang menggambarkan alasan pengembalian bensin. b. Kemandirian... Terlalu umum. c. Sikap mawas diri (kehati-hatian) terhadap potensi gratifikasi... Baharuddin Lopa berprinsip mencegah gratifikasi sejak dini sekecil apa pun bentuknya. d. Kedisiplinan waktu... Tidak relevan dengan bensin mobil sewaan. e. Tanggung jawab materiil... Kurang menyentuh inti pencegahan korupsi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-007",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang staf keuangan ASN diperintahkan oleh atasannya untuk merekayasa nota dinas kuitansi perjalanan dinas (markup anggaran) demi menutupi biaya hiburan dinas luar kota. Atasan tersebut mengancam akan memindahkan staf itu ke divisi terpencil jika menolak. Respons yang menunjukkan integritas kokoh adalah...",
+      "pilihan": {
+        "A": "Mengikuti perintah atasan untuk kali ini saja demi mengamankan posisi karier.",
+        "B": "Menolak dengan sopan, menjelaskan aturan hukumnya, dan siap menerima konsekuensi sambil mengumpulkan bukti.",
+        "C": "Langsung mengajukan surat resign (mengundurkan diri) karena lingkungan kerja sudah toxic.",
+        "D": "Membocorkan perintah tersebut ke media sosial lewat akun alter agar viral terlebih dahulu.",
+        "E": "Menuruti perintah, namun uang hasil markup tersebut diam-diam disumbangkan ke lembaga zakat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Menolak dengan sopan, menjelaskan aturan hukumnya, dan siap menerima konsekuensi sambil mengumpulkan bukti. Penjelasan: a. Mengikuti perintah demi karier... Mengorbankan integritas (kompromi pada kejahatan). b. Menolak dengan sopan, menjelaskan aturan, dan siap konsekuensi... Ketegangan integritas tertinggi (Jujur, Taat Aturan, Berani Teguh). c. Langsung mengajukan resign... Melarikan diri tanpa menyelesaikan masalah korupsi di internal. d. Membocorkan ke medsos lewat akun alter... Tidak sesuai prosedur penanganan intern/SOP whistleblowing yang benar. e. Menuruti tapi menyumbangkan uangnya... Pencucian uang / rasionalisasi kejahatan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-008",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Di era kerja fleksibel (flexiwork), seorang ASN diperbolehkan bekerja dari rumah (WFH). Di jam kerja, ia mendapati ada promo flash sale tiket konser musisi internasional kesukaannya yang hanya dibuka selama 15 menit. Tindakan yang mencerminkan integritas diri adalah...",
+      "pilihan": {
+        "A": "Langsung ikut war tiket karena hanya butuh waktu 15 menit dan sisa jam kerja masih panjang.",
+        "B": "Meminta bantuan teman non-ASN untuk ikut war tiket agar fokus kerjanya tidak terpecah.",
+        "C": "Mengabaikan war tiket di jam kerja dan tetap menyelesaikan tugas pelayanan publik yang menjadi tanggung jawabnya.",
+        "D": "Mengambil cuti mendadak di jam tersebut demi bisa fokus berburu tiket tanpa rasa bersalah.",
+        "E": "Mengerjakan tugas dinas dengan sangat cepat dan asal-asalan agar bisa ikut war tiket tepat waktu."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Mengabaikan war tiket di jam kerja dan tetap menyelesaikan tugas pelayanan publik yang menjadi tanggung jawabnya. Penjelasan: a. Langsung ikut war tiket karena hanya 15 menit... Penyalahgunaan jam kerja negara untuk kepentingan pribadi. b. Meminta bantuan teman non-ASN... Tetap memikirkan hal pribadi saat fokus kerja. c. Mengabaikan war tiket dan fokus tugas... Profesionalisme & Integritas Kerja (Menghargai Jam Kerja & Amanah Publik). d. Mengambil cuti mendadak... Penyalahgunaan hak cuti secara impulsif demi konser. e. Mengerjakan tugas asal-asalan... Merusak kualitas pelayanan publik.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-009",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang petugas imigrasi didatangi oleh seorang public figure terkenal yang ingin mengurus paspor kilat tanpa antre dengan menawarkan imbalan uang tips lima kali lipat dari tarif resmi. Sikap petugas imigrasi yang menunjukkan integritas layanan adalah...",
+      "pilihan": {
+        "A": "Melayaninya lewat jalur khusus karena menganggap kenyamanan public figure berdampak pada citra instansi.",
+        "B": "Menolak uang tipsnya, tetapi tetap memberikan pelayanan fast track demi menghormati status sosialnya.",
+        "C": "Menerima uang tersebut dengan syarat dialokasikan untuk dana kas kebersihan kantor imigrasi.",
+        "D": "Menolak uang tips dan meminta public figure tersebut mengikuti prosedur antrean reguler demi keadilan semua warga.",
+        "E": "Menyuruh rekan kerja lain yang melayaninya agar dirinya bersih dari tuduhan menerima suap."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban Tepat: D. Menolak uang tips dan meminta public figure tersebut mengikuti prosedur antrean reguler demi keadilan semua warga. Penjelasan: a. Melayani lewat jalur khusus... Diskriminasi/pembangkangan aturan demi status sosial. b. Menolak tips tetapi tetap fast track... Masih melakukan diskriminasi pelayanan. c. Menerima uang untuk kas kantor... Gratifikasi/pungli terselubung. d. Menolak uang tips & meminta antre reguler... Integritas Pelayanan Publik (Bebas Pungli/Suap & Nondiskriminatif). e. Menyuruh rekan kerja lain... Melempar tanggung jawab moral.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-010",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Saat melakukan input data penerima bantuan sosial (bansos), seorang ASN baru secara tidak sengaja menghapus satu kluster data desa miskin akibat kelelahan. Jika ia diam saja, kesalahan ini baru akan ketahuan 6 bulan lagi saat audit internal. Tindakan berintegritas yang harus segera dilakukan adalah...",
+      "pilihan": {
+        "A": "Diam saja sambil berdoa semoga sistem backup otomatis mengembalikan data tersebut.",
+        "B": "Menyalahkan kerusakan sistem komputer (glitch) saat ditanya oleh senior keesokan harinya.",
+        "C": "Segera melapor secara jujur kepada atasan, meminta maaf, dan bertanggung jawab memperbaikinya lembur malam itu juga.",
+        "D": "Meminta bantuan hacker eksternal untuk memulihkan data secara diam-diam agar tidak merusak reputasinya.",
+        "E": "Menyarankan desa tersebut untuk mengajukan proposal ulang dari awal seolah-olah data mereka yang hilang dari desa."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Segera melapor secara jujur kepada atasan, meminta maaf, dan bertanggung jawab memperbaikinya lembur malam itu juga. Penjelasan: a. Diam saja dan berdoa... Sikap tidak bertanggung jawab. b. Menyalahkan sistem (glitch)... Tidak jujur / melempar kesalahan. c. Segera melapor jujur, minta maaf, & langsung memperbaiki... Bentuk nyata Integritas (Jujur, Mengakui Kesalahan, dan Tanggung Jawab). d. Meminta bantuan hacker... Tindakan berisiko tinggi dan tidak jujur. e. Menyarankan desa mengajukan ulang seolah data hilang dari mereka... Membohongi publik dan merepotkan pihak desa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-011",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Ketika menjabat sebagai Presiden, Soekarno dikenal karena menolak berbagai bentuk korupsi dan kolusi, meskipun dihadapkan pada banyak godaan. Bagaimana tindakan Soekarno ini mencerminkan integritasnya sebagai seorang pemimpin?",
+      "pilihan": {
+        "A": "Dengan menghindari konflik kepentingan dan memastikan Keputusan dibuat berdasarkan keadilan dan kesetaraan.",
+        "B": "Dengan menjaga transparansi dalam setiap keputusan, menunjukkan keadilan dan komitmen.",
+        "C": "Dengan menolak segala bentuk korupsi dan kolusi, menunjukkan kejujuran dan tanggung jawab.",
+        "D": "Dengan menolak menggunakan jabatannya untuk keuntungan pribadi menunjukkan kesederhanaan dan integritas pribadi.",
+        "E": "Dengan memprioritaskan kepentingan bangsa di atas kepentingan pribadi dan golongan, menunjukkan rasa tanggung jawab dan kesejahteraan rakyat."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawabannya : C. Dengan menolak segala bentuk korupsi dan kolusi, menunjukkan kejujuran dan tanggung jawab. Nilai-Nilai Integritas Utama : Jujur, Bertanggung Jawab, Disiplin, Mandiri, Kerja Keras, Sederhana, Berani, Peduli,",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-012",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Pemerintah mewajibkan pengajaran muatan lokal di sekolah. Seorang guru kemudian menyambutnya dengan berinovasi terkait dengan strategi pengajaran bahasa daerah bagi murid dari keluarga pendatang agar mereka bisa memahami materi dengan lebih baik. Apakah bukti adanya hubungan integritas dengan bhineka tunggal ika pada ilustrasi tersebut?",
+      "pilihan": {
+        "A": "Pemerintah mewujudkan janjinya untuk memajukan kebudayaan nasional",
+        "B": "Mayoritas murid yang merupakan orang asli mendapatkan perhatian sekadarnya",
+        "C": "Inovasi dilakukan guru untuk kepentingan siswanya",
+        "D": "Guru menunjukkan kepeduliannya kepada murid yang berbahasa berbeda",
+        "E": "Sekolah menjadi pusat pengembangan budaya local"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Guru menunjukkan kepeduliannya kepada murid yang berbahasa berbeda. Penjelasan: a. Pemerintah mewujudkan janjinya untuk memajukan kebudayaan nasional. Ini lebih menunjukkan peran pemerintah, bukan hubungan langsung antara integritas dan keberagaman dalam kasus guru. b. Mayoritas murid yang merupakan orang asli mendapatkan perhatian sekadarnya Ini justru menunjukkan ketidakadilan, tidak mencerminkan nilai integritas. c. Inovasi dilakukan guru untuk kepentingan siswanya Benar, tetapi masih umum dan belum menekankan aspek keberagaman (Bhinneka Tunggal Ika). d. Guru menunjukkan kepeduliannya kepada murid yang berbahasa berbeda. Ini mencerminkan nilai integritas (peduli dan tanggung jawab) sekaligus menghargai keberagaman bahasa, sesuai dengan semangat Bhinneka Tunggal Ika. e. Sekolah menjadi pusat pengembangan budaya lokal Ini lebih ke fungsi lembaga sekolah, bukan sikap integritas individu dalam menghadapi keberagaman.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-013",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Pendirian organisasi \"Budi Utomo\" oleh Soetomo pada 20 Mei 1908 menandai era baru perjuangan bangsa Indonesia melalui jalur organisasi modern. Budi Utomo bertujuan memajukan bangsa Indonesia menjadi bangsa yang bermartabat dan mempertinggi cita-cita kemanusiaan. Jika dikaitkan dengan nilai integritas dalam bernegara, perjuangan Soetomo tersebut mengandung makna bahwa...",
+      "pilihan": {
+        "A": "Organisasi Budi Utomo merupakan organisasi modern pertama khusus untuk para bangsawan dan berpendidikan.",
+        "B": "Organisasi modern menjadi faktor utama yang paling penting dan efektif untuk melakukan perlawanan terhadap penjajah.",
+        "C": "Perlawanan terhadap pemerintah penjajahan Belanda tidak cukup hanya dengan menjalankan organisasi modern.",
+        "D": "Perjuangan mencapai kemerdekaan dan cita-cita bersama lebih mudah dicapai jika terorganisir dengan baik dan terarah .",
+        "E": "Budi Utomo merupakan organisasi yang diinisiasi dan menjadi fokus oleh para dokter untuk kepentingan rakyat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Perjuangan mencapai kemerdekaan dan cita-cita bersama lebih mudah dicapai jika terorganisir dengan baik dan terarah Penjelasan: a. Organisasi Budi Utomo merupakan organisasi modern pertama khusus untuk para bangsawan dan berpendidikan. Ini hanya menjelaskan karakteristik anggota, bukan nilai integritas dalam perjuangan bernegara. b. Organisasi modern menjadi faktor utama yang paling penting dan efektif untuk melakukan perlawanan terhadap penjajah. Terlalu menekankan “alat” perjuangan, bukan nilai integritas seperti tanggung jawab dan kerja keras untuk tujuan bersama. c. Perlawanan terhadap pemerintah penjajahan Belanda tidak cukup hanya dengan menjalankan organisasi modern. Ini bersifat opini pembanding, tidak menunjukkan makna nilai integritas dari perjuangan tersebut. d. Perjuangan mencapai kemerdekaan dan cita-cita bersama lebih mudah dicapai jika terorganisir dengan baik dan terarah. Ini mencerminkan nilai integritas seperti tanggung jawab, kerja keras, dan disiplin dalam memperjuangkan tujuan bersama secara terarah demi kepentingan bangsa. e. Budi Utomo merupakan organisasi yang diinisiasi dan menjadi fokus oleh para dokter untuk kepentingan rakyat. Ini hanya menjelaskan latar belakang pendiri, bukan makna integritas dalam perjuangan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-014",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Mohammad Hatta, sebagai mantan Wakil Presiden Indonesia, di kenal karena prinsip hidupnya yang sederhana dan tidak mengambil dana pensiun meskipun prinsip hidupnya yang sederhana dan tidak mengambil dana pensiun meskipun berhak. Sikap ini menunjukan integritas dan keteladanan dalam kehidupan pribadi dan publik. Dalam kehidupan sehari – hari, sikap apa yang dapat kita teladani dari Mohammad Hatta ?",
+      "pilihan": {
+        "A": "Mengelola keuangan pribadi dengan bijak dan tidak bergantung pada fasilitas yang diberikan",
+        "B": "Mengutamakan kepentingan bersama di atas kepentingan pribadi dalam setiap tindakan",
+        "C": "Menjalankan hidup dengan kesederhanaan meskipun memiliki hak atas fasilitas tertentu",
+        "D": "Memberikan contoh kepada generasi muda tentang pentingnya tanggung jawab moral",
+        "E": "Meningkatkan efisiensi penggunaan sumber daya yang di miliki untuk keberlanjutan hidup."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Menjalankan hidup dengan kesadaran meskipun memiliki hak atas fasilitas tertentu Penjelasan: a. Mengelola keuangan pribadi dengan bijak dan tidak bergantung pada fasilitas yang diberikan Ini berkaitan dengan kemandirian, tetapi belum secara spesifik menyoroti sikap menahan diri meskipun memiliki hak. b. Mengutamakan kepentingan bersama di atas kepentingan pribadi dalam setiap tindakan Ini mencerminkan nilai kepedulian, namun tidak langsung sesuai dengan ilustrasi tentang kesederhanaan dan penolakan fasilitas. c. Menjalankan hidup dengan kesederhanaan meskipun memiliki hak atas fasilitas tertentu Ini paling tepat karena mencerminkan nilai integritas (sederhana, jujur, dan tanggung jawab), yaitu tidak memanfaatkan hak secara berlebihan meskipun berhak. d. Memberikan contoh kepada generasi muda tentang pentingnya tanggung jawab moral Ini adalah dampak dari sikap tersebut, bukan bentuk sikap yang langsung diteladani. e. Meningkatkan efisiensi penggunaan sumber daya yang dimiliki untuk keberlanjutan hidup Ini lebih ke konsep efisiensi, bukan inti dari sikap integritas yang ditunjukkan oleh Mohammad Hatta.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-015",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Dalam sidang PPKI yang membahas Piagam Jakarta, para anggota PPKI dari wilayah timur menyatakan keberatan terhadap rumusan sila pertama. Setelah melalui perdebatan dan pendekatan, diambil kesepakatan untuk menghapus tujuh kata dalam Piagam Jakarta sehingga menjadi “Ketuhanan Yang Maha Esa”. Tindakan tersebut menunjukkan perilaku integritas untuk kepentingan bangsa dan negara, yaitu ....",
+      "pilihan": {
+        "A": "Mempertahankan perbedaan agama",
+        "B": "Menjaga persatuan demi berdirinya negara",
+        "C": "Kebersamaan etnis, suku dan agama",
+        "D": "Pluralitas daerah dan wilayah",
+        "E": "Asimilasi antar etnis"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Menjaga persatuan demi berdirinya Negara Penjelasan: a. Mempertahankan perbedaan agama Ini hanya menekankan perbedaan, bukan solusi integratif untuk kepentingan bersama. b. Menjaga persatuan demi berdirinya negara Ini paling tepat karena mencerminkan nilai integritas (peduli, tanggung jawab, dan mengutamakan kepentingan bersama) dengan mengesampingkan perbedaan demi persatuan bangsa (Bhinneka Tunggal Ika). c. Kebersamaan etnis, suku dan agama Ini menggambarkan kondisi keberagaman, tetapi tidak menunjukkan tindakan konkret dalam menjaga persatuan. d. Pluralitas daerah dan wilayah Hanya menunjukkan keberagaman wilayah, bukan sikap integritas. e. Asimilasi antar etnis Lebih ke proses sosial budaya, bukan inti dari keputusan integratif dalam peristiwa tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-016",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang polisi menilang sebuah mobil yang tidak memakai sabuk pengaman. Ternyata, pengemudi mobil tersebut adalah salah satu anggota keluarganya. Tindakan polisi yang tetap menindak pelanggaran tanpa pandang bulu mencerminkan nilai integritas ....",
+      "pilihan": {
+        "A": "Menunjukkan keberanian untuk bertindak tegas meskipun menghadapi tekanan emosional dan konflik kepentingan pribadi",
+        "B": "Mempertahankan profesionalisme dalam menjalankan tugas tanpa memihak, meskipun dihadapkan pada situasi yang rumit secara emosional",
+        "C": "Menjunjung tinggi prinsip keadilan dengan memastikan semua pelanggar mendapatkan perlakuan yang sama tanpa diskriminasi",
+        "D": "Mengedepankan transparansi dan akuntabilitas dalam setiap tindakan demi menjaga kepercayaan publik",
+        "E": "Mengutamakan kepatuhan terhadap aturan lalu lintas tanpa mempertimbangkan hubungan personal atau kepentingan pribadi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Menjunjung tinggi prinsip keadilan dengan memastikan semua pelanggar mendapatkan perlakuan yang sama tanpa diskriminasi Penjelasan (dikaitkan dengan 9 nilai integritas & eliminasi): a. Menunjukkan keberanian untuk bertindak tegas meskipun menghadapi tekanan emosional dan konflik kepentingan pribadi Memang mencerminkan nilai berani, tetapi belum menunjukkan inti keadilan terhadap semua orang. b. Mempertahankan profesionalisme dalam menjalankan tugas tanpa memihak, meskipun dihadapkan pada situasi yang rumit secara emosional Profesionalisme tidak masuk di nilai integritas c. Menjunjung tinggi prinsip keadilan dengan memastikan semua pelanggar mendapatkan perlakuan yang sama tanpa diskriminasi Paling tepat karena mencerminkan adil, tidak membeda-bedakan meskipun pelanggar adalah keluarga sendiri. d. Mengedepankan transparansi dan akuntabilitas dalam setiap tindakan demi menjaga kepercayaan publik Transparansi tidak masuk di nilai integritas e. Mengutamakan kepatuhan terhadap aturan lalu lintas tanpa mempertimbangkan hubungan personal atau kepentingan pribadi Mengarah ke disiplin, tetapi kurang menekankan aspek keadilan sebagai inti permasalahan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-017",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Berdasarkan Pasal 28D ayat 2 UUD 1945 yang berbunyi: “Setiap orang berhak untuk bekerja serta mendapat imbalan dan perlakuan yang adil dan layak dalam hubungan kerja”, sikap integritas seorang pegawai yang paling mencerminkan perwujudan pasal tersebut secara timbal balik adalah ….",
+      "pilihan": {
+        "A": "Melaksanakan tugas dengan kualitas terbaik sebagai bentuk tanggung jawab moral atas upah yang diterima.",
+        "B": "Mengutamakan kerja sama tim di atas kepentingan pribadi demi mencapai target perusahaan yang telah ditetapkan.",
+        "C": "Berani melaporkan ketidakadilan dalam pembagian beban kerja meskipun hal tersebut berisiko bagi posisi pribadinya.",
+        "D": "Memastikan seluruh jam kerja digunakan secara produktif tanpa perlu diawasi secara ketat oleh atasan.",
+        "E": "Menerima segala bentuk penugasan tambahan sebagai wujud loyalitas mutlak terhadap institusi tempatnya bekerja."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Melaksanakan tugas dengan kualitas terbaik sebagai bentuk tanggung jawab moral atas upah yang diterima. Penjelasan: a. Melaksanakan tugas dengan kualitas terbaik sebagai bentuk tanggung jawab moral atas upah yang diterima. Opsi ini mencerminkan nilai integritas yang paling sesuai dengan Pasal 28D ayat 2. Integritas di sini adalah keselarasan antara hak yang diterima (imbalan dan perlakuan layak) dengan kewajiban yang diberikan (kualitas kerja). Ini menunjukkan sikap jujur dan bertanggung jawab atas kontrak kerja yang disepakati. b. Mengutamakan kerja sama tim di atas kepentingan pribadi demi mencapai target perusahaan yang telah ditetapkan. Opsi ini merujuk pada nilai kolektivitas dan profesionalisme. Meskipun baik, namun tidak secara spesifik menggambarkan korelasi antara \"hak mendapat imbalan\" dengan \"perilaku pegawai\" sebagaimana dimaksud dalam konteks keadilan hubungan kerja di pasal tersebut. c. Berani melaporkan ketidakadilan dalam pembagian beban kerja meskipun hal tersebut berisiko bagi posisi pribadinya. Opsi ini cenderung merujuk pada nilai keberanian (courage) dan advokasi hak asasi. Meskipun berkaitan dengan istilah \"perlakuan adil\", namun integritas dalam bekerja lebih ditekankan pada pelaksanaan kewajiban individu secara konsisten. d. Memastikan seluruh jam kerja digunakan secara produktif tanpa perlu diawasi secara ketat oleh atasan. Opsi ini merujuk pada nilai kemandirian dan kedisiplinan. Ini merupakan ciri pegawai berintegritas, namun cakupannya lebih sempit karena hanya bicara soal efisiensi waktu, bukan hubungan timbal balik antara kualitas kerja dengan hak imbalan yang layak. e. Menerima segala bentuk penugasan tambahan sebagai wujud loyalitas mutlak terhadap institusi tempatnya bekerja. Opsi ini merupakan pengecoh yang kuat namun salah secara konsep integritas. Loyalitas buta yang mengabaikan beban kerja yang \"adil dan layak\" justru bertentangan dengan prinsip perlindungan tenaga kerja yang diatur dalam Pasal 28D ayat 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-018",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Peristiwa Rengasdengklok menunjukkan adanya perbedaan pendapat antara golongan muda dan golongan tua mengenai waktu pelaksanaan proklamasi. Meskipun terjadi ketegangan, kedua belah pihak tetap mengedepankan dialog demi tercapainya kemerdekaan Indonesia tanpa terpecah belah. Nilai integritas yang paling menonjol dari sikap para tokoh bangsa dalam peristiwa tersebut yang dapat diterapkan oleh seorang ASN atau pegawai saat ini adalah ….",
+      "pilihan": {
+        "A": "Mempertahankan pendapat pribadi dengan kuat jika diyakini demi kebaikan organisasi.",
+        "B": "Menghargai perbedaan sudut pandang dan tetap fokus pada tujuan besar bersama di atas kepentingan kelompok.",
+        "C": "Menaati perintah atasan atau golongan senior sebagai bentuk penghormatan terhadap hierarki",
+        "D": "Mengambil keputusan secara cepat dan mandiri untuk menghindari konflik yang berkepanjangan.",
+        "E": "Menjaga kerahasiaan rencana strategis organisasi dari pihak luar agar tidak terjadi kegagalan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Menghargai perbedaan sudut pandang dan tetap fokus pada tujuan besar bersama di atas kepentingan kelompok. Penjelasan: a. Mempertahankan pendapat pribadi dengan kuat jika diyakini demi kebaikan organisasi. Opsi ini mencerminkan ketegasan, namun dalam konteks Rengasdengklok, jika masing-masing pihak hanya mempertahankan pendapat tanpa mencari titik temu (kompromi), maka proklamasi bisa gagal. Ini lebih ke arah sifat keras kepala daripada integritas kolektif. b. Menghargai perbedaan sudut pandang dan tetap fokus pada tujuan besar bersama di atas kepentingan kelompok. Inilah inti integritas nasional dalam peristiwa tersebut. Integritas bukan hanya soal kejujuran individu, tapi juga kesetiaan pada tujuan bersama (kemerdekaan). Para tokoh bangsa menunjukkan bahwa meski cara pandang berbeda, komitmen mereka pada tujuan akhir tidak goyah. c. Menaati perintah atasan atau golongan senior sebagai bentuk penghormatan terhadap hierarki. Pengecoh ini merujuk pada nilai kesopanan dan birokrasi. Namun, dalam peristiwa Rengasdengklok, golongan muda justru \"menentang\" kemauan golongan tua demi tujuan yang lebih mendesak, sehingga kepatuhan hierarki bukanlah nilai utama di sini. d. Mengambil keputusan secara cepat dan mandiri untuk menghindari konflik yang berkepanjangan. Meskipun efisiensi itu penting, integritas dalam bernegara/berorganisasi menuntut adanya koordinasi. Tindakan sepihak tanpa penyelarasan (sinergi) dapat memicu perpecahan yang lebih besar. e. Menjaga kerahasiaan rencana strategis organisasi dari pihak luar agar tidak terjadi kegagalan. Opsi ini merujuk pada nilai loyalitas dan profesionalisme dalam menjaga rahasia. Walaupun relevan dengan situasi bawah tanah saat itu, poin utamanya bukan pada \"rahasia\", melainkan pada penyelesaian konflik internal antara dua golongan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-019",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Pada saat Agresi Militer Belanda II tahun 1948, Yogyakarta jatuh ke tangan Belanda dan pemimpin bangsa (Soekarno-Hatta) ditawan. Sebelum ditangkap, Presiden Soekarno memerintahkan kepada Syafruddin Prawiranegara untuk membentuk Pemerintahan Darurat Republik Indonesia (PDRI) di Sumatera. Syafruddin menjalankan mandat tersebut dengan penuh tanggung jawab meski harus keluar masuk hutan dengan fasilitas terbatas demi menjaga eksistensi Indonesia di mata dunia. Sikap integritas yang paling menonjol dari Syafruddin Prawiranegara dalam peristiwa tersebut adalah ….",
+      "pilihan": {
+        "A": "Rela berkorban harta benda demi tegaknya kedaulatan negara yang sedang terancam.",
+        "B": "Mengambil alih kekuasaan pemimpin demi menyelamatkan organisasi dari kekosongan pimpinan.",
+        "C": "Menunjukkan dedikasi tinggi dengan tetap menjalankan kewajiban tugas dalam kondisi sesulit apa pun.",
+        "D": "Keberanian melawan musuh secara fisik untuk menunjukkan kekuatan bangsa Indonesia.",
+        "E": "Loyalitas kepada atasan dengan melaksanakan perintah sesuai dengan petunjuk tertulis yang diterima."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Menunjukkan dedikasi tinggi dengan tetap menjalankan kewajiban tugas dalam kondisi sesulit apa pun. Penjelasan: a. Rela berkorban harta benda demi tegaknya kedaulatan negara yang sedang terancam. Pengecoh ini merujuk pada nilai patriotisme umum. Meskipun Syafruddin berkorban, inti dari integritas dalam jabatan (ASN/pegawai) adalah pada pelaksanaan tugas dan mandat yang diberikan, bukan sekadar pengorbanan harta. b. Mengambil alih kekuasaan pemimpin demi menyelamatkan organisasi dari kekosongan pimpinan. Opsi ini bisa terjebak pada makna \"ambisi\". Integritas Syafruddin bukan pada \"mengambil alih kekuasaan\", tetapi pada menjalankan amanah yang diberikan melalui mandat presiden saat situasi darurat. c. Menunjukkan dedikasi tinggi dengan tetap menjalankan kewajiban tugas dalam kondisi sesulit apa pun. Ini adalah inti dari integritas fungsional. Seseorang yang berintegritas akan memastikan \"roda organisasi\" tetap berjalan dan tanggung jawabnya terpenuhi meskipun fasilitas minim dan situasi penuh tekanan (seperti saat PDRI di hutan). d. Keberanian melawan musuh secara fisik untuk menunjukkan kekuatan bangsa Indonesia. Opsi ini merujuk pada aspek militer. Namun, peran PDRI lebih kepada integritas di bidang diplomasi dan pemerintahan (eksistensi negara secara hukum), bukan sekadar pertempuran fisik. e. Loyalitas kepada atasan dengan melaksanakan perintah sesuai dengan petunjuk tertulis yang diterima. Pengecoh yang sangat kuat. Namun, dalam situasi darurat, petunjuk tertulis seringkali tidak bisa diikuti secara kaku. Integritas Syafruddin justru pada kreativitas dan tanggung jawab moralnya untuk menjaga Indonesia tetap ada, melampaui sekadar ketaatan administratif pada secarik kertas mandat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-020",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Salah satu tokoh nasional yang membantu petani yang tertindas dengan mendorong rakyat untuk melakukan perlawanan terhadap pemerintah kolonial Belanda kemudian dikenal dengan \" Peristiwa Bandung Kemuning\" adalah Otto Iskandar Dinata. Ia tidak gentar meskipun diancam dan diasingkan di Boegen Digul oleh Belanda. Berdasarkan ilustrasi diatas sikap Otto Iskandar dinata yang seharusnya diteladani karena...",
+      "pilihan": {
+        "A": "Memiliki kemampuan orasi yang baik sehingga mampu menggerakkan massa dalam jumlah besar.",
+        "B": "Menunjukkan keteguhan prinsip untuk membela kebenaran meskipun harus menghadapi risiko pribadi yang berat.",
+        "C": "Bersedia berkompromi dengan pemerintah kolonial demi keselamatan rakyat yang sedang tertindas.",
+        "D": "Mengutamakan kerja sama dengan pihak Belanda agar mendapatkan posisi strategis dalam pemerintahan.",
+        "E": "Menunjukkan sikap patuh pada aturan hukum yang berlaku saat itu sebagai bentuk disiplin seorang tokoh."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Menunjukkan keteguhan prinsip untuk membela kebenaran meskipun harus menghadapi risiko pribadi yang berat. Penjelasan: a. Memiliki kemampuan orasi yang baik sehingga mampu menggerakkan massa dalam jumlah besar. Opsi ini menjelaskan tentang keahlian atau kompetensi teknis (kemampuan komunikasi). Meskipun benar Otto Iskandar Dinata adalah orator ulung, namun hal ini bukan merupakan inti dari nilai integritas yang digambarkan dalam narasi pengorbanan tersebut. b. Menunjukkan keteguhan prinsip untuk membela kebenaran meskipun harus menghadapi risiko pribadi yang berat. Inilah esensi nilai integritas. Integritas adalah keberanian untuk tetap konsisten pada nilai-nilai kebenaran (membela petani) walaupun ada tekanan, ancaman, hingga pengasingan (risiko pribadi). Tindakan ini menunjukkan bahwa nilai yang dianut lebih tinggi daripada kepentingan keselamatan diri sendiri. c. Bersedia berkompromi dengan pemerintah kolonial demi keselamatan rakyat yang sedang tertindas. Pengecoh ini menggunakan narasi \"keselamatan rakyat\" yang tampak mulia. Namun, dalam konteks peristiwa tersebut, Otto justru memilih jalur perlawanan (tidak berkompromi) untuk menegakkan keadilan, karena kompromi seringkali mencederai integritas perjuangan. d. Mengutamakan kerja sama dengan pihak Belanda agar mendapatkan posisi strategis dalam pemerintahan. Opsi ini merujuk pada sikap pragmatis atau oportunis. Ini sangat bertentangan dengan fakta sejarah dan nilai integritas, karena mencari keuntungan posisi dengan mengorbankan prinsip bukanlah ciri tokoh berintegritas. e. Menunjukkan sikap patuh pada aturan hukum yang berlaku saat itu sebagai bentuk disiplin seorang tokoh. Pengecoh ini merujuk pada nilai kedisiplinan. Namun, dalam konteks perjuangan kemerdekaan, mematuhi hukum kolonial yang menindas justru bertentangan dengan integritas moral untuk membela kemanusiaan dan kebenaran.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-021",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang kepala dinas menolak menerima hadiah dari rekanan proyek meskipun tidak ada yang mengetahui. Tindakan tersebut mencerminkan integritas karena…",
+      "pilihan": {
+        "A": "Menunjukkan sikap sederhana dalam kehidupan sehari-hari.",
+        "B": "Menghindari konflik dengan rekanan kerja.",
+        "C": "Menjaga kejujuran dan menolak gratifikasi sebagai bentuk tanggung jawab.",
+        "D": "Mengutamakan hubungan baik dengan pihak luar.",
+        "E": "Menghindari risiko hukum semata."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Menjaga kejujuran dan menolak gratifikasi sebagai bentuk tanggung jawab. Penjelasan: a. Menunjukkan sikap sederhana dalam kehidupan sehari-hari. Ini berkaitan dengan gaya hidup sederhana,termasuk nilai integritas tapi bukan inti dari tindakan menolak hadiah dalam konteks integritas. b. Menghindari konflik dengan rekanan kerja. Tidak tepat, karena tujuan utama bukan menghindari konflik, melainkan menjaga prinsip moral. c. Menjaga kejujuran dan menolak gratifikasi sebagai bentuk tanggung jawab. Tepat, karena mencerminkan integritas melalui kejujuran dan komitmen menolak gratifikasi, bahkan saat tidak ada yang mengetahui. d. Mengutamakan hubungan baik dengan pihak luar. Keliru, karena tindakan tersebut justru bisa merusak hubungan jika hadiah ditolak, sehingga bukan motivasi utamanya. e. Menghindari risiko hukum semata. Kurang tepat, karena tindakan tersebut bukan didasari rasa takut terhadap hukum, melainkan kesadaran dan tanggung jawab moral.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-022",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Mengutamakan pengisian lowongan pekerjaan untuk kerabat atau teman sendiri tanpa mengikuti prosedur rekrutmen tenaga kerja yang seharusnya merupakan tindakan yang bertentangan dengan nilai-nilai integritas. Selain merugikan banyak pihak, tindakan ini juga dapat dikategorikan sebagai bentuk pelanggaran etika. Nilai integritas yang paling mendasar yang dilanggar dalam tindakan ini adalah kejujuran, karena …",
+      "pilihan": {
+        "A": "Tidak memberikan kesempatan yang sama kepada semua orang",
+        "B": "Lebih mementingkan kepentingan pribadi dibandingkan kepentingan umum",
+        "C": "Tidak menjalankan prosedur yang berlaku serta tidak bersikap transparan",
+        "D": "Mengabaikan kemampuan atau kompetensi seseorang",
+        "E": "Tidak memberikan penghargaan kepada pihak yang telah berusaha dengan baik"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Tidak menjalankan prosedur yang berlaku serta tidak bersikap transparan Penjelasan: a. Tidak memberikan kesempatan yang sama kepada semua orang. Ini mencerminkan ketidakadilan, namun lebih berkaitan dengan nilai keadilan, bukan inti dari kejujuran. b. Lebih mementingkan kepentingan pribadi dibandingkan kepentingan umum. Mengarah pada sikap tidak bertanggung jawab dan konflik kepentingan, tetapi bukan fokus utama pada kejujuran. c. Tidak menjalankan prosedur yang berlaku serta tidak bersikap transparan. Tepat, karena menunjukkan adanya ketidakjujuran dalam proses rekrutmen, seperti manipulasi atau penyimpangan dari aturan yang seharusnya dijalankan secara terbuka. d. Mengabaikan kemampuan atau kompetensi seseorang. Lebih berkaitan dengan profesionalisme, bukan langsung pada nilai kejujuran. e. Tidak memberikan penghargaan kepada pihak yang telah berusaha dengan baik. Mengarah pada kurangnya apresiasi, bukan inti pelanggaran kejujuran.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-023",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pegawai tetap menyelesaikan laporan pekerjaannya tepat waktu meskipun atasannya sedang tidak berada di kantor dan tidak ada pengawasan langsung. Tindakan tersebut mencerminkan nilai integritas, khususnya tanggung jawab, karena …",
+      "pilihan": {
+        "A": "Ingin mendapatkan pujian dari atasan atas kinerjanya",
+        "B": "Menyelesaikan pekerjaan agar terlihat disiplin di hadapan rekan kerja",
+        "C": "Menghindari teguran apabila laporan tidak selesai tepat waktu",
+        "D": "Menjalankan tugas dengan penuh kesadaran meskipun tanpa pengawasan",
+        "E": "Berusaha menjaga citra diri sebagai pegawai yang rajin"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Menjalankan tugas dengan penuh kesadaran meskipun tanpa pengawasan Penjelasan: a. Ingin mendapatkan pujian dari atasan atas kinerjanya. Motivasi berasal dari keinginan mendapat apresiasi, bukan tanggung jawab. b. Menyelesaikan pekerjaan agar terlihat disiplin di hadapan rekan kerja. Lebih pada pencitraan, bukan kesadaran tanggung jawab. c. Menghindari teguran apabila laporan tidak selesai tepat waktu. Didasari rasa takut terhadap sanksi, bukan tanggung jawab sejati. d. Menjalankan tugas dengan penuh kesadaran meskipun tanpa pengawasan. Tepat, karena menunjukkan tanggung jawab yang muncul dari kesadaran diri. e. Berusaha menjaga citra diri sebagai pegawai yang rajin. Fokus pada citra diri, bukan pelaksanaan tanggung jawab yang sesungguhnya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-024",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Moh. Hatta diakui sebagai salah satu pahlawan kemerdekaan Indonesia yang berjuang untuk membebaskan bangsa dari penjajahan Belanda. Ia terlibat aktif dalam gerakan nasional sejak usia muda dan turut menandatangani Proklamasi Kemerdekaan Indonesia. Dalam perjuangannya, Moh. Hatta beberapa kali ditangkap dan diasingkan oleh pemerintah kolonial. Meskipun demikian, ia tetap mengabdikan dirinya kepada Indonesia sebagai tanah airnya. Perjuangannya tidak pernah berhenti dan tidak takut hingga Indonesia mencapai puncak kemerdekaan pada tahun 1945. Sikap Moh. Hatta tersebut patut diteladani karena mencerminkan nilai integritas, yaitu …",
+      "pilihan": {
+        "A": "Jujur dengan perkataan dan tindakan yang dilakukannya dalam memperjuangkan kemerdekaan Indonesia",
+        "B": "Berani dan tidak takut dengan penjajah hingga Indonesia mencapai kemerdekaan",
+        "C": "Tanggung jawab sebagai seorang pahlawan kemerdekaan Indonesia",
+        "D": "Gigih dengan usahanya sebagai bagian dari bangsa Indonesia",
+        "E": "Kerja keras untuk mendapatkan pengakuan kemerdekaan dari negara lain"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Berani dan tidak takut dengan penjajah hingga Indonesia mencapai kemerdekaan Penjelasan: a. Jujur dengan perkataan dan tindakan yang dilakukannya dalam memperjuangkan kemerdekaan Indonesia Nilai kejujuran termasuk integritas, namun tidak menjadi fokus utama dalam narasi soal. b. Berani dan tidak takut dengan penjajah hingga Indonesia mencapai kemerdekaan. Tepat, karena sesuai dengan kata kunci “tidak pernah berhenti dan tidak takut”, yang menunjukkan keberanian dan keteguhan dalam menghadapi tekanan selama perjuangan. c. Tanggung jawab sebagai seorang pahlawan kemerdekaan Indonesia Benar, tetapi terlalu umum dan tidak secara spesifik ditunjukkan dalam kalimat kunci pada soal. d. Gigih dengan usahanya sebagai bagian dari bangsa Indonesia. Terlihat mendekati, namun tidak menekankan nilai integritas dalam soal. e. Kerja keras untuk mendapatkan pengakuan kemerdekaan dari negara lain. Tidak relevan, karena perjuangan yang dimaksud adalah melawan penjajahan, bukan mencari pengakuan internasional.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-025",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pegawai membantu rekan kerjanya yang mengalami kesulitan menyelesaikan tugas, meskipun itu bukan tanggung jawabnya dan tidak ada imbalan yang diberikan. Tindakan tersebut mencerminkan nilai integritas, yaitu …",
+      "pilihan": {
+        "A": "Membantu rekan kerja agar tercipta suasana kerja yang harmonis",
+        "B": "Menunjukkan kepedulian terhadap sesama dengan membantu tanpa pamrih",
+        "C": "Meringankan pekerjaan tim demi mencapai target bersama",
+        "D": "Membantu agar dinilai sebagai pegawai yang kooperatif oleh atasan",
+        "E": "Menghindari kemungkinan konflik di lingkungan kerja"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Menunjukkan kepedulian terhadap sesama dengan membantu tanpa pamrih Penjelasan: a. Membantu rekan kerja agar tercipta suasana kerja yang harmonis. Terlihat benar, namun fokusnya pada suasana kerja, bukan kepedulian tulus. b. Menunjukkan kepedulian terhadap sesama dengan membantu tanpa pamrih. Tepat, karena mencerminkan nilai peduli sebagai bagian dari integritas. c. Meringankan pekerjaan tim demi mencapai target bersama. Benar sebagian, tetapi lebih menekankan tujuan tim, bukan kepedulian individu. d. Membantu agar dinilai sebagai pegawai yang kooperatif oleh atasan. Motivasinya pencitraan, bukan kepedulian. e. Menghindari kemungkinan konflik di lingkungan kerja. Fokus pada menghindari konflik, bukan pada sikap peduli.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-026",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Dalam pelaksanaan ujian berbasis komputer, seorang siswa mengalami kendala teknis pada perangkatnya. Ia memiliki kesempatan untuk melihat jawaban temannya tanpa diketahui pengawas. Namun, ia memilih melaporkan kendala tersebut dan tetap mengerjakan soal sesuai kemampuannya sendiri. Nilai integritas yang paling tepat ditunjukkan oleh sikap tersebut adalah …",
+      "pilihan": {
+        "A": "Jujur dan Disiplin",
+        "B": "Bertanggung jawab dan Kerja Keras",
+        "C": "Mandiri dan Berani",
+        "D": "Jujur dan Bertanggung Jawab",
+        "E": "Peduli dan Sederhana"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Jujur dan Bertanggung Jawab Pembahasan: a. Jujur dan Disiplin Jujur memang tepat, tetapi disiplin kurang dominan karena fokus utama bukan pada kepatuhan waktu/aturan, melainkan kejujuran dan tanggung jawab. b. Bertanggung jawab dan Kerja Keras. Tanggung jawab sesuai, tetapi kerja keras tidak terlalu tampak dalam situasi tersebut. c. Mandiri dan Berani. Ada unsur mandiri dan berani, namun bukan inti utama dari tindakan tersebut. d. Jujur dan Bertanggung Jawab. Jawaban paling tepat. Siswa tidak mengambil jalan curang (jujur) dan memilih melapor serta menyelesaikan masalah dengan benar (tanggung jawab). e. Peduli dan Sederhana. Kurang relevan dengan konteks peristiwa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-027",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang siswa tetap belajar secara konsisten setiap hari tanpa harus diingatkan oleh orang tua atau guru, serta menyelesaikan tugas sesuai jadwal yang telah dibuatnya sendiri. Nilai integritas yang paling mencerminkan adalah …",
+      "pilihan": {
+        "A": "Disiplin dan Mandiri",
+        "B": "Mandiri dan Kerja Keras",
+        "C": "Disiplin dan Bertanggung Jawab",
+        "D": "Kerja Keras dan Disiplin",
+        "E": "Mandiri dan Bertanggung Jawab"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Disiplin dan Mandiri Pembahasan: a. Disiplin dan Mandiri. Jawaban paling tepat. Konsistensi belajar menunjukkan disiplin, sedangkan tidak bergantung pada orang lain mencerminkan kemandirian. b. Mandiri dan Kerja Keras. Mandiri tepat, tetapi kerja keras tidak secara eksplisit ditonjolkan dibandingkan disiplin. c. Disiplin dan Bertanggung Jawab. Disiplin sesuai, namun tanggung jawab bukan fokus utama dalam konteks ini. d. Kerja Keras dan Disiplin. Terlihat benar, tetapi aspek mandiri lebih dominan daripada kerja keras dalam ilustrasi. e. Mandiri dan Bertanggung Jawab. Mandiri tepat, tetapi tanggung jawab tidak sekuat disiplin dalam konteks kebiasaan belajar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-028",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Mohammad Hatta dikenal sebagai pemimpin yang hidup sederhana dan sangat berhati-hati dalam menggunakan fasilitas negara. Ia bahkan menolak menggunakan uang negara untuk kepentingan pribadi, meskipun memiliki kesempatan. Bagaimana tindakan Mohammad Hatta tersebut mencerminkan integritasnya sebagai seorang pemimpin?",
+      "pilihan": {
+        "A": "Dengan menggunakan fasilitas negara secara efisien untuk menunjang kinerja, menunjukkan disiplin dan tanggung jawab",
+        "B": "Dengan menjaga kesederhanaan hidup dan tidak memanfaatkan jabatan untuk kepentingan pribadi, menunjukkan kejujuran dan integritas",
+        "C": "Dengan menolak segala bentuk penyalahgunaan wewenang, menunjukkan keberanian dan kemandirian",
+        "D": "Dengan mengelola sumber daya negara secara hati-hati, menunjukkan kerja keras dan tanggung jawab",
+        "E": "Dengan mengutamakan kepentingan bangsa di atas kepentingan pribadi, menunjukkan kepedulian dan tanggung jawab"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Dengan menjaga kesederhanaan hidup dan tidak memanfaatkan jabatan untuk kepentingan pribadi, menunjukkan kejujuran dan integritas Pembahasan: a. Dengan menggunakan fasilitas negara secara efisien untuk menunjang kinerja, menunjukkan disiplin dan tanggung jawab. Tampak benar, tetapi fokusnya pada efisiensi kerja, bukan pada sikap menolak penyalahgunaan fasilitas. b. Dengan menjaga kesederhanaan hidup dan tidak memanfaatkan jabatan untuk kepentingan pribadi, menunjukkan kejujuran dan integritas. Jawaban paling tepat. Perilaku Hatta mencerminkan kesederhanaan dan kejujuran sebagai inti integritas. c. Dengan menolak segala bentuk penyalahgunaan wewenang, menunjukkan keberanian dan kemandirian Sebagian benar, tetapi aspek utama bukan keberanian atau kemandirian, melainkan kejujuran dan kesederhanaan. d. Dengan mengelola sumber daya negara secara hati-hati, menunjukkan kerja keras dan tanggung jawab. Kurang tepat karena konteks soal bukan pada pengelolaan, melainkan pada sikap tidak menyalahgunakan. e. Dengan mengutamakan kepentingan bangsa di atas kepentingan pribadi, menunjukkan kepedulian dan tanggung jawab. Tampak benar, tetapi kurang spesifik menggambarkan integritas dalam bentuk kesederhanaan dan kejujuran.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-029",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Jenderal Sudirman tetap memimpin perjuangan meskipun dalam kondisi sakit parah. Ia tetap bergerilya bersama pasukannya dan tidak meninggalkan tanggung jawabnya sebagai pemimpin. Bagaimana tindakan Jenderal Sudirman tersebut mencerminkan integritasnya sebagai seorang pemimpin?",
+      "pilihan": {
+        "A": "Dengan tetap menjalankan tugas dalam kondisi apa pun, menunjukkan disiplin dan kerja keras",
+        "B": "Dengan memimpin langsung perjuangan di lapangan, menunjukkan keberanian dan kepedulian terhadap pasukan",
+        "C": "Dengan mengutamakan perjuangan fisik dibandingkan kondisi pribadi, menunjukkan kemandirian dan keberanian",
+        "D": "Dengan terus berjuang demi bangsa, menunjukkan kepedulian dan semangat nasionalisme",
+        "E": "Dengan tidak meninggalkan tanggung jawab meskipun dalam kondisi sulit, menunjukkan tanggung jawab sebagai pemimpin"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Dengan tidak meninggalkan tanggung jawab meskipun dalam kondisi sulit, menunjukkan tanggung jawab sebagai pemimpin. Pembahasan: a. Dengan tetap menjalankan tugas dalam kondisi apa pun, menunjukkan disiplin dan kerja keras. Tampak benar, tetapi fokus utama bukan disiplin, melainkan komitmen terhadap tanggung jawab. b. Dengan memimpin langsung perjuangan di lapangan, menunjukkan keberanian dan kepedulian terhadap pasukan. Ada unsur keberanian, namun bukan inti utama dari integritas yang ditonjolkan. c. Dengan mengutamakan perjuangan fisik dibandingkan kondisi pribadi, menunjukkan kemandirian dan keberanian Kurang tepat karena menekankan aspek keberanian, bukan tanggung jawab. d. Dengan terus berjuang demi bangsa, menunjukkan kepedulian dan semangat nasionalisme. Tampak benar, tetapi terlalu umum dan tidak langsung menggambarkan inti integritas. e. Dengan tidak meninggalkan tanggung jawab meskipun dalam kondisi sulit, menunjukkan tanggung jawab sebagai pemimpin. Jawaban paling tepat. Ini mencerminkan integritas melalui tanggung jawab tinggi, sesuai dengan kata kunci di soal .",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-031",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang Pejabat Pembuat Komitmen (PPK) di sebuah kementerian menemukan bahwa kontraktor pemenang tender proyek pembangunan puskesmas di daerah terpencil mengalami keterlambatan penyelesaian pekerjaan sebesar 5% karena bencana tanah longsor yang menutup akses jalan utama. Pimpinan instansi secara lisan memerintahkan PPK tersebut untuk memalsukan tanggal berita acara serah terima (BAST) menjadi tepat waktu agar anggaran dapat dicairkan 100% sebelum tutup tahun anggaran dan tidak menjadi temuan audit. Tindakan paling mencerminkan integritas ASN adalah...",
+      "pilihan": {
+        "A": "Menuruti perintah lisan pimpinan demi mengamankan pencairan anggaran pembangunan fasilitas kesehatan publik.",
+        "B": "Meminta kontraktor menandatangani BAST sesuai tanggal manipulasi dengan syarat memberikan jaminan surat ganti rugi.",
+        "C": "Menolak memalsukan BAST, mencatat kondisi kendala secara objektif sesuai kondisi lapangan, dan mengenakan mekanisme denda atau adendum sesuai ketentuan perundang-undangan.",
+        "D": "Mengundurkan diri secara mendadak dari posisi PPK agar tidak terlibat dalam pelanggaran administratif dan tuntutan hukum.",
+        "E": "Melaporkan pimpinan secara langsung ke media massa untuk mengekspos bentuk paksaan manipulasi anggaran."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah (Pengecoh Loyalitas Buta): Loyalitas ASN adalah pada hukum dan kode etik, bukan pada perintah pimpinan yang menyuruh memalsukan dokumen negara. b. Salah (Pengecoh Kompromi): Menyuruh pihak ketiga menyetujui manipulasi tetap merupakan kejahatan pemalsuan dokumen publik. c. BENAR: Integritas menuntut kejujuran dan akuntabilitas. Menolak manipulasi dan menyajikan data faktual lapangan sesuai prosedur (adendum/denda terlambat) adalah wujud konsistensi moral ASN. d. Salah (Pengecoh Lari dari Masalah): Mengundurkan diri secara mendadak membiarkan penyimpangan terjadi dan tidak menyelesaikan tanggung jawab jabatan. e. Salah (Pengecoh Ekstrem): Melapor ke media sebelum menggunakan jalur pengawasan internal resmi (whistleblowing system) melanggar etika tata kelola birokrasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-032",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang dokter ASN di RSUD provinsi berhasil memimpin operasi rumit yang menyelamatkan nyawa putri seorang pengusaha kaya. Tiga bulan setelah operasi selesai dan pasien sembuh total, pengusaha tersebut mengirimkan satu unit mobil mewah ke rumah pribadi dokter sebagai bentuk \"ucapan terima kasih yang tulus tanpa maksud memengaruhi keputusan medis\". Sikap dokter tersebut menurut kaidah integritas ASN dan UU Antikorupsi adalah...",
+      "pilihan": {
+        "A": "Boleh menerima hadiah tersebut karena diberikan setelah proses pelayanan medis selesai tanpa syarat apapun.",
+        "B": "Boleh menerima hadiah tersebut asalkan dilaporkan sebagai objek pajak penghasilan resmi kepada negara.",
+        "C": "Wajib menolak hadiah tersebut atau wajib melaporkannya ke Unit Pengendalian Gratifikasi (UPG) KPK dalam batas waktu maksimal 30 hari kerja sejak diterima",
+        "D": "Wajib menerima hadiah tersebut agar tidak menyakiti perasaan keluarga pasien, lalu menjualnya dan menyumbangkan seluruh uangnya ke panti asuhan.",
+        "E": "Boleh menerima hadiah tersebut hanya jika diserahkan secara resmi di hadapan direktur RSUD."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah (Pengecoh Alasan Pascapelayanan): Gratifikasi yang berhubungan dengan jabatan tetap dianggap suap jika tidak dilaporkan, meskipun diberikan setelah pelayanan selesai. b. Salah: Membayar pajak tidak mengubah status barang hasil gratifikasi ilegal. c. BENAR: Berdasarkan UU No. 20 Tahun 2001 Jo UU No. 31/1999 tentang Pemberantasan Tipikor, penerimaan barang/fasilitas yang berhubungan dengan jabatan dianggap gratifikasi suap kecuali dilaporkan ke KPK/UPG dalam kurun waktu 30 hari kerja. d. Salah (Pengecoh Niat Baik/Alasan Kemanusiaan): Niat menyumbangkan ke panti asuhan tidak menghapuskan pelanggaran etika dan hukum penerimaan gratifikasi. e. Salah: Penyerahan di depan direktur tidak melegalkan gratifikasi pribadi atas nama jabatan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-033",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang petugas kantor pertanahan dengan sengaja menunda-nunda penerbitan Sertifikat Hak Milik (SHM) milik seorang warga miskin selama 8 bulan tanpa alasan sah. Petugas tersebut lalu menyatakan secara tersirat, \"Kalau mau berkasnya selesai besok pagi, harus ada uang pelicin sebesar Rp5 juta.\" Karena sangat membutuhkan sertifikat tersebut untuk pinjaman modal berobat keluarganya, warga tersebut terpaksa menyerahkan uang tersebut. Dalam analisis hukum integritas antikorupsi, tindakan petugas tersebut paling tepat dikategorikan sebagai...",
+      "pilihan": {
+        "A": "Suap-menyuap, karena terjadi kesepakatan transaksi dua arah antara warga dan petugas.",
+        "B": "Pemerasan dalam jabatan, karena petugas menggunakan wewenang jabatannya untuk memaksa warga memberikan sesuatu yang seharusnya menjadi hak warga",
+        "C": "Gratifikasi yang belum dilaporkan, karena melibatkan pemberian uang tunai kepada penyelenggara negara",
+        "D": "Pelanggaran kode etik ringan, karena nominal uang yang diminta tergolong relatif kecil.",
+        "E": "Nepotisme, karena petugas memanfaatkan kesempitan hidup orang lain untuk keuntungan pribadi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi: a. Salah (Pengecoh Suap): Suap terjadi jika inisiatif pemberian uang datang dari warga/penyuap untuk mendapatkan kemudahan/keuntungan tidak sah secara sukarela. b. BENAR: Pemerasan dalam jabatan (Pasal 12 huruf e UU Tipikor) terjadi ketika pejabat publik memenyimpangkan wewenangnya dengan memotong/menahan hak masyarakat atau memperlambat layanan guna memaksa seseorang memberikan sesuatu. c. Salah: Konteks paksaan dan syarat layanan menghapus kategori gratifikasi netral. d. Salah: Pemerasan dalam jabatan adalah tindak pidana korupsi berat, bukan sekadar pelanggaran etik ringan. e. Salah: Nepotisme berkaitan dengan keutamaan kerabat/keluarga, bukan pemerasan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-034",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Dalam proses rekrutmen Calon Pegawai Negeri Sipil (CPNS) di suatu instansi pemerintah, seorang Kepala Badan Kepegawaian Daerah (BKD) bertindak sebagai Ketua Panitia Seleksi. Salah satu peserta yang lolos hingga tahap wawancara akhir adalah keponakan kandungnya yang memiliki kualifikasi nilai yang cukup baik. Sikap paling berintegritas yang wajib dilakukan oleh Ketua Panitia Seleksi tersebut adalah...",
+      "pilihan": {
+        "A": "Menyatakan konflik kepentingan (declare conflict of interest) secara terbuka dan mengundurkan diri (recusal) dari keanggotaan tim penilai khusus untuk wawancara peserta tersebut.",
+        "B": "Membiarkan proses berjalan apa adanya tanpa memberitahu siapapun karena keponakannya memang kompeten.",
+        "C": "Memutus dan meluluskan keponakannya secara langsung karena yakin akan kualitas personalnya.",
+        "D": "Mengurangi nilai keponakannya agar tidak dituduh melakukan nepotisme oleh masyarakat.",
+        "E": "Meminta seluruh anggota panitia lain untuk memberikan nilai sempurna kepada keponakannya."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A Pembahasan Per Opsi: a. BENAR: Standar Integritas Birokrasi Modern menuntut deklarasi tertulis atas Conflict of Interest (Benturan Kepentingan) dan mengundurkan diri (recusal) dari proses pengambilan keputusan terkait kerabat dekat guna menjaga objekivitas dan prinsip meritokrasi. b. Salah (Pengecoh Kemampuan Peserta): Meskipun keponakannya kompeten, menyembunyikan hubungan kekeluargaan adalah pelanggaran transparansi. c. Salah: Merupakan bentuk nepotisme nyata. d. Salah: Sengaja mengurangi nilai orang yang kompeten hanya karena kerabat adalah tindakan tidak adil (melanggar nilai Adil). e. Salah: Tindakan kolusi dan nepotisme terang-terangan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-035",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "KPK membagi 9 Nilai Integritas ke dalam 3 kelompok utama: Nilai Inti, Nilai Sikap, dan Nilai Etos Kerja. Di bawah ini pengelompokan nilai integritas yang paling tepat sesuai kerangka dasar KPK adalah...",
+      "pilihan": {
+        "A": "Nilai Inti: Jujur, Tanggung Jawab, Adil",
+        "B": "Nilai Etos Kerja: Disiplin, Mandiri, Sederhana",
+        "C": "Nilai Inti: Kerja Keras, Sederhana, Mandiri",
+        "D": "Nilai Sikap: Jujur, Berani, Peduli",
+        "E": "Nilai Sikap: Berani, Peduli, Adil"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan Per Opsi: Pengelompokan Resmi 9 Nilai Integritas KPK: Nilai Inti: Jujur, Tanggung Jawab, Disiplin. Nilai Sikap: Berani, Peduli, Adil. Nilai Etos Kerja: Kerja Keras, Mandiri, Sederhana. a. Salah: Adil termasuk kelompok Nilai Sikap. b. Salah: Disiplin termasuk dalam Nilai Inti. c. Salah: Ketiga nilai tersebut adalah Nilai Etos Kerja. d. Salah: Jujur masuk dalam kelompok Nilai Inti. e. BENAR: Berani, Peduli, dan Adil berada tepat dalam kelompok Nilai Sikap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-036",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pelaksana di dinas pendidikan mengetahui adanya praktik pemotongan dana Bantuan Operasional Sekolah (BOS) sebesar 10% oleh Kepala Dinas. Apabila pelaksana tersebut ingin bertindak sebagai whistleblower yang berintegritas dan dilindungi oleh undang-undang, jalur tindakan yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Mengunggah bukti rekaman percakapan dan dokumen pemotongan ke media sosial agar menjadi viral dan ditindaklanjuti netizen.",
+        "B": "Mengancam Kepala Dinas secara pribadi bahwa kasusnya akan disebarkan jika pemotongan dana tidak segera dihentikan.",
+        "C": "Mengumpulkan rekan-rekan sesama pegawai untuk melakukan aksi mogok kerja massal di halaman kantor dinas.",
+        "D": "Melaporkan indikasi korupsi tersebut melalui Whistleblowing System (WBS) resmi instansi, Inspektorat Daerah, atau KPK dengan melampirkan bukti awal yang relevan.",
+        "E": "Mencegat Kepala Dinas di luar kantor dan meminta bagian uang hasil pemotongan tersebut agar tetap diam."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D Pembahasan Per Opsi: a. Salah (Pengecoh Viral): Memviralkan di media sosial tanpa melalui saluran resmi dapat memicu pencemaran nama baik, merusak kerahasiaan bukti, dan menghilangkan perlindungan hukum bagi pelapor. b. Salah: Mengancam/memeras atasan adalah tindak pidana baru. c. Salah: Mogok kerja merugikan kepentingan pelayanan publik secara luas. d. BENAR: Whistleblower berintegritas menyampaikan dugaan pelanggaran melalui jalur resmi (Whistleblowing System/WBS, Inspektorat, atau KPK) dengan melampirkan data/bukti awal yang terverifikasi untuk mendapatkan perlindungan saksi/pelapor e. Salah: Turut menerima bagian adalah bentuk tindakan kolusi dan tindak pidana korupsi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-037",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang bendahara pengeluaran di suatu instansi pemerintah membawa pulang laptop inventaris dinas dan printer kantor pada akhir pekan untuk dipergunakan oleh anaknya menyusun skripsi perguruan tinggi. Penilaian yang tepat atas tindakan bendahara tersebut dari sudut pandang integritas ASN adalah...",
+      "pilihan": {
+        "A": "Pelanggaran integritas berupa penyalahgunaan barang milik negara (BMN) untuk kepentingan pribadi di luar peruntukan dinas.",
+        "B": "Boleh dilakukan karena laptop dan printer tidak dipakai oleh kantor pada hari libur akhir pekan.",
+        "C": "Tindakan yang wajar sebagai bentuk efisiensi anggaran keluarga seorang ASN.",
+        "D": "Boleh dilakukan asalkan kertas dan tinta yang digunakan dibeli menggunakan uang pribadi.",
+        "E": "Pelanggaran berat yang harus langsung dijatuhi sanksi pemberhentian tidak dengan hormat."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A Pembahasan Per Opsi: a. BENAR: Menggunakan BMN untuk kepentingan pribadi/keluarga adalah penyalahgunaan fasilitas negara yang bertentangan dengan prinsip akuntabilitas dan kejujuran/integritas BMN. b. Salah (Pengecoh Alasan Hari Libur): Aset negara tetap berstatus Barang Milik Negara (BMN) dan diatur penggunaannya hanya untuk kepentingan kedinasan, tidak terpengaruh hari libur/jam kerja. c. Salah: Efisiensi pribadi tidak boleh mengorbankan etika penggunaan fasilitas publik. d. Salah (Pengecoh Penggantian Bahan): Membeli kertas sendiri tidak menghilangkan penyalahgunaan fungsi utama fisik laptop dan printer negara. e. Salah: Pelanggaran ini dikategorikan sebagai pelanggaran disiplin/kode etik (perlu pemeriksaan hierarki), bukan langsung otomatis dipecat tanpa prosedur.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-038",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Strategi Pemberantasan Korupsi KPK menggunakan pendekatan Trisula Antikorupsi yang mencakup tiga jalur utama. Ketiga jalur strategi tersebut adalah...",
+      "pilihan": {
+        "A": "Penangkapan, Pemenjaraan, dan Penyitaan Aset",
+        "B": "Pendidikan Antikorupsi, Pencegahan (Perbaikan Sistem), dan Penindakan",
+        "C": "Pengawasan Internal, Pengawasan Eksternal, dan Audit Keuangan",
+        "D": "Penindakan Hukum, Operasi Tangkap Tangan, dan Pembubaran Lembaga",
+        "E": "Kampanye Media, Seminar Kebangsaan, dan Pembuatan Undang-Undang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Kunci Jawaban: B Pembahasan Per Opsi: a. Salah: Ketiganya hanya bagian kecil dari domain penindakan represif. b. BENAR: Trisula Pemberantasan Korupsi KPK terdiri dari: Pendidikan (Sula 1): Membangun integritas dan karakter antikorupsi masyarakat/ASN. Pencegahan (Sula 2): Memperbaiki sistem birokrasi agar tidak ada celah korupsi. Penindakan (Sula 3): Penegakan hukum yang tegas untuk efek jera. c. Salah: Merupakan elemen tata kelola pengawasan umum, bukan trisula KPK. d. Salah: Penindakan adalah salah satu sula, bukan keseluruhan trisula. e. Salah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-039",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pejabat eselon II sering mengunggah foto-foto mengendarai sepeda motor gede (moge) mahal dan liburan mewah di luar negeri di media sosial pribadinya. Padahal, harta tersebut diklaim berasal dari warisan keluarga yang sah dan tercatat lengkap di LHKPN. Dilihat dari nilai integritas ASN, tindakan pejabat tersebut dinilai...",
+      "pilihan": {
+        "A": "Tidak bermasalah karena seluruh hartanya legal dan tercatat resmi di LHKPN.",
+        "B": "Sangat baik karena menunjukkan transparansi kekayaan pejabat kepada publik.",
+        "C": "Bermasalah hanya jika moge tersebut dibeli menggunakan dana APBN.",
+        "D": "Merupakan hak asasi pribadi dalam mengekspresikan diri yang tidak dapat diatur oleh negara.",
+        "E": "Melanggar nilai integritas \"Sederhana\" dan Kode Etik ASN terkait kewajiban memperlihatkan gaya hidup bersahaja untuk menjaga kepekaan sosial dan kepercayaan publik."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan Per Opsi: a. Salah (Pengecoh Legalitas Harta): Legalitas harta di LHKPN tidak serta-merta meloloskan pejabat dari kewajiban mematuhi Kode Etik Gaya Hidup Bersahaja. b. Salah: Memamerkan gaya hidup di medsos bukan cara transparansi publik yang beretika. c. Salah: Perilaku pamer harta tetap melanggar etika kesederhanaan ASN tanpa memandang sumber uangnya. d. Salah: ASN terikat oleh aturan Kode Etik dan Kode Perilaku Pegawai yang membatasi pamer kemewahan publik. e. BENAR: Nilai integritas Sederhana menuntut pejabat publik untuk tidak memamerkan kemewahan (pamer harta/hedonisme) guna menjaga empati terhadap kondisi sosial masyarakat dan memelihara keagungan martabat ASN.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-040",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang peneliti ASN di lembaga riset negara menyusun karya ilmiah untuk kenaikan pangkatnya. Dalam laporan tersebut, ia mengambil paragraf-paragraf besar dari artikel peneliti lain tanpa mencantumkan sumber sitasi resmi, namun mengubah beberapa sinonim kata agar tidak terdeteksi oleh perangkat pemindai plagiarisme. Tindakan peneliti ASN tersebut merupakan pelanggaran integritas berupa...",
+      "pilihan": {
+        "A": "Kolusi akademik",
+        "B": "Gratifikasi gagasan",
+        "C": "Plagiarisme dan tindakan tidak jujur secara intelektual (intellectual dishonesty)",
+        "D": "Nepotisme keilmuan",
+        "E": "Pembangkangan tugas kedinasan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah: Kolusi membutuhkan kerja sama tidak sah antara dua pihak atau lebih. b. Salah: Tidak ada konsep istilah gratifikasi gagasan dalam pidana/etik ASN. c. BENAR: Mengambil gagasan/tulisan orang lain tanpa sitasi resmi (termasuk paraphrasing tanpa sumber) adalah bentuk plagiarisme yang melanggar nilai integritas Jujur secara intelektual. d. Salah: Nepotisme berkaitan dengan pengutamaan hubungan keluarga/sanak saudara. e. Salah: Masalah utama ada pada kejujuran akademik, bukan penolakan perintah tugas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-041",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang PNS tetap melaporkan penyelewengan dana ke pihak berwenang meski berisiko dimusuhi rekan kerja dan diancam mutasi. Tindakan ini mencerminkan integritas tinggi dalam bentuk...",
+      "pilihan": {
+        "A": "Mempertahankan profesionalisme dalam situasi sulit dan berisiko tinggi.",
+        "B": "Menjaga keharmonisan dengan atasan untuk penyelesaian internal.",
+        "C": "Menegakkan keadilan dengan sanksi setimpal bagi pelaku penyelewengan.",
+        "D": "Berani bertindak sesuai prinsip moral meski berkonsekuensi berat.",
+        "E": "Mempertimbangkan kesejahteraan tanpa merusak reputasi instansi."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D A. Mempertahankan profesionalisme dalam situasi sulit dan berisiko tinggi. Salah: Merupakan definisi umum profesionalitas kerja, belum menonjolkan aspek moralitas/keberanian. B. Menjaga keharmonisan dengan atasan untuk penyelesaian internal. Salah: Penyelesaian internal berisiko memicu penutupan kasus (pembungkaman korupsi). C. Menegakkan keadilan dengan sanksi setimpal bagi pelaku penyelewengan. Salah: Penjatuhan sanksi adalah wewenang penegak hukum/pimpinan, bukan tugas pelapor. D. Berani bertindak sesuai prinsip moral meski berkonsekuensi berat. (BENAR) Indikator keberanian: konsisten bertindak benar sesuai moral meski diancam risiko pribadi. E. Mempertimbangkan kesejahteraan tanpa merusak reputasi instansi. Salah: Mengutamakan reputasi instansi sering menjadi alasan menutupi pelanggaran.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-042",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pejabat pembuat komitmen (PPK) mengetahui bahwa salah satu vendor peserta tender adalah perusahaan milik kerabat dekatnya. Meskipun proses lelang dilakukan secara transparan dan menggunakan sistem elektronik resmi, tindakan paling mencerminkan integritas adalah...",
+      "pilihan": {
+        "A": "Tetap memproses tender selama peserta tersebut memenuhi semua kriteria kualifikasi secara objektif.",
+        "B": "Menyampaikan informasi hubungan kekerabatan kepada panitia lelang dan mengundurkan diri dari proses penilaian tender tersebut.",
+        "C": "Mengawasi proses evaluasi secara lebih ketat agar tidak timbul prasangka atau tuduhan intervensi dari pihak luar.",
+        "D": "Meminta pihak kerabat untuk menarik diri dari proses lelang guna menjaga reputasi dan nama baik instansi.",
+        "E": "Menyerahkan keputusan akhir tender sepenuhnya kepada atasan langsung demi menjunjung asas akuntabilitas."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B A. Tetap memproses tender selama peserta tersebut memenuhi semua kriteria kualifikasi secara objektif. Salah: Tetap ada benturan kepentingan (conflict of interest) yang melanggar etika pengadaan. B. Menyampaikan informasi hubungan kekerabatan kepada panitia lelang dan mengundurkan diri dari proses penilaian tender tersebut. (BENAR) Langkah paling berintegritas adalah transparansi (deklarasi) dan menarik diri (recusal). C. Mengawasi proses evaluasi secara lebih ketat agar tidak timbul prasangka atau tuduhan intervensi dari pihak luar. Salah: Pengawasan pribadi justru berpotensi memicu tuduhan intervensi terselubung. D. Meminta pihak kerabat untuk menarik diri dari proses lelang guna menjaga reputasi dan nama baik instansi. Salah: Meminta vendor mundur melanggar hak kompetisi adil. Yang harus mundur adalah pejabatnya. E. Menyerahkan keputusan akhir tender sepenuhnya kepada atasan langsung demi menjunjung asas akuntabilitas. Salah: Mengelak tanpa mendeklarasikan pengunduran diri secara resmi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-043",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang staf menemukan adanya kekeliruan perhitungan anggaran yang menguntungkan divisi tempatnya bekerja. Jika kekeliruan ini dibiarkan, divisinya akan mendapatkan tambahan dana operasional. Sikap yang paling tepat menunjukkan nilai integritas adalah...",
+      "pilihan": {
+        "A": "Menggunakan dana tambahan tersebut secara transparan dan mencatatnya dalam laporan keuangan resmi divisi.",
+        "B": "Membicarakan kekeliruan tersebut dengan rekan sejawat untuk mencari solusi internal yang terbaik.",
+        "C": "Melaporkan koreksi perhitungan anggaran tersebut kepada atasan dan bagian keuangan meskipun merugikan divisinya.",
+        "D": "Menunggu hasil audit resmi dari instansi pengawas sebelum mengambil tindakan perbaikan anggaran.",
+        "E": "Menyesuaikan kembali alokasi anggaran internal agar kelebihan dana dapat dimanfaatkan bagi kepentingan umum."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban :C A. Menggunakan dana tambahan tersebut secara transparan dan mencatatnya dalam laporan keuangan resmi divisi. Salah: Transparansi atas penggunaan uang dari sumber yang keliru tetap bentuk ketidakjujuran. B. Membicarakan kekeliruan tersebut dengan rekan sejawat untuk mencari solusi internal yang terbaik. Salah: Kompromi internal rentan dimanfaatkan untuk menyembunyikan kelebihan dana. C. Melaporkan koreksi perhitungan anggaran tersebut kepada atasan dan bagian keuangan meskipun merugikan divisinya. (BENAR) Tepat: Integritas menuntut kejujuran mutlak mengoreksi kesalahan anggaran tanpa mementingkan keuntungan divisi. D. Menunggu hasil audit resmi dari instansi pengawas sebelum mengambil tindakan perbaikan anggaran. Salah: Pasif dan membiarkan kesalahan berlanjut sampai ditemukan auditor. E. Menyesuaikan kembali alokasi anggaran internal agar kelebihan dana dapat dimanfaatkan bagi kepentingan umum. Salah: Mengubah alokasi anggaran tanpa persetujuan resmi melanggar aturan administrasi keuangan negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-044",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Setelah menyelesaikan layanan perizinan tepat waktu dan tanpa pungli, seorang warga memberikan bingkisan makanan mewah sebagai ungkapan rasa terima kasih kepada petugas pelayanan. Petugas mengetahui bahwa peraturan instansi melarang penerimaan hadiah dalam bentuk apa pun. Langkah yang paling mencerminkan integritas adalah...",
+      "pilihan": {
+        "A": "Menerima bingkisan tersebut demi menghargai niat baik warga, lalu membagikannya kepada seluruh staf di kantor.",
+        "B": "Menolak bingkisan tersebut secara halus dan sopan dengan menjelaskan aturan resmi yang berlaku di instansi.",
+        "C": "Menerima bingkisan tersebut dan segera melaporkannya ke Unit Pengendalian Gratifikasi (UPG) instansi dalam waktu 30 hari.",
+        "D": "Meminta warga untuk menyumbangkan bingkisan tersebut ke lembaga sosial di luar lingkungan pelayanan publik.",
+        "E": "Mengalihkan penerimaan bingkisan kepada bagian umum instansi untuk dicatat sebagai hibah barang operasional."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B A. Menerima bingkisan tersebut demi menghargai niat baik warga, lalu membagikannya kepada seluruh staf di kantor. Salah: Membagi-bagikan barang gratifikasi tetap dikategorikan penerimaan illegal. B. Menolak bingkisan tersebut secara halus dan sopan dengan menjelaskan aturan resmi yang berlaku di instansi. (BENAR). Jika diberikan langsung di tempat dan aturan melarang, tindakan utama adalah menolak secara sopan sambil mengedukasi aturan. C. Menerima bingkisan tersebut dan segera melaporkannya ke Unit Pengendalian Gratifikasi (UPG) instansi dalam waktu 30 hari. Salah: Lapor UPG dilakukan jika hadiah tidak bisa ditolak langsung (misal: dikirim via kurir ke rumah). D. Meminta warga untuk menyumbangkan bingkisan tersebut ke lembaga sosial di luar lingkungan pelayanan publik. Salah: Petugas tidak berwenang mengarahkan harta milik warga. E. Mengalihkan penerimaan bingkisan kepada bagian umum instansi untuk dicatat sebagai hibah barang operasional. Salah: Makanan tidak dapat dikategorikan sebagai barang hibah operasional dinas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-045",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang ASN sering membawa pulang fasilitas kantor (seperti laptop dan printer) untuk menyelesaikan pekerjaan dinas di luar jam kerja. Namun, sesekali fasilitas tersebut juga digunakan oleh anggota keluarganya untuk kepentingan pribadi. Sikap integritas yang seharusnya ditunjukkan adalah...",
+      "pilihan": {
+        "A": "Menghentikan penggunaan fasilitas kantor untuk kepentingan pribadi keluarga dan membatasinya hanya untuk tugas kedinasan.",
+        "B": "Membeli peralatan pribadi sendiri untuk kebutuhan keluarga agar fasilitas kantor tidak cepat rusak.",
+        "C": "Meminta izin secara tertulis kepada atasan langsung untuk menggunakan fasilitas kantor dalam situasi darurat keluarga.",
+        "D": "Membayar kompensasi biaya pemeliharaan alat secara mandiri sebagai bentuk keadilan penggunaan fasilitas.",
+        "E": "Mengembalikan seluruh fasilitas kantor dan menolak membawa pekerjaan kantor ke rumah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A A. Menghentikan penggunaan fasilitas kantor untuk kepentingan pribadi keluarga dan membatasinya hanya untuk tugas kedinasan. (BENAR) Aset negara hanya boleh digunakan untuk kepentingan kedinasan, bukan urusan pribadi keluarga. B. Membeli peralatan pribadi sendiri untuk kebutuhan keluarga agar fasilitas kantor tidak cepat rusak. Salah: Tidak secara tegas menyebutkan penghentian penyalahgunaan fasilitas kantor yang sedang berjalan. C. Meminta izin secara tertulis kepada atasan langsung untuk menggunakan fasilitas kantor dalam situasi darurat keluarga. Salah: Atasan tidak berwenang mengizinkan penggunaan fasilitas negara untuk urusan pribadi non-dinas. D. Membayar kompensasi biaya pemeliharaan alat secara mandiri sebagai bentuk keadilan penggunaan fasilitas. Salah: Aset negara tidak boleh dikompensasi/dibarternan secara pribadi. E. Mengembalikan seluruh fasilitas kantor dan menolak membawa pekerjaan kantor ke rumah. Salah: Terlalu ekstrem dan merugikan produktivitas penyelesaian tugas dinas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-046",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pimpinan unit kerja diminta oleh atasannya untuk menyetujui laporan kinerja tahunan yang angkanya ditingkatkan (mark-up) agar instansi mendapatkan predikat sangat baik dan alokasi bonus kerja. Langkah pimpinan unit yang paling berintegritas adalah...",
+      "pilihan": {
+        "A": "Menolak permintaan tersebut secara tegas dan menyajikan data kinerja aktual yang dapat dipertanggungjawabkan.",
+        "B": "Menyesuaikan laporan kinerja sebatas batas toleransi yang aman tanpa merugikan keuangan negara secara langsung.",
+        "C": "Mengajulkan kompromi dengan melaporkan pencapaian target minimal yang disetujui bersama oleh tim kerja.",
+        "D": "Menyetujui laporan tersebut demi menjaga soliditas organisasi sembari melakukan perbaikan di tahun berikutnya.",
+        "E": "Berkonsultasi dengan bagian hukum dan pengawas internal sebelum mengambil tindakan menolak atau menerima."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A A. Menolak permintaan tersebut secara tegas dan menyajikan data kinerja aktual yang dapat dipertanggungjawabkan. (BENAR) Mark-up adalah manipulasi data (ketidakjujuran). Menolak tegas dan menyajikan data aktual/jujur adalah wujud integritas tertinggi. B. Menyesuaikan laporan kinerja sebatas batas toleransi yang aman tanpa merugikan keuangan negara secara langsung. Salah: Pemalsuan data tetap melanggar etika meskipun dianggap di batas aman. C. Mengajukan kompromi dengan melaporkan pencapaian target minimal yang disetujui bersama oleh tim kerja. Salah: Kompromi terhadap kebohongan data tetaplah bentuk manipulasi. D. Menyetujui laporan tersebut demi menjaga soliditas organisasi sembari melakukan perbaikan di tahun berikutnya. Salah: Mengorbankan kejujuran demi soliditas kelompok adalah bentuk budaya koruptif. E. Berkonsultasi dengan bagian hukum dan pengawas internal sebelum mengambil tindakan menolak atau menerima. Salah: Perbuatan memalsukan data sudah jelas melanggar hukum, tidak perlu diragukan lagi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-047",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Di sebuah instansi, praktik kompromi terhadap prosedur standar operasi (SOP) sudah dianggap biasa demi mempercepat pelayanan publik. Sebagai pegawai baru yang memegang teguh integritas, tindakan yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Menyesuaikan diri dengan budaya lokal kantor secara bertahap demi menjaga hubungan kerja yang harmonis.",
+        "B": "Bekerja sesuai SOP secara konsisten pada tugas pribadi tanpa mencampuri pola kerja pegawai lainnya.",
+        "C": "Melaporkan seluruh senior yang melanggar SOP langsung kepada pihak pengawas eksternal/KPK.",
+        "D": "Menjalankan tugas sesuai SOP serta menyampaikan usulan perbaikan sistem pelayanan kepada pimpinan secara objektif.",
+        "E": "Menolak menjalankan tugas yang tidak sesuai SOP dan meminta dipindahkan ke unit kerja lain."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D A. Menyesuaikan diri dengan budaya lokal kantor secara bertahap demi menjaga hubungan kerja yang harmonis. Salah: Ikut melanggar SOP (kompromi negatif) demi bisa diterima lingkungan. B. Bekerja sesuai SOP secara konsisten pada tugas pribadi tanpa mencampuri pola kerja pegawai lainnya. Salah: Pasif dan tidak memberikan kontribusi pada perbaikan lingkungan kerja. C. Melaporkan seluruh senior yang melanggar SOP langsung kepada pihak pengawas eksternal/KPK. Salah: Terlalu drastis/berlebihan untuk sekadar pelanggaran SOP operasional internal. D. Menjalankan tugas sesuai SOP serta menyampaikan usulan perbaikan sistem pelayanan kepada pimpinan secara objektif. (BENAR). Proaktif: konsisten taat SOP sekaligus memberikan masukan perbaikan sistem secara profesional. E. Menolak menjalankan tugas yang tidak sesuai SOP dan meminta dipindahkan ke unit kerja lain. Salah: Menghindari masalah alih-alih ikut membenahi organisasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-048",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Saat mengikuti ujian kenaikan pangkat, seorang ASN melihat rekan dekatnya menggunakan catatan kecil (mencontek). ASN tersebut tahu bahwa jika rekannya tidak lulus, karier rekannya bisa terhambat. Tindakan yang paling mencerminkan integritas adalah...",
+      "pilihan": {
+        "A": "Menegur rekannya setelah ujian selesai agar tidak mengulangi perbuatan tersebut di masa depan.",
+        "B": "Membiarkan hal tersebut karena tidak ingin merusak hubungan persahabatan dan mengganggu konsentrasi ujian.",
+        "C": "Melaporkan indikasi kecurangan tersebut kepada pengawas ujian secara jujur dan objektif saat itu juga.",
+        "D": "Mengingatkan pengawas ujian untuk lebih memperketat pengawasan tanpa menyebutkan nama rekannya.",
+        "E": "Memberikan bantuan jawaban yang benar agar rekannya tidak perlu menggunakan catatan kecurangan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C A. Menegur rekannya setelah ujian selesai agar tidak mengulangi perbuatan tersebut di masa depan. Salah: Menegur setelah ujian selesai membiarkan hasil kecurangan tetap lolos. B. Membiarkan hal tersebut karena tidak ingin merusak hubungan persahabatan dan mengganggu konsentrasi ujian. Salah: Membiarkan kecurangan adalah kelemahan integritas akibat nepotisme/pertemanan. C. Melaporkan indikasi kecurangan tersebut kepada pengawas ujian secara jujur dan objektif saat itu juga. (BENAR) Mencontek melanggar aturan. Melaporkan secara objektif menegakkan keadilan bagi seluruh peserta. D. Mengingatkan pengawas ujian untuk lebih memperketat pengawasan tanpa menyebutkan nama rekannya. Salah: Langkah setengah hati yang menyembunyikan fakta pelaku kecurangan. E. Memberikan bantuan jawaban yang benar agar rekannya tidak perlu menggunakan catatan kecurangan. Salah: Malah ikut serta melakukan tindak kecurangan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-049",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang ASN menemukan bukti dokumen yang mengindikasikan adanya dugaan korupsi berjemaah di instansinya. Rekan kerjanya menasihati agar ia diam saja demi keselamatan karier dan jiwa keluarganya. Sikap ASN yang paling berintegritas adalah...",
+      "pilihan": {
+        "A": "Menyimpan dokumen tersebut sebagai bukti cadangan jika sewaktu-waktu dirinya dituduh terlibat.",
+        "B": "Melaporkan temuan tersebut melalui saluran resmi pengaduan (Whistleblowing System) dengan melampirkan bukti yang sah.",
+        "C": "Menyebarkan dokumen tersebut ke media massa dan media sosial agar publik ikut mengawasi kasus tersebut.",
+        "D": "Membicarakan temuan tersebut dengan pimpinan tertinggi di luar instansi secara informal.",
+        "E": "Mengundurkan diri dari instansi tersebut sebagai wujud penolakan terhadap praktik korupsi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B A. Menyimpan dokumen tersebut sebagai bukti cadangan jika sewaktu-waktu dirinya dituduh terlibat. Salah: Sikap mementingkan diri sendiri tanpa ada upaya menghentikan kejahatan korupsi. B. Melaporkan temuan tersebut melalui saluran resmi pengaduan (Whistleblowing System) dengan melampirkan bukti yang sah. (BENAR) Menggunakan WBS resmi adalah jalur yang paling sesuai prosedur karena menjamin kerahasiaan pelapor dan ditindaklanjuti secara hukum. C. Menyebarkan dokumen tersebut ke media massa dan media sosial agar publik ikut mengawasi kasus tersebut. Salah: Berisiko melanggar UU ITE/rahasia negara dan merusak proses penyidikan resmi. D. Membicarakan temuan tersebut dengan pimpinan tertinggi di luar instansi secara informal. Salah: Laporan informal rawan diabaikan atau dibocorkan. E. Mengundurkan diri dari instansi tersebut sebagai wujud penolakan terhadap praktik korupsi. Salah: Lari dari masalah dan membiarkan korupsi terus terjadi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-INTEGRITAS-050",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang ASN bertugas di unit pelayanan yang sibuk. Ia sering datang terlambat 15-30 menit karena harus mengantar anak sekolah, namun ia selalu mengganti waktu keterlambatannya dengan bekerja lembur di sore hari tanpa meminta uang lembur. Dari sudut pandang integritas birokrasi, tindakan ASN tersebut adalah...",
+      "pilihan": {
+        "A": "Cukup berintegritas karena ia menunjukkan iktikad baik dengan mengganti waktu kerja tanpa menuntut uang lembur.",
+        "B": "Sangat berintegritas karena kepentingan keluarga dan kewajiban pekerjaan dapat diselaraskan secara seimbang.",
+        "C": "Kurang berintegritas karena melanggar ketentuan jam kerja resmi yang telah ditetapkan oleh aturan birokrasi.",
+        "D": "Berintegritas tinggi selama pelayanan kepada masyarakat tidak terganggu oleh keterlambatannya.",
+        "E": "Ditoleransi karena kompensasi waktu kerja di sore hari merupakan bentuk tanggung jawab moral yang adil."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C A. Cukup berintegritas karena ia menunjukkan iktikad baik dengan mengganti waktu kerja tanpa menuntut uang lembur. Salah: Menganggap aturan jam kerja resmi dapat ditukar secara mandiri B. Sangat berintegritas karena kepentingan keluarga dan kewajiban pekerjaan dapat diselaraskan secara seimbang. Salah: Pembenaran yang keliru atas pelanggaran aturan disiplin ASN. C. Kurang berintegritas karena melanggar ketentuan jam kerja resmi yang telah ditetapkan oleh aturan birokrasi. (BENAR) Integritas mencakup kedisiplinan dan kepatuhan aturan. Keterlambatan rutin melanggar PP Disiplin PNS dan jam kerja operasional tidak bisa dikompensasi secara sepihak. D. Berintegritas tinggi selama pelayanan kepada masyarakat tidak terganggu oleh keterlambatannya. Salah: Mengabaikan aturan dasar birokrasi hanya karena merasa tidak berdampak langsung E. Ditoleransi karena kompensasi waktu kerja di sore hari merupakan bentuk tanggung jawab moral yang adil. Salah: Aturan birokrasi tidak mengenal sistem barter jam kerja secara mandiri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/2 - Integritas.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 49,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

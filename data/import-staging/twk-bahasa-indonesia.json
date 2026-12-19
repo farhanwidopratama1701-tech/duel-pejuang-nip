@@ -1,0 +1,1526 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-twk-bahasa-indonesia",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 1,
+    "itemsWithDuplicateCandidates": 1
+  },
+  "duplicateCandidates": {
+    "SRC-YUDI-TWK-BAHASA-INDONESIA-027": [
+      {
+        "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Manakah kalimat berikut yang paling efektif?"
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-001",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat berikut yang merupakan kalimat efektif?",
+      "pilihan": {
+        "A": "Bagi semua para peserta ujian CPNS diharapkan membawa kartu ujian masing-masing.",
+        "B": "Rapat koordinasi dinas itu membahas tentang evaluasi anggaran tahunan.",
+        "C": "Demi untuk menjaga keamanan data, kita harus rutin mengganti kata sandi.",
+        "D": "ASN yang berintegritas tidak akan menerima gratifikasi dalam bentuk apa pun.",
+        "E": "Agar supaya suasana kerja kondusif, mari saling menghargai batasan rekan kerja."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban Tepat: D. ASN yang berintegritas tidak akan menerima gratifikasi dalam bentuk apa pun. Penjelasan: a. Bagi semua para... Mubazir/Redundansi. (semua dan para sama-sama bermakna jamak, hilangkan salah satu; kata Bagi di awal membuat kalimat tidak bersubjek). b. membahas tentang... Mubazir/Pemborosan kata. (Kata kerja transitif membahas tidak perlu diikuti preposisi tentang). c. Demi untuk... Mubazir. (Pilih salah satu: demi atau untuk). d. ASN yang berintegritas tidak akan menerima gratifikasi... KALIMAT EFEKTIF. Subjek (ASN yang berintegritas), Predikat (tidak akan menerima), Objek (gratifikasi...), logis, dan hemat kata. e. Agar supaya... Mubazir. (Pilih salah satu: agar atau supaya).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-002",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat di bawah ini yang memenuhi syarat sebagai kalimat efektif?",
+      "pilihan": {
+        "A": "Dalam pembangunan jembatan itu membutuhkan waktu sekitar enam bulan.",
+        "B": "Mahasiswa yang rajin belajar itu.",
+        "C": "Direktur utama mengumumkan bahwa bonus akhir tahun akan segera dicairkan.",
+        "D": "Menurut para ahli menyatakan bahwa kecerdasan buatan tidak akan menggantikan empati manusia.",
+        "E": "Rumah di mana tempat saya dilahirkan sekarang sudah direnovasi menjadi kafe."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Direktur utama mengumumkan bahwa bonus akhir tahun akan segera dicairkan. Penjelasan: a. Dalam pembangunan jembatan itu membutuhkan... Hilang Subjek karena diawali preposisi Dalam. b. Mahasiswa yang rajin belajar itu. Kalimat menggantung (Tidak memiliki Predikat). c. Direktur utama mengumumkan bahwa bonus akhir tahun akan segera dicairkan. EFEKTIF. Subjek (Direktur utama), Predikat (mengumumkan), Objek berupa klausa (bahwa bonus...). d. Menurut para ahli menyatakan bahwa... Rancak/Hilang Subjek karena kata Menurut membuat para ahli menjadi keterangan. (Harusnya hapus kata Menurut atau ubah menyatakan menjadi menyelidiki). e. Rumah di mana tempat saya dilahirkan... Salah Tata Bahasa. (di mana adalah terjemahan harfiah where dalam bahasa Inggris, tidak baku digunakan sebagai kata penghubung kalimat dalam bahasa Indonesia).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-003",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut! Tingkat polusi udara di kota-kota besar Indonesia kian hari kian mengkhawatirkan. Menurut data terbaru, indeks kualitas udara sering kali masuk dalam kategori tidak sehat bagi kelompok sensitif. Banyak warga mulai mengeluhkan gangguan pernapasan, terutama anak-anak dan lansia. Gas emisi dari kendaraan bermotor serta aktivitas industri dituding menjadi dalang utama dari memburuknya situasi ini. Jika tidak segera ditangani, krisis lingkungan ini bisa menurunkan produktivitas masyarakat secara jangka panjang. Ide pokok paragraf di atas adalah...",
+      "pilihan": {
+        "A": "Gas emisi kendaraan bermotor menjadi dalang utama polusi udara.",
+        "B": "Polusi udara dapat menurunkan produktivitas masyarakat kota.",
+        "C": "Tingkat polusi udara di kota-kira besar kian mengkhawatirkan.",
+        "D": "Warga kota mulai mengeluhkan gangguan pernapasan akibat polusi.",
+        "E": "Banyak anak-anak dan lansia terserang penyakit saluran pernapasan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Tingkat polusi udara di kota-kota besar kian mengkhawatirkan. Penjelasan: o Paragraf berpola Deduktif (Gagasan utama/Ide pokok terletak di awal paragraf). o Kalimat 1: Tingkat polusi udara di kota-kota besar Indonesia kian hari kian mengkhawatirkan. (Kalimat Utama). o Kalimat 2-5: Merupakan kalimat penjelas (data kualitas udara, keluhan pernapasan, emisi kendaraan, ancaman produktivitas).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-004",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut! Saat ini, hampir semua lini pekerjaan mulai memanfaatkan sistem otomatisasi untuk mempercepat proses produksi. Di dunia pendidikan, platform berbasis kecerdasan buatan (AI) digunakan untuk membantu guru menyusun materi ajar secara personal. Sektor layanan publik pun kini beralih menggunakan chatbot interaktif untuk melayani aduan masyarakat selama 24 jam nonstop. Bahkan, industri kreatif memanfaatkan teknologi ini untuk memetakan tren pasar secara instan. Fakta-fakta ini menunjukkan bahwa transformasi digital telah menyentuh seluruh aspek kehidupan modern. Ide pokok paragraf di atas adalah...",
+      "pilihan": {
+        "A": "Sistem otomatisasi mempercepat proses produksi di lini industri.",
+        "B": "AI membantu guru menyusun materi pembelajaran secara personal.",
+        "C": "Layanan publik beralih menggunakan chatbot interaktif 24 jam.",
+        "D": "Transformasi digital telah menyentuh seluruh aspek kehidupan modern.",
+        "E": "Industri kreatif memanfaatkan AI untuk memetakan tren pasar secara instan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban Tepat: D. Transformasi digital telah menyentuh seluruh aspek kehidupan modern. Penjelasan: o Paragraf berpola Induktif (Gagasan utama/Ide pokok terletak di kalimat terakhir/kesimpulan). o Kalimat 1-4 memberikan contoh-contoh konkret: sistem otomatisasi di produksi, AI di pendidikan, chatbot di layanan publik, AI di industri kreatif. o Kalimat 5 (Akhir): \"Fakta-fakta ini menunjukkan bahwa transformasi digital telah menyentuh seluruh aspek kehidupan modern.\"",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-005",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat berikut yang paling efektif dan sesuai dengan PUEBI/EYD?",
+      "pilihan": {
+        "A": "Para menteri-menteri saling pandang-memandang saat isu itu dibahas.",
+        "B": "Buku itu saya sudah baca sampai halaman terakhir kemarin malam.",
+        "C": "Kakak membelikan adiknya sepatu baru di toko olahraga dekat rumah.",
+        "D": "Untuk menghemat waktu, waktu yang tersedia kita manfaatkan sebaik mungkin.",
+        "E": "Hari ini adalah merupakan hari penyerahan berkas fisik pendaftaran seleksi."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Kakak membelikan adiknya sepatu baru di toko olahraga dekat rumah. Penjelasan: a. Para menteri-menteri saling pandang-memandang... Salah PUEBI/Mubazir. (para menteri-menteri jamak ganda; saling pandang-memandang mubazir, cukup saling memandang atau pandang-memandang). b. Buku itu saya sudah baca... Inversi struktur pasif salah. (Harusnya: Buku itu sudah saya baca...). c. Kakak membelikan adiknya sepatu baru di toko olahraga dekat rumah. EFEKTIF & Baku. d. Untuk menghemat waktu, waktu yang tersedia... Repetisi kata yang tidak efektif (waktu... waktu). e. Hari ini adalah merupakan... Mubazir kata tugas. (adalah dan merupakan tidak boleh disandingkan bersamaan).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-006",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut! Menjaga kesehatan mental sama pentingnya dengan menjaga kesehatan fisik bagi kalangan Gen Z. Di tengah tekanan media sosial yang memicu fenomena FOMO, gangguan kecemasan sering kali melanda anak muda. Oleh karena itu, kesadaran untuk melakukan digital detox atau berkonsultasi ke psikolog kini bukan lagi hal yang tabu. Berbagai komunitas juga mulai gencar mengampanyekan pentingnya mencintai diri sendiri (self-love). Dengan demikian, perhatian terhadap kesehatan mental memang tidak boleh diabaikan demi masa depan generasi muda. Ide pokok paragraf di atas adalah...",
+      "pilihan": {
+        "A": "Tekanan media sosial memicu fenomena FOMO di kalangan Gen Z.",
+        "B": "Pentingnya menjaga kesehatan mental bagi generasi muda.",
+        "C": "Kesadaran anak muda melakukan digital detox makin meningkat.",
+        "D": "Konsultasi ke psikolog bukan lagi hal yang tabu bagi remaja.",
+        "E": "Komunitas gencar mengampanyekan gerakan self-love di medsos."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Pentingnya menjaga kesehatan mental bagi generasi muda. Penjelasan: o Kalimat 1: Menjaga kesehatan mental sama pentingnya dengan menjaga kesehatan fisik bagi kalangan Gen Z. (Kalimat Utama). o Kalimat berikutnya membahas fenomena FOMO, digital detox, psikolog, self-love, dan penutup pentingnya perhatian kesehatan mental. o Opsi B secara tepat mengambil esensi ide pokok paragraf (Deduktif-Induktif/Campuran yang menekankan pentingnya kesehatan mental generasi muda).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-007",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat berikut yang memenuhi kaidah kelogisan sebagai kalimat efektif?",
+      "pilihan": {
+        "A": "Jalur penyelamatan darurat itu harus dikosongkan demi keselamatan penumpang.",
+        "B": "Waktu dan tempat kami persilakan kepada Bapak Kepala Dinas.",
+        "C": "Bagi yang membawa sepeda motor harap dikunci stang demi keamanan.",
+        "D": "Di hotel itu menyediakan fasilitas sarapan gratis bagi para tamu.",
+        "E": "Penjahat itu berhasil ditangkap oleh polisi yang melarikan diri ke hutan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Jalur penyelamatan darurat itu harus dikosongkan demi keselamatan penumpang Penjelasan: a. Jalur penyelamatan darurat itu harus dikosongkan... LOGIS. Subjeknya Jalur, predikatnya dikosongkan, alasannya jelas. b. Waktu dan tempat kami persilakan kepada Bapak Kepala Dinas. TIDAK LOGIS. (Apakah Waktu dan tempat yang dipersilakan berjalan? Harusnya: Bapak Kepala Dinas kami persilakan...). c. Bagi yang membawa sepeda motor harap dikunci stang... TIDAK LOGIS. (Yang dikunci stang adalah orangnya atau motornya? Harusnya: Sepeda motor yang dibawa harap dikunci stang...). d. Di hotel itu menyediakan fasilitas... TIDAK LOGIS / HILANG SUBJEK. (Penggunaan kata Di diawal membuat hotel jadi Keterangan Tempat, sehingga kalimat tidak punya Subjek. Harusnya: Hotel itu menyediakan...). e. Penjahat itu berhasil ditangkap oleh polisi yang melarikan diri ke hutan. TIDAK LOGIS / AMBIGU. (Siapa yang melarikan diri ke hutan? Polisikah atau Penjahat? Anak kalimat berada di posisi yang salah).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-008",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut! Bekerja dari mana saja atau Work from Anywhere (WFA) kini menjadi tren baru yang sangat diminati oleh pekerja sektor digital. Sistem ini menawarkan fleksibilitas waktu yang tinggi, sehingga pekerja bisa mengatur jam kerjanya sendiri secara optimal. Selain itu, WFA juga terbukti mampu memotong biaya transportasi harian dan mengurangi stres akibat kemacetan jalan raya. Perusahaan pun diuntungkan karena dapat menghemat biaya operasional kantor. Fleksibilitas dan efisiensi inilah yang membuat sistem kerja jarak jauh ini diprediksi akan menjadi standar baru di masa depan. Ide pokok paragraf di atas adalah",
+      "pilihan": {
+        "A": "WFA memotong biaya transportasi harian pekerja digital.",
+        "B": "Keuntungan sistem WFA bagi efisiensi perusahaan.",
+        "C": "Sistem kerja jarak jauh akan menggantikan sistem kerja kantoran.",
+        "D": "Pengaturan jam kerja secara mandiri oleh karyawan digital.",
+        "E": "Tren kerja WFA sangat diminati karena fleksibilitas dan efisiensinya."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban Tepat: E. Tren kerja WFA sangat diminati karena fleksibilitas dan efisiensinya. Penjelasan: o Kalimat 1: Bekerja dari mana saja atau Work from Anywhere (WFA) kini menjadi tren baru yang sangat diminati oleh pekerja sektor digital. o Kalimat 2-4: Membahas alasan (fleksibilitas waktu, hemat biaya transport, hemat operasional). o Kalimat 5 (Simpulan): Fleksibilitas dan efisiensi inilah yang membuat sistem kerja jarak jauh ini diprediksi akan menjadi standar baru di masa depan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-009",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah di antara kalimat berikut yang paling efektif?",
+      "pilihan": {
+        "A": "Pertemuan itu dihadiri oleh para pejabat-pejabat tinggi daerah setempat.",
+        "B": "Meskipun hari hujan lebat, tetapi ia tetap berangkat kerja ke kantor.",
+        "C": "Langkah-langkah penyusunan laporan keuangan meliputi pengumpulan bukti, pencatatan transaksi, dan pelaporan hasil.",
+        "D": "Masalah itu kami belum sempat diskusikan dengan tim internal.",
+        "E": "Pemerintah berencana akan menaikkan tarif pajak hiburan mulai bulan depan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Langkah-langkah penyusunan laporan keuangan meliputi pengumpulan bukti, pencatatan transaksi, dan pelaporan hasil. Penjelasan: a. para pejabat-pejabat... Salah/Mubazir (para pejabat atau pejabat-pejabat). b. Meskipun hari hujan lebat, tetapi ia... Salah Konjungsi Berganda. (Meskipun dan tetapi tidak boleh dipakai bersamaan dalam satu kalimat bertingkat). c. Langkah-langkah penyusunan laporan keuangan meliputi pengumpulan bukti, pencatatan transaksi, dan pelaporan hasil. SANGAT EFEKTIF. Sejajar secara klausa nomina (pengumpulan, pencatatan, pelaporan). d. Masalah itu kami belum sempat diskusikan... Salah Struktur Pasif. (Harusnya: Masalah itu belum sempat kami diskusikan...). e. Pemerintah berencana akan menaikkan... Mubazir. (Kata berencana dan akan memiliki makna tindakan masa depan yang setara, pilih salah satu).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-010",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut! Pengembangan ekowisata berbasis komunitas di berbagai daerah terbukti mampu meningkatkan kesejahteraan ekonomi warga lokal tanpa merusak kelestarian alam. Melalui program ini, masyarakat setempat diajak aktif menjadi pemandu wisata, mengelola penginapan, hingga menjual kerajinan tangan khas daerah. Di sisi lain, kelestarian hutan dan satwa liar tetap terjaga karena adanya regulasi ketat yang disepakati bersama. Pola pariwisata berkelanjutan ini membuktikan bahwa perlindungan lingkungan bisa berjalan beriringan dengan pertumbuhan ekonomi masyarakat. Ide pokok paragraf di atas adalah...",
+      "pilihan": {
+        "A": "Masyarakat lokal diajak aktif menjadi pemandu wisata dan mengelola penginapan.",
+        "B": "Regulasi ketat disepakati bersama untuk melindungi kelestarian hutan dan satwa.",
+        "C": "Nilai jual kerajinan tangan khas daerah meningkat drastis berkat ekowisata.",
+        "D": "Dampak positif ekowisata terhadap ekonomi warga dan kelestarian alam.",
+        "E": "Pertumbuhan ekonomi masyarakat selalu merusak perlindungan lingkungan sekitar."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban Tepat: D. Dampak positif ekowisata terhadap ekonomi warga dan kelestarian alam. Penjelasan: o Kalimat 1 (Utama): Pengembangan ekowisata berbasis komunitas di berbagai daerah terbukti mampu meningkatkan kesejahteraan ekonomi warga lokal tanpa merusak kelestarian alam. o Kalimat 2-3: Menjelaskan dampak positif pada ekonomi (pemandu, penginapan, kerajinan). o Kalimat 4: Menjelaskan dampak positif pada kelestarian alam.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-011",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut! 1) Pendidikan merupakan kunci utama kemajuan suatu bangsa. 2) Melalui pendidikan, generasi muda dibekali pengetahuan dan keterampilan. 3) Pemerintah terus berupaya meningkatkan kualitas pendidikan nasional. 4) Untuk mencapai tujuan tersebut, banyak sekali program-program pendidikan yang telah dilaksanakan oleh pemerintah demi meningkatkan mutu pendidikan di negara kita. 5) Partisipasi masyarakat juga diperlukan dalam mendukung program pendidikan. Kalimat manakah yang paling tidak efektif?",
+      "pilihan": {
+        "A": "Kalimat (1)",
+        "B": "Kalimat (2)",
+        "C": "Kalimat (3)",
+        "D": "Kalimat (4)",
+        "E": "Kalimat (5)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Kalimat (4) Penjelasan : Kalimat (4) tidak efektif karena terdapat pemborosan kata (“banyak sekali program-program”) dan kalimatnya terlalu panjang sehingga kurang ringkas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-012",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat berikut yang paling efektif?",
+      "pilihan": {
+        "A": "Lingkungan yang bersih adalah merupakan hal yang sangat penting sekali bagi kesehatan manusia",
+        "B": "Setiap orang harus menjaga kebersihan lingkungan di sekitarnya.",
+        "C": "Pemerintah telah melakukan berbagai macam upaya-upaya untuk menjaga kebersihan lingkungan.",
+        "D": "Oleh karena itu, kita semua wajib untuk ikut serta berpartisipasi dalam menjaga kebersihan.",
+        "E": "Dengan adanya lingkungan yang bersih, maka kesehatan masyarakat akan sangat menjadi lebih baik lagi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Penjelasan : a. Tidak efektif, karena terdapat pemborosan kata: “adalah merupakan” dan “sangat penting sekali”. b. Efektif, karena kalimatnya ringkas, jelas, dan tidak mengandung kata yang berlebihan. c. Tidak efektif, karena ada pengulangan makna: “berbagai macam” dan “upaya-upaya”. d. Tidak efektif, karena penggunaan kata berlebihan: “wajib untuk ikut serta berpartisipasi”. e. Tidak efektif, karena penggunaan kata ganda yang tidak perlu: “dengan adanya”, “akan sangat”, dan “lebih baik lagi”.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-013",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut dengan saksama! Hutan mangrove memiliki peran yang sangat penting bagi ekosistem pesisir. Pertama, akar-akar pohon mangrove yang kokoh dapat menahan abrasi pantai dan mengurangi dampak gelombang tinggi. Kedua, hutan mangrove menjadi tempat berkembang biak berbagai jenis ikan, udang, dan kepiting, sehingga mendukung kelangsungan hidup biota laut. Selain itu, dedaunan mangrove yang gugur menjadi sumber makanan bagi berbagai organisme air, menciptakan rantai makanan yang kompleks. Tidak hanya bermanfaat bagi lingkungan, hutan mangrove juga memiliki nilai ekonomi tinggi bagi masyarakat pesisir melalui hasil hutan dan ekowisata. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Hutan mangrove dapat menahan abrasi pantai",
+        "B": "Hutan mangrove adalah tempat berkembang biak ikan, udang, dan kepiting",
+        "C": "Dedaunan mangrove yang gugur menjadi sumber makanan organisme air",
+        "D": "Hutan mangrove memiliki nilai ekonomi tinggi bagi masyarakat pesisir",
+        "E": "Hutan mangrove memiliki peran penting bagi ekosistem pesisir"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Hutan mangrove memiliki peran penting bagi ekosistem pesisir Penjelasan: Ide pokok terdapat di awal paragraf, sehingga termasuk paragraf deduktif. Kalimat-kalimat setelahnya merupakan penjelasan atau rincian (fungsi mangrove menahan abrasi, tempat berkembang biak, sumber makanan, dan nilai ekonomi) yang mendukung ide utama tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-014",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut dengan saksama! Banyak siswa yang mulai mengurangi penggunaan kendaraan bermotor ke sekolah. Mereka lebih memilih berjalan kaki atau bersepeda untuk menjaga kesehatan. Selain itu, penggunaan kendaraan umum juga semakin meningkat di kalangan pelajar. Kebiasaan ini turut membantu mengurangi kemacetan dan polusi udara di lingkungan sekolah. Oleh karena itu, kesadaran siswa terhadap pentingnya menjaga lingkungan semakin meningkat. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Siswa mengurangi penggunaan kendaraan bermotor ke sekolah",
+        "B": "Berjalan kaki dan bersepeda baik untuk kesehatan",
+        "C": "Penggunaan kendaraan umum semakin meningkat",
+        "D": "Kebiasaan siswa membantu mengurangi kemacetan dan polusi",
+        "E": "Kesadaran siswa terhadap pentingnya menjaga lingkungan semakin meningkat"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Kesadaran siswa terhadap pentingnya menjaga lingkungan semakin meningkat Penjelasan: Ide pokok terdapat di akhir paragraf, sehingga termasuk paragraf induktif. Kalimat-kalimat sebelumnya merupakan uraian atau contoh (mengurangi kendaraan, bersepeda, menggunakan transportasi umum) yang mengarah pada kesimpulan bahwa kesadaran siswa terhadap lingkungan meningkat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-015",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut dengan saksama! Kebersihan lingkungan sekolah perlu menjadi perhatian semua warga sekolah. Berbagai kegiatan seperti kerja bakti dan piket kelas rutin dilakukan untuk menjaga kebersihan. Lingkungan yang bersih dan nyaman dapat meningkatkan semangat belajar siswa. Oleh karena itu, kebersihan lingkungan harus selalu dijaga bersama. Dengan lingkungan yang bersih, proses belajar mengajar dapat berjalan dengan baik. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Kebersihan lingkungan sekolah perlu diperhatikan",
+        "B": "Kegiatan kerja bakti dan piket kelas rutin dilakukan",
+        "C": "Lingkungan yang bersih dan nyaman dapat meningkatkan semangat belajar siswa",
+        "D": "Kebersihan harus dijaga bersama oleh warga sekolah",
+        "E": "Lingkungan bersih membuat proses belajar berjalan baik"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Lingkungan yang bersih dan nyaman dapat meningkatkan semangat belajar siswa Penjelasan: Ide pokok terdapat di tengah paragraf, sehingga termasuk paragraf ineratif. Kalimat sebelum dan sesudahnya merupakan penjelasan yang mendukung gagasan utama tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-016",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut dengan saksama! Olahraga secara teratur sangat penting untuk menjaga kesehatan tubuh. Dengan berolahraga, tubuh menjadi lebih bugar dan daya tahan tubuh meningkat. Selain itu, olahraga juga dapat membantu mengurangi stres dan menjaga kesehatan mental. Oleh karena itu, setiap orang dianjurkan untuk rutin berolahraga. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Olahraga membuat tubuh lebih bugar",
+        "B": "Olahraga membantu mengurangi stres",
+        "C": "Olahraga secara teratur sangat penting untuk menjaga kesehatan tubuh",
+        "D": "Setiap orang dianjurkan untuk berolahraga",
+        "E": "Olahraga menjaga kesehatan mental"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Olahraga secara teratur sangat penting untuk menjaga kesehatan tubuh Penjelasan: Ide pokok terdapat di awal paragraf, sehingga termasuk paragraf deduktif. Kalimat-kalimat berikutnya merupakan penjelasan yang mendukung gagasan utama tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-017",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "“Untuk menghindari penyebaran COVID-19, petugas kesehatan melakukan penyuntikan vaksin dan menyemprotkan disinfektan terhadap kendaraan, fasilitas, dan tempat umum.” Kalimat tersebut akan menjadi efektif dan memenuhi syarat kesejajaran jika diubah menjadi ….",
+      "pilihan": {
+        "A": "Untuk menghindari penyebaran COVID-19, petugas kesehatan melakukan suntik vaksin dan menyemprotkan disinfektan terhadap kendaraan, fasilitas, dan tempat umum.",
+        "B": "Untuk menghindari penyebaran COVID-19, petugas kesehatan melakukan penyuntikan vaksin dan penyemprotan disinfektan terhadap kendaraan, fasilitas, dan tempat umum.",
+        "C": "Untuk menghindari penyebaran COVID-19, petugas kesehatan suntik vaksin dan semprot disinfektan terhadap kendaraan, fasilitas, dan tempat umum.",
+        "D": "Petugas kesehatan melakukan penyuntikan vaksin dan menyemprotkan disinfektan terhadap kendaraan, fasilitas, dan tempat umum untuk menghindari penyebaran COVID-19.",
+        "E": "Penyuntikan vaksin dan menyemprotkan disinfektan terhadap kendaraan, fasilitas, dan tempat umum untuk menghindari penyebaran COVID-19."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B.Untuk menghindari penyebaran COVID-19, petugas kesehatan melakukan penyuntikan vaksin dan penyemprotan disinfektan terhadap kendaraan, fasilitas, dan tempat umum. Penjelasan : karena memenuhi kesejajaran (paralelisme) dalam kalimat. Di pilihan B: penyuntikan vaksin penyemprotan disinfektan Keduanya menggunakan bentuk yang sama, yaitu sama-sama kata benda dengan pola pe-. Jadi susunannya sejajar dan konsisten.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-018",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat berikut belum efektif: Pemerintah melakukan pembangunan jalan, memperbaiki jembatan, dan peningkatan fasilitas umum. Perbaikan yang tepat adalah …",
+      "pilihan": {
+        "A": "Pemerintah melakukan pembangunan jalan, perbaikan jembatan, dan peningkatan fasilitas umum.",
+        "B": "Pemerintah melakukan pembangunan jalan, memperbaiki jembatan, dan peningkatan fasilitas umum.",
+        "C": "Pemerintah membangun jalan, perbaikan jembatan, dan meningkatkan fasilitas umum.",
+        "D": "Pemerintah melakukan pembangunan jalan, memperbaiki jembatan, dan meningkatkan fasilitas umum",
+        "E": "Semua benar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. Pemerintah melakukan pembangunan jalan, perbaikan jembatan, dan peningkatan fasilitas umum. Penjelasan : pembangunan, perbaikan, peningkatan → semuanya kata benda",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-019",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! \"Sebuah jurnal kesehatan mengatakan bahwa kandungan purin pada kangkung cukup rendah.\" Kalimat tersebut tidak logis karena penggunaan kata yang kurang tepat, yaitu …",
+      "pilihan": {
+        "A": "Sebuah jurnal kesehatan",
+        "B": "Kandungan",
+        "C": "Mengatakan",
+        "D": "Cukup rendah",
+        "E": "Purin"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: c. Mengatakan Pembahasan: Kata “mengatakan” tidak tepat karena jurnal adalah benda (bukan manusia) sehingga tidak bisa “mengatakan”. Kata yang lebih tepat adalah “menyatakan” atau “menyebutkan”, karena digunakan untuk sumber tertulis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-020",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah kalimat berikut! 1) Teknologi digital berkembang sangat pesat dalam beberapa tahun terakhir. 2) Perkembangan ini memberikan berbagai dampak positif bagi kehidupan manusia. 3) Namun demikian, tidak sedikit juga dampak negatif yang ditimbulkan akibat perkembangan teknologi tersebut. 4) Oleh karena itu, diperlukan upaya-upaya pencegahan agar supaya dampak negatif tersebut dapat diminimalisir. 5) Kesadaran masyarakat dalam menggunakan teknologi secara bijak sangat diperlukan. Kalimat manakah yang paling tidak efektif?",
+      "pilihan": {
+        "A": "Kalimat (1)",
+        "B": "Kalimat (2)",
+        "C": "Kalimat (3)",
+        "D": "Kalimat (4)",
+        "E": "Kalimat (5)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: d. Kalimat (4) Pembahasan : Kalimat (4) mengandung beberapa kesalahan : “upaya-upaya” → jamak ganda (cukup “upaya”) “agar supaya” → pleonasme (pilih salah satu: “agar” atau “supaya”) “diminimalisir” → bentuk tidak baku, seharusnya “diminimalkan”",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-021",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut dengan saksama! Pemanfaatan teknologi dalam dunia pendidikan semakin berkembang pesat. Guru kini dapat menggunakan berbagai platform digital untuk menyampaikan materi pembelajaran secara lebih menarik dan interaktif. Selain itu, siswa juga memiliki akses yang lebih luas terhadap sumber belajar melalui internet. Namun, penggunaan teknologi yang tidak bijak dapat menimbulkan dampak negatif, seperti ketergantungan pada gawai dan menurunnya interaksi sosial. Oleh karena itu, diperlukan pengawasan dan pemanfaatan teknologi secara tepat dalam proses pembelajaran. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Guru menggunakan platform digital dalam pembelajaran",
+        "B": "Siswa memiliki akses luas terhadap sumber belajar di internet",
+        "C": "Penggunaan teknologi dapat menimbulkan dampak negatif",
+        "D": "Pemanfaatan teknologi dalam pendidikan harus diawasi dengan baik",
+        "E": "Pemanfaatan teknologi berkembang pesat dalam dunia pendidikan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Pemanfaatan teknologi berkembang pesat dalam dunia pendidikan Pembahasan: Merupakan Paragraf Deduktif. a. Guru menggunakan platform digital dalam pembelajaran Pernyataan ini hanya mengambil sebagian isi paragraf, yaitu pada kalimat kedua. Ini merupakan ide penjelas, bukan ide pokok, karena tidak mencakup keseluruhan isi paragraf. Opsi ini pengecoh. b. Siswa memiliki akses luas terhadap sumber belajar di internet Pernyataan ini juga merupakan rincian dari paragraf (kalimat ketiga). Meskipun benar, isi ini hanya mendukung gagasan utama dan bukan inti keseluruhan paragraf. Opsi ini menjebak karena terlihat umum, tetapi tetap bukan ide pokok. c. Penggunaan teknologi dapat menimbulkan dampak negatif Ini diambil dari bagian tengah paragraf yang membahas dampak negatif. Namun, paragraf tidak hanya membahas sisi negatif, melainkan juga manfaat dan solusi. Jadi, pernyataan ini terlalu sempit. Opsi ini pengecoh kuat. d. Pemanfaatan teknologi dalam pendidikan harus diawasi dengan baik Pernyataan ini merupakan bagian penutup (kesimpulan) paragraf. Walaupun penting, ini lebih merupakan implikasi atau saran, bukan ide pokok yang menaungi seluruh isi paragraf. Opsi ini menjebak karena tampak sebagai kesimpulan utama. e. Pemanfaatan teknologi berkembang pesat dalam dunia pendidikan Pernyataan ini mencerminkan gagasan umum yang kemudian dijelaskan oleh kalimat-kalimat berikutnya (manfaat, dampak, dan solusi). Ini merupakan inti pembahasan paragraf secara keseluruhan. Opsi ini jawaban yang benar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-022",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah Paragraf berikut ini dengan seksama ! Disiplin merupakan kunci utama dalam meraih keberhasilan. Seseorang yang memiliki disiplin tinggi akan mampu mengatur waktu dengan baik dan menyelesaikan tugas secara tepat waktu. Selain itu, sikap disiplin juga membantu seseorang untuk tetap fokus pada tujuan yang ingin dicapai. Tanpa disiplin, berbagai rencana yang telah disusun dengan baik cenderung sulit untuk diwujudkan. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Disiplin membantu seseorang mengatur waktu dengan baik",
+        "B": "Disiplin membuat seseorang fokus pada tujuan",
+        "C": "Disiplin merupakan kunci utama dalam meraih keberhasilan",
+        "D": "Tanpa disiplin, rencana sulit diwujudkan",
+        "E": "Disiplin diperlukan untuk menyelesaikan tugas tepat waktu"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Disiplin merupakan kunci utama dalam meraih keberhasilan Pembahasan : Paragraf Deduktif a. Disiplin membantu seseorang mengatur waktu dengan baik Ini adalah kalimat penjelas yang mendukung ide utama. Hanya mencakup sebagian isi paragraf, sehingga bukan ide pokok. b. Disiplin membuat seseorang fokus pada tujuan Pernyataan ini juga merupakan rincian pendukung. Meskipun benar, cakupannya terbatas. Opsi ini pengecoh. c. Disiplin merupakan kunci utama dalam meraih keberhasilan Ini adalah kalimat pertama yang menjadi gagasan umum, lalu dijelaskan oleh kalimat-kalimat berikutnya. Cakupannya paling luas dan mewakili keseluruhan isi paragraf. Opsi ini jawaban yang benar. d. Tanpa disiplin, rencana sulit diwujudkan Ini merupakan bagian penegasan di akhir paragraf. Sifatnya lebih sebagai akibat, bukan ide utama. Opsi ini menjebak. e. Disiplin diperlukan untuk menyelesaikan tugas tepat waktu Ini hanya salah satu contoh manfaat disiplin dalam paragraf. Terlalu spesifik, sehingga bukan ide pokok.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-023",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah Paragraf berikut ini dengan seksama ! Banyak pelajar yang menunda-nunda mengerjakan tugas hingga mendekati batas waktu pengumpulan. Akibatnya, tugas yang dikerjakan menjadi kurang maksimal dan sering kali tidak sesuai dengan harapan. Selain itu, kebiasaan menunda pekerjaan juga dapat menimbulkan stres karena harus menyelesaikan banyak hal dalam waktu singkat. Oleh karena itu, kebiasaan menunda pekerjaan harus dihindari oleh setiap pelajar. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Pelajar sering menunda mengerjakan tugas",
+        "B": "Menunda tugas membuat hasil pekerjaan kurang maksimal",
+        "C": "Menunda pekerjaan dapat menimbulkan stres",
+        "D": "Kebiasaan menunda pekerjaan harus dihindari oleh pelajar",
+        "E": "Tugas harus dikerjakan sebelum batas waktu"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Kebiasaan menunda pekerjaan harus dihindari oleh pelajar Pembahasan : Paragraf Induktif a. Pelajar sering menunda mengerjakan tugas Ini merupakan kalimat awal yang berfungsi sebagai contoh atau fakta pendukung. Cakupannya sempit dan belum mencerminkan keseluruhan isi paragraf. Opsi ini pengecoh. b. Menunda tugas membuat hasil pekerjaan kurang maksimal Pernyataan ini adalah salah satu akibat dari kebiasaan menunda. Hanya bagian dari isi paragraf, bukan inti keseluruhan. Opsi ini menjebak. c. Menunda pekerjaan dapat menimbulkan stres Ini juga merupakan dampak yang dijelaskan dalam paragraf. Sama seperti opsi sebelumnya, ini hanya rincian, bukan gagasan utama. Opsi ini pengecoh kuat. d. Kebiasaan menunda pekerjaan harus dihindari oleh pelajar Pernyataan ini berada di akhir paragraf dan merangkum seluruh isi sebelumnya (fakta dan akibat). Ini merupakan kesimpulan sekaligus ide pokok paragraf induktif. Opsi ini jawaban yang benar. e. Tugas harus dikerjakan sebelum batas waktu. Pernyataan ini tidak secara eksplisit dibahas dalam paragraf, melainkan hanya interpretasi umum. Tidak mewakili isi paragraf secara langsung. Opsi ini tidak tepat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-024",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut ini dengan seksama! Banyak orang membuang sampah sembarangan di sungai tanpa memikirkan dampaknya. Akibatnya, aliran sungai menjadi tersumbat dan menyebabkan banjir saat musim hujan. Selain itu, sampah yang menumpuk juga menimbulkan bau tidak sedap dan menjadi sumber penyakit. Kondisi ini tentu merugikan masyarakat yang tinggal di sekitar sungai. Oleh karena itu, menjaga kebersihan sungai merupakan tanggung jawab bersama. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Menjaga kebersihan sungai merupakan tanggung jawab bersama",
+        "B": "Banyak orang membuang sampah sembarangan di sungai",
+        "C": "Sampah di sungai menyebabkan banjir dan penyakit",
+        "D": "Sungai yang kotor merugikan masyarakat sekitar",
+        "E": "Sungai sering tersumbat karena sampah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Menjaga kebersihan sungai merupakan tanggung jawab bersama Pembahasan : Paragraf Induktif . a. Menjaga kebersihan sungai merupakan tanggung jawab bersama Kalimat ini berada di akhir paragraf dan merangkum seluruh isi sebelumnya (penyebab dan akibat), sehingga menjadi ide pokok paragraf induktif. Opsi ini jawaban yang benar. b. Banyak orang membuang sampah sembarangan di sungai Ini merupakan kalimat awal yang berfungsi sebagai penyebab. Hanya sebagian dari isi paragraf dan belum mencerminkan keseluruhan gagasan. Opsi ini pengecoh. c. Sampah di sungai menyebabkan banjir dan penyakit Pernyataan ini adalah gabungan dari beberapa akibat yang disebutkan dalam paragraf. Meskipun terlihat mewakili, ini tetap hanya bagian dari penjelasan, bukan inti keseluruhan. Opsi ini menjebak. d. Sungai yang kotor merugikan masyarakat sekitar Ini merupakan simpulan antara sebelum kalimat akhir. Namun, masih belum mencakup pesan utama yang ingin disampaikan penulis. Opsi ini pengecoh kuat. e. Sungai sering tersumbat karena sampah Ini hanya salah satu akibat yang disebutkan dalam paragraf. Terlalu spesifik dan tidak mencakup keseluruhan isi. Opsi ini tidak tepat",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-025",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah paragraf berikut dengan saksama! Banyak siswa yang saat ini mampu menjaga kedisiplinan dalam belajar. Berbagai aturan telah dibuat untuk membentuk perilaku yang tertib dan bertanggung jawab. Siswa yang disiplin cenderung lebih mampu mengatur waktu dan menyelesaikan tugas dengan baik. Oleh karena itu, kedisiplinan harus diterapkan dalam kehidupan sehari-hari di sekolah. Dengan disiplin yang baik, suasana belajar akan menjadi lebih kondusif. Manakah pernyataan yang paling tepat menjadi ide pokok paragraf di atas?",
+      "pilihan": {
+        "A": "Banyak siswa yang saat ini mampu menjaga kedisiplinan dalam belajar",
+        "B": "Sekolah membuat berbagai aturan untuk siswa",
+        "C": "Siswa disiplin mampu mengatur waktu dengan baik",
+        "D": "Kedisiplinan harus diterapkan dalam kehidupan sehari-hari di sekolah",
+        "E": "Disiplin membuat suasana belajar kondusif"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Kedisiplinan harus diterapkan dalam kehidupan sehari-hari di sekolah Pembahasan :Paragraf Ineratif. a. Banyak siswa yang saat ini mampu menjaga kedisiplinan dalam belajar Ini adalah kalimat pembuka yang bersifat umum. Banyak yang memilih ini karena letaknya di awal, padahal hanya pengantar. Opsi ini pengecoh kuat. b. Sekolah membuat berbagai aturan untuk siswa Ini merupakan kalimat penjelas tentang upaya yang dilakukan. Hanya rincian, bukan inti paragraf. Opsi ini pengecoh. c. Siswa disiplin mampu mengatur waktu dengan baik Ini adalah salah satu dampak positif dari disiplin. Terlalu spesifik dan tidak mencakup keseluruhan isi. Opsi ini menjebak. d. Kedisiplinan harus diterapkan dalam kehidupan sehari-hari di sekolah Kalimat ini berada di tengah paragraf dan menjadi inti yang menghubungkan antara masalah, penjelasan, dan akibat. Inilah gagasan utama paragraf. Opsi ini jawaban yang benar. e. Disiplin membuat suasana belajar kondusif Ini merupakan bagian penutup (akibat). Sering dianggap sebagai simpulan utama, padahal hanya efek dari ide pokok. Opsi ini pengecoh sangat kuat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-026",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! \"Buku tersebut menjelaskan tentang berbagai macam jenis-jenis tumbuhan langka di Indonesia.\" Kalimat tersebut tidak logis karena penggunaan kata yang kurang tepat, yaitu …",
+      "pilihan": {
+        "A": "Buku tersebut",
+        "B": "Menjelaskan",
+        "C": "Tentang",
+        "D": "Berbagai macam jenis-jenis",
+        "E": "Tumbuhan langka"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Berbagai macam jenis-jenis Pembahasan : a. Buku tersebut. Frasa ini sudah tepat sebagai subjek kalimat. Tidak terdapat kesalahan makna maupun struktur. b. Menjelaskan. Kata kerja ini sudah sesuai dengan fungsi kalimat. Tidak menimbulkan ketidaklogisan. c. Tentang. Kata “tentang” masih dapat digunakan dalam kalimat ini, meskipun dalam beberapa kasus bisa dihilangkan untuk keefektifan. Namun, tidak menyebabkan ketidaklogisan utama. Opsi ini menjebak. d. Berbagai macam jenis-jenis. Frasa ini tidak logis karena terjadi pemborosan makna (redundansi). Kata “berbagai macam” dan “jenis-jenis” sama-sama menyatakan kejamakan, sehingga cukup digunakan salah satu. Opsi ini jawaban yang benar. e. Tumbuhan langka. Frasa ini sudah tepat dan tidak menimbulkan kesalahan makna.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-027",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat berikut yang paling efektif?",
+      "pilihan": {
+        "A": "Para siswa-siswa diharapkan untuk dapat mengerjakan tugas-tugas yang telah diberikan oleh guru.",
+        "B": "Siswa diharapkan dapat mengerjakan tugas yang diberikan guru.",
+        "C": "Siswa-siswa diharapkan bisa untuk mengerjakan tugas-tugas dari guru.",
+        "D": "Diharapkan kepada siswa agar supaya mengerjakan tugas yang diberikan oleh guru.",
+        "E": "Siswa diharapkan untuk mengerjakan tugas-tugas yang telah diberikan oleh guru tersebut."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Siswa diharapkan dapat mengerjakan tugas yang diberikan guru. Pembahasan: a. Para siswa-siswa diharapkan untuk dapat mengerjakan tugas-tugas yang telah diberikan oleh guru. Tidak efektif karena terjadi pemborosan (pengulangan “para” dan “siswa-siswa”) serta penggunaan kata yang berlebihan. b. Siswa diharapkan dapat mengerjakan tugas yang diberikan guru. Kalimat ini ringkas, jelas, tidak bertele-tele, dan tidak mengandung pemborosan kata. Struktur juga tepat. Opsi ini jawaban yang benar. c. Siswa-siswa diharapkan bisa untuk mengerjakan tugas-tugas dari guru. Tidak efektif karena penggunaan “siswa-siswa”, “bisa untuk”, dan “tugas-tugas” yang berlebihan. d. Diharapkan kepada siswa agar supaya mengerjakan tugas yang diberikan oleh guru. Tidak efektif karena penggunaan kata “agar supaya” yang redundan serta struktur yang kurang tepat. Opsi ini pengecoh kuat. e. Siswa diharapkan untuk mengerjakan tugas-tugas yang telah diberikan oleh guru tersebut. Kurang efektif karena masih terdapat pemborosan seperti “untuk”, “tugas-tugas”, dan “tersebut” yang tidak perlu. Opsi ini menjebak tingkat tinggi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-028",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah kalimat berikut! 1) Kesehatan merupakan faktor penting dalam menunjang aktivitas sehari-hari. 2) Pola hidup sehat dapat dilakukan dengan mengonsumsi makanan bergizi dan berolahraga secara teratur. 3) Banyak orang yang sering mengabaikan pentingnya menjaga kesehatan tubuh. 4) Oleh karena itu, sangat penting sekali bagi setiap orang untuk selalu menjaga kesehatan tubuhnya agar tetap sehat. 5) Dengan tubuh yang sehat, seseorang dapat menjalani aktivitas dengan lebih optimal. Kalimat manakah yang paling tidak efektif?",
+      "pilihan": {
+        "A": "Kalimat (1)",
+        "B": "Kalimat (2)",
+        "C": "Kalimat (3)",
+        "D": "Kalimat (4)",
+        "E": "Kalimat (5)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Kalimat (4) Pembahasan : Kalimat (4) tidak efektif karena terdapat pemborosan kata, yaitu penggunaan “sangat penting sekali” yang bermakna sama/ganda. Selain itu, kalimat terlalu panjang sehingga kurang ringkas dan tidak efisien.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-029",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat berikut! Pemerintah berupaya untuk memperbaiki kerusakkan lingkungan yang terjadi akibat pencemaran. Kata bentukan yang salah dalam kalimat tersebut adalah …",
+      "pilihan": {
+        "A": "Berupaya",
+        "B": "Memperbaiki",
+        "C": "Kerusakkan",
+        "D": "Lingkungan",
+        "E": "Pencemaran"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Kerusakkan Pembahasan: Kata “kerusakkan” tidak tepat karena mengalami kesalahan pembentukan kata. Bentuk yang benar adalah “kerusakan” (cukup satu huruf “k”). Penggunaan imbuhan yang tepat harus mengikuti kaidah ejaan bahasa Indonesia.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-030",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Baca paragraf berikut ! Pulau Bali berpotensi besar memperoleh predikat sebagai Pulau Energi Bersih karena didukung oleh kondisi geografis yang memadai, seperti telah menjadi destinasi wisata dunia, memiliki infrastruktur yang cukup lengkap, sejak Februari 2016 ditetapkan sebagai Pusat Keunggulan (Center of Excellence) Energi Bersih Dunia. Sehingga Predikat sebagai Pulau Energi Bersih sangat mungkin terwujud bagi pulau Bali. Perbaikan kesalahan penulisan ejaan pada kalimat tersebut adalah …",
+      "pilihan": {
+        "A": "Penulisan “Pulau Energi Bersih” diubah menjadi “pulau Energi Bersih”",
+        "B": "Penulisan “pulau Bali” diubah menjadi “Pulau Bali”",
+        "C": "Penulisan “infrastruktur” diubah menjadi “infra struktur”",
+        "D": "Penulisan “Februari” diubah menjadi “Pebruari”",
+        "E": "Penulisan “Center of Excellence” tidak perlu dalam kurung"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Penulisan “pulau Bali” diubah menjadi “Pulau Bali” Pembahasan: Kesalahan ejaan terdapat pada penulisan “pulau Bali” yang seharusnya ditulis “Pulau Bali” karena merupakan nama geografis (nama diri) yang harus diawali huruf kapital.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-031",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "\"Penerapan kecerdasan buatan (artificial intelligence) dalam sektor pelayanan publik tidak otomatis menghapus praktik birokrasi yang berbelit-belit. Keberhasilan digitalisasi sangat ditentukan oleh kesiapan kultur kerja ASN dan keterbukaan akses antarlembaga. Tanpa perbaikan tata kelola data serta dorongan mentalitas melayani, keberadaan teknologi canggih justru berpotensi menciptakan kerumitan baru berupa 'birokrasi digital' yang semakin menjauhkan masyarakat dari akses keadilan.\" Gagasan utama yang ingin disampaikan oleh penulis dalam paragraf di atas adalah...",
+      "pilihan": {
+        "A": "Kecerdasan buatan tidak dapat diterapkan secara efektif dalam sektor pelayanan publik di Indonesia.",
+        "B": "Kegagalan digitalisasi birokrasi disebabkan oleh ketidaksiapan mentalitas ASN dalam melayani masyarakat.",
+        "C": "Efektivitas teknologi kecerdasan buatan dalam birokrasi bergantung pada transformasi kultur dan tata kelola kerja.",
+        "D": "Keberadaan teknologi canggih berisiko menciptakan 'birokrasi digital' baru yang merugikan masyarakat.",
+        "E": "Perbaikan tata kelola data merupakan syarat tunggal keberhasilan implementasi layanan publik digital."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah (Pengecoh Ekstrem): Teks tidak menyatakan AI tidak dapat diterapkan, melainkan penerapannya tidak otomatis menghapus birokrasi yang lambat jika tidak diimbangi kultur kerja. b. Salah (Pengecoh Parsial): Mentalitas ASN hanya salah satu faktor yang disebut dalam teks, bukan keseluruhan gagasan utama paragraf. c. BENAR: Gagasan utama merangkum seluruh isi paragraf: teknologi AI baru bisa efektif jika didukung transformasi kultur kerja ASN dan perbaikan tata kelola/akses data. d. Salah (Pengecoh Akibat/Kalimat Pendukung): Risiko munculnya 'birokrasi digital' adalah dampak negatif jika syarat transformasi kultur tidak terpenuhi, bukan gagasan utamanya. e. Salah (Pengecoh Kata Mutlak): Kata \"syarat tunggal\" menyalahi isi teks karena keberhasilan juga ditentukan oleh kesiapan kultur kerja dan akses antarlembaga.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-032",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat di bawah ini yang merupakan kalimat efektif sesuai kaidah Tata Bahasa Baku Bahasa Indonesia adalah...",
+      "pilihan": {
+        "A": "Meskipun data menunjukkan penurunan angka kemiskinan, namun pemerintah tetap mengalokasikan anggaran bansos secara berhati-hati.",
+        "B": "Bagi seluruh peserta ujian penyesuaian ijazah wajib hadir tiga puluh menit sebelum acara dimulainya rapat.",
+        "C": "Dalam musyawarah itu menghasilkan beberapa keputusan strategis yang berkaitan dengan penanganan bencana alat.",
+        "D": "Berdasarkan evaluasi semesteran menyimpulkan bahwa capaian kinerja instansi telah melampaui target yang ditetapkan.",
+        "E": "Pembentukan tim kerja lintas kementerian bertujuan untuk mempercepat proses integrasi data kependudukan nasional."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan Per Opsi: a. Salah (Redundansi Konjungsi): Penggunaan konjungsi bertentangan Meskipun di awal kalimat tidak boleh dipadukan dengan kata namun di induk kalimat (konjungsi ganda). b. Salah (Subjek Kabur): Penggunaan kata depan Bagi di awal kalimat menyebabkan kalimat tersebut tidak memiliki Subjek yang jelas. c. Salah (Predikat Tanpa Subjek): Penggunaan kata depan Dalam di awal kalimat membuat fungsi Subjek hilang, sehingga kata menghasilkan kehilangan kaitan subjeknya. d. Salah (Cacat Struktur/Subjek Hilang): Frasa Berdasarkan evaluasi semesteran adalah Keterangan. Kalimat ini tidak memiliki Subjek karena langsung diikuti Predikat menyimpulkan. e. BENAR: Kalimat memiliki struktur yang utuh dan jelas: Subjek (Pembentukan tim kerja lintas kementerian), Predikat (bertujuan untuk), dan Pelengkap (mempercepat...). Tidak ada redundansi kata maupun ketidakjelasan fungsi tata bahasa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-033",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Manakah kalimat berikut yang seluruh kata dan penulisan ejaannya sudah baku sesuai Pedoman Umum Ejaan Bahasa Indonesia (PUEBI/EYD) dan KBBI?",
+      "pilihan": {
+        "A": "Bapak Menteri mengimbau agar seluruh pejabat departemen tidak mempraktikkan budaya kolusi dan nepotisme.",
+        "B": "Pihak manajemen perusahaan mensahkan keputusan penetapan stanlis steel sebagai bahan utama bangunan.",
+        "C": "Hasil analisis laboratorium menunjukkan adanya komplikasi penyakit kardiovaskuler pada pasien tersebut.",
+        "D": "Penutupan acara secara resmi ditandai dengan penandatanganan memorandum of understanding antar negara.",
+        "E": "Kegiatan bakti sosial itu bertujuan untuk merubah kepribadian remaja agar lebih berintegritas dan terampil."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A Pembahasan Per Opsi: a. BENAR: Kata mengimbau (bukan menganjurkan/mengkaji/mengutamakan tanpa kaidah), mempraktikkan (baku, dari praktik bukan praktek), serta imbuhan lainnya sudah tepat. b. Salah: Kata mensahkan tidak baku (yang baku adalah mengesahkan), dan stanlis steel harusnya ditulis miring atau diserap menjadi baja tahan karat. c. Salah: Kata kardiovaskuler tidak baku (yang baku menurut KBBI adalah kardiovaskular menggunakan huruf 'a'). d. Salah: Istilah asing memorandum of understanding harus ditulis miring (italic), dan kata antar negara seharusnya ditulis digabung (antarnegara). e. Salah: Kata merubah tidak baku (bentuk baku dari kata dasar ubah yang diberi awalan me- adalah mengubah).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-034",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "\"Langkah pemerintah menaikkan tarif pajak pertambahan nilai (PPN) di tengah melambatnya daya beli masyarakat ibarat pisau bermata dua. Di satu sisi, langkah ini mampu menambal defisit APBN jangka pendek. Namun di sisi lain, kebijakan ini berisiko menekan konsumsi rumah tangga yang selama ini menjadi penopang utama lebih dari 50% pertumbuhan ekonomi nasional.\" Implikasi logis yang paling tepat berdasarkan isi teks tersebut adalah...",
+      "pilihan": {
+        "A": "Kenaikan PPN dipastikan akan menggagalkan target pertumbuhan ekonomi nasional.",
+        "B": "Pemerintah sebaiknya membatalkan kenaikan PPN agar konsumsi rumah tangga meningkat pesat.",
+        "C": "Konsumsi rumah tangga merupakan satu-satunya faktor penentu pertumbuhan ekonomi nasional.",
+        "D": "Kebijakan peningkatan penerimaan negara melalui PPN berpotensi mengorbankan stabilitas pertumbuhan ekonomi jangka panjang.",
+        "E": "Defisit APBN hanya dapat diatasi melalui skema kenaikan tarif pajak pertambahan nilai."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D Pembahasan Per Opsi: a. Salah (Terlalu Ekstrem): Teks mengatakan \"berisiko menekan\", bukan \"dipastikan menggagalkan\". b. Salah (Saran Tanpa Dasar Teks): Teks memaparkan dua sisi pertimbangan (pisau bermata dua), bukan memberikan rekomendasi mutlak untuk membatalkan PPN. c. Salah (Penggunaan Kata Mutlak): Teks menyebutkan \"penopang utama lebih dari 50%\", bukan \"satu-satunya faktor\". d. BENAR: Merupakan kesimpulan logis dari dua fakta dalam teks: PPN menambal APBN (sisi penerimaan jangka pendek), tetapi menekan konsumsi rumah tangga yang menopang >50% ekonomi (mempengaruhi pertumbuhan ekonomi). e. Salah (Penggunaan Kata Mutlak): Teks tidak menyebutkan bahwa PPN adalah \"satu-satunya cara\" menambal APBN.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-035",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan tanda baca yang sepenuhnya BENAR menurut aturan bahasa baku terdapat pada kalimat…",
+      "pilihan": {
+        "A": "Ibu membeli berbagai macam buah-buahan: apel, jeruk, dan mangga; sedangkan Ayah membeli sayuran.",
+        "B": "Karena berkas administrasinya tidak lengkap; peserta tersebut dinyatakan tidak lolos seleksi tahap pertama.",
+        "C": "Prof. Dr. Ir. Ahmad Subagyo, M.Sc., dilantik menjadi rektor baru di aula universitas, Senin (12/10/2026).",
+        "D": "'Apakah kita harus menyerah begitu saja?', tanya ketua organisasi kepada seluruh anggotanya.",
+        "E": "Kota-kota besar seperti: Jakarta, Surabaya, dan Medan, mengalami tantangan kemacetan yang sama."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah: Penggunaan kata berulang buah-buahan yang diikutsertakan kata berbagai macam adalah redundant, serta penggunaan titik koma (;) sebelum kata sedangkan tidak tepat (seharusnya koma biasa). b. Salah: Tanda titik koma (;) tidak digunakan untuk memisahkan anak kalimat yang mendahului induk kalimat (seharusnya menggunakan tanda koma biasa). c. BENAR: Penulisan gelar (Prof. Dr. Ir. dan M.Sc.), nama, tanda koma pemisah gelar, serta pemakaian tanda kurung pada tanggal sudah memenuhi standar EBI/EYD. d. Salah: Petikan kalimat langsung harus menggunakan tanda petik ganda (\"...\"), bukan tanda petik tunggal ('...'). e. Salah: Tanda titik dua (:) tidak boleh digunakan jika pengrincian itu merupakan pelengkap yang mengakhiri pernyataan (setelah kata seperti tidak perlu diberi tanda titik dua).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-036",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "\"Di tengah guncangan krisis ekonomi global yang kian memuncak, berhasil diselamatkan oleh pemerintah instansi-instansi keuangan yang terdampak.\" Pola dan struktur kalimat di atas mengalami ketidaktepatan karena...",
+      "pilihan": {
+        "A": "Subjek terletak di awal kalimat sehingga membingungkan pembaca.",
+        "B": "Kalimat tidak memiliki Predikat karena diawali oleh kata keterangan tempat.",
+        "C": "Letak Subjek berada di belakang Predikat tanpa kejelasan struktur pelengkap.",
+        "D": "Penggunaan kata kerja pasif diselamatkan menghilangnya peran objek penderita.",
+        "E": "Kalimat tidak memiliki Subjek yang jelas akibat penempatan kata depan di awal dan struktur pasif yang kacau."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan Per Opsi: a. Salah: Subjek kalimat ini tidak berada di awal kalimat. b. Salah: Kalimat tersebut memiliki Predikat (berhasil diselamatkan). c. Salah: Kalimat inversi boleh meletakkan Subjek di belakang Predikat, namun masalah utama kalimat di atas bukan sekadar urutan inversi, melainkan kekacauan fungsi tata bahasa. d. Salah: Kata kerja pasif memang tidak membutuhkan Objek penderita, melainkan Subjek yang dikenai pekerjaan. e. BENAR: Kalimat tersebut cacat struktur. Frasa awal Di tengah guncangan... adalah Keterangan. Diikuti berhasil diselamatkan oleh pemerintah (Predikat Pasif + Pelaku), lalu instansi-instansi keuangan terpisah di paling belakang. Susunan ini membuat Subjek utama menjadi kabur dan membingungkan (pola tata bahasanya rancu).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-037",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "(Bacalah kalimat berikut!) \"Dalam menghadapi persaingan bisnis yang semakin ketat, para pelaku UMKM dituntut untuk tidak hanya mengandalkan otot, tetapi juga harus pandai menembus barikade regulasi yang kerap membentengi pasar.\" Makna kiasan (konotatif) dari frasa mengandalkan otot dan menembus barikade pada kalimat di atas secara berurutan adalah...",
+      "pilihan": {
+        "A": "Menggunakan kekuatan fisik — Merobohkan tembok pembatas",
+        "B": "Mengandalkan kerja keras fisik semata — Mengatasi hambatan atau rintangan",
+        "C": "Menggunakan kekerasan — Melanggar hukum yang berlaku",
+        "D": "Bekerja tanpa perencanaan — Mengabaikan peraturan pemerintah",
+        "E": "Menjual tenaga kerja — Membuat kebijakan baru"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi a. Salah: Pengertian merobohkan tembok pembatas masih bersifat denotatif/fisik. b. BENAR: Mengandalkan otot berarti bekerja keras secara fisik semata tanpa strategi/otak. Menembus barikade berarti mampu mengatasi/melewati rintangan atau hambatan regulasi. c. Salah: Menembus barikade dalam konteks bisnis tidak berarti melanggar hukum, melainkan mencari celah legal atau menyelesaikan perizinan yang rumit. d. Salah: Mengandalkan otot bukan berarti tanpa perencanaan sama sekali, melainkan berfokus pada tenaga fisik. e. Salah: Kedua arti pada opsi E tidak selaras dengan konteks kalimat kiasan bisnis UMKM tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-038",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "\"(1) Pemerintah terus menggalakkan program hilirisasi industri tambang nasional. (2) [...], ekspor bahan mentah secara perlahan mulai dikurangi demi meningkatkan nilai tambah di dalam negeri. (3) Kebijakan ini mendapat protes keras dari negara-negara pengimpor. (4) [...], pemerintah Indonesia tetap teguh mempertahankan kedaulatan pengelolaan sumber daya alamnya.\" Konjungsi antarkalimat yang paling tepat untuk mengisi bagian rumpang pada kalimat (2) dan kalimat (4) adalah...",
+      "pilihan": {
+        "A": "Oleh karena itu — Namun demikian",
+        "B": "Akan tetapi — Oleh sebab itu",
+        "C": "Dengan demikian — Bahkan",
+        "D": "Selain itu — Meskipun demikian",
+        "E": "Sebaliknya — Oleh karena itu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A Pembahasan Per Opsi: a. BENAR: • Kalimat (2) merupakan akibat/dampak dari kalimat (1) (hilirisasi digalakkan Oleh karena itu, ekspor mentah dikurangi). • Kalimat (4) merupakan pertentangan/perlawanan terhadap protes di kalimat (3) (diprotes Namun demikian, pemerintah tetap teguh). b. Salah: Akan tetapi di kalimat (2) tidak tepat karena kalimat (2) bukan pertentangan dari kalimat (1). c. Salah: Bahkan pada kalimat (4) berfungsi menguatkan, bukan menunjukkan pertentangan terhadap protes luar negeri. d. Salah: Selain itu menunjukkan penambahan, padahal hubungan kalimat (1) dan (2) adalah hubungan sebab-akibat. e. Salah: Sebaliknya digunakan untuk dua hal yang berlawanan secara kontras, bukan hubungan sebab-akibat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-039",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "(Bacalah paragraf berikut dengan cermat!) \"(1) Ketahanan pangan nasional sangat dipengaruhi oleh stabilitas iklim dan ketersediaan lahan pertanian. (2) Fenomena El Nino yang berkepanjangan telah menyebabkan kekeringan di beberapa wilayah sentra produksi beras. (3) Pemerintah telah mengimpor sejumlah alutsista canggih untuk memperkuat pertahanan di wilayah perbatasan laut. (4) Guna mengantisipasi gagal panen, kementerian terkait mulai mendistribusikan benih tahan kering kepada para petani. (5) Langkah responsif ini diharapkan dapat meminimalkan risiko krisis pangan di masa mendatang.\" Kalimat yang merusak keterpaduan paragraf (kalimat sumbang) di atas adalah kalimat nomor...",
+      "pilihan": {
+        "A": "Kalimat (1)",
+        "B": "Kalimat (2)",
+        "C": "Kalimat (3)",
+        "D": "Kalimat (4)",
+        "E": "Kalimat (5)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah: Kalimat (1) adalah topik utama (ketahanan pangan). b. Salah: Kalimat (2) menjelaskan ancaman terhadap ketahanan pangan (kekeringan). c. BENAR: Kalimat (3) membahas impor alutsista/pertahanan laut, yang sama sekali tidak padu (out of topic) dengan gagasan utama paragraf mengenai ketahanan pangan dan sektor pertanian. d. Salah: Kalimat (4) membahas solusi penanganan kekeringan pertanian. e. Salah: Kalimat (5) adalah simpulan/harapan dari tindakan di kalimat (4).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-040",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan kata gabung terikat dan kata serapan yang seluruhnya BENAR terdapat pada kalimat...",
+      "pilihan": {
+        "A": "Sikap anti-korupsi harus ditanamkan sejak dini melalui pendidikan karakter di sekolah",
+        "B": "Penelitian sub sektor pertanian itu mendapati adanya peningkatan produktivitas paska panen.",
+        "C": "Program pascabencana tersebut mencakup rekonstruksi infrastruktur dan pendampingan psikososial.",
+        "D": "Seluruh anggotanya bersikap non aktif setelah terjadinya reorganisasi kepengurusan internal.",
+        "E": "Pertunjukan multi media itu berhasil memukau ribuan penonton yang hadir di stadion."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah: Bentuk terikat anti jika bertemu kata dasar umum ditulis serangkai/digabung tanpa tanda hubung (antikorupsi). Tanda hubung (-) hanya digunakan jika diikuti kata berhuruf kapital (misal: anti-Amerika). b. Salah: Penulisan sub sektor dan paska panen salah. Bentuk terikat harus ditulis digabung: subsektor dan pascapanen (bentuk baku adalah pasca, bukan paska). c. BENAR: Penulisan pascabencana (gabung) dan psikososial (gabung) sudah sesuai kaidah penulisan bentuk terikat dan kata serapan baku. d. Salah: Bentuk terikat non ditulis digabung dengan kata yang mengikutinya (nonaktif). e. Salah: Bentuk terikat multi harus ditulis serangkai dengan kata dasarnya (multimedia).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-041",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Transisi menuju tata kelola pemerintahan digital tidak sekadar memindahkan administrasi manual ke dalam aplikasi komputer. Keberhasilan transformasi ini sangat ditentukan oleh restrukturisasi budaya kerja birokrasi, peningkatan literasi data aparatur, serta jaminan perlindungan privasi masyarakat. Tanpa pembenahan fundamental pada aspek tata kelola dan SDM tersebut, digitalisasi pelayanan publik hanya akan melahirkan pemborosan anggaran untuk pembentukan aplikasi yang tumpang-tindih tanpa dampak substansial bagi efisiensi nasional. Gagasan utama yang paling tepat dan komprehensif dari paragraf di atas adalah...",
+      "pilihan": {
+        "A": "Digitalisasi pelayanan publik yang tidak terintegrasi berisiko memicu pemborosan anggaran negara secara besar-besaran.",
+        "B": "Transformasi digital pemerintahan membutuhkan pembenahan budaya kerja, kapasitas SDM, dan tata kelola secara menyeluruh.",
+        "C": "Restrukturisasi budaya kerja dan peningkatan literasi data merupakan syarat mutlak dalam efisiensi birokrasi modern.",
+        "D": "Penerapan teknologi digital tanpa jaminan perlindungan privasi data masyarakat akan menurunkan tingkat kepercayaan publik.",
+        "E": "Tata kelola pemerintahan digital yang efektif ditentukan oleh penghentian pembuatan aplikasi yang saling tumpang-tindih."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Salah. Hanya mengambil dampak negatif di akhir paragraf, bukan pesan utama. b. [SANGAT TEPAT] Merangkum seluruh syarat keberhasilan transformasi digital secara menyeluruh. c. Salah. Terlalu sempit karena melupakan aspek jaminan privasi dan pembenahan tata kelola. d. Salah. Hanya mengangkat satu detail pendukung dari teks. e. Salah. Penghentian aplikasi tumpang-tindih adalah hasil dari pembenahan, bukan gagasan utama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-042",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Meskipun program hilirisasi industri berhasil meningkatkan nilai tambah ekspor komoditas nasional secara signifikan, sebagian besar manfaat ekonominya masih terkonsentrasi pada pemilik modal besar dan pemegang teknologi. Di sisi lain, masyarakat lokal di sekitar kawasan industri kerap menanggung dampak lingkungan serta krisis akses terhadap sumber daya air. Oleh karena itu, keberlanjutan strategi hilirisasi tidak cukup hanya diukur dari angka pertumbuhan PDB, melainkan dari sejauh mana distribusi kesejahteraan dan keadilan lingkungan dapat diwujudkan secara inklusif. Simpulan yang paling valid dan sesuai dengan isi teks di atas adalah...",
+      "pilihan": {
+        "A": "Kebijakan hilirisasi industri sebaiknya dievaluasi total karena lebih banyak merugikan masyarakat lokal dan merusak lingkungan.",
+        "B": "Indikator keberhasilan hilirisasi industri harus mengintegrasikan dimensi distribusi kesejahteraan dan kelestarian lingkungan.",
+        "C": "Pertumbuhan nilai tambah ekspor dari hilirisasi industri belum mampu memberikan kontribusi nyata bagi pendapatan negara.",
+        "D": "Pemerintah harus membatasi peran pemilik modal asing dan penguasa teknologi dalam proyek hilirisasi di berbagai daerah.",
+        "E": "Kesejahteraan masyarakat lokal di kawasan industri hanya dapat dicapai jika pengelolaan lingkungan diserahkan kepada daerah."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Salah. Terlalu ekstrem; teks tidak menyarankan pembatalan/evaluasi total hilirisasi. b. [SANGAT TEPAT] Sesuai dengan kalimat terakhir teks yang menegaskan pentingnya indikator kesejahteraan inklusif dan lingkungan. c. Salah. Bertentangan dengan teks yang menyebutkan ekspor naik signifikan. d. Salah. Teks tidak secara spesifik menuntut pembatasan modal asing. e. Salah. Asumsi yang tidak tercantum dalam bacaan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-043",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "(1) Ketahanan pangan nasional di era perubahan iklim global tidak lagi dapat diandalkan hanya melalui penetapan satu komoditas beras sebagai makanan pokok tunggal. (2) Ketergantungan berlebihan pada monokultur beras membuat stabilitas pangan domestik sangat rentan terhadap kegagalan panen akibat cuaca ekstrem. (3) Oleh sebab itu, diversifikasi pangan berbasis komoditas lokal seperti singkong, jagung, dan sagu harus mendapati perhatian strategis dalam kebijakan nasional. (4) Impor beras secara berkala tetap perlu dilakukan oleh pemerintah demi menjaga ketersediaan pasokan cadangan beras di gudang logistik. (5) Langkah diversifikasi ini tidak hanya menguatkan daya tahan krisis, tetapi juga meningkatkan potensi ekonomi petani lokal di berbagai daerah. Kalimat yang menyebabkan paragraf di atas menjadi tidak padu (sumbang) adalah...",
+      "pilihan": {
+        "A": "Kalimat (1)",
+        "B": "Kalimat (2)",
+        "C": "Kalimat (3)",
+        "D": "Kalimat (4)",
+        "E": "Kalimat (5)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D (Kalimat 4) Pembahasan : a. (1): Padu. Mengenalkan isu ketergantungan pada satu komoditas beras. b. (2): Padu. Menjelaskan risiko monokultur beras. c. (3): Padu. Memberikan solusi berupa diversifikasi pangan lokal. d. (4): [SANGAT TEPAT (SUMBANG)] Tiba-tiba membahas impor beras, yang memutus alur pembahasan diversifikasi pangan lokal e. (5): Padu. Menjelaskan manfaat dari langkah diversifikasi.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-044",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut: \"Pemerintah daerah daripada kabupaten tersebut memusat perhatiannya untuk daripada penanganan masalah pengangguran muda yang mana hal itu sangat meresahkan warga.\" Perbaikan kalimat di atas agar menjadi kalimat efektif yang sesuai dengan PUEBI/SUTI dan lugas adalah...",
+      "pilihan": {
+        "A": "Pemerintah daerah kabupaten tersebut memusatkan perhatiannya pada penanganan masalah pengangguran muda yang sangat meresahkan warga.",
+        "B": "Pemerintah daerah dari kabupaten tersebut memusatkan perhatian pada penanganan pengangguran muda yang mana sangat meresahkan warga.",
+        "C": "Pemerintah daerah kabupaten tersebut memusatkan perhatiannya dalam penanganan masalah pengangguran muda di mana hal itu meresahkan warga.",
+        "D": "Pusat perhatian pemerintah daerah kabupaten itu adalah untuk penanganan pengangguran muda yang mana meresahkan warga.",
+        "E": "Mengenai pemerintah daerah kabupaten tersebut memusatkan perhatian pada masalah penanganan pengangguran muda meresahkan warga."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A a. [SANGAT TEPAT] Kalimat menjadi hemat, lugas, baku (memusatkan), dan menghilangkan pemborosan kata b. Salah. Masih mempertahankan bentuk tidak baku yang mana. c. Salah. Menggunakan kata di mana yang tidak tepat untuk menghubungkan klausa. d. Salah. Susunan kalimat berbelit-belit dan masih memuat kata yang mana. e. Salah. Penggunaan kata mengenai di awal membuat struktur kalimat rancu (tidak ada Subjek yang jelas).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-045",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Peningkatan anggaran pendidikan hingga 20 persen dari APBN secara konstitusional merupakan langkah maju yang patut diapresiasi. Namun, manakala porsi terbesar dari alokasi tersebut masih habis dialokasikan untuk biaya birokrasi administratif dan gaji reguler tanpa disertai peningkatan kompetensi guru serta pembaruan sarana belajar di wilayah terdepan, maka kenaikan anggaran tersebut tak ubahnya sekadar pemenuhan formalitas statistik belaka. Sikap penulis yang tersirat dalam paragraf tersebut adalah...",
+      "pilihan": {
+        "A": "Menolak kebijakan kenaikan anggaran pendidikan karena membebankan APBN.",
+        "B": "Meragukan komitmen pemerintah dalam memperbaiki sarana pendidikan di wilayah perbatasan.",
+        "C": "Mengkritik alokasi pemanfaatan anggaran pendidikan yang belum berorientasi pada substansi kualitas.",
+        "D": "Meminta pemerintah menurunkan porsi persentase anggaran pendidikan di dalam APBN.",
+        "E": "Menyerahkan pengelolaan anggaran pendidikan sepenuhnya kepada pihak sekolah."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Salah. Penulis mengapresiasi kenaikan anggaran 20%. b. Salah. Terlalu sempit karena hanya menyoroti perbatasan. c. [SANGAT TEPAT] Menangkap nada kritik penulis terhadap alokasi anggaran yang belum menyentuh substansi mutu pendidikan. d. Salah. Penulis tidak meminta anggaran diturunkan. e. Salah. Tidak ada gagasan untuk menyerahkan pengelolaan ke sekolah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-046",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan dua kalimat berikut: Kalimat 1: Pemerintah gencar mendorong digitalisasi UMKM agar mampu menembus pasar internasional. Kalimat 2: Banyak pelaku UMKM di daerah pelosok yang belum memiliki akses internet stabil dan literasi keuangan digital yang memadai. Penggabungan kedua kalimat tersebut menjadi satu kalimat majemuk yang logis dan mengekspresikan hubungan perlawanan/pertentangan yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Pemerintah gencar mendorong digitalisasi UMKM agar mampu menembus pasar internasional, sehingga banyak pelaku UMKM di daerah pelosok belum memiliki akses internet stabil dan literasi keuangan digital.",
+        "B": "Meskipun pemerintah gencar mendorong digitalisasi UMKM agar mampu menembus pasar internasional, banyak pelaku UMKM di daerah pelosok yang belum memiliki akses internet stabil dan literasi keuangan digital yang memadai.",
+        "C": "Pemerintah gencar mendorong digitalisasi UMKM agar mampu menembus pasar internasional sebab banyak pelaku UMKM di daerah pelosok belum memiliki akses internet stabil.",
+        "D": "Pemerintah gencar mendorong digitalisasi UMKM agar mampu menembus pasar internasional, lagipula banyak pelaku UMKM di daerah pelosok yang belum memiliki akses internet stabil.",
+        "E": "Banyak pelaku UMKM di daerah pelosok belum memiliki akses internet stabil dan literasi digital, oleh karena itu pemerintah mendorong UMKM menembus pasar internasional."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Salah. Kata sehingga menandakan hubungan sebab-akibat. b. [SANGAT TEPAT] Kata Meskipun di awal kalimat berhasil mengekspresikan pertentangan secara logis. c. Salah. Kata sebab menandakan hubungan alasan. d. Salah. Kata lagipula menandakan hubungan penambahan. e. Salah. Kata oleh karena itu menandakan hubungan kesimpulan/akibat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-047",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Keberadaan alur laut kepulauan Indonesia (ALKI) memberikan jaminan hak lintas transit bagi kapal-kapal asing, baik kapal niaga maupun kapal perang. Kendati demikian, hak ini tidak bersifat mutlak tanpa batas. Kapal asing yang melintas dilarang melakukan latihan militer, pencemaran lingkungan, atau tindakan apa pun yang mengancam kedaulatan dan keamanan negara pantai. Apabila terjadi pelanggaran, Indonesia memiliki wewenang penuh sesuai hukum internasional untuk melakukan tindakan penegakan hukum di laut. Pernyataan berikut yang paling sesuai dengan isi teks di atas adalah...",
+      "pilihan": {
+        "A": "Indonesia berhak melarang seluruh kapal perang asing untuk memasuki dan melintasi kawasan ALKI.",
+        "B": "Hak lintas transit bagi kapal asing di ALKI dapat dicabut jika negara asal kapal tersebut terlibat konflik geopolitik.",
+        "C": "Pelaksanaan hak lintas transit di ALKI oleh kapal asing wajib menghormati kedaulatan dan ketentuan hukum negara pantai.",
+        "D": "Tindakan penegakan hukum terhadap kapal asing di ALKI hanya dapat dilakukan setelah mendapat izin dari PBB.",
+        "E": "Kapal niaga asing diperbolehkan melakukan pembuangan limbah dalam batas tertentu selama melintasi ALKI."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Salah. Kapal perang asing tetap diizinkan melintas selama memenuhi aturan. b. Salah. Teks tidak menyebutkan pencabutan hak akibat konflik di negara asal. c. [SANGAT TEPAT] Sesuai dengan isi teks bahwa kapal asing wajib tunduk pada aturan dan kedaulatan negara pantai. d. Salah. Penegakan hukum adalah hak penuh Indonesia tanpa perlu izin PBB. e. Salah. Teks secara tegas melarang pencemaran lingkungan dalam bentuk apa pun.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-048",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Meningkatnya fenomena brain drain—yakni berpindahnya para ilmuwan dan tenaga ahli Indonesia ke luar negeri—tidak dapat disikapi hanya dengan seruan nasionalisme semata. Fenomena ini merupakan indikator gamblang mengenai minimnya ekosistem riset domestik, terbatasnya insentif pengembangan karir, serta kurangnya penghargaan terhadap karya intelektual di dalam negeri. Oleh sebab itu, strategi terbaik untuk membendung eksodus talenta ini adalah dengan melakukan reformasi pada ekosistem riset nasional dan penyediaan fasilitas kerja yang kompetitif secara global. Ide pokok yang menjiwai paragraf eksposisi di atas adalah...",
+      "pilihan": {
+        "A": "Pentingnya menanamkan rasa nasionalisme bagi para ilmuwan agar tidak bekerja di luar negeri.",
+        "B": "Fenomena brain drain terjadi semata-mata karena tawaran gaji yang tinggi dari negara-negara maju.",
+        "C": "Pembenahan ekosistem riset dan penghargaan menjadi kunci penanganan fenomena brain drain.",
+        "D": "Pemerintah harus melarang ilmuwan Indonesia bekerja di luar negeri demi menjaga ketahanan nasional.",
+        "E": "Kerugian negara akibat fenomena brain drain melumpuhkan sistem pendidikan tinggi domestik."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Salah. Teks menegaskan fenomena ini tidak bisa diselesaikan hanya dengan imbauan nasionalisme. b. Salah. Penyebab utamanya adalah ekosistem riset dan penghargaan, bukan sekadar gaji. c. [SANGAT TEPAT] Merangkum pesan utama tentang pentingnya pembenahan ekosistem riset dan apresiasi. d. Salah. Teks tidak menyarankan pelarangan bekerja di luar negeri. e. Salah. Kerugian terkait kelumpuhan kampus tidak dibahas di teks.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-049",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut: \"Pengutamaan penggunaan bahasa Indonesia di ruang publik yang dilakukan oleh para pejabat-pejabat pemerintah belum berjalan secara maksimal.\" Analisis kesalahan tata bahasa dan perbaikan yang paling tepat pada kalimat di atas adalah...",
+      "pilihan": {
+        "A": "Kata pengutamaan harus diganti dengan kata utamakan agar membentuk kalimat perintah yang tegas.",
+        "B": "Frasa para pejabat-pejabat mengandung pemborosan kata (pleonasme) dan harus diubah menjadi para pejabat atau pejabat-pejabat.",
+        "C": "Kata di ruang publik harus dihilangkan karena merusak predikat kalimat.",
+        "D": "Kata belum harus diganti dengan kata tidak akan untuk menunjukkan ketegangan waktu.",
+        "E": "Kata secara maksimal harus diganti dengan kata maksimalnya agar sejajar dengan subjek."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Salah. Kata pengutamaan sudah tepat bertindak sebagai Subjek. b. [SANGAT TEPAT] Tepat mengidentifikasi pemborosan kata dan memberikan perbaikan baku (para pejabat atau pejabat-pejabat). c. Salah. di ruang publik adalah keterangan yang sudah benar penempatannya. d. Salah. Kata belum tidak perlu diganti. e. Salah. Frasa secara maksimal sudah baku.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-050",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat-kalimat acak berikut: 1. Akibatnya, disparitas kualitas pendidikan antardaerah makin melebar dan memicu ketimpangan kualitas SDM. 2. Kebijakan otonomi pendidikan sejatinya bertujuan untuk memberikan keleluasaan bagi daerah dalam mengembangkan potensi lokal. 3. Oleh karena itu, pemerintah pusat perlu menetapkan standar pelayanan minimal yang diiringi dengan pendampingan anggaran secara adil. 4. Namun, dalam praktiknya, keterbatasan kapasitas fiskal di beberapa daerah justru menyebabkan minimnya alokasi dana pendidikan. 5. Upaya ini penting agar pemerataan mutu pendidikan dapat terwujud di seluruh pelosok tanah air. Urutan kalimat yang tepat agar membentuk paragraf yang padu dan berpenalaran logis adalah...",
+      "pilihan": {
+        "A": "(2) – (4) – (1) – (3) – (5)",
+        "B": "(2) – (1) – (4) – (3) – (5)",
+        "C": "(4) – (1) – (2) – (3) – (5)",
+        "D": "(3) – (5) – (2) – (4) – (1)",
+        "E": "(2) – (3) – (5) – (4) – (1)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A (Urutan: 2 – 4 – 1 – 3 – 5) Alur Penalaran Logis: (2) Kalimat Topik: Kebijakan otonomi pendidikan sejatinya bertujuan untuk memberikan keleluasaan bagi daerah... (Pengenalan tujuan awal). (4) Kalimat Masalah: Namun, dalam praktiknya, keterbatasan kapasitas fiskal... (Pertentangan/realita di lapangan). (1) Kalimat Akibat: Akibatnya, disparitas kualitas pendidikan antardaerah makin melebar... (Dampak dari masalah fiskal). (3) Kalimat Solusi: Oleh karena itu, pemerintah pusat perlu menetapkan standar pelayanan minimal... (Langkah penanganan). (5) Kalimat Penutup: Upaya ini penting agar pemerataan mutu pendidikan dapat terwujud... (Harapan/tujuan akhir). Pilihan Tepat: A. (2) – (4) – (1) – (3) – (5)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/5 - Bahasa Indonesia.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 49,
+    "heldQuestions": 1,
+    "heldItems": [
+      {
+        "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-027",
+        "reason": "Stem identik dengan SRC-YUDI-TWK-BAHASA-INDONESIA-012; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      }
+    ],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

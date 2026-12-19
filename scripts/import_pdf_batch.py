@@ -2,34 +2,53 @@
 """Extract a numbered MCQ PDF and its numbered explanations into a review batch."""
 
 import argparse
+import itertools
 import json
 import re
 import sys
 from datetime import date
 from pathlib import Path
 
-NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})\.(?!\d)\s*(.*)$")
+NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})[.)](?!\d)\s*(.*)$")
 OPTION_LINE = re.compile(r"^\s*([A-Ea-e])\s*[.)]\s*(.*)$")
 ANSWER_LINE = re.compile(r"^\s*\d{1,3}\.\s*Jawaban(?:\s+Tepat)?\s*:\s*([A-E])\b", re.I)
 SUPERSCRIPT_FLAG = 1
 SUPERSCRIPT_TRANSLATION = str.maketrans("0123456789+-=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾")
 HEADER_LINES = {
+    "analitis dan soal cerita",
+    "analitis dan tabel",
+    "anti radikalisme",
+    "bahasa indonesia",
+    "bela negara",
+    "deret angka",
+    "figural",
+    "hubungan kuantitas x dan y",
+    "integritas",
+    "jejaring kerja",
+    "kecukupan data",
     "nasionalisme",
+    "pelayanan publik",
     "pembahasan",
-    "twk – skd cpns",
-    "twk - skd cpns",
+    "pecahan dan desimal",
+    "penalaran induktif",
+    "perbandingan kuantitatif",
+    "pilar negara",
     "pola bilangan",
     "pola bilangan (model tabel)",
-    "kecukupan data",
+    "profesionalisme",
     "silogisme",
-    "figural",
-    "analitis dan tabel",
-    "analitis dan soal cerita",
+    "sosial budaya",
+    "teknologi informasi dan komunikasi",
+    "tik",
+    "tiu – skd cpns",
+    "tiu - skd cpns",
+    "twk – skd cpns",
+    "twk - skd cpns",
+    "tkp – skd cpns",
+    "tkp - skd cpns",
     "optimasi biaya tiu – skd cpns",
     "optimasi biaya tiu - skd cpns",
     "optimasi biaya",
-    "tiu – skd cpns",
-    "tiu - skd cpns",
 }
 OPTIONS = ("A", "B", "C", "D", "E")
 
@@ -141,13 +160,26 @@ def normalized_text(lines):
     return re.sub(r"\s+", " ", " ".join(parts)).strip()
 
 
+def is_section_heading(line):
+    cleaned = clean_line(line)
+    return (
+        cleaned == "PEMBAHASAN"
+        or cleaned.startswith("PEMBAHASAN ")
+        or cleaned.startswith("PEMBAHASAN :")
+        or cleaned.startswith("PEMBAHASAN:")
+        or cleaned == "Pembahasan"
+    )
+
+
 def is_header(line):
     cleaned = clean_line(line).casefold()
     return (
         cleaned in HEADER_LINES
-        or cleaned.startswith("pembahasan ")
+        or is_section_heading(line)
+        or cleaned == "pembahasan"
         or cleaned == "perbandingan kuantitatif"
         or bool(re.fullmatch(r"by\s*:\s*yudi pilato", cleaned))
+        or bool(re.fullmatch(r"pembahasan\s*:?", cleaned))
     )
 
 
@@ -167,10 +199,7 @@ def numbered_blocks(pages, expected_count):
             line = clean_line(raw_line)
             if not line:
                 continue
-            if is_header(line) and (
-                line_index in margin_indexes
-                or line.casefold().startswith("pembahasan ")
-            ):
+            if is_header(line) and line_index in margin_indexes:
                 continue
             match = NUMBERED_LINE.match(line)
             if match and int(match.group(1)) == expected:
@@ -231,7 +260,7 @@ def parse_question(block):
 def parse_explanation(block, choices=None):
     text = normalized_text(block["lines"])
     match = re.search(
-        r"\b(?:Jawaban|Jawban)(?:\s+Tepat)?\s*[:\-]?\s*([A-E])(?:[.:\s])",
+        r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*([A-E])(?:[.:\s])",
         text,
         re.I,
     )
@@ -241,7 +270,7 @@ def parse_explanation(block, choices=None):
 
     if answer is None:
         answer_match = re.search(
-            r"\b(?:Jawaban|Jawban)(?:\s+Tepat)?\s*[:\-]?\s*(.+?)(?=\bPembahasan\b|$)",
+            r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*(.+?)(?=\bPembahasan\b|$)",
             text,
             re.I,
         )
@@ -263,7 +292,7 @@ def parse_explanation(block, choices=None):
                 answer = matches[0]
 
     match2 = re.search(
-        r"\b(?:Jawaban|Jawban)(?:\s+Tepat)?\s*[:\-]?\s*([A-E])\b",
+        r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*([A-E])\b",
         text,
         re.I,
     )
@@ -277,6 +306,155 @@ def parse_explanation(block, choices=None):
 
 def normalize_stem(text):
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", text.casefold(), flags=re.UNICODE)).strip()
+
+
+TKP_MARK_PATTERNS = (
+    ("poin_label", re.compile(r"\bPoin\s*[:=]?\s*([1-5])\s*\(\s*(?:Opsi\s*)?([A-E])\s*\)", re.I)),
+    ("poin_colon", re.compile(r"\bPoin\s*[:=]?\s*([1-5])\s*[:\-]\s*([A-E])\b", re.I)),
+    ("letter_dot_paren", re.compile(r"(?<![A-Za-z])([A-E])\s*\.\s*\(\s*(?:Poin|Skor|Skorn)\s*[:=]?\s*([1-5])\s*\)", re.I)),
+    ("letter_paren_word", re.compile(r"(?<![A-Za-z])([A-E])\s*\(\s*(?:Skor|Skorn|Poin|Point|Pembahasan)\s*[:=]?\s*([1-5])\s*\)", re.I)),
+    ("letter_paren_noun", re.compile(r"(?<![A-Za-z])([A-E])\s*\(\s*([1-5])\s*(?:Poin|Point|Skor)\s*\)", re.I)),
+    ("letter_eq", re.compile(r"(?<![A-Za-z])([A-E])\s*=\s*([1-5])\s*(?:Point|Poin|Skor)\b", re.I)),
+    ("paren_score", re.compile(r"\(\s*(?:Skor|Skorn|Poin|Point|Pembahasan)\s*[:=]?\s*([1-5])\s*\)?", re.I)),
+    ("poin_paren", re.compile(r"\bPoin\s*[:=]?\s*([1-5])\s*\(", re.I)),
+    ("skor_colon", re.compile(r"\b(?:Skor|Skorn)\s*[:=]\s*([1-5])\b", re.I)),
+    ("poin_plain", re.compile(r"\bPoin\s+([1-5])\b", re.I)),
+)
+TKP_LABEL_PATTERNS = (
+    re.compile(r"\(\s*([A-E])\s*\)"),
+    re.compile(r"(?<![A-Za-z0-9])([A-Ea-e])\s*[.)]\s+"),
+    re.compile(r"(?<![A-Za-z0-9])([A-E])\s+(?=\(\s*(?:Skor|Skorn|Poin|Point))"),
+)
+
+
+def _tkp_marker_entries(text):
+    markers = []
+    for name, pattern in TKP_MARK_PATTERNS:
+        for match in pattern.finditer(text):
+            groups = match.groups()
+            if name in ("poin_label", "poin_colon"):
+                score, letter = int(groups[0]), groups[1].upper()
+            elif name in ("letter_dot_paren", "letter_paren_word", "letter_paren_noun", "letter_eq"):
+                letter, score = groups[0].upper(), int(groups[1])
+            else:
+                score, letter = int(groups[0]), None
+            markers.append({
+                "name": name,
+                "start": match.start(),
+                "end": match.end(),
+                "score": score,
+                "letter": letter,
+                "text": match.group(0),
+            })
+
+    markers.sort(key=lambda item: (item["start"], -(item["end"] - item["start"]), 0 if item["letter"] else 1))
+    deduplicated = []
+    for marker in markers:
+        overlapping = [
+            kept for kept in deduplicated
+            if not (marker["end"] <= kept["start"] or marker["start"] >= kept["end"])
+        ]
+        if not overlapping:
+            deduplicated.append(marker)
+            continue
+        if marker["letter"] and not any(kept["letter"] for kept in overlapping):
+            deduplicated = [kept for kept in deduplicated if kept not in overlapping]
+            deduplicated.append(marker)
+    markers = sorted(deduplicated, key=lambda item: item["start"])
+
+    entries = []
+    for marker in markers:
+        letter = marker["letter"]
+        label_start = None
+        label_end = None
+        if letter is None:
+            best = None
+            prefix = text[: marker["start"]]
+            for label_pattern in TKP_LABEL_PATTERNS:
+                for label_match in label_pattern.finditer(prefix):
+                    if best is None or label_match.start() > best[0]:
+                        best = (label_match.start(), label_match.end(), label_match.group(1).upper())
+            if best is not None:
+                label_start, label_end, letter = best
+        entries.append({
+            **marker,
+            "letter": letter,
+            "labelStart": label_start,
+            "labelEnd": label_end,
+        })
+    return entries
+
+
+def _score_signature(scores):
+    return ", ".join(f"{letter}={scores.get(letter)}" for letter in OPTIONS)
+
+
+def parse_tkp_scores(block, choices=None):
+    text = normalized_text(block["lines"])
+    entries = _tkp_marker_entries(text)
+    scores = {letter: set() for letter in OPTIONS}
+    for entry in entries:
+        if entry["letter"]:
+            scores[entry["letter"]].add(entry["score"])
+
+    valid = all(len(scores[letter]) == 1 for letter in OPTIONS) and sorted(
+        next(iter(scores[letter])) for letter in OPTIONS
+    ) == [1, 2, 3, 4, 5]
+    if valid:
+        return {letter: next(iter(scores[letter])) for letter in OPTIONS}
+
+    label_counts = [entry["letter"] for entry in entries]
+    labels_complete = len(entries) == 5 and sorted(letter for letter in label_counts if letter) == list(OPTIONS)
+    if not labels_complete and choices and len(entries) == 5:
+        # Some PDFs mislabel repeated option letters in the explanation (e.g. a,b,c,a,b).
+        # Resolve the five entries by matching the repeated option text to the question's options.
+        option_tokens = {
+            letter: set(normalize_stem(value).split())
+            for letter, value in choices.items()
+        }
+        regions = []
+        for index, entry in enumerate(entries):
+            if entry["labelStart"] is not None and entry["labelStart"] < entry["start"]:
+                region = text[entry["labelStart"]:entry["start"]]
+            else:
+                next_start = entries[index + 1]["start"] if index + 1 < len(entries) else len(text)
+                region = text[entry["end"]:next_start]
+            regions.append(set(normalize_stem(region).split()))
+
+        def similarity(region_tokens, choice_tokens):
+            if not choice_tokens:
+                return 0.0
+            return len(region_tokens & choice_tokens) / len(choice_tokens)
+
+        best_assignment = None
+        best_value = -1.0
+        for permutation in itertools.permutations(OPTIONS):
+            value = sum(
+                similarity(regions[index], option_tokens[letter])
+                for index, letter in enumerate(permutation)
+            )
+            if value > best_value:
+                best_value = value
+                best_assignment = permutation
+        if best_assignment is not None:
+            aligned = {
+                letter: entries[index]["score"]
+                for index, letter in enumerate(best_assignment)
+            }
+            if sorted(aligned.values()) == [1, 2, 3, 4, 5]:
+                return aligned
+
+    if len(entries) != 5:
+        raise ValueError(
+            f"Skor TKP pada pembahasan sumber tidak lengkap: ditemukan {len(entries)} penanda skor."
+        )
+    if not labels_complete:
+        raise ValueError(
+            f"Label opsi pada skor TKP sumber tidak lengkap/ganda: {label_counts}."
+        )
+    raise ValueError(
+        f"Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): {_score_signature({k: sorted(v)[0] if len(v) == 1 else sorted(v) for k, v in scores.items()})}."
+    )
 
 
 def parse_excluded_question(value):
@@ -300,35 +478,70 @@ def build_items(
     collection_name,
     model_id,
     excluded_questions=None,
+    held_reason=None,
+    explanation_pages=None,
 ):
-    excluded_questions = excluded_questions or {}
-    explanation_by_number = {block["number"]: block for block in explanations}
+    excluded_questions = dict(excluded_questions or {})
+    if held_reason:
+        for block in questions:
+            excluded_questions.setdefault(block["number"], held_reason)
+    explanation_by_number = {block["number"]: block for block in (explanations or [])}
     question_numbers = {block["number"] for block in questions}
     unknown_exclusions = set(excluded_questions) - question_numbers
     if unknown_exclusions:
         numbers = ", ".join(str(number) for number in sorted(unknown_exclusions))
         raise ValueError(f"Nomor pengecualian tidak ditemukan di PDF: {numbers}.")
 
+    def make_excluded(number, reason, question_block, explanation_block=None):
+        return {
+            "number": number,
+            "reason": reason,
+            "source": {
+                "pdf": source_pdf,
+                "questionPages": question_block["pages"],
+                "explanationPages": (
+                    explanation_block["pages"]
+                    if explanation_block is not None
+                    else list(explanation_pages or [])
+                ),
+                "collectionId": collection_id,
+                "collectionName": collection_name,
+                "modelId": model_id,
+                "questionLines": question_block["lines"],
+                "explanationLines": explanation_block["lines"] if explanation_block is not None else [],
+            },
+        }
+
     items = []
     excluded_items = []
     for question_block in questions:
         number = question_block["number"]
-        explanation_block = explanation_by_number[number]
+        explanation_block = explanation_by_number.get(number)
         if number in excluded_questions:
-            excluded_items.append({
-                "number": number,
-                "reason": excluded_questions[number],
-                "source": {
-                    "questionPages": question_block["pages"],
-                    "explanationPages": explanation_block["pages"],
-                    "questionLines": question_block["lines"],
-                    "explanationLines": explanation_block["lines"],
-                },
-            })
+            excluded_items.append(
+                make_excluded(number, excluded_questions[number], question_block, explanation_block)
+            )
             continue
+        if explanation_block is None:
+            raise ValueError(f"Pembahasan soal {number} tidak ditemukan di PDF.")
 
-        stem, choices = parse_question(question_block)
-        answer, explanation = parse_explanation(explanation_block, choices)
+        if category == "TKP":
+            try:
+                stem, choices = parse_question(question_block)
+                tkp_scores = parse_tkp_scores(explanation_block, choices)
+            except ValueError as exc:
+                excluded_items.append(
+                    make_excluded(number, str(exc), question_block, explanation_block)
+                )
+                continue
+            answer = None
+            explanation = re.sub(
+                r"^\d{1,3}\.\s*", "", normalized_text(explanation_block["lines"]), count=1
+            )
+        else:
+            stem, choices = parse_question(question_block)
+            answer, explanation = parse_explanation(explanation_block, choices)
+            tkp_scores = None
         items.append({
             "id": f"{id_prefix}-{number:03d}",
             "kategori": category,
@@ -337,7 +550,7 @@ def build_items(
             "pilihan": choices,
             "jawaban": answer,
             "pembahasan": explanation,
-            "tkpScores": None,
+            "tkpScores": tkp_scores,
             "source": {
                 "pdf": source_pdf,
                 "questionPages": question_block["pages"],
@@ -405,6 +618,7 @@ def extract_batch(
     collection_name,
     model_id,
     excluded_questions=None,
+    held_reason=None,
 ):
     try:
         import pymupdf
@@ -417,8 +631,7 @@ def extract_batch(
     heading_index = None
     for page_index, (_, text) in enumerate(pages):
         if any(
-            clean_line(line).casefold() == "pembahasan"
-            or clean_line(line).casefold().startswith("pembahasan ")
+            is_section_heading(line) or clean_line(line).casefold() == "pembahasan"
             for line in text.splitlines()
         ):
             heading_index = page_index
@@ -427,7 +640,12 @@ def extract_batch(
         raise ValueError("Bagian PEMBAHASAN tidak ditemukan.")
 
     questions = numbered_blocks(pages[:heading_index], expected_count)
-    explanations = numbered_blocks(pages[heading_index:], expected_count)
+    if held_reason:
+        explanations = None
+        explanation_pages = [page_number for page_number, _ in pages[heading_index:]]
+    else:
+        explanations = numbered_blocks(pages[heading_index:], expected_count)
+        explanation_pages = None
     return build_items(
         questions,
         explanations,
@@ -439,6 +657,8 @@ def extract_batch(
         collection_name,
         model_id,
         excluded_questions,
+        held_reason,
+        explanation_pages,
     )
 
 
@@ -464,6 +684,11 @@ def main():
         metavar="NUMBER=REASON",
         help="Keep a source-inconsistent question in excludedItems, not the extracted batch.",
     )
+    parser.add_argument(
+        "--hold-all",
+        metavar="REASON",
+        help="Hold every question in excludedItems without parsing explanations (for image-only explanation pages).",
+    )
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
 
@@ -473,6 +698,8 @@ def main():
     excluded_questions = dict(args.exclude_question)
     if len(excluded_questions) != len(args.exclude_question):
         parser.error("--exclude-question tidak boleh memuat nomor yang sama lebih dari sekali.")
+    if args.hold_all and args.exclude_question:
+        parser.error("--hold-all tidak dapat digabung dengan --exclude-question.")
 
     try:
         items, excluded_items = extract_batch(
@@ -486,6 +713,7 @@ def main():
             args.collection_name,
             args.model_id,
             excluded_questions,
+            args.hold_all.strip() if args.hold_all else None,
         )
         duplicate_candidates = find_duplicate_candidates(
             items,

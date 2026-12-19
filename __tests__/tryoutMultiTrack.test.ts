@@ -26,7 +26,7 @@ describe('Multi-Track Tryout & 15k SKD Pool', () => {
     const coreIds = new Set(
       (questionsData as Question[]).filter(isPlayableQuestion).map((q) => q.id)
     );
-    expect(coreIds.size).toBe(5627);
+    expect(coreIds.size).toBe(6156);
 
     const { selected, resetCategories } = await selectExamQuestionsFromServerAsync(coreIds, 'full');
     expect(selected).toHaveLength(110);

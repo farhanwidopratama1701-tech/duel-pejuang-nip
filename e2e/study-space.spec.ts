@@ -14,11 +14,11 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
 
     await page.getByRole('searchbox', { name: /Cari modul atau paket sumber/i }).fill('CPNS BY YUDI');
     const sourceCollectionCard = page.getByRole('button', { name: /CPNS by Yudi/i });
-    await expect(sourceCollectionCard).toContainText('608 soal tersedia');
+    await expect(sourceCollectionCard).toContainText('1.137 soal tersedia');
     await sourceCollectionCard.click();
 
     const newModelCard = page.getByRole('button', { name: /Model Baru/i });
-    await expect(newModelCard).toContainText('519 soal tersedia');
+    await expect(newModelCard).toContainText('973 soal tersedia');
     await newModelCard.click();
     await expect(page.getByRole('heading', { name: 'CPNS by Yudi · Model Baru' })).toBeVisible();
     await expect(page.getByRole('option', { name: 'TIU · Silogisme' })).toBeAttached();
@@ -27,7 +27,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
     await expect(page.getByRole('option', { name: 'TIU · Analitis dan Soal Cerita' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Pola Bilangan' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Penalaran Induktif' })).toBeAttached();
-    await expect(page.getByText('519 soal cocok')).toBeVisible();
+    await expect(page.getByText('973 soal cocok')).toBeVisible();
   });
 
   test('navigates 2-level directory, roadmap modal, TIU workspace, Bank 5.000, Latihan Santai & Rapor', async ({
@@ -56,14 +56,14 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
     await expect(sourceCollectionCard).toContainText('TIU · Optimasi Biaya');
     await expect(sourceCollectionCard).toContainText('TIU · Perbandingan Kuantitatif');
     await expect(sourceCollectionCard).toContainText('TIU · Pola Bilangan');
-    await expect(sourceCollectionCard).toContainText('608 soal tersedia');
+    await expect(sourceCollectionCard).toContainText('1.137 soal tersedia');
     await sourceCollectionCard.click();
     await expect(page.getByRole('heading', { name: 'CPNS by Yudi', exact: true })).toBeVisible();
     const oldModelCard = page.getByRole('button', { name: /Model Lama/i });
     const newModelCard = page.getByRole('button', { name: /Model Baru/i });
-    await expect(oldModelCard).toContainText('89 soal tersedia');
+    await expect(oldModelCard).toContainText('164 soal tersedia');
     await expect(oldModelCard).toContainText('TIU · Analogi');
-    await expect(newModelCard).toContainText('519 soal tersedia');
+    await expect(newModelCard).toContainText('973 soal tersedia');
     await expect(newModelCard).toContainText('TIU · Hitung Cepat');
     await expect(newModelCard).toContainText('TIU · Analitis dan Soal Cerita');
     await expect(newModelCard).toContainText('TIU · Kecukupan Data');
@@ -74,7 +74,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
     await expect(page.getByRole('heading', { name: 'CPNS by Yudi · Model Lama' })).toBeVisible();
     await expect(page.getByRole('combobox', { name: 'Filter topik soal' })).toBeVisible();
     await expect(page.getByRole('option', { name: 'TIU · Analogi' })).toBeAttached();
-    await expect(page.getByText('89 soal cocok')).toBeVisible();
+    await expect(page.getByText('164 soal cocok')).toBeVisible();
     await page.getByRole('button', { name: 'Kembali ke pilihan model CPNS by Yudi' }).click();
 
     await newModelCard.click();
@@ -89,7 +89,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
     await expect(page.getByRole('option', { name: 'TIU · Penalaran Induktif' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Perbandingan Kuantitatif' })).toBeAttached();
     await expect(page.getByRole('option', { name: 'TIU · Pola Bilangan' })).toBeAttached();
-    await expect(page.getByText('519 soal cocok')).toBeVisible();
+    await expect(page.getByText('973 soal cocok')).toBeVisible();
     await expectNoHorizontalOverflow(page);
 
     await page.getByRole('button', { name: /Latih Santai 10 Soal dari Filter Ini/i }).click();
@@ -100,6 +100,7 @@ test.describe('Suite 3 — Ruang Belajar 2.0 Directory, Source Collections, Bank
 
     if (test.info().project.name === 'mobile') {
       const firstModuleHeading = page.getByRole('heading', { name: 'Tes Intelegensi Umum', level: 3 });
+      await firstModuleHeading.scrollIntoViewIfNeeded();
       const navigationBounds = await page.getByRole('navigation', { name: 'Navigasi utama' }).boundingBox();
       const moduleBounds = await firstModuleHeading.boundingBox();
       expect(navigationBounds).not.toBeNull();

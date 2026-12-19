@@ -17,9 +17,10 @@ test.describe('Beranda hero actions', () => {
     await page.goto('/');
 
     const profile = page.getByRole('main').getByRole('button', { name: 'Atur profil PejuangUji' });
-    const study = page.getByRole('button', { name: /Ruang Belajar SKD/ });
-    const tryout = page.getByRole('button', { name: /Tryout CAT/ });
-    const mabar = page.getByRole('button', { name: /Mulai Mabar/ });
+    const primaryActions = page.getByLabel('Aksi utama');
+    const study = primaryActions.getByRole('button', { name: /Ruang Belajar/ });
+    const tryout = primaryActions.getByRole('button', { name: /Tryout CAT/ });
+    const mabar = primaryActions.getByRole('button', { name: /Duel Arena/ });
 
     await expect(profile).toBeVisible();
     await expect(study).toBeVisible();
@@ -30,18 +31,18 @@ test.describe('Beranda hero actions', () => {
     await expect(tryout).toBeInViewport();
 
     const originalViewport = page.viewportSize();
-    const heroLabel = profile.locator('[title="Heavy Defense"]');
+    const heroLabel = page.getByText(/Umum · Vanguard/);
     await page.setViewportSize({ width: 390, height: 844 });
-    await expect(heroLabel.getByText('Vanguard')).toBeVisible();
+    await expect(heroLabel).toBeVisible();
     await page.setViewportSize({ width: 1280, height: 800 });
-    await expect(heroLabel.getByText('Heavy Defense')).toBeVisible();
+    await expect(heroLabel).toBeVisible();
     if (originalViewport) await page.setViewportSize(originalViewport);
 
     await profile.focus();
     await page.keyboard.press('Tab');
-    await expect(study).toBeFocused();
-    await page.keyboard.press('Tab');
     await expect(tryout).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(study).toBeFocused();
     await page.waitForTimeout(1000);
     expect(unusedFontPreloads).toEqual([]);
 
@@ -58,6 +59,11 @@ test.describe('Beranda hero actions', () => {
         expect(bounds).not.toBeNull();
         expect(bounds!.y + bounds!.height).toBeLessThanOrEqual(nav!.y);
       }
+
+      await page.getByRole('button', { name: 'Lainnya' }).click();
+      const moreMenu = page.getByRole('menu', { name: 'Menu lainnya' });
+      await expect(moreMenu).toBeVisible();
+      await expect(moreMenu.getByRole('menuitem', { name: 'Teman & Ruang' })).toBeVisible();
     }
 
     monitor.assertClean();

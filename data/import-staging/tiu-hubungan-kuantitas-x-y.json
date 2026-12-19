@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tiu-hubungan-kuantitas-x-y",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-lama"
+  },
+  "counts": {
+    "questions": 30,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-001",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui X = 5 dan y = 4/7 P Q 3x + 4y 4x– 4y Manakah hubungan P dan Q yang benar ….",
+      "pilihan": {
+        "A": "P < Q",
+        "B": "P > Q",
+        "C": "P = Q",
+        "D": "P + Q = 0",
+        "E": "2P = Q"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. P < Q Diketahui X = 5, Y = 4/7 Cari Nilai P = 3 𝑋+ 4 𝑌= 3 ( 5 ) + 4 ( 4 7 ) = 15 + 16 7 = (105+ 16)/7 = 121/7 Cari Nilai Q = 4 𝑋−4 𝑌= 4 ( 5 ) −4 ( 4 7 ) = 20 – 16 7 = (140 + 16)/7 = 124/7 Jadi nilai P < Q atau Q > P",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-002",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga Laptop adalah Rp8.000.000 X Y Harga laptop dibayar setelah diskon 30 % Rp. 5.600.000 Tentukan hubungan yang benar antara X dan Y berikut :",
+      "pilihan": {
+        "A": "X<Y",
+        "B": "X>Y",
+        "C": "X =Y",
+        "D": "2X = Y",
+        "E": "X<2Y"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. X = Y Pembahasan: Cari nilai X Harga awal laptop = Rp8.000.000 Diskon 30% = 30% × 8.000.000 = Rp2.400.000 Harga setelah diskon (X) = 8.000.000 − 2.400.000 = Rp5.600.000 Diketahui Y = Rp5.600.000 Maka: X = Rp5.600.000 dan Y = Rp5.600.000 Sehingga: X = Y",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-003",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Mobil Pak Amir menempuh perjalanan selama ¾ jam dengan menghabiskan bensin sebanyak 30 liter. X Y Lama perjalanan pak amir jika ia mengisi tangki 75 liter dengan kecepatan yang sama 113 menit Hubungan yang tepat antara kedua kuantitas di atas adalah …",
+      "pilihan": {
+        "A": "X = Y",
+        "B": "2X < Y",
+        "C": "Y > X",
+        "D": "X > 2Y",
+        "E": "Tidak dapat di simpulkan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. Y > X Pembahasan: Diketahui: ¾ jam = 45 menit dan menghabiskan 30 liter Perbandingan senilai: Semakin banyak bensin, semakin lama waktu tempuh. 30 liter → 45 menit 75 liter → X Cari nilai 𝑋= 75×45/30 = 3.375/30 = 112,5 menit Nilai Y = 113 menit Maka: X = 112,5 menit dan Y = 113 menit Sehingga: Y > X",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-004",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perhatikan table berikut ini ! A B 2x + y 3x – y Jika diketahui X = 1 dan y = - 1 Manakah hubungan yang tepat tantara kedua kuantitas di atas?",
+      "pilihan": {
+        "A": "A = B",
+        "B": "A > B",
+        "C": "A < B",
+        "D": "A = 3B",
+        "E": "2A = B"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. A < B Pembahasan: Diketahui: x = 1 dan y = -1 Nilai A = 2x + y = 2(1) + (−1) = 2 − 1 = 1 Nilai B = 3x − y = 3(1) − (−1) = 3 + 1 = 4 Maka: A = 1 dan B = 4 Sehingga: A < B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-005",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Suatu pabrik mampu memproduksi 280 sepatu dalam waktu 4 jam X Y Banyak sepatu yang di produksi dalam waktu setengah jam 30 Manakah hubungan yang benar dari kedua kuantitas di bawah ini ?",
+      "pilihan": {
+        "A": "X > Y",
+        "B": "X < Y",
+        "C": "X = Y",
+        "D": "2X = Y",
+        "E": "X = 2Y"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. X > Y Pembahasan: Perbandingan senilai: Semakin lama waktu, semakin banyak sepatu yang diproduksi. Diketahui Y = 30 4 jam → 280 sepatu ½ jam → X 𝑋= 1/2 × 280 4 = 140/4 = 35 Maka: X = 35 dan Y = 30 Sehingga: X > Y",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-006",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui X > Y P Q 2x + 5y 5x + 2y Manakah hubungan yang benar antara kuantitas P dan Q di atas ?",
+      "pilihan": {
+        "A": "P>Q",
+        "B": "P <Q",
+        "C": "P = Q",
+        "D": "2P = Q",
+        "E": "Tidak dapat di simpulkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. P < Q Diketahui : X > Y Kita asumsikan bahwa nilai X = 1 dan Y = 0, atau X = 2 dan Y = 1, syarat nilai X harus lebiih besar dari pada Y. Subtitusikan ke nilai P = 2X + 5Y = 2 (1) + 5 (0) = 2 + 0 = 2 Subtitusikan ke nilai Q = 5X + 2Y = 5 (1) + 2 (0) = 5 + 0 = 5 Nilai P = 2 dan Q = 5 Maka nilai P < Q",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-007",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perhatikan tabel berikut ! A B 2x + y 3x- y Jika di ketahui x > 0 dan y < 0, Manakah hubungan yang benar antara kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "A = B",
+        "B": "A > B",
+        "C": "A < B",
+        "D": "A = 3B",
+        "E": "Tidak dapat di tentukan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. A < B Diketahui : X > 0 dan Y < 0 Kita asumsikan bahwa nilai X = ( 1, 2, 3 … ) dan Y = ( -1, -2, -3… ), kita bisa pakai salah satu bilangan X = 1, dan Y = -1 Subtitusikan ke nilai A = 2X + Y = 2(1) + ( - 1 ) = 2 - 1 = 1 Subtitusikan ke nilai B = 3X - Y = 3(1) – ( 1) = 3 + 1 = 4 Nilai A = 1 dan B = 4 Maka nilai A < B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-008",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perhatikan tabel berikut ! X Y 20 % × 30 % 0,2 0,3 30 % × 10 % Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "X = Y",
+        "B": "X = 5 Y",
+        "C": "2Y = 6/𝑋",
+        "D": "Y < X",
+        "E": "Tidak dapat di tentukan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. 2Y = 𝟔/𝑿 Pembahasan Hitung nilai X = 20 % × 30 % 0,2 = 0,2× 0,3 0,2 = 0,3 Hitung nilai Y = 0,3 30 % × 10 % = 0,3 0,3 × ¹⁰ 100 = 1/1 10 = 1 × 10 1 = 10 Nilai X = 0,3 dan Y = 10 Maka jawaban : 2Y = 6/𝑋 Buktikan : 2 (10) = 6 0,3 20 = 6/3 10 20 20",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-009",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perhatikan tabel berikut ! A B 7 8 × 8 7 + 5 ÷ 25 10 – 200% = … 75 % - 25 % + 1,25 + 3 1 4 =… Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "A = B",
+        "B": "A > B",
+        "C": "2A = B",
+        "D": "A < B",
+        "E": "Tidak dapat di tentukan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. A < B Hitung Nilai A : 7 8 × 8 7 + 5 ÷ 25 10 – 200% = … 7 8 × 8 7 + 5 × 10 25 − 200 100 = 1 + 2 −2 = 1 Hitung Nilai B : 75 % - 25 % + 1,25 + 3 1 4 =… 0,75 – 0,25 + 1,25 + 3,75 = 5 Nilai A = 1 dan B = 5 Maka A < B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-010",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sejumlah uang dibagikan kepada 18 anak, masing-masing mendapat Rp160.000. P Q Rp120.000 Banyak uang yang diterima tiap anak jika jumlah anak menjadi 4 3 kali semula Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "P = Q",
+        "B": "P = 2Q",
+        "C": "2P = Q",
+        "D": "P > Q",
+        "E": "Q < P"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. P = Q Perbandingan berbalik nilai: semakin banyak anak, maka semakin kecil uang yang diterima masing-masing. Diketahui nilai P = Rp120.000 Cari nilai Q 18 anak → Rp160.000 4 3 × 18 = 24 anak → Q ? 𝑄= 18 × 160.000/24 𝑄= 3 𝑥 160.000/4 𝑄= 480. 000/4 = 𝑅𝑝120.000 Jadi di peroleh nilai P = Rp120.000 dan Q = Rp120.000 Maka nilai P = Q",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-011",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Yudi bersepeda selama 2 jam dengan kecepatan rata-rata 15 km/jam X Y Jarak yang ditempuh Yudi ( dalam km ) 25 KM Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "2X > 3Y",
+        "B": "3X < 2Y",
+        "C": "X = 5 + Y",
+        "D": "2X = Y",
+        "E": "X = 3Y"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. X = 5 + Y Diketahui nilai Y = 25 Km Cari nilai X : J = K x W = 15 x 2 = 30 Km Jadi di peroleh nilai X = 30 Km dan Y = 25 Km Maka nilai, X = 5 + Y 30 = 5 + 25 30 = 30 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-012",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Jika dengan 3 liter bensin cukup untuk menempuh jarak 72 km A B 10 liter Banyak bensin untuk menempuh jarak 120 km Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "2A = B",
+        "B": "3A = 2B",
+        "C": "A = 3B",
+        "D": "B = 4A",
+        "E": "2B = A"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. 2B = A Pembahasan Perbandingan senilai: Semakin panjang jarak yang di tempuh semakin banyak juga bensin yang di perlukan Diketahui nilai A = 10 lliter Cari nilai B 72 km → 3 liter 120 km → B ? 𝐵= 120 × 3/72 𝐵= 120/24 = 5 𝑙𝑖𝑡𝑒𝑟 Jadi di peroleh nilai A = 10 liter dan B = 5 liter Maka yang memenuhi adalah opsi E. 2B = A Buktikan : 2B = A 2×5 = 10 10 = 10 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-013",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui nilai x = ½ dan y = 2 A B 4x + 2y 4y + 2x Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "3A = 2B",
+        "B": "A > 2B",
+        "C": "2A < B",
+        "D": "B < ½ A",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. 3A = 2B Cari nilai A dan B A = 4x + 2y = 4(1/2) + 2(2) = 6 B = 4y + 2x = 4(2) + 2(1/2) = 9 Jadi di peroleh nilai A = 6 dan B = 9 Maka yang memenuhi adalah opsi A. 3A = 2B Buktikan : 3A = 2B 3 (6) = 2 (9) 18 = 18 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-014",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Biaya menginap di sebuah hotel Rp250.000 per malam X Y Biaya yang dikeluarkan Anisa jika ia menginap selama 3 malam Rp700.000 Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "X = Y",
+        "B": "X > Y",
+        "C": "X < Y",
+        "D": "2X = Y",
+        "E": "Y = 2X"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. X > Y Diketahui biaya menginap di sebuah hotel adalah Rp250.000/malam X = adalah biaya yang dikeluarkan anisa selama 3 malam, 3 x 250.000 = Rp750.000 Y = Rp700.000 Maka yang memenuhi adalah opsi A. X > Y Buktikan : X > Y 750.000 > 700.000 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-015",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui : X Y Anisa mempunyai beras 5 1 2 kuintal, kemudian di berikan kepada bestinya sebanyak 250 kg 350 kg Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "½ X = Y",
+        "B": "X > Y",
+        "C": "2x = Y",
+        "D": "X < Y",
+        "E": "Tidak dapat di tentukan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. X < Y Nilai X 1 kuintal = 100 kg 5 ½ kuintal = 550 kg Beras Anisa > 550 - 250 = 300 kg Nilai Y = 350 kg Maka yang memenuhi adalah opsi D. X < Y Buktikan : X < Y 300 kg < 350 kg ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-016",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui x - 2y = 8 , xy = 10 A B 2x + 3y 3x - 2y Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "2A = B",
+        "B": "A > 3B",
+        "C": "A + B = 50",
+        "D": "B – A = 5",
+        "E": "A = 2B"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. B - A = 5 Diketahui x - 2y = 8 , xy = 10 Berarti nilai x = 10 dan nilai = 1, kemudian subtitusikan kedalam nilai A dan B A B 2x + 3y 2(10) + 3(1) 10 + 3 = 23 3x - 2y 3(10) – 2(1) 30 – 2 = 28 Maka yang memenuhi adalah B-A = 5 Buktikan : B – A = 5 28 – 23 = 5 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-017",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui jarak dari kota Makassar ke Sudiang adalah 25 km. Jarak tersebut ditempuh mobil selama 1 jam. X Y Kecepatan rata-rata mobil tersebut dalam km/jam 30 km/jam",
+      "pilihan": {
+        "A": "2X > 3Y",
+        "B": "2X < 3Y",
+        "C": "X + 3Y = 100",
+        "D": "3X – 2Y = 0",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. 2X < 3Y Diketahui jarak dari kota Makassar ke Sudiang adalah 25 km. Jarak tersebut ditempuh mobil selama 1 jam. Karena nilai Y sudah diketahui makan tingal mencari nilai X X Y V = 𝑆/𝑇 = 25 𝑘𝑚/1 𝑗𝑎𝑚 = 25 km/jam 30 km/jam Maka yang memenuhi adalah opsi b. 2X < 3Y Buktikan 2X < 3Y 2(25) < 3(30) 50 < 90 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-018",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui X Y 45 21 x 21 15 x 200 % =… 12 24 + 0,25 + 5 1 4 =… Hubungan yang tepat dari kedua kuantitas di atas adalah…",
+      "pilihan": {
+        "A": "X < Y",
+        "B": "2X = Y",
+        "C": "X > Y",
+        "D": "X – Y = 0",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. X – Y = 0 Cari terlebih dahulu nilai X dan Y X Y 45 21 x 21 15 x 200 % =… 3 1 x 1 1 x 2 1 = 6 12 24 + 0,25 + 5 1 4 =… 0,5 + 0,25 + 5,25 = 6 Nilai X = 6, dan Y = 6, Maka yang memenuhi syarat adalah X-Y= 0 Buktikan : X – Y = 0 6 – 6 = 0 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-019",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Jika A = 1/50 , dan B = 5 %, Maka …",
+      "pilihan": {
+        "A": "A = B²",
+        "B": "A > B",
+        "C": "B > A",
+        "D": "2A = B",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban :E. Tidak dapat ditentukan A = 1/50 = 0.02 B = 5 % = 0,05 Maka yang memenuhi syarat adalah opsi E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-020",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah Panti Asuhan mendapatkan sumbangan berupa uang, yang jika dibagikan kepada 20 anak masing-masingnya mendapatkan Rp125.000 P Q Banyak yang diperoleh masing- masing jika ada tambahan 5 anak Rp199.999 Hubungan yang tepat dari kedua kuantitas di atas adalah …",
+      "pilihan": {
+        "A": "P = Q",
+        "B": "P < Q",
+        "C": "P = 2Q",
+        "D": "3P = 2Q",
+        "E": "2P = Q"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. P < Q Sebuah Panti Asuhan mendapatkan sumbangan berupa uang, yang jika dibagikan kepada 20 anak masing-masingnya mendapatkan Rp125.000 P Q Banyak yang diperoleh masing- masing jika ada tambahan 5 anak Rp199.999 Perhatikan skema berikut : 20 anak → Rp125.000 25 anak → X ? Perbandingan Tidak Senilai : Semakin banyak jumlah anak, maka semakin sedikit uang yang dapat dibagi 𝑃= 20 × 125.000/25 𝑃= 20 × 5000 = 𝑅𝑝100.000 Nilai P = Rp100.000, dan Nilai Q = Rp. 199.999, maka yang memenuhi syarat adalah P < Q",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-021",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah Laundry memasang harga pakaian 3 kg seharga Rp21.000. P Q Harga laundry pakaian sebanyak 7 kg Rp51.000 Hubungan yang tepat dari kedua kuantitas di atas adalah …",
+      "pilihan": {
+        "A": "P < 2Q",
+        "B": "P > Q",
+        "C": "2P – Q = 0",
+        "D": "P = 2Q",
+        "E": "2Q = 3P"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. P < 2Q Sebuah Laundry memasang harga pakaian 3 kg seharga Rp21.000. P Q Harga laundry pakaian sebanyak 7 kg Rp51.000 Perhatikan skema berikut : 3 kg → Rp21.000 7 kg → X ? Perbandingan Senilai : Semakin besar berat pakaian maka semakin besar juga hargany. 𝑃= 7 × 21.000/3 𝑃= 7 × 7.000 = 𝑅𝑝49.000 Nilai P = Rp49.000 , dan Nilai Q = Rp51.000, maka yang memenuhi syarat adalah P < 2Q",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-022",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah roda berputar sebanyak 540 kali putaran per menit. X Y Lama waktu yang diperlukan ( dalam detik ) berputar 72 kali 18 detik Manakah hubungan yang tepat dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "2X - Y = 0",
+        "B": "X > Y",
+        "C": "2Y < X",
+        "D": "Y - 2X = 2",
+        "E": "Tidak dapat di tentukan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. Y - 2X = 2 Sebuah roda berputar sebanyak 540 kali putaran per menit X Y Lama waktu yang diperlukan ( dalam detik ) berputar 72 kali 18 detik Perhatikan skema berikut : 540 putaran → 60 detik 72 putaran → X ? Perbandingan Senilai : Semakin sedikit putaran maka semakin sediki waktu yang di perlukan. 𝑥= 72 × 60/540 𝑥= 72/9 = 8 𝑑𝑒𝑡𝑖𝑘 Nilai x = 8 detik , dan Nilai y = 18 detik, maka yang memenuhi syarat adalah Y - 2X = 2 18 - 2(8) = 2 18 – 16 =2 2 = 2 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-023",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga sebuah handphone adalah Rp20.000.000 X Y Harga handphone dibayar setelah diskon 25 % Rp. 14.999.999 Tentukan hubungan yang benar antara X dan Y berikut :",
+      "pilihan": {
+        "A": "X < Y",
+        "B": "X > Y",
+        "C": "X = Y",
+        "D": "2X = Y",
+        "E": "X > 2Y"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. X > Y Pembahasan: Cari nilai X Harga awal Handphone = Rp20.000.000 Diskon 25 % Dibayar 75 % × 20.000.000 = Rp15.000.000 Diketahui Y = Rp14.999.999 Maka: X = Rp15.000.000 dan Y = 14.999.999 Sehingga: X > Y",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-024",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perhatikan tabel berikut A B 2X - 6Y 3X - 12Y Jika diketahui nilai X = 2 dan Y = ½, maka hubungan yang benar antara A dan B adalah…",
+      "pilihan": {
+        "A": "2A < 5B",
+        "B": "3A = B",
+        "C": "AB = B",
+        "D": "B > 2A",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban : C. AB = B Subtitusikan nilai X = 2 dan Y = ½ ke dalam nilai A dan B A B 2X - 6Y 2(2) - 6(1/2) 4 – 3 = 1 3X - 12Y 3(2) – 12(1/2) 6 – 6 = 0 Nilai A = 1, dan B = 0, Maka yang memenuhi syarat adalah AB = B Buktikan : AB = B 1 x 0 = 0 0 = 0 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-025",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah perusahaan memberikan keuntungan untuk setiap pekerja yang memperoduksi 2 baju sebesar Rp.10.000 A B 15 Baju Jumlah baju yang diproduksi jika pekerja mendapatkan keuntungan Rp.115.000 Manakah hubungan yang benar antara kuantitas X dan Y diatas ?",
+      "pilihan": {
+        "A": "A = B",
+        "B": "A < B",
+        "C": "A > B",
+        "D": "2A = B",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. A < B Diketahui sebuah perusahaan memberikan keuntungan untuk setiap pekerja yang memperoduksi 2 baju sebesar Rp.10.000 Berarti keuntungan 1 baju = Rp.5.000. Cari nilai B : A B 15 Baju Jumlah baju yang diproduksi jika pekerja mendapatkan keuntungan Rp.115.000 = 115.000 ÷ 5.000 = 23 Baju Nilai A = 15 baju , dan B = 23 baju, maka yang mmemenuhi syarat A < B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-026",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sejumlah uang dibagikan kepada 20 anak, masing-masing mendapat Rp120.000. P = Banyak uang yang diterima tiap anak jika jumlah anak menjadi 30 Q = Rp80.000 Hubungan yang tepat adalah …",
+      "pilihan": {
+        "A": "P = Q",
+        "B": "P = 2Q",
+        "C": "2P = Q",
+        "D": "P > Q",
+        "E": "P < Q"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. P = Q Perhatikan skema berikut: 20 anak → Rp120.000 30 anak → P ? Perbandingan berbalik nilai: semakin banyak anak, maka semakin kecil uang yang diterima masing-masing. P = (20 × 120.000) / 30 P = 2.400.000 / 30 P = Rp80.000 Nilai P = Rp80.000, dan Nilai Q = Rp80.000, maka yang memenuhi syarat adalah P = Q",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-027",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perhatikan tabel berikut ! A B 9 6 × 4 3 + 6 ÷ 18 12 – 150% = … 80 % - 30 % + 1,5 + 2 1 2 =… Manakah hubungan yang benar dari kedua kuantitas di atas ?",
+      "pilihan": {
+        "A": "A = B",
+        "B": "A > B",
+        "C": "2A = B",
+        "D": "A < B",
+        "E": "Tidak dapat di tentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban : A. A = B Hitung Nilai A : 9 6 × 4 3 + 6 ÷ 18 12 – 150% = … 9 6 × 4 3 + 6 x 12 18 – 150 100 = 2 + 4 – 1,5 = 4,5 Hitung Nilai B : 80 % - 30 % + 1,5 + 2 1 2 =… 0,80 – 0,30 + 1,5 + 2,5 = 4,5 Nilai A = 4,5 dan B = 4,5 Maka A = B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-028",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Anisa dan Amel mengendarai sepeda balap masing- masing. X Y Kecepatan Anisa Ketika menempuh 120 km selama 5 jam Kecepatan Amel ketika menempuh 54 km dalam 3 jam Hubungan yang benar untuk kedua kuantitas di atas adalah …… ..",
+      "pilihan": {
+        "A": "X < Y",
+        "B": "X > 2Y",
+        "C": "X = Y",
+        "D": "3X = 4Y",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban : D. 3X = 4Y Anisa dan Amel mengendarai sepeda balap masing- masing. Cari masing-masing nilai X dan Y X Y Kecepatan Anisa Ketika menempuh 120 km selama 5 jam 120 𝑘𝑚 5 𝑗𝑎𝑚 = 24 km/jam Kecepatan Amel ketika menempuh 54 km dalam 3 jam 54 𝑘𝑚 3 𝑗𝑎𝑚 = 18 km/jam Nilai X = 24 km/jam dan nilai Y = 18 km/jam, maka yang memenuhi syarat adalah 3X = 4Y 3(24) = 4(18) 72 = 72 ( Terbukti )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-029",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui : A B Menabung tiap bulan Rp800.000 selama 5 bulan Harga sepatu Rp4.000.000 diskon 10 % Jika seseorang memiliki tabungan selama 5 bulan, kemudian membeli sepatu dengan harga setelah diskon, berapa sisa tabungan ?",
+      "pilihan": {
+        "A": "Rp360.000",
+        "B": "Rp400.000",
+        "C": "Rp440.000",
+        "D": "Rp460.000",
+        "E": "Rp500.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban : B. Rp400.000 • Total tabungan selama 5 bulan Rp800.000 x 5 = Rp4.000.000 • Harga sepatu diskon 10 %, berarti yang dibayar 90 % Rp4.000.000 x 90 % = Rp3.600.000 • Sisa tabungan Rp4.000.000 – Rp3.600.000 = Rp400.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TIU-HUBUNGAN-KUANTITAS-X-Y-030",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui P = 5 A B 10 + P - 2 × 4 15 ÷ 3P + 6 Manakah hubungan yang benar antara kuantitas A dan B di atas ?",
+      "pilihan": {
+        "A": "A > B",
+        "B": "B < A",
+        "C": "2A < B",
+        "D": "A = 2B",
+        "E": "Tidak dapat disimpulkan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban : E. Tidak dapat disimpulkan Diketahui P = 5, maka A B 10 + P - 2 × 4 10 + 5 – 2 ×4 15 – 8 = 7 15 ÷ 3P + 6 15 ÷ 3(5) + 6 15 ÷ 15 + 6 = 7 Maka yang memenuhi syarat adalah opsi E. Tidak dapat disimpulkan ( karena opsi a,b,c,d setelah dilakukan subtitusi tidak ada yang sesuai )",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 30,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

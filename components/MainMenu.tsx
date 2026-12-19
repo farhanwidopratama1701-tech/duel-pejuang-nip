@@ -208,6 +208,7 @@ export default function MainMenu({
               </span>
               <button
                 type="button"
+                aria-label={`Atur profil ${mounted && hasNickname ? profile.nickname : 'pejuang'}`}
                 onClick={() => {
                   playSound('click');
                   onOpenProfile();

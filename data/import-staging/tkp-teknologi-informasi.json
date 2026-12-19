@@ -1,0 +1,1843 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tkp-teknologi-informasi",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TKP/5 - TIK.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 49,
+    "excludedQuestions": 1,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 32,
+      "reason": "Label opsi C hilang dan teks opsi B/C menyatu; pemetaan label terhadap skor sumber tidak konsisten (uraian skor 5 merujuk opsi tethering/VPN, tetapi label E pada soal menunjuk opsi flashdisk).",
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "32. Anda sedang mengerjakan laporan kinerja instansi yang bersifat rahasia",
+          "menggunakan laptop dinas di sebuah kafe saat Work From Anywhere",
+          "(WFA). Tiba-tiba listrik kafe padam dan koneksi Wi-Fi terputus, padahal",
+          "dokumen tersebut harus diunggah ke peladen (server) pusat dalam 15",
+          "menit ke depan. Tindakan paling aman dan tepat yang Anda lakukan",
+          "adalah…",
+          "A. Langsung menghubungkan laptop ke Wi-Fi publik lain di kafe sebelah",
+          "yang sinyalnya kuat agar pengunggahan cepat selesai.",
+          "B. Meminta izin ke atasan untuk menunda pengunggahan dokumen hingga",
+          "Anda menemukan jaringan kabel (LAN) yang stabil.Mengaktifkan",
+          "tethering/hotspot",
+          "pribadi",
+          "dari",
+          "ponsel",
+          "dengan",
+          "proteksi",
+          "WPA3,",
+          "menyalakan VPN resmi instansi, lalu melakukan pengunggah data.",
+          "D. Mengirimkan draf dokumen mentah tersebut via obrolan WhatsApp ke",
+          "rekan kerja di kantor agar ia yang mengunggahnya.",
+          "E.",
+          "Menyimpan",
+          "dokumen",
+          "di",
+          "flashdisk",
+          "pribadi",
+          "lalu",
+          "menumpang",
+          "mengunggahnya melalui komputer milik kasir kafe."
+        ],
+        "explanationLines": [
+          "32. Jawaban : E",
+          "E (5 Poin): Sangat memahami kebiasaan cybersecurity (penggunaan",
+          "jaringan pribadi terenkripsi WPA3 dan VPN instansi saat",
+          "menangani data rahasia).",
+          "B (4 Poin): Memprioritaskan keamanan dokumen rahasia negara di",
+          "atas ketergesaan waktu, dengan komunikasi hierarki yang baik.",
+          "A (3 Poin): Menyelesaikan target waktu, tetapi mengabaikan bahaya",
+          "kerentanan jaringan publik (man-in-the-middle attack).",
+          "D (2 Poin): Menggunakan saluran komunikasi pribadi yang belum",
+          "tentu aman untuk dokumen rahasia instansi.",
+          "C (1 Poin): Pelanggaran berat keamanan informasi (mentransfer data",
+          "rahasia ke perangkat umum tak terpercaya)."
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-001",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi Anda baru saja mengintegrasikan sistem layanan publik berbasis AI (Artificial Intelligence) untuk mempercepat respon pengaduan masyarakat. Namun, beberapa fitur AI masih sering keliru membaca konteks laporan warga. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Mematikan sistem AI sementara waktu dan kembali ke penanganan manual sampai pihak pengembang memperbaiki bug tersebut.",
+        "B": "Menggunakan sistem AI untuk memproses pengaduan cepat, lalu melakukan verifikasi ulang secara manual pada laporan yang kompleks.",
+        "C": "Mengabaikan kesalahan kecil sistem AI agar proses pelayanan masyarakat tetap berjalan cepat dan instansi terlihat modern.",
+        "D": "Melaporkan kesalahan sistem tersebut kepada tim IT dan menghentikan seluruh layanan digital sampai sistem normal.",
+        "E": "Menyerahkan seluruh pengaduan kepada tim teknis IT agar mereka yang menjawab laporan warga."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Menggunakan sistem AI untuk memproses pengaduan cepat, lalu melakukan verifikasi ulang secara manual pada laporan yang kompleks. Pembahasan: a. Mematikan sistem AI sementara waktu dan kembali ke penanganan manual sampai pihak pengembang memperbaiki bug tersebut. (Skor: 4) (Mengutamakan kepastian dan ketepatan penanganan laporan warga. Namun, menghentikan total sistem AI kurang fleksibel jika dibandingkan dengan memanfaatkannya secara berdampingan.) b. Menggunakan sistem AI untuk memproses pengaduan cepat, lalu melakukan verifikasi ulang secara manual pada laporan yang kompleks. (Skor: 5) (Menunjukkan pemanfaatan teknologi (AI) secara efisien sekaligus menjaga akurasi pelayanan melalui verifikasi manual pada kasus yang rumit.) c. Mengabaikan kesalahan kecil sistem AI agar proses pelayanan masyarakat tetap berjalan cepat dan instansi terlihat modern. (Skor: 1) (Sikap yang berbahaya karena mengorbankan mutu pelayanan publik demi formalitas dan citra semata.) d. Melaporkan kesalahan sistem tersebut kepada tim IT dan menghentikan seluruh layanan digital sampai sistem normal. (Skor: 3) (Ada upaya pelaporan masalah ke tim teknis, tetapi keputusan menghentikan seluruh layanan digital berpotensi mengganggu pelayanan publik.) e. Menyerahkan seluruh pengaduan kepada tim teknis IT agar mereka yang menjawab laporan warga. (Skor: 2) (Menunjukkan sikap melempar tanggung jawab pelayanan utama kepada unit kerja yang tidak seharusnya menangani laporan warga secara langsung.)",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-002",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda diminta atasan untuk menyusun materi presentasi laporan kinerja bulanan dalam waktu 2 jam. Di saat yang sama, instansi Anda telah menyediakan alat generative AI internal yang diizinkan untuk membantu efisiensi pengerjaan tugas. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Memanfaatkan alat AI internal untuk membuat draf awal presentasi, lalu memeriksa, menyesuaikan, dan memvalidasi datanya secara teliti",
+        "B": "Mengerjakan presentasi secara manual dari awal agar hasilnya terjamin mutunya sesuai kebiasaan Anda.",
+        "C": "Menggunakan hasil pengerjaan alat AI secara langsung tanpa mengubahnya agar presentasi dapat selesai lebih cepat dari batas waktu.",
+        "D": "Meminta rekan kerja yang ahli IT untuk mengoperasikan alat AI tersebut demi menyusunkan presentasi Anda.",
+        "E": "Menolak tugas presentasi cepat tersebut karena waktu 2 jam terlalu singkat untuk menyusun materi yang akurat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Memanfaatkan alat AI internal untuk membuat draf awal presentasi, lalu memeriksa, menyesuaikan, dan memvalidasi datanya secara teliti. Pembahasan: a. Memanfaatkan alat AI internal untuk membuat draf awal presentasi, lalu memeriksa, menyesuaikan, dan memvalidasi datanya secara teliti. (Skor: 5) (Menggabungkan efisiensi teknologi untuk mempercepat penyusunan draf dengan ketelitian manusia dalam memastikan keakuratan data.) b. Mengerjakan presentasi secara manual dari awal agar hasilnya terjamin mutunya sesuai kebiasaan Anda. (Skor: 4) ( Kualitas pekerjaan terjaga, namun kurang adaptif dalam memanfaatkan fasilitas teknologi internal yang dapat mempercepat pengerjaan di tengah keterbatasan waktu.) c. Menggunakan hasil pengerjaan alat AI secara langsung tanpa mengubahnya agar presentasi dapat selesai lebih cepat dari batas waktu. (Skor: 3) (Pekerjaan selesai cepat, namun berisiko menyajikan data yang keliru akibat ketiadaan proses pemeriksaan ulang.) d. Meminta rekan kerja yang ahli IT untuk mengoperasikan alat AI tersebut demi menyusunkan presentasi Anda. (Skor: 2) ( Bersikap bergantung pada orang lain serta membebankan tugas pribadi kepada rekan kerja.) e. Menolak tugas presentasi cepat tersebut karena waktu 2 jam terlalu singkat untuk menyusun materi yang akurat. (Skor: 1) (Menunjukkan sikap pesimis, tidak mau berusaha, dan menolak tugas yang diberikan atasan.)",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-003",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Di tengah jam kerja pelayanan, jaringan internet utama di kantor Anda mengalami gangguan (down). Sementara itu, antrean warga untuk mengurus dokumen digital cukup panjang. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menginformasikan kendala jaringan kepada warga dan meminta mereka datang kembali keesokan harinya",
+        "B": "Menunggu perbaikan jaringan internet selesai sambil beristirahat sejenak bersama rekan-rekan.",
+        "C": "Menggunakan koneksi internet pribadi dari smartphone Anda tanpa batas untuk memproses seluruh dokumen warga.",
+        "D": "Meminta warga mengunggah sendiri dokumennya di rumah melalui aplikasi seluler tanpa memberi panduan.",
+        "E": "Berkoordinasi dengan tim teknis untuk pemulihan, lalu mengalihkan proses pencatatan sementara menggunakan metode offline atau hotspot cadangan resmi agar layanan tetap berjalan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Berkoordinasi dengan tim teknis untuk pemulihan, lalu mengalihkan proses pencatatan sementara menggunakan metode offline atau hotspot cadangan resmi agar layanan tetap berjalan. Pembahasan: a. Menginformasikan kendala jaringan kepada warga dan meminta mereka datang kembali keesokan harinya. (Skor: 3) (Bersikap jujur dan komunikatif, tetapi kurang solutif bagi warga yang sudah datang dan antre) b. Menunggu perbaikan jaringan internet selesai sambil beristirahat sejenak bersama rekan-rekan. (Skor: 1) (Bersikap pasif, mengabaikan antrean warga, dan mencerminkan etos kerja yang rendah) c. Menggunakan koneksi internet pribadi dari smartphone Anda tanpa batas untuk memproses seluruh dokumen warga. (Skor: 4) (Berinisiatif tinggi demi kelancaran tugas, namun memiliki sedikit risiko dari segi keamanan jaringan jika dibandingkan saluran resmi instansi.) d. Meminta warga mengunggah sendiri dokumennya di rumah melalui aplikasi seluler tanpa memberi panduan. (Skor: 2) (Kurang peduli pada kenyamanan pelayanan dan mengabaikan peran bantuan petugas di lapangan.) e. Berkoordinasi dengan tim teknis untuk pemulihan, lalu mengalihkan proses pencatatan sementara menggunakan metode offline atau hotspot cadangan resmi agar layanan tetap berjalan. (Skor: 5) (Tanggap, berorientasi pada kelancaran pelayanan publik, dan menjaga keberlangsungan operasional sesuai prosedur yang aman.)",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-004",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda mendapati bahwa beberapa pegawai di unit kerja Anda sering menyimpan dan membagikan dokumen internal bernomor rahasia melalui aplikasi pesan singkat di smartphone pribadi karena dianggap lebih praktis. Tindakan Anda adalah…",
+      "pilihan": {
+        "A": "Membiarkan hal tersebut selama tidak ada kebocoran data yang merugikan instansi.",
+        "B": "Mengikuti cara mereka agar koordinasi pekerjaan di unit Anda menjadi lebih cepat dan efisien.",
+        "C": "Mengingatkan rekan-rekan mengenai risiko keamanan data dan mengarahkan mereka untuk selalu menggunakan saluran penyimpanan digital resmi instansi.",
+        "D": "Melaporkan tindakan seluruh rekan kerja tersebut kepada pihak kepolisian atas dugaan pelanggaran keamanan.",
+        "E": "Menghapus secara diam-diam dokumen rahasia dari grup pesan singkat pribadi tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengingatkan rekan-rekan mengenai risiko keamanan data dan mengarahkan mereka untuk selalu menggunakan saluran penyimpanan digital resmi instansi. Pembahasan: a. Membiarkan hal tersebut selama tidak ada kebocoran data yang merugikan instansi. (Skor: 3) (Berpemikiran pasif dan melakukan pembiaran terhadap risiko pelanggaran prosedur keamanan data.) b. Mengikuti cara mereka agar koordinasi pekerjaan di unit Anda menjadi lebih cepat dan efisien. (Skor: 4) (Mengutamakan kepraktisan kerja, namun melanggar komitmen terhadap kerahasiaan dan keamanan data instansi). c. Mengingatkan rekan-rekan mengenai risiko keamanan data dan mengarahkan mereka untuk selalu menggunakan saluran penyimpanan digital resmi instansi. (Skor: 5) (Bersikap persuasif, berintegritas, mengutamakan keamanan data, dan mengarahkan pada standar operasional yang resmi) d. Melaporkan tindakan seluruh rekan kerja tersebut kepada pihak kepolisian atas dugaan pelanggaran keamanan. (Skor: 1) (Tindakan yang terlalu berlebihan untuk ranah internal instansi yang seharusnya dapat diselesaikan terlebih dahulu melalui pembinaan kerja.) e. Menghapus secara diam-diam dokumen rahasia dari grup pesan singkat pribadi tersebut. (Skor: 2) (Melakukan tindakan sepihak yang kurang profesional dan tidak menyelesaikan akar masalah kebiasaan rekan kerja.)",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-005",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi Anda meluncurkan aplikasi pelayanan baru berbasis mobile. Sebagai petugas di garda depan (frontliner), Anda mendapati banyak warga lansia yang kesulitan mengoperasikan smartphone mereka saat ingin mengakses aplikasi tersebut. Langkah Anda adalah…",
+      "pilihan": {
+        "A": "Menyuruh warga lansia tersebut meminta bantuan anak atau cucu mereka di rumah sebelum datang ke kantor.",
+        "B": "Menyediakan panduan cetak yang ringkas, membantu mendampingi proses pengisian secara sabar, dan memberikan edukasi dasar penggunaan aplikasi.",
+        "C": "Mengambil alih smartphone warga dan mengisikan seluruh datanya tanpa menjelaskan langkah-langkahnya.",
+        "D": "Mengusulkan kepada pimpinan untuk menghapus aplikasi baru tersebut karena tidak ramah lansia.",
+        "E": "Mengarahkan warga lansia untuk berpindah ke loket khusus manual tanpa memperkenalkan aplikasi digital."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Menyediakan panduan cetak yang ringkas, membantu mendampingi proses pengisian secara sabar, dan memberikan edukasi dasar penggunaan aplikasi. Pembahasan: a. Menyuruh warga lansia tersebut meminta bantuan anak atau cucu mereka di rumah sebelum datang ke kantor. (Skor: 2) (Terkesan merepotkan warga yang sudah hadir dan kurang menunjukkan kepedulian pelayanan.) b. Menyediakan panduan cetak yang ringkas, membantu mendampingi proses pengisian secara sabar, dan memberikan edukasi dasar penggunaan aplikasi. (Skor: 5) (Sangat orientasi pada pelayanan prima, sabar, serta membantu proses edukasi dan inklusi digital bagi warga lansia.) c. Mengambil alih smartphone warga dan mengisikan seluruh datanya tanpa menjelaskan langkah-langkahnya. (Skor: 3) (Masalah teknis warga terselesaikan, namun tidak memberikan edukasi serta kurang memperhatikan batasan privasi perangkat warga) d. Mengusulkan kepada pimpinan untuk menghapus aplikasi baru tersebut karena tidak ramah lansia. (Skor: 1) (Bersikap reaktif dan menolak inovasi pemanfaatan teknologi secara keseluruhan.) e. Mengarahkan warga lansia untuk berpindah ke loket khusus manual tanpa memperkenalkan aplikasi digital. (Skor: 4) (Solutif dan ramah terhadap lansia, namun kurang optimal dalam hal pengenalan dan edukasi layanan digital.)",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-006",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda ditunjuk menjadi koordinator migrasi data fisik ke sistem berbasis cloud di unit kerja Anda. Sebagian dokumen fisik berumur tua dan kondisinya kurang baik sehingga sulit dipindai (scan) oleh mesin otomatis. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Membuang dokumen fisik yang rusak agar proses migrasi data berjalan cepat dan rapi.",
+        "B": "Mengabaikan dokumen rusak tersebut dan hanya mengunggah dokumen fisik yang kondisinya masih bagus.",
+        "C": "Menyerahkan pengerjaan pemindaian dokumen rusak tersebut sepenuhnya kepada tenaga magang di kantor.",
+        "D": "Melakukan pemindaian manual dan restorasi data secara cermat pada dokumen yang rusak, serta mengelompokkannya sesuai prioritas data.",
+        "E": "Menghentikan proyek migrasi data cloud sampai ada anggaran pembelian mesin pemindai canggih yang baru."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Melakukan pemindaian manual dan restorasi data secara cermat pada dokumen yang rusak, serta mengelompokkannya sesuai prioritas data. Pembahasan: a. Membuang dokumen fisik yang rusak agar proses migrasi data berjalan cepat dan rapi. (Skor: 1) (Mengabaikan tata kelola arsip dan berisiko menghilangkan dokumen penting milik instansi.) b. Mengabaikan dokumen rusak tersebut dan hanya mengunggah dokumen fisik yang kondisinya masih bagus. (Skor: 2) (Bekerja tidak tuntas dan berpotensi memicu hilangnya arsip data bernilai penting.) c. Menyerahkan pengerjaan pemindaian dokumen rusak tersebut sepenuhnya kepada tenaga magang di kantor. (Skor: 4) (Tugas tetap berjalan, tetapi sebagai koordinator terkesan melepaskan tanggung jawab pekerjaan rumit tanpa supervisi yang memadai.) d. Melakukan pemindaian manual dan restorasi data secara cermat pada dokumen yang rusak, serta mengelompokkannya sesuai prioritas data. (Skor: 5) (Bertanggung jawab atas tugas, cermat, solutif, serta menjaga keutuhan dokumen arsip secara utuh.) e. Menghentikan proyek migrasi data cloud sampai ada anggaran pembelian mesin pemindai canggih yang baru. (Skor: 3) (Kaku dalam mencari solusi dan menghambat jalannya proyek otomatisasi instansi.)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-007",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Sebagai seorang staf, Anda menemukan celah keamanan (vulnerability) pada sistem informasi internal kantor saat sedang memproses tugas harian. Celah ini berpotensi diakses oleh pihak yang tidak bertanggung jawab. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menguji celah tersebut secara mendalam dan mencoba meretasnya untuk memastikan tingkat bahayanya.",
+        "B": "Segera mendokumentasikan temuan tersebut secara tertutup dan melaporkannya kepada tim IT/keamanan siber instansi agar segera diperbaiki.",
+        "C": "Membagikan informasi temuan celah keamanan tersebut di media sosial sebagai bentuk peringatan publik",
+        "D": "Mengabaikan temuan tersebut karena pengelolaan keamanan sistem merupakan tanggung jawab penuh divisi IT.",
+        "E": "Memberitahukan temuan tersebut kepada seluruh rekan kerja di kantor agar mereka tidak menggunakan sistem."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Segera mendokumentasikan temuan tersebut secara tertutup dan melaporkannya kepada tim IT/keamanan siber instansi agar segera diperbaiki. Pembahasan: a. Menguji celah tersebut secara mendalam dan mencoba meretasnya untuk memastikan tingkat bahayanya. (Skor: 2) (Tindakan ini berisiko mengganggu kestabilan sistem atau dianggap sebagai percobaan peretasan tanpa izin.) b. Segera mendokumentasikan temuan tersebut secara tertutup dan melaporkannya kepada tim IT/keamanan siber instansi agar segera diperbaiki. (Skor: 5) (Tanggap, memprioritaskan keamanan siber, dan mengikuti alur pelaporan internal (responsible disclosure) yang aman. c. Membagikan informasi temuan celah keamanan tersebut di media sosial sebagai bentuk peringatan publik. (Skor: 1) Sangat tidak profesional dan membahayakan keamanan instansi dengan menyebarkan celah keamanan ke ruang publik. d. Mengabaikan temuan tersebut karena pengelolaan keamanan sistem merupakan tanggung jawab penuh divisi IT. (Skor: 3) Bekerja secara pasif dan kurang memiliki rasa kepemilikan (sense of belonging) terhadap keamanan lingkungan kerja. e. Memberitahukan temuan tersebut kepada seluruh rekan kerja di kantor agar mereka tidak menggunakan sistem. (Skor: 4) Niatnya baik untuk pencegahan, namun berpotensi memicu kepanikan dan menyebarkan rincian celah keamanan secara luas.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-008",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi tempat Anda bekerja mewajibkan seluruh pegawai mengikuti pelatihan literasi digital dan keamanan siber (cybersecurity) secara mandiri melalui platform e-learning di luar jam kerja. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Mengikuti pelatihan tersebut dengan sungguh-sungguh untuk meningkatkan pemahaman dan kewaspadaan digital dalam menjalankan tugas.",
+        "B": "Meminta bantuan rekan ahli IT untuk menyelesaikan modul dan kuis e-learning Anda agar sertifikat cepat keluar.",
+        "C": "Mengeluhkan kebijakan tersebut karena mengganggu waktu istirahat di luar jam kerja resmi.",
+        "D": "Menjalankan video materi e-learning tanpa menyimak isinya hanya demi memenuhi standar durasi kehadiran.",
+        "E": "Menunda-nunda mengerjakan pelatihan tersebut hingga mendapat teguran langsung dari atasan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Mengikuti pelatihan tersebut dengan sungguh-sungguh untuk meningkatkan pemahaman dan kewaspadaan digital dalam menjalankan tugas. Pembahasan: a. Mengikuti pelatihan tersebut dengan sungguh-sungguh untuk meningkatkan pemahaman dan kewaspadaan digital dalam menjalankan tugas. (Skor: 5) Menunjukkan integritas tinggi, komitmen terhadap peningkatan kapasitas diri (continuous learning), dan kepatuhan pada kewajiban. b. Meminta bantuan rekan ahli IT untuk menyelesaikan modul dan kuis e-learning Anda agar sertifikat cepat keluar. (Skor: 3) Melakukan tindakan tidak jujur sekadar untuk memenuhi gugur kewajiban tanpa menyerap materinya. c. Mengeluhkan kebijakan tersebut karena mengganggu waktu istirahat di luar jam kerja resmi. (Skor: 2) Menunjukkan sikap kurang positif terhadap program pengembangan kompetensi pegawai. d. Menjalankan video materi e-learning tanpa menyimak isinya hanya demi memenuhi standar durasi kehadiran. (Skor: 4) Memenuhi kewajiban secara formalitas semata, tetapi tidak mendapatkan ilmu yang diajarkan. e. Menunda-nunda mengerjakan pelatihan tersebut hingga mendapat teguran langsung dari atasan. (Skor: 1) Tidak disiplin, tidak merespons arahan, dan menunda-nunda tugas yang telah ditetapkan.",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-009",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda sedang mengerjakan tugas penting menggunakan aplikasi office di komputer kantor. Tiba-tiba muncul notifikasi pembaruan sistem (system update) yang memerlukan proses restart komputer. Sementara itu, batas waktu pengumpulan tugas tinggal 1 jam lagi. Langkah Anda adalah…",
+      "pilihan": {
+        "A": "Langsung menyetujui pembaruan sistem dan membiarkan komputer melakukan restart saat itu juga.",
+        "B": "Mengabaikan notifikasi pembaruan sistem secara permanen agar tidak pernah mengganggu pengerjaan tugas di masa depan.",
+        "C": "Menyimpan (save) seluruh draf pekerjaan, melakukan pencadangan (backup), lalu menjadwalkan pembaruan sistem segera setelah tugas selesai dikirim.",
+        "D": "Mematikan komputer secara paksa melalui tombol daya (power) untuk menghilangkan pop-up notifikasi.",
+        "E": "Panik dan meminta tim IT untuk langsung mengganti komputer Anda dengan unit yang baru."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Menyimpan (save) seluruh draf pekerjaan, melakukan pencadangan (backup), lalu menjadwalkan pembaruan sistem segera setelah tugas selesai dikirim. Pembahasan: a. Langsung menyetujui pembaruan sistem dan membiarkan komputer melakukan restart saat itu juga. (Skor: 4) Memperhatikan keamanan sistem, tetapi berisiko tinggi memicu keterlambatan pengumpulan tugas. b. Mengabaikan notifikasi pembaruan sistem secara permanen agar tidak pernah mengganggu pengerjaan tugas di masa depan. (Skor: 3) Fokus pada penyelesaian tugas saat ini, namun berisiko pada kehandalan dan keamanan sistem dalam jangka panjang. c. Menyimpan (save) seluruh draf pekerjaan, melakukan pencadangan (backup), lalu menjadwalkan pembaruan sistem segera setelah tugas selesai dikirim. (Skor: 5) Cerdas mengelola prioritas kerja, menjaga data agar tidak hilang, dan tetap memperhatikan keteraturan pembaruan perangkat d. Mematikan komputer secara paksa melalui tombol daya (power) untuk menghilangkan pop-up notifikasi. (Skor: 1) Berpotensi merusak perangkat keras/lunak serta menyebabkan data tugas terhapus secara tidak sengaja. e. Panik dan meminta tim IT untuk langsung mengganti komputer Anda dengan unit yang baru. (Skor: 2) Bersikap berlebihan dan tidak solutif dalam menghadapi gangguan teknis sederhana.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-010",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Unit kerja Anda berencana menerapkan sistem manajemen tugas (task management tool) berbasis digital seperti Trello/Asana untuk memantau kemajuan proyek tim. Namun, beberapa rekan kerja merasa sistem ini menambah beban administrasi. Sikap Anda sebagai anggota tim adalah…",
+      "pilihan": {
+        "A": "Menolak penggunaan aplikasi tersebut dan menyarankan penggunaan papan tulis manual di ruang rapat.",
+        "B": "Menggunakan aplikasi tersebut secara konsisten, serta membagikan tips/manfaat kepraktisannya untuk membantu rekan-rekan beradaptasi.",
+        "C": "Hanya mengedit data aplikasi jika diperintah atau ditegur secara langsung oleh ketua tim.",
+        "D": "Mengisi data aplikasi dengan asal-asalan sekadar untuk menggugurkan kewajiban pengisian.",
+        "E": "Membuat grup obrolan baru di media sosial sebagai alternatif pengganti aplikasi resmi tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Menggunakan aplikasi tersebut secara konsisten, serta membagikan tips/manfaat kepraktisannya untuk membantu rekan-rekan beradaptasi Pembahasan: a. Menolak penggunaan aplikasi tersebut dan menyarankan penggunaan papan tulis manual di ruang rapat. (Skor: 4) Menunjukkan keengganan untuk berubah (resistance to change) dan memilih cara konvensional. b. Menggunakan aplikasi tersebut secara konsisten, serta membagikan tips/manfaat kepraktisannya untuk membantu rekan-rekan beradaptasi. (Skor: 5) Adaptif terhadap teknologi, konsisten, serta menjadi pendorong perubahan positif (agent of change) di lingkungan kerja. c. Hanya mengedit data aplikasi jika diperintah atau ditegur secara langsung oleh ketua tim. (Skor: 3) Pasif dan hanya menjalankan instruksi jika ada tekanan eksternal. d. Mengisi data aplikasi dengan asal-asalan sekadar untuk menggugurkan kewajiban pengisian. (Skor: 1) Tidak bertanggung jawab dan merusak keakuratan data manajemen kerja tim. e. Membuat grup obrolan baru di media sosial sebagai alternatif pengganti aplikasi resmi tersebut. (Skor: 2) Mengabaikan keputusan standar kerja tim dan membuat jalur komunikasi tidak resmi.",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-011",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Perkembangan teknologi informasi saat ini berlangsung sangat pesat dan memberikan banyak manfaat, terutama dalam mempermudah penyampaian informasi di lingkungan perusahaan. Namun, di balik manfaat tersebut, terdapat pula potensi dampak negatif. Salah satunya adalah kemungkinan penyalahgunaan oleh karyawan untuk kepentingan yang tidak sesuai, bahkan dapat merugikan perusahaan. Oleh karena itu, sebagai pimpinan perusahaan, diperlukan sikap yang tegas dan bijak dalam mengelola penggunaan teknologi informasi agar tetap memberikan manfaat optimal tanpa menimbulkan risiko. Bagaimana sikap Anda sebagai pimpinan perusahaan tersebut?",
+      "pilihan": {
+        "A": "Menetapkan aturan dan batasan penggunaan teknologi informasi agar tidak disalahgunakan, kemudian menerapkannya di lingkungan perusahaan.",
+        "B": "Mencari informasi mengenai cara penggunaan teknologi informasi, lalu menyusun batasan dalam penerapannya di perusahaan.",
+        "C": "Mempelajari teknologi informasi terlebih dahulu, kemudian menerapkannya dalam operasional perusahaan.",
+        "D": "Mempelajari penggunaan teknologi informasi, menyusun aturan atau batasan, lalu menerapkannya di perusahaan.",
+        "E": "Langsung menerapkan teknologi informasi untuk mempermudah komunikasi antar bagian dalam perusahaan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mempelajari penggunaan teknologi informasi, menyusun aturan atau batasan, lalu menerapkannya di perusahaan Pembahasan: a. Menetapkan aturan dan batasan penggunaan teknologi informasi agar tidak disalahgunakan, kemudian menerapkannya di lingkungan perusahaan. Baik, karena sudah ada upaya pengendalian, namun belum didahului pemahaman yang cukup terhadap teknologi yang digunakan. (Skor: 4) b. Mencari informasi mengenai cara penggunaan teknologi informasi, lalu menyusun batasan dalam penerapannya di perusahaan. Cukup baik, karena ada upaya memahami dan mengatur, namun belum sampai pada tahap implementasi. (Skor: 3) c. Mempelajari teknologi informasi terlebih dahulu, kemudian menerapkannya dalam operasional perusahaan. Kurang tepat, karena belum ada aturan yang jelas sehingga berpotensi terjadi penyalahgunaan. (Skor: 2) d. Mempelajari penggunaan teknologi informasi, menyusun aturan atau batasan, lalu menerapkannya di perusahaan. Paling tepat, karena mencakup pemahaman, perencanaan, serta pengendalian dalam penerapan teknologi secara bijak dan profesional. (Skor: 5). e. Langsung menerapkan teknologi informasi untuk mempermudah komunikasi antar bagian dalam perusahaan. Tidak tepat, karena berisiko tinggi terjadi penyalahgunaan akibat tidak adanya aturan dan persiapan yang matang. (Skor: 1)",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-012",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Di instansi Anda, mulai diterapkan sistem berbasis digital untuk pengelolaan data. Namun, sebagian pegawai belum terbiasa menggunakannya sehingga sering terjadi kesalahan input data. Sebagai pimpinan, sikap Anda adalah …",
+      "pilihan": {
+        "A": "Tetap mewajibkan penggunaan sistem tersebut tanpa pengecualian agar pegawai cepat terbiasa",
+        "B": "Memberikan pelatihan penggunaan sistem serta pendampingan bagi pegawai yang masih kesulitan",
+        "C": "Membiarkan pegawai menggunakan cara lama sampai mereka siap beralih ke sistem digital.",
+        "D": "Menugaskan pegawai yang sudah mahir untuk membantu pekerjaan pegawai lain.",
+        "E": "Menunda penggunaan sistem digital hingga semua pegawai benar-benar siap"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Memberikan pelatihan penggunaan sistem serta pendampingan bagi pegawai yang masih kesulitan Pembahasan: a. Tetap mewajibkan penggunaan sistem tersebut tanpa pengecualian agar pegawai cepat terbiasa. Kurang tepat, karena dapat menimbulkan banyak kesalahan akibat kurangnya pemahaman. (Skor: 2). b. Memberikan pelatihan penggunaan sistem serta pendampingan bagi pegawai yang masih kesulitan. Paling tepat, karena meningkatkan kompetensi pegawai sekaligus memastikan implementasi berjalan efektif. (Skor: 5). c. Membiarkan pegawai menggunakan cara lama sampai mereka siap beralih ke sistem digital. Tidak tepat, karena menghambat proses transformasi digital (Skor: 1). d. Menugaskan pegawai yang sudah mahir untuk membantu pekerjaan pegawai lain. Cukup baik, karena membantu adaptasi, namun tetap membuat pegawai yang lain tidak belajar (Skor: 4) e. Menunda penggunaan sistem digital hingga semua pegawai benar-benar siap. Kurang tepat, karena memperlambat kemajuan dan efisiensi kerja. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-013",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda ditugaskan untuk membuat laporan harian menggunakan sistem digital yang baru diterapkan di kantor. Namun, Anda masih belum terbiasa menggunakannya sehingga mengalami kesulitan dalam pengerjaan. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Mencoba mempelajari sistem tersebut secara mandiri meskipun membutuhkan waktu lebih lama.",
+        "B": "Meminta bantuan rekan kerja yang lebih paham agar pekerjaan dapat segera diselesaikan.",
+        "C": "Menggabungkan usaha belajar mandiri dengan meminta bantuan rekan kerja jika mengalami kesulitan.",
+        "D": "Menunda pengerjaan laporan sampai Anda benar-benar memahami sistem tersebut.",
+        "E": "Mengusulkan agar tetap menggunakan cara lama karena lebih Anda kuasai"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Menggabungkan usaha belajar mandiri dengan meminta bantuan rekan kerja jika mengalami kesulitan Pembahasan: a. Mencoba mempelajari sistem tersebut secara mandiri meskipun membutuhkan waktu lebih lama. Baik, karena menunjukkan inisiatif belajar, namun kurang efisien tanpa memanfaatkan bantuan yang ada. (Skor: 4) b. Meminta bantuan rekan kerja yang lebih paham agar pekerjaan dapat segera diselesaikan. Cukup baik, karena berorientasi pada hasil, namun kurang menunjukkan kemandirian dalam belajar. (Skor: 3) c. Menggabungkan usaha belajar mandiri dengan meminta bantuan rekan kerja jika mengalami kesulitan. Paling tepat, karena menunjukkan keseimbangan antara kemandirian, kerja sama, dan tanggung jawab terhadap tugas. (Skor: 5) d. Menunda pengerjaan laporan sampai Anda benar-benar memahami sistem tersebut. Kurang tepat, karena dapat menghambat penyelesaian pekerjaan. (Skor: 2) e. Mengusulkan agar tetap menggunakan cara lama karena lebih Anda kuasai. Tidak tepat, karena tidak mendukung kemajuan dan efisiensi kerja. (Skor: 1)",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-014",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Perkembangan kecerdasan buatan (AI) memberikan banyak kemudahan dalam pekerjaan. Namun, di sisi lain terdapat potensi risiko seperti kesalahan informasi, penyalahgunaan data, dan ketergantungan berlebihan. Sebagai pegawai, bagaimana sikap Anda dalam menanggapi hal tersebut?",
+      "pilihan": {
+        "A": "Menghindari penggunaan AI agar terhindar dari segala risiko yang mungkin terjadi.",
+        "B": "Menggunakan AI secara penuh untuk meningkatkan efisiensi tanpa perlu mempertimbangkan risiko.",
+        "C": "Menggunakan AI dengan hati-hati serta memastikan hasilnya selalu diperiksa kembali.",
+        "D": "Menggunakan AI hanya jika diperintahkan oleh atasan agar tidak mengambil risiko sendiri.",
+        "E": "Menggunakan AI dengan bijak serta memahami potensi risikonya dan mengikuti aturan yang berlaku"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Menggunakan AI dengan bijak serta memahami potensi risikonya dan mengikuti aturan yang berlaku a. Menghindari penggunaan AI agar terhindar dari segala risiko yang mungkin terjadi. Tidak tepat, karena tidak adaptif terhadap perkembangan teknologi yang dapat meningkatkan kinerja. (Skor: 1). b. Menggunakan AI secara penuh untuk meningkatkan efisiensi tanpa perlu mempertimbangkan risiko. Tidak tepat, karena mengabaikan potensi bahaya yang dapat merugikan pekerjaan dan organisasi. (Skor: 2) c. Menggunakan AI dengan hati-hati serta memastikan hasilnya selalu diperiksa kembali. Baik, karena memperhatikan kehati-hatian, namun belum mencakup pemahaman risiko secara menyeluruh. (Skor: 4) d. Menggunakan AI hanya jika diperintahkan oleh atasan agar tidak mengambil risiko sendiri. Cukup baik, karena berhati-hati, tetapi kurang menunjukkan inisiatif dan pemahaman pribadi. (Skor: 3). e. Menggunakan AI dengan bijak serta memahami potensi risikonya dan mengikuti aturan yang berlaku. Paling tepat, karena menunjukkan keseimbangan antara pemanfaatan teknologi, kesadaran risiko, dan kepatuhan terhadap aturan. (Skor: 5)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-015",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda melihat rekan kerja mengunggah konten di media sosial yang berisi keluhan tentang pekerjaan dan secara tidak langsung menyebut kondisi di kantor. Unggahan tersebut mulai mendapat perhatian dari banyak orang. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Mengingatkan secara umum melalui grup kerja agar semua lebih bijak dalam menggunakan media sosial",
+        "B": "Mengingatkan rekan tersebut secara pribadi agar lebih bijak dalam menyampaikan sesuatu di media sosial dan menyarankan menghapus postingan tersebut.",
+        "C": "Mengamati situasi terlebih dahulu sambil memastikan apakah unggahan tersebut benar-benar berdampak negatif",
+        "D": "Menyarankan rekan tersebut untuk menghapus unggahan demi menjaga citra bersama.",
+        "E": "Melaporkan kepada atasan setelah mempertimbangkan dampak yang mungkin ditimbulkan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Mengingatkan rekan tersebut secara pribadi agar lebih berhati-hati dalam menyampaikan sesuatu di media sosial dan menyarankan menghapus postingan tersebut. Pembahasan: a. Mengingatkan secara umum melalui grup kerja agar semua lebih bijak dalam menggunakan media sosial. Baik, namun kurang tepat sasaran karena tidak menyelesaikan masalah pada individu yang bersangkutan. (Skor: 3) b. Mengingatkan rekan tersebut secara pribadi agar lebih berhati-hati dalam menyampaikan sesuatu di media sosial dan menyarankan menghapus postingan tersebut. Paling tepat, karena menjaga hubungan baik, bersifat langsung, dan mencegah dampak negatif tanpa mempermalukan. (Skor: 5) c. Mengamati situasi terlebih dahulu sambil memastikan apakah unggahan tersebut benar-benar berdampak negatif. Cukup baik, karena berhati-hati, namun cenderung pasif dan berisiko terlambat menangani masalah. (Skor: 2) d. Menyarankan rekan tersebut untuk menghapus unggahan demi menjaga citra bersama. Baik, namun kurang bijak jika tidak diawali dengan komunikasi yang membangun. (Skor: 4) e. Melaporkan kepada atasan setelah mempertimbangkan dampak yang mungkin ditimbulkan. Cukup baik, tetapi masih terlalu cepat eskalasi tanpa upaya komunikasi langsung terlebih dahulu. (Skor: 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-016",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda menerima email yang meminta login ulang akun kantor melalui tautan yang mencurigakan. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Langsung mengklik tautan untuk memastikan kebenarannya",
+        "B": "Mengabaikan email tersebut tanpa tindakan apa pun",
+        "C": "Mengecek keaslian email melalui sumber resmi sebelum mengambil tindakan",
+        "D": "Mengirimkan email tersebut ke rekan kerja lain agar mereka juga waspada",
+        "E": "Menghapus email tanpa memberi laporan ke tim IT"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengecek keaslian email melalui sumber resmi sebelum mengambil tindakan Pembahasan: a. Langsung mengklik tautan untuk memastikan kebenarannya Tidak tepat, karena tautan mencurigakan berpotensi phishing dan dapat mencuri data akun. (Skor: 1) b. Mengabaikan email tersebut tanpa tindakan apa pun Kurang tepat, karena meskipun tidak berisiko langsung, ancaman sebaiknya tetap diverifikasi atau dilaporkan. (Skor: 2) c. Mengecek keaslian email melalui sumber resmi sebelum mengambil tindakan Paling tepat, karena menunjukkan sikap waspada, verifikasi informasi, dan mencegah risiko keamanan akun. (Skor: 5) d. Mengirimkan email tersebut ke rekan kerja lain agar mereka juga waspada Cukup namun kurang tepat, karena bisa memperluas potensi risiko jika email memang berbahaya. Lebih baik verifikasi dulu sebelum menyebarkan. (Skor: 4) e. Menghapus email tanpa memberi laporan ke tim IT Kurang tepat, karena ancaman keamanan sebaiknya tetap dilaporkan agar dapat ditindaklanjuti secara sistematis. (Skor: 3)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-017",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Di kantor Anda, terdapat seorang rekan kerja yang masih kesulitan menggunakan sistem kerja berbasis digital sehingga sering menghambat pekerjaan tim. Hal ini membuat beberapa rekan lain merasa terbebani. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Secara aktif membantu dan mengajarkan cara penggunaan sistem agar ia dapat bekerja mandiri",
+        "B": "Membiarkan rekan tersebut belajar sendiri agar terbiasa tanpa bergantung pada orang lain",
+        "C": "Membantu rekan tersebut jika diminta agar pekerjaan tetap berjalan",
+        "D": "Menyarankan kepada atasan agar rekan tersebut dipindahkan ke pekerjaan yang lebih sesuai",
+        "E": "Mengambil alih sebagian pekerjaannya agar pekerjaan tim tidak terhambat"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Secara aktif membantu dan mengajarkan cara penggunaan sistem agar ia dapat bekerja mandiri Pembahasan: a. Secara aktif membantu dan mengajarkan cara penggunaan sistem agar ia dapat bekerja. Paling tepat, karena menunjukkan kepedulian, kerja sama, dan solusi jangka panjang. (Skor: 5) b. Membiarkan rekan tersebut belajar sendiri agar terbiasa tanpa bergantung pada orang lain. Kurang tepat, karena tidak menunjukkan kepedulian dan kerja sama tim. (Skor: 2) c. Membantu rekan tersebut jika diminta agar pekerjaan tetap berjalan. Cukup baik, namun masih bersifat pasif dan tidak menyelesaikan akar masalah. (Skor: 3) d. Menyarankan kepada atasan agar rekan tersebut dipindahkan ke pekerjaan yang lebih sesuai. Kurang tepat, karena belum mencoba membantu secara langsung. (Skor: 1) e. Mengambil alih sebagian pekerjaannya agar pekerjaan tim tidak terhambat. Baik, karena menjaga kinerja tim, namun tidak menyelesaikan masalah utama. (Skor: 4)",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-018",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda menerima sebuah informasi di grup media sosial terkait kebijakan penting. Informasi tersebut belum jelas sumbernya, namun beberapa rekan sudah mulai membagikannya ke grup lain. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Menahan diri untuk tidak menyebarkan sebelum memastikan kebenarannya",
+        "B": "Mengingatkan secara umum di grup agar lebih berhati-hati dalam menyebarkan informasi.",
+        "C": "Mencari kebenaran informasi dari sumber terpercaya sebelum mengambil tindakan lebih lanjut",
+        "D": "Mengklarifikasi informasi tersebut dengan mencari sumber resmi lalu menyampaikannya kepada rekan-rekan",
+        "E": "Mengamati perkembangan informasi terlebih dahulu sebelum memberikan tanggapan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengklarifikasi informasi tersebut dengan mencari sumber resmi lalu menyampaikannya kepada rekan-rekan Pembahasan: a. Menahan diri untuk tidak menyebarkan sebelum memastikan kebenarannya. Cukup baik, karena menunjukkan kehati-hatian, namun belum berkontribusi menghentikan penyebaran informasi di lingkungan sekitar. (Skor: 3) b. Mengingatkan secara umum di grup agar lebih berhati-hati dalam menyebarkan informasi. Kurang optimal, karena belum disertai upaya verifikasi atau klarifikasi yang konkret. (Skor: 2) c. Mencari kebenaran informasi dari sumber terpercaya sebelum mengambil tindakan lebih lanjut. Baik, karena melakukan verifikasi, namun belum sampai pada tahap menyampaikan klarifikasi kepada orang lain. (Skor: 4) d. Mengklarifikasi informasi tersebut dengan mencari sumber resmi lalu menyampaikannya kepada rekan-rekan. Paling tepat, karena tidak hanya memverifikasi, tetapi juga meluruskan informasi dan mencegah penyebaran hoaks. (Skor: 5) e. Mengamati perkembangan informasi terlebih dahulu sebelum memberikan tanggapan. Tidak tepat, karena bersikap pasif dan berpotensi membiarkan informasi yang belum jelas terus menyebar. (Skor: 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-019",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda adalah staf IT di kantor. Suatu hari, Anda menemukan adanya aktivitas mencurigakan pada sistem yang mengindikasikan kemungkinan upaya peretasan. Namun, dampaknya belum terlihat signifikan dan pekerjaan kantor masih berjalan normal. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Mengamati terlebih dahulu tanpa melaporkan agar tidak menimbulkan kepanikan.",
+        "B": "Segera melaporkan kepada atasan dan melakukan langkah pengamanan awal pada sistem.",
+        "C": "Menunggu hingga ada dampak nyata sebelum mengambil tindakan lebih lanjut.",
+        "D": "Memperbaiki sendiri tanpa melibatkan pihak lain agar masalah cepat selesai",
+        "E": "Menginformasikan kepada rekan kerja agar mereka lebih berhati-hati dalam menggunakan sistem"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Segera melaporkan kepada atasan dan melakukan langkah pengamanan awal pada sistem Pembahasan: a. Mengamati terlebih dahulu tanpa melaporkan agar tidak menimbulkan kepanikan. Kurang tepat, karena berpotensi memperbesar risiko jika tidak segera ditangani. (Skor: 2) b. Segera melaporkan kepada atasan dan melakukan langkah pengamanan awal pada sistem. Paling tepat, karena menunjukkan respons cepat, tanggung jawab, serta upaya pencegahan risiko yang lebih besar. (Skor: 5) c. Menunggu hingga ada dampak nyata sebelum mengambil tindakan lebih lanjut. Tidak tepat, karena bersikap reaktif dan berisiko tinggi terhadap keamanan sistem. (Skor: 1) d. Memperbaiki sendiri tanpa melibatkan pihak lain agar masalah cepat selesai. Cukup baik, namun kurang koordinasi dan berpotensi menimbulkan kesalahan penanganan. (Skor: 3) e. Menginformasikan kepada rekan kerja agar mereka lebih berhati-hati dalam menggunakan sistem. Baik, karena ada upaya pencegahan, namun belum menyentuh penanganan utama masalah. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-020",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Sebagai ASN, Anda aktif menggunakan media sosial. Menjelang pemilu, Anda melihat banyak rekan mulai membagikan dukungan terhadap salah satu calon tertentu. Anda juga memiliki pandangan pribadi, namun menyadari posisi Anda sebagai ASN. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Ikut membagikan dukungan secara terbatas agar tidak terlalu terlihat",
+        "B": "Menyampaikan pendapat pribadi dengan bahasa yang netral tanpa menyebut dukungan secara langsung",
+        "C": "Tidak membagikan atau menunjukkan dukungan apa pun terkait pemilu di media sosial",
+        "D": "Mengikuti tren rekan kerja agar tetap dianggap bagian dari lingkungan sosial",
+        "E": "Menghindari aktivitas yang berpotensi menunjukkan keberpihakan serta menjaga sikap netral di media sosial"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Menghindari aktivitas yang berpotensi menunjukkan keberpihakan serta menjaga sikap netral di media sosial Pembahasan: a. Ikut membagikan dukungan secara terbatas agar tidak terlalu terlihat Tidak tepat, karena tetap menunjukkan keberpihakan meskipun tidak secara terang-terangan. (Skor: 2) b. Menyampaikan pendapat pribadi dengan bahasa yang netral tanpa menyebut dukungan secara langsung. Kurang tepat, karena masih berpotensi ditafsirkan sebagai keberpihakan. (Skor: 3) c. Tidak membagikan atau menunjukkan dukungan apa pun terkait pemilu di media sosial. Baik, karena menjaga netralitas, namun belum secara aktif menghindari potensi pelanggaran lainnya. (Skor: 4) d. Mengikuti tren rekan kerja agar tetap dianggap bagian dari lingkungan sosial. Tidak tepat, karena mengabaikan prinsip netralitas ASN. (Skor: 1) e. Menghindari aktivitas yang berpotensi menunjukkan keberpihakan serta menjaga sikap netral di media sosial. Paling tepat, karena menunjukkan kesadaran penuh terhadap etika ASN dan upaya aktif menjaga netralitas. (Skor: 5)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-021",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Sebagai ASN, Anda melihat seorang rekan kerja sering mengunggah komentar di media sosial yang bernada kasar, merendahkan pihak lain, dan tidak mencerminkan etika seorang aparatur negara. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkannya karena itu merupakan urusan pribadi di luar jam kerja",
+        "B": "Mengingatkan secara pribadi agar lebih berhati-hati dalam menggunakan media sosial.",
+        "C": "Menegur rekan tersebut secara terbuka di media sosial agar menjadi pelajaran bagi orang lain",
+        "D": "Melaporkan langsung kepada atasan tanpa melakukan komunikasi terlebih dahulu dengan yang bersangkutan.",
+        "E": "Mengajak rekan tersebut berdiskusi dan menjelaskan dampak etika bermedia sosial bagi citra ASN"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Mengajak rekan tersebut berdiskusi dan menjelaskan dampak etika bermedia sosial bagi citra ASN Pembahasan: a. Membiarkannya karena itu merupakan urusan pribadi di luar jam kerja Tidak tepat, karena perilaku tersebut dapat mencoreng citra ASN meskipun di ruang pribadi. (Skor: 1) b. Mengingatkan secara pribadi agar lebih berhati-hati dalam menggunakan media sosial. Baik, karena menjaga hubungan dan bersifat korektif, namun masih terbatas pada peringatan saja. (Skor: 3) c. Menegur rekan tersebut secara terbuka di media sosial agar menjadi pelajaran bagi orang lain. Tidak tepat, karena dapat mempermalukan dan memperkeruh situasi. (Skor: 2) d. Melaporkan langsung kepada atasan tanpa melakukan komunikasi terlebih dahulu dengan yang bersangkutan. Cukup baik, namun terlalu cepat eskalasi tanpa upaya pendekatan langsung. (Skor: 4) e. Mengajak rekan tersebut berdiskusi dan menjelaskan dampak etika bermedia sosial bagi citra ASN. Paling tepat, karena bersifat edukatif, menjaga hubungan baik, dan memperbaiki perilaku secara profesional. (Skor: 5)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-022",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Di kantor Anda, AI digunakan untuk membantu menyusun laporan. Suatu hari, Anda menemukan bahwa hasil dari AI yang digunakan rekan kerja mengandung informasi yang kurang akurat, namun laporan tersebut hampir dikirim ke atasan. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkan karena itu merupakan tanggung jawab rekan kerja yang membuat laporan.",
+        "B": "Langsung memperbaiki laporan tersebut tanpa memberi tahu rekan kerja.",
+        "C": "Mengingatkan rekan kerja tersebut dan bersama-sama memeriksa kembali hasil dari AI.",
+        "D": "Menegur rekan kerja di depan tim agar lebih berhati-hati menggunakan AI",
+        "E": "Melaporkan kesalahan tersebut kepada atasan sebelum laporan dikirim"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengingatkan rekan kerja tersebut dan bersama-sama memeriksa kembali hasil dari AI Pembahasan: a. Membiarkan karena itu merupakan tanggung jawab rekan kerja yang membuat laporan. Tidak tepat, karena membiarkan kesalahan terjadi dan berpotensi merugikan tim. (Skor: 1) b. Langsung memperbaiki laporan tersebut tanpa memberi tahu rekan kerja. Kurang tepat, karena tidak membangun komunikasi dan dapat menimbulkan kesalahpahaman. (Skor: 2) c. Mengingatkan rekan kerja tersebut dan bersama-sama memeriksa kembali hasil dari AI. Paling tepat, karena menunjukkan kerja sama, tanggung jawab, dan memastikan kualitas hasil kerja tetap terjaga. (Skor: 5) d. Menegur rekan kerja di depan tim agar lebih berhati-hati menggunakan AI. Cukup tepat, karena ada upaya perbaikan, namun caranya kurang bijak. (Skor: 4 ) e. Melaporkan kesalahan tersebut kepada atasan sebelum laporan dikirim. Cukup tepat, tetapi sebaiknya dilakukan setelah mencoba menyelesaikan secara langsung terlebih dahulu. (Skor: 3)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-023",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda melihat beberapa rekan kerja masih menyimpan data penting di perangkat pribadi tanpa pengamanan yang memadai karena dianggap lebih praktis. Hal ini berpotensi menimbulkan risiko keamanan data. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkan kebiasaan tersebut selama tidak pernah terjadi kebocoran data agar tidak menimbulkan konflik di lingkungan kerja.",
+        "B": "Mengingatkan secara umum dalam forum tim tanpa menyebut pihak tertentu agar semua merasa disindir dan berubah sendiri.",
+        "C": "Menegur langsung rekan kerja tersebut dengan nada tegas agar mereka segera menghentikan kebiasaan yang berisiko.",
+        "D": "Mengajak rekan kerja berdiskusi secara baik tentang pentingnya keamanan data serta mendorong penggunaan sistem resmi yang lebih aman.",
+        "E": "Melaporkan langsung kepada atasan tanpa berkomunikasi terlebih dahulu dengan rekan kerja agar masalah cepat ditangani"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengajak rekan kerja berdiskusi secara baik tentang pentingnya keamanan data serta mendorong penggunaan sistem resmi yang lebih aman Pembahasan: a. Membiarkan kebiasaan tersebut selama tidak pernah terjadi kebocoran data agar tidak menimbulkan konflik di lingkungan kerja. Tidak tepat, karena mengabaikan risiko besar terhadap keamanan data organisasi. (Skor: 1). b. Mengingatkan secara umum dalam forum tim tanpa menyebut pihak tertentu agar semua merasa disindir dan berubah sendiri. Cukup, namun kurang efektif dan tidak menyasar langsung sumber masalah. (Skor: 3) c. Menegur langsung rekan kerja tersebut dengan nada tegas agar mereka segera menghentikan kebiasaan yang berisiko. Kurang tepat, karena meskipun tujuannya baik, cara penyampaiannya berpotensi menimbulkan konflik. (Skor: 2) d. Mengajak rekan kerja berdiskusi secara baik tentang pentingnya keamanan data serta mendorong penggunaan sistem resmi yang lebih aman. Paling tepat, karena menyelesaikan masalah secara langsung dengan komunikasi yang baik, meningkatkan kesadaran, dan menjaga hubungan kerja. (Skor: 5) e. Melaporkan langsung kepada atasan tanpa berkomunikasi terlebih dahulu dengan rekan kerja agar masalah cepat ditangani. Cukup, karena menunjukkan kepedulian terhadap keamanan data, namun sebaiknya komunikasi langsung dilakukan terlebih dahulu. (Skor: 4)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-024",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Saat bekerja, Anda menemukan file penting perusahaan tersimpan di folder publik yang bisa diakses semua orang. Tindakan Anda adalah …",
+      "pilihan": {
+        "A": "Memindahkan file tersebut ke folder pribadi Anda sementara agar tidak diakses orang lain sebelum ada keputusan lebih lanjut.",
+        "B": "Mengasumsikan file tersebut memang sengaja dibagikan sehingga tidak perlu tindakan khusus.",
+        "C": "Menunggu sampai ada pegawai lain memindahkan nya, karena bukan tanggung jawab anda",
+        "D": "Mengunduh file tersebut sebagai cadangan untuk berjaga-jaga jika file hilang",
+        "E": "Menginformasikan rekan dekat terlebih dahulu untuk memastikan apakah file tersebut benar bersifat rahasia dan melakukan tindak lanjut"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Menginformasikan rekan dekat terlebih dahulu untuk memastikan apakah file tersebut benar bersifat rahasia dan melakukan tindak lanjut Pembahasan: a. Memindahkan file tersebut ke folder pribadi Anda sementara agar tidak diakses orang lain sebelum ada keputusan lebih lanjut. Cukup, namuntindakan ini dilakukan tanpa wewenang dan berpotensi melanggar prosedur keamanan data perusahaan. (Skor: 4 ) b. Mengasumsikan file tersebut memang sengaja dibagikan sehingga tidak perlu tindakan khusus. Tidak tepat, karena mengabaikan risiko kebocoran data dan tidak menunjukkan sikap waspada terhadap keamanan informasi. (Skor: 2 ) c. Menunggu sampai ada pegawai lain memindahkan nya, karena bukan tanggung jawab anda. Kurang tepat, karena tidak menunjukkan inisiatif untuk memastikan keamanan data (Skor: 1) d. Mengunduh file tersebut sebagai cadangan untuk berjaga-jaga jika file hilang. Cukup, namun justru memperbesar risiko penyebaran data sensitif di luar sistem yang aman dan tidak ada tindakan lanjutnya (Skor: 3) e. Menginformasikan rekan dekat terlebih dahulu untuk memastikan apakah file tersebut benar bersifat rahasia dan melakukan tindak lanjut. Paling tepat di antara opsi yang tersedia, karena menunjukkan kepedulian awal terhadap potensi masalah dan melakukan verifikasi sebelum tindakan lebih lanjut, meskipun tetap perlu ditindaklanjuti melalui prosedur resmi. (Skor: 5)",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-025",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda diminta membuat akun kerja baru untuk sistem internal perusahaan. Sistem mengizinkan penggunaan password sederhana, namun Anda tahu risiko keamanan cukup tinggi. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Menggunakan password sederhana agar mudah diingat",
+        "B": "Menggunakan password yang sama dengan akun lain agar tidak lupa",
+        "C": "Membuat password yang kuat dan menyimpannya di tempat yang aman sesuai prosedur",
+        "D": "Meminta rekan kerja menggunakan password yang sama agar lebih mudah koordinasi",
+        "E": "Mengabaikan aturan keamanan karena sistem sudah dianggap aman"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Membuat password yang kuat dan menyimpannya di tempat yang aman sesuai prosedur Pembahasan: a. Menggunakan password sederhana agar mudah diingat Cukup, namun password sederhana mudah ditebak dan meningkatkan risiko keamanan akun. (Skor: 4) b. Menggunakan password yang sama dengan akun lain agar tidak lupa. Tidak tepat, karena jika satu akun berhasil diretas maka akun lain ikut berisiko. (Skor: 2) c. Membuat password yang kuat dan menyimpannya di tempat yang aman sesuai prosedur. Paling tepat, karena menjaga keamanan akun dengan password yang kuat sekaligus tetap memperhatikan pengelolaan yang aman sesuai prosedur. (Skor: 5) d. Meminta rekan kerja menggunakan password yang sama agar lebih mudah koordinasi. Tidak tepat, karena melanggar prinsip keamanan akses individual dan sangat berisiko terhadap kebocoran data. (Skor: 1) e. Mengabaikan aturan keamanan karena sistem sudah dianggap aman Kurang tepat, karena keamanan sistem tetap bergantung pada pengguna, bukan hanya sistemnya saja. (Skor: 3)",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-026",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda bekerja di sebuah kantor dan menerima file dari rekan kerja melalui flashdisk. Setelah diperiksa, Anda menemukan bahwa file tersebut juga berisi program yang tidak dikenal dan berpotensi malware. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Langsung membuka semua file untuk memastikan isi lengkapnya",
+        "B": "Memindahkan file ke komputer kantor tanpa pemeriksaan agar segera diproses.",
+        "C": "Melaporkan temuan tersebut ke tim IT dan tidak menjalankan file mencurigakan.",
+        "D": "Menghapus file yang mencurigakan lalu tetap menggunakan file lainnya.",
+        "E": "Mengabaikan peringatan karena kemungkinan file tersebut memang diperlukan untuk pekerjaan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Melaporkan temuan tersebut ke tim IT dan tidak menjalankan file mencurigakan Pembahasan: a. Langsung membuka semua file untuk memastikan isi lengkapnya. Tidak tepat, karena membuka file yang berpotensi malware dapat menyebabkan infeksi pada sistem komputer. (Skor: 1) b. Memindahkan file ke komputer kantor tanpa pemeriksaan agar segera diproses. Tidak tepat, karena file yang belum dipastikan aman berisiko menyebarkan malware ke sistem kantor. (Skor: 2) c. Melaporkan temuan tersebut ke tim IT dan tidak menjalankan file mencurigakan. Paling tepat, karena mengikuti prosedur keamanan dengan tidak mengeksekusi file berbahaya dan menyerahkannya kepada pihak berwenang. (Skor: 5) d. Menghapus file yang mencurigakan lalu tetap menggunakan file lainnya Cukup, namun menghapus tanpa pemeriksaan IT bisa menghilangkan bukti penting dan tetap berisiko jika file lain juga terinfeksi. (Skor: 4) e. Mengabaikan peringatan karena kemungkinan file tersebut memang diperlukan untuk pekerjaan. Tidak tepat, karena mengabaikan potensi malware dapat membahayakan sistem dan data perusahaan. (Skor: 3)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-027",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda bekerja di kantor dan diminta mengirimkan dokumen penting melalui email kepada pihak eksternal. Atasan tidak memberikan aturan teknis detail terkait keamanan pengiriman file. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Langsung mengirim file tanpa pengamanan agar pekerjaan cepat selesai",
+        "B": "Mengirim file melalui aplikasi pesan instan karena lebih praktis daripada email",
+        "C": "Mengompres file dan memberi password sederhana lalu mengirimkannya segera",
+        "D": "Menggunakan enkripsi atau fitur keamanan email serta memastikan penerima yang tepat sebelum mengirim",
+        "E": "Menunda pengiriman sampai ada instruksi teknis lengkap"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Menggunakan enkripsi atau fitur keamanan email serta memastikan penerima yang tepat sebelum mengirim Pembahasan: a. Langsung mengirim file tanpa pengamanan agar pekerjaan cepat selesai Tidak tepat, karena mengabaikan aspek keamanan data dan berisiko kebocoran informasi penting. (Skor: 1) b. Mengirim file melalui aplikasi pesan instan karena lebih praktis daripada email. Kurang tepat, karena aplikasi pesan instan umumnya tidak memiliki standar keamanan setinggi sistem email kantor untuk dokumen resmi. (Skor: 2) c. Mengompres file dan memberi password sederhana lalu mengirimkannya segera. Cukup baik, karena ada upaya pengamanan, namun password sederhana masih mudah ditebak dan kurang aman. (Skor: 4) d. Menggunakan enkripsi atau fitur keamanan email serta memastikan penerima yang tepat sebelum mengirim. Paling tepat, karena menunjukkan pemahaman keamanan data, penggunaan metode perlindungan yang benar, dan kehati-hatian dalam distribusi informasi. (Skor: 5) e. Menunda pengiriman sampai ada instruksi teknis. Cukup, karena berhati-hati, namun kurang menunjukkan inisiatif dalam mencari solusi keamanan yang sebenarnya sudah tersedia. (Skor: 3)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-028",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda menggunakan sistem absensi kantor berbasis fingerprint. Suatu hari sensor fingerprint sulit membaca sidik jari Anda sehingga proses absensi menjadi lambat dan menghambat antrean. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Tetap mencoba berulang-ulang sampai berhasil tanpa memperhatikan antrean.",
+        "B": "Tidak melakukan absensi dan menganggap sistem sedang bermasalah tanpa melapor.",
+        "C": "Mengusap sensor dengan tisu kasar agar lebih sensitif meskipun tidak ada instruksi resmi.",
+        "D": "Melapor ke petugas IT atau HR serta menggunakan prosedur absensi alternatif sementara.",
+        "E": "Meminta rekan kerja membantu melakukan absensi agar tidak terlambat tercatat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Melapor ke petugas IT atau HR serta menggunakan prosedur absensi alternatif sementara Pembahasan: a. Tetap mencoba berulang-ulang sampai berhasil tanpa memperhatikan antrean. Tidak tepat, karena mengganggu antrean dan tidak menyelesaikan masalah secara efektif. (Skor: 2) b. Tidak melakukan absensi dan menganggap sistem sedang bermasalah tanpa melapor. Tidak tepat, karena mengabaikan kewajiban absensi dan tidak ada tindak lanjut. (Skor: 1) c. Mengusap sensor dengan tisu kasar agar lebih sensitif meskipun tidak ada instruksi resmi. Kurang tepat, karena berisiko merusak perangkat dan tidak sesuai prosedur. (Skor: 3) d. Melapor ke petugas IT atau HR serta menggunakan prosedur absensi alternatif sementara. Paling tepat, karena mengikuti SOP, menjaga keakuratan data, dan tetap menyelesaikan masalah secara resmi. (Skor: 5) e. Meminta rekan kerja membantu melakukan absensi agar tidak terlambat tercatat. Cukup baik, karena ada upaya agar tidak terlambat tercatat, tetapi kurang tepat karena menyangkut validitas data biometrik dan tidak sesuai prosedur keamanan identitas. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-029",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Di kantor Anda terdapat kebijakan bahwa semua data penting harus disimpan di server perusahaan, bukan di perangkat pribadi. Namun, Anda melihat seorang rekan kerja sering menyimpan file penting di laptop pribadinya agar lebih mudah diakses. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Menganggap hal tersebut wajar selama pekerjaan tetap selesai tepat waktu.",
+        "B": "Menggunakan cara yang sama karena lebih cepat dan tidak pernah bermasalah sebelumnya.",
+        "C": "Menghindari ikut campur karena itu sudah menjadi kebiasaan masing-masing pegawai.",
+        "D": "Mengingatkan rekan kerja secara baik-baik dan tetap mematuhi penyimpanan di server sesuai aturan.",
+        "E": "Menyarankan rekan kerja memindahkan file hanya jika ada permintaan dari atasan agar tidak terlihat melanggar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengingatkan rekan kerja secara baik-baik dan tetap mematuhi penyimpanan di server sesuai aturan Pembahasan: a. Menganggap hal tersebut wajar selama pekerjaan tetap selesai tepat waktu. Tidak tepat, karena mengabaikan kebijakan keamanan data perusahaan. (Skor: 1) b. Menggunakan cara yang sama karena lebih cepat dan tidak pernah bermasalah sebelumnya. Tidak tepat, karena melanggar aturan dan meningkatkan risiko kebocoran data. (Skor: 2) c. Menghindari ikut campur karena itu sudah menjadi kebiasaan masing-masing pegawai. Kurang tepat, karena mengabaikan tanggung jawab bersama terhadap kepatuhan aturan. (Skor: 3) a. Mengingatkan rekan kerja secara baik-baik dan tetap mematuhi penyimpanan di server sesuai aturan. Paling tepat, karena menunjukkan kepatuhan terhadap kebijakan sekaligus sikap proaktif memperbaiki. (Skor: 5) b. Menyarankan rekan kerja memindahkan file hanya jika ada permintaan dari atasan agar tidak terlihat melanggar Cukup baik, karena ada upaya memperbaiki, tetapi masih kurang tegas dan bergantung pada instruksi atasan. (Skor: 4)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-030",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda sedang bekerja menggunakan akun sistem perusahaan dan tanpa sengaja melihat aktivitas login mencurigakan dari lokasi yang tidak dikenal pada akun Anda. Namun, Anda masih bisa mengakses akun seperti biasa. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Mengabaikan saja karena akun masih bisa digunakan tanpa masalah",
+        "B": "Mengganti password dengan yang sama agar tidak lupa",
+        "C": "Menunggu sampai akun benar-benar tidak bisa diakses baru mengambil tindakan.",
+        "D": "Segera mengganti password, mengaktifkan keamanan tambahan, dan melaporkan ke tim IT.",
+        "E": "Membagikan informasi login ke rekan kerja agar jika terjadi masalah bisa segera dibantu"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Segera mengganti password, mengaktifkan keamanan tambahan, dan melaporkan ke tim IT Pembahasan: a. Mengabaikan saja karena akun masih bisa digunakan tanpa masalah Tidak tepat, karena aktivitas login mencurigakan bisa menjadi tanda peretasan akun. (Skor: 2) b. Mengganti password dengan yang sama agar tidak lupa Tidak tepat, karena penggunaan password yang sama tetap tidak meningkatkan keamanan akun. (Skor: 3) c. Menunggu sampai akun benar-benar tidak bisa diakses baru mengambil tindakan Tidak tepat, karena menunda tindakan dapat memperbesar risiko kebocoran data. (Skor: 1) d. Segera mengganti password, mengaktifkan keamanan tambahan, dan melaporkan ke tim IT. Paling tepat, karena melakukan tindakan pencegahan, pengamanan, dan pelaporan sesuai prosedur keamanan. (Skor: 5) e. Membagikan informasi login ke rekan kerja agar jika terjadi masalah bisa segera dibantu. Cukup namun kurang tepat, karena melanggar prinsip keamanan akun dan meningkatkan risiko penyalahgunaan. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-031",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi Anda baru saja mengimplementasikan sistem kecerdasan buatan (AI Analytics) untuk memprediksi kebutuhan layanan publik. Namun, sebagian staf senior merasa terancam posisinya dan enggan menginput data operasional ke sistem baru tersebut, sehingga akurasi AI menjadi rendah. Langkah paling tepat yang Anda ambil sebagai penanggung jawab tim digital adalah…",
+      "pilihan": {
+        "A": "MMemahamkan kembali dengan baik dengan mengadakan sesi pelatihan ulang bagi staf senior untuk menunjukkan kemudahan teknis pengoperasian sistem AI tersebut.",
+        "B": "Memberikan teguran tertulis dan meminta pimpinan menerapkan sanksi potongan kinerja bagi staf yang enggan menginput data.",
+        "C": "Melakukan pendekatan persuasif untuk menjelaskan bahwa AI berfungsi sebagai pendukung (copilot) kerja bukan pengganti peran mereka, serta melibatkan mereka dalam penyempurnaan alur kerja sistem.",
+        "D": "Mengambil alih tugas penginputan data staf senior agar akurasi sistem AI tetap terjaga tinggi.",
+        "E": "Mengusulkan efisiensi struktur organisasi dengan mengalihkan staf senior yang tidak adaptif ke unit kerja non-digital."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 Poin): Menggabungkan literasi digital, manajemen perubahan (change management), empati, serta inklusivitas tanpa menimbulkan kegaduhan organisasi. A (4 Poin): Baik dari sisi teknis edukasi, namun kurang menyentuh akar masalah utama (kecemasan psikologis staf atas rasa terancam). B (3 Poin): Menegakkan aturan disiplin, tetapi pendekatan represif berpotensi memicu resistensi pasif yang lebih besar. D (2 Poin): Solusi instan (short-term fix), tetapi tidak mendidik dan membiarkan ketimpangan kapasitas digital berlangsung lama. E (1 Poin): Radikal dan tidak berorientasi pada pengembangan SDM ASN.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-033",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Dalam sebuah rapat evaluasi sistem informasi, instansi Anda berencana membeli lisensi perangkat lunak analisis data komersial yang sangat mahal. Padahal, Anda tahu ada aplikasi berbasis Open Source yang memiliki fitur setara, gratis, dan aman jika disesuaikan (customized). Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menyusun kajian perbandingan teknis, efisiensi anggaran, dan tingkat keamanan antara opsi open source dan komersial, lalu mempresentasikannya kepada pimpinan sebelum keputusan final.",
+        "B": "Membiarkan proses pengadaan berjalan karena anggaran instansi sudah dialokasikan untuk hal tersebut.",
+        "C": "Menjelaskan pada pimpinan bahwa ada aplikasi berbasis Open Source yang memiliki fitur setara, gratis, dan aman jika disesuaikan (customized) yang lebih baik dari perangkat lunak yang akan dibeli.",
+        "D": "Menolak hasil rapat secara terbuka dan mengkritik tim pengadaan yang dianggap membuang anggaran negara.",
+        "E": "Membeli software komersial tersebut namun meminta pengembang menyisipkan fitur khusus berbasis open source."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 Poin): Menunjukkan kompetensi TIK yang kritis, efisiensi keuangan negara (cost-effectiveness), dan penyampaian aspirasi berbasis data (data-driven decision). C (4 Poin): sudah baik karena mencoba menjelaskan, namun belum berbasis data. B (3 Poin): Pasif dan tidak memberikan nilai tambah (value-added) bagi inovasi TIK instansi. E (2 Poin): Rancu secara teknis lisensi dan pembiayaan. D (1 Poin): Konfrontatif dan tidak profesional dalam forum rapat resmi.",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-034",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda ditugaskan mengelola akun media sosial resmi instansi. Terjadi peretasan (hacking) di mana akun tersebut mengunggah konten provokatif yang memicu kemarahan publik. Langkah darurat pertama yang harus Anda lakukan dalam 5 menit pertama adalah…",
+      "pilihan": {
+        "A": "Membuat pernyataan pers tertulis dan menyebarkannya ke grup wartawan.",
+        "B": "Menghapus konten provokatif tersebut dan membalas komentar warganet satu per satu untuk meminta maaf.",
+        "C": "Mengamankan akses akun (takeover/reset password/2FA), menghapus unggahan retas, dan berkoordinasi dengan Tim CSIRT/IT untuk isolasi ancaman sebelum merilis klarifikasi resmi.",
+        "D": "Menutup/menonaktifkan sementara akun media sosial tersebut selama satu bulan hingga situasi tenang.",
+        "E": "Melaporkan kejadian peretasan tersebut ke pihak kepolisian unit Cyber Crime."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 Poin): Penanganan insiden siber yang sistematis (Incident Response Plan): amankan perimeter, putus akses peretas, kaji kerusakan, baru respon publik. B (4 Poin): Tanggap merespons krisis publik, namun tanpa mengamankan sistem terlebih dahulu, peretas bisa kembali mengunggah konten bahaya. A (3 Poin): Baik untuk kehumasan, tetapi terlambat memitigasi teknis peretasan di platform. E (2 Poin): Tepat secara hukum, namun lambat dalam penanganan krisis langsung. D (1 Poin): Tindakan kaku yang merusak komunikasi publik dan citra digital instansi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-035",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi Anda menerapkan sistem digitalisasi cloud-based. Namun, daerah tempat Anda bertugas sering mengalami gangguan koneksi internet nasional (down), yang menghentikan seluruh pelayanan publik berbasis aplikasi. Inovasi/solusi yang paling tepat Anda usulkan adalah…",
+      "pilihan": {
+        "A": "Mengembalikan seluruh sistem pelayanan ke metode manual menggunakan kertas hingga koneksi internet nasional stabil kembali.",
+        "B": "Meminta pemerintah pusat memprioritaskan kuota bandwidth internet khusus untuk unit kerja Anda",
+        "C": "Menghentikan pelayanan publik sementara waktu setiap kali koneksi internet terputus demi menghindari kerancuan data.",
+        "D": "Mengembangkan mode pelayanan hybrid dengan fitur Offline First / Local Sync, di mana data disimpan sementara di peladen lokal dan disinkronkan otomatis saat koneksi pulih",
+        "E": "Menggunakan modem seluler pribadi secara bergantian di setiap meja pelayanan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D D (5 Poin): Solutif, adaptif terhadap keterbatasan infrastruktur, dan menjamin keberlanjutan pelayanan publik (business continuity plan). A (4 Poin): Menjaga pelayanan tetap berjalan, tetapi mundur dari semangat transformasi digital. B (3 Poin): Berorientasi solusi, namun bergantung pada pihak eksternal dan memakan waktu lama. E (2 Poin): Bersifat tambal sulam dan tidak menjamin kestabilan sistem pelayanan skala instansi. C (1 Poin): Merugikan masyarakat pengguna layanan dan mencerminkan rendahnya kualitas pelayanan publik.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-036",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda menemukan bahwa berkas data pribadi ribuan warga pengguna layanan di instansi Anda tersimpan di folder berbagi (shared folder) internal tanpa kata sandi dan bisa diakses oleh seluruh pegawai dari berbagai divisi. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Segera melaporkan kerentanan perlindungan data pribadi (UU PDP) ini kepada pejabat pengelola TIK/CISO instansi agar dibuatkan hak akses berbasis peran (Role-Based Access Control).",
+        "B": "Langsung memindahkan folder tersebut ke ruang penyimpanan pribadi Anda agar tidak diakses pegawai lain.",
+        "C": "Membiarkan hal tersebut karena shared folder tersebut berada di dalam jaringan intranet kantor yang tertutup.",
+        "D": "Mengubah nama folder tersebut menjadi nama samaran agar tidak menarik perhatian pegawai lain.",
+        "E": "Membagikan informasi kerentanan ini di grup WhatsApp kantor agar semua pegawai berhati-hati."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 Poin): Sesuai dengan prinsip Perlindungan Data Pribadi (PDP) dan tata kelola keamanan informasi (data governance & RBAC). B (4 Poin): Berniat mengamankan data, namun tindakan sepihak dapat mengganggu operasional pegawai lain yang sah. E (3 Poin): Mengedepankan kewaspadaan, tetapi berisiko menciptakan kepanikan atau mengekspos celah keamanan secara tidak tertata. C (2 Poin): Mengabaikan konsep ancaman internal (insider threat) dan kepatuhan hukum data pribadi. D (1 Poin): Tindakan security through obscurity yang amatir dan tidak menyelesaikan masalah utama.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-037",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Pimpinan menginstruksikan Anda untuk membuat dasbor digital (executive dashboard) dalam waktu 2 hari untuk menyajikan data capaian program prioritas. Data riil yang tersedia di lapangan masih berantakan, terfragmentasi, dan banyak yang ganda. Langkah terbaik Anda adalah…",
+      "pilihan": {
+        "A": "Menolak instruksi pimpinan karena batas waktu 2 hari tidak realistis untuk melakukan pembersihan data (data cleansing).",
+        "B": "Membuat dasbor dengan data seadanya yang ada di lapangan tanpa melakukan verifikasi agar tenggat waktu terpenuhi.",
+        "C": "Melakukan integrasi dan pembersihan data skala prioritas untuk variabel utama, menyajikan dasbor awal (MVP) dilengkapi catatan validitas data, serta menyusun rencana pembersihan data lanjutan.",
+        "D": "Mengarang data estimasi yang tampak bagus agar dasbor terlihat sempurna saat dipresentasikan pimpinan.",
+        "E": "Meminta bantuan vendor pihak ketiga untuk menyelesaikan dasbor tersebut dalam 24 jam dengan biaya pribadi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 Poin): Menunjukkan ketangkasan digital (digital agility), prinsip kejujuran data (data integrity), dan penyelesaian masalah bertahap yang rasional. B (4 Poin): Tepat waktu dan apa adanya, namun berisiko menyesatkan pengambilan keputusan pimpinan karena data ganda/rusak. A (3 Poin): Jujur atas keterbatasan, tetapi kurang menunjukkan sikap can-do attitude dalam situasi krisis. E (2 Poin): Menyelesaikan tugas tetapi melanggar prosedur tata kelola pengadaan dan keamanan data. D (1 Poin): Pemalsuan data (manipulasi) yang merusak akuntabilitas kinerja ASN.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-038",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi Anda menerapkan sistem absen dan presensi berbasis pengenalan wajah (Face Recognition) dan lokasi GPS. Rekan kerja meminta bantuan Anda untuk melakukan \"titip absen\" dengan cara memfoto foto wajahnya di ponsel Anda karena ia terjebak macet. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menolak permintaan tersebut secara sopan dan menjelaskan bahwa sistem telah dilengkapi proteksi manipulasi digital (liveness detection) serta menekankan integritas ASN.",
+        "B": "Membantu rekan kerja tersebut satu kali ini saja karena kasihan dan ia adalah teman dekat Anda.",
+        "C": "Mengabaikan pesan rekan tersebut dan berpura-pura tidak membacanya hingga jam presensi berakhir.",
+        "D": "Melaporkan rekan tersebut ke Divisi Kepegawaian agar langsung diberikan sanksi pemotongan TPP.",
+        "E": "Membantu memfotokannya, namun mengingatkan agar ia tidak mengulanginya lagi di masa depan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 Poin): Integritas tinggi, memahami karakteristik dan batas teknis keamanan TIK (anti-spoofing/liveness detection), serta edukatif. C (4 Poin): Menghindari pelanggaran etika secara pribadi, tetapi kurang menunjukkan komunikasi interpersonal yang tegas. D (3 Poin): Menegakkan aturan disiplin, namun terkesan kurang bijak dalam penyelesaian komunikasi antar-rekan kerja. B (2 Poin): Kompromis terhadap kejahatan kecurangan presensi (digital fraud). E (1 Poin): Terlibat langsung dalam tindakan kecurangan teknologi.",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-039",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda menerima surat elektronik (email) dari alamat yang menyerupai email resmi instansi pusat, meminta Anda memperbarui kata sandi akun portal ASN melalui tautan (link) yang disediakan. Langkah yang paling tepat Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Langsung mengklik tautan tersebut dan memperbarui kata sandi agar akun Anda tidak terblokir.",
+        "B": "Membalas email tersebut untuk menanyakan apakah pengirim benar-benar petugas resmi dari instansi pusat.",
+        "C": "Mengabaikan email tersebut dan membuangnya ke folder Trash.",
+        "D": "Memeriksa detail pengirim (email header), tidak mengklik tautan apapun, lalu melaporkan dugaan surel phishing ini ke tim IT/Cyber Security instansi.",
+        "E": "Membagikan tautan tersebut ke grup rekan kerja untuk menanyakan apakah mereka menerima email yang sama."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D D (5 Poin): Memiliki tingkat kesadaran keamanan siber (cybersecurity awareness) yang baik terkait phishing serta prosedur pelaporannya. B (4 Poin): Menyelamatkan diri sendiri dari peretasan, tetapi tidak membantu melindungi instansi dari ancaman yang sama ke pegawai lain. C (3 Poin): Memiliki rasa curiga, namun berinteraksi dengan penipu (attacker) bukan langkah yang aman. E (2 Poin): Berpotensi menyebarkan tautan berbahaya (malicious link) ke pegawai lain. A (1 Poin): Jatuh ke dalam perangkap phishing yang dapat meretas jaringan instansi.",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-040",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Masyarakat mengeluhkan aplikasi pelayanan publik milik instansi Anda yang membingungkan (UI/UX buruk) dan sering mengalami lag. Tim pengembang beralasan bahwa aplikasi sudah dibuat sesuai dengan pedoman teknis peraturan yang ada. Sebagai ASN penanggung jawab layanan, tindakan Anda adalah…",
+      "pilihan": {
+        "A": "Menjelaskan kepada masyarakat bahwa aplikasi sudah sesuai dengan regulasi pemerintah yang berlaku.",
+        "B": "Mendorong tim pengembang melakukan User Research dan perbaikan UI/UX berbasis kepuasan pengguna (user-centered design) tanpa melanggar ketentuan regulasi.",
+        "C": "Mengusulkan untuk menutup aplikasi tersebut dan kembali menggunakan pelayanan tatap muka di kantor.",
+        "D": "Meminta masyarakat untuk beradaptasi dan mempelajari cara penggunaan aplikasi melalui buku panduan PDF 100 halaman.",
+        "E": "Mengganti seluruh tim pengembang dengan vendor baru yang lebih berpengalaman."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B B (5 Poin): Berorientasi pada kepuasan masyarakat (public satisfaction), memahami prinsip desain TIK modern (User-Centered Design), dan fleksibel-regulatif. A (4 Poin): Taat regulasi, tetapi tidak solutif dan terkesan kaku birokratis terhadap keluhan publik D (3 Poin): Menggeser beban kesulitan sistem kepada masyarakat E (2 Poin): Reaktif dan memboroskan anggaran tanpa mencoba evaluasi perbaikan aplikasi yang ada. C (1 Poin): Kemunduran (kemunduran digital) dalam era transformasi birokrasi 4.0.",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-041",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda dipercaya memimpin proyek implementasi aplikasi absensi terintegrasi berbasis cloud yang menggantikan sistem manual. Sebagian besar pegawai senior di instansi Anda menolak menggunakan aplikasi tersebut karena merasa gagap teknologi dan lebih nyaman dengan cara konvensional. Sikap Anda menghadapi situasi ini adalah...",
+      "pilihan": {
+        "A": "Mewajibkan seluruh pegawai menggunakan aplikasi baru secara penuh dan memberlakukan sanksi pemotongan tunjangan bagi yang terlambat beradaptasi.",
+        "B": "Menunda implementasi sistem baru dan kembali menggunakan cara manual hingga seluruh pegawai benar-benar siap secara mandiri.",
+        "C": "Mengadakan sesi pendampingan intensif secara persuasif, menyediakan panduan praktis, serta membuka layanan konsultasi teknis harian bagi pegawai yang kesulitan.",
+        "D": "Membiarkan pegawai senior tetap menggunakan sistem manual sementara pegawai muda diwajibkan menggunakan aplikasi digital baru.",
+        "E": "Melaporkan ketidakpatuhan pegawai senior tersebut kepada pimpinan agar mereka mendapat teguran resmi secara administratif."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Poin 5 (C): Menunjukkan kemampuan manajemen perubahan (change management), empati terhadap kesulitan pegawai senior, serta solusi yang solutif dan edukatif. Poin 4 (A): Tegas pada aturan digitalisasi, namun kurang persuasif dan terlalu represif (memberlakukan sanksi di awal adaptasi). Poin 3 (D): Bersifat kompromi yang tidak menyelesaikan masalah utama, hanya memisahkan kelompok tanpa mendorong inklusi digital. Poin 2 (E): Mencerminkan sikap lapor-melapor (escalation) tanpa mencoba menyelesaikan masalah secara manajerial terlebih dahulu. Poin 1 (B): Menyerah pada hambatan dan menunda kemajuan instansi secara total hanya karena ada resistensi awal.",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-042",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Sebagai pengelola keamanan siber instansi, Anda mendapati adanya indikasi kebocoran kredensial akun media sosial resmi instansi akibat kecerobohan staf magang yang menggunakan kata sandi lemah. Data yang terekspos belum disalahgunakan pihak luar. Tindakan yang paling tepat Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menghapus akun media sosial resmi tersebut secara permanen untuk menghentikan risiko kebocoran lebih lanjut.",
+        "B": "Mengganti seluruh kata sandi akun, mengaktifkan autentikasi dua faktor (2FA), serta memberikan pembinaan teknis privasi data kepada staf magang tersebut.",
+        "C": "Membiarkan kejadian tersebut karena belum ada kerugian nyata atau eksploitasi data yang dilakukan oleh pihak luar.",
+        "D": "Melaporkan kesalahan staf magang tersebut secara terbuka di grup besar kantor agar menjadi pelajaran bagi pegawai lainnya.",
+        "E": "Mengganti kata sandi secara diam-diam tanpa memberitahu siapa pun agar tidak menimbulkan kepanikan di lingkungan kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Poin 5 (B): Solutif secara teknis (perbaikan keamanan mutlak) sekaligus edukatif dan membina staf magang tanpa mempermalukan. Poin 4 (E): Menyelesaikan masalah teknis dengan cepat, namun mengabaikan unsur komunikasi dan pembinaan jangka panjang. Poin 3 (A): Tindakan berlebihan (overreaction) yang menghilangkan saluran informasi resmi instansi karena panik. Poin 2 (C): Sikap abai terhadap potensi risiko keamanan siber yang sangat berbahaya. Poin 1 (D): Merupakan tindakan public shaming (perundungan institusional) yang merusak mental bawahan dan iklim kerja psikologis yang aman.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-043",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Kantor Anda memiliki anggaran terbatas untuk pengadaan perangkat lunak manajemen dokumen digital. Tim internal mengusulkan penggunaan perangkat lunak open-source gratis yang membutuhkan modifikasi mandiri, sementara pihak vendor swasta menawarkan aplikasi berbayar siap pakai dengan fitur lengkap namun melebihi anggaran. Keputusan Anda adalah...",
+      "pilihan": {
+        "A": "Memilih aplikasi berbayar dari vendor swasta dengan cara mengajukan permohonan tambahan anggaran darurat kepada pimpinan instansi.",
+        "B": "Memilih perangkat lunak open-source dan mengoptimalkan kompetensi tim internal untuk memodifikasi serta mengelolanya secara mandiri dan efisien.",
+        "C": "Membeli versi bajakan dari aplikasi komersial berbayar agar instansi tetap mendapatkan fitur lengkap tanpa melanggar batas anggaran.",
+        "D": "Menunda pengadaan perangkat lunak hingga tahun anggaran berikutnya sambil menunggu alokasi dana yang lebih besar cair",
+        "E": "Menggunakan aplikasi penyimpanan gratis berbasis publik yang biasa dipakai pribadi demi menghindari proses pengadaan yang rumit."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Poin 5 (B): Kreatif, efisien anggaran, mengoptimalkan sumber daya internal, dan menunjukkan kemandirian teknologi instansi. Poin 4 (A): Berorientasi pada hasil akhir yang baik, tetapi membebani keuangan negara dengan meminta tambahan anggaran. Poin 3 (D): Menunda produktivitas kerja hanya karena keterbatasan anggaran tanpa mencari alternatif inovatif. Poin 2 (E): Mengabaikan aspek keamanan data instansi dengan memakai aplikasi publik pribadi (shadow IT). Poin 1 (C): Tindakan melanggar hukum (ilegal/membajak software) yang mencederai integritas instansi pemerintah.",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-044",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Tepat pada jam pelayanan publik digital sedang padat-padatnya, server utama instansi mengalami down akibat lonjakan trafik pengunjung yang tidak terduga. Tim teknis junior tampak panik dan bingung mengambil langkah pemulihan. Sebagai kepala bidang TIK, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Mengambil alih seluruh proses pemulihan server secara mandiri tanpa melibatkan tim junior agar penanganannya berjalan lebih cepat.",
+        "B": "Menutup akses layanan publik digital secara total dan meminta warga datang langsung ke kantor untuk mengurus keperluan mereka.",
+        "C": "Membimbing tim teknis junior untuk segera mengalihkan beban trafik ke server cadangan (failover) sambil melakukan identifikasi akar masalah secara sistematis.",
+        "D": "Menunggu kedatangan konsultan vendor eksternal untuk memperbaiki kerusakan server karena hal tersebut sudah diluar kapasitas harian pegawai.",
+        "E": "Menyalahkan tim pemeliharaan jaringan atas kelalaian mereka dalam memprediksi kapasitas lonjakan trafik layanan publik."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Poin 5 (C): Menunjukkan jiwa kepemimpinan (leadership) yang baik: bertindak taktis mengatasi masalah darurat sekaligus membimbing/mentoring bawahan. Poin 4 (A): Masalah cepat selesai, namun gagal memberdayakan atau melatih tim junior untuk mandiri. Poin 3 (B): Menurunkan kualitas pelayanan publik dan mengabaikan efisiensi sistem digital. Poin 2 (D): Terlalu bergantung pada pihak luar untuk masalah yang seharusnya bisa ditangani sendiri oleh bidang TIK. Poin 1 (E): Menunjukkan sikap defensif, gemar menyalahkan orang lain (blaming culture), dan tidak solutif saat krisis.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-045",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Instansi Anda belum menyediakan laptop dinas yang memadai, sehingga banyak staf menggunakan laptop pribadi untuk mengolah data rahasia negara. Muncul risiko keamanan terkait malware pada perangkat pribadi tersebut. Kebijakan mitigasi terbaik yang Anda terapkan adalah...",
+      "pilihan": {
+        "A": "Menerapkan kebijakan keamanan standar seperti mewajibkan instalasi VPN resmi instansi, antivirus terpusat, dan enkripsi data pada setiap perangkat pribadi yang digunakan.",
+        "B": "Melarang keras penggunaan perangkat pribadi dan menghentikan seluruh pekerjaan kantor yang membutuhkan komputer hingga pengadaan selesai.",
+        "C": "Membiarkan pegawai menggunakan laptop pribadi asalkan mereka berjanji menjaga kerahasiaan data negara dengan baik.",
+        "D": "Membeli perangkat laptop baru menggunakan dana pribadi Anda sendiri agar pekerjaan kantor dapat segera diselesaikan dengan aman.",
+        "E": "Meminta staf untuk mencetak seluruh dokumen digital ke bentuk kertas agar terhindar dari risiko peretasan perangkat digital."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Poin 5 (A): Solusi Bring Your Own Device (BYOD) yang realistis, menyeimbangkan keterbatasan sarana dengan penerapan standar pengamanan siber yang ketat. Poin 4 (B): Mengutamakan keamanan mutlak, namun melumpuhkan operasional instansi secara drastis. Poin 3 (C): Terlalu naif dan berisiko tinggi karena hanya mengandalkan \"janji\" tanpa pengamanan sistem. Poin 2 (E): Mundur ke era manual (paper-based) yang tidak efisien dan tidak ramah lingkungan di era digital. Poin 1 (D): Mencampuradukkan urusan pribadi dan profesional secara berlebihan serta tidak berkelanjutan secara manajerial.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-046",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Anda ditugaskan menyatukan data laporan dari tiga bidang berbeda yang menggunakan format penyimpanan digital yang tidak kompatibel (Excel lama, database SQL, dan catatan berbasis cloud terpisah). Tenggat waktu penyelesaian laporan sangat mendesak. Langkah taktis Anda adalah...",
+      "pilihan": {
+        "A": "Meminta ketiga bidang untuk merombak total sistem database mereka dari awal agar menggunakan satu format yang sama persis.",
+        "B": "Mengerjakan konversi data secara manual satu per satu sendirian sepanjang malam hingga tenggat waktu selesai.",
+        "C": "Meminta perpanjangan waktu pengumpulan laporan kepada pimpinan hingga sistem integrasi nasional selesai dibangun tahun depan.",
+        "D": "Menggabungkan data apa adanya ke dalam satu laporan meskipun format dan strukturnya tidak sinkron satu sama lain.",
+        "E": "Membangun skrip migrasi data otomatis sederhana menggunakan bahasa pemrograman standar untuk merapikan dan menyatukan format data tersebut secara efisien."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E Poin 5 (E): Cerdas, memanfaatkan teknologi dan efisiensi kerja (smart work) untuk mengatasi tenggat waktu ketat. Poin 4 (B): Menunjukkan dedikasi tinggi, namun kurang efisien (hard work tanpa sentuhan teknologi/otomatisasi). Poin 3 (D): Hasil kerja asal-asalan demi memenuhi tenggat waktu tanpa memperhatikan kualitas data. Poin 2 (A): Tidak efisien dan arogan karena memaksakan unit lain merombak total sistem hanya karena masalah integrasi mendadak. Poin 1 (C): Menyerah pada tenggat waktu dan menunjukkan ketidakmampuan mengelola tugas yang mendesak.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-047",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Sebuah informasi bohong (hoax) yang mencatut nama instansi Anda beredar luas di media sosial dan memicu keresahan publik. Rekan kerja Anda berinisiatif langsung membuat klarifikasi tandingan menggunakan akun pribadi mereka tanpa koordinasi resmi kehumasan. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Mendukung tindakan rekan kerja tersebut sepenuhnya karena gerakannya cepat dalam membela nama baik instansi.",
+        "B": "Meminta rekan kerja tersebut menghapus unggahannya, lalu segera merilis hak jawab dan klarifikasi resmi melalui saluran komunikasi instansi yang terverifikasi.",
+        "C": "Mengabaikan informasi bohong tersebut karena masyarakat lama-kelamaan akan tahu sendiri kebenarannya.",
+        "D": "Melaporkan akun pribadi rekan kerja Anda kepada pihak kepolisian atas dugaan pencemaran nama baik instansi.",
+        "E": "Membuat akun anonim di media sosial untuk menyerang balik akun penyebar hoaks tersebut secara emosional."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Poin 5 (B): Menjaga citra dan tata kelola kehumasan instansi secara resmi, terstruktur, serta mengarahkan staf melalui prosedur yang benar. Poin 4 (A): Niatnya membela instansi, namun mengabaikan protokol komunikasi resmi kehumasan yang berisiko memperkeruh keadaan. Poin 3 (C): Pasif dan abai terhadap ancaman reputasi instansi di ruang publik. Poin 2 (D): Tindakan berlebihan yang merusak solidaritas internal tanpa menegur atau mengarahkan terlebih dahulu. Poin 1 (E): Sangat tidak profesional, kekanak-kanakan, dan justru merusak kredibilitas institusi pemerintah di media sosial.",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-048",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Jadwal rutin pencadangan (backup) data pusat instansi jatuh pada hari Jumat sore bersamaan dengan jam kepulangan pegawai. Proses backup tersebut memakan waktu lama dan memperlambat koneksi jaringan internal yang sedang digunakan pegawai untuk menyelesaikan tugas akhir pekan. Tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Membatalkan proses backup mingguan tersebut agar para pegawai bisa bekerja dengan lancar tanpa hambatan jaringan.",
+        "B": "Melakukan backup secara manual hanya pada file-file yang Anda anggap penting saja dan mengabaikan database sistem utama.",
+        "C": "Memaksa seluruh pegawai untuk segera mematikan komputer dan pulang tepat waktu tanpa memperdulikan status pencadangan data.",
+        "D": "Menjalankan proses backup di luar jam kerja efektif (seperti tengah malam atau akhir pekan) atau menggunakan sistem incremental backup otomatis yang tidak membebani jaringan utama.",
+        "E": "Membiarkan proses backup berjalan di jam sibuk dan menegur pegawai yang mengeluhkan lambatnya koneksi internet."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Poin 5 (D): Menggunakan solusi teknis profesional yang cerdas (off-hours scheduling atau incremental backup) sehingga keamanan data terjaga tanpa mengganggu produktivitas. Poin 4 (A): Mengutamakan kenyamanan pegawai, namun mengorbankan aspek keamanan dan pencadangan data instansi. Poin 3 (E): Tidak fleksibel dan kurang berorientasi pada kenyamanan operasional staf Poin 2 (B): Mengambil keputusan subyektif yang rentan meninggalkan data penting tidak ter-backup. Poin 1 (C): Arogan dan merugikan produktivitas kerja pegawai secara paksa.",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-049",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Gudang arsip instansi penuh dengan dokumen kertas fisik bernilai sejarah dan administratif yang mulai rusak dimakan usia. Pimpinan meminta Anda merancang strategi digitalisasi dokumen tersebut dengan sumber daya terbatas. Langkah strategis Anda adalah..",
+      "pilihan": {
+        "A": "Memindai seluruh dokumen kertas secara serampangan menggunakan telepon genggam pribadi agar cepat selesai dalam beberapa hari.",
+        "B": "Menjual atau membuang dokumen fisik lama yang sudah menumpuk untuk menghemat ruang penyimpanan gudang kantor.",
+        "C": "Menyusun prioritas digitalisasi berdasarkan tingkat urgensi dokumen, menggunakan alat pemindai otomatis, serta menerapkan sistem penamaan file terstruktur berbasis metadatanya.",
+        "D": "Meminta seluruh pegawai menyisihkan waktu jam kerja utama mereka setiap hari untuk mengetik ulang isi dokumen secara manual.",
+        "E": "Menyerahkan seluruh pekerjaan fisik tersebut kepada pihak ketiga tanpa membuat standar operasional prosedur pengawasan digital."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Poin 5 (C): Sistematis, strategis, menggunakan manajemen skala prioritas, serta memperhatikan kualitas arsip bernilai sejarah. Poin 4 (E): Efektif meringankan beban internal, namun abai terhadap aspek pengawasan dan standar operasional (SOP). Poin 3 (A): Inisiatif cepat, namun hasilnya tidak profesional, tidak standar, dan berpotensi merusak dokumen fisik rapuh. Poin 2 (D): Mengganggu fokus dan jam kerja utama pegawai untuk tugas administratif non-inti Poin 1 (B): Tindakan fatal yang menghilangkan jejak sejarah dan arsip penting administratif instansi secara ilegal/ceroboh.",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-TEKNOLOGI-INFORMASI-050",
+      "kategori": "TKP",
+      "subkategori": "Teknologi Informasi",
+      "pertanyaan": "Kantor Anda mulai mengadopsi tools berbasis Kecerdasan Buatan (AI) untuk mempercepat penyusunan draf analisis kebijakan publik. Seorang staf menggunakan AI secara mentah-mentah tanpa melakukan penyuntingan data faktual, yang berakibat adanya halusinasi data (informasi palsu yang terlihat akurat) dalam laporan resmi. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Melarang total penggunaan teknologi AI di lingkungan instansi karena dinilai tidak akurat dan berbahaya bagi kredibilitas lembaga.",
+        "B": "Membiarkan laporan tersebut dikumpulkan apa adanya karena pemanfaatan AI adalah bukti modernisasi kerja instansi.",
+        "C": "Mengambil alih seluruh tugas penyusunan laporan analisis kebijakan agar tidak ada lagi kesalahan yang bersumber dari teknologi.",
+        "D": "Menegur staf tersebut, mewajibkan verifikasi silang fakta secara ketat (fact-checking), dan menetapkan pedoman etika pemanfaatan AI dalam penyusunan produk instansi.",
+        "E": "Memecat staf yang bersangkutan secara langsung karena dianggap lalai dalam menggunakan teknologi digital kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Poin 5 (D): Edukatif, konstruktif, tetap merangkul kemajuan teknologi (AI), namun memperketat standar tata kelola dan verifikasi data (fact-checking). Poin 4 (A): Anti terhadap perubahan dan perkembangan teknologi akibat satu kesalahan operasional. Poin 3 (C): Menunjukkan sifat manajerial yang suka mengambil alih pekerjaan bawahan (micromanagement) alih-alih membina. Poin 2 (B): Sangat berbahaya dan abai terhadap akuntabilitas serta integritas data instansi pemerintah. Poin 1 (E): Keputusan reaktif yang terlampau keras tanpa memberikan kesempatan pembinaan terlebih dahulu.",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/5 - TIK.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 49,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

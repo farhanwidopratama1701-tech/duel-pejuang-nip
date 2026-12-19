@@ -1,0 +1,2254 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tkp-jejaring-kerja",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TKP/3 - Jejaring Kerja.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 35,
+    "excludedQuestions": 15,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 10,
+      "reason": "Opsi E tidak tercetak pada blok soal 10; kalimat opsi E menyatu ke awal soal 11 ('Bergabung hanya ketika...').",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "10. antor Anda, terbentuk forum komunikasi non-formal antarpegawai dari",
+          "berbagai divisi yang sering mengadakan kegiatan diskusi dan keakraban di",
+          "luar jam kerja. Sikap Anda terhadap forum tersebut adalah…",
+          "a. Tidak berminat bergabung karena menganggap kegiatan di luar jam",
+          "kerja hanya membuang waktu dan energi.",
+          "b. Bergabung dan aktif berpartisipasi untuk memperluas hubungan",
+          "interpersonal, bertukar informasi positif, serta mempererat kerja sama",
+          "lintas divisi.",
+          "c. Hanya bergabung jika diminta oleh atasan atau jika mayoritas rekan",
+          "se-ruangan ikut mendaftar.",
+          "d. Menjaga jarak dan membatasi diri hanya pada komunikasi formal",
+          "pekerjaan di dalam jam kantor saja."
+        ],
+        "explanationLines": [
+          "10. Jawaban : B. Bergabung dan aktif berpartisipasi untuk memperluas",
+          "hubungan interpersonal, bertukar informasi positif, serta mempererat",
+          "kerja sama lintas divisi.",
+          "Pembahasan: Menguji keterbukaan diri untuk membangun hubungan",
+          "silaturahmi non-formal yang berdampak positif pada sinergi dan",
+          "kolaborasi kerja sehari-hari.",
+          "Bobot Nilai:",
+          "(B) Bergabung dan aktif berpartisipasi untuk memperluas hubungan",
+          "interpersonal, bertukar informasi positif, serta mempererat kerja",
+          "sama lintas divisi. Poin 5 (Proaktif, sosial, dan berorientasi pada",
+          "peningkatan sinergi).",
+          "(C) Hanya bergabung jika diminta oleh atasan atau jika mayoritas",
+          "rekan se-ruangan ikut mendaftar. Poin 4 (Cukup mau",
+          "bersosialisasi meski bergantung pada dorongan eksternal)",
+          "(E) Bergabung hanya ketika ada pembahasan yang menguntungkan",
+          "posisi atau jenjang karir pribadi Anda. Poin 3 (Opportunis dan",
+          "tidak tulus dalam berjejaring).",
+          "(D) Menjaga jarak dan membatasi diri hanya pada komunikasi",
+          "formal pekerjaan di dalam jam kantor saja. Poin 2 (Terlalu",
+          "tertutup dan kaku).",
+          "(A) Tidak berminat bergabung karena menganggap kegiatan di luar",
+          "jam kerja hanya membuang waktu dan energi. Poin 1 (Apatis",
+          "dan acuh tak acuh terhadap hubungan antar-rekan)."
+        ]
+      }
+    },
+    {
+      "number": 11,
+      "reason": "Teks soal 11 diawali kalimat opsi E soal 10 yang menyatu dan nomor '11.' menempel pada kalimat tersebut, sehingga stem terkontaminasi.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "11. Bergabung hanya ketika ada pembahasan yang menguntungkan posisi",
+          "atau jenjang karir pribadi Anda.Anda baru saja dimutasi ke sebuah dinas",
+          "pemerintah daerah dan belum mengenal banyak rekan kerja. Apa langkah",
+          "terbaik yang Anda lakukan untuk membangun jejaring kerja yang efektif?",
+          "a. Meminta atasan untuk membantu memperkenalkan diri kepada rekan",
+          "kerja.",
+          "b. Mendekati beberapa rekan kerja senior untuk meminta arahan dan",
+          "masukan terkait pekerjaan.",
+          "c. Menunggu rekan kerja lain untuk terlebih dahulu memperkenalkan diri",
+          "kepada saya.",
+          "d. Fokus menyelesaikan tugas sendiri dengan baik agar mendapatkan",
+          "perhatian dari rekan kerja.",
+          "e. Aktif mengikuti diskusi dan kegiatan dinas untuk mengenal lebih banyak",
+          "rekan kerja secara profesional."
+        ],
+        "explanationLines": [
+          "11. Jawaban : E. Aktif mengikuti diskusi dan kegiatan dinas untuk",
+          "mengenal lebih banyak rekan kerja secara profesional.",
+          "Pembahasan :",
+          "a. Meminta atasan untuk membantu memperkenalkan diri kepada",
+          "rekan kerja.",
+          "Cukup baik, namun masih menunjukkan ketergantungan pada",
+          "atasan dan kurang inisiatif pribadi dalam membangun jejaring.",
+          "(Skor: 3)",
+          "b. Mendekati beberapa rekan kerja senior untuk meminta arahan",
+          "dan masukan terkait pekerjaan.",
+          "Baik, menunjukkan sikap proaktif dan keinginan belajar, tetapi",
+          "jejaring yang dibangun masih terbatas. (Skor: 4)",
+          "c. Menunggu",
+          "rekan",
+          "kerja",
+          "lain",
+          "untuk",
+          "terlebih",
+          "dahulu",
+          "memperkenalkan diri kepada saya.",
+          "Tidak tepat, karena bersikap pasif dan tidak menunjukkan",
+          "inisiatif dalam membangun hubungan kerja. (Skor: 1)",
+          "d. Fokus",
+          "menyelesaikan",
+          "tugas",
+          "sendiri",
+          "dengan",
+          "baik",
+          "agar",
+          "mendapatkan perhatian dari rekan kerja.",
+          "Kurang tepat, karena jejaring kerja tidak terbentuk hanya dari",
+          "kinerja individu tanpa interaksi sosial. (Skor: 2)",
+          "e. Aktif mengikuti diskusi dan kegiatan dinas untuk mengenal lebih",
+          "banyak rekan kerja secara profesional.",
+          "Paling tepat, menunjukkan sikap proaktif, terbuka, dan mampu",
+          "membangun jejaring kerja secara luas dan profesional. (Skor: 5)"
+        ]
+      }
+    },
+    {
+      "number": 12,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=3, B=1, C=5, D=2, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "12. Dalam sebuah rapat tim, Anda dan salah satu rekan kerja memiliki",
+          "perbedaan pandangan terkait cara menyelesaikan suatu tugas. Diskusi",
+          "menjadi cukup panjang dan belum menemukan kesepakatan. Apa yang",
+          "Anda lakukan?",
+          "a. Menghindari perdebatan lebih lanjut agar suasana tetap kondusif",
+          "b. Tetap mempertahankan pendapat saya karena merasa paling benar.",
+          "c. Mendengarkan pendapat rekan kerja dan mencari solusi terbaik yang",
+          "dapat diterima bersama.",
+          "d. Mengikuti saja pendapat rekan kerja agar rapat segera selesai.",
+          "e. Meminta atasan langsung memutuskan tanpa melanjutkan diskusi."
+        ],
+        "explanationLines": [
+          "12. Jawaban : C. Mendengarkan pendapat rekan kerja dan mencari solusi",
+          "terbaik yang dapat diterima bersama.",
+          "Pembahasan :",
+          "a. Menghindari perdebatan lebih lanjut agar suasana tetap",
+          "kondusif.",
+          "Cukup",
+          "baik",
+          "karena",
+          "menjaga",
+          "suasana,",
+          "namun",
+          "tidak",
+          "menyelesaikan permasalahan yang sedang dibahas. (Skor: 3)",
+          "b. Tetap mempertahankan pendapat saya karena merasa paling",
+          "benar.",
+          "Tidak baik karena menunjukkan sikap egois dan tidak terbuka",
+          "terhadap pendapat orang lain. (Skor: 1)",
+          "c. Mendengarkan pendapat rekan kerja dan mencari solusi terbaik",
+          "yang",
+          "dapat",
+          "diterima",
+          "bersama.",
+          "Sangat baik karena mencerminkan sikap terbuka, menghargai",
+          "pendapat orang lain, serta berorientasi pada solusi bersama.",
+          "(Skor: 5)",
+          "d. Mengikuti saja pendapat rekan kerja agar rapat segera selesai.",
+          "Kurang baik karena bersikap pasif dan tidak memberikan",
+          "kontribusi pemikiran secara optimal. (Skor: 2)",
+          "e. Meminta atasan langsung memutuskan tanpa melanjutkan",
+          "diskusi.",
+          "Kurang baik karena menunjukkan ketergantungan pada atasan",
+          "dan tidak berusaha menyelesaikan masalah secara mandiri",
+          "dalam tim. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 13,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=2, C=5, D=3, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "13. Anda sedang bekerja dalam tim untuk menyelesaikan proyek dengan",
+          "tenggat waktu yang cukup ketat. Salah satu anggota tim terlihat kurang",
+          "aktif dan hasil pekerjaannya belum sesuai harapan, sehingga berpotensi",
+          "menghambat penyelesaian proyek. Sikap Anda adalah…",
+          "a. Mengabaikan kondisi tersebut dan fokus menyelesaikan bagian tugas",
+          "saya sendiri.",
+          "b. Menegur rekan tersebut di depan tim agar segera memperbaiki",
+          "kinerjanya.",
+          "c. Mengajak rekan tersebut berdiskusi secara baik-baik untuk mengetahui",
+          "kendala dan mencari solusi bersama.",
+          "d. Melaporkan rekan tersebut kepada atasan agar diberikan tindakan",
+          "tegas.",
+          "e. Mengambil alih seluruh tugas rekan tersebut agar pekerjaan cepat",
+          "selesai."
+        ],
+        "explanationLines": [
+          "13. Jawaban : C. Mengajak rekan tersebut berdiskusi secara baik-baik",
+          "untuk mengetahui kendala dan mencari solusi bersama.",
+          "Pembahasan :",
+          "a. Mengabaikan kondisi tersebut dan fokus menyelesaikan bagian",
+          "tugas",
+          "saya",
+          "sendiri.",
+          "Kurang baik karena tidak menunjukkan kepedulian terhadap",
+          "kerja tim dan dapat menghambat pencapaian tujuan bersama.",
+          "(Skor: 2)",
+          "b. Menegur rekan tersebut di depan tim agar segera memperbaiki",
+          "kinerjanya.",
+          "Kurang tepat karena dapat menimbulkan rasa tidak nyaman dan",
+          "menurunkan motivasi rekan kerja. (Skor: 2)",
+          "c. Mengajak rekan tersebut berdiskusi secara baik-baik untuk",
+          "mengetahui",
+          "kendala",
+          "dan",
+          "mencari",
+          "solusi",
+          "bersama.",
+          "Sangat baik karena menunjukkan empati, komunikasi efektif,",
+          "serta upaya menjaga kinerja tim tetap optimal. (Skor: 5)",
+          "d. Melaporkan rekan tersebut kepada atasan agar diberikan",
+          "tindakan",
+          "tegas.",
+          "Cukup baik, namun terlalu cepat melibatkan atasan tanpa",
+          "mencoba menyelesaikan masalah secara internal terlebih",
+          "dahulu. (Skor: 3)",
+          "e. Mengambil alih seluruh tugas rekan tersebut agar pekerjaan",
+          "cepat",
+          "selesai.",
+          "Kurang baik karena tidak mendidik rekan untuk bertanggung",
+          "jawab dan dapat menimbulkan ketergantungan. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 16,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=5, C=2, D=3, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "16. Anda ditunjuk sebagai ketua panitia dalam sebuah kegiatan di instansi",
+          "Anda. Menjelang hari pelaksanaan, Anda melihat salah satu anggota",
+          "panitia belum menyelesaikan tugasnya, padahal tugas tersebut cukup",
+          "penting untuk kelancaran acara. Sikap Anda adalah…",
+          "a. Membiarkan anggota tersebut karena setiap orang memiliki tanggung",
+          "jawab masing-masing.",
+          "b. Mengajak anggota tersebut berdiskusi secara langsung untuk",
+          "mengetahui kendala dan memastikan tugasnya segera diselesaikan.",
+          "c. Menegur anggota tersebut di depan anggota lain agar segera",
+          "menyelesaikan tugasnya.",
+          "d. Melaporkan anggota tersebut kepada atasan agar diberikan sanksi.",
+          "e. Mengambil alih tugas tersebut tanpa berkomunikasi agar pekerjaan",
+          "cepat selesai."
+        ],
+        "explanationLines": [
+          "16. Jawaban : B. Mengajak anggota tersebut berdiskusi secara langsung",
+          "untuk mengetahui kendala dan memastikan tugasnya segera",
+          "diselesaikan.",
+          "Pembahasan :",
+          "a. Membiarkan anggota tersebut karena setiap orang memiliki",
+          "tanggung",
+          "jawab",
+          "masing-masing.",
+          "Tidak baik karena sebagai ketua panitia Anda tetap bertanggung",
+          "jawab atas keberhasilan tim. (Skor: 1)",
+          "b. Mengajak anggota tersebut berdiskusi secara langsung untuk",
+          "mengetahui",
+          "kendala",
+          "dan",
+          "memastikan",
+          "tugasnya",
+          "segera",
+          "diselesaikan.",
+          "Sangat baik karena menunjukkan kepemimpinan, komunikasi",
+          "efektif, serta membantu anggota menyelesaikan tugasnya.",
+          "(Skor: 5)",
+          "c. Menegur anggota tersebut di depan anggota lain agar segera",
+          "menyelesaikan",
+          "tugasnya.",
+          "Kurang",
+          "baik",
+          "karena",
+          "dapat",
+          "menurunkan",
+          "motivasi",
+          "dan",
+          "menimbulkan ketidaknyamanan. (Skor: 2)",
+          "d. Melaporkan anggota tersebut kepada atasan agar diberikan",
+          "sanksi.",
+          "Cukup baik, namun terlalu cepat tanpa upaya pembinaan",
+          "terlebih dahulu. (Skor: 3)",
+          "e. Mengambil alih tugas tersebut tanpa berkomunikasi agar",
+          "pekerjaan",
+          "cepat",
+          "selesai.",
+          "Kurang tepat karena tidak membangun tanggung jawab anggota",
+          "dan dapat menimbulkan ketergantungan. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 17,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=5, B=3, C=2, D=3, E=4.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "17. Dalam sebuah tim kerja, dua rekan Anda berdebat karena perbedaan",
+          "pendapat tentang cara menyelesaikan tugas. Perdebatan tersebut mulai",
+          "mengganggu suasana kerja dan belum ada kesepakatan. Sikap Anda",
+          "adalah…",
+          "a. Menengahi dengan mendengarkan kedua pendapat dan membantu",
+          "mencari solusi yang disepakati bersama.",
+          "b. Menyarankan memilih cara yang paling cepat dilakukan agar pekerjaan",
+          "segera selesai.",
+          "c. Membiarkan keduanya mencoba cara masing-masing untuk melihat",
+          "hasilnya.",
+          "d. Meminta mereka berhenti dulu dan melanjutkan pekerjaan lain.",
+          "e. Mengajak rekan yang lebih berpengalaman untuk menentukan",
+          "keputusan."
+        ],
+        "explanationLines": [
+          "17. Jawaban : A. Menengahi dengan mendengarkan kedua pendapat dan",
+          "membantu mencari solusi yang disepakati bersama.",
+          "Pembahasan :",
+          "a. Menengahi dengan mendengarkan kedua pendapat dan",
+          "membantu mencari solusi yang disepakati bersama. Sangat",
+          "baik karena adil, komunikatif, dan fokus pada solusi. (Skor: 5)",
+          "b. Menyarankan memilih cara yang paling cepat dilakukan agar",
+          "pekerjaan segera selesai. Cukup baik, tetapi bisa mengabaikan",
+          "kualitas hasil. (Skor: 3)",
+          "c. Membiarkan keduanya mencoba cara masing-masing untuk",
+          "melihat",
+          "hasilnya.",
+          "Kurang tepat karena bisa membuang waktu dan menimbulkan",
+          "masalah baru. (Skor: 2)",
+          "d. Meminta mereka berhenti dulu dan melanjutkan pekerjaan",
+          "lain.Cukup baik, tetapi masalah utama belum diselesaikan.",
+          "(Skor: 3)",
+          "e. Mengajak rekan yang lebih berpengalaman untuk menentukan",
+          "keputusan.",
+          "Cukup baik, namun kurang menunjukkan sikap netral dalam",
+          "menengahi. (Skor: 4)"
+        ]
+      }
+    },
+    {
+      "number": 18,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=3, C=2, D=5, E=1.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "18. Di kantor Anda terdapat beberapa kelompok (circle) pertemanan yang",
+          "cukup dekat. Anda sebagai pegawai baru merasa belum masuk ke dalam",
+          "circle mana pun. Namun, Anda ingin membangun hubungan kerja yang",
+          "baik dengan semua rekan kerja. Sikap Anda adalah…",
+          "a. Menunggu diajak bergabung oleh salah satu circle agar tidak dianggap",
+          "memaksakan diri.",
+          "b. Memilih satu circle yang paling nyaman dan hanya berinteraksi dengan",
+          "kelompok tersebut.",
+          "c. Menjaga jarak dari semua circle agar tetap terlihat netral dan",
+          "profesional.",
+          "d. Bersikap terbuka, berinteraksi dengan semua rekan kerja secara",
+          "profesional tanpa membatasi diri pada satu circle.",
+          "e. Mengikuti kebiasaan salah satu circle agar lebih cepat diterima dalam",
+          "kelompok tersebut."
+        ],
+        "explanationLines": [
+          "18. Jawaban : D. Bersikap terbuka, berinteraksi dengan semua rekan",
+          "kerja secara profesional tanpa membatasi diri pada satu circle.",
+          "Pembahasan :",
+          "a. Menunggu diajak bergabung oleh salah satu circle agar tidak",
+          "dianggap memaksakan diri. Kurang baik karena menunjukkan",
+          "kurangnya inisiatif dalam membangun hubungan kerja. (Skor: 2)",
+          "b. Memilih satu circle yang paling nyaman dan hanya berinteraksi",
+          "dengan kelompok tersebut. Cukup baik, tetapi membatasi",
+          "jaringan kerja dan interaksi profesional. (Skor: 3)",
+          "c. Menjaga jarak dari semua circle agar tetap terlihat netral dan",
+          "profesional. Kurang tepat karena dapat menghambat kerja sama",
+          "dan komunikasi. (Skor: 2)",
+          "d. Bersikap terbuka, berinteraksi dengan semua rekan kerja",
+          "secara profesional tanpa membatasi diri pada satu circle.",
+          "Sangat baik karena menunjukkan sikap inklusif, profesional, dan",
+          "mampu membangun jejaring kerja yang luas. (Skor: 5)",
+          "e. Mengikuti kebiasaan salah satu circle agar lebih cepat diterima",
+          "dalam kelompok tersebut. Kurang baik karena bisa mengurangi",
+          "sikap profesional dan terkesan tidak autentik. (Skor: 1)"
+        ]
+      }
+    },
+    {
+      "number": 19,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=2, C=5, D=3, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "19. Salah satu rekan kerja Anda sering izin tidak masuk dengan alasan sakit,",
+          "namun Anda mengetahui bahwa alasan tersebut tidak selalu benar. Hal ini",
+          "mulai berdampak pada pembagian tugas tim yang menjadi tidak seimbang.",
+          "Sikap Anda adalah…",
+          "a. Tetap membantu menutupi alasan rekan tersebut agar hubungan kerja",
+          "tetap baik.",
+          "b. Membiarkan saja dan fokus pada pekerjaan sendiri agar tidak terlibat",
+          "masalah.",
+          "c. Mengajak rekan tersebut berbicara baik-baik untuk memahami",
+          "kondisinya sekaligus mengingatkan pentingnya kejujuran dan tanggung",
+          "jawab.",
+          "d. Menyampaikan hal tersebut kepada atasan agar segera ditindaklanjuti.",
+          "e. Membicarakan hal tersebut dengan rekan lain untuk memastikan",
+          "kebenarannya."
+        ],
+        "explanationLines": [
+          "19. Jawaban : C. Mengajak rekan tersebut berbicara baik-baik untuk",
+          "memahami kondisinya sekaligus mengingatkan pentingnya kejujuran",
+          "dan tanggung jawab.",
+          "a. Pembahasan",
+          ":",
+          "Tetap membantu menutupi alasan rekan tersebut agar",
+          "hubungan kerja tetap baik.Tidak baik karena mendukung",
+          "perilaku tidak jujur. (Skor: 1)",
+          "b. Membiarkan saja dan fokus pada pekerjaan sendiri agar tidak",
+          "terlibat masalah. Kurang baik karena masalah dapat terus",
+          "berlanjut dan merugikan tim. (Skor: 2)",
+          "c. Mengajak rekan tersebut berbicara baik-baik untuk memahami",
+          "kondisinya sekaligus mengingatkan pentingnya kejujuran dan",
+          "tanggung",
+          "jawab.",
+          "Sangat baik karena menunjukkan kepedulian, komunikasi yang",
+          "baik, dan upaya perbaikan secara langsung. (Skor: 5)",
+          "d. Menyampaikan hal tersebut kepada atasan agar segera",
+          "ditindaklanjuti.",
+          "Cukup baik, namun sebaiknya diawali dengan komunikasi",
+          "langsung terlebih dahulu. (Skor: 3)",
+          "e. Membicarakan",
+          "hal",
+          "tersebut",
+          "dengan",
+          "rekan",
+          "lain",
+          "untuk",
+          "memastikan kebenarannya. Kurang tepat karena berpotensi",
+          "menimbulkan gosip dan suasana kerja yang tidak sehat. (Skor:",
+          "2"
+        ]
+      }
+    },
+    {
+      "number": 20,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=5, C=3, D=2, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "20. Dalam tim kerja Anda terjadi miskomunikasi terkait pembagian tugas,",
+          "sehingga ada pekerjaan yang tidak terselesaikan tepat waktu. Beberapa",
+          "rekan mulai saling menyalahkan karena merasa sudah menjalankan",
+          "tugasnya masing-masing. Sikap Anda adalah…",
+          "a. Menjelaskan bahwa Anda sudah mengerjakan bagian sendiri dan",
+          "meminta yang lain bertanggung jawab atas bagiannya.",
+          "b. Menyampaikan kepada atasan situasi yang terjadi sambil tetap",
+          "mengusulkan perbaikan pembagian tugas agar lebih jelas ke",
+          "depannya.",
+          "c. Mengajak beberapa rekan terdekat saja untuk menyepakati ulang",
+          "pembagian tugas secara informal.",
+          "d. Menunggu situasi mereda terlebih dahulu sebelum ikut terlibat dalam",
+          "pembahasan.",
+          "e. Mengikuti saja kesepakatan yang paling banyak didukung tanpa",
+          "memberikan pendapat."
+        ],
+        "explanationLines": [
+          "20. Jawaban : B. Menyampaikan kepada atasan situasi yang terjadi",
+          "sambil tetap mengusulkan perbaikan pembagian tugas agar lebih",
+          "jelas ke depannya.",
+          "a. Pembahasan",
+          ":",
+          "Menjelaskan bahwa Anda sudah mengerjakan bagian sendiri",
+          "dan meminta yang lain bertanggung jawab atas bagiannya.",
+          "Kurang baik karena tidak menyelesaikan masalah tim secara",
+          "keseluruhan. (Skor: 2)",
+          "b. Menyampaikan kepada atasan situasi yang terjadi sambil tetap",
+          "mengusulkan perbaikan pembagian tugas agar lebih jelas ke",
+          "depannya.",
+          "Sangat baik karena menunjukkan tanggung jawab, komunikasi",
+          "yang tepat, serta memberikan solusi perbaikan. (Skor: 5)",
+          "c. Mengajak beberapa rekan terdekat saja untuk menyepakati",
+          "ulang",
+          "pembagian",
+          "tugas",
+          "secara",
+          "informal.",
+          "Cukup baik, namun berpotensi menimbulkan kesalahpahaman",
+          "baru karena tidak melibatkan seluruh tim. (Skor: 3)",
+          "d. Menunggu situasi mereda terlebih dahulu sebelum ikut terlibat",
+          "dalam",
+          "pembahasan.",
+          "Kurang tepat karena masalah bisa berlarut-larut. (Skor: 2)",
+          "e. Mengikuti saja kesepakatan yang paling banyak didukung tanpa",
+          "memberikan",
+          "pendapat.",
+          "Kurang baik karena tidak menunjukkan kontribusi aktif dalam",
+          "penyelesaian masalah. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 24,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=1, C=5, D=2, E=3.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "24. Anda baru bergabung di sebuah perusahaan dan ditugaskan dalam proyek",
+          "tim lintas divisi. Namun, Anda belum mengenal anggota tim dari divisi lain",
+          "sehingga komunikasi belum berjalan optimal. Sikap Anda adalah…",
+          "a. Menunggu hingga ada yang mengajak berkenalan terlebih dahulu agar",
+          "tidak terlihat terlalu agresif.",
+          "b. Fokus pada tugas pribadi tanpa terlalu memikirkan hubungan dengan",
+          "anggota tim lain.",
+          "c. Secara proaktif memperkenalkan diri, membangun komunikasi, dan",
+          "mencari kesamaan tujuan kerja dengan anggota tim.",
+          "d. Hanya berkomunikasi jika ada kepentingan pekerjaan yang mendesak",
+          "saja.",
+          "e. Meminta atasan untuk mengenalkan Anda kepada seluruh anggota tim",
+          "agar lebih mudah menjalin hubungan."
+        ],
+        "explanationLines": [
+          "24. Jawaban: C. Secara proaktif memperkenalkan diri, membangun",
+          "komunikasi, dan mencari kesamaan tujuan kerja dengan anggota tim.",
+          "a. Menunggu hingga ada yang mengajak berkenalan terlebih",
+          "dahulu agar tidak terlihat terlalu agresif.",
+          "Kurang tepat, karena menunjukkan sikap pasif dan tidak",
+          "berinisiatif dalam membangun komunikasi tim. (Skor: 2)",
+          "b. Fokus pada tugas pribadi tanpa terlalu memikirkan hubungan",
+          "dengan anggota tim lain.",
+          "Tidak tepat, karena mengabaikan pentingnya kolaborasi dalam",
+          "tim lintas divisi. (Skor: 1)",
+          "c. Secara proaktif memperkenalkan diri, membangun komunikasi,",
+          "dan mencari kesamaan tujuan kerja dengan anggota tim.",
+          "Paling",
+          "tepat,",
+          "karena",
+          "menunjukkan",
+          "inisiatif,",
+          "kemampuan",
+          "komunikasi, dan orientasi pada kerja sama tim. (Skor: 5)",
+          "d. Hanya berkomunikasi jika ada kepentingan pekerjaan yang",
+          "mendesak saja.",
+          "Kurang",
+          "tepat,",
+          "karena",
+          "komunikasi",
+          "yang",
+          "terbatas",
+          "dapat",
+          "menghambat kerja sama tim. (Skor: 2)",
+          "e. Meminta atasan untuk mengenalkan Anda kepada seluruh",
+          "anggota tim agar lebih mudah menjalin hubungan.",
+          "Cukup baik, namun masih menunjukkan ketergantungan pada",
+          "atasan dan kurang inisiatif pribadi. (Skor: 3)"
+        ]
+      }
+    },
+    {
+      "number": 25,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=2, C=3, D=5, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "25. Anda bekerja dalam sebuah tim proyek di perusahaan. Salah satu anggota",
+          "tim dari divisi lain sering terlambat memberikan data yang Anda butuhkan,",
+          "sehingga pekerjaan Anda ikut terhambat. Sikap Anda adalah…",
+          "a. Mengeluhkan",
+          "hal",
+          "tersebut",
+          "kepada",
+          "rekan",
+          "kerja",
+          "lain",
+          "tanpa",
+          "menyampaikannya langsung kepada yang bersangkutan.",
+          "b. Menunggu hingga data diberikan tanpa melakukan tindak lanjut agar",
+          "tidak menimbulkan konflik.",
+          "c. Langsung melaporkan anggota tim tersebut kepada atasan tanpa",
+          "berkomunikasi terlebih dahulu.",
+          "d. Menghubungi",
+          "anggota",
+          "tim",
+          "tersebut",
+          "secara",
+          "baik-baik",
+          "untuk",
+          "mengingatkan dan mencari solusi bersama agar pekerjaan tetap",
+          "berjalan lancar.",
+          "e. Mencari cara lain sendiri tanpa melibatkan anggota tim tersebut agar",
+          "pekerjaan tetap selesai."
+        ],
+        "explanationLines": [
+          "25. Jawaban: D. Menghubungi anggota tim tersebut secara baik-baik",
+          "untuk mengingatkan dan mencari solusi bersama agar pekerjaan",
+          "tetap berjalan lancar.",
+          "Pembahasan:",
+          "a. Mengeluhkan hal tersebut kepada rekan kerja lain tanpa",
+          "menyampaikannya langsung kepada yang bersangkutan.",
+          "Tidak tepat, karena tidak menyelesaikan masalah dan",
+          "berpotensi menimbulkan suasana kerja yang tidak sehat. (Skor:",
+          "1)",
+          "b. Menunggu hingga data diberikan tanpa melakukan tindak lanjut",
+          "agar tidak menimbulkan konflik. Kurang tepat, karena bersikap",
+          "pasif dan dapat menghambat pekerjaan tim. (Skor: 2)",
+          "c. Langsung melaporkan anggota tim tersebut kepada atasan",
+          "tanpa berkomunikasi terlebih dahulu.",
+          "Cukup baik dalam hal penyelesaian masalah, namun kurang",
+          "tepat karena tidak mengedepankan komunikasi langsung",
+          "terlebih dahulu. (Skor: 3)",
+          "d. Menghubungi anggota tim tersebut secara baik-baik untuk",
+          "mengingatkan dan mencari solusi bersama agar pekerjaan tetap",
+          "berjalan",
+          "lancar.",
+          "Paling tepat, karena menunjukkan komunikasi efektif, kerja",
+          "sama, dan orientasi solusi. (Skor: 5)",
+          "e. Mencari cara lain sendiri tanpa melibatkan anggota tim tersebut",
+          "agar pekerjaan tetap selesai.",
+          "Kurang tepat, karena mengabaikan koordinasi tim dan tidak",
+          "menyelesaikan akar masalah. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 26,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=4, C=2, D=5, E=3.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "26. Perayaan ulang tahun sekolah Edo direncanakan meriah dengan",
+          "mengundang artis ibu kota. Namun, keterbatasan dana menjadi hambatan",
+          "yang tidak bisa dihindari. Sebagai ketua panitia perayaan ulang tahun",
+          "sekolah, Edo sebaiknya…",
+          "a. Menjalankan tugasnya dengan mencari tambahan dana semaksimal",
+          "mungkin walaupun tidak dibantu oleh para anggotanya.",
+          "b. Aktif membangun kerja sama dengan pihak-pihak yang selama ini",
+          "belum pernah dilibatkan dalam penggalangan dana.",
+          "c. Menerima tawaran bantuan bila ada pihak yang menawarkan bantuan",
+          "untuk pelaksanaan perayaan ulang tahun sekolah.",
+          "d. Menggerakkan semua panitia dalam menggalang dana dari para",
+          "donatur, baik donatur yang lama maupun yang baru.",
+          "e. Aktif menghubungi donatur-donatur yang sebelumnya berperan serta",
+          "dalam setiap kegiatan sekolah diadakan."
+        ],
+        "explanationLines": [
+          "26. Jawaban: D. Menggerakkan semua panitia dalam menggalang dana",
+          "dari para donatur, baik donatur yang lama maupun yang baru.",
+          "Pembahasan:",
+          "a. Menjalankan tugasnya dengan mencari tambahan dana",
+          "semaksimal mungkin walaupun tidak dibantu oleh para",
+          "anggotanya",
+          "Kurang tepat, karena tidak melibatkan tim dan menunjukkan",
+          "kurangnya kemampuan koordinasi sebagai ketua panitia. (Skor:",
+          "2)",
+          "b. Aktif membangun kerja sama dengan pihak-pihak yang selama",
+          "ini belum pernah dilibatkan dalam penggalangan dana.",
+          "Baik, karena menunjukkan inisiatif memperluas jejaring, namun",
+          "belum mengoptimalkan peran tim secara keseluruhan. (Skor: 4)",
+          "c. Menerima tawaran bantuan bila ada pihak yang menawarkan",
+          "bantuan untuk pelaksanaan perayaan ulang tahun sekolah.",
+          "Kurang tepat, karena bersifat pasif dan hanya menunggu",
+          "bantuan datang. (Skor: 2)",
+          "d. Menggerakkan semua panitia dalam menggalang dana dari",
+          "para donatur, baik donatur yang lama maupun yang baru.",
+          "Paling tepat, karena menunjukkan kepemimpinan, kerja sama",
+          "tim, serta optimalisasi seluruh sumber daya yang ada. (Skor: 5)",
+          "e. Aktif menghubungi donatur-donatur yang sebelumnya berperan",
+          "serta dalam setiap kegiatan sekolah diadakan.",
+          "Baik, karena memanfaatkan jejaring yang sudah ada, namun",
+          "kurang maksimal karena belum melibatkan tim dan peluang",
+          "donatur baru. (Skor: 3)"
+        ]
+      }
+    },
+    {
+      "number": 28,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=3, C=5, D=2, E=1.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "28. Anda ditugaskan untuk menyelesaikan pekerjaan yang membutuhkan data",
+          "dari beberapa unit kerja lain. Namun, Anda belum memiliki hubungan kerja",
+          "yang baik dengan unit-unit tersebut sehingga respons yang diberikan",
+          "cenderung lambat. Sikap Anda adalah…",
+          "a. Menunggu hingga unit tersebut memberikan data dengan sendirinya",
+          "karena itu merupakan tanggung jawab mereka.",
+          "b. Meminta atasan untuk menegur unit terkait agar segera memberikan",
+          "data yang dibutuhkan.",
+          "c. Secara aktif menghubungi pihak terkait, memperkenalkan diri,",
+          "menjelaskan kebutuhan data dengan jelas, serta menjaga komunikasi",
+          "yang baik.",
+          "d. Mencari alternatif data sendiri tanpa berkoordinasi dengan unit terkait",
+          "agar pekerjaan cepat selesai.",
+          "e. Menghubungi unit terkait hanya sekali, lalu tidak menindaklanjuti jika",
+          "belum mendapat respons."
+        ],
+        "explanationLines": [
+          "28. Jawaban:",
+          "C.",
+          "Secara",
+          "aktif",
+          "menghubungi",
+          "pihak",
+          "terkait,",
+          "memperkenalkan diri, menjelaskan kebutuhan data dengan jelas,",
+          "serta menjaga komunikasi yang baik.",
+          "Pembahasan:",
+          "a. Menunggu hingga unit tersebut memberikan data dengan",
+          "sendirinya karena itu merupakan tanggung jawab mereka.",
+          "Tidak tepat, karena bersikap pasif dan dapat menghambat",
+          "penyelesaian pekerjaan. (Skor: 1)",
+          "b. Meminta atasan untuk menegur unit terkait agar segera",
+          "memberikan data yang dibutuhkan.",
+          "Cukup baik, namun kurang tepat karena belum mengedepankan",
+          "upaya komunikasi langsung terlebih dahulu. (Skor: 3)",
+          "c. Secara aktif menghubungi pihak terkait, memperkenalkan diri,",
+          "menjelaskan kebutuhan data dengan jelas, serta menjaga",
+          "komunikasi yang baik.",
+          "Paling",
+          "tepat,",
+          "karena",
+          "menunjukkan",
+          "inisiatif,",
+          "kemampuan",
+          "komunikasi, serta membangun jejaring kerja yang efektif. (Skor:",
+          "5)",
+          "d. Mencari alternatif data sendiri tanpa berkoordinasi dengan unit",
+          "terkait agar pekerjaan cepat selesai.",
+          "Kurang tepat, karena berpotensi menghasilkan data yang tidak",
+          "valid dan mengabaikan koordinasi. (Skor: 2)",
+          "e. Menghubungi unit terkait hanya sekali, lalu tidak menindaklanjuti",
+          "jika belum mendapat respons.",
+          "Tidak tepat, karena kurang menunjukkan ketekunan dan",
+          "tanggung jawab dalam menyelesaikan pekerjaan. (Skor: 1"
+        ]
+      }
+    },
+    {
+      "number": 29,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=3, C=3, D=5, E=3.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "29. Anda ditunjuk sebagai koordinator dalam sebuah kegiatan sekolah yang",
+          "melibatkan beberapa kelas. Namun, sebagian anggota tim terlihat kurang",
+          "aktif dan hanya menunggu arahan tanpa inisiatif. Sikap Anda adalah…",
+          "a. Membiarkan kondisi tersebut karena setiap anggota memiliki karakter",
+          "yang berbeda dalam bekerja.",
+          "b. Mengambil alih seluruh pekerjaan agar kegiatan tetap berjalan sesuai",
+          "rencana.",
+          "c. Memberikan teguran kepada anggota tim yang pasif agar mereka lebih",
+          "aktif.",
+          "d. Mengajak anggota tim berdiskusi, membagi tugas secara jelas, serta",
+          "memotivasi mereka agar berperan aktif.",
+          "e. Melaporkan",
+          "kondisi",
+          "tersebut",
+          "kepada",
+          "pembina",
+          "kegiatan",
+          "agar",
+          "ditindaklanjuti."
+        ],
+        "explanationLines": [
+          "29. Jawaban: D. Mengajak anggota tim berdiskusi, membagi tugas secara",
+          "jelas, serta memotivasi mereka agar berperan aktif.",
+          "Pembahasan:",
+          "a. Membiarkan kondisi tersebut karena setiap anggota memiliki",
+          "karakter yang berbeda dalam bekerja. Kurang tepat, karena",
+          "menunjukkan sikap pasif dan tidak menyelesaikan masalah tim.",
+          "(Skor: 2)",
+          "b. Mengambil alih seluruh pekerjaan agar kegiatan tetap berjalan",
+          "sesuai rencana.Kurang tepat, karena tidak memberdayakan tim",
+          "dan berpotensi menimbulkan ketergantungan. (Skor: 3)",
+          "c. Memberikan teguran kepada anggota tim yang pasif agar",
+          "mereka lebih aktif.",
+          "Cukup baik, namun kurang tepat karena pendekatan yang",
+          "digunakan kurang membangun dan bisa menurunkan motivasi.",
+          "(Skor: 3)",
+          "d. Mengajak anggota tim berdiskusi, membagi tugas secara jelas,",
+          "serta memotivasi mereka agar berperan aktif.",
+          "Paling tepat, karena menunjukkan kepemimpinan, komunikasi",
+          "efektif, dan kemampuan memberdayakan tim. (Skor: 5)",
+          "e. Melaporkan kondisi tersebut kepada pembina kegiatan agar",
+          "ditindaklanjuti.",
+          "Cukup baik, namun kurang menunjukkan inisiatif untuk",
+          "menyelesaikan masalah secara langsung terlebih dahulu. (Skor:",
+          "3)"
+        ]
+      }
+    },
+    {
+      "number": 30,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=3, C=2, D=5, E=2.",
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "30. Anda bekerja sebagai supervisor di sebuah kafe. Suatu hari, kafe sedang",
+          "ramai, namun koordinasi antar barista dan kasir kurang lancar sehingga",
+          "pesanan pelanggan menjadi lama. Anda melihat beberapa karyawan",
+          "bekerja sendiri-sendiri tanpa saling membantu. Sikap Anda adalah…",
+          "a. Membiarkan mereka bekerja dengan caranya masing-masing agar tidak",
+          "menimbulkan ketegangan saat kondisi ramai.",
+          "b. Langsung mengambil alih sebagian besar pekerjaan agar pelayanan",
+          "kembali cepat.",
+          "c. Menegur karyawan yang terlihat tidak bekerja sama dengan tim.",
+          "d. Mengarahkan tim secara cepat, membagi ulang tugas, dan mendorong",
+          "kerja sama agar pelayanan lebih efisien.",
+          "e. Menunggu kondisi sepi baru melakukan evaluasi terhadap kinerja tim."
+        ],
+        "explanationLines": [
+          "30. Jawaban: D. Mengarahkan tim secara cepat, membagi ulang tugas,",
+          "dan mendorong kerja sama agar pelayanan lebih efisien.",
+          "Pembahasan:",
+          "a. Membiarkan mereka bekerja dengan caranya masing-masing",
+          "agar tidak menimbulkan ketegangan saat kondisi ramai.",
+          "Tidak tepat, karena dapat memperburuk pelayanan dan",
+          "menunjukkan kurangnya kepemimpinan. (Skor: 1)",
+          "b. Langsung mengambil alih sebagian besar pekerjaan agar",
+          "pelayanan kembali cepat.",
+          "Cukup baik, namun kurang tepat karena tidak memberdayakan",
+          "tim dan berpotensi menimbulkan ketergantungan. (Skor: 3)",
+          "c. Menegur karyawan yang terlihat tidak bekerja sama dengan tim.",
+          "Kurang tepat, karena pendekatan ini kurang solutif dalam",
+          "kondisi mendesak. (Skor: 2)",
+          "d. Mengarahkan tim secara cepat, membagi ulang tugas, dan",
+          "mendorong kerja sama agar pelayanan lebih efisien.",
+          "Paling tepat, karena menunjukkan kepemimpinan, kemampuan",
+          "koordinasi, dan orientasi pada pelayanan pelanggan. (Skor: 5)",
+          "e. Menunggu kondisi sepi baru melakukan evaluasi terhadap",
+          "kinerja",
+          "tim.",
+          "Kurang tepat, karena tidak menyelesaikan masalah yang",
+          "sedang terjadi saat itu. (Skor: 2)"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-001",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Instansi tempat Anda bekerja berencana mengadakan kegiatan bakti sosial lintas dinas. Anda ditunjuk sebagai perwakilan instansi untuk berkoordinasi dengan tim dari dinas lain yang belum pernah bekerja sama dengan Anda sebelumnya. Langkah awal yang paling tepat adalah…",
+      "pilihan": {
+        "A": "Meminta atasan untuk mendampingi dalam rapat koordinasi perdana agar komunikasi berjalan lebih formal dan disegani.",
+        "B": "Mempelajari profil dan kebiasaan kerja dinas terkait, lalu menginisiasi komunikasi awal yang ramah dan terbuka sebelum rapat resmi.",
+        "C": "Menunggu perwakilan dinas lain yang menghubungi dan mengajak berkoordinasi terlebih dahulu",
+        "D": "Menyiapkan draf rencana kerja secara mandiri dan langsung membagikannya saat rapat pertama agar efisien.",
+        "E": "Mengajak perwakilan dinas lain bertemu santai di luar jam kerja untuk membicarakan rencana kegiatan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Mempelajari profil dan kebiasaan kerja dinas terkait, lalu menginisiasi komunikasi awal yang ramah dan terbuka sebelum rapat resmi. Pembahasan: Topik ini mengukur kemampuan Anda dalam memprakarsai hubungan dan kerja sama baru secara proaktif dan profesional. Sikap terbaik adalah mengambil inisiatif dengan mempelajari latar belakang mitra kerja terlebih dahulu dan menjalin komunikasi awal yang ramah. Bobot Nilai: (B) Mempelajari profil dan kebiasaan kerja dinas terkait, lalu menginisiasi komunikasi awal yang ramah dan terbuka sebelum rapat resmi. Poin 5 (Paling proaktif, menghargai mitra, dan cermat). (E) Mengajak perwakilan dinas lain bertemu santai di luar jam kerja untuk membicarakan rencana kegiatan. Poin 4 (Inisiatif baik untuk mencairkan suasana, namun kurang formal untuk langkah sangat awal). (D) Menyiapkan draf rencana kerja secara mandiri dan langsung membagikannya saat rapat pertama agar efisien. Poin 3 (Inisiatif persiapan baik, namun terkesan dominan/sepihak). (A) Meminta atasan untuk mendampingi dalam rapat koordinasi perdana agar komunikasi berjalan lebih formal dan disegani. Poin 2 (Kurang mandiri dan terkesan tergantung pada atasan). (C) Menunggu perwakilan dinas lain yang menghubungi dan mengajak berkoordinasi terlebih dahulu. Poin 1 (Pasif dan tidak menunjukkan inisiatif jejaring).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-002",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda dipindahtugaskan ke unit baru yang memiliki budaya kerja dan dinamika kelompok yang sangat berbeda dari unit Anda sebelumnya. Beberapa rekan di unit baru tampak belum terbuka menerima kehadiran Anda. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Tetap bekerja sesuai dengan kebiasaan di unit lama sampai rekan-rekan baru dapat menyesuaikan diri dengan Anda",
+        "B": "Menfokuskan diri pada pengerjaan tugas mandiri agar tidak memicu gesekan atau salah paham di tempat baru.",
+        "C": "Melaporkan kondisi dinamika kelompok tersebut kepada atasan agar dibantu proses pembaurannya.",
+        "D": "Mendekati salah satu rekan kerja yang paling ramah dan mengandalkannya untuk berinteraksi dengan anggota tim lain",
+        "E": "Mengamati pola kerja dan komunikasi di unit baru, serta aktif menyapa dan membuka percakapan positif di sela-sela jam kerja."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Mengamati pola kerja dan komunikasi di unit baru, serta aktif menyapa dan membuka percakapan positif di sela-sela jam kerja. Pembahasan: Menguji kemampuan beradaptasi di lingkungan baru dan membangun hubungan interpersonal positif tanpa bersikap defensif. Sikap terbaik adalah mengamati, bersikap terbuka, serta aktif membuka komunikasi. Bobot Nilai: (E) Mengamati pola kerja dan komunikasi di unit baru, serta aktif menyapa dan membuka percakapan positif di sela-sela jam kerja. Poin 5 (Responsif, adaptif, dan aktif membangun komunikasi). (D) Mendekati salah satu rekan kerja yang paling ramah dan mengandalkannya untuk berinteraksi dengan anggota tim lain. Poin 4 (Langkah taktis yang cukup baik, meski agak bergantung pada orang lain). (B) Menfokuskan diri pada pengerjaan tugas mandiri agar tidak memicu gesekan atau salah paham di tempat baru. Poin 3 (Fokus pada pekerjaan, namun mengabaikan pentingnya integrasi sosial). (C) Melaporkan kondisi dinamika kelompok tersebut kepada atasan agar dibantu proses pembaurannya. Poin 2 (Kurang mampu menyelesaikan masalah penyesuaian diri secara mandiri). (A) Tetap bekerja sesuai dengan kebiasaan di unit lama sampai rekan-rekan baru dapat menyesuaikan diri dengan Anda. Poin 1 (Kaku, egosentris, dan enggan beradaptasi).",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-003",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Saat menghadiri seminar nasional mewakili instansi, Anda memiliki kesempatan untuk bertemu dengan para profesional dari berbagai lembaga pemerintah dan swasta. Tindakan yang Anda lakukan untuk memanfaatkan kesempatan tersebut adalah…",
+      "pilihan": {
+        "A": "Duduk mendengarkan materi seminar dengan fokus dan mencatat poin-poin penting untuk dilaporkan kepada atasan.",
+        "B": "Menyapa beberapa peserta yang duduk di dekat Anda saja jika mereka memulai percakapan terlebih dahulu.",
+        "C": "Aktif berinteraksi saat sesi rehat, saling bertukar kartu nama/kontak profesional, dan mendiskusikan peluang kerja sama antarinstansi.",
+        "D": "Mencari pejabat atau pimpinan lembaga tinggi yang hadir untuk meminta arahan dan berfoto bersama.",
+        "E": "Mengumpulkan brosur dan materi sosialisasi yang disediakan untuk dibawa pulang ke kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Aktif berinteraksi saat sesi rehat, saling bertukar kartu nama/kontak profesional, dan mendiskusikan peluang kerja sama antarinstansi. Pembahasan: Menilai kemampuan melihat dan memanfaatkan peluang dalam memperluas jejaring koneksi dan kerja sama profesional antarinstansi. Bobot Nilai: (C) Aktif berinteraksi saat sesi rehat, saling bertukar kartu nama/kontak profesional, dan mendiskusikan peluang kerja sama antarinstansi. Poin 5 (Optimal dalam memanfaatkan momentum untuk jejaring kerja). (A) Duduk mendengarkan materi seminar dengan fokus dan mencatat poin-poin penting untuk dilaporkan kepada atasan. Poin 4 (Tanggung jawab tugas terpenuhi, namun melewatkan peluang jejaring). (B) Menyapa beberapa peserta yang duduk di dekat Anda saja jika mereka memulai percakapan terlebih dahulu. Poin 3 (Pasif, hanya merespons jika diajak). (E) Mengumpulkan brosur dan materi sosialisasi yang disediakan untuk dibawa pulang ke kantor. Poin 2 (Hanya berfokus pada dokumen fisik, bukan hubungan antarmanusia). (D) Mencari pejabat atau pimpinan lembaga tinggi yang hadir untuk meminta arahan dan berfoto bersama. Poin 1 (Berorientasi pada eksistensi/pencitraan semata).",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-004",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Proyek kolaborasi lintas sektor yang sedang berjalan mengalami masalah komunikasi (misscommunication) antaranggota tim dari instansi yang berbeda, sehingga kemajuan pekerjaan terhambat. Tindakan yang sebaiknya Anda ambil adalah…",
+      "pilihan": {
+        "A": "Menginisiasi forum diskusi santai namun terstruktur untuk mengklarifikasi perbedaan persepsi dan menyepakati alur komunikasi baru.",
+        "B": "Menyelesaikan bagian tugas instansi Anda sendiri dengan cepat agar tidak disalahkan jika proyek gagal.",
+        "C": "Meminta pimpinan proyek untuk menegur pihak instansi luar yang dinilai kurang proaktif berkomunikasi.",
+        "D": "Menyusun ulang petunjuk teknis pengerjaan proyek dan mewajibkan seluruh anggota tim mematuhinya.",
+        "E": "Menyerahkan penyelesaian masalah komunikasi tersebut kepada bagian hubungan masyarakat (Humas) instansi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Menginisiasi forum diskusi santai namun terstruktur untuk mengklarifikasi perbedaan persepsi dan menyepakati alur komunikasi baru. Pembahasan: Menguji kepemimpinan dan inisiatif Anda dalam memecahkan hambatan komunikasi (solutif) demi menjaga keberlangsungan kerja sama. Bobot Nilai: (A) Menginisiasi forum diskusi santai namun terstruktur untuk mengklarifikasi perbedaan persepsi dan menyepakati alur komunikasi baru. Poin 5 (Solusi komunikatif, merangkul semua pihak, dan sistematis). (D) Menyusun ulang petunjuk teknis pengerjaan proyek dan mewajibkan seluruh anggota tim mematuhinya. Poin 4 (Solutif dan tegas, tetapi terkesan sepihak). (B) Menyelesaikan bagian tugas instansi Anda sendiri dengan cepat agar tidak disalahkan jika proyek gagal. Poin 3 (Egois dan berfokus selamat sendiri, merusak semangat kolaborasi). (C) Meminta pimpinan proyek untuk menegur pihak instansi luar yang dinilai kurang proaktif berkomunikasi. Poin 2 (Menyalahkan pihak lain tanpa mencari jalan keluar langsung). (E) Menyerahkan penyelesaian masalah komunikasi tersebut kepada bagian hubungan masyarakat (Humas) instansi. Poin 1 (Lepas tangan dan melempar tanggung jawab).",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-005",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda mendapatkan informasi penting terkait peluang pelatihan kerja gratis dari kementerian yang sangat berguna untuk peningkatan kompetensi rekan-rekan di unit kerja Anda. Waktu pendaftaran pelatihan tinggal 2 hari lagi. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Mendaftar terlebih dahulu untuk diri sendiri, baru kemudian membagikan informasi tersebut ke grup komunikasi kantor.",
+        "B": "Langsung membagikan informasi lengkap beserta panduan pendaftarannya ke seluruh rekan kerja dan memotivasi mereka untuk ikut.",
+        "C": "Meminta izin kepada atasan terlebih dahulu sebelum menyebarkan informasi pelatihan tersebut kepada rekan kerja.",
+        "D": "Membagikan informasi tersebut secara pribadi kepada beberapa rekan dekat yang menurut Anda paling membutuhkan.",
+        "E": "Menyimpan informasi tersebut sebagai bahan pertimbangan pribadi untuk pengembangan karir ke depan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Langsung membagikan informasi lengkap beserta panduan pendaftarannya ke seluruh rekan kerja dan memotivasi mereka untuk ikut. Pembahasan: Menilai kepedulian terhadap pengembangan rekan kerja serta kecepatan dalam membagikan informasi bermanfaat demi kemajuan bersama. Bobot Nilai: (B) Langsung membagikan informasi lengkap beserta panduan pendaftarannya ke seluruh rekan kerja dan memotivasi mereka untuk ikut. Poin 5 (Sigap, informatif, dan mendukung kemajuan tim). (C) Meminta izin kepada atasan terlebih dahulu sebelum menyebarkan informasi pelatihan tersebut kepada rekan kerja. Poin 4 (Menghormati hirarki, namun berisiko membuang waktu pendaftaran yang singkat). (A) Mendaftar terlebih dahulu untuk diri sendiri, baru kemudian membagikan informasi tersebut ke grup komunikasi kantor. Poin 3 (Egois mendahulukan kepentingan pribadi dulu). (D) Membagikan informasi tersebut secara pribadi kepada beberapa rekan dekat yang menurut Anda paling membutuhkan. Poin 2 (Pilih-pilih/eksklusif dan tidak adil untuk rekan yang lain). (E) Menyimpan informasi tersebut sebagai bahan pertimbangan pribadi untuk pengembangan karir ke depan. Poin 1 (Individualis dan menyimpan informasi penting untuk diri sendiri).",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-006",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Seorang rekan kerja dari unit yang berbeda mendatangi meja Anda untuk meminta data pelengkap pengerjaan tugasnya. Namun, data yang dimintanya memerlukan persetujuan dari atasan Anda yang saat ini sedang dinas luar kota. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menolak memberikan data tersebut secara tegas sampai atasan Anda kembali ke kantor.",
+        "B": "Menghubungi atasan via telepon/pesan singkat untuk meminta izin verifikasi data, sambil membantu rekan tersebut menyiapkan draf berkasnya",
+        "C": "Langsung memberikan data yang dibutuhkan demi menjaga hubungan kerja sama yang baik antarunit.",
+        "D": "Menyuruh rekan kerja tersebut menghubungi atasan Anda secara langsung agar tidak melompati alur birokrasi.",
+        "E": "Meminta rekan kerja tersebut menunggu beberapa hari tanpa kepastian hingga atasan Anda kembali ke kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Menghubungi atasan via telepon/pesan singkat untuk meminta izin verifikasi data, sambil membantu rekan tersebut menyiapkan draf berkasnya Pembahasan: Menguji keseimbangan antara sikap kooperatif bantu-membantu antarunit dengan kepatuhan pada aturan/prosedur kerja (SOP). Bobot Nilai: (B) Menghubungi atasan via telepon/pesan singkat untuk meminta izin verifikasi data, sambil membantu rekan tersebut menyiapkan draf berkasnya. Poin 5 (Solutif, menghormati prosedur, dan tetap membantu). (D) Menyuruh rekan kerja tersebut menghubungi atasan Anda secara langsung agar tidak melompati alur birokrasi. Poin 4 (Taat prosedur, tetapi kurang membantu/kurang ramah). (A) Menolak memberikan data tersebut secara tegas sampai atasan Anda kembali ke kantor. Poin 3 (Kaku dan kurang memberikan solusi cepat). (C) Langsung memberikan data yang dibutuhkan demi menjaga hubungan kerja sama yang baik antarunit. Poin 2 (Bagus dalam kolaborasi, tetapi menyalahi aturan dan wewenang). (E) Meminta rekan kerja tersebut menunggu beberapa hari tanpa kepastian hingga atasan Anda kembali ke kantor. Poin 1 (Acuh tak acuh dan menghambat kerja unit lain).",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-007",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Instansi Anda membentuk tim kerja gabungan lintas generasi, terdiri dari pegawai senior dan pegawai muda. Dalam pelaksanaannya, terjadi benturan gaya kerja dan perbedaan penggunaan teknologi. Langkah yang tepat adalah…",
+      "pilihan": {
+        "A": "Membiarkan masing-masing pegawai bekerja sesuai dengan gaya dan kenyamanannya sendiri-sendiri.",
+        "B": "Mengusulkan kepada ketua tim untuk membagi tugas berdasarkan kelompok usia agar pengerjaan lebih efektif.",
+        "C": "Menyampaikan kepada pegawai senior untuk mengikuti standar kerja digital yang diusulkan oleh pegawai muda.",
+        "D": "Mendorong terciptanya kolaborasi saling melengkapi, di mana pegawai muda mendampingi penggunaan teknologi dan pegawai senior berbagi pengalaman operasional.",
+        "E": "Mengikuti seluruh arahan pegawai senior demi menghormati hierarki dan pengalaman kerja mereka."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Mendorong terciptanya kolaborasi saling melengkapi, di mana pegawai muda mendampingi penggunaan teknologi dan pegawai senior berbagi pengalaman operasional. Pembahasan: Menilai kemampuan membangun sinergi dan memanfaatkan keberagaman (pengalaman senior vs kecakapan teknologi junior) dalam tim. Bobot Nilai: (D) Mendorong terciptanya kolaborasi saling melengkapi, di mana pegawai muda mendampingi penggunaan teknologi dan pegawai senior berbagi pengalaman operasional. Poin 5 (Saling melengkapi, inklusif, dan menciptakan nilai tambah). (C) Menyampaikan kepada pegawai senior untuk mengikuti standar kerja digital yang diusulkan oleh pegawai muda. Poin 4 (Mendorong modernisasi, tetapi memihak satu kelompok). (E) Mengikuti seluruh arahan pegawai senior demi menghormati hierarki dan pengalaman kerja mereka. Poin 3 (Menghormati senioritas, tetapi menghambat inovasi teknologi). (B) Mengusulkan kepada ketua tim untuk membagi tugas berdasarkan kelompok usia agar pengerjaan lebih efektif. Poin 2 (Membuat kotak-kotak/sekat dan merusak semangat tim gabungan). (A) Membiarkan masing-masing pegawai bekerja sesuai dengan gaya dan kenyamanannya sendiri-sendiri. Poin 1 (Pembiaran dan tidak menciptakan efisiensi kerja).",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-008",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Suatu hari, seorang mantan rekan kerja dari instansi lama Anda menghubungi dan meminta masukan profesional terkait kendala program kerja yang sedang dihadapi instansinya. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Membantu memberikan pandangan teknis dan saran solutif secara umum tanpa membocorkan rahasia internal instansi Anda saat ini",
+        "B": "Menolak berdiskusi karena saat ini Anda sudah bekerja di instansi yang berbeda dan memiliki tanggung jawab baru.",
+        "C": "Menyarankan mantan rekan tersebut untuk berkonsultasi dengan konsultan resmi atau atasan langsung di instansinya.",
+        "D": "Memberikan data dan berkas acuan dari kantor Anda saat ini agar dapat langsung ditiru oleh mantan rekan kerja tersebut.",
+        "E": "Mengarahkan mantan rekan kerja tersebut untuk mengajukan surat permohonan konsultasi resmi antarinstansi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Membantu memberikan pandangan teknis dan saran solutif secara umum tanpa membocorkan rahasia internal instansi Anda saat ini Pembahasan: Menilai kemampuan menjaga hubungan baik/jejaring profesional sembari tetap mematuhi batasan etika dan rahasia rahasia instansi tempat bekerja saat ini. Bobot Nilai: (A) Membantu memberikan pandangan teknis dan saran solutif secara umum tanpa membocorkan rahasia internal instansi Anda saat ini. Poin 5 (Membantu dengan bijak dan tetap menjaga etika kerahasiaan). (E) Mengarahkan mantan rekan kerja tersebut untuk mengajukan surat permohonan konsultasi resmi antarinstansi. Poin 4 (Sangat taat prosedur formal, namun agak kaku untuk diskusi umum). (C) Menyarankan mantan rekan tersebut untuk berkonsultasi dengan konsultan resmi atau atasan langsung di instansinya. Poin 3 (Netral dan aman, namun kurang membantu jejaring). (B) Menolak berdiskusi karena saat ini Anda sudah bekerja di instansi yang berbeda dan memiliki tanggung jawab baru. Poin 2 (Kaku dan memutuskan tali jejaring profesional). (D) Memberikan data dan berkas acuan dari kantor Anda saat ini agar dapat langsung ditiru oleh mantan rekan kerja tersebut. Poin 1 (Pelanggaran etika berat/kebocoran rahasia dokumen internal).",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-009",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda dipromosikan menjadi koordinator program kerja baru yang melibatkan mitra masyarakat dan organisasi lokal. Sebagian mitra merasa ragu dengan efektivitas program pemerintah. Pendekatan jejaring yang paling tepat adalah…",
+      "pilihan": {
+        "A": "Menjelaskan regulasi dan sanksi yang berlaku jika mitra tidak mendukung program pemerintah tersebut.",
+        "B": "Membuka dialog audiens secara inklusif, mendengarkan aspirasi serta kekhawatiran mitra, dan menyelaraskan manfaat program dengan kebutuhan mereka.",
+        "C": "Mengirimkan dokumen petunjuk teknis pelaksanaan program secara formal ke alamat masing-masing mitra.",
+        "D": "Mengubah isi program kerja secara total mengikuti seluruh keinginan mitra agar program dapat berjalan damai.",
+        "E": "Mengganti mitra masyarakat tersebut dengan pihak lain yang lebih kooperatif dan mudah diarahkan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Membuka dialog audiens secara inklusif, mendengarkan aspirasi serta kekhawatiran mitra, dan menyelaraskan manfaat program dengan kebutuhan mereka. Pembahasan: Menilai strategi komunikasi publik dan kemitraan dalam membangun kepercayaan (trust) melalui pendekatan inklusif dan persuasif. Bobot Nilai: (B) Membuka dialog audiens secara inklusif, mendengarkan aspirasi serta kekhawatiran mitra, dan menyelaraskan manfaat program dengan kebutuhan mereka. Poin 5 (Merangkul, mendengarkan, dan memberikan win-win solution). (C) Mengirimkan dokumen petunjuk teknis pelaksanaan program secara formal ke alamat masing-masing mitra. Poin 4 (Informatif secara administratif, tapi tidak menyelesaikan keraguan mitra). (A) Menjelaskan regulasi dan sanksi yang berlaku jika mitra tidak mendukung program pemerintah tersebut. Poin 3 (Otoriter dan berorientasi ancaman). (D) Mengubah isi program kerja secara total mengikuti seluruh keinginan mitra agar program dapat berjalan damai. Poin 2 (Labil dan mengorbankan tujuan utama program pemerintah). (E) Mengganti mitra masyarakat tersebut dengan pihak lain yang lebih kooperatif dan mudah diarahkan. Poin 1 (Menghindari masalah dan merusak jejaring masyarakat lokal).",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-014",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Sebagai seorang staf, Anda menerima tugas penting dari atasan dengan tenggat waktu yang cukup ketat. Di tengah pengerjaan, Anda menemukan cara yang lebih efektif dan efisien dibandingkan instruksi awal dari atasan. Namun, cara tersebut belum pernah didiskusikan sebelumnya. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Tetap mengikuti instruksi awal atasan agar tidak menyalahi perintah yang diberikan.",
+        "B": "Langsung menggunakan cara baru tersebut tanpa memberi tahu atasan agar pekerjaan cepat selesai",
+        "C": "Menghentikan pekerjaan sementara dan menunggu arahan lebih lanjut dari atasan.",
+        "D": "Mendiskusikan dengan rekan kerja untuk memastikan cara baru tersebut benar sebelum melanjutkan.",
+        "E": "Mengusulkan cara baru tersebut kepada atasan sambil tetap menyiapkan alternatif sesuai instruksi awal."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Mengusulkan cara baru tersebut kepada atasan sambil tetap menyiapkan alternatif sesuai instruksi awal. Pembahasan : a. Tetap mengikuti instruksi awal atasan agar tidak menyalahi perintah yang diberikan. Cukup baik karena patuh, namun kurang menunjukkan inisiatif untuk meningkatkan efektivitas kerja. (Skor: 3) b. Langsung menggunakan cara baru tersebut tanpa memberi tahu atasan agar pekerjaan cepat selesai. Kurang tepat karena tidak menghargai alur koordinasi dan berpotensi menimbulkan kesalahan. (Skor: 2) c. Menghentikan pekerjaan sementara dan menunggu arahan lebih lanjut dari atasan. Kurang baik karena menunjukkan kurangnya inisiatif dan dapat menghambat penyelesaian tugas. (Skor: 1) d. Mendiskusikan dengan rekan kerja untuk memastikan cara baru tersebut benar sebelum melanjutkan. Cukup baik, namun keputusan tetap seharusnya dikonfirmasi kepada atasan sebagai pemberi tugas. (Skor: 4) e. Mengusulkan cara baru tersebut kepada atasan sambil tetap menyiapkan alternatif sesuai instruksi awal. Sangat baik karena menunjukkan inisiatif, komunikasi yang tepat, serta tetap menghargai arahan atasan dengan menyiapkan alternatif. (Skor: 5)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-015",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda seorang pengusaha ingin memperluas jaringan kerja untuk mengembangkan usahanya. Anda memiliki kesempatan menghadiri sebuah acara bisnis yang dihadiri banyak calon mitra potensial. Namun, anda belum mengenal siapa pun di acara tersebut. Sikap yang sebaiknya dilakukan adalah…",
+      "pilihan": {
+        "A": "Menunggu diperkenalkan oleh panitia atau orang lain agar tidak terlihat terlalu agresif.",
+        "B": "Fokus pada beberapa orang saja yang terlihat paling sukses tanpa mencoba berinteraksi dengan yang lain.",
+        "C": "Datang ke acara hanya sebagai formalitas tanpa berusaha membangun komunikasi.",
+        "D": "Mengumpulkan kartu nama sebanyak mungkin tanpa membangun percakapan yang mendalam.",
+        "E": "Aktif berkenalan, membangun komunikasi yang baik, dan menindaklanjuti hubungan setelah acara."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Aktif berkenalan, membangun komunikasi yang baik, dan menindaklanjuti hubungan setelah acara. Pembahasan : a. Menunggu diperkenalkan oleh panitia atau orang lain agar tidak terlihat terlalu agresif. Kurang baik karena menunjukkan kurangnya inisiatif dalam membangun jaringan kerja. (Skor: 2) b. Fokus pada beberapa orang saja yang terlihat paling sukses tanpa mencoba berinteraksi dengan yang lain. Cukup baik, namun membatasi peluang untuk memperluas jaringan secara lebih luas. (Skor: 3) c. Datang ke acara hanya sebagai formalitas tanpa berusaha membangun komunikasi. Tidak baik karena tidak memanfaatkan kesempatan yang ada. (Skor: 1) d. Mengumpulkan kartu nama sebanyak mungkin tanpa membangun percakapan yang mendalam. Kurang tepat karena jaringan kerja yang kuat membutuhkan hubungan yang berkualitas, bukan sekadar jumlah. (Skor: 4) e. Aktif berkenalan, membangun komunikasi yang baik, dan menindaklanjuti hubungan setelah acara. Sangat baik karena menunjukkan inisiatif, kemampuan komunikasi, dan strategi membangun jejaring kerja yang efektif. (Skor: 5)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-021",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda bekerja dalam sebuah tim lintas instansi untuk menyelesaikan proyek bersama. Namun, komunikasi antar anggota tim sering terhambat karena perbedaan latar belakang dan kesibukan masing-masing. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Fokus pada tugas Anda sendiri agar pekerjaan tetap selesai tepat waktu.",
+        "B": "Menunggu arahan dari pimpinan tim untuk memperbaiki komunikasi.",
+        "C": "Membangun komunikasi secara aktif dengan anggota tim melalui forum diskusi atau koordinasi rutin.",
+        "D": "Menghubungi hanya anggota tim yang dianggap mudah diajak bekerja sama.",
+        "E": "Menyampaikan kendala komunikasi kepada pimpinan tanpa mencoba solusi terlebih dahulu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Membangun komunikasi secara aktif dengan anggota tim melalui forum diskusi atau koordinasi rutin Pembahasan : a. Fokus pada tugas Anda sendiri agar pekerjaan tetap selesai tepat waktu. Cukup, tetapi kurang tepat. Tugas pribadi selesai, namun tidak membantu memperbaiki kerja sama tim. (Skor: 3). b. Menunggu arahan dari pimpinan tim untuk memperbaiki komunikasi. Kurang tepat. Terlalu pasif dan tidak menunjukkan inisiatif dalam membangun jejaring kerja. (Skor: 2). c. Membangun komunikasi secara aktif dengan anggota tim melalui forum diskusi atau koordinasi rutin. Paling tepat. Menunjukkan inisiatif, kolaborasi, dan kemampuan membangun jejaring kerja yang efektif. (Skor: 5). d. Menghubungi hanya anggota tim yang dianggap mudah diajak bekerja sama Cukup baik tetapi mengecoh. Mempermudah pekerjaan, namun membatasi jejaring dan berpotensi menghambat koordinasi tim secara keseluruhan. (Skor: 4) e. Menyampaikan kendala komunikasi kepada pimpinan tanpa mencoba solusi terlebih dahulu. Tidak tepat. Langsung melapor tanpa inisiatif menyelesaikan masalah secara mandiri. (Skor: 1)",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-022",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam sebuah penerbangan, terjadi perubahan rute mendadak dari pilot karena kondisi cuaca. Informasi tersebut perlu segera disampaikan kepada penumpang, sementara beberapa kru kabin belum mendapatkan informasi yang sama. Sebagai pramugari/pramugara, sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Menunggu hingga seluruh kru mendapatkan informasi yang sama sebelum menyampaikan kepada penumpang.",
+        "B": "Menyampaikan informasi kepada penumpang berdasarkan pemahaman sendiri agar tidak terjadi keterlambatan.",
+        "C": "Berkoordinasi dengan pilot dan sesama kru kabin untuk memastikan informasi yang akurat sebelum menyampaikannya secara seragam.",
+        "D": "Meminta kru lain yang lebih senior untuk menyampaikan informasi kepada penumpang.",
+        "E": "Menyampaikan informasi secara singkat kepada sebagian penumpang terlebih dahulu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Berkoordinasi dengan pilot dan sesama kru kabin untuk memastikan informasi yang akurat sebelum menyampaikannya secara seragam Pembahasan : a. Menunggu hingga seluruh kru mendapatkan informasi yang sama sebelum menyampaikan kepada penumpang. Cukup. Menjaga keseragaman informasi, namun berisiko terlambat dalam memberikan informasi kepada penumpang. (Skor: 3) b. Menyampaikan informasi kepada penumpang berdasarkan pemahaman sendiri agar tidak terjadi keterlambatan. Tidak tepat. Berisiko terjadi kesalahan informasi karena tidak terkonfirmasi. (Skor: 1) c. Berkoordinasi dengan pilot dan sesama kru kabin untuk memastikan informasi yang akurat sebelum menyampaikannya secara seragam. Paling tepat. Menunjukkan jejaring kerja yang baik, komunikasi efektif, dan menjaga akurasi informasi. (Skor: 5) d. Meminta kru lain yang lebih senior untuk menyampaikan informasi kepada penumpang. Kurang tepat. Terlihat aman, namun menunjukkan ketergantungan dan kurang inisiatif. (Skor: 2) e. Menyampaikan informasi secara singkat kepada sebagian penumpang terlebih dahulu. Cukup baik tetapi mengecoh. Terlihat responsif, namun berpotensi menimbulkan ketidakmerataan informasi. (Skor: 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-023",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda adalah seorang guru yang baru mengajar di sebuah sekolah. Anda melihat beberapa rekan guru sudah memiliki kelompok kerja sendiri, sementara Anda belum terlalu dikenal. Di sisi lain, Anda ingin berkolaborasi dalam menyusun perangkat pembelajaran agar lebih efektif. Sikap yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Menunggu hingga ada rekan guru yang mengajak bekerja sama.",
+        "B": "Fokus menyusun perangkat pembelajaran sendiri agar terlihat mandiri.",
+        "C": "Mulai berkenalan dan menawarkan diri untuk berdiskusi atau berkolaborasi dengan rekan guru lain.",
+        "D": "Bergabung hanya dengan guru yang dianggap paling berpengalaman.",
+        "E": "Meminta kepala sekolah untuk memasukkan Anda ke dalam kelompok kerja tertentu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Mulai berkenalan dan menawarkan diri untuk berdiskusi atau berkolaborasi dengan rekan guru lain Pembahasan : a. Menunggu hingga ada rekan guru yang mengajak bekerja sama Kurang tepat. Terlalu pasif dan tidak menunjukkan inisiatif dalam membangun jejaring kerja. (Skor: 2) b. Fokus menyusun perangkat pembelajaran sendiri agar terlihat mandiri Cukup. Menunjukkan kemandirian, tetapi melewatkan kesempatan kolaborasi. (Skor: 3) c. Mulai berkenalan dan menawarkan diri untuk berdiskusi atau berkolaborasi dengan rekan guru lain. Paling tepat. Menunjukkan inisiatif, komunikasi, dan kemampuan membangun jejaring kerja yang efektif. (Skor: 5) d. Bergabung hanya dengan guru yang dianggap paling berpengalaman Cukup baik tetapi mengecoh. Terlihat strategis, namun membatasi jejaring dan kurang inklusif. (Skor: 4) e. Meminta kepala sekolah untuk memasukkan Anda ke dalam kelompok kerja tertentu Tidak tepat. Terlalu bergantung pada atasan dan kurang menunjukkan inisiatif pribadi. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-027",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Sekolah Budi berencana mengadakan kegiatan perkemahan di lokasi yang telah disepakati melalui rapat guru. Namun, Budi merasa kurang nyaman dengan tempat yang dipilih tersebut. Dalam menyikapi situasi ini, sebaiknya Farhan berpikir bahwa…",
+      "pilihan": {
+        "A": "Menerima lokasi yang telah diputuskan bersama kemungkinan merupakan pilihan terbaik baginya.",
+        "B": "Kegiatan perkemahan tetap dapat dijalankan demi kebersamaan meskipun lokasi yang dipilih kurang nyaman.",
+        "C": "Perkemahan sebaiknya dilaksanakan setelah adanya forum diskusi antara guru dan siswa terkait penentuan lokasi.",
+        "D": "Ia tidak perlu ikut serta dalam kegiatan perkemahan karena sifatnya tidak wajib.",
+        "E": "Partisipasi seluruh pihak merupakan hal penting dalam membangun kebersamaan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Kegiatan perkemahan tetap dapat dijalankan demi kebersamaan meskipun lokasi yang dipilih kurang nyaman. Pembahasan: a. Menerima lokasi yang telah diputuskan bersama kemungkinan merupakan pilihan terbaik baginya. Cukup baik, karena menunjukkan sikap menerima keputusan bersama, namun masih kurang menekankan nilai kebersamaan dalam pelaksanaan kegiatan. (Skor: 3) b. Kegiatan perkemahan tetap dapat dijalankan demi kebersamaan meskipun lokasi yang dipilih kurang nyaman. Paling tepat, karena menunjukkan sikap mengutamakan kepentingan bersama, toleransi, dan komitmen terhadap keputusan tim. (Skor: 5) c. Perkemahan sebaiknya dilaksanakan setelah adanya forum diskusi antara guru dan siswa terkait penentuan lokasi. Kurang tepat, karena keputusan sudah diambil melalui rapat sehingga membuka kembali diskusi dapat menghambat pelaksanaan. (Skor: 2) d. Ia tidak perlu ikut serta dalam kegiatan perkemahan karena sifatnya tidak wajib. Tidak tepat, karena menunjukkan kurangnya tanggung jawab dan tidak mendukung kebersamaan. (Skor: 1) e. Partisipasi seluruh pihak merupakan hal penting dalam membangun kebersamaan. Baik sebagai prinsip umum, namun kurang langsung menjawab sikap konkret dalam situasi yang dihadapi. (Skor: 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-031",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Unit kerja Anda sedang memimpin proyek strategis nasional yang melibatkan 4 kementerian/lembaga lain. Dalam rapat koordinasi, perwakilan dari Kementerian B terkesan lambat dan enggan membagikan data internal mereka yang sangat dibutuhkan untuk analisis bersama, dengan alasan prosedur birokrasi internal mereka yang rumit. Tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Mengagendakan pertemuan informal/pendekatan personal dengan tim teknis Kementerian B untuk memahami hambatan mereka serta mendesain skema berbagi data yang aman dan saling menguntungkan.",
+        "B": "Mengabaikan data dari Kementerian B dan melanjutkan proyek menggunakan data estimasi internal unit Anda.",
+        "C": "Melaporkan lambatnya kinerja Kementerian B kepada Kementerian Koordinator agar diberikan teguran resmi.",
+        "D": "Menyampaikan kekecewaan secara terbuka di depan peserta rapat pleno agar Kementerian B merasa tersudut dan segera menyerahkan data.",
+        "E": "Mengerjakan sendiri estimasi data Kementerian B lalu meminta mereka mengesahkannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A Pembahasan: A = 5 Point (Diplomatik, Mampu Membangun Kolaborasi): Menunjukkan kematangan Jejaring Kerja dengan mencari akar masalah (empathy), pendekatan komunikasi informal, serta menawarkan solusi win-win solution. C = 4 Point: Menggunakan jalur formal hierarki, namun berpotensi merusak hubungan kerja sama jangka panjang dengan kementerian mitra. E = 3 Point: Berorientasi hasil, tetapi mengabaikan legalitas dan mekanisme jejaring data resmi. D = 2 Point: Mempermalukan mitra kerja akan merusak iklim kolaborasi dan memicu konflik antar-lembaga. B = 1 Point: Pasrah dan merusak kualitas akhir proyek nasional karena menggunakan data seadanya",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-032",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Instansi tempat Anda bekerja berniat mengembangkan aplikasi pelayanan publik berbasis artificial intelligence (AI). Namun, unit kerja Anda mengalami keterbatasan kompetensi SDM di bidang pemrograman tingkat tinggi. Sikap Anda sebagai penanggung jawab proyek adalah...",
+      "pilihan": {
+        "A": "Membatalkan rencana pengembangan aplikasi AI dan kembali menggunakan sistem pelayanan manual yang ada.",
+        "B": "Memaksa staf internal yang ada untuk belajar pemrograman AI secara mandiri dalam waktu seminggu.",
+        "C": "Mengusulkan kolaborasi dan kemitraan strategis (joint development) dengan perguruan tinggi/komunitas start-up teknologi lokal yang memiliki kepakaran AI.",
+        "D": "Mengajukan anggaran besar ke pimpinan untuk merekrut konsultan swasta asing secara penuh.",
+        "E": "Menunggu adanya pengangkatan pegawai baru yang memiliki latar belakang keahlian AI."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C Pembahasan: C = 5 Point (Inovatif, Kolaboratif, Memanfaatkan Potensi Jejaring): Menunjukkan kemampuan memanfaatkan jejaring eksternal (akademisi/komunitas) untuk menutupi kelemahan internal secara efisien. D = 4 Point: Solutif, namun membutuhkan biaya sangat besar dan kurang memberdayakan ekosistem lokal. B = 3 Point: Memiliki semangat pembinaan, tetapi tenggat waktu seminggu tidak realistis untuk penguasaan AI. E = 2 Point: Pasif dan terlalu tergantung pada proses rekrutmen pegawai yang memakan waktu lama. A = 1 Point: Menyerah pada tantangan dan menghentikan inovasi pelayanan publik.",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-033",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Ketika instansi Anda hendak membangun fasilitas pengolahan sampah modern di suatu kawasan, terjadi penolakan keras dari warga sekitar akibat maraknya disinformasi mengenai dampak lingkungan. Kepala dinas menugaskan Anda untuk meredam konflik tersebut. Langkah jejaring kerja paling efektif yang Anda lakukan adalah..",
+      "pilihan": {
+        "A": "Mendengarkan dengan sabar keluhan masyarakat dan mencoba menenangkannya.",
+        "B": "Memindahkan lokasi proyek ke daerah lain tanpa melakukan komunikasi dengan warga awal.",
+        "C": "Mengabaikan penolakan warga dan tetap melanjutkan pembangunan sesuai jadwal proyek.",
+        "D": "Mengundang media massa untuk membuat pemberitaan yang memojokkan aksi penolakan warga.",
+        "E": "Merangkul tokoh masyarakat, ketua RT/RW, dan pemuda lokal sebagai mitra dialog untuk mendengarkan kekhawatiran mereka serta menyampaikan transparansi manfaat proyek secara edukatif."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E Pembahasan: E = 5 Point (Pendekatan Komunitas & Tokoh Kunci): Membangun jejaring kerja berbasis tokoh lokal (influencer sosial) untuk memediasi, meredam penolakan, dan membangun kepercayaan (trust). A = 4 Point: Sebagai pengecoh, terdengar bijak mendengarkan dengan sabar dan menenangkan rakyat, tapi tidak ada tindakan lanjutan yang konkret untuk menyelesaikan masalah. B = 3 Point: Menghindari konflik, tetapi membuang anggaran perencanaan lokasi awal. D = 2 Point: Menggunakan media untuk memojokkan warga merusak citra instansi dan memperkeruh kerukunan. C = 1 Point: Pemicu bentrokan fisik di lapangan dan menunjukkan ketiadaan empati birokrasi.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-034",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda ditunjuk menjadi perwakilan instansi dalam forum pemuda antarnegara di tingkat ASEAN. Sebagian besar delegasi dari negara lain bersikap pasif dan cenderung berkumpul hanya dengan sesama rekan se-negaranya saat sesi rehat. Langkah yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Ikut berkumpul hanya dengan delegasi sesama Indonesia agar merasa nyaman dan aman.",
+        "B": "Mengambil inisiatif menyapa delegasi dari berbagai negara, membuka obrolan tentang potensi kerja sama pemuda, dan mencatat kontak mereka untuk jejaring berkelanjutan.",
+        "C": "Menyapa para delegasi dengan ramah dan sopan.",
+        "D": "Mengkritik kebiasaan delegasi lain yang pasif di dalam forum diskusi resmi.",
+        "E": "Meminta panitia membagikan daftar kontak seluruh peserta tanpa perlu berinteraksi langsung."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Pembahasan: B = 5 Point (Proaktif, Inisiatif Tinggi, Prospektif): Mampu membuka pergaulan internasional, mencairkan suasana (ice breaking), dan membangun basis jejaring kerja (contact database). C = 4 Point: Bagus telah membuka obrolan dengan ramah dan sopan, tapi tidak ada tindak lanjut, hanya sampai di menyapa saja. E = 3 Point: Praktis, namun tidak membangun hubungan emosional/interaksi nyata (networking chemistry). A = 2 Point: Terjebak dalam zona nyaman eksklusivitas kelompok sendiri. D = 1 Point: Reaktif dan memperlakukan forum internasional secara kurang etis",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-035",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Seorang mitra kerja dari lembaga LSM yang dulu sering bekerja sama dengan unit Anda dalam proyek kemanusiaan, saat ini sedang tidak memiliki proyek bersama dengan instansi Anda. Sikap Anda dalam memelihara jejaring kerja dengannya adalah...",
+      "pilihan": {
+        "A": "Menghentikan komunikasi sama sekali karena sudah tidak ada kepentingan pekerjaan langsung.",
+        "B": "Tetap menjaga silaturahmi secara berkala, saling bertukar informasi perkembangan isu kemanusiaan, dan menyapa pada momen-momen tertentu.",
+        "C": "Menghubunginya hanya jika instansi Anda membutuhkan bantuan dana dari LSM tersebut.",
+        "D": "Tetap menjaga komunikasi meskipun tidak ada lagi proyek bersama",
+        "E": "Menghapus kontak mitra tersebut agar memori ponsel tidak penuh."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B Pembahasan: B = 5 Point (Sustainabilitas Jejaring Kerja): Memahami bahwa networking bukan sekadar transaksi sesaat (transaksional), melainkan hubungan jangka panjang (relational) yang dipelihara secara berkala. D = 4 Point: sudah bagus tetap menjaga hubungan , namun ini masih terlalu umum. C = 3 Point: Bersifat oportunis/transaksional (datang hanya saat butuh). A = 2 Point: Kaku dan memutus potensi kerja sama di masa depan. E = 1 Point: Menghilangkan aset hubungan strategis instansi.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-036",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Unit kerja Anda di Seksi Pelayanan sering mengalami keterlambatan dalam menerbitkan dokumen karena Seksi Verifikasi Data di lantai dua lambat menyerahkan berkas validasi. Hubungan antarstaf di kedua seksi tersebut menjadi tegang dan saling menyalahkan. Sebagai staf Seksi Pelayanan, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Mengajak rekan-rekan Seksi Verifikasi untuk ngopi/makan siang bersama secara informal guna mencairkan suasana dan mendiskusikan alur koordinasi yang lebih cepat.",
+        "B": "Memperbaiki komunikasi antar staf agar tidak terjadi ketegangan dan saling menyalahkan lagi",
+        "C": "Mengirimkan surat teguran resmi bermaterai setiap kali terjadi keterlambatan berkas.",
+        "D": "Mengabaikan keluhan warga dan menyuruh warga mendatangi sendiri Seksi Verifikasi di lantai dua.",
+        "E": "Mengerjakan sendiri verifikasi data tersebut tanpa memberitahu Seksi Verifikasi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A Pembahasan: A = 5 Point (Pencair Suasana Internal & Pembangun Sinergi): Mampu meredakan ketegangan internal melalui pendekatan interdependensi yang humanis demi kelancaran alur kerja organisasi. Dan ada upaya merumuskan solusi untuk perbaikan kedepannya. B = 4 Point: Menyelesaikan masalah ketegangan antarstaf namun belum ada langkah konkret untuk menyelesaikan memperbaiki kesalahan C = 3 Point: Birokratis dan kaku, justru dapat memperparah ketegangan hubungan kerja internal. E = 2 Point: Melangkahi kewenangan (overlapping) dan memicu konflik wewenang baru. D = 1 Point: Melempar masalah internal kepada pemohon layanan publik.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-037",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Ketika terjadi bencana alam melanda wilayah penugasan Anda, instansi Anda kekurangan pasokan tenda dan bahan makanan untuk pengungsi. Jalur birokrasi pengajuan bantuan ke pemerintah pusat membutuhkan waktu minimal 3 hari. Langkah jejaring kerja cepat yang dapat Anda lakukan adalah...",
+      "pilihan": {
+        "A": "Menunggu bantuan resmi pusat tiba sambil menghentikan aktivitas dapur umum.",
+        "B": "Mengontak jejaring komunitas relawan, organisasi kemasyarakatan, dan pelaku usaha lokal untuk menggalang bantuan darurat secara cepat sambil menunggu bantuan pusat.",
+        "C": "Menyuruh para pengungsi mencari tempat mengungsi mandiri di luar daerah bencana.",
+        "D": "Mengkritik ketiadaan cadangan logistik pemerintah pusat di media sosial pribadi.",
+        "E": "Mencoba untuk menghubungi jejaring luar negri agar dapan dibantu dengan cepat dalam menyelesaikan permasalahan bencana ini."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B B = 5 Point (Agil, Solutif, Pemanfaatan Jejaring Krisis): Mampu menggerakkan jejaring multi-stakeholder (pentahelix) dalam situasi kritis untuk keselamatan publik. E = 4 Point: Berniat baik dan memanfaatkan jejaring di luar negri, tapi ini melewati prosedur, yang harus berkoordinasi dengan pemerintah pusat dulu untuk bias meminta bantuan luar negri. A = 3 Point: Taat prosedur formal, namun tidak peka pada kondisi darurat kemanusiaan. D = 2 Point: Reaktif di media sosial tanpa memberikan solusi konkrit di lapangan. C = 1 Point: Apatis dan melalaikan kewajiban pelayanan publik di saat krisis.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-038",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Instansi Anda kedatangan beberapa pegawai baru (CPNS) yang belum berpengalaman. Kebanyakan dari mereka terlihat canggung dan ragu-ragu untuk berinteraksi dengan unit kerja lain. Sikap Anda sebagai pegawai senior adalah...",
+      "pilihan": {
+        "A": "Membiarkan mereka belajar sendiri karena dulu Anda juga mengalami hal yang sama tanpa dibantu.",
+        "B": "Melarang mereka berhubungan dengan unit kerja lain sebelum masa percobaan satu tahun selesai.",
+        "C": "Menyuruh mereka mengerjakan seluruh tugas pengetikan Anda agar mereka terbiasa sibuk.",
+        "D": "Memberitahukan mereka cara untuk membangun komunikasi baik kepada pegawai dari unit lain dan cara mempertahankan koordinasi baik dengan mereka.",
+        "E": "Merangkul dan memperkenalkan mereka kepada jajaran pegawai dari unit kerja lain, serta memberikan gambaran tata cara berkoordinasi yang efektif di kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B Pembahasan: E = 5 Point (Inklusif, Penguatan Kapasitas Jejaring Organisasi): Berperan sebagai jembatan (connector) dan mentor yang mempercepat integrasi pegawai baru ke dalam jejaring kerja organisasi. D = 4 Point: Inisiatif yang bagus untuk memberikan edukasi cara membangun komunikasi namun belum sampai di tahap menjadi konektor antara dia dan staf dari unit lain. A = 3 Point: Pasif dan memelihara budaya kerja senioritas yang kurang suportif. C = 2 Point: Memanfaatkan pegawai baru untuk kepentingan/beban kerja pribadi. B = 1 Point: Mengisolasi pegawai baru dan merusak perkembangan kompetensi organisasi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-039",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Seorang mitra pengusaha dari jejaring bisnis yang cukup dekat dengan instansi Anda menawarkan diskon besar dan fasilitas liburan gratis untuk keluarga Anda. Mitra tersebut menyatakan bahwa tawaran ini murni sebagai tanda persahabatan tanpa ada kaitan dengan proyek tender yang sedang berlangsung. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Tidak menerima tawaran fasilitas tersebut dan mengatakan dengan tegas bahwa apabila ia menawarkan lagi maka hubungan kerja akan diputus.",
+        "B": "Mengancam akan mencoret perusahaan mitra tersebut dari daftar tender jika terus memberikan hadiah.",
+        "C": "Menerima diskonnya saja, tetapi menolak fasilitas liburan gratisnya.",
+        "D": "Menerima fasilitas liburan tersebut lalu membagikannya kepada rekan-rekan kantor lain.",
+        "E": "Menolak tawaran fasilitas liburan tersebut secara santun untuk menjaga netralitas dan menghindari potensi konflik kepentingan (conflict of interest)."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E Pembahasan: E = 5 Point (Berintegritas dalam Berjejaring): Mampu menjaga batasan profesionalisme (boundary management) dalam jejaring kerja agar tidak terjerat suap/gratifikasi terselubung. A = 4 Point: Mampu menjaga integritas diri yang jujur tidak menerima gratifikasi, namun solusinya tidak tepat jika harus memutus hubungan kerja/ jejaring kerja C = 3 Point: Kompromi sebagian terhadap gratifikasi. D = 2 Point: Berbagi hasil gratifikasi tetap menyalahi kode etik ASN B =1 Point: Reaktif dan menyalahgunakan wewenang penentuan pemenang tender secara sepihak.",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 3,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-040",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Unit kerja Anda ditugaskan menyusun program pencegahan stunting di desa tertinggal. Jika hanya mengandalkan anggaran dan personel dinas kesehatan, program diprediksi tidak akan mencapai target. Langkah jejaring kerja inovatif yang dapat Anda susun adalah...",
+      "pilihan": {
+        "A": "Mengusulkan penurunan target pencapaian stunting agar sesuai dengan anggaran yang ada.",
+        "B": "Membuat proposal kegiatan untuk mengajukan kerja sama dengan dinas kesehatan dari daerah tetangga untuk mendapatkan tambahan dana dari kerja sama tersebut",
+        "C": "Meminta dinas kesehatan bekerja lembur setiap hari Sabtu dan Minggu tanpa honor tambahan.",
+        "D": "Menggalang kolaborasi terpadu yang melibatkan Dinas Pendidikan, Dinas PU (akses air bersih), Tim PKK, pelaku usaha lokal (CSR), dan akademisi secara terintegrasi.",
+        "E": "Menyalahkan Dinas Keuangan atas minimnya alokasi anggaran stunting."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D Pembahasan: D = 5 Point (Pendekatan Kolaborasi Konvergen/Pentahelix): Membangun ekosistem jejaring kerja multidisiplin untuk menyelesaikan masalah kompleks yang tidak bisa diselesaikan satu unit saja. B = 4 Point: Cukup inisiatif namun belum mempertimbangkan bahwa sesame dinas kesehatan besar kemungkinan punya masalah yang sama dalam keterbatasan anggaran. A = 3 Point: Menurunkan standar kualitas pencapaian program nasional. C = 2 Point: Membebankan eksploitasi kerja berlebih pada staf internal tanpa efisiensi alur. E = 1 Point: Melempar kesalahan ke unit kerja lain tanpa memberikan usulan solusi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-041",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Sebuah lembaga pemerintah daerah sedang merencanakan program literasi digital massal bekerja sama dengan beberapa instansi vertikal dan komunitas pemuda. Ketika rapat pleno gabungan, terjadi perdebatan alot karena masing-masing pihak ingin memegang kendali penuh atas anggaran dan penentuan jadwal kegiatan agar lembaganya terlihat paling menonjol. Sebagai koordinator utama dari tim Anda, tindakan yang paling mencerminkan efektivitas jejaring kerja adalah...",
+      "pilihan": {
+        "A": "Mengambil alih seluruh pengambilan keputusan secara sepihak agar perdebatan tidak berlarut-larut dan program bisa segera berjalan.",
+        "B": "Memfasilitasi forum musyawarah terbuka untuk merumuskan pembagian peran yang adil sesuai kapasitas dan keunggulan masing-masing instansi mitra.",
+        "C": "Mengikuti keinginan instansi yang memiliki pengaruh politik terbesar agar program mendapatkan dukungan dana yang aman.",
+        "D": "Menyerahkan keputusan akhir kepada kepala daerah agar tidak ada instansi yang merasa dirugikan atau dianaktirikan.",
+        "E": "Membatalkan kerja sama gabungan dan menjalankan program secara mandiri demi menghindari konflik kepentingan antarlembaga."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan Poin 5 (Opsi B): Mencerminkan efektivitas jejaring kerja yang menjunjung tinggi musyawarah mufakat, keterbukaan, dan pembagian peran yang adil sesuai kapasitas masing-masing instansi. Poin 4 (Opsi D): Menghindari kebuntuan dengan menyerahkan keputusan kepada pimpinan tertinggi (kepala daerah), meski inisiatif kolaboratif mandiri antar-instansi sedikit berkurang. Poin 3 (Opsi C): Bersifat kompromis namun tidak ideal karena hanya tunduk pada instansi yang memiliki pengaruh politik besar, mengabaikan prinsip kesetaraan mitra. Poin 2 (Opsi E): Menunjukkan sikap egois dan mudah menyerah dengan membatalkan kerja sama serta memilih jalan pintas bekerja mandiri. Poin 1 (Opsi A): Menggunakan cara otoriter dan sepihak, yang justru merusak esensi kerja sama dan jejaring kemitraan.",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-042",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda ditugaskan untuk menjalin kerja sama strategis dengan perusahaan swasta guna mendukung fasilitas pelatihan vokasi bagi generasi muda di daerah Anda. Saat pertemuan pertama, pihak perusahaan swasta mengajukan penawaran program yang fokus utamanya lebih menguntungkan citra korporasi mereka daripada kebutuhan utama pengembangan pemuda. Sikap terbaik Anda adalah...",
+      "pilihan": {
+        "A": "Menolak tawaran tersebut secara tegas karena tidak sesuai dengan misi utama pembinaan pemuda di lembaga Anda.",
+        "B": "Menerima seluruh syarat perusahaan swasta tersebut demi memastikan kucuran dana bantuan segera cair.",
+        "C": "Mengomunikasikan kebutuhan riil para pemuda secara transparan dan merumuskan titik temu program yang berdampak ganda bagi kedua belah pihak.",
+        "D": "Meminta atasan Anda untuk mengambil alih negosiasi agar Anda tidak salah mengambil keputusan yang merugikan.",
+        "E": "Menyetujui program tersebut secara seremonial, namun di lapangan tetap menjalankan program sesuai rencana awal lembaga Anda."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : Poin 5 (Opsi C): Mengedepankan komunikasi transparan dan mencari win-win solution (titik temu) agar tujuan korporasi tercapai sekaligus kebutuhan riil pemuda terpenuhi. Poin 4 (Opsi A): Menunjukkan ketegasan menjaga idealisme dan misi utama lembaga, meskipun kurang fleksibel dalam merangkul mitra swasta. Poin 3 (Opsi E): Melakukan siasat tidak jujur (menyetujui secara seremonial tapi melanggar kesepakatan di lapangan), yang berisiko merusak kepercayaan mitra di masa depan. Poin 2 (Opsi D): Melempar tanggung jawab negosiasi kepada atasan padahal hal tersebut merupakan tugas dan fungsi Anda. Poin 1 (Opsi B): Mengorbankan substansi dan misi utama lembaga demi keuntungan sesaat dan kucuran dana semata.",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-043",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Saat pelaksanaan program bakti sosial gabungan antara instansi Anda dan organisasi kemasyarakatan mitra, terjadi salah paham mengenai jadwal distribusi bantuan logistik di lapangan yang hampir memicu adu argumen antar-staf di hadapan warga. Sebagai penanggung jawab teknis, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Menegur staf organisasi mitra secara terbuka di hadapan umum agar mereka segera menyadari kesalahan koordinasinya.",
+        "B": "Menarik seluruh tim instansi Anda dari lokasi kegiatan sebagai bentuk protes atas ketidakdisiplinan pihak mitra.",
+        "C": "Mengajak pimpinan lapangan organisasi mitra untuk berkoordinasi secara tenang guna mengevaluasi ulang teknis pembagian di tempat.",
+        "D": "Melaporkan ketidakprofesionalan organisasi mitra tersebut secara resmi kepada instansi atasan mereka.",
+        "E": "Membiarkan kedua belah pihak menyelesaikan argumennya sendiri hingga mereka menemukan solusinya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : Poin 5 (Opsi C): Menyelesaikan gesekan secara profesional, tenang, dan persuasif melalui koordinasi langsung dengan pimpinan lapangan mitra tanpa memperkeruh suasana. Poin 4 (Opsi E): Membiarkan situasi mereda sendiri, meski pasif dan kurang proaktif dalam mengendalikan potensi konflik di hadapan warga. Poin 3 (Opsi A): Melakukan konfrontasi terbuka dan menegur staf mitra di depan umum, yang berpotensi mempermalukan pihak mitra dan merusak hubungan baik. Poin 2 (Opsi D): Memperbesar masalah birokratis dengan langsung melaporkan ke atasan instansi mitra tanpa mencoba dialog persuasif terlebih dahulu. Poin 1 (Opsi B): Lari dari tanggung jawab dan merusak kerja sama secara kekanak-kanakan dengan menarik seluruh tim dari lokasi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-044",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Sebuah lembaga mitra dari kabupaten tetangga mendatangi kantor Anda untuk meminta izin mengadaptasi modul pelatihan kepemimpinan inovatif yang baru saja sukses Anda terapkan bersama tim Anda. Modul tersebut disusun dengan riset yang cukup panjang. Sikap Anda dalam merespons permintaan tersebut adalah...",
+      "pilihan": {
+        "A": "Memberikan modul tersebut secara terbuka dengan senang hati serta menawarkan diri untuk berdiskusi jika mereka butuh penjelasan teknis.",
+        "B": "Meminta mereka membuat pengajuan surat resmi berbiaya administrasi untuk mengganti biaya penyusunan modul tersebut.",
+        "C": "Menolak memberikan file mentah modul dan menyarankan mereka untuk mengikuti pelatihan langsung yang diselenggarakan instansi Anda.",
+        "D": "Memberikan modul tersebut dengan syarat mereka harus membagikan seluruh data rahasia instansi mereka kepada Anda.",
+        "E": "Mengabaikan permintaan tersebut karena takut modul instansi Anda disalahgunakan oleh pihak luar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan : Poin 5 (Opsi A): Menunjukkan semangat berbagi pengetahuan (knowledge sharing) dan kolaborasi terbuka antar-instansi untuk kemajuan bersama tanpa sekat ego sektoral. Poin 4 (Opsi B): Bersedia membagikan hasil kerja, namun dibatasi oleh prosedur administrasi dan biaya formal yang sedikit kaku. Poin 3 (Opsi C): Bersikap defensif dan setengah-setengah dengan menolak memberikan file mentah, memaksa mereka mengikuti pelatihan langsung di tempat Anda. Poin 2 (Opsi D): Mengajukan syarat transaksional yang tidak etis dan menyalahgunakan wewenang (meminta data rahasia instansi lain). Poin 1 (Opsi E): Bersikap egois, tertutup, dan paranoid karena takut tersaingi, yang bertentangan total dengan semangat jejaring kerja.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-045",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam forum komunikasi bulanan antar-instansi tingkat kecamatan, suasana rapat sering kali pasif karena para peserta enggan memberikan tanggapan saat pimpinan rapat meminta masukan terkait program kerja triwulan. Sebagai perwakilan instansi yang proaktif, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Memilih untuk diam mengikuti jalannya rapat sampai selesai agar tidak dianggap mencari perhatian oleh peserta lain.",
+        "B": "Mengambil alih jalannya pimpinan rapat agar diskusi bisa diarahkan sesuai dengan keinginan instansi Anda.",
+        "C": "Meminta agar forum bulanan tersebut dibubarkan saja karena dinilai membuang-buang waktu kerja efektif.",
+        "D": "Mengkritik pasifnya instansi lain di hadapan forum agar mereka termotivasi untuk lebih aktif berbicara.",
+        "E": "Menyampaikan usulan konstruktif yang didasarkan pada data riil di lapangan serta mengundang instansi lain untuk berkolaborasi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E Pembahasan : Poin 5 (Opsi E): Menunjukkan inisiatif tinggi, proaktif, dan kolaboratif dengan memberikan gagasan berbasis data nyata serta mengajak instansi lain bekerja sama. Poin 4 (Opsi A): Bersikap aman dan tidak mencari masalah, meski pasif dan tidak memberikan kontribusi nyata bagi kemajuan forum. Poin 3 (Opsi B): Bertindak melampaui batas kewenangan (mengambil alih kepemimpinan rapat), yang berpotensi menimbulkan gesekan dengan pemimpin forum. Poin 2 (Opsi D): Bersikap agresif dan menghakimi instansi lain secara terbuka di hadapan forum, yang justru memicu ketidakharmonisan. Poin 1 (Opsi C): Bersikap frustrasi dan destruktif dengan meminta forum dibubarkan alih-alih mencoba menghidupkannya kembali.",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-046",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Kerja sama antara instansi Anda dengan sebuah lembaga riset independen dalam pemetaan data sosial telah vakum selama enam bulan akibat kesibukan internal masing-masing pihak. Anda menyadari data tersebut sangat dibutuhkan untuk program tahun depan. Langkah proaktif terbaik Anda adalah...",
+      "pilihan": {
+        "A": "Menunggu pihak lembaga riset tersebut menghubungi instansi Anda terlebih dahulu sebagai bentuk etika kemitraan.",
+        "B": "Menganggap kontrak kerja sama telah gugur secara otomatis dan mencari lembaga riset baru dari nol.",
+        "C": "Melaporkan lembaga riset tersebut kepada dewan pengawas karena dianggap lalai dalam memenuhi komitmen kemitraan.",
+        "D": "Mengirimkan undangan audiensi silaturahmi formal untuk mengevaluasi hambatan masa lalu dan merintis kembali kerja sama.",
+        "E": "Menyusun data riset secara mandiri dengan kemampuan seadanya tanpa melibatkan pihak luar lagi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Pembahasan : Poin 5 (Opsi D): Menunjukkan langkah proaktif, dewasa, dan solutif untuk menghidupkan kembali kemitraan yang terhenti melalui pendekatan silaturahmi formal dan evaluasi bersama. Poin 4 (Opsi E): Mengambil langkah mandiri demi menyelamatkan pekerjaan, meski kehilangan esensi memperkuat jejaring kemitraan eksternal. Poin 3 (Opsi A): Terlalu pasif dan kaku berpegang pada \"etika menunggu\", membuat program terancam terlambat hanya karena gengsi memulai komunikasi. Poin 2 (Opsi B): Bersikap gegabah dengan langsung memutuskan kontrak sepihak dan memulai dari nol tanpa mencoba memperbaiki hubungan yang ada. Poin 1 (Opsi C): Mengambil jalur hukum/pengawas secara konfrontatif, yang menunjukkan ketidakmampuan bernegosiasi dan merusak relasi antarlembaga secara permanen.",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-047",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Kantor Anda mendadak membutuhkan tenaga ahli desain komunikasi visual berpengalaman untuk menyusun materi publikasi darurat menjelang kunjungan kerja menteri besok pagi. Di jalur birokrasi formal, proses pengadaan tenaga ahli membutuhkan waktu berhari-hari. Tindakan taktis Anda dalam kerangka jejaring kerja adalah...",
+      "pilihan": {
+        "A": "Meminta atasan untuk menunda kunjungan kerja menteri hingga proses pengadaan birokrasi selesai.",
+        "B": "Memaksa staf internal yang tidak memiliki keahlian desain untuk mengerjakan materi tersebut semalaman.",
+        "C": "Menghubungi rekan profesional dari jaringan alumni atau instansi mitra secara personal untuk meminta bantuan konsultasi cepat dengan skema profesional yang wajar.",
+        "D": "Mengabaikan kebutuhan materi publikasi tersebut dan berharap rombongan menteri tidak mempermasalahkannya.",
+        "E": "Menggunakan materi publikasi tahun lalu yang sudah usang tanpa melakukan penyesuaian informasi sama sekali."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : Poin 5 (Opsi C): Bertindak taktis, cerdas, dan memanfaatkan kekuatan jejaring profesional personal (networking) secara wajar untuk mengatasi situasi darurat di luar jalur birokrasi yang lambat. Poin 4 (Opsi B): Memaksa staf internal bekerja semalaman, menunjukkan orientasi penyelesaian tugas tercapai, meski membebani staf secara berlebihan. Poin 3 (Opsi A): Mengorbankan agenda penting pimpinan (kunjungan menteri) semata-mata karena kendala birokrasi pengadaan yang kaku. Poin 2 (Opsi E): Mengambil jalan pintas yang tidak profesional dengan memakai materi usang tanpa penyesuaian informasi. Poin 1 (Opsi D): Menunjukkan sikap abai, tidak bertanggung jawab, dan masa bodoh terhadap tugas penting kantor.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-048",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Dalam proyek penyusunan naskah kebijakan publik gabungan bersama para praktisi dari latar belakang instansi yang berbeda, Anda mendapati bahwa ritme kerja anggota tim lain jauh lebih lambat dan kaku dibandingkan standar kecepatan kerja di instansi Anda. Sikap Anda menghadapi hal ini adalah...",
+      "pilihan": {
+        "A": "Mengerjakan seluruh draf naskah kebijakan tersebut sendirian agar target waktu tercapai tanpa hambatan.",
+        "B": "Menyesuaikan ritme kerja, membangun komunikasi suportif, serta membantu anggota tim lain yang mengalami kendala teknis penulisan.",
+        "C": "Melaporkan kepada pimpinan proyek agar anggota tim yang lambat tersebut segera dikeluarkan dari susunan kepanitiaan.",
+        "D": "Menurunkan kualitas target pekerjaan Anda agar setara dengan kemampuan dan kecepatan rata-rata mereka.",
+        "E": "Menyelesaikan bagian tugas Anda saja dan membiarkan bagian anggota lain terbengkalai jika terlambat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : Poin 5 (Opsi B): Mencerminkan kepemimpinan dan kerja tim yang inklusif, suportif, serta adaptif terhadap perbedaan kapasitas anggota demi mencapai target bersama. Poin 4 (Opsi A): Bertanggung jawab tinggi pada target waktu, namun egois karena mengerjakannya sendiri tanpa memberdayakan atau merangkul tim. Poin 3 (Opsi D): Mengorbankan kualitas standar pekerjaan demi menyamakan ritme dengan pihak yang lambat. Poin 2 (Opsi E): Bersikap masa bodoh dan egois dengan hanya menyelesaikan bagian sendiri tanpa mempedulikan kelangsungan tim. Poin 1 (Opsi C): Intoleran dan otoriter dengan langsung melaporkan serta meminta pemecatan anggota tim yang lambat tanpa upaya pembinaan.",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-049",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Anda baru saja bertukar kartu nama dengan puluhan pejabat eselon penting dan pimpinan lembaga swasta dalam sebuah seminar nasional. Anda berniat memasukkan seluruh nomor kontak mereka ke dalam grup WhatsApp koordinasi program sosial yang Anda kelola. Langkah etis yang tepat adalah...",
+      "pilihan": {
+        "A": "Meminta izin terlebih dahulu secara pribadi kepada masing-masing pemilik kontak sebelum memasukkan mereka ke dalam grup buatan Anda.",
+        "B": "Langsung memasukkan seluruh nomor kontak tersebut ke dalam grup agar informasi cepat tersebar luas.",
+        "C": "Membuat grup tanpa izin terlebih dahulu, lalu menyebarkan tautan undangan secara terbuka agar mereka bergabung sendiri.",
+        "D": "Tidak perlu memasukkan mereka ke grup, cukup menyimpan nomor mereka untuk dihubungi secara pribadi kapan pun Anda butuh.",
+        "E": "Membagikan seluruh nomor kontak penting tersebut kepada rekan-rekan sekantor Anda agar jaringan instansi semakin luas."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan : Poin 5 (Opsi A): Menjunjung tinggi etika komunikasi, privasi digital, dan profesionalisme dengan meminta izin personal sebelum memasukkan kontak ke dalam grup. Poin 4 (Opsi D): Bersikap aman dan menjaga privasi orang lain, meski tidak memperluas jejaring secara aktif karena memilih menyimpan nomor untuk kontak privat saja. Poin 3 (Opsi C): Memberikan kebebasan (tidak memaksa langsung), namun membuat grup tanpa izin awal tetap kurang etis dalam tata krama digital profesional. Poin 2 (Opsi E): Melanggar privasi dan etika berbagi data dengan membagikan nomor kontak pejabat penting sembarangan kepada rekan sekantor. Poin 1 (Opsi B): Sangat tidak etis, arogan, dan melanggar privasi dasar dengan langsung memasukkan nomor pejabat ke dalam grup tanpa persetujuan.",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-JEJARING-KERJA-050",
+      "kategori": "TKP",
+      "subkategori": "Jejaring Kerja",
+      "pertanyaan": "Program kerja sama mentoring pengembangan UMKM antara instansi Anda dan asosiasi pengusaha lokal telah berjalan selama satu tahun dan menunjukkan hasil yang sangat signifikan bagi perekonomian warga. Masa kontrak kerja sama tersebut akan berakhir minggu depan. Langkah strategis Anda selanjutnya adalah...",
+      "pilihan": {
+        "A": "Membiarkan program tersebut berakhir begitu saja sesuai jadwal karena target satu tahun telah tercapai dengan sukses.",
+        "B": "Mengajak pengurus asosiasi pengusaha untuk melakukan evaluasi bersama dan merumuskan perpanjangan atau peningkatan level kerja sama ke tahap yang lebih strategis.",
+        "C": "Menyusun laporan keberhasilan sepihak untuk diserahkan kepada pimpinan instansi Anda sebagai portofolio kenaikan jabatan Anda.",
+        "D": "Menyerahkan sepenuhnya kelanjutan program kepada pihak asosiasi pengusaha apakah mereka masih berminat atau tidak.",
+        "E": "Meminta asosiasi pengusaha untuk menyetor dana kontribusi tambahan jika ingin program kerja sama ini tetap diperpanjang."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : Poin 5 (Opsi B): Menunjukkan orientasi kemitraan jangka panjang yang berkelanjutan melalui evaluasi bersama dan upaya meningkatkan level kerja sama ke tahap yang lebih strategis. Poin 4 (Opsi D): Bersikap pasif namun menyerahkan keputusan secara demokratis kepada pihak mitra, meski kurang menunjukkan inisiatif pengembangan lanjutan. Poin 3 (Opsi A): Cukup taat aturan (berakhir sesuai kontrak), namun kurang memiliki visi keberlanjutan program yang dulunya sukses besar. Poin 2 (Opsi C): Berorientasi pada kepentingan pribadi (self-serving) dengan membuat laporan sepihak semata-mata untuk portofolio kenaikan jabatan. Poin 1 (Opsi E): Melakukan tindakan tidak etis/transaksional yang dapat membebani mitra dan merusak citra baik instansi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/3 - Jejaring Kerja.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 35,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -10,9 +10,9 @@ test('pre-caches hero GLBs through the service worker on desktop', async ({ page
       () =>
         page.evaluate(async () => {
           const modelUrls = [
-            '/models/heroes/mobile/assassin-animated.glb',
-            '/models/heroes/mobile/healer-animated.glb',
-            '/models/heroes/mobile/tank-animated.glb',
+            '/models/heroes/mobile/assassin-costume-v2.glb',
+            '/models/heroes/mobile/healer-costume-v2.glb',
+            '/models/heroes/mobile/tank-costume-v2.glb',
           ];
           const cacheNames = await caches.keys();
           const cachesToCheck = await Promise.all(cacheNames.map((name) => caches.open(name)));

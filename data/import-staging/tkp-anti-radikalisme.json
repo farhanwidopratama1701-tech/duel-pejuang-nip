@@ -1,0 +1,2059 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tkp-anti-radikalisme",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TKP/6- Anti Radikalisme.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 43,
+    "excludedQuestions": 7,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 13,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=3, B=5, C=2, D=3, E=4.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "13. Anda mendapati salah satu rekan kerja Anda yang juga berstatus",
+          "sebagai ASN ternyata ketergantungan dengan obat-obatan terlarang. Hal",
+          "ini diketahui karena rekan tersebut bercerita kepada Anda. la",
+          "menggunakan obat-obatan tersebut karena beban pekerjaan yang berat.",
+          "Sikap Anda ....",
+          "a. Menjaga jarak dengannya agar Anda tidak terpengaruh.",
+          "b. Melaporkan kepada atasan agar bisa diambil tindakan tegas karena",
+          "bisa mencemarkan nama baik instansi.",
+          "c. Membicarakan dengan rekan kerja lain untuk membantunya menjauhi",
+          "obat-obatan tersebut.",
+          "d. Melaporkan kepada polisi agar bisa ditindak tegas.",
+          "e. Memberikan nasihat agar ia bisa terlepas dari obat-obatan tersebut."
+        ],
+        "explanationLines": [
+          "13. Jawaban : B. Melaporkan kepada atasan agar bisa diambil",
+          "tindakan tegas karena bisa mencemarkan nama baik instansi",
+          "Pembahasan :",
+          "a. Menjaga jarak dengannya agar Anda tidak terpengaruh.",
+          "Cukup aman bagi diri sendiri, tetapi tidak menunjukkan kepedulian",
+          "terhadap rekan kerja yang sedang bermasalah. Bersifat menghindar",
+          "dan tidak solutif. (Pembahasan: 3)",
+          "b. Melaporkan kepada atasan agar bisa diambil tindakan tegas karena",
+          "bisa mencemarkan nama baik instansi.",
+          "Paling tepat. Dalam konteks ASN, penyalahgunaan narkoba",
+          "merupakan pelanggaran berat yang berisiko terhadap integritas",
+          "individu dan citra instansi. Pelaporan kepada atasan merupakan",
+          "langkah yang sesuai prosedur agar dapat ditangani secara resmi,",
+          "termasuk pembinaan dan penegakan disiplin. (Pembahasan: 5)",
+          "c. Membicarakan dengan rekan kerja lain untuk membantunya",
+          "menjauhi obat-obatan tersebut.",
+          "Kurang tepat karena membahas masalah pribadi rekan kerja dengan",
+          "pihak lain dapat melanggar etika dan mempermalukan yang",
+          "bersangkutan. (Pembahasan: 2)",
+          "d. Melaporkan kepada polisi agar bisa ditindak tegas.",
+          "Terlalu langsung ke ranah eksternal tanpa melalui jalur internal",
+          "instansi terlebih dahulu. Dalam konteks ASN, biasanya ada",
+          "mekanisme",
+          "pembinaan",
+          "dan",
+          "penegakan",
+          "disiplin",
+          "internal.",
+          "(Pembahasan: 3)",
+          "e. Memberikan nasihat agar ia bisa terlepas dari obat-obatan tersebut.",
+          "Baik secara empati, tetapi kurang tepat jika menjadi satu-satunya",
+          "langkah karena kasus ini membutuhkan penanganan institusional,",
+          "bukan hanya pendekatan personal. (Pembahasan: 4)"
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=3, C=4, D=5, E=3.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "15. Adanya mantan koruptor yang terlihat menjalin kedekatan dengan salah",
+          "satu anak petinggi partai politik dan menjadikan momen pemilihan",
+          "kepala daerah untuk mengembalikan citra baiknya dengan aktif bersama",
+          "anak petinggi partai politik melakukan kampanye dan dukungan terhadap",
+          "salah",
+          "satu",
+          "pasangan",
+          "calon",
+          "kepala",
+          "daerah.",
+          "Berita",
+          "ini",
+          "ramai",
+          "diperbincangkan warganet. Jika Anda seorang ASN maka dalam",
+          "menanggapi berita tersebut di media sosial adalah ....",
+          "a. Ikut serta berkomentar untuk mengingatkan warganet jangan sampai",
+          "lupa dengan rekam jejak kelamnya.",
+          "b. Cukup menjadi pembaca berita tanpa memikirkan lebih.",
+          "c. Menghindari berkomentar apa lagi sampai berdebat demi menjaga",
+          "nama baik diri dan instansi.",
+          "d. Tidak ikut serta dengan hiruk pikuk politik apa lagi pemberitaan",
+          "tentangnya demi menjaga kode etik sebagai ASN.",
+          "e. Memilih tidak bermedia sosial sementara waktu agar kesehatan",
+          "mental lebih terjaga."
+        ],
+        "explanationLines": [
+          "15.",
+          "Jawaban : D. Tidak ikut serta dengan hiruk pikuk politik apa",
+          "lagi pemberitaan tentangnya demi menjaga kode etik sebagai ASN",
+          "Pembahasan :",
+          "a. Ikut serta berkomentar untuk mengingatkan warganet jangan sampai",
+          "lupa dengan rekam jejak kelamnya.",
+          "Kurang tepat. ASN wajib menjaga netralitas dan tidak memberikan",
+          "komentar yang bernuansa penilaian politik atau menyerang individu",
+          "tertentu di ruang publik. (Pembahasan: 2)",
+          "b. Cukup menjadi pembaca berita tanpa memikirkan lebih.",
+          "Cukup, tetapi kurang menunjukkan sikap profesional ASN dalam",
+          "menjaga netralitas secara aktif di ruang digital. (Pembahasan: 3)",
+          "c. Menghindari berkomentar apa lagi sampai berdebat demi menjaga",
+          "nama baik diri dan instansi.",
+          "Baik, tetapi masih bersifat pasif dan belum menegaskan prinsip",
+          "netralitas ASN secara tegas terhadap isu politik. (Pembahasan: 4)",
+          "d. Tidak ikut serta dengan hiruk pikuk politik apa lagi pemberitaan",
+          "tentangnya demi menjaga kode etik sebagai ASN.",
+          "Paling tepat. Menunjukkan sikap netral, menjaga integritas ASN,",
+          "serta menghindari keterlibatan dalam opini politik di ruang publik,",
+          "termasuk media sosial. (Pembahasan: 5)",
+          "e. Memilih tidak bermedia sosial sementara waktu agar kesehatan",
+          "mental lebih terjaga.",
+          "Kurang relevan dengan prinsip ASN. Fokusnya pada kondisi pribadi,",
+          "bukan pada etika dan netralitas profesi. (Pembahasan: 3)"
+        ]
+      }
+    },
+    {
+      "number": 16,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=2, C=4, D=5, E=3.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "16. Ada seorang warga baru di lingkungan tempat tinggal Anda. Awalnya",
+          "warga baru dikenal sebagai tukang urut yang membuka layanan bekam",
+          "dan pengobatan lain. Konon, ia belajar teknik urut dan pengobatan",
+          "melalui perguruan. Setiap malam jumat ia mengadakan pengajian",
+          "Bersama teman-teman seperguruannya. Ternyata, ada tetangga Anda",
+          "yang melapor bahwa aktivitas malam jumat yang selama ini dinilai",
+          "pengajian bukanlah pengajian biasa melainkan ada aktivitas yang",
+          "mengarah ke ajaran aliran sesat. Sikap Anda selaku warga yang",
+          "menerima berita tersebut dari tetangga adalah ....",
+          "a. Merasa kaget dan khawatir jika warga sekitar terpengaruh ajaran",
+          "sesat.",
+          "b. Melaporkan kepada ketua RT agar ada penggerebekan saat",
+          "pengajian malam jumat",
+          "c. Menyelidiki dengan mengkonfirmasi langsung pada warga baru.",
+          "d. Mengajak serta tetangga yang bersaksi untuk sama-sama melapor ke",
+          "ketua RT agar bisa ditindak lebih lanjut.",
+          "e. Menunggu sampai ada pihak berwenang yang menanganinya"
+        ],
+        "explanationLines": [
+          "16. Jawaban : D. Mengajak serta tetangga yang bersaksi untuk sama-",
+          "sama melapor ke ketua RT agar bisa ditindak lebih lanjut.",
+          "Pembahasan :",
+          "a. Merasa kaget dan khawatir jika warga sekitar terpengaruh ajaran",
+          "sesat.",
+          "Kurang tepat. Sikap ini hanya reaksi emosional tanpa tindakan nyata",
+          "untuk",
+          "memastikan",
+          "kebenaran",
+          "informasi",
+          "yang",
+          "diterima.",
+          "(Pembahasan: 2)",
+          "b. Melaporkan kepada ketua RT agar ada penggerebekan saat",
+          "pengajian malam jumat.",
+          "Kurang tepat. Tindakan ini terlalu tergesa-gesa dan berpotensi",
+          "menimbulkan kesalahpahaman karena belum ada verifikasi yang",
+          "cukup terhadap informasi yang beredar. (Pembahasan: 2)",
+          "c. Menyelidiki dengan mengkonfirmasi langsung pada warga baru.",
+          "Cukup tepat. Ada upaya klarifikasi langsung, tetapi masih bersifat",
+          "individual dan belum melibatkan mekanisme sosial/kelembagaan",
+          "setempat dalam menangani dugaan isu sensitif. (Pembahasan: 4)",
+          "d. Mengajak serta tetangga yang bersaksi untuk sama-sama melapor",
+          "ke ketua RT agar bisa ditindak lebih lanjut.",
+          "Paling tepat. Menunjukkan sikap tanggung jawab sosial dengan tetap",
+          "tidak bertindak sendiri, melibatkan saksi, serta menyerahkan",
+          "penanganan kepada ketua RT sebagai pihak berwenang di",
+          "lingkungan. (Pembahasan: 5)",
+          "e. Menunggu sampai ada pihak berwenang yang menanganinya.",
+          "Kurang tepat. Terlalu pasif dan tidak menunjukkan kepedulian aktif",
+          "terhadap potensi masalah di lingkungan sekitar. (Pembahasan: 3)"
+        ]
+      }
+    },
+    {
+      "number": 19,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=5, B=1, C=2, D=3, E=2.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "19. Anda sedang menonton berita yang melaporkan adanya dugaan jaringan",
+          "yang menyebarkan paham ekstrem di suatu daerah. Dalam berita",
+          "tersebut, juga disebutkan adanya ajakan untuk melakukan tindakan",
+          "kekerasan terhadap pihak tertentu. Beberapa teman Anda mulai",
+          "membagikan potongan berita tersebut di media sosial dengan komentar",
+          "yang provokatif. Sikap Anda adalah …",
+          "a. Mencari informasi lanjutan dari sumber resmi dan berita kredibel",
+          "sebelum ikut menyimpulkan atau menyebarkan informasi",
+          "b. Ikut menyebarkan potongan berita tersebut agar orang lain lebih",
+          "waspada terhadap ancaman yang ada",
+          "c. Mengabaikan karena isu tersebut tidak berhubungan langsung",
+          "dengan kehidupan Anda sehari-hari",
+          "d. Mengomentari unggahan teman dengan bahasa keras agar mereka",
+          "berhenti menyebarkan informasi tersebut",
+          "e. Mengajak teman-teman untuk membahas isu tersebut secara",
+          "terbuka di media sosial agar semua orang tahu"
+        ],
+        "explanationLines": [
+          "19. Jawaban: A. Mencari informasi lanjutan dari sumber resmi dan",
+          "berita kredibel sebelum ikut menyimpulkan atau menyebarkan",
+          "informasi",
+          "Pembahasan:",
+          "a. Mencari informasi lanjutan dari sumber resmi dan berita kredibel",
+          "sebelum ikut menyimpulkan atau menyebarkan informasi. Paling",
+          "tepat, karena menunjukkan sikap verifikasi informasi, berpikir kritis,",
+          "dan tidak mudah terprovokasi, terutama pada isu sensitif seperti",
+          "paham ekstrem dan ajakan kekerasan. (Pembahasan: 5)",
+          "b. Ikut menyebarkan potongan berita tersebut agar orang lain lebih",
+          "waspada terhadap ancaman yang ada. Tidak tepat, karena",
+          "menyebarkan",
+          "informasi",
+          "tanpa",
+          "verifikasi",
+          "dapat",
+          "memperluas",
+          "kepanikan",
+          "dan",
+          "berpotensi",
+          "menimbulkan",
+          "kesalahpahaman.",
+          "(Pembahasan: 1)",
+          "c. Mengabaikan karena isu tersebut tidak berhubungan langsung",
+          "dengan kehidupan Anda sehari-hari. Kurang tepat, karena sikap pasif",
+          "tidak membantu mencegah penyebaran paham ekstrem yang",
+          "berdampak luas bagi masyarakat. (Pembahasan: 2)",
+          "d. Mengomentari unggahan teman dengan bahasa keras agar mereka",
+          "berhenti menyebarkan informasi tersebut. Kurang tepat, karena",
+          "pendekatan emosional dapat memicu konflik dan tidak efektif dalam",
+          "mengedukasi orang lain. (Pembahasan: 3)",
+          "e. Mengajak teman-teman untuk membahas isu tersebut secara",
+          "terbuka di media sosial agar semua orang tahu.",
+          "Kurang tepat, karena diskusi di media sosial berisiko memperluas",
+          "penyebaran informasi yang belum terverifikasi dan memicu",
+          "perdebatan tidak sehat. (Pembahasan: 2)"
+        ]
+      }
+    },
+    {
+      "number": 25,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=2, C=1, D=4, E=5.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "25. Di lingkungan kerja, Anda melihat seorang rekan mulai sering",
+          "menyebarkan opini",
+          "di grup",
+          "internal",
+          "yang",
+          "bernuansa menolak",
+          "keberagaman dan cenderung menyalahkan kelompok tertentu. Hal ini",
+          "mulai memengaruhi suasana tim. Sikap Anda adalah …",
+          "a. Mengabaikan karena dianggap hanya pendapat pribadi selama tidak",
+          "mengganggu pekerjaan.",
+          "b. Menghindari diskusi di grup tersebut dan tidak ikut campur agar tidak",
+          "terkena masalah.",
+          "c. Mengikuti alur pembicaraan agar tidak menimbulkan konflik dengan",
+          "rekan kerja tersebut.",
+          "d. Mengingatkan secara persuasif tentang pentingnya toleransi,",
+          "menjaga suasana inklusif, dan melaporkan ke pihak terkait bila",
+          "diperlukan.",
+          "e. Mengajak diskusi terbuka dengan pendekatan edukatif untuk",
+          "meluruskan pandangan sekaligus mendorong dialog sehat di",
+          "lingkungan kerja"
+        ],
+        "explanationLines": [
+          "25. Jawaban: E. Mengajak diskusi terbuka dengan pendekatan edukatif",
+          "untuk meluruskan pandangan sekaligus mendorong dialog sehat di",
+          "lingkungan kerja",
+          "Pembahasan:",
+          "a. Mengabaikan karena dianggap hanya pendapat pribadi selama tidak",
+          "mengganggu pekerjaan. Tidak tepat, karena membiarkan pandangan",
+          "intoleran berkembang dapat merusak budaya kerja. (Pembahasan:",
+          "1)",
+          "b. Menghindari diskusi di grup tersebut dan tidak ikut campur agar tidak",
+          "terkena masalah. Kurang tepat, karena tidak ada upaya koreksi atau",
+          "pencegahan terhadap paham yang menyimpang. (Pembahasan: 2)",
+          "c. Mengikuti alur pembicaraan agar tidak menimbulkan konflik dengan",
+          "rekan kerja tersebut. Tidak tepat, karena justru mendukung",
+          "penyebaran pandangan yang tidak sesuai nilai keberagaman.",
+          "(Pembahasan: 1)",
+          "d. Mengingatkan secara persuasif tentang pentingnya toleransi,",
+          "menjaga suasana inklusif, dan melaporkan ke pihak terkait bila",
+          "diperlukan. Baik, karena ada upaya koreksi dan pelaporan, namun",
+          "masih",
+          "kurang",
+          "optimal",
+          "dalam",
+          "membangun",
+          "dialog",
+          "terbuka.",
+          "(Pembahasan: 4)",
+          "e. Mengajak diskusi terbuka dengan pendekatan edukatif untuk",
+          "meluruskan pandangan sekaligus mendorong dialog sehat di",
+          "lingkungan kerja. Paling tepat, karena menggabungkan edukasi,",
+          "dialog,",
+          "dan",
+          "penguatan",
+          "nilai",
+          "toleransi",
+          "secara",
+          "konstruktif.",
+          "(Pembahasan: 5)"
+        ]
+      }
+    },
+    {
+      "number": 26,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=1, B=2, C=1, D=4, E=5.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "26. Di kantor Anda, seorang rekan kerja mulai sering menyampaikan",
+          "komentar yang mengarah pada sikap tidak menghargai perbedaan",
+          "agama dan budaya dalam rapat tim. Hal ini mulai membuat beberapa",
+          "anggota merasa tidak nyaman. Sikap Anda adalah …",
+          "a. Membiarkan saja karena setiap orang berhak berpendapat dalam",
+          "rapat",
+          "b. Menghindari rapat tersebut agar tidak terlibat dalam suasana yang",
+          "tidak nyaman",
+          "c. Mengikuti pendapat rekan tersebut agar tidak menimbulkan konflik",
+          "dalam tim",
+          "d. Menegur",
+          "secara",
+          "tegas",
+          "di",
+          "depan",
+          "forum",
+          "agar",
+          "ia",
+          "berhenti",
+          "menyampaikan komentar tersebut",
+          "e. Mengajak",
+          "rekan",
+          "tersebut",
+          "berdiskusi",
+          "secara",
+          "pribadi",
+          "untuk",
+          "menjelaskan dampak ucapannya dan mendorong sikap saling",
+          "menghargai"
+        ],
+        "explanationLines": [
+          "26. Jawaban: E. Mengajak rekan tersebut berdiskusi secara pribadi",
+          "untuk menjelaskan dampak ucapannya dan mendorong sikap saling",
+          "menghargai",
+          "Pembahasan:",
+          "a. Membiarkan saja karena setiap orang berhak berpendapat dalam",
+          "rapat. Tidak tepat, karena kebebasan berpendapat tidak boleh",
+          "digunakan untuk merendahkan kelompok lain. (Pembahasan: 1)",
+          "b. Menghindari rapat tersebut agar tidak terlibat dalam suasana yang",
+          "tidak nyaman. Kurang tepat, karena tidak ada upaya memperbaiki",
+          "situasi atau mencegah dampak lebih luas. (Pembahasan: 2)",
+          "c. Mengikuti pendapat rekan tersebut agar tidak menimbulkan konflik",
+          "dalam tim. Tidak tepat, karena justru memperkuat sikap yang tidak",
+          "sesuai dengan nilai toleransi. (Pembahasan: 1)",
+          "d. Menegur",
+          "secara",
+          "tegas",
+          "di",
+          "depan",
+          "forum",
+          "agar",
+          "ia",
+          "berhenti",
+          "menyampaikan komentar tersebut. Baik, karena ada upaya",
+          "menghentikan perilaku tersebut, tetapi kurang bijak karena",
+          "berpotensi mempermalukan dan memicu konflik. (Pembahasan: 4)",
+          "e. Mengajak",
+          "rekan",
+          "tersebut",
+          "berdiskusi",
+          "secara",
+          "pribadi",
+          "untuk",
+          "menjelaskan dampak ucapannya dan mendorong sikap saling",
+          "menghargai. Paling tepat, karena mengedepankan pendekatan",
+          "dialog, edukasi, dan menjaga keharmonisan lingkungan kerja.",
+          "(Pembahasan: 5)"
+        ]
+      }
+    },
+    {
+      "number": 37,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=4, B=2, C=3, D=2, E=5.",
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "37. Anda menemukan sebuah situs web yang memuat panduan rinci",
+          "pembuat bahan peledak rumit yang ditujukan untuk aksi perlawanan",
+          "terhadap pemerintah sah. Apa yang paling tepat Anda lakukan?",
+          "A. Mengunduh panduan tersebut untuk dipelajari sebagai bahan",
+          "kewaspadaan pribadi.",
+          "B. Membalas pada kolom komentar di situs tersebut dengan ancaman",
+          "bahwa mereka akan ditangkap",
+          "C. Melaporkan alamat URL situs tersebut melalui aduan resmi",
+          "Kementerian Komdigi/Aduan Konten dan pihak kepolisian.",
+          "D. Membagikan tautan situs tersebut ke grup percakapan internal ASN",
+          "untuk memperingatkan rekan-rekan.",
+          "E. Mengabaikan situs tersebut karena yakin pemerintah sudah memiliki",
+          "tim penjejak otomatis."
+        ],
+        "explanationLines": [
+          "37. Jawaban : E",
+          "E (5 poin): Langkah proaktif, tepat sasaran, dan legal dalam upaya memutus",
+          "rantai penyebaran bahaya ekstrimisme berbasis teknologi.",
+          "C (3 poin): Beritikad baik memberi peringatan, namun berisiko ikut",
+          "menyebarkan materi berbahaya atau memicu kepanikan/keingintahuan",
+          "ilegal.",
+          "D (2 poin): Pasif dan mengandalkan pihak lain (bystander effect) dalam",
+          "menghadapi ancaman keselamatan umum.",
+          "A (4 poin): Catatan: Menyimpan materi radikal berbahaya bagi warga sipil",
+          "berisiko secara hukum dan keselamatan, opsi ini salah langkah. (Bobot",
+          "sebetulnya: 1 poin).",
+          "B (2 poin): Tindakan amatir yang dapat memicu provokasi balik serta memberi",
+          "tahu pengelola situs bahwa mereka sedang dipantau."
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-001",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di unit kerja Anda, seorang rekan senior sering membagikan tautan artikel berita di grup WhatsApp kantor. Artikel tersebut berulang kali mendiskreditkan ideologi Pancasila dan secara tersirat mengajak untuk mengganti sistem pemerintahan nasional dengan sistem keagamaan tertentu. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Keluar dari grup WhatsApp kantor agar tidak terpengaruh oleh postingan tersebut.",
+        "B": "Menegur rekan senior tersebut di grup secara terbuka agar anggota grup lain menyadari bahaya paham tersebut.",
+        "C": "Mengabaikan postingan tersebut karena setiap orang memiliki kebebasan berpendapat di media sosial.",
+        "D": "Mengingatkan rekan senior secara pribadi dengan sopan mengenai aturan menjaga netralitas ASN dan integritas kebangsaan, serta melaporkannya ke atasan jika diulangi.",
+        "E": "Melaporkan langsung tindakan senior tersebut ke Pihak Kepolisian atas tuduhan makar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengingatkan rekan senior secara pribadi dengan sopan mengenai aturan menjaga netralitas ASN dan integritas kebangsaan, serta melaporkannya ke atasan jika diulangi. Pembahasan: D (Skor 5): Solutif dan profesional. Mengedepankan pendekatan personal lebih dahulu (edukatif) dan siap mengambil tindakan formal (hierarkis) jika tidak diindahkan. B (Skor 4): Menunjukkan ketegasan terhadap paham radikal, namun menegur di grup terbuka berisiko menimbulkan konflik destruktif. E (Skor 3): Respon terlalu berlebihan untuk tindakan awal di grup internal, namun menunjukkan sikap tegas menolak radikalisme. A (Skor 2): Menunjukkan sikap menghindar/tidak peduli terhadap pembiaran paham radikal di lingkungan kerja. C (Skor 1): Paling buruk. Sikap apatis dan membiarkan penyebaran ideologi berbahaya.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-002",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda ditunjuk sebagai ketua panitia peringatan Hari Kemerdekaan RI di lingkungan kompleks perumahan. Salah seorang warga menolak untuk memasang bendera Merah Putih di depan rumahnya dengan alasan bahwa simbol negara tersebut bertentangan dengan keyakinannya. Bagaimana sikap Anda?",
+      "pilihan": {
+        "A": "Membiarkan warga tersebut karena memasang bendera adalah hak asasi masing-masing individu.",
+        "B": "Mengajak tokoh masyarakat setempat untuk bersilaturahmi dan berdialog secara adem dengan warga tersebut guna memberikan pemahaman nilai kebangsaan tanpa sifat memaksa.",
+        "C": "Melaporkan warga tersebut ke pengurus RT/RW agar dikenakan sanksi sosial atau denda administrasi.",
+        "D": "Memasang bendera Merah Putih secara paksa di halaman rumah warga tersebut pada malam hari.",
+        "E": "Membicarakan sikap warga tersebut kepada warga lain agar ia menyadari kekeliruannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Mengajak tokoh masyarakat setempat untuk bersilaturahmi dan berdialog secara adem dengan warga tersebut guna memberikan pemahaman nilai kebangsaan tanpa sifat memaksa. Pembahasan: B (Skor 5): Sangat arif. Menggunakan pendekatan dialog, merangkul tokoh masyarakat, dan mengedukasi tanpa tindakan represif. C (Skor 4): Langkah formal yang tepat jika pendekatan dialog tidak mempan, namun kurang mengedepankan pendekatan kemasyarakatan di awal. A (Skor 3): Menghargai privasi, tetapi membiarkan sikap pemusuhan terhadap simbol negara tanpa upaya edukasi. E (Skor 2): Berpotensi menciptakan perundungan (bullying) sosial di lingkungan warga. D (Skor 1): Tunduk pada emosi dan memicu konflik fisik/pelanggaran hukum.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-003",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Dalam sebuah pelatihan kepemimpinan ASN, Anda ditugaskan dalam satu kelompok diskusi dengan peserta dari latar belakang suku, agama, dan pandangan politik yang berbeda. Salah satu anggota kelompok terlihat enggan berinteraksi dan selalu menolak pendapat anggota kelompok yang berbeda keyakinan darinya. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Meminta fasilitator pelatihan untuk memindahkan orang tersebut ke kelompok lain agar diskusi berjalan lancar.",
+        "B": "Tetap fokus mengerjakan tugas kelompok sendiri tanpa memedulikan sikap anggota tersebut.",
+        "C": "Mengajak anggota tersebut berdiskusi santai di luar sesi, mendengarkan alasannya, dan pelan-pelan merangkulnya dalam kegiatan kelompok.",
+        "D": "Mengkritik sikapnya secara tegas di depan seluruh peserta agar ia menyadari kesalahannya.",
+        "E": "Melaporkan perilaku intoleran tersebut kepada panitia agar diberikan penilaian buruk."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengajak anggota tersebut berdiskusi santai di luar sesi, mendengarkan alasannya, dan pelan-pelan merangkulnya dalam kegiatan kelompok. Pembahasan: C (Skor 5): Menunjukkan empati, kepemimpinan, dan upaya aktif merangkul anggota yang eksklusif/intoleran agar menjadi lebih terbuka. B (Skor 4): Tetap profesional menyelesaikan tugas, namun kurang peduli pada pembinaan rekan sekelompok. E (Skor 3): Mengedepankan sanksi administrasi tanpa mencoba merangkul terlebih dahulu. A (Skor 2): Menyerahkan masalah kepada orang lain (fasilitator) tanpa ada usaha personal. D (Skor 1): Mempermalukan orang lain di depan umum yang akan memperparah sikap eksklusifnya.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-004",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda mendapati bahwa salah satu pegawai bawahan Anda yang rajin beribadah mulai menunjukkan perubahan sikap. Ia sering menarik diri dari kegiatan bersama kantor yang melibatkan rekan lintas agama dan menyatakan bahwa bergaul dekat dengan non-muslim dapat merusak akidah. Sikap Anda sebagai atasan adalah …",
+      "pilihan": {
+        "A": "Memberikan penilaian kinerja yang buruk pada evaluasi bulanan tanpa perlu mengajaknya bicara.",
+        "B": "Mengajaknya berdiskusi secara pribadi untuk memberikan pemahaman tentang toleransi beragama dan profesionalisme dalam lingkungan kerja ASN.",
+        "C": "Mengalihkan seluruh tugas-tugas pentingnya kepada pegawai lain agar tidak menimbulkan masalah di tim.",
+        "D": "Membiarkan hal tersebut selama kinerja utamanya dalam menyelesaikan tugas-tugas kantor tidak terganggu.",
+        "E": "Memindahkannya ke divisi lain yang seluruh anggotanya memiliki latar belakang agama yang sama."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Mengajaknya berdiskusi secara pribadi untuk memberikan pemahaman tentang toleransi beragama dan profesionalisme dalam lingkungan kerja ASN. Pembahasan: B (Skor 5): Langkah manajerial terbaik. Pembinaan dilakukan secara langsung, edukatif, dan menekankan profesionalisme ASN C (Skor 4): Mencegah konflik teknis kerja, tetapi tidak menyelesaikan akar masalah bawahan tersebut. A (Skor 3): Menggunakan wewenang administrasi tanpa memberikan kesempatan pembinaan dialog. E (Skor 2): Mengakomodasi sikap intoleran (menyiapkan lingkungan homogen) yang justru memperkuat eksklusivitas. D (Skor 1): Apatis dan membiarkan paham intoleran tumbuh subur di lingkungan organisasi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-005",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Saat menelusuri media sosial, Anda menemukan sebuah video pendek viral yang memuat narasi kebencian berbau SARA dan ajakan untuk melakukan tindakan kekerasan terhadap kelompok minoritas tertentu. Apa yang terbaik Anda lakukan?",
+      "pilihan": {
+        "A": "Membagikan video tersebut ke grup keluarga sebagai peringatan agar mereka waspada terhadap isu terkini.",
+        "B": "Mengabaikan video tersebut dan menghentikan menonton agar tidak membuang-buang waktu.",
+        "C": "Mengomentari video tersebut dengan kalimat makian agar pembuat konten merasa jera.",
+        "D": "Melaporkan konten (report) melalui fitur platform media sosial serta mengadukannya ke kanal pengaduan resmi pemerintah (Kemenkominfo/Aduan Konten)",
+        "E": "Menulis tanggapan panjang di akun media sosial pribadi Anda untuk membantah seluruh isi video tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Melaporkan konten (report) melalui fitur platform media sosial serta mengadukannya ke kanal pengaduan resmi pemerintah (Kemenkominfo/Aduan Konten) Pembahasan: D (Skor 5): Tindakan paling konkret dan bermanfaat secara hukum untuk menghentikan penyebaran konten berbahaya. B (Skor 4): Menjaga diri sendiri dari paparan provokasi, tetapi pasif terhadap bahaya publik. E (Skor 3): Memiliki niat baik membantah, namun dapat meningkatkan engagement/viralisme konten negatif tersebut. C (Skor 2): Menggunakan emosi dan kata-kata kasar yang tidak mencerminkan etika ASN. A (Skor 1): Berisiko ikut menyebarkan narasi kebencian (hoax/SARA) ke lingkungan terdekat.",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-006",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Instansi Anda mengadakan program bakti sosial penyaluran bantuan sembako bagi masyarakat terdampak bencana. Ketika pembagian berlangsung, seorang rekan panitia mengusulkan agar bantuan diprioritaskan hanya untuk warga yang memiliki keyakinan sama dengan mayoritas panitia. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Menyetujui usulan tersebut demi menjaga kedekatan dan keharmonisan sesama anggota panitia.",
+        "B": "Menolak usulan tersebut dan menegaskan bahwa bantuan kemanusiaan harus disalurkan secara adil tanpa memandang perbedaan SARA.",
+        "C": "Membiarkan keputusan tersebut diambil oleh ketua panitia karena Anda hanya anggota biasa.",
+        "D": "Mengusulkan untuk membagi dua kuota bantuan secara terpisah agar tidak menimbulkan konflik.",
+        "E": "Menarik diri dari kepanitiaan karena merasa tidak sejalan dengan prinsip moral rekan kerja Anda."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Menolak usulan tersebut dan menegaskan bahwa bantuan kemanusiaan harus disalurkan secara adil tanpa memandang perbedaan SARA. Pembahasan: B (Skor 5): Paling tegas berprinsip. Menegaskan bahwa kemanusiaan dan pelayanan publik harus adil dan tidak diskriminatif. D (Skor 4): Berusaha kompromi, tetapi masih menyetujui pemisahan/diskriminasi berdasarkan keyakinan. E (Skor 3): Memiliki moral yang baik tetapi memilih lari dari masalah alih-alih memperjuangkan keadilan. C (Skor 2): Melempar tanggung jawab dan tidak berani bersuara atas kebenaran. A (Skor 1): Mendukung tindakan diskriminatif yang merusak nilai kebangsaan.",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-007",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Sebagai pelayan publik di kantor perizinan, Anda mendapati seorang pemohon izin yang mengenakan pakaian dengan simbol organisasi radikal yang telah dilarang oleh pemerintah. Pemohon tersebut datang untuk mengurus perizinan usahanya secara sah. Bagaimana tindakan Anda?",
+      "pilihan": {
+        "A": "Menolak memberikan pelayanan perizinan dan menyuruhnya keluar dari gedung kantor.",
+        "B": "Tetap memberikan pelayanan sesuai prosedur standar dengan profesional dan melaporkan temuan penggunaan simbol dilarang tersebut ke bagian keamanan/atasan.",
+        "C": "Pura-pura tidak tahu mengenai simbol tersebut dan melayaninya seperti biasa.",
+        "D": "Melayaninya sambil mendebat pandangan politik ideologi organisasi yang dipakainya.",
+        "E": "Meminta penjaga keamanan untuk langsung mengamankan dan menginterogasi pemohon tersebut di tempat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Tetap memberikan pelayanan sesuai prosedur standar dengan profesional dan melaporkan temuan penggunaan simbol dilarang tersebut ke bagian keamanan/atasan. B (Skor 5): Sangat seimbang. Kewajiban pelayanan tetap dijalankan profesional, namun aspek kewaspadaan kebangsaan/keamanan tetap dilaporkan ke jalur resmi. E (Skor 4): Tegas terhadap atribut terlarang, namun tindakan langsung menginterogasi dapat melebihi wewenang staf biasa. C (Skor 3): Melayani dengan baik, tetapi tidak peka terhadap ancaman keamanan/aturan simbol terlarang. A (Skor 2): Menolak pelayanan secara sepihak yang dapat menimbulkan kekacauan di ruang publik. D (Skor 1): Menciptakan perdebatan tidak berujung di tempat pelayanan publik.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-008",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Dalam sebuah rapat evaluasi kerja, salah seorang rekan memberikan kritik tajam terkait kebijakan instansi. Namun, kritik tersebut disertai dengan sindiran yang mengarah pada identitas keagamaan pimpinan instansi. Sikap Anda dalam situasi tersebut adalah …",
+      "pilihan": {
+        "A": "Menanggapi kritik tersebut dengan mengingatkan agar diskusi fokus pada subtansi materi evaluasi kerja tanpa membawa isu SARA.",
+        "B": "Menyela pembicaraannya dan mengusirnya keluar dari ruangan rapat.",
+        "C": "Tetap diam agar tidak terseret dalam perselisihan antar rekan kerja dan pimpinan.",
+        "D": "Mendukung tindakannya karena kritik terhadap pimpinan adalah hal yang wajar dalam demokrasi.",
+        "E": "Melaporkan tindakan rekan tersebut kepada kepolisian atas tuduhan penghinaan pejabat negara."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Menanggapi kritik tersebut dengan mengingatkan agar diskusi fokus pada subtansi materi evaluasi kerja tanpa membawa isu SARA. Pembahasan: A (Skor 5): Cerdas dan dewasa. Mengembalikan fokus rapat pada ranah profesional tanpa membiarkan isu SARA berkembang E (Skor 4): Tindakan tegas terhadap isu SARA, namun terlalu jauh jika diterapkan pada dinamika rapat internal. B (Skor 3): Menghentikan ujaran SARA, namun caranya emosional dan tidak profesional. C (Skor 2): Sikap aman/pasif yang membiarkan ujaran SARA terjadi di forum resmi. D (Skor 1): Mendukung tindakan intoleran berkedok kebebasan berpendapat.",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-009",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda menghadiri acara pengajian/keagamaan di lingkungan pemukiman Anda. Dalam penceramah, penceramah mulai menyampaikan materi yang bernada provokatif, mengajak jamaah untuk menolak hukum negara, serta memusuhi kelompok yang berbeda paham. Sikap yang Anda ambil adalah …",
+      "pilihan": {
+        "A": "Mengajak jamaah lain untuk berdiri dan membubarkan acara pengajian tersebut saat itu juga.",
+        "B": "Tetap bertahan mendengarkan ceramah hingga selesai agar tidak dianggap tidak sopan oleh tetangga.",
+        "C": "Memilih keluar dari acara secara sopan, lalu menyampaikan masukan konstruktif kepada pengurus tempat ibadah/tokoh masyarakat lokal terkait materi ceramah tersebut.",
+        "D": "Merekam ceramah tersebut secara diam-diam dan mengunggahnya ke media sosial agar menjadi viral.",
+        "E": "Mengikuti ajuan penceramah karena menganggap materi penceramah selalu benar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Memilih keluar dari acara secara sopan, lalu menyampaikan masukan konstruktif kepada pengurus tempat ibadah/tokoh masyarakat lokal terkait materi ceramah tersebut. Pembahasan: C (Skor 5): Paling bijaksana. Mengamankan diri dari provokasi, lalu menggunakan saluran tokoh masyarakat setempat untuk membenahi materi keagamaan. B (Skor 4): Menjaga ketertiban lingkungan, namun berisiko menyerap materi provokatif tanpa ada upaya perbaikan A (Skor 3): Berniat baik menghentikan provokasi, namun caranya frontal dan dapat memicu bentrok fisik. D (Skor 2): Viralisme yang belum tentu menyelesaikan masalah dan bisa memicu perpecahan di media sosial. E (Skor 1): Mudah terprovokasi dan mendukung gerakan anti-pemerintah.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-010",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anak rekan kerja Anda yang masih remaja diketahui mulai sering mengikuti perkumpulan terutup yang mengajarkan pandangan eksklusif dan mengafirkan orang di luar kelompoknya. Rekan kerja Anda merasa bingung dan berkonsultasi kepada Anda. Saran terbaik yang Anda berikan adalah …",
+      "pilihan": {
+        "A": "Menyuruh rekan Anda untuk langsung mengeluarkan anaknya dari sekolah/kuliah dan mengurungnya di rumah.",
+        "B": "Menyarankan agar rekan Anda membangun komunikasi yang hangat dengan anak, mendampinginya secara psikologis, dan berkonsultasi dengan ahli/pembina kebangsaan.",
+        "C": "Meminta rekan Anda mendiamkan saja karena hal tersebut hanya dinamika pencarian jati diri remaja.",
+        "D": "Melaporkan anak rekan Anda ke pihak berwajib agar segera ditangkap.",
+        "E": "Menyarankan untuk membiarkannya selama anak tersebut tidak melakukan tindakan kriminal nyata."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Menilai kemampuan memberikan saran pemecahan masalah (problem solving) terhadap ancaman radikalisme remaja melalui jalur keluarga dan ahli. B (Skor 5): Solusi paling komprehensif, manusiawi, dan terukur (pendekatan keluarga + bantuan ahli). D (Skor 4): Bersikap tegas pada radikalisme, namun langsung melapor polisi pada anak remaja tanpa konseling berisiko menutup pintu pemulihan. A (Skor 3): Memiliki kepedulian tetapi caranya terlalu radikal/emosional hingga dapat merusak masa depan anak. E (Skor 2): Sikap pembiaran yang berisiko membuat anak semakin terjerosok dalam kelompok radikal. C (Skor 1): Mempertanyakan tingkat kewaspadaan terhadap bahaya doktrinasi radikal.",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-011",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda ikut serta dalam sebuah aksi demonstrasi menuntut kebijakan yang lebih adil. Saat situasi mulai memanas, seorang teman mengajak Anda untuk bertindak ricuh agar tuntutan cepat diperhatikan. Apa sikap terbaik Anda?",
+      "pilihan": {
+        "A": "Saya menolak ajakan tersebut dan memilih mengikuti demo dengan damai sesuai aturan yang berlaku.",
+        "B": "Saya tetap ikut teman agar tidak dianggap pengecut meskipun tahu ada risiko kericuhan.",
+        "C": "Saya menenangkan teman dengan mengajak tetap fokus pada tujuan demo tanpa melakukan tindakan merusak.",
+        "D": "Saya memilih menjauh dari kerumunan ricuh lalu pulang untuk menghindari keterlibatan lebih jauh.",
+        "E": "Saya meminta aparat keamanan mengendalikan massa sambil mengamati dari jauh agar situasi tidak semakin kacau."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Saya menolak ajakan tersebut dan memilih mengikuti demo dengan damai sesuai aturan yang berlaku. Pembahasan: a. Menolak ajakan untuk bertindak ricuh dan tetap mengikuti demonstrasi secara damai sesuai aturan. Paling tepat, karena menunjukkan sikap menjunjung ketertiban, menyampaikan aspirasi secara konstitusional, dan menolak kekerasan dalam bentuk apa pun. (Pembahasan: 5) b. Mengikuti teman meskipun tahu ada risiko kericuhan. Tidak tepat, karena ikut terlibat dalam tindakan yang berpotensi merusak ketertiban dan melanggar hukum. (Pembahasan: 1) c. Menenangkan teman agar tetap fokus pada tujuan tanpa tindakan merusak. Baik, karena ada upaya meredam situasi, namun kurang tegas jika dibandingkan dengan penolakan eksplisit terhadap tindakan ricuh. (Pembahasan: 4) d. Menjauh dari kerumunan lalu pulang. Kurang tepat, karena hanya menghindar tanpa upaya aktif menjaga situasi tetap kondusif atau mengingatkan pihak lain. (Pembahasan: 2) e. Meminta aparat keamanan mengendalikan massa sambil mengamati dari jauh. Kurang tepat, karena sikap ini cenderung pasif dan tidak menunjukkan peran aktif dalam menjaga ketertiban secara langsung. (Pembahasan: 3)",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-012",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda bertugas sebagai pengelola media sosial resmi kampus. Suatu ketika, seorang mahasiswa mengirimkan tulisan opini untuk diunggah di platform kampus. Setelah ditelaah, isi tulisan tersebut mengandung ajakan yang tersirat dan cenderung mengarah pada sikap tidak toleran serta kurang menghargai keberagaman. Sikap yang paling tepat Anda lakukan adalah …",
+      "pilihan": {
+        "A": "Tetap memuat tulisan tersebut dengan memberikan keterangan bahwa isi opini sepenuhnya menjadi tanggung jawab penulis, bukan institusi kampus.",
+        "B": "Melaporkan isi tulisan tersebut kepada pihak pembina atau penanggung jawab kampus untuk mendapatkan arahan sebelum memutuskan langkah selanjutnya.",
+        "C": "Menyimpan tulisan tersebut sebagai dokumen internal tanpa dipublikasikan agar tidak menimbulkan dampak negatif di lingkungan kampus.",
+        "D": "Mengajak penulis berdialog untuk merevisi isi tulisannya agar tetap bersifat kritis namun tidak mengandung unsur intoleransi.",
+        "E": "Menolak untuk mempublikasikan tulisan tersebut sambil memberikan penjelasan bahwa konten yang mengarah pada intoleransi tidak sejalan dengan nilai kampus dan prinsip kebangsaan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Menolak untuk mempublikasikan tulisan tersebut sambil memberikan penjelasan bahwa konten yang mengarah pada intoleransi tidak sejalan dengan nilai kampus dan prinsip kebangsaan. Pembahasan: a. Tetap memuat tulisan tersebut dengan catatan tanggung jawab penulis. Tidak tepat, karena meskipun ada disclaimer, konten yang mengandung unsur intoleransi tetap berpotensi merugikan dan menyebarkan paham yang tidak sesuai nilai kebangsaan. (Pembahasan: 1) b. Melaporkan kepada pihak pembina untuk mendapatkan arahan. Kurang tepat, karena meskipun ada unsur kehati-hatian, keputusan bisa langsung diambil oleh pengelola sesuai etika publikasi tanpa harus selalu menunda. (Pembahasan: 3) c. Menyimpan tulisan sebagai arsip tanpa dipublikasikan. Kurang tepat, karena tidak ada penegasan sikap atau edukasi kepada penulis mengenai alasan penolakan publikasi. (Pembahasan: 2) d. Mengajak penulis berdialog untuk merevisi tulisan. Baik, karena ada pendekatan edukatif, namun masih kurang tegas jika dibandingkan dengan penolakan langsung terhadap konten yang jelas bertentangan dengan nilai kampus. (Pembahasan: 4) e. Menolak publikasi sambil memberikan penjelasan bahwa konten intoleran tidak sejalan dengan nilai kampus dan kebangsaan. Paling tepat, karena menunjukkan sikap tegas, profesional, dan berlandaskan nilai toleransi serta kebangsaan tanpa memberikan ruang bagi penyebaran konten intoleran. (Pembahasan: 5)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-014",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Terjadi masalah antar siswa di sekolah tempat Anda bekerja dengan siswa sekolah lain yang dipicu oleh masalah cinta monyet sehingga keduanya terlibat perkelahian yang berujung adanya aksi serang ke sekolah tempat Anda mengajar. Mereka bahkan membawa senjata tajam dalam melakukan penyerangan. Maka, upaya yang bisa Anda lakukan selaku guru adalah ....",
+      "pilihan": {
+        "A": "Menelpon polisi agar bisa mengendalikan situasi sehingga tidak terjadi korban jiwa.",
+        "B": "Bersama guru lain dan petugas patroli keamanan sekolah mengamankan siswa yang terlibat aksi tawuran.",
+        "C": "Menghubungi pihak orangtua yang bersangkutan agar bisa bekerjasama menyelesaikan masalah.",
+        "D": "Membiarkan saja, karena tugas guru sudah terlalu berat.",
+        "E": "Mencoba membubarkan aksi tersebut dengan memberi peringatan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A. Menelpon polisi agar bisa mengendalikan situasi sehingga tidak terjadi korban jiwa Pembahasan : a. Menelpon polisi agar bisa mengendalikan situasi sehingga tidak terjadi korban jiwa. Paling tepat. Karena situasi sudah masuk kategori darurat dengan adanya aksi penyerangan dan senjata tajam, maka penanganan utama harus melibatkan aparat berwenang untuk menjamin keselamatan siswa dan guru serta mencegah jatuhnya korban. (Pembahasan: 5) b. Bersama guru lain dan petugas patroli keamanan sekolah mengamankan siswa yang terlibat aksi tawuran. Cukup baik dalam kondisi konflik ringan, tetapi kurang tepat untuk situasi yang sudah melibatkan senjata tajam karena risiko keselamatan sangat tinggi bagi pihak sekolah. (Pembahasan: 4) c. Menghubungi pihak orangtua yang bersangkutan agar bisa bekerjasama menyelesaikan masalah. Tidak tepat untuk kondisi darurat, karena membutuhkan waktu sementara situasi sudah berbahaya dan harus segera ditangani pihak keamanan. (Pembahasan: 2) d. Membiarkan saja, karena tugas guru sudah terlalu berat. Sangat tidak tepat. Mengabaikan situasi berbahaya bertentangan dengan tanggung jawab profesi guru dalam menjaga keselamatan siswa. (Pembahasan: 1) e. Mencoba membubarkan aksi tersebut dengan memberi peringatan. Kurang tepat karena dilakukan tanpa pengamanan memadai dapat membahayakan keselamatan diri sendiri dan orang lain. (Pembahasan: 3)",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-017",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Rekan Anda di kantor yang juga berstatus ASN masih belum menerima kekalahan bahwa kandidat presiden pilihannya kalah dalam pemilu sehingga ia cenderung mencari celah dan terus menjelek-jelekkan apapun program yang dicanangkan oleh presiden terpilih. la bahkan tak segan menuliskan pemikirannya di media sosial. Sayangnya pemikiran-pemikirannya merupakan hal-hal yang mengarah kepada ujaran kebencian. Sikap Anda selaku rekan kerja adalah ....",
+      "pilihan": {
+        "A": "Memilih tidak lagi mengikuti akunnya di media sosial.",
+        "B": "Memblokir akunnya agar Anda tidak terganggu dengan tulisan-tulisannya.",
+        "C": "Mengajak berdialog dan memberi nasihat akan dampak jangka panjang dari tulisan – tulisannya.",
+        "D": "Melapor kepada atasan dengan menyertakan bukti agar rekan Anda bisa ditindak.",
+        "E": "Mengingatkan agar ia bisa berbesar hati terlebih ia adalah ASN yang merupakan bagian dari pemerintah."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Mengajak berdialog dan memberi nasihat akan dampak jangka panjang dari tulisan – tulisannya. a. Memilih tidak lagi mengikuti akunnya di media sosial. Kurang tepat. Sikap ini hanya menghindari dampak secara pribadi tanpa upaya membina atau meluruskan perilaku rekan kerja yang sudah mengarah pada ujaran kebencian. (Pembahasan: 1) b. Memblokir akunnya agar Anda tidak terganggu dengan tulisan-tulisannya. Kurang tepat. Sama seperti opsi a, ini hanya bentuk penghindaran dan tidak memberikan kontribusi untuk mencegah pelanggaran etika ASN. (Pembahasan: 2) c. Mengajak berdialog dan memberi nasihat akan dampak jangka panjang dari tulisan – tulisannya. Paling tepat. Menunjukkan sikap profesional, solutif, dan persuasif dengan mengedepankan komunikasi langsung untuk mencegah perilaku negatif berkembang lebih jauh. (Pembahasan: 5) d. Melapor kepada atasan dengan menyertakan bukti agar rekan Anda bisa ditindak. Cukup. Dapat dilakukan jika sudah terjadi pelanggaran serius, tetapi kurang menunjukkan upaya pembinaan langsung sebagai rekan kerja. (Pembahasan: 3) e. Mengingatkan agar ia bisa berbesar hati terlebih ia adalah ASN yang merupakan bagian dari pemerintah. Cukup tepat. Ada niat mengingatkan, tetapi masih terlalu umum dan kurang efektif dalam pendekatan komunikasi yang konkret dan dialogis. (Pembahasan: 4)",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-018",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda mendapati video rekaman ceramah seorang ustadz yang terang-terangan mengajak untuk melakukan kudeta terhadap pemerintah. Video tersebut berdurasi 2 menit yang merupakan potongan ceramah ketika ustadz tersebut menghadiri suatu acara dan beredar di media sosial. Sikap Anda dalam menanggapi pemberitaan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ikut menyebarkan video tersebut dan menuliskan caption kecaman.",
+        "B": "Mencoba mencari video ceramah secara utuh agar tidak salah persepsi.",
+        "C": "Membiarkan saja tidak perlu terpengaruh.",
+        "D": "Membicarakan dengan warganet dan langsung mencari akun media si ustadz agar bisa dikonfirmasi.",
+        "E": "Mencoba menelusuri sumber penyebar video agar bisa dikonfirmasi kebenarannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Mencoba mencari video ceramah secara utuh agar tidak salah persepsi. Pembahasan : a. Ikut menyebarkan video tersebut dan menuliskan caption kecaman. Sangat kurang tepat. Tindakan ini memperbesar penyebaran informasi yang belum tentu utuh konteksnya dan berpotensi memperkeruh situasi di ruang publik. (Pembahasan: 1) b. Mencoba mencari video ceramah secara utuh agar tidak salah persepsi. Paling tepat. Menunjukkan sikap kritis dan tidak mudah terprovokasi dengan potongan informasi, serta mengedepankan verifikasi sebelum mengambil kesimpulan. (Pembahasan: 5) c. Membiarkan saja tidak perlu terpengaruh. Kurang tepat. Terlalu pasif dan tidak menunjukkan sikap kritis terhadap informasi yang berpotensi menyesatkan atau menimbulkan keresahan. (Pembahasan: 2) d. Membicarakan dengan warganet dan langsung mencari akun media si ustadz agar bisa dikonfirmasi. Cukup tepat. Ada upaya klarifikasi, tetapi masih berisiko memperluas diskusi yang belum tentu valid dan bisa memperkeruh opini publik. (Pembahasan: 3) e. Mencoba menelusuri sumber penyebar video agar bisa dikonfirmasi kebenarannya. Cukup tepat. Ada upaya verifikasi sumber, namun belum langsung memastikan konteks utama dari isi ceramah secara utuh. (Pembahasan: 4",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-020",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Terjadi konflik yang mulanya dipicu oleh rasa tidak senang terhadap aktivitas perkumpulan mahasiswa dari suku tertentu. Konflik sudah dimediasi oleh pihak pengelola asrama namun ternyata berlanjut dengan aksi saling serang yang merusak sejumlah fasilitas umum. Jika Anda adalah ketua RT di lingkungan tempat terjadinya konflik maka sikap Anda adalah ....",
+      "pilihan": {
+        "A": "Kembali melakukan mediasi dengan melibatkan perangkat desa.",
+        "B": "Melapor kepada polisi agar ditindak karena konflik sudah meresahkan Masyarakat sekitar.",
+        "C": "Membiarkan saja karena upaya mediasi gagal.",
+        "D": "Menghubungi pihak pengelola asrama untuk bisa mengusir mahasiswa yang berkonflik agar tidak meresahkan masyarakat sekitar.",
+        "E": "Memberi imbauan dan ancaman jika mereka tidak menyudahi konflik akan melaporkan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Melapor kepada polisi agar ditindak karena konflik sudah meresahkan masyarakat sekitar. a. Kembali melakukan mediasi dengan melibatkan perangkat desa. Kurang tepat. Mediasi sudah dilakukan oleh pengelola asrama, namun konflik tetap berlanjut hingga terjadi aksi saling serang dan perusakan fasilitas umum, sehingga pendekatan mediasi ulang tidak lagi efektif. (Pembahasan: 2) b. Melapor kepada polisi agar ditindak karena konflik sudah meresahkan masyarakat sekitar. Paling tepat. Menunjukkan sikap tegas dan sesuai prosedur karena konflik sudah meningkat menjadi tindakan anarkis yang mengganggu keamanan dan ketertiban, sehingga perlu penanganan aparat berwenang. (Pembahasan: 5) c. Membiarkan saja karena upaya mediasi gagal. Sangat tidak tepat. Tidak menunjukkan tanggung jawab sebagai ketua RT dalam menjaga keamanan lingkungan. (Pembahasan: 1) d. Menghubungi pihak pengelola asrama untuk bisa mengusir mahasiswa yang berkonflik agar tidak meresahkan masyarakat sekitar. Kurang tepat. Tindakan ini tidak menyelesaikan akar masalah dan berpotensi menimbulkan ketidakadilan karena dilakukan tanpa proses yang sesuai aturan. (Pembahasan: 3) e. Memberi imbauan dan ancaman jika mereka tidak menyudahi konflik akan melaporkan. Cukup tepat. Ada upaya pencegahan, namun kurang efektif karena situasi sudah meningkat menjadi tindakan nyata yang membutuhkan intervensi aparat. (Pembahasan: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-021",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Adanya kunjungan dari pasangan calon kepala daerah di beberapa desa termasuk desa tempat tinggal Anda yang ternyata berujung ricuh karena adanya provokator yang menunggangi momen ini. Maka, selaku kepala desa setempat sikap Anda ....",
+      "pilihan": {
+        "A": "Membiarkan karena itu kepentingan dari pasangan calon kandidat.",
+        "B": "Berusaha mengatasi situasi dengan melakukan dialog dengan pihak-pihak pemicu konflik.",
+        "C": "Melapor kepada polisi karena situasi menjadi tidak terkendali dan melibatkan banyak pihak dari luar.",
+        "D": "Mengimbau agar sebaiknya pasangan calon kandidat kepala daerah lebih bijak ketika berkampanye.",
+        "E": "Membuat kebijakan larangan kampanye dengan cara saling sindir dan mengujar kebencian agar masalah serupa tidak terjadi kepada polisi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Berusaha mengatasi situasi dengan melakukan dialog dengan pihak-pihak pemicu konflik. Pembahasan : a. Membiarkan karena itu kepentingan dari pasangan calon kandidat. Sangat tidak tepat. Kepala desa tetap memiliki tanggung jawab menjaga ketertiban dan keamanan wilayah, sehingga tidak boleh bersikap pasif terhadap kericuhan yang terjadi. (Pembahasan: 1) b. Berusaha mengatasi situasi dengan melakukan dialog dengan pihak-pihak pemicu konflik. Paling tepat. Menunjukkan sikap proaktif sebagai kepala desa dalam meredakan situasi dengan pendekatan persuasif dan komunikasi langsung untuk mencegah konflik meluas. (Pembahasan: 5) c. Melapor kepada polisi karena situasi menjadi tidak terkendali dan melibatkan banyak pihak dari luar. Cukup tepat. Dapat dilakukan jika situasi sudah benar-benar tidak terkendali, namun langkah awal tetap lebih baik dengan upaya mediasi dan penenangan situasi terlebih dahulu. (Pembahasan: 4) d. Mengimbau agar sebaiknya pasangan calon kandidat kepala daerah lebih bijak ketika berkampanye. Kurang tepat. Imbauan ini tidak langsung menyelesaikan konflik yang sedang terjadi di lapangan dan lebih bersifat umum serta preventif. (Pembahasan: 3) e. Membuat kebijakan larangan kampanye dengan cara saling sindir dan mengujar kebencian agar masalah serupa tidak terjadi kepada polisi. Sangat tidak tepat. Rumusan tindakan tidak jelas dan tidak sesuai kewenangan kepala desa, serta tidak relevan dengan penanganan konflik yang sedang berlangsung. (Pembahasan: 2)",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-022",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di lingkungan kerja Anda, beredar sebuah grup percakapan yang berisi beberapa rekan ASN yang mulai sering membagikan konten bernuansa provokatif dan menyudutkan kelompok tertentu dengan alasan “kebenaran ideologi”. Sebagian rekan lain merasa tidak nyaman, tetapi tidak berani menegur. Sikap Anda sebagai ASN adalah ....",
+      "pilihan": {
+        "A": "Ikut keluar dari grup agar tidak terlibat dan tidak dianggap mendukung.",
+        "B": "Membiarkan saja karena itu pendapat pribadi masing-masing anggota grup.",
+        "C": "Mengingatkan secara sopan dalam grup agar tetap menjaga etika bermedia dan tidak menyebarkan kebencian.",
+        "D": "Melaporkan semua anggota grup kepada atasan agar segera diberi sanksi.",
+        "E": "Membalas setiap unggahan provokatif dengan argumen yang sama kerasnya agar mereka jera."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Mengingatkan secara sopan dalam grup agar tetap menjaga etika bermedia dan tidak menyebarkan kebencian. Pembahasan : a. Ikut keluar dari grup agar tidak terlibat dan tidak dianggap mendukung. Kurang tepat. Sikap ini hanya menghindar tanpa memberikan kontribusi untuk meluruskan atau mencegah penyebaran konten provokatif di lingkungan kerja. (Pembahasan: 2) b. Membiarkan saja karena itu pendapat pribadi masing-masing anggota grup. Sangat tidak tepat. Sikap ini pasif terhadap potensi penyebaran paham yang dapat mengarah pada intoleransi dan tidak sesuai dengan nilai ASN yang harus menjaga persatuan. (Pembahasan: 1) c. Mengingatkan secara sopan dalam grup agar tetap menjaga etika bermedia dan tidak menyebarkan kebencian. Paling tepat. Menunjukkan sikap ASN yang aktif, persuasif, dan berpegang pada nilai toleransi serta pencegahan penyebaran paham radikal dengan cara yang tetap profesional. (Pembahasan: 5) d. Melaporkan semua anggota grup kepada atasan agar segera diberi sanksi. Cukup tepat. Dapat dilakukan jika sudah terjadi pelanggaran serius, namun kurang menunjukkan upaya pembinaan langsung dan pendekatan persuasif terlebih dahulu. (Pembahasan: 4) e. Membalas setiap unggahan provokatif dengan argumen yang sama kerasnya agar mereka jera. Kurang tepat. Sikap ini dapat memperkeruh suasana dan berpotensi memperbesar konflik di ruang digital. (Pembahasan: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-023",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di lingkungan tempat Anda bekerja, terdapat seorang rekan yang mulai sering menyampaikan pandangan keagamaan yang cenderung menyalahkan kelompok lain, serta mengajak rekan-rekan kantor untuk mengikuti paham tertentu yang dianggap paling benar. Beberapa pegawai mulai merasa tidak nyaman, namun sebagian lainnya menganggap hal itu sebagai kebebasan berpendapat. Sikap Anda adalah ....",
+      "pilihan": {
+        "A": "Membiarkan saja karena setiap orang berhak menyampaikan pendapat selama masih dalam lingkungan kerja.",
+        "B": "Ikut menyebarkan pandangan tersebut agar tidak terjadi perpecahan dengan rekan kerja yang lain.",
+        "C": "Menghindari rekan tersebut dan tidak ikut campur agar tidak terlibat konflik di kantor.",
+        "D": "Menegur rekan tersebut di depan umum agar ia berhenti menyebarkan pandangannya.",
+        "E": "Tetap bersikap tenang, tidak terpengaruh, mengajak rekan tersebut berdiskusi secara bijak, serta melaporkan jika terdapat indikasi penyebaran paham yang mengarah pada intoleransi sesuai prosedur kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Tetap bersikap tenang, tidak terpengaruh, mengajak rekan tersebut berdiskusi secara bijak, serta melaporkan jika terdapat indikasi penyebaran paham yang mengarah pada intoleransi sesuai prosedur kantor. a. Membiarkan saja karena setiap orang berhak menyampaikan pendapat selama masih dalam lingkungan kerja. Kurang tepat. Kebebasan berpendapat tidak boleh digunakan untuk menyebarkan pandangan yang menyudutkan kelompok lain atau berpotensi menimbulkan intoleransi di lingkungan kerja. (Pembahasan: 2) b. Ikut menyebarkan pandangan tersebut agar tidak terjadi perpecahan dengan rekan kerja yang lain. Sangat tidak tepat. Tindakan ini justru memperluas penyebaran paham yang berpotensi memecah belah (Pembahasan: 1) c. Menghindari rekan tersebut dan tidak ikut campur agar tidak terlibat konflik di kantor. Kurang tepat. Sikap ini terlalu pasif dan tidak membantu mencegah penyebaran paham yang dapat mengganggu keharmonisan kerja(Pembahasan: 3) d. Menegur rekan tersebut di depan umum agar ia berhenti menyebarkan pandangannya. Kurang tepat. Menegur s di depan umum dapat memperkeruh suasana dan tidak mencerminkan sikap profesional (Pembahasan: 4) e. Tetap bersikap tenang, tidak terpengaruh, mengajak rekan tersebut berdiskusi secara bijak, serta melaporkan jika terdapat indikasi penyebaran paham yang mengarah pada intoleransi sesuai prosedur kantor. Paling tepat. Menunjukkan sikap ASN yang moderat, persuasif, menjaga toleransi, serta tetap mengikuti prosedur jika ditemukan indikasi pelanggaran serius. (Pembahasan: 5)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-024",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di lingkungan kerja, Anda melihat sebuah grup diskusi internal mulai diisi dengan ajakan yang mengarah pada sikap intoleran terhadap kelompok tertentu dan berpotensi memecah persatuan. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Ikut menyimak dan membiarkan saja selama tidak ikut terlibat langsung",
+        "B": "Menghindari grup tersebut tanpa melakukan tindakan lain agar tidak ikut terseret masalah.",
+        "C": "Mengingatkan anggota grup secara tegas agar berhenti dan tetap menjaga persatuan, lalu melaporkan ke pihak berwenang di kantor.",
+        "D": "Mengajak diskusi terbuka untuk meluruskan pandangan yang keliru serta menjaga suasana tetap inklusif sambil melaporkan secara resmi.",
+        "E": "Membalas dengan pandangan yang sama agar tidak dianggap berbeda pendapat di dalam grup"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengajak diskusi terbuka untuk meluruskan pandangan yang keliru serta menjaga suasana tetap inklusif sambil melaporkan secara resmi Pembahasan: a. Ikut menyimak dan membiarkan saja selama tidak ikut terlibat langsung Tidak tepat, karena bersikap pasif terhadap penyebaran paham intoleran dapat memperburuk situasi. (Pembahasan: 1) b. Menghindari grup tersebut tanpa melakukan tindakan lain agar tidak ikut terseret masalah. Kurang tepat, karena hanya menghindar tidak membantu mencegah penyebaran paham negatif. (Pembahasan: 3) c. Mengingatkan anggota grup secara tegas agar berhenti dan tetap menjaga persatuan, lalu melaporkan ke pihak berwenang di kantor. Baik, karena ada upaya pencegahan dan pelaporan, namun kurang menunjukkan pendekatan dialog yang membangun. (Pembahasan: 4) d. Mengajak diskusi terbuka untuk meluruskan pandangan yang keliru serta menjaga suasana tetap inklusif sambil melaporkan secara resmi. Paling tepat, karena menggabungkan pendekatan dialog, edukasi, dan pelaporan sesuai prosedur. (Pembahasan: 5) e. Membalas dengan pandangan yang sama agar tidak dianggap berbeda pendapat di dalam grup. Tidak tepat, karena justru memperkuat penyebaran paham intoleran. (Pembahasan: 2)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-027",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di lingkungan kerja, Anda mendengar isu bahwa salah satu rekan sering terlihat dalam kondisi tidak stabil dan diduga menggunakan zat terlarang di luar jam kerja. Hal ini mulai menimbulkan kekhawatiran di tim. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Mengabaikan isu tersebut karena terjadi di luar jam kerja",
+        "B": "Menyebarkan informasi tersebut ke rekan lain agar semua orang waspada",
+        "C": "Menjauhi rekan tersebut tanpa melakukan tindakan apa pun agar tidak terlibat masalah",
+        "D": "Mengamati lebih lanjut sambil tetap menjaga hubungan kerja tanpa mengambil langkah apa pun",
+        "E": "Melaporkan kekhawatiran tersebut melalui jalur resmi perusahaan atau pihak berwenang internal untuk ditindaklanjuti sesuai prosedur"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Melaporkan kekhawatiran tersebut melalui jalur resmi perusahaan atau pihak berwenang internal untuk ditindaklanjuti sesuai prosedur Pembahasan: a. Mengabaikan isu tersebut karena terjadi di luar jam kerja Tidak tepat, karena dampaknya dapat memengaruhi lingkungan kerja dan keselamatan tim. (Pembahasan: 2) b. Menyebarkan informasi tersebut ke rekan lain agar semua orang waspada Tidak tepat, karena menyebarkan isu tanpa verifikasi dapat menimbulkan stigma dan fitnah. (Pembahasan: 1) c. Menjauhi rekan tersebut tanpa melakukan tindakan apa pun agar tidak terlibat masalah Kurang tepat, karena tidak menyelesaikan potensi masalah yang dapat berdampak lebih luas. (Pembahasan: 3) d. Mengamati lebih lanjut sambil tetap menjaga hubungan kerja tanpa mengambil langkah apa pun. Kurang tepat, karena menunda penanganan masalah yang berpotensi serius. (Pembahasan: 4) e. Melaporkan kekhawatiran tersebut melalui jalur resmi perusahaan atau pihak berwenang internal untuk ditindaklanjuti sesuai prosedur. Paling tepat, karena mengikuti prosedur resmi dan memastikan penanganan dilakukan secara profesional dan bertanggung jawab. (Pembahasan: 5)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-028",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di lingkungan pertemanan, Anda diajak untuk bergabung dalam sebuah komunitas yang sering membagikan ajakan untuk melakukan aktivitas yang kurang bermanfaat dan mulai menjurus ke perilaku negatif. Jika tidak ikut, Anda dikhawatirkan akan dikucilkan. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Menolak ajakan tersebut karena dapat berdampak buruk bagi diri sendiri meskipun berisiko dijauhi teman",
+        "B": "Mengikuti komunitas tersebut agar tetap dianggap bagian dari pergaulan",
+        "C": "Tetap bergabung tetapi hanya mengikuti kegiatan yang dianggap aman saja",
+        "D": "Mengingatkan teman secara baik-baik tentang dampak negatif komunitas tersebut dan tetap menjaga hubungan pertemanan tanpa ikut terlibat",
+        "E": "Membiarkan saja karena setiap orang berhak memilih lingkungan pergaulannya masing-masing"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengingatkan teman secara baik-baik tentang dampak negatif komunitas tersebut dan tetap menjaga hubungan pertemanan tanpa ikut terlibat a. Menolak ajakan tersebut karena dapat berdampak buruk bagi diri sendiri meskipun berisiko dijauhi teman. Cukup tepat, karena menunjukkan sikap menjaga diri dari pengaruh negatif, namun belum mencoba memberikan pengaruh positif kepada lingkungan sekitar. (Pembahasan: 4) b. Mengikuti komunitas tersebut agar tetap dianggap bagian dari pergaulan. Tidak tepat, karena mengorbankan prinsip demi diterima lingkungan sosial dan berpotensi terlibat dalam perilaku negatif. (Pembahasan: 1) c. Tetap bergabung tetapi hanya mengikuti kegiatan yang dianggap aman saja. Kurang tepat, karena tetap berada dalam lingkungan yang berpotensi negatif tetap berisiko memengaruhi perilaku secara bertahap. (Pembahasan: 2) d. Mengingatkan teman secara baik-baik tentang dampak negatif komunitas tersebut dan tetap menjaga hubungan pertemanan tanpa ikut terlibat. Paling tepat, karena menunjukkan sikap bijak: tidak ikut dalam hal negatif, tetapi tetap menjaga hubungan sosial serta berupaya memberi pengaruh positif. (Pembahasan: 5) e. Membiarkan saja karena setiap orang berhak memilih lingkungan pergaulannya masing-masing. Kurang tepat, karena sikap ini pasif dan tidak menunjukkan kepedulian terhadap dampak negatif yang mungkin terjadi. (Pembahasan: 3)",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-029",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda melihat sebuah video potongan ceramah seorang tokoh agama yang viral di media sosial. Dalam potongan tersebut, tokoh itu terlihat menyampaikan ajakan yang mengarah pada penolakan terhadap pemerintah. Video berdurasi singkat itu banyak dibagikan dan menimbulkan perdebatan di kolom komentar. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Ikut menyebarkan video tersebut disertai komentar kecaman agar orang lain juga mengetahui isi ceramah tersebut",
+        "B": "Mencari video ceramah secara utuh atau sumber lengkapnya agar tidak terjadi kesalahpahaman akibat potongan video",
+        "C": "Mengabaikan video tersebut karena tidak ingin terlibat dalam perdebatan di media sosial",
+        "D": "Mengajak pengguna lain di kolom komentar untuk mendiskusikan dan mengklarifikasi langsung kepada akun yang menyebarkan video",
+        "E": "Menelusuri akun penyebar pertama video untuk meminta penjelasan dan memastikan konteks ceramah tersebut"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Mencari video ceramah secara utuh atau sumber lengkapnya agar tidak terjadi kesalahpahaman akibat potongan video Pembahasan: a. Ikut menyebarkan video disertai komentar kecaman agar orang lain juga mengetahui isi ceramah tersebut. Tidak tepat, karena tetap memperluas penyebaran informasi yang belum terverifikasi secara utuh dan dapat memperkeruh situasi di masyarakat. (Pembahasan: 1) b. Mencari video ceramah secara utuh atau sumber lengkapnya agar tidak terjadi kesalahpahaman akibat potongan video. Paling tepat, karena menunjukkan sikap verifikasi informasi sebelum menarik kesimpulan, sehingga tidak mudah terprovokasi oleh potongan video yang tidak lengkap konteksnya. (Pembahasan: 5) c. Mengabaikan video tersebut karena tidak ingin terlibat dalam perdebatan di media sosial. Kurang tepat, karena sikap pasif tidak membantu mengurangi penyebaran informasi yang berpotensi menyesatkan opini publik. (Pembahasan: 2) d. Mengajak pengguna lain di kolom komentar untuk mendiskusikan dan mengklarifikasi langsung kepada akun yang menyebarkan video. Kurang tepat, karena kolom komentar media sosial bukan ruang yang efektif untuk klarifikasi objektif dan berisiko memicu perdebatan emosional. (Pembahasan: 3) e. Menelusuri akun penyebar pertama video untuk meminta penjelasan dan memastikan konteks ceramah tersebut. Baik, karena ada upaya klarifikasi, namun masih kurang optimal dibanding mencari sumber utuh secara langsung karena tetap bergantung pada pihak penyebar. (Pembahasan: 4)",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-030",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda melihat sebuah unggahan di media sosial yang berisi ajakan dari sebuah akun anonim untuk tidak mengikuti aturan pemerintah terkait kegiatan tertentu, dengan narasi bahwa aturan tersebut “tidak sesuai dengan nilai kelompok mereka”. Unggahan itu mulai banyak dibagikan dan menimbulkan perdebatan di kolom komentar. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Ikut menyebarkan unggahan tersebut agar orang lain juga mengetahui isi ajakan tersebut dan bisa ikut mengkritisi",
+        "B": "Mengabaikan unggahan tersebut karena tidak ingin terlibat dalam perdebatan di media sosial",
+        "C": "Mencari informasi dari sumber resmi atau berita terpercaya untuk memastikan kebenaran isi unggahan tersebut.",
+        "D": "Menanggapi langsung di kolom komentar dengan menolak isi unggahan tersebut agar tidak menyesatkan orang lain.",
+        "E": "Melaporkan unggahan tersebut kepada platform media sosial agar dapat ditinjau lebih lanjut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mencari informasi dari sumber resmi atau berita terpercaya untuk memastikan kebenaran isi unggahan tersebut. Pembahasan: a. Ikut menyebarkan unggahan tersebut agar orang lain juga mengetahui isi ajakan tersebut dan bisa ikut mengkritisi. Tidak tepat, karena ikut menyebarkan informasi yang belum terverifikasi dapat memperluas disinformasi dan memicu konflik di masyarakat. (Pembahasan: 1). b. Mengabaikan unggahan tersebut karena tidak ingin terlibat dalam perdebatan di media sosial. Kurang tepat, karena sikap pasif tidak membantu mengklarifikasi informasi yang berpotensi menyesatkan dan sudah menyebar luas. (Pembahasan: 2). c. Mencari informasi dari sumber resmi atau berita terpercaya untuk memastikan kebenaran isi unggahan tersebut. Paling tepat, karena menunjukkan sikap verifikasi informasi terlebih dahulu sebelum menyimpulkan atau bertindak, sehingga mencegah terprovokasi oleh narasi yang tidak jelas sumbernya. (Pembahasan: 5). d. Menanggapi langsung di kolom komentar dengan menolak isi unggahan tersebut agar tidak menyesatkan orang lain. Kurang tepat, karena meskipun niatnya baik, kolom komentar sering tidak menjadi ruang yang efektif dan objektif untuk klarifikasi, serta dapat memperpanjang perdebatan emosional. (Pembahasan: 3). e. Melaporkan unggahan tersebut kepada platform media sosial agar dapat ditinjau lebih lanjut. Baik, karena ada upaya mencegah penyebaran konten berpotensi bermasalah, namun masih kurang optimal dibandingkan verifikasi informasi dahulu sebelum menyimpulkan. (Pembahasan: 4).",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-031",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda adalah seorang ASN di kementerian strategis. Dalam sebuah diskusi informal kelompok kerja instansi, seorang rekan sejawat yang berprestasi menyatakan pandangan bahwa sistem demokrasi yang berlaku saat ini merupakan produk gagal dan menyarankan agar Indonesia mengadopsi sistem ideologi berbasis keagamaan secara penuh. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Melaporkan pandangan rekan tersebut secara rahasia kepada Badan Nasional Penanggulangan Terorisme (BNPT) atau pihak berwajib.",
+        "B": "Menegur dan mengajak rekan tersebut berdiskusi secara mendalam untuk meluruskan pemahamannya tentang kesepakatan bangsa (Pancasila & UUD 1945).",
+        "C": "Melaporkan indikasi terpapar paham radikal ini kepada atasan langsung atau Tim Penanganan Anti-Radikalisme di instansi tempat Anda bekerja.",
+        "D": "Menjauhi rekan tersebut dalam interaksi sehari-hari agar tidak terpengaruh oleh paham atau pandangan politiknya.",
+        "E": "Membiarkan pandangan tersebut selama ia tetap bekerja secara profesional dan tidak melakukan tindakan kekerasan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 poin): Sikap paling tepat secara hirarki birokrasi ASN. Penanganan indikasi radikalisme di internal ASN harus melalui mekanisme resmi instansi (atasan/unit penanganan intern) secara terukur. B (4 poin): Menunjukkan sikap aktif, berani, dan berupaya melakukan persuasif, namun ada risiko konflik atau efektivitas terbatas jika tidak diiringi penanganan sistemik. A (3 poin): Menunjukkan kewaspadaan tinggi, tetapi terlalu terburu-buru melompati jalur koordinasi internal instansi ke lembaga eksternal. D (2 poin): Sikap pasif dan tidak peduli (apatis) terhadap penyebaran paham yang bertentangan dengan Ideologi Negara di tempat kerja. E (1 poin): Pembiaran terhadap potensi bahaya radikalisme di kalangan ASN yang bertentangan dengan sumpah janji ASN.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-032",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda adalah pimpinan unit kerja. Anda menemukan salah satu bawahan Anda aktif membagikan konten di media sosial pribadi yang berisi ujaran kebencian terhadap simbol negara serta narasi ajakan untuk mengganti konstitusi secara non-prosedural. Tindakan awal yang tepat adalah…",
+      "pilihan": {
+        "A": "Memanggil bawahan tersebut untuk klarifikasi (tabayyun), memberikan pembinaan integritas kebangsaan, serta memintanya menghapus konten tersebut.",
+        "B": "Langsung memproses pemecatan bawahan tersebut sesuai dengan ketentuan disiplin berat pegawai.",
+        "C": "Mengabaikan hal tersebut karena aktivitas media sosial pribadi merupakan hak asasi dan privasi pegawai.",
+        "D": "Melaporkan akun media sosial bawahan tersebut ke Kementerian Komdigi agar diblokir.",
+        "E": "Mengumpulkan seluruh staf untuk melakukan rapat terbuka guna memojokkan dan memberi sanksi sosial kepada pegawai bersangkutan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 poin): Mengedepankan asas keadilan (due process), klarifikasi, dan fungsi pembinaan pimpinan sebelum mengambil langkah hukum/disiplin formal. B (4 poin): Tegas membela Ideologi Negara, tetapi mendahului prosedur hukuman disiplin ASN yang memiliki tahapan administrasi. D (3 poin): Tindakan taktis teknis digital, namun mengabaikan tanggung jawab utama dalam membina pegawai secara langsung. E (2 poin): Kontraproduktif, berpotensi menciptakan kegaduhan, dan merusak iklim kerja organisasi. C (1 poin): Pengabaian (omission) terhadap fakta bahwa ASN terikat kode etik dan tidak memiliki kebebasan kebablasan yang merusak konstitusi.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-033",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di wilayah pemukiman tempat Anda tinggal, beredar pamflet dari kelompok tertentu yang mengajak warga untuk menolak berpartisipasi dalam Pemilu/Pilkada karena menganggap sistem pemilihan umum bertentangan dengan keyakinan mereka. Sebagai ASN yang bermasyarakat, langkah Anda adalah…",
+      "pilihan": {
+        "A": "Mengabaikan pamflet tersebut agar tidak terlibat dalam polemik atau konflik politik warga setempat.",
+        "B": "Merusak dan membuang semua pamflet tersebut secara diam-diam pada malam hari.",
+        "C": "Menggelar debat terbuka di balai desa untuk membuktikan kesalahan kelompok pembuat pamflet tersebut.",
+        "D": "Berkoordinasi dengan pengurus RT/RW dan Bhabinkamtibmas setempat untuk menindaklanjuti sosialisasi kontra-narasi dan edukasi kebangsaan.",
+        "E": "Mengajak tetangga dekat untuk melakukan aksi protes massal di rumah ketua kelompok penyebar pamflet."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D D (5 poin): Berkolaborasi dengan pemangku kepentingan (stakeholders) lokal secara legal dan terstruktur untuk meredam pemahaman anti-demokrasi secara aman. B (4 poin): Menunjukkan penolakan terhadap narasi tersebut, namun metodenya bersifat main hakim sendiri dan kurang berpengetahuan hukum. C (3 poin): Beritikad memberi edukasi, namun metode debat terbuka berisiko mempertajam polarisasi dan konflik antarwarga. A (2 poin): Bersifat apatis dan tidak menjalankan peran ASN sebagai perekat dan pemersatu bangsa di tengah masyarakat. E (1 poin): Menimbulkan potensi persekusi dan kekerasan horisontal yang memicu ketidakstabilan keamanan.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-034",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Dalam sebuah pelatihan/diklat kepemimpinan, panitia menghadirkan penceramah yang di tengah materinya menyelipkan narasi meragukan Pancasila sebagai pilar bangsa serta mendiskreditkan kelompok minoritas tertentu. Respons terbaik Anda sebagai peserta adalah…",
+      "pilihan": {
+        "A": "Langsung berdiri, memotong pembicaraan pemateri, dan keluar dari ruangan acara sebagai bentuk protes.",
+        "B": "Mendengarkan materi hingga selesai, lalu mengajukan sanggahan kritis dan substantif terkait komitmen kebangsaan saat sesi tanya jawab.",
+        "C": "Merekam materi tersebut dan menyebarkannya di media sosial agar penceramah mendapat kecaman publik.",
+        "D": "Mengabaikan bagian narasi radikal tersebut dan hanya mencatat materi yang relevan dengan tugas kedinasan.",
+        "E": "Melaporkan temuan ini secara resmi kepada panitia penyelenggara dan penanggung jawab diklat seusai sesi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E E (5 poin): Paling beretika, sistematis, dan efektif secara institusional agar penyelenggara dapat mengevaluasi serta menindak penceramah secara tegas B (4 poin): Menunjukkan ketegasan intelektual dan keberanian meluruskan paham keliru secara terbuka di forum resmi. A (3 poin): Menunjukkan sikap penolakan yang jelas terhadap radikalisme, tetapi caranya emosional dan destruktif bagi keutuhan forum. D (2 poin): Sikap kompromistis yang pasif, membiarkan narasi yang merusak kebhinekaan tetap disampaikan tanpa evaluasi. C (1 poin): Tindakan provokatif berbasis media sosial yang berpotensi menimbulkan kegaduhan publik tanpa menyelesaikan masalah di tingkat panitia.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-035",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anak remaja dari salah satu tetangga dekat Anda terlihat mulai mengisolasi diri dari lingkungan, sering menghadiri kajian rahasia yang tertutup, dan mengunggah gambar-gambar bermuatan simbol ekstrimisme kekerasan. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menjauhi keluarga tersebut agar keluarga Anda tidak terseret dalam masalah hukum.",
+        "B": "Datang melabrak rumah tetangga tersebut dan menuduh mereka mendidik anak menjadi teroris.",
+        "C": "Mengajak bicara orang tuanya secara persuasif, menyampaikan rasa kepedulian serta fakta pengamatan Anda agar orang tua dapat melakukan tindakan pencegahan.",
+        "D": "Melaporkan anak tersebut langsung ke tim Densus 88 agar segera ditangkap.",
+        "E": "Membiarkan hal tersebut karena merupakan urusan domestik dan pola pengasuhan keluarga orang lain."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 poin): Mengedepankan kepedulian sosial, pendekatan humanis, serta langkah pencegahan (deteksi dini) berbasis keluarga secara bijak. D (4 poin): Tanggap terhadap sinyal bahaya ekstrimisme, namun tindakan penegakan hukum terlalu drastis untuk tahap pencegahan awal usia remaja. A (3 poin): Mengutamakan keselamatan pribadi, namun mengabaikan tanggung jawab kepedulian lingkungan sosial. E (2 poin): Bersifat pembiaran terhadap benih-benih radikalisme remaja yang seharusnya diintervensi dini. B (1 poin): Menimbulkan konflik terbuka, stigma, dan merusak hubungan ketetanggaan tanpa memberikan solusi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-036",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda ditugaskan memimpin unit pelayanan publik yang sangat heterogen. Suatu hari, muncul desakan dari sebagian besar anggota tim untuk menolak melayani kelompok pemohon tertentu yang dianggap 'sesat' atau tidak sesuai dengan pandangan mayoritas. Langkah tegas Anda adalah…",
+      "pilihan": {
+        "A": "Menuruti desakan mayoritas anggota tim demi menjaga kondusivitas dan kekompakan internal unit kerja.",
+        "B": "Menjelaskan secara tegas bahwa pelayanan publik berprinsip non-diskriminatif dan mewajibkan seluruh staf melayani semua warga tanpa membeda-bedakan.",
+        "C": "Mengambil alih seluruh pelayanan untuk kelompok tersebut seorang diri, sementara staf lain dibiarkan menolak.",
+        "D": "Mengalihkan pelayanan kelompok tersebut ke unit kerja lain yang bersedia melayani.",
+        "E": "Menunda pelayanan kelompok tersebut sampai situasi emosional anggota tim mereda."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B B (5 poin): Mencerminkan kepemimpinan yang berpegang teguh pada prinsip ASN sebagai pelayan publik yang netral, inklusif, profesional, dan menolak prasangka diskriminatif. C (4 poin): Menunjukkan komitmen pribadi yang kuat pada pelayanan, tetapi gagal mengedukasi dan memimpin bawahan sesuai aturan standar. D (3 poin): Memberikan solusi teknis agar warga tetap terlayani, namun membiarkan pelanggaran etika dan diskriminasi staf berlanjut. E (2 poin): Mengorbankan kepastian layanan publik dan hak warga negara akibat prasangka internal staf. A (1 poin): Melanggar konstitusi, prinsip ASN, dan membiarkan paham eksklusivisme radikal menguasai unit pelayanan.",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-038",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Di instansi Anda, diadakan program moderasi beragama dan wawasan kebangsaan. Seorang rekan menyatakan bahwa kegiatan tersebut adalah bentuk pemborosan anggaran dan upaya membatasi kebebasan beragama. Bagaimana Anda merespons hal ini?",
+      "pilihan": {
+        "A": "Melaporkan rekan tersebut ke bagian kepegawaian agar diberikan sanksi pemotongan tunjangan.",
+        "B": "Menjelaskan pentingnya penguatan wawasan kebangsaan sebagai jaminan perekat persatuan di tengah ancaman polarisasi dan radikalisme.",
+        "C": "Menyetujui pendapat rekan tersebut karena merasa kegiatan tersebut tidak terlalu berdampak pada kinerja harian.",
+        "D": "Mengacuhkan opini rekan tersebut dan tetap menghadiri kegiatan tanpa perlu berdebat.",
+        "E": "Mengajak rekan-rekan lain untuk memboikot kegiatan tersebut sebagai bentuk efisiensi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 poin): Sikap paling tepat secara hirarki birokrasi ASN. Penanganan indikasi radikalisme di internal ASN harus melalui mekanisme resmi instansi (atasan/unit penanganan intern) secara terukur. B (4 poin): Menunjukkan sikap aktif, berani, dan berupaya melakukan persuasif, namun ada risiko konflik atau efektivitas terbatas jika tidak diiringi penanganan sistemik. C (3 poin): Menunjukkan kewaspadaan tinggi, tetapi terlalu terburu-buru melompati jalur koordinasi internal instansi ke lembaga eksternal. D (2 poin): Sikap pasif dan tidak peduli (apatis) terhadap penyebaran paham yang bertentangan dengan Ideologi Negara di tempat kerja. E (1 poin): Pembiaran terhadap potensi bahaya radikalisme di kalangan ASN yang bertentangan dengan sumpah janji ASN.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 3,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-039",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda bertugas di daerah yang baru saja mengalami konflik sosial berlatar belakang sentimen suku dan agama yang ditunggangi kelompok radikal. Langkah awal Anda sebagai pimpinan tim lapangan dalam mengembalikan kepercayaan publik adalah…",
+      "pilihan": {
+        "A": "Mengutamakan pembangunan fisik sarana kantor yang rusak akibat konflik.",
+        "B": "Mengimbau warga untuk melupakan konflik tanpa perlu membahas akar masalahnya.",
+        "C": "Membatasi interaksi hanya dengan kelompok yang menjadi korban agar situasi aman.",
+        "D": "Menyerahkan seluruh proses pemulihan sosial kepada aparatur TNI/Polri setempat.",
+        "E": "Membangun komunikasi inklusif dengan seluruh tokoh masyarakat, tokoh agama, dan pemuda tanpa membeda-bedakan untuk mempromosikan dialog damai."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E E (5 poin): Mengedepankan asas keadilan (due process), klarifikasi, dan fungsi pembinaan pimpinan sebelum mengambil langkah hukum/disiplin formal. A (4 poin): Tegas membela Ideologi Negara, tetapi mendahului prosedur hukuman disiplin ASN yang memiliki tahapan administrasi. D (3 poin): Tindakan taktis teknis digital, namun mengabaikan tanggung jawab utama dalam membina pegawai secara langsung. B (2 poin): Kontraproduktif, berpotensi menciptakan kegaduhan, dan merusak iklim kerja organisasi. C (1 poin): Pengabaian (omission) terhadap fakta bahwa ASN terikat kode etik dan tidak memiliki kebebasan kebablasan yang merusak konstitusi.",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-040",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Seorang teman lama yang pernah terlibat dalam organisasi terlarang berhaluan ekstrim mengajukan permohonan bantuan dana sosial untuk usaha mikro yang dikelolanya setelah selesai menjalani masa hukuman (mantan narapidana terorisme/napiter). Sikap Anda…",
+      "pilihan": {
+        "A": "Menolak memberikan bantuan karena khawatir dana tersebut dipakai untuk membiayai aksi terorisme kembali.",
+        "B": "Melaporkan keberadaan teman tersebut ke kepolisian setempat karena masih memandangnya bahaya.",
+        "C": "Verifikasi permohonannya secara obyektif sesuai syarat dan prosedur legal program reorientasi/reintegrasi sosial-ekonomi yang berlaku.",
+        "D": "Memberikan bantuan dana pribadi secara diam-diam tanpa mencatatnya dalam sistem permohonan resmi.",
+        "E": "Mempublikasikan latar belakang kriminal masa lalunya di media massa agar masyarakat waspada."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 poin): Berkolaborasi dengan pemangku kepentingan (stakeholders) lokal secara legal dan terstruktur untuk meredam pemahaman anti-demokrasi secara aman. B (4 poin): Menunjukkan penolakan terhadap narasi tersebut, namun metodenya bersifat main hakim sendiri dan kurang berpengetahuan hukum. D (3 poin): Beritikad memberi edukasi, namun metode debat terbuka berisiko mempertajam polarisasi dan konflik antarwarga. A (2 poin): Bersifat apatis dan tidak menjalankan peran ASN sebagai perekat dan pemersatu bangsa di tengah masyarakat. E (1 poin): Menimbulkan potensi persekusi dan kekerasan horisontal yang memicu ketidakstabilan keamanan.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-041",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda baru saja dilantik sebagai staf analis intelijen di Badan Siber dan Sandi Negara (BSSN). Di minggu pertama bekerja, kepala bagian Anda mendadak menugaskan Anda untuk memimpin satuan tugas khusus investigasi kebocoran data rahasia negara yang melibatkan instansi militer dan kementerian luar negeri. Padahal, Anda masih dalam masa orientasi dan belum memahami peta jejaring koordinasi antarsektor secara mendalam. Sebagai pegawai yang menjunjung tinggi profesionalisme, sikap Anda yang tepat adalah...",
+      "pilihan": {
+        "A": "Menerima penugasan tersebut dengan penuh rasa tanggung jawab dan langsung menyusun draf operasional tim lintas sektoral secara mandiri.",
+        "B": "Melaksanakan tugas dari atasan dengan penuh integritas dan meminta bimbingan atasan untuk mengidentifikasi serta memilih perwakilan instansi terkait yang tepat.",
+        "C": "Menjalankan amanah dari pimpinan dengan penuh profesionalisme serta segera membentuk tim khusus berdasarkan usulan dan rekam jejak yang direkomendasikan rekan senior.",
+        "D": "Menerima tugas tersebut dengan senang hati dan meminta bantuan pimpinan untuk menunjuk langsung seluruh anggota tim khusus demi menghindari kesalahan koordinasi.",
+        "E": "Melaksanakan tugas dengan penuh tanggung jawab, kemudian membentuk tim khusus dengan melibatkan pertimbangan masukan dari rekan kerja senior yang lebih berpengalaman."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B A. (Poin 2): Menyusun draf operasional secara mandiri padahal masih masa orientasi mencerminkan egoisme dan kurangnya konsultasi kepada pihak yang lebih berpengalaman. B. (Poin 5): Melaksanakan tugas dengan penuh integritas serta meminta bimbingan atasan untuk mengidentifikasi dan memilih perwakilan instansi adalah wujud kepatuhan hierarki yang tinggi, kehati-hatian, serta pengakuan atas keterbatasan diri sebagai pegawai baru. C. (Poin 3): Membentuk tim berdasarkan usulan rekan senior memang baik, namun melompati arahan atau bimbingan langsung dari atasan (kepala bagian) yang menugaskan Anda kurang tepat secara birokratis. D. (Poin 1): Meminta pimpinan menunjuk seluruh anggota tim menunjukkan sikap pasif dan terkesan melempar kembali tanggung jawab penugasan kepada atasan. E. (Poin 4): Melibatkan rekan senior adalah langkah bagus, namun opsi B memiliki nilai lebih tinggi karena menempatkan atasan langsung sebagai pihak pertama pengarah dan pembimbing bagi pegawai baru.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-042",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda ditugaskan sebagai kepala seksi penanganan krisis di Badan Penanggulangan Bencana Daerah (BPBD). Terjadi bencana longsor susulan yang mengancam keselamatan warga di dua desa terisolasi. Pimpinan pusat memerintahkan evakuasi total ke satu titik penampungan utama, namun para kepala desa setempat menolak karena alasan adat dan memilih bertahan di lokasi aman alternatif. Sebagai pemimpin lapangan yang baru diangkat, langkah profesional Anda adalah...",
+      "pilihan": {
+        "A": "Mengabaikan penolakan warga dan mengerahkan tim evakuasi secara paksa sesuai instruksi mutlak dari pimpinan pusat demi keselamatan nyawa.",
+        "B": "Melaporkan pembangkangan warga tersebut kepada pimpinan pusat agar diberikan sanksi administratif dan pengamanan militer yang lebih ketat.",
+        "C": "Melaksanakan evakuasi sesuai perintah pusat dengan penuh tanggung jawab serta melibatkan para tokoh adat dalam proses persuasi lokasi penampungan alternatif.",
+        "D": "Menjalankan instruksi atasan dengan penuh integritas serta berkoordinasi dengan tokoh adat untuk memvalidasi kelayakan lokasi penampungan alternatif secara cepat.",
+        "E": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian memutuskan lokasi evakuasi dengan mempertimbangkan usulan dan kearifan lokal para tokoh adat setempat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E A. (Poin 2) Mengabaikan penolakan warga dan mengerahkan evakuasi secara paksa adalah tindakan yang represif dan berisiko memicu resistensi sosial, konflik horizontal, atau jatuhnya korban akibat kepanikan warga. B. (Poin 1) Melaporkan warga untuk diberi sanksi dan pengamanan militer menunjukkan ketidakmampuan pemimpin lapangan dalam melakukan pendekatan persuasif serta kurang bijak dalam menghadapi krisis kemanusiaan. C. (Poin 3) Melaksanakan evakuasi sesuai perintah pusat sambil melibatkan tokoh adat dalam persuasi sudah cukup baik, namun opsi ini masih berfokus penuh pada titik penampungan pusat tanpa fleksibilitas mempertimbangkan lokasi aman alternatif dari warga. D. (Poin 4) Berkoordinasi dengan tokoh adat untuk memvalidasi kelayakan lokasi alternatif adalah langkah yang bagus, namun posisi ini menempatkan keputusan akhir yang kurang tegas terhadap perintah pusat jika dibandingkan dengan opsi terbaik. E. (Poin 5) Melaksanakan amanah dari atasan dengan penuh tanggung jawab sekaligus memutuskan lokasi evakuasi dengan mempertimbangkan usulan dan kearifan lokal tokoh adat merupakan cerminan kepemimpinan lapangan yang humanis, bijaksana, solutif, serta mampu menjembatani perintah pusat dan kearifan lokal secara seimbang.",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-043",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda baru saja ditempatkan di Kementerian Investasi/BKPM. Atasan Anda mempercayai Anda untuk memimpin tim negosiasi percepatan izin investasi strategis kawasan industri hijau yang bernilai triliunan rupiah. Sebagai pegawai baru, Anda dihadapkan pada para investor asing yang agresif dan birokrok senior internal yang skeptis terhadap kemampuan Anda. Sikap profesional Anda dalam membentuk dan menjalankan tim adalah...",
+      "pilihan": {
+        "A": "Menerima mandat tersebut dengan penuh tanggung jawab dan langsung menyusun komposisi tim negosiasi berdasarkan arahan tertulis dari pimpinan instansi.",
+        "B": "Menjalankan tugas dari atasan dengan penuh integritas serta melibatkan para pegawai senior yang kompeten ke dalam tim melalui mekanisme diskusi terbuka.",
+        "C": "Melaksanakan tugas tersebut dengan penuh rasa percaya diri dan segera menentukan anggota tim negosiasi dari kalangan staf junior yang seangkatan dengan Anda.",
+        "D": "Menerima tugas dari atasan dengan senang hati serta meminta atasan untuk memilihkan seluruh anggota tim perunding guna meminimalisasi risiko kegagalan negosiasi.",
+        "E": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk tim perunding dengan mempertimbangkan usulan serta pengalaman dari para pegawai senior."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban :E (Poin 5) A. (Poin 2): Menyusun komposisi berdasarkan arahan tertulis kaku tanpa melihat dinamika lapangan dan masukan senior membuat tim kurang adaptif menghadapi investor agresif. B. (Poin 4): Melibatkan pegawai senior melalui diskusi terbuka adalah langkah yang baik, namun kalimat pada opsi E lebih lengkap dalam merumuskan mandat atasan dan mengintegrasikan pengalaman senior. C. (Poin 1): Menentukan anggota tim hanya dari kalangan staf junior seangkatan adalah tindakan gegabah yang mengabaikan kebutuhan pengalaman dalam menghadapi investor besar. D. (Poin 3): Meminta atasan memilihkan seluruh anggota tim menunjukkan ketidakmampuan pemimpin tim dalam mengorganisasi bawahannya sendiri. E. (Poin 5): Melaksanakan amanah atasan serta membentuk tim dengan mempertimbangkan usulan dan pengalaman pegawai senior menunjukkan kecerdasan manajerial, kerendahan hati, dan pengikisan kesenjangan senioritas.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-044",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Sebagai anggota baru di pusat operasi keamanan siber nasional, Anda ditangani kasus serangan ransomware yang melumpuhkan sistem pelayanan perizinan terpadu nasional. Atasan menunjuk Anda sebagai ketua tim penanggulangan darurat siber. Anda harus berkoordinasi dengan berbagai instansi penegak hukum dan operator telekomunikasi swasta yang belum Anda kenal karakternya. Sikap Anda yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Menerima tugas tersebut dengan penuh tanggung jawab dan segera menyusun strategi pemulihan sistem bersama unit internal kantor Anda sendiri.",
+        "B": "Menjalankan tugas dari atasan dengan penuh integritas serta meminta bantuan atasan untuk menunjuk langsung perwakilan ahli dari setiap instansi terkait.",
+        "C": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk tim khusus darurat dengan mempertimbangkan usulan dan masukan dari rekan kerja lintas instansi.",
+        "D": "Menerima penugasan tersebut dengan senang hati dan menyerahkan seluruh kewenangan pemilihan anggota tim teknis kepada kepala divisi siber senior.",
+        "E": "Melaksanakan tugas dengan penuh profesionalisme dan segera membentuk tim penanggulangan darurat berdasarkan rekomendasi direktori instansi pusat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C A. (Poin 1): Menyusun strategi hanya bersama unit internal kantor sendiri adalah tindakan egois yang mengabaikan fakta bahwa serangan ransomware melibatkan instansi hukum dan operator telekomunikasi luar. B. (Poin 3): Meminta bantuan atasan untuk menunjuk langsung seluruh perwakilan ahli menunjukkan minimnya inisiatif mandiri sebagai ketua tim penanggulangan darurat. C. (Poin 5): Melaksanakan tugas dari atasan dan membentuk tim darurat dengan mempertimbangkan usulan serta masukan rekan kerja lintas instansi adalah cerminan koordinasi yang kolaboratif dan adaptif di situasi darurat. D. (Poin 2): Menyerahkan seluruh kewenangan kepada kepala divisi senior adalah bentuk lepas tangan dari tanggung jawab posisi ketua tim. E. (Poin 4): Membentuk tim berdasarkan rekomendasi direktori pusat bersifat administratif kaku tanpa melihat kesiapan dan masukan langsung dari rekan lintas instansi.",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-045",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda dipercaya sebagai bendahara pengeluaran darurat pada Satgas Penanganan Wabah Penyakit di Kementerian Kesehatan. Terjadi lonjakan kasus mendadak yang mengharuskan pengadaan alat medis darurat tanpa melalui tender reguler yang panjang. Atasan meminta Anda segera mencairkan dana besar kepada penyedia barang baru yang direkomendasikannya secara lisan. Sikap profesional Anda adalah...",
+      "pilihan": {
+        "A": "Langsung mencairkan dana darurat tersebut demi kecepatan penanganan wabah sesuai instruksi lisan atasan tanpa prosedur tambahan.",
+        "B": "Menolak mencairkan dana sebelum ada surat keputusan tertulis dan persetujuan lengkap dari badan pengawas keuangan internal.",
+        "C": "Melaksanakan perintah atasan dengan penuh tanggung jawab serta mengamankan aspek akuntabilitas dengan meminta pengesahan darurat dan masukan tim verifikasi keuangan.",
+        "D": "Menjalankan tugas pencairan dana dengan penuh integritas serta meminta atasan membuat surat pertanggungjawaban mutlak atas penunjukan langsung tersebut.",
+        "E": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian memproses pencairan anggaran dengan mempertimbangkan usulan verifikasi dari tim keuangan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C A. (Poin 1): Menunjukkan tindakan yang sangat berisiko, mengabaikan prinsip tata kelola keuangan yang baik (good governance), serta membuka celah pelanggaran hukum karena mencairkan dana besar hanya berdasarkan instruksi lisan tanpa dokumen pendukung B. (Poin 2): Terlalu kaku (rigid) dan birokratis. Dalam situasi bencana atau wabah darurat, birokrasi yang terlalu panjang tanpa solusi alternatif justru dapat memperburuk keadaan dan menghambat penyelamatan nyawa manusia. C. (Poin 5): Jawaban ini mencerminkan keseimbangan tertinggi dalam dunia kerja profesional (khususnya birokrasi/pemerintahan). Di satu sisi, Anda mendukung kecepatan penanganan wabah yang bersifat darurat. Di sisi lain, Anda tetap mengamankan aspek akuntabilitas dan transparansi keuangan melalui pengesahan darurat serta pelibatan tim verifikasi. D. (Poin 3): Menunjukkan integritas yang tinggi, namun cara meminta atasan membuat surat pertanggungjawaban mutlak secara sepihak cenderung kaku dan kurang mencerminkan kerja sama tim yang baik dalam situasi krisis. E. (Poin 4): Menunjukkan kepatuhan dan tanggung jawab dalam menjalankan tugas kedaruratan serta tetap berkoordinasi dengan tim keuangan, meskipun detail pengamanan akuntabilitas formalnya tidak sekokoh opsi C.",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-046",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda adalah pegawai yang baru saja dimutasi ke Biro Organisasi dan Tata Laksana Kementerian PANRB. Di hari ketiga bertugas, Anda langsung ditunjuk oleh Sekretaris Kementerian untuk memimpin tim percepatan digitalisasi penilaian kinerja instansi yang sedang macet. Anda belum mengenal kapasitas kerja staf di biro tersebut. Sikap Anda yang tepat adalah...",
+      "pilihan": {
+        "A": "Menerima tugas tersebut dengan penuh semangat dan langsung merombak struktur tim kerja dengan memasukkan pegawai dari unit kerja lama Anda.",
+        "B": "Menjalankan tugas dari atasan dengan penuh integritas serta meminta pimpinan untuk memilihkan anggota tim yang paling senior dan berpengalaman.",
+        "C": "Melaksanakan tugas dari atasan dengan penuh tanggung jawab dan segera menunjuk staf yang paling vokal dalam rapat sebagai anggota inti tim.",
+        "D": "Menerima amanah tersebut dengan senang hati serta menyerahkan penyusunan draf sistem digitalisasi kepada wakil ketua tim yang sudah lama bekerja di biro tersebut.",
+        "E": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk tim kerja percepatan dengan mempertimbangkan usulan dan rekam jejak dari rekan kerja di unit tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E A. Poin 1 (Opsi A): Paling buruk karena menunjukkan ego tinggi, tidak adaptif, dan melanggar prinsip kerja sama dengan sembarangan membawa orang dari unit lama. B. Poin 2 (Opsi B): Kurang tepat karena menyerahkan pemilihan seluruh anggota tim kepada pimpinan, padahal Anda yang ditunjuk sebagai ketua timnya. C. Poin 4 (Opsi C): Bersifat proaktif, namun memilih anggota tim hanya karena terlihat vokal dalam rapat kurang objektif dan berisiko salah pilih. D. Poin 3 (Opsi D): Cukup baik karena percaya pada rekan lama, namun terkesan melepas tanggung jawab utama kepemimpinan kepada wakil ketua. E. Poin 5 (Opsi E): Menunjukkan sikap adaptif, bertanggung jawab, mau belajar dari rekam jejak rekan setempat, dan menghindari ego sektoral sebagai pegawai baru yang memimpin tim.",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-047",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda baru saja diangkat sebagai penyuluh sengketa agraria utama di Kementerian ATR/BPN. Anda ditugaskan atasan untuk memimpin tim mediasi penyelesaian konflik lahan antara masyarakat adat dan korporasi perkebunan besar di wilayah terpencil yang berpotensi ricuh. Anda belum memiliki pengalaman lapangan di wilayah tersebut. Sikap profesional Anda adalah...",
+      "pilihan": {
+        "A": "Menerima tugas dari atasan dengan penuh tanggung jawab dan langsung menyusun draf keputusan sepihak yang menguntungkan pihak berizin resmi.",
+        "B": "Menjalankan tugas dengan penuh integritas serta meminta atasan untuk menunjuk aparat keamanan bersenjata sebagai anggota utama tim mediasi.",
+        "C": "Melaksanakan tugas dari atasan dengan penuh profesionalisme serta merekrut tokoh masyarakat lokal secara mandiri untuk bergabung ke dalam tim.",
+        "D": "Menerima tugas tersebut dengan senang hati dan meminta bantuan pimpinan pusat untuk menyelesaikan seluruh proses mediasi tanpa melibatkan Anda di lapangan.",
+        "E": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk tim mediasi lapangan dengan mempertimbangkan usulan dan masukan dari pegawai senior setempat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D A. Poin 1 (Opsi A): Sangat tidak profesional dan tidak berintegritas karena langsung membuat keputusan sepihak yang memihak salah satu pihak yang berizin resmi. B. Poin 3 (Opsi B): Kurang tepat; melibatkan aparat bersenjata sebagai anggota utama justru C. Poin 4 (Opsi C): Cukup baik karena melibatkan unsur tokoh lokal, namun merekrut secara mandiri tanpa koordinasi internal instansi kurang tertib administrasi. berisiko memicu ketegangan psikologis alih-alih mediasi yang damai. D. Poin 5 (Opsi D): Paling bijak; menghormati penugasan, menyadari keterbatasan diri di wilayah baru, dan mengandalkan pengalaman pegawai senior setempat untuk keselamatan dan objektivitas mediasi. E. Poin 2 (Opsi E): Menghindari tanggung jawab lapangan dengan meminta pihak pusat menyelesaikan seluruh proses tanpa keterlibatan Anda.",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-048",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Sebagai penyidik baru di Bareskrim Polri yang diperbantukan pada Satgas TPPO Kementerian Pemberdayaan Perempuan dan Perlindungan Anak, Anda diminta mendadak memimpin operasi penggerebekan dan penyelamatan korban sindikat internasional di sebuah rumah penampungan ilegal. Anda belum mengenal kekuatan fisik dan mental personel lapangan tim Anda. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk strategi operasi penyelamatan dengan mempertimbangkan usulan dan pengalaman taktis dari rekan kerja senior.",
+        "B": "Menjalankan tugas dari atasan dengan penuh integritas serta menyerahkan seluruh komando lapangan kepada perwira senior yang paling tua di satuan tersebut.",
+        "C": "Melaksanakan tugas dengan penuh profesionalisme serta menyusun rencana operasi taktis bersama seluruh anggota tim secara rahasia dan tertutup.",
+        "D": "Menerima tugas tersebut dengan penuh tanggung jawab dan langsung memimpin operasi penyergapan seorang diri tanpa menunggu koordinasi tim.",
+        "E": "Menerima tugas tersebut dengan senang hati serta meminta atasan untuk membatalkan operasi jika kondisi personel belum sepenuhnya siap secara mental."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A. Poin 5 (Opsi A): Ideal; menjalankan tugas dengan tanggung jawab taktis serta mengombinasikannya dengan pengalaman dan usulan rekan senior yang lebih paham medan operasi. B. Poin 3 (Opsi B): Menunjukkan kepatuhan, namun menyerahkan seluruh komando kepada perwira lain berarti melalaikan peran utama Anda sebagai pemimpin operasi. C. Poin 4 (Opsi C): Baik dalam menyusun rencana taktis, namun berjalan secara tertutup tanpa melibatkan masukan senior berisiko mengabaikan aspek keselamatan operasional tim. D. Poin 2 (Opsi D): Cenderung mudah menyerah dan meminta pembatalan tugas ketika menghadapi tantangan kesiapan mental personel. E. Poin 1 (Opsi E): Sangat berbahaya, gegabah, dan melanggar SOP karena bertindak seorang diri tanpa koordinasi tim dalam operasi berisiko tinggi.",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-049",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda baru saja bergabung sebagai perumus kebijakan di Kementerian Energi dan Sumber Daya Mineral (ESDM). Di tengah lonjakan harga minyak dunia, Anda ditunjuk memimpin satuan tugas khusus formulasi ulang subsidi energi tepat sasaran. Anda baru bekerja selama sepekan dan belum memahami karakteristik konsumsi energi daerah. Sikap Anda yang tepat adalah...",
+      "pilihan": {
+        "A": "Menerima tugas tersebut dengan penuh tanggung jawab dan langsung merumuskan formula pemotongan subsidi secara merata nasional tanpa analisis wilayah.",
+        "B": "Menjalankan tugas dari atasan dengan penuh integritas serta menyerahkan seluruh penyusunan model ekonomi kepada konsultan swasta asing.",
+        "C": "Melaksanakan tugas dengan penuh profesionalisme serta meminta data statistik mentah dari Badan Pusat Statistik untuk diolah sendiri secara tertutup.",
+        "D": "Menerima penugasan tersebut dengan senang hati serta meminta pimpinan mencabut penunjukan Anda karena merasa belum memiliki kapasitas yang cukup.",
+        "E": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk tim perumus kebijakan dengan mempertimbangkan usulan dan data analisis dari rekan kerja bidang terkait."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E A. Poin 1 (Opsi A): Sangat gegabah dan berpotensi menimbulkan gejolak sosial karena merumuskan kebijakan nasional secara sepihak tanpa analisis wilayah yang matang. B. Poin 3 (Opsi B): Menunjukkan usaha mencari solusi, namun menyerahkan seluruh model ekonomi kepada konsultan swasta asing menunjukkan kurangnya kemandirian institusional. C. Poin 4 (Opsi C): Menunjukkan kemandirian dan integritas, namun bekerja secara tertutup tanpa koordinasi tim ahli di bidangnya kurang efektif untuk kebijakan makro yang kompleks. D. Poin 2 (Opsi D): Menolak penugasan dan meminta pencabutan menunjukkan mental menyerah saat menghadapi tantangan kebijakan baru. E. Poin 5 (Opsi E): Paling tepat; mengutamakan kolaborasi dan mengandalkan data analisis dari rekan kerja bidang terkait yang lebih berpengalaman dalam memahami karakteristik daerah.",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-ANTI-RADIKALISME-050",
+      "kategori": "TKP",
+      "subkategori": "Anti Radikalisme",
+      "pertanyaan": "Anda baru saja dilantik sebagai inspektur kelaikudaraan di Direktorat Jenderal Perhubungan Udara Kementerian Perhubungan. Menjelang musim libur panjang, ditemukan indikasi pelanggaran prosedur perawatan mesin pesawat pada maskapai penerbangan komersial utama. Atasan menunjuk Anda memimpin tim audit investigasi mendadak. Anda adalah pegawai mutasi baru dari instansi darat yang belum akrab dengan teknis penerbangan. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Menerima tugas tersebut dengan penuh tanggung jawab dan langsung membekukan izin terbang seluruh armada maskapai tersebut hari ini juga tanpa audit.",
+        "B": "Menjalankan tugas dari atasan dengan penuh integritas serta meminta maskapai mendatangkan auditor independen internasional untuk memeriksa armadanya.",
+        "C": "Melaksanakan amanah dari atasan dengan penuh tanggung jawab kemudian membentuk tim audit investigasi dengan mempertimbangkan usulan dan keahlian teknis dari rekan kerja senior di direktorat tersebut.",
+        "D": "Menerima tugas tersebut dengan senang hati serta meminta atasan menunjuk pegawai senior lain yang memiliki lisensi teknik penerbangan untuk menggantikan Anda.",
+        "E": "Melaksanakan tugas dengan penuh profesionalisme serta mempelajari manual teknik perawatan pesawat secara otodidak sepanjang malam seorang diri."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C A. Poin 1 (Opsi A): Sangat destruktif, arogan, dan menyalahgunakan wewenang karena membekukan izin terbang seluruh maskapai secara sepihak tanpa melalui proses audit yang sah. B. Poin 3 (Opsi B): Kurang mandiri sebagai instansi pengawas negara karena langsung mendatangkan auditor independen internasional untuk memeriksa armadanya. C. Poin 5 (Opsi C): Profesional; menyadari latar belakang Anda yang berasal dari darat, sehingga menggandeng keahlian teknis dari senior di direktorat penerbangan adalah langkah paling akurat dan aman. D. Poin 2 (Opsi D): Menghindari tanggung jawab penugasan dan meminta diganti hanya karena merasa belum memiliki lisensi teknis. E. Poin 4: (Opsi E) Memiliki etos kerja tinggi karena belajar otodidak, namun belajar seorang diri dalam semalam tidak cukup untuk menguasai aspek teknis audit keselamatan penerbangan yang berisiko fatal.",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/6- Anti Radikalisme.pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 43,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

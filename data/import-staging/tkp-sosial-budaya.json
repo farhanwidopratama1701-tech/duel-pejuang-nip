@@ -1,0 +1,1977 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tkp-sosial-budaya",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TKP/4 - Sosial Budaya.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 45,
+    "excludedQuestions": 5,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 15,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=2, B=1, C=5, D=3, E=1.",
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "15. Anda adalah seorang manajer proyek yang sedang bekerja dengan tim yang",
+          "terdiri dari anggota yang berasal dari berbagai latar belakang budaya. Untuk",
+          "menciptakan lingkungan kerja yang inklusif dan memahami pandangan",
+          "mereka, tindakan terbaik yang dapat Anda ambil adalah …",
+          "a. Mengabaikan perbedaan budaya dan fokus hanya pada tugas yang",
+          "harus diselesaikan.",
+          "b. Mengharapkan semua anggota tim untuk mengadopsi nilai-nilai dan",
+          "kebiasaan Anda.",
+          "c. Membuka",
+          "ruang",
+          "diskusi",
+          "dan",
+          "mendengarkan",
+          "pandangan",
+          "serta",
+          "pengalaman anggota tim.",
+          "d. Menjaga jarak dan tidak terlibat dalam percakapan yang berkaitan",
+          "dengan kebudayaan mereka.",
+          "e. Menjaga jarak dan tidak terlibat dalam percakapan yang berakitan",
+          "dengan kebudayaan mereka"
+        ],
+        "explanationLines": [
+          "15. Jawaban: C. Membuka ruang diskusi dan mendengarkan pandangan",
+          "serta pengalaman anggota tim",
+          "Pembahasan:",
+          "a. Mengabaikan perbedaan budaya dan fokus hanya pada tugas",
+          "yang",
+          "harus",
+          "diselesaikan.",
+          "Kurang tepat, karena mengabaikan aspek keberagaman dapat",
+          "menghambat komunikasi dan kerja sama tim dalam jangka",
+          "panjang. (Skor: 2)",
+          "b. Mengharapkan semua anggota tim untuk mengadopsi nilai-nilai",
+          "dan",
+          "kebiasaan",
+          "Anda.",
+          "Tidak tepat, karena bersifat memaksakan dan tidak menghargai",
+          "keberagaman budaya dalam tim. (Skor: 1)",
+          "c. Membuka ruang diskusi dan mendengarkan pandangan serta",
+          "pengalaman anggota tim.",
+          "Paling tepat, karena mendorong sikap inklusif, saling menghargai,",
+          "serta meningkatkan pemahaman dan kolaborasi dalam tim. (Skor:",
+          "5)",
+          "d. Menjaga jarak dan tidak terlibat dalam percakapan yang berkaitan",
+          "dengan kebudayaan mereka.",
+          "Kurang tepat, karena sikap pasif dapat menghambat terciptanya",
+          "hubungan kerja yang harmonis. (Skor: 3)",
+          "e. Menjaga jarak dan tidak terlibat dalam percakapan yang berkaitan",
+          "dengan kebudayaan mereka.",
+          "Tidak tepat, karena selain menghambat komunikasi, juga",
+          "menunjukkan kurangnya kepedulian terhadap keberagaman",
+          "dalam tim. (Skor: 1)"
+        ]
+      }
+    },
+    {
+      "number": 17,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=3, B=2, C=4, D=3, E=5.",
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "17. Anda ditugaskan mengikuti kegiatan pameran di daerah yang baru bagi",
+          "Anda. Dalam pelaksanaannya, Anda perlu bekerja sama dengan panitia",
+          "lokal yang memiliki cara kerja dan kebiasaan berbeda dengan tim Anda. Hal",
+          "ini sempat menimbulkan kesalahpahaman dalam koordinasi. Sikap Anda",
+          "adalah …",
+          "a. Menyesuaikan sebagian cara kerja dengan panitia lokal selama tidak",
+          "mengganggu target utama tim",
+          "b. Mengutamakan pencapaian target tim dengan tetap menjaga komunikasi",
+          "seperlunya dengan panitia lokal",
+          "c. Berusaha memahami cara kerja panitia lokal dan menyesuaikan pola",
+          "komunikasi agar koordinasi berjalan efektif",
+          "d. Mengikuti cara kerja panitia lokal agar proses kerja lebih cepat tanpa",
+          "banyak perbedaan",
+          "e. Mengajak panitia lokal berdiskusi untuk menyepakati cara kerja bersama",
+          "yang dapat diterima kedua pihak"
+        ],
+        "explanationLines": [
+          "17. Jawaban: E. Mengajak panitia lokal berdiskusi untuk menyepakati",
+          "cara kerja bersama yang dapat diterima kedua pihak",
+          "Pembahasan:",
+          "a. Menyesuaikan sebagian cara kerja dengan panitia lokal selama",
+          "tidak mengganggu target utama tim.",
+          "Cukup baik, karena ada upaya adaptasi, namun masih terbatas",
+          "dan belum sepenuhnya membangun kolaborasi. (Skor: 3)",
+          "b. Mengutamakan pencapaian target tim dengan tetap menjaga",
+          "komunikasi seperlunya dengan panitia lokal.",
+          "Kurang",
+          "tepat,",
+          "karena",
+          "komunikasi",
+          "yang",
+          "terbatas",
+          "dapat",
+          "memperbesar potensi kesalahpahaman. (Skor: 2)",
+          "c. Berusaha memahami cara kerja panitia lokal dan menyesuaikan",
+          "pola komunikasi agar koordinasi berjalan efektif.",
+          "Sangat baik, karena menunjukkan sikap adaptif dan menghargai",
+          "perbedaan, namun belum menekankan kesepakatan bersama.",
+          "(Skor: 4).",
+          "d. Mengikuti cara kerja panitia lokal agar proses kerja lebih cepat",
+          "tanpa banyak perbedaan.",
+          "Cukup",
+          "baik,",
+          "karena",
+          "mengurangi",
+          "konflik,",
+          "namun",
+          "berisiko",
+          "mengabaikan standar kerja tim sendiri. (Skor: 3).",
+          "e. Mengajak panitia lokal berdiskusi untuk menyepakati cara kerja",
+          "bersama yang dapat diterima kedua pihak.",
+          "Paling",
+          "tepat,",
+          "karena",
+          "mendorong",
+          "kolaborasi,",
+          "kesepakatan",
+          "bersama, dan solusi yang mengakomodasi kedua belah pihak",
+          "secara profesional. (Skor: 5)"
+        ]
+      }
+    },
+    {
+      "number": 26,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=3, B=2, C=4, D=3, E=5.",
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "26. Anda bekerja di sebuah restoran yang sering dikunjungi pelanggan dari",
+          "berbagai latar belakang budaya. Suatu hari, rekan kerja Anda terlihat kurang",
+          "nyaman saat melayani pelanggan dengan kebiasaan makan yang berbeda",
+          "dari budaya setempat. Situasi ini belum menimbulkan konflik, tetapi",
+          "berpotensi memengaruhi kualitas pelayanan. Sikap Anda adalah …",
+          "a. Mengambil alih pelayanan agar pelanggan tetap mendapatkan layanan",
+          "terbaik tanpa membahas ketidaknyamanan rekan kerja.",
+          "b. Membiarkan situasi sambil mengamati terlebih dahulu karena belum",
+          "berdampak langsung pada pelayanan.",
+          "c. Mengingatkan secara pribadi kepada rekan kerja agar tetap profesional",
+          "dalam melayani pelanggan.",
+          "d. Menyampaikan kepada atasan untuk mendapatkan arahan terkait",
+          "pelayanan dalam situasi perbedaan budaya.",
+          "e. Mengajak rekan kerja berdiskusi ringan untuk memahami kendalanya",
+          "sambil tetap memastikan pelayanan berjalan baik."
+        ],
+        "explanationLines": [
+          "26. Jawaban: E. Mengajak rekan kerja berdiskusi ringan untuk",
+          "memahami kendalanya sambil tetap memastikan pelayanan berjalan",
+          "baik",
+          "a. Mengambil alih pelayanan agar pelanggan tetap mendapatkan",
+          "layanan terbaik tanpa membahas ketidaknyamanan rekan kerja.",
+          "Cukup tepat, karena menjaga kualitas pelayanan, tetapi tidak",
+          "menyelesaikan akar masalah pada rekan kerja. (Skor: 3)",
+          "b. Membiarkan situasi sambil mengamati terlebih dahulu karena",
+          "belum berdampak langsung pada pelayanan. Kurang tepat,",
+          "karena berpotensi membiarkan masalah berkembang tanpa ada",
+          "upaya pencegahan. (Skor: 2).",
+          "c. Mengingatkan secara pribadi kepada rekan kerja agar tetap",
+          "profesional dalam melayani pelanggan. Cukup tepat, karena ada",
+          "upaya",
+          "perbaikan,",
+          "namun",
+          "kurang",
+          "menggali",
+          "penyebab",
+          "ketidaknyamanan yang dialami rekan kerja. (Skor: 4).",
+          "d. Menyampaikan kepada atasan untuk mendapatkan arahan terkait",
+          "pelayanan dalam situasi perbedaan budaya. Kurang tepat, karena",
+          "terlalu cepat melakukan eskalasi tanpa mencoba menyelesaikan",
+          "secara langsung terlebih dahulu. (Skor: 3).",
+          "e. Mengajak rekan kerja berdiskusi ringan untuk memahami",
+          "kendalanya sambil tetap memastikan pelayanan berjalan baik.",
+          "Paling tepat, karena menunjukkan empati, komunikasi yang baik,",
+          "serta menjaga keseimbangan antara penyelesaian masalah dan",
+          "kualitas pelayanan. (Skor: 5)"
+        ]
+      }
+    },
+    {
+      "number": 30,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=4, B=5, C=2, D=2, E=3.",
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "30. Anda bekerja di sebuah perusahaan dengan karyawan dari berbagai latar",
+          "belakang budaya. Dalam sebuah rapat, Anda melihat beberapa rekan kerja",
+          "cenderung hanya berinteraksi dengan kelompok yang memiliki latar",
+          "belakang yang sama, sehingga kerja sama tim menjadi kurang optimal.",
+          "Sikap Anda adalah …",
+          "a. Mengajak seluruh anggota tim untuk lebih terbuka dan mencoba",
+          "berkolaborasi lintas latar belakang",
+          "b. Memberikan contoh dengan aktif berinteraksi dengan semua rekan tanpa",
+          "membedakan latar belakang",
+          "c. Membiarkan situasi sambil beradaptasi terlebih dahulu dengan pola",
+          "interaksi yang ada",
+          "d. Menyampaikan secara halus dalam rapat pentingnya kerja sama tanpa",
+          "sekat budaya",
+          "e. Mengusulkan kegiatan tim bersama agar interaksi antaranggota menjadi",
+          "lebih cair"
+        ],
+        "explanationLines": [
+          "30. Jawaban: B. Memberikan contoh dengan aktif berinteraksi dengan",
+          "semua rekan tanpa membedakan latar belakang",
+          "a. Mengajak seluruh anggota tim untuk lebih terbuka dan mencoba",
+          "berkolaborasi",
+          "lintas",
+          "latar",
+          "belakang.",
+          "Cukup",
+          "tepat,",
+          "karena",
+          "mendorong perubahan secara langsung, namun belum tentu",
+          "efektif jika tidak disertai contoh nyata. (Skor: 4)",
+          "b. Memberikan contoh dengan aktif berinteraksi dengan semua",
+          "rekan tanpa membedakan latar belakang. Paling tepat, karena",
+          "menunjukkan keteladanan, pendekatan yang halus, serta efektif",
+          "dalam membangun budaya kerja yang inklusif. (Skor: 5).",
+          "c. Membiarkan situasi sambil beradaptasi terlebih dahulu dengan",
+          "pola interaksi yang ada. Kurang tepat, karena tidak ada upaya",
+          "memperbaiki kondisi yang kurang optimal. (Skor: 2).",
+          "d. Menyampaikan secara halus dalam rapat pentingnya kerja sama",
+          "tanpa",
+          "sekat",
+          "budaya.",
+          "Cukup",
+          "tepat,",
+          "karena",
+          "ada",
+          "upaya",
+          "mengingatkan, namun sifatnya masih umum dan belum tentu",
+          "langsung berdampak. (Skor: 2).",
+          "e. Mengusulkan kegiatan tim bersama agar interaksi antaranggota",
+          "menjadi lebih cair. Cukup tepat, karena mendorong kebersamaan,",
+          "tetapi dampaknya tidak langsung pada perbaikan interaksi kerja",
+          "sehari-hari. (Skor: 3)"
+        ]
+      }
+    },
+    {
+      "number": 37,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=5, B=2, C=2, D=2, E=1.",
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "37. Anda ditugaskan menyampaikan sosialisasi kebijakan baru perpajakan",
+          "kepada masyarakat di sebuah pedesaan yang mayoritas penduduknya",
+          "adalah petani tradisional dengan tingkat pendidikan dasar. Alih-alih",
+          "menggunakan istilah teknis birokrasi yang rumit, pendekatan komunikasi",
+          "sosial yang Anda terapkan adalah…",
+          "A. Menggunakan bahasa yang sederhana, analogi keseharian bertani yang",
+          "akrab dengan mereka, serta membuka ruang tanya-jawab interaktif",
+          "menggunakan bahasa daerah setempat yang Anda kuasai.",
+          "B. Membaca teks materi sosialisasi secara kaku persis seperti dokumen",
+          "resmi dari pusat agar tidak menyalahi aturan diksi.",
+          "C. Membagikan brosur teks hukum yang tebal dan meminta warga",
+          "membaca sendiri di rumah masing-masing.",
+          "D. Meminta kepala desa menyampaikan seluruh materi tanpa perlu Anda",
+          "turun langsung ke hadapan warga.",
+          "E. Memarahi warga yang tampak mengantuk dan kurang memahami istilah",
+          "teknis perpajakan Anda."
+        ],
+        "explanationLines": [
+          "37. Jawaban : A",
+          "Pembahasan :",
+          "A = 5 Point (Komunikasi Kontekstual, Empati Sosial, Efektif):",
+          "Memahami karakteristik sosio-kultural audiens dan menyesuaikan",
+          "metode",
+          "penyampaian",
+          "informasi",
+          "agar",
+          "mudah",
+          "diterima",
+          "tanpa",
+          "merendahkan martabat mereka.",
+          "B = 2 Point: Komunikasi satu arah yang gagal menyampaikan pesan",
+          "karena gagal beradaptasi dengan tingkat pemahaman audiens",
+          "C = 2 Point: Melepaskan tanggung jawab edukasi sosialisasi langsung.",
+          "D = 2 Point: Menghindari tantangan komunikasi lapangan",
+          "E = 1 Point: Tidak profesional, arogan, dan tidak memiliki empati sosial."
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-001",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda ditugaskan ke wilayah terpencil yang memiliki adat istiadat dan kepercayaan lokal yang cukup kuat. Saat menghadiri acara penyambutan, Anda disajikan makanan khas daerah setempat yang bahan dasarnya belum pernah Anda makan dan tampak asing bagi Anda. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Meminta maaf dengan sopan dan menolak makanan tersebut karena khawatir tidak cocok dengan pencernaan Anda",
+        "B": "Menerima makanan tersebut dengan ramah, mencicipinya sedikit sebagai bentuk penghormatan, dan mengucapkan terima kasih.",
+        "C": "Menanyakan secara rinci bahan dan cara pembuatannya sebelum memutuskan untuk memakannya atau tidak.",
+        "D": "Menolak secara halus dan berpura-pura sudah kenyang agar panitia acara tidak merasa tersinggung.",
+        "E": "Meminta izin untuk mengganti makanan tersebut dengan sajian lain yang lebih familiar bagi Anda."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Kemampuan beradaptasi dengan budaya/adat istiadat lokal dan sikap menghargai kearifan lokal. Pembahasan: A. Meminta maaf dengan sopan dan menolak makanan tersebut karena khawatir tidak cocok dengan pencernaan Anda Skor: 2 (Menolak makanan penyambutan secara langsung dapat menyinggung perasaan tuan rumah/masyarakat lokal). B. Menerima makanan tersebut dengan ramah, mencicipinya sedikit sebagai bentuk penghormatan, dan mengucapkan terima kasih. Skor: 5 (Sikap paling ideal: menunjukkan toleransi, rasa hormat, dan menghargai kearifan lokal tanpa memaksakan diri makan berlebihan). C. Menanyakan secara rinci bahan dan cara pembuatannya sebelum memutuskan untuk memakannya atau tidak. Skor: 3 (Cenderung ragu-ragu dan dapat terkesan curiga/kurang sopan saat penyambutan). D. Menolak secara halus dan berpura-pura sudah kenyang agar panitia acara tidak merasa tersinggung. Skor: 1 (Tidak jujur dan kurang menghargai ikhtiar panitia lokal) E. Meminta izin untuk mengganti makanan tersebut dengan sajian lain yang lebih familiar bagi Anda. Skor: 4 (Masih menunjukkan iktikad baik untuk makan, tetapi terkesan menyusahkan panitia acara penyambutan).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-002",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di unit kerja Anda, baru saja bergabung seorang pegawai penyandang disabilitas fisik. Beberapa rekan tampak enggan mengajak atau melibatkan pegawai baru tersebut dalam diskusi kelompok karena menganggap pekerjaannya akan menjadi lambat. Tindakan Anda adalah…",
+      "pilihan": {
+        "A": "Mengajak pegawai baru tersebut bergabung dalam tim Anda, serta mengedukasi rekan-rekan mengenai pentingnya inklusivitas",
+        "B": "Melaporkan sikap rekan-rekan kerja tersebut kepada atasan agar dilakukan tindakan tegas.",
+        "C": "Menyarankan kepada pegawai baru tersebut untuk memaklumi sikap rekan-rekan dan membuktikan kinerjanya terlebih dahulu.",
+        "D": "Mengambil alih seluruh tugas pegawai baru tersebut agar ia tidak merasa terbebankan di lingkungan baru.",
+        "E": "Meminta atasan memberikan penugasan mandiri khusus kepada pegawai disabilitas tersebut agar ia nyaman."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Sikap inklusif, menghargai kesetaraan hak, dan empati terhadap penyandang disabilitas di lingkungan kerja. Pembahasan: A. Mengajak pegawai baru tersebut bergabung dalam tim Anda, serta mengedukasi rekan-rekan mengenai pentingnya inklusivitas. Skor: 5 (Sangat solutif, suportif, serta menunjukkan kepemimpinan dan kesadaran sosial tinggi). B. Melaporan sikap rekan-rekan kerja tersebut kepada atasan agar dilakukan tindakan tegas. Skor: 3 (Langkah tegas, tetapi tidak merangkul dan kurang menyelesaikan masalah kesadaran inklusivitas secara langsung). C. Menyarankan kepada pegawai baru tersebut untuk memaklumi sikap rekan-rekan dan membuktikan kinerjanya terlebih dahulu. Skor: 2 (Pasif dan terkesan membiarkan diskriminasi terjadi) D. Mengambil alih seluruh tugas pegawai baru tersebut agar ia tidak merasa terbebankan di lingkungan baru. Skor: 1 (Meremehkan kemampuan pegawai disabilitas dan tidak memberdayakannya). E. Meminta atasan memberikan penugasan mandiri khusus kepada pegawai disabilitas tersebut agar ia nyaman. Skor: 4 (Bermaksud baik memberikan kenyamanan, tetapi justru membuat pegawai baru semakin terisolasi).",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-003",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Masyarakat di desa tempat Anda menjalankan tugas pelayanan publik memiliki kebiasaan bermusyawarah secara tatap muka hingga malam hari untuk mengambil keputusan. Sementara itu, instansi Anda mendorong digitalisasi layanan melalui aplikasi online. Sikap Anda menghadapi kondisi ini adalah…",
+      "pilihan": {
+        "A": "Memaksa masyarakat untuk beralih penuh menggunakan aplikasi demi tercapainya efisiensi program pemerintah",
+        "B": "Tetap menjalankan sistem layanan digital di kantor tanpa perlu menghadiri musyawarah malam warga.",
+        "C": "Mengusulkan kepada pimpinan untuk membatalkan penerapannya di desa tersebut karena ketidaksiapan budaya lokal.",
+        "D": "Menyerahkan sosialisasi aplikasi tersebut sepenuhnya kepada tokoh masyarakat setempat.",
+        "E": "Mengikuti alur musyawarah warga sambil bertahap mengenalkan dan mendampingi penggunaan aplikasi secara ramah."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Kemampuan menyelaraskan kebijakan/modernisasi (digitalisasi) dengan kebiasaan dan budaya masyarakat setempat A. Memaksa masyarakat untuk beralih penuh menggunakan aplikasi demi tercapainya efisiensi program pemerintah. Skor: 1 (Otoriter dan berpotensi memicu resistensi budaya dari masyarakat lokal). B. Tetap menjalankan sistem layanan digital di kantor tanpa perlu menghadiri musyawarah malam warga. Skor: 2 (Apatis terhadap budaya warga setempat dan menutup diri dari pendekatan sosial) C. Mengusulkan kepada pimpinan untuk membatalkan penerapannya di desa tersebut karena ketidaksiapan budaya lokal. Skor: 3 (Mudah menyerah terhadap tantangan modernisasi dan inovasi layanan). D. Menyerahkan sosialisasi aplikasi tersebut sepenuhnya kepada tokoh masyarakat setempat. Skor: 4 (Melibatkan tokoh masyarakat itu baik, tetapi terkesan melepas tanggung jawab pelayan publik). E. Mengikuti alur musyawarah warga sambil bertahap mengenalkan dan mendampingi penggunaan aplikasi secara ramah. Skor: 5 (Sikap adaptif terbaik: menghargai budaya lokal sekaligus melakukan edukasi/persuasi bertahap terkait pemanfaatan teknologi).",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-004",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Saat melakukan pendataan warga untuk program bantuan pemerintah, Anda mendapati dua kelompok warga yang saling berkonflik akibat perbedaan latar belakang etnis. Suasana menjadi tegang saat proses pendataan berlangsung. Langkah yang paling tepat Anda ambil adalah…",
+      "pilihan": {
+        "A": "Menunda proses pendataan hingga konflik kedua kelompok warga tersebut mereda dengan sendirinya.",
+        "B": "Meminta bantuan aparat keamanan untuk memaksa warga agar mau didata secara tertib.",
+        "C": "Menghentikan kegiatan dan menyerahkan urusan pendataan kepada pemerintah daerah setempat.",
+        "D": "Tetap bersikap netral, profesional, serta memfasilitasi pendataan secara adil tanpa memihak kelompok manapun.",
+        "E": "Mengumpulkan perwakilan kedua kelompok dan menuntut mereka berdamai sebelum bantuan disalurkan."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Kemampuan bersikap netral, adil, objektif, dan perekat bangsa di tengah perselisihan keragaman etnis. Pembahasan: A. Menunda proses pendataan hingga konflik kedua kelompok warga tersebut mereda dengan sendirinya. Skor: 2 (Mengabaikan kewajiban pelayanan publik dan membiarkan konflik mengulur waktu). B. Meminta bantuan aparat keamanan untuk memaksa warga agar mau didata secara tertib. Skor: 3 (Menggunakan pendekatan represif/terpaksa yang dapat meningkatkan ketegangan). C. Menghentikan kegiatan dan menyerahkan urusan pendataan kepada pemerintah daerah setempat. Skor: 1 (Lari dari tugas dan tanggung jawab sebagai ASN/petugas pendataan). D. Tetap bersikap netral, profesional, serta memfasilitasi pendataan secara adil tanpa memihak kelompok manapun. Skor: 5 (Menunjukkan profesionalisme tinggi, kesetaraan perlakuan, dan integritas sebagai perekat bangsa). E. Mengumpulkan perwakilan kedua kelompok dan menuntut mereka berdamai sebelum bantuan disalurkan. Skor: 4 (Memiliki niat mendamaikan, tetapi mengaitkan penyaluran bantuan/pendataan dengan tuntutan damai dapat menyulitkan situasi).",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 1,
+        "D": 5,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-005",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Instansi Anda mengadakan perayaan hari besar keagamaan di kantor. Salah seorang rekan kerja yang merupakan minoritas tampak ragu dan canggung untuk ikut serta dalam kepanitiaan maupun menghadiri perayaan tersebut. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Membiarkannya karena menghormati pilihan dan kenyamanan pribadi rekan kerja tersebut.",
+        "B": "Mengajaknya berdiskusi secara hangat, menjelaskan keberagaman acara, dan menyambut keikutsertaannya sesuai batas kenyamanannya.",
+        "C": "Mengusulkan kepada ketua panitia untuk membebaskan pegawai minoritas dari seluruh rangkaian acara.",
+        "D": "Meyakinkan rekan tersebut bahwa acara kantor bersifat wajib untuk diikuti oleh seluruh pegawai tanpa terkecuali.",
+        "E": "Mengubah konsep acara keagamaan menjadi acara umum biasa agar rekan minoritas tidak merasa canggung."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Menghargai keberagaman agama/kepercayaan dan menciptakan lingkungan kerja yang toleran serta ramah bagi minoritas. A. Membiarkannya karena menghormati pilihan dan kenyamanan pribadi rekan kerja tersebut. Skor: 3 (Sikap pembiaran/pasif yang tidak membangun semangat kebersamaan). B. Mengajaknya berdiskusi secara hangat, menjelaskan keberagaman acara, dan menyambut keikutsertaannya sesuai batas kenyamanannya. Skor: 5 (Paling persuasif, ramah, inklusif, dan tetap menghormati batas kenyamanan individu). C. Mengusulkan kepada ketua panitia untuk membebaskan pegawai minoritas dari seluruh rangkaian acara. Skor: 2 (Tindakan mengeksklusi/memisahkan rekan minoritas dari lingkungan kerja) D. Meyakinkan rekan tersebut bahwa acara kantor bersifat wajib untuk diikuti oleh seluruh pegawai tanpa terkecuali. Skor: 1 (Memaksakan kehendak dan kurang memiliki rasa empati/sensitivitas toleransi). E. Mengubah konsep acara keagamaan menjadi acara umum biasa agar rekan minoritas tidak merasa canggung. Skor: 4 (Berusaha mencari jalan tengah, namun mengaburkan substansi perayaan keagamaan yang sedang dilaksanakan).",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 2,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-006",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda baru saja ditunjuk sebagai ketua tim dalam proyek pelayanan masyarakat. Anggota tim Anda terdiri dari pegawai lintas generasi, di mana pegawai senior cenderung menyukai gaya komunikasi formal dan tatap muka, sedangkan pegawai muda lebih menyukai komunikasi singkat via aplikasi pesan online. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Mewajibkan seluruh anggota menggunakan aplikasi pesan online demi kecepatan informasi dan efisiensi waktu.",
+        "B": "Mengikuti gaya komunikasi formal pegawai senior agar menjaga nilai kesopanan dan hierarki organisasi.",
+        "C": "Menyepakati alur komunikasi gabungan yang mengombinasikan ketegasan pesan formal dan fleksibilitas media digital.",
+        "D": "Membiarkan setiap kelompok berinteraksi dengan gaya masing-masing tanpa perlu diseragamkan.",
+        "E": "Mengganti anggota tim agar memiliki rentang usia yang relatif seragam dan mudah dikordinasikan."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Mengelola komunikasi intergenerasi (seni & gaya komunikasi lintas usia) dalam kepemimpinan tim. Pembahasan: A. Mewajibkan seluruh anggota menggunakan aplikasi pesan online demi kecepatan informasi dan efisiensi waktu. Skor: 2 (Memaksa satu gaya komunikasi tanpa mengakomodasi keberagaman latar belakang generasi). B. Mengikuti gaya komunikasi formal pegawai senior agar menjaga nilai kesopanan dan hierarki organisasi. Skor: 3 (Hanya berfokus pada satu kelompok dan mengabaikan fleksibilitas pegawai muda). C. Menyepakati alur komunikasi gabungan yang mengombinasikan ketegasan pesan formal dan fleksibilitas media digital. Skor: 5 (Langkah kepemimpinan yang adaptif, solutif, dan mengakomodasi potensi semua anggota lintas generasi). D. Membiarkan setiap kelompok berinteraksi dengan gaya masing-masing tanpa perlu diseragamkan. Skor: 1 (Apatis, berpotensi memicu timbulnya silo/sekat-sekat antar-generasi dalam satu tim). E. Mengganti anggota tim agar memiliki rentang usia yang relatif seragam dan mudah dikordinasikan. Skor: 4 (Menghindari masalah perbedaan budaya generasi alih-alih menyelesaikannya).",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-007",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Suatu hari, seorang warga lokal dari latar belakang pendidikan rendah bersikap emosional dan menyampaikan keluhan menggunakan bahasa daerah yang tidak sepenuhnya Anda pahami di loket pelayanan. Tindakan yang Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Meminta warga tersebut bicara menggunakan bahasa Indonesia yang baik dan benar sebelum Anda melayaninya.",
+        "B": "Tetap tenang, menunjukkan gestur empati, dan meminta bantuan rekan kerja lokal untuk menjembatani komunikasi.",
+        "C": "Menyerahkan penanganan warga tersebut sepenuhnya kepada petugas keamanan kantor.",
+        "D": "Meminta warga tersebut menuliskan keluhannya secara tertulis di lembar pengaduan resmi.",
+        "E": "Melayani warga tersebut sebisanya dengan menebak-nebak maksud dari perkataannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Kesabaran, kesiapan melayani tanpa diskriminasi, dan penyelesaian hambatan bahasa/komunikasi lokal secara taktis. Pembahasan: A. Meminta warga tersebut bicara menggunakan bahasa Indonesia yang baik dan benar sebelum Anda melayaninya. Skor: 2 (Terkesan menuntut dan kurang bersikap empati kepada masyarakat tingkat pendidikan rendah). B. Tetap tenang, menunjukkan gestur empati, dan meminta bantuan rekan kerja lokal untuk menjembatani komunikasi. Skor: 5 (Sangat solutif, menjaga emosi diri, berorientasi pelayanan, dan menghormati kondisi warga). C. Menyerahkan penanganan warga tersebut sepenuhnya kepada petugas keamanan kantor. Skor: 1 (Lari dari tanggung jawab dan menganggap keluhan warga sebagai ancaman keamanan). D. Meminta warga tersebut menuliskan keluhannya secara tertulis di lembar pengaduan resmi. Skor: 3 (Tidak tepat sasaran mengingat warga berlatar belakang pendidikan rendah dan sedang emosional). E. Melayani warga tersebut sebisanya dengan menebak-nebak maksud dari perkataannya. Skor: 4 (Usaha melayani baik, tetapi berisiko terjadi salah paham/miskomunikasi fatal).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-008",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Dalam sebuah rapat evaluasi tahunan, terdapat rekan kerja baru yang menyampaikan gagasan perbaikan kinerja. Namun, usulan tersebut ditolak secara sepihak oleh beberapa rekan senior hanya karena rekan baru tersebut berasal dari luar daerah dan dianggap belum memahami kondisi lapangan. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Diam saja karena tidak ingin merusak hubungan kerja yang harmonis dengan para pegawai senior.",
+        "B": "Memberikan kebebasan kepada pimpinan rapat untuk memutuskan tanpa perlu ikut campur.",
+        "C": "Mengajak rekan-rekan mendengarkan dan menelaah keunggulan substansi gagasan tersebut secara objektif.",
+        "D": "Menyarankan rekan baru tersebut untuk menyimpan gagasannya hingga ia memiliki masa kerja yang lebih lama.",
+        "E": "Mendatangi rekan baru setelah rapat selesai untuk memberikan rasa simpati secara pribadi."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Sikap objektif, profesional, serta menghargai gagasan baru tanpa diskriminasi primordial/kedaerahan. Pembahasan: A. Diam saja karena tidak ingin merusak hubungan kerja yang harmonis dengan para pegawai senior. Skor: 1 (Membiarkan tindakan ketidakadilan/bias kedaerahan terjadi demi kenyamanan pribadi). B. Memberikan kebebasan kepada pimpinan rapat untuk memutuskan tanpa perlu ikut campur. Skor: 2 (Pasif dan tidak menunjukkan kepedulian terhadap objektivitas kualitas kerja). C. Mengajak rekan-rekan mendengarkan dan menelaah keunggulan substansi gagasan tersebut secara objektif. Skor: 5 (Mendorong nilai profesionalisme, menghargai ide, dan meruntuhkan stigma kedaerahan secara santun). D. Menyarankan rekan baru tersebut untuk menyimpan gagasannya hingga ia memiliki masa kerja yang lebih lama. Skor: 3 (Mendukung kultur senioritas yang menghambat inovasi organisasi) E. Mendatangi rekan baru setelah rapat selesai untuk memberikan rasa simpati secara pribadi. Skor: 4 (Memiliki empati pribadi yang baik, namun tidak menyelesaikan masalah mendasar saat forum rapat).",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-009",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Kantor Anda menerapkan kebijakan rotasi area pelayanan lapangan. Anda ditempatkan di wilayah yang warganya memiliki nilai kebudayaan sangat berbeda dengan prinsip pribadi Anda, namun keberagaman tersebut dilindungi undang-undang. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menjalankan tugas profesional dengan menjunjung tinggi nilai toleransi, keadilan, dan penghormatan hak warga.",
+        "B": "Mengajukan permohonan pindah lokasi pelayanan kepada atasan dengan alasan perbedaan nilai budaya.",
+        "C": "Melaksanakan tugas seadanya tanpa perlu berinteraksi terlalu dalam dengan warga setempat.",
+        "D": "Mengedukasi warga setempat agar secara perlahan mau menyesuaikan norma kebudayaannya dengan norma umum.",
+        "E": "Membatasi pelayanan hanya pada kelompok warga yang memiliki pandangan serupa dengan Anda."
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Integritas, profesionalisme, dan toleransi terhadap keberagaman nilai budaya masyarakat setempat. Pembahasan: A. Menjalankan tugas profesional dengan menjunjung tinggi nilai toleransi, keadilan, dan penghormatan hak warga. Skor: 5 (Sikap ASN ideal: teguh profesional, menjunjung toleransi, dan menghormati hak konstitusional warga) B. Mengajukan permohonan pindah lokasi pelayanan kepada atasan dengan alasan perbedaan nilai budaya. Skor: 1 (Tidak profesional dan tidak siap ditempatkan di mana saja dalam bingkai NKRI). C. Melaksanakan tugas seadanya tanpa perlu berinteraksi terlalu dalam dengan warga setempat. Skor: 2 (Kerja setengah hati dan enggan beradaptasi dengan lingkungan sekitar). D. Mengedukasi warga setempat agar secara perlahan mau menyesuaikan norma kebudayaannya dengan norma umum. Skor: 3 (Terkesan menggurui dan merasa budaya/prinsip pribadinya paling benar). E. Membatasi pelayanan hanya pada kelompok warga yang memiliki pandangan serupa dengan Anda. Skor: 4 (Tindakan diskriminatif yang melanggar kewajiban sebagai pelayan publik).",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-010",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Sebagai pelayan publik, Anda dihadapkan pada situasi di mana norma kesopanan lokal mewajibkan kita untuk menyapa dan berbincang ramah sebelum melayani. Namun di sisi lain, terdapat antrean warga yang cukup panjang. Langkah terbaik yang Anda ambil adalah…",
+      "pilihan": {
+        "A": "Mengabaikan norma kesopanan lokal dan langsung fokus melayani secara cepat satu per satu.",
+        "B": "Menyapa warga dengan ramah dan hangat sesuai norma lokal, lalu secara taktis mengarahkan ke inti pelayanan agar antrean lancar.",
+        "C": "Melakukan perbincangan ramah sebagaimana mestinya tanpa menghiraukan panjangnya antrean di belakang.",
+        "D": "Meminta bantuan rekan lain untuk menjelaskan kepada antrean warga bahwa proses pelayanan membutuhkan waktu lama.",
+        "E": "Mengubah prosedur pelayanan menjadi serba terburu-buru agar semua warga dapat terlayani sebelum jam kantor tutup.\\"
+      },
+      "jawaban": null,
+      "pembahasan": "Indikator: Keluwesan beradaptasi dengan kesopanan/kearifan lokal tanpa mengorbankan efisiensi dan efektivitas pelayanan publik. Pembahasan: A. Mengabaikan norma kesopanan lokal dan langsung fokus melayani secara cepat satu per satu. Skor: 2 (Mempercepat antrean tetapi merusak kearifan lokal dan dapat dinilai acuh/tidak sopan). B. Menyapa warga dengan ramah dan hangat sesuai norma lokal, lalu secara taktis mengarahkan ke inti pelayanan agar antrean lancar. Skor: 5 (Keseimbangan sempurna antara keramahan budaya lokal (humanis) dan efisiensi waktu pelayanan) C. Melakukan perbincangan ramah sebagaimana mestinya tanpa menghiraukan panjangnya antrean di belakang. Skor: 3 (Sopan secara lokal, tetapi mengorbankan ketertiban dan hak kenyamanan warga yang mengantre). D. Meminta bantuan rekan lain untuk menjelaskan kepada antrean warga bahwa proses pelayanan membutuhkan waktu lama. Skor: 4 (Mencoba berkomunikasi dengan antrean, tetapi kurang efektif memperbaiki alur kerja di loket). E. Mengubah prosedur pelayanan menjadi serba terburu-buru agar semua warga dapat terlayani sebelum jam kantor tutup. Skor: 1 (Mengabaikan kualitas pelayanan, ketepatan, dan nilai kesopanan).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-011",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda bekerja di sebuah instansi dengan rekan kerja yang berasal dari berbagai latar belakang budaya. Suatu hari, salah satu rekan Anda membuat candaan yang menyinggung budaya rekan lain hingga suasana menjadi tidak nyaman. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Membiarkan karena itu hanya candaan dan akan mereda dengan sendirinya",
+        "B": "Menegur rekan tersebut secara langsung di depan banyak orang agar jera",
+        "C": "Mengingatkan secara baik-baik dan pribadi agar lebih menghargai perbedaan",
+        "D": "Ikut menertawakan agar suasana tidak semakin tegang",
+        "E": "Melaporkan langsung ke atasan tanpa mencoba menyelesaikan sendiri"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengingatkan secara baik-baik dan pribadi agar lebih menghargai perbedaan Pembahasan: a. Membiarkan karena itu hanya candaan dan akan mereda dengan sendirinya Kurang tepat, karena sikap pasif dapat membuat suasana kerja tetap tidak nyaman dan berpotensi menormalisasi perilaku yang menyinggung (Skor: 2) b. Menegur rekan tersebut secara langsung di depan banyak orang agar jera Kurang bijak, karena dapat mempermalukan rekan kerja dan memicu konflik baru di lingkungan kerja. (Skor: 3) c. Mengingatkan secara baik-baik dan pribadi agar lebih menghargai perbedaan Paling tepat, karena menunjukkan sikap profesional, menghargai perasaan semua pihak, serta menjaga hubungan kerja tetap harmonis. (Skor: 5) d. Ikut menertawakan agar suasana tidak semakin tegang Tidak tepat, karena justru mendukung perilaku yang menyinggung dan dapat memperburuk situasi. (Skor: 1) e. Melaporkan langsung ke atasan tanpa mencoba menyelesaikan sendiri Cukup baik, namun terlalu cepat melakukan eskalasi tanpa upaya penyelesaian awal secara interpersonal.(Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-012",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda tergabung dalam crew penerbangan. Saat briefing sebelum terbang, terjadi perbedaan pendapat antara sesama crew terkait prosedur pelayanan kepada penumpang. Perdebatan mulai memakan waktu dan berpotensi mengganggu kesiapan penerbangan. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Menyampaikan pendapat secara tenang dan mengajak tim fokus pada prosedur yang telah ditetapkan",
+        "B": "Membiarkan perdebatan berlangsung agar semua pendapat tersampaikan dengan lengkap.",
+        "C": "Mengikuti pendapat mayoritas agar diskusi cepat selesai tanpa mempertimbangkan kebenarannya.",
+        "D": "Menegur rekan yang paling vokal agar tidak memperpanjang perdebatan.",
+        "E": "Tidak ikut terlibat agar tidak memperkeruh suasana"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Menyampaikan pendapat secara tenang dan mengajak tim fokus pada prosedur yang telah ditetapkan Pembahasan: a. Menyampaikan pendapat secara tenang dan mengajak tim fokus pada prosedur yang telah ditetapkan. Paling tepat, karena menunjukkan profesionalisme, menjaga efektivitas waktu briefing, serta mengarahkan tim kembali pada standar operasional yang berlaku. (Skor: 5) b. Membiarkan perdebatan berlangsung agar semua pendapat tersampaikan dengan lengkap. Kurang tepat, karena berpotensi membuang waktu dan mengganggu kesiapan penerbangan. (Skor: 2) c. Mengikuti pendapat mayoritas agar diskusi cepat selesai tanpa mempertimbangkan kebenarannya.Tidak tepat, karena mengabaikan aspek keselamatan dan prosedur yang seharusnya menjadi prioritas utama. (Skor: 1) d. Menegur rekan yang paling vokal agar tidak memperpanjang perdebatan. Cukup tepat, karena ada upaya menghentikan perdebatan, namun caranya kurang bijak dan dapat menimbulkan konflik. (Skor: 3) e. Tidak ikut terlibat agar tidak memperkeruh suasana.Kurang tepat, namun masih menunjukkan upaya menjaga situasi tetap kondusif meski tidak menyelesaikan masalah. (Skor: 4)",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-013",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda ditugaskan bekerja dalam tim yang anggotanya berasal dari daerah berbeda dengan kebiasaan kerja yang tidak sama. Hal ini sering menimbulkan perbedaan pendapat. Sikap Anda…",
+      "pilihan": {
+        "A": "Menyampaikan cara kerja yang menurut Anda paling efektif disertai alasan yang jelas agar tim memiliki standar yang sama",
+        "B": "Menyesuaikan diri dengan kebiasaan kerja mayoritas tim demi menjaga keharmonisan dan kelancaran kerja",
+        "C": "Mencari titik temu dengan menggabungkan berbagai pendapat serta menghargai perbedaan untuk mencapai tujuan bersama",
+        "D": "Membatasi penyampaian pendapat agar tidak memicu konflik yang dapat menghambat pekerjaan tim",
+        "E": "Mengusulkan kepada atasan agar dibuat pedoman kerja tim supaya tidak terjadi perbedaan yang berulang"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mencari titik temu dengan menggabungkan berbagai pendapat serta menghargai perbedaan untuk mencapai tujuan bersama Pembahasan: a. Menyampaikan cara kerja yang menurut Anda paling efektif disertai alasan yang jelas agar tim memiliki standar yang sama Baik, menunjukkan inisiatif dan argumentasi yang jelas, namun berpotensi kurang mengakomodasi pendapat anggota tim lain. (Skor: 4) b. Menyesuaikan diri dengan kebiasaan kerja mayoritas tim demi menjaga keharmonisan dan kelancaran kerja Cukup baik, karena menjaga hubungan tim, tetapi kurang kritis terhadap efektivitas dan kualitas hasil kerja. (Skor: 3). c. Mencari titik temu dengan menggabungkan berbagai pendapat serta menghargai perbedaan untuk mencapai tujuan bersama. Paling tepat, karena mencerminkan sikap kolaboratif, menghargai keberagaman, dan berorientasi pada hasil terbaik tim. (Skor: 5) d. Membatasi penyampaian pendapat agar tidak memicu konflik yang dapat menghambat pekerjaan tim. Kurang tepat, karena menunjukkan sikap pasif dan tidak memberikan kontribusi optimal dalam kerja tim. (Skor: 2) e. Mengusulkan kepada atasan agar dibuat pedoman kerja tim supaya tidak terjadi perbedaan yang berulang. Cukup baik, namun menunjukkan ketergantungan pada atasan dan belum mengutamakan penyelesaian di tingkat tim. (Skor: 1)",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-014",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Sebagai manajer perusahaan, Anda berencana mengadakan acara keagamaan di kantor yang sesuai dengan kepercayaan Anda, dan mewajibkan semua staf untuk hadir. Namun, beberapa staf meminta izin tidak ikut karena berbeda kepercayaan. Apa yang akan Anda lakukan?",
+      "pilihan": {
+        "A": "Menolak semua keberatan karena acara ini dianggap wajib untuk seluruh staf tanpa terkecuali.",
+        "B": "Memberi izin dengan syarat mereka tetap mengikuti prosesi pembukaan resmi sebelum meninggalkan acara..",
+        "C": "Menolak izin mereka dan meminta semua staf tetap hadir untuk menunjukkan kebersamaan dalam acara perusahaan.",
+        "D": "Meminta staf yang berbeda kepercayaan untuk tetap berada di lokasi acara tanpa harus berpartisipasi dalam kegiatan keagamaan.",
+        "E": "Memberi izin kepada staf untuk tidak ikut dengan menghormati perbedaan kepercayaan mereka."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Memberi izin kepada staf untuk tidak ikut dengan menghormati perbedaan kepercayaan mereka Pembahasan: a. Menolak semua keberatan karena acara ini dianggap wajib untuk seluruh staf tanpa terkecuali. Tidak tepat, karena mengabaikan hak kebebasan beragama dan dapat menimbulkan ketidaknyamanan serta konflik di lingkungan kerja. (Skor: 1) b. Memberi izin dengan syarat mereka tetap mengikuti prosesi pembukaan resmi sebelum meninggalkan acara. Kurang tepat, karena masih terdapat unsur pemaksaan untuk mengikuti bagian dari kegiatan keagamaan. (Skor: 3) c. Menolak izin mereka dan meminta semua staf tetap hadir untuk menunjukkan kebersamaan dalam acara perusahaan. Tidak tepat, karena kebersamaan tidak boleh dibangun dengan mengorbankan keyakinan individu. (Skor: 2) d. Meminta staf yang berbeda kepercayaan untuk tetap berada di lokasi acara tanpa harus berpartisipasi dalam kegiatan keagamaan. Cukup baik, karena tidak memaksa berpartisipasi, namun tetap berpotensi menimbulkan ketidaknyamanan. (Skor: 4) e. Memberi izin kepada staf untuk tidak ikut dengan menghormati perbedaan kepercayaan mereka. Paling tepat, karena menunjukkan sikap toleransi, menghargai keberagaman, serta menciptakan lingkungan kerja yang inklusif dan profesional. (Skor: 5)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-016",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di kantor Anda terdapat kebijakan baru untuk merayakan hari besar dari berbagai agama secara bergantian. Namun, beberapa rekan kerja merasa kurang nyaman mengikuti perayaan agama lain. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Tetap mengikuti semua kegiatan agar terlihat menghargai meskipun merasa terpaksa.",
+        "B": "Menolak seluruh kegiatan tersebut karena tidak sesuai dengan keyakinan pribadi.",
+        "C": "Mengikuti kegiatan yang bersifat umum dan tetap menghormati perayaan tanpa melanggar keyakinan.",
+        "D": "Mengkritik kebijakan tersebut di depan rekan kerja karena dianggap tidak efektif.",
+        "E": "Tidak ikut serta tanpa memberikan penjelasan kepada siapa pun"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengikuti kegiatan yang bersifat umum dan tetap menghormati perayaan tanpa melanggar keyakinan Pembahasan: a. Tetap mengikuti semua kegiatan agar terlihat menghargai meskipun merasa terpaksa. Cukup baik, karena menunjukkan toleransi, namun tidak mencerminkan kejujuran dan berpotensi menimbulkan ketidaknyamanan pribadi. (Skor: 4) b. Menolak seluruh kegiatan tersebut karena tidak sesuai dengan keyakinan pribadi. Tidak tepat, karena menunjukkan sikap kurang toleran terhadap keberagaman di lingkungan kerja. (Skor: 1) c. Mengikuti kegiatan yang bersifat umum dan tetap menghormati perayaan tanpa melanggar keyakinan. Paling tepat, karena menjaga keseimbangan antara toleransi dan prinsip pribadi serta tetap profesional. (Skor: 5) d. Mengkritik kebijakan tersebut di depan rekan kerja karena dianggap tidak efektif Kurang tepat, karena cara penyampaian tidak konstruktif dan berpotensi menimbulkan konflik. (Skor: 2) e. Tidak ikut serta tanpa memberikan penjelasan kepada siapa pun Kurang optimal, karena meskipun menjaga prinsip pribadi, tetapi kurang dalam komunikasi dan profesionalisme. (Skor: 3)",
+      "tkpScores": {
+        "A": 4,
+        "B": 1,
+        "C": 5,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-018",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di sekolah Anda, terdapat seorang murid baru yang berasal dari luar negeri. Ia terlihat kesulitan beradaptasi karena perbedaan bahasa dan budaya, serta cenderung menyendiri di kelas. Sikap Anda sebagai teman sekelas adalah …",
+      "pilihan": {
+        "A": "Mengajaknya berinteraksi secara bertahap sambil menyesuaikan dengan kenyamanannya.",
+        "B": "Membantu berkomunikasi dengan bahasa yang ia pahami serta sesekali mengenalkan lingkungan sekolah.",
+        "C": "Mengajaknya berinteraksi dan secara aktif membantu mengenalkan lingkungan sekolah serta budaya setempat",
+        "D": "Mengajak beberapa teman lain untuk ikut membantu agar ia lebih cepat beradaptasi.",
+        "E": "Memberikan ruang terlebih dahulu sambil tetap siap membantu ketika ia membutuhkan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengajaknya berinteraksi dan secara aktif membantu mengenalkan lingkungan sekolah serta budaya setempat Pembahasan: a. Mengajaknya berinteraksi secara bertahap sambil menyesuaikan dengan kenyamanannya. Baik, karena memperhatikan kenyamanan, namun belum cukup proaktif dalam membantu adaptasi secara menyeluruh. (Skor: 4) b. Membantu berkomunikasi dengan bahasa yang ia pahami serta sesekali mengenalkan lingkungan sekolah. Cukup baik, namun masih terbatas dan belum konsisten dalam membantu proses adaptasi. (Skor: 3) c. Mengajaknya berinteraksi dan secara aktif membantu mengenalkan lingkungan sekolah serta budaya setempat. Paling tepat, karena menunjukkan inisiatif tinggi, empati, dan dukungan nyata dalam proses adaptasi. (Skor: 5). d. Mengajak beberapa teman lain untuk ikut membantu agar ia lebih cepat beradaptasi Kurang optimal, karena meskipun kolaboratif, peran pribadi menjadi kurang maksimal. (Skor: 2). e. Memberikan ruang terlebih dahulu sambil tetap siap membantu ketika ia membutuhkan. Kurang tepat, karena cenderung pasif dan kurang membantu secara langsung dalam proses adaptasi. (Skor: 1)",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-019",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Seorang rekan kerja menolak untuk bekerja sama dalam satu tim dengan alasan perbedaan keyakinan. Akibatnya, pekerjaan menjadi terhambat. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkannya karena setiap orang berhak memilih rekan kerja",
+        "B": "Menggantikan anggota tim tersebut tanpa mencari solusi.",
+        "C": "Mengajak berdiskusi untuk menekankan pentingnya profesionalisme dan kerja sama.",
+        "D": "Memaksa secara langsung agar ia mau bekerja sama.",
+        "E": "Melaporkan ke atasan tanpa mencoba menyelesaikan masalah terlebih dahulu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Mengajak berdiskusi untuk menekankan pentingnya profesionalisme dan kerja sama. Pembahasan: a. Membiarkannya karena setiap orang berhak memilih rekan kerja. Kurang tepat, karena sikap ini tidak menyelesaikan masalah dan justru menghambat kinerja tim. (Skor: 2) b. Menggantikan anggota tim tersebut tanpa mencari solusi. Kurang tepat, karena terburu-buru mengambil keputusan tanpa menyelesaikan akar masalah dan tidak membangun sikap profesional. (Skor: 3). c. Mengajak berdiskusi untuk menekankan pentingnya profesionalisme dan kerja sama. Paling tepat, karena menunjukkan sikap toleransi, komunikasi yang baik, serta upaya menyelesaikan masalah secara bijak dan profesional. (Skor: 5). d. Memaksa secara langsung agar ia mau bekerja sama. Tidak tepat, karena dapat menimbulkan konflik dan memperburuk hubungan kerja. (Skor: 1) e. Melaporkan ke atasan tanpa mencoba menyelesaikan masalah terlebih dahulu. Cukup tepat, karena ada upaya menyelesaikan masalah, tetapi seharusnya dilakukan setelah mencoba komunikasi langsung terlebih dahulu. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-020",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda memiliki tetangga baru yang berasal dari latar belakang budaya yang berbeda. Kebiasaan mereka terkadang berbeda dengan lingkungan sekitar, seperti mengadakan kegiatan keluarga dengan cara yang tidak biasa menurut warga setempat. Beberapa warga mulai merasa terganggu dan membicarakannya. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkan saja karena itu merupakan urusan pribadi tetangga tersebut",
+        "B": "Mengikuti pembicaraan warga lain agar tetap dianggap bagian dari lingkungan",
+        "C": "Mencoba memahami kebiasaan mereka sambil tetap menjaga komunikasi yang baik.",
+        "D": "Menyampaikan secara langsung kepada tetangga tersebut agar menyesuaikan diri dengan lingkungan.",
+        "E": "Mengajak warga dan tetangga tersebut berdiskusi untuk saling memahami dan mencari solusi bersama"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: E. Mengajak warga dan tetangga tersebut berdiskusi untuk saling memahami dan mencari solusi bersama Pembahasan: a. Membiarkan saja karena itu merupakan urusan pribadi tetangga tersebut Kurang tepat, karena sikap pasif tidak membantu menyelesaikan potensi ketidaknyamanan di lingkungan. (Skor: 2) b. Mengikuti pembicaraan warga lain agar tetap dianggap bagian dari lingkungan Tidak tepat, karena dapat memperkeruh suasana dan berpotensi menimbulkan prasangka negatif. (Skor: 1) c. Mencoba memahami kebiasaan mereka sambil tetap menjaga komunikasi yang baik. Baik, karena menunjukkan sikap toleransi, namun belum menyelesaikan permasalahan secara menyeluruh. (Skor: 4) d. Menyampaikan secara langsung kepada tetangga tersebut agar menyesuaikan diri dengan lingkungan. Cukup baik, karena ada upaya komunikasi, namun berpotensi terkesan sepihak dan kurang inklusif. (Skor: 3) e. Mengajak warga dan tetangga tersebut berdiskusi untuk saling memahami dan mencari solusi bersama. Paling tepat, karena mendorong komunikasi dua arah, toleransi, dan solusi yang adil bagi semua pihak. (Skor: 5)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-021",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di lingkungan tempat Anda tinggal, terjadi perbedaan pendapat antara dua kelompok warga yang berasal dari latar belakang budaya berbeda terkait pelaksanaan suatu tradisi di ruang bersama. Perbedaan ini mulai memicu ketegangan di antara kedua pihak. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Tidak ikut campur karena khawatir memperkeruh suasana",
+        "B": "Mengajak kedua pihak berdiskusi untuk mencari kesepakatan yang saling menghargai.",
+        "C": "Mendukung salah satu kelompok yang menurut Anda paling sesuai dengan kebiasaan mayoritas.",
+        "D": "Mencoba memahami kedua pandangan dan menjaga hubungan baik dengan masing-masing pihak.",
+        "E": "Menyarankan agar salah satu pihak mengalah demi menjaga ketertiban lingkungan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Mengajak kedua pihak berdiskusi untuk mencari kesepakatan yang saling menghargai. Pembahasan: a. Tidak ikut campur karena khawatir memperkeruh suasana. Kurang tepat, karena sikap pasif tidak membantu meredakan konflik yang sedang terjadi. (Skor: 2) b. Mengajak kedua pihak berdiskusi untuk mencari kesepakatan yang saling menghargai. Paling tepat, karena mendorong dialog, keadilan, dan solusi bersama yang menghargai perbedaan budaya. (Skor: 5) c. Mendukung salah satu kelompok yang menurut Anda paling sesuai dengan kebiasaan mayoritas. Tidak tepat, karena bersikap tidak netral dan berpotensi memperbesar konflik. (Skor: 1). d. Mencoba memahami kedua pandangan dan menjaga hubungan baik dengan masing-masing pihak. Baik, karena menunjukkan sikap toleransi, namun belum memberikan solusi konkret terhadap konflik. (Skor: 4) e. Menyarankan agar salah satu pihak mengalah demi menjaga ketertiban lingkungan. Cukup baik, karena berorientasi pada ketertiban, namun kurang adil bagi salah satu pihak. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-022",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di lingkungan kerja, salah satu rekan Anda sering menyatakan bahwa hanya ajaran agamanya yang paling benar dan secara tidak langsung merendahkan keyakinan orang lain. Hal ini mulai membuat beberapa rekan merasa tidak nyaman. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkannya karena itu merupakan hak pribadi dalam berkeyakinan",
+        "B": "Menegurnya secara langsung di depan rekan kerja lain agar tidak mengulangi perbuatannya.",
+        "C": "Mengingatkan secara pribadi agar lebih menghargai perbedaan keyakinan di lingkungan kerja",
+        "D": "Menghindari interaksi dengannya agar tidak terlibat dalam situasi yang tidak nyaman",
+        "E": "Melaporkan kepada atasan agar segera ditindaklanjuti tanpa mencoba menyelesaikan secara langsung"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengingatkan secara pribadi agar lebih menghargai perbedaan keyakinan di lingkungan kerja Pembahasan: a. Membiarkannya karena itu merupakan hak pribadi dalam berkeyakinan. Kurang tepat, karena sikap tersebut dapat mengganggu keharmonisan lingkungan kerja. (Skor: 2). b. Menegurnya secara langsung di depan rekan kerja lain agar tidak mengulangi perbuatannya. Kurang bijak, karena berpotensi mempermalukan dan memicu konflik baru. (Skor: 3). c. Mengingatkan secara pribadi agar lebih menghargai perbedaan keyakinan di lingkungan kerja. Paling tepat, karena menunjukkan sikap profesional, menjaga hubungan kerja, dan mendorong toleransi. (Skor: 5) d. Menghindari interaksi dengannya agar tidak terlibat dalam situasi yang tidak nyaman. Kurang tepat, karena tidak menyelesaikan akar masalah. (Skor: 1) e. Melaporkan kepada atasan agar segera ditindaklanjuti tanpa mencoba menyelesaikan secara langsung Cukup baik, namun terlalu cepat melakukan eskalasi tanpa upaya penyelesaian interpersonal terlebih dahulu. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-023",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di kantor Anda terdapat rekan kerja yang sering menggunakan bahasa daerahnya sendiri dalam rapat resmi, sehingga sebagian anggota tim dari daerah lain tidak memahami pembicaraan tersebut. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkannya karena itu merupakan kebiasaan pribadi yang tidak perlu diubah.",
+        "B": "Menegurnya di depan rapat agar langsung berhenti menggunakan bahasa tersebut.",
+        "C": "Mengingatkan secara pribadi agar menggunakan bahasa yang dapat dipahami bersama dalam forum resmi.",
+        "D": "Ikut menggunakan bahasa daerah masing-masing agar suasana lebih santai.",
+        "E": "Menghindari rapat tersebut karena sulit memahami pembicaraan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengingatkan secara pribadi agar menggunakan bahasa yang dapat dipahami bersama dalam forum resmi Pembahasan: a. Membiarkannya karena itu merupakan kebiasaan pribadi yang tidak perlu diubah. Kurang tepat, karena tidak ada upaya memperbaiki situasi sehingga komunikasi tetap tidak efektif. (Skor: 2) b. Menegurnya di depan rapat agar langsung berhenti menggunakan bahasa tersebut. Cukup tepat, karena ada upaya memperbaiki, tetapi caranya kurang bijak dan berpotensi mempermalukan rekan kerja. (Skor: 3) c. Mengingatkan secara pribadi agar menggunakan bahasa yang dapat dipahami bersama dalam forum resmi. Paling tepat, karena menjaga profesionalisme, menghargai rekan kerja, dan meningkatkan efektivitas komunikasi. (Skor: 5) d. Ikut menggunakan bahasa daerah masing-masing agar suasana lebih santai. Tidak tepat, karena memperburuk komunikasi dan membuat rapat tidak efektif. (Skor: 1) e. Menghindari rapat tersebut karena sulit memahami pembicaraan. Kurang tepat, namun masih menunjukkan respons terhadap masalah (meski salah arah), sehingga sedikit lebih baik dibanding membiarkan. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-024",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda bekerja di lingkungan dengan latar belakang budaya yang beragam. Dalam sebuah kegiatan santai kantor, beberapa rekan mulai membahas perbedaan budaya dengan cara yang berpotensi menimbulkan kesalahpahaman. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Mengarahkan pembicaraan ke hal yang lebih positif dan menekankan pentingnya saling menghargai perbedaan.",
+        "B": "Membiarkan pembicaraan tersebut karena masih dalam suasana santai dan bukan forum resmi",
+        "C": "Menegur secara langsung agar pembicaraan tersebut dihentikan saat itu juga.",
+        "D": "Ikut dalam pembicaraan agar dapat memahami sudut pandang masing-masing.",
+        "E": "Menghindari situasi tersebut agar tidak terlibat dalam potensi konflik"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Mengarahkan pembicaraan ke hal yang lebih positif dan menekankan pentingnya saling menghargai perbedaan Pembahasan: a. Mengarahkan pembicaraan ke hal yang lebih positif dan menekankan pentingnya saling menghargai perbedaan. Paling tepat, karena mampu menjaga suasana tetap kondusif tanpa menimbulkan konflik, serta menunjukkan sikap toleransi dan kepedulian terhadap keberagaman. (Skor: 5) b. Membiarkan pembicaraan tersebut karena masih dalam suasana santai dan bukan forum resmi. Kurang tepat, karena berpotensi membiarkan munculnya kesalahpahaman atau sikap yang tidak menghargai perbedaan. (Skor: 2) c. Menegur secara langsung agar pembicaraan tersebut dihentikan saat itu juga. Cukup tepat, karena ada upaya mencegah konflik, namun caranya kurang bijak dan dapat merusak suasana kebersamaan. (Skor: 3) d. Ikut dalam pembicaraan agar dapat memahami sudut pandang masing-masing. Kurang tepat, karena berisiko memperkeruh situasi jika pembicaraan sudah mengarah pada hal sensitif tanpa ada upaya mengarahkan ke arah positif. (Skor: 4) e. Menghindari situasi tersebut agar tidak terlibat dalam potensi konflik. Tidak tepat, karena tidak menunjukkan kepedulian dan tidak membantu menjaga suasana tetap harmonis. (Skor: 1)",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-025",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda adalah pramugari dalam penerbangan internasional. Saat melayani penumpang, Anda melihat salah satu rekan kerja berbicara dengan nada yang kurang ramah kepada penumpang dari budaya tertentu karena perbedaan kebiasaan komunikasi. Penumpang tersebut tampak tidak nyaman. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkan karena itu merupakan gaya komunikasi rekan kerja tersebut",
+        "B": "Menegur rekan kerja tersebut di depan penumpang agar bersikap lebih sopan.",
+        "C": "Melaporkan kejadian tersebut kepada atasan setelah penerbangan selesai tanpa melakukan tindakan langsung",
+        "D": "Menghindari situasi tersebut agar tidak terlibat dalam masalah dengan rekan kerja",
+        "E": "Segera mengambil alih pelayanan dengan ramah sambil tetap menjaga situasi tetap kondusif."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: A. Segera mengambil alih pelayanan dengan ramah sambil tetap menjaga situasi tetap kondusif Pembahasan: a. Membiarkan karena itu merupakan gaya komunikasi rekan kerja tersebut. Tidak tepat, karena mengabaikan ketidaknyamanan penumpang dan tidak mencerminkan pelayanan prima. (Skor: 1) b. Menegur rekan kerja tersebut di depan penumpang agar bersikap lebih sopan. Cukup tepat, karena ada upaya memperbaiki, namun caranya kurang bijak dan dapat mempermalukan rekan kerja serta memperburuk situasi. (Skor: 3) c. Melaporkan kejadian tersebut kepada atasan setelah penerbangan selesai tanpa melakukan tindakan langsung. Cukup tepat, namun tidak menyelesaikan masalah saat itu juga sehingga ketidaknyamanan penumpang tetap terjadi. (Skor: 4) d. Menghindari situasi tersebut agar tidak terlibat dalam masalah dengan rekan kerja. Kurang tepat, karena tidak menunjukkan tanggung jawab terhadap pelayanan dan membiarkan masalah berlanjut. (Skor: 2) e. Segera mengambil alih pelayanan dengan ramah sambil tetap menjaga situasi tetap kondusif. Paling tepat, karena menunjukkan profesionalisme, menjaga kenyamanan penumpang, serta mampu menangani situasi tanpa memperkeruh suasana di depan umum. (Skor: 5)",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-027",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda tinggal di lingkungan yang warganya berasal dari berbagai latar belakang budaya. Suatu hari, ada tetangga baru yang memiliki kebiasaan berbeda dalam berinteraksi, sehingga beberapa warga merasa kurang nyaman meskipun belum terjadi konflik. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkan situasi tersebut karena setiap orang memiliki kebiasaan masing-masing.",
+        "B": "Mengingatkan tetangga tersebut secara langsung agar menyesuaikan diri dengan kebiasaan setempat.",
+        "C": "Mengajak berbincang secara santai untuk saling mengenal dan memahami perbedaan budaya.",
+        "D": "Mengikuti pendapat mayoritas warga agar tidak dianggap berbeda.",
+        "E": "Menghindari interaksi dengan tetangga tersebut untuk mencegah potensi konflik"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: C. Mengajak berbincang secara santai untuk saling mengenal dan memahami perbedaan budaya Pembahasan: a. Membiarkan situasi tersebut karena setiap orang memiliki kebiasaan masing-masing. Kurang tepat, karena tidak ada upaya membangun pemahaman sehingga potensi ketidaknyamanan tetap ada. (Skor: 2) b. Mengingatkan tetangga tersebut secara langsung agar menyesuaikan diri dengan kebiasaan setempat. Cukup tepat, karena ada upaya menjaga ketertiban, namun berpotensi menyinggung jika tidak disampaikan dengan bijak. (Skor: 4) c. Mengajak berbincang secara santai untuk saling mengenal dan memahami perbedaan budaya. Paling tepat, karena membangun komunikasi yang baik, meningkatkan toleransi, dan mencegah konflik secara preventif. (Skor: 5) d. Mengikuti pendapat mayoritas warga agar tidak dianggap berbeda. Tidak tepat, karena tidak menunjukkan sikap objektif dan berpotensi memperkuat prasangka. (Skor: 1) e. Menghindari interaksi dengan tetangga tersebut untuk mencegah potensi konflik. Kurang tepat, karena tidak menyelesaikan masalah dan justru menghambat hubungan sosial. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-028",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di lingkungan tempat tinggal Anda, terdapat tradisi gotong royong yang rutin dilakukan. Namun, salah satu tetangga baru tidak pernah ikut serta karena memiliki kebiasaan berbeda dari daerah asalnya. Beberapa warga mulai membicarakannya secara negatif. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Membiarkan karena keikutsertaan dalam kegiatan tersebut bukan kewajiban",
+        "B": "Menyampaikan kepada warga lain agar tidak membicarakan tetangga tersebut secara negatif.",
+        "C": "Mengingatkan tetangga baru tersebut agar mengikuti kebiasaan yang ada di lingkungan.",
+        "D": "Mengajak tetangga baru tersebut secara baik-baik untuk ikut serta sambil menjelaskan pentingnya kegiatan tersebut..",
+        "E": "Mengikuti pembicaraan warga agar tetap dianggap bagian dari lingkungan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D. Mengajak tetangga baru tersebut secara baik-baik untuk ikut serta sambil menjelaskan pentingnya kegiatan tersebut a. Membiarkan karena keikutsertaan dalam kegiatan tersebut bukan kewajiban. Kurang tepat, karena tidak ada upaya membangun kebersamaan dalam lingkungan. (Skor: 2) b. Menyampaikan kepada warga lain agar tidak membicarakan tetangga tersebut secara negatif. Kurang karena berupaya menjaga suasana tetap kondusif, namun belum menyentuh akar masalah. (Skor: 3) c. Mengingatkan tetangga baru tersebut agar mengikuti kebiasaan yang ada di lingkungan. Cukup tepat, tetapi berpotensi terkesan memaksa jika tidak disampaikan dengan pendekatan yang baik. (Skor: 4) d. Mengajak tetangga baru tersebut secara baik-baik untuk ikut serta sambil menjelaskan pentingnya kegiatan tersebut. Paling tepat, karena menunjukkan sikap ramah, toleransi, serta membangun pemahaman dan kebersamaan. (Skor: 5) e. Mengikuti pembicaraan warga agar tetap dianggap bagian dari lingkungan.Tidak tepat, karena memperkeruh suasana dan tidak mencerminkan sikap positif. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-029",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda adalah ASN yang baru saja dimutasi ke instansi di daerah dengan budaya kerja yang berbeda dari tempat sebelumnya. Anda melihat rekan kerja memiliki kebiasaan komunikasi yang lebih santai, bahkan dalam situasi formal. Hal ini membuat Anda sedikit kurang nyaman. Sikap Anda adalah …",
+      "pilihan": {
+        "A": "Tetap berpegang pada cara kerja sendiri tanpa menyesuaikan dengan lingkungan baru.",
+        "B": "Mengamati dan menyesuaikan diri secara bertahap sambil tetap menjaga profesionalisme.",
+        "C": "Mengikuti sepenuhnya budaya kerja di tempat baru agar cepat diterima.",
+        "D": "Menegur rekan kerja agar mengikuti standar formal seperti di tempat Anda sebelumnya..",
+        "E": "Menghindari interaksi agar tidak terpengaruh budaya kerja yang berbeda"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: B. Mengamati dan menyesuaikan diri secara bertahap sambil tetap menjaga profesionalisme Pembahasan: a. Tetap berpegang pada cara kerja sendiri tanpa menyesuaikan dengan lingkungan baru. Tidak tepat, karena menunjukkan kurangnya kemampuan adaptasi terhadap budaya kerja baru. (Skor: 1) b. Mengamati dan menyesuaikan diri secara bertahap sambil tetap menjaga profesionalisme. Paling tepat, karena mampu beradaptasi dengan lingkungan baru tanpa mengabaikan nilai profesionalisme. (Skor: 5) c. Mengikuti sepenuhnya budaya kerja di tempat baru agar cepat diterima Cukup tepat, karena menunjukkan keinginan beradaptasi, namun berisiko mengabaikan standar profesional jika tidak disaring dengan baik. (Skor: 4). d. Menegur rekan kerja agar mengikuti standar formal seperti di tempat Anda sebelumnya. Kurang tepat, karena kurang menghargai budaya kerja yang sudah ada dan berpotensi menimbulkan konflik. (Skor: 2). e. Menghindari interaksi agar tidak terpengaruh budaya kerja yang berbeda. Kurang tepat, karena menghambat proses adaptasi dan kerja sama, meskipun bertujuan menjaga prinsip pribadi. (Skor: 3)",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 2,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-031",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda adalah seorang ASN yang baru saja dimutasi ke sebuah daerah terpencil di wilayah Indonesia Timur yang memiliki adat istiadat, norma sosial, dan tata cara komunikasi yang sangat berbeda dari daerah asal Anda. Pada minggu pertama, sapaan langsung yang biasa Anda gunakan di kota asal dianggap kurang sopan oleh para tetua adat setempat, sehingga warga bersikap dingin dan tertutup kepada Anda. Sikap pertama yang paling tepat Anda ambil adalah...",
+      "pilihan": {
+        "A": "Mempelajari bahasa, norma, dan tata krama lokal, serta meluangkan waktu berdiskusi dengan tokoh adat setempat untuk memahami budaya mereka secara tulus.",
+        "B": "Tetap menggunakan cara komunikasi dan gaya bicara Anda seperti biasa karena Anda adalah pegawai dari pusat yang membawa program resmi.",
+        "C": "Mencari pedoman tekstual berupa bahasan, norma, dan tata krama lokal, untuk dipelajari agar bisa beradptasi dengan warga setempat.",
+        "D": "Meminta atasan untuk segera memindahkan penugasan Anda kembali ke kota asal karena kesulitan beradaptasi.",
+        "E": "Langsung membangun komunikasi dengan warga local dengan santun meskipun dengan keterbatasan pemahaman"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan : A = 5 Point (Adaptasi Kultural Tinggi & Rendah Hati): Menunjukkan sensitivitas budaya yang tinggi (cultural sensitivity), kemauan belajar, menghormati kearifan lokal, dan membangun hubungan baik secara bertahap. C = 4 Point: Sudah baik inisiatif untuk mencari dan mempelajari , norma, dan tata krama local melalui literatur, namun belum efektif karena tidak membangun komunikasi langsung dengan warga setempat E = 3 Point: Cukup baik karena sudah mau membangun komunikasi, namun dengan pemahaman yang minim akan berpotennsi terjadinya kesalahpahaman dan ketidak sesuaian informasi yang disampaikan B = 2 Point: Egosentris dan tidak menghormati norma masyarakat setempat (ethnocentrism). D = 1 Point: Menyerah pada tantangan penugasan daerah.",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-032",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di kantor tempat Anda bekerja, terdapat dua orang rekan kerja dari keyakinan berbeda yang terlibat perdebatan sengit di ruang istirahat mengenai perayaan hari besar keagamaan tertentu. Perdebatan tersebut mulai menggunakan nada tinggi dan menyinggung simbol-simbol sakral, sehingga memicu ketegangan di antara pegawai lain yang mulai terpecah kubu. Tindakan Anda sebagai rekan kerja yang berada di lokasi adalah...",
+      "pilihan": {
+        "A": "Ikut membela salah satu rekan kerja yang memiliki keyakinan yang sama dengan Anda untuk memperkuat argumen.",
+        "B": "Melerai perdebatan dengan cara yang santun, mengingatkan bahwa ruang publik kantor bukan tempat mendiskusikan sensitivitas keyakinan, serta mengajak kedua belah pihak untuk kembali fokus pada kerja sama profesional.",
+        "C": "Melaporkan kedua rekan tersebut langsung ke pihak kepolisian atas dugaan penistaan agama.",
+        "D": "Mengabaikan perdebatan tersebut dan meninggalkan ruangan istirahat agar tidak ikut terseret masalah.",
+        "E": "Menegur dengan tegas kedua rekan kerja tersebut secara langsung bahwa yang dikakukan keduanya memicu ketegangan di antara pegawai lain yang mulai terpecah kubu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : B = 5 Point (Mediator, Toleran, Profesional): Mampu meredakan ketegangan komunal secara bijak, menjaga kerukunan kantor, dan memisahkan ruang privat agama dari profesionalisme kerja. E = 4 Point: Sudah baik untuk menghentikan konflik, namun tidak tepat jika ditegur langsung di depan umum tanpa komunikasi yang baik. D = 3 Point: Menghindari konflik, tetapi tidak menyelesaikan masalah ketegangan yang merusak iklim kerja tim. C = 2 Point: Reaktif secara berlebihan dan memperlebar masalah internal kantor ke ranah hukum luar. Meskipun pertikaiannya bisa langsung diredam. A = 1 Point: Memperkeruh suasana dan memicu polarisasi di lingkungan instan",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-033",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Seorang warga dari kelompok minoritas adat lokal mendatangi loket pelayanan Anda untuk mengurus dokumen penting. Ia tampak gugup, berpakaian adat khasnya, dan kesulitan berbicara dalam bahasa Indonesia baku sehingga beberapa staf lain berbisik-bisik dan menertawakannya. Sikap Anda melihat situasi tersebut adalah...",
+      "pilihan": {
+        "A": "Menegur staf lain yang berbisik-bisik dan menertawakan warga itu dan mengerjakan dokumennya dengan sangat cepat meskipun ia tidak sepenuhnya memahami maksud dari warga tersebut.",
+        "B": "Meminta warga tersebut mengganti pakaian adatnya dengan pakaian modern terlebih dahulu sebelum dilayani.",
+        "C": "Menegur rekan-rekan staf yang menertawakan secara halus, menyambut warga tersebut dengan senyum ramah, mendengarkan dengan sabar, dan membantunya mengurus dokumen tanpa ada unsur diskriminasi.",
+        "D": "Menyapa dengan sopan warga itu dan membantunya menyelesaikan dokumen yang akan diurusnya dengan sigap.",
+        "E": "Melayani dengan cepat, namun tetap menunjukkan gestur tidak nyaman atas penampilan warga tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : C = 5 Point (Anti-Diskriminasi, Empati, Pelayanan Prima): Menjunjung tinggi kesetaraan manusia, menegakkan etika kerja anti-perundungan (bullying), dan memberikan pelayanan inklusif yang ramah. D = 4 Point: Sudah baik menyapa dengan sopan dan membantunya menyelsesaikan dokumennya, namunmengabaikan kesalahan staf lain yang berprilaku tidak sopan menertawai warga itu A = 3 Point: Sudah ada sikap menghentikan sikap staf yang tidak sopan, namun tidak dijelaskan apakah ditegur dengan baik atau prontal, dan mengerjakan dokumen secara terburu-buru sehingga dapat memicu kesalahan atau ketidak telitian. E = 2 Point: Melayani secara terpaksa dengan gestur diskriminatif. B = 1 Point: Melakukan diskriminasi kultural secara terang-terangan.",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-034",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Pemerintah mencanangkan program percepatan pembangunan infrastruktur jalan tani di sebuah desa adat. Namun, jalur pembangunan yang dirancang insinyur ternyata melewati sebidang tanah yang oleh masyarakat adat dikeramatkan sebagai \"hutan larangan leluhur\". Warga mengancam akan memboikot proyek jika jalur tersebut tidak dipindahkan, meskipun pemindahan jalur akan menambah biaya anggaran negara yang cukup besar. Sebagai fasilitator program, langkah terbaik Anda adalah...",
+      "pilihan": {
+        "A": "Membatalkan proyek pembangunan jalan tani tersebut demi menghindari kemarahan warga adat.",
+        "B": "Meminta maaf pada warga dan memindahkan jalur jalantani yang akan di bangun untuk menjaga hubungan dengan masyarakat adat",
+        "C": "Melakukan pendekatan musyawarah mufakat dengan para pemuka adat, mendengarkan nilai kultural hutan tersebut, dan mencari alternatif jalur kompromi yang tidak merusak situs sakral namun tetap mencapai fungsi jalan tani.",
+        "D": "Memaksa warga adat menyerahkan tanah keramat tersebut dengan memberikan ganti rugi uang tunai paksa.",
+        "E": "Melaporkan para pemuka adat kepada penegak hukum atas tuduhan menghambat proyek strategis nasional."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : C = 5 Point (Musyawarah, Menghormati Kearifan Lokal, Solutif): Menggabungkan tujuan pembangunan nasional dengan penghormatan terhadap kearifan lokal melalui pendekatan dialog dan kompromi titik temu (win-win solution). B = 4 Point: Menunjukan empati dan mengedepankan kedamaian, namun mengabaikan fakta bahawa anggarannya terbatas juka harus mengubah jalur. A = 3 Point: Mengalah total, namun menghentikan proyek nasional tanpa mencari alternatif kompromi. D = 2 Point: Mengabaikan nilai sakral kultural dan memaksakan pendekatan transaksional material. E = 1 Point: Kriminalisasi kearifan lokal yang merusak hubungan jangka panjang pemerintah dengan masyarakat adat.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-035",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Rekan kerja sekantor Anda akan melangsungkan pernikahan dengan adat suku yang berbeda dari adat Anda. Ia meminta bantuan Anda untuk terlibat dalam panitia persiapan. Anda mengetahui bahwa beberapa rangkaian prosesi adat tersebut melibatkan ritual yang tidak sejalan dengan pemahaman keyakinan pribadi Anda, meskipun tidak melanggar hukum negara. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Menolak dengan tegas untuk hadir dan membantu karena bertentangan dengan prinsip keyakinan Anda.",
+        "B": "Hadir di acara resepsi hanya untuk mencicipi hidangan makanan tanpa menyapa pengantin.",
+        "C": "Mengikuti dan membantu pelaksanaan ritual tersebut untuk menghargai perbedaan budaya.Meskipun itu bertentangan dengan pemahaman keyakinan amda.",
+        "D": "Membantu bagian persiapan umum yang bersifat netral kultural saja, serta menghormati prosesi adat rekan Anda dengan tulus sebagai bentuk dukungan sosial antar-rekan kerja.",
+        "E": "Menyebarkan kritik mengenai ritual adat tersebut kepada rekan-rekan kantor lain."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Pembahasan : D = 5 Point (Toleransi Interpersonal, Menghargai Keragaman): Menunjukkan kedewasaan sosial, mampu membedakan keyakinan pribadi dengan penghormatan terhadap tradisi kultural orang lain dalam hubungan kekeluargaan kantor. C = 4 Point: Menghargai perbedaan budaya, namun mengesampingkan pemahaman yang tidak sesuai denan keyakinannya. A = 3 Point: Menolak terlibat memang hak pribadi, namun kurang menunjukkan keluwesan toleransi sosial antarrekan kerja. E = 1 Point: Perilaku provokatif yang merusak kerukunan sosial di kantor. B = 2 Point: Hadir setengah hati tanpa menunjukkan empati sosial yang tulus.",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-036",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Dalam sebuah obrolan santai saat jam istirahat kantor, beberapa rekan kerja melontarkan lelucon dan stereotip negatif (generalisasi buruk) terhadap etnis tertentu di Indonesia. Anda menyadari ada rekan kerja baru di meja sebelah yang kebetulan berasal dari etnis yang direndahkan tersebut dan tampak tertunduk sedih. Tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Ikut tertawa agar tidak dianggap sebagai orang yang kaku dan antisosial dalam kelompok.",
+        "B": "Mengalihkan pembicaraan dengan santun, menegur secara halus candaan tersebut dengan menyatakan bahwa setiap suku memiliki nilai positif dan keunikannya masing-masing, serta menyapa rekan kerja baru untuk mencairkan suasana.",
+        "C": "Menegur candaan dan stereotip negatif (generalisasi buruk) terhadap etnis tertentu di Indonesia itu dengan tegas",
+        "D": "Diam saja dan segera pergi meninggalkan ruangan istirahat tanpa mengatakan apa pun.",
+        "E": "Melaporkan seluruh rekan kerja yang bercanda tersebut ke pengadilan atas kasus rasisme formal."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : B = 5 Point (Asertif, Empati, Penolak Diskriminasi Sosial): Mampu menghentikan perilaku bias/stereotip sosial secara elegan, santun, mendidik, serta melindungi martabat rekan kerja yang tersinggung. C = 4 Point: tindakan menghentikan konflik lolucon tersebut namun tidak menunjukan rasa empati pada rekan kerja yang merasa dijadikan lolucon. D = 3 Point: Bersikap pasif dan membiarkan perundungan kultural terjadi pada rekan baru. E = 2 Point: Berlebihan untuk ranah candaan internal sebelum dilakukan teguran edukatif personal. A = 1 Point: Ikut melestarikan budaya toksik dan diskriminatif di lingkungan kerja.",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-038",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Terjadi perselisihan batas tanah ulayat adat di sebuah daerah. Sebagian warga mendesak agar penyelesaian dilakukan sepenuhnya melalui hukum adat setempat oleh tetua adat, sementara investor luar mendesak penyelesaian melalui jalur pengadilan formal negara. Sebagai pejabat agraria setempat, sikap Anda adalah...",
+      "pilihan": {
+        "A": "Tetap mengikuti penyelesaian melalui hokum adat, sembari menempuh penyelesaian jalur pengadilan formal Negara agar masalahnya segera terselesaikan.",
+        "B": "Mengabaikan hukum formal dan menyerahkan seluruh keputusan mutlak kepada tetua adat tanpa batasan hukum nasional.",
+        "C": "Mengintegrasikan pendekatan kearifan lokal (musyawarah adat) dengan koridor hukum formal negara (jalur mediasi restoratif), sehingga keputusan yang diambil adil secara adat dan sah secara hukum positif.",
+        "D": "Meminta maaf kepada tetua adat dan masyarakat setempat, sembari menempuh penyelesaian jalur pengadilan formal Negara.",
+        "E": "Mendukung penuh klaim investor luar demi mempercepat pencairan investasi daerah."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : C = 5 Point (Pluralisme Hukum, Bijaksana, Solutif): Mengharmoniskan sistem hukum formal negara dengan kearifan lokal kultural masyarakat (pluralisme hukum positif-adat). A = 4 Point: Tetap melaksanakan hokum adat namun dengan bersamaan melakukan jalur hokum formal Negara dalam satu waktu, akan mengakibatkan kurangnya penghargaan terhadap hokum adat yang sedang berlangsung D = 3 Point: Cukup baik mencoba meminta maaf namun mengabaikan keharusan penyelesaian dengan hokum adat. B = 2 Point: Mengabaikan kepastian hukum positif nasional. E = 1 Point: Berat sebelah dan merugikan hak ulayat masyarakat lokal.",
+      "tkpScores": {
+        "A": 4,
+        "B": 2,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-039",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Dalam rangka jamuan makan malam menyambut kunjungan kerja pejabat antar-provinsi, disajikan berbagai macam menu makanan tradisional dari berbagai daerah. Anda mendapati ada salah satu makanan khas daerah tertentu yang aromanya sangat menyengat dan asing bagi Anda. Sikap Anda yang menjunjung tinggi etika sosial budaya adalah...",
+      "pilihan": {
+        "A": "Tidak memakan apapun selama jamuan berlangsung",
+        "B": "Menolak hadir di acara jamuan makan malam tersebut sejak awal.",
+        "C": "Tetap mengonsumsi makanan tersebut meskipun berpotensi membuat gangguan pencernaan demi untuk menghormati makanan tradisional tersebut",
+        "D": "Meminta seluruh tamu lain untuk tidak memakan hidangan tersebut karena rasanya aneh.",
+        "E": "Menghindari makanan tersebut secara sopan tanpa berkomentar negatif, mencicipi menu lain yang tersedia, serta menghargai jerih payah tuan rumah yang menyajikan kekayaan kuliner nusantara tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : E = 5 Point (Etika Sosial, Menghargai Keragaman Kuliner): Menunjukkan kedewasaan multikultural, tidak menghakimi tradisi/kuliner kelompok lain, dan menjaga keharmonisan jamuan sosial. C = 4 Point: Menghargai budaya, namun mengabaikan kesehatan diri sendiri. A = 3 Point: Menghindari kesalahan makanan namun tidak menghadirkan alternative lainnya. B = 2 Point: Menghindari interaksi sosial multikultural. D = 1 Point: Memprovokasi orang lain untuk menolak keragaman budaya.",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-040",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di perumahan tempat Anda tinggal yang dihuni oleh beragam suku dan agama, warga merencanakan kegiatan kerja bakti membersihkan lingkungan setiap hari Minggu pagi. Namun, hari Minggu tersebut bertepatan dengan jadwal ibadah pagi salah satu kelompok agama minoritas di perumahan itu. Sebagai pengurus warga, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Mengubah atau menyesuaikan jadwal kerja bakti ke waktu lain (misalnya Minggu siang atau Sabtu sore) yang tidak berbenturan dengan waktu ibadah keagamaan warga manapun, serta merumuskan koordinasi bersama.",
+        "B": "Tetap memaksakan jadwal kerja bakti hari Minggu pagi tanpa pengecualian bagi siapapun.",
+        "C": "Membebaskan kelompok minoritas tersebut dari kerja bakti tetapi mengenakan denda uang sebagai ganti kehadiran.",
+        "D": "Memberikan pengecualian tidak ikut kerja bakti bagi yang ada jadwal ibadahnya saat itu.",
+        "E": "Membuat jadwal yang terpisan antara kelompok agama mayoritas dan minoritas sehingga tidak harus mengganggu proses ibadah agama manapun. Dan tidak harus bersinggungan antara kelompok."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : A = 5 Point (Toleransi Beragama, Musyawarah, Kepemimpinan Inklusif): Menjunjung tinggi kebebasan beribadah, menyesuaikan kegiatan sosial agar merangkul seluruh elemen warga tanpa diskriminasi. D = 4 Point: Menjunjung tinggi toleransi, namun masih belum menghasilkan solusi terbaik. E = 3 Point: Memberikan solusi agar tetap menjalankan kerjabakti, namun membuat kelompok mayoritas minoritas semakin renggang tanpa ada kolaborasi. B = 2 Point: Tidak toleran dan mengabaikan hak peribadatan kelompok minoritas C = 1 Point: Kebijakan diskriminatif berkedok denda uang.",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-041",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Di unit kerja baru Anda, terdapat pengelompokan sosial yang cukup kental antarpegawai berdasarkan daerah asal. Saat jam istirahat, para pegawai cenderung berkumpul secara eksklusif dan jarang berinteraksi dengan pegawai dari daerah lain. Sebagai kepala seksi yang baru, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Mengadakan kegiatan kebersamaan kantor secara berkala seperti makan siang lintas daerah untuk mencairkan sekat-sekat kelompok.",
+        "B": "Membiarkan dinamika kelompok tersebut berjalan secara alami karena merupakan preferensi sosial pribadi masing-masing pegawai.",
+        "C": "Membuat aturan tertulis yang mewajibkan seluruh pegawai untuk berbaur dan melarang pengelompokan berdasarkan asal daerah di kantor.",
+        "D": "Mengingatkan secara terbuka saat apel pagi agar pegawai tidak bersikap diskriminatif terhadap rekan kerja dari daerah lain.",
+        "E": "Bergabung dengan salah satu kelompok daerah terlebih dahulu agar Anda dapat perlahan-lahan merangkul kelompok lainnya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan: Poin 5: A (Mengadakan kegiatan kebersamaan kantor secara berkala seperti makan siang lintas daerah untuk mencairkan sekat-sekat kelompok). Poin 4: D (Mengingatkan secara terbuka saat apel pagi agar pegawai tidak bersikap diskriminatif terhadap rekan kerja dari daerah lain). Poin 3: B (Membiarkan dinamika kelompok tersebut berjalan secara alami karena merupakan preferensi sosial pribadi). Poin 2: E (Bergabung dengan salah satu kelompok daerah terlebih dahulu agar Anda dapat perlahan-lahan merangkul kelompok lainnya). Poin 1: C (Membuat aturan tertulis yang mewajibkan seluruh pegawai untuk berbaur dan melarang pengelompokan berdasarkan asal daerah).",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 1,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-042",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Setiap tahun, instansi tempat Anda bekerja selalu menyelenggarakan tradisi syukuran lokal yang melibatkan ritual adat tertentu. Sejumlah pegawai baru yang berasal dari luar daerah menyatakan keberatan untuk mengikuti kegiatan tersebut karena dianggap tidak sejalan dengan keyakinan pribadi mereka. Sikap Anda menghadapi situasi ini adalah...",
+      "pilihan": {
+        "A": "Membatalkan seluruh rangkaian kegiatan tradisi syukuran tersebut demi menjaga kenyamanan psikologis seluruh pegawai baru.",
+        "B": "Mewajibkan seluruh pegawai baru untuk tetap hadir dan mengikuti kegiatan tradisi sebagai bentuk loyalitas mutlak pada instansi.",
+        "C": "Memberikan penjelasan mendalam mengenai nilai filosofis kearifan lokal tersebut, serta memberikan opsi fleksibilitas kehadiran bagi yang keberatan tanpa sanksi.",
+        "D": "Melaporkan pegawai baru yang menolak tersebut kepada bagian pembinaan mental pegawai agar diberikan sanksi disiplin.",
+        "E": "Memisahkan kegiatan syukuran adat tersebut dari agenda resmi kedinasan dan menyerahkannya kepada inisiatif paguyuban internal."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan: Poin 5: C (Memberikan penjelasan mendalam mengenai nilai filosofis kearifan lokal tersebut, serta memberikan opsi fleksibilitas kehadiran bagi yang keberatan tanpa sanksi). Poin 4: E (Memisahkan kegiatan syukuran adat tersebut dari agenda resmi kedinasan dan menyerahkannya kepada inisiatif paguyuban internal). Poin 3: A (Membatalkan seluruh rangkaian kegiatan tradisi syukuran tersebut demi menjaga kenyamanan psikologis pegawai baru). Poin 2: B (Mewajibkan seluruh pegawai baru untuk tetap hadir dan mengikuti kegiatan tradisi sebagai bentuk loyalitas mutlak). Poin 1: D (Melaporkan pegawai baru yang menolak tersebut kepada bagian pembinaan mental pegawai agar diberikan sanksi disiplin).",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 5,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-043",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda ditugaskan memimpin program pembangunan fasilitas publik di sebuah wilayah pedalaman yang masih memegang teguh adat istiadat leluhur. Saat sosialisasi awal, ketua adat setempat menolak rencana proyek Anda karena khawatir merusak situs sakral di dekat lokasi. Tindakan Anda sebaiknya...",
+      "pilihan": {
+        "A": "Melanjutkan proyek sesuai cetak biru perencanaan awal karena sudah mendapat izin resmi dari pemerintah pusat dan kepala daerah.",
+        "B": "Mengajak ketua adat berdialog secara persuasif mendengarkan kekhawatirannya, lalu berkompromi untuk menggeser titik lokasi pembangunan menjauhi situs sakral.",
+        "C": "Meminta bantuan aparat keamanan setempat untuk mengamankan jalannya proyek agar tidak mendapat hambatan dari warga adat.",
+        "D": "Membatalkan proyek pembangunan di wilayah tersebut dan mengalihkan anggarannya ke kecamatan lain yang lebih kooperatif.",
+        "E": "Memberikan kompensasi finansial secara pribadi kepada ketua adat agar ia bersedia memberikan izin proyek pembangunan tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan: Poin 5: B (Mengajak ketua adat berdialog secara persuasif mendengarkan kekhawatirannya, lalu berkompromi untuk menggeser titik lokasi pembangunan menjauhi situs sakral). Poin 4: A (Melanjutkan proyek sesuai cetak biru perencanaan awal karena sudah mendapat izin resmi dari pemerintah pusat). Poin 3: D (Membatalkan proyek pembangunan di wilayah tersebut dan mengalihkan anggarannya ke kecamatan lain). Poin 2: C (Meminta bantuan aparat keamanan setempat untuk mengamankan jalannya proyek agar tidak mendapat hambatan). Poin 1: E (Memberikan kompensasi finansial secara pribadi kepada ketua adat agar ia bersedia memberikan izin proyek).",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-044",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Seorang warga dari kelompok minoritas budaya datang ke loket pelayanan Anda dengan hambatan bahasa yang cukup signifikan dan tata cara komunikasi yang dianggap asing oleh staf pelayanan lain, sehingga sempat diabaikan. Tindakan pertama yang Anda lakukan adalah...",
+      "pilihan": {
+        "A": "Mengambil alih proses pelayanan tersebut secara langsung, mendengarkan keperluannya dengan sabar, dan membantunya mengurus dokumen hingga tuntas.",
+        "B": "Meminta staf pelayanan untuk segera melayani warga tersebut dengan standar prosedur operasional biasa tanpa perlu perlakuan khusus.",
+        "C": "Memanggil petugas khusus yang memahami budaya atau bahasa warga tersebut agar penanganannya lebih efektif dan terarah.",
+        "D": "Menjelaskan tata cara dan standar komunikasi pelayanan publik yang berlaku di kantor Anda agar warga tersebut dapat menyesuaikan diri.",
+        "E": "Menyediakan brosur dan panduan tertulis dalam berbagai bahasa daerah agar warga minoritas tidak mengalami kebingungan di masa mendatang."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan: Poin 5: A (Mengambil alih proses pelayanan tersebut secara langsung, mendengarkan keperluannya dengan sabar, dan membantunya mengurus dokumen hingga tuntas). Poin 4: C (Memanggil petugas khusus yang memahami budaya atau bahasa warga tersebut agar penanganannya lebih efektif dan terarah). Poin 3: E (Menyediakan brosur dan panduan tertulis dalam berbagai bahasa daerah agar warga minoritas tidak mengalami kebingungan di masa mendatang). Poin 2: B (Meminta staf pelayanan untuk segera melayani warga tersebut dengan standar prosedur operasional biasa tanpa perlu perlakuan khusus). Poin 1: D (Menjelaskan tata cara dan standar komunikasi pelayanan publik yang berlaku di kantor agar warga tersebut dapat menyesuaikan diri).",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-045",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda dimutasi ke kantor cabang di daerah terpencil dengan budaya birokrasi yang sangat lambat dan sangat menjunjung tinggi hierarki senioritas informal, sementara Anda terbiasa dengan ritme kerja cepat dan transparan. Hambatan adaptasi sosial budaya yang Anda rasakan sebaiknya disikapi dengan…",
+      "pilihan": {
+        "A": "Mempercepat ritme kerja secara mandiri dan mengabaikan budaya senioritas informal agar target kinerja instansi segera tercapai.",
+        "B": "Mengadakan rapat evaluasi terbuka untuk mengkritik budaya kerja lama yang tidak produktif di hadapan seluruh pegawai cabang.",
+        "C": "Melaporkan hambatan birokrasi lambat tersebut kepada kantor pusat agar pimpinan segera mengeluarkan teguran tegas kepada para pegawai lokal.",
+        "D": "Menyesuaikan diri sepenuhnya dengan ritme kerja lokal yang lambat agar Anda tidak dikucilkan oleh rekan-rekan kerja yang senior.",
+        "E": "Melakukan pendekatan kultural secara perlahan dengan menghormati tradisi senioritas sambil menyisipkan contoh efisiensi kerja secara persuasif."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E Pembahasan: Poin 5: E (Melakukan pendekatan kultural secara perlahan dengan menghormati tradisi senioritas sambil menyisipkan contoh efisiensi kerja secara persuasif). Poin 4: D (Menyesuaikan diri sepenuhnya dengan ritme kerja lokal yang lambat agar Anda tidak dikucilkan oleh rekan-rekan kerja). Poin 3: A (Mempercepat ritme kerja secara mandiri dan mengabaikan budaya senioritas informal agar target segera tercapai). Poin 2: B (Mengadakan rapat evaluasi terbuka untuk mengkritik budaya kerja lama yang tidak produktif di hadapan seluruh pegawai). Poin 1: C (Melaporkan hambatan birokrasi lambat tersebut kepada kantor pusat agar pimpinan segera mengeluarkan teguran tegas).",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 1,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-046",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Dalam tim kerja yang Anda pimpin, terjadi ketegangan emosional antara dua orang staf dari suku berbeda akibat candaan bernuansa kedaerahan yang dianggap menyinggung perasaan salah satu pihak. Suasana kerja mulai terganggu. Tindakan penanganan pertama Anda adalah...",
+      "pilihan": {
+        "A": "Memanggil kedua staf tersebut secara terpisah untuk mendengarkan kronologis kejadian, lalu memediasi mereka secara kekeluargaan dan menekankan pentingnya toleransi.",
+        "B": "Menegur kedua staf tersebut secara keras di depan ruang kerja terbuka agar kejadian serupa tidak ditiru oleh pegawai lainnya.",
+        "C": "Membawa permasalahan sensitif antarsuku tersebut ke dalam rapat resmi kantor agar dibahas bersama seluruh anggota tim.",
+        "D": "Mengabaikan perselisihan tersebut dan menganggapnya sebagai dinamika pertemanan biasa yang akan reda dengan sendirinya.",
+        "E": "Memindahkan salah satu staf ke bidang tugas yang berbeda agar keduanya tidak perlu lagi berinteraksi dalam satu ruangan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan: Poin 5: A (Memanggil kedua staf tersebut secara terpisah untuk mendengarkan kronologis kejadian, lalu memediasi mereka secara kekeluargaan dan menekankan pentingnya toleransi). Poin 4: C (Membawa permasalahan sensitif antarsuku tersebut ke dalam rapat resmi kantor agar dibahas bersama seluruh anggota tim). Poin 3: E (Memindahkan salah satu staf ke bidang tugas yang berbeda agar keduanya tidak perlu lagi berinteraksi dalam satu ruangan). Poin 2: B (Menegur kedua staf tersebut secara keras di depan ruang kerja terbuka agar kejadian serupa tidak ditiru). Poin 1: D (Mengabaikan perselisihan tersebut dan menganggapnya sebagai dinamika pertemanan biasa yang akan reda sendiri).",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-047",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Anda ditugaskan merancang modul sosialisasi program antikorupsi untuk masyarakat di suatu daerah yang memiliki tradisi patronase (ketergantungan kuat pada tokoh adat/penguasa lokal) yang tinggi. Pendekatan penyusunan materi yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Menggunakan materi hukum formal yang kaku dan penuh pasal perundang-undangan agar masyarakat langsung memahami sanksi pidananya.",
+        "B": "Memfokuskan sosialisasi hanya kepada kalangan muda dan pelajar saja karena dianggap lebih mudah menerima perubahan modern.",
+        "C": "Menyederhanakan materi sosialisasi dalam bentuk brosur umum yang biasa digunakan secara nasional di seluruh wilayah Indonesia.",
+        "D": "Mengadaptasi pesan antikorupsi melalui pendekatan kearifan lokal dan melibatkan tokoh panutan masyarakat setempat agar pesan lebih mudah diterima.",
+        "E": "Menunda penyusunan modul hingga Anda benar-benar memahami seluruh adat istiadat masyarakat setempat secara mendalam."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Pembahasan: Poin 5: D (Mengadaptasi pesan antikorupsi melalui pendekatan kearifan lokal dan melibatkan tokoh panutan masyarakat setempat agar pesan lebih mudah diterima). Poin 4: C (Menyederhanakan materi sosialisasi dalam bentuk brosur umum yang biasa digunakan secara nasional). Poin 3: B (Memfokuskan sosialisasi hanya kepada kalangan muda dan pelajar saja karena dianggap lebih mudah menerima perubahan). Poin 2: A (Menggunakan materi hukum formal yang kaku dan penuh pasal perundang-undangan agar masyarakat langsung memahami sanksi). Poin 1: E (Menunda penyusunan modul hingga Anda benar-benar memahami seluruh adat istiadat masyarakat secara mendalam).",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-048",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Instansi Anda akan mengadakan perayaan hari jadi. Sebagian pegawai mengusulkan agar seluruh rangkaian acara menggunakan konsep tradisi budaya lokal secara penuh, sementara kelompok lain menginginkan konsep modern kontemporer yang populer. Sebagai ketua panitia, keputusan Anda adalah...",
+      "pilihan": {
+        "A": "Memilih konsep tradisi budaya lokal secara penuh sebagai wujud nyata pelestarian identitas budaya bangsa di instansi pemerintah.",
+        "B": "Memilih konsep modern kontemporer agar acara terlihat lebih meriah, dinamis, dan sesuai dengan selera mayoritas generasi muda.",
+        "C": "Menggabungkan unsur tradisi budaya lokal dan sentuhan modern dalam satu konsep acara kolaboratif yang harmonis dan inklusif.",
+        "D": "Mengadakan pemungutan suara tertutup dan menetapkan konsep yang memperoleh suara terbanyak tanpa kompromi.",
+        "E": "Membagi acara menjadi dua sesi terpisah secara bergantian agar kedua kelompok sama-sama terakomodasi keinginannya."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan: Poin 5: C (Menggabungkan unsur tradisi budaya lokal dan sentuhan modern dalam satu konsep acara kolaboratif yang harmonis dan inklusif). Poin 4: A (Memilih konsep tradisi budaya lokal secara penuh sebagai wujud nyata pelestarian identitas budaya bangsa). Poin 3: B (Memilih konsep modern kontemporer agar acara terlihat lebih meriah, dinamis, dan sesuai selera generasi muda). Poin 2: E (Membagi acara menjadi dua sesi terpisah secara bergantian agar kedua kelompok sama-sama terakomodasi keinginannya). Poin 1: D (Mengadakan pemungutan suara tertutup dan menetapkan konsep yang memperoleh suara terbanyak tanpa kompromi). Penjelasan: Solusi terbaik dalam menghadapi perbedaan pandangan adalah memadukan kedua elemen melalui konsep kolaboratif yang mengakomodasi semua pihak secara inklusif (Poin 5).",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 5,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-049",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Saat jam makan siang di kantor selama bulan Ramadan, beberapa pegawai non-muslim tetap makan di ruang kerja terbuka di dekat rekan-rekan yang sedang berpuasa, yang kemudian memicu kecanggungan sosial. Sebagai atasan langsung, tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Melarang seluruh pegawai non-muslim untuk makan di area kantor selama bulan Ramadan demi menjaga keharmonisan sosial.",
+        "B": "Mengimbau seluruh pegawai untuk saling menjaga toleransi dengan cara menyediakan ruang khusus makan tertutup dan mengingatkan pentingnya saling menghormati.",
+        "C": "Membiarkan situasi tersebut berjalan apa adanya karena masalah toleransi adalah kesadaran pribadi masing-masing individu.",
+        "D": "Menegur pegawai yang makan di tempat terbuka secara terbuka agar mereka memiliki kepekaan sosial yang lebih tinggi.",
+        "E": "Meminta pegawai yang berpuasa untuk memaklumi kebiasaan rekan kerjanya yang tidak berpuasa tanpa perlu membuat aturan tambahan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Poin 5: B (Mengimbau seluruh pegawai untuk saling menjaga toleransi dengan cara menyediakan ruang khusus makan tertutup dan mengingatkan pentingnya saling menghormati). Poin 4: E (Meminta pegawai yang berpuasa untuk memaklumi kebiasaan rekan kerjanya yang tidak berpuasa tanpa perlu membuat aturan tambahan). Poin 3: C (Membiarkan situasi tersebut berjalan apa adanya karena masalah toleransi adalah kesadaran pribadi masing-masing individu). Poin 2: D (Menegur pegawai yang makan di tempat terbuka secara terbuka agar mereka memiliki kepekaan sosial yang lebih tinggi). Poin 1: A (Melarang seluruh pegawai non-muslim untuk makan di area kantor selama bulan Ramadan demi menjaga keharmonisan).",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-SOSIAL-BUDAYA-050",
+      "kategori": "TKP",
+      "subkategori": "Sosial Budaya",
+      "pertanyaan": "Sejumlah pegawai di suatu daerah sering menggunakan bahasa daerah asal mereka saat berdiskusi mengenai pekerjaan di ruang publik kantor, yang mengakibatkan pegawai pendatang merasa terasing dan tidak dilibatkan dalam informasi penting. Kebijakan komunikasi yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Melarang total penggunaan bahasa daerah di seluruh area kantor dalam situasi apa pun demi keadilan informasi bagi semua pegawai.",
+        "B": "Menegaskan penggunaan bahasa Indonesia sebagai bahasa resmi kedinasan saat berdiskusi urusan kantor, namun tetap membebaskan penggunaan bahasa daerah di luar jam kerja.",
+        "C": "Membiarkan kebiasaan tersebut karena merupakan hak pribadi pegawai dalam mengekspresikan identitas kultural mereka.",
+        "D": "Mewajibkan pegawai pendatang untuk mempelajari bahasa daerah setempat agar mudah beradaptasi dengan lingkungan kerja.",
+        "E": "Membuat kelompok kerja terpisah antara pegawai lokal dan pegawai pendatang untuk meminimalkan potensi kesalahpahaman komunikasi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan: Poin 5: B (Menegaskan penggunaan bahasa Indonesia sebagai bahasa resmi kedinasan saat berdiskusi urusan kantor, namun tetap membebaskan penggunaan bahasa daerah di luar jam kerja). Poin 4: C (Membiarkan kebiasaan tersebut karena merupakan hak pribadi pegawai dalam mengekspresikan identitas kultural mereka). Poin 3: D (Mewajibkan pegawai pendatang untuk mempelajari bahasa daerah setempat agar mudah beradaptasi dengan lingkungan kerja). Poin 2: E (Membuat kelompok kerja terpisah antara pegawai lokal dan pegawai pendatang untuk meminimalkan potensi kesalahpahaman). Poin 1: A (Melarang total penggunaan bahasa daerah di seluruh area kantor dalam situasi apa pun demi keadilan informasi bagi semua).",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/4 - Sosial Budaya.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 45,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -9,9 +9,9 @@ const allQuestions = questionsData as Question[];
 const playable = allQuestions.filter(isPlayableQuestion);
 
 describe('Tryout BKN Blueprint & Arena Mabar Question Selection', () => {
-  it('guarantees unique 1-2-3-4-5 TKP scores across all 2,035 TKP questions', () => {
+  it('guarantees unique 1-2-3-4-5 TKP scores across all 2,292 TKP questions', () => {
     const tkpItems = allQuestions.filter((q) => q.kategori === 'TKP');
-    expect(tkpItems.length).toBe(2035);
+    expect(tkpItems.length).toBe(2292);
     for (const q of tkpItems) {
       expect(q.tkpScores).not.toBeNull();
       const sorted = Object.values(q.tkpScores!).sort((a, b) => a - b);

@@ -12,6 +12,7 @@ test.describe('Suite 4 — Simulasi Tryout CAT & Autosave Checkpoint', () => {
 
     await page.goto('/?view=tryout');
     await expect(page.getByRole('heading', { name: 'Tryout CAT BKN' })).toBeVisible();
+    await expect(page.getByRole('status', { name: 'Membuka Duel Pejuang NIP' })).toHaveCount(0);
 
     // Verifikasi pemilih fokus rumpun materi saat Drill TIU dipilih
     await page.getByRole('button', { name: /TIU \(35\)/i }).click();

@@ -16,7 +16,15 @@
 - [x] Bangun ulang seluruh 17 shard setelah audit akhir; validasi strict lulus untuk 85.000 soal.
 - [x] Jalankan tes fokus bank soal (4/4 lulus) dan production build (lulus).
 
-Status lokal setelah review: bank berisi 5.627 soal, termasuk 608 soal CPNS by Yudi (519 Model Baru dan 89 Model Lama). PDF sumber tidak diubah. Shard sudah dibangun ulang; perubahan audit belum dideploy.
+Status lokal setelah import: bank berisi 6.156 soal, termasuk 1.137 soal CPNS by Yudi (973 Model Baru dan 164 Model Lama). Dari 530 soal staging baru, 529 sudah masuk bank lokal; 1 soal Bahasa Indonesia nomor 27 ditahan karena stem identik dengan nomor 12 dan bank mensyaratkan teks pertanyaan unik. PDF sumber tidak diubah. Shard sudah dibangun ulang; perubahan ini belum dideploy.
+
+## Rekonsiliasi Angka dan Status Terkini
+
+- Bank aktif `data/questions.json`: 6.156 soal — TWK 1.623, TIU 2.241, TKP 2.292. Validator strict lulus dan 17 shard tetap 85.000 soal (5.000 per modul).
+- Koleksi CPNS by Yudi aktif: 1.137 soal — Model Baru 973, Model Lama 164.
+- Angka lama `614` soal koleksi, `5.633` bank, dan TIU `2.172` pada bagian riwayat di bawah adalah snapshot sebelum audit akhir dan sudah tidak berlaku. Angka `5.239` pada bagian TIU Perbandingan Kuantitatif juga snapshot historis.
+- Enam belas soal tetap dikarantina dan tidak masuk bank aktif: 9 TWK Nasionalisme (41–48, 50) karena kunci tidak unik, 6 TIU Analogi Model Lama (38, 40, 75, 82, 87, 94) karena relasi/opsi alternatif valid, dan 1 TIU Figural (38) karena pola cocok dengan dua opsi. Tidak ada perubahan karantina pada audit ini.
+- Empat belas PDF tersisa sudah diekstrak ke staging lokal: 530 soal lolos ke staging, 529 dipromosikan ke bank lokal, 1 ditahan karena stem duplikat, dan 157 dikecualikan dengan alasan dan provenance. Shard lokal sudah dibangun ulang, tetapi belum ada deployment produksi. Status lisensi sumber tetap `user-asserted-not-independently-verified`.
 
 ## Tujuan
 
@@ -123,7 +131,7 @@ Ekstraksi staging tersedia di `data/import-staging/tiu-hitung-cepat.json`. Kolek
 - [x] Commit dan push implementasi (`b6a65ea`).
 - [x] Verifikasi deployment: shard TIU live berisi 5.000 soal, termasuk 20 soal sumber `CPNS by Yudi` dengan subtopik `Perbandingan Kuantitatif`.
 
-Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.json`. Koleksi CPNS by Yudi sekarang mencakup 220 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, dan 20 TIU Perbandingan Kuantitatif. Bank seed menjadi 5.239 soal dengan kategori TWK 1.435, TIU 1.769, dan TKP 2.035.
+Ekstraksi staging tersedia di `data/import-staging/tiu-perbandingan-kuantitatif.json`. Koleksi CPNS by Yudi sekarang mencakup 220 soal: 50 TWK Nasionalisme, 95 TIU Analogi, 55 TIU Hitung Cepat, dan 20 TIU Perbandingan Kuantitatif. Bank seed menjadi 5.239 soal dengan kategori TWK 1.435, TIU 1.769, dan TKP 2.035. (Snapshot historis sebelum audit akhir; angka terkini lihat Rekonsiliasi Angka dan Status Terkini.)
 
 ## Status Batch TIU Penalaran Induktif
 
@@ -196,7 +204,32 @@ Ekstraksi 40 soal tersedia di `data/import-staging/tiu-optimasi-biaya.json`; sem
 
 Staging teks tersimpan di `data/import-staging/tiu-kecukupan-data.json`, `data/import-staging/tiu-silogisme.json`, `data/import-staging/tiu-analitis-soal-cerita.json`, `data/import-staging/tiu-pola-bilangan.json`, dan `data/import-staging/tiu-figural.json`. Kecukupan Data memuat 50 soal yang lolos review. Seluruh 43 soal Silogisme dan 40 soal Analitis kini aktif; soal yang sebelumnya ditahan diperbaiki secara editorial berdasarkan premis, tabel, opsi, dan halaman pembahasan sumber. Seluruh 94 soal Pola Bilangan aktif; lima nomor yang sebelumnya ditahan kini memiliki solusi terverifikasi atau koreksi sumber yang dijelaskan di pembahasan. Staging Figural memuat 71 soal aktif dan satu soal karantina (nomor 38); semua soal aktif menggunakan screenshot crop beserta kunci dan pembahasan sumber.
 
-Setelah audit 230 soal Model Baru dan review Figural, koleksi CPNS by Yudi berisi 614 soal aktif (Model Baru 519, Model Lama 95). Seluruh 94 soal Pola Bilangan, 43 Silogisme, 40 Analitis, dan 71 Figural masuk bank aktif. Bank seed berjumlah 5.633 soal: TWK 1.426, TIU 2.172, dan TKP 2.035. Sembilan soal Nasionalisme dan satu soal Figural disimpan di staging sebagai karantina, tidak di bank aktif.
+Setelah audit 230 soal Model Baru, review Figural, dan import 14 PDF tersisa, koleksi CPNS by Yudi berisi 1.137 soal aktif (Model Baru 973, Model Lama 164). Bank seed berjumlah 6.156 soal: TWK 1.623, TIU 2.241, dan TKP 2.292. Enam belas soal tetap dikarantina di staging dan tidak masuk bank aktif: 9 soal Nasionalisme (nomor 41–48, 50), 6 soal Analogi (nomor 38, 40, 75, 82, 87, 94), dan 1 soal Figural (nomor 38). Satu soal Bahasa Indonesia nomor 27 ditahan karena stem identik dengan nomor 12.
+
+## Status Import Empat Belas PDF Tersisa (Bank Lokal)
+
+Seluruh PDF tersisa telah diekstrak ke batch staging baru tanpa menimpa file staging lama. Dua belas batch dengan item sudah dipromosikan ke bank lokal; dua batch yang pembahasannya hanya gambar tetap `staging-only`. Tidak ada deployment produksi. Status lisensi tetap `user-asserted-not-independently-verified`, dan review manusia tetap `pending-human-review`.
+
+| PDF sumber | Model | Total blok | Staging | Diimpor | Dikecualikan | Catatan |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| TWK/2 - Integritas.pdf | Model Baru | 50 | 49 | 49 | 1 | Nomor 30 hanya punya opsi A–D. |
+| TWK/3 - Bela Negara.pdf | Model Baru | 50 | 50 | 50 | 0 | — |
+| TWK/4 - Pilar Negara.pdf | Model Baru | 50 | 49 | 49 | 1 | Nomor 17 hanya punya opsi A–D. |
+| TWK/5 - Bahasa Indonesia.pdf | Model Baru | 50 | 50 | 49 | 0 | Nomor 27 ditahan: stem identik dengan nomor 12; bank mensyaratkan stem unik. |
+| TIU/MODEL LAMA - TIU ( Buat Belajar )/1 - Pecahan dan Desimal.pdf | Model Lama | 56 | 0 | 0 | 56 | Pembahasan hanya gambar tulisan tangan halaman 5–8; tetap staging untuk transkripsi manual. |
+| TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf | Model Lama | 56 | 0 | 0 | 56 | Pembahasan hanya gambar tulisan tangan halaman 6–9; tetap staging untuk transkripsi manual. |
+| TIU/MODEL LAMA - TIU ( Buat Belajar )/3 - Perbandingan Kuantitatif Cerita.pdf | Model Lama | 45 | 45 | 45 | 0 | — |
+| TIU/MODEL LAMA - TIU ( Buat Belajar )/4 - Hubungan Kuantitas  X dan Y.pdf | Model Lama | 30 | 30 | 30 | 0 | — |
+| TKP/1 - Pelayanan Publik.pdf | Model Baru | 50 | 46 | 46 | 4 | Skor tidak unik: 14, 20, 21, 23. |
+| TKP/2 - Profesionalisme.pdf | Model Baru | 50 | 39 | 39 | 11 | Skor tidak unik: 11, 13, 14, 15, 16, 19, 20, 21, 47; sumber rusak: 40, 41. |
+| TKP/3 - Jejaring Kerja.pdf | Model Baru | 50 | 35 | 35 | 15 | Skor tidak unik: 12, 13, 16, 17, 18, 19, 20, 24, 25, 26, 28, 29, 30; sumber rusak: 10, 11. Nomor 38 punya ketidaksesuaian huruf jawaban vs rubrik sumber; tetap pending review. |
+| TKP/4 - Sosial Budaya.pdf | Model Baru | 50 | 45 | 45 | 5 | Skor tidak unik: 15, 17, 26, 30, 37. Nomor 25, 34, 39, 40 punya ketidaksesuaian huruf jawaban vs rubrik; tetap pending review. |
+| TKP/5 - TIK.pdf | Model Baru | 50 | 49 | 49 | 1 | Nomor 32 label opsi C hilang/teks B–C menyatu; nomor 29 dipetakan ulang lewat teks opsi menjadi A=1, B=2, C=3, D=5, E=4. |
+| TKP/6- Anti Radikalisme.pdf | Model Baru | 50 | 43 | 43 | 7 | Skor tidak unik: 13, 15, 16, 19, 25, 26, 37. |
+
+Total: 530 soal staging, 529 diimpor ke bank lokal, 1 ditahan karena stem duplikat, 157 dikecualikan, dan 1 kandidat duplikat same-batch. Setiap soal TKP menyimpan `tkpScores` A–E bernilai 1–5 unik dengan `jawaban: null`; teks pembahasan sumber dipertahankan lengkap (hanya spasi/baris dinormalisasi). Setiap entri `excludedItems` menyimpan `reason` serta sumber lengkap (`pdf`, halaman, baris, koleksi, model).
+
+Staging baru: `twk-integritas.json`, `twk-bela-negara.json`, `twk-pilar-negara.json`, `twk-bahasa-indonesia.json`, `tiu-pecahan-dan-desimal.json`, `tiu-deret-angka.json`, `tiu-perbandingan-kuantitatif-cerita.json`, `tiu-hubungan-kuantitas-x-y.json`, `tkp-pelayanan-publik.json`, `tkp-profesionalisme.json`, `tkp-jejaring-kerja.json`, `tkp-sosial-budaya.json`, `tkp-teknologi-informasi.json`, dan `tkp-anti-radikalisme.json`. Batch yang diimpor berstatus `imported-to-local-bank` dengan metadata `promotion`; batch Pecahan dan Deret tetap `staging-only`.
 
 ## Struktur Rumah Koleksi CPNS by Yudi
 
@@ -206,7 +239,9 @@ Setelah audit 230 soal Model Baru dan review Figural, koleksi CPNS by Yudi beris
 - [x] Kelompokkan materi lain yang pengguna konfirmasi sebagai Model Baru.
 - [x] Tampilkan jumlah soal dan subtopik per model sebelum membuka bank soal.
 
-Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada). Untuk menahan soal yang tidak konsisten dengan sumber, tambahkan `--exclude-question "NOMOR=alasan"` untuk setiap nomor; teks mentah dan halaman asalnya disimpan di `excludedItems`.
+Untuk mengulang ekstraksi secara lokal: `python scripts/import_pdf_batch.py --source "<path-ke-PDF>"` (tambahkan `--overwrite` untuk mengganti file staging yang sudah ada). Untuk menahan soal yang tidak konsisten dengan sumber, tambahkan `--exclude-question "NOMOR=alasan"` untuk setiap nomor; teks mentah dan halaman asalnya disimpan di `excludedItems`. Untuk batch yang pembahasannya hanya berupa gambar tanpa teks digital, gunakan `--hold-all "alasan"` agar seluruh soal masuk `excludedItems` tanpa memaksa pembuatan kunci. Untuk kategori TKP, parser mengekstrak rubrik skor A–E ke `tkpScores`, membiarkan `jawaban: null`, dan otomatis mengecualikan blok dengan skor tidak unik.
+
+Setelah batch staging disetujui, promosikan ke bank lokal dengan `python scripts/promote_import_staging.py --include <file-staging.json> ...` (tambahkan `--dry-run` untuk simulasi). Script memvalidasi item, menolak tabrakan ID, dan menahan item dengan stem duplikat agar validator strict tetap lulus. Setelah promosi, jalankan `node scripts/packs/build-all-packs.mjs`, `npm run validate:questions`, tes, dan `npm run build`.
 
 ## Definisi Batch
 

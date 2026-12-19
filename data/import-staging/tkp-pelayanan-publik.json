@@ -1,0 +1,1985 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tkp-pelayanan-publik",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TKP/1 - Pelayanan Publik.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 46,
+    "excludedQuestions": 4,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 14,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=3, B=4, C=3, D=5, E=2.",
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "14. Sebagai kader posyandu anda mendapat laporan bahwa beberapa balita",
+          "mengalami berat badan yang tidak naik sesuai semestinya hingga berbulan-",
+          "bulan bahkan ada yang pernah didiagnosis stunting. Upaya yang",
+          "seharusnya Anda lakukan adalah…..",
+          "a. Melaporkan kepada pihak puskesmas agar bisa diatasi masalah ini.",
+          "b. Mengedukasi ibu-ibu terkait cara pemberian makanan dan ragam",
+          "makanan yang harus diberikan pada balita.",
+          "c. Memberikan rujukan balita yang berpotensi stunting atau yang sudah",
+          "dinyatakan stunting agar bisa konsultasi dengan ahli gizi puskesmas.",
+          "d. Mendampingi balita yang bermasalah dengan berat badan atau",
+          "sudah dinyatakan stunting untuk bisa berkonsultasi dengan ahli gizi",
+          "puskesmas agar ditangani.",
+          "e. Memberikan makanan tambahan dan bantuan uang kepada ada",
+          "indikasi stunting."
+        ],
+        "explanationLines": [
+          "14. Jawaban : D. Mendampingi balita yang bermasalah dengan berat badan",
+          "atau sudah dinyatakan stunting untuk bisa berkonsultasi dengan ahli gizi",
+          "puskesmas agar ditangani",
+          "Pembahasan :",
+          "a. Melaporkan kepada pihak puskesmas agar bisa diatasi masalah ini",
+          "Cukup baik. Melibatkan pihak berwenang memang penting, tetapi",
+          "Anda hanya bersifat pasif tanpa tindakan langsung kepada",
+          "masyarakat.",
+          "(Skor: 3)",
+          "b. Mengedukasi ibu-ibu terkait cara pemberian makanan dan ragam",
+          "makanan yang harus diberikan pada balita",
+          "Baik, Ini menyentuh aspek pencegahan dan meningkatkan",
+          "pengetahuan masyarakat, tetapi belum fokus pada penanganan",
+          "balita",
+          "yang",
+          "sudah",
+          "mengalami",
+          "masalah.",
+          "(Skor: 4)",
+          "c. Memberikan rujukan balita yang berpotensi stunting atau yang",
+          "sudah dinyatakan stunting agar bisa konsultasi dengan ahli gizi",
+          "puskesmas",
+          "Cukup baik. Sudah mengarah pada solusi yang tepat, tetapi masih",
+          "kurang karena tidak ada pendampingan sehingga belum tentu",
+          "ditindaklanjuti. (Skor: 3)",
+          "d. Mendampingi balita yang bermasalah dengan berat badan atau",
+          "sudah dinyatakan stunting untuk bisa berkonsultasi dengan ahli gizi",
+          "puskesmas agar ditangani",
+          "Paling tepat. Menunjukkan kepedulian, tanggung jawab, dan",
+          "tindakan aktif dengan memastikan balita benar-benar mendapatkan",
+          "penanganan yang tepat. (Skor: 5)",
+          "e. Memberikan makanan tambahan dan bantuan uang kepada yang",
+          "ada indikasi stunting",
+          "Kurang tepat. Terlihat membantu (mengecoh), tetapi tanpa",
+          "koordinasi dan edukasi, solusi ini tidak menyentuh akar masalah",
+          "dan berisiko tidak tepat sasaran. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 20,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=5, B=4, C=3, D=2, E=4.",
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "20. Anda bekerja di Puskesmas dengan wilayah kerja terpencil. Banyak",
+          "masyarakat kesulitan mengakses layanan kesehatan karena jarak jauh,",
+          "keterbatasan transportasi, dan kondisi ekonomi. Akibatnya, sebagian warga",
+          "jarang mendapatkan pelayanan kesehatan.",
+          "Sebagai petugas puskesmas, apa yang Anda lakukan agar masyarakat",
+          "tetap mendapatkan pelayanan?",
+          "a. Mengusulkan kegiatan Puskesmas Keliling secara berkala sambil",
+          "berkoordinasi dengan perangkat desa agar pelayanan lebih",
+          "terjangkau",
+          "b. Melakukan kunjungan ke wilayah terpencil pada waktu tertentu",
+          "sesuai kemampuan tim puskesmas",
+          "c. Memberikan penyuluhan kepada masyarakat agar lebih sadar",
+          "pentingnya datang ke puskesmas",
+          "d. Mengoptimalkan pelayanan di puskesmas agar masyarakat yang",
+          "datang dapat dilayani dengan cepat dan baik",
+          "e. Mengusulkan program pelayanan kesehatan berbasis prioritas bagi",
+          "warga yang paling membutuhkan"
+        ],
+        "explanationLines": [
+          "20. Jawaban : A. Mengusulkan kegiatan Puskesmas Keliling secara berkala",
+          "sambil berkoordinasi dengan perangkat desa agar pelayanan lebih",
+          "terjangkau",
+          "Pembahasan :",
+          "a. Mengusulkan kegiatan Puskesmas Keliling secara berkala sambil",
+          "berkoordinasi dengan perangkat desa agar pelayanan lebih",
+          "terjangkau",
+          "Paling tepat. Solusi ini bersifat proaktif, terencana, berkelanjutan, dan",
+          "kolaboratif,",
+          "sehingga",
+          "benar-benar menjawab",
+          "masalah",
+          "akses",
+          "masyarakat terpencil. (Skor: 5)",
+          "b. Melakukan kunjungan ke wilayah terpencil pada waktu tertentu",
+          "sesuai",
+          "kemampuan",
+          "tim",
+          "puskesmas",
+          "Cukup baik, tetapi kurang optimal. Ada inisiatif, namun belum",
+          "terstruktur dan belum tentu berkelanjutan. Ini yang sering mengecoh.",
+          "(Skor: 4)",
+          "c. Memberikan penyuluhan kepada masyarakat agar lebih sadar",
+          "pentingnya",
+          "datang",
+          "ke",
+          "puskesmas",
+          "Kurang tepat. Fokus pada kesadaran, tetapi tidak menyelesaikan",
+          "masalah utama yaitu akses. (Skor: 3)",
+          "d. Mengoptimalkan pelayanan di puskesmas agar masyarakat yang",
+          "datang",
+          "dapat",
+          "dilayani",
+          "dengan",
+          "cepat",
+          "dan",
+          "baik",
+          "Kurang relevan. Hanya memperbaiki internal, bukan menjangkau",
+          "masyarakat yang tidak bisa datang. (Skor: 2)",
+          "e. Mengusulkan program pelayanan kesehatan berbasis prioritas bagi",
+          "warga",
+          "yang",
+          "paling",
+          "membutuhkan",
+          "Cukup baik, tetapi kurang menyeluruh. Hanya fokus pada kelompok",
+          "tertentu, belum menjangkau seluruh masyarakat secara merata.",
+          "(Skor: 4)"
+        ]
+      }
+    },
+    {
+      "number": 21,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=4, B=5, C=3, D=4, E=2.",
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "21. Anda bertugas di loket pendaftaran puskesmas. Suatu hari, antrean sangat",
+          "panjang. Tiba-tiba terjadi perdebatan antara dua warga karena salah satu",
+          "merasa didahului. Suasana mulai memanas dan mulai mengganggu",
+          "kenyamanan pasien lain. Apa yang Anda lakukan?",
+          "a. Menenangkan situasi dan segera meminta kedua warga kembali ke",
+          "antrean sambil melanjutkan pelayanan",
+          "b. Menenangkan kedua pihak, mendengarkan penjelasan singkat, lalu",
+          "mengarahkan kembali sesuai nomor antrean",
+          "c. Menegaskan aturan antrean secara umum kepada seluruh pasien",
+          "agar tidak terjadi kesalahpahaman",
+          "d. Meminta bantuan rekan kerja untuk menenangkan situasi sementara",
+          "Anda tetap melanjutkan pelayanan",
+          "e. Menghentikan pelayanan sementara untuk menyelesaikan konflik",
+          "hingga tuntas"
+        ],
+        "explanationLines": [
+          "21. Jawaban : B. Menenangkan kedua pihak, mendengarkan penjelasan",
+          "singkat, lalu mengarahkan kembali sesuai nomor antrean",
+          "Pembahasan :",
+          "a. Menenangkan situasi dan segera meminta kedua warga kembali ke",
+          "antrean",
+          "sambil",
+          "melanjutkan",
+          "pelayanan",
+          "Cukup baik, tetapi kurang optimal. Tidak ada proses mendengarkan",
+          "sehingga berpotensi menimbulkan ketidakpuasan dari salah satu",
+          "pihak. (Skor: 4)",
+          "b. Menenangkan kedua pihak, mendengarkan penjelasan singkat, lalu",
+          "mengarahkan",
+          "kembali",
+          "sesuai",
+          "nomor",
+          "antrean",
+          "Paling tepat. Menggabungkan empati, klarifikasi masalah, dan",
+          "penegakan aturan secara adil tanpa menghambat pelayanan. (Skor:",
+          "5)",
+          "c. Menegaskan aturan antrean secara umum kepada seluruh pasien",
+          "agar",
+          "tidak",
+          "terjadi",
+          "kesalahpahaman",
+          "Cukup, tetapi kurang tepat sasaran. Tidak langsung menyelesaikan",
+          "konflik yang sedang terjadi. Ini yang sering mengecoh. (Skor: 3)",
+          "d. Meminta bantuan rekan kerja untuk menenangkan situasi sementara",
+          "Anda",
+          "tetap",
+          "melanjutkan",
+          "pelayanan",
+          "Cukup",
+          "baik.",
+          "Menunjukkan",
+          "kerja",
+          "sama,",
+          "namun",
+          "cenderung",
+          "menghindari tanggung jawab utama dalam menangani konflik.",
+          "(Skor: 4)",
+          "e. Menghentikan pelayanan sementara untuk menyelesaikan konflik",
+          "hingga",
+          "tuntas",
+          "Kurang tepat. Terlalu berlebihan dan dapat merugikan banyak",
+          "pasien lain. (Skor: 2)"
+        ]
+      }
+    },
+    {
+      "number": 23,
+      "reason": "Skor TKP pada pembahasan sumber tidak unik (harus tepat 1–5): A=4, B=5, C=3, D=4, E=4.",
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru",
+        "questionLines": [
+          "23. Anda bekerja di kantor pelayanan publik. Saat jam pelayanan sedang",
+          "ramai, sistem komputer tiba-tiba mengalami gangguan sehingga proses",
+          "pelayanan terhenti. Beberapa warga mulai mengeluh karena sudah lama",
+          "menunggu. Apa yang Anda lakukan?",
+          "a. Menyampaikan permohonan maaf, menjelaskan gangguan sistem,",
+          "dan meminta warga menunggu hingga sistem normal kembali.",
+          "b. Meminta maaf, menjelaskan kondisi, serta mengupayakan alternatif",
+          "pelayanan yang masih memungkinkan dilakukan.",
+          "c. Menjelaskan kondisi gangguan sistem secara rinci agar warga",
+          "memahami situasi yang terjadi.",
+          "d. Meminta maaf dan mengarahkan warga untuk kembali di waktu lain",
+          "agar pelayanan lebih optimal.",
+          "e. Meminta bantuan rekan kerja untuk menenangkan warga sementara",
+          "Anda fokus memperbaiki sistem."
+        ],
+        "explanationLines": [
+          "23. Jawaban : B. Meminta maaf, menjelaskan kondisi, serta mengupayakan",
+          "alternatif pelayanan yang masih memungkinkan dilakukan",
+          "a. Menyampaikan permohonan maaf, menjelaskan gangguan sistem,",
+          "dan meminta warga menunggu hingga sistem normal kembali",
+          "Cukup baik. Ada empati dan penjelasan, tetapi belum memberikan",
+          "solusi alternatif. (Skor: 4)",
+          "b. Meminta maaf, menjelaskan kondisi, serta mengupayakan alternatif",
+          "pelayanan",
+          "yang",
+          "masih",
+          "memungkinkan",
+          "dilakukan",
+          "Paling tepat. Mengandung empati, transparansi, dan inisiatif solusi",
+          "sehingga pelayanan tetap berjalan meski terbatas. (Skor: 5)",
+          "c. Menjelaskan kondisi gangguan sistem secara rinci agar warga",
+          "memahami",
+          "situasi",
+          "yang",
+          "terjadi",
+          "Cukup, tetapi kurang efektif. Terlalu fokus pada penjelasan tanpa",
+          "solusi nyata. Ini yang sering mengecoh. (Skor: 3)",
+          "d. Meminta maaf dan mengarahkan warga untuk kembali di waktu lain",
+          "agar",
+          "pelayanan",
+          "lebih",
+          "optimal",
+          "Cukup baik, tetapi kurang empati bagi warga yang sudah menunggu",
+          "lama. (Skor: 4)",
+          "e. Meminta bantuan rekan kerja untuk menenangkan warga sementara",
+          "Anda",
+          "fokus",
+          "memperbaiki",
+          "sistem",
+          "Cukup baik. Menunjukkan kerja sama, tetapi tidak langsung",
+          "menyelesaikan kebutuhan pelayanan warga. (Skor: 4)"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-001",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda adalah petugas administrasi di Dinas Kependudukan. Seorang warga lanjut usia tampak kebingungan saat mengoperasikan mesin pendaftaran mandiri (self-service). Di saat bersamaan, antrean warga di belakangnya mulai mengular dan beberapa orang tampak tidak sabar. Tindakan yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Meminta warga di antrean belakang untuk membantu lansia tersebut agar pelayanan di loket Anda tidak terganggu.",
+        "B": "Mendatangi lansia tersebut dengan ramah, mendampingi proses pengisian, dan meminta petugas pengatur antrean mengarahkan warga lain ke mesin kosong.",
+        "C": "Menyelesaikan pelayanan warga yang sedang ada di depan Anda terlebih dahulu, lalu bergegas membantu lansia tersebut dari awal hingga selesai.",
+        "D": "Mengarahkan lansia tersebut untuk berpindah ke loket pelayanan manual agar tidak menghentikan arus antrean mesin self-service.",
+        "E": "Mengambil alih seluruh dokumen pengisian lansia tersebut ke loket Anda agar prosesnya dapat diselesaikan lebih cepat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : Mendatangi lansia tersebut dengan ramah, mendampingi proses pengisian, dan meminta petugas pengatur antrean mengarahkan warga lain ke mesin kosong. Pembahasan: Topik ini menguji ketanggapan dan kepedulian Anda dalam memberikan pelayanan prima kepada kelompok rentan (lansia) tanpa mengorbankan kelancaran antrean warga lainnya. Langkah terbaik adalah turun tangan langsung dengan cepat sembari berkoordinasi dengan petugas lapangan untuk mengatur kelancaran antrean. Bobot Nilai: (B) Mendatangi lansia tersebut dengan ramah, mendampingi proses pengisian, dan meminta petugas pengatur antrean mengarahkan warga lain ke mesin kosong. Poin 5 (Solusi paling ideal: ramah, responsif, berinisiatif, dan menjaga alur pelayanan tetap lancar). (E) Mengambil alih seluruh dokumen pengisian lansia tersebut ke loket Anda agar prosesnya dapat diselesaikan lebih cepat. Poin 4 (Solutif dan membantu lansia, namun mengalihkan tugas pelayanan di loket utama). (C) Menyelesaikan pelayanan warga yang sedang ada di depan Anda terlebih dahulu, lalu bergegas membantu lansia tersebut dari awal hingga selesai. Poin 3 (Sabar dan berurutan, namun kurang sigap menangani penumpukan antrean saat itu). (D) Mengarahkan lansia tersebut untuk berpindah ke loket pelayanan manual agar tidak menghentikan arus antrean mesin self-service. Poin 2 (Praktis, tetapi terkesan melempar penanganan tanpa pendampingan langsung). (A) Meminta warga di antrean belakang untuk membantu lansia tersebut agar pelayanan di loket Anda tidak terganggu. Poin 1 (Melempar tanggung jawab pelayanan kepada sesama warga).",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 3,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-002",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda sedang bertugas di loket perizinan usaha. Tiba-tiba seorang warga menerobos antrean sambil berbicara dengan nada tinggi karena merasa berkas permohonannya ditolak tanpa alasan yang jelas. Sikap yang Anda tunjukkan adalah…",
+      "pilihan": {
+        "A": "Meminta warga tersebut untuk tenang dan kembali menunggu gilirannya dengan tertib sesuai nomor antrean.",
+        "B": "Menjelaskan secara tegas di depan umum bahwa aturan antrean berlaku sama untuk seluruh masyarakat tanpa terkecuali.",
+        "C": "Meminta bantuan petugas keamanan untuk mengarahkan warga tersebut keluar agar suasana pelayanan kembali kondusif.",
+        "D": "Mengajak warga tersebut ke ruangan/area konsultasi khusus, mendengarkan keluhannya dengan tenang, dan memeriksa dokumen penolakannya.",
+        "E": "Langsung memeriksa dan memproses berkasnya saat itu juga agar masalah cepat selesai dan tidak memperpanjang kegaduhan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : Mengajak warga tersebut ke ruangan/area konsultasi khusus, mendengarkan keluhannya dengan tenang, dan memeriksa dokumen penolakannya. Pembahasan: Soal ini menilai kendali diri, empati, dan profesionalisme Anda saat menghadapi pelanggan/warga yang emosional di area publik. Langkah terbaik adalah meredam ketegangan dengan memindahkan komunikasi ke area khusus agar warga merasa didengarkan tanpa mengganggu ketertiban umum. Bobot Nilai: (D) Mengajak warga tersebut ke ruangan/area konsultasi khusus, mendengarkan keluhannya dengan tenang, dan memeriksa dokumen penolakannya. Poin 5 (Sangat bijaksana: meredam kegaduhan, persuasif, dan solutif). (A) Meminta warga tersebut untuk tenang dan kembali menunggu gilirannya dengan tertib sesuai nomor antrean. Poin 4 (Tegas dan menjaga ketertiban, namun berisiko memicu kemarahan jika warga belum ditenangkan). (B) Menjelaskan secara tegas di depan umum bahwa aturan antrean berlaku sama untuk seluruh masyarakat tanpa terkecuali. Poin 3 (Menegetahkan aturan, tetapi berisiko memperkeruh suasana di depan umum). (C) Meminta bantuan petugas keamanan untuk mengarahkan warga tersebut keluar agar suasana pelayanan kembali kondusif. Poin 2 (Kurang memiliki empati dan daya komunikasi untuk menenangkan warga terlebih dahulu). (E) Langsung memeriksa dan memproses berkasnya saat itu juga agar masalah cepat selesai dan tidak memperpanjang kegaduhan. Poin 1 (Bentuk pembiaran terhadap tindakan penyerobotan antrean dan tidak adil bagi warga lain).",
+      "tkpScores": {
+        "A": 4,
+        "B": 3,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-003",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Di tengah jam pelayanan yang sangat padat, sistem server jaringan kantor Anda mendadak mengalami gangguan (down) sehingga proses verifikasi data terhenti total. Warga yang menunggu mulai bersungut-sungut. Langkah paling tepat yang Anda ambil adalah…",
+      "pilihan": {
+        "A": "Menyampaikan permohonan maaf secara terbuka, menjelaskan situasi teknis yang terjadi, dan memberikan estimasi perkiraan waktu perbaikan.",
+        "B": "Tetap bekerja menyortir berkas fisik sambil menunggu sistem kembali normal tanpa memberikan pengumuman yang memicu kepanikan.",
+        "C": "Meminta warga untuk pulang terlebih dahulu dan kembali lagi keesokan harinya ketika sistem dipastikan sudah stabil.",
+        "D": "Melaporkan gangguan teknis kepada tim IT dan meminta warga untuk tetap sabar menunggu hingga perbaikan selesai.",
+        "E": "Mengalihkan proses pelayanan ke sistem pencatatan manual secara sementara agar warga tidak menunggu tanpa kepastian."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : Menyampaikan permohonan maaf secara terbuka, menjelaskan situasi teknis yang terjadi, dan memberikan estimasi perkiraan waktu perbaikan. Pembahasan: Menilai transparansi, komunikasi publik, dan tanggung jawab pemberi layanan saat terjadi krisis kendala teknis. Pengguna layanan berhak mendapatkan kejelasan informasi agar tidak merasa diabaikan. Bobot Nilai: (A) Menyampaikan permohonan maaf secara terbuka, menjelaskan situasi teknis yang terjadi, dan memberikan estimasi perkiraan waktu perbaikan. Poin 5 (Komunikatif, jujur, santun, dan memberikan kepastian). (E) Mengalihkan proses pelayanan ke sistem pencatatan manual secara sementara agar warga tidak menunggu tanpa kepastian. Poin 4 (Solutif dan mengutamakan pelayanan, meski verifikasi data tetap tergantung sistem). (D) Melaporkan gangguan teknis kepada tim IT dan meminta warga untuk tetap sabar menunggu hingga perbaikan selesai. Poin 3 (Tindakan standar, namun komunikasi kepada warganya kurang ramah dan mendalam). (B) Tetap bekerja menyortir berkas fisik sambil menunggu sistem kembali normal tanpa memberikan pengumuman yang memicu kepanikan. Poin 2 (Kurang terbuka dan membiarkan warga bertanya-tanya). (C) Meminta warga untuk pulang terlebih dahulu dan kembali lagi keesokan harinya ketika sistem dipastikan sudah stabil. Poin 1 (Langkah sepihak yang merugikan dan mengecewakan warga).",
+      "tkpScores": {
+        "A": 5,
+        "B": 2,
+        "C": 1,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-004",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Sebagai petugas pendaftaran di rumah sakit pemerintah, Anda menerima seorang pasien kurang mampu yang membutuhkan penanganan medis segera di IGD, namun dokumen jaminan kesehatannya belum lengkap. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Meminta keluarga pasien melengkapi seluruh dokumen kelengkapan administrasi terlebih dahulu sesuai standar operasional prosedur (SOP).",
+        "B": "Membantu mengurus berkas administrasi pasien tersebut secara mandiri hingga tuntas baru mengantarnya ke ruang perawatan",
+        "C": "Menghubungi pihak manajemen rumah sakit untuk meminta dispensasi khusus terkait kelengkapan dokumen pasien tersebut.",
+        "D": "Menolak pendaftaran jalur jaminan kesehatan dan menyarankan pasien mendaftar sebagai pasien umum agar bisa segera ditangani.",
+        "E": "Mengarahkan pasien ke unit gawat darurat (UGD) agar langsung mendapatkan penanganan medis, sambil membantu keluarganya menyelesaikan administrasi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Mengarahkan pasien ke unit gawat darurat (UGD) agar langsung mendapatkan penanganan medis, sambil membantu keluarganya menyelesaikan administrasi. Pembahasan: Menguji skala prioritas antara keselamatan jiwa (humanity) dengan prosedur administrasi. Dalam layanan kesehatan emergency/darurat, keselamatan pasien harus mendahului kelengkapan berkas. Bobot Nilai: (E) Mengarahkan pasien ke unit gawat darurat (UGD) agar langsung mendapatkan penanganan medis, sambil membantu keluarganya menyelesaikan administrasi. Poin 5 (Paling ideal: mengutamakan nyawa pasien tanpa mengabaikan tugas administrasi). (C) Menghubungi pihak manajemen rumah sakit untuk meminta dispensasi khusus terkait kelengkapan dokumen pasien tersebut. Poin 4 (Berinisiatif mencari solusi, namun sedikit menunda penanganan awal medis). (B) Membantu mengurus berkas administrasi pasien tersebut secara mandiri hingga tuntas baru mengantarnya ke ruang perawatan. Poin 3 (Niat membantu tinggi, tetapi mengabaikan kedaruratan medis). (A) Meminta keluarga pasien melengkapi seluruh dokumen kelengkapan administrasi terlebih dahulu sesuai standar operasional prosedur (SOP). Poin 2 (Terlalu kaku pada SOP dan membahayakan keselamatan pasien). (D) Menolak pendaftaran jalur jaminan kesehatan dan menyarankan pasien mendaftar sebagai pasien umum agar bisa segera ditangani. Poin 1 (Tidak berempati pada kondisi finansial pasien kurang mampu).",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-005",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bertugas di bagian layanan informasi perpustakaan daerah. Seorang pengunjung menyampaikan kritik dengan suara keras di depan umum mengenai koleksi buku yang dinilainya sudah sangat tertinggal dan kurang terawat. Tindakan Anda adalah…",
+      "pilihan": {
+        "A": "Menjelaskan kepada pengunjung tersebut bahwa keterbatasan anggaran daerah menjadi kendala utama pembaruan koleksi buku.",
+        "B": "Meminta pengunjung tersebut menyampaikan sarannya secara tertulis melalui kotak saran agar dapat dibahas pada rapat internal.",
+        "C": "Mendengarkan dengan tenang, mengucapkan terima kasih atas masukannya, dan mencatat poin kritik tersebut ke dalam formulir evaluasi layanan.",
+        "D": "Menyampaikan bahwa pihak perpustakaan terus berupaya melakukan pembaruan secara bertahap dan meminta pengunjung memaklumi kondisi tersebut.",
+        "E": "Menunjukkan daftar katalog buku terbaru yang sudah tersedia untuk membuktikan bahwa kritik pengunjung tersebut tidak sepenuhnya benar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Mendengarkan dengan tenang, mengucapkan terima kasih atas masukannya, dan mencatat poin kritik tersebut ke dalam formulir evaluasi layanan. Pembahasan: Mengevaluasi kemampuan Anda menerima aspirasi/kritikan masyarakat dengan lapang dada dan profesional sebagai bahan evaluasi perbaikan layanan. Bobot Nilai: (C) Mendengarkan dengan tenang, mengucapkan terima kasih atas masukannya, dan mencatat poin kritik tersebut ke dalam formulir evaluasi layanan. Poin 5 (Sikap melayani yang sempurna: lapang dada, menghargai, dan menindaklanjuti secara resmi). (D) Menyampaikan bahwa pihak perpustakaan terus berupaya melakukan pembaruan secara bertahap dan meminta pengunjung memaklumi kondisi tersebut. Poin 4 (Respon teratur, meski terkesan defensif/membela diri). (B) Meminta pengunjung tersebut menyampaikan sarannya secara tertulis melalui kotak saran agar dapat dibahas pada rapat internal. Poin 3 (Tertata, namun kurang menunjukkan sikap empati mendengarkan langsung). (A) Menjelaskan kepada pengunjung tersebut bahwa keterbatasan anggaran daerah menjadi kendala utama pembaruan koleksi buku. Poin 2 (Membela diri dengan menyalahkan keterbatasan anggaran instansi). (E) Menunjukkan daftar katalog buku terbaru yang sudah tersedia untuk membuktikan bahwa kritik pengunjung tersebut tidak sepenuhnya benar. Poin 1 (Debat terbuka dengan pelanggan/warga).",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-006",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda adalah petugas customer service di instansi pemerintah. Seorang warga disabilitas pengguna kursi roda kesulitan mengakses lantai pelayanan utama karena fasilitas jalur khusus (ram) sedang direnovasi. Langkah yang sebaiknya Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Meminta bantuan warga lain di sekitar lokasi untuk bersama-sama mengangkat kursi roda warga tersebut naik ke lantai pelayanan.",
+        "B": "Meminta maaf atas ketidaknyamanan tersebut dan menyarankan warga datang kembali minggu depan setelah proyek renovasi selesai.",
+        "C": "Menghubungi petugas keamanan untuk membantu membawa warga tersebut menuju lantai pelayanan melalui jalur tangga evakuasi.",
+        "D": "Mendatangi warga tersebut di area lantai dasar yang aksesibel, menyapa dengan ramah, dan melayani seluruh kebutuhan administrasinya di sana.",
+        "E": "Mendorong warga tersebut untuk memanfaatkan portal pendaftaran online agar tidak perlu datang langsung ke kantor."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Mendatangi warga tersebut di area lantai dasar yang aksesibel, menyapa dengan ramah, dan melayani seluruh kebutuhan administrasinya di sana. Pembahasan: Menguji kepedulian, fleksibilitas, dan inisiatif tinggi dalam memberikan kemudahan layanan yang inklusif (ramah disabilitas) meski ada kendala sarana prasarana. Bobot Nilai: (D) Mendatangi warga tersebut di area lantai dasar yang aksesibel, menyapa dengan ramah, dan melayani seluruh kebutuhan administrasinya di sana. Poin 5 (Pelayanan jemput bola yang proaktif, santun, dan inklusif). (C) Menghubungi petugas keamanan untuk membantu membawa warga tersebut menuju lantai pelayanan melalui jalur tangga evakuasi. Poin 4 (Memberi solusi akses fisik, tetapi berisiko membahayakan atau membuat tidak nyaman). (E) Mendorong warga tersebut untuk memanfaatkan portal pendaftaran online agar tidak perlu datang langsung ke kantor. Poin 3 (Alternatif yang baik, namun kurang tepat karena warga sudah berada di lokasi kantor). (A) Meminta bantuan warga lain di sekitar lokasi untuk bersama-sama mengangkat kursi roda warga tersebut naik ke lantai pelayanan. Poin 2 (Kurang profesional karena melibatkan pengguna layanan lain). (B) Meminta maaf atas ketidaknyamanan tersebut dan menyarankan warga datang kembali minggu depan setelah proyek renovasi selesai. Poin 1 (Menolak memberikan pelayanan langsung dan menyia-nyiakan kedatangan warga).",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 4,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-007",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Saat jam pelayanan tersisa 5 menit sebelum waktu istirahat siang, seorang warga datang dari desa terpencil yang jauh dengan napas terengah-engah untuk mengurus dokumen penting yang sangat mendesak. Tindakan Anda adalah…",
+      "pilihan": {
+        "A": "Meminta warga tersebut menunggu di ruang tunggu hingga jam istirahat usai, lalu melayaninya sebagai antrean pertama di sesi sore.",
+        "B": "Tetap melayani dokumen warga tersebut hingga tuntas sebelum Anda mengambil hak waktu istirahat siang.",
+        "C": "Mengarahkan warga tersebut ke rekan kerja lain yang belum bersiap untuk mengambil jam istirahat.",
+        "D": "Menjelaskan secara sopan bahwa jam pelayanan sudah memasuki waktu istirahat dan meminta warga kembali sesuai jadwal operasional.",
+        "E": "Menerima berkas warga tersebut untuk ditinggalkan, lalu berjanji akan memprosesnya setelah jam istirahat usai."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Tetap melayani dokumen warga tersebut hingga tuntas sebelum Anda mengambil hak waktu istirahat siang. Pembahasan: Menguji dedikasi, empati, dan keikhlasan dalam memberikan pelayanan prima melampaui batas kewajiban baku demi kepentingan masyarakat yang membutuhkan. Bobot Nilai: (B) Tetap melayani dokumen warga tersebut hingga tuntas sebelum Anda mengambil hak waktu istirahat siang. Poin 5 (Dedikasi penuh, berempati tinggi pada perjuangan warga). (C) Mengarahkan warga tersebut ke rekan kerja lain yang belum bersiap untuk mengambil jam istirahat. Poin 4 (Solutif dan memastikan warga terlayani tanpa menunda waktu). (E) Menerima berkas warga tersebut untuk ditinggalkan, lalu berjanji akan memprosesnya setelah jam istirahat usai. Poin 3 (Kompromi yang cukup baik, meski warga harus menunggu). (A) Meminta warga tersebut menunggu di ruang tunggu hingga jam istirahat usai, lalu melayaninya sebagai antrean pertama di sesi sore. Poin 2 (Kaku pada jadwal tanpa mempertimbangkan kondisi khusus warga). (D) Menjelaskan secara sopan bahwa jam pelayanan sudah memasuki waktu istirahat dan meminta warga kembali sesuai jadwal operasional. Poin 1 (Tidak memiliki empati pada situasi sulit warga).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-008",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bekerja di kanal pengaduan masyarakat. Seorang warga menelepon dengan nada tinggi dan menyampaikan tuduhan bahwa ada oknum petugas di lapangan yang melakukan pungutan liar (pungli). Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Meminta warga tersebut melengkapi tuduhannya dengan bukti fisik yang sah sebelum laporan dapat ditindaklanjuti.",
+        "B": "Mendengarkan keluhan dengan tenang dan empati, mencatat detail kronologi kejadian, serta menjamin kerahasiaan identitas pelapor.",
+        "C": "Menjelaskan bahwa instansi Anda memiliki sistem integritas yang ketat dan meminta warga tidak sembarangan menuduh tanpa bukti.",
+        "D": "Menyampaikan bahwa aduan akan diteruskan kepada atasan dan meminta warga menunggu konfirmasi hasil investigasi.",
+        "E": "Mengarahkan warga untuk membuat laporan formal tertulis secara mandiri melalui aplikasi pengaduan resmi nasional (SP4N-LAPOR!)."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Mendengarkan keluhan dengan tenang dan empati, mencatat detail kronologi kejadian, serta menjamin kerahasiaan identitas pelapor. Pembahasan: Menilai integritas, kecakapan menampung keluhan masyarakat, serta pemberian rasa aman bagi pelapor (whistleblower) dalam menjaga kebersihan instansi. Bobot Nilai: (B) Mendengarkan keluhan dengan tenang dan empati, mencatat detail kronologi kejadian, serta menjamin kerahasiaan identitas pelapor. Poin 5 (Sangat profesional, menenangkan warga, dan melindungi kerahasiaan pelapor). (D) Menyampaikan bahwa aduan akan diteruskan kepada atasan dan meminta warga menunggu konfirmasi hasil investigasi. Poin 4 (Memberikan kejelasan alur penanganan, namun kurang menonjolkan jaminan privasi). (E) Mengarahkan warga untuk membuat laporan formal tertulis secara mandiri melalui aplikasi pengaduan resmi nasional (SP4N-LAPOR!). Poin 3 (Sesuai kanal resmi, tetapi berkesan birokratis saat penelepon sedang emosi). (A) Meminta warga tersebut melengkapi tuduhannya dengan bukti fisik yang sah sebelum laporan dapat ditindaklanjuti. Poin 2 (Menuntut beban pembuktian di awal secara menyulitkan warga). (C) Menjelaskan bahwa instansi Anda memiliki sistem integritas yang ketat dan meminta warga tidak sembarangan menuduh tanpa bukti. Poin 1 (Defensif dan menolak aduan secara sepihak).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 1,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-009",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda diminta atasan untuk menyosialisasikan tata cara penggunaan aplikasi layanan publik berbasis digital kepada kelompok masyarakat lanjut usia yang sebagian besar masih awam terhadap teknologi. Strategi yang paling tepat adalah…",
+      "pilihan": {
+        "A": "Menyusun buku panduan berupa teks ringkas dan membagikannya kepada seluruh peserta sosialisasi.",
+        "B": "Menggunakan presentasi visual yang menarik dan menjelaskan materi secara perlahan tanpa memakai istilah teknis yang rumit",
+        "C": "Melakukan pendampingan praktik secara langsung (hands-on) per orang atau kelompok kecil dengan langkah-langkah yang sederhana.",
+        "D": "Meminta bantuan anggota keluarga peserta yang lebih muda untuk mendampingi pengisian aplikasi di rumah masing-masing.",
+        "E": "Menyediakan video tutorial berdurasi singkat yang dapat diputar secara berulang kali oleh para peserta."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Melakukan pendampingan praktik secara langsung (hands-on) per orang atau kelompok kecil dengan langkah-langkah yang sederhana. Pembahasan: Menilai ketepatan strategi edukasi publik dengan menyesuaikan karakteristik dan kebutuhan sasaran (kelompok lansia/awam teknologi). Bobot Nilai: (C) Melakukan pendampingan praktik secara langsung (hands-on) per orang atau kelompok kecil dengan langkah-langkah yang sederhana. Poin 5 (Metode paling efektif dan ramah lansia melalui bimbingan praktik langsung). (B) Menggunakan presentasi visual yang menarik dan menjelaskan materi secara perlahan tanpa memakai istilah teknis yang rumit. Poin 4 (Pendekatan komunikasi visual yang baik, namun kurang dalam aspek latihan mandiri). (D) Meminta bantuan anggota keluarga peserta yang lebih muda untuk mendampingi pengisian aplikasi di rumah masing-masing. Poin 3 (Membantu dari sisi pendampingan, tetapi melepas tanggung jawab edukasi instansi). (E) Menyediakan video tutorial berdurasi singkat yang dapat diputar secara berulang kali oleh para peserta. Poin 2 (Kurang efektif bagi lansia yang awam memutar/mengakses media digital). (A) Menyusun buku panduan berupa teks ringkas dan membagikannya kepada seluruh peserta sosialisasi. Poin 1 (Metode konvensional yang tidak efisien untuk pembelajaran aplikasi digital).",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-010",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Sebagai petugas verifikasi pendaftaran beasiswa daerah, Anda menemukan satu dokumen pendukung milik peserta yang belum ditandatangani, padahal batas waktu pendaftaran (deadline) tinggal 30 menit lagi dan lokasi rumah peserta sangat jauh. Sikap Anda adalah…",
+      "pilihan": {
+        "A": "Menolak berkas pendaftaran tersebut karena tidak memenuhi persyaratan kelengkapan dokumen sesuai SOP yang ditetapkan.",
+        "B": "Menerima berkas tersebut dengan memberi catatan khusus karena menganggap kekurangan tersebut hanya masalah teknis kecil.",
+        "C": "Menginformasikan kekurangan berkas kepada peserta dan memberikan solusi cepat, seperti pengiriman scan dokumen bertanda tangan via email/PDF sebelum deadline.",
+        "D": "Menyetujui berkas sementara sambil meminta peserta menyerahkan dokumen asli bertanda tangan keesokan harinya.",
+        "E": "Menghubungi panitia seleksi utama untuk meminta dispensasi khusus bagi peserta tersebut mengingat keterbatasan waktu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: Menginformasikan kekurangan berkas kepada peserta dan memberikan solusi cepat, seperti pengiriman scan dokumen bertanda tangan via email/PDF sebelum deadline. Pembahasan: Menguji kemampuan berpikir solutif berbasis teknologi modern untuk membantu warga dalam situasi terbatas tanpa melanggar prinsip keabsahan dokumen. Bobot Nilai: (C) Menginformasikan kekurangan berkas kepada peserta dan memberikan solusi cepat, seperti pengiriman scan dokumen bertanda tangan via email/PDF sebelum deadline. Poin 5 (Paling solutif, memanfaatkan teknologi digital, hemat waktu, dan tetap sah). (D) Menyetujui berkas sementara sambil meminta peserta menyerahkan dokumen asli bertanda tangan keesokan harinya. Poin 4 (Fleksibel dan membantu, namun memberikan kelonggaran di luar batas resmi). (E) Menghubungi panitia seleksi utama untuk meminta dispensasi khusus bagi peserta tersebut mengingat keterbatasan waktu. Poin 3 (Usaha yang baik, tetapi membuang waktu yang tinggal 30 menit). (B) Menerima berkas tersebut dengan memberi catatan khusus karena menganggap kekurangan tersebut hanya masalah teknis kecil. Poin 2 (Langkah ceroboh yang melanggar verifikasi syarat keabsahan). (A) Menolak berkas pendaftaran tersebut karena tidak memenuhi persyaratan kelengkapan dokumen sesuai SOP yang ditetapkan. Poin 1 (Terlalu kaku, tidak empati, dan menutup jalan solusi).",
+      "tkpScores": {
+        "A": 1,
+        "B": 2,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-011",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Bima adalah petugas gate di bandara. Terjadi keterlambatan (delay) penerbangan, sehingga beberapa penumpang mulai gelisah dan mengajukan pertanyaan secara bersamaan, sementara informasi resmi dari maskapai belum diperbarui. Tindakan yang sebaiknya dilakukan Bima adalah…",
+      "pilihan": {
+        "A": "Meminta penumpang menunggu hingga ada informasi resmi agar tidak terjadi kesalahan informasi.",
+        "B": "Menenangkan penumpang dengan memberikan penjelasan sementara sambil menunggu informasi resmi.",
+        "C": "Mengabaikan pertanyaan penumpang dan fokus menunggu instruksi dari atasan.",
+        "D": "Mengarahkan penumpang untuk mencari informasi sendiri melalui aplikasi maskapai.",
+        "E": "Menghubungi pihak terkait untuk memperoleh informasi terbaru sambil tetap memberikan penjelasan yang menenangkan kepada penumpang."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Menghubungi pihak terkait untuk memperoleh informasi terbaru sambil tetap memberikan penjelasan yang menenangkan kepada penumpang Pembahasan : a. Meminta penumpang menunggu hingga ada informasi resmi agar tidak terjadi kesalahan informasi. Cukup. Berusaha menjaga akurasi informasi, namun kurang responsif karena tidak menenangkan penumpang yang sedang gelisah. (Skor: 3) b. Menenangkan penumpang dengan memberikan penjelasan sementara sambil menunggu informasi resmi. Cukup baik. Ada empati dan komunikasi, tetapi belum ada upaya aktif mencari informasi yang lebih akurat. (Skor: 4) c. Mengabaikan pertanyaan penumpang dan fokus menunggu instruksi dari atasan. Tidak tepat. Tidak menunjukkan pelayanan yang baik dan mengabaikan kebutuhan penumpang. (Skor: 1) d. Mengarahkan penumpang untuk mencari informasi sendiri melalui aplikasi maskapai. Kurang tepat. Terlihat membantu, tetapi cenderung melempar tanggung jawab kepada penumpang. (Skor: 2) e. Menghubungi pihak terkait untuk memperoleh informasi terbaru sambil tetap memberikan penjelasan yang menenangkan kepada penumpang. Paling tepat. Menunjukkan inisiatif, komunikasi efektif, dan memberikan solusi sehingga penumpang merasa diperhatikan. (Skor: 5)",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 1,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-012",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda sedang melayani di loket. Seorang warga mengeluh dengan nada kesal karena antrean lama, padahal kondisi sedang ramai. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Menjelaskan bahwa antrean panjang adalah hal biasa dan warga harus memaklumi",
+        "B": "Tetap melayani sesuai prosedur tanpa menanggapi keluhan tersebut",
+        "C": "Meminta maaf, mendengarkan keluhan dengan sabar, dan menjelaskan kondisi serta estimasi waktu pelayanan",
+        "D": "Meminta maaf, menjelaskan kondisi, dan menyarankan warga untuk datang kembali di lain waktu",
+        "E": "Menenangkan warga secara singkat lalu melanjutkan pekerjaan secepat mungkin"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C.Meminta maaf, mendengarkan keluhan dengan sabar, dan menjelaskan kondisi serta estimasi waktu pelayanan Pembahasan : a. Menjelaskan bahwa antrean panjang adalah hal biasa dan warga harus memaklumi Kurang tepat. Meskipun memberi penjelasan, nada ini terkesan tidak empatik dan cenderung menyalahkan kondisi tanpa memperhatikan perasaan warga. (Skor: 2) b. Tetap melayani sesuai prosedur tanpa menanggapi keluhan tersebut Tidak baik. Mengabaikan keluhan membuat warga merasa tidak dihargai dan dapat memperburuk situasi (Skor: 1) c. Meminta maaf, mendengarkan keluhan dengan sabar, dan menjelaskan kondisi serta estimasi waktu pelayanan Paling tepat. Menunjukkan empati, komunikasi yang baik, dan memberikan solusi (estimasi waktu), sehingga warga merasa diperhatikan (Skor: 5) d. Meminta maaf, menjelaskan kondisi, dan menyarankan warga untuk datang kembali di lain waktu Cukup baik tetapi kurang optimal. Terlihat sopan dan empatik, namun solusi yang diberikan justru menyulitkan warga karena harus datang kembali. Ini yang sering mengecoh. (Skor: 4) e. Menenangkan warga secara singkat lalu melanjutkan pekerjaan secepat mungkin Cukup, tetapi kurang maksimal. Ada usaha menenangkan, namun tidak benar-benar mendengarkan atau memberi penjelasan yang jelas.(Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-013",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Saat pesawat bersiap lepas landas, seorang penumpang meminta bantuan untuk menyimpan barang ke bagasi kabin, sementara pramugari sedang melakukan pengecekan keselamatan. Sikap yang sebaiknya dilakukan adalah…",
+      "pilihan": {
+        "A": "Meminta penumpang menunggu dengan sopan hingga pengecekan keselamatan selesai, lalu segera membantu.",
+        "B": "Tetap membantu penumpang secepatnya agar tidak mengganggu kenyamanan, kemudian melanjutkan pengecekan.",
+        "C": "Memberikan instruksi singkat kepada penumpang agar mencoba menyimpan barang sendiri dengan benar.",
+        "D": "Meminta bantuan rekan pramugari lain jika memungkinkan, sambil tetap memastikan pengecekan keselamatan berjalan.",
+        "E": "Menyampaikan bahwa keselamatan adalah prioritas, namun tetap memperhatikan kebutuhan penumpang tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Meminta bantuan rekan pramugari lain jika memungkinkan, sambil tetap memastikan pengecekan keselamatan berjalan a. Meminta penumpang menunggu dengan sopan hingga pengecekan keselamatan selesai, lalu segera membantu. Cukup. Bersikap sopan dan tetap menjaga prioritas keselamatan, namun kurang responsif terhadap kebutuhan penumpang saat itu. (Skor: 3) b. Tetap membantu penumpang secepatnya agar tidak mengganggu kenyamanan, kemudian melanjutkan pengecekan. Kurang tepat. Mengabaikan prioritas utama yaitu keselamatan penerbangan yang tidak boleh terganggu. (Skor: 2) c. Memberikan instruksi singkat kepada penumpang agar mencoba menyimpan barang sendiri dengan benar. Cukup baik tetapi terbatas. Ada upaya membantu tanpa meninggalkan tugas, namun berisiko jika penumpang tidak mampu melakukannya dengan aman. (Skor: 4) d. Meminta bantuan rekan pramugari lain jika memungkinkan, sambil tetap memastikan pengecekan keselamatan berjalan. Paling tepat. Menjaga prioritas keselamatan sekaligus tetap responsif terhadap kebutuhan penumpang melalui kerja sama tim. (Skor: 5) e. Menyampaikan bahwa keselamatan adalah prioritas, namun tetap memperhatikan kebutuhan penumpang tersebut. Tidak tepat. Penjelasan masih umum dan tidak memberikan tindakan konkret untuk membantu penumpang. (Skor: 1",
+      "tkpScores": {
+        "A": 3,
+        "B": 2,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-015",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda merupakan pegawai yang bertugas melayani pembuatan surat keterangan penghasilan bagi warga yang berstatus pengusaha atau pekerja bebas. Dalam membuat surat tersebut, dibutuhkan tanda tangan dari lurah. Saat itu antrean untuk membuat surat keterangan penghasilan begitu panjang karena bertepatan dengan momen pendaftaran calon mahasiswa baru yang membutuhkan surat keterangan penghasilan. Sementara lurah sedang tidak ada di tempat karena dari pagi mengabarkan akan masuk kantor jelang istirahat siang setelah beliau selesai dengan urusan mendadak. Sikap Anda.....",
+      "pilihan": {
+        "A": "Dengan terpaksa meminta masyarakat menunggu hingga lurah datang.",
+        "B": "Melayani dengan memproses suratnya dan ketika lurah datang tinggal meminta tanda tangan.",
+        "C": "Meminta arahan dengan menelpon lurah.",
+        "D": "Memproses surat dengan meminta tanda tangan yang mewakili selama lurah tidak berada di kantor sehingga keperluan masyarakat terlayani.",
+        "E": "Menunggu lurah datang baru memproses semua surat meski nanti semakin lama."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Meminta arahan dengan menelpon lurah Pembahasan : a. Dengan terpaksa meminta masyarakat menunggu hingga lurah datang Kurang tepat. Tidak ada upaya solusi, hanya menunda pelayanan sehingga dapat menimbulkan ketidakpuasan masyarakat. (Skor: 2) b. Melayani dengan memproses suratnya dan ketika lurah datang tinggal meminta tanda tangan Cukup baik. Ada inisiatif mempercepat proses, tetapi berisiko jika prosedur tidak mengizinkan dokumen diproses tanpa arahan pimpinan. (Skor: 3) c. Meminta arahan dengan menelpon lurah Paling tepat. Tetap mengikuti prosedur dengan berkoordinasi kepada atasan sekaligus mencari solusi agar pelayanan tidak terhambat (Skor: 5) d. Memproses surat dengan meminta tanda tangan yang mewakili selama lurah tidak berada di kantor sehingga keperluan masyarakat terlayani. Terlihat baik (mengecoh), karena ingin mempercepat pelayanan. Namun, tindakan ini berisiko melanggar prosedur jika tidak ada kewenangan resmi. (Skor: 4) e. Menunggu lurah datang baru memproses semua surat meski nanti semakin lama Tidak efektif. Pelayanan menjadi lambat dan tidak responsif terhadap kebutuhan masyarakat. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-016",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Saat sedang melayani di loket klaim asuransi di rumah sakit. Seorang ibu merasa bahwa Anda lama dalam melayani. Anda memang merupakan pegawai baru. Maka, sikap Anda…..",
+      "pilihan": {
+        "A": "Memberi tahu bahwa Anda merupakan pegawai baru sehingga meminta pemakluman.",
+        "B": "Meminta maaf karena membuat terlalu lama menunggu.",
+        "C": "Mempercepat pelayanan.",
+        "D": "Meminta bantuan teman agar bisa mempercepat pelayanan.",
+        "E": "Mengatakan agar Ibu tersebut mau bersabar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Meminta bantuan teman agar bisa mempercepat pelayanan Pembahasan : a. Memberi tahu bahwa Anda merupakan pegawai baru sehingga meminta pemakluman Kurang tepat. Terlihat defensif dan menjadikan status sebagai alasan, bukan solusi untuk memperbaiki pelayanan. (Skor: 2) b. Meminta maaf karena membuat terlalu lama menunggu Cukup baik. Menunjukkan empati, tetapi belum ada tindakan nyata untuk memperbaiki kondisi pelayanan. (Skor: 3) c. Mempercepat pelayanan Baik, tetapi berisiko jika dilakukan terburu-buru sehingga bisa terjadi kesalahan. Selain itu, tidak melibatkan solusi tambahan. (Skor: 4) d. Meminta bantuan teman agar bisa mempercepat pelayanan Paling tepat. Menunjukkan kerja sama, tanggung jawab, dan fokus pada kualitas serta kecepatan pelayanan tanpa mengabaikan ketelitian. (Skor: 5) e. Mengatakan agar Ibu tersebut mau bersabar Kurang baik. Terkesan kurang empati dan tidak memberikan solusi konkret atas keluhan. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 4,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-017",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Dita adalah seorang pramugari yang sedang melayani penumpang di dalam pesawat. Seorang penumpang mengeluhkan makanan yang disajikan tidak sesuai dengan pesanannya dan mulai terlihat kecewa. Pada saat yang sama, Dita juga harus melanjutkan pelayanan ke penumpang lain agar tidak terjadi keterlambatan layanan. Tindakan yang sebaiknya dilakukan Dita adalah…",
+      "pilihan": {
+        "A": "Meminta maaf dan menjelaskan keterbatasan yang ada, lalu melanjutkan pelayanan ke penumpang lain.",
+        "B": "Mendengarkan keluhan penumpang dengan empati, kemudian mengupayakan solusi yang tersedia tanpa mengabaikan penumpang lain.",
+        "C": "Mengganti makanan jika tersedia, namun tetap memprioritaskan kelancaran pelayanan secara keseluruhan.",
+        "D": "Menenangkan penumpang dan meminta ia menerima kondisi karena keterbatasan layanan di pesawat.",
+        "E": "Mengalihkan perhatian penumpang dengan menawarkan minuman tambahan sambil melanjutkan tugas."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Mendengarkan keluhan penumpang dengan empati, kemudian mengupayakan solusi yang tersedia tanpa mengabaikan penumpang lain Pembahasan : a. Meminta maaf dan menjelaskan keterbatasan yang ada, lalu melanjutkan pelayanan ke penumpang lain. Kurang tepat. Sudah ada empati, tetapi tidak diikuti solusi sehingga keluhan penumpang belum terselesaikan. (Skor: 2) b. Mendengarkan keluhan penumpang dengan empati, kemudian mengupayakan solusi yang tersedia tanpa mengabaikan penumpang lain. Paling tepat. Menunjukkan empati, komunikasi yang baik, serta tetap menjaga keseimbangan antara penyelesaian masalah dan kelancaran pelayanan. (Skor: 5) c. Mengganti makanan jika tersedia, namun tetap memprioritaskan kelancaran pelayanan secara keseluruhan. Cukup baik tetapi mengecoh. Ada solusi, namun kurang diawali dengan empati dan komunikasi yang baik kepada penumpang. (Skor: 4) d. Menenangkan penumpang dan meminta ia menerima kondisi karena keterbatasan layanan di pesawat. Tidak tepat. Kurang empatik dan cenderung memaksa penumpang menerima keadaan tanpa solusi. (Skor: 1) e. Mengalihkan perhatian penumpang dengan menawarkan minuman tambahan sambil melanjutkan tugas. Cukup. Terlihat membantu, namun tidak menyelesaikan inti masalah yang dikeluhkan penumpang. (Skor: 3)*",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-018",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Ada seorang ibu memaksa ingin dilayani terlebih dahulu ketika sedang mengurus surat-surat. Alasannya ia datang bersama balita yang mulai rewel karena lama mengantre sejak pagi. Sikap Anda selaku pegawai di bagian pelayanan adalah…..",
+      "pilihan": {
+        "A": "Menolak dengan alasan harus dilayani sesuai nomor urut.",
+        "B": "Jika memang benar balita mulai rewal maka akan mendahulukannya.",
+        "C": "Meminta saran dari atasan atas keadaan ini.",
+        "D": "Memberi tahu kepada yang lain alasan mendahulukan ibu tersebut karena masuk golongan prioritas.",
+        "E": "Mengatakan agar ia bertukar nomor antrean dengan yang lain jika ada yang mau."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D. Memberi tahu kepada yang lain alasan mendahulukan ibu tersebut karena masuk golongan prioritas a. Menolak dengan alasan harus dilayani sesuai nomor urut Kurang tepat. Terlalu kaku dan tidak mempertimbangkan kondisi khusus (ibu dengan balita), sehingga kurang empati. (Skor: 2) b. Jika memang benar balita mulai rewel maka akan mendahulukannya Cukup baik. Ada empati, tetapi berpotensi menimbulkan ketidakadilan jika tidak disertai penjelasan kepada antrean lain. (Skor: 4) c. Meminta saran dari atasan atas keadaan ini Cukup baik. Menunjukkan kehati-hatian, tetapi kurang sigap dalam situasi yang sebenarnya bisa diputuskan langsung. (Skor: 3) d. Memberi tahu kepada yang lain alasan mendahulukan ibu tersebut karena masuk golongan prioritas Paling tepat. Menggabungkan empati dan keadilan dengan tetap transparan kepada pihak lain sehingga tidak menimbulkan konflik. (Skor: 5) e. Mengatakan agar ia bertukar nomor antrean dengan yang lain jika ada yang mau Kurang tepat. Melempar tanggung jawab kepada masyarakat dan berpotensi menimbulkan ketidaknyamanan. (Skor: 1)",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-019",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bertugas di loket pelayanan. Seorang lansia datang dengan kondisi penglihatan terbatas dan tampak kesulitan memahami prosedur yang cukup rumit. Ia beberapa kali bertanya hal yang sama. Sementara itu, antrean cukup panjang dan beberapa orang mulai terlihat tidak sabar. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Menjelaskan kembali secara singkat agar tidak mengganggu antrean, lalu meminta lansia mengikuti alur yang ada",
+        "B": "Memberikan penjelasan secara rinci kepada lansia, kemudian meminta rekan membantu agar antrean tetap berjalan",
+        "C": "Menjelaskan dengan sabar menggunakan bahasa sederhana, sambil tetap mengatur agar pelayanan tidak terhambat",
+        "D": "Mengarahkan lansia untuk membaca petunjuk tertulis agar lebih mandiri",
+        "E": "Memprioritaskan kecepatan pelayanan dengan tetap melayani sesuai antrean tanpa bantuan khusus"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menjelaskan dengan sabar menggunakan bahasa sederhana, sambil tetap mengatur agar pelayanan tidak terhambat Pembahasan : a. Menjelaskan kembali secara singkat agar tidak mengganggu antrean, lalu meminta lansia mengikuti alur yang ada Kurang tepat. Memang mempertimbangkan antrean, tetapi penjelasan yang terlalu singkat tidak membantu lansia yang memiliki keterbatasan pemahaman. (Skor: 2) b. Memberikan penjelasan secara rinci kepada lansia, kemudian meminta rekan membantu agar antrean tetap berjalan Cukup baik, tetapi kurang optimal. Ada empati, namun cenderung mengalihkan tanggung jawab kepada rekan kerja. Ini yang sering mengecoh. (Skor: 4) c. Menjelaskan dengan sabar menggunakan bahasa sederhana, sambil tetap mengatur agar pelayanan tidak terhambat Paling tepat. Menunjukkan empati, komunikasi efektif, serta tetap menjaga kelancaran pelayanan secara profesional. (Skor: 5) d. Mengarahkan lansia untuk membaca petunjuk tertulis agar lebih mandiri Tidak tepat. Mengabaikan kondisi lansia yang memiliki keterbatasan penglihatan. (Skor: 1) e. Memprioritaskan kecepatan pelayanan dengan tetap melayani sesuai antrean tanpa bantuan khusus Kurang baik. Terlihat adil, tetapi tidak menunjukkan kepedulian terhadap kelompok rentan seperti lansia. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-022",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bekerja di bagian pelayanan Dukcapil. Suatu hari, seorang warga datang dengan dokumen yang belum lengkap, tetapi ia memohon agar tetap dilayani karena urusannya mendesak. Di sisi lain, aturan mengharuskan kelengkapan dokumen sebelum diproses. Apa yang Anda lakukan?",
+      "pilihan": {
+        "A": "Menolak secara halus dan meminta warga melengkapi dokumen terlebih dahulu",
+        "B": "Menjelaskan kekurangan dokumen dengan rinci dan membantu mengarahkan cara melengkapinya",
+        "C": "Tetap memproses permohonan tersebut karena alasan mendesak",
+        "D": "Menyuruh warga datang kembali di lain waktu tanpa penjelasan detail",
+        "E": "Meminta pertimbangan atasan sebelum mengambil keputusan"
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Menjelaskan kekurangan dokumen dengan rinci dan membantu mengarahkan cara melengkapinya Pembahasan : a. Menolak secara halus dan meminta warga melengkapi dokumen terlebih dahulu Cukup, tetapi kurang optimal. Hanya berfokus pada penolakan tanpa memberikan solusi yang jelas. (Skor: 3) b. Menjelaskan kekurangan dokumen dengan rinci dan membantu mengarahkan cara melengkapinya Paling tepat. Menunjukkan pelayanan yang informatif, solutif, dan tetap sesuai aturan. (Skor: 5) c. Tetap memproses permohonan tersebut karena alasan mendesak Tidak tepat. Melanggar prosedur dan berpotensi menimbulkan ketidakadilan. (Skor: 1) d. Menyuruh warga datang kembali di lain waktu tanpa penjelasan detail Kurang baik. Tidak memberikan pelayanan yang informatif dan dapat membingungkan warga. (Skor: 2) e. Meminta pertimbangan atasan sebelum mengambil keputusan Cukup baik, tetapi kurang efisien untuk kasus yang sebenarnya bisa diselesaikan sesuai prosedur yang ada. Ini yang sering mengecoh. (Skor: 4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-024",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bekerja sebagai petugas layanan di Kantor Imigrasi dan menghadapi seorang pemohon lanjut usia yang mengalami kesulitan dalam memahami prosedur pembuatan paspor. Pemohon tersebut telah datang sebanyak tiga kali, tetapi belum berhasil melengkapi persyaratan karena keterbatasan dalam memahami teknologi dan informasi. Sementara itu, beberapa pemohon lain mulai tampak tidak sabar karena waktu pelayanan menjadi lebih lama. Tindakan yang akan Anda lakukan adalah…",
+      "pilihan": {
+        "A": "Meminta anggota keluarga pemohon untuk mendampingi serta membantu menjelaskan prosedur pembuatan paspor.",
+        "B": "Memberikan nomor antrean khusus agar pemohon dapat dilayani pada saat kondisi lebih sepi.",
+        "C": "Menjelaskan prosedur dengan bahasa yang lebih sederhana disertai catatan langkah-langkah yang sistematis.",
+        "D": "Mempercepat proses pelayanan dengan membantu mengisi formulir milik pemohon.",
+        "E": "Meminta rekan kerja untuk menggantikan pelayanan sementara Anda memberikan penjelasan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menjelaskan prosedur dengan bahasa yang lebih sederhana disertai catatan langkah-langkah yang sistematis Pembahasan : a. Meminta anggota keluarga pemohon untuk mendampingi serta membantu menjelaskan prosedur pembuatan paspor. Cukup baik. Ada upaya membantu melalui pihak keluarga, namun tanggung jawab pelayanan tetap berada pada petugas sehingga tidak seharusnya dialihkan. (Skor: 2) b. Memberikan nomor antrean khusus agar pemohon dapat dilayani pada saat kondisi lebih sepi. Kurang tepat. Tidak menyelesaikan inti permasalahan yaitu pemahaman prosedur, serta berpotensi menimbulkan ketidakadilan dalam pelayanan. (Skor: 1) c. Menjelaskan prosedur dengan bahasa yang lebih sederhana disertai catatan langkah-langkah yang sistematis. Paling tepat. Menunjukkan empati, komunikasi efektif, dan tetap menjalankan pelayanan sesuai prosedur sehingga pemohon dapat memahami dan mandiri. (Skor: 5) d. Mempercepat proses pelayanan dengan membantu mengisi formulir milik pemohon. Terlihat baik (mengecoh), karena membantu mempercepat proses. Namun berisiko kesalahan data dan tidak sesuai prinsip pelayanan karena petugas seharusnya membimbing, bukan menggantikan. (Skor: 4) e. Meminta rekan kerja untuk menggantikan pelayanan sementara Anda memberikan penjelasan. Cukup baik. Menunjukkan kerja sama tim dan menjaga antrean tetap berjalan, tetapi bukan solusi utama dan berpotensi kurang efisien jika tidak terkoordinasi. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-025",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Gusti adalah petugas pelayanan di Dinas Kependudukan yang sedang menangani pembuatan KTP elektronik. Suatu saat, seorang pejabat daerah meminta agar keluarganya diprioritaskan dalam pelayanan, sementara masih banyak warga yang telah mengantre sejak pagi. Pada saat yang sama, mesin pencetak KTP mengalami kendala sehingga kapasitas pencetakan menjadi terbatas. Tindakan yang sebaiknya dilakukan oleh Gusti adalah…",
+      "pilihan": {
+        "A": "Memprioritaskan keluarga pejabat demi menjaga hubungan baik dengan atasan.",
+        "B": "Memberikan pelayanan berdasarkan nomor antrean tanpa membedakan status sosial.",
+        "C": "Mengambil jalan tengah dengan membuat antrean khusus bagi pejabat.",
+        "D": "Menjelaskan kondisi mesin dan meminta seluruh pemohon datang kembali keesokan hari.",
+        "E": "Meminta rekan kerja menangani keluarga pejabat secara terpisah."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Memberikan pelayanan berdasarkan nomor antrean tanpa membedakan status sosial Pembahasan : a. Memprioritaskan keluarga pejabat demi menjaga hubungan baik dengan atasan. Tidak tepat. Melanggar prinsip keadilan dan profesionalitas serta menimbulkan kecemburuan sosial di masyarakat. (Skor: 1) b. Memberikan pelayanan berdasarkan nomor antrean tanpa membedakan status sosial. Paling tepat. Menunjukkan integritas, keadilan, dan konsistensi terhadap aturan meskipun ada tekanan dari pihak tertentu. (Skor: 5) c. Mengambil jalan tengah dengan membuat antrean khusus bagi pejabat. Kurang tepat. Terlihat sebagai solusi kompromi, tetapi tetap melanggar prinsip kesetaraan pelayanan publik. (Skor: 2) d. Menjelaskan kondisi mesin dan meminta seluruh pemohon datang kembali keesokan hari. Cukup. Ada transparansi, tetapi kurang berpihak pada masyarakat yang sudah mengantre sehingga tidak efektif. (Skor: 3) e. Meminta rekan kerja menangani keluarga pejabat secara terpisah. Cukup baik tetapi mengecoh. Terlihat tidak langsung melanggar, namun tetap memberikan perlakuan khusus yang tidak adil. (Skor: 4)",
+      "tkpScores": {
+        "A": 1,
+        "B": 5,
+        "C": 2,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-026",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Rian merupakan petugas pelayanan di kantor Kecamatan yang bertugas melakukan verifikasi data calon penerima bantuan bagi masyarakat terdampak banjir. Saat jam pelayanan berlangsung, Rian menerima telepon dari pihak sekolah yang mengabarkan bahwa anaknya mengalami sakit dan perlu segera dibawa pulang. Di sisi lain, masih banyak warga yang menunggu proses verifikasi data yang ditargetkan harus selesai pada hari itu. Tindakan yang sebaiknya dilakukan Rian adalah…",
+      "pilihan": {
+        "A": "Tetap melanjutkan pelayanan hingga seluruh warga selesai dilayani meskipun kondisi anaknya belum tertangani.",
+        "B": "Meninggalkan kantor tanpa pemberitahuan karena kondisi anaknya lebih penting daripada pekerjaan.",
+        "C": "Menghubungi atasan, menjelaskan situasi yang terjadi, lalu mengoordinasikan pengalihan tugas kepada rekan yang kompeten sebelum menjemput anaknya.",
+        "D": "Menunda penjemputan anak hingga jam kerja selesai agar target pelayanan dapat tercapai.",
+        "E": "Meminta warga yang masih mengantre untuk datang kembali keesokan harinya tanpa mencari solusi lain."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menghubungi atasan, menjelaskan situasi yang terjadi, lalu mengoordinasikan pengalihan tugas kepada rekan yang kompeten sebelum menjemput anaknya Pembahasan : a. Tetap melanjutkan pelayanan hingga seluruh warga selesai dilayani meskipun kondisi anaknya belum tertangani. Kurang tepat. Terlihat bertanggung jawab terhadap pekerjaan, namun mengabaikan kondisi darurat keluarga yang juga menjadi prioritas penting. (Skor: 2) b. Meninggalkan kantor tanpa pemberitahuan karena kondisi anaknya lebih penting daripada pekerjaan. Tidak tepat. Tindakan ini tidak profesional karena meninggalkan tugas tanpa koordinasi dan dapat mengganggu pelayanan publik. (Skor: 1) c. Menghubungi atasan, menjelaskan situasi yang terjadi, lalu mengoordinasikan pengalihan tugas kepada rekan yang kompeten sebelum menjemput anaknya. Paling tepat. Menunjukkan tanggung jawab, komunikasi yang baik, serta mampu menyeimbangkan kepentingan pekerjaan dan kondisi keluarga. (Skor: 5) d. Menunda penjemputan anak hingga jam kerja selesai agar target pelayanan dapat tercapai. Kurang bijak. Terlihat profesional, namun kurang responsif terhadap kondisi darurat yang membutuhkan penanganan segera. (Skor: 3) e. Meminta warga yang masih mengantre untuk datang kembali keesokan harinya tanpa mencari solusi lain. Cukup, tetapi mengecoh. Ada upaya menyelesaikan situasi, namun tidak memberikan solusi optimal bagi masyarakat yang sudah menunggu. (Skor: 4)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 3,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-027",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Adi sedang berada di ruang dosen dan bersiap untuk mengajar. Tiba-tiba, seorang orang tua mahasiswa datang untuk bertemu dengan ketua program studi guna membahas perkembangan akademik anaknya. Namun, ketua program studi sedang tidak berada di tempat. Tindakan yang sebaiknya dilakukan oleh Adi adalah…",
+      "pilihan": {
+        "A": "Mempersilakan orang tua mahasiswa tersebut untuk duduk.",
+        "B": "Menyampaikan bahwa dirinya tidak mengetahui keberadaan ketua program studi.",
+        "C": "Menanyakan kepada pegawai lain mengenai keberadaan ketua program studi, lalu menginformasikannya kepada orang tua tersebut.",
+        "D": "Mengarahkan orang tua mahasiswa untuk langsung bertanya kepada pegawai program studi.",
+        "E": "Menanyakan keperluan orang tua tersebut sambil mencoba menghubungi ketua program studi."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E. Menanyakan keperluan orang tua tersebut sambil mencoba menghubungi ketua program studi Pembahasan : a. Mempersilakan orang tua mahasiswa tersebut untuk duduk Kurang tepat. Bersikap sopan, tetapi tidak memberikan solusi atau tindak lanjut terhadap kebutuhan yang disampaikan. (Skor: 2) b. Menyampaikan bahwa dirinya tidak mengetahui keberadaan ketua program studi Tidak tepat. Tidak menunjukkan inisiatif membantu dan terkesan mengabaikan kebutuhan tamu. (Skor: 1) c. Menanyakan kepada pegawai lain mengenai keberadaan ketua program studi, lalu menginformasikannya kepada orang tua tersebut. Cukup. Ada upaya membantu mencari informasi, namun belum menggali kebutuhan dan belum memberikan solusi yang komprehensif. (Skor: 3) d. Mengarahkan orang tua mahasiswa untuk langsung bertanya kepada pegawai program studi. Cukup baik tetapi kurang tepat. Terlihat membantu, namun cenderung melempar tanggung jawab tanpa memastikan masalah terselesaikan. (Skor: 4) e. Menanyakan keperluan orang tua tersebut sambil mencoba menghubungi ketua program studi. Paling tepat. Menunjukkan sikap proaktif, empati, serta memberikan solusi dengan membantu komunikasi dan memahami kebutuhan. (Skor: 5",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-028",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anisa merupakan petugas maskapai penerbangan yang berjaga di pintu keberangkatan. Ia melihat seorang bapak lanjut usia bersama seorang anak muda yang tampak kebingungan dan hendak meminta bantuan. Namun, pada saat yang sama, Anisa juga harus mulai memeriksa dokumen penumpang yang akan memasuki pesawat. Tindakan yang sebaiknya dilakukan Anisa adalah…",
+      "pilihan": {
+        "A": "Meminta anak muda tersebut untuk bertanya kepada petugas informasi.",
+        "B": "Meminta rekan kerja menyampaikan informasi dengan suara lebih keras agar mereka dapat mendengar.",
+        "C": "Menanyakan kebutuhan mereka sambil tetap memeriksa dokumen penumpang.",
+        "D": "Menawarkan bantuan untuk mengetahui permasalahan yang mereka hadapi.",
+        "E": "Membantu memenuhi kebutuhan mereka hingga merasa nyaman."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Menanyakan kebutuhan mereka sambil tetap memeriksa dokumen penumpang a. Meminta anak muda tersebut untuk bertanya kepada petugas informasi Kurang tepat. Terlihat membantu, tetapi cenderung melempar tanggung jawab tanpa memastikan kebutuhan mereka terpenuhi. (Skor: 2) b. Meminta rekan kerja menyampaikan informasi dengan suara lebih keras agar mereka dapat mendengar Tidak tepat. Asumsi masalah pada pendengaran belum tentu benar dan cara ini kurang empatik serta tidak profesional. (Skor: 1) c. Menanyakan kebutuhan mereka sambil tetap memeriksa dokumen penumpang Paling tepat. Menunjukkan kemampuan multitasking, tetap menjalankan tugas utama sekaligus responsif terhadap kebutuhan penumpang. (Skor: 5) d. Menawarkan bantuan untuk mengetahui permasalahan yang mereka hadapi Cukup baik. Menunjukkan empati dan inisiatif membantu, namun berpotensi mengabaikan tugas utama jika tidak diimbangi dengan pemeriksaan dokumen. (Skor: 4) e. Membantu memenuhi kebutuhan mereka hingga merasa nyaman Cukup, tetapi kurang tepat. Terlalu fokus pada membantu hingga berpotensi mengabaikan tugas utama sebagai petugas boarding. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-029",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Sinta adalah seorang pramugari yang sedang bertugas dalam penerbangan jarak jauh. Di tengah perjalanan, seorang penumpang lansia mengeluh merasa tidak nyaman dan meminta bantuan. Pada saat yang sama, Sinta sedang menjalankan pembagian makanan sesuai prosedur layanan yang telah dijadwalkan. Tindakan yang sebaiknya dilakukan Sinta adalah…",
+      "pilihan": {
+        "A": "Tetap melanjutkan pembagian makanan agar pelayanan kepada seluruh penumpang tidak terganggu, sambil sesekali memperhatikan kondisi penumpang lansia.",
+        "B": "Meminta penumpang lansia menunggu dengan sopan hingga layanan makanan selesai agar prosedur tetap berjalan tertib.",
+        "C": "Meminta bantuan rekan pramugari lain untuk melanjutkan pembagian makanan, sementara ia segera membantu penumpang lansia.",
+        "D": "Menghentikan sementara pembagian makanan dan langsung membantu penumpang lansia agar mendapatkan penanganan cepat.",
+        "E": "Menenangkan penumpang lansia dari kejauhan sambil tetap menjalankan tugas utama pembagian makanan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C. Meminta bantuan rekan pramugari lain untuk melanjutkan pembagian makanan, sementara ia segera membantu penumpang lansia Pembahasan : a. Tetap melanjutkan pembagian makanan agar pelayanan kepada seluruh penumpang tidak terganggu, sambil sesekali memperhatikan kondisi penumpang lansia Kurang tepat. Mengutamakan prosedur, tetapi kurang responsif terhadap kondisi penumpang yang membutuhkan bantuan segera. (Skor: 2) b. Meminta penumpang lansia menunggu dengan sopan hingga layanan makanan selesai agar prosedur tetap berjalan tertib. Tidak tepat. Kurang empatik dan berisiko memperburuk kondisi penumpang karena bantuan ditunda. (Skor: 1) c. Meminta bantuan rekan pramugari lain untuk melanjutkan pembagian makanan, sementara ia segera membantu penumpang lansia. Paling tepat. Menunjukkan kerja sama tim, empati, dan tetap menjaga kelancaran layanan tanpa mengabaikan kondisi darurat. (Skor: 5) d. Menghentikan sementara pembagian makanan dan langsung membantu penumpang lansia agar mendapatkan penanganan cepat. Cukup baik tetapi mengecoh. Respons cepat sudah tepat, namun berpotensi mengganggu layanan keseluruhan karena tidak ada koordinasi. (Skor: 4) e. Menenangkan penumpang lansia dari kejauhan sambil tetap menjalankan tugas utama pembagian makanan. Cukup, tetapi kurang maksimal. Ada usaha merespons, namun tidak memberikan bantuan nyata yang dibutuhkan. (Skor: 3)",
+      "tkpScores": {
+        "A": 2,
+        "B": 1,
+        "C": 5,
+        "D": 4,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-030",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Dalam suatu penerbangan, seorang penumpang mengeluhkan tempat duduknya dan mulai menunjukkan ketidakpuasan. Sebagai pramugari, tindakan yang paling tepat adalah…",
+      "pilihan": {
+        "A": "Menjelaskan dengan sopan bahwa pengaturan kursi telah ditentukan, namun tetap berusaha memahami kondisi penumpang.",
+        "B": "Mendengarkan keluhan penumpang dengan empati, kemudian menawarkan solusi alternatif yang memungkinkan sesuai kebijakan maskapai.",
+        "C": "Meminta penumpang untuk bersabar hingga penerbangan selesai sebelum mengajukan komplain resmi.",
+        "D": "Menawarkan penjelasan singkat dan kembali melanjutkan tugas pelayanan kepada penumpang lain.",
+        "E": "Mengalihkan perhatian penumpang dengan menawarkan layanan tambahan tanpa membahas inti keluhan."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B. Mendengarkan keluhan penumpang dengan empati, kemudian menawarkan solusi alternatif yang memungkinkan sesuai kebijakan maskapai Pembahasan : a. Menjelaskan dengan sopan bahwa pengaturan kursi telah ditentukan, namun tetap berusaha memahami kondisi penumpang. Cukup baik. Sudah sopan dan ada empati, tetapi masih terbatas pada penjelasan tanpa menawarkan solusi konkret. (Skor: 3) b. Mendengarkan keluhan penumpang dengan empati, kemudian menawarkan solusi alternatif yang memungkinkan sesuai kebijakan maskapai. Paling tepat. Menunjukkan empati, komunikasi efektif, dan memberikan solusi yang sesuai aturan sehingga keluhan dapat ditangani dengan baik. (Skor: 5) c. Meminta penumpang untuk bersabar hingga penerbangan selesai sebelum mengajukan komplain resmi. Tidak tepat. Menunda penyelesaian masalah dan tidak responsif terhadap keluhan yang sedang terjadi. (Skor: 1) d. Menawarkan penjelasan singkat dan kembali melanjutkan tugas pelayanan kepada penumpang lain. Kurang tepat. Terlihat efisien, tetapi mengabaikan keluhan penumpang sehingga berpotensi memperburuk situasi. (Skor: 2) e. Mengalihkan perhatian penumpang dengan menawarkan layanan tambahan tanpa membahas inti keluhan. Cukup baik tetapi mengecoh. Terlihat sebagai solusi, namun tidak menyelesaikan akar masalah yang dikeluhkan penumpang ( Skorn:4)",
+      "tkpScores": {
+        "A": 3,
+        "B": 5,
+        "C": 1,
+        "D": 2,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-031",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda adalah petugas loket pelayanan pendaftaran perizinan usaha di sebuah dinas daerah. Saat antrean sangat panjang dan sistem jaringan sedang down (lumpuh), datang seorang pemohon lansia yang datang dari desa terpencil menggunakan angkutan umum terakhir jam tersebut. Ia memohon agar berkasnya diterima karena tidak memiliki biaya untuk datang kembali esok hari. Tindakan terbaik yang Anda lakukan adalah...",
+      "pilihan": {
+        "A": "Meminta pemohon lansia tersebut menunggu hingga jaringan normal kembali sembari mendahulukan berkas pemohon lain yang sudah antre.",
+        "B": "Mendampingi pemohon lansia tersebut ke bagian pengaduan untuk mendapatkan solusi khusus dari atasan.",
+        "C": "Menjelaskan kondisi jaringan yang sedang down secara ramah dan menyarankan pemohon untuk menginap di tempat kerabat terdekat.",
+        "D": "Menerima berkas fisik pemohon lansia tersebut, mencatatnya secara manual terlebih dahulu, memberikan tanda terima sementara, dan menginputnya saat sistem pulih.",
+        "E": "Membantu memberikan ongkos angkutan untuk esok hari agar pemohon dapat kembali saat jaringan sudah stabil."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban: D D (5 poin): Berorientasi pada solusi (problem solving), empati, dan efisiensi tanpa melanggar prinsip pelayanan publik dalam kondisi darurat teknis. B (4 poin): Bertanggung jawab dan responsif dengan melimpahkan ke jalur formal (escalation), namun kurang berinisiatif secara pribadi. A (3 poin): Menunjukkan keadilan antrean tetapi kurang responsif terhadap kondisi krisis pemohon lansia. C (2 poin): Komunikatif dan ramah, namun tidak menyelesaikan masalah mendasar pemohon. E (1 poin): Bersifat personal, tidak profesional, dan tidak menyelesaikan prosedur pelayanan secara kedinasan.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-032",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bertugas di unit pelayanan kesehatan publik. Seorang warga mengamuk di depan pintu pelayanan karena merasa dipersulit terkait syarat administrasi BPJS yang kurang lengkap. Pada saat yang sama, antrean pasien lain menjadi terganggu dan situasi mulai tidak kondusif. Langkah paling tepat yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menghimbau warga tersebut untuk tenang agar tidak mengganggu ketertiban pasien lain yang sedang mengantre.",
+        "B": "Langsung memproses pelayanan warga tersebut agar situasi segera tenang dan antrean berjalan lancar kembali.",
+        "C": "Meminta bantuan rekan kerja untuk mengambil alih pelayanan antrean utama sementara Anda menjelaskan aturan administrasi kepada warga tersebut di tempat.",
+        "D": "Memanggil petugas keamanan untuk mengamankan warga tersebut agar suasana pelayanan kembali tertib.",
+        "E": "Mengajak warga tersebut ke ruangan khusus/konsultasi, mendengarkan keluhannya, dan memberikan penjelasan serta solusi terkait kelengkapan berkas."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E E (5 poin): Mengendalikan situasi (de-escalation), menjaga kenyamanan publik lain, dan memberikan pelayanan berorientasi solusi tanpa melanggar regulasi. C (4 poin): Cepat tanggap membagi tugas (teamwork) dan tetap berusaha memberikan penjelasan. A (3 poin): Mengutamakan ketertiban umum, namun terkesan kurang empatik terhadap kendala pemohon. D (2 poin): Solusi berfokus pada ketertiban tetapi mengabaikan akar masalah pelayanan pelanggan. B (1 poin): Melanggar SOP/regulasi demi menghindari konflik (bad precedent).",
+      "tkpScores": {
+        "A": 3,
+        "B": 1,
+        "C": 4,
+        "D": 2,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-033",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda adalah seorang petugas layanan administrasi kependudukan. Seorang warga datang membawa berkas yang lengkap, namun salah satu syarat berupa surat pengantar RT terlambat distempel karena ketua RT sedang sakit. Pemohon sangat membutuhkan dokumen tersebut hari ini untuk syarat pencairan bantuan sosial. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Meminta warga tersebut kembali lagi besok setelah stempel RT berhasil didapatkan agar sesuai regulasi.",
+        "B": "Menerima dan memproses berkas tersebut dengan catatan pemohon harus menyerahkan kelengkapan stempel RT di kemudian hari.",
+        "C": "Mengonfirmasi langsung keberadaan dan kebenaran dokumen kepada ketua RT/pengurus setempat via telepon, lalu memprosesnya jika terverifikasi.",
+        "D": "Melaporkan kondisi tersebut kepada atasan untuk meminta diskresi khusus memproses dokumen tanpa stempel.",
+        "E": "Membantu menghubungi pihak penyalur bantuan sosial agar memberikan perpanjangan waktu bagi warga tersebut."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 poin): Proaktif, fleksibel berbasis verifikasi yang valid (solution-oriented), dan mempermudah masyarakat tanpa mengabaikan prinsip kebenaran data. D (4 poin): Taat asas regulasi dengan meminta legalitas kewenangan atasan (diskresi). B (3 poin): Membantu masyarakat namun berisiko dari sisi kelengkapan administrasi sebelum verifikasi. A (2 poin): Sangat kaku terhadap SOP (bureaucratic rigidity) tanpa empati pada situasi darurat pemohon. E (1 poin): Diluar kewenangan dan batas fungsi tugas unit pelayanan kependudukan.",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-034",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Sebagai petugas loket samsat keliling, Anda dihadapkan pada situasi jam pelayanan yang telah habis. Namun, masih ada 3 orang pemohon yang sudah mengantre sejak pagi dan belum terlayani karena kendala teknis kelistrikan sebelumnya. Sikap yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Menutup pelayanan sesuai jadwal dan meminta ketiga pemohon tersebut datang kembali esok hari.",
+        "B": "Tetap melayani ketiga pemohon tersebut hingga selesai sebagai bentuk komitmen pelayanan prima melebihi jam kerja.",
+        "C": "Meminta persetujuan atasan/penanggung jawab tim untuk menambah jam pelayanan khusus bagi ketiga pemohon tersebut.",
+        "D": "Memberikan nomor antrean prioritas untuk esok hari agar ketiga pemohon tersebut melayani paling awal.",
+        "E": "Meminta maaf atas kendala teknis dan membagikan formulir pendaftaran agar dapat diisi di rumah."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B B (5 poin): Dedikasi tinggi (extra-mile service), bertanggung jawab atas keterlambatan akibat kendala internal/teknis. C (4 poin): Beritikad baik memberikan layanan ekstra tetapi tetap menghargai hierarki dan koordinasi organisasi. D (3 poin): Menunjukkan empati dan memberikan kompensasi kemudahan, meskipun tidak menuntaskan hari itu. A (2 poin): Sangat kaku pada jam kerja dan tidak berorientasi pada kepuasan pengguna layanan yang terdampak gangguan teknis. E (1 poin): Hanya sekadar basa-basi tanpa memberikan solusi konkret terhadap waktu yang terbuang dari pengguna layanan.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 4,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-035",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Seorang disabilitas netra datang sendiri ke unit pelayanan publik tempat Anda bekerja untuk mengurus surat izin operasional. Fasilitas guiding block di kantor Anda sedang dirusak oleh pekerjaan proyek perbaikan gedung. Langkah pelayanan paling tepat adalah...",
+      "pilihan": {
+        "A": "Segera menyapa pemohon, membimbingnya ke area layanan yang aman dari lokasi proyek, dan memproses berkasnya dengan prioritas.",
+        "B": "Menugaskan petugas front office untuk menyambut dari pintu masuk, mendampingi penuh, dan memandu proses pelayanan hingga selesai.",
+        "C": "Meminta masyarakat lain yang mengantre di sebelah pemohon untuk membantu memandu pemohon.",
+        "D": "Meminta pemohon menunggu di kursi tamu, sementara Anda yang mengambilkan seluruh formulir dan membantu membacakannya hingga selesai.",
+        "E": "Mengarahkan pemohon untuk memanfaatkan layanan online dari rumah agar lebih aman."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 poin): Responsif, ramah, mengutamakan keselamatan dan kemudahan akses (inclusivity) secara langsung. B (4 poin): Memanfaatkan pembagian tugas internal yang terstruktur untuk memberikan layanan inklusif. D (3 poin): Proaktif membantu penuh, namun mengambil alih tugas pemrosesan sendiri tanpa koordinasi area/meja kerja. E (2 poin): Menawarkan alternatif tetapi terkesan melempar tanggung jawab atas keterbatasan akses fisik kantor. C (1 poin): Melempar tanggung jawab pelayanan publik kepada sesama pengguna layanan.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 1,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-036",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Di unit pelayanan Anda, diterapkan sistem antrean online. Seorang pemohon lansia tidak memahami teknologi dan datang langsung tanpa nomor antrean online. Semua kuota antrean online hari itu sudah penuh terisi. Tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Mengarahkan pemohon untuk meminta bantuan keluarganya mendaftar online untuk kuota esok hari.",
+        "B": "Mengedukasi pemohon mengenai cara penggunaan aplikasi online agar besok dapat menggunakannya.",
+        "C": "Melayani pemohon melalui kuota khusus/layanan prioritas tatap muka (walk-in/vulnerable group) sesuai ketentuan layanan inklusif.",
+        "D": "Meminta izin kepada pemohon antrean lain agar lansia tersebut dapat disisipkan dalam antrean hari ini.",
+        "E": "Mengambil alih ponsel pemohon dan mendaftarkannya untuk antrean hari esok."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 poin): Berkeadilan sosial, memahami prinsip afirmatif/inclusive service bagi kelompok rentan tanpa merusak sistem utama. D (4 poin): Berupaya memberikan solusi langsung dengan pendekatan komunikasi publik yang baik. B (3 poin): Mengedukasi masyarakat (literasi digital), namun kurang solusi untuk kondisi riil saat itu. E (2 poin): Membantu secara praktis tetapi tidak menyelesaikan masalah layanan hari itu. A (1 poin): Tidak empatik dan membiarkan kelompok rentan terhambat akses pelayanannya.",
+      "tkpScores": {
+        "A": 1,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-037",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda adalah staf layanan pengaduan masyarakat. Banyak keluhan masuk mengenai lambatnya proses verifikasi berkas izin di unit kerja Anda yang disebabkan oleh kurangnya personel verifikator. Sikap profesional Anda dalam menyikapi aduan tersebut adalah...",
+      "pilihan": {
+        "A": "Mencatat dan merekap seluruh aduan, menyampaikan permohonan maaf, memberikan perkiraan waktu penyelesaian yang realistis, serta meneruskan laporan ke pimpinan sebagai bahan evaluasi.",
+        "B": "Menjelaskan kepada setiap pelapor bahwa keterlambatan disebabkan oleh kekurangan jumlah personel verifikator.",
+        "C": "Membantu memproses sendiri berkas-berkas izin yang menumpuk agar pengaduan berkurang.",
+        "D": "Menyutujui keluhan masyarakat dan menyarankan mereka mengirim surat terbuka ke kepala dinas.",
+        "E": "Memprioritaskan berkas dari pemohon yang melakukan pengaduan secara keras agar situasi tenang."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A A (5 poin): Menyelesaikan fungsi aduan secara sistemik (empati, transparansi estimasi, dan tindak lanjut/perbaikan sistem). C (4 poin): Berinisiatif tinggi melampaui batas peran, namun berisiko merusak sistem pengawasan internal. B (3 poin): Transparan, tetapi terkesan membela diri/keterbatasan internal (defensive) E (2 poin): Diskriminatif dan hanya merespons pressure bukan keadilan sistem layanan. D (1 poin): Memprovokasi pengguna layanan dan merusak citra instansi.",
+      "tkpScores": {
+        "A": 5,
+        "B": 3,
+        "C": 4,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-038",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Saat melayani pemohon di loket, seorang warga memberikan sekotak kue mewah sebagai bentuk ucapan terima kasih karena layanan yang Anda berikan sangat cepat dan ramah tanpa biaya apapun. Tindakan Anda adalah...",
+      "pilihan": {
+        "A": "Menerima kue tersebut untuk dinikmati bersama seluruh rekan kerja di kantor sebagai bentuk kebersamaan.",
+        "B": "Menolak secara halus dan sopan dengan menjelaskan bahwa pelayanan terbaik adalah kewajiban Anda tanpa perlu imbalan apapun.",
+        "C": "Menerima kue tersebut tetapi menyumbangkannya ke panti asuhan terdekat.",
+        "D": "Menolak dengan tegas dan mengingatkan warga tersebut bahwa perbuatannya dapat dikategorikan sebagai gratifikasi.",
+        "E": "Menerima kue tersebut dan menyimpannya di ruang istirahat agar tidak terlihat oleh pemohon lain."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B B (5 poin): Integritas tinggi, menjaga standar etika ASN, serta menyampaikan penolakan secara edukatif dan santun. D (4 poin): Tegas menjaga integritas, tetapi cara penyampaian berpotensi menyinggung niat baik warga. C (3 poin): Memiliki niat sosial, namun pelanggaran etika penerimaan barang tetap terjadi. A (2 poin): Memaklumi gratifikasi kecil/komunal, menunjukkan pemahaman integritas yang masih lemah E (1 poin): Terindikasi menyembunyikan pelanggaran etika/gratifikasi.",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-039",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda diminta atasan untuk menyusun standar pelayanan baru di unit kerja Anda agar kepuasan masyarakat meningkat. Langkah awal yang paling efektif untuk Anda lakukan adalah...",
+      "pilihan": {
+        "A": "Mengadopsi secara utuh standar pelayanan dari instansi lain yang telah mendapatkan penghargaan nasional.",
+        "B": "Menyusun draf standar pelayanan berdasarkan peraturan perundang-undangan terbaru secara mandiri.",
+        "C": "Meminta arahan langsung dari pimpinan mengenai poin-poin standar pelayanan yang diinginkan.",
+        "D": "Mengadakan rapat internal staf untuk menentukan aturan yang paling nyaman bagi pegawai.",
+        "E": "Mengumpulkan data aspirasi, kritik, dan keluhan masyarakat melalui survei kepuasan serta memetakan hambatan teknis internal."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : E E (5 poin): Berbasis kebutuhan pengguna (user-centered service design) dan fakta lapangan. B (4 poin): Taat hukum dan regulasi, namun kurang menyerap suara publik secara empiris. C (3 poin): Menghargai hierarki pimpinan, tetapi belum mencerminkan kebutuhan nyata pengguna layanan. A (2 poin): Mengabaikan karakteristik lokal dan kebutuhan spesifik pengguna layanan di instansi sendiri. D (1 poin): Berorientasi pada kenyamanan internal pegawai, bukan kenyamanan masyarakat.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 1,
+        "E": 5
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-040",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Instansi Anda baru saja merilis platform perizinan digital. Seorang pengusaha UMKM lokal yang gagap teknologi datang ke kantor Anda dan marah-marah karena merasa aturan baru ini menyusahkannya untuk berusaha. Respons Anda adalah..",
+      "pilihan": {
+        "A": "Menyertakan brosur/panduan digital dan memintanya mempelajari di rumah bersama anaknya.",
+        "B": "Menjelaskan bahwa aturan digitalisasi adalah kebijakan nasional yang wajib dipatuhi oleh seluruh warga negara.",
+        "C": "Mendengarkan keluhannya dengan sabar, membimbingnya langkah demi langkah menggunakan platform digital hingga ia paham dan berhasil.",
+        "D": "Membantu mengisikan seluruh data pendaftarannya menggunakan akun Anda agar urusannya cepat selesai.",
+        "E": "Mengarahkan pengusaha tersebut untuk menyewa jasa pihak ketiga (calo/pendamping biro jasa)."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C C (5 poin): Kombinasi empati, kesabaran, dan pemberdayaan (empowerment) masyarakat terhadap modernisasi layanan. B (4 poin): Menyampaikan aturan secara informatif, namun kurang menunjukkan aksi pendampingan. D (3 poin): Membantu secara instan tetapi menciptakan ketergantungan dan berpotensi pelanggaran keamanan data. A (2 poin): Kurang responsif dan menggeser tanggung jawab edukasi pelayanan. E (1 poin): Mendorong praktik percaloan dan merusak kredibilitas sistem pelayanan publik.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-041",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Anda bertugas di front depan pelayanan perizinan operasional rumah sakit darurat swasta yang sangat dibutuhkan segera untuk menangani lonjakan pasien wabah menular di wilayah Anda. Namun, ada satu dokumen sertifikat analisis dampak lingkungan (AMDAL) yang masa berlakunya baru saja habis kemarin dan memerlukan waktu verifikasi teknis normal selama 14 hari kerja. Sikap Anda yang paling tepat adalah...",
+      "pilihan": {
+        "A": "Menolak berkas pengajuan secara tegas dan meminta pihak rumah sakit melengkapi seluruh persyaratan formal administratif sesuai SOP tanpa kecuali.",
+        "B": "Mengambil inisiatif melakukan verifikasi kilat secara mandiri di luar jam kerja agar izin dapat diterbitkan hari ini demi keselamatan nyawa pasien.",
+        "C": "Menerbitkan izin sementara secara bersyarat dengan dispensasi khusus, sambil mendampingi proses perpanjangan dokumen AMDAL diselesaikan secepatnya.",
+        "D": "Meminta pihak rumah sakit menemui pimpinan instansi untuk mendapatkan diskresi khusus atau surat pengecualian kebijakan darurat.",
+        "E": "Meloloskan seluruh berkas tanpa memeriksa masa berlaku AMDAL karena situasi darurat wabah jauh lebih penting daripada aturan administratif."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : Poin 5 (Opsi C): Menunjukkan pelayanan prima yang adaptif dan solutif di situasi darurat. Keselamatan nyawa diutamakan dengan solusi legal (izin bersyarat), tetapi aspek hukum lingkungan tetap dikawal tuntas. Poin 4 (Opsi B): Niatnya sangat baik dan proaktif mengorbankan waktu demi kemanusiaan, namun verifikasi teknis lingkungan seharusnya melibatkan prosedur resmi, bukan dikerjakan sendiri secara sembarangan. Poin 3 (Opsi A): Terlalu kaku dan birokratis. Mengabaikan urgensi kedaruratan kesehatan masyarakat demi tegaknya administrasi semata. Poin 2 (Opsi D): Melempar tanggung jawab (lempar batu sembunyi tangan) kepada atasan alih-alih menyelesaikan masalah di level kewenangannya. Poin 1 (Opsi E): Mengabaikan hukum dan prosedur secara total tanpa pengawasan atau syarat penyeimbang, yang justru berisiko memicu masalah hukum baru di kemudian hari.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 5,
+        "D": 2,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-042",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Instansi tempat Anda bekerja baru saja meluncurkan aplikasi pelayanan publik berbasis online secara penuh untuk memangkas antrean manual. Namun, data menunjukkan bahwa lebih dari 60% warga lanjut usia dan kelompok prasejahtera di daerah pelosok gagal mengakses layanan tersebut karena keterbatasan gawai dan literasi digital. Tindakan Anda sebagai pelayan publik yang berorientasi pada inklusivitas adalah...",
+      "pilihan": {
+        "A": "Membuka kembali loket pelayanan manual secara eksklusif dan permanen khusus untuk kelompok lansia dan warga prasejahtera.",
+        "B": "Mengadakan sosialisasi dan pelatihan penggunaan aplikasi secara massal dengan melibatkan pendampingan relawan digital di setiap kelurahan.",
+        "C": "Membiarkan sistem digital berjalan sambil menunggu warga secara bertahap belajar mandiri seiring berjalannya waktu.",
+        "D": "Menyediakan pos layanan bantuan fisik pendamping (helpdesk) di setiap titik layanan untuk membantu warga memproses aplikasi secara digital.",
+        "E": "Mengusulkan penundaan pemberlakuan sistem digital penuh sampai seluruh penduduk dinyatakan melek teknologi secara merata."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Pembahasan : Poin 5 (Opsi D): Sangat inklusif dan solutif. Sistem digital tetap berjalan efektif untuk efisiensi, tetapi kelompok yang tertinggal difasilitasi langsung di tempat agar tetap terlayani dengan baik. Poin 4 (Opsi B): Berorientasi pada edukasi jangka panjang dan pemberdayaan masyarakat, tetapi membutuhkan proses waktu yang tidak instan untuk menjangkau semua orang Poin 3 (Opsi A): Bersifat regresif (mundur ke belakang). Membuka kembali loket pelayanan manual secara permanen menghambat efisiensi sistem digital yang sudah dibangun. Poin 2 (Opsi C): Tidak berempati dan mengabaikan kelompok rentan yang kesulitan beradaptasi dengan teknologi. Poin 1 (Opsi E): Menghambat kemajuan instansi secara total hanya karena sebagian kecil kelompok mengalami kendala adaptasi.",
+      "tkpScores": {
+        "A": 3,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-043",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Sebuah video pengaduan pelayanan publik di instansi Anda mendadak viral di media sosial karena menampilkan seorang petugas loket yang bersikap dingin dan terkesan meremehkan warga penyandang disabilitas. Video tersebut memicu kecaman luas dari warganet. Sebagai penanggung jawab pelayanan publik di instansi tersebut, langkah taktis pertama yang paling tepat Anda lakukan adalah...",
+      "pilihan": {
+        "A": "Mengonfirmasi kebenaran informasi kepada petugas terkait, melakukan evaluasi internal, lalu menyampaikan klarifikasi dan solusi perbaikan secara transparan kepada public",
+        "B": "Mengunggah surat permohonan maaf resmi secara terbuka di akun media sosial instansi dan menjatuhkan sanksi disiplin berat kepada petugas terkait hari ini juga.",
+        "C": "Mengabaikan video tersebut karena opini publik di media sosial sering kali dibesar-besarkan dan tidak mencerminkan fakta operasional sesungguhnya.",
+        "D": "Melaporkan akun penyebar video tersebut kepada aparat penegak hukum atas dugaan pencemaran nama baik instansi pemerintah.",
+        "E": "Memanggil petugas terkait untuk diberikan pembinaan internal secara tertutup agar tidak merusak citra instansi di mata publik. (Poin menengah -Kurang akuntabel terhadap publik)."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan : Poin 5 (Opsi A): Mencerminkan akuntabilitas, profesionalisme, dan keterbukaan informasi. Masalah diverifikasi dengan objektif, dievaluasi, lalu diselesaikan secara transparan kepada publik. Poin 4 (Opsi B): Bertanggung jawab dan responsif, tetapi menjatuhkan sanksi berat hari itu juga tanpa proses klarifikasi internal yang adil melanggar prinsip keadilan prosedural. Poin 3 (Opsi E): Menyembunyikan masalah (sweeping under the rug) karena hanya fokus pada citra instansi secara tertutup tanpa menunjukkan perbaikan nyata kepada publik. Poin 2 (Opsi C): Sikap arogan dan defensif yang menolak kritik masyarakat di era keterbukaan informasi. Poin 1 (Opsi D): Antipati total dan anti-kritik. Mengkriminalisasi warga yang menyuarakan haknya adalah bentuk pelayanan publik yang buruk dan otoriter.",
+      "tkpScores": {
+        "A": 5,
+        "B": 4,
+        "C": 2,
+        "D": 1,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-044",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Pukul 16.00 sore adalah jadwal penutupan loket pelayanan legalisasi dokumen kependudukan. Tiba-tiba, seorang warga datang dengan napas tersengah-sengah, memohon agar dokumen beasiswa anaknya ke luar negeri dapat dilegalisasi hari ini karena batas akhir pengunggahan dokumen adalah pukul 23.59 malam ini, dan jika lewat, anaknya akan kehilangan kesempatan. Sikap Anda adalah...",
+      "pilihan": {
+        "A": "Menolak permohonan dengan sopan karena aturan jam operasional kantor sudah berakhir dan sistem komputer telah dikunci otomatis.",
+        "B": "Membantu memproses legalisasi dokumen tersebut dengan lembur sukarela di luar jam kerja setelah memastikan keabsahan persyaratannya",
+        "C": "Menyarankan warga tersebut untuk datang kembali esok pagi lebih awal dengan risiko menanggung konsekuensi keterlambatan beasiswa anaknya.",
+        "D": "Menerima dokumen tersebut, melegalisasi seadanya tanpa verifikasi ketat agar cepat selesai dan Anda bisa segera pulang.",
+        "E": "Memberikan nomor kontak pribadi Anda agar warga tersebut dapat menghubungi Anda esok hari jika ada keperluan lain."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : Poin 5 (Opsi B): Menunjukkan empati yang tinggi, orientasi pelayanan prima, serta kerelaan berkorban waktu demi membantu masa depan masyarakat, dengan tetap menjaga prosedur keabsahan. Poin 4 (Opsi E): Beritikad baik memberikan solusi alternatif, tetapi tidak menyelesaikan masalah mendesak warga saat itu juga (karena batas unggah malam ini). Poin 3 (Opsi C): Terlalu kaku berpegang pada jam kerja, mengabaikan dampak fatal yang akan dialami oleh warga (kehilangan beasiswa). Poin 2 (Opsi A): Menolak secara formalitas administratif tanpa ada upaya memberikan solusi atau diskresi yang manusiawi. Poin 1 (Opsi D): Melanggar SOP dan integritas kerja karena melakukan verifikasi asal-asalan demi kepentingan pribadi (ingin cepat pulang).",
+      "tkpScores": {
+        "A": 2,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 4
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-045",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Instansi Anda mengalami pemangkasan anggaran operasional secara drastis sebesar 40%. Akibatnya, Anda harus memilih antara mempertahankan kualitas layanan keliling jemput bola bagi masyarakat miskin di daerah terpencil atau mempertahankan fasilitas kenyamanan ruang tunggu loket utama di kantor pusat kota. Keputusan pelayanan publik yang paling mencerminkan prinsip keadilan sosial adalah...",
+      "pilihan": {
+        "A": "Mempertahankan fasilitas ruang tunggu kantor pusat kota agar citra instansi di mata pejabat dan masyarakat umum tetap terjaga dengan baik",
+        "B": "Membagi sisa anggaran secara rata tanpa memperhitungkan efektivitas, sehingga kedua program tetap berjalan sekadarnya.",
+        "C": "Menutup layanan keliling daerah terpencil sementara waktu dan memfokuskan anggaran untuk perbaikan sistem pelayanan digital di kantor pusat.",
+        "D": "Memangkas biaya ruang tunggu kantor pusat dan mengalihkan seluruh sisa anggaran untuk mengoptimalkan layanan keliling daerah terpencil.",
+        "E": "Menghentikan seluruh operasional pelayanan publik non-prioritas sambil menunggu tambahan anggaran dari pemerintah pusat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Pembahasan : Poin 5 (Opsi D): Menjunjung tinggi keadilan sosial (social justice). Anggaran diprioritaskan untuk membantu masyarakat terpencil yang paling membutuhkan akses layanan, dibandingkan estetika fasilitas kantor pusat. Poin 4 (Opsi B): Keputusan kompromis agar semua jalan, tetapi kurang efektif karena anggaran yang dipangkas drastis membuat program berjalan setengah-setengah. Poin 3 (Opsi C): Lebih mementingkan kemudahan internal/pusat daripada kelompok marjinal di daerah terpencil yang aksesnya lebih sulit. Poin 2 (Opsi A): Egois dan berorientasi pada pencitraan formalitas belaka (gengsi instansi) ketimbang esensi pelayanan masyarakat. Poin 1 (Opsi E): Lari dari tanggung jawab pelayanan publik dan pasif menunggu bantuan pusat tanpa inisiatif kreatif.",
+      "tkpScores": {
+        "A": 2,
+        "B": 4,
+        "C": 3,
+        "D": 5,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-046",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Seorang kerabat dekat dari pejabat tinggi daerah mendatangi meja pelayanan Anda dan memaksa untuk dilayani mendahului puluhan antrean warga lain yang sudah menunggu sejak pagi, dengan alasan memiliki urusan mendesak yang tidak bisa ditinggal. Sikap profesional Anda dalam menegakkan standar pelayanan publik adalah...",
+      "pilihan": {
+        "A": "Menolak secara tegas namun santun, lalu menjelaskan bahwa asas keadilan antrean berlaku sama rata bagi seluruh warga tanpa pengecualian status sosial.",
+        "B": "Melayani permintaan tersebut secara diam-diam demi menghindari konflik dan ancaman sanksi karier dari pejabat terkait.",
+        "C": "Meminta persetujuan secara terbuka kepada seluruh warga yang mengantre apakah mereka mengizinkan pemohon tersebut dilayani terlebih dahulu.",
+        "D": "Meminta atasan langsung Anda untuk mengambil alih pelayanan terhadap pemohon tersebut agar Anda tidak disalahkan.",
+        "E": "Meminta pemohon menunggu di ruang khusus, lalu menyelipkannya di sela-sela pelayanan warga lain secara cepat agar tidak terlihat antrean."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : A Pembahasan : Poin 5 (Opsi A): Menegakkan integritas, objektivitas, dan prinsip persamaan di depan hukum (equality before the law) tanpa pandang bulu secara profesional dan santun. Poin 4 (Opsi D): Menghindari konflik pribadi dengan melempar tanggung jawab ke atasan, meskipun prinsip keadilan tetap dijaga oleh pimpinan. Poin 3 (Opsi C): Memindahkan beban keputusan moral kepada masyarakat umum yang sedang mengantre, yang sebenarnya adalah tugas dan tanggung jawab petugas. Poin 2 (Opsi E): Melakukan praktik diskriminatif secara sembunyi-sembunyi (melanggar integritas dan transparansi). Poin 1 (Opsi B): Mengorbankan integritas, keadilan, dan hak masyarakat banyak demi tunduk pada kekuasaan/nepotisme.",
+      "tkpScores": {
+        "A": 5,
+        "B": 1,
+        "C": 3,
+        "D": 4,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-047",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Kecamatan tempat Anda bekerja mencatatkan angka pengurusan akta kelahiran dan identitas anak bagi keluarga prasejahtera di kawasan kumuh perkotaan yang sangat rendah karena warga enggan meninggalkan pekerjaan harian mereka untuk datang ke kantor kecamatan. Sebagai aparatur pelayanan publik yang kreatif, langkah inovatif terbaik yang Anda ambil adalah...",
+      "pilihan": {
+        "A": "Mengirimkan surat teguran dan himbauan tertulis melalui ketua RT/RW setempat agar warga segera mengurus administrasi kependudukan.",
+        "B": "Membuka layanan pengurusan administrasi khusus pada hari libur akhir pekan di kantor kecamatan secara berkala",
+        "C": "Membentuk tim pelayanan jemput bola terpadu yang mendatangi permukiman warga pada sore/malam hari di luar jam kerja reguler.",
+        "D": "Menyediakan fasilitas transportasi gratis dari permukiman warga menuju kantor kecamatan bagi yang ingin mengurus dokumen",
+        "E": "Menyerahkan tugas pendataan dan pengurusan dokumen tersebut sepenuhnya kepada pengurus rukun tetangga setempat."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Pembahasan : Poin 5 (Opsi C): Sangat inovatif, proaktif, dan memahami akar masalah (root cause). Petugas mendatangi warga di waktu luang mereka (sore/malam), sehingga hambatan warga teratasi sepenuhnya. Poin 4 (Opsi B): Solutif dengan memanfaatkan hari libur, namun warga tetap harus beranjak mendatangi kantor kecamatan. Poin 3 (Opsi D): Membantu mobilitas warga, tetapi kurang efisien dan tidak menyelesaikan kendala waktu kerja harian warga. Poin 2 (Opsi E): Melempar tugas instansi secara mutlak kepada pengurus RT tanpa pendampingan yang memadai. Poin 1 (Opsi A): Tidak solutif dan tidak berempati. Mengirim surat teguran kepada masyarakat prasejahtera yang berjuang mencari nafkah harian menunjukkan ketidakpahaman kondisi riil di lapangan.",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 5,
+        "D": 3,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-048",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Seorang warga datang ke kantor pelayanan dengan marah-marah dan mengeluarkan kata-kata kasar karena berkas perizinan usahanya sudah tertunda selama tiga minggu melebihi batas waktu normal akibat kesalahan sistem komputer di instansi Anda. Sikap dan tindakan pertama Anda adalah...",
+      "pilihan": {
+        "A": "Membalas dengan nada bicara yang sama tegasnya agar warga tersebut menghormati aturan dan petugas yang sedang bekerja.",
+        "B": "Menjelaskan secara panjang lebar bahwa keterlambatan tersebut murni kesalahan sistem komputer pusat, bukan kelalaian staf.",
+        "C": "Meminta Satpam untuk mengamankan dan mengeluarkan warga tersebut dari ruang pelayanan agar tidak mengganggu kenyamanan pemohon lain.",
+        "D": "Mendengarkan keluhannya dengan tenang tanpa memotong pembicaraan, menunjukkan empati, lalu segera melacak dan memprioritaskan penyelesaian berkasnya hari ini.",
+        "E": "Menyuruh warga tersebut menulis keluhan di buku saran lalu menjanjikan akan menghubunginya minggu depan jika sistem sudah pulih."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : D Pembahasan : Poin 5 (Opsi D): Menunjukkan standar pelayanan prima tertinggi: sabar menghadapi emosi publik, berempati atas kerugian warga, dan langsung mengambil tindakan konkrit untuk menyelesaikan masalah hari itu juga. Poin 4 (Opsi B): Memberikan penjelasan teknis yang benar, tetapi terkesan membela diri (defensif) alih-alih langsung menenangkan emosi warga dan mempercepat solusi. Poin 3 (Opsi E): Menunda-nunda penyelesaian masalah dan mengabaikan urgensi kepuasan masyarakat. Poin 2 (Opsi C): Bersikap represif dan anti-kritik terhadap warga yang sedang menuntut hak pelayanan yang tertunda. Poin 1 (Opsi A): Emosional, tidak profesional, dan memperkeruh suasana dengan melayani amarah warga menggunakan konfrontasi.",
+      "tkpScores": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 5,
+        "E": 3
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-049",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Di instansi pelayanan publik tempat Anda bertugas, sering muncul keluhan tersembunyi dari masyarakat mengenai adanya pungutan liar kecil-kecilan oleh oknum calo di luar loket resmi. Padahal, tarif resmi pelayanan adalah gratis. Langkah preventif dan korektif jangka panjang yang paling efektif untuk membersihkan layanan publik tersebut adalah...",
+      "pilihan": {
+        "A": "Menempatkan petugas pengamanan berpakaian preman di sekitar loket untuk menangkap tangan para calo yang berkeliaran.",
+        "B": "Memasang papan informasi besar berisi rincian tarif resmi (gratis) dan estimasi waktu, serta mendigitalisasi seluruh alur pembayaran agar transparan tanpa sentuhan tunai.",
+        "C": "Mengumumkan lewat pengeras suara secara berkala setiap hari agar masyarakat tidak menggunakan jasa perantara atau calo.",
+        "D": "Menutup seluruh layanan tatap muka langsung dan menggantinya dengan kotak pos pengaduan tertutup.",
+        "E": "Memberikan sanksi pemecatan kepada pegawai internal yang tertangkap terbukti bekerja sama dengan para calo luar."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : B Pembahasan : Poin 5 (Opsi B): Solusi pencegahan sistemik jangka panjang terbaik (systemic prevention). Transparansi informasi dan digitalisasi nir-tunai menutup celah ruang gerak calo secara permanen. Poin 4 (Opsi A): Tindakan represif yang bersifat jangka pendek untuk menangkap pelaku di tempat, namun tidak menghilangkan akar penyebab munculnya calo. Poin 3 (Opsi C): Tindakan pasif berupa imbauan verbal yang efektivitasnya sangat rendah dalam menghentikan praktik calo. Poin 2 (Opsi E): Langkah penegakan disiplin internal yang baik, tetapi tidak menyelesaikan masalah utama jika calo berasal dari pihak eksternal/luar. Poin 1 (Opsi D): Merupakan bentuk lari dari tanggung jawab pelayanan publik dan mempersulit masyarakat secara drastis.",
+      "tkpScores": {
+        "A": 4,
+        "B": 5,
+        "C": 3,
+        "D": 1,
+        "E": 2
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TKP-PELAYANAN-PUBLIK-050",
+      "kategori": "TKP",
+      "subkategori": "Pelayanan Publik",
+      "pertanyaan": "Masyarakat di sebuah pulau terpencil mengeluhkan sulitnya mengurus dokumen perizinan usaha perikanan karena harus menyeberang laut ke kantor kabupaten yang memakan biaya transportasi besar. Sebagai ASN yang memiliki orientasi pelayanan prima, inisiatif kolaboratif terbaik yang harus Anda usulkan kepada pimpinan adalah...",
+      "pilihan": {
+        "A": "Menganggarkan pembangunan kantor cabang pembantu di pulau tersebut meskipun jumlah penduduknya relatif sedikit.",
+        "B": "Meminta Dinas Perhubungan setempat untuk memberikan subsidi tiket penyeberangan bagi warga yang ingin mengurus izin.",
+        "C": "Mengusulkan program pelayanan terpadu keliling lintas instansi (Dinas Perizinan, Dukcapil, dan Bank) menggunakan kapal perintis secara berkala.",
+        "D": "Menjadikan seluruh proses perizinan tersebut dapat dilakukan secara daring penuh melalui aplikasi internet seluler.",
+        "E": "Menyerahkan kewenangan penerbitan izin usaha perikanan tersebut sepenuhnya kepada kepala desa di pulau itu."
+      },
+      "jawaban": null,
+      "pembahasan": "Jawaban : C Poin 5 (Opsi C): Inovasi pelayanan publik kolaboratif yang paling realistis dan menyentuh langsung kebutuhan warga pulau terpencil tanpa membebani biaya transportasi warga. Poin 4 (Opsi D): Sangat modern, namun wilayah terpencil sering kali terkendala infrastruktur jaringan internet dan literasi digital yang belum merata. Poin 3 (Opsi B): Solutif memangkas biaya warga, tetapi warga tetap harus meninggalkan pulau dan meluangkan waktu khusus untuk menyeberang. Poin 2 (Opsi A): Tidak efisien dari segi anggaran negara karena membangun kantor permanen baru dengan jumlah penduduk yang sedikit. Poin 1 (Opsi E): Pelanggaran wewenang administratif pemerintahan (delegasi wewenang hukum secara sembarangan di luar jalur birokrasi sah).",
+      "tkpScores": {
+        "A": 2,
+        "B": 3,
+        "C": 5,
+        "D": 4,
+        "E": 1
+      },
+      "source": {
+        "pdf": "TKP/1 - Pelayanan Publik.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 46,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,1518 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-twk-bela-negara",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TWK/3 - Bela Negara.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-001",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Berkaca dari lepasnya Pulau Sipadan dan Ligitan akibat lemahnya effective occupation, pemerintah kini gencar memperhatikan wilayah terluar seperti Kepulauan Natuna. Selain menempatkan militer, upaya bela negara yang paling komprehensif dan berkelanjutan untuk mengamankan kedaulatan wilayah tersebut di era sekarang adalah...",
+      "pilihan": {
+        "A": "Melarang total nelayan asing melintasi Zona Ekonomi Eksklusif (ZEE) Indonesia tanpa terkecuali",
+        "B": "Membangun sentra kelautan dan perikanan terpadu serta menghidupkan aktivitas ekonomi nelayan lokal di sana.",
+        "C": "Memindahkan seluruh penduduk padat dari Pulau Jawa ke pulau perbatasan secara paksa",
+        "D": "Memutuskan hubungan diplomatik dengan negara-negara yang mengklaim wilayah tersebut.",
+        "E": "Memperbanyak pos penjagaan militer kosong di setiap pulau kecil tak berpenghuni."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Membangun sentra kelautan dan perikanan terpadu serta menghidupkan aktivitas ekonomi nelayan lokal di sana. Penjelasan: a. Melarang total nelayan asing melintas ZEE... ZEE internasional memberikan hak lintas damai (innocent passage), melarang total bertentangan dengan hukum laut UNCLOS 1982. b. Membangun sentra kelautan & ekonomi nelayan lokal... Bela Negara Berkelanjutan via Effective Occupation (Menghadirkan negara lewat kehidupan sosial-ekonomi warga). c. Memindahkan penduduk secara paksa... Pelanggaran HAM. d. Memutus hubungan diplomatik... Berlebihan dan merugikan posisi Indonesia di politik luar negeri. e. Memperbanyak pos militer kosong... Tidak efektif jika tidak ada kehidupan sosial ekonomi pendukung.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-002",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Di era kecerdasan buatan (AI) yang berkembang pesat, sebuah tim developer muda Indonesia menciptakan aplikasi penerjemah bahasa daerah Nusantara berbasis AI yang sangat akurat. Ketika investor asing ingin membeli lisensi eksklusif aplikasi tersebut dengan harga miliaran rupiah yang berpotensi memonopoli data bahasa asli Indonesia, tim tersebut menolaknya dan memilih menghibahkannya ke Kemendikbudristek. Tindakan tim developer ini mencerminkan...",
+      "pilihan": {
+        "A": "Kaku dalam berbisnis sehingga kehilangan kesempatan investasi asing yang besar.",
+        "B": "Wujud nyata bela negara dalam menjaga kedaulatan budaya dan aset digital bangsa.",
+        "C": "Sikap chauvinisme yang anti terhadap perkembangan bisnis internasional.",
+        "D": "Tindakan impulsif demi mendapatkan penghargaan dari pemerintah.",
+        "E": "Pengorbanan yang sia-sia karena teknologi lokal selalu kalah saing."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Wujud nyata bela negara dalam menjaga kedaulatan budaya dan aset digital bangsa. Penjelasan: a. Kaku dalam berbisnis... Penilaian salah dari sudut pandang kapitalisme semata. b. Mencerminkan bela negara menjaga kedaulatan budaya & aset digital... Melindungi identitas nasional/data kekayaan budaya dari monopoli pihak asing. c. Sikap chauvinisme... Menjaga kekayaan nasional bukan chauvinisme. d. Tindakan impulsif... Opsi yang merendahkan niat mulia. e. Pengorbanan sia-sia... Pandangan pesimistis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-003",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Menjelang pemilu, ruang digital dipenuhi oleh akun-akun bot asing yang sengaja menyebarkan hoax (berita bohong) bernuansa SARA untuk memecah belah masyarakat Indonesia. Seorang netizen muda memilih untuk tidak ikut menyebarkan, aktif membuat konten klarifikasi berbasis data, dan mengedukasi followers-nya agar tidak termakan adu domba. Langkah ini merupakan bentuk bela negara berupa...",
+      "pilihan": {
+        "A": "Kesadaran menjaga persatuan bangsa dari ancaman non-militer di ruang siber.",
+        "B": "Upaya pertahanan militer modern secara tidak langsung.",
+        "C": "Usaha mencari panggung agar akun media sosialnya bercentang biru.",
+        "D": "Tindakan membatasi kebebasan berpendapat orang lain di internet.",
+        "E": "Kepatuhan buta pada regulasi pemerintah mengenai penggunaan media sosial."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Kesadaran menjaga persatuan bangsa dari ancaman non-militer di ruang siber. Penjelasan: a. Kesadaran menjaga persatuan bangsa dari ancaman non-militer di ruang siber. Definisi tepat Ancaman Siber/Hoaks sebagai Ancaman Non-Militer. b. Pertahanan militer modern... Ini adalah ancaman non-militer (perang informasi/cyber war), bukan pertahanan militer fisik. c. Usaha mencari panggung... Asumsi negatif. d. Membatasi kebebasan berpendapat... Klarifikasi berbasis data bukan pembatasan opini, tapi penegakan kebenaran. e. Kepatuhan buta... Opsi bernada negatif.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-004",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Ancaman krisis pangan global diprediksi bisa mengganggu stabilitas nasional. Seorang pemuda di desa berinisiatif menggerakkan komunitas karang taruna untuk menyulap lahan-lahan tidur menjadi kebun pangan organik mandiri, sehingga desanya tidak ketergantungan pada pasokan impor. Esensi bela negara dari tindakan pemuda tersebut adalah...",
+      "pilihan": {
+        "A": "Membantu pemerintah mengurangi anggaran belanja daerah secara signifikan.",
+        "B": "Mempersiapkan masyarakat menghadapi situasi perang fisik di masa depan",
+        "C": "Membangun kemandirian dan ketahanan pangan sebagai fondasi kekuatan bangsa.",
+        "D": "Mengambil alih tugas kementerian pertanian demi popularitas pribadi.",
+        "E": "Menunjukkan bahwa sektor agraris lebih superior dibanding sektor industri."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Membangun kemandirian dan ketahanan pangan sebagai fondasi kekuatan bangsa. Penjelasan: a. Membantu mengurangi anggaran... Bukan tujuan utama dari bela negara. b. Mempersiapkan situasi perang fisik... Krisis pangan adalah ancaman nirkontinjensi/nir-militer, bukan sekadar perang fisik. c. Membangun kemandirian dan ketahanan pangan... Pangan adalah elemen vital kedaulatan dan pertahanan negara (Ketahanan Pangan). d. Mengambil alih tugas kementerian... Asumsi salah. e. Menunjukkan sektor agraris lebih superior... Tidak relevan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-005",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang dokter spesialis anak asal Indonesia yang sukses berkarier di rumah sakit ternama di Jerman memutuskan untuk pulang ke tanah air. Ia memilih mengabdi di daerah pelosok Papua yang sedang mengalami krisis gizi buruk, meskipun fasilitas di sana sangat minim dan gajinya jauh lebih kecil. Tindakan dokter tersebut membuktikan bahwa...",
+      "pilihan": {
+        "A": "Kehidupan di luar negeri tidak selamanya menjamin kebahagiaan finansial.",
+        "B": "Bela negara dapat diwujudkan dengan mendharmabaktikan keahlian profesi demi kemanusiaan dan bangsa.",
+        "C": "Sikap emosional yang mengabaikan keselamatan dan kenyamanan karier pribadi.",
+        "D": "Rasa nasionalisme hanya bisa dibuktikan jika seseorang bekerja di daerah terpencil.",
+        "E": "Pemerintah gagal memfasilitasi talenta terbaik bangsa di luar negeri."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Bela negara dapat diwujudkan dengan mendharmabaktikan keahlian profesi demi kemanusiaan dan bangsa. Penjelasan: a. Kehidupan di luar negeri tidak menjamin... Opsi yang dangkal. b. Bela negara diwujudkan lewat pengabdian profesi... Sesuai konsep Bela Negara melalui Pengabdian Sesuai Profesi (UU No. 23 Tahun 2019). c. Sikap emosional... Opsi bernada menyalahkan niat baik. d. Hanya bisa dibuktikan di daerah terpencil... Terlalu ekstrem (salah). e. Pemerintah gagal... Opsi provokatif.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-006",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang mahasiswa Indonesia yang sedang menempuh studi di Amerika Serikat sering diejek karena membawa bekal makanan tradisional yang berbau tajam seperti rendang dan jengkol. Alih-alih minder atau marah, ia justru menggelar acara cultural night di kampusnya, memasak makanan tersebut dengan presentasi modern, dan menjelaskan sejarah kaya di balik kuliner Indonesia. Tindakan ini mencerminkan...",
+      "pilihan": {
+        "A": "Sikap keras kepala yang memaksakan budaya lokal di lingkungan internasional.",
+        "B": "Kemampuan beradaptasi yang buruk dengan budaya barat.",
+        "C": "Upaya komersialisasi budaya demi keuntungan finansial pribadi.",
+        "D": "Protes pasif terhadap dominasi budaya barat di lingkungan kampus.",
+        "E": "Wujud bela negara melalui diplomasi kultural demi menjaga kehormatan bangsa."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban Tepat: E. Wujud bela negara melalui diplomasi kultural demi menjaga kehormatan bangsa. Penjelasan: a. Sikap keras kepala... Konotasi negatif. b. Kemampuan beradaptasi buruk... Salah, mahasiswa tersebut justru mengenalkan kulinernya secara beradab. c. Upaya komersialisasi... Tidak ada konteks mencari untung pribadi. d. Protes pasif... Kurang tepat. e. Wujud bela negara melalui diplomasi kultural... Mengenalkan identitas dan kehormatan budaya nasional di kancah internasional secara elegan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-007",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Perubahan iklim global dan kerusakan lingkungan mengancam kelangsungan hidup generasi masa depan Indonesia. Kelompok aktivis lingkungan muda secara konsisten melakukan restorasi hutan mangrove di pesisir pantai yang rawan abrasi tanpa dibayar. Ditinjau dari konsep bela negara, aksi komunitas ini termasuk dalam...",
+      "pilihan": {
+        "A": "Upaya menjaga keutuhan dan kelestarian wilayah geografis NKRI dari kerusakan alam.",
+        "B": "Menjalankan hobi komunitas yang berdampak pada eksistensi kelompok.",
+        "C": "Strategi politik untuk mengkritik kebijakan lingkungan pemerintah.",
+        "D": "Kegiatan seremonial demi memenuhi syarat organisasi kepemudaan.",
+        "E": "Pengorbanan materi demi mendapatkan perhatian dari lembaga donor internasional."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban Tepat: A. Upaya menjaga keutuhan dan kelestarian wilayah geografis NKRI dari kerusakan alam Penjelasan: a. Upaya menjaga keutuhan dan kelestarian wilayah geografis NKRI... Menjaga daratan/pesisir Indonesia dari abrasi berarti menjaga kedaulatan fisik wilayah negara. b. Menjalankan hobi... Mengkerdilkan aksi pelestarian lingkungan. c. Strategi politik... Tidak ada motif politik praktis. d. Kegiatan seremonial... Salah, ini adalah aksi nyata jangka panjang. e. Pengorbanan demi donor... Asumsi negatif.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-008",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Masuknya paham-paham ekstremisme berbasis kekerasan yang menyasar anak muda lewat algoritma media sosial makin mengkhawatirkan. Sikap bela negara yang paling tepat bagi seorang mahasiswa ketika menemui konten yang mengarah pada radikalisme di feeds-nya adalah...",
+      "pilihan": {
+        "A": "Membiarkannya saja karena menganggap itu bagian dari kebebasan berekspresi di internet.",
+        "B": "Mengikuti akun tersebut hanya untuk sekadar tahu dan mencari sensasi baru.",
+        "C": "Memblokir, melaporkan (report) akun tersebut, serta memperkuat pemahaman nilai Pancasila yang inklusif.",
+        "D": "Mengajak debat kusir di kolom komentar menggunakan kata-kata kasar agar mereka jera.",
+        "E": "Menghapus semua aplikasi media sosial dari ponselnya selamanya."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Memblokir, melaporkan (report) akun tersebut, serta memperkuat pemahaman nilai Pancasila yang inklusif. Penjelasan: a. Membiarkan saja... Apatis dan membiarkan radikalisme berkembang. b. Mengikuti akun sekadar tahu... Berisiko terpapar paham ekstrem. c. Memblokir, melaporkan (report), dan memperkuat pemahaman Pancasila... Solusi komprehensif (Tindakan Teknis Digital + Penguatan Ideologi). d. Mengajak debat kusir dengan kata kasar... Tidak efektif dan kontraproduktif. e. Menghapus semua aplikasi... Lari dari realitas digital.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-009",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Maraknya baju impor ilegal dengan harga super murah di e-commerce bikin konveksi dan industri tekstil lokal gulung tikar. Sebagai bentuk bela negara di bidang ekonomi, tindakan yang paling bijak untuk dilakukan adalah...",
+      "pilihan": {
+        "A": "Tetap membeli baju impor ilegal tersebut karena prinsip ekonomi adalah mencari yang paling murah.",
+        "B": "Membeli produk lokal yang berkualitas meskipun harus menabung lebih lama, demi mendukung keberlangsungan industri dalam negeri.",
+        "C": "Berhenti membeli baju baru sama sekali dan memakai baju yang ada seumur hidup.",
+        "D": "Memprotes pemerintah lewat demonstrasi anarkis agar semua aplikasi e-commerce ditutup.",
+        "E": "Membeli baju lokal hanya saat ada diskon besar-besaran di atas 90%."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban Tepat: B. Membeli produk lokal yang berkualitas meskipun harus menabung lebih lama, demi mendukung keberlangsungan industri dalam negeri. Penjelasan: a. Tetap membeli produk impor ilegal... Mendukung kejahatan penyelundupan dan merusak ekonomi nasional. b. Membeli produk lokal berkualitas meski menabung lebih lama... Bela Negara Sektor Ekonomi (Mendukung Industri Tekstil Lokal). c. Berhenti membeli baju seumur hidup... Solusi tidak realistis. d. Demonstrasi anarkis... Tindakan melanggar hukum. e. Membeli hanya saat diskon >90%... Menekan margin UMKM lokal secara tidak wajar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-010",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Saat sebuah wilayah di Indonesia dilanda gempa bumi tektonik, banyak beredar foto dan video hoaks mengenai tsunami susulan yang bikin warga makin panik dan enggan menerima bantuan. Tindakan bela negara yang dapat dilakukan oleh relawan komunikasi di daerah aman adalah...",
+      "pilihan": {
+        "A": "Langsung berangkat ke lokasi bencana tanpa koordinasi dan keahlian medis yang mumpuni.",
+        "B": "Menggalang dana di jalan raya tanpa izin resmi dari dinas sosial setempat.",
+        "C": "Menggunakan kemampuan digitalnya untuk memvalidasi informasi, memetakan kebutuhan logistik darurat, dan menyebarkan info valid.",
+        "D": "Membuat konten drama kesedihan korban bencana demi menaikkan views kanal pribadinsya.",
+        "E": "Menyalahkan BMKG karena dianggap lambat dalam mendeteksi gempa susulan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban Tepat: C. Menggunakan kemampuan digitalnya untuk memvalidasi informasi, memetakan kebutuhan logistik darurat, dan menyebarkan info valid. Penjelasan: a. Langsung ke lokasi tanpa koordinasi/keahlian... Berpotensi membebani tim evakuasi di lapangan. b. Menggalang dana tanpa izin... Melanggar prosedur administrasi penggalangan dana publik. c. Validasi informasi, petakan logistik, dan sebar info valid... Tindakan Bela Negara yang cerdas, terukur, dan aman (Relawan Informasi). d. Membuat konten drama demi views... Eksploitasi penderitaan demi keuntungan pribadi. e. Menyalahkan BMKG... Menyebar rasa permusuhan tanpa dasar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-011",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Lepasnya Pulau Sipadan dan Ligitan menjadi sejarah kelam bagi NKRI karena adanya intervensi asing. Mahkamah Internasional saat itu memenangkan Malaysia dengan argumen effective occupation (pendudukan efektif), yang menyatakan bahwa kedua pulau tersebut lebih banyak dikelola secara nyata oleh Malaysia daripada Indonesia. Berdasarkan peristiwa tersebut, manakah bukti upaya bela negara yang paling tepat untuk mempertahankan eksistensi wilayah dalam bingkai Bhinneka Tunggal Ika?",
+      "pilihan": {
+        "A": "Meningkatkan frekuensi patroli keamanan dan operasi militer bersenjata secara masif di seluruh titik perbatasan.",
+        "B": "Membangun infrastruktur fisik dan fasilitas publik sebagai bentuk kehadiran nyata negara di wilayah terluar.",
+        "C": "Mengajukan protes diplomatik ke Mahkamah Internasional atas aktivitas negara tetangga di wilayah sengketa.",
+        "D": "Mendorong partisipasi masyarakat lokal dalam mengelola dan menjaga kekayaan alam di wilayah perbatasan secara berkelanjutan.",
+        "E": "Mengalokasikan seluruh sumber daya ekonomi untuk memperkuat sistem pertahanan laut di wilayah pulau-pulau terpencil."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Mendorong partisipasi masyarakat lokal dalam mengelola dan menjaga kekayaan alam di wilayah perbatasan secara berkelanjutan. Pembahasan : a. Meningkatkan frekuensi patroli keamanan dan operasi militer bersenjata secara masif di seluruh titik perbatasan. Opsi ini hanya fokus pada aspek pertahanan fisik (hard power). Belajar dari kasus Sipadan-Ligitan, patroli saja tidak cukup jika tidak ada aktivitas kehidupan atau pengelolaan nyata di daratan pulau tersebut. b. Membangun infrastruktur fisik dan fasilitas publik sebagai bentuk kehadiran nyata negara di wilayah terluar. Pengecoh yang sangat kuat karena merujuk pada \"kehadiran negara\". Namun, pembangunan fisik oleh pemerintah pusat saja tanpa keterlibatan aktif masyarakat lokal kurang mencerminkan nilai integrasi sosial dalam Bhinneka Tunggal Ika. c. Mengajukan protes diplomatik ke Mahkamah Internasional atas aktivitas negara tetangga di wilayah sengketa. Ini adalah langkah hukum (prosedural), bukan langkah preventif bela negara yang bersifat aktif. Protes diplomatik sering kali terlambat jika fakta di lapangan menunjukkan bahwa negara lain sudah melakukan pengelolaan efektif lebih dulu. d. Mendorong partisipasi masyarakat lokal dalam mengelola dan menjaga kekayaan alam di wilayah perbatasan secara berkelanjutan. Ini adalah jawaban yang paling tepat. Dalam konteks Bhinneka Tunggal Ika, pemberdayaan masyarakat lokal dari berbagai latar belakang untuk mengelola wilayahnya sendiri menunjukkan bahwa negara hadir melalui rakyatnya. Effective occupation paling kuat dibuktikan dengan adanya kehidupan sosial-ekonomi yang aktif dan berkelanjutan oleh warga negara di wilayah tersebut. e. Mengalokasikan seluruh sumber daya ekonomi untuk memperkuat sistem pertahanan laut di wilayah pulau-pulau terpencil. Pengecoh ini bersifat ekstrem (penggunaan kata \"seluruh\"). Bela negara tidak hanya urusan senjata dan militer, tetapi juga mencakup ketahanan ekonomi dan sosial yang merata di seluruh pelosok negeri",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-012",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang ahli teknologi informasi (IT) yang bekerja di sebuah perusahaan rintisan (startup) mendeteksi adanya upaya peretasan masif yang menyasar pangkalan data kependudukan nasional. Meskipun bukan merupakan tugas pokok fungsinya di perusahaan tersebut, ia segera berinisiatif menghubungi pihak otoritas keamanan siber negara dan memberikan data analisis awal untuk menutup celah keamanan tersebut tanpa meminta imbalan apa pun. Tindakan ahli IT tersebut merupakan perwujudan bela negara dalam bentuk ….",
+      "pilihan": {
+        "A": "Pertahanan negara secara fisik dari ancaman kekuatan asing yang nyata.",
+        "B": "Ketaatan terhadap hukum internasional dalam menjaga kerahasiaan data pribadi.",
+        "C": "Kesadaran untuk menjaga kedaulatan dan kehormatan bangsa di ruang digital.",
+        "D": "Keberanian mengambil risiko untuk mendapatkan posisi strategis di instansi pemerintah.",
+        "E": "Upaya membatasi akses informasi publik agar tidak disalahgunakan oleh pihak luar."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Kesadaran untuk menjaga kedaulatan dan kehormatan bangsa di ruang digital. Pembahasan : a. Pertahanan negara secara fisik dari ancaman kekuatan asing yang nyata. Opsi ini tidak tepat karena ancaman siber bersifat non-fisik (maya). Bela negara saat ini telah bergeser tidak hanya pada pertahanan wilayah darat, laut, dan udara, tetapi juga kedaulatan siber. b. Ketaatan terhadap hukum internasional dalam menjaga kerahasiaan data pribadi. Pengecoh ini merujuk pada aspek legal formal. Namun, tindakan ahli IT tersebut lebih didasari oleh rasa tanggung jawab sebagai warga negara terhadap negaranya, bukan sekadar karena kepatuhan pada aturan internasional. c. Kesadaran untuk menjaga kedaulatan dan kehormatan bangsa di ruang digital. Inilah jawaban yang paling tepat. Bela negara adalah sikap dan perilaku warga negara yang dijiwai oleh kecintaan kepada NKRI. Dalam kasus ini, melindungi data rakyat dari peretasan adalah bentuk nyata menjaga kedaulatan negara agar tidak dilecehkan atau dikuasai oleh pihak yang tidak bertanggung jawab. d. Keberanian mengambil risiko untuk mendapatkan posisi strategis di instansi pemerintah. Opsi ini merujuk pada pamrih atau kepentingan pribadi. Seseorang yang berintegritas dalam bela negara melakukan tindakan demi kepentingan nasional, bukan sebagai batu loncatan untuk karier pribadi. e. Upaya membatasi akses informasi publik agar tidak disalahgunakan oleh pihak luar. Pengecoh ini menggunakan narasi \"perlindungan\". Namun, membatasi akses informasi publik secara berlebihan dapat mencederai keterbukaan informasi. Fokus bela negara di sini adalah pada \"pengamanan siber\", bukan pembatasan hak informasi masyarakat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-013",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Indonesia adalah negara dengan tingkat keragaman suku, agama, dan budaya yang sangat tinggi. Di era media sosial, sering kali muncul narasi yang bersifat provokatif dan mengadu domba antar kelompok masyarakat yang berpotensi memicu konflik horizontal. Dalam situasi tersebut, tindakan paling tepat yang mencerminkan upaya bela negara seorang warga negara adalah ….",
+      "pilihan": {
+        "A": "Melaporkan seluruh akun media sosial yang memiliki pandangan politik berbeda dengan pemerintah.",
+        "B": "Membatasi pergaulan hanya dengan kelompok yang memiliki latar belakang suku dan agama yang sama demi menghindari gesekan.",
+        "C": "Bersikap kritis dalam menyaring informasi dan aktif menyebarkan narasi perdamaian untuk menjaga persatuan nasional.",
+        "D": "Mengusulkan kepada pemerintah untuk menutup seluruh akses media sosial guna menjamin stabilitas keamanan dalam negeri.",
+        "E": "Mengabaikan segala bentuk perdebatan di ruang digital karena menganggap hal tersebut bukan tanggung jawab individu."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Bersikap kritis dalam menyaring informasi dan aktif menyebarkan narasi perdamaian untuk menjaga persatuan nasional. Pembahasan : a. Melaporkan seluruh akun media sosial yang memiliki pandangan politik berbeda dengan pemerintah. Pengecoh ini merujuk pada sikap \"loyalitas buta\". Bela negara bukan berarti membungkam perbedaan pendapat atau oposisi yang sah, melainkan menjaga kedaulatan negara dari ancaman yang merusak persatuan (bukan sekadar perbedaan politik). b. Membatasi pergaulan hanya dengan kelompok yang memiliki latar belakang suku dan agama yang sama demi menghindari gesekan. Opsi ini justru memperparah disintegrasi. Bela negara dalam masyarakat majemuk menuntut kita untuk inklusif dan berinteraksi lintas kelompok demi memperkuat rajutan kebangsaan, bukan menciptakan sekat-sekat eksklusivitas. c. Bersikap kritis dalam menyaring informasi dan aktif menyebarkan narasi perdamaian untuk menjaga persatuan nasional. Inilah jawaban yang paling tepat. Bela negara di dalam negeri saat ini sangat terkait dengan menjaga kerukunan (integrasi nasional). Dengan menjadi penyaring informasi (filter) terhadap hoaks dan provokasi, seseorang telah berkontribusi mencegah konflik horizontal yang dapat melemahkan kekuatan bangsa dari dalam. d. Mengusulkan kepada pemerintah untuk menutup seluruh akses media sosial guna menjamin stabilitas keamanan dalam negeri. Opsi ini merujuk pada tindakan ekstrem dan represif. Upaya bela negara harus tetap menjunjung tinggi hak asasi dan nilai demokrasi, bukan dengan cara membatasi hak masyarakat secara berlebihan yang justru bisa menimbulkan ketidakpuasan baru. e. Mengabaikan segala bentuk perdebatan di ruang digital karena menganggap hal tersebut bukan tanggung jawab individu. Pengecoh ini merujuk pada sikap apatis. Bela negara adalah hak dan kewajiban setiap warga negara. Membiarkan perpecahan terjadi tanpa upaya untuk meredamnya menunjukkan rendahnya rasa tanggung jawab terhadap keberlangsungan bangsa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-014",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Nasionalisme merupakan modal utama untuk mempertahankan keutuhan NKRI di tengah gempuran globalisasi. Salah satu bentuk perilaku konkret dalam mempertahankan NKRI melalui dimensi kebudayaan adalah ….",
+      "pilihan": {
+        "A": "Menginternalisasi nilai-nilai kearifan lokal dalam kehidupan sehari-hari sebagai identitas diri bangsa.",
+        "B": "Mengadakan festival budaya daerah hanya saat ada kunjungan tamu dari luar negeri atau wisatawan asing.",
+        "C": "Menutup diri dari seluruh pengaruh budaya luar guna menjaga kemurnian aset kebudayaan nasional.",
+        "D": "Mempromosikan produk seni dalam negeri kepada masyarakat luas karena harganya yang lebih terjangkau.",
+        "E": "Memperjuangkan pengakuan internasional terhadap seluruh warisan budaya agar tidak diklaim bangsa lain."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Menginternalisasi nilai-nilai kearifan lokal dalam kehidupan sehari-hari sebagai identitas diri bangsa. Pembahasan : a. Menginternalisasi nilai-nilai kearifan lokal dalam kehidupan sehari-hari sebagai identitas diri bangsa. Inilah jawaban yang paling tepat. Nasionalisme di bidang budaya bukan sekadar tontonan, melainkan bagaimana nilai-nilai luhur budaya (seperti gotong royong, sopan santun, dan religiusitas) meresap ke dalam perilaku masyarakat. Inilah benteng terkuat dalam mempertahankan NKRI. b. Mengadakan festival budaya daerah hanya saat ada kunjungan tamu dari luar negeri atau wisatawan asing. Pengecoh ini merujuk pada aspek \"seremonial\" atau komersialisasi budaya. Melestarikan budaya seharusnya menjadi kebutuhan bangsa sendiri, bukan hanya dilakukan sebagai pertunjukan untuk orang asing. c. Menolak atau menutup diri dari seluruh pengaruh budaya luar guna menjaga kemurnian aset kebudayaan nasional. Opsi ini merujuk pada sikap chauvinisme atau isolasionisme. Nasionalisme yang sehat tidak berarti anti terhadap budaya luar, melainkan memiliki kemampuan untuk menyaring (filter) pengaruh asing agar tetap selaras dengan kepribadian bangsa. d. Mempromosikan produk seni dalam negeri kepada masyarakat luas karena harganya yang lebih terjangkau. Pengecoh ini menggunakan alasan ekonomis (harga murah). Nasionalisme budaya seharusnya didasari oleh rasa bangga atas kualitas dan nilai sejarah/seninya, bukan semata-mata karena harganya yang bersaing. e. Memperjuangkan pengakuan internasional terhadap seluruh warisan budaya agar tidak diklaim bangsa lain. Opsi ini sangat mengecoh karena sering dianggap sebagai satu-satunya bentuk bela budaya. Namun, pengakuan internasional (seperti UNESCO) hanyalah bonus administratif. Inti dari mempertahankan NKRI adalah bagaimana masyarakat lokal sendiri masih mau memakai dan menjaga budaya tersebut agar tetap hidup di tanah air.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-015",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Perwujudan dari sila pertama Pancasila dapat dilakukan melalui berbagai aktivitas, seperti berdoa sebelum bekerja, memohon kesembuhan bagi sesama, bersyukur atas karunia Tuhan, memberikan kebebasan menjalankan ibadah, serta menyelenggarakan kegiatan keagamaan di lingkungan warga. Di antara kegiatan tersebut, yang secara spesifik merupakan mandat konstitusional yang wajib dijamin dan difasilitasi oleh negara menurut Pasal 29 UUD 1945 adalah ….",
+      "pilihan": {
+        "A": "Menginternalisasi nilai-nilai ketuhanan dalam setiap pengambilan keputusan pribadi.",
+        "B": "Menyelenggarakan doa bersama di lingkungan masyarakat untuk mempererat kerukunan.",
+        "C": "Menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agama dan beribadat menurut keyakinannya.",
+        "D": "Memberikan bantuan sosial kepada rumah ibadah yang sedang melaksanakan perayaan besar.",
+        "E": "Mengajak seluruh warga untuk mensyukuri nikmat kemerdekaan melalui ritual keagamaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agama dan beribadat menurut keyakinannya. a. Menginternalisasi nilai-nilai ketuhanan dalam setiap pengambilan keputusan pribadi. Opsi ini merujuk pada aspek religiusitas individu (privat). Meskipun ini adalah pengamalan sila pertama, hal ini berada di ranah nurani masing-masing orang dan bukan merupakan wilayah yang \"dijamin atau diatur\" secara teknis oleh negara dalam hukum positif. b. Menyelenggarakan doa bersama di lingkungan masyarakat untuk mempererat kerukunan. Pengecoh ini merujuk pada kegiatan sosial-keagamaan. Walaupun negara mendukung kerukunan, penyelenggaraan doa bersama lebih bersifat inisiatif komunal/kemasyarakatan, bukan merupakan bunyi mandat langsung dari konstitusi. c. Menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agama dan beribadat menurut keyakinannya. Inilah jawaban yang paling tepat. Kata kunci \"dijamin oleh negara\" dalam soal merujuk pada Pasal 29 ayat 2 UUD 1945. Dimana negara menjamin hak dan kebebasan setiap orang untuk menjalankan ibadah tersebut tanpa gangguan. d. Memberikan bantuan sosial kepada rumah ibadah yang sedang melaksanakan perayaan besar. Opsi ini merujuk pada kebijakan pemerintah (afirmasi). Meskipun sering dilakukan, hal ini bersifat bantuan atau hibah, bukan merupakan substansi \"jaminan kemerdekaan beragama\" yang menjadi fondasi paling dasar dalam sila pertama. e. Mengajak seluruh warga untuk mensyukuri nikmat kemerdekaan melalui ritual keagamaan. Pengecoh ini bersifat imbauan moral. Integritas warga negara dalam menjalankan sila pertama memang mencakup rasa syukur, namun secara hukum kenegaraan, fokusnya adalah pada perlindungan hak individu untuk beribadah sesuai keyakinan masing-masing.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-016",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Dalam rangka menjaga persatuan dan kesatuan bangsa menjelang pemilihan presiden 2024, tindakan bela negara dapat dilakukan oleh setiap warga negara. Salah satu bentuk tindakan bela negara dalam aspek politik adalah...",
+      "pilihan": {
+        "A": "Mengikuti pelatihan militer untuk mendukung pertahanan negara",
+        "B": "Tidak menyebarkan berita palsu dan provokatif tentang calon presiden",
+        "C": "Mengajak masyarakat untuk memilih calon presiden yang didukung oleh partai tertentu",
+        "D": "Menggunakan media sosial untuk menyuarakan aspirasi pribadi tanpa batasan",
+        "E": "Mengkritik kebijakan pemerintah secara terbuka di media sosial"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Tidak menyebarkan berita palsu dan provokatif tentang calon presiden. Pembahasan : a. Mengikuti pelatihan militer untuk mendukung pertahanan negara. Opsi ini termasuk bela negara dalam aspek pertahanan dan keamanan, bukan aspek politik. b. Tidak menyebarkan berita palsu dan provokatif tentang calon presiden. Inilah jawaban yang paling tepat. Dalam konteks politik, bela negara diwujudkan dengan menjaga persatuan dan stabilitas menjelang pemilu, salah satunya dengan tidak menyebarkan hoaks atau provokasi yang dapat memecah belah masyarakat. c. Mengajak masyarakat untuk memilih calon presiden yang didukung oleh partai tertentu. Opsi ini cenderung mengarah pada kepentingan politik kelompok, bukan menjaga netralitas dan persatuan bangsa. d. Menggunakan media sosial untuk menyuarakan aspirasi pribadi tanpa batasan. Kebebasan berpendapat tetap harus disertai tanggung jawab. Tanpa batasan, hal ini berpotensi menimbulkan konflik. e. Mengkritik kebijakan pemerintah secara terbuka di media sosial. Kritik diperbolehkan dalam demokrasi, namun tidak selalu mencerminkan bela negara jika tidak dilakukan secara bijak, konstruktif, dan menjaga persatuan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-017",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Masuknya pengaruh budaya asing dapat mengikis keragaman budaya masyarakat Indonesia. Untuk menghindari pengaruh tersebut, langkah yang perlu dilakukan adalah...",
+      "pilihan": {
+        "A": "Mengaktulisasikan budaya daerah dalam berbagai kesempatan",
+        "B": "Menghindari masuknya pengaruh budaya dari negara lain",
+        "C": "Membangun sanggar-sanggar budaya budaya di berbagai tempat",
+        "D": "Menyesuaikan budaya daerah dengan budaya yang datang dari luar",
+        "E": "Memantapkan budaya nasional untuk menggali budaya daerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Mengaktualisasikan budaya daerah dalam berbagai kesempatan. Pembahasan : a. Mengaktualisasikan budaya daerah dalam berbagai kesempatan. Inilah jawaban yang paling tepat. Upaya menjaga budaya dari pengaruh asing dilakukan dengan cara memperkuat eksistensi budaya lokal melalui praktik nyata, seperti menampilkan seni, adat, dan tradisi dalam kehidupan sehari-hari. Dengan begitu, budaya daerah tetap hidup dan tidak mudah terkikis. b. Menghindari masuknya pengaruh budaya dari negara lain. Opsi ini kurang tepat karena bersifat tertutup dan tidak realistis. Dalam era globalisasi, interaksi budaya tidak bisa dihindari. Yang diperlukan adalah kemampuan menyaring, bukan menolak sepenuhnya. c. Membangun sanggar-sanggar budaya di berbagai tempat. Ini merupakan langkah yang baik, namun lebih bersifat sarana pendukung. Tanpa adanya aktualisasi dalam kehidupan sehari-hari, keberadaan sanggar saja belum cukup untuk menjaga budaya tetap lestari. d. Menyesuaikan budaya daerah dengan budaya yang datang dari luar. Opsi ini berpotensi menghilangkan keaslian budaya daerah. Jika penyesuaian dilakukan tanpa batas, justru dapat menyebabkan lunturnya identitas budaya lokal. e. Memantapkan budaya nasional untuk menggali budaya daerah. Pilihan ini kurang tepat karena tidak langsung menyentuh upaya menjaga keragaman budaya daerah dari pengaruh asing. Fokusnya lebih pada budaya nasional, bukan pada pelestarian budaya lokal secara konkret.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-018",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pembelaan negara, dan syarat-syarat tentang pembelaan diatur dengan undang-undang. Di bawah ini yang merupakan alasan mengapa setiap warga negara wajib bela negara, kecuali …",
+      "pilihan": {
+        "A": "Untuk mempertahankan negara dari berbagai ancaman",
+        "B": "Sebagai jalan keluar dari permasalahan warga negara",
+        "C": "Upaya menjaga keutuhan wilayah Negara Indonesia",
+        "D": "Merupakan panggilan sejarah",
+        "E": "Kewajiban setiap warga negara"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Sebagai jalan keluar dari permasalahan warga negara. a. Untuk mempertahankan negara dari berbagai ancaman. Ini merupakan alasan yang tepat, karena bela negara bertujuan melindungi kedaulatan dan keamanan negara dari ancaman baik dari dalam maupun luar. b. Sebagai jalan keluar dari permasalahan warga negara. Inilah jawaban yang paling tepat (kecuali). Bela negara bukanlah sarana untuk menyelesaikan masalah pribadi atau individu, melainkan kewajiban untuk menjaga kepentingan bangsa dan negara secara keseluruhan. c. Upaya menjaga keutuhan wilayah negara Indonesia. Opsi ini benar, karena salah satu tujuan utama bela negara adalah mempertahankan keutuhan wilayah NKRI. d. Merupakan panggilan sejarah. Ini juga tepat, karena perjuangan mempertahankan negara merupakan bagian dari tanggung jawab historis bangsa Indonesia. e. Kewajiban setiap warga negara. Opsi ini benar, sesuai dengan ketentuan dalam UUD bahwa bela negara adalah hak dan kewajiban setiap warga negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-019",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Pengaruh globalisasi saat ini menimbulkan tantangan bagi bangsa Indonesia karena adanya intervensi dari negara asing dalam berinvestasi. Bagaimana upaya menghadapi tantangan eksternal akibat adanya intervensi asing sebagai upaya untuk mempertahankan bhineka tunggal ika?",
+      "pilihan": {
+        "A": "Memberikan bantuan modal pada pengusaha dalam negeri",
+        "B": "Mengadakan pameran berbagai barang dari luar negeri",
+        "C": "Menaikkan pajak masuknya barang ke dalam negeri",
+        "D": "Melarang masuknya investasi dari luar negeri",
+        "E": "Membuka kesempatan investasi asing"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Memberikan bantuan modal pada pengusaha dalam negeri. Pembahasan : a. Memberikan bantuan modal pada pengusaha dalam negeri. Inilah jawaban yang paling tepat. Dengan memperkuat pelaku usaha dalam negeri, Indonesia dapat mengurangi ketergantungan terhadap pihak asing serta menjaga kemandirian ekonomi, yang pada akhirnya mendukung persatuan dalam keberagaman (Bhinneka Tunggal Ika). b. Mengadakan pameran berbagai barang dari luar negeri. Opsi ini justru memperbesar pengaruh produk asing di dalam negeri, sehingga tidak membantu menghadapi intervensi asing. c. Menaikkan pajak masuknya barang ke dalam negeri. Kebijakan ini bisa menjadi langkah protektif, namun tidak secara langsung memperkuat daya saing dan ketahanan internal bangsa. d. Melarang masuknya investasi dari luar negeri. Opsi ini tidak realistis dan dapat merugikan perekonomian nasional, karena kerja sama internasional tetap diperlukan di era globalisasi. e. Membuka kesempatan investasi asing. Ini justru berpotensi meningkatkan intervensi asing jika tidak diimbangi dengan penguatan ekonomi dalam negeri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-020",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Akbar berhasil memperoleh bantuan beasiswa LPDP di Rusia untuk melanjutkan studi Magisternya. Wujud bela negara yang dapat di lakukan Akbar selama menempuh studi di Rusia adalah…",
+      "pilihan": {
+        "A": "Mencari kerja oartime untuk menambah uang saku",
+        "B": "Memberikan sponsor kepada mahasiswa di sana",
+        "C": "Memperkenalkan kebudayaan indonesia dan mengembangkan ilmu pengertahuan",
+        "D": "Aktif memamerkan aktivitas sehari-harinya melalui media sosial",
+        "E": "Mengesampingkan studi dan berfokus mencari pekerjaan dengan gaji tinggi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Memperkenalkan kebudayaan Indonesia dan mengembangkan ilmu pengetahuan. a. Mencari kerja part-time untuk menambah uang saku. Opsi ini wajar dilakukan mahasiswa, namun tidak secara langsung mencerminkan wujud bela negara. b. Memberikan sponsor kepada mahasiswa di sana. Ini kurang relevan dan tidak berkaitan dengan peran utama sebagai penerima beasiswa maupun bentuk bela negara. c. Memperkenalkan kebudayaan Indonesia dan mengembangkan ilmu pengetahuan. Inilah jawaban yang paling tepat. Bela negara dalam konteks ini diwujudkan dengan menjadi duta bangsa, menjaga nama baik Indonesia di luar negeri, serta meningkatkan kualitas diri untuk kemajuan bangsa. d. Aktif memamerkan aktivitas sehari-harinya melalui media sosial. Tidak mencerminkan bela negara karena tidak memberi kontribusi nyata bagi bangsa. e. Mengesampingkan studi dan berfokus mencari pekerjaan dengan gaji tinggi. Bertentangan dengan tujuan utama beasiswa dan tidak mencerminkan tanggung jawab terhadap negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-021",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Bela negara merupakan suatu kehormatan bagi setiap warga negara yang dilaksanakan dengan penuh tanggung jawab, rela berkorban, dan kesabaran dalam pengabdian kepada tanah air. Setiap warga negara wajib ikut serta dalam upaya bela negara sesuai dengan peraturan perundang-undangan yang berlaku. Berikut merupakan indikator-indikator bela negara, kecuali ….",
+      "pilihan": {
+        "A": "Memiliki kecerdasan intelektual, spiritual, dan emosional serta kecerdasan dalam bertahan hidup atau mengatasi kesulitan.",
+        "B": "Senantiasa memelihara kesehatan jiwa dan raga.",
+        "C": "Ulet dan pantang menyerah dalam menghadapi tantangan.",
+        "D": "Memiliki jiwa patriotisme terhadap bangsa dan negara.",
+        "E": "Memiliki keterampilan bela negara dalam bentuk keterampilan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E. Memiliki keterampilan bela negara dalam bentuk keterampilan. Pembahasan : a. Memiliki kecerdasan intelektual, spiritual, dan emosional serta kecerdasan dalam bertahan hidup atau mengatasi kesulitan. Termasuk indikator bela negara karena mencerminkan kesiapan diri dalam menghadapi berbagai ancaman dan tantangan. b. Senantiasa memelihara kesehatan jiwa dan raga. Merupakan indikator bela negara karena kondisi fisik dan mental yang sehat penting untuk menjalankan kewajiban sebagai warga negara. c. Ulet dan pantang menyerah dalam menghadapi tantangan. Termasuk indikator bela negara karena menunjukkan sikap rela berkorban dan tidak mudah menyerah demi kepentingan bangsa. d. Memiliki jiwa patriotisme terhadap bangsa dan negara. Ini adalah indikator utama bela negara karena mencerminkan rasa cinta tanah air. e. Memiliki keterampilan bela negara dalam bentuk keterampilan. Kurang tepat karena terlalu umum dan tidak secara spesifik mencerminkan indikator sikap dasar bela negara. Indikator bela negara lebih menekankan pada nilai, sikap, dan kesadaran, bukan sekadar keterampilan teknis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-022",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Upaya bela negara merupakan hak dan kewajiban bagi seluruh lapisan masyarakat Indonesia. Kesadaran bela negara hakikatnya adalah kesediaan berbakti kepada negara dan kesediaan berkorban membela negara tanpa harus menggunakan senjata, seperti ….",
+      "pilihan": {
+        "A": "Menghormati dan mendukung TNI dan Polri yang telah berjuang untuk menjaga keamanan dan pertahanan negara.",
+        "B": "Bersedia mengangkat senjata apabila diperlukan dalam melawan musuh.",
+        "C": "Mengikuti pelatihan wajib militer.",
+        "D": "Mempelajari strategi perang untuk memperkuat pertahanan negara.",
+        "E": "Berpartisipasi aktif dalam kegiatan perang antarnegara."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Menghormati dan mendukung TNI dan Polri yang telah berjuang untuk menjaga keamanan dan pertahanan negara. a. Menghormati dan mendukung TNI dan Polri yang telah berjuang untuk menjaga keamanan dan pertahanan negara. Ini merupakan bentuk bela negara tanpa menggunakan senjata, karena diwujudkan melalui sikap menghargai dan mendukung aparat negara dalam menjaga kedaulatan. b. Bersedia mengangkat senjata apabila diperlukan dalam melawan musuh. Termasuk bela negara dengan menggunakan senjata, bukan yang dimaksud dalam soal. c. Mengikuti pelatihan wajib militer. Merupakan bentuk persiapan pertahanan yang berkaitan dengan kemampuan militer, sehingga tidak termasuk contoh tanpa senjata. d. Mempelajari strategi perang untuk memperkuat pertahanan negara. Lebih mengarah pada aspek militer dan peperangan. e. Berpartisipasi aktif dalam kegiatan perang antarnegara. Jelas merupakan bentuk bela negara melalui peperangan (menggunakan senjata)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-023",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Bela negara dapat diwujudkan dalam berbagai aspek kehidupan, termasuk di lingkungan masyarakat. Perilaku yang paling tepat mencerminkan bela negara adalah ….",
+      "pilihan": {
+        "A": "Aktif mengikuti kegiatan kerja bakti hanya saat ada penilaian dari pihak kelurahan.",
+        "B": "Ikut serta dalam kegiatan ronda malam untuk menjaga keamanan lingkungan.",
+        "C": "Menjaga ketertiban lingkungan selama tidak mengganggu kepentingan pribadi.",
+        "D": "Membantu tetangga hanya jika mendapatkan imbalan atau pujian.",
+        "E": "Mengutamakan kepentingan kelompok sendiri dibandingkan kepentingan bersama."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B. Ikut serta dalam kegiatan ronda malam untuk menjaga keamanan lingkungan Pembahasan : a. Aktif mengikuti kegiatan kerja bakti hanya saat ada penilaian dari pihak kelurahan Terlihat baik, tetapi motivasinya bukan kesadaran, melainkan ingin dinilai. b. Ikut serta dalam kegiatan ronda malam untuk menjaga keamanan lingkungan. Benar, karena mencerminkan partisipasi aktif, tanggung jawab, dan kepedulian terhadap keamanan sebagai bentuk bela negara. c. Menjaga ketertiban lingkungan selama tidak mengganggu kepentingan pribadi. Mengecoh karena tampak positif, tetapi masih bersyarat dan mengutamakan diri sendiri. d. Membantu tetangga hanya jika mendapatkan imbalan atau pujian. Tidak mencerminkan keikhlasan dalam bela negara. e. Mengutamakan kepentingan kelompok sendiri dibandingkan kepentingan bersama. Bertentangan dengan semangat persatuan dalam bela negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-024",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Di era digital, ancaman terhadap negara tidak selalu berbentuk fisik, tetapi juga dapat berupa disinformasi yang memecah persatuan. Seorang pelajar ingin menerapkan sikap bela negara dalam menghadapi situasi tersebut. Tindakan yang paling tepat adalah ….",
+      "pilihan": {
+        "A": "Membagikan kembali informasi yang dianggap penting agar orang lain lebih waspada terhadap ancaman",
+        "B": "Mengabaikan semua informasi di media sosial untuk menghindari konflik di masyarakat",
+        "C": "Memverifikasi kebenaran informasi sebelum menyebarkannya serta mengedukasi teman agar tidak mudah terprovokasi",
+        "D": "Melaporkan semua informasi yang berbeda pandangan dengan dirinya sebagai bentuk menjaga stabilitas",
+        "E": "Membela kelompok tertentu secara konsisten demi menjaga solidaritas di lingkungan pertemanan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Memverifikasi kebenaran informasi sebelum menyebarkannya serta mengedukasi teman agar tidak mudah terprovokasi a. Membagikan kembali informasi yang dianggap penting agar orang lain lebih waspada terhadap ancaman. Mengecoh karena terlihat peduli, tetapi berpotensi menyebarkan hoaks jika tidak diverifikasi. b. Mengabaikan semua informasi di media sosial untuk menghindari konflik di masyarakat. Tampak bijak, tetapi pasif dan tidak menunjukkan kontribusi nyata dalam bela negara. c. Memverifikasi kebenaran informasi sebelum menyebarkannya serta mengedukasi teman agar tidak mudah terprovokasi. Paling tepat karena mencerminkan sikap kritis, tanggung jawab, dan menjaga persatuan. d. Melaporkan semua informasi yang berbeda pandangan dengan dirinya sebagai bentuk menjaga stabilitas. Mengecoh karena seolah menjaga ketertiban, tetapi justru tidak menghargai perbedaan pendapat. e. Membela kelompok tertentu secara konsisten demi menjaga solidaritas di lingkungan pertemanan. Tidak tepat karena berpotensi menimbulkan perpecahan dan tidak mengutamakan kepentingan bangsa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-025",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Di era digital, Ardi aktif menggunakan media sosial untuk mengikuti berbagai isu nasional. Suatu hari, ia menemukan sebuah informasi yang menyatakan adanya kebijakan pemerintah yang merugikan masyarakat tertentu. Informasi tersebut disertai dengan narasi yang emosional dan ajakan untuk menyebarkannya agar masyarakat “lebih sadar”. Banyak teman Ardi sudah membagikan informasi tersebut tanpa melakukan pengecekan lebih lanjut. Sebagai pelajar yang memiliki kesadaran bela negara, Ardi ingin bersikap bijak agar tidak memperkeruh keadaan sekaligus tetap menunjukkan kepedulian terhadap bangsa. Tindakan yang paling tepat dilakukan Ardi adalah ….",
+      "pilihan": {
+        "A": "Ikut menyebarkan informasi tersebut agar masyarakat lebih waspada terhadap kemungkinan dampak kebijakan.",
+        "B": "Menyampaikan kritik terhadap kebijakan tersebut di media sosial berdasarkan informasi yang beredar.",
+        "C": "Mengabaikan informasi tersebut agar tidak terlibat dalam potensi konflik yang lebih besar.",
+        "D": "Memverifikasi kebenaran informasi melalui sumber terpercaya sebelum mengambil sikap dan mengedukasi teman secara bijak",
+        "E": "Menegur teman-temannya yang menyebarkan informasi tersebut secara terbuka agar tidak mengulangi perbuatannya"
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D. Memverifikasi kebenaran informasi melalui sumber terpercaya sebelum mengambil sikap dan mengedukasi teman secara bijak. Pembahasan : a. Ikut menyebarkan informasi tersebut agar masyarakat lebih waspada terhadap kemungkinan dampak kebijakan. Mengecoh karena tampak peduli, tetapi berpotensi menyebarkan hoaks. b. Menyampaikan kritik terhadap kebijakan tersebut di media sosial berdasarkan informasi yang beredar. Terlihat kritis, namun belum didasarkan pada fakta yang valid. c. Mengabaikan informasi tersebut agar tidak terlibat dalam potensi konflik yang lebih besar. Tampak aman, tetapi terlalu pasif dan tidak berkontribusi. d. Memverifikasi kebenaran informasi melalui sumber terpercaya sebelum mengambil sikap dan mengedukasi teman secara bijak. Paling tepat karena mencerminkan sikap kritis, tanggung jawab, dan menjaga persatuan. e. Menegur teman-temannya yang menyebarkan informasi tersebut secara terbuka agar tidak mengulangi perbuatannya. Terlihat tegas, tetapi berpotensi menimbulkan konflik baru.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-026",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Dalam kegiatan kerja bakti, sebagian warga bekerja dengan sungguh-sungguh, sementara yang lain hanya hadir tanpa kontribusi nyata. Kamu ingin menunjukkan sikap bela negara yang tepat tanpa menimbulkan konflik. Tindakan yang paling tepat adalah ….",
+      "pilihan": {
+        "A": "Tetap bekerja secara maksimal sebagai bentuk tanggung jawab pribadi",
+        "B": "Mengingatkan warga secara langsung agar ikut berpartisipasi aktif",
+        "C": "Memberi contoh kerja yang baik sambil mengajak secara persuasif agar ikut terlibat.",
+        "D": "Menyampaikan kondisi tersebut kepada ketua lingkungan agar ditindaklanjuti.",
+        "E": "Menyesuaikan diri dengan situasi agar tidak menimbulkan perbedaan mencolok"
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Memberi contoh kerja yang baik sambil mengajak secara persuasif agar ikut terlibat. a. Tetap bekerja secara maksimal sebagai bentuk tanggung jawab pribadi. Sudah mencerminkan sikap baik, namun masih terbatas pada diri sendiri dan belum memberi dampak pada lingkungan sekitar. b. Mengingatkan warga secara langsung agar ikut berpartisipasi aktif. Terlihat tepat, tetapi berpotensi menimbulkan konflik jika dilakukan tanpa pendekatan yang bijak. c. Memberi contoh kerja yang baik sambil mengajak secara persuasif agar ikut terlibat. Paling tepat karena menggabungkan keteladanan dan pendekatan yang santun, sehingga dapat mendorong partisipasi tanpa memicu konflik. d. Menyampaikan kondisi tersebut kepada ketua lingkungan agar ditindaklanjuti. Benar, tetapi bukan langkah awal yang paling efektif sebelum mencoba pendekatan langsung. e. Menyesuaikan diri dengan situasi agar tidak menimbulkan perbedaan mencolok. Kurang tepat karena justru mengabaikan tanggung jawab dan tidak mencerminkan sikap bela negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-027",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Salah satu ancaman terhadap kedaulatan negara di era perang hibrida saat ini adalah ketergantungan masyarakat pada produk teknologi asing, lemahnya literasi digital masyarakat, serta maraknya perang informasi yang dapat memengaruhi opini publik. Berikut ini, langkah dalam memperkuat ketahanan nasional dan semangat bela negara bagi generasi muda untuk menghadapi ancaman multidimensional tersebut adalah ….",
+      "pilihan": {
+        "A": "Membangun ekosistem teknologi nasional yang mandiri dan mengurangi ketergantungan pada infrastruktur digital asing",
+        "B": "Mewajibkan kurikulum bela negara berbasis digital di semua jenjang pendidikan untuk meningkatkan literasi siber generasi muda",
+        "C": "Memperkuat regulasi terhadap media dan platform digital untuk mencegah penyebaran hoaks serta propaganda asing",
+        "D": "Meningkatkan diplomasi dan kerja sama internasional dalam bidang teknologi serta keamanan informasi tanpa menutup akses inovasi global",
+        "E": "Menerapkan kebijakan proteksionisme ekonomi yang ketat guna mengurangi dampak dominasi asing terhadap stabilitas nasional"
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Membangun ekosistem teknologi nasional yang mandiri dan mengurangi ketergantungan pada infrastruktur digital asing Penjelasan: a. Membangun ekosistem teknologi nasional yang mandiri dan mengurangi ketergantungan pada infrastruktur digital asing Paling tepat karena menyasar akar masalah dalam perang hibrida, yaitu ketergantungan teknologi. Kemandirian digital akan memperkuat ketahanan nasional secara jangka panjang sekaligus mendukung bela negara di era modern. b. Mewajibkan kurikulum bela negara berbasis digital di semua jenjang pendidikan untuk meningkatkan literasi siber generasi muda. Terlihat sangat relevan, namun lebih fokus pada aspek edukasi. Penting, tetapi dampaknya tidak sekomprehensif pembangunan ekosistem teknologi nasional. c. Memperkuat regulasi terhadap media dan platform digital untuk mencegah penyebaran hoaks serta propaganda asing. Benar dan penting, tetapi lebih bersifat reaktif (mengendalikan dampak), bukan solusi strategis dari hulu. d. Meningkatkan diplomasi dan kerja sama internasional dalam bidang teknologi serta keamanan informasi tanpa menutup akses inovasi global. Baik dan strategis, namun masih bergantung pada pihak luar sehingga tidak sepenuhnya memperkuat kemandirian nasional. e. Menerapkan kebijakan proteksionisme ekonomi yang ketat guna mengurangi dampak dominasi asing terhadap stabilitas nasional. Tampak melindungi, tetapi berisiko menghambat inovasi dan perkembangan teknologi jika diterapkan secara berlebihan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-028",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Fenomena serangan siber terhadap institusi pemerintah dan penyebaran disinformasi di media sosial menjadi ancaman nyata bagi kedaulatan negara di era digital. Ancaman ini tidak terlihat secara fisik, tetapi dapat melemahkan stabilitas nasional dan kepercayaan publik terhadap pemerintah. Berdasarkan kondisi tersebut, tindakan bela negara yang paling tepat dilakukan oleh generasi muda adalah…",
+      "pilihan": {
+        "A": "Menghindari penggunaan media sosial agar tidak terpengaruh oleh informasi yang salah.",
+        "B": "Melaporkan seluruh konten yang tidak disukai tanpa memverifikasi kebenarannya terlebih dahulu.",
+        "C": "Meningkatkan literasi digital serta menyaring informasi sebelum menyebarkannya kepada masyarakat.",
+        "D": "Mendorong pemerintah untuk membatasi akses internet demi mencegah penyebaran informasi hoaks.",
+        "E": "Mengandalkan aparat keamanan sepenuhnya dalam menangani ancaman siber tanpa keterlibatan masyarakat."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Meningkatkan literasi digital serta menyaring informasi sebelum menyebarkannya kepada masyarakat. Pembahasan: a. Menghindari penggunaan media sosial agar tidak terpengaruh oleh informasi yang salah. Opsi ini kurang tepat karena bersifat pasif dan tidak menyelesaikan masalah utama, yaitu rendahnya literasi digital masyarakat. b. Melaporkan seluruh konten yang tidak disukai tanpa memverifikasi kebenarannya terlebih dahulu. Opsi ini keliru karena tindakan tersebut justru dapat memperburuk kondisi dengan menciptakan bias dan penyalahgunaan pelaporan. c. Meningkatkan literasi digital serta menyaring informasi sebelum menyebarkannya kepada masyarakat. Inilah jawaban yang paling tepat karena mencerminkan bela negara dalam konteks nonfisik, yaitu menjaga stabilitas informasi dan mencegah penyebaran hoaks. d. Mendorong pemerintah untuk membatasi akses internet demi mencegah penyebaran informasi hoaks. Opsi ini kurang tepat karena berpotensi melanggar kebebasan informasi dan bukan solusi jangka panjang. e. Mengandalkan aparat keamanan sepenuhnya dalam menangani ancaman siber tanpa keterlibatan masyarakat. Opsi ini salah karena bela negara membutuhkan partisipasi aktif seluruh warga negara, bukan hanya aparat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-029",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Di wilayah perbatasan, masih banyak masyarakat yang lebih bergantung pada produk dan layanan dari negara tetangga karena keterbatasan akses dari pemerintah Indonesia. Hal ini berpotensi melemahkan rasa nasionalisme dan identitas kebangsaan. Upaya bela negara yang paling strategis untuk mengatasi permasalahan tersebut adalah…",
+      "pilihan": {
+        "A": "Melarang masyarakat menggunakan produk dari luar negeri di wilayah perbatasan.",
+        "B": "Meningkatkan pengawasan militer secara ketat terhadap aktivitas ekonomi masyarakat.",
+        "C": "Membangun konektivitas, layanan publik, dan distribusi logistik agar kebutuhan masyarakat terpenuhi dari dalam negeri.",
+        "D": "Memindahkan seluruh penduduk dari wilayah perbatasan ke pusat kota agar lebih mudah diawasi.",
+        "E": "Memberikan sanksi kepada masyarakat yang berinteraksi dengan negara tetangga."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C. Membangun konektivitas, layanan publik, dan distribusi logistik agar kebutuhan masyarakat terpenuhi dari dalam negeri. Pembahasan : a. Melarang masyarakat menggunakan produk dari luar negeri di wilayah perbatasan. Opsi ini kurang tepat karena bersifat represif dan tidak menyentuh akar masalah, yaitu keterbatasan akses terhadap produk dalam negeri. b. Meningkatkan pengawasan militer secara ketat terhadap aktivitas ekonomi masyarakat. Opsi ini tidak relevan karena masalah utamanya adalah kesejahteraan dan akses, bukan keamanan semata. c. Membangun konektivitas, layanan publik, dan distribusi logistik agar kebutuhan masyarakat terpenuhi dari dalam negeri. Inilah jawaban paling tepat karena menunjukkan kehadiran negara secara nyata dan memperkuat nasionalisme melalui kesejahteraan. d. Memindahkan seluruh penduduk dari wilayah perbatasan ke pusat kota agar lebih mudah diawasi. Opsi ini tidak realistis dan bertentangan dengan prinsip mempertahankan wilayah kedaulatan. e. Memberikan sanksi kepada masyarakat yang berinteraksi dengan negara tetangga. Opsi ini keliru karena interaksi lintas batas adalah hal wajar, yang perlu diatur adalah keseimbangan dan ketergantungan, bukan dilarang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-030",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Dalam konteks globalisasi, masuknya budaya asing yang tidak sesuai dengan nilai-nilai Pancasila dapat memengaruhi karakter generasi muda. Jika tidak disikapi dengan bijak, hal ini dapat mengikis identitas nasional. Bentuk bela negara yang paling tepat dalam menghadapi tantangan tersebut adalah…",
+      "pilihan": {
+        "A": "Menyaring budaya asing dengan mengambil nilai positif yang selaras dengan Pancasila.",
+        "B": "Menolak seluruh budaya asing tanpa pengecualian agar budaya lokal tetap terjaga.",
+        "C": "Mengadopsi budaya asing secara penuh agar tidak tertinggal dari perkembangan zaman.",
+        "D": "Membatasi interaksi dengan dunia luar untuk menjaga kemurnian budaya nasional.",
+        "E": "Mengikuti tren global tanpa mempertimbangkan dampaknya terhadap jati diri bangsa."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A. Menyaring budaya asing dengan mengambil nilai positif yang selaras dengan Pancasila. Pembahasan: a. Menyaring budaya asing dengan mengambil nilai positif yang selaras dengan Pancasila. Inilah jawaban paling tepat karena mencerminkan sikap selektif, kritis, dan adaptif sebagai bentuk bela negara. b. Menolak seluruh budaya asing tanpa pengecualian agar budaya lokal tetap terjaga. Opsi ini kurang tepat karena bersifat ekstrem dan tidak sesuai dengan semangat keterbukaan dalam globalisasi. c. Mengadopsi budaya asing secara penuh agar tidak tertinggal dari perkembangan zaman. Opsi ini salah karena dapat mengikis identitas nasional dan nilai-nilai Pancasila. d. Membatasi interaksi dengan dunia luar untuk menjaga kemurnian budaya nasional. Opsi ini tidak realistis di era globalisasi dan justru dapat menghambat kemajuan. e. Mengikuti tren global tanpa mempertimbangkan dampaknya terhadap jati diri bangsa. Opsi ini keliru karena menunjukkan sikap tidak kritis dan berpotensi melemahkan identitas nasional.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-031",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Di tengah pesatnya perkembangan artificial intelligence (AI), seorang data scientist muda Indonesia yang bekerja di perusahaan multinasional luar negeri menemukan adanya celah keamanan (vulnerability) pada sistem infrastruktur digital bank data nasional Indonesia yang berpotensi dimanfaatkan oleh pihak asing untuk mencuri data kependudukan. Tanpa diminta dan tanpa imbalan, ia mengorbankan waktu istirahatnya untuk merancang modul proteksi enkripsi gratis dan menyerahkannya kepada instansi siber pemerintah. Tindakan data scientist tersebut merupakan wujud nyata penerapan Bela Negara berdasarkan indikator...",
+      "pilihan": {
+        "A": "Cinta Tanah Air, karena menunjukkan rasa bangga dan kepedulian terhadap aset digital milik bangsa.",
+        "B": "Rela Berkorban untuk Bangsa dan Negara, karena bersedia mengorbankan waktu dan keahliannya demi mengamankan kedaulatan data nasional dari ancaman luar.",
+        "C": "Setia pada Pancasila, karena mengamalkan Sila ke-5 yaitu memberikan kontribusi nyata bagi kesejahteraan masyarakat umum.",
+        "D": "Sadar Berbangsa dan Bernegara, karena menjalankan kewajiban hukum sebagai warga negara dalam menjaga keamanan nasional.",
+        "E": "Kemampuan Awal Bela Negara, karena ia secara fisik dan mental menguasai keahlian khusus di bidang teknologi informasi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi: a. Salah (Pengecoh Sub-Indikator): Cinta Tanah Air lebih berfokus pada apresiasi, menjaga nama baik, penggunaan produk lokal, serta kelestarian lingkungan. b. BENAR: Tindakan secara sukarela mengorbankan waktu, tenaga, pikiran, dan keahlian profesi demi menyelamatkan kedaulatan bangsa dari ancaman (ancaman siber) merupakan inti dari indikator Rela Berkorban untuk Bangsa dan Negara. c. Salah: Pengamalan Sila ke-5 lebih mengarah pada keadilan sosial dan pemerataan, bukan aksi penanganan ancaman kedaulatan. d. Salah: Sadar Berbangsa dan Bernegara lebih berkaitan dengan disiplin aturan, ikutserta dalam pemilu, dan menjaga persatuan. e. Salah: Kemampuan Awal Bela Negara merujuk pada kesiapan fisik, kesiapsiagaan mental, serta etika/moral pendukung dasar, bukan aksi pengorbanan nyata saat menghadapi ancaman.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-032",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang ASN di kementerian perhubungan bertugas di pelabuhan perbatasan luar negeri. Suatu hari, sebuah kapal asing berbendera luar negeri meminta izin berlabuh darurat karena alasan cuaca buruk. Setelah diperiksa, kapal tersebut membawa dokumen yang agak mencurigakan namun menawarkan dana insentif pribadi yang sangat besar agar diizinkan melintas tanpa pemeriksaan kargo menyeluruh. ASN tersebut menolak tegas insentif tersebut dan melapor ke Pangkalan TNI AL serta Bea Cukai untuk pemeriksaan komprehensif. Tindakan ASN tersebut paling tepat dikategorikan sebagai...",
+      "pilihan": {
+        "A": "Bentuk integritas moral ASN dalam menolak gratifikasi dan suap di daerah perbatasan.",
+        "B": "Sikap patriotisme ekstrem dengan mengutamakan kecurigaan terhadap pihak asing yang masuk wilayah Indonesia.",
+        "C": "Wujud nasionalisme ekonomis untuk mencegah masuknya barang impor ilegal ke pasar domestik.",
+        "D": "Penerapan indikator Kemampuan Awal Bela Negara dalam hal ketangkasan mengambil keputusan di lapangan.",
+        "E": "Pelaksanaan Bela Negara non-fisik melalui kesadaran berbangsa dan kesiapsiagaan menjaga kedaulatan wilayah negara dari potensi ancaman asing."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi: a. Salah (Pengecoh Integritas): Meskipun ada unsur menolak gratifikasi, esensi utama soal terletak pada kerangka penjagaan kedaulatan wilayah dan ancaman asing di batas negara (domain utama Bela Negara). b. Salah: Istilah patriotisme ekstrem bernada negatif dan chauvinistik, tidak sesuai konteks Bela Negara ASN. c. Salah: Penolakan bukan sebatas faktor ekonomi/impor ilegal, melainkan keamanan territorial menyeluruh. d. Salah: Kesiapsiagaan keputusan lapangan merupakan pendukung, bukan ranah indikator utama dari penanganan ancaman wilayah tersebut. e. BENAR: Tindakan ASN mendahulukan prosedur pemeriksaan keamanan wilayah perbatasan dari ancaman nirmiliter/asimetris asing adalah wujud Bela Negara non-fisik berbasis fungsi profesi dalam menjaga kedaulatan NKRI.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-033",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Menjelang pelaksanaan Pemilu, terjadi lonjakan hoaks berbau SARA yang berpotensi memicu kerusuhan antarkelompok masyarakat di suatu daerah. Seorang tokoh pemuda setempat secara aktif mendirikan \"Klinik Literasi Digital\" untuk mengedukasi warga agar mampu memverifikasi fakta dan tidak terprovokasi. Dilihat dari nilai dasar Bela Negara, tindakan tokoh pemuda tersebut merupakan implementasi dari...",
+      "pilihan": {
+        "A": "Setiap pada Pancasila sebagai Ideologi Negara, karena mengamalkan Sila ke-3 Persatuan Indonesia.",
+        "B": "Cinta Tanah Air, karena melestarikan nilai-nilai kebudayaan lokal di tengah arus modernisasi.",
+        "C": "Sadar Berbangsa dan Bernegara, khususnya indikator rukun dan berjiwa gotong royong serta menjaga persatuan dari ancaman perpecahan.",
+        "D": "Rela Berkorban, karena mengeluarkan modal pribadi untuk mendirikan tempat edukasi literasi digital.",
+        "E": "Kemampuan Awal Bela Negara, karena cerdas dalam memanfaatkan teknologi informasi untuk kepentingannya."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah (Pengecoh Sila Pancasila): Walaupun selaras dengan persatuan, fokus aksi ini adalah merespons ancaman disintegrasi bangsa lewat kesadaran kerukunan dan hak/kewajiban sebagai warga negara. b. Salah: Tidak ada konteks melestarikan budaya lokal dalam literasi digital faktual. c. BENAR: Indikator Sadar Berbangsa dan Bernegara mencakup kesadaran menjaga kerukunan, persatuan dan kesatuan bangsa, serta tidak mudah terprovokasi oleh upaya disintegrasi. d. Salah: Pengeluaran modal adalah sarana pendukung, tetapi substansi aksinya adalah menjaga disintegrasi (kesadaran berbangsa). e. Salah: Penguasaan teknologi adalah kapabilitas (kemampuan dasar), bukan tujuan utama aksi pencegahan disintegrasi tersebut.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-034",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Di tengah krisis pangan dunia, seorang peneliti pertanian muda berhasil menemukan varietas padi unggul yang tahan kekeringan dan tidak membutuhkan pupuk kimia mahal. Sebuah perusahaan multinasional asing bermaksud membeli hak paten penemuan tersebut dengan harga jutaan dolar agar dapat memonopoli distribusinya. Peneliti tersebut menolak tawaran tersebut dan memilih menyerahkan patennya kepada Kementerian Pertanian agar dapat diproduksi secara massal dan gratis bagi seluruh petani Indonesia. Tindakan ini mencerminkan…",
+      "pilihan": {
+        "A": "Nasionalisme etnosentris yang menolak kerja sama ekonomi dengan pihak luar negeri.",
+        "B": "Sikap patriotisme lokal dalam melindungi hak-hak petani kecil dari bahaya kapitalisme global.",
+        "C": "Pembuktian bahwa Kemampuan Awal Bela Negara harus didasari oleh latar belakang pendidikan yang tinggi.",
+        "D": "Implementasi Bela Negara melalui indikator Cinta Tanah Air dan Rela Berkorban demi mewujudkan ketahanan pangan nasional.",
+        "E": "Wujud kesetiaan pada Pancasila terutama Sila ke-2 Kemanusiaan yang Adil dan Beradab."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D Pembahasan Per Opsi: a. Salah: Penolakan tawaran bukan karena etnosentrisme (paham negatif memandang suku sendiri paling unggul), melainkan perlindungan kedaulatan pangan. b. Salah: Patriotisme lokal tidak menggambarkan skala dampak nasional dari ketahanan pangan tersebut. c. Salah: Pendidikan tinggi bukan syarat mutlak kemampuan awal Bela Negara. d. BENAR: Menolak keuntungan finansial pribadi demi mengabdi pada kepentingan kedaulatan pangan rakyat Indonesia menggabungkan indikator Cinta Tanah Air (menjaga kedaulatan bangsa) dan Rela Berkorban (mengorbankan keuntungan materiil pribadi demi kemaslahatan nasional). e. Salah: Kemanusiaan adalah universal, sedangkan penyerahan paten ini dikhususkan bagi pertahanan dan kedaulatan pangan NKRI.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-035",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Sebuah kelompok masyarakat mengusulkan agar aturan daerah di wilayahnya mewajibkan seluruh warga—tanpa memandang agama— untuk mengikuti tata cara ibadah agama mayoritas dengan alasan demi menyatukan moral bangsa dan mempermudah pengawasan ketertiban. Sebagai ASN yang menjunjung tinggi Bela Negara, pandangan yang paling tepat terhadap usulan tersebut adalah...",
+      "pilihan": {
+        "A": "Menerima usulan tersebut selama disetujui oleh mayoritas penduduk melalui mekanisme pemungutan suara yang sah.",
+        "B": "Menolak usulan tersebut karena bertentangan dengan nilai dasar Bela Negara \"Setia pada Pancasila\", khususnya jaminan kebebasan beragama dan Bhinneka Tunggal Ika.",
+        "C": "Membiarkan usulan tersebut berkembang karena hal itu merupakan wujud kebebasan berpendapat dalam sistem demokrasi.",
+        "D": "Menerima usulan tersebut dengan syarat diterapkan hanya di lingkungan instansi pemerintahan saja.",
+        "E": "Menolak usulan tersebut semata-mata karena berpotensi menimbulkan demonstrasi dan bentrokan fisik di jalanan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi: a. Salah (Pengecoh Demokrasi Mayoritas): Pancasila bukan demokrasi mayoritas (tyranny of the majority) yang bisa mengabaikan hak konstitusional dan keagamaan kelompok lain. b. BENAR: Nilai dasar Bela Negara Setia pada Pancasila sebagai Ideologi Negara menuntut penghormatan terhadap keberagaman, pluralisme, serta hak asasi manusia yang dijamin oleh Sila ke-1 dan Sila ke-2 dalam kerangka Bhinneka Tunggal Ika. c. Salah: Kebebasan berpendapat tidak boleh digunakan untuk memaksakan ideologi yang merusak fondasi Pancasila. d. Salah: Penutupan atau pembatasan kebebasan beragama di instansi pemerintahan tetap melanggar Pancasila. e. Salah (Pengecoh Pragmatis): Alasan menolak harus didasarkan pada prinsip ideologi Pancasila, bukan sekadar takut pada potensi ancaman bentrokan fisik.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-036",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Dalam menghadapi beban kerja birokrasi yang sangat tinggi dan tekanan tenggat waktu proyek strategis nasional, seorang ASN rutin melakukan olahraga, menjaga pola makan, serta aktif mengelola stres dengan mengikuti sesi konseling kesehatan mental. ASN tersebut berkeyakinan bahwa tubuh dan jiwa yang sehat adalah syarat mutlak untuk melayani masyarakat secara optimal dan siap menghadapi kondisi darurat bangsa. Sikap ASN tersebut merupakan wujud...",
+      "pilihan": {
+        "A": "Pelaksanaan indikator Rela Berkorban untuk mengutamakan tugas dibanding kepentingan pribadi.",
+        "B": "Pemenuhan indikator Kemampuan Awal Bela Negara, baik secara fisik maupun mental/jiwa.",
+        "C": "Sikap profesionalisme kerja biasa yang tidak berhubungan langsung dengan agenda Bela Negara.",
+        "D": "Wujud kesadaran berbangsa dan bernegara dalam menaati jam kerja instansi.",
+        "E": "Bentuk rasa Cinta Tanah Air dengan memanfaatkan fasilitas kesehatan dalam negeri."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi: a. Salah: Mengatur kesehatan diri bukan \"mengorbankan\" diri, melainkan membina kesiapan. b. BENAR: Indikator Kemampuan Awal Bela Negara mencakup dua dimensi utama: memiliki kesiapsiagaan fisik (kesehatan jasmani) dan mental (kesehatan jiwa/stres management) serta etika/moral untuk menjalankan tugas pembelaan negara. c. Salah (Pengecoh): Kesiapan jasmani dan rohani ASN secara eksplisit merupakan salah satu dari 5 Indikator Dasar Bela Negara resmi BKN/LAN. d. Salah: Lebih merujuk pada regulasi jam kerja, bukan pembinaan kapasitas fisik/mental. e. Salah: Tidak relevan dengan konteks pemanfaatan fasilitas dalam negeri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-037",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Ketika timbul wabah penyakit menular baru di sebuah kawasan terpencil, seorang dokter muda ditugaskan ke lokasi tersebut. Meskipun fasilitas medis sangat terbatas dan risiko penularan tinggi, dokter tersebut memilih tetap bertahan di lokasi untuk merawat pasien serta melakukan riset penanganan outbreak daripada mengajukan pindah ke kota besar. Tindakan dokter tersebut paling tepat menggambarkan...",
+      "pilihan": {
+        "A": "Bela Negara melalui keterlibatan aktif menghadapi ancaman nirmiliter di bidang kesehatan demi keselamatan warga negara.",
+        "B": "Patriotisme lokal karena mencintai warga daerah terpencil.",
+        "C": "Nasionalisme defensif terhadap masuknya penyakit asing ke wilayah NKRI.",
+        "D": "Bentuk ketaatan pada instruksi atasan agar tidak terkena sanksi disiplin pegawai.",
+        "E": "Kemampuan awal Bela Negara dalam mempertahankan stamina fisik di daerah konflik."
+      },
+      "jawaban": "A",
+      "pembahasan": "Jawaban: A Pembahasan Per Opsi: a. BENAR: Wabah penyakit adalah contoh nyata ancaman nirmiliter. Keterlibatan profesi tenaga kesehatan di garis depan untuk melindungi keselamatan jiwa rakyat adalah wujud aksi Bela Negara. b. Salah: Perjuangan ini berdampak pada keselamatan nasional, bukan sebatas rasa lokal. c. Salah: Istilah nasionalisme defensif tidak tepat menggambarkan tugas kemanusiaan medis dalam Bela Negara. d. Salah (Pengecoh Motivasi rendah): Tindakan didasari dedikasi dan pengabdian, bukan sekadar takut sanksi birokrasi. e. Salah: Kesiapan fisik adalah modal dasar, namun aksi bertahan merawat di tengah wabah adalah pelaksanaan pengorbanan/bela negaranya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-038",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Manakah dari pernyataan berikut yang paling tepat menjelaskan perbedaan konsep dasar Bela Negara pada era modern (kemerdekaan & pembangunan) dibanding era perjuangan fisik (1945–1949)?",
+      "pilihan": {
+        "A": "Era perjuangan fisik mewajibkan seluruh rakyat memegang senjata, sedangkan era modern Bela Negara hanya diwajibkan bagi anggota TNI dan Polri.",
+        "B": "Era perjuangan fisik didasari oleh rasa Cinta Tanah Air, sedangkan era modern Bela Negara didasari oleh kepentingan keuntungan ekonomi pribadi.",
+        "C": "Era perjuangan fisik berfokus pada pertahanan militer menghadapi ancaman fisik militer luar, sedangkan era modern berfokus pada penanganan ancaman multidimensi (ekonomi, siber, ideologi, kesehatan) melalui kontribusi profesi dan pengabdian.",
+        "D": "Era perjuangan fisik dilakukan secara sukarela, sedangkan era modern Bela Negara diatur melalui wewenang hukum yang mengikat dan memaksa.",
+        "E": "Era perjuangan fisik berorientasi internasional, sedangkan era modern Bela Negara berorientasi pada isolasi dari pergaulan global."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan Per Opsi: a. Salah: Bela Negara era modern tetap menjadi hak dan kewajiban seluruh warga negara (Pasal 27 ayat 3 UUD 1945), bukan hanya TNI/Polri. b. Salah: Bela Negara era modern tetap berlandaskan 5 nilai dasar (termasuk Cinta Tanah Air), bukan komersialisasi/keuntungan pribadi. c. BENAR: Spektrum ancaman telah bergeser dari ancaman militer konvensional menjadi ancaman nirmiliter/multidimensi. Oleh karena itu, konteks Bela Negara modern berfokus pada pengabdian sesuai profesi dan keahlian untuk mengatasi ancaman tersebut. d. Salah: Bela Negara sejak dulu hingga sekarang merupakan hak dan kewajiban konstitusional yang berlandaskan kesadaran sukarela. e. Salah: Era modern menuntut keterlibatan aktif dalam pergaulan global tanpa mengorbankan kedaulatan nasional.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-039",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang mahasiswa Indonesia yang melanjutkan studi di luar negeri diundang dalam sebuah forum diskusi internasional. Dalam forum tersebut, seorang panelis asing memaparkan data yang tidak valid dan cenderung mendiskreditkan penanganan HAM dan kelestarian hutan di Indonesia. Sikap mahasiswa tersebut yang paling mencerminkan nilai Cinta Tanah Air adalah...",
+      "pilihan": {
+        "A": "Diam saja untuk menjaga hubungan baik dan menghindari perdebatan panas di forum internasional.",
+        "B": "Menyampaikan sanggahan secara santun, terstruktur, dan berbasis data ilmiah faktual untuk meluruskan persepsi salah serta menjaga nama baik bangsa.",
+        "C": "Mengajak seluruh mahasiswa Indonesia di ruangan tersebut untuk berjalan keluar (walk out) sebagai bentuk protes keras.",
+        "D": "Membalas serangan panelis tersebut dengan membongkar keburukan dan pelanggaran HAM yang terjadi di negara asal panelis.",
+        "E": "Menyetujui narasi panelis asing tersebut agar dianggap sebagai akademisi yang kritis dan objektif oleh forum."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan Per Opsi: a. Salah: Apatis dan membiarkan nama baik bangsa tercemar data palsu bertentangan dengan indikator Cinta Tanah Air. b. BENAR: Indikator Cinta Tanah Air mencakup menjaga nama baik bangsa dan negara. Menyanggah disinformasi secara ilmiah, terstruktur, dan santun menunjukkan kedewasaan intelektual sekaligus pembelaan atas martabat bangsa. c. Salah: Walk out tanpa memberikan klarifikasi berisiko memperkuat persepsi negatif di forum internasional. d. Salah (Pengecoh Emosional): Menyerang balik negara lain secara emosional (tu quoque) tidak mencerminkan etika diplomasi dan tidak menyelesaikan pemutusan disinformasi tentang Indonesia. e. Salah: Mengakui data tidak valid demi pujian personal adalah pelanggaran integritas dan ketidakpedulian pada martabat bangsa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-040",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang guru ASN mendapatkan surat keputusan penugasan di daerah pedalaman terpencil (3T) yang belum memiliki akses listrik dan internet. Keluarga guru tersebut menyarankan agar ia menggunakan koneksi pejabat untuk meminta mutasi kembali ke kota besar. Namun, guru tersebut menolak saran keluarganya dan berangkat ke tempat tugas karena menyadari anak-anak di daerah perbatasan sangat membutuhkan pendidikan berkualitas demi masa depan bangsa. Tindakan guru tersebut merupakan cerminan indikator Bela Negara...",
+      "pilihan": {
+        "A": "Setia pada Pancasila, karena menjalankan perintah atasan secara mutlak.",
+        "B": "Sadar Berbangsa dan Bernegara, karena takut dipecat sebagai ASN jika menolak penugasan.",
+        "C": "Kemampuan Awal Bela Negara, karena ia memiliki ketahanan fisik untuk tinggal di hutan.",
+        "D": "Cinta Tanah Air, karena ia menyukai pemandangan alam di daerah pedalaman.",
+        "E": "Rela Berkorban untuk Bangsa dan Negara, karena bersedia mengorbankan kenyamanan pribadi demi kepentingan pendidikan anak-anak bangsa di daerah 3T."
+      },
+      "jawaban": "E",
+      "pembahasan": "Jawaban: E Pembahasan Per Opsi: a. Salah: Ketaatan pada perundang-undangan/tugas memang ada, tetapi motivasi utamanya bukan sekadar ketaatan fasih, melainkan pengorbanan kenyamanan. b. Salah (Pengecoh Motivasi Negatif): Alasan takut dipecat membiaskan nilai kesadaran Bela Negara yang hakiki. c. Salah: Ketahanan fisik hanya modal penunjang, bukan esensi dorongan moral pengabdiannya. d. Salah: Alasan menyukai alam terlalu dangkal untuk menjelaskan pengabdian edukatif jangka panjang. e. BENAR: Mengorbankan kenyamanan hidup pribadi, fasilitas kota, dan kedekatan keluarga demi mencerdaskan kehidupan bangsa di daerah 3T adalah indikator utama Rela Berkorban untuk Bangsa dan Negara.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-041",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Maraknya penggunaan perangkat lunak dan infrastruktur cloud milik penyedia asing pada instansi-instansi vital pemerintahan menimbulkan risiko kebocoran data strategis nasional serta potensi ancaman peretasan yang dapat melumpuhkan pelayanan publik. Sebagai bentuk aksi nyata bela negara dalam menjaga kedaulatan digital, langkah paling strategis yang harus ditempuh negara adalah...",
+      "pilihan": {
+        "A": "Mewajibkan seluruh penyedia layanan asing untuk menempatkan pusat data (data center) mereka secara fisik di dalam wilayah hukum Indonesia.",
+        "B": "Mengharuskan lembaga pemerintah bermitra dengan perusahaan teknologi asing dalam mengelola keamanan data melalui skema transfer of technology.",
+        "C": "Mengembangkan dan mengoptimalkan infrastruktur serta perangkat lunak mandiri buatan talenta lokal untuk mengelola data vital nasional.",
+        "D": "Memperketat mekanisme audit keamanan siber serta menerapkan sanksi denda finansial yang berat bagi penyedia teknologi yang melanggar aturan.",
+        "E": "Mengeluarkan regulasi sertifikasi keamanan siber tingkat tinggi yang wajib dipenuhi oleh seluruh vendor asing sebelum beroperasi di Indonesia."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Mewajibkan seluruh penyedia layanan asing untuk menempatkan pusat data di dalam wilayah hukum Indonesia. Penjelasan: Ini adalah langkah hukum/regulasi yang baik (kepatuhan data), namun belum menyelesaikan akar masalah. Jika sistem aplikasi dan infrastrukturnya tetap buatan asing, potensi kelumpuhan sistem atau peretasan secara tersembunyi tetap ada. b. Mengharuskan lembaga pemerintah bermitra dengan perusahaan teknologi asing... skema transfer of technology. Penjelasan: Dalam praktiknya, transfer of technology dari pihak asing sering kali tidak berjalan maksimal atau memakan waktu sangat lama. Ketergantungan pada vendor asing masih tetap dominan. c. Mengembangkan dan mengoptimalkan infrastruktur serta perangkat lunak mandiri buatan talenta lokal untuk mengelola data vital nasional. (SANGAT TEPAT) Penjelasan: Ini adalah wujud nyata kemandirian bangsa. Dengan menggunakan karya anak bangsa sendiri (kedaulatan teknologi), sistem tidak dapat dengan mudah diintervensi, dimatikan, atau diintai oleh kekuatan asing. d. Memperketat mekanisme audit keamanan siber serta menerapkan sanksi denda... Penjelasan: Ini adalah tindakan pasif/reaktif (baru bertindak setelah ada pelanggaran atau ancaman). Sanksi denda tidak bisa mengembalikan data strategis negara yang sudah telanjur bocor. e. Mengeluarkan regulasi sertifikasi keamanan siber tingkat tinggi... Penjelasan: Mirip dengan opsi A, langkah ini sebatas penyaringan di pintu masuk (gatekeeping), bukan solusi mendasar untuk membangun kekuatan dan kemandirian teknologi dalam negeri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-042",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Ancaman krisis pangan global akibat perubahan iklim dan konflik geopolitik berpotensi memicu kelangkaan serta lonjakan harga bahan pokok di dalam negeri. Ketergantungan pada impor pangan dapat mengancam stabilitas nasional dan kedaulatan negara. Strategi bela negara yang paling efektif dan berkesinambungan untuk mengatasi ancaman ini adalah...",
+      "pilihan": {
+        "A": "Memperluas area lahan pertanian dengan mengonversi kawasan hutan menjadi kawasan khusus pangan (food estate) skala besar.",
+        "B": "Menetapkan batas harga eceran tertinggi (HET) dan memberikan subsidi bahan pangan pokok secara masif kepada masyarakat.",
+        "C": "Mengembangkan inovasi teknologi pertanian lokal serta mengoptimalkan diversifikasi pangan berbasis potensi keanekaragaman hayati daerah.",
+        "D": "Memperketat pengawasan impor pangan dan menaikkan tarif bea masuk untuk melindungi harga jual produk petani dalam negeri.",
+        "E": "Mengikat kerja sama kontrak pasokan pangan jangka panjang dengan negara-negara produsen pangan utama di dunia."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Memperluas area lahan pertanian dengan mengonversi kawasan hutan (food estate skala besar). Penjelasan: Mengonversi/merusak hutan secara masif berisiko merusak ekosistem lingkungan dan memicu bencana alam (banjir/kekeringan). Langkah ini kurang berkelanjutan secara jangka panjang. b. Menetapkan batas harga eceran tertinggi (HET) dan memberikan subsidi bahan pangan pokok secara masif. Penjelasan: Ini adalah solusi jangka pendek (firefighting) untuk meredam gejolak harga di pasar, tetapi tidak mengatasi masalah utama yaitu kekurangan pasokan produksi pangan. c. Mengembangkan inovasi teknologi pertanian lokal serta mengoptimalkan diversifikasi pangan berbasis potensi keanekaragaman hayati daerah. (SANGAT TEPAT). Penjelasan: Menghadirkan kemandirian pangan. Dengan memanfaatkan inovasi teknologi dan memaksimalkan bahan pangan lokal daerah (singkong, sagu, jagung, iles-iles, dll.), Indonesia tidak akan mudah goyah saat terjadi krisis pangan global atau lonjakan harga impor. d. Memperketat pengawasan impor pangan dan menaikkan tarif bea masuk... Penjelasan: Jika produksi dalam negeri belum mencukupi dan impor langsung ditahan dengan tarif tinggi, akibatnya adalah kelangkaan bahan pokok di masyarakat dan lonjakan harga (inflasi). e. Mengikat kerja sama kontrak pasokan pangan jangka panjang dengan negara-negara produsen... Penjelasan: Langkah ini justru mempertegas dan memperlanjut ketergantungan pada negara asing. Jika negara produsen mengalami perang atau bencana, pasokan ke Indonesia akan tetap terputus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-043",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Ketergantungan Indonesia terhadap impor bahan bakar minyak (BBM) fosil terus meningkat seiring bertambahnya konsumsi nasional. Kondisi ini membuat APBN rentan terhadap gejolak harga minyak dunia dan dapat mengganggu ketahanan ekonomi nasional. Langkah bela negara di sektor energi yang paling tepat untuk menghadapi situasi tersebut adalah...",
+      "pilihan": {
+        "A": "Mengurangi secara bertahap kuota impor minyak mentah dan mengalokasikan anggarannya untuk subsidi langsung masyarakat.",
+        "B": "Meningkatkan kegiatan eksplorasi dan eksploitasi sumur minyak baru oleh BUMN untuk memaksimalkan produksi fosil dalam negeri.",
+        "C": "Mengakuisisi lapangan minyak di luar negeri melalui BUMN minyak nasional guna mengamankan pasokan pasokan fisik minyak mentah.",
+        "D": "Mengembangkan riset dan pemanfaatan energi terbarukan lokal secara masif untuk mewujudkan kemandirian energi nasional.",
+        "E": "Mendorong masyarakat menggunakan kendaraan listrik impor dengan memberikan pemotongan pajak secara signifikan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Jawaban: D Pembahasan : a. Mengurangi secara bertahap kuota impor minyak mentah dan mengalokasikan anggarannya untuk subsidi langsung... Penjelasan: Jika kuota impor dipangkas tanpa adanya energi pengganti, masyarakat akan mengalami kelangkaan BBM dan antrean panjang di SPBU. b. Meningkatkan kegiatan eksplorasi dan eksploitasi sumur minyak baru oleh BUMN... Penjelasan: Minyak bumi adalah sumber daya yang tidak dapat diperbarui (exhaustible). Mencari sumur baru hanya menunda krisis energi, bukan menyelesaikan akar masalahnya c. Mengakuisisi lapangan minyak di luar negeri melalui BUMN... Penjelasan: Membeli lapangan minyak di luar negeri tetap menanggung risiko geopolitik tinggi (misalnya perang, nasionalisasi aset oleh negara setempat, atau konflik wilayah). d. Mengembangkan riset dan pemanfaatan energi terbarukan lokal secara masif untuk mewujudkan kemandirian energi nasional. (SANGAT TEPAT) Penjelasan: Mengubah ketergantungan energi fosil menjadi Energi Terbarukan (EBT) lokal (seperti tenaga surya, air, atau kelapa sawit/biodiesel) adalah strategi paling fundamental untuk menjaga ketahanan ekonomi dan kedaulatan energi bangsa. e. Mendorong masyarakat menggunakan kendaraan listrik impor... Penjelasan: Kata kunci \"impor\" menjadi titik lemahnnya. Mengalihkan ketergantungan dari \"impor BBM\" menjadi \"impor kendaraan listrik\" tetap memindahkan ketergantungan ekonomi kita ke negara produsen asing.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-044",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Pandemi dan krisis kesehatan global membuktikan bahwa ketergantungan terhadap impor bahan baku obat (BBO) hingga lebih dari 90% menjadi titik lemah ketahanan nasional Indonesia. Sebagai wujud bela negara di bidang kesehatan, kebijakan strategis yang paling komprehensif untuk memutus ketergantungan ini adalah...",
+      "pilihan": {
+        "A": "Memberikan kemudahan izin edar dan insentif fiskal bagi perusahaan farmasi multinasional yang mendirikan pabrik di Indonesia.",
+        "B": "Membangun ekosistem riset terintegrasi dan menggalakkan produksi bahan baku obat berbasis riset sains serta kekayaan hayati domestik.",
+        "C": "Menugaskan BUMN Farmasi untuk membeli stok bahan baku obat luar negeri dalam jumlah besar sebagai cadangan strategis nasional.",
+        "D": "Membatasi secara ketat masuknya produk obat-obatan jadi dari luar negeri guna memberi ruang bagi industri farmasi lokal.",
+        "E": "Menggratiskan biaya layanan kesehatan bagi seluruh warga negara untuk meningkatkan imunitas dan kualitas hidup masyarakat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Memberikan kemudahan izin edar dan insentif fiskal bagi perusahaan farmasi multinasional... Penjelasan: Ini hanya memindahkan tempat pabriknya saja (merakit di dalam negeri), namun formula dasar dan bahan utamanya tetap dikendalikan oleh perusahaan induk multinasional asing. b. Membangun ekosistem riset terintegrasi dan menggalakkan produksi bahan baku obat berbasis riset sains serta kekayaan hayati domestik. (SANGAT TEPAT) Penjelasan: Solusi paling komprehensif. Indonesia memiliki hutan dan keanekaragaman hayati terbesar di dunia. Dengan menyinergikan ilmuwan/periset dan industri lokal, Indonesia dapat memproduksi bahan baku obat mandiri dari alam sendiri. c. Menugaskan BUMN Farmasi untuk membeli stok bahan baku obat luar negeri dalam jumlah besar... Penjelasan: Ini hanyalah menimbun stok (stockpiling). Ketika stok tersebut habis atau kadaluarsa, kita tetap harus mengimpor kembali dari luar negeri. d. Membatasi secara ketat masuknya produk obat-obatan jadi dari luar negeri... Penjelasan: Tindakan pembatasan ekstrem tanpa didahului oleh kesiapan produksi dalam negeri akan membahayakan keselamatan jiwa pasien yang membutuhkan obat-obatan khusus. e. Menggratiskan biaya layanan kesehatan bagi seluruh warga negara... Penjelasan: Ini adalah kebijakan pembiayaan kesehatan (layanan sosial/BPJS), bukan strategi untuk memutus rantai ketergantungan impor bahan baku obat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-045",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Masyarakat di kawasan perbatasan darat dan pulau-pulau kecil terluar (PPKT) sering kali mengalami ketimpangan pembangunan dan keterbatasan akses terhadap layanan dasar, sehingga mereka sangat bergantung pada barang dan jasa dari negara tetangga. Untuk mencegah penurunan kadar nasionalisme dan potensi ancaman kedaulatan, tindakan bela negara yang paling tepat oleh pemerintah adalah...",
+      "pilihan": {
+        "A": "Meningkatkan pengawasan keamanan oleh personel TNI-Polri secara intensif di titik-titik rawan perbatasan.",
+        "B": "Mempercepat pembangunan infrastruktur konektivitas dan layanan publik serta pusat pertumbuhan ekonomi lokal di perbatasan.",
+        "C": "Membatasi lalu lintas perdagangan antarwarga di perbatasan agar tidak terpapar pengaruh dari negara tetangga.",
+        "D": "Memberikan bantuan dana hibah tunai secara rutin kepada warga perbatasan untuk menjaga daya beli mereka.",
+        "E": "Melaksanakan program indoktrinasi Wawasan Nusantara dan Bela Negara secara berkala kepada masyarakat setempat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Meningkatkan pengawasan keamanan oleh personel TNI-Polri secara intensif... Penjelasan: Pendekatan keamanan (security approach) memang penting untuk menjaga garis batas, tetapi tidak menyelesaikan masalah perut (perut lapar, ketersediaan beras, listrik, jalan raya, dan sekolah). b. Mempercepat pembangunan infrastruktur konektivitas dan layanan publik serta pusat pertumbuhan ekonomi lokal di perbatasan. (SANGAT TEPAT). Penjelasan: Ketika warga perbatasan merasakan kehadiran negara melalui jalan yang mulus, fasilitas kesehatan yang bagus, sekolah yang layak, dan pasar yang hidup, maka kebanggaan dan rasa nasionalisme mereka akan menguat secara alami. c. Membatasi lalu lintas perdagangan antarwarga di perbatasan... Penjelasan: Langkah ini justru akan menyengsarakan dan mematikan perekonomian warga lokal yang menggantungkan hidup dari interaksi jual-beli harian di wilayah perbatasan. d. Memberikan bantuan dana hibah tunai secara rutin... Penjelasan: Pemberian uang tunai (BLT) bersifat konsumtif dan sementara. Langkah ini tidak menciptakan kemandirian ekonomi daerah jangka panjang. e. Melaksanakan program indoktrinasi Wawasan Nusantara dan Bela Negara secara berkala... Penjelasan: Doktrin dan ceramah teori tidak akan efektif jika kebutuhan pokok masyarakat (makanan, kesehatan, infrastruktur) sehari-hari diabaikan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-046",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Aksi adu domba berbasis narasi disinformasi, hoaks, dan propaganda radikalisme transnasional di media sosial kian gencar mengancam persatuan dan kerukunan berbangsa. Tindakan kolektif warga negara sebagai bentuk nyata bela negara dalam menghadapi perang asimetris (cyber-warfare) ini adalah...",
+      "pilihan": {
+        "A": "Menutup akses atau memblokir semua platform media sosial asing yang memuat konten berpotensi memecah belah bangsa.",
+        "B": "Mengabaikan narasi-narasi provokatif tersebut di media sosial agar isu tersebut tidak menjadi semakin membesar.",
+        "C": "Memperkuat literasi digital kritis dan memproduksi konten narasi kebangsaan berbasis data serta toleransi secara konsisten.",
+        "D": "Melaporkan setiap akun media sosial yang terindikasi menyebarkan paham bertentangan dengan Pancasila kepada pihak kepolisian.",
+        "E": "Membentuk kelompok sukarelawan penegak hukum digital untuk meretas akun-akun yang menyebarkan paham radikal."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Menutup akses atau memblokir semua platform media sosial asing... Penjelasan: Tindakan otoriter dan terisolasi ini mengganggu aktivitas ekonomi digital masyarakat serta membatasi hak atas informasi secara luas. b. Mengabaikan narasi-narasi provokatif tersebut di media sosial... Penjelasan: Sikap apatis/pembiaran ini berbahaya. Kebohongan atau provokasi yang diulang-ulang tanpa diklarifikasi bisa dianggap sebagai kebenaran oleh masyarakat awam. c. Memperkuat literasi digital kritis dan memproduksi konten narasi kebangsaan berbasis data serta toleransi secara konsisten. (SANGAT TEPAT) Penjelasan: Merupakan wujud partisipasi aktif warga negara. Literasi membentengi diri sendiri dari hoaks, sementara pembuatan konten positif merupakan bentuk perjuangan aktif melawan propaganda pemecah belah di ruang digital. d. Melapor setiap akun media sosial yang terindikasi menyebarkan paham bertentangan... Penjelasan: Langkah ini terkesan baik, namun sifatnya reaktif dan pasif (bergantung sepenuhnya pada aparat penegak hukum) serta kurang masif dampaknya dibanding edukasi/literasi. e. Membentuk kelompok sukarelawan penegak hukum digital untuk meretas akun-akun... Penjelasan: Tindakan meretas (hacking) secara ilegal adalah tindak pidana main hakim sendiri (vigilantism) yang melanggar hukum dan tidak dapat dibenarkan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-047",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Ketergantungan sistem keuangan dan transaksi pembayaran nasional pada jaringan gerbang pembayaran (payment gateway) serta penyedia kartu kredit asing berpotensi menimbulkan kerentanan ekonomi apabila terjadi sanksi atau gangguan geopolitik global. Langkah bela negara yang paling tepat di bidang keuangan adalah...",
+      "pilihan": {
+        "A": "Melarang penggunaan seluruh kartu kredit dan sistem pembayaran luar negeri di dalam wilayah NKRI.",
+        "B": "Mengembangkan dan mewajibkan penggunaan sistem gerbang pembayaran nasional (national payment gateway) untuk seluruh transaksi domestik.",
+        "C": "Membatasi kepemilikan saham investor asing pada seluruh bank swasta nasional maksimal 10%.",
+        "D": "Menargetkan peningkatan cadangan devisa mata uang asing melalui pinjaman lembaga keuangan internasional.",
+        "E": "Mengeluarkan mata uang kripto resmi negara (CBDC) untuk menggantikan seluruh sistem perbankan konvensional."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Melarang penggunaan seluruh kartu kredit dan sistem pembayaran luar negeri... Penjelasan: Langkah ini terlampau ekstrem dan merusak iklim bisnis serta pariwisata internasional di Indonesia. b. Mengembangkan dan mewajibkan penggunaan sistem gerbang pembayaran nasional (national payment gateway) untuk seluruh transaksi domestik. (SANGAT TEPAT) Penjelasan: Seperti penerapan GPN (Gerbang Pembayaran Nasional) atau QRIS di Indonesia. Dengan begitu, seluruh data transaksi rakyat Indonesia diolah di dalam negeri, lebih aman, murah, serta mandiri secara finansial. c. Membatasi kepemilikan saham investor asing pada seluruh bank swasta... Penjelasan: Fokus opsi ini hanya pada kepemilikan modal bank, bukan pada keandalan sistem/jaringan infrastruktur transaksi pembayaran harian masyarakat. d. Menargetkan peningkatan cadangan devisa mata uang asing melalui pinjaman... Penjelasan: Menambah utang luar negeri untuk cadangan devisa justru meningkatkan beban risiko keuangan negara di masa mendatang. e. Mengeluarkan mata uang kripto resmi negara untuk menggantikan seluruh sistem perbankan konvensional. Penjelasan: Mengganti total sistem konvensional secara drastis dengan mata uang kripto mengandung risiko stabilitas moneter yang sangat tinggi dan belum matang secara teknologis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-048",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Pencurian ikan secara ilegal oleh kapal asing di Wilayah Pengelolaan Perikanan (WPP) Indonesia tidak hanya merugikan negara secara ekonomi, tetapi juga merusak ekosistem laut dan melanggar kedaulatan wilayah. Sikap dan aksi bela negara paling komprehensif untuk menjaga ruang laut Indonesia adalah...",
+      "pilihan": {
+        "A": "Menenggelamkan semua kapal asing yang melintas di perairan Indonesia tanpa memerlukan proses peradilan.",
+        "B": "Meningkatkan patroli keandalan maritim terpadu serta memperkuat kapasitas dan armada nelayan lokal sebagai garda depan informasi.",
+        "C": "Memutus hubungan diplomatik dengan negara asal dari kapal-kapal pencuri ikan tersebut.",
+        "D": "Menjual hak pengelolaan perikanan di wilayah laut terluar kepada perusahaan asing legtimasi agar ikut menjaga perairan dari pencuri.",
+        "E": "Menghentikan sementara seluruh izin penangkapan ikan di wilayah laut lepas untuk pemulihan ekosistem."
+      },
+      "jawaban": "B",
+      "pembahasan": "Jawaban: B Pembahasan : a. Menenggelamkan semua kapal asing yang melintas... tanpa memerlukan proses peradilan. Penjelasan: Menenggelamkan kapal secara sewenang-wenang tanpa proses hukum (due process of law) melanggar hukum internasional dan prinsip persahabatan antarnegara. b. Meningkatkan patroli keandalan maritim terpadu serta memperkuat kapasitas dan armada nelayan lokal sebagai garda depan informasi. (SANGAT TEPAT) Penjelasan: Menggabungkan aspek keamanan (patroli terpadu) dan aspek pemberdayaan masyarakat (nelayan lokal). Nelayan lokal yang kuat dan berlayar sampai ke perbatasan luar secara otomatis menjadi \"benteng hidup\" penjaga kedaulatan laut. c. Memutus hubungan diplomatik dengan negara asal dari kapal-kapal pencuri... Penjelasan: Langkah ini terlalu reaktif dan gegabah dalam tata diplomasi internasional, yang bisa merugikan hubungan kerjasama strategis sektor lainnya. d. Menjual hak pengelolaan perikanan di wilayah laut terluar kepada perusahaan asing... Penjelasan: Opsi ini justru menyerahkan kedaulatan pengelolaan sumber daya alam nasional kepada pihak asing, yang bertentangan dengan pasal 33 UUD 1945. e. Menghentikan sementara seluruh izin penangkapan ikan di wilayah laut lepas... Penjelasan: Kebijakan ini akan mematikan mata pencaharian seluruh nelayan lokal Indonesia secara menyeluruh.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-049",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Banyak ilmuwan, peneliti, dan talenta terbaik Indonesia memilih bekerja dan menetap di luar negeri (brain drain) karena terbatasnya sarana riset dan penghargaan di dalam negeri. Kondisi ini melemahkan daya saing ketahanan ilmu pengetahuan nasional. Langkah bela negara dari sudut pandang tata kelola pemerintahan yang paling efektif untuk menyikapi hal ini adalah...",
+      "pilihan": {
+        "A": "Menerbitkan aturan yang melarang tenaga ahli Indonesia untuk bekerja di luar negeri tanpa izin khusus pemerintah.",
+        "B": "Mewajibkan seluruh penerima beasiswa luar negeri untuk segera kembali dan bekerja di instansi pemerintah tanpa melihat kesesuaian keahlian.",
+        "C": "Membangun ekosistem riset yang kondusif, sarana memadai, serta skema penghargaan berbasis kompetensi bagi talenta strategis bangsa.",
+        "D": "Memberikan sanksi pencabutan status kewarganegaraan bagi para ilmuwan yang menolak kembali ke tanah air.",
+        "E": "Menggantikan seluruh tenaga ahli nasional di proyek strategis dengan konsultan asing yang lebih cepat bekerja."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Menerbitkan aturan yang melarang tenaga ahli Indonesia untuk bekerja di luar negeri... Penjelasan: Melanggar Hak Asasi Manusia (HAM) terkait kebebasan memilih pekerjaan dan mengembangkan diri. b. Mewajibkan seluruh penerima beasiswa luar negeri untuk segera kembali dan bekerja di instansi pemerintah tanpa melihat kesesuaian keahlian. Penjelasan: Menempatkan tenaga ahli secara sembarangan tanpa memperhitungkan spesialisasi keilmuannya (wrong man in the wrong place) justru mematikan potensi keahlian mereka. c. Membangun ekosistem riset yang kondusif, sarana memadai, serta skema penghargaan berbasis kompetensi bagi talenta strategis bangsa. (SANGAT TEPAT) Penjelasan: Merupakan solusi fundamental dan elegan. Jika fasilitasnya memadai, gaji/penghargaan layak, dan karyanya diakui, para ilmuwan terbaik dengan senang hati akan kembali dan berkarya membela negaranya d. Memberikan sanksi pencabutan status kewarganegaraan... Penjelasan: Kebijakan terlampau represif, melanggar hak kewarganegaraan, dan justru membuat para talenta terbaik semakin enggan berurusan dengan Indonesia. e. Menggantikan seluruh tenaga ahli nasional di proyek strategis dengan konsultan asing... Penjelasan: Opsi ini makin memperparah keadaan, mengesampingkan talenta lokal, dan meningkatkan ketergantungan pada tenaga asing.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SRC-YUDI-TWK-BELA-NEGARA-050",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Masifnya penetrasi budaya populer asing (pop-culture) dapat mengikis pemahaman generasi muda terhadap nilai-nilai luhur Pancasila, budaya lokal, dan identitas kebangsaan. Sikap dan tindakan bela negara dalam dimensi kebudayaan yang paling tepat di era globalisasi adalah...",
+      "pilihan": {
+        "A": "Menutup akses masuknya produk hiburan dan media budaya asing demi melindungi kebudayaan nasional.",
+        "B": "Menjadikan kebudayaan tradisional sebagai mata pelajaran wajib di sekolah tanpa penyesuaian media pembelajaran modern.",
+        "C": "Mengembangkan dan mengemas potensi kebudayaan lokal secara kreatif dan relevan dengan memanfaatkan media modern agar berdaya saing global.",
+        "D": "Mengimbau masyarakat untuk melarang anak muda mengadopsi tren busana dan gaya hidup dari luar negeri.",
+        "E": "Membatasi penggunaan bahasa asing di ruang publik dan mewajibkan penggunaan bahasa daerah secara penuh di semua lini."
+      },
+      "jawaban": "C",
+      "pembahasan": "Jawaban: C Pembahasan : a. Menutup akses masuknya produk hiburan dan media budaya asing... Penjelasan: Di era internet global saat ini, menutup diri secara total adalah hal yang mustahil dan dapat membuat masyarakat ketinggalan zaman. b. Menjadikan kebudayaan tradisional sebagai mata pelajaran wajib di sekolah tanpa penyesuaian media pembelajaran modern. Penjelasan: Tanpa inovasi atau media modern, penyampaian budaya tradisional akan terasa kaku, membosankan, dan sulit diterima oleh generasi muda (Gen Z & Gen Alpha). c. Mengembangkan dan mengemas potensi kebudayaan lokal secara kreatif dan relevan dengan memanfaatkan media modern agar berdaya saing global. (SANGAT TEPAT) Penjelasan: Strategi terbaik (seperti kebudayaan Korea/K-Pop yang berhasil mendunia). Kebudayaan lokal diolah dengan sentuhan animasi, musik modern, film, atau gim video sehingga tetap dicintai pemuda lokal sekaligus diminati dunia luar. d. Mengimbau masyarakat untuk melarang anak muda mengadopsi tren busana dan gaya hidup dari luar negeri. Penjelasan: Bersifat mengekang dan tidak realistis. Gaya hidup dan tren terus berkembang sesuai peradaban zaman. e. Membatasi penggunaan bahasa asing di ruang publik dan mewajibkan penggunaan bahasa daerah secara penuh... Penjelasan: Membatasi bahasa asing secara ekstrem akan menyulitkan pergaulan dan komunikasi diplomasi/bisnis internasional warga negara Indonesia di kancah global.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "TWK/3 - Bela Negara.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          42
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

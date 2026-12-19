@@ -1,0 +1,1693 @@
+{
+  "schemaVersion": 1,
+  "batch": "yudi-pdf-tiu-deret-angka",
+  "generatedOn": "2026-12-18",
+  "publicationStatus": "staging-only",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+    "publisher": "Yudi Pilato",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+    "collectionId": "cpns-by-yudi",
+    "collectionName": "CPNS by Yudi",
+    "modelId": "model-lama"
+  },
+  "counts": {
+    "questions": 0,
+    "excludedQuestions": 56,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 1,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "1) 4, 9, 25, 49, 121, ….",
+          "a. 146",
+          "b. 169",
+          "c. 170",
+          "d. 180",
+          "e. 242"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 2,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "2) 54, 55, 59, 66, 76, ….",
+          "a. 80",
+          "b. 86",
+          "c. 89",
+          "d. 94",
+          "e. 99"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 3,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "3) 4, 5, 20, 7, 10, 70, 9, 14, …",
+          "a. 90",
+          "b. 114",
+          "c. 126",
+          "d. 130",
+          "e. 144"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 4,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "4) 6, 20, 42, 72, 110, …, …",
+          "a. 132, 210",
+          "b. 166, 210",
+          "c. 132, 196",
+          "d. 156, 210",
+          "e. 146, 210"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 5,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "5) 13, 24, 15, 105, 110, …, ….",
+          "a. 115, 120",
+          "b. 116, 104",
+          "c. 107, 107",
+          "d. 34, 56",
+          "e. 90, 100"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 6,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "6) 81, 80, 77, 81, 75, 82, …., …., ….,",
+          "81, 65",
+          "a. 65, 55, 45",
+          "b. 81, 70, 87",
+          "c. 78, 75, 93",
+          "d. 87, 57, 47",
+          "e. 76, 86, 96"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 7,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "7) 2, 10, 60, 420, 3360, 30240,",
+          "302400, ... , ...",
+          "a. 3326400, 39916800",
+          "b. 3326400, 39916802",
+          "c. 3326402, 39916804",
+          "d. 3326404, 39916806",
+          "e. 3326406, 39916808"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 8,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "8) 1016, 1000, 2032, 1250, … 1500,",
+          "8128, …",
+          "a. 3038 dan 2000",
+          "b. 3048 dan 1650",
+          "c. 4064 dan 1750",
+          "d. 4064 dan 2000",
+          "e. 5080 dan 1750"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 9,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "9) 170, 130, 110, 70, 50, …",
+          "a.",
+          "40",
+          "b.",
+          "30",
+          "c.",
+          "20",
+          "d.",
+          "10",
+          "e.",
+          "0"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 10,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "10) 7, 21, 23, 69, 71, 213, 215, …",
+          "a. 217",
+          "b. 321",
+          "c. 645",
+          "d. 647",
+          "e. 649"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 11,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "11) 10, 20, 5, 20, 0, …, -25, -200",
+          "a. -25",
+          "b. -20",
+          "c. -15",
+          "d. -10",
+          "e. 0"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 12,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "12) 3, 6, 3, 6, 0, 0….",
+          "a. 6",
+          "b. 9",
+          "c. 0",
+          "d. – 6",
+          "e. – 9"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 13,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "13) 151, 150, 146, 137, 121, 96, ….",
+          "a. 85",
+          "d. 54",
+          "b. 74",
+          "e. 40",
+          "c. 60"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 14,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "14)",
+          "1",
+          "8, …,",
+          "1",
+          "4, 5,",
+          "1",
+          "2 , …, 1, 13",
+          "a. 1,9",
+          "b. 1,6",
+          "c. 2,10",
+          "d. 2,11",
+          "e. 0,8"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 15,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "15) 3, 5, 7, 2, 4, 6, 9, 11, ….",
+          "a. 12",
+          "b. 13",
+          "c. 14",
+          "d. 15",
+          "e. 16"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 16,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "16) 4, 9, 16, 25, …",
+          "a. 28",
+          "b. 30",
+          "c. 36",
+          "d. 40",
+          "e. 42"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 17,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "17)",
+          "1",
+          "2 ,",
+          "2",
+          "3 ,",
+          "5",
+          "6 , 1, …",
+          "a.",
+          "7",
+          "8",
+          "d.",
+          "8",
+          "7",
+          "b.",
+          "7",
+          "6",
+          "e.",
+          "9",
+          "6",
+          "c.",
+          "8",
+          "3"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 18,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "18) 1048576, 262144, 65536, 16384,",
+          "4096, 1024, 256, …, …",
+          "a. 128,32",
+          "b. 112,32",
+          "c. 64,16",
+          "d. 64,32",
+          "e. 32,16"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 19,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "19) 2,4,12,48,240,1440,10080, …, …",
+          "a. 70560 dan 635040",
+          "b. 80640 dan 725760",
+          "c. 80460 dan 724560",
+          "d. 90720 dan 816480",
+          "e. 90270 dan 735760"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 20,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "20) 4, 1, 5, 2, 6, 3, …",
+          "a. 4",
+          "b. 5",
+          "c. 6",
+          "d. 7",
+          "e. 8"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 21,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "21)",
+          "1",
+          "2,",
+          "5",
+          "6,",
+          "7",
+          "6,",
+          "3",
+          "2, …",
+          "a.",
+          "9",
+          "6",
+          "d.",
+          "12",
+          "6",
+          "b.",
+          "10",
+          "6",
+          "e.",
+          "13",
+          "6",
+          "c.",
+          "11",
+          "6"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 22,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "22) 10, 20, 5, 20, 0, …, - 25, -200",
+          "a. – 25",
+          "b. – 20",
+          "c. 0",
+          "d. 20",
+          "e. 25"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 23,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "23) 15, 5, 15, 0, 0, - 20, …",
+          "a. – 40",
+          "b. – 60",
+          "c. – 120",
+          "d. – 160",
+          "e. – 180"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 24,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "24) 73, 54, 19, 71, 42, 29, 81, 45, ...",
+          "a. 36",
+          "b. 38",
+          "c. 42",
+          "d. 56",
+          "e. 60"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 25,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "25) 50, 40, 100, 90, 150, …",
+          "a. 140",
+          "b. 160",
+          "c. 175",
+          "d. 200",
+          "e. 250"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 26,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "26)",
+          "2",
+          "3,",
+          "3",
+          "4,",
+          "5",
+          "6,",
+          "11",
+          "12 , …",
+          "a. 1",
+          "d.",
+          "6",
+          "7",
+          "e.",
+          "4",
+          "5",
+          "b. 4",
+          "e.",
+          "1",
+          "2"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 27,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "27) 1029, 147, 441, 63, 189, …",
+          "a. 13, 27",
+          "b. 13, 81",
+          "c. 27, 81",
+          "d. 36, 45",
+          "e. 23, 36"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 28,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "28) 347, -27, 332, -31,317, -24, 302,…",
+          "a. – 20",
+          "b. – 22",
+          "c. – 26",
+          "d. – 28",
+          "e. – 32"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 29,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "29) …, …, 422, 1266, 1280, 3840",
+          "a. 136, 408",
+          "b. 118, 173",
+          "c. 118, 192",
+          "d. 122, 408",
+          "e. 124, 136"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 30,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "30) 1024, 512, 256, 128, 64, …, …",
+          "a. 42, 32",
+          "b. 36, 18",
+          "c. 32, 16",
+          "d. 30, 16",
+          "e. 28, 12"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 31,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "31) 1, 9, 25, 49, 81, …",
+          "a. 100",
+          "b. 121",
+          "c. 144",
+          "d. 169",
+          "e. 196"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 32,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "32) 2012, 2022, 2013, …. , 2014, …",
+          "a. 2021, 2018",
+          "b. 2021, 2020",
+          "c. 2023, 2021",
+          "d. 2023, 2024",
+          "e. 2023, 2026"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 33,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "33) 7, 11, 18, 29, 47, 76, …",
+          "a. 113",
+          "b. 121",
+          "c. 123",
+          "d. 125",
+          "e. 127"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 34,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "34) 89, 55, 34, 21, 13, 8, …",
+          "a. 2",
+          "b. 3",
+          "c. 5",
+          "d. 6",
+          "e. 7"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 35,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "35) 1, 27, 125, 343, …",
+          "a. 512",
+          "b. 625",
+          "c. 729",
+          "d. 1000",
+          "e. 1331"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 36,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "36) 104, -4, 100, 12, 94, -36, …, ….",
+          "a. 86,108",
+          "b. - 86, 108",
+          "c. 84, -108",
+          "d. - 84, 108",
+          "e. 86, - 108"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 37,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "37) 1,",
+          "2",
+          "4,",
+          "3",
+          "9,",
+          "4",
+          "16,",
+          "5",
+          "25, ….",
+          "a.",
+          "6",
+          "30",
+          "d.",
+          "6",
+          "36",
+          "b.",
+          "6",
+          "32",
+          "e.",
+          "6",
+          "38",
+          "c.",
+          "6",
+          "34"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 38,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "38) 3, 6, 12, 24, 48, 96, ….",
+          "a. 138",
+          "b. 144",
+          "c. 169",
+          "d. 181",
+          "e. 192"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 39,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "39) 12, 8, 3, -3, -10, …",
+          "a. -16",
+          "b. -17",
+          "c. -18",
+          "d. -19",
+          "e. -20"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 40,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "40) 4, 20, 7, 18, 10, 16, 13, …",
+          "a. 14",
+          "b. 15",
+          "c. 16",
+          "d. 17",
+          "e. 18"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 41,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "41) 1, 100, 4, 95, 9, 90, 16, …",
+          "a. 84",
+          "b. 85",
+          "c. 86",
+          "d. 87",
+          "e. 88"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 42,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "42) 3, 8, 15, 24, 35, …",
+          "a. 47",
+          "b. 48",
+          "c. 50",
+          "d. 53",
+          "e. 55"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 43,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "43) …., 6, ¹",
+          "2 , 3, 1, ³",
+          "2, 2, …",
+          "a. ¹",
+          "4, ¹",
+          "2",
+          "d. ³",
+          "4, ¹",
+          "4",
+          "b.",
+          "1",
+          "2,",
+          "1",
+          "4",
+          "e.",
+          "1",
+          "4,",
+          "3",
+          "4",
+          "c.",
+          "1",
+          "3,",
+          "1",
+          "3"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 44,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "44) 1, 9, 25, 49, 81, ...",
+          "a. 100",
+          "b. 121",
+          "c. 144",
+          "d. 169",
+          "e. 196"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 45,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "45) 4, 16, 36, 64, 100, ...",
+          "a. 144",
+          "b. 121",
+          "c. 169",
+          "d. 196",
+          "e. 225"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 46,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "46) 1, 8, 27, 64, 125, ...",
+          "a. 144",
+          "b. 169",
+          "c. 196",
+          "d. 216",
+          "e. 225"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 47,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "47) 1, 1, 2, 3, 5, 8, ...",
+          "a. 10",
+          "b. 11",
+          "c. 12",
+          "d. 13",
+          "e. 15"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 48,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "48) 2, 3, 5, 7, 11, 13, ...",
+          "a. 15",
+          "b. 16",
+          "c. 17",
+          "d. 18",
+          "e. 19"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 49,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "49) 1, 2, 6, 24, 120, ...",
+          "a. 240",
+          "b. 360",
+          "c. 480",
+          "d. 600",
+          "e. 720"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 50,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "50) 3, 5, 8, 12, 17, ...",
+          "a. 21",
+          "b. 22",
+          "c. 23",
+          "d. 24",
+          "e. 25"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 51,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "51) 10, 15, 13, 18, 16, 21, ...",
+          "a. 17",
+          "b. 18",
+          "c. 19",
+          "d. 20",
+          "e. 22"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 52,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "52) 55, 89, 144, 233, 377, ...",
+          "a. 521",
+          "b. 555",
+          "c. 605",
+          "d. 610",
+          "e. 754"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 53,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "53) 89, 144, 233, 377, 610, ...",
+          "a. 843",
+          "b. 987",
+          "c. 1.021",
+          "d. 1.144",
+          "e. 1.233"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 54,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "54) 3, 6, 24, 144, 1.152, ...",
+          "a. 9.216",
+          "b. 10.368",
+          "c. 10.144",
+          "d. 11.520",
+          "e. 12.288"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 55,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "55) 6, 4, 24, 8, 5, 40, 10, 6, ...",
+          "a. 50",
+          "b. 54",
+          "c. 60",
+          "d. 64",
+          "e. 72"
+        ],
+        "explanationLines": []
+      }
+    },
+    {
+      "number": 56,
+      "reason": "Kunci jawaban dan pembahasan hanya tersedia sebagai gambar tulisan tangan pada halaman 6-9 (tanpa teks digital); perlu ditranskripsi manual sebelum dipromosikan.",
+      "source": {
+        "pdf": "TIU/MODEL LAMA - TIU ( Buat Belajar )/2 - Deret Angka.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "collectionId": "cpns-by-yudi",
+        "collectionName": "CPNS by Yudi",
+        "modelId": "model-lama",
+        "questionLines": [
+          "56) 150, 148, 144, 138, 130, ...",
+          "a. 118",
+          "b. 120",
+          "c. 122",
+          "d. 124",
+          "e. 126"
+        ],
+        "explanationLines": []
+      }
+    }
+  ],
+  "items": []
+}

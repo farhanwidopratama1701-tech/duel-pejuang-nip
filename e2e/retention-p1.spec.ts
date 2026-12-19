@@ -32,7 +32,9 @@ test.describe('Suite 6 — Retensi P1: Meteran Passing Grade, Topik Prioritas & 
     // Kembali ke Beranda & cek Streak muncul di kartu Misi SKD Harian
     await page.goto('/');
     await expect(page.getByText('Misi SKD Harian')).toBeVisible();
-    await expect(page.getByText(/Streak 1 Hari · 1\/10 soal/i)).toBeVisible();
+    const streakCard = page.getByRole('article').filter({ hasText: 'Streak Belajar' });
+    await expect(streakCard).toContainText('1 hari');
+    await expect(streakCard).toContainText('1/10');
     await expectNoHorizontalOverflow(page);
 
     monitor.assertClean();
