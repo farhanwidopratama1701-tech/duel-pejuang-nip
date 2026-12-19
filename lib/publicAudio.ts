@@ -148,7 +148,7 @@ async function applyRelayConfiguration(pc: RTCPeerConnection): Promise<void> {
         const payload = (await response.json()) as { iceServers?: RTCIceServer[]; error?: string; configured?: boolean };
         if (!response.ok || !Array.isArray(payload.iceServers) || payload.iceServers.length === 0) {
           if (response.status === 503 || payload.configured === false) {
-            state.error = 'Relay audio belum dikonfigurasi. Koneksi lintas jaringan di HP bisa gagal sampai TURN diaktifkan.';
+            state.error = 'Relay audio gratis belum dikonfigurasi. Koneksi lintas jaringan di HP bisa gagal sampai TURN diaktifkan.';
           } else if (payload.error) {
             state.error = payload.error;
           }
@@ -248,7 +248,7 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
     }
     if (pc.connectionState === 'failed' || pc.connectionState === 'closed' || pc.connectionState === 'disconnected') {
       if (pc.connectionState === 'failed') {
-        state.error = 'Audio gagal tersambung antarjaringan. Aktifkan konfigurasi TURN di server, lalu coba lagi.';
+        state.error = 'Audio gagal tersambung antarjaringan. Periksa konfigurasi relay audio gratis di server, lalu coba lagi.';
         notifyState();
       }
       cleanupPeer(remoteId);

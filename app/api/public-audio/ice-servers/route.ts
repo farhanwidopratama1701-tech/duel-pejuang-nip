@@ -31,34 +31,29 @@ export async function GET(request: Request) {
   if (!limit || limit.resetAt <= now) requestsByIp.set(ip, { count: 1, resetAt: now + REQUEST_WINDOW_MS });
   else limit.count += 1;
 
-  const keyId = process.env.TURN_KEY_ID;
-  const keySecret = process.env.TURN_KEY_API_TOKEN;
-  if (!keyId || !keySecret) {
-    return json({ configured: false, error: 'TURN belum dikonfigurasi.' }, 503);
+  const appName = process.env.METERED_APP_NAME?.trim();
+  const apiKey = process.env.METERED_API_KEY?.trim();
+  if (!appName || !apiKey) {
+    return json({ configured: false, error: 'Relay audio gratis belum dikonfigurasi.' }, 503);
   }
 
   try {
     const response = await fetch(
-      `https://rtc.live.cloudflare.com/v1/turn/keys/${encodeURIComponent(keyId)}/credentials/generate-ice-servers`,
+      `https://${encodeURIComponent(appName)}.metered.live/api/v1/turn/credentials?apiKey=${encodeURIComponent(apiKey)}`,
       {
-        method: 'POST',
-        headers: {
-          Authorization: `Bearer ${keySecret}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ ttl: 3600 }),
+        method: 'GET',
         cache: 'no-store',
         signal: AbortSignal.timeout(8_000),
       },
     );
 
     if (!response.ok) return json({ error: 'Layanan relay audio sedang gagal membuat kredensial.' }, 502);
-    const payload = (await response.json()) as { iceServers?: RTCIceServer[] };
-    if (!Array.isArray(payload.iceServers) || payload.iceServers.length === 0) {
+    const iceServers = (await response.json()) as RTCIceServer[];
+    if (!Array.isArray(iceServers) || iceServers.length === 0) {
       return json({ error: 'Layanan relay audio memberi konfigurasi yang tidak valid.' }, 502);
     }
 
-    return json({ configured: true, iceServers: payload.iceServers });
+    return json({ configured: true, iceServers });
   } catch {
     return json({ error: 'Layanan relay audio tidak dapat dijangkau.' }, 502);
   }
