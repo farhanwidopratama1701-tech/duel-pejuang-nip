@@ -39,7 +39,7 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
   const [calculatorEnabled, setCalculatorEnabled] = useState(false);
   const isFullscreen = FULLSCREEN_VIEWS.includes(currentView);
   const isDarkArena = DARK_ARENA_VIEWS.includes(currentView);
-  const supportsCalculator = ['study', 'tryout-exam', 'tryout-room-exam', 'tryout-review'].includes(currentView);
+  const supportsCalculator = ['study', 'study-room', 'tryout-exam', 'tryout-room-exam', 'tryout-review'].includes(currentView);
 
   useEffect(() => {
     if (mainRef.current) {
