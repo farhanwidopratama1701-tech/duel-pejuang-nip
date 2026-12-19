@@ -139,6 +139,17 @@ h1, h2, .font-display, .font-syne {
 .animate-glow-pulse { animation: glow-pulse 1.5s ease-in-out infinite; }
 .animate-damage-float { animation: damage-float 1s ease-out forwards; }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 /* Contrast-safe muted text — always ≥7.2:1 on white/light bg */
 .text-muted-safe { color: #475569; }         /* slate-600, 7.2:1 ✅ */
 .text-muted-dark { color: #334155; }          /* slate-700, 10.7:1 ✅ */

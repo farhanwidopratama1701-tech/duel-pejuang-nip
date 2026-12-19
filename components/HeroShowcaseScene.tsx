@@ -60,7 +60,7 @@ function HeroShowcaseFallback({ role, compact }: { role: HeroRole; compact: bool
           variant={formasi}
           pose="idle"
           facing="right"
-          size={compact ? 78 : 112}
+          size={compact ? 100 : 112}
         />
       </div>
     </div>
@@ -523,6 +523,14 @@ function HeroShowcaseCanvas({
         className={`relative h-full w-full transition-opacity duration-300 ${status === 'ready' ? 'opacity-100' : 'opacity-0'}`}
       />
       {status !== 'ready' && <HeroShowcaseFallback role={role} compact={compact} />}
+      {status !== 'ready' && (
+        <span
+          role="status"
+          className="pointer-events-none absolute bottom-2 right-2 rounded-full border border-white/10 bg-slate-950/65 px-2.5 py-1 text-[10px] font-semibold text-slate-100/90 backdrop-blur-sm"
+        >
+          {status === 'loading' ? 'Memuat hero 3D…' : 'Pratinjau ringan'}
+        </span>
+      )}
       {status === 'ready' && mode === 'showcase' && !compact && (
         <span className="pointer-events-none absolute bottom-1.5 right-2 hidden rounded-full border border-slate-700/70 bg-slate-950/65 px-2 py-0.5 text-[9px] font-bold text-slate-300/90 backdrop-blur-sm sm:inline-flex">
           Geser putar 3D

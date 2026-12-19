@@ -55,6 +55,17 @@ interface MainMenuProps {
 }
 
 const emptySubscribe = () => () => {};
+const HERO_COMPACT_QUERY = '(max-width: 639px)';
+
+function subscribeHeroLayout(onChange: () => void) {
+  const query = window.matchMedia(HERO_COMPACT_QUERY);
+  query.addEventListener('change', onChange);
+  return () => query.removeEventListener('change', onChange);
+}
+
+function getCompactHeroSnapshot() {
+  return window.matchMedia(HERO_COMPACT_QUERY).matches;
+}
 
 export default function MainMenu({
   profile,
@@ -68,6 +79,7 @@ export default function MainMenu({
   onClaimMission,
 }: MainMenuProps) {
   const mounted = useSyncExternalStore(emptySubscribe, () => true, () => false);
+  const compactHero = useSyncExternalStore(subscribeHeroLayout, getCompactHeroSnapshot, () => false);
   const lite3d = useLite3dMode();
   const [muted, setMuted] = useState(false);
   const [bgmMuted, setBgmMutedState] = useState(false);
@@ -197,7 +209,7 @@ export default function MainMenu({
         aria-labelledby="home-hero-heading"
         initial={false}
         animate={{ opacity: 1, y: 0 }}
-        className="bg-surface border border-line rounded-[24px] p-4 sm:p-6 flex flex-col gap-5"
+        className="bg-surface border border-line rounded-[24px] p-4 sm:p-6 flex flex-col gap-5 shadow-sm shadow-inverse/5"
       >
         <div className="grid grid-cols-1 md:grid-cols-[1.25fr_0.9fr] items-center gap-5">
           <div className="min-w-0 flex flex-col gap-3">
@@ -235,14 +247,14 @@ export default function MainMenu({
             </p>
 
             {/* Primary CTAs — Zest pill buttons */}
-            <div aria-label="Aksi utama" className="flex flex-wrap items-center gap-2.5 pt-1">
+            <div role="group" aria-label="Aksi utama" className="grid grid-cols-2 gap-2.5 pt-1 sm:flex sm:flex-wrap sm:items-center">
               <button
                 type="button"
                 onClick={() => {
                   playSound('click');
                   onTryout();
                 }}
-                className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-primary hover:bg-inverse text-on-primary px-5 py-2.5 text-sm font-semibold transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                className="col-span-2 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-primary px-5 py-2.5 text-sm font-semibold text-on-primary shadow-sm shadow-primary/20 transition-[background-color,box-shadow,transform] duration-150 hover:bg-inverse hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 active:scale-[0.99] sm:col-span-1 sm:w-auto sm:rounded-full"
               >
                 <Target className="h-4 w-4 shrink-0" />
                 <span>Tryout CAT</span>
@@ -255,7 +267,7 @@ export default function MainMenu({
                     playSound('click');
                     onStudy();
                   }}
-                  className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-primary-soft hover:bg-surface-2 text-on-primary-soft px-5 py-2.5 text-sm font-semibold transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-primary-soft px-3 py-2.5 text-center text-sm font-semibold text-on-primary-soft transition-colors duration-150 hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary sm:w-auto sm:rounded-full sm:px-5"
                 >
                   <GraduationCap className="h-4 w-4 shrink-0" />
                   <span>Ruang Belajar</span>
@@ -267,7 +279,7 @@ export default function MainMenu({
                   playSound('click');
                   onPlay();
                 }}
-                className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-full bg-secondary/20 hover:bg-secondary/35 text-ink px-5 py-2.5 text-sm font-semibold transition-colors duration-150 cursor-pointer"
+                className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-secondary/25 bg-secondary/15 px-3 py-2.5 text-center text-sm font-semibold text-ink transition-colors duration-150 hover:bg-secondary/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary sm:w-auto sm:rounded-full sm:px-5"
               >
                 <Swords className="h-4 w-4 shrink-0" />
                 <span>Duel Arena</span>
@@ -276,9 +288,9 @@ export default function MainMenu({
           </div>
 
           {/* Inverse Deep-Navy 3D Hero Showcase Frame (keeps legacy 3D hero vibrant on light mode!) */}
-          <div className="relative h-[170px] sm:h-[220px] w-full rounded-[20px] bg-inverse border border-inverse overflow-hidden">
-            {mounted && <HeroShowcaseScene formasi={activeFormasi} compact className="h-full w-full sm:hidden" />}
-            {mounted && <HeroShowcaseScene formasi={activeFormasi} className="hidden sm:block h-full w-full" />}
+          <div className="relative h-[220px] sm:h-[260px] w-full overflow-hidden rounded-[20px] border border-white/10 bg-gradient-to-br from-[#0b1533] via-[#142958] to-[#1e3a70] shadow-inner shadow-black/20">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_80%,rgba(96,165,250,0.22),transparent_58%)]" />
+            {mounted && <HeroShowcaseScene formasi={activeFormasi} compact={compactHero} className="h-full w-full" />}
             <span className="pointer-events-none absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-secondary" />
               {lite3d ? '2D' : '3D'} Hero
@@ -291,8 +303,13 @@ export default function MainMenu({
       </motion.section>
 
       {/* ── 4 Stat Tiles (Zest layout) ── */}
-      <section aria-label="Statistik Utama" className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 items-stretch">
-        <article className="bg-surface border border-line rounded-[20px] p-4 sm:p-5 flex flex-col justify-between gap-3">
+      <section aria-labelledby="home-progress-heading" className="flex flex-col gap-3">
+        <div className="flex flex-wrap items-end justify-between gap-x-3 gap-y-1 px-1">
+          <h2 id="home-progress-heading" className="font-display text-lg font-bold tracking-tight text-ink">Progres kamu</h2>
+          <p className="text-xs font-medium text-ink-2">Rank, duel, dan latihan hari ini</p>
+        </div>
+        <div className="grid grid-cols-2 items-stretch gap-3 sm:gap-4 lg:grid-cols-4">
+        <article className="bg-surface border border-line rounded-[20px] p-3 sm:p-5 flex flex-col justify-between gap-3">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-ink-2">Poin RP</span>
             <span className="px-2 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-[11px] font-semibold tabular-nums">
@@ -307,7 +324,14 @@ export default function MainMenu({
               {tierInfo.max === Infinity ? 'Rank tertinggi' : `Target ${nextTierTarget.toLocaleString('id-ID')} RP`}
             </p>
           </div>
-          <div className="w-full h-2 rounded-full bg-surface-2 overflow-hidden">
+          <div
+            role="progressbar"
+            aria-label="Progres menuju rank berikutnya"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={progressPct}
+            className="h-2 w-full overflow-hidden rounded-full bg-surface-2"
+          >
             <motion.div
               className="h-full bg-primary rounded-full"
               initial={{ width: 0 }}
@@ -317,7 +341,7 @@ export default function MainMenu({
           </div>
         </article>
 
-        <article className="bg-surface border border-line rounded-[20px] p-4 sm:p-5 flex flex-col justify-between gap-3">
+        <article className="bg-surface border border-line rounded-[20px] p-3 sm:p-5 flex flex-col justify-between gap-3">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-ink-2">Rank Saat Ini</span>
             <RankBadge points={points} size="sm" />
@@ -340,7 +364,7 @@ export default function MainMenu({
           </button>
         </article>
 
-        <article className="bg-surface border border-line rounded-[20px] p-4 sm:p-5 flex flex-col justify-between gap-3">
+        <article className="bg-surface border border-line rounded-[20px] p-3 sm:p-5 flex flex-col justify-between gap-3">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-ink-2">Win Streak</span>
             <span className="w-7 h-7 rounded-full bg-secondary/25 flex items-center justify-center">
@@ -353,7 +377,14 @@ export default function MainMenu({
             </p>
             <p className="text-xs text-ink-2 mt-0.5">Kemenangan beruntun</p>
           </div>
-          <div className="w-full h-2 rounded-full bg-surface-2 overflow-hidden">
+          <div
+            role="progressbar"
+            aria-label="Win streak"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={Math.min(100, (mounted ? profile.winStreak : 0) * 20)}
+            className="h-2 w-full overflow-hidden rounded-full bg-surface-2"
+          >
             <div
               className="h-full bg-secondary rounded-full transition-all"
               style={{ width: `${Math.min(100, (mounted ? profile.winStreak : 0) * 20)}%` }}
@@ -361,7 +392,7 @@ export default function MainMenu({
           </div>
         </article>
 
-        <article className="bg-surface border border-line rounded-[20px] p-4 sm:p-5 flex flex-col justify-between gap-3">
+        <article className="bg-surface border border-line rounded-[20px] p-3 sm:p-5 flex flex-col justify-between gap-3">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-ink-2">Streak Belajar</span>
             <span className="px-2 py-0.5 rounded-full bg-success-soft text-on-success-soft text-[11px] font-semibold tabular-nums">
@@ -374,27 +405,35 @@ export default function MainMenu({
             </p>
             <p className="text-xs text-ink-2 mt-0.5">Soal hari ini</p>
           </div>
-          <div className="w-full h-2 rounded-full bg-surface-2 overflow-hidden">
+          <div
+            role="progressbar"
+            aria-label="Target soal harian"
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={dailyGoalPct}
+            className="h-2 w-full overflow-hidden rounded-full bg-surface-2"
+          >
             <div
               className="h-full bg-tertiary rounded-full transition-all"
               style={{ width: `${dailyGoalPct}%` }}
             />
           </div>
         </article>
+        </div>
       </section>
 
       {/* ── Misi SKD Harian (Zest Action Card) ── */}
       {mounted && dailyState && (
-        <section className="bg-surface border border-line rounded-[24px] p-4 sm:p-6 flex flex-col gap-4">
+        <section aria-labelledby="daily-missions-heading" className="bg-surface border border-line rounded-[24px] p-4 sm:p-6 flex flex-col gap-4 shadow-sm shadow-inverse/5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">
               <span className="w-9 h-9 rounded-2xl bg-primary-soft text-on-primary-soft flex items-center justify-center">
                 <Gift className="w-4 h-4" />
               </span>
               <div>
-                <h3 className="font-display text-base sm:text-lg font-bold text-ink leading-tight">
+                <h2 id="daily-missions-heading" className="font-display text-base sm:text-lg font-bold text-ink leading-tight">
                   Misi SKD Harian
-                </h3>
+                </h2>
                 <p className="text-xs text-ink-2">Selesaikan target setiap hari untuk bonus RP</p>
               </div>
             </div>
@@ -465,7 +504,12 @@ export default function MainMenu({
       )}
 
       {/* ── Akses Cepat (Clean Zest Interactive Cards) ── */}
-      <section aria-label="Akses Cepat" className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <section aria-labelledby="quick-actions-heading" className="flex flex-col gap-3">
+        <div className="flex items-end justify-between gap-3 px-1">
+          <h2 id="quick-actions-heading" className="font-display text-lg font-bold tracking-tight text-ink">Jelajahi arena</h2>
+          <span className="text-xs font-medium text-ink-2">Akses cepat</span>
+        </div>
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
         <motion.button
           type="button"
           onClick={() => {
@@ -473,7 +517,7 @@ export default function MainMenu({
             onPlay();
           }}
           whileTap={{ scale: 0.98 }}
-          className="bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3"
+          className="min-h-32 bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-3.5 sm:p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           <div className="w-10 h-10 rounded-2xl bg-primary-soft text-on-primary-soft flex items-center justify-center">
             <Swords className="w-5 h-5" />
@@ -491,7 +535,7 @@ export default function MainMenu({
             onLeaderboard();
           }}
           whileTap={{ scale: 0.98 }}
-          className="bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3"
+          className="min-h-32 bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-3.5 sm:p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           <div className="w-10 h-10 rounded-2xl bg-warning-soft text-on-warning-soft flex items-center justify-center">
             <Trophy className="w-5 h-5" />
@@ -509,7 +553,7 @@ export default function MainMenu({
             onGuide();
           }}
           whileTap={{ scale: 0.98 }}
-          className="bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3"
+          className="min-h-32 bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-3.5 sm:p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           <div className="w-10 h-10 rounded-2xl bg-success-soft text-on-success-soft flex items-center justify-center">
             <BookOpen className="w-5 h-5" />
@@ -527,7 +571,7 @@ export default function MainMenu({
             onPhotobooth?.();
           }}
           whileTap={{ scale: 0.98 }}
-          className="bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3"
+          className="min-h-32 bg-surface hover:bg-surface-2 border border-line rounded-[20px] p-3.5 sm:p-4 text-left transition-colors cursor-pointer flex flex-col justify-between gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           <div className="w-10 h-10 rounded-2xl bg-secondary/25 text-ink flex items-center justify-center">
             <Camera className="w-5 h-5" />
@@ -537,6 +581,7 @@ export default function MainMenu({
             <p className="text-xs text-ink-2 mt-0.5">Kartu & galeri pejuang</p>
           </div>
         </motion.button>
+        </div>
       </section>
 
       {/* ── Tautan SEO Publik ── */}
