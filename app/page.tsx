@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useReducer, useCallback, useRef, useEffect, useState, useMemo } from 'react';
 import React from 'react';
@@ -1943,6 +1943,7 @@ export default function Home() {
             questions={questionBank}
             initialJoinCode={invitedStudyRoomCode}
             onInitialJoinCodeConsumed={() => setInvitedStudyRoomCode('')}
+            onOpenProfile={() => setIsProfileModalOpen(true)}
             onBack={() => dispatch({ type: 'GOTO', view: 'study' })}
           />
         </PageTransition>

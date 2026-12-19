@@ -22,6 +22,12 @@ import {
   Loader2,
   Sparkles,
   RefreshCw,
+  Volume2,
+  VolumeX,
+  MonitorUp,
+  MonitorOff,
+  Maximize2,
+  UserCircle2,
 } from 'lucide-react';
 import type { RealtimeChannel } from '@supabase/supabase-js';
 import type { Kategori, Question } from '@/lib/types';
@@ -50,6 +56,7 @@ interface StudyRoomLobbyProps {
   questions: Question[];
   initialJoinCode?: string;
   onInitialJoinCodeConsumed?: () => void;
+  onOpenProfile?: () => void;
   onBack: () => void;
 }
 
@@ -80,11 +87,22 @@ const TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
   { id: 'TKP', label: 'TKP' },
 ];
 
+function extractAccountIdFromEmail(email?: string | null): string | null {
+  if (!email) return null;
+  const match = /^player-([a-z0-9_-]{3,20})@accounts\.duel-pejuang-nip\.invalid$/i.exec(email);
+  return match ? match[1].toLowerCase() : null;
+}
+
+const RTC_CONFIG: RTCConfiguration = {
+  iceServers: [{ urls: 'stun:stun.l.google.com:19302' }],
+};
+
 export default function StudyRoomLobby({
   nickname,
   questions,
   initialJoinCode = '',
   onInitialJoinCodeConsumed,
+  onOpenProfile,
   onBack,
 }: StudyRoomLobbyProps) {
   const [lobbyTab, setLobbyTab] = useState<LobbyTab>('rooms');
@@ -106,10 +124,22 @@ export default function StudyRoomLobby({
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
   const [chat, setChat] = useState<ChatMessage[]>([]);
   const [chatDraft, setChatDraft] = useState('');
-  const [micEnabled, setMicEnabled] = useState(false);
-  const [voiceMode, setVoiceMode] = useState<'open' | 'push-to-talk'>('open');
 
-  // Friends network state
+  // Voice & Speaker state (supports listening WITHOUT turning on mic!)
+  const [micEnabled, setMicEnabled] = useState(false);
+  const [speakerMuted, setSpeakerMuted] = useState(false);
+  const [activeSpeakers, setActiveSpeakers] = useState<string[]>([]);
+
+  // Screen share state (Zoom-like screen sharing via WebRTC)
+  const [isSharingScreen, setIsSharingScreen] = useState(false);
+  const [remoteScreenPresenter, setRemoteScreenPresenter] = useState<string | null>(null);
+  const [remoteScreenStream, setRemoteScreenStream] = useState<MediaStream | null>(null);
+  const [localScreenStream, setLocalScreenStream] = useState<MediaStream | null>(null);
+
+  // Account & Friends network state
+  const [myAccountId, setMyAccountId] = useState<string | null>(null);
+  const [isSignedIn, setIsSignedIn] = useState<boolean>(false);
+  const [copiedAccountId, setCopiedAccountId] = useState(false);
   const [friendNetwork, setFriendNetwork] = useState<FriendNetwork>({ friends: [], requests: [] });
   const [friendsLoading, setFriendsLoading] = useState(false);
   const [friendsError, setFriendsError] = useState('');
@@ -124,7 +154,10 @@ export default function StudyRoomLobby({
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
   const localStreamRef = useRef<MediaStream | null>(null);
+  const localScreenRef = useRef<MediaStream | null>(null);
+  const screenVideoRef = useRef<HTMLVideoElement | null>(null);
   const peerConnectionsRef = useRef<Map<string, RTCPeerConnection>>(new Map());
+  const screenPeersRef = useRef<Map<string, RTCPeerConnection>>(new Map());
   const audioElementsRef = useRef<Map<string, HTMLAudioElement>>(new Map());
   const publisherRef = useRef<ReturnType<typeof startOpenRoomPublisher> | null>(null);
   const userIdRef = useRef('');
@@ -132,6 +165,9 @@ export default function StudyRoomLobby({
   const modeRef = useRef(mode);
   const hostIdRef = useRef('');
   const autoJoinCodeRef = useRef('');
+  const speakerMutedRef = useRef(false);
+  const micEnabledRef = useRef(false);
+  const isSharingRef = useRef(false);
 
   const playableQuestions = useMemo(() => {
     const base = questions.filter(isPlayableQuestion);
@@ -165,18 +201,65 @@ export default function StudyRoomLobby({
   }, [participants]);
 
   useEffect(() => {
+    speakerMutedRef.current = speakerMuted;
+    audioElementsRef.current.forEach((audio) => {
+      audio.muted = speakerMuted;
+    });
+  }, [speakerMuted]);
+
+  useEffect(() => {
+    micEnabledRef.current = micEnabled;
+  }, [micEnabled]);
+
+  useEffect(() => {
+    isSharingRef.current = isSharingScreen;
+  }, [isSharingScreen]);
+
+  // Keep screen share <video> srcObject synced
+  useEffect(() => {
+    const videoEl = screenVideoRef.current;
+    if (!videoEl) return;
+    const stream = localScreenStream ?? remoteScreenStream ?? null;
+    if (videoEl.srcObject !== stream) {
+      videoEl.srcObject = stream;
+    }
+  }, [localScreenStream, remoteScreenStream]);
+
+  useEffect(() => {
     if (mode !== 'choose' || !supabase) return;
     return subscribeOpenRooms('study', setOpenRooms);
   }, [mode]);
 
   const refreshFriends = useCallback(async () => {
+    if (!supabase) {
+      setIsSignedIn(false);
+      setMyAccountId(null);
+      setFriendsError('Supabase belum dikonfigurasi untuk fitur teman.');
+      return;
+    }
     setFriendsLoading(true);
     setFriendsError('');
     try {
+      const { data: userData } = await supabase.auth.getUser();
+      const user = userData?.user ?? null;
+      if (!user) {
+        setIsSignedIn(false);
+        setMyAccountId(null);
+        setFriendNetwork({ friends: [], requests: [] });
+        return;
+      }
+      setIsSignedIn(true);
+      setMyAccountId(extractAccountIdFromEmail(user.email));
       const data = await loadFriendNetwork();
       setFriendNetwork(data);
     } catch (err) {
-      setFriendsError(err instanceof Error ? err.message : 'Gagal memuat daftar teman.');
+      const msg = err instanceof Error ? err.message : 'Gagal memuat daftar teman.';
+      if (/auth session missing/i.test(msg)) {
+        setIsSignedIn(false);
+        setMyAccountId(null);
+      } else {
+        setFriendsError(msg);
+      }
     } finally {
       setFriendsLoading(false);
     }
@@ -188,16 +271,39 @@ export default function StudyRoomLobby({
     }
   }, [mode, lobbyTab, refreshFriends]);
 
+  const cleanupMedia = useCallback(() => {
+    localStreamRef.current?.getTracks().forEach((track) => track.stop());
+    localStreamRef.current = null;
+    localScreenRef.current?.getTracks().forEach((track) => track.stop());
+    localScreenRef.current = null;
+    peerConnectionsRef.current.forEach((pc) => pc.close());
+    peerConnectionsRef.current.clear();
+    screenPeersRef.current.forEach((pc) => pc.close());
+    screenPeersRef.current.clear();
+    audioElementsRef.current.forEach((audio) => audio.remove());
+    audioElementsRef.current.clear();
+    setMicEnabled(false);
+    setIsSharingScreen(false);
+    setLocalScreenStream(null);
+    setRemoteScreenStream(null);
+    setRemoteScreenPresenter(null);
+    setActiveSpeakers([]);
+  }, []);
+
   useEffect(() => {
     return () => {
       publisherRef.current?.stop();
       channelRef.current?.unsubscribe();
-      localStreamRef.current?.getTracks().forEach((track) => track.stop());
-      peerConnectionsRef.current.forEach((pc) => pc.close());
-      peerConnectionsRef.current.clear();
-      audioElementsRef.current.clear();
+      cleanupMedia();
     };
-  }, []);
+  }, [cleanupMedia]);
+
+  const copyAccountId = () => {
+    if (!myAccountId) return;
+    navigator.clipboard?.writeText(myAccountId);
+    setCopiedAccountId(true);
+    setTimeout(() => setCopiedAccountId(false), 1500);
+  };
 
   const handleLookupFriend = async () => {
     const raw = searchId.trim();
@@ -256,26 +362,39 @@ export default function StudyRoomLobby({
   const send = (event: string, payload: unknown) =>
     channelRef.current?.send({ type: 'broadcast', event, payload });
 
-  const ensurePeerConnection = (peerUserId: string, initiator: boolean) => {
+  // =========================================================
+  // VOICE WEBRTC (Supports RECEIVE-ONLY listeners without mic!)
+  // =========================================================
+  const ensureVoicePeer = (peerUserId: string, initiator: boolean) => {
     if (!channelRef.current) return null;
     const existing = peerConnectionsRef.current.get(peerUserId);
     if (existing) return existing;
 
-    const pc = new RTCPeerConnection({
-      iceServers: [{ urls: 'stun:stun.l.google.com:19302' }],
-    });
+    const pc = new RTCPeerConnection(RTC_CONFIG);
     peerConnectionsRef.current.set(peerUserId, pc);
-    localStreamRef.current?.getTracks().forEach((track) => pc.addTrack(track, localStreamRef.current!));
+
+    // Attach local mic track ONLY if the user has turned on their mic
+    if (localStreamRef.current) {
+      localStreamRef.current.getTracks().forEach((track) => pc.addTrack(track, localStreamRef.current!));
+    }
+
     pc.ontrack = (event) => {
       const stream = event.streams[0];
+      if (!stream) return;
       let audio = audioElementsRef.current.get(peerUserId);
       if (!audio) {
         audio = document.createElement('audio');
         audio.autoplay = true;
+        document.body.appendChild(audio);
         audioElementsRef.current.set(peerUserId, audio);
       }
+      audio.muted = speakerMutedRef.current;
       audio.srcObject = stream;
+      void audio.play().catch(() => {
+        // Browser may require a click gesture before autoplay; user can click speaker button
+      });
     };
+
     pc.onicecandidate = (event) => {
       if (event.candidate) {
         send('voice_ice', {
@@ -285,6 +404,7 @@ export default function StudyRoomLobby({
         });
       }
     };
+
     if (initiator) {
       void pc.createOffer().then((offer) => {
         void pc.setLocalDescription(offer).then(() => {
@@ -304,9 +424,7 @@ export default function StudyRoomLobby({
       localStreamRef.current?.getTracks().forEach((track) => track.stop());
       localStreamRef.current = null;
       setMicEnabled(false);
-      peerConnectionsRef.current.forEach((pc) => pc.close());
-      peerConnectionsRef.current.clear();
-      audioElementsRef.current.clear();
+      setActiveSpeakers((prev) => prev.filter((id) => id !== userIdRef.current));
       send('voice_left', { userId: userIdRef.current });
       return;
     }
@@ -324,9 +442,127 @@ export default function StudyRoomLobby({
       });
       localStreamRef.current = stream;
       setMicEnabled(true);
+      setActiveSpeakers((prev) => (prev.includes(userIdRef.current) ? prev : [...prev, userIdRef.current]));
       send('voice_join', { userId: userIdRef.current, nickname });
+
+      // Broadcast offer to all existing participants (including receive-only listeners!)
+      participantsRef.current.forEach((p) => {
+        if (p.userId === userIdRef.current) return;
+        const old = peerConnectionsRef.current.get(p.userId);
+        if (old) {
+          old.close();
+          peerConnectionsRef.current.delete(p.userId);
+        }
+        ensureVoicePeer(p.userId, true);
+      });
     } catch {
       setError('Akses microphone ditolak atau perangkat microphone tidak tersedia.');
+    }
+  };
+
+  // =========================================================
+  // SCREEN SHARE WEBRTC (Zoom-like screen sharing!)
+  // =========================================================
+  const ensureScreenPeer = (peerUserId: string, initiator: boolean) => {
+    if (!channelRef.current) return null;
+    const existing = screenPeersRef.current.get(peerUserId);
+    if (existing) {
+      existing.close();
+      screenPeersRef.current.delete(peerUserId);
+    }
+
+    const pc = new RTCPeerConnection(RTC_CONFIG);
+    screenPeersRef.current.set(peerUserId, pc);
+
+    if (initiator && localScreenRef.current) {
+      localScreenRef.current.getTracks().forEach((track) => pc.addTrack(track, localScreenRef.current!));
+    }
+
+    pc.ontrack = (event) => {
+      const stream = event.streams[0];
+      if (stream) {
+        setRemoteScreenStream(stream);
+      }
+    };
+
+    pc.onicecandidate = (event) => {
+      if (event.candidate) {
+        send('screen_ice', {
+          targetUserId: peerUserId,
+          fromUserId: userIdRef.current,
+          candidate: event.candidate,
+        });
+      }
+    };
+
+    if (initiator) {
+      void pc.createOffer().then((offer) => {
+        void pc.setLocalDescription(offer).then(() => {
+          send('screen_offer', {
+            targetUserId: peerUserId,
+            fromUserId: userIdRef.current,
+            presenterName: nickname,
+            offer,
+          });
+        });
+      });
+    }
+    return pc;
+  };
+
+  const stopScreenShare = useCallback(() => {
+    localScreenRef.current?.getTracks().forEach((track) => track.stop());
+    localScreenRef.current = null;
+    setLocalScreenStream(null);
+    setIsSharingScreen(false);
+    screenPeersRef.current.forEach((pc) => pc.close());
+    screenPeersRef.current.clear();
+    send('screen_stop', { userId: userIdRef.current });
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const toggleScreenShare = async () => {
+    if (isSharingScreen) {
+      stopScreenShare();
+      return;
+    }
+    if (!navigator.mediaDevices?.getDisplayMedia) {
+      setError('Browser ini tidak mendukung fitur Bagikan Layar (Screen Share).');
+      return;
+    }
+    try {
+      const stream = await navigator.mediaDevices.getDisplayMedia({
+        video: true,
+        audio: false,
+      });
+      localScreenRef.current = stream;
+      setLocalScreenStream(stream);
+      setIsSharingScreen(true);
+      setRemoteScreenPresenter(null);
+      setRemoteScreenStream(null);
+      setError('');
+
+      // Auto-stop if user clicks browser's native "Stop sharing" button
+      const [videoTrack] = stream.getVideoTracks();
+      if (videoTrack) {
+        videoTrack.onended = () => stopScreenShare();
+      }
+
+      send('screen_start', { userId: userIdRef.current, presenterName: nickname });
+      participantsRef.current.forEach((p) => {
+        if (p.userId !== userIdRef.current) {
+          ensureScreenPeer(p.userId, true);
+        }
+      });
+    } catch {
+      // User cancelled share prompt — do not show intrusive error
+    }
+  };
+
+  const handleFullscreenScreen = () => {
+    const el = screenVideoRef.current;
+    if (!el) return;
+    if (el.requestFullscreen) {
+      void el.requestFullscreen();
     }
   };
 
@@ -362,6 +598,15 @@ export default function StudyRoomLobby({
           }
           return next;
         });
+        // If I am currently speaking or sharing screen, push my stream to the newly joined listener!
+        if (participant.userId !== uid) {
+          if (micEnabledRef.current && localStreamRef.current) {
+            ensureVoicePeer(participant.userId, true);
+          }
+          if (isSharingRef.current && localScreenRef.current) {
+            ensureScreenPeer(participant.userId, true);
+          }
+        }
       })
       .on('broadcast', { event: 'participant_leave' }, ({ payload }) => {
         const { userId } = payload as { userId: string };
@@ -370,6 +615,7 @@ export default function StudyRoomLobby({
           participantsRef.current = next;
           return next;
         });
+        setActiveSpeakers((prev) => prev.filter((id) => id !== userId));
       })
       .on('broadcast', { event: 'room_rejected' }, ({ payload }) => {
         const rejection = payload as { userId: string; reason: string };
@@ -395,6 +641,7 @@ export default function StudyRoomLobby({
         setParticipants((prev) => prev.map((p) => ({ ...p, answerState: 'waiting' })));
       })
       .on('broadcast', { event: 'study_reveal' }, () => setRevealed(true))
+      .on('broadcast', { event: 'study_started' }, () => setMode('exam'))
       .on('broadcast', { event: 'chat_message' }, ({ payload }) => {
         setChat((prev) => [...prev, payload as ChatMessage].slice(-100));
       })
@@ -412,10 +659,12 @@ export default function StudyRoomLobby({
           ].slice(-100)
         );
       })
+      // --- Voice WebRTC Signaling (listeners WITHOUT mic still receive offers & hear speakers!) ---
       .on('broadcast', { event: 'voice_join' }, ({ payload }) => {
         const peer = payload as { userId: string };
-        if (peer.userId !== uid && micEnabled) {
-          ensurePeerConnection(peer.userId, true);
+        setActiveSpeakers((prev) => (prev.includes(peer.userId) ? prev : [...prev, peer.userId]));
+        if (peer.userId !== uid && micEnabledRef.current && localStreamRef.current) {
+          ensureVoicePeer(peer.userId, true);
         }
       })
       .on('broadcast', { event: 'voice_offer' }, ({ payload }) => {
@@ -424,8 +673,8 @@ export default function StudyRoomLobby({
           fromUserId: string;
           offer: RTCSessionDescriptionInit;
         };
-        if (offer.targetUserId !== uid || !localStreamRef.current) return;
-        const pc = ensurePeerConnection(offer.fromUserId, false);
+        if (offer.targetUserId !== uid) return;
+        const pc = ensureVoicePeer(offer.fromUserId, false);
         if (!pc) return;
         void pc.setRemoteDescription(offer.offer).then(() => {
           void pc.createAnswer().then((answer) => {
@@ -461,14 +710,76 @@ export default function StudyRoomLobby({
       })
       .on('broadcast', { event: 'voice_left' }, ({ payload }) => {
         const peer = payload as { userId: string };
+        setActiveSpeakers((prev) => prev.filter((id) => id !== peer.userId));
         const pc = peerConnectionsRef.current.get(peer.userId);
         pc?.close();
         peerConnectionsRef.current.delete(peer.userId);
         audioElementsRef.current.get(peer.userId)?.remove();
         audioElementsRef.current.delete(peer.userId);
       })
+      // --- Screen Share WebRTC Signaling ---
+      .on('broadcast', { event: 'screen_start' }, ({ payload }) => {
+        const p = payload as { userId: string; presenterName: string };
+        if (p.userId !== uid) {
+          setRemoteScreenPresenter(p.presenterName);
+        }
+      })
+      .on('broadcast', { event: 'screen_offer' }, ({ payload }) => {
+        const offer = payload as {
+          targetUserId: string;
+          fromUserId: string;
+          presenterName: string;
+          offer: RTCSessionDescriptionInit;
+        };
+        if (offer.targetUserId !== uid) return;
+        setRemoteScreenPresenter(offer.presenterName);
+        const pc = ensureScreenPeer(offer.fromUserId, false);
+        if (!pc) return;
+        void pc.setRemoteDescription(offer.offer).then(() => {
+          void pc.createAnswer().then((answer) => {
+            void pc.setLocalDescription(answer).then(() => {
+              send('screen_answer', {
+                targetUserId: offer.fromUserId,
+                fromUserId: uid,
+                answer,
+              });
+            });
+          });
+        });
+      })
+      .on('broadcast', { event: 'screen_answer' }, ({ payload }) => {
+        const answer = payload as {
+          targetUserId: string;
+          fromUserId: string;
+          answer: RTCSessionDescriptionInit;
+        };
+        if (answer.targetUserId !== uid) return;
+        const pc = screenPeersRef.current.get(answer.fromUserId);
+        if (pc) void pc.setRemoteDescription(answer.answer);
+      })
+      .on('broadcast', { event: 'screen_ice' }, ({ payload }) => {
+        const ice = payload as {
+          targetUserId: string;
+          fromUserId: string;
+          candidate: RTCIceCandidateInit;
+        };
+        if (ice.targetUserId !== uid) return;
+        const pc = screenPeersRef.current.get(ice.fromUserId);
+        if (pc) void pc.addIceCandidate(ice.candidate);
+      })
+      .on('broadcast', { event: 'screen_stop' }, ({ payload }) => {
+        const p = payload as { userId: string };
+        if (p.userId !== uid) {
+          setRemoteScreenStream(null);
+          setRemoteScreenPresenter(null);
+          const pc = screenPeersRef.current.get(p.userId);
+          pc?.close();
+          screenPeersRef.current.delete(p.userId);
+        }
+      })
       .on('broadcast', { event: 'room_closed' }, () => {
         setError('Room ditutup oleh host.');
+        cleanupMedia();
         setMode('choose');
         channel.unsubscribe();
       });
@@ -527,38 +838,41 @@ export default function StudyRoomLobby({
     }
   };
 
-  const handleJoin = useCallback((codeOverride?: string) => {
-    if (!supabase) {
-      setError('Study Room memerlukan koneksi Supabase.');
-      return;
-    }
-    const code = (codeOverride ?? joinInput).trim().toUpperCase();
-    if (!code) {
-      setError('Masukkan kode room.');
-      return;
-    }
-    const uid = userIdRef.current || getOrCreateUserId();
-    const me: Participant = {
-      userId: uid,
-      nickname,
-      isReady: true,
-    };
-    setRoomCode(code);
-    setIsHost(false);
-    setIsCoHost(false);
-    setError('');
-    setMode('waiting');
-
-    const channel = supabase.channel(`study-room-${code}`);
-    channelRef.current = channel;
-    attachRoomEvents(channel, uid);
-    channel.subscribe((status) => {
-      if (status === 'SUBSCRIBED') {
-        send('participant_join', me);
-        send('room_sync_request', { userId: uid });
+  const handleJoin = useCallback(
+    (codeOverride?: string) => {
+      if (!supabase) {
+        setError('Study Room memerlukan koneksi Supabase.');
+        return;
       }
-    });
-  }, [joinInput, nickname]); // eslint-disable-line react-hooks/exhaustive-deps
+      const code = (codeOverride ?? joinInput).trim().toUpperCase();
+      if (!code) {
+        setError('Masukkan kode room.');
+        return;
+      }
+      const uid = userIdRef.current || getOrCreateUserId();
+      const me: Participant = {
+        userId: uid,
+        nickname,
+        isReady: true,
+      };
+      setRoomCode(code);
+      setIsHost(false);
+      setIsCoHost(false);
+      setError('');
+      setMode('waiting');
+
+      const channel = supabase.channel(`study-room-${code}`);
+      channelRef.current = channel;
+      attachRoomEvents(channel, uid);
+      channel.subscribe((status) => {
+        if (status === 'SUBSCRIBED') {
+          send('participant_join', me);
+          send('room_sync_request', { userId: uid });
+        }
+      });
+    },
+    [joinInput, nickname] // eslint-disable-line react-hooks/exhaustive-deps
+  );
 
   useEffect(() => {
     const code = initialJoinCode.trim().toUpperCase();
@@ -606,12 +920,14 @@ export default function StudyRoomLobby({
     if (!isHost) return;
     send('room_closed', { hostId: userIdRef.current });
     publisherRef.current?.stop();
+    cleanupMedia();
     channelRef.current?.unsubscribe();
     setMode('choose');
   };
 
   const handleLeave = () => {
     send('participant_leave', { userId: userIdRef.current });
+    cleanupMedia();
     channelRef.current?.unsubscribe();
     setMode('choose');
   };
@@ -641,6 +957,8 @@ export default function StudyRoomLobby({
     setTimeout(() => setCopied(false), 1500);
   };
 
+  const hasActiveScreen = Boolean(localScreenStream || remoteScreenStream);
+
   // =========================================================
   // LOBBY MODE: TEMAN & RUANG (ZEST LIGHT MODE)
   // =========================================================
@@ -663,7 +981,7 @@ export default function StudyRoomLobby({
                 Teman &amp; Ruang
               </h1>
               <p className="text-xs sm:text-sm text-ink-2 mt-0.5 truncate">
-                Diskusi soal bareng realtime &amp; kelola jaringan pejuangmu
+                Diskusi soal bareng realtime, open mic, share screen &amp; daftar teman
               </p>
             </div>
           </div>
@@ -730,19 +1048,17 @@ export default function StudyRoomLobby({
                 animate={{ opacity: 1, y: 0 }}
                 className="rounded-[24px] border border-line bg-surface p-5 sm:p-6 flex flex-col gap-4"
               >
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-[11px] font-semibold">
-                      <Sparkles className="w-3 h-3" />
-                      Buat Room Baru
-                    </span>
-                    <h2 className="font-display text-lg sm:text-xl font-bold text-ink mt-2 leading-tight">
-                      Diskusi Soal Bareng
-                    </h2>
-                    <p className="text-xs sm:text-sm text-ink-2 mt-0.5">
-                      Satu soal, jawab bersama, bahas langsung lewat chat atau suara.
-                    </p>
-                  </div>
+                <div>
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-primary-soft text-on-primary-soft text-[11px] font-semibold">
+                    <Sparkles className="w-3 h-3" />
+                    Buat Room Baru
+                  </span>
+                  <h2 className="font-display text-lg sm:text-xl font-bold text-ink mt-2 leading-tight">
+                    Diskusi Soal Bareng
+                  </h2>
+                  <p className="text-xs sm:text-sm text-ink-2 mt-0.5">
+                    Bisa open mic, dengar tanpa mic, dan bagikan layar seperti Zoom.
+                  </p>
                 </div>
 
                 {/* Fokus Materi */}
@@ -954,6 +1270,71 @@ export default function StudyRoomLobby({
         {/* TAB 2: DAFTAR TEMAN */}
         {lobbyTab === 'friends' && (
           <div className="flex flex-col gap-4">
+            {/* OWN PROFILE / ID AKUN CARD (for sharing ID to add friends!) */}
+            {isSignedIn && myAccountId ? (
+              <section className="rounded-[24px] bg-inverse text-on-inverse p-5 flex flex-wrap items-center justify-between gap-4">
+                <div className="flex items-center gap-3.5 min-w-0">
+                  <PlayerAvatar nickname={nickname} size="md" />
+                  <div className="min-w-0">
+                    <p className="text-[11px] font-semibold uppercase tracking-wider text-white/70">
+                      Profil &amp; ID Teman Saya
+                    </p>
+                    <p className="font-display font-bold text-lg truncate">{nickname}</p>
+                    <p className="text-xs text-white/80 mt-0.5">
+                      ID Akun:{' '}
+                      <span className="font-mono-tabular font-bold text-white bg-white/15 px-2 py-0.5 rounded-md">
+                        {myAccountId}
+                      </span>
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={copyAccountId}
+                    className="inline-flex items-center gap-1.5 min-h-[40px] px-4 rounded-full bg-white text-inverse hover:bg-primary-soft text-xs font-semibold transition-colors cursor-pointer"
+                  >
+                    {copiedAccountId ? <Check className="w-3.5 h-3.5 text-success" /> : <Copy className="w-3.5 h-3.5" />}
+                    {copiedAccountId ? 'ID Tersalin!' : 'Salin ID'}
+                  </button>
+                  {onOpenProfile && (
+                    <button
+                      type="button"
+                      onClick={onOpenProfile}
+                      className="inline-flex items-center gap-1.5 min-h-[40px] px-4 rounded-full bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition-colors cursor-pointer"
+                    >
+                      Profil
+                    </button>
+                  )}
+                </div>
+              </section>
+            ) : (
+              <section className="rounded-[24px] border border-primary/25 bg-primary-soft/50 p-5 flex flex-wrap items-center justify-between gap-4">
+                <div className="flex items-center gap-3.5 min-w-0">
+                  <span className="w-11 h-11 rounded-2xl bg-primary text-on-primary flex items-center justify-center shrink-0">
+                    <UserCircle2 className="w-6 h-6" />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="font-display font-bold text-base text-ink">
+                      Aktifkan ID Akun untuk Tambah Teman
+                    </p>
+                    <p className="text-xs text-ink-2 mt-0.5">
+                      Masuk / daftar menggunakan ID Akun + PIN di menu Profil agar kamu punya ID unik untuk dibagikan ke teman.
+                    </p>
+                  </div>
+                </div>
+                {onOpenProfile && (
+                  <button
+                    type="button"
+                    onClick={onOpenProfile}
+                    className="min-h-[42px] px-5 rounded-full bg-primary hover:bg-inverse text-on-primary text-xs sm:text-sm font-semibold transition-colors cursor-pointer shrink-0"
+                  >
+                    Buka Profil &amp; Masuk Akun
+                  </button>
+                )}
+              </section>
+            )}
+
             {/* Add Friend Card */}
             <section className="rounded-[24px] border border-line bg-surface p-5 flex flex-col gap-3">
               <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -963,7 +1344,7 @@ export default function StudyRoomLobby({
                     Tambah Teman
                   </h2>
                   <p className="text-xs text-ink-2 mt-0.5">
-                    Cari pejuang lain menggunakan ID Akun mereka untuk berteman &amp; undang ke room.
+                    Masukkan ID Akun teman (3–20 karakter huruf/angka/_/-).
                   </p>
                 </div>
                 <button
@@ -991,9 +1372,9 @@ export default function StudyRoomLobby({
                 </div>
                 <button
                   type="button"
-                  disabled={!searchId.trim() || searchingFriend}
+                  disabled={!searchId.trim() || searchingFriend || !isSignedIn}
                   onClick={() => void handleLookupFriend()}
-                  className="min-h-[44px] px-5 rounded-full bg-primary hover:bg-inverse text-on-primary text-xs sm:text-sm font-semibold transition-colors cursor-pointer disabled:opacity-40"
+                  className="min-h-[44px] px-5 rounded-full bg-primary hover:bg-inverse text-on-primary text-xs sm:text-sm font-semibold transition-colors cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed"
                 >
                   {searchingFriend ? <Loader2 className="w-4 h-4 animate-spin" /> : 'Cari'}
                 </button>
@@ -1083,11 +1464,9 @@ export default function StudyRoomLobby({
 
             {/* Friends List */}
             <section className="rounded-[24px] border border-line bg-surface p-5 flex flex-col gap-3">
-              <div className="flex items-center justify-between gap-2">
-                <h2 className="font-display text-base font-bold text-ink">
-                  Teman Saya ({friendNetwork.friends.length})
-                </h2>
-              </div>
+              <h2 className="font-display text-base font-bold text-ink">
+                Teman Saya ({friendNetwork.friends.length})
+              </h2>
 
               {friendsLoading ? (
                 <div className="flex items-center justify-center gap-2 py-8 text-sm text-ink-2">
@@ -1099,7 +1478,9 @@ export default function StudyRoomLobby({
                   <Users className="w-7 h-7 text-ink-2/60 mx-auto mb-2" />
                   <p className="text-sm font-semibold text-ink">Belum ada teman yang terhubung</p>
                   <p className="text-xs text-ink-2 mt-1">
-                    Cari ID akun teman di atas (pastikan kamu sudah masuk akun lewat menu Profil).
+                    {isSignedIn
+                      ? 'Bagikan ID Akun kamu di atas atau cari ID temanmu untuk mulai berteman.'
+                      : 'Masuk akun ID + PIN dulu untuk mengakses fitur tambah teman.'}
                   </p>
                 </div>
               ) : (
@@ -1142,44 +1523,135 @@ export default function StudyRoomLobby({
   }
 
   // =========================================================
-  // WAITING & EXAM ROOM (ZEST LIGHT MODE + RICH MATH TEXT)
+  // WAITING & EXAM ROOM (ZEST + OPEN MIC + LISTEN-ONLY + SCREEN SHARE)
   // =========================================================
   const allAnswered =
     participants.length > 0 && participants.every((p) => p.answerState === 'answered');
 
   return (
     <div className="flex min-h-[calc(100dvh-6.5rem)] flex-col gap-4 md:min-h-0">
-      {/* Room Header */}
-      <div className="flex min-h-[60px] items-center justify-between gap-3 rounded-[20px] border border-line bg-surface px-4 py-2.5">
-        <button
-          type="button"
-          onClick={handleLeave}
-          aria-label="Keluar dari room"
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface-2 text-ink hover:bg-primary-soft transition-colors cursor-pointer"
-        >
-          <X className="h-4 w-4" />
-        </button>
-        <div className="text-center min-w-0">
-          <p className="text-[11px] font-mono-tabular font-bold uppercase tracking-[0.14em] text-primary">
-            ROOM {roomCode}
-          </p>
-          <p className="text-xs font-semibold text-ink-2 tabular-nums">
-            {participants.length}/{maxParticipants} peserta · Soal {currentIndex + 1}/
-            {playableQuestions.length}
-          </p>
-        </div>
-        {canControlRoom && isHost ? (
+      {/* Room Header + Zoom-like Media Toolbar */}
+      <div className="flex flex-wrap min-h-[60px] items-center justify-between gap-3 rounded-[20px] border border-line bg-surface px-4 py-2.5">
+        <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
-            onClick={handleCloseRoom}
-            className="rounded-full bg-danger-soft hover:bg-danger hover:text-on-danger px-3.5 py-1.5 text-xs font-semibold text-on-danger-soft transition-colors cursor-pointer"
+            onClick={handleLeave}
+            aria-label="Keluar dari room"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface-2 text-ink hover:bg-primary-soft transition-colors cursor-pointer shrink-0"
           >
-            Tutup
+            <X className="h-4 w-4" />
           </button>
-        ) : (
-          <div className="w-12" />
-        )}
+          <div className="min-w-0">
+            <p className="text-[11px] font-mono-tabular font-bold uppercase tracking-[0.14em] text-primary">
+              ROOM {roomCode}
+            </p>
+            <p className="text-xs font-semibold text-ink-2 tabular-nums truncate">
+              {participants.length}/{maxParticipants} peserta · Soal {currentIndex + 1}/
+              {playableQuestions.length}
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-1.5 flex-wrap">
+          {/* Speaker Mute/Unmute (works even WITHOUT mic!) */}
+          <button
+            type="button"
+            onClick={() => setSpeakerMuted((v) => !v)}
+            title={speakerMuted ? 'Nyalakan suara pembicara' : 'Bisukan suara pembicara'}
+            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
+              speakerMuted
+                ? 'bg-danger-soft text-on-danger-soft'
+                : 'bg-surface-2 text-ink hover:bg-primary-soft'
+            }`}
+          >
+            {speakerMuted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
+            <span className="hidden sm:inline">{speakerMuted ? 'Speaker Off' : 'Speaker On'}</span>
+          </button>
+
+          {/* Mic Toggle */}
+          <button
+            type="button"
+            onClick={() => void toggleMicrophone()}
+            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
+              micEnabled
+                ? 'bg-success text-on-success'
+                : 'bg-surface-2 text-ink hover:bg-primary-soft'
+            }`}
+          >
+            {micEnabled ? <Mic className="h-3.5 w-3.5" /> : <MicOff className="h-3.5 w-3.5" />}
+            <span className="hidden sm:inline">{micEnabled ? 'Mic Aktif' : 'Buka Mic'}</span>
+          </button>
+
+          {/* Screen Share Toggle */}
+          <button
+            type="button"
+            onClick={() => void toggleScreenShare()}
+            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
+              isSharingScreen
+                ? 'bg-primary text-on-primary'
+                : 'bg-surface-2 text-ink hover:bg-primary-soft'
+            }`}
+          >
+            {isSharingScreen ? (
+              <MonitorOff className="h-3.5 w-3.5" />
+            ) : (
+              <MonitorUp className="h-3.5 w-3.5" />
+            )}
+            <span className="hidden sm:inline">{isSharingScreen ? 'Stop Layar' : 'Bagikan Layar'}</span>
+          </button>
+
+          {canControlRoom && isHost && (
+            <button
+              type="button"
+              onClick={handleCloseRoom}
+              className="rounded-full bg-danger-soft hover:bg-danger hover:text-on-danger px-3 py-1.5 text-xs font-semibold text-on-danger-soft transition-colors cursor-pointer"
+            >
+              Tutup
+            </button>
+          )}
+        </div>
       </div>
+
+      {/* Screen Share Stage (Zoom-like presentation frame) */}
+      {hasActiveScreen && (
+        <div className="rounded-[24px] overflow-hidden border border-inverse bg-inverse text-on-inverse">
+          <div className="flex items-center justify-between gap-2 px-4 py-2 border-b border-white/10">
+            <span className="inline-flex items-center gap-2 text-xs font-semibold">
+              <span className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
+              {isSharingScreen
+                ? 'Kamu sedang membagikan layar'
+                : `Layar dibagikan oleh ${remoteScreenPresenter || 'Peserta'}`}
+            </span>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={handleFullscreenScreen}
+                className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold cursor-pointer"
+              >
+                <Maximize2 className="w-3.5 h-3.5" /> Layar Penuh
+              </button>
+              {isSharingScreen && (
+                <button
+                  type="button"
+                  onClick={stopScreenShare}
+                  className="px-3 py-1 rounded-full bg-danger text-on-danger text-xs font-semibold cursor-pointer"
+                >
+                  Stop
+                </button>
+              )}
+            </div>
+          </div>
+          <div className="w-full max-h-[60vh] bg-black flex items-center justify-center">
+            <video
+              ref={screenVideoRef}
+              autoPlay
+              playsInline
+              muted={isSharingScreen}
+              className="w-full max-h-[60vh] object-contain"
+            />
+          </div>
+        </div>
+      )}
 
       <div className="grid flex-1 gap-4 lg:grid-cols-[minmax(0,1fr)_300px] items-start">
         {mode === 'waiting' ? (
@@ -1214,22 +1686,36 @@ export default function StudyRoomLobby({
             )}
 
             <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
-              {participants.map((p) => (
-                <div
-                  key={p.userId}
-                  className="flex min-w-0 items-center gap-2.5 rounded-[16px] border border-line bg-background p-2.5"
-                >
-                  <PlayerAvatar nickname={p.nickname} size="sm" />
-                  <div className="min-w-0">
-                    <p className="truncate text-xs font-semibold text-ink">{p.nickname}</p>
-                    {p.isHost && (
-                      <p className="flex items-center gap-1 text-[10px] font-semibold text-warning">
-                        <Crown className="h-3 w-3" /> Host
+              {participants.map((p) => {
+                const isSpeaking = activeSpeakers.includes(p.userId);
+                return (
+                  <div
+                    key={p.userId}
+                    className={`flex min-w-0 items-center gap-2.5 rounded-[16px] border p-2.5 ${
+                      isSpeaking
+                        ? 'border-success bg-success-soft/40'
+                        : 'border-line bg-background'
+                    }`}
+                  >
+                    <PlayerAvatar nickname={p.nickname} size="sm" />
+                    <div className="min-w-0 flex-1">
+                      <p className="truncate text-xs font-semibold text-ink">{p.nickname}</p>
+                      <p className="flex items-center gap-1 text-[10px] font-semibold text-ink-2">
+                        {p.isHost && (
+                          <span className="inline-flex items-center gap-0.5 text-warning">
+                            <Crown className="h-3 w-3" /> Host
+                          </span>
+                        )}
+                        {isSpeaking && (
+                          <span className="inline-flex items-center gap-0.5 text-success">
+                            <Mic className="h-3 w-3" /> Bicara
+                          </span>
+                        )}
                       </p>
-                    )}
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
             {canControlRoom && (
@@ -1321,35 +1807,13 @@ export default function StudyRoomLobby({
           </div>
         ) : null}
 
-        {/* Discussion & Voice Sidebar */}
+        {/* Discussion Sidebar */}
         <aside className="flex flex-col gap-3 rounded-[24px] border border-line bg-surface p-4">
           <div className="flex items-center justify-between gap-2">
             <p className="font-display text-sm font-bold text-ink">Diskusi</p>
-            <div className="flex items-center gap-1.5">
-              <button
-                type="button"
-                onClick={() => setVoiceMode((v) => (v === 'open' ? 'push-to-talk' : 'open'))}
-                className="rounded-full border border-line bg-background p-2 text-ink-2 hover:text-ink cursor-pointer"
-                title={`Mode: ${voiceMode === 'open' ? 'Mic bebas' : 'Push to talk'}`}
-              >
-                {micEnabled ? (
-                  <Mic className="h-3.5 w-3.5 text-success" />
-                ) : (
-                  <MicOff className="h-3.5 w-3.5" />
-                )}
-              </button>
-              <button
-                type="button"
-                onClick={() => void toggleMicrophone()}
-                className={`rounded-full px-3 py-1.5 text-[11px] font-semibold cursor-pointer ${
-                  micEnabled
-                    ? 'bg-success-soft text-on-success-soft'
-                    : 'bg-surface-2 text-ink-2 hover:text-ink'
-                }`}
-              >
-                {micEnabled ? 'Matikan' : 'Aktifkan'}
-              </button>
-            </div>
+            <span className="text-[11px] font-medium text-ink-2 tabular-nums">
+              {activeSpeakers.length > 0 ? `${activeSpeakers.length} mic aktif` : 'Mode dengar siap'}
+            </span>
           </div>
 
           <div className="flex max-h-56 min-h-[140px] flex-col gap-1.5 overflow-y-auto rounded-[16px] bg-background border border-line p-3">
