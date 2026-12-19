@@ -439,12 +439,12 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
       <motion.div
         initial={{ opacity: 0, scale: 0.96, y: 12 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
-        className="w-full max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-3xl border border-line bg-surface p-5 shadow-2xl"
+        className="w-full max-w-lg max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-[28px] border border-line bg-surface p-5 sm:p-6 shadow-2xl"
       >
         {/* Header */}
         <div className="flex items-start justify-between gap-3 mb-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 rounded-full">
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-display font-black uppercase tracking-wider text-amber-800 bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 rounded-full">
               <UserCheck className="w-3 h-3" />
               Pengaturan Profil
             </span>
@@ -483,7 +483,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 <span
                   className={`text-[10px] font-extrabold px-2 py-0.5 rounded-md border ${
                     hasExistingNickname
-                      ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300'
+                      ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-700'
                       : 'bg-surface-2 border-line text-ink-2'
                   }`}
                 >
@@ -512,7 +512,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
               </p>
             </div>
             {authUser && (
-              <span className="flex-shrink-0 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-1 text-[10px] font-bold text-emerald-300">
+              <span className="flex-shrink-0 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-1 text-[10px] font-bold text-emerald-700">
                 Akun aktif
               </span>
             )}
@@ -535,7 +535,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 type="button"
                 onClick={() => void handleRetryAccountSync()}
                 disabled={authBusy}
-                className="mt-2 inline-flex min-h-[38px] items-center gap-2 rounded-xl border border-sky-400/40 bg-sky-500/15 px-3 py-2 text-xs font-bold text-sky-100 hover:bg-sky-500/25 disabled:opacity-50"
+                className="mt-2 inline-flex min-h-[40px] items-center gap-2 rounded-full bg-primary-soft hover:bg-primary hover:text-on-primary px-4 py-2 text-xs font-semibold text-on-primary-soft transition-colors disabled:opacity-50 cursor-pointer"
               >
                 {authBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <CheckCircle2 className="h-3.5 w-3.5" />}
                 Sinkronkan progres sekarang
@@ -562,7 +562,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     setConfirmAuthPin('');
                   }}
                   className={`min-h-[36px] rounded-lg text-xs font-bold ${
-                    authMode === 'login' ? 'bg-sky-500/20 text-sky-100' : 'text-ink-2 hover:text-white'
+                    authMode === 'login' ? 'bg-primary text-on-primary shadow-sm' : 'text-ink-2 hover:text-ink'
                   }`}
                 >
                   Masuk
@@ -575,7 +575,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                     setAuthMessage('');
                   }}
                   className={`min-h-[36px] rounded-lg text-xs font-bold ${
-                    authMode === 'register' ? 'bg-sky-500/20 text-sky-100' : 'text-ink-2 hover:text-white'
+                    authMode === 'register' ? 'bg-primary text-on-primary shadow-sm' : 'text-ink-2 hover:text-ink'
                   }`}
                 >
                   Daftar
@@ -642,7 +642,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
               <button
                 type="submit"
                 disabled={authBusy}
-                className="mt-1 flex min-h-[40px] items-center justify-center gap-2 rounded-xl border border-sky-400/40 bg-sky-500/20 px-3 py-2 text-xs font-display font-extrabold text-sky-100 hover:bg-sky-500/30 disabled:opacity-50"
+                className="mt-1 flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-primary hover:bg-inverse px-4 py-2.5 text-xs sm:text-sm font-semibold text-on-primary transition-colors disabled:opacity-50 cursor-pointer"
               >
                 {authBusy ? <Loader2 className="h-4 w-4 animate-spin" /> : authMode === 'register' ? <UserPlus className="h-4 w-4" /> : <KeyRound className="h-4 w-4" />}
                 {authBusy ? 'Memproses…' : authMode === 'register' ? 'Daftar & tautkan progres' : 'Masuk & sinkronkan progres'}
@@ -690,7 +690,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
               <button
                 type="submit"
                 disabled={friendBusy}
-                className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl border border-sky-400/40 bg-sky-500/20 px-3 py-2 text-xs font-bold text-sky-100 hover:bg-sky-500/30 disabled:opacity-50"
+                className="inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full bg-primary hover:bg-inverse px-4 py-2 text-xs font-semibold text-on-primary transition-colors disabled:opacity-50 cursor-pointer"
               >
                 {friendBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Users className="h-3.5 w-3.5" />}
                 Cari
@@ -704,7 +704,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                   type="button"
                   onClick={() => void handleSendFriendRequest()}
                   disabled={friendBusy || lookupResultIsFriend || lookupResultHasRequest}
-                  className="inline-flex min-h-[36px] flex-shrink-0 items-center gap-1.5 rounded-lg bg-emerald-500/15 px-2.5 py-1.5 text-[11px] font-bold text-emerald-200 hover:bg-emerald-500/25 disabled:opacity-50"
+                  className="inline-flex min-h-[36px] flex-shrink-0 items-center gap-1.5 rounded-lg bg-emerald-500/15 px-2.5 py-1.5 text-[11px] font-bold text-emerald-800 hover:bg-emerald-500/25 disabled:opacity-50"
                 >
                   {friendBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <UserPlus className="h-3.5 w-3.5" />}
                   {lookupResultIsFriend ? 'Sudah teman' : lookupResultHasRequest ? 'Ada permintaan' : 'Tambah'}
@@ -765,7 +765,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                               disabled={friendBusy}
                               onClick={() => void handleFriendRequestResponse(request.requestId, true)}
                               aria-label={`Terima permintaan dari ${request.peerNickname}`}
-                              className="min-h-[34px] rounded-lg bg-emerald-500/20 px-2 text-[10px] font-bold text-emerald-200 disabled:opacity-50"
+                              className="min-h-[34px] rounded-lg bg-emerald-500/20 px-2 text-[10px] font-bold text-emerald-800 disabled:opacity-50"
                             >
                               Terima
                             </button>
@@ -774,7 +774,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                               disabled={friendBusy}
                               onClick={() => void handleFriendRequestResponse(request.requestId, false)}
                               aria-label={`Tolak permintaan dari ${request.peerNickname}`}
-                              className="min-h-[34px] rounded-lg bg-rose-500/15 px-2 text-[10px] font-bold text-rose-200 disabled:opacity-50"
+                              className="min-h-[34px] rounded-lg bg-rose-500/15 px-2 text-[10px] font-bold text-rose-800 disabled:opacity-50"
                             >
                               Tolak
                             </button>
@@ -926,14 +926,14 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                 playSound('click');
                 onClose();
               }}
-              className="flex-1 py-3 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-ink font-display font-extrabold text-sm cursor-pointer disabled:opacity-40"
+              className="flex-1 py-3 rounded-full bg-surface-2 hover:bg-primary-soft text-ink font-semibold text-sm cursor-pointer disabled:opacity-40 transition-colors"
             >
               Batal
             </button>
             <button
               type="submit"
               disabled={isSaving || isRestoring}
-              className="flex-[1.4] py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-4 border-emerald-700 active:border-b-0 text-white font-display font-black text-sm flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+              className="flex-[1.4] py-3 rounded-full bg-primary hover:bg-inverse text-on-primary font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 transition-colors"
             >
               {isSaving ? (
                 <>
@@ -990,7 +990,7 @@ export default function ProfileModal({ profile, onSave, onRestoreProfile, onClos
                         navigator.clipboard.writeText(code).then(() => setCopySuccess(true)).catch(() => {});
                       }
                     }}
-                    className="flex items-center justify-center gap-1.5 min-h-[40px] px-3 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-sky-200 font-display font-extrabold text-xs cursor-pointer"
+                    className="flex items-center justify-center gap-1.5 min-h-[40px] px-3 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-400/40 text-sky-800 font-display font-extrabold text-xs cursor-pointer"
                   >
                     <Download className="w-3.5 h-3.5" />
                     Buat &amp; Salin Kode
