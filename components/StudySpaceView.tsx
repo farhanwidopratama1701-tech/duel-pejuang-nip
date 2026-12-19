@@ -1845,18 +1845,18 @@ export default function StudySpaceView({
             playSound('click');
             onOpenRoom();
           }}
-          className="flex min-h-12 items-center justify-between rounded-2xl border border-sky-400/30 bg-sky-500/15 px-4 text-left transition hover:border-sky-300/60 hover:bg-sky-500/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-300"
+          className="flex min-h-12 items-center justify-between rounded-[18px] border border-primary/25 bg-primary-soft/60 px-4 py-2.5 text-left transition-colors hover:bg-primary-soft cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
           <span>
-            <span className="block font-display text-sm font-black text-sky-800">Belajar Bareng Room</span>
-            <span className="block text-[10px] font-bold text-sky-700/80">Satu soal, jawaban bersama, diskusi realtime</span>
+            <span className="block font-display text-sm font-bold text-on-primary-soft">Belajar Bareng Room</span>
+            <span className="block text-[11px] font-medium text-ink-2">Satu soal, jawaban bersama, diskusi realtime</span>
           </span>
-          <Swords className="h-5 w-5 text-sky-700" />
+          <Swords className="h-5 w-5 text-primary shrink-0" />
         </button>
       )}
 
       {/* Topic Quick Action Strip */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         <button
           type="button"
           disabled={scopedQuestions.length === 0}
@@ -1864,9 +1864,9 @@ export default function StudySpaceView({
             playSound('click');
             startPractice(`Latihan Cepat ${activeScope.title}`, scopedQuestions, 'workspace', activeScope);
           }}
-          className="min-h-[42px] py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 border-b-[3px] border-emerald-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+          className="min-h-[44px] py-2.5 px-5 rounded-full bg-primary hover:bg-inverse disabled:opacity-50 text-on-primary font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
         >
-          <Play className="w-3.5 h-3.5" /> Latihan Santai (10 Soal Acak)
+          <Play className="w-4 h-4" /> Latihan Santai (10 Soal Acak)
         </button>
         {activeScope.moduleSlug === 'skb-psikotes' ? (
           <button
@@ -1876,9 +1876,9 @@ export default function StudySpaceView({
               playSound('click');
               startPractice('Mode Kecermatan Psikotes SKB', scopedQuestions, 'workspace', activeScope, undefined, 60);
             }}
-            className="min-h-[42px] py-2.5 px-4 rounded-xl bg-rose-500 hover:bg-rose-400 disabled:opacity-50 border-b-[3px] border-rose-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+            className="min-h-[44px] py-2.5 px-5 rounded-full bg-danger hover:opacity-90 disabled:opacity-50 text-on-danger font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-opacity cursor-pointer"
           >
-            <Clock className="w-3.5 h-3.5" /> Mode Kecermatan (60 Detik)
+            <Clock className="w-4 h-4" /> Mode Kecermatan (60 Detik)
           </button>
         ) : activeScope.moduleSlug ? (
           <button
@@ -1888,9 +1888,9 @@ export default function StudySpaceView({
               playSound('click');
               setActiveTab('bank');
             }}
-            className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+            className="min-h-[44px] py-2.5 px-5 rounded-full bg-primary-soft hover:bg-surface-2 disabled:opacity-50 text-on-primary-soft font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
-            <BookOpen className="w-3.5 h-3.5" /> Buka Bank &amp; Pembahasan ({scopedQuestions.length.toLocaleString('id-ID')})
+            <BookOpen className="w-4 h-4" /> Buka Bank &amp; Pembahasan ({scopedQuestions.length.toLocaleString('id-ID')})
           </button>
         ) : (
           <button
@@ -1901,9 +1901,9 @@ export default function StudySpaceView({
               const coreIds = scopedQuestions.filter((q) => coreSkdIdSet.has(q.id)).map((q) => q.id);
               onPracticeInDuel(coreIds.length > 0 ? coreIds : scopedQuestions.map((q) => q.id));
             }}
-            className="min-h-[42px] py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 disabled:opacity-50 border-b-[3px] border-sky-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+            className="min-h-[44px] py-2.5 px-5 rounded-full bg-secondary/25 hover:bg-secondary/40 disabled:opacity-50 text-ink font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
-            <Swords className="w-3.5 h-3.5" /> Duel Bot Topik Ini
+            <Swords className="w-4 h-4" /> Duel Bot Topik Ini
           </button>
         )}
       </div>
@@ -1996,112 +1996,115 @@ export default function StudySpaceView({
       {/* TAB 2: BANK SOAL, PR SALAH & TERSIMPAN */}
       {activeTab === 'bank' && (
         <div className="flex flex-col gap-3">
-          {/* PR Soal Salah */}
-          <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2.5">
-            <div className="flex items-center justify-between gap-2">
-              <div>
-                <p className="font-display font-black text-sm text-ink">PR Soal Salah / Belum Maks</p>
-                <p className="text-xs text-ink-2 mt-0.5">
-                  Otomatis terkumpul dari Duel, Tryout, &amp; Latihan. Terhapus bila sudah terjawab benar!
-                </p>
+          {/* Compact 2-column row: PR Soal Salah & Bookmark */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {/* PR Soal Salah */}
+            <div className="rounded-[20px] border border-line bg-surface p-3.5 sm:p-4 flex flex-col justify-between gap-2.5">
+              <div className="flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <p className="font-display font-bold text-sm text-ink">PR Soal Salah / Belum Maks</p>
+                  <p className="text-[11px] text-ink-2 mt-0.5 leading-snug">
+                    Otomatis terkumpul dari Duel, Tryout &amp; Latihan.
+                  </p>
+                </div>
+                <span className="font-display font-bold text-xl text-danger tabular-nums shrink-0">
+                  {scopedWrongQuestions.length}
+                </span>
               </div>
-              <span className="font-display font-black text-xl text-rose-400 tabular-nums">
-                {scopedWrongQuestions.length}
-              </span>
+
+              {scopedWrongQuestions.length > 0 ? (
+                <div className="flex flex-wrap gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      startPractice('Latihan PR Soal Salah', scopedWrongQuestions, 'workspace', activeScope);
+                    }}
+                    className="flex-1 py-2 px-3 rounded-full bg-success hover:opacity-90 text-on-success font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <Play className="w-3.5 h-3.5" /> Latihan
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      openBankReview(
+                        'Pembahasan PR Soal Salah',
+                        scopedWrongQuestions.map((q) => q.id),
+                        'workspace',
+                        activeScope
+                      );
+                    }}
+                    className="flex-1 py-2 px-3 rounded-full bg-primary-soft hover:bg-surface-2 text-on-primary-soft font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" /> Bedah
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      onPracticeInDuel(scopedWrongQuestions.map((q) => q.id));
+                    }}
+                    className="py-2 px-3 rounded-full bg-warning-soft text-on-warning-soft font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <Swords className="w-3.5 h-3.5" /> Duel
+                  </button>
+                </div>
+              ) : (
+                <p className="text-[11px] text-ink-2 bg-background border border-line rounded-xl px-3 py-2">
+                  Belum ada PR soal salah di topik ini.
+                </p>
+              )}
             </div>
 
-            {scopedWrongQuestions.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                <button
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    startPractice('Latihan PR Soal Salah', scopedWrongQuestions, 'workspace', activeScope);
-                  }}
-                  className="py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <Play className="w-3.5 h-3.5" /> Latihan Santai
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    openBankReview(
-                      'Pembahasan PR Soal Salah',
-                      scopedWrongQuestions.map((q) => q.id),
-                      'workspace',
-                      activeScope
-                    );
-                  }}
-                  className="py-2 px-3 rounded-xl bg-surface-2 border border-line hover:border-sky-400 text-sky-700 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <BookOpen className="w-3.5 h-3.5" /> Bedah Soal
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    onPracticeInDuel(scopedWrongQuestions.map((q) => q.id));
-                  }}
-                  className="py-2 px-3 rounded-xl bg-amber-400/15 border border-amber-400/40 hover:bg-amber-400/25 text-amber-800 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <Swords className="w-3.5 h-3.5" /> Duel Bot
-                </button>
+            {/* Soal Tersimpan ★ */}
+            <div className="rounded-[20px] border border-line bg-surface p-3.5 sm:p-4 flex flex-col justify-between gap-2.5">
+              <div className="flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <p className="font-display font-bold text-sm text-ink">Soal Tersimpan (Bookmark ★)</p>
+                  <p className="text-[11px] text-ink-2 mt-0.5 leading-snug">
+                    Soal sulit yang kamu tandai untuk diulas ulang.
+                  </p>
+                </div>
+                <span className="font-display font-bold text-xl text-warning tabular-nums shrink-0">
+                  {scopedBookmarkedQuestions.length}
+                </span>
               </div>
-            ) : (
-              <p className="text-xs text-ink-2 bg-surface-2/70 border border-line rounded-xl p-3">
-                Belum ada PR soal salah di topik ini — mainkan Duel, Tryout, atau Latihan Santai terlebih dahulu!
-              </p>
-            )}
-          </div>
 
-          {/* Soal Tersimpan ★ */}
-          <div className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2.5">
-            <div className="flex items-center justify-between gap-2">
-              <div>
-                <p className="font-display font-black text-sm text-ink">Soal Tersimpan (Bookmark ★)</p>
-                <p className="text-xs text-ink-2 mt-0.5">
-                  Soal sulit yang kamu tandai saat membaca pembahasan atau latihan.
+              {scopedBookmarkedQuestions.length > 0 ? (
+                <div className="flex flex-wrap gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      openBankReview(
+                        'Soal Tersimpan ★',
+                        scopedBookmarkedQuestions.map((q) => q.id),
+                        'workspace',
+                        activeScope
+                      );
+                    }}
+                    className="flex-1 py-2 px-3 rounded-full bg-primary hover:bg-inverse text-on-primary font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" /> Pembahasan
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playSound('click');
+                      startPractice('Latihan Soal Tersimpan ★', scopedBookmarkedQuestions, 'workspace', activeScope);
+                    }}
+                    className="flex-1 py-2 px-3 rounded-full bg-success-soft text-on-success-soft font-semibold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <Play className="w-3.5 h-3.5" /> Latihan
+                  </button>
+                </div>
+              ) : (
+                <p className="text-[11px] text-ink-2 bg-background border border-line rounded-xl px-3 py-2">
+                  Belum ada soal disimpan. Tekan ikon pita untuk menyimpan.
                 </p>
-              </div>
-              <span className="font-display font-black text-xl text-amber-400 tabular-nums">
-                {scopedBookmarkedQuestions.length}
-              </span>
+              )}
             </div>
-
-            {scopedBookmarkedQuestions.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <button
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    openBankReview(
-                      'Soal Tersimpan ★',
-                      scopedBookmarkedQuestions.map((q) => q.id),
-                      'workspace',
-                      activeScope
-                    );
-                  }}
-                  className="py-2 px-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <BookOpen className="w-3.5 h-3.5" /> Buka Semua Pembahasan
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    playSound('click');
-                    startPractice('Latihan Soal Tersimpan ★', scopedBookmarkedQuestions, 'workspace', activeScope);
-                  }}
-                  className="py-2 px-3 rounded-xl bg-surface-2 border border-line hover:border-emerald-400 text-emerald-700 font-display font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <Play className="w-3.5 h-3.5" /> Latihan Santai
-                </button>
-              </div>
-            ) : (
-              <p className="text-xs text-ink-2 bg-surface-2/70 border border-line rounded-xl p-3">
-                Belum ada soal disimpan pada topik ini. Tekan ikon pita (Bookmark) pada soal mana pun untuk menyimpannya di sini.
-              </p>
-            )}
           </div>
 
           {/* Jelajahi Bank Soal & Pembahasan */}
