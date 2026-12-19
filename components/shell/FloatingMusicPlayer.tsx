@@ -166,10 +166,13 @@ async function fetchYouTubeMeta(videoId: string): Promise<SavedTrack> {
       title?: string;
       author_name?: string;
       thumbnail_url?: string;
+      html?: string;
     };
+    const htmlTitleMatch = data.html?.match(/title="([^"]+)"/i);
+    const resolvedTitle = data.title?.trim() || htmlTitleMatch?.[1]?.trim() || fallback.title;
     return {
       videoId,
-      title: data.title?.trim() || fallback.title,
+      title: resolvedTitle,
       author: data.author_name?.trim() || fallback.author,
       thumbnail: data.thumbnail_url || fallback.thumbnail,
       url: canonicalUrl,
@@ -208,11 +211,18 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
 
   // Hydrate saved state on mount
   useEffect(() => {
-    const saved = readStoredMusicState();
-    setCurrentTrack(saved.currentTrack);
-    setRecentTracks(saved.recentTracks);
-    setVolume(saved.volume);
-    setHydrated(true);
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      const saved = readStoredMusicState();
+      setCurrentTrack(saved.currentTrack);
+      setRecentTracks(saved.recentTracks);
+      setVolume(saved.volume);
+      setHydrated(true);
+    });
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   // Allow header Musik YT button to toggle the floating panel
@@ -425,7 +435,7 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
     >
       {/* Keep YouTube player mounted so music never stops when navigating or minimizing */}
       <div
-        className={`w-[320px] sm:w-[356px] max-w-[calc(100vw-2rem)] rounded-[24px] border border-line bg-surface shadow-2xl shadow-slate-950/20 overflow-hidden transition-all ${
+        className={`w-[320px] sm:w-[356px] max-w-[calc(100vw-2rem)] rounded-[24px] border border-line bg-surface shadow-2xl shadow-slate-950/20 overflow-hidden ${
           expanded ? 'block' : 'pointer-events-none fixed -left-[9999px] top-0 opacity-0 w-px h-px'
         }`}
         aria-hidden={!expanded}

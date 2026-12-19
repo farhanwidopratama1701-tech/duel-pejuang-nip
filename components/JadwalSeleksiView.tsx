@@ -308,6 +308,7 @@ export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
                   >
                     <button
                       type="button"
+                      aria-expanded={isOpen}
                       onClick={() => {
                         playSound('click');
                         setOpenDetailId(isOpen ? '' : sec.id);
