@@ -77,6 +77,7 @@ import {
 } from '@/lib/studyReview';
 import QuestionReviewExplorer from './QuestionReviewExplorer';
 import StudyBankBrowser from './StudyBankBrowser';
+import YudiSummaryGallery from './study/YudiSummaryGallery';
 import { playSound } from '@/lib/soundEffects';
 
 interface StudySpaceViewProps {
@@ -1221,7 +1222,7 @@ export default function StudySpaceView({
                     playSound('click');
                     setSubView({ kind: 'source-models', collectionId: collection.id });
                   }}
-                  className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
+                  className="text-left rounded-2xl border border-violet-300 p-4 flex flex-col gap-3 transition-colors cursor-pointer bg-violet-50 hover:border-violet-400 hover:bg-violet-100/70"
                 >
                   <div className="flex items-start gap-3">
                     <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-800 flex items-center justify-center flex-shrink-0">
@@ -1648,7 +1649,7 @@ export default function StudySpaceView({
                   'bank'
                 );
               }}
-              className="text-left rounded-2xl border border-violet-400/35 p-4 flex flex-col gap-3 transition-all cursor-pointer bg-violet-950/25 hover:border-violet-300/70 hover:bg-violet-950/40"
+              className="text-left rounded-2xl border border-violet-300 p-4 flex flex-col gap-3 transition-colors cursor-pointer bg-violet-50 hover:border-violet-400 hover:bg-violet-100/70"
             >
               <div className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-xl border border-violet-400/40 bg-violet-500/15 text-violet-800 flex items-center justify-center flex-shrink-0">
@@ -1675,6 +1676,8 @@ export default function StudySpaceView({
             </button>
           ))}
         </div>
+
+        <YudiSummaryGallery />
       </div>
     );
   }
