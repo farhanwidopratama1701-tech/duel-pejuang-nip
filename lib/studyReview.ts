@@ -490,7 +490,7 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
   // Bank soal memakai label yang sama dengan atau tanpa baris baru/colon.
   // Kenali juga format Tegar: "Konsep kunci ... Cek opsi ... Unsur terkait ...".
   const structuredPattern =
-    /(^|[\n.!?;…]\s+|[✓✗✔✘☑☒]\s+|Mudah\s+)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Maksud\s+Soal|Pola\s+Data|Kunci\s+Jawaban|Jawaban|Pembahasan|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Penyelesaian|Kenapa\s+Paling\s+Tepat|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Cek\s+Opsi|Unsur\s+Terkait|Jebakan(?:\s+(?:TWK|TIU|TKP))?|Prinsip\s+ASN|Gampangnya|Kesimpulan|Metode\s+Perhitungan|Penjelasan|Tips\s+Anti\s+Ketipu|Poin\s+Penting)\*{0,2}\s*:?\s*/gim;
+    /(^|[\n.!?;…]\s+|[✓✗✔✘☑☒]\s+|Mudah\s+)\s*\*{0,2}(Inti\s+(?:Soal|Konsep|Sikap(?:\s+ASN)?)|Konsep(?:\s+Kunci)?|Maksud\s+Soal|Pola\s+Data|Kunci\s+Jawaban|Jawaban|Pembahasan(?:\s+(?:Per\s+Opsi|Singkat))?|Cara\s+Pahami(?:\s*&\s*Langkah)?|Langkah(?:\s+Cepat)?|Penyelesaian(?:\s+Kesimpulan)?|Kenapa\s+(?:Paling\s+Tepat|(?:Pilihan|Opsi)\s+Lain\s+(?:Salah|Tepat))|Alasan\s+Jawaban|Trik\s+Cepat|Bedah\s+(?:Pilihan|Opsi(?:\s+Lain)?)|Analisis\s+Opsi|Cek\s+Opsi|Unsur\s+Terkait|Jebakan(?:\s+(?:TWK|TIU|TKP))?|Prinsip\s+ASN|Gampangnya|Kesimpulan|Metode\s+Perhitungan|Penjelasan|Tips\s+Anti\s+Ketipu|Poin\s+Penting|Pengecoh\s+Terkuat|Perlu\s+Diingat|Jalan\s+Pintas)\??\*{0,2}\s*:?\s*/gim;
   const matches = [...text.matchAll(structuredPattern)];
 
   if (matches.length >= 2) {
@@ -498,7 +498,15 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
     const first = matches[0];
     const firstStart = (first.index ?? 0) + first[1].length;
     const intro = text.slice(0, firstStart).trim().replace(/^Nomor\s+\d+\s*[·-].*?\b(?:Mudah|Sedang|Sulit)\s*[·-]?\s*$/i, '').trim();
-    if (intro) sections.push({ title: 'Konteks Soal', body: intro });
+    if (intro) {
+      const introOptions = parseInlineOptionAnalyses(intro);
+      if (introOptions) {
+        if (introOptions.preamble) sections.push({ title: 'Konteks Soal', body: introOptions.preamble });
+        sections.push(...introOptions.sections);
+      } else {
+        sections.push({ title: 'Konteks Soal', body: intro });
+      }
+    }
 
     for (let i = 0; i < matches.length; i++) {
       const m = matches[i];
@@ -524,7 +532,11 @@ export function parseExplanationSections(raw: string): ExplanationSection[] {
 
   // Some source explanations omit a "Jawaban:" prefix and flatten all option
   // notes after "Penjelasan:" or "Cek opsi" into a single paragraph.
-  const inlineNotesLabel = /\b(?:Penjelasan|Cek\s+opsi|Analisis\s+opsi)\s*:?\s*/i.exec(text);
+  // Source packs may put all five option notes after a single inline
+  // "Pembahasan:" label (including Yudi's lower/uppercase A–E format).
+  const inlineNotesLabelPattern =
+    /\b(?:Penjelasan|Pembahasan(?:\s+(?:per\s+opsi|singkat))?|Cek\s+opsi|Analisis\s+opsi|Bedah\s+(?:pilihan|opsi))\s*:?\s*/i;
+  const inlineNotesLabel = inlineNotesLabelPattern.exec(text);
   if (inlineNotesLabel) {
     const notesStart = inlineNotesLabel.index + inlineNotesLabel[0].length;
     const parsedNotes = parseInlineOptionAnalyses(text.slice(notesStart));
