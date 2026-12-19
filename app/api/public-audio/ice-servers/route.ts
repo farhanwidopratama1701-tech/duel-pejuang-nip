@@ -36,10 +36,11 @@ export async function GET(request: Request) {
   if (!configuredAppName || !apiKey) {
     return json({ configured: false, error: 'Relay audio gratis belum dikonfigurasi.' }, 503);
   }
-  const appName = configuredAppName
-    .replace(/^https?:\/\//i, '')
-    .replace(/\.metered\.live\/?$/i, '')
-    .replace(/\/$/, '');
+  const unwrappedAppName = configuredAppName.trim().replace(/^['"`]|['"`]$/g, '');
+  const withoutProtocol = unwrappedAppName.replace(/^https?:\/\//i, '');
+  const appName = withoutProtocol
+    .split(/[/?#]/, 1)[0]
+    .replace(/\.metered\.live$/i, '');
   if (!/^[a-z0-9_-]+$/i.test(appName)) {
     return json({ error: 'Nama app Metered tidak valid. Periksa METERED_APP_NAME di Vercel.' }, 500);
   }
