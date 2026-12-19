@@ -2,6 +2,7 @@
 
 import { supabase } from './supabase';
 import { getOrCreateUserId } from './gameLogic';
+import { createCleanMicStream, type CleanMicResult } from './voiceAudioFilter';
 
 export interface PublicMusicPayload {
   videoId: string;
@@ -13,16 +14,26 @@ export interface PublicMusicPayload {
   senderId: string;
 }
 
+export interface OnlineUser {
+  userId: string;
+  nickname: string;
+  micOn: boolean;
+  speakerOn: boolean;
+  playingTitle?: string;
+}
+
 export interface PublicAudioState {
   speakerOn: boolean;
   micOn: boolean;
   micLoading: boolean;
   activeSpeakers: number;
+  onlineUsers: OnlineUser[];
   error: string;
 }
 
 type StateListener = (state: PublicAudioState) => void;
 type MusicListener = (payload: PublicMusicPayload) => void;
+type MusicRequestListener = () => void;
 
 const CHANNEL_NAME = 'dpn-public-audio';
 const RTC_CONFIG: RTCConfiguration = {
@@ -32,26 +43,32 @@ const RTC_CONFIG: RTCConfiguration = {
 let initialized = false;
 let myPeerId = '';
 let myNickname = 'Pejuang';
+let myPlayingTitle = '';
 let channel: ReturnType<NonNullable<typeof supabase>['channel']> | null = null;
 let subscribed = false;
-let localMicStream: MediaStream | null = null;
+let cleanMic: CleanMicResult | null = null;
 const peerConnections = new Map<string, RTCPeerConnection>();
 const audioEls = new Map<string, HTMLAudioElement>();
 const remoteSpeakerIds = new Set<string>();
 const stateListeners = new Set<StateListener>();
 const musicListeners = new Set<MusicListener>();
+const musicRequestListeners = new Set<MusicRequestListener>();
 
 const state: PublicAudioState = {
   speakerOn: false,
   micOn: false,
   micLoading: false,
   activeSpeakers: 0,
+  onlineUsers: [],
   error: '',
 };
 
 function notifyState() {
   state.activeSpeakers = remoteSpeakerIds.size + (state.micOn ? 1 : 0);
-  const snapshot = { ...state };
+  const snapshot: PublicAudioState = {
+    ...state,
+    onlineUsers: [...state.onlineUsers],
+  };
   stateListeners.forEach((fn) => fn(snapshot));
 }
 
@@ -65,6 +82,45 @@ function getPeerId(): string {
 function sendSignal(event: string, payload: Record<string, unknown>) {
   if (!channel || !subscribed) return;
   channel.send({ type: 'broadcast', event, payload }).catch(() => {});
+}
+
+function trackMyPresence() {
+  if (!channel || !subscribed) return;
+  channel
+    .track({
+      userId: getPeerId(),
+      nickname: myNickname || 'Pejuang',
+      micOn: state.micOn,
+      speakerOn: state.speakerOn,
+      playingTitle: myPlayingTitle || undefined,
+    })
+    .catch(() => {});
+}
+
+function syncOnlineUsersFromPresence() {
+  if (!channel) return;
+  const raw = channel.presenceState() as Record<string, Array<Partial<OnlineUser>>>;
+  const byId = new Map<string, OnlineUser>();
+  Object.values(raw).forEach((metas) => {
+    if (!Array.isArray(metas)) return;
+    metas.forEach((m) => {
+      if (!m?.userId) return;
+      byId.set(m.userId, {
+        userId: m.userId,
+        nickname: typeof m.nickname === 'string' && m.nickname.trim() ? m.nickname.trim() : 'Pejuang',
+        micOn: Boolean(m.micOn),
+        speakerOn: Boolean(m.speakerOn),
+        playingTitle: typeof m.playingTitle === 'string' && m.playingTitle ? m.playingTitle : undefined,
+      });
+    });
+  });
+  state.onlineUsers = Array.from(byId.values()).sort((a, b) => {
+    if (a.userId === getPeerId()) return -1;
+    if (b.userId === getPeerId()) return 1;
+    if (a.micOn !== b.micOn) return a.micOn ? -1 : 1;
+    return a.nickname.localeCompare(b.nickname, 'id');
+  });
+  notifyState();
 }
 
 function cleanupPeer(peerId: string) {
@@ -96,9 +152,9 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
 
   const pc = new RTCPeerConnection(RTC_CONFIG);
 
-  if (localMicStream) {
-    localMicStream.getTracks().forEach((track) => {
-      pc.addTrack(track, localMicStream!);
+  if (cleanMic?.stream) {
+    cleanMic.stream.getTracks().forEach((track) => {
+      pc.addTrack(track, cleanMic!.stream);
     });
   }
 
@@ -120,6 +176,7 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
     if (!el) {
       el = document.createElement('audio');
       el.autoplay = true;
+      el.volume = 0.82;
       el.setAttribute('data-dpn-public-audio', remoteId);
       document.body.appendChild(el);
       audioEls.set(remoteId, el);
@@ -142,9 +199,10 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
 }
 
 async function sendOfferTo(remoteId: string) {
-  if (!localMicStream || remoteId === getPeerId()) return;
+  if (!cleanMic?.stream || remoteId === getPeerId()) return;
   try {
     const pc = getOrCreatePeerConnection(remoteId);
+    if (pc.signalingState !== 'stable') return;
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
     sendSignal('pub_offer', {
@@ -163,15 +221,25 @@ function ensureChannel() {
   const uid = getPeerId();
 
   const ch = supabase.channel(CHANNEL_NAME, {
-    config: { broadcast: { self: false } },
+    config: {
+      broadcast: { self: false },
+      presence: { key: uid },
+    },
   });
 
-  ch.on('broadcast', { event: 'pub_listener_join' }, ({ payload }) => {
-    const p = payload as { userId?: string };
-    if (p?.userId && p.userId !== uid && state.micOn && localMicStream) {
-      void sendOfferTo(p.userId);
-    }
-  })
+  ch.on('presence', { event: 'sync' }, syncOnlineUsersFromPresence)
+    .on('presence', { event: 'join' }, syncOnlineUsersFromPresence)
+    .on('presence', { event: 'leave' }, syncOnlineUsersFromPresence)
+    .on('broadcast', { event: 'pub_listener_join' }, ({ payload }) => {
+      const p = payload as { userId?: string };
+      if (p?.userId && p.userId !== uid) {
+        if (state.micOn && cleanMic?.stream) {
+          void sendOfferTo(p.userId);
+        }
+        // Re-broadcast currently playing YT music so late joiners receive it!
+        musicRequestListeners.forEach((fn) => fn());
+      }
+    })
     .on('broadcast', { event: 'pub_speaker_join' }, ({ payload }) => {
       const p = payload as { userId?: string };
       if (p?.userId && p.userId !== uid && state.speakerOn) {
@@ -230,6 +298,7 @@ function ensureChannel() {
     .subscribe((status) => {
       if (status === 'SUBSCRIBED') {
         subscribed = true;
+        trackMyPresence();
         if (state.speakerOn) {
           sendSignal('pub_listener_join', { userId: uid, nickname: myNickname });
         }
@@ -239,19 +308,37 @@ function ensureChannel() {
   channel = ch;
 }
 
+export function ensurePublicPresence(nickname?: string): void {
+  if (nickname && nickname.trim()) {
+    myNickname = nickname.trim();
+  }
+  ensureChannel();
+  trackMyPresence();
+}
+
+export function setMyPlayingTitle(title: string): void {
+  myPlayingTitle = title;
+  trackMyPresence();
+}
+
 export function getPublicAudioState(): PublicAudioState {
-  return { ...state };
+  return { ...state, onlineUsers: [...state.onlineUsers] };
 }
 
 export function subscribePublicAudioState(fn: StateListener): () => void {
   stateListeners.add(fn);
-  fn({ ...state });
+  fn({ ...state, onlineUsers: [...state.onlineUsers] });
   return () => stateListeners.delete(fn);
 }
 
 export function subscribePublicMusic(fn: MusicListener): () => void {
   musicListeners.add(fn);
   return () => musicListeners.delete(fn);
+}
+
+export function subscribePublicMusicRequest(fn: MusicRequestListener): () => void {
+  musicRequestListeners.add(fn);
+  return () => musicRequestListeners.delete(fn);
 }
 
 export function togglePublicSpeaker(nickname?: string): void {
@@ -266,6 +353,7 @@ export function togglePublicSpeaker(nickname?: string): void {
     if (!state.micOn) {
       cleanupAllPeers();
     }
+    trackMyPresence();
     notifyState();
     return;
   }
@@ -276,6 +364,7 @@ export function togglePublicSpeaker(nickname?: string): void {
     el.muted = false;
     void el.play().catch(() => {});
   });
+  trackMyPresence();
   sendSignal('pub_listener_join', { userId: getPeerId(), nickname: myNickname });
   notifyState();
 }
@@ -286,14 +375,13 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
 
   if (state.micOn) {
     state.micOn = false;
-    if (localMicStream) {
-      localMicStream.getTracks().forEach((t) => t.stop());
-      localMicStream = null;
-    }
+    cleanMic?.cleanup();
+    cleanMic = null;
     sendSignal('pub_speaker_leave', { userId: getPeerId() });
     if (!state.speakerOn) {
       cleanupAllPeers();
     }
+    trackMyPresence();
     notifyState();
     return;
   }
@@ -309,17 +397,17 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
   notifyState();
 
   try {
-    localMicStream = await navigator.mediaDevices.getUserMedia({
+    const rawStream = await navigator.mediaDevices.getUserMedia({
       audio: {
         echoCancellation: true,
         noiseSuppression: true,
         autoGainControl: true,
       },
     });
+    cleanMic = createCleanMicStream(rawStream);
     state.micOn = true;
-    // Automatically enable listening when turning on public mic so user can participate smoothly
+    trackMyPresence();
     sendSignal('pub_speaker_join', { userId: getPeerId(), nickname: myNickname });
-    // Also announce to any existing peers already connected
     peerConnections.forEach((_pc, remoteId) => {
       void sendOfferTo(remoteId);
     });
@@ -338,8 +426,13 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
   }
 }
 
-export function broadcastPublicMusic(track: Omit<PublicMusicPayload, 'senderId' | 'senderName'>, senderName?: string): void {
+export function broadcastPublicMusic(
+  track: Omit<PublicMusicPayload, 'senderId' | 'senderName'>,
+  senderName?: string
+): void {
   ensureChannel();
+  myPlayingTitle = track.isPlaying ? track.title : '';
+  trackMyPresence();
   sendSignal('pub_music', {
     ...track,
     senderName: senderName || myNickname || 'Pejuang',

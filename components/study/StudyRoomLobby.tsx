@@ -34,6 +34,7 @@ import type { RealtimeChannel } from '@supabase/supabase-js';
 import type { Kategori, Question } from '@/lib/types';
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
+import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import {
   subscribeOpenRooms,
@@ -177,6 +178,7 @@ export default function StudyRoomLobby({
   const channelRef = useRef<RealtimeChannel | null>(null);
   const chatIdRef = useRef(0);
   const localStreamRef = useRef<MediaStream | null>(null);
+  const cleanMicRef = useRef<CleanMicResult | null>(null);
   const localScreenRef = useRef<MediaStream | null>(null);
   const screenVideoRef = useRef<HTMLVideoElement | null>(null);
   const peerConnectionsRef = useRef<Map<string, RTCPeerConnection>>(new Map());
@@ -363,6 +365,8 @@ export default function StudyRoomLobby({
   }, [mode, lobbyTab, refreshFriends]);
 
   const cleanupMedia = useCallback(() => {
+    cleanMicRef.current?.cleanup();
+    cleanMicRef.current = null;
     localStreamRef.current?.getTracks().forEach((track) => track.stop());
     localStreamRef.current = null;
     localScreenRef.current?.getTracks().forEach((track) => track.stop());
@@ -511,6 +515,7 @@ export default function StudyRoomLobby({
       if (!audio) {
         audio = document.createElement('audio');
         audio.autoplay = true;
+        audio.volume = 0.82;
         document.body.appendChild(audio);
         audioElementsRef.current.set(peerUserId, audio);
       }
@@ -555,6 +560,8 @@ export default function StudyRoomLobby({
             .map((sender) => sender.replaceTrack(null))
         )
       );
+      cleanMicRef.current?.cleanup();
+      cleanMicRef.current = null;
       localStreamRef.current?.getTracks().forEach((track) => track.stop());
       localStreamRef.current = null;
       setMicEnabled(false);
@@ -612,7 +619,10 @@ export default function StudyRoomLobby({
           throw new Error('Peredam gema tidak tersedia di perangkat ini. Perbarui browser atau gunakan headset agar suara room tidak berdengung.');
         }
       }
-      localStreamRef.current = stream;
+      cleanMicRef.current?.cleanup();
+      const filtered = createCleanMicStream(stream);
+      cleanMicRef.current = filtered;
+      localStreamRef.current = filtered.stream;
       setMicEnabled(true);
       setActiveSpeakers((prev) => (prev.includes(userIdRef.current) ? prev : [...prev, userIdRef.current]));
       send('voice_join', { userId: userIdRef.current, nickname });
