@@ -17,6 +17,54 @@ export interface OpenRoomListing {
 const OPEN_ROOMS_CHANNEL = 'dpn-open-rooms';
 const STALE_ROOM_MS = 45_000;
 
+type OpenRoomsChannel = ReturnType<NonNullable<typeof supabase>['channel']>;
+
+let sharedChannel: OpenRoomsChannel | null = null;
+let sharedChannelSubscribed = false;
+let sharedChannelRefCount = 0;
+const syncListeners = new Set<() => void>();
+const subscribeListeners = new Set<() => void>();
+
+function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
+  if (!supabase) return null;
+  sharedChannelRefCount += 1;
+  if (!sharedChannel) {
+    const ch = supabase.channel(OPEN_ROOMS_CHANNEL, {
+      config: { presence: { key: `client-${Math.random().toString(36).slice(2, 10)}` } },
+    });
+    const notify = () => {
+      syncListeners.forEach((fn) => fn());
+    };
+    ch.on('presence', { event: 'sync' }, notify)
+      .on('presence', { event: 'join' }, notify)
+      .on('presence', { event: 'leave' }, notify)
+      .subscribe((status) => {
+        if (status === 'SUBSCRIBED') {
+          sharedChannelSubscribed = true;
+          subscribeListeners.forEach((fn) => fn());
+          notify();
+        }
+      });
+    sharedChannel = ch;
+  } else if (sharedChannelSubscribed) {
+    // Emit immediately to newly attached listener
+    window.setTimeout(() => {
+      syncListeners.forEach((fn) => fn());
+    }, 0);
+  }
+  return sharedChannel;
+}
+
+function releaseOpenRoomsChannel(): void {
+  sharedChannelRefCount = Math.max(0, sharedChannelRefCount - 1);
+  if (sharedChannelRefCount === 0 && sharedChannel) {
+    const ch = sharedChannel;
+    sharedChannel = null;
+    sharedChannelSubscribed = false;
+    ch.unsubscribe();
+  }
+}
+
 /** Pick BotDifficulty matching player's current RP for Quick Match fallback. */
 export function calibrateBotDifficultyByRp(rankPoints: number): BotDifficulty {
   if (rankPoints >= 250) return 'eselon';
@@ -76,32 +124,28 @@ export function subscribeOpenRooms(
   kindFilter: OpenRoomKind | 'all',
   onUpdate: (rooms: OpenRoomListing[]) => void
 ): () => void {
-  if (!supabase) {
+  const ch = acquireOpenRoomsChannel();
+  if (!ch) {
     onUpdate([]);
     return () => {};
   }
 
-  const client = supabase;
-  const sharedChannel = client.channel(OPEN_ROOMS_CHANNEL, {
-    config: { presence: { key: `viewer-${Math.random().toString(36).slice(2, 8)}` } },
-  });
-
   const emitRooms = () => {
-    const state = sharedChannel.presenceState() as Record<string, unknown[]>;
+    const state = ch.presenceState() as Record<string, unknown[]>;
     onUpdate(extractValidRooms(state, kindFilter, Date.now()));
   };
 
-  sharedChannel
-    .on('presence', { event: 'sync' }, emitRooms)
-    .on('presence', { event: 'join' }, emitRooms)
-    .on('presence', { event: 'leave' }, emitRooms)
-    .subscribe();
+  syncListeners.add(emitRooms);
+  if (sharedChannelSubscribed) {
+    emitRooms();
+  }
 
   const pruneTimer = setInterval(emitRooms, 10_000);
 
   return () => {
     clearInterval(pruneTimer);
-    sharedChannel.unsubscribe();
+    syncListeners.delete(emitRooms);
+    releaseOpenRoomsChannel();
   };
 }
 
@@ -110,29 +154,28 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
   update: (patch: Partial<Omit<OpenRoomListing, 'updatedAt'>>) => void;
   stop: () => void;
 } {
-  if (!supabase) {
+  const ch = acquireOpenRoomsChannel();
+  if (!ch) {
     return { update: () => {}, stop: () => {} };
   }
 
-  const client = supabase;
   let current: OpenRoomListing = { ...initialListing, updatedAt: Date.now() };
   let stopped = false;
 
-  const channel = client.channel(OPEN_ROOMS_CHANNEL, {
-    config: { presence: { key: `host:${initialListing.kind}:${initialListing.roomCode}` } },
-  });
-
   const trackCurrent = () => {
-    if (stopped) return;
+    if (stopped || !sharedChannelSubscribed) return;
     current = { ...current, updatedAt: Date.now() };
-    channel.track(current).catch(() => {});
+    ch.track(current).catch(() => {});
   };
 
-  channel.subscribe((status) => {
-    if (status === 'SUBSCRIBED' && !stopped) {
-      trackCurrent();
-    }
-  });
+  const onSubscribed = () => {
+    trackCurrent();
+  };
+  subscribeListeners.add(onSubscribed);
+
+  if (sharedChannelSubscribed) {
+    trackCurrent();
+  }
 
   const heartbeat = setInterval(trackCurrent, 12_000);
 
@@ -145,8 +188,9 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
       if (stopped) return;
       stopped = true;
       clearInterval(heartbeat);
-      channel.untrack().catch(() => {});
-      channel.unsubscribe();
+      subscribeListeners.delete(onSubscribed);
+      ch.untrack().catch(() => {});
+      releaseOpenRoomsChannel();
     },
   };
 }

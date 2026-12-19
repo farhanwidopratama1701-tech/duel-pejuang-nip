@@ -2106,7 +2106,7 @@ export default function StudyRoomLobby({
             title="Mic khusus room/lobby ini — terdengar oleh sesama peserta room"
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors disabled:opacity-70 ${
               micEnabled
-                ? 'bg-success text-on-success'
+                ? 'bg-emerald-600 text-white hover:bg-emerald-700'
                 : 'bg-surface-2 text-ink hover:bg-primary-soft'
             }`}
           >

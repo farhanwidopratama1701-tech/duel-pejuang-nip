@@ -50,6 +50,12 @@ export async function getVerifiedAuthUser(): Promise<{
 }> {
   if (!supabase) return { user: null, error: null };
 
+  // Guests with no stored session should not see an "expired session" error.
+  const sessionCheck = await supabase.auth.getSession();
+  if (!sessionCheck.data.session) {
+    return { user: null, error: null };
+  }
+
   const first = await supabase.auth.getUser();
   if (!first.error) {
     return { user: first.data.user ?? null, error: null };
