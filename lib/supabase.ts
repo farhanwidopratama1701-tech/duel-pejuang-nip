@@ -7,9 +7,48 @@ const supabaseKey =
   '';
 
 export const supabase =
-  supabaseUrl && supabaseKey ? createClient(supabaseUrl, supabaseKey) : null;
+  supabaseUrl && supabaseKey
+    ? createClient(supabaseUrl, supabaseKey, {
+        auth: {
+          autoRefreshToken: true,
+          persistSession: true,
+        },
+      })
+    : null;
 
 export const isSupabaseConfigured = Boolean(supabaseUrl && supabaseKey);
+
+/**
+ * Verifies the active Supabase auth user, automatically refreshing an expired JWT
+ * once before failing. Clears stale local sessions if refresh is no longer possible.
+ */
+export async function getVerifiedAuthUser(): Promise<{
+  user: { id: string; email?: string | null } | null;
+  error: Error | null;
+}> {
+  if (!supabase) return { user: null, error: null };
+
+  const first = await supabase.auth.getUser();
+  if (!first.error) {
+    return { user: first.data.user ?? null, error: null };
+  }
+
+  const msg = first.error.message || '';
+  const looksExpired = /expired|invalid jwt|jwt|signature|session/i.test(msg);
+  if (looksExpired) {
+    const refreshed = await supabase.auth.refreshSession();
+    if (!refreshed.error && refreshed.data.user) {
+      return { user: refreshed.data.user, error: null };
+    }
+    await supabase.auth.signOut({ scope: 'local' }).catch(() => {});
+    return {
+      user: null,
+      error: new Error('Sesi akun telah berakhir. Silakan masuk kembali dengan ID & PIN.'),
+    };
+  }
+
+  return { user: null, error: new Error(`Sesi akun tidak dapat diverifikasi: ${msg}`) };
+}
 
 export type InternalAccountAuthStatus = 'ready' | 'confirmation-required' | 'unavailable';
 

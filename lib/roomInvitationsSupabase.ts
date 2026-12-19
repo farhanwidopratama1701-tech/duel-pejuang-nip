@@ -1,4 +1,4 @@
-import { supabase } from './supabase';
+import { supabase, getVerifiedAuthUser } from './supabase';
 import type { OpenRoomKind } from './openRoomsSupabase';
 
 const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -48,10 +48,10 @@ function readString(value: unknown, field: string): string {
 
 async function requireSignedInUser(): Promise<string> {
   if (!supabase) throw new Error('Supabase belum dikonfigurasi untuk undangan room.');
-  const { data, error } = await supabase.auth.getUser();
-  if (error) throw new Error(`Sesi akun tidak dapat diverifikasi: ${error.message}`);
-  if (!data.user) throw new Error('Masuk ke akun terlebih dahulu untuk menggunakan undangan room.');
-  return data.user.id;
+  const { user, error } = await getVerifiedAuthUser();
+  if (error) throw error;
+  if (!user) throw new Error('Masuk ke akun terlebih dahulu untuk menggunakan undangan room.');
+  return user.id;
 }
 
 export async function registerHostedRoom(
@@ -93,9 +93,9 @@ export async function unregisterHostedRoom(
 ): Promise<void> {
   const normalizedCode = normalizeRoomCode(roomCode);
   if (!supabase) return;
-  const { data, error: sessionError } = await supabase.auth.getUser();
-  if (sessionError) throw new Error(`Sesi akun tidak dapat diverifikasi: ${sessionError.message}`);
-  if (!data.user) return;
+  const { user, error: sessionError } = await getVerifiedAuthUser();
+  if (sessionError) throw sessionError;
+  if (!user) return;
 
   const { error } = await supabase.rpc('unregister_hosted_room', {
     p_room_kind: roomKind,

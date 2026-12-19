@@ -1,5 +1,5 @@
 import type { PlayerProfile } from './types';
-import { supabase } from './supabase';
+import { supabase, getVerifiedAuthUser } from './supabase';
 
 const PROFILE_STORAGE_KEY = 'dpn_profile';
 const BOOKMARK_STORAGE_KEY = 'dpn_bookmarked_questions';
@@ -296,9 +296,9 @@ function writeLocalProgress(progress: AccountProgress, guestUserId: string): voi
 export async function linkGuestIdentity(guestUserId: string): Promise<string> {
   if (!supabase) throw new Error('Supabase belum dikonfigurasi untuk autentikasi akun.');
   linkedProgressReady = false;
-  const { data: userData, error: userError } = await supabase.auth.getUser();
-  if (userError) throw new Error(`Sesi akun tidak dapat diverifikasi: ${userError.message}`);
-  if (!userData.user) throw new Error('Silakan masuk terlebih dahulu untuk menautkan progres.');
+  const { user, error: userError } = await getVerifiedAuthUser();
+  if (userError) throw userError;
+  if (!user) throw new Error('Silakan masuk terlebih dahulu untuk menautkan progres.');
 
   const { data, error } = await supabase.rpc('link_guest_account', {
     p_guest_user_id: guestUserId,
@@ -322,9 +322,9 @@ export async function syncLinkedAccountProgress(
 ): Promise<void> {
   if (!supabase) throw new Error('Supabase belum dikonfigurasi untuk sinkronisasi progres.');
   if (mergeRemote) linkedProgressReady = false;
-  const { data: userData, error: userError } = await supabase.auth.getUser();
-  if (userError) throw new Error(`Sesi akun tidak dapat diverifikasi: ${userError.message}`);
-  if (!userData.user) {
+  const { user, error: userError } = await getVerifiedAuthUser();
+  if (userError) throw userError;
+  if (!user) {
     linkedProgressReady = false;
     return;
   }
@@ -335,7 +335,7 @@ export async function syncLinkedAccountProgress(
   const { data: row, error: readError } = await supabase
     .from('user_account_links')
     .select('guest_user_id, progress')
-    .eq('auth_user_id', userData.user.id)
+    .eq('auth_user_id', user.id)
     .maybeSingle();
   if (readError) throw new Error(`Gagal membaca progres akun: ${readError.message}`);
   if (!row) throw new Error('Identitas akun belum tertaut ke progres sesi.');

@@ -1,4 +1,4 @@
-import { supabase } from './supabase';
+import { supabase, getVerifiedAuthUser } from './supabase';
 import { isValidAccountId, normalizeAccountId } from './accountIdentity';
 
 export interface FriendProfile {
@@ -48,10 +48,10 @@ function readUuid(value: unknown, field: string): string {
 
 async function requireSignedInUser(): Promise<string> {
   if (!supabase) throw new Error('Supabase belum dikonfigurasi untuk fitur teman.');
-  const { data, error } = await supabase.auth.getUser();
-  if (error) throw new Error(`Sesi akun tidak dapat diverifikasi: ${error.message}`);
-  if (!data.user) throw new Error('Masuk ke akun terlebih dahulu untuk menggunakan fitur teman.');
-  return data.user.id;
+  const { user, error } = await getVerifiedAuthUser();
+  if (error) throw error;
+  if (!user) throw new Error('Masuk ke akun terlebih dahulu untuk menggunakan fitur teman.');
+  return user.id;
 }
 
 function parseFriendRows(value: unknown): FriendProfile[] {
