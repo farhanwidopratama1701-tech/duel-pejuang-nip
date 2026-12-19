@@ -99,6 +99,13 @@ h1, h2, .font-display, .font-syne {
 ::-webkit-scrollbar-thumb { background: #c5d1e5; border-radius: 9999px; }
 ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
+/* Keep the sidebar scrollable without showing a persistent scrollbar. */
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hidden::-webkit-scrollbar { display: none; }
+
 /* Tactile button base — softened Zest hybrid replacing harsh brutal shadows */
 .btn-brutal {
   border: 1px solid #d5ddec;

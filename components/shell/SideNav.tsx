@@ -93,7 +93,7 @@ export default function SideNav({ currentView, profile, onNavigate, onOpenProfil
 
   return (
     <aside className="hidden lg:flex flex-col justify-between w-64 h-screen sticky top-0 bg-surface border-r border-line p-4 flex-shrink-0">
-      <div className="flex flex-col gap-6 min-h-0 overflow-y-auto">
+      <div className="flex flex-col gap-6 min-h-0 overflow-y-auto scrollbar-hidden">
         {/* Brand */}
         <button
           type="button"
