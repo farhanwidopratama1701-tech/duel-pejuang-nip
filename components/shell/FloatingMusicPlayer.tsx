@@ -204,6 +204,13 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
     setHydrated(true);
   }, []);
 
+  // Allow header Musik YT button to toggle the floating panel
+  useEffect(() => {
+    const onToggle = () => setExpanded((prev) => !prev);
+    window.addEventListener('dpn-toggle-yt-music', onToggle);
+    return () => window.removeEventListener('dpn-toggle-yt-music', onToggle);
+  }, []);
+
   // Persist changes
   useEffect(() => {
     if (!hydrated) return;

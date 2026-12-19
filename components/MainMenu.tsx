@@ -169,6 +169,20 @@ export default function MainMenu({
           </button>
           <button
             type="button"
+            onClick={() => {
+              if (!muted) playSound('click');
+              window.dispatchEvent(new CustomEvent('dpn-toggle-yt-music'));
+            }}
+            aria-label="Buka pemutar musik YouTube"
+            title="Musik YouTube (Paste Link)"
+            className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-surface border border-line text-rose-600 hover:bg-rose-50 hover:border-rose-300 flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
+              <path d="M21.8 8.001a2.75 2.75 0 0 0-1.936-1.948C18.158 5.59 12 5.59 12 5.59s-6.158 0-7.864.463A2.75 2.75 0 0 0 2.2 8.001 28.7 28.7 0 0 0 1.75 12a28.7 28.7 0 0 0 .45 3.999 2.75 2.75 0 0 0 1.936 1.948c1.706.463 7.864.463 7.864.463s6.158 0 7.864-.463a2.75 2.75 0 0 0 1.936-1.948A28.7 28.7 0 0 0 22.25 12a28.7 28.7 0 0 0-.45-3.999ZM10 14.9V9.1L15.1 12 10 14.9Z" />
+            </svg>
+          </button>
+          <button
+            type="button"
             onClick={toggleBgm}
             aria-label={bgmMuted || muted ? 'Aktifkan musik BGM' : 'Bisukan musik BGM'}
             aria-pressed={!bgmMuted && !muted}
