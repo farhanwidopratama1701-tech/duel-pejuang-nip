@@ -87,18 +87,21 @@ type ChatMessage = {
 };
 
 type LobbyTab = 'rooms' | 'friends';
-type TopicFilter = 'ALL' | 'YUDI' | Kategori;
+type TopicFilter = 'ALL' | 'YUDI' | Kategori | `SOURCE:${string}`;
 
-const TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
+const CORE_TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
   { id: 'ALL', label: 'Semua SKD' },
-  { id: 'YUDI', label: 'CPNS by Yudi' },
   { id: 'TWK', label: 'TWK' },
   { id: 'TIU', label: 'TIU' },
   { id: 'TKP', label: 'TKP' },
 ];
 
 function isYudiQuestion(q: Question): boolean {
-  return q.id.toUpperCase().includes('YUDI') || Boolean((q as { sourceCollection?: string }).sourceCollection === 'cpns-by-yudi');
+  return q.id.toUpperCase().includes('YUDI') || q.source?.collectionId === 'cpns-by-yudi' || Boolean((q as { sourceCollection?: string }).sourceCollection === 'cpns-by-yudi');
+}
+
+function getQuestionSourceId(q: Question): string {
+  return q.source?.collectionId?.trim() || (q as { sourceCollection?: string }).sourceCollection?.trim() || (isYudiQuestion(q) ? 'cpns-by-yudi' : '');
 }
 
 function extractAccountIdFromEmail(email?: string | null): string | null {
@@ -147,6 +150,7 @@ export default function StudyRoomLobby({
   >([]);
   const [myReady, setMyReady] = useState(true);
   const [lobbySection, setLobbySection] = useState<'belajar' | 'arena'>('belajar');
+  const [extraSourceQuestions, setExtraSourceQuestions] = useState<Question[]>([]);
 
   // Voice & Speaker state (supports listening WITHOUT turning on mic!)
   const [micEnabled, setMicEnabled] = useState(false);
@@ -202,16 +206,66 @@ export default function StudyRoomLobby({
   const answerStateRef = useRef<Record<string, string>>({});
   const nicknameRef = useRef(nickname);
 
-  const topicPool = useMemo(() => {
-    const base = questions.filter(isPlayableQuestion);
-    if (topicFilter === 'ALL') return base;
-    if (topicFilter === 'YUDI') {
-      const yudi = base.filter(isYudiQuestion);
-      return yudi.length > 0 ? yudi : base;
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/data/source-packs/irit-tech-id-skb-prakom.json')
+      .then((res) => (res.ok ? res.json() : []))
+      .then((rows: unknown) => {
+        if (cancelled || !Array.isArray(rows)) return;
+        setExtraSourceQuestions((rows as Question[]).filter(isPlayableQuestion));
+      })
+      .catch(() => {
+        // The other source packages remain available if this optional pack is offline.
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const allRoomQuestions = useMemo(() => {
+    const byId = new Map<string, Question>();
+    for (const q of questions) if (isPlayableQuestion(q)) byId.set(q.id, q);
+    for (const q of extraSourceQuestions) byId.set(q.id, q);
+    return Array.from(byId.values());
+  }, [questions, extraSourceQuestions]);
+
+  const topicOptions = useMemo(() => {
+    const sourceMap = new Map<string, { label: string; count: number }>();
+    for (const q of allRoomQuestions) {
+      const sourceId = getQuestionSourceId(q);
+      if (!sourceId) continue;
+      const entry = sourceMap.get(sourceId) ?? {
+        label: q.source?.collectionName?.trim() || (sourceId === 'cpns-by-yudi' ? 'CPNS by Yudi' : sourceId.replace(/-/g, ' ')),
+        count: 0,
+      };
+      entry.count += 1;
+      sourceMap.set(sourceId, entry);
     }
-    const filtered = base.filter((q) => q.kategori === topicFilter);
-    return filtered.length > 0 ? filtered : base;
-  }, [questions, topicFilter]);
+    const sourceOptions = Array.from(sourceMap, ([sourceId, value]) => ({
+      id: sourceId === 'cpns-by-yudi' ? 'YUDI' as const : `SOURCE:${sourceId}` as const,
+      label: value.label,
+      count: value.count,
+    })).sort((a, b) => a.label.localeCompare(b.label, 'id'));
+    const coreOptions = CORE_TOPIC_OPTIONS.map((option) => ({
+      ...option,
+      count: option.id === 'ALL'
+        ? allRoomQuestions.length
+        : allRoomQuestions.filter((q) => q.kategori === option.id).length,
+    }));
+    return [...coreOptions, ...sourceOptions];
+  }, [allRoomQuestions]);
+
+  const sourceTopicOptions = topicOptions.filter((option) => option.id === 'YUDI' || String(option.id).startsWith('SOURCE:'));
+
+  const topicPool = useMemo(() => {
+    if (topicFilter === 'ALL') return allRoomQuestions;
+    if (topicFilter === 'YUDI') return allRoomQuestions.filter(isYudiQuestion);
+    if (String(topicFilter).startsWith('SOURCE:')) {
+      const sourceId = String(topicFilter).slice('SOURCE:'.length);
+      return allRoomQuestions.filter((q) => getQuestionSourceId(q) === sourceId);
+    }
+    return allRoomQuestions.filter((q) => q.kategori === topicFilter);
+  }, [allRoomQuestions, topicFilter]);
 
   const subtopicGroups = useMemo(() => {
     const map = new Map<string, { key: string; kategori: Kategori; label: string; count: number }>();
@@ -1583,9 +1637,8 @@ export default function StudyRoomLobby({
                 <div className="flex flex-col gap-2">
                   <span className="text-xs font-semibold text-ink">Fokus Materi Soal</span>
                   <div className="flex flex-wrap gap-2">
-                    {TOPIC_OPTIONS.map((opt) => {
+                    {topicOptions.filter((opt) => opt.id === 'ALL' || opt.id === 'TWK' || opt.id === 'TIU' || opt.id === 'TKP').map((opt) => {
                       const active = topicFilter === opt.id;
-                      const count = topicCounts[opt.id];
                       return (
                         <button
                           key={opt.id}
@@ -1599,12 +1652,32 @@ export default function StudyRoomLobby({
                         >
                           {opt.label}{' '}
                           <span className={`tabular-nums ${active ? 'opacity-85' : 'text-ink-2/75'}`}>
-                            ({count.toLocaleString('id-ID')})
+                            ({opt.count.toLocaleString('id-ID')})
                           </span>
                         </button>
                       );
                     })}
                   </div>
+                  {sourceTopicOptions.length > 0 && (
+                    <div className="flex flex-col gap-2 pt-1">
+                      <span className="text-[11px] font-semibold text-ink-2">Paket Sumber</span>
+                      <div className="flex flex-wrap gap-2">
+                        {sourceTopicOptions.map((opt) => {
+                          const active = topicFilter === opt.id;
+                          return (
+                            <button
+                              key={opt.id}
+                              type="button"
+                              onClick={() => setTopicFilter(opt.id)}
+                              className={`px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-colors cursor-pointer ${active ? 'bg-violet-600 text-white border-violet-600' : 'bg-violet-50 border-violet-200 text-violet-800 hover:bg-violet-100'}`}
+                            >
+                              {opt.label} <span className="tabular-nums opacity-80">({opt.count.toLocaleString('id-ID')})</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
                 </div>
 
                 {/* Maks Peserta */}
@@ -2453,7 +2526,7 @@ export default function StudyRoomLobby({
                 {lobbySection === 'belajar' ? (
                   <>
                     <div className="flex flex-wrap gap-1.5">
-                      {TOPIC_OPTIONS.map((opt) => {
+                      {topicOptions.filter((opt) => opt.id === 'ALL' || opt.id === 'TWK' || opt.id === 'TIU' || opt.id === 'TKP').map((opt) => {
                         const active = topicFilter === opt.id;
                         return (
                           <button
@@ -2466,11 +2539,31 @@ export default function StudyRoomLobby({
                                 : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
                             }`}
                           >
-                            {opt.label} ({topicCounts[opt.id].toLocaleString('id-ID')})
+                            {opt.label} ({opt.count.toLocaleString('id-ID')})
                           </button>
                         );
                       })}
                     </div>
+                    {sourceTopicOptions.length > 0 && (
+                      <div className="flex flex-col gap-1.5">
+                        <span className="text-[10px] font-semibold uppercase tracking-wide text-ink-2">Paket Sumber</span>
+                        <div className="flex flex-wrap gap-1.5">
+                          {sourceTopicOptions.map((opt) => {
+                            const active = topicFilter === opt.id;
+                            return (
+                              <button
+                                key={opt.id}
+                                type="button"
+                                onClick={() => handleChangeTopicInLobby(opt.id)}
+                                className={`px-3 py-1.5 rounded-full border text-xs font-semibold cursor-pointer transition-colors ${active ? 'bg-violet-600 text-white border-violet-600' : 'bg-violet-50 border-violet-200 text-violet-800 hover:bg-violet-100'}`}
+                              >
+                                {opt.label} ({opt.count.toLocaleString('id-ID')})
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
                     {(() => {
                       const notReadyPeers = participants.filter((p) => !p.isHost && !p.isReady);
                       const allReady = notReadyPeers.length === 0;
@@ -2496,7 +2589,7 @@ export default function StudyRoomLobby({
                             }`}
                           >
                             {allReady
-                              ? `Mulai Diskusi · ${TOPIC_OPTIONS.find((t) => t.id === topicFilter)?.label}`
+                              ? `Mulai Diskusi · ${topicOptions.find((t) => t.id === topicFilter)?.label}`
                               : `Menunggu ${notReadyPeers.length} peserta siap...`}
                           </button>
                           {!allReady && (
@@ -2571,7 +2664,7 @@ export default function StudyRoomLobby({
                     </button>
                   )}
                   <p className="text-xs font-semibold uppercase tracking-wider text-primary">
-                    {TOPIC_OPTIONS.find((t) => t.id === topicFilter)?.label ?? 'Paket Soal'}
+                    {topicOptions.find((t) => t.id === topicFilter)?.label ?? 'Paket Soal'}
                   </p>
                 </div>
                 <h2 className="font-display text-lg font-bold text-ink mt-1.5">
