@@ -1,7 +1,17 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import { Bookmark, BookOpen, ChevronDown, ChevronLeft, ChevronRight, ChevronUp, Lightbulb, Play, Search } from 'lucide-react';
+import {
+  Bookmark,
+  BookOpen,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+  Lightbulb,
+  Play,
+  Search,
+} from 'lucide-react';
 import type { Kategori, Question } from '@/lib/types';
 import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
@@ -24,9 +34,15 @@ interface StudyBankBrowserProps {
 const PAGE_SIZE = 15;
 
 const KATEGORI_BADGE: Record<Kategori, string> = {
-  TWK: 'bg-sky-500/20 border-sky-400/40 text-sky-300',
-  TIU: 'bg-amber-500/20 border-amber-400/40 text-amber-300',
-  TKP: 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300',
+  TWK: 'bg-primary-soft text-on-primary-soft',
+  TIU: 'bg-warning-soft text-on-warning-soft',
+  TKP: 'bg-success-soft text-on-success-soft',
+};
+
+const KATEGORI_CHIP_ACTIVE: Record<Kategori, string> = {
+  TWK: 'bg-primary text-on-primary border-primary',
+  TIU: 'bg-warning text-white border-warning',
+  TKP: 'bg-success text-on-success border-success',
 };
 
 export default function StudyBankBrowser({
@@ -45,19 +61,37 @@ export default function StudyBankBrowser({
   const sectionTopRef = useRef<HTMLDivElement>(null);
 
   const availableTopics = useMemo(() => {
-    const map = new Map<string, string>();
+    const map = new Map<string, { key: string; kategori: Kategori; shortLabel: string; label: string; count: number }>();
     for (const q of questions) {
       if (pilar !== 'ALL' && q.kategori !== pilar) continue;
-      const label = formatSubkategori(q.subkategori) || q.kategori;
-      const key = `${q.kategori}::${label}`;
-      if (!map.has(key)) {
-        map.set(key, pilar === 'ALL' ? `${q.kategori} · ${label}` : label);
+      const shortLabel = formatSubkategori(q.subkategori) || q.kategori;
+      const key = `${q.kategori}::${shortLabel}`;
+      const existing = map.get(key);
+      if (existing) {
+        existing.count += 1;
+      } else {
+        map.set(key, {
+          key,
+          kategori: q.kategori,
+          shortLabel,
+          label: pilar === 'ALL' ? `${q.kategori} · ${shortLabel}` : shortLabel,
+          count: 1,
+        });
       }
     }
-    return Array.from(map.entries()).sort((a, b) => a[1].localeCompare(b[1], 'id'));
+    return Array.from(map.values()).sort((a, b) => a.label.localeCompare(b.label, 'id'));
   }, [questions, pilar]);
 
-  const effectiveTopic = availableTopics.some(([k]) => k === topic) ? topic : 'ALL';
+  const groupedTopics = useMemo(() => {
+    const groups: { kategori: Kategori; items: typeof availableTopics }[] = [];
+    for (const kat of ['TWK', 'TIU', 'TKP'] as const) {
+      const items = availableTopics.filter((t) => t.kategori === kat);
+      if (items.length > 0) groups.push({ kategori: kat, items });
+    }
+    return groups;
+  }, [availableTopics]);
+
+  const effectiveTopic = availableTopics.some((t) => t.key === topic) ? topic : 'ALL';
 
   const filtered = useMemo(() => {
     const qLower = query.trim().toLowerCase();
@@ -89,32 +123,97 @@ export default function StudyBankBrowser({
     sectionTopRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
-  const practiceTitle =
-    effectiveTopic !== 'ALL'
-      ? `Bank Soal · ${availableTopics.find(([k]) => k === effectiveTopic)?.[1] ?? effectiveTopic}`
-      : pilar === 'ALL'
-        ? 'Latihan Santai · Bank Soal Campuran'
-        : `Latihan Santai · ${pilar}`;
+  const selectTopic = (nextTopic: string) => {
+    playSound('click');
+    setTopic(nextTopic);
+    setPage(1);
+  };
+
+  const activeTopicInfo = availableTopics.find((t) => t.key === effectiveTopic);
+  const practiceTitle = activeTopicInfo
+    ? `Bank Soal · ${activeTopicInfo.label}`
+    : pilar === 'ALL'
+      ? 'Latihan Santai · Bank Soal Campuran'
+      : `Latihan Santai · ${pilar}`;
 
   return (
-    <div ref={sectionTopRef} className="scroll-mt-4 rounded-2xl border border-slate-800 bg-[#131c31] p-4 flex flex-col gap-3">
+    <div
+      ref={sectionTopRef}
+      className="scroll-mt-4 rounded-[24px] border border-line bg-surface p-4 sm:p-5 flex flex-col gap-4"
+    >
       <div className="flex items-start justify-between gap-2 flex-wrap">
         <div>
-          <p className="font-display font-black text-sm text-white flex items-center gap-1.5">
-            <BookOpen className="w-4 h-4 text-sky-400" />
+          <p className="font-display font-bold text-base text-ink flex items-center gap-2">
+            <BookOpen className="w-4 h-4 text-primary" />
             Jelajahi Bank Soal &amp; Pembahasan
           </p>
-          <p className="text-xs text-slate-400 mt-0.5">
-            Cari, baca pembahasan santai, dan tandai soal dari total {questions.length.toLocaleString('id-ID')} soal aktif.
+          <p className="text-xs text-ink-2 mt-0.5">
+            Pilih subtopik di bawah untuk belajar terarah dari total {questions.length.toLocaleString('id-ID')} soal aktif.
           </p>
         </div>
-        <span className="text-[11px] font-black px-2.5 py-1 rounded-lg bg-sky-500/15 border border-sky-400/35 text-sky-300 tabular-nums">
+        <span className="text-xs font-semibold px-3 py-1 rounded-full bg-primary-soft text-on-primary-soft tabular-nums">
           {filtered.length.toLocaleString('id-ID')} soal cocok
         </span>
       </div>
 
-      {/* Filters */}
-      <div className="flex flex-col gap-2">
+      {/* Grouped Subtopic Chips Picker (TWK / TIU / TKP) */}
+      {availableTopics.length > 1 && (
+        <div className="rounded-[18px] border border-line bg-background p-3 sm:p-3.5 flex flex-col gap-3">
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <span className="text-xs font-semibold text-ink">
+              Pilih Materi / Subtopik
+            </span>
+            <button
+              type="button"
+              onClick={() => selectTopic('ALL')}
+              className={`px-3 py-1 rounded-full border text-[11px] font-semibold cursor-pointer transition-colors ${
+                effectiveTopic === 'ALL'
+                  ? 'bg-primary text-on-primary border-primary'
+                  : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
+              }`}
+            >
+              Semua Topik ({questions.length.toLocaleString('id-ID')})
+            </button>
+          </div>
+
+          <div className="flex flex-col gap-2.5">
+            {groupedTopics.map((group) => (
+              <div key={group.kategori} className="flex flex-col gap-1.5">
+                <span
+                  className={`w-fit px-2 py-0.5 rounded-full text-[10px] font-bold tracking-wide ${KATEGORI_BADGE[group.kategori]}`}
+                >
+                  {group.kategori} ({group.items.reduce((sum, i) => sum + i.count, 0)})
+                </span>
+                <div className="flex flex-wrap gap-1.5">
+                  {group.items.map((item) => {
+                    const isSelected = effectiveTopic === item.key;
+                    return (
+                      <button
+                        key={item.key}
+                        type="button"
+                        onClick={() => selectTopic(isSelected ? 'ALL' : item.key)}
+                        className={`px-3 py-1.5 rounded-full border text-xs font-medium cursor-pointer transition-colors ${
+                          isSelected
+                            ? KATEGORI_CHIP_ACTIVE[group.kategori]
+                            : 'bg-surface border-line text-ink hover:bg-surface-2'
+                        }`}
+                      >
+                        {item.shortLabel}{' '}
+                        <span className={`tabular-nums text-[11px] ${isSelected ? 'opacity-90' : 'text-ink-2'}`}>
+                          ({item.count})
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* Search & Dropdown Filters */}
+      <div className="flex flex-col gap-2.5">
         {!hidePilarTabs && (
           <div className="flex flex-wrap gap-1.5">
             {(['ALL', 'TWK', 'TIU', 'TKP'] as const).map((kat) => (
@@ -127,10 +226,10 @@ export default function StudyBankBrowser({
                   setTopic('ALL');
                   setPage(1);
                 }}
-                className={`px-2.5 py-1.5 rounded-xl border text-[11px] font-display font-black cursor-pointer transition-colors ${
+                className={`px-3 py-1.5 rounded-full border text-xs font-semibold cursor-pointer transition-colors ${
                   pilar === kat
-                    ? 'bg-sky-500/20 border-sky-400 text-sky-200'
-                    : 'bg-[#0d1527] border-slate-800 text-slate-400 hover:text-slate-200'
+                    ? 'bg-primary-soft border-primary/40 text-on-primary-soft'
+                    : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
                 }`}
               >
                 {kat === 'ALL' ? 'Semua Pilar' : kat}
@@ -139,26 +238,23 @@ export default function StudyBankBrowser({
           </div>
         )}
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <select
             aria-label="Filter topik soal"
             value={effectiveTopic}
-            onChange={(e) => {
-              setTopic(e.target.value);
-              setPage(1);
-            }}
-            className="w-full px-3 py-2 rounded-xl bg-[#0d1527] border border-slate-800 focus:border-sky-400 focus:outline-none text-xs font-bold text-slate-200"
+            onChange={(e) => selectTopic(e.target.value)}
+            className="w-full px-3.5 py-2.5 rounded-full bg-background border border-line focus:border-primary focus:outline-none text-xs font-semibold text-ink"
           >
             <option value="ALL">Semua Topik ({availableTopics.length})</option>
-            {availableTopics.map(([key, label]) => (
-              <option key={key} value={key}>
-                {label}
+            {availableTopics.map((item) => (
+              <option key={item.key} value={item.key}>
+                {item.label} ({item.count})
               </option>
             ))}
           </select>
 
           <div className="relative">
-            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="w-4 h-4 text-ink-2 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="text"
               value={query}
@@ -167,7 +263,7 @@ export default function StudyBankBrowser({
                 setPage(1);
               }}
               placeholder="Cari kata kunci soal/pembahasan..."
-              className="w-full pl-8 pr-3 py-2 rounded-xl bg-[#0d1527] border border-slate-800 focus:border-sky-400 focus:outline-none text-xs text-slate-200 placeholder:text-slate-500"
+              className="w-full pl-9 pr-3.5 py-2.5 rounded-full bg-background border border-line focus:border-primary focus:outline-none text-xs text-ink placeholder:text-ink-2/70"
             />
           </div>
         </div>
@@ -179,18 +275,20 @@ export default function StudyBankBrowser({
               playSound('click');
               onStartFilteredPractice(practiceTitle, filtered);
             }}
-            className="w-full py-2 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 border-b-[3px] border-emerald-700 active:border-b-0 text-white font-display font-black text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+            className="w-full py-2.5 px-4 rounded-full bg-primary hover:bg-inverse text-on-primary font-semibold text-xs flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
             <Play className="w-3.5 h-3.5" />
-            Latih Santai {Math.min(10, filtered.length)} Soal dari Filter Ini
+            {activeTopicInfo
+              ? `Latih Santai ${Math.min(10, filtered.length)} Soal · ${activeTopicInfo.shortLabel}`
+              : `Latih Santai ${Math.min(10, filtered.length)} Soal dari Filter Ini`}
           </button>
         )}
       </div>
 
       {/* Results List */}
       {pageItems.length === 0 ? (
-        <div className="rounded-xl bg-[#0d1527] border border-slate-800 py-8 px-4 text-center">
-          <p className="text-xs font-bold text-slate-300">Tidak ada soal yang cocok dengan pencarianmu.</p>
+        <div className="rounded-[18px] bg-background border border-line py-8 px-4 text-center">
+          <p className="text-xs font-semibold text-ink-2">Tidak ada soal yang cocok dengan pencarianmu.</p>
           <button
             type="button"
             onClick={() => {
@@ -199,7 +297,7 @@ export default function StudyBankBrowser({
               setQuery('');
               setPage(1);
             }}
-            className="mt-2.5 px-3 py-1.5 rounded-lg bg-[#18233d] border border-slate-700 text-xs font-bold text-sky-300 cursor-pointer"
+            className="mt-3 px-4 py-1.5 rounded-full bg-surface border border-line hover:bg-surface-2 text-xs font-semibold text-primary cursor-pointer"
           >
             Reset Filter Bank Soal
           </button>
@@ -219,9 +317,9 @@ export default function StudyBankBrowser({
             return (
               <div
                 key={q.id}
-                className="rounded-xl border border-slate-800 bg-[#0d1527] overflow-hidden"
+                className="rounded-[16px] border border-line bg-background/60 overflow-hidden"
               >
-                <div className="flex items-start gap-2 p-3">
+                <div className="flex items-start gap-2 p-3.5">
                   <button
                     type="button"
                     onClick={() => {
@@ -230,23 +328,23 @@ export default function StudyBankBrowser({
                     }}
                     className="flex-1 flex items-start gap-2.5 text-left min-w-0 cursor-pointer"
                   >
-                    <span className="font-display font-black text-xs text-slate-400 tabular-nums mt-0.5 flex-shrink-0">
+                    <span className="font-mono-tabular font-semibold text-xs text-ink-2 mt-0.5 flex-shrink-0">
                       #{globalNo}
                     </span>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-1.5 flex-wrap mb-1">
-                        <span className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded border ${KATEGORI_BADGE[q.kategori]}`}>
+                        <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full ${KATEGORI_BADGE[q.kategori]}`}>
                           {getQuestionBadgeLabel(q)}
                         </span>
-                        <span className="text-[11px] font-bold text-slate-400 truncate max-w-[200px]">
+                        <span className="text-[11px] font-medium text-ink-2 truncate max-w-[220px]">
                           {subLabel}
                         </span>
                       </div>
-                      <p className={`text-xs sm:text-sm font-semibold text-slate-100 leading-snug ${isOpen ? '' : 'line-clamp-2'}`}>
+                      <p className={`text-xs sm:text-sm font-medium text-ink leading-snug ${isOpen ? '' : 'line-clamp-2'}`}>
                         {q.pertanyaan}
                       </p>
                     </div>
-                    <span className="text-slate-400 mt-0.5 flex-shrink-0">
+                    <span className="text-ink-2 mt-0.5 flex-shrink-0">
                       {isOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
                     </span>
                   </button>
@@ -255,20 +353,20 @@ export default function StudyBankBrowser({
                     type="button"
                     onClick={() => onToggleBookmark(q.id)}
                     aria-label={isBookmarked ? 'Hapus bookmark soal' : 'Simpan soal sulit'}
-                    className={`flex-shrink-0 p-1.5 rounded-lg border cursor-pointer ${
+                    className={`flex-shrink-0 p-2 rounded-full border cursor-pointer transition-colors ${
                       isBookmarked
-                        ? 'bg-amber-500/20 border-amber-400/50 text-amber-300'
-                        : 'bg-[#131c31] border-slate-800 text-slate-400 hover:text-amber-300'
+                        ? 'bg-warning-soft border-warning/40 text-warning'
+                        : 'bg-surface border-line text-ink-2 hover:bg-warning-soft/50 hover:text-warning'
                     }`}
                   >
-                    <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-amber-400' : ''}`} />
+                    <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-warning' : ''}`} />
                   </button>
                 </div>
 
                 {isOpen && ev && (
-                  <div className="px-3 pb-3 pt-2 border-t border-slate-800/80 bg-[#0b1120] flex flex-col gap-2.5">
+                  <div className="px-3.5 pb-3.5 pt-3 border-t border-line bg-surface flex flex-col gap-3">
                     {q.imageSrc && (
-                      <div className="overflow-hidden rounded-xl border border-slate-700 bg-slate-950/40">
+                      <div className="overflow-hidden rounded-xl border border-line bg-surface-2/40">
                         <img
                           src={q.imageSrc}
                           alt={q.imageAlt || `Gambar soal ${q.id}`}
@@ -277,8 +375,8 @@ export default function StudyBankBrowser({
                         />
                       </div>
                     )}
-                    <FiguralDiagram questionId={q.id} theme="dark" />
-                    <div className="flex flex-col gap-1">
+                    <FiguralDiagram questionId={q.id} theme="light" />
+                    <div className="flex flex-col gap-1.5">
                       {OPTION_KEYS.filter((k) => Boolean(q.pilihan[k])).map((k) => {
                         const isBest = k === ev.bestKey;
                         const isWeighted = hasWeightedOptionScores(q);
@@ -286,24 +384,24 @@ export default function StudyBankBrowser({
                         return (
                           <div
                             key={k}
-                            className={`flex items-start gap-2 px-2.5 py-1.5 rounded-lg border text-xs ${
+                            className={`flex items-start gap-2 px-3 py-2 rounded-xl border text-xs ${
                               isBest
-                                ? 'border-emerald-500/55 bg-emerald-500/12 text-emerald-100'
-                                : 'border-slate-800 bg-[#131c31] text-slate-300'
+                                ? 'border-success/40 bg-success-soft text-on-success-soft font-semibold'
+                                : 'border-line bg-background text-ink'
                             }`}
                           >
-                            <span className="font-display font-black w-4 flex-shrink-0">{k}.</span>
+                            <span className="font-bold w-4 flex-shrink-0">{k}.</span>
                             <span className="flex-1 leading-relaxed">
-                              <FiguralOptionText text={q.pilihan[k]} subkategori={q.subkategori} theme="dark" />
+                              <FiguralOptionText text={q.pilihan[k]} subkategori={q.subkategori} theme="light" />
                             </span>
                             {tkpVal !== null && (
-                              <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-slate-900/80 text-slate-200 flex-shrink-0">
+                              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-surface text-ink flex-shrink-0">
                                 {tkpVal} poin
                               </span>
                             )}
                             {isBest && (
-                              <span className="text-[10px] font-black px-1.5 py-0.5 rounded bg-emerald-500 text-slate-950 flex-shrink-0">
-                                {hasWeightedOptionScores(q) ? 'Terbaik' : 'Kunci'}
+                              <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-success text-on-success flex-shrink-0">
+                                {isWeighted ? 'Terbaik' : 'Kunci'}
                               </span>
                             )}
                           </div>
@@ -311,17 +409,17 @@ export default function StudyBankBrowser({
                       })}
                     </div>
 
-                    <div className="rounded-xl border border-indigo-500/30 bg-indigo-950/30 p-2.5 flex flex-col gap-2">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-display font-extrabold text-indigo-300">
-                        <Lightbulb className="w-3.5 h-3.5 text-amber-400" />
+                    <div className="rounded-[14px] border border-primary/20 bg-primary-soft/40 p-3 flex flex-col gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-on-primary-soft">
+                        <Lightbulb className="w-3.5 h-3.5 text-warning" />
                         Pembahasan ({ev.bestKey ? (hasWeightedOptionScores(q) ? `Terbaik: ${ev.bestKey}` : `Kunci: ${ev.bestKey}`) : '-'})
                       </span>
                       {sections.map((sec, sIdx) => (
-                        <div key={sIdx} className="rounded-lg bg-[#0d1527] border border-slate-800 px-2.5 py-2">
-                          <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-300 mb-0.5">
+                        <div key={sIdx} className="rounded-xl bg-surface border border-line px-3 py-2">
+                          <p className="text-[10px] font-bold uppercase tracking-wider text-primary mb-0.5">
                             {sec.title}
                           </p>
-                          <p className="text-xs text-slate-200 leading-relaxed whitespace-pre-line">
+                          <p className="text-xs text-ink leading-relaxed whitespace-pre-line">
                             {sec.body}
                           </p>
                         </div>
@@ -342,18 +440,18 @@ export default function StudyBankBrowser({
             type="button"
             disabled={safePage <= 1}
             onClick={() => goPage(safePage - 1)}
-            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#0d1527] border border-slate-800 text-xs font-display font-bold text-slate-200 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+            className="inline-flex items-center gap-1 px-3.5 py-2 rounded-full bg-surface border border-line hover:bg-surface-2 text-xs font-semibold text-ink disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
           >
             <ChevronLeft className="w-3.5 h-3.5" /> Prev
           </button>
-          <span className="text-xs font-bold text-slate-400 tabular-nums">
+          <span className="text-xs font-medium text-ink-2 tabular-nums">
             Halaman {safePage} / {totalPages}
           </span>
           <button
             type="button"
             disabled={safePage >= totalPages}
             onClick={() => goPage(safePage + 1)}
-            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#0d1527] border border-slate-800 text-xs font-display font-bold text-slate-200 disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
+            className="inline-flex items-center gap-1 px-3.5 py-2 rounded-full bg-surface border border-line hover:bg-surface-2 text-xs font-semibold text-ink disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed"
           >
             Next <ChevronRight className="w-3.5 h-3.5" />
           </button>
