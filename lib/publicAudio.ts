@@ -20,6 +20,14 @@ export interface OnlineUser {
   micOn: boolean;
   speakerOn: boolean;
   playingTitle?: string;
+  sharedTrack?: {
+    videoId: string;
+    title: string;
+    author: string;
+    thumbnail: string;
+    isPlaying: boolean;
+    updatedAt: number;
+  };
 }
 
 export interface PublicAudioState {
@@ -44,6 +52,7 @@ let initialized = false;
 let myPeerId = '';
 let myNickname = 'Pejuang';
 let myPlayingTitle = '';
+let mySharedTrack: OnlineUser['sharedTrack'] = undefined;
 let channel: ReturnType<NonNullable<typeof supabase>['channel']> | null = null;
 let subscribed = false;
 let cleanMic: CleanMicResult | null = null;
@@ -93,8 +102,46 @@ function trackMyPresence() {
       micOn: state.micOn,
       speakerOn: state.speakerOn,
       playingTitle: myPlayingTitle || undefined,
+      sharedTrack: mySharedTrack,
     })
     .catch(() => {});
+}
+
+export function getMyPublicPeerId(): string {
+  return getPeerId();
+}
+
+function getLatestSharedTrackFromPresence(): PublicMusicPayload | null {
+  if (!channel) return null;
+  const uid = getPeerId();
+  const raw = channel.presenceState() as Record<string, Array<Partial<OnlineUser>>>;
+  let best: PublicMusicPayload | null = null;
+  let bestAt = 0;
+
+  Object.values(raw).forEach((metas) => {
+    if (!Array.isArray(metas)) return;
+    metas.forEach((m) => {
+      if (!m?.userId || m.userId === uid || !m.sharedTrack?.videoId || !m.sharedTrack.isPlaying) {
+        return;
+      }
+      const at = m.sharedTrack.updatedAt || 0;
+      if (at >= bestAt) {
+        bestAt = at;
+        best = {
+          videoId: m.sharedTrack.videoId,
+          title: m.sharedTrack.title,
+          author: m.sharedTrack.author,
+          thumbnail: m.sharedTrack.thumbnail,
+          isPlaying: true,
+          senderId: m.userId,
+          senderName:
+            typeof m.nickname === 'string' && m.nickname.trim() ? m.nickname.trim() : 'Pejuang',
+        };
+      }
+    });
+  });
+
+  return best;
 }
 
 function syncOnlineUsersFromPresence() {
@@ -111,6 +158,7 @@ function syncOnlineUsersFromPresence() {
         micOn: Boolean(m.micOn),
         speakerOn: Boolean(m.speakerOn),
         playingTitle: typeof m.playingTitle === 'string' && m.playingTitle ? m.playingTitle : undefined,
+        sharedTrack: m.sharedTrack,
       });
     });
   });
@@ -366,6 +414,10 @@ export function togglePublicSpeaker(nickname?: string): void {
   });
   trackMyPresence();
   sendSignal('pub_listener_join', { userId: getPeerId(), nickname: myNickname });
+  const latestTrack = getLatestSharedTrackFromPresence();
+  if (latestTrack) {
+    musicListeners.forEach((fn) => fn(latestTrack));
+  }
   notifyState();
 }
 
@@ -432,10 +484,26 @@ export function broadcastPublicMusic(
 ): void {
   ensureChannel();
   myPlayingTitle = track.isPlaying ? track.title : '';
+  mySharedTrack = track.videoId
+    ? {
+        videoId: track.videoId,
+        title: track.title,
+        author: track.author,
+        thumbnail: track.thumbnail,
+        isPlaying: track.isPlaying,
+        updatedAt: Date.now(),
+      }
+    : undefined;
   trackMyPresence();
   sendSignal('pub_music', {
     ...track,
     senderName: senderName || myNickname || 'Pejuang',
     senderId: getPeerId(),
   });
+}
+
+export function clearMySharedMusic(): void {
+  myPlayingTitle = '';
+  mySharedTrack = undefined;
+  trackMyPresence();
 }

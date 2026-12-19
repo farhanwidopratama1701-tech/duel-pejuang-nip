@@ -18,7 +18,9 @@ import {
 } from 'lucide-react';
 import {
   broadcastPublicMusic,
+  clearMySharedMusic,
   ensurePublicPresence,
+  getMyPublicPeerId,
   getPublicAudioState,
   setMyPlayingTitle,
   subscribePublicAudioState,
@@ -297,8 +299,6 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     return subscribePublicMusicRequest(() => {
       const track = currentTrackRef.current;
       if (!track || !isPlayingRef.current) return;
-      const pub = getPublicAudioState();
-      if (!pub.speakerOn && !pub.micOn) return;
       broadcastPublicMusic(
         {
           videoId: track.videoId,
@@ -360,12 +360,24 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
             if (e.data === 1) {
               setIsPlaying(true);
               setErrorMsg('');
-              if (currentTrackRef.current) {
-                setMyPlayingTitle(currentTrackRef.current.title);
+              const active = currentTrackRef.current;
+              if (active) {
+                setMyPlayingTitle(active.title);
+                broadcastPublicMusic(
+                  {
+                    videoId: active.videoId,
+                    title: active.title,
+                    author: active.author,
+                    thumbnail: active.thumbnail,
+                    isPlaying: true,
+                  },
+                  nickname || 'Pejuang'
+                );
               }
             } else if (e.data === 2 || e.data === 0) {
               setIsPlaying(false);
               setMyPlayingTitle('');
+              clearMySharedMusic();
             }
           },
           onError: (e) => {
@@ -426,18 +438,18 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
         pendingVideoRef.current = { videoId: track.videoId, autoplay: true };
       }
 
-      const pub = getPublicAudioState();
-      if (pub.speakerOn || pub.micOn) {
-        broadcastPublicMusic({
+      broadcastPublicMusic(
+        {
           videoId: track.videoId,
           title: track.title,
           author: track.author,
           thumbnail: track.thumbnail,
           isPlaying: true,
-        });
-      }
+        },
+        nickname || 'Pejuang'
+      );
     },
-    [playerReady]
+    [nickname, playerReady]
   );
 
   const togglePlayPause = () => {
@@ -446,20 +458,21 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     const nextPlaying = !isPlaying;
     if (isPlaying) {
       p.pauseVideo();
+      clearMySharedMusic();
     } else {
       setErrorMsg('');
       p.playVideo();
     }
-    const pub = getPublicAudioState();
-    if (pub.speakerOn || pub.micOn) {
-      broadcastPublicMusic({
+    broadcastPublicMusic(
+      {
         videoId: currentTrack.videoId,
         title: currentTrack.title,
         author: currentTrack.author,
         thumbnail: currentTrack.thumbnail,
         isPlaying: nextPlaying,
-      });
-    }
+      },
+      nickname || 'Pejuang'
+    );
   };
 
   const handleStopAndClear = () => {
@@ -474,7 +487,7 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
     setIsPlaying(false);
     setCurrentTrack(null);
     setSharedByLabel('');
-    setMyPlayingTitle('');
+    clearMySharedMusic();
     setErrorMsg('');
   };
 
@@ -728,20 +741,36 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
 
             {pubAudio.onlineUsers.length > 0 && (
               <div className="max-h-24 overflow-y-auto flex flex-col gap-1">
-                {pubAudio.onlineUsers.map((u) => (
-                  <div
-                    key={u.userId}
-                    className="flex items-center justify-between gap-2 rounded-lg bg-surface-2/50 px-2 py-1 text-[11px]"
-                  >
-                    <div className="min-w-0 flex items-center gap-1.5">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
-                      <span className="font-semibold text-ink truncate">{u.nickname}</span>
+                {pubAudio.onlineUsers.map((u) => {
+                  const isMe = u.userId === getMyPublicPeerId();
+                  return (
+                    <div
+                      key={u.userId}
+                      className="flex items-center justify-between gap-2 rounded-lg bg-surface-2/50 px-2 py-1 text-[11px]"
+                    >
+                      <div className="min-w-0 flex items-center gap-1.5">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 flex-shrink-0" />
+                        <span className="font-semibold text-ink truncate">
+                          {u.nickname}
+                          {isMe ? ' (Kamu)' : ''}
+                        </span>
+                      </div>
+                      {!isMe && u.sharedTrack?.videoId ? (
+                        <button
+                          type="button"
+                          onClick={() => void handleLoadTrack(u.sharedTrack!.videoId)}
+                          className="text-[10px] font-bold text-primary hover:underline flex-shrink-0 cursor-pointer"
+                        >
+                          Dengar
+                        </button>
+                      ) : (
+                        <span className="text-[10px] font-semibold text-ink-2 flex-shrink-0">
+                          {u.micOn ? 'Mic Aktif' : u.speakerOn ? 'Mendengar' : u.playingTitle ? 'Putar lagu' : 'Online'}
+                        </span>
+                      )}
                     </div>
-                    <span className="text-[10px] font-semibold text-ink-2 flex-shrink-0">
-                      {u.micOn ? 'Mic Aktif' : u.speakerOn ? 'Mendengar' : u.playingTitle ? 'Putar lagu' : 'Online'}
-                    </span>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             )}
           </div>
@@ -766,30 +795,50 @@ export default function FloatingMusicPlayer({ fullscreen = false, nickname = 'Pe
             </button>
           </div>
           <div className="max-h-36 overflow-y-auto flex flex-col gap-1">
-            {pubAudio.onlineUsers.map((u) => (
-              <div
-                key={u.userId}
-                className="flex items-center justify-between gap-2 rounded-xl bg-surface-2/60 px-2.5 py-1.5 text-xs"
-              >
-                <div className="min-w-0">
-                  <p className="font-bold text-ink truncate leading-tight">{u.nickname}</p>
-                  {u.playingTitle && (
-                    <p className="text-[10px] text-ink-2 truncate">♪ {u.playingTitle}</p>
+            {pubAudio.onlineUsers.map((u) => {
+              const isMe = u.userId === getMyPublicPeerId();
+              return (
+                <div
+                  key={u.userId}
+                  className="flex items-center justify-between gap-2 rounded-xl bg-surface-2/60 px-2.5 py-1.5 text-xs"
+                >
+                  <div className="min-w-0">
+                    <p className="font-bold text-ink truncate leading-tight">
+                      {u.nickname}
+                      {isMe ? ' (Kamu)' : ''}
+                    </p>
+                    {u.playingTitle && (
+                      <p className="text-[10px] text-ink-2 truncate">♪ {u.playingTitle}</p>
+                    )}
+                  </div>
+                  {!isMe && u.sharedTrack?.videoId ? (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setShowOnline(false);
+                        setExpanded(true);
+                        void handleLoadTrack(u.sharedTrack!.videoId);
+                      }}
+                      className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-primary text-on-primary flex-shrink-0 cursor-pointer hover:bg-inverse"
+                    >
+                      Dengar
+                    </button>
+                  ) : (
+                    <span
+                      className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full flex-shrink-0 ${
+                        u.micOn
+                          ? 'bg-emerald-100 text-emerald-800'
+                          : u.speakerOn
+                            ? 'bg-sky-100 text-sky-800'
+                            : 'bg-surface text-ink-2 border border-line'
+                      }`}
+                    >
+                      {u.micOn ? 'Mic' : u.speakerOn ? 'Dengar' : 'Online'}
+                    </span>
                   )}
                 </div>
-                <span
-                  className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full flex-shrink-0 ${
-                    u.micOn
-                      ? 'bg-emerald-100 text-emerald-800'
-                      : u.speakerOn
-                        ? 'bg-sky-100 text-sky-800'
-                        : 'bg-surface text-ink-2 border border-line'
-                  }`}
-                >
-                  {u.micOn ? 'Mic' : u.speakerOn ? 'Dengar' : 'Online'}
-                </span>
-              </div>
-            ))}
+              );
+            })}
           </div>
           <div className="flex items-center gap-1.5 pt-1 border-t border-line">
             <button
