@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect, useRef, useCallback, useReducer, useState } from 'react';
 import { ChevronLeft, ChevronRight, Grid3x3, LogOut } from 'lucide-react';
@@ -343,7 +343,7 @@ export default function TryoutRoomExamView({
   if (!currentQ) return null;
 
   return (
-    <div className="h-[100dvh] md:h-[calc(100dvh-2rem)] w-full max-w-5xl mx-auto bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 md:overflow-hidden flex flex-col">
+    <div className="h-[100dvh] md:h-[calc(100dvh-2rem)] w-full max-w-5xl mx-auto bg-background md:bg-surface md:rounded-[24px] md:border md:border-line md:overflow-hidden flex flex-col">
       {/* Timer */}
       <TryoutTimerBar
         timeLeftSeconds={timeLeft}
@@ -361,15 +361,15 @@ export default function TryoutRoomExamView({
       )}
 
       {/* Top bar */}
-      <div className="bg-[#0d1527] border-b border-slate-800 px-3 sm:px-4 py-1.5 flex items-center justify-between gap-2 flex-shrink-0">
+      <div className="bg-surface-2/70 border-b border-line px-3 sm:px-4 py-1.5 flex items-center justify-between gap-2 flex-shrink-0">
         <button
           type="button"
           onClick={() => setShowExitModal(true)}
-          className="flex items-center gap-1.5 min-h-[40px] px-2 -ml-1 text-slate-300 hover:text-rose-400 font-display font-bold text-xs sm:text-sm transition-colors cursor-pointer"
+          className="flex items-center gap-1.5 min-h-[40px] px-2 -ml-1 text-ink-2 hover:text-rose-400 font-display font-bold text-xs sm:text-sm transition-colors cursor-pointer"
         >
           <LogOut className="w-4 h-4" /> Keluar
         </button>
-        <span className="font-display font-black text-white text-xs sm:text-sm truncate">Tryout Bareng</span>
+        <span className="font-display font-black text-ink text-xs sm:text-sm truncate">Tryout Bareng</span>
         <div className="flex items-center gap-1.5 flex-shrink-0">
           <button
             type="button"
@@ -382,7 +382,7 @@ export default function TryoutRoomExamView({
             type="button"
             onClick={() => setShowSubmitModal(true)}
             disabled={state.isSubmitted}
-            className="lg:hidden flex items-center gap-1 min-h-[40px] bg-emerald-500 hover:bg-emerald-400 disabled:bg-slate-800 disabled:text-slate-400 text-white font-display font-black text-xs px-3 py-1.5 rounded-xl border-b-2 border-emerald-700 cursor-pointer"
+            className="lg:hidden flex items-center gap-1 min-h-[40px] bg-emerald-500 hover:bg-emerald-400 disabled:bg-surface-2 disabled:text-ink-2 text-white font-display font-black text-xs px-3 py-1.5 rounded-xl border-b-2 border-emerald-700 cursor-pointer"
           >
             {state.isSubmitted ? 'Terkirim' : 'Selesai'}
           </button>
@@ -412,12 +412,12 @@ export default function TryoutRoomExamView({
           </div>
 
           {/* Slim Footer */}
-          <div className="flex-shrink-0 bg-[#11192c] border-t border-slate-800 px-3 sm:px-4 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] flex gap-2">
+          <div className="flex-shrink-0 bg-surface border-t border-line px-3 sm:px-4 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] flex gap-2">
             <button
               type="button"
               onClick={() => navigate(Math.max(0, state.currentIndex - 1))}
               disabled={state.currentIndex === 0}
-              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-[#18233d] hover:bg-[#1f2d4f] disabled:opacity-40 font-display font-bold text-slate-200 rounded-xl border border-slate-700 transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
+              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-surface-2 hover:bg-primary-soft disabled:opacity-40 font-display font-bold text-ink rounded-xl border border-line transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
             >
               <ChevronLeft className="w-4 h-4" /> Sebelumnya
             </button>
@@ -425,7 +425,7 @@ export default function TryoutRoomExamView({
               type="button"
               onClick={() => navigate(Math.min(questions.length - 1, state.currentIndex + 1))}
               disabled={state.currentIndex === questions.length - 1}
-              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-[#18233d] hover:bg-[#1f2d4f] disabled:opacity-40 font-display font-bold text-slate-200 rounded-xl border border-slate-700 transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
+              className="flex items-center gap-1.5 flex-1 min-h-[44px] justify-center py-2 bg-surface-2 hover:bg-primary-soft disabled:opacity-40 font-display font-bold text-ink rounded-xl border border-line transition-all text-sm cursor-pointer disabled:cursor-not-allowed"
             >
               Selanjutnya <ChevronRight className="w-4 h-4" />
             </button>
@@ -433,12 +433,12 @@ export default function TryoutRoomExamView({
         </div>
 
         {/* Desktop Permanent Right Panel */}
-        <aside className="hidden lg:flex flex-col border-l border-slate-800 bg-[#0d1527]/80 min-h-0">
-          <div className="px-4 py-2.5 border-b border-slate-800 flex items-center justify-between flex-shrink-0">
-            <span className="font-display font-black text-white text-xs uppercase tracking-wider">
+        <aside className="hidden lg:flex flex-col border-l border-line bg-surface-2/70 min-h-0">
+          <div className="px-4 py-2.5 border-b border-line flex items-center justify-between flex-shrink-0">
+            <span className="font-display font-black text-ink text-xs uppercase tracking-wider">
               Panel Nomor Soal
             </span>
-            <span className="text-[11px] font-extrabold text-sky-300 tabular-nums">
+            <span className="text-[11px] font-extrabold text-sky-700 tabular-nums">
               {answered}/{questions.length} terjawab
             </span>
           </div>
@@ -449,12 +449,12 @@ export default function TryoutRoomExamView({
             onSelect={navigate}
             columnsClass="grid-cols-6"
           />
-          <div className="p-3 border-t border-slate-800 bg-[#11192c] flex-shrink-0">
+          <div className="p-3 border-t border-line bg-surface flex-shrink-0">
             <button
               type="button"
               onClick={() => setShowSubmitModal(true)}
               disabled={state.isSubmitted}
-              className="w-full min-h-[44px] py-2.5 bg-emerald-500 hover:bg-emerald-400 disabled:bg-slate-800 disabled:text-slate-400 text-white font-display font-black text-sm rounded-2xl border-b-4 border-emerald-700 disabled:border-slate-700 active:border-b-0 transition-all cursor-pointer"
+              className="w-full min-h-[44px] py-2.5 bg-emerald-500 hover:bg-emerald-400 disabled:bg-surface-2 disabled:text-ink-2 text-white font-display font-black text-sm rounded-2xl border-b-4 border-emerald-700 disabled:border-line active:border-b-0 transition-all cursor-pointer"
             >
               {state.isSubmitted ? '✅ Jawaban Terkirim — Menunggu peserta lain...' : '✅ Selesai & Kirim'}
             </button>
@@ -467,25 +467,25 @@ export default function TryoutRoomExamView({
         <TryoutSubmitModal answers={state.answers} timeLeftSeconds={timeLeft} onConfirm={handleSubmit} onCancel={() => setShowSubmitModal(false)} />
       )}
       {showExitModal && (
-        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-tooltip flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+        <div className="fixed inset-0 bg-inverse/50 backdrop-blur-sm z-tooltip flex items-center justify-center p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
           <div
             role="dialog"
             aria-modal="true"
             aria-labelledby="tryout-room-exit-title"
-            className="w-full max-w-xs max-h-[calc(100dvh-2rem)] overflow-y-auto bg-[#131c31] rounded-2xl border border-slate-700 shadow-2xl p-5 text-center"
+            className="w-full max-w-xs max-h-[calc(100dvh-2rem)] overflow-y-auto bg-surface rounded-2xl border border-line shadow-2xl p-5 text-center"
           >
             <div className="text-4xl mb-2">⚠️</div>
-            <h3 id="tryout-room-exit-title" className="font-display font-black text-white text-lg mb-1">
+            <h3 id="tryout-room-exit-title" className="font-display font-black text-ink text-lg mb-1">
               Keluar dari Tryout?
             </h3>
-            <p className="text-xs text-slate-400 mb-4">
+            <p className="text-xs text-ink-2 mb-4">
               Semua jawaban yang sudah kamu isi tidak akan disimpan dan kamu akan keluar dari room.
             </p>
             <div className="flex gap-2">
               <button
                 type="button"
                 onClick={() => setShowExitModal(false)}
-                className="flex-1 min-h-[44px] py-2.5 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-sm rounded-xl border border-slate-700 cursor-pointer"
+                className="flex-1 min-h-[44px] py-2.5 bg-surface-2 hover:bg-primary-soft text-ink font-display font-black text-sm rounded-xl border border-line cursor-pointer"
               >
                 Lanjut Ujian
               </button>

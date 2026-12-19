@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -528,8 +528,8 @@ export default function TryoutRoomLobby({
   // ── View: Pilih mode ────────────────────────────────────
   if (mode === 'choose') {
     return (
-      <div className="bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
-        <div className="bg-[#0d1527] border-b border-slate-800 px-4 py-3">
+      <div className="bg-background md:bg-surface md:rounded-[24px] md:border md:border-line overflow-x-clip">
+        <div className="bg-surface-2/70 border-b border-line px-4 py-3">
           <div className="flex items-center gap-3 max-w-xl mx-auto">
             <motion.button
               type="button"
@@ -541,14 +541,14 @@ export default function TryoutRoomLobby({
                 onBack();
               }}
               aria-label="Kembali ke Tryout"
-              className="w-11 h-11 rounded-xl border border-slate-700 bg-[#18233d] text-slate-200 hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
+              className="w-11 h-11 rounded-xl border border-line bg-surface-2 text-ink hover:bg-surface-2 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
               whileTap={{ scale: 0.94 }}
             >
               <ArrowLeft className="w-5 h-5" />
             </motion.button>
             <div>
-              <h1 className="font-display font-black text-white text-lg">👥 Tryout Bareng</h1>
-              <p className="text-xs text-slate-400 font-semibold">Ujian sinkron, hasil bareng</p>
+              <h1 className="font-display font-black text-ink text-lg">👥 Tryout Bareng</h1>
+              <p className="text-xs text-ink-2 font-semibold">Ujian sinkron, hasil bareng</p>
             </div>
           </div>
         </div>
@@ -562,18 +562,18 @@ export default function TryoutRoomLobby({
           )}
 
           {/* Info cara kerja */}
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="bg-[#131c31] rounded-2xl border border-emerald-500/30 p-4 text-white">
-            <h2 className="font-display font-black text-sm text-emerald-300 mb-2">ℹ️ Cara Kerja</h2>
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="bg-surface rounded-2xl border border-emerald-500/30 p-4 text-ink">
+            <h2 className="font-display font-black text-sm text-emerald-700 mb-2">ℹ️ Cara Kerja</h2>
             {['Host buat room → dapat kode → bagikan ke teman', 'Semua peserta klik Siap → host mulai ujian', 'Soal sama, timer bersamaan, dikerjakan sendiri', 'Setelah semua submit → leaderboard muncul bersama'].map((s, i) => (
-              <p key={i} className="text-xs sm:text-sm text-slate-300 font-semibold flex gap-2 mb-1">
+              <p key={i} className="text-xs sm:text-sm text-ink-2 font-semibold flex gap-2 mb-1">
                 <span className="text-emerald-400 font-black">{i + 1}.</span>{s}
               </p>
             ))}
           </motion.div>
 
           {/* Maks peserta */}
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 }} className="bg-[#131c31] rounded-2xl border border-slate-800 p-4">
-            <label className="font-display font-extrabold text-slate-300 text-xs uppercase tracking-wider block mb-2.5">
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 }} className="bg-surface rounded-2xl border border-line p-4">
+            <label className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider block mb-2.5">
               Maks. Peserta Room
             </label>
             <div className="flex gap-2">
@@ -586,7 +586,7 @@ export default function TryoutRoomLobby({
                   className={`flex-1 min-h-[44px] py-2 rounded-xl border font-display font-black text-sm transition-all cursor-pointer disabled:opacity-50 ${
                     maxP === n
                       ? 'border-emerald-400 bg-emerald-500/20 text-emerald-300'
-                      : 'border-slate-700 bg-[#18233d] text-slate-300 hover:border-slate-500'
+                      : 'border-line bg-surface-2 text-ink-2 hover:border-slate-500'
                   }`}
                 >
                   {n}
@@ -595,8 +595,8 @@ export default function TryoutRoomLobby({
             </div>
           </motion.div>
 
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="bg-[#131c31] rounded-2xl border border-slate-800 p-4">
-            <label className="font-display font-extrabold text-slate-300 text-xs uppercase tracking-wider block mb-2.5">
+          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="bg-surface rounded-2xl border border-line p-4">
+            <label className="font-display font-extrabold text-ink-2 text-xs uppercase tracking-wider block mb-2.5">
               Timer Diskusi Per Soal
             </label>
             <div className="flex gap-2">
@@ -609,7 +609,7 @@ export default function TryoutRoomLobby({
                   className={`flex-1 min-h-[44px] rounded-xl border font-display font-black text-xs ${
                     secondsPerQuestion === seconds
                       ? 'border-sky-400 bg-sky-500/20 text-sky-300'
-                      : 'border-slate-700 bg-[#18233d] text-slate-300'
+                      : 'border-line bg-surface-2 text-ink-2'
                   }`}
                 >
                   {seconds < 60 ? `${seconds} dtk` : `${seconds / 60} mnt`}
@@ -630,7 +630,7 @@ export default function TryoutRoomLobby({
             whileTap={{ scale: 0.98 }}
           >
             <div className="w-11 h-11 rounded-xl bg-white/20 flex items-center justify-center text-2xl flex-shrink-0">
-              {isCreating ? <Loader2 className="w-6 h-6 animate-spin text-white" /> : '🏠'}
+              {isCreating ? <Loader2 className="w-6 h-6 animate-spin text-ink" /> : '🏠'}
             </div>
             <div className="text-left flex-1 min-w-0">
               <p className="font-display font-black text-lg leading-tight">{isCreating ? 'Menyiapkan Room…' : 'Buat Room'}</p>
@@ -650,7 +650,7 @@ export default function TryoutRoomLobby({
               placeholder="Kode (mis: TRY123)"
               maxLength={8}
               disabled={isCreating || isJoining}
-              className="flex-1 min-w-0 border border-slate-700 rounded-xl px-3 py-3 font-display font-extrabold text-xs sm:text-sm text-white focus:outline-none focus:border-sky-400 uppercase tracking-wider sm:tracking-widest bg-[#0b1120] disabled:opacity-60"
+              className="flex-1 min-w-0 border border-line rounded-xl px-3 py-3 font-display font-extrabold text-xs sm:text-sm text-ink focus:outline-none focus:border-sky-400 uppercase tracking-wider sm:tracking-widest bg-background disabled:opacity-60"
             />
             <motion.button
               type="button"
@@ -672,16 +672,16 @@ export default function TryoutRoomLobby({
 
           {/* Open Tryout Rooms */}
           {supabase && (
-            <div className="rounded-2xl border border-slate-800 bg-[#131c31] p-3.5">
+            <div className="rounded-2xl border border-line bg-surface p-3.5">
               <div className="flex items-center justify-between gap-2 mb-2">
-                <span className="flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-300">
+                <span className="flex items-center gap-1.5 text-[11px] font-display font-extrabold uppercase tracking-wider text-emerald-700">
                   <Globe className="w-3.5 h-3.5" />
                   Room Tryout Terbuka ({openTryoutRooms.length})
                 </span>
-                <span className="text-[10px] font-bold text-slate-500">Realtime</span>
+                <span className="text-[10px] font-bold text-ink-2/75">Realtime</span>
               </div>
               {openTryoutRooms.length === 0 ? (
-                <p className="text-xs text-slate-400">
+                <p className="text-xs text-ink-2">
                   Belum ada room tryout terbuka. Buat room baru agar teman lain bisa langsung ikut!
                 </p>
               ) : (
@@ -689,13 +689,13 @@ export default function TryoutRoomLobby({
                   {openTryoutRooms.slice(0, 6).map((room) => (
                     <div
                       key={room.roomCode}
-                      className="flex items-center justify-between gap-2 rounded-xl bg-[#0b1120] border border-slate-800 px-3 py-2"
+                      className="flex items-center justify-between gap-2 rounded-xl bg-background border border-line px-3 py-2"
                     >
                       <div className="min-w-0">
-                        <p className="text-xs font-display font-extrabold text-white truncate">
+                        <p className="text-xs font-display font-extrabold text-ink truncate">
                           Room {room.hostName}
                         </p>
-                        <p className="text-[10px] text-slate-400">
+                        <p className="text-[10px] text-ink-2">
                           Kode {room.roomCode} · {room.playerCount}/{room.maxPlayers} peserta
                         </p>
                       </div>
@@ -720,9 +720,9 @@ export default function TryoutRoomLobby({
 
   // ── View: Ruang Tunggu ──────────────────────────────────
   return (
-    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 bg-[#0b1120] md:bg-[#11192c] md:rounded-3xl md:border md:border-slate-800 overflow-x-clip">
+    <div className="min-h-[calc(100dvh-6.5rem)] md:min-h-0 bg-background md:bg-surface md:rounded-[24px] md:border md:border-line overflow-x-clip">
       {/* Header */}
-      <div className="bg-[#0d1527] border-b border-slate-800 px-4 py-3">
+      <div className="bg-surface-2/70 border-b border-line px-4 py-3">
         <div className="flex items-center gap-3 max-w-xl mx-auto">
           <motion.button
             type="button"
@@ -737,16 +737,16 @@ export default function TryoutRoomLobby({
               setParticipants([]);
             }}
             aria-label="Kembali ke pilihan room"
-            className="w-11 h-11 rounded-xl border border-slate-700 bg-[#18233d] text-slate-200 hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
+            className="w-11 h-11 rounded-xl border border-line bg-surface-2 text-ink hover:bg-surface-2 flex items-center justify-center transition-colors cursor-pointer flex-shrink-0"
             whileTap={{ scale: 0.94 }}
           >
             <ArrowLeft className="w-5 h-5" />
           </motion.button>
           <div className="flex-1 min-w-0">
-            <h1 className="font-display font-black text-white text-lg">Ruang Tunggu</h1>
-            <p className="text-xs text-slate-400 font-semibold">{isHost ? '👑 Kamu adalah host' : '🎯 Menunggu host memulai'}</p>
+            <h1 className="font-display font-black text-ink text-lg">Ruang Tunggu</h1>
+            <p className="text-xs text-ink-2 font-semibold">{isHost ? '👑 Kamu adalah host' : '🎯 Menunggu host memulai'}</p>
           </div>
-          <div className="flex items-center gap-1 text-sm font-bold text-slate-300 tabular-nums">
+          <div className="flex items-center gap-1 text-sm font-bold text-ink-2 tabular-nums">
             <Users className="w-4 h-4 text-sky-400" />
             {participants.length}/{maxP}
           </div>
@@ -762,14 +762,14 @@ export default function TryoutRoomLobby({
         )}
 
         {/* Kode room */}
-        <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="bg-[#131c31] rounded-2xl border border-emerald-500/40 p-4 text-center">
-          <p className="text-emerald-300 text-xs font-extrabold uppercase tracking-wider mb-1">KODE ROOM</p>
-          <p className="text-4xl font-display font-black text-white tracking-widest mb-3">{roomCode}</p>
+        <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="bg-surface rounded-2xl border border-emerald-500/40 p-4 text-center">
+          <p className="text-emerald-700 text-xs font-extrabold uppercase tracking-wider mb-1">KODE ROOM</p>
+          <p className="text-4xl font-display font-black text-ink tracking-widest mb-3">{roomCode}</p>
           <button
             type="button"
             onClick={handleCopy}
             className={`flex items-center gap-2 mx-auto px-4 min-h-[44px] py-2 rounded-xl border font-display font-bold text-sm transition-all cursor-pointer ${
-              copied ? 'border-emerald-400 bg-emerald-500/20 text-emerald-200' : 'border-slate-600 bg-[#18233d] text-slate-200 hover:border-slate-500'
+              copied ? 'border-emerald-400 bg-emerald-500/20 text-emerald-200' : 'border-line bg-surface-2 text-ink hover:border-slate-500'
             }`}
           >
             {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
@@ -783,7 +783,7 @@ export default function TryoutRoomLobby({
               className={`mt-2.5 inline-flex items-center gap-1.5 px-3 min-h-[36px] py-1.5 rounded-xl border text-[11px] font-display font-extrabold cursor-pointer ${
                 isPublicRoom
                   ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-200'
-                  : 'border-slate-700 bg-[#0b1120] text-slate-300'
+                  : 'border-line bg-background text-ink-2'
               }`}
             >
               {isPublicRoom ? <Globe className="w-3.5 h-3.5" /> : <Lock className="w-3.5 h-3.5" />}
@@ -803,10 +803,10 @@ export default function TryoutRoomLobby({
         )}
 
         {/* Daftar peserta */}
-        <div className="bg-[#131c31] rounded-2xl border border-slate-800 overflow-hidden">
-          <div className="px-4 py-3 border-b border-slate-800 bg-[#0d1527] flex items-center gap-2">
+        <div className="bg-surface rounded-2xl border border-line overflow-hidden">
+          <div className="px-4 py-3 border-b border-line bg-surface-2/70 flex items-center gap-2">
             <Users className="w-4 h-4 text-sky-400" />
-            <h3 className="font-display font-black text-white text-sm">Peserta ({participants.length})</h3>
+            <h3 className="font-display font-black text-ink text-sm">Peserta ({participants.length})</h3>
           </div>
 
           <AnimatePresence>
@@ -817,7 +817,7 @@ export default function TryoutRoomLobby({
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: 20 }}
                 transition={{ delay: i * 0.05 }}
-                className="flex items-center gap-3 px-4 py-3 border-b border-slate-800/70 last:border-0"
+                className="flex items-center gap-3 px-4 py-3 border-b border-line last:border-0"
               >
                 {/* Avatar */}
                 <PlayerAvatar
@@ -827,7 +827,7 @@ export default function TryoutRoomLobby({
                 />
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5">
-                    <span className="font-bold text-white text-sm truncate">{p.nickname}</span>
+                    <span className="font-bold text-ink text-sm truncate">{p.nickname}</span>
                     {p.deviceType && (
                       <span
                         title={p.deviceType === 'mobile' ? 'HP (Mobile)' : 'Web Desktop'}
@@ -841,11 +841,11 @@ export default function TryoutRoomLobby({
                       </span>
                     )}
                     {i === 0 && <Crown className="w-3.5 h-3.5 text-amber-400 fill-amber-400 flex-shrink-0" />}
-                    {p.userId === myUserId && <span className="text-xs text-slate-400">(kamu)</span>}
+                    {p.userId === myUserId && <span className="text-xs text-ink-2">(kamu)</span>}
                   </div>
                 </div>
                 {/* Status ready */}
-                <span className={`text-xs font-black px-2 py-1 rounded-lg flex-shrink-0 ${p.isReady ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-[#18233d] text-slate-400 border border-slate-700'}`}>
+                <span className={`text-xs font-black px-2 py-1 rounded-lg flex-shrink-0 ${p.isReady ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30' : 'bg-surface-2 text-ink-2 border border-line'}`}>
                   {p.isReady ? '✅ Siap' : '⏳ Belum'}
                 </span>
                 {/* Kick button (host only, bukan diri sendiri) */}
@@ -866,9 +866,9 @@ export default function TryoutRoomLobby({
           {participants.length === 1 && (
             <div className="px-4 py-6 text-center">
               <motion.div animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 2, ease: 'linear' }} className="inline-block mb-2">
-                <Loader2 className="w-7 h-7 text-slate-500" />
+                <Loader2 className="w-7 h-7 text-ink-2/75" />
               </motion.div>
-              <p className="text-sm text-slate-400 font-semibold">Menunggu peserta lain...</p>
+              <p className="text-sm text-ink-2 font-semibold">Menunggu peserta lain...</p>
             </div>
           )}
         </div>
@@ -879,7 +879,7 @@ export default function TryoutRoomLobby({
           onClick={handleToggleReady}
           className={`w-full min-h-[44px] py-3.5 font-display font-black text-base rounded-2xl transition-all cursor-pointer ${
             myState?.isReady
-              ? 'bg-[#18233d] border border-slate-700 text-slate-200 hover:bg-[#1f2d4f]'
+              ? 'bg-surface-2 border border-line text-ink hover:bg-primary-soft'
               : 'bg-emerald-500 hover:bg-emerald-400 text-white border-b-4 border-emerald-700 active:border-b-0'
           }`}
           whileTap={{ y: 3 }}
@@ -911,7 +911,7 @@ export default function TryoutRoomLobby({
               </motion.button>
             )}
             {!allReady && participants.length >= 2 && (
-              <p className="text-center text-sm text-slate-400 font-semibold">
+              <p className="text-center text-sm text-ink-2 font-semibold">
                 ⏳ Tunggu semua peserta klik Siap...
               </p>
             )}

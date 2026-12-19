@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useEffect } from 'react';
 import { motion } from 'framer-motion';
@@ -41,9 +41,9 @@ export default function TryoutRoomResult({
   }, [myRank]);
 
   return (
-    <div className="md:rounded-3xl bg-[#0b1120] md:bg-[#11192c] md:border md:border-slate-800 overflow-hidden">
+    <div className="md:rounded-[24px] bg-background md:bg-surface md:border md:border-line overflow-hidden">
       {/* Header */}
-      <div className="pt-8 pb-6 px-4 text-center border-b border-slate-800 bg-gradient-to-b from-slate-900 to-[#11192c]">
+      <div className="pt-8 pb-6 px-4 text-center border-b border-line bg-surface">
         <motion.div
           initial={{ scale: 0, rotate: -20 }}
           animate={{ scale: 1, rotate: 0 }}
@@ -56,7 +56,7 @@ export default function TryoutRoomResult({
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
-          className="text-3xl font-display font-black text-white"
+          className="text-3xl font-display font-black text-ink"
         >
           Hasil Tryout Bareng
         </motion.h1>
@@ -64,7 +64,7 @@ export default function TryoutRoomResult({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.35 }}
-          className="text-slate-400 font-semibold mt-1 text-sm"
+          className="text-ink-2 font-semibold mt-1 text-sm"
         >
           {ranked.length} peserta · Sesi selesai
         </motion.p>
@@ -80,7 +80,7 @@ export default function TryoutRoomResult({
                 ? 'bg-amber-400 border-amber-300 text-slate-950'
                 : myRank <= 3
                 ? 'bg-sky-500 border-sky-400 text-white'
-                : 'bg-[#18233d] border-slate-700 text-white'
+                : 'bg-surface-2 border-line text-ink'
             }`}
           >
             {myRank <= 3 ? MEDALS[myRank - 1] : `#${myRank}`} Posisiku
@@ -91,9 +91,9 @@ export default function TryoutRoomResult({
       <div className="max-w-xl mx-auto px-4 py-5 pb-8 flex flex-col gap-4">
 
         {/* Leaderboard */}
-        <div className="bg-[#131c31] rounded-2xl border border-slate-800 overflow-hidden">
-          <div className="bg-[#0d1527] px-4 py-3 border-b border-slate-800">
-            <h2 className="font-display font-black text-white text-sm">📊 Leaderboard Sesi</h2>
+        <div className="bg-surface rounded-2xl border border-line overflow-hidden">
+          <div className="bg-surface-2/70 px-4 py-3 border-b border-line">
+            <h2 className="font-display font-black text-ink text-sm">📊 Leaderboard Sesi</h2>
           </div>
 
           {ranked.map((p, idx) => {
@@ -105,7 +105,7 @@ export default function TryoutRoomResult({
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.1 + idx * 0.07 }}
-                className={`flex items-center gap-3 px-4 py-3 border-b border-slate-800/70 last:border-0 ${isMe ? 'bg-sky-500/10' : ''}`}
+                className={`flex items-center gap-3 px-4 py-3 border-b border-line last:border-0 ${isMe ? 'bg-sky-500/10' : ''}`}
               >
                 {/* Rank */}
                 <div className="w-8 text-center flex-shrink-0">
@@ -113,14 +113,14 @@ export default function TryoutRoomResult({
                 </div>
 
                 {/* Avatar */}
-                <div className={`w-9 h-9 rounded-xl border flex items-center justify-center font-display font-black text-white text-sm flex-shrink-0 ${isMe ? 'bg-sky-500 border-sky-400' : 'bg-[#18233d] border-slate-700'}`}>
+                <div className={`w-9 h-9 rounded-xl border flex items-center justify-center font-display font-black text-white text-sm flex-shrink-0 ${isMe ? 'bg-sky-500 border-sky-400' : 'bg-surface-2 border-line'}`}>
                   {getAvatarInitials(p.nickname) ?? 'P'}
                 </div>
 
                 {/* Info */}
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5">
-                    <span className={`font-bold text-sm truncate ${isMe ? 'text-sky-300' : 'text-white'}`}>
+                    <span className={`font-bold text-sm truncate ${isMe ? 'text-sky-700' : 'text-ink'}`}>
                       {p.nickname}{isMe ? ' (kamu)' : ''}
                     </span>
                     {r.lulusSemua && (
@@ -129,24 +129,24 @@ export default function TryoutRoomResult({
                       </span>
                     )}
                   </div>
-                  <p className="text-xs text-slate-400 font-semibold">
+                  <p className="text-xs text-ink-2 font-semibold">
                     TWK {r.skorTWK} · TIU {r.skorTIU} · TKP {r.skorTKP}
                   </p>
                 </div>
 
                 {/* Total skor */}
                 <div className="flex-shrink-0 text-right">
-                  <span className={`font-display font-black text-lg tabular-nums ${isMe ? 'text-sky-300' : 'text-white'}`}>
+                  <span className={`font-display font-black text-lg tabular-nums ${isMe ? 'text-sky-700' : 'text-ink'}`}>
                     {r.skorTotal}
                   </span>
-                  <p className="text-xs text-slate-500">/{MAX_SKOR.TOTAL}</p>
+                  <p className="text-xs text-ink-2/75">/{MAX_SKOR.TOTAL}</p>
                 </div>
               </motion.div>
             );
           })}
 
           {ranked.length === 0 && (
-            <div className="px-4 py-8 text-center text-slate-400 text-sm font-semibold">
+            <div className="px-4 py-8 text-center text-ink-2 text-sm font-semibold">
               Belum ada hasil tersedia
             </div>
           )}
@@ -158,9 +158,9 @@ export default function TryoutRoomResult({
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="bg-[#131c31] rounded-2xl border border-slate-800 p-4"
+            className="bg-surface rounded-2xl border border-line p-4"
           >
-            <h3 className="font-display font-black text-sky-300 mb-3 text-sm">📝 Skorku Detail</h3>
+            <h3 className="font-display font-black text-sky-700 mb-3 text-sm">📝 Skorku Detail</h3>
             <div className="grid grid-cols-3 gap-2">
               {[
                 { label: 'TWK', skor: myResult.skorTWK, max: myResult.maxTWK || MAX_SKOR.TWK, pg: PASSING_GRADE.TWK, lulus: myResult.lulusTWK, color: 'bg-sky-500' },
@@ -168,10 +168,10 @@ export default function TryoutRoomResult({
                 { label: 'TKP', skor: myResult.skorTKP, max: myResult.maxTKP || MAX_SKOR.TKP, pg: PASSING_GRADE.TKP, lulus: myResult.lulusTKP, color: 'bg-emerald-500' },
               ].map((p) => (
                 <div key={p.label} className={`rounded-xl border p-2.5 text-center ${p.lulus ? 'border-emerald-500/40 bg-emerald-500/15' : 'border-rose-500/40 bg-rose-500/15'}`}>
-                  <span className={`text-xs font-black px-1.5 py-0.5 rounded text-white ${p.color}`}>{p.label}</span>
-                  <p className={`text-xl font-display font-black tabular-nums mt-1 ${p.lulus ? 'text-emerald-300' : 'text-rose-300'}`}>{p.skor}</p>
-                  <p className="text-xs text-slate-400 font-semibold">/{p.max}</p>
-                  <p className={`text-xs font-bold mt-0.5 ${p.lulus ? 'text-emerald-300' : 'text-rose-300'}`}>
+                  <span className={`text-xs font-black px-1.5 py-0.5 rounded text-ink ${p.color}`}>{p.label}</span>
+                  <p className={`text-xl font-display font-black tabular-nums mt-1 ${p.lulus ? 'text-emerald-700' : 'text-rose-700'}`}>{p.skor}</p>
+                  <p className="text-xs text-ink-2 font-semibold">/{p.max}</p>
+                  <p className={`text-xs font-bold mt-0.5 ${p.lulus ? 'text-emerald-700' : 'text-rose-700'}`}>
                     {p.lulus ? '✅' : `❌ PG:${p.pg}`}
                   </p>
                 </div>
@@ -212,7 +212,7 @@ export default function TryoutRoomResult({
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.75 }}
-            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-[#18233d] hover:bg-[#1f2d4f] text-slate-200 font-display font-black text-base rounded-2xl border border-slate-700 transition-all cursor-pointer"
+            className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3.5 bg-surface-2 hover:bg-primary-soft text-ink font-display font-black text-base rounded-2xl border border-line transition-all cursor-pointer"
             whileTap={{ y: 2 }}
           >
             <Home className="w-5 h-5" /> Kembali ke Menu
