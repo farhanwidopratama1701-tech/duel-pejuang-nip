@@ -40,6 +40,11 @@ import {
   type OpenRoomListing,
 } from '@/lib/openRoomsSupabase';
 import {
+  joinPartyAsMember,
+  leaveParty,
+  startPartyAsHost,
+} from '@/lib/partySync';
+import {
   loadFriendNetwork,
   lookupFriendById,
   sendFriendRequest,
@@ -809,6 +814,7 @@ export default function StudyRoomLobby({
     setParticipants([me]);
     setMode('waiting');
     setError('');
+    startPartyAsHost(code, nickname || 'Host', uid);
 
     const channel = supabase.channel(`study-room-${code}`, {
       config: { presence: { key: uid } },
@@ -860,6 +866,7 @@ export default function StudyRoomLobby({
       setIsCoHost(false);
       setError('');
       setMode('waiting');
+      joinPartyAsMember(code, nickname || 'Pejuang', uid);
 
       const channel = supabase.channel(`study-room-${code}`);
       channelRef.current = channel;
@@ -921,6 +928,7 @@ export default function StudyRoomLobby({
     send('room_closed', { hostId: userIdRef.current });
     publisherRef.current?.stop();
     cleanupMedia();
+    leaveParty(true);
     channelRef.current?.unsubscribe();
     setMode('choose');
   };
@@ -928,6 +936,7 @@ export default function StudyRoomLobby({
   const handleLeave = () => {
     send('participant_leave', { userId: userIdRef.current });
     cleanupMedia();
+    leaveParty(false);
     channelRef.current?.unsubscribe();
     setMode('choose');
   };

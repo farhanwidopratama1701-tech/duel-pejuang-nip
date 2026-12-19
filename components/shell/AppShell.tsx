@@ -8,6 +8,7 @@ import { PlayerProfile } from '@/lib/types';
 import BottomNav from './BottomNav';
 import SideNav from './SideNav';
 import OfflineStatusBar from './OfflineStatusBar';
+import PartyBar from './PartyBar';
 import AmbientArenaBackdrop from '../AmbientArenaBackdrop';
 
 type View =
@@ -71,6 +72,7 @@ export default function AppShell({ currentView, profile, onNavigate, onOpenProfi
         >
           <div className={`mx-auto px-3 py-3 sm:px-5 md:py-6 md:px-8 ${containerWidthClass}`}>
             <OfflineStatusBar />
+            <PartyBar currentView={currentView} onNavigate={onNavigate} />
             {children}
           </div>
         </main>
