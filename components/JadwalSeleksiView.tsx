@@ -7,17 +7,23 @@ import {
   Calendar,
   CalendarCheck,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Clock,
+  FileText,
   Scale,
   Search,
   ShieldCheck,
   Sparkles,
+  UserCheck,
 } from 'lucide-react';
 import {
+  DOKUMEN_WAJIB_DISIAPKAN,
   INSTANSI_PUSAT_CPNS_2026,
   JADWAL_SELEKSI_CPNS_2026,
   JADWAL_SOURCE,
   KEPMENPANRB_674_2026,
+  PERSYARATAN_UMUM_PELAMAR,
   getJadwalStatus,
   type JadwalStatus,
 } from '@/lib/jadwalCpns2026';
@@ -32,6 +38,7 @@ type FilterKey = 'all' | 'berlangsung' | 'akan-datang' | 'selesai' | 'skd' | 'sk
 export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
   const [filter, setFilter] = useState<FilterKey>('all');
   const [instansiQuery, setInstansiQuery] = useState('');
+  const [openDetailId, setOpenDetailId] = useState<string>('kuota-pusat-daerah');
 
   const { enriched, selesaiCount, berlangsungCount, nextSkdHint } = useMemo(() => {
     const now = new Date();
@@ -284,6 +291,141 @@ export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
               </ul>
             </section>
           </div>
+
+          {/* Detail Tambahan KepmenPANRB 674/2026 (Accordion) */}
+          <section className="flex flex-col gap-2">
+            <h2 className="font-display font-black text-base text-ink flex items-center gap-2">
+              <Scale className="w-4 h-4 text-primary" />
+              Detail Lengkap KepmenPANRB 674/2026
+            </h2>
+            <div className="flex flex-col gap-2">
+              {KEPMENPANRB_674_2026.detailTambahan.map((sec) => {
+                const isOpen = openDetailId === sec.id;
+                return (
+                  <div
+                    key={sec.id}
+                    className="rounded-2xl border border-line bg-surface overflow-hidden"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => {
+                        playSound('click');
+                        setOpenDetailId(isOpen ? '' : sec.id);
+                      }}
+                      className="w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-surface-2/60 cursor-pointer"
+                    >
+                      <div className="min-w-0">
+                        <p className="font-display font-extrabold text-sm text-ink leading-snug">
+                          {sec.title}
+                        </p>
+                        <p className="text-[11px] text-ink-2 mt-0.5">{sec.subtitle}</p>
+                      </div>
+                      {isOpen ? (
+                        <ChevronUp className="w-4 h-4 text-ink-2 flex-shrink-0" />
+                      ) : (
+                        <ChevronDown className="w-4 h-4 text-ink-2 flex-shrink-0" />
+                      )}
+                    </button>
+                    {isOpen && (
+                      <div className="px-4 pb-3.5 pt-2 border-t border-line bg-background/50">
+                        <ul className="flex flex-col gap-1.5">
+                          {sec.points.map((pt) => (
+                            <li key={pt} className="flex items-start gap-2 text-xs text-ink leading-relaxed">
+                              <CheckCircle2 className="w-3.5 h-3.5 text-primary mt-0.5 flex-shrink-0" />
+                              <span>{pt}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* Persyaratan Umum Pelamar (PNS & PPPK) */}
+          <section className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-3">
+            <div className="flex items-center gap-2">
+              <UserCheck className="w-4 h-4 text-primary flex-shrink-0" />
+              <h2 className="font-display font-black text-base text-ink">
+                Persyaratan Umum Pelamar (PNS &amp; PPPK)
+              </h2>
+            </div>
+            <p className="text-xs text-ink-2 leading-relaxed">
+              <span className="font-bold text-ink">(1)</span> {PERSYARATAN_UMUM_PELAMAR.ayat1Intro}
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+              {PERSYARATAN_UMUM_PELAMAR.ayat1Items.map((item) => (
+                <div
+                  key={item.key}
+                  className="flex items-start gap-2.5 rounded-xl border border-line/80 bg-surface-2/40 px-3 py-2 text-xs text-ink leading-relaxed"
+                >
+                  <span className="w-5 h-5 rounded-md bg-primary-soft text-on-primary-soft font-mono font-bold text-[11px] flex items-center justify-center flex-shrink-0 mt-0.5">
+                    {item.key}
+                  </span>
+                  <span>{item.text}</span>
+                </div>
+              ))}
+            </div>
+            <div className="flex flex-col gap-1.5 pt-2 border-t border-line">
+              {PERSYARATAN_UMUM_PELAMAR.ayatLain.map((row) => (
+                <p key={row.no} className="text-xs text-ink-2 leading-relaxed">
+                  <span className="font-bold text-ink">{row.no}</span> {row.text}
+                </p>
+              ))}
+            </div>
+          </section>
+
+          {/* Dokumen Wajib Disiapkan */}
+          <section className="flex flex-col gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-display font-black text-base text-ink flex items-center gap-2">
+                <FileText className="w-4 h-4 text-primary" />
+                Dokumen Wajib Disiapkan
+              </h2>
+              <span className="text-[11px] font-bold text-ink-2">
+                {DOKUMEN_WAJIB_DISIAPKAN.filter((d) => d.wajib).length} wajib ·{' '}
+                {DOKUMEN_WAJIB_DISIAPKAN.filter((d) => !d.wajib).length} pendukung
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              {DOKUMEN_WAJIB_DISIAPKAN.map((doc) => (
+                <div
+                  key={doc.id}
+                  className={`rounded-2xl border p-3.5 flex flex-col justify-between gap-2 ${
+                    doc.wajib ? 'border-line bg-surface' : 'border-dashed border-line bg-surface-2/40'
+                  }`}
+                >
+                  <div>
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <p className="font-display font-extrabold text-sm text-ink leading-snug">
+                        {doc.nama}
+                      </p>
+                      <span
+                        className={`text-[10px] font-display font-black uppercase tracking-wider px-2 py-0.5 rounded-full flex-shrink-0 ${
+                          doc.wajib
+                            ? 'bg-primary-soft text-on-primary-soft'
+                            : 'bg-surface-2 text-ink-2'
+                        }`}
+                      >
+                        {doc.wajib ? 'Wajib' : 'Jika diminta'}
+                      </span>
+                    </div>
+                    <p className="text-xs text-ink-2 mt-1 leading-relaxed">{doc.keterangan}</p>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-line/70">
+                    <span className="px-2 py-0.5 rounded-md bg-sky-50 border border-sky-200/80 text-sky-800 font-mono text-[10px] font-bold">
+                      {doc.format}
+                    </span>
+                    <span className="px-2 py-0.5 rounded-md bg-surface-2 border border-line text-ink-2 font-mono text-[10px] font-semibold">
+                      {doc.maxSize}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
         </div>
       ) : filter === 'instansi' ? (
         <div className="flex flex-col gap-3">
