@@ -29,6 +29,8 @@ const CHANNEL_NAME = 'dpn-public-audio';
 const RTC_CONFIG: RTCConfiguration = {
   iceServers: [{ urls: 'stun:stun.l.google.com:19302' }],
 };
+let turnIceServersPromise: Promise<RTCIceServer[] | null> | null = null;
+let turnIceServersFetchedAt = 0;
 
 let initialized = false;
 let myPeerId = '';
@@ -39,6 +41,7 @@ let subscribed = false;
 let cleanMic: CleanMicResult | null = null;
 let sharedAudioStream: MediaStream | null = null;
 const peerConnections = new Map<string, RTCPeerConnection>();
+const pendingIceCandidates = new Map<string, RTCIceCandidateInit[]>();
 const audioEls = new Map<string, HTMLAudioElement>();
 const sharedAudioTracks = new Set<MediaStreamTrack>();
 const remoteSpeakerIds = new Set<string>();
@@ -132,7 +135,49 @@ function cleanupPeer(peerId: string) {
     audioEls.delete(peerId);
   }
   remoteSpeakerIds.delete(peerId);
+  pendingIceCandidates.delete(peerId);
   notifyState();
+}
+
+async function applyRelayConfiguration(pc: RTCPeerConnection): Promise<void> {
+  const now = Date.now();
+  if (!turnIceServersPromise || now - turnIceServersFetchedAt > 50 * 60_000) {
+    turnIceServersFetchedAt = now;
+    turnIceServersPromise = fetch('/api/public-audio/ice-servers', { cache: 'no-store' })
+      .then(async (response) => {
+        const payload = (await response.json()) as { iceServers?: RTCIceServer[]; error?: string; configured?: boolean };
+        if (!response.ok || !Array.isArray(payload.iceServers) || payload.iceServers.length === 0) {
+          if (response.status === 503 || payload.configured === false) {
+            state.error = 'Relay audio belum dikonfigurasi. Koneksi lintas jaringan di HP bisa gagal sampai TURN diaktifkan.';
+          } else if (payload.error) {
+            state.error = payload.error;
+          }
+          notifyState();
+          return null;
+        }
+        return payload.iceServers;
+      })
+      .catch(() => null);
+  }
+
+  const relayServers = await turnIceServersPromise;
+  if (pc.signalingState !== 'closed' && relayServers?.length) {
+    pc.setConfiguration({ ...RTC_CONFIG, iceServers: relayServers });
+    state.error = '';
+    notifyState();
+  }
+}
+
+async function flushPendingIceCandidates(peerId: string, pc: RTCPeerConnection) {
+  const pending = pendingIceCandidates.get(peerId) ?? [];
+  pendingIceCandidates.delete(peerId);
+  for (const candidate of pending) {
+    try {
+      await pc.addIceCandidate(new RTCIceCandidate(candidate));
+    } catch {
+      // A stale candidate can be discarded; the remaining candidates may still connect.
+    }
+  }
 }
 
 function cleanupAllPeers() {
@@ -197,7 +242,15 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
   };
 
   pc.onconnectionstatechange = () => {
+    if (pc.connectionState === 'connected') {
+      state.error = '';
+      notifyState();
+    }
     if (pc.connectionState === 'failed' || pc.connectionState === 'closed' || pc.connectionState === 'disconnected') {
+      if (pc.connectionState === 'failed') {
+        state.error = 'Audio gagal tersambung antarjaringan. Aktifkan konfigurasi TURN di server, lalu coba lagi.';
+        notifyState();
+      }
       cleanupPeer(remoteId);
     }
   };
@@ -210,6 +263,7 @@ async function sendOfferTo(remoteId: string) {
   if ((!cleanMic?.stream && !sharedAudioStream) || remoteId === getPeerId()) return;
   try {
     const pc = getOrCreatePeerConnection(remoteId);
+    await applyRelayConfiguration(pc);
     if (pc.signalingState !== 'stable') return;
     const senders = pc.getSenders();
     cleanMic?.stream.getTracks().forEach((track) => {
@@ -264,7 +318,9 @@ function ensureChannel() {
       if (p?.targetId !== uid || !p.fromId || !p.sdp) return;
       try {
         const pc = getOrCreatePeerConnection(p.fromId);
+        await applyRelayConfiguration(pc);
         await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
+        await flushPendingIceCandidates(p.fromId, pc);
         const answer = await pc.createAnswer();
         await pc.setLocalDescription(answer);
         sendSignal('pub_answer', {
@@ -282,7 +338,9 @@ function ensureChannel() {
       const pc = peerConnections.get(p.fromId);
       if (!pc) return;
       try {
+        await applyRelayConfiguration(pc);
         await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
+        await flushPendingIceCandidates(p.fromId, pc);
       } catch {
         // ignore
       }
@@ -292,6 +350,12 @@ function ensureChannel() {
       if (p?.targetId !== uid || !p.fromId || !p.candidate) return;
       const pc = peerConnections.get(p.fromId);
       if (!pc) return;
+      if (!pc.remoteDescription) {
+        const pending = pendingIceCandidates.get(p.fromId) ?? [];
+        pending.push(p.candidate);
+        pendingIceCandidates.set(p.fromId, pending);
+        return;
+      }
       try {
         await pc.addIceCandidate(new RTCIceCandidate(p.candidate));
       } catch {
