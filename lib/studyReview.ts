@@ -557,7 +557,10 @@ function parseInlineAnswerExplanation(text: string): ExplanationSection[] | null
 function parseInlineOptionAnalyses(
   text: string
 ): { preamble: string; sections: ExplanationSection[] } | null {
-  const markerPattern = /(^|[.!?;…]\s+)(?:opsi\s+)?([A-E])(?:[.):]\s+|\s+(?=[A-Za-z]))/gim;
+  // Explanation banks commonly flatten option notes into one paragraph, e.g.
+  // "Penjelasan: a. ... b. ... c. ...". Split those markers into readable
+  // sections as well as the uppercase A-E format used by other providers.
+  const markerPattern = /(^|[.!?;…:]\s+)(?:opsi\s+)?([A-E])(?:[.):]\s+|\s+(?=[A-Za-z]))/gim;
   const markers = [...text.matchAll(markerPattern)].map((match) => ({
     start: (match.index ?? 0) + match[1].length,
     bodyStart: (match.index ?? 0) + match[0].length,
