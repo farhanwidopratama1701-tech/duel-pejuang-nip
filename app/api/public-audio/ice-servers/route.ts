@@ -31,13 +31,17 @@ export async function GET(request: Request) {
   if (!limit || limit.resetAt <= now) requestsByIp.set(ip, { count: 1, resetAt: now + REQUEST_WINDOW_MS });
   else limit.count += 1;
 
-  const appName = process.env.METERED_APP_NAME?.trim();
+  const configuredAppName = process.env.METERED_APP_NAME?.trim();
   const apiKey = process.env.METERED_API_KEY?.trim();
-  if (!appName || !apiKey) {
+  if (!configuredAppName || !apiKey) {
     return json({ configured: false, error: 'Relay audio gratis belum dikonfigurasi.' }, 503);
   }
+  const appName = configuredAppName
+    .replace(/^https?:\/\//i, '')
+    .replace(/\.metered\.live\/?$/i, '')
+    .replace(/\/$/, '');
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(appName)) {
-    return json({ error: 'METERED_APP_NAME harus berupa nama app saja, tanpa https:// atau .metered.live.' }, 500);
+    return json({ error: 'Nama app Metered tidak valid. Periksa METERED_APP_NAME di Vercel.' }, 500);
   }
 
   try {

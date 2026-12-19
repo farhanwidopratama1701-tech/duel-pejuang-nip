@@ -4,6 +4,7 @@ import { supabase } from './supabase';
 import { getOrCreateUserId } from './gameLogic';
 import { createCleanMicStream, type CleanMicResult } from './voiceAudioFilter';
 import { claimAudioShareRoute, releaseAudioShareRoute } from './audioShareRoute';
+import { getAudioIceServers } from './audioRtc';
 
 export interface OnlineUser {
   userId: string;
@@ -29,8 +30,6 @@ const CHANNEL_NAME = 'dpn-public-audio';
 const RTC_CONFIG: RTCConfiguration = {
   iceServers: [{ urls: 'stun:stun.l.google.com:19302' }],
 };
-let turnIceServersPromise: Promise<RTCIceServer[] | null> | null = null;
-let turnIceServersFetchedAt = 0;
 
 let initialized = false;
 let myPeerId = '';
@@ -140,30 +139,13 @@ function cleanupPeer(peerId: string) {
 }
 
 async function applyRelayConfiguration(pc: RTCPeerConnection): Promise<void> {
-  const now = Date.now();
-  if (!turnIceServersPromise || now - turnIceServersFetchedAt > 50 * 60_000) {
-    turnIceServersFetchedAt = now;
-    turnIceServersPromise = fetch('/api/public-audio/ice-servers', { cache: 'no-store' })
-      .then(async (response) => {
-        const payload = (await response.json()) as { iceServers?: RTCIceServer[]; error?: string; configured?: boolean };
-        if (!response.ok || !Array.isArray(payload.iceServers) || payload.iceServers.length === 0) {
-          if (response.status === 503 || payload.configured === false) {
-            state.error = 'Relay audio gratis belum dikonfigurasi. Koneksi lintas jaringan di HP bisa gagal sampai TURN diaktifkan.';
-          } else if (payload.error) {
-            state.error = payload.error;
-          }
-          notifyState();
-          return null;
-        }
-        return payload.iceServers;
-      })
-      .catch(() => null);
-  }
-
-  const relayServers = await turnIceServersPromise;
+  const relayServers = await getAudioIceServers();
   if (pc.signalingState !== 'closed' && relayServers?.length) {
     pc.setConfiguration({ ...RTC_CONFIG, iceServers: relayServers });
     state.error = '';
+    notifyState();
+  } else if (!relayServers) {
+    state.error = 'Relay audio belum tersambung. Periksa METERED_APP_NAME dan METERED_API_KEY di Vercel.';
     notifyState();
   }
 }

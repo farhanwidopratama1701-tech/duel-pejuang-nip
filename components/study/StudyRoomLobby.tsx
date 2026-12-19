@@ -35,6 +35,7 @@ import type { Kategori, Question } from '@/lib/types';
 import { supabase } from '@/lib/supabase';
 import { getOrCreateUserId, isPlayableQuestion } from '@/lib/gameLogic';
 import { createCleanMicStream, type CleanMicResult } from '@/lib/voiceAudioFilter';
+import { getAudioIceServers } from '@/lib/audioRtc';
 import { claimAudioShareRoute, releaseAudioShareRoute } from '@/lib/audioShareRoute';
 import { generateTryoutRoomCode } from '@/lib/tryoutLogic';
 import { parseExplanationSections } from '@/lib/studyReview';
@@ -547,6 +548,13 @@ export default function StudyRoomLobby({
     }
   };
 
+  const configureVoiceRelay = async (pc: RTCPeerConnection) => {
+    const iceServers = await getAudioIceServers();
+    if (iceServers?.length && pc.signalingState !== 'closed') {
+      pc.setConfiguration({ ...RTC_CONFIG, iceServers });
+    }
+  };
+
   // =========================================================
   // VOICE WEBRTC (Supports RECEIVE-ONLY listeners without mic!)
   // =========================================================
@@ -563,9 +571,9 @@ export default function StudyRoomLobby({
           if (!senders.some((sender) => sender.track?.id === track.id)) existing.addTrack(track, roomAudioStreamRef.current!);
         });
         if (existing.signalingState === 'stable') {
-          void existing.createOffer().then((offer) => existing.setLocalDescription(offer).then(() => {
+          void configureVoiceRelay(existing).then(() => existing.createOffer()).then((offer) => existing.setLocalDescription(offer).then(() => {
             send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
-          }));
+          })).catch(() => undefined);
         }
       }
       return existing;
@@ -611,7 +619,7 @@ export default function StudyRoomLobby({
     };
 
     if (initiator) {
-      void pc.createOffer().then((offer) => {
+      void configureVoiceRelay(pc).then(() => pc.createOffer()).then((offer) => {
         void pc.setLocalDescription(offer).then(() => {
           send('voice_offer', {
             targetUserId: peerUserId,
@@ -619,7 +627,7 @@ export default function StudyRoomLobby({
             offer,
           });
         });
-      });
+      }).catch(() => undefined);
     }
     return pc;
   };
@@ -1231,7 +1239,7 @@ export default function StudyRoomLobby({
         if (offer.targetUserId !== uid) return;
         const pc = ensureVoicePeer(offer.fromUserId, false);
         if (!pc) return;
-        void pc.setRemoteDescription(offer.offer).then(async () => {
+        void configureVoiceRelay(pc).then(() => pc.setRemoteDescription(offer.offer)).then(async () => {
           await flushVoiceIce(offer.fromUserId, pc);
           void pc.createAnswer().then((answer) => {
             void pc.setLocalDescription(answer).then(() => {
@@ -1242,7 +1250,7 @@ export default function StudyRoomLobby({
               });
             });
           });
-        });
+        }).catch(() => undefined);
       })
       .on('broadcast', { event: 'voice_answer' }, ({ payload }) => {
         const answer = payload as {
@@ -1252,7 +1260,7 @@ export default function StudyRoomLobby({
         };
         if (answer.targetUserId !== uid) return;
         const pc = peerConnectionsRef.current.get(answer.fromUserId);
-        if (pc) void pc.setRemoteDescription(answer.answer).then(() => flushVoiceIce(answer.fromUserId, pc));
+        if (pc) void configureVoiceRelay(pc).then(() => pc.setRemoteDescription(answer.answer)).then(() => flushVoiceIce(answer.fromUserId, pc)).catch(() => undefined);
       })
       .on('broadcast', { event: 'voice_ice' }, ({ payload }) => {
         const ice = payload as {
