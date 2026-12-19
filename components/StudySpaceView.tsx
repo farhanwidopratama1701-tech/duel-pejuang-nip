@@ -591,6 +591,28 @@ export default function StudySpaceView({
   const [catalogManifest, setCatalogManifest] = useState<StudyCatalogManifest | null>(null);
   const [manifestLoading, setManifestLoading] = useState(true);
   const [loadedModulePacks, setLoadedModulePacks] = useState<Record<string, Question[]>>({});
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch('/data/source-packs/irit-tech-id-skb-prakom.json')
+      .then((res) => (res.ok ? res.json() : []))
+      .then((data: unknown) => {
+        if (cancelled || !Array.isArray(data) || data.length === 0) return;
+        const valid = (data as Question[]).filter(isPlayableQuestion);
+        if (valid.length === 0) return;
+        setLoadedModulePacks((prev) =>
+          prev['source-irit-tech-id-skb-prakom']
+            ? prev
+            : { ...prev, 'source-irit-tech-id-skb-prakom': valid }
+        );
+      })
+      .catch(() => {
+        // ignore offline/optional source pack fetch failure
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
   const [failedPackSlugs, setFailedPackSlugs] = useState<Record<string, boolean>>({});
   const [packRetryNonce, setPackRetryNonce] = useState(0);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => loadBookmarkedQuestionIds());
@@ -751,10 +773,6 @@ export default function StudySpaceView({
   };
 
   const playableQuestions = useMemo(() => questions.filter(isPlayableQuestion), [questions]);
-  const sourceCollections = useMemo(
-    () => getStudySourceCollections(playableQuestions),
-    [playableQuestions]
-  );
   const coreSkdIdSet = useMemo(() => new Set(playableQuestions.map((q) => q.id)), [playableQuestions]);
   const allCatalogQuestions = useMemo(() => {
     const byId = new Map<string, Question>();
@@ -764,6 +782,10 @@ export default function StudySpaceView({
     }
     return Array.from(byId.values());
   }, [playableQuestions, loadedModulePacks]);
+  const sourceCollections = useMemo(
+    () => getStudySourceCollections(allCatalogQuestions),
+    [allCatalogQuestions]
+  );
   const questionById = useMemo(() => {
     const map = new Map<string, Question>();
     allCatalogQuestions.forEach((q) => map.set(q.id, q));
@@ -1678,7 +1700,7 @@ export default function StudySpaceView({
           ))}
         </div>
 
-        <YudiSummaryGallery />
+        {collection.id === 'cpns-by-yudi' && <YudiSummaryGallery />}
       </div>
     );
   }

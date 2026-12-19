@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-01",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Subnet mask default untuk IP address kelas C adalah ...",
+    "pilihan": {
+      "A": "255.255.0.0",
+      "B": "255.0.0.0",
+      "C": "255.255.225.225",
+      "D": "255.255.255.0",
+      "E": "255.225.255.255"
+    },
+    "jawaban": "D",
+    "pembahasan": "Subnet mask default untuk IP address kelas C adalah 255.255.255.0. (Sebagai perbandingan: Kelas A 255.0.0.0, Kelas B 255.255.0.0).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-02",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Apa kepanjangan dari TCP/IP?",
+    "pilihan": {
+      "A": "Transmission Control Protocol / Internet Protocol",
+      "B": "Transmission Control Protocol / Internet Provider",
+      "C": "Transmission Control Port / Internet Provider",
+      "D": "Transmission Control Provider / Internet Protocol",
+      "E": "Transmission Control Provider / Internet Port"
+    },
+    "jawaban": "A",
+    "pembahasan": "TCP/IP adalah singkatan dari Transmission Control Protocol / Internet Protocol.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-03",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Berapakah port yang ada pada SMTP?",
+    "pilihan": {
+      "A": "18",
+      "B": "25",
+      "C": "22",
+      "D": "20",
+      "E": "19"
+    },
+    "jawaban": "B",
+    "pembahasan": "Simple Mail Transfer Protocol (SMTP) menggunakan port default 25 untuk koneksi tanpa enkripsi.\n\nCatatan Teknis: Di transkrip audio disebut port 426 untuk SSL/TLS (SMTPS), namun standar resmi IANA/RFC untuk SMTPS/submission adalah 465 dan 587.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-04",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Protokol RDP berada di layer ...",
+    "pilihan": {
+      "A": "Data Link Layer",
+      "B": "Network Layer",
+      "C": "Session Layer",
+      "D": "Presentation Layer",
+      "E": "Transport Layer"
+    },
+    "jawaban": "D",
+    "pembahasan": "Remote Desktop Protocol (RDP) berada di Presentation Layer dalam model OSI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-05",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Protokol standar untuk mengakses atau mengambil email dari server adalah ...",
+    "pilihan": {
+      "A": "HTTP",
+      "B": "SMTP",
+      "C": "SSH",
+      "D": "IMAP",
+      "E": "POP3"
+    },
+    "jawaban": "D",
+    "pembahasan": "Internet Message Access Protocol (IMAP) memungkinkan pengguna memilih pesan email yang akan diambil, membuat folder di server, mencari pesan tertentu, dan menghapus pesan di server.\n\nCatatan Teknis: POP3 juga merupakan protokol standar pengambilan email, namun umumnya mengunduh email ke perangkat lokal (sinkronisasi multi-device lebih umum memakai IMAP).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-06",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Port yang digunakan oleh Telnet adalah ...",
+    "pilihan": {
+      "A": "53",
+      "B": "11",
+      "C": "23",
+      "D": "75",
+      "E": "42"
+    },
+    "jawaban": "C",
+    "pembahasan": "Telnet (Telecommunication Network) adalah protokol jaringan untuk berkomunikasi dengan server melalui terminal virtual menggunakan TCP pada port 23.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-07",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Layer yang berfungsi untuk melayani interface antara aplikasi dengan jaringan adalah ...",
+    "pilihan": {
+      "A": "Data Link Layer",
+      "B": "Network Layer",
+      "C": "Session Layer",
+      "D": "Presentation Layer",
+      "E": "Application Layer"
+    },
+    "jawaban": "E",
+    "pembahasan": "Application Layer mengatur bagaimana aplikasi mengakses jaringan, mengelola koordinasi komunikasi antar aplikasi, mengumpulkan data yang ditransmisikan, menghubungkan antarmuka pengguna, serta mengizinkan pengguna saling mengirim dan mengakses file dalam jaringan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-08",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "FTP server menggunakan port ...",
+    "pilihan": {
+      "A": "53",
+      "B": "21",
+      "C": "23",
+      "D": "75",
+      "E": "42"
+    },
+    "jawaban": "B",
+    "pembahasan": "Port standar untuk File Transfer Protocol (FTP) adalah 20 dan 21. Port 21 digunakan untuk mengendalikan koneksi dan akses ke server FTP, sedangkan port 20 digunakan untuk mentransfer data.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-09",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "HTTP, SMTP, dan NFS berada pada layer ...",
+    "pilihan": {
+      "A": "Data Link Layer",
+      "B": "Network Layer",
+      "C": "Session Layer",
+      "D": "Presentation Layer",
+      "E": "Application Layer"
+    },
+    "jawaban": "E",
+    "pembahasan": "HTTP, SMTP, dan NFS berada pada Application Layer (Layer 7) dalam model OSI yang berfungsi sebagai antarmuka antara aplikasi dengan fungsionalitas jaringan dan membuat pesan kesalahan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V01-10",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 1)",
+    "pertanyaan": "Mendefinisikan media transmisi jaringan menjadi salah satu tugas layer ...",
+    "pilihan": {
+      "A": "Data Link Layer",
+      "B": "Network Layer",
+      "C": "Physical Layer",
+      "D": "Presentation Layer",
+      "E": "Application Layer"
+    },
+    "jawaban": "C",
+    "pembahasan": "Mendefinisikan media transmisi jaringan merupakan salah satu tugas dari Physical Layer pada model OSI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 1",
+      "videoUrl": "https://www.youtube.com/watch?v=4XpO0hB8QpY"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-01",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Apa yang dimaksud dengan NAT overloading atau PAT dalam jaringan komputer?",
+    "pilihan": {
+      "A": "Menyediakan alamat IP untuk setiap perangkat dalam jaringan",
+      "B": "Penggunaan beberapa alamat IP publik untuk satu alamat IP privat",
+      "C": "Proses pengalamatan ulang IP privat untuk keperluan routing",
+      "D": "Pembagian IP privat dalam satu jaringan besar menjadi beberapa subnet",
+      "E": "Penggunaan satu alamat IP publik untuk banyak perangkat dalam jaringan lokal"
+    },
+    "jawaban": "E",
+    "pembahasan": "NAT Overloading atau Port Address Translation (PAT) memungkinkan banyak perangkat dengan IP privat di jaringan lokal berbagi satu alamat IP publik untuk mengakses jaringan luar/internet.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-02",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Dalam sebuah jaringan yang menggunakan protokol OSPF (Open Shortest Path First), apa yang dimaksud dengan area?",
+    "pilihan": {
+      "A": "Bagian dari jaringan yang digunakan untuk memfilter paket data",
+      "B": "Wilayah geografis yang menghubungkan dua atau lebih router dalam jaringan",
+      "C": "Pembagian jaringan menjadi beberapa subnet untuk mempermudah pengelolaan routing",
+      "D": "Subnet dari sebuah jaringan besar yang diisolasi untuk meningkatkan keamanan",
+      "E": "Penggabungan jaringan menjadi beberapa subnet untuk mempermudah pengelolaan routing"
+    },
+    "jawaban": "C",
+    "pembahasan": "Area pada protokol OSPF membagi jaringan menjadi beberapa kelompok/subnet logis untuk menyederhanakan dan mempermudah pengelolaan routing.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-03",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Apa perbedaan antara protokol TCP dan UDP pada lapisan transport dalam model OSI?",
+    "pilihan": {
+      "A": "TCP lebih cepat dibandingkan UDP dalam transmisi data",
+      "B": "TCP menjamin pengiriman data dan memastikan urutan yang benar, sedangkan UDP sebaliknya",
+      "C": "UDP menjamin pengiriman data dan memastikan urutan yang benar, sedangkan TCP sebaliknya",
+      "D": "TCP hanya digunakan dalam jaringan lokal sedangkan UDP digunakan untuk jaringan global",
+      "E": "Penyusunan pesan dan pengontrolan aliran data"
+    },
+    "jawaban": "B",
+    "pembahasan": "TCP bersifat connection-oriented yang menjamin keandalan pengiriman dan urutan paket data, sedangkan UDP (connectionless) tidak memberikan jaminan tersebut.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-04",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Apa yang dimaksud dengan MPLS dalam dunia jaringan komputer?",
+    "pilihan": {
+      "A": "Teknologi yang digunakan untuk mengatur jalur data dalam jaringan dengan menambahkan label pada paket",
+      "B": "Teknologi menemukan alamat MAC yang sesuai dengan alamat IP dalam jaringan lokal",
+      "C": "Sistem manajemen jaringan untuk mengoptimalkan penggunaan bandwidth",
+      "D": "Protokol untuk enkripsi data dalam jaringan",
+      "E": "Protokol untuk mengonversi alamat IP menjadi alamat MAC"
+    },
+    "jawaban": "A",
+    "pembahasan": "Multiprotocol Label Switching (MPLS) mengatur dan mengarahkan jalur data dalam jaringan dengan cara menambahkan label pendek pada paket.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-05",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Protokol BGP (Border Gateway Protocol) digunakan untuk ...",
+    "pilihan": {
+      "A": "Mengatur komunikasi antar perangkat dengan aman",
+      "B": "Mengelola pertukaran informasi routing antar sistem otonom di internet",
+      "C": "Mengatur komunikasi antara perangkat klien dan server web",
+      "D": "Mengamankan data yang dikirimkan melalui jaringan",
+      "E": "Menentukan jalur pengiriman data antara router dalam jaringan lokal"
+    },
+    "jawaban": "B",
+    "pembahasan": "BGP (Border Gateway Protocol) adalah protokol routing eksternal yang bertugas mengelola pertukaran informasi routing antar Autonomous System (AS) di internet.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-06",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Pada model OSI, lapisan ketiga adalah lapisan yang bertanggung jawab untuk ...",
+    "pilihan": {
+      "A": "Enkripsi dan dekripsi data",
+      "B": "Jembatan jaringan",
+      "C": "Pengalamatan dan routing antar jaringan",
+      "D": "Penyusunan pesan dan pengontrolan aliran data",
+      "E": "Penyampaian data antara aplikasi dan protokol transport"
+    },
+    "jawaban": "C",
+    "pembahasan": "Layer 3 pada model OSI adalah Network Layer, yang bertanggung jawab atas pengalamatan logis (IP) dan proses routing antar jaringan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-07",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Dalam studio penyiaran yang menggunakan jaringan berbasis IP, mengapa protokol IPv6 mulai banyak digunakan menggantikan IPv4?",
+    "pilihan": {
+      "A": "IPv6 lebih mudah diatur",
+      "B": "IPv6 lebih kompatibel dengan perangkat lama",
+      "C": "IPv6 tidak memerlukan pengaturan subnet mask",
+      "D": "IPv6 lebih cepat dalam mentransfer data",
+      "E": "IPv6 memiliki ruang alamat yang lebih besar dan lebih aman"
+    },
+    "jawaban": "E",
+    "pembahasan": "IPv6 menawarkan ruang pengalamatan yang jauh lebih besar dibanding IPv4 serta dukungan fitur keamanan bawaan yang lebih baik.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-08",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Apa yang dimaksud dengan protokol dalam jaringan komputer?",
+    "pilihan": {
+      "A": "Perangkat keras untuk menghubungkan jaringan",
+      "B": "Software untuk mengelola jaringan",
+      "C": "Aturan dan format untuk komunikasi data antar perangkat",
+      "D": "Jenis kabel yang digunakan dalam jaringan",
+      "E": "Tipe jaringan yang digunakan untuk berkomunikasi"
+    },
+    "jawaban": "C",
+    "pembahasan": "Protokol jaringan adalah seperangkat aturan dan format standar yang mengatur bagaimana perangkat saling berkomunikasi dan bertukar data.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-09",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Jenis jaringan komputer yang mencakup area paling luas adalah ...",
+    "pilihan": {
+      "A": "PAN",
+      "B": "MAN",
+      "C": "WAN",
+      "D": "LAN",
+      "E": "WLAN"
+    },
+    "jawaban": "C",
+    "pembahasan": "Dari pilihan yang ada (PAN, MAN, WAN, LAN, WLAN), Wide Area Network (WAN) memiliki cakupan geografis paling luas.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V02-10",
+    "kategori": "TIU",
+    "subkategori": "Jaringan Komputer (Part 2)",
+    "pertanyaan": "Apa yang dimaksud dengan topologi jaringan?",
+    "pilihan": {
+      "A": "Jenis kabel yang digunakan dalam jaringan",
+      "B": "Cara data dikirim dalam jaringan",
+      "C": "Struktur atau pola pengaturan perangkat dalam suatu jaringan",
+      "D": "Protokol komunikasi yang digunakan dalam jaringan",
+      "E": "Cara pengiriman data pada jaringan"
+    },
+    "jawaban": "C",
+    "pembahasan": "Topologi jaringan mendeskripsikan struktur, tata letak, atau pola hubungan antar perangkat dalam sebuah jaringan komputer.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "FR Soal SKB Prakom: Materi Jaringan Part 2",
+      "videoUrl": "https://www.youtube.com/watch?v=9hEC2zxh5Eo"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-01",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Apa tujuan utama dari IT governance dalam sebuah organisasi?",
+    "pilihan": {
+      "A": "Menyusun strategi pemasaran berbasis teknologi",
+      "B": "Memastikan TI mendukung tujuan bisnis dan memberikan nilai tambah",
+      "C": "Menentukan anggaran teknologi informasi setiap tahun",
+      "D": "Mengembangkan aplikasi berbasis web untuk semua divisi",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "IT governance bertujuan memastikan investasi TI selaras dengan tujuan strategis organisasi serta memberikan nilai tambah melalui pengelolaan sumber daya TI yang optimal.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-02",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Kerangka kerja apa yang sering digunakan untuk mengelola arsitektur perusahaan dalam IT enterprise?",
+    "pilihan": {
+      "A": "(tidak terbaca di transkrip)",
+      "B": "COBIT",
+      "C": "TOGAF",
+      "D": "ISO 27001",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "TOGAF (The Open Group Architecture Framework) adalah kerangka kerja untuk mendesain, merencanakan, mengimplementasikan, dan mengelola arsitektur perusahaan (Enterprise Architecture).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-03",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Apa yang dimaksud dengan IT alignment dalam konteks IT enterprise?",
+    "pilihan": {
+      "A": "Proses pengadaan perangkat keras baru untuk mendukung aktivitas bisnis",
+      "B": "Integrasi antara sistem operasi dan perangkat lunak aplikasi",
+      "C": "Penyesuaian strategi TI dengan tujuan bisnis organisasi",
+      "D": "Pemeliharaan sistem informasi untuk mengurangi downtime",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "IT alignment memastikan strategi TI selaras dengan tujuan bisnis sehingga teknologi mendorong pencapaian target organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-04",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Apa manfaat utama dari penerapan enterprise architecture (EA)?",
+    "pilihan": {
+      "A": "Meningkatkan pengeluaran untuk pengembangan perangkat lunak",
+      "B": "Menciptakan silo data dalam organisasi",
+      "C": "Memastikan sistem TI mendukung kebutuhan bisnis secara strategis",
+      "D": "Mengurangi kebutuhan pelatihan karyawan terkait TI",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "EA membantu merancang sistem TI yang terintegrasi dan strategis untuk memenuhi kebutuhan bisnis secara efisien.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-05",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Kerangka kerja COBIT terutama digunakan untuk ...",
+    "pilihan": {
+      "A": "Mengembangkan aplikasi mobile berbasis TI",
+      "B": "Mengelola risiko dan memastikan kepatuhan TI terhadap tujuan bisnis",
+      "C": "Mengidentifikasi perangkat keras terbaik untuk organisasi",
+      "D": "Menyusun anggaran tahunan departemen TI",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "COBIT (Control Objectives for Information and Related Technology) fokus pada tata kelola, pengelolaan risiko, dan kepatuhan TI untuk mendukung tujuan bisnis.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-06",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Apa peran utama Chief Information Officer (CIO) dalam IT enterprise?",
+    "pilihan": {
+      "A": "Mengelola pemeliharaan perangkat keras",
+      "B": "Mengembangkan aplikasi baru untuk organisasi",
+      "C": "Menentukan strategi TI yang sejalan dengan visi bisnis",
+      "D": "Memperbaiki jaringan yang bermasalah",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "CIO merancang strategi TI yang mendukung visi dan tujuan strategis organisasi serta memastikan implementasi TI memberi nilai tambah.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-07",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Apa yang menjadi fokus utama dalam transformasi digital dalam IT enterprise?",
+    "pilihan": {
+      "A": "Mengurangi penggunaan teknologi berbasis cloud",
+      "B": "Meningkatkan efisiensi operasional melalui adopsi teknologi digital",
+      "C": "Menjaga infrastruktur TI agar tetap analog",
+      "D": "Menghapus semua sistem lama tanpa penggantian",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Transformasi digital mendorong efisiensi operasional, pengalaman pengguna/pelanggan, dan inovasi bisnis lewat pemanfaatan teknologi digital.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-08",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Apa arti penting dari Key Performance Indicator (KPI) dalam IT enterprise?",
+    "pilihan": {
+      "A": "Menentukan gaji karyawan di departemen TI",
+      "B": "Menilai efektivitas dan efisiensi sistem TI terhadap tujuan organisasi",
+      "C": "Mengukur jumlah perangkat keras yang digunakan organisasi",
+      "D": "Menentukan jumlah pelatihan yang diperlukan untuk karyawan",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "KPI dipakai untuk mengukur efektivitas, efisiensi, dan kontribusi TI terhadap pencapaian target strategis organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-09",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Manakah yang merupakan komponen utama dalam enterprise architecture?",
+    "pilihan": {
+      "A": "Proses bisnis, data, aplikasi, dan teknologi",
+      "B": "Infrastruktur TI, pemasaran, dan sumber daya manusia",
+      "C": "Manajemen proyek, aplikasi mobile, dan jaringan",
+      "D": "Strategi pemasaran digital dan layanan pelanggan",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Domain inti EA umumnya mencakup business (proses bisnis), data, application (aplikasi), dan technology (teknologi).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V03-10",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 1)",
+    "pertanyaan": "Framework mana yang paling banyak digunakan untuk pengelolaan tata kelola TI pada tingkat organisasi?",
+    "pilihan": {
+      "A": "PRINCE2",
+      "B": "COBIT",
+      "C": "Agile",
+      "D": "Scrum",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "COBIT menjadi salah satu rujukan utama tata kelola TI organisasi untuk menyelaraskan sistem dengan tujuan bisnis dan kepatuhan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-01",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Peran utama business architecture dalam upaya menyelaraskan strategi TI dengan tujuan bisnis adalah ...",
+    "pilihan": {
+      "A": "Memastikan kebijakan TI sesuai dengan regulasi yang berlaku",
+      "B": "Melakukan proses pengembangan software yang berfokus pada kinerja program aplikasi",
+      "C": "Mengelola infrastruktur TI yang mendukung proses bisnis",
+      "D": "Mengidentifikasi kebutuhan bisnis serta memastikan proses bisnis berjalan secara efisien",
+      "E": "Mengelola keamanan data dan informasi"
+    },
+    "jawaban": "D",
+    "pembahasan": "Business architecture bertanggung jawab mengidentifikasi kebutuhan bisnis dan merancang proses yang mendukung efisiensi operasional.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-02",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Pengertian dari IT Enterprise adalah ...",
+    "pilihan": {
+      "A": "Pengetahuan dan keahlian yang berkaitan dengan pengelolaan strategi, kebijakan, arsitektur, dan pengukuran kinerja TI pada organisasi",
+      "B": "Pengetahuan dan keahlian yang berkaitan dengan pengelolaan data, informasi, arsitektur, dan pengukuran kinerja program aplikasi",
+      "C": "Pengetahuan dan keahlian yang berkaitan dengan pengelolaan teknik, pengelolaan arsitektur, dan pengukuran kebijakan TI pada organisasi",
+      "D": "Pengetahuan dan keahlian yang berkaitan dengan pengelolaan data, pendistribusian informasi, arsitektur data, dan pengukuran kebijakan data pada organisasi",
+      "E": "Pengetahuan dan keahlian yang berkaitan dengan kebijakan data, kebijakan informasi, tata kelola data, dan pemeliharaan data pada organisasi"
+    },
+    "jawaban": "A",
+    "pembahasan": "IT Enterprise mencakup pengelolaan strategi, kebijakan, arsitektur, dan pengukuran kinerja TI dalam lingkup organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-03",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Apa yang dimaksud dengan strategi TI?",
+    "pilihan": {
+      "A": "Aspek yang terdiri dari cara, tujuan, dan visi organisasi untuk memanfaatkan TI",
+      "B": "Aspek yang terdiri dari visi, misi, dan tujuan organisasi untuk memanfaatkan TI",
+      "C": "Aspek yang mencakup keseluruhan strategi yang terdiri dari tujuan, prinsip, dan taktik yang berkaitan dengan pemanfaatan TI",
+      "D": "Aspek yang terdiri dari visi, misi, dan prinsip organisasi untuk memanfaatkan TI",
+      "E": "Aspek yang terdiri dari proses dan cara untuk mengelola data sebuah organisasi"
+    },
+    "jawaban": "C",
+    "pembahasan": "Strategi TI mencakup tujuan, prinsip, dan taktik pemanfaatan TI serta memberi arahan dan panduan bagi unit organisasi TI dalam mendukung strategi bisnis.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-04",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Di bawah ini yang tidak termasuk ke dalam tahapan penyusunan dan pengembangan TI organisasi adalah ...",
+    "pilihan": {
+      "A": "Identify",
+      "B": "Define",
+      "C": "Design & Analysis",
+      "D": "Storage",
+      "E": "Operate (transkrip: \"overad\")"
+    },
+    "jawaban": "D",
+    "pembahasan": "Tujuh tahap penyusunan dan pengembangan TI organisasi yaitu: Identify, Align, Define, Design & Analysis, Operate, Implement, dan Communicate.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-05",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Melakukan pemetaan dari visi-misi organisasi (vimosa) ke dalam visi, misi, tujuan, sasaran, dan arah kebijakan program TI merupakan pengertian dari ...",
+    "pilihan": {
+      "A": "Identify",
+      "B": "Communicate",
+      "C": "Align (transkrip: \"alligant\")",
+      "D": "Define",
+      "E": "Operate (transkrip: \"overad\")"
+    },
+    "jawaban": "C",
+    "pembahasan": "Tahap Align memetakan visi-misi organisasi ke dalam visi, misi, tujuan, sasaran, dan arah kebijakan program TI untuk menjamin keselarasan strategi bisnis dan strategi TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-06",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Perkembangan atau inovasi terbaru di bidang teknologi yang memiliki potensi untuk mengubah cara bekerja, berkomunikasi, dan menjalani kehidupan sehari-hari merupakan pengertian dari ...",
+    "pilihan": {
+      "A": "Enterprise Architecture",
+      "B": "IT Enterprise",
+      "C": "Strategi TI",
+      "D": "Riset dan Teknologi",
+      "E": "Tren Teknologi Informasi"
+    },
+    "jawaban": "E",
+    "pembahasan": "Tren TI merujuk pada perkembangan atau inovasi baru di bidang teknologi yang berpotensi mengubah cara bekerja, berkomunikasi, dan kehidupan sehari-hari.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-07",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Di bawah ini yang tidak termasuk domain Enterprise Architecture adalah ...",
+    "pilihan": {
+      "A": "Business Architecture",
+      "B": "Data Architecture",
+      "C": "Application Architecture",
+      "D": "Information Architecture",
+      "E": "Technology Architecture"
+    },
+    "jawaban": "D",
+    "pembahasan": "Empat domain utama Enterprise Architecture adalah Business Architecture, Data Architecture, Application Architecture, dan Technology Architecture.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-08",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Di bawah ini yang tidak termasuk ke dalam peran IT Governance bagi sebuah organisasi adalah ...",
+    "pilihan": {
+      "A": "Mendukung pencapaian tujuan bisnis",
+      "B": "Meningkatkan finansial",
+      "C": "Mengelola risiko dan keamanan",
+      "D": "Mendukung pengambilan keputusan yang tepat",
+      "E": "Mendorong inovasi berkelanjutan"
+    },
+    "jawaban": "B",
+    "pembahasan": "Peran IT Governance meliputi mendukung pencapaian tujuan bisnis, meningkatkan efisiensi/produktivitas, mengelola risiko dan keamanan, kepatuhan regulasi/standar, transparansi dan akuntabilitas, pengambilan keputusan yang tepat, mendorong inovasi berkelanjutan, dan pengelolaan anggaran TI yang efisien.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-09",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Keselarasan bisnis dan TI memiliki beberapa kriteria, kecuali ...",
+    "pilihan": {
+      "A": "Communication",
+      "B": "Competency",
+      "C": "Governance",
+      "D": "Partnership",
+      "E": "Business Intelligence"
+    },
+    "jawaban": "E",
+    "pembahasan": "Kriteria keselarasan bisnis dan TI (Strategic Alignment Maturity) meliputi Communication, Competency/Value Measurement, Governance, Partnership, Scope & Architecture, dan Skills.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V04-10",
+    "kategori": "TIU",
+    "subkategori": "IT Enterprise (Part 2)",
+    "pertanyaan": "Apa yang dimaksud dengan Mean Time To Recovery (MTTR)?",
+    "pilihan": {
+      "A": "Rata-rata waktu yang dibutuhkan untuk melakukan proses pemeriksaan masalah",
+      "B": "Total waktu yang dibutuhkan dalam pengelolaan insiden",
+      "C": "Rata-rata waktu yang dibutuhkan untuk memulihkan sistem atau layanan setelah terjadi gangguan",
+      "D": "Total waktu yang dibutuhkan untuk memulihkan sistem atau layanan setelah terjadi gangguan",
+      "E": "Rata-rata waktu yang dihabiskan oleh sebuah insiden"
+    },
+    "jawaban": "C",
+    "pembahasan": "Mean Time To Recovery (MTTR) mengukur rata-rata waktu yang diperlukan untuk memulihkan sistem atau layanan ke kondisi normal setelah terjadi gangguan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi IT Enterprise Part 2",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-01",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Apa yang dimaksud dengan sistem informasi?",
+    "pilihan": {
+      "A": "Kumpulan perangkat keras dan perangkat lunak untuk menyimpan data",
+      "B": "Proses mengumpulkan data dan memproses data untuk mendukung pengambilan keputusan",
+      "C": "Program aplikasi untuk analisis data",
+      "D": "Jaringan yang menghubungkan komputer di seluruh dunia",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Sistem informasi mencakup komponen yang bekerja sama untuk mengumpulkan, memproses, menyimpan, dan mendistribusikan informasi guna mendukung pengambilan keputusan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-02",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Manakah dari berikut ini yang termasuk komponen utama dari sistem informasi?",
+    "pilihan": {
+      "A": "Hardware, software, data, prosedur, dan pengguna",
+      "B": "Hanya perangkat keras dan perangkat lunak",
+      "C": "Proses input dan output",
+      "D": "Data dan database saja",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Komponen utama sistem informasi saling berinteraksi—mencakup perangkat keras, perangkat lunak, data, prosedur/proses, serta SDM/pengguna.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-03",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Apa yang dimaksud dengan multimedia dalam konteks sistem informasi?",
+    "pilihan": {
+      "A": "Penggunaan teks saja untuk komunikasi informasi",
+      "B": "Penggunaan berbagai bentuk media seperti teks, gambar, audio, dan video untuk menyampaikan informasi",
+      "C": "Penggunaan hanya gambar dalam sistem informasi",
+      "D": "Sistem untuk menyimpan data dalam format teks",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Multimedia menggabungkan beragam media (teks, gambar, audio, video, animasi) agar penyampaian informasi lebih interaktif dan menarik.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-04",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Apa yang dimaksud dengan database dalam sistem informasi?",
+    "pilihan": {
+      "A": "Kumpulan aplikasi yang digunakan untuk mengelola perangkat keras",
+      "B": "Tempat penyimpanan data yang terstruktur dan dapat diakses dengan mudah",
+      "C": "Proses menganalisis data dalam sistem informasi",
+      "D": "Alat untuk mendistribusikan informasi kepada pengguna",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Basis data (database) menyimpan data secara terstruktur sehingga mudah diakses, diperbarui, dan dikelola.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-05",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Apa yang dimaksud dengan big data?",
+    "pilihan": {
+      "A": "Data yang sangat besar dan tidak terstruktur",
+      "B": "Data yang disimpan di cloud",
+      "C": "Data yang mudah diolah dengan perangkat lunak standar",
+      "D": "Data yang dihasilkan oleh aplikasi multimedia",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Big data merujuk pada volume, variasi, dan kecepatan data yang sangat besar serta kompleks sehingga sulit diproses oleh alat tradisional saja.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-06",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Manakah dari berikut ini yang termasuk aplikasi sistem informasi berbasis web?",
+    "pilihan": {
+      "A": "Sistem ERP (transkrip: \"sistem irv / interface research planning\")",
+      "B": "Aplikasi pengolah data desktop",
+      "C": "Sistem informasi geografis berbasis desktop",
+      "D": "Pengolah gambar",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "ERP (Enterprise Resource Planning) banyak diimplementasikan berbasis web untuk mengintegrasikan pengelolaan sumber daya organisasi (keuangan, persediaan, SDM, dll.).\n\nCatatan Teknis: Kepanjangan resmi ERP adalah Enterprise Resource Planning (bukan Interface Research Planning).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-07",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Apa yang dimaksud dengan user interface dalam sistem informasi?",
+    "pilihan": {
+      "A": "Tempat untuk menyimpan data pengguna",
+      "B": "Antarmuka yang menghubungkan pengguna dengan perangkat keras",
+      "C": "Tampilan yang memungkinkan pengguna berinteraksi dengan sistem perangkat lunak",
+      "D": "Sistem untuk memproses data secara otomatis",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "User Interface (UI) adalah lapisan visual/interaksi yang menjembatani pengguna dengan aplikasi atau sistem informasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-08",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Manakah dari berikut ini yang merupakan contoh aplikasi multimedia?",
+    "pilihan": {
+      "A": "Microsoft Word",
+      "B": "Video conference dengan audio dan gambar",
+      "C": "Pengolah spreadsheet",
+      "D": "Program antivirus",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Video conference memadukan aliran audio dan visual secara real-time untuk komunikasi interaktif.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-09",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Apa tujuan dari sistem manajemen basis data atau DBMS?",
+    "pilihan": {
+      "A": "Mengelola perangkat keras dalam jaringan",
+      "B": "Mengelola aplikasi multimedia dalam sistem informasi",
+      "C": "Mengorganisasi, menyimpan, dan mengelola data dalam database",
+      "D": "Menganalisis data untuk pembuatan keputusan",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "DBMS (Database Management System) mengatur struktur, penyimpanan, keamanan, dan akses data di dalam database.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V05-10",
+    "kategori": "TIU",
+    "subkategori": "Sistem Informasi & Multimedia",
+    "pertanyaan": "Manakah dari berikut ini yang termasuk contoh perangkat keras dalam sistem multimedia?",
+    "pilihan": {
+      "A": "Monitor dan speaker",
+      "B": "Sistem operasi",
+      "C": "Perangkat lunak pengeditan video",
+      "D": "Database",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Monitor (output visual) dan speaker (output audio) adalah perangkat keras inti untuk menampilkan konten multimedia.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Sistem Informasi dan Multimedia",
+      "videoUrl": "https://www.youtube.com/watch?v=U2IfxlCgWHs"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-01",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa yang dimaksud dengan infrastruktur TI?",
+    "pilihan": {
+      "A": "Kumpulan perangkat keras dan perangkat lunak yang digunakan untuk mendukung operasi teknologi informasi dalam organisasi",
+      "B": "Hanya perangkat keras komputer yang digunakan dalam operasional TI",
+      "C": "Sistem aplikasi yang digunakan dalam manajemen data",
+      "D": "Proses pengelolaan data dalam organisasi",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Infrastruktur TI mencakup perangkat keras, perangkat lunak, jaringan, dan layanan terkait yang menopang operasional TI organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-02",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Manakah dari berikut ini yang merupakan komponen utama dari infrastruktur TI?",
+    "pilihan": {
+      "A": "Perangkat keras, perangkat lunak, jaringan, dan sumber daya manusia",
+      "B": "Sistem operasi dan aplikasi saja",
+      "C": "Data center dan aplikasi berbasis cloud",
+      "D": "Sistem keamanan informasi saja",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Komponen utama infrastruktur TI terdiri dari hardware, software, network (jaringan), serta SDM yang mengelola dan mendukungnya.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-03",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa peran data center dalam infrastruktur TI?",
+    "pilihan": {
+      "A": "Mengelola data pengguna secara fisik",
+      "B": "Tempat penyimpanan perangkat keras dan data yang mendukung aplikasi TI",
+      "C": "Menyediakan perangkat lunak untuk organisasi",
+      "D": "Menjaga kecepatan koneksi internet",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Data center adalah fasilitas terpusat untuk menyimpan server, perangkat keras, dan data yang menjalankan aplikasi serta layanan TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-04",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa yang dimaksud dengan virtualisasi dalam infrastruktur TI?",
+    "pilihan": {
+      "A": "Proses menggandakan perangkat keras untuk meningkatkan kapasitas",
+      "B": "Teknologi yang memungkinkan pembuatan versi virtual dari sumber daya perangkat keras",
+      "C": "Proses pembuatan jaringan fisik baru",
+      "D": "Mengganti perangkat keras dengan perangkat lunak",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Virtualisasi menciptakan abstraksi/versi virtual dari server, storage, atau jaringan sehingga efisiensi dan fleksibilitas meningkat.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-05",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Manakah dari berikut ini yang termasuk dalam kategori perangkat keras infrastruktur TI?",
+    "pilihan": {
+      "A": "Sistem operasi",
+      "B": "Router dan switch",
+      "C": "Aplikasi berbasis cloud",
+      "D": "Antivirus",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Router, switch, dan server merupakan perangkat keras inti untuk konektivitas jaringan dan operasional infrastruktur TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-06",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa yang dimaksud dengan cloud computing dalam infrastruktur TI?",
+    "pilihan": {
+      "A": "Menggunakan aplikasi berbasis internet untuk meningkatkan efisiensi",
+      "B": "Menyimpan data secara lokal dalam server",
+      "C": "Penyediaan layanan TI melalui internet termasuk penyimpanan, pemrosesan, dan aplikasi",
+      "D": "Penggunaan komputer desktop untuk aplikasi TI",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "Cloud computing menyediakan komputasi, penyimpanan, jaringan, dan aplikasi secara on-demand melalui internet.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-07",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa manfaat utama dari menggunakan layanan cloud dalam infrastruktur TI?",
+    "pilihan": {
+      "A": "Pengurangan biaya perangkat keras dan pengelolaan infrastruktur fisik",
+      "B": "Meningkatkan kecepatan koneksi internet",
+      "C": "Mengurangi penggunaan perangkat lunak",
+      "D": "Menghemat biaya sumber daya manusia",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Model cloud menekan belanja modal (CapEx) perangkat keras fisik serta beban pemeliharaan fasilitas on-premise.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-08",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa yang dimaksud dengan jaringan area lokal atau LAN?",
+    "pilihan": {
+      "A": "Jaringan yang menghubungkan komputer dalam area terbatas seperti satu gedung atau kantor",
+      "B": "Jaringan yang menghubungkan komputer di seluruh dunia",
+      "C": "Jaringan yang hanya menghubungkan perangkat di rumah",
+      "D": "Jaringan antar organisasi",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "LAN (Local Area Network) menghubungkan perangkat dalam cakupan lokal (misalnya satu ruangan, gedung, atau kampus).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-09",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa peran router dalam infrastruktur TI?",
+    "pilihan": {
+      "A": "Menyimpan data",
+      "B": "Menghubungkan dan mengarahkan data antara jaringan yang berbeda",
+      "C": "Menyediakan akses aplikasi berbasis cloud",
+      "D": "Menyediakan perangkat lunak untuk memproses data",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Router melakukan routing paket data antar jaringan berbeda berdasarkan alamat IP (Layer 3).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V06-10",
+    "kategori": "TIU",
+    "subkategori": "Infrastruktur TI",
+    "pertanyaan": "Apa yang dimaksud dengan redundansi dalam infrastruktur TI?",
+    "pilihan": {
+      "A": "Proses untuk meningkatkan efisiensi data",
+      "B": "Penggunaan perangkat keras cadangan untuk menghindari kegagalan sistem",
+      "C": "Penggunaan cloud computing untuk menyimpan data",
+      "D": "Penggunaan hanya satu server dalam organisasi",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Redundansi menyediakan komponen/jalur cadangan (failover) agar layanan tetap berjalan saat perangkat utama mengalami gangguan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Infrastruktur TI",
+      "videoUrl": "https://www.youtube.com/watch?v=apeGxh0FHrM"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-01",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa tujuan utama dari normalisasi dalam basis data?",
+    "pilihan": {
+      "A": "Meningkatkan kecepatan proses data",
+      "B": "Mengurangi redundansi data dan meningkatkan konsistensi",
+      "C": "Menyimpan data dalam format terkompresi",
+      "D": "Memperbesar kapasitas penyimpanan basis data",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Normalisasi memecah tabel besar menjadi tabel-tabel kecil yang lebih spesifik agar duplikasi data berkurang dan konsistensi terjaga.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-02",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa yang dimaksud dengan proses ETL dalam pengelolaan data?",
+    "pilihan": {
+      "A": "Extract, Transform, dan Load",
+      "B": "Edit, Transform, dan Link",
+      "C": "Execute, Transfer, dan Load",
+      "D": "Extract, Transfer, dan Link",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "ETL adalah alur pengambilan data dari sumber (extract), pembersihan/penyesuaian format (transform), lalu pemuatan ke sistem tujuan seperti data warehouse (load).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-03",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa yang dimaksud dengan big data?",
+    "pilihan": {
+      "A": "Data yang berukuran besar, cepat bertambah, dan beragam",
+      "B": "Data yang berasal dari internet",
+      "C": "Data yang hanya digunakan oleh perusahaan besar",
+      "D": "Data yang disimpan dalam basis data relasional",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Karakteristik utama big data mencakup volume (ukuran), velocity (kecepatan pertumbuhan), dan variety (ragam format/jenis).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-04",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa kegunaan indeks dalam basis data?",
+    "pilihan": {
+      "A": "Mempercepat pengambilan data",
+      "B": "Menyimpan data cadangan",
+      "C": "Menghapus data duplikat",
+      "D": "Mengelola hak akses pengguna",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Indeks menyediakan struktur pencarian tambahan agar query pembacaan data lebih cepat (dengan trade-off biaya tulis/penyimpanan tambahan).",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-05",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa yang dimaksud dengan Primary Key dalam basis data?",
+    "pilihan": {
+      "A": "Kolom yang berisi data duplikat",
+      "B": "Kolom yang berfungsi sebagai pengenal unik setiap baris",
+      "C": "Kolom yang hanya digunakan untuk indeks",
+      "D": "Kolom yang dapat memiliki nilai kosong",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Primary key mengidentifikasi tiap baris secara unik serta tidak boleh bernilai NULL atau duplikat.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-06",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Manakah yang termasuk contoh basis data nonrelasional?",
+    "pilihan": {
+      "A": "MySQL",
+      "B": "MongoDB",
+      "C": "PostgreSQL",
+      "D": "Oracle",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "MongoDB adalah DBMS nonrelasional (NoSQL) berbasis dokumen, sedangkan MySQL, PostgreSQL, dan Oracle merupakan RDBMS.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-07",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa itu Foreign Key dalam basis data?",
+    "pilihan": {
+      "A": "Kunci yang menghubungkan dua tabel untuk membentuk relasi",
+      "B": "Kunci utama dalam tabel utama",
+      "C": "Kunci yang digunakan untuk indeks",
+      "D": "Kunci yang berisi data terenkripsi",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Foreign key merujuk ke primary key (atau unique key) di tabel lain untuk menjaga integritas referensial antar-tabel.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-08",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa itu data warehouse?",
+    "pilihan": {
+      "A": "Sistem basis data untuk penyimpanan sementara",
+      "B": "Sistem terpusat untuk analisis dan pelaporan data",
+      "C": "Sistem penyimpanan berbasis cloud",
+      "D": "Sistem untuk menyimpan log server",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Data warehouse mengintegrasikan data historis dari berbagai sumber untuk kebutuhan analitik, BI, dan pelaporan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-09",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Apa tujuan utama dari data mining?",
+    "pilihan": {
+      "A": "Menghapus data duplikat",
+      "B": "Menemukan pola tersembunyi dan informasi berguna dalam data",
+      "C": "Meningkatkan kecepatan akses data",
+      "D": "Mengelola keamanan data",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Data mining mengekstrak pola, anomali, dan korelasi dari dataset besar untuk mendukung keputusan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V07-10",
+    "kategori": "TIU",
+    "subkategori": "Pengelolaan Data",
+    "pertanyaan": "Manakah yang termasuk dalam tahapan pengelolaan data?",
+    "pilihan": {
+      "A": "Pengumpulan, penyimpanan, dan analisis data",
+      "B": "Pemrosesan, kompresi, dan penghapusan data",
+      "C": "Pengumpulan, pembersihan, dan enkripsi data",
+      "D": "Penyimpanan, enkripsi, dan pemrosesan data",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Siklus umum pengelolaan data mencakup pengumpulan, penyimpanan, pemrosesan/analisis, hingga pemanfaatan informasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Pengelolaan Data",
+      "videoUrl": "https://www.youtube.com/watch?v=pxPYWP7guFw"
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-01",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa yang dimaksud dengan manajemen risiko TI?",
+    "pilihan": {
+      "A": "Proses mengidentifikasi dan mengurangi potensi ancaman terhadap TI",
+      "B": "Proses membuat sistem TI lebih cepat",
+      "C": "Proses mengelola anggaran TI",
+      "D": "Proses meningkatkan kapasitas server",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Manajemen risiko TI adalah proses mengidentifikasi, mengevaluasi, dan mengurangi potensi ancaman yang dapat mengganggu operasional sistem TI organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-02",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa tujuan utama dari manajemen risiko TI?",
+    "pilihan": {
+      "A": "Mengoptimalkan biaya operasional TI",
+      "B": "Mengurangi dampak negatif dari ancaman terhadap sistem TI",
+      "C": "Meningkatkan kecepatan proses TI",
+      "D": "Memperbarui perangkat keras secara rutin",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Tujuan utamanya adalah menekan dampak negatif ancaman atau kegagalan sistem TI serta menjaga kelancaran operasional organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-03",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa yang dimaksud dengan risiko dalam konteks TI?",
+    "pilihan": {
+      "A": "Keuntungan yang diperoleh dari teknologi",
+      "B": "Potensi ancaman yang dapat merusak sistem TI",
+      "C": "Kualitas perangkat keras yang digunakan dalam TI",
+      "D": "Penggunaan perangkat lunak terbaru",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Risiko TI merujuk pada potensi ancaman yang bisa memicu gangguan, kerugian, atau kerusakan pada sistem TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-04",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Manakah dari berikut ini yang merupakan komponen utama dalam manajemen risiko TI?",
+    "pilihan": {
+      "A": "Perencanaan anggaran",
+      "B": "Identifikasi risiko, analisis risiko, mitigasi risiko, dan pemantauan",
+      "C": "Pengelolaan proyek TI",
+      "D": "Pengembangan perangkat lunak",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Siklus inti manajemen risiko mencakup identifikasi, analisis/evaluasi, mitigasi/perlakuan, serta pemantauan dan peninjauan berkala.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-05",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa itu mitigasi risiko TI?",
+    "pilihan": {
+      "A": "Meningkatkan anggaran TI",
+      "B": "Proses untuk mengurangi atau menghindari dampak risiko",
+      "C": "Menyewa lebih banyak tenaga kerja TI",
+      "D": "Mengurangi jumlah perangkat keras dalam organisasi",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Mitigasi risiko adalah langkah pengendalian (misalnya patching, hardening, redundansi) untuk menurunkan kemungkinan atau dampak risiko.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-06",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa itu analisis risiko dalam manajemen risiko TI?",
+    "pilihan": {
+      "A": "Proses untuk menilai kemungkinan terjadinya risiko dan dampaknya",
+      "B": "Proses merancang perangkat keras baru",
+      "C": "Proses memilih vendor TI",
+      "D": "Proses membangun infrastruktur TI",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Analisis risiko mengukur likelihood (kemungkinan) dan impact (dampak) untuk menentukan prioritas penanganan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-07",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa yang dimaksud dengan evaluasi risiko residual?",
+    "pilihan": {
+      "A": "Risiko yang tidak dapat dihindari setelah mitigasi diterapkan",
+      "B": "Risiko yang dapat dihapuskan sepenuhnya",
+      "C": "Risiko yang tidak pernah terjadi dalam organisasi",
+      "D": "Risiko yang terkait dengan pengadaan perangkat baru",
+      "E": ""
+    },
+    "jawaban": "A",
+    "pembahasan": "Risiko residual adalah sisa risiko yang tetap ada setelah kontrol/mitigasi dijalankan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-08",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa yang dimaksud dengan ancaman dalam manajemen risiko TI?",
+    "pilihan": {
+      "A": "Kerusakan perangkat keras",
+      "B": "Potensi bahaya yang dapat merusak atau mengganggu sistem TI",
+      "C": "Penyusutan anggaran TI",
+      "D": "Kehilangan data pengguna",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Ancaman (threat) adalah potensi sumber bahaya (alami, teknis, maupun manusia) yang dapat mengganggu sistem TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-09",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Apa yang dimaksud dengan kerentanan dalam konteks manajemen risiko TI?",
+    "pilihan": {
+      "A": "Kemampuan perangkat keras untuk menangani data",
+      "B": "Tingkat potensi ancaman yang dapat merusak sistem TI",
+      "C": "Kelemahan dalam sistem yang dapat dimanfaatkan oleh ancaman",
+      "D": "Kapasitas penyimpanan sistem TI",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "Kerentanan (vulnerability) adalah celah/kelemahan aset atau sistem yang berpotensi dieksploitasi ancaman.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V08-10",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Risiko TI",
+    "pertanyaan": "Manakah yang termasuk dalam ancaman terhadap sistem TI?",
+    "pilihan": {
+      "A": "Pemadaman listrik",
+      "B": "Kegagalan perangkat keras",
+      "C": "Serangan siber",
+      "D": "Semua jawaban benar",
+      "E": ""
+    },
+    "jawaban": "D",
+    "pembahasan": "Gangguan daya, hardware failure, maupun serangan siber semuanya termasuk ancaman terhadap keamanan dan keberlangsungan TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Risiko TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-01",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa tujuan utama dari manajemen layanan TI?",
+    "pilihan": {
+      "A": "Mengurangi daya perangkat keras dan perangkat lunak",
+      "B": "Menyediakan layanan TI yang sesuai dengan kebutuhan bisnis secara efisien",
+      "C": "Mengembangkan aplikasi mobile untuk pelanggan",
+      "D": "Mengelola staf di departemen TI",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Tujuan utama manajemen layanan TI (ITSM) adalah memastikan layanan TI mendukung kebutuhan bisnis secara efisien dan memberikan nilai tambah bagi organisasi.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-02",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa fungsi utama dari Service Level Agreement (SLA)?",
+    "pilihan": {
+      "A": "Membuat laporan keuangan departemen TI",
+      "B": "Menentukan biaya pengadaan perangkat TI",
+      "C": "Menyepakati tingkat layanan antara penyedia layanan dan pengguna",
+      "D": "Menyusun anggaran tahunan departemen TI",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "SLA adalah dokumen kesepakatan tingkat layanan antara penyedia layanan dan pengguna yang mencakup waktu tanggap, kualitas layanan, dan kriteria performa lainnya.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-03",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa peran utama service desk dalam manajemen layanan TI?",
+    "pilihan": {
+      "A": "Mengelola server dan infrastruktur TI",
+      "B": "Memberikan dukungan dan solusi atas masalah yang dihadapi pengguna layanan TI",
+      "C": "Melakukan pengembangan aplikasi berbasis TI",
+      "D": "Menyusun rencana strategi pemasaran digital",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Service desk bertindak sebagai titik kontak utama (single point of contact) antara pengguna dan penyedia layanan TI untuk memberi dukungan teknis serta menyelesaikan insiden atau permintaan layanan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-04",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Framework yang banyak digunakan dalam manajemen layanan TI adalah ...",
+    "pilihan": {
+      "A": "Agile",
+      "B": "ITIL",
+      "C": "TOGAF",
+      "D": "COBIT",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "ITIL (Information Technology Infrastructure Library) adalah kerangka kerja praktik terbaik yang dirancang untuk mengelola siklus hidup layanan TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-05",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa yang dimaksud dengan incident management dalam ITIL?",
+    "pilihan": {
+      "A": "Proses pengembangan perangkat lunak berbasis kebutuhan pelanggan",
+      "B": "Proses pemeliharaan infrastruktur jaringan",
+      "C": "Proses menangani gangguan layanan TI agar layanan kembali normal secepat mungkin",
+      "D": "Proses evaluasi tahunan performa layanan TI",
+      "E": ""
+    },
+    "jawaban": "C",
+    "pembahasan": "Incident management berfokus memulihkan layanan TI yang terganggu secepat mungkin guna meminimalkan dampak pada pengguna dan operasional bisnis.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-06",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa perbedaan utama antara SLA (Service Level Agreement) dan OLA (Operational Level Agreement)?",
+    "pilihan": {
+      "A": "SLA digunakan untuk internal organisasi, sementara OLA untuk eksternal",
+      "B": "SLA adalah kesepakatan antara pengguna dan penyedia layanan, sedangkan OLA adalah kesepakatan antar tim dalam penyedia layanan",
+      "C": "SLA hanya berlaku untuk perangkat keras, sedangkan OLA berlaku untuk perangkat lunak",
+      "D": "SLA dan OLA adalah istilah yang memiliki arti yang sama",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "SLA mengatur komitmen layanan ke pengguna/pelanggan, sementara OLA mengatur komitmen antar tim internal penyedia layanan agar target SLA tercapai.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-07",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Manakah dari berikut ini yang bukan merupakan komponen utama dalam manajemen layanan TI?",
+    "pilihan": {
+      "A": "Manajemen perubahan (change management)",
+      "B": "Manajemen insiden (incident management)",
+      "C": "Manajemen konfigurasi (configuration management)",
+      "D": "Perencanaan pemasaran (marketing planning)",
+      "E": ""
+    },
+    "jawaban": "D",
+    "pembahasan": "Perencanaan pemasaran bukan bagian inti ITSM; komponen utamanya mencakup pengelolaan perubahan, insiden, konfigurasi, dan proses terkait layanan TI.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-08",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa fungsi capacity management dalam manajemen layanan TI?",
+    "pilihan": {
+      "A": "Mengatur kontrak dengan vendor perangkat keras",
+      "B": "Memastikan kapasitas layanan TI dapat memenuhi kebutuhan saat ini dan masa depan",
+      "C": "Menangani insiden terkait perangkat lunak",
+      "D": "Mengembangkan aplikasi berbasis cloud",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Capacity management memastikan sumber daya dan kapasitas layanan TI mencukupi untuk kebutuhan organisasi sekarang maupun proyeksi ke depan.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-09",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa tujuan dari change management dalam ITIL?",
+    "pilihan": {
+      "A": "Meningkatkan infrastruktur jaringan secara bertahap",
+      "B": "Memastikan semua perubahan layanan dilakukan dengan cara yang terkendali dan terkoordinasi",
+      "C": "Mengganti perangkat keras setiap tahun",
+      "D": "Mengelola laporan anggaran layanan TI",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "Change management mengatur agar setiap perubahan pada layanan TI dievaluasi dan dilaksanakan secara terkendali untuk meminimalkan dampak negatif.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  },
+  {
+    "id": "SRC-IRITTECH-PRAKOM-V09-10",
+    "kategori": "TIU",
+    "subkategori": "Manajemen Layanan TI",
+    "pertanyaan": "Apa yang dimaksud dengan Continual Service Improvement (CSI) dalam ITIL?",
+    "pilihan": {
+      "A": "Proses menghentikan layanan lama dan menggantinya dengan yang baru",
+      "B": "Proses yang bertujuan untuk meningkatkan kualitas layanan TI secara berkelanjutan",
+      "C": "Strategi untuk mengurangi biaya perangkat keras TI",
+      "D": "Teknik untuk mempercepat pengembangan aplikasi",
+      "E": ""
+    },
+    "jawaban": "B",
+    "pembahasan": "CSI berfokus pada evaluasi dan peningkatan kualitas layanan TI secara terus-menerus agar selalu selaras dengan kebutuhan bisnis dan pengguna.",
+    "tkpScores": null,
+    "examTrack": "skb-rumpun",
+    "moduleSlug": "skb-komputer",
+    "source": {
+      "collectionId": "irit-tech-id-skb-prakom",
+      "collectionName": "Irit Tech ID · SKB Prakom",
+      "modelId": "model-baru",
+      "videoTitle": "Latihan Soal SKB Prakom: Materi Manajemen Layanan TI",
+      "videoUrl": ""
+    }
+  }
+]
