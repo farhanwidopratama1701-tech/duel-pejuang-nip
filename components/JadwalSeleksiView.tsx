@@ -8,12 +8,16 @@ import {
   CalendarCheck,
   CheckCircle2,
   Clock,
+  Scale,
   Search,
+  ShieldCheck,
+  Sparkles,
 } from 'lucide-react';
 import {
   INSTANSI_PUSAT_CPNS_2026,
   JADWAL_SELEKSI_CPNS_2026,
   JADWAL_SOURCE,
+  KEPMENPANRB_674_2026,
   getJadwalStatus,
   type JadwalStatus,
 } from '@/lib/jadwalCpns2026';
@@ -23,7 +27,7 @@ interface JadwalSeleksiViewProps {
   onBack: () => void;
 }
 
-type FilterKey = 'all' | 'berlangsung' | 'akan-datang' | 'selesai' | 'skd' | 'skb' | 'instansi';
+type FilterKey = 'all' | 'berlangsung' | 'akan-datang' | 'selesai' | 'skd' | 'skb' | 'instansi' | 'aturan';
 
 export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
   const [filter, setFilter] = useState<FilterKey>('all');
@@ -49,7 +53,7 @@ export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
     if (filter === 'skd' || filter === 'skb') {
       return enriched.filter((x) => x.item.phase === filter);
     }
-    if (filter === 'instansi') return [];
+    if (filter === 'instansi' || filter === 'aturan') return [];
     return enriched.filter((x) => x.status === (filter as JadwalStatus));
   }, [enriched, filter]);
 
@@ -67,6 +71,7 @@ export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
     { key: 'skb', label: 'SKB' },
     { key: 'selesai', label: `Selesai (${selesaiCount})` },
     { key: 'instansi', label: `Instansi (${INSTANSI_PUSAT_CPNS_2026.length})` },
+    { key: 'aturan', label: 'Aturan & Ambang Batas' },
   ];
 
   return (
@@ -154,8 +159,133 @@ export default function JadwalSeleksiView({ onBack }: JadwalSeleksiViewProps) {
         })}
       </div>
 
-      {/* Timeline List OR 24 Instansi Pusat */}
-      {filter === 'instansi' ? (
+      {/* Timeline List, 24 Instansi Pusat, OR KepmenPANRB 674/2026 Rules */}
+      {filter === 'aturan' ? (
+        <div className="flex flex-col gap-4">
+          <div className="rounded-2xl border border-primary/25 bg-primary-soft/45 px-4 py-3 flex items-start gap-3">
+            <Scale className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+            <div className="min-w-0">
+              <p className="font-display font-black text-sm text-ink">
+                KepmenPANRB Nomor {KEPMENPANRB_674_2026.nomor}
+              </p>
+              <p className="text-xs text-ink-2 mt-0.5 leading-relaxed">
+                {KEPMENPANRB_674_2026.judul} · Ditetapkan {KEPMENPANRB_674_2026.tanggal} oleh{' '}
+                {KEPMENPANRB_674_2026.menteri}.
+              </p>
+            </div>
+          </div>
+
+          {/* Ambang Batas SKD */}
+          <section className="flex flex-col gap-2">
+            <h2 className="font-display font-black text-base text-ink flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 text-primary" />
+              Nilai Ambang Batas SKD 2026
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              {KEPMENPANRB_674_2026.ambangBatas.map((row) => {
+                const toneClass =
+                  row.tone === 'primary'
+                    ? 'border-sky-200 bg-sky-50/75'
+                    : row.tone === 'amber'
+                      ? 'border-amber-200 bg-amber-50/75'
+                      : row.tone === 'emerald'
+                        ? 'border-emerald-200 bg-emerald-50/75'
+                        : 'border-line bg-surface-2/70';
+                return (
+                  <div key={row.jalur} className={`rounded-2xl border p-3.5 ${toneClass}`}>
+                    <p className="text-xs font-bold text-ink-2 uppercase tracking-wider">{row.jalur}</p>
+                    <p className="font-display font-black text-base text-ink mt-1 tabular-nums">
+                      {row.aturan}
+                    </p>
+                    <p className="text-[11px] text-ink-2 mt-1 leading-snug">{row.catatan}</p>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* Ketentuan SKD & SKB */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+            <section className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2.5">
+              <h2 className="font-display font-black text-sm text-ink">Ketentuan SKD (CAT BKN)</h2>
+              <div className="flex flex-col divide-y divide-line">
+                {KEPMENPANRB_674_2026.ketentuanSkd.map((item) => (
+                  <div key={item.label} className="py-2 flex items-start justify-between gap-3 text-xs">
+                    <span className="text-ink-2 font-medium">{item.label}</span>
+                    <span className="text-ink font-bold text-right">{item.value}</span>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            <section className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2.5">
+              <h2 className="font-display font-black text-sm text-ink">Ketentuan SKB (CAT BKN)</h2>
+              <div className="flex flex-col divide-y divide-line">
+                {KEPMENPANRB_674_2026.ketentuanSkb.map((item) => (
+                  <div key={item.label} className="py-2 flex items-start justify-between gap-3 text-xs">
+                    <span className="text-ink-2 font-medium">{item.label}</span>
+                    <span className="text-ink font-bold text-right">{item.value}</span>
+                  </div>
+                ))}
+              </div>
+            </section>
+          </div>
+
+          {/* Kisi-kisi Materi SKD 2026 */}
+          <section className="flex flex-col gap-2">
+            <h2 className="font-display font-black text-base text-ink flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-primary" />
+              Cakupan Materi Resmi SKD 2026
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+              {KEPMENPANRB_674_2026.materiSkd2026.map((group) => (
+                <div key={group.pilar} className="rounded-2xl border border-line bg-surface p-3.5">
+                  <p className="font-display font-black text-sm text-primary mb-2">{group.pilar}</p>
+                  <ul className="flex flex-col gap-1.5">
+                    {group.items.map((pt) => (
+                      <li key={pt} className="flex items-start gap-2 text-xs text-ink leading-snug">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-success mt-0.5 flex-shrink-0" />
+                        <span>{pt}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Nilai SKD 2024 & Syarat Penting */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+            <section className="rounded-2xl border border-amber-200 bg-amber-50/60 p-4 flex flex-col gap-2">
+              <h2 className="font-display font-black text-sm text-amber-900">
+                Ketentuan Pakai Nilai SKD 2024
+              </h2>
+              <ul className="flex flex-col gap-1.5">
+                {KEPMENPANRB_674_2026.skd2024Rules.map((rule) => (
+                  <li key={rule} className="flex items-start gap-2 text-xs text-amber-950/90 leading-snug">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-amber-700 mt-0.5 flex-shrink-0" />
+                    <span>{rule}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            <section className="rounded-2xl border border-line bg-surface p-4 flex flex-col gap-2">
+              <h2 className="font-display font-black text-sm text-ink">
+                Ringkasan Syarat Pelamaran
+              </h2>
+              <ul className="flex flex-col gap-1.5">
+                {KEPMENPANRB_674_2026.syaratPenting.map((rule) => (
+                  <li key={rule} className="flex items-start gap-2 text-xs text-ink leading-snug">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-primary mt-0.5 flex-shrink-0" />
+                    <span>{rule}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          </div>
+        </div>
+      ) : filter === 'instansi' ? (
         <div className="flex flex-col gap-3">
           <div className="relative">
             <Search className="w-4 h-4 text-ink-2 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
