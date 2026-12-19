@@ -5,6 +5,7 @@ import { Flag } from 'lucide-react';
 import { formatSubkategori, getQuestionBadgeLabel } from '@/lib/gameLogic';
 import { TryoutQuestion, AnswerSlot } from '@/lib/tryoutTypes';
 import { FiguralDiagram, FiguralOptionText } from '../FiguralVisual';
+import RichMathText, { renderMathInline } from '../RichMathText';
 
 interface TryoutQuestionCardProps {
   question: TryoutQuestion;
@@ -60,9 +61,9 @@ export default function TryoutQuestionCard({
         </div>
 
         {/* Pertanyaan & Diagram Figural SVG */}
-        <p className="font-medium text-ink text-sm sm:text-base leading-relaxed mb-4 whitespace-pre-wrap">
-          {question.pertanyaan}
-        </p>
+        <div className="font-medium text-ink text-sm sm:text-base leading-relaxed mb-4">
+          <RichMathText text={question.pertanyaan} />
+        </div>
         {question.imageSrc && (
           <div className="mb-4 overflow-hidden rounded-[16px] border border-line bg-surface-2/40">
             <img
@@ -103,7 +104,11 @@ export default function TryoutQuestionCard({
                   {key}.
                 </span>
                 <span className="flex-1 leading-relaxed">
-                  <FiguralOptionText text={question.pilihan[key]} subkategori={question.subkategori} theme="light" />
+                  {question.subkategori?.toLowerCase().includes('figural') ? (
+                    <FiguralOptionText text={question.pilihan[key]} subkategori={question.subkategori} theme="light" />
+                  ) : (
+                    renderMathInline(question.pilihan[key], `tryout-opt-${question.id}-${key}`)
+                  )}
                 </span>
               </motion.button>
             );

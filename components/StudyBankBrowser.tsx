@@ -15,6 +15,7 @@ import {
 import type { Kategori, Question } from '@/lib/types';
 import { formatSubkategori, getQuestionBadgeLabel, hasWeightedOptionScores } from '@/lib/gameLogic';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
+import RichMathText, { renderMathInline } from './RichMathText';
 import {
   OPTION_KEYS,
   evaluateReviewEntry,
@@ -340,9 +341,15 @@ export default function StudyBankBrowser({
                           {subLabel}
                         </span>
                       </div>
-                      <p className={`text-xs sm:text-sm font-medium text-ink leading-snug ${isOpen ? '' : 'line-clamp-2'}`}>
-                        {q.pertanyaan}
-                      </p>
+                      {isOpen ? (
+                        <div className="text-xs sm:text-sm font-medium text-ink leading-snug">
+                          <RichMathText text={q.pertanyaan} />
+                        </div>
+                      ) : (
+                        <p className="text-xs sm:text-sm font-medium text-ink leading-snug line-clamp-2">
+                          <RichMathText text={q.pertanyaan} compact />
+                        </p>
+                      )}
                     </div>
                     <span className="text-ink-2 mt-0.5 flex-shrink-0">
                       {isOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
@@ -392,7 +399,11 @@ export default function StudyBankBrowser({
                           >
                             <span className="font-bold w-4 flex-shrink-0">{k}.</span>
                             <span className="flex-1 leading-relaxed">
-                              <FiguralOptionText text={q.pilihan[k]} subkategori={q.subkategori} theme="light" />
+                              {q.subkategori?.toLowerCase().includes('figural') ? (
+                                <FiguralOptionText text={q.pilihan[k]} subkategori={q.subkategori} theme="light" />
+                              ) : (
+                                renderMathInline(q.pilihan[k], `opt-${q.id}-${k}`)
+                              )}
                             </span>
                             {tkpVal !== null && (
                               <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-surface text-ink flex-shrink-0">
@@ -419,9 +430,9 @@ export default function StudyBankBrowser({
                           <p className="text-[10px] font-bold uppercase tracking-wider text-primary mb-0.5">
                             {sec.title}
                           </p>
-                          <p className="text-xs text-ink leading-relaxed whitespace-pre-line">
-                            {sec.body}
-                          </p>
+                          <div className="text-xs text-ink leading-relaxed">
+                            <RichMathText text={sec.body} />
+                          </div>
                         </div>
                       ))}
                     </div>

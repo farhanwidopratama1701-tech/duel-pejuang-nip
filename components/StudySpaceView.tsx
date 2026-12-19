@@ -78,6 +78,7 @@ import {
 import QuestionReviewExplorer from './QuestionReviewExplorer';
 import StudyBankBrowser from './StudyBankBrowser';
 import YudiSummaryGallery from './study/YudiSummaryGallery';
+import RichMathText from './RichMathText';
 import { playSound } from '@/lib/soundEffects';
 
 interface StudySpaceViewProps {
@@ -368,9 +369,9 @@ function StudyPracticeRunner({
           )}
         </div>
 
-        <p className="text-sm sm:text-base font-semibold text-ink leading-relaxed whitespace-pre-line">
-          {current.pertanyaan}
-        </p>
+        <div className="text-sm sm:text-base font-semibold text-ink leading-relaxed">
+          <RichMathText text={current.pertanyaan} />
+        </div>
         <FiguralDiagram questionId={current.id} theme="light" />
 
         <div className="flex flex-col gap-2">
@@ -452,9 +453,9 @@ function StudyPracticeRunner({
                 <p className="text-[10px] font-extrabold uppercase tracking-wider text-sky-700 mb-0.5">
                   {sec.title}
                 </p>
-                <p className="text-xs sm:text-sm text-ink leading-relaxed whitespace-pre-line">
-                  {sec.body}
-                </p>
+                <div className="text-xs sm:text-sm text-ink leading-relaxed">
+                  <RichMathText text={sec.body} />
+                </div>
               </div>
             ))}
           </div>

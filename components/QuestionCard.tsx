@@ -5,6 +5,7 @@ import { Question } from '@/lib/types';
 import { formatSubkategori, getBestTkpOption } from '@/lib/gameLogic';
 import SabotageModal from './SabotageModal';
 import { FiguralDiagram, FiguralOptionText } from './FiguralVisual';
+import RichMathText from './RichMathText';
 import { useReducedMotion } from '@/lib/useReducedMotion';
 
 interface QuestionCardProps {
@@ -154,9 +155,9 @@ export default function QuestionCard({
         </div>
 
         {/* Question text & optional Figural SVG diagram */}
-        <p className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-2.5 whitespace-pre-line">
-          {question.pertanyaan}
-        </p>
+        <div className="relative z-10 font-bold text-slate-900 text-[13px] sm:text-sm leading-snug sm:leading-relaxed mb-2.5">
+          <RichMathText text={question.pertanyaan} />
+        </div>
         {question.imageSrc && (
           <div className="relative z-10 mb-2.5 overflow-hidden rounded-xl border border-slate-200 bg-white">
             <img
