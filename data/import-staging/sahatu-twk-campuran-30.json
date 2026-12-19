@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-30",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 30.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-30-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pengunduran diri wakil presiden pada pertengahan masa jabatan tidak diikuti pemilihan umum ulang, melainkan diisi oleh MPR dari dua calon yang diusulkan Presiden paling lambat 60 hari sejak kekosongan terjadi. Ketentuan konstitusional tersebut menjadi penting untuk ....",
+      "pilihan": {
+        "A": "menegaskan kedudukan MPR sebagai pelaksana sepenuhnya kedaulatan rakyat",
+        "B": "mencegah ketidakpastian politik akibat kekosongan jabatan yang berlarut",
+        "C": "menjamin kesinambungan pemerintahan melalui mekanisme yang diatur konstitusi",
+        "D": "memberikan peran kepada Presiden dalam menentukan calon pendampingnya",
+        "E": "menjaga keselarasan visi pasangan pemimpin eksekutif hasil pemilihan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pengisian kekosongan jabatan wakil presiden menurut Pasal 8 ayat (2) UUD NRI Tahun 1945 sebagai jaminan kesinambungan pemerintahan. Cek opsi ✗ A. Benar bahwa MPR berperan dalam pengisian jabatan ini, tetapi sejak amandemen kedaulatan rakyat dilaksanakan menurut UUD (Pasal 1 ayat (2)), bukan oleh MPR sepenuhnya. ✗ B. Benar sebagai manfaat, tetapi masih berupa dampak. Yang lebih mendasar adalah kesinambungan pemerintahan yang dijamin konstitusi. ✓ C. Tepat! inti aturan pengisian kekosongan jabatan adalah agar roda pemerintahan tetap berjalan dengan cara yang sudah ditetapkan UUD, bukan cara di luar hukum. ✗ D. Benar sebagai bagian mekanismenya (Presiden mengusulkan dua calon), tetapi tidak menjawab mengapa ketentuan itu penting. ✗ E. Benar secara politik, tetapi bukan tujuan konstitusional utama dari aturan pengisian kekosongan jabatan. Pada November 2026, wakil presiden mengundurkan diri sebelum masa jabatannya selesai. Kursi wakil presiden kosong, tetapi negara tidak menggelar pemilu ulang. UUD sudah menyiapkan jalannya. Langkah 1 – Tandai aturannya. Pasal 8 ayat (2) UUD NRI 1945 mengatur bahwa jika terjadi kekosongan wakil presiden, paling lambat dalam 60 hari MPR bersidang untuk memilih wakil presiden dari dua calon yang diusulkan Presiden. Langkah 2 – Tanyakan gunanya. Pemerintahan tidak boleh tersendat hanya karena satu jabatan kosong. Dengan batas waktu yang jelas dan pihak yang jelas berwenang, jabatan segera terisi dan roda pemerintahan tetap berjalan. Langkah 3 – Hubungkan dengan negara hukum. Pasal 1 ayat (3) menegaskan Indonesia negara hukum, dan Pasal 1 ayat (2) menyatakan kedaulatan dilaksanakan menurut UUD. Jadi pergantian jabatan pun harus lewat jalan konstitusi. Inilah yang disebut kesinambungan pemerintahan melalui mekanisme konstitusional (C). Jebakan TWK Opsi B ('mencegah ketidakpastian politik') sangat memikat karena memang terjadi. Bedakan dampak dengan tujuan konstitusional: yang dijamin UUD adalah kesinambungan pemerintahan secara sah. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sidang paripurna pemilihan wakil presiden pengganti, MPR menetapkan calon terpilih melalui musyawarah mufakat setelah salah satu calon mempersilakan calon lainnya, sedangkan pemungutan suara hanya disiapkan sebagai jalan terakhir. Proses tersebut mencerminkan nilai Pancasila, yaitu ....",
+      "pilihan": {
+        "A": "pelaksanaan kedaulatan rakyat melalui lembaga perwakilan yang sah",
+        "B": "pengutamaan persatuan bangsa di atas kepentingan golongan politik",
+        "C": "penghormatan terhadap hak setiap anggota dalam menentukan pilihan",
+        "D": "pengambilan keputusan yang mengutamakan mufakat dan tidak memaksakan kehendak",
+        "E": "pertanggungjawaban keputusan bersama secara moral kepada Tuhan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Penerapan sila keempat Pancasila: musyawarah untuk mufakat dengan semangat kekeluargaan dan tidak memaksakan kehendak. Cek opsi ✗ A. Benar sebagai konteks (MPR adalah lembaga perwakilan), tetapi belum menangkap cara mengambil keputusannya, yaitu mufakat. ✗ B. Benar sebagai nilai sila ketiga dan bisa menjadi dampak, tetapi stimulus menyorot cara memutuskan, bukan persatuan. ✗ C. Benar dalam demokrasi, tetapi lebih dekat ke pemungutan suara, padahal di soal voting justru tidak dipakai. ✓ D. Tepat! musyawarah didahulukan, voting jadi cadangan, dan salah satu calon tidak memaksakan diri. Ini inti sila keempat. ✗ E. Benar sebagai salah satu butir sila keempat, tetapi bukan yang paling tergambar dari proses di soal. Ada tiga petunjuk dalam soal: keputusan diambil lewat musyawarah mufakat, voting hanya cadangan, dan seorang calon mempersilakan calon lain. Ketiganya mengarah ke satu sila. Langkah 1 – Lihat siapa berhubungan dengan siapa. Ceritanya tentang anggota lembaga perwakilan yang mengambil keputusan bersama. Hubungan individu dengan pemerintahan dan keputusan bersama adalah wilayah sila keempat. Langkah 2 – Cari tindakan utamanya. Tindakan utamanya adalah memutuskan secara mufakat. Butir pengamalan sila keempat antara lain: mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama, musyawarah untuk mencapai mufakat diliputi semangat kekeluargaan, dan tidak memaksakan kehendak kepada orang lain. Langkah 3 – Cocokkan. Calon yang mempersilakan calon lain adalah contoh nyata tidak memaksakan kehendak. Voting yang hanya cadangan menunjukkan mufakat didahulukan. Jadi nilai yang paling tergambar adalah pengambilan keputusan yang mengutamakan mufakat dan tidak memaksakan kehendak (D). Jebakan TWK Kata 'MPR' dan 'lembaga perwakilan' bisa menggiring ke opsi kedaulatan rakyat (A). Fokuslah pada cara keputusan diambil, karena itulah yang diceritakan stimulus. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam peringatan Hari Antikorupsi Sedunia 2026, Mahkamah Agung menegaskan bahwa integritas bukanlah garis akhir yang cukup dicapai sekali, melainkan laku hidup yang harus dirawat setiap hari. Penegasan tersebut paling tepat dimaknai bahwa ....",
+      "pilihan": {
+        "A": "integritas tumbuh terutama melalui keteladanan pimpinan dalam organisasi",
+        "B": "integritas menuntut kejujuran yang dijaga secara konsisten dalam setiap keadaan",
+        "C": "integritas menjadi landasan utama kepercayaan publik terhadap lembaga peradilan",
+        "D": "integritas perlu ditopang sistem pengawasan internal yang berkelanjutan",
+        "E": "integritas diwujudkan melalui kepatuhan terhadap kode etik dan pedoman perilaku"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Prinsip integritas: kejujuran, tanggung jawab, konsistensi (tidak berubah-ubah), keteguhan moral, dan komitmen pada kepentingan bangsa. Cek opsi ✗ A. Benar bahwa lemahnya keteladanan pemimpin menjadi tantangan integritas, tetapi pernyataan di soal tidak berbicara tentang pemimpin. ✓ B. Tepat! 'bukan garis akhir' dan 'dirawat setiap hari' menunjuk pada konsistensi: nilai jujur dipegang terus-menerus, bukan sesekali. ✗ C. Benar sebagai alasan pentingnya integritas, tetapi pernyataan di soal menekankan sifatnya yang harus terus dijaga, bukan manfaatnya. ✗ D. Benar sebagai upaya kelembagaan, tetapi pernyataan di soal berbicara tentang laku hidup pribadi, bukan sistem pengawasan. ✗ E. Benar sebagai salah satu wujud integritas aparatur, tetapi belum menangkap inti 'dirawat setiap hari', yaitu konsistensi. Kalimat kunci soal ini adalah 'bukan garis akhir' dan 'dirawat setiap hari'. Keduanya menjelaskan sifat integritas, bukan cara membangunnya atau manfaatnya. Langkah 1 – Ingat prinsip integritas. Materi integritas memuat lima prinsip: kejujuran, tanggung jawab, konsistensi (tidak berubah-ubah), keteguhan moral (tidak goyah memegang yang benar), dan komitmen terhadap kepentingan bangsa dan negara. Langkah 2 – Pahami maksud pernyataan. Garis akhir adalah titik yang cukup dicapai sekali lalu selesai. Integritas tidak begitu: seseorang yang jujur hari ini harus tetap jujur besok, saat diawasi maupun saat tidak ada yang melihat. Inilah konsistensi. Langkah 3 – Simpulkan. Pernyataan tersebut paling tepat dimaknai bahwa integritas menuntut kejujuran yang dijaga secara konsisten dalam setiap keadaan (B). Hal ini sejalan dengan Pasal 24A ayat (2) UUD NRI 1945 yang mensyaratkan hakim agung memiliki integritas dan kepribadian yang tidak tercela, yaitu sifat yang melekat sepanjang masa jabatan, bukan hanya saat seleksi. Jebakan TWK Opsi A, C, D, dan E semuanya benar tentang integritas di lembaga peradilan. Pertanyaannya meminta makna pernyataan, jadi pilih yang menjelaskan 'dirawat setiap hari', yaitu konsistensi. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kabar bohong yang membesar-besarkan jumlah korban jiwa dalam penyerangan asrama mahasiswa Papua di Kendari menyebar cepat di media sosial dan turut memicu kerusuhan di sejumlah kota di Papua. Dalam perspektif menjaga keutuhan NKRI, peristiwa tersebut menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "ancaman nonmiliter mampu menggerus persatuan tanpa melibatkan kekuatan bersenjata",
+        "B": "lemahnya ketahanan sosial masyarakat menjadi hambatan dalam menjaga integrasi nasional",
+        "C": "gangguan stabilitas keamanan dapat bersumber dari dalam maupun luar negeri",
+        "D": "kerukunan antarkelompok merupakan prasyarat utama keutuhan negara kesatuan",
+        "E": "tantangan globalisasi informasi menuntut kesiapsiagaan nasional yang terpadu"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Jenis ancaman terhadap keutuhan NKRI: ancaman nonmiliter berbasis informasi yang menggerus persatuan. Cek opsi ✓ A. Tepat! hoaks adalah ancaman nonmiliter: tidak memakai senjata dan tidak datang dari luar wilayah, tetapi mampu memecah persatuan. ✗ B. Benar sebagai faktor dari dalam (hambatan), tetapi belum menjelaskan sifat ancaman yang ditunjukkan peristiwa itu. ✗ C. Benar secara umum, tetapi terlalu luas dan tidak menunjuk ciri khas ancaman yang terjadi. ✗ D. Benar sebagai nilai, tetapi menjelaskan apa yang harus dijaga, bukan apa yang ditunjukkan peristiwa itu tentang ancaman. ✗ E. Benar sebagai solusi dan kategori tantangan, tetapi bukan makna utama peristiwa bagi keutuhan NKRI. Kerusuhan di sejumlah kota di Papua awal Desember 2026 bermula dari penyerangan asrama mahasiswa di Kendari, lalu meluas setelah kabar bohong soal jumlah korban beredar. Langkah 1 – Cari apa yang terancam. Yang terancam adalah persatuan: warga saling curiga dan kekerasan menjalar ke daerah lain. Langkah 2 – Tentukan jenis ancamannya. Pemicunya bukan pasukan bersenjata atau negara lain, melainkan informasi palsu. Ancaman yang tidak memakai kekuatan senjata disebut ancaman nonmiliter, contohnya hoaks, radikalisme, narkoba, dan serangan siber. Ancaman jenis ini ditangani lembaga terkait, bukan TNI sebagai garda depan. Langkah 3 – Simpulkan. Peristiwa ini menunjukkan bahwa ancaman nonmiliter mampu menggerus persatuan tanpa melibatkan kekuatan bersenjata (A). Karena itu, tugas negara melindungi segenap bangsa dalam Pembukaan UUD NRI 1945 alinea keempat kini juga harus menjangkau ruang digital. Jebakan TWK Opsi B memakai istilah AGHT (hambatan) sehingga terasa akademis. Hambatan adalah kelemahan dari dalam diri bangsa, sedangkan pertanyaan meminta sifat ancaman yang ditunjukkan peristiwa itu. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia dan Belanda menyepakati pemulangan puluhan ribu koleksi dan benda budaya asal Indonesia, termasuk manuskrip dan pusaka kesultanan. Pemerintah menyebut repatriasi itu sebagai pemulihan keadilan sejarah serta pengakuan atas martabat dan identitas budaya bangsa. Dalam perspektif nasionalisme, langkah tersebut paling tepat dimaknai sebagai ....",
+      "pilihan": {
+        "A": "penguatan identitas nasional melalui pelestarian warisan budaya di tanah air",
+        "B": "penegasan kedaulatan negara atas kekayaan budaya yang menjadi milik bangsa",
+        "C": "pengembalian memori kolektif bangsa sebagai sumber pembelajaran sejarah",
+        "D": "penghormatan atas karya leluhur yang menunjukkan ketinggian peradaban Nusantara",
+        "E": "peneguhan harga diri bangsa melalui pemulihan keadilan atas sejarah kolonial"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Prinsip nasionalisme kepribadian (personality) dan identitas (identity): harga diri dan rasa bangga sebagai bangsa, termasuk pemulihan martabat yang pernah dirampas kolonialisme. Cek opsi ✗ A. Sangat dekat karena menyebut identitas. Namun 'pelestarian' adalah langkah sesudah benda kembali, sedangkan stimulus menekankan keadilan atas perampasan di masa lalu. ✗ B. Dekat dan benar, tetapi menekankan klaim kepemilikan negara. Stimulus menonjolkan martabat dan keadilan sejarah, bukan sekadar hak milik. ✗ C. Benar sebagai manfaat, tetapi berorientasi pada pendidikan generasi kini, bukan pada pemulihan martabat yang ditekankan stimulus. ✗ D. Benar sebagai rasa bangga atas warisan, tetapi belum menyentuh unsur ketidakadilan kolonial yang menjadi alasan repatriasi. ✓ E. Tepat! opsi ini memuat dua kata kunci stimulus sekaligus: 'keadilan sejarah' dan 'martabat' (harga diri). Itulah inti prinsip kepribadian bangsa: harga diri yang dipulihkan setelah dirampas penjajah. Sepanjang masa kolonial, banyak benda budaya Nusantara dibawa ke Belanda. Pada 2026 kedua negara menyepakati pemulangan puluhan ribu koleksi, dan pemerintah menyebut langkah itu sebagai pemulihan keadilan sejarah serta pengakuan atas martabat dan identitas budaya bangsa. Langkah 1 – Tandai kata kunci. Ada dua kata kunci: 'keadilan sejarah' (ada ketidakadilan di masa lalu yang dipulihkan) dan 'martabat' (harga diri bangsa). Jawaban terbaik harus menangkap keduanya. Langkah 2 – Ingat prinsip nasionalisme. Prinsip kepribadian dan identitas berarti memiliki harga diri dan rasa bangga sebagai bangsa. Benda pusaka yang dirampas penjajah adalah bagian dari harga diri yang pernah direndahkan, sehingga pemulangannya meneguhkan kembali harga diri itu. Langkah 3 – Uji opsi yang mirip. Pelestarian, kedaulatan atas milik, memori kolektif, dan penghormatan pada leluhur semuanya benar dan berkaitan dengan identitas. Namun hanya E yang memuat sekaligus harga diri dan keadilan atas sejarah kolonial. Hal ini sejalan dengan Pembukaan UUD NRI 1945 alinea pertama: penjajahan harus dihapuskan karena tidak sesuai dengan perikemanusiaan dan perikeadilan. Jebakan TWK Opsi A memakai kata 'identitas nasional' sehingga terasa paling cocok. Cek kata kerjanya: 'pelestarian' terjadi setelah benda kembali, sedangkan stimulus menekankan pemulihan keadilan atas perampasan. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pascakerusuhan, muncul unggahan di media sosial yang menyamaratakan tindakan segelintir perusuh sebagai watak seluruh warga dari daerah asal tertentu. Sikap tersebut paling bertentangan dengan semangat Bhinneka Tunggal Ika yang menghendaki ....",
+      "pilihan": {
+        "A": "keterbukaan untuk hidup berdampingan dengan warga dari beragam daerah asal",
+        "B": "penyelesaian ketegangan sosial melalui dialog antartokoh masyarakat",
+        "C": "penilaian terhadap setiap orang berdasarkan perbuatannya, bukan asal kelompoknya",
+        "D": "penghormatan terhadap keragaman budaya sebagai kekayaan bangsa",
+        "E": "persatuan yang dibangun tanpa menyeragamkan identitas daerah"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Prinsip Bhinneka Tunggal Ika yang inklusif dan tidak sektarian serta tantangan stereotip dalam masyarakat majemuk. Cek opsi ✗ A. Benar sebagai semangat Bhinneka Tunggal Ika, tetapi masalah di soal bukan menolak hidup berdampingan, melainkan menghakimi satu kelompok. ✗ B. Benar sebagai cara meredakan konflik, tetapi itu solusi pascakonflik, bukan nilai yang langsung dilanggar oleh unggahan tersebut. ✓ C. Tepat! menyamaratakan satu kelompok adalah stereotip. Lawan langsungnya adalah menilai orang dari perbuatannya sendiri, sesuai prinsip inklusif dan tidak sektarian. ✗ D. Benar sebagai makna semboyan, tetapi terlalu umum dan tidak menyentuh inti kesalahan, yaitu generalisasi terhadap satu kelompok. ✗ E. Benar sebagai prinsip persatuan dalam keberagaman, tetapi unggahan di soal tidak memaksakan keseragaman, melainkan memberi cap buruk. Kesalahan dilakukan segelintir orang, tetapi yang dicap buruk seluruh warga dari daerah asal tertentu. Sikap memberi label kepada satu kelompok berdasarkan perbuatan sebagian anggotanya disebut stereotip. Langkah 1 – Beri nama sikapnya. Stereotip adalah label atau prasangka subjektif terhadap suatu kelompok. Bedakan dengan etnosentrisme (menilai budaya lain dengan ukuran budaya sendiri), primordialisme (mendahulukan kelompok sendiri), dan xenofobia (takut berlebihan pada orang asing). Langkah 2 – Cari lawan langsungnya. Jika stereotip menilai orang dari kelompoknya, sikap yang benar adalah menilai orang dari perbuatannya sendiri. Itulah prinsip inklusif dan tidak sektarian dalam Bhinneka Tunggal Ika: tidak menghakimi berdasarkan asal kelompok. Langkah 3 – Simpulkan. Opsi lain semuanya semangat Bhinneka Tunggal Ika yang benar, tetapi hanya C yang langsung berhadapan dengan kesalahan dalam stimulus. Pasal 28I ayat (2) UUD NRI 1945 juga menjamin setiap orang bebas dari perlakuan yang bersifat diskriminatif atas dasar apa pun. Jebakan TWK Semua opsi benar sebagai nilai kebinekaan. Gunakan satu pertanyaan penguji: 'opsi mana yang menjadi lawan langsung dari sikap menyamaratakan?' Jawabannya adalah menilai orang dari perbuatannya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah terus menetapkan hutan adat bagi komunitas masyarakat hukum adat dan mendorong kesepakatan tata kelola antara masyarakat adat dan pemegang izin usaha kehutanan untuk menyelesaikan tumpang tindih wilayah. Langkah tersebut paling tepat mencerminkan amanat UUD NRI Tahun 1945 mengenai ....",
+      "pilihan": {
+        "A": "penghormatan terhadap identitas budaya dan hak masyarakat tradisional",
+        "B": "pengakuan terhadap kesatuan masyarakat hukum adat beserta hak tradisionalnya",
+        "C": "jaminan kepastian hukum yang adil bagi setiap pihak yang berkepentingan",
+        "D": "penguasaan kekayaan alam oleh negara untuk sebesar-besar kemakmuran rakyat",
+        "E": "pemanfaatan sumber daya alam yang adil dan selaras antara pusat dan daerah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Pasal 18B ayat (2) UUD NRI Tahun 1945: negara mengakui dan menghormati kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya, dibedakan dari Pasal 28I ayat (3), Pasal 28D ayat (1), Pasal 33 ayat (3), dan Pasal 18A ayat (2). Cek opsi ✗ A. Sangat dekat (Pasal 28I ayat (3)). Namun pasal ini berada dalam bab HAM dan menekankan identitas budaya, sedangkan stimulus menyangkut pengakuan hak komunitas adat atas wilayah hutannya. ✓ B. Tepat! hutan adat adalah hak tradisional masyarakat hukum adat atas wilayahnya. Menetapkannya berarti negara mengakui komunitas adat sebagai kesatuan hukum yang memiliki hak itu (Pasal 18B ayat (2)). ✗ C. Benar (Pasal 28D ayat (1)) dan kesepakatan tata kelola memang memberi kepastian bagi masyarakat adat maupun pelaku usaha. Namun kepastian itu adalah akibat; dasar langkahnya adalah pengakuan hak masyarakat adat. ✗ D. Benar (Pasal 33 ayat (3)) dan hutan memang kekayaan alam. Namun penetapan hutan adat justru mengakui hak komunitas adat, bukan menegaskan penguasaan negara. ✗ E. Benar (Pasal 18A ayat (2)), tetapi mengatur hubungan pemerintah pusat dan pemerintahan daerah, bukan hubungan negara dengan masyarakat hukum adat. Hutan adat adalah hutan yang berada di wilayah masyarakat hukum adat. Ketika negara menetapkannya, negara mengakui bahwa komunitas adat memiliki hak atas wilayah itu, lalu mengatur agar tidak bertabrakan dengan izin usaha. Langkah 1 – Tandai inti langkah pemerintah. Ada dua tindakan: menetapkan hutan adat (mengakui hak) dan menyusun kesepakatan tata kelola (menyelesaikan tumpang tindih). Tindakan pertama adalah dasarnya; kepastian hukum bagi para pihak adalah hasilnya. Langkah 2 – Bedakan pasal-pasal yang mirip. Pasal 18B ayat (2): negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip NKRI. Pasal 28I ayat (3): identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman. Pasal 18A ayat (2): hubungan keuangan dan pemanfaatan sumber daya alam antara pusat dan daerah diatur secara adil dan selaras. Pasal 33 ayat (3): kekayaan alam dikuasai negara untuk kemakmuran rakyat. Langkah 3 – Simpulkan. Yang ditetapkan adalah hak komunitas adat atas wilayah hutannya. Itu pengakuan terhadap kesatuan masyarakat hukum adat beserta hak tradisionalnya (B). Pasal 28I ayat (3) lebih menyoroti identitas budaya, sedangkan Pasal 28D ayat (1) menggambarkan hasil berupa kepastian hukum. Jebakan TWK Opsi A dan C sama-sama sangat dekat. A menyoroti identitas budaya, dan C menyoroti hasil berupa kepastian hukum. Yang menjadi dasar langkah pemerintah adalah pengakuan hak tradisional masyarakat hukum adat. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setiap 19 Desember diperingati Hari Bela Negara untuk mengenang pembentukan Pemerintah Darurat Republik Indonesia ketika Yogyakarta diduduki dan para pemimpin negara ditawan pada 1948. Peristiwa tersebut paling tepat dimaknai sebagai ....",
+      "pilihan": {
+        "A": "bukti bahwa perjuangan mempertahankan kemerdekaan melibatkan seluruh daerah Nusantara",
+        "B": "wujud kesetiaan para pejuang kepada Republik di tengah tekanan agresi militer",
+        "C": "strategi menghadapi agresi dengan memadukan perjuangan diplomasi dan bersenjata",
+        "D": "upaya memastikan Republik tetap memiliki pemerintahan sah agar eksistensinya tidak terputus",
+        "E": "cerminan kepemimpinan yang sigap mengambil keputusan dalam keadaan genting"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sejarah Hari Bela Negara (Keppres Nomor 28 Tahun 2006) dan makna PDRI sebagai upaya menjaga kelangsungan dan kedaulatan negara. Cek opsi ✗ A. Benar bahwa PDRI lahir di Sumatra Barat dan menunjukkan peran daerah, tetapi itu bukan inti makna peristiwanya. ✗ B. Benar sebagai suasana zaman itu, tetapi berlaku untuk banyak peristiwa perjuangan dan tidak menunjuk kekhasan PDRI. ✗ C. Benar sebagai ciri perjuangan masa revolusi, tetapi PDRI adalah langkah menyelamatkan pemerintahan, bukan strategi perang dan diplomasi. ✓ D. Tepat! inti PDRI adalah menjaga agar pemerintahan Republik tidak kosong, sehingga dunia tidak dapat menganggap Indonesia sudah tidak ada. ✗ E. Benar sebagai sikap para tokohnya, tetapi itu menilai pelaku, bukan makna peristiwa bagi negara. Pada 19 Desember 1948, Belanda melancarkan Agresi Militer II dan menguasai Yogyakarta, ibu kota negara saat itu. Presiden dan banyak pemimpin ditawan. Langkah 1 – Pahami masalahnya. Jika pemerintahan kosong, Belanda dapat mengklaim Republik Indonesia sudah tidak ada. Langkah 2 – Pahami jalan keluarnya. Di Sumatra Barat dibentuk Pemerintah Darurat Republik Indonesia (PDRI) yang dipimpin Syafruddin Prawiranegara. PDRI diprakarsai di Bukittinggi, lalu susunan kabinetnya diumumkan di Halaban pada 22 Desember 1948. Langkah 3 – Tangkap maknanya. Karena pemerintahan tetap ada, dunia tahu Indonesia masih berdiri. Atas dasar itu, 19 Desember ditetapkan sebagai Hari Bela Negara melalui Keppres Nomor 28 Tahun 2006. Makna khas peristiwa ini adalah upaya memastikan Republik tetap memiliki pemerintahan sah agar eksistensinya tidak terputus (D), sejalan dengan tujuan bela negara agar bangsa dan negara tetap hidup dan bertahan. Jebakan TWK Opsi lain menilai pelaku (kesetiaan, kepemimpinan) atau menggambarkan perjuangan secara umum. Pertanyaan meminta makna peristiwa PDRI, yaitu kelangsungan pemerintahan Republik. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Maraknya judi daring yang menjerat pelajar dan pekerja muda tidak hanya merusak ekonomi keluarga, tetapi juga melemahkan produktivitas generasi penerus bangsa. Dalam konsep ketahanan nasional, upaya keluarga, sekolah, dan negara membentengi generasi muda dari praktik tersebut paling tepat dimaknai sebagai ....",
+      "pilihan": {
+        "A": "penguatan keuletan dan ketangguhan bangsa yang dinamis dalam menghadapi ancaman",
+        "B": "perwujudan cara pandang bangsa yang mengutamakan persatuan dan kesatuan wilayah",
+        "C": "pembentukan kemampuan awal bela negara melalui kecerdasan emosional generasi muda",
+        "D": "pelaksanaan sistem pertahanan semesta yang melibatkan rakyat sebagai kekuatan pendukung",
+        "E": "pengamanan gatra ekonomi dari kebocoran dana masyarakat ke luar negeri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ketahanan nasional sebagai kondisi dinamis yang berisi keuletan dan ketangguhan bangsa, dibedakan dari Wawasan Nusantara dan Sishankamrata. Cek opsi ✓ A. Tepat! ketahanan nasional adalah kondisi dinamis berisi keuletan dan ketangguhan; ia bisa melemah dan harus terus diperkuat. ✗ B. Benar sebagai pengertian Wawasan Nusantara, tetapi itu cara memandang, bukan kondisi kuatnya bangsa. ✗ C. Benar dan dekat, tetapi itu nilai dasar bela negara pada tingkat individu, bukan konsep ketahanan nasional yang ditanyakan. ✗ D. Benar (Pasal 30 ayat (2)), tetapi Sishankamrata adalah sistem pertahanan dan keamanan, bukan konsep ketahanan nasional. ✗ E. Benar sebagai salah satu dampak, tetapi terlalu sempit karena stimulus juga menyorot keluarga dan produktivitas generasi muda. Judi daring adalah ancaman nonmiliter yang menggerogoti dari dalam: ekonomi keluarga rusak dan generasi muda kehilangan produktivitas. Soal menanyakan makna upaya membentenginya dalam konsep ketahanan nasional. Langkah 1 – Ingat pengertiannya. Ketahanan nasional adalah kondisi dinamis bangsa Indonesia yang berisi keuletan (tidak mudah menyerah) dan ketangguhan (kuat menghadapi tekanan). Dinamis artinya bisa naik dan turun. Gampangnya, mirip daya tahan tubuh: jika kuat, penyakit susah masuk. Langkah 2 – Bedakan dengan konsep tetangganya. Wawasan Nusantara adalah cara pandang yang mengutamakan persatuan wilayah. Sishankamrata adalah sistem pertahanan dan keamanan rakyat semesta (Pasal 30 ayat (2)). Kemampuan awal bela negara adalah nilai dasar pada diri individu. Ketahanan nasional adalah kondisi kuatnya bangsa secara keseluruhan. Langkah 3 – Simpulkan. Upaya keluarga, sekolah, dan negara membentengi generasi muda adalah cara menjaga agar daya tahan bangsa tidak melemah. Jadi maknanya adalah penguatan keuletan dan ketangguhan bangsa yang dinamis dalam menghadapi ancaman (A). Jebakan TWK Opsi C memikat karena menyebut generasi muda dan kecerdasan emosional. Namun soal secara tegas meminta konsep ketahanan nasional, bukan nilai dasar bela negara. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "DPD dapat mengajukan dan ikut membahas rancangan undang-undang yang berkaitan dengan otonomi daerah, tetapi persetujuan akhir atas rancangan tersebut tetap berada pada DPR dan Presiden. Dalam kajian checks and balances, kondisi tersebut paling tepat menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "keterwakilan daerah telah diwujudkan sejajar dengan keterwakilan politik dalam pembentukan undang-undang",
+        "B": "MPR berfungsi sebagai sidang gabungan dua kamar yang memiliki kedudukan setara",
+        "C": "keseimbangan antarkamar belum utuh karena DPD lebih berperan menunjang legislasi",
+        "D": "DPR memegang dominasi pengawasan atas penyelenggaraan pemerintahan daerah",
+        "E": "pembagian urusan pusat dan daerah dijalankan berdasarkan otonomi seluas-luasnya"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kedudukan DPD dalam Pasal 22D UUD NRI Tahun 1945 dan perdebatan sistem parlemen Indonesia (bikameral lemah, DPD sebagai co-legislator). Cek opsi ✗ A. Kurang tepat. Keterwakilan daerah memang ada melalui DPD, tetapi belum sejajar karena DPD tidak ikut memberi persetujuan akhir. ✗ B. Kurang tepat. MPR adalah lembaga tersendiri, bukan joint session dua kamar setara seperti Kongres Amerika Serikat. ✓ C. Tepat! DPD hanya mengusulkan, ikut membahas, dan memberi pertimbangan, tanpa ikut memutus. Karena itu banyak ahli menyebutnya bikameral lemah dan DPD sebagai co-legislator. ✗ D. Benar bahwa hasil pengawasan DPD diserahkan kepada DPR, tetapi stimulus berbicara tentang fungsi legislasi, bukan pengawasan. ✗ E. Benar (Pasal 18 ayat (5)), tetapi itu hubungan pusat dan daerah, bukan hubungan antarkamar parlemen. Bayangkan dua pengurus kelas: yang satu boleh mengusulkan dan ikut berdiskusi, tetapi hanya yang lain yang ikut memutuskan. Keduanya bekerja sama, tetapi kedudukannya tidak seimbang. Pasal 22D UUD NRI 1945 memberi DPD tiga peran: mengajukan RUU tertentu kepada DPR (ayat (1)), ikut membahas RUU tertentu serta memberi pertimbangan atas RUU APBN, pajak, pendidikan, dan agama (ayat (2)), dan mengawasi pelaksanaan undang-undang tertentu lalu menyampaikan hasilnya kepada DPR (ayat (3)). Sementara itu, persetujuan bersama atas RUU tetap berada pada DPR dan Presiden (Pasal 20 ayat (2)). Dalam kajian checks and balances, sistem dua kamar dibentuk agar kebijakan tidak hanya digodok di satu kamar sehingga kedua kamar bisa saling mengimbangi. Karena DPD hanya mengusulkan dan membahas tanpa ikut memutus, banyak ahli menyebut parlemen Indonesia bikameral lemah (soft bicameralism), dan DPD lebih tepat disebut lembaga penunjang atau co-legislator. Jadi kondisi tersebut paling tepat menunjukkan bahwa keseimbangan antarkamar belum utuh karena DPD lebih berperan menunjang legislasi (C). Jebakan TWK Opsi A terdengar positif karena DPD memang mewakili daerah. Kata kunci 'persetujuan akhir tetap berada pada DPR dan Presiden' menunjukkan keterwakilan itu belum sejajar. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perdebatan publik tentang pemain naturalisasi tim nasional sepak bola kerap memunculkan pertanyaan tentang siapa yang layak disebut bagian dari bangsa. Pandangan bahwa seseorang menjadi bagian dari bangsa karena kedudukannya sebagai warga negara dan kesediaannya berkontribusi, bukan karena garis keturunan, paling sesuai dengan ....",
+      "pilihan": {
+        "A": "nasionalisme kenegaraan yang menempatkan kepentingan negara di atas segala-galanya",
+        "B": "nasionalisme kewarganegaraan yang mengikat orang sebagai sesama warga negara",
+        "C": "nasionalisme budaya yang menyatukan warga melalui persamaan budaya, bukan ras",
+        "D": "pandangan Benedict Anderson tentang bangsa sebagai komunitas yang dibayangkan",
+        "E": "pandangan Ernest Renan tentang bangsa yang lahir dari kehendak hidup bersama"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Bentuk-bentuk nasionalisme; nasionalisme kewarganegaraan (sipil) mengikat berdasarkan kedudukan sebagai warga negara dan partisipasi aktif, bukan keturunan. Cek opsi ✗ A. Kurang tepat. Nasionalisme kenegaraan memang variasi nasionalisme sipil, tetapi cirinya negara di atas segalanya dan bisa menghambat demokrasi. ✓ B. Tepat! nasionalisme sipil mengikat orang karena kedudukannya sebagai warga negara dan keterlibatannya, bukan asal keturunan. ✗ C. Dekat karena sama-sama tidak berdasar ras, tetapi pengikatnya kebudayaan, sedangkan stimulus menekankan status warga negara. ✗ D. Benar bahwa suporter merasa satu bangsa dengan pemain yang tidak dikenalnya, tetapi stimulus menekankan dasar keanggotaan, yaitu kewarganegaraan. ✗ E. Dekat karena menyinggung kesediaan, tetapi stimulus secara tegas menyebut kedudukan sebagai warga negara sebagai dasar. Stimulus memuat dua penanda: dasar keanggotaan bangsa adalah kedudukan sebagai warga negara, dan yang ditolak adalah dasar garis keturunan. Kedua penanda itu menunjuk satu bentuk nasionalisme. Langkah 1 – Ingat bentuk-bentuk nasionalisme. Nasionalisme kewarganegaraan (sipil): negara diakui karena warganya terlibat aktif; pengikatnya kedudukan sebagai sesama warga negara. Etnis: pengikatnya asal-usul dan budaya leluhur. Romantik: negara tumbuh alamiah dari jiwa bangsa. Budaya: pengikatnya persamaan budaya. Kenegaraan: variasi sipil yang menempatkan negara di atas segalanya. Agama: pengikatnya persamaan agama. Langkah 2 – Cocokkan penanda. 'Kedudukan sebagai warga negara dan kesediaan berkontribusi' sama dengan ciri nasionalisme sipil. 'Bukan karena garis keturunan' menolak nasionalisme etnis. Langkah 3 – Simpulkan. Pandangan itu paling sesuai dengan nasionalisme kewarganegaraan (B). Hal ini sejalan dengan Pasal 26 ayat (1) UUD NRI 1945: yang menjadi warga negara ialah orang-orang bangsa Indonesia asli dan orang-orang bangsa lain yang disahkan dengan undang-undang sebagai warga negara. Jebakan TWK Opsi tokoh (D, E) dan opsi nasionalisme kenegaraan (A) sama-sama memikat. Kata kunci 'kedudukan sebagai warga negara' adalah ciri yang hanya dimiliki nasionalisme kewarganegaraan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pengisian jabatan strategis di sebuah lembaga yang cenderung mengutamakan rekan satu almamater pimpinan dinilai mencederai sistem merit, meskipun tidak ditemukan imbalan uang dalam prosesnya. Praktik tersebut paling tepat digolongkan sebagai ....",
+      "pilihan": {
+        "A": "kolusi karena terjadi kerja sama tertutup di antara pihak yang berkepentingan",
+        "B": "benturan kepentingan yang memengaruhi objektivitas pengambilan keputusan",
+        "C": "pengutamaan rekan satu organisasi atau profesi dalam pengisian jabatan",
+        "D": "pengabaian asas profesionalitas dalam penyelenggaraan negara",
+        "E": "nepotisme dalam bentuk pengutamaan kroni dari lingkungan pendidikan yang sama"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Bentuk-bentuk KKN menurut UU Nomor 28 Tahun 1999; jenis-jenis nepotisme (ikatan keluarga, college tribalism, organizational tribalism, institutional tribalism). Cek opsi ✗ A. Kurang tepat. Kolusi adalah kerja sama melawan hukum antara pihak berkepentingan; stimulus menyorot keberpihakan pada kroni, bukan persekongkolan. ✗ B. Dekat maknanya, tetapi istilah yang paling spesifik untuk mengutamakan kroni dalam pengisian jabatan adalah nepotisme. ✗ C. Kurang tepat. Itu organizational tribalism, sedangkan stimulus menyebut rekan satu almamater. ✗ D. Benar sebagai akibatnya, tetapi belum menggolongkan jenis praktiknya. ✓ E. Tepat! mengutamakan teman satu sekolah atau kampus adalah nepotisme jenis college tribalism, walaupun tanpa uang. Petunjuk penting dalam stimulus: yang diutamakan adalah rekan satu almamater, dan tidak ada imbalan uang. Petunjuk kedua menyingkirkan suap dan gratifikasi. Langkah 1 – Bedakan KKN. Menurut UU Nomor 28 Tahun 1999, kolusi adalah kerja sama melawan hukum antara pihak yang berkepentingan sama, biasanya secara rahasia. Nepotisme adalah perbuatan melawan hukum yang menguntungkan keluarga dan/atau kroni di atas kepentingan masyarakat. Langkah 2 – Kenali jenis nepotisme. Ada empat jenis: ikatan kekeluargaan; college tribalism (mengutamakan teman satu sekolah atau kampus); organizational tribalism (teman satu organisasi, partai, atau profesi); dan institutional tribalism (orang dari satu lembaga). Langkah 3 – Simpulkan. Mengutamakan rekan satu almamater adalah nepotisme jenis college tribalism (E). Praktik ini bertentangan dengan sistem merit yang menuntut rekrutmen berdasarkan kualifikasi dan kinerja, serta dengan Pasal 28D ayat (3) UUD NRI 1945 tentang hak setiap warga negara memperoleh kesempatan yang sama dalam pemerintahan. Jebakan TWK Opsi B (benturan kepentingan) memang termasuk kelompok tindak pidana korupsi dan terdengar paling luas. Gunakan istilah yang paling spesifik: mengutamakan kroni dalam jabatan adalah nepotisme. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perubahan UUD 1945 menambahkan ketentuan bahwa Presiden tidak dapat membekukan dan/atau membubarkan Dewan Perwakilan Rakyat, sementara pemberhentian Presiden juga hanya dapat dilakukan melalui mekanisme yang ketat. Kedua ketentuan tersebut paling tepat dimaknai sebagai upaya ....",
+      "pilihan": {
+        "A": "menegaskan pertanggungjawaban Presiden kepada rakyat melalui pemilihan umum",
+        "B": "menjaga stabilitas pemerintahan selama masa jabatan lima tahun",
+        "C": "memperkuat kedudukan DPR sebagai pengawas jalannya pemerintahan",
+        "D": "mencegah satu cabang kekuasaan menjatuhkan cabang lain di luar konstitusi",
+        "E": "memastikan setiap perselisihan antarlembaga diselesaikan melalui jalur hukum"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Pasal 7C UUD NRI Tahun 1945 dan pemurnian sistem presidensial pascaamandemen: hubungan Presiden dan DPR yang sederajat dan saling mengimbangi. Cek opsi ✗ A. Benar sebagai ciri sistem presidensial, tetapi hanya menjelaskan kedudukan Presiden dan tidak menyentuh larangan membubarkan DPR. ✗ B. Benar sebagai dampak, tetapi stabilitas adalah hasil, bukan prinsip hubungan antarcabang kekuasaan yang ditanyakan. ✗ C. Benar sebagian karena DPR terlindungi dari pembubaran, tetapi hanya melihat satu sisi, padahal stimulus juga membatasi DPR. ✓ D. Tepat! kedua ketentuan bekerja timbal balik: Presiden tidak bisa membubarkan DPR, dan DPR tidak bisa menjatuhkan Presiden semata karena alasan politik. ✗ E. Benar sebagai semangat negara hukum, tetapi terlalu luas; ketentuan di soal khusus mengatur hubungan Presiden dan DPR. Dalam sistem parlementer, kepala pemerintahan bisa membubarkan parlemen dan parlemen bisa menjatuhkan pemerintah melalui mosi tidak percaya. Dalam sistem presidensial, keduanya tidak boleh saling menjatuhkan dengan cara itu. Pasal 7C UUD NRI 1945 menegaskan Presiden tidak dapat membekukan dan/atau membubarkan DPR. Di sisi lain, Pasal 7A dan 7B membuat pemberhentian Presiden hanya mungkin jika terbukti melakukan pelanggaran hukum atau tidak lagi memenuhi syarat, melalui DPR, MK, lalu MPR. Kedua ketentuan ini saling melengkapi. Kajian checks and balances menjelaskan bahwa sistem ini efektif jika tidak ada satu cabang kekuasaan pun yang dominan dan mampu menundukkan cabang lain. Amandemen mempertegas sistem presidensial, sehingga hubungan antarcabang bersifat koordinatif, bukan subordinatif. Latar sejarahnya adalah pengalaman dekret yang membekukan lembaga perwakilan, termasuk maklumat presiden pada Juli 2001. Jadi kedua ketentuan tersebut paling tepat dimaknai sebagai upaya mencegah satu cabang kekuasaan menjatuhkan cabang lain di luar konstitusi (D). Jebakan TWK Opsi C hanya melihat sisi DPR, dan A hanya melihat sisi Presiden. Stimulus menyebut dua ketentuan, jadi jawabannya harus menjelaskan hubungan timbal balik keduanya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 28J ayat (2) UUD NRI Tahun 1945 membolehkan pembatasan hak dan kebebasan melalui undang-undang, sedangkan Pasal 28I ayat (1) menyebut sejumlah hak, seperti hak untuk hidup dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut, tidak dapat dikurangi dalam keadaan apa pun. Hubungan kedua ketentuan tersebut paling tepat dimaknai bahwa ....",
+      "pilihan": {
+        "A": "pembatasan hak melalui undang-undang tidak dapat menyentuh hak yang dijamin mutlak",
+        "B": "pembatasan hak harus ditetapkan dengan undang-undang demi ketertiban masyarakat demokratis",
+        "C": "setiap orang wajib menghormati hak asasi orang lain dalam kehidupan bermasyarakat",
+        "D": "negara bertanggung jawab melindungi, memajukan, dan memenuhi hak asasi manusia",
+        "E": "pelaksanaan hak asasi dijamin dan dituangkan dalam peraturan perundang-undangan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Hubungan Pasal 28J ayat (2) (pembatasan hak melalui undang-undang) dan Pasal 28I ayat (1) (hak yang tidak dapat dikurangi dalam keadaan apa pun). Cek opsi ✓ A. Tepat! Pasal 28J ayat (2) adalah kewenangan umum membatasi hak, sedangkan Pasal 28I ayat (1) adalah batas mutlak dari kewenangan itu. ✗ B. Benar sebagai isi Pasal 28J ayat (2), tetapi hanya mengulang satu ketentuan dan tidak menjelaskan hubungannya dengan Pasal 28I ayat (1). ✗ C. Benar (Pasal 28J ayat (1)), tetapi menjelaskan kewajiban warga, bukan batas kewenangan pembatasan hak. ✗ D. Benar (Pasal 28I ayat (4)), tetapi berbicara tentang tanggung jawab negara secara umum. ✗ E. Benar (Pasal 28I ayat (5)), tetapi tidak menjawab bagaimana dua pasal di soal saling berhubungan. Bayangkan aturan sekolah: kegiatan siswa boleh dibatasi demi ketertiban, tetapi ada hak yang sama sekali tidak boleh disentuh, misalnya hak untuk tidak disakiti. Aturan pembatasan berlaku umum, tetapi ada pagar yang tidak boleh dilewati. Pasal 28J ayat (2) UUD NRI 1945 menyatakan bahwa dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang, semata-mata untuk menjamin penghormatan atas hak orang lain dan memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis. Pasal 28I ayat (1) menyebut tujuh hak yang tidak dapat dikurangi dalam keadaan apa pun: hak untuk hidup, hak untuk tidak disiksa, hak kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut. Jika dibaca bersama, Pasal 28J ayat (2) adalah kewenangan umum, sedangkan Pasal 28I ayat (1) adalah batas mutlaknya. Jadi pembatasan hak melalui undang-undang tidak dapat menyentuh hak yang dijamin mutlak (A). Keempat opsi lain benar sebagai isi pasal HAM, tetapi tidak satu pun menjelaskan hubungan kedua ketentuan. Jebakan TWK Opsi B paling memikat karena isinya persis Pasal 28J ayat (2). Pertanyaan meminta hubungan dua ketentuan, jadi opsi yang hanya mengulang satu pasal belum menjawab. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mahkamah Konstitusi mewajibkan penyelenggara telekomunikasi menyediakan pilihan layanan agar sisa kuota internet pelanggan tetap aktif dan dapat digunakan tanpa biaya tambahan, dengan pertimbangan bahwa kuota yang telah dibayar merupakan benda tidak berwujud milik pengguna. Pertimbangan tersebut paling tepat mencerminkan jaminan UUD NRI Tahun 1945 mengenai ....",
+      "pilihan": {
+        "A": "hak setiap orang untuk berkomunikasi dan memperoleh informasi melalui segala saluran",
+        "B": "kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum",
+        "C": "penguasaan negara atas cabang produksi yang menguasai hajat hidup orang banyak",
+        "D": "tanggung jawab negara menyediakan fasilitas pelayanan umum yang layak",
+        "E": "hak milik pribadi yang tidak boleh diambil alih secara sewenang-wenang"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pasal 28H ayat (4) UUD NRI Tahun 1945: setiap orang berhak mempunyai hak milik pribadi yang tidak boleh diambil alih secara sewenang-wenang oleh siapa pun. Cek opsi ✗ A. Sangat dekat karena kuota adalah sarana komunikasi (Pasal 28F). Namun pertimbangan MK di soal bertumpu pada status kuota sebagai benda milik, bukan pada hak berkomunikasi. ✗ B. Benar (Pasal 28D ayat (1)) dan putusan memang memberi kepastian, tetapi tidak menangkap inti pertimbangan tentang kepemilikan. ✗ C. Benar bahwa telekomunikasi penting bagi publik (Pasal 33 ayat (2)), tetapi putusan ini mengatur hubungan operator dan pelanggan, bukan penguasaan negara. ✗ D. Benar (Pasal 34 ayat (3)), tetapi layanan internet di soal disediakan operator, dan yang dilindungi adalah hak pelanggan atas miliknya. ✓ E. Tepat! kuota diposisikan sebagai benda milik pengguna, sehingga menghanguskannya sepihak sama dengan mengambil alih hak milik secara sewenang-wenang (Pasal 28H ayat (4)). Kuota internet dibeli dengan uang pelanggan. Pertanyaannya: setelah dibayar, kuota itu milik siapa? Jika milik pengguna, operator tidak boleh menghanguskannya sepihak. Langkah 1 – Tandai pertimbangan kunci. MK menyebut kuota yang telah dibayar sebagai benda tidak berwujud milik pengguna. Kata kuncinya 'milik'. Langkah 2 – Cari pasal yang cocok. Pasal 28H ayat (4) UUD NRI 1945 menyatakan setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun. Menghanguskan sisa kuota secara sepihak adalah bentuk pengambilalihan semacam itu. Langkah 3 – Bedakan dengan pasal tetangga. Pasal 28F (hak berkomunikasi) memang berkaitan dengan internet, tetapi yang dipersoalkan bukan akses komunikasi, melainkan nasib barang yang sudah dibayar. Jadi pertimbangan MK paling tepat mencerminkan jaminan hak milik pribadi (E). Jebakan TWK Opsi A (hak berkomunikasi) adalah pengecoh terkuat karena topiknya internet. Ikuti alasan yang disebut stimulus, yaitu kuota sebagai benda milik pengguna. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Hingga awal Desember 2026, KPK telah mencetak lebih dari lima ribu penyuluh antikorupsi yang bertugas menanamkan nilai-nilai integritas di lingkungan kerja dan masyarakat. Strategi tersebut paling tepat dimaknai sebagai upaya ....",
+      "pilihan": {
+        "A": "memperluas jangkauan pengawasan terhadap penyelenggara negara di daerah",
+        "B": "meningkatkan partisipasi masyarakat dalam melaporkan dugaan korupsi",
+        "C": "menumbuhkan perilaku antikorupsi dari kesadaran nilai yang tertanam dalam diri",
+        "D": "memperkuat sinergi lembaga penegak hukum dengan pemerintah daerah",
+        "E": "membenahi tata kelola birokrasi agar celah korupsi semakin tertutup"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Integritas sebagai keselarasan pikiran, perkataan, dan tindakan yang tumbuh dari kesadaran; pendidikan nilai sebagai strategi pencegahan korupsi. Cek opsi ✗ A. Benar bahwa jangkauannya meluas, tetapi penyuluh bertugas mendidik dan menanamkan nilai, bukan mengawasi. ✗ B. Benar sebagai salah satu dampak, tetapi pelaporan adalah tindak lanjut, bukan inti strategi penanaman nilai. ✓ C. Tepat! penyuluh bekerja di wilayah nilai dan kesadaran. Integritas yang tumbuh dari dalam membuat orang tetap jujur walau tidak diawasi. ✗ D. Benar sebagai pola kerja sama, tetapi tidak menjelaskan tujuan utama keberadaan penyuluh antikorupsi. ✗ E. Benar sebagai strategi pencegahan berbasis sistem, tetapi penyuluh menyasar manusia dan nilai, bukan perbaikan prosedur. Pemberantasan korupsi bisa dilakukan dari tiga arah: penindakan, perbaikan sistem, dan pendidikan nilai. Penyuluh antikorupsi bekerja di arah ketiga. Langkah 1 – Tandai tugas penyuluh. Stimulus menyebut tugasnya 'menanamkan nilai-nilai integritas'. Jadi yang disasar adalah cara berpikir dan bersikap orang, bukan aturan atau pengawasan. Langkah 2 – Ingat arti integritas. Integritas adalah keselarasan pikiran, ucapan, dan tingkah laku. Gampangnya: satu kata satu perbuatan, termasuk saat tidak ada yang melihat. Sembilan nilai integritas yang dikenalkan KPK (jujur, tanggung jawab, disiplin, mandiri, kerja keras, sederhana, berani, peduli, adil) ditanamkan agar menjadi kebiasaan. Langkah 3 – Simpulkan. Pengawasan dan perbaikan birokrasi bekerja dari luar diri, sedangkan penyuluhan bekerja dari dalam diri. Karena itu strategi ini paling tepat dimaknai sebagai upaya menumbuhkan perilaku antikorupsi dari kesadaran nilai yang tertanam dalam diri (C). Tantangan integritas seperti budaya permisif terhadap pelanggaran kecil memang hanya bisa diatasi dengan mengubah kesadaran. Jebakan TWK Opsi E (perbaikan tata kelola) juga strategi pencegahan, sehingga sering dipilih. Bedakan sasaran: penyuluh menyasar manusia dan nilai, sedangkan tata kelola menyasar sistem. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan penggunaan huruf kapital pada lima kalimat berikut! Manakah kalimat yang seluruh penggunaan huruf kapitalnya tepat sesuai EYD Edisi V?",
+      "pilihan": {
+        "A": "Andi Amran Sulaiman resmi dilantik menjadi Wakil Presiden untuk sisa masa jabatan 2024–2029.",
+        "B": "Pelantikan Wakil Presiden Andi Amran Sulaiman disaksikan para anggota Majelis Permusyawaratan Rakyat.",
+        "C": "Ketua MPR membuka sidang paripurna di gedung Nusantara, kompleks parlemen Senayan.",
+        "D": "Puncak peringatan hari antikorupsi sedunia digelar serentak di lima provinsi.",
+        "E": "Tokoh adat dan tokoh agama di Papua berkumpul untuk menyerukan perdamaian menjelang Hari natal."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Kaidah huruf kapital EYD Edisi V: jabatan yang diikuti nama, nama lembaga, nama bangunan, nama hari peringatan, dan nama hari raya. Cek opsi ✗ A. Salah. Jabatan yang tidak diikuti nama orang, instansi, atau tempat ditulis kecil: 'menjadi wakil presiden'. ✓ B. Tepat! jabatan yang diikuti nama orang ditulis kapital (Wakil Presiden Andi Amran Sulaiman), begitu pula nama lembaga (Majelis Permusyawaratan Rakyat). ✗ C. Salah. 'Gedung Nusantara' adalah nama diri bangunan, sehingga kata 'gedung' ikut ditulis kapital. ✗ D. Salah. Nama hari peringatan ditulis kapital: 'Hari Antikorupsi Sedunia'. ✗ E. Salah. Untuk nama hari raya, kata 'hari' ditulis kecil dan nama harinya kapital: 'hari Natal'. Soal huruf kapital paling sering menjebak pada jabatan, nama tempat, dan nama hari. Periksa satu per satu dengan aturan berikut. Langkah 1 – Jabatan. Nama jabatan ditulis kapital jika diikuti nama orang, nama instansi, atau nama tempat, misalnya 'Wakil Presiden Andi Amran Sulaiman' dan 'Gubernur Aceh'. Tanpa nama, jabatan ditulis kecil: 'Ia dilantik menjadi wakil presiden.' Langkah 2 – Nama lembaga dan bangunan. Semua kata dalam nama lembaga ditulis kapital kecuali kata tugas, misalnya 'Majelis Permusyawaratan Rakyat'. Unsur nama diri seperti 'Gedung Nusantara' juga ditulis kapital. Langkah 3 – Nama hari. Nama hari peringatan yang menjadi nama diri ditulis kapital ('Hari Antikorupsi Sedunia', 'Hari Bela Negara'). Untuk hari raya, kata 'hari' ditulis kecil: 'hari Natal', 'hari Lebaran'. Langkah 4 – Simpulkan. Hanya kalimat B yang seluruh huruf kapitalnya tepat. Jebakan TWK Bandingkan dua kalimat yang sama-sama memuat 'Wakil Presiden'. Yang benar adalah yang diikuti nama orang; tanpa nama, jabatan wajib huruf kecil. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Bacalah paragraf berikut! (1) Pengakuan UNESCO terhadap budaya tempe membawa tanggung jawab baru bagi bangsa Indonesia. (2) Status warisan budaya takbenda hanya bermakna apabila pengetahuan membuat tempe terus dipraktikkan masyarakat. (3) Perajin tempe perlu didukung agar usahanya tetap bertahan di tengah persaingan pasar. (4) Generasi muda juga perlu dikenalkan pada proses fermentasi tradisional melalui sekolah dan komunitas. (5) Tanpa upaya pelestarian yang nyata, pengakuan internasional itu berisiko berhenti sebagai seremoni belaka. Ide pokok paragraf tersebut adalah ....",
+      "pilihan": {
+        "A": "Perajin tempe perlu didukung agar usahanya tetap bertahan di tengah persaingan pasar.",
+        "B": "Generasi muda perlu dikenalkan pada proses fermentasi tempe tradisional.",
+        "C": "Budaya tempe telah diakui UNESCO sebagai warisan budaya takbenda Indonesia.",
+        "D": "Pengakuan internasional terhadap budaya Indonesia sering berhenti sebagai seremoni.",
+        "E": "Pengakuan UNESCO terhadap budaya tempe menuntut upaya pelestarian yang nyata dari bangsa Indonesia."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Menentukan ide pokok dengan tes kalimat utama dan mengenali paragraf campuran (ide pokok di awal dan akhir). Cek opsi ✗ A. Kurang tepat. Ini kalimat penjelas (3), salah satu bentuk upaya pelestarian. ✗ B. Kurang tepat. Ini kalimat penjelas (4), contoh upaya pelestarian. ✗ C. Terlalu sempit. Ini hanya fakta latar, belum memuat gagasan yang dikembangkan paragraf, yaitu tanggung jawab pelestarian. ✗ D. Terlalu luas dan menggeneralisasi. Paragraf hanya membahas budaya tempe dan berupa peringatan, bukan pernyataan bahwa hal itu sering terjadi. ✓ E. Tepat! merangkum kalimat (1) dan (5) yang sama-sama berisi gagasan umum, sedangkan kalimat (2)–(4) menjelaskannya. Ide pokok adalah inti yang mendasari paragraf. Kalimat yang memuatnya disebut kalimat utama; kalimat lain menjelaskannya dengan rincian, contoh, atau alasan. Langkah 1 – Tandai kata kunci. Kata yang diulang: pengakuan, budaya tempe, pelestarian. Topiknya adalah apa yang harus dilakukan setelah tempe diakui UNESCO. Langkah 2 – Baca awal dan akhir paragraf. Kalimat (1) bersifat umum: pengakuan membawa tanggung jawab. Kalimat (5) menegaskan hal yang sama: tanpa pelestarian nyata, pengakuan hanya seremoni. Karena awal dan akhir memuat gagasan yang sama, paragraf ini campuran. Langkah 3 – Uji kalimat tengah. Kalimat (2)–(4) menjelaskan bentuk tanggung jawab itu: pengetahuan harus dipraktikkan, perajin didukung, dan generasi muda dikenalkan. Semuanya kalimat penjelas. Langkah 4 – Simpulkan. Ide pokoknya: pengakuan UNESCO terhadap budaya tempe menuntut upaya pelestarian yang nyata dari bangsa Indonesia (E). Jebakan TWK Kalimat fakta di awal topik (C) sering dikira ide pokok. Ingat, data atau fakta latar biasanya kalimat penjelas. Ide pokok adalah gagasan yang dikembangkan seluruh paragraf. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Bacalah paragraf berikut! Kerusuhan di sejumlah kota di Papua pada awal Desember 2026 bermula dari penyerangan asrama mahasiswa Papua di Kendari. Situasi memburuk setelah beredar kabar bohong di media sosial yang membesar-besarkan jumlah korban jiwa. Kabar itu cepat dipercaya dan dibagikan sebelum ada klarifikasi resmi. Aparat kemudian menelusuri akun penyebar informasi palsu tersebut dan menetapkan sejumlah tersangka. Simpulan yang paling tepat berdasarkan paragraf tersebut adalah ....",
+      "pilihan": {
+        "A": "Penyebaran kabar bohong di media sosial memperluas dampak insiden Kendari hingga memicu kerusuhan di Papua.",
+        "B": "Aparat telah menetapkan sejumlah tersangka penyebar informasi palsu terkait kerusuhan.",
+        "C": "Seluruh kerusuhan di Papua selama ini dipicu oleh hoaks di media sosial.",
+        "D": "Pemerintah akan membatasi akses media sosial di Papua untuk mencegah kerusuhan.",
+        "E": "Mahasiswa di Kendari menjadi pihak pertama yang menyebarkan kabar bohong tersebut."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Menarik kesimpulan yang mencakup seluruh isi teks dan menghindari tiga jebakan: terlalu sempit, terlalu luas, dan informasi baru. Cek opsi ✓ A. Tepat! mencakup seluruh isi paragraf: insiden awal, peran kabar bohong, dan dampaknya, tanpa menambah atau mengurangi. ✗ B. Terlalu sempit. Hanya mengambil satu rincian dari kalimat terakhir. ✗ C. Terlalu luas. Paragraf hanya membahas satu peristiwa, bukan semua kerusuhan. ✗ D. Informasi baru. Rencana pembatasan tidak disebut dalam paragraf. ✗ E. Informasi baru dan tidak didukung teks. Paragraf tidak menyebut siapa penyebar pertama. Kesimpulan adalah pernyataan singkat yang merangkum seluruh isi teks. Kesimpulan yang benar mencakup seluruh isi, tidak lebih dan tidak kurang. Langkah 1 – Urutkan isi paragraf. Kalimat 1: kerusuhan bermula dari insiden di Kendari. Kalimat 2–3: kabar bohong memperburuk keadaan karena cepat dipercaya dan dibagikan. Kalimat 4: aparat menindak penyebarnya. Langkah 2 – Cari hubungan sebab-akibat. Benang merahnya: insiden kecil membesar karena kabar bohong di media sosial. Langkah 3 – Uji dengan tiga jebakan. Terlalu sempit: hanya satu rincian. Terlalu luas: membahas hal lebih besar dari teks (misalnya 'seluruh kerusuhan selama ini'). Informasi baru: memuat hal yang tidak ada di teks walau terdengar masuk akal. Langkah 4 – Simpulkan. Pernyataan yang lolos ketiga uji adalah A: penyebaran kabar bohong di media sosial memperluas dampak insiden Kendari hingga memicu kerusuhan di Papua. Jebakan TWK Opsi yang terdengar benar secara umum (C, D) sering dipilih. Kesimpulan harus diuji ke teks: apakah semua bagiannya tertulis atau tersirat jelas dalam paragraf? ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-30-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Manakah kalimat yang seluruh penulisan bentuk terikat dan gabungan katanya tepat sesuai EYD Edisi V?",
+      "pilihan": {
+        "A": "Pemulihan pasca kerusuhan menjadi tanggung jawab bersama dan memerlukan kerja sama antar lembaga.",
+        "B": "Pemulihan pascakerusuhan menjadi tanggungjawab bersama dan memerlukan kerja sama antarlembaga.",
+        "C": "Pemulihan pascakerusuhan menjadi tanggung jawab bersama dan memerlukan kerjasama antarlembaga.",
+        "D": "Pemulihan pascakerusuhan menjadi tanggung jawab bersama dan memerlukan kerja sama antarlembaga.",
+        "E": "Pemulihan pasca-kerusuhan menjadi tanggung jawab bersama dan memerlukan kerja sama antar-lembaga."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Penulisan bentuk terikat (pasca-, antar-, non-, pra-) dan gabungan kata (tanggung jawab, kerja sama) menurut EYD Edisi V. Cek opsi ✗ A. Salah. Bentuk terikat tidak boleh ditulis terpisah: seharusnya 'pascakerusuhan' dan 'antarlembaga'. ✗ B. Salah. Gabungan kata 'tanggung jawab' ditulis terpisah jika tidak mendapat awalan dan akhiran sekaligus. ✗ C. Salah. Gabungan kata 'kerja sama' ditulis terpisah. ✓ D. Tepat! bentuk terikat 'pasca-' dan 'antar-' ditulis serangkai, sedangkan gabungan kata 'tanggung jawab' dan 'kerja sama' ditulis terpisah. ✗ E. Salah. Tanda hubung pada bentuk terikat hanya dipakai jika diikuti kata berhuruf kapital atau bercetak miring, misalnya 'non-ASEAN'. Soal ini menggabungkan dua aturan: bentuk terikat dan gabungan kata. Periksa keduanya dalam setiap kalimat. Langkah 1 – Bentuk terikat. Bentuk terikat seperti pasca-, antar-, non-, dan pra- tidak bisa berdiri sendiri, sehingga ditulis serangkai dengan kata berikutnya: pascabencana, pascakerusuhan, antarprovinsi, antarlembaga, nonaktif. Tanda hubung baru dipakai jika kata berikutnya diawali huruf kapital (non-ASEAN) atau bercetak miring (pasca-lockdown). Langkah 2 – Gabungan kata. Unsur gabungan kata ditulis terpisah: ibu kota, rumah sakit, tanggung jawab, kerja sama. Gabungan kata baru ditulis serangkai jika mendapat awalan dan akhiran sekaligus (pertanggungjawaban, dikerjasamakan) atau sudah padu (olahraga, kacamata). Langkah 3 – Simpulkan. Kalimat yang memenuhi kedua aturan adalah D: 'pascakerusuhan', 'antarlembaga', 'tanggung jawab', dan 'kerja sama'. Jebakan TWK Bentuk 'kerjasama' dan 'tanggungjawab' sangat lazim di media sehingga terasa benar. Ingat: tanpa awalan dan akhiran sekaligus, gabungan kata tetap ditulis terpisah. ✓ Jawaban: D Campuran #30 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 30.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

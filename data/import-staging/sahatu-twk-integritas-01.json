@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-integritas-01",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Integritas\\Integritas Paket 1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-001",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang kepala bagian memindahkan stafnya ke kantor cabang di daerah terpencil, tanpa didahului penilaian kinerja. Staf tersebut beberapa kali mengkritik kebijakan atasannya dalam rapat. Kepala bagian berdalih pemindahan itu hanya penyegaran organisasi yang menjadi kewenangannya. Kebijakan tersebut bertentangan dengan integritas karena …",
+      "pilihan": {
+        "A": "Mutasi pegawai harus selalu didahului persetujuan pegawai yang bersangkutan",
+        "B": "Pegawai yang menyampaikan kritik dilindungi dari mutasi oleh undang-undang",
+        "C": "Penyegaran organisasi hanya boleh dilakukan pada pergantian pimpinan",
+        "D": "Daerah terpencil tidak layak dijadikan tempat penugasan bagi staf berprestasi",
+        "E": "Kewenangan mutasi dipakai untuk menghukum perbedaan pendapat, bukan berdasarkan kinerja dan kebutuhan organisasi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konteks Tiga petunjuk dalam soal harus dibaca bersama: (1) mutasi dilakukan tanpa penilaian kinerja, (2) staf sebelumnya sering mengkritik atasan dalam rapat, dan (3) atasan berlindung di balik kata kewenangan. Urutan peristiwanya mengarah pada motif menghukum, bukan kebutuhan organisasi. Cek opsi ✗ A. Pernyataan ini terlalu mutlak. Mutasi merupakan kewenangan pejabat yang berwenang dan dapat dilakukan demi kebutuhan organisasi tanpa harus selalu menunggu persetujuan pegawai. Persoalan dalam soal bukan ketiadaan persetujuan, melainkan dasar dan tujuan keputusan. ✗ B. Tidak ada undang-undang yang membuat pegawai kebal dari mutasi hanya karena pernah mengkritik. Yang diatur adalah bahwa pengelolaan ASN harus berbasis sistem merit, yaitu kualifikasi, kompetensi, dan kinerja, serta bebas dari diskriminasi. Frasa \"dilindungi oleh undang-undang\" sengaja dipakai sebagai pengecoh yang terdengar legal. ✗ C. Tidak ada ketentuan yang membatasi penyegaran organisasi hanya pada saat pergantian pimpinan. Pilihan ini mengalihkan perhatian dari inti masalah, yaitu motif keputusan. ✗ D. Penugasan di daerah terpencil adalah hal yang sah dan dibutuhkan. Menganggapnya sebagai tempat hukuman justru keliru. Pelanggaran integritas terletak pada alasan memindahkan, bukan pada lokasi tujuan. ✓ E. Kewenangan diberikan untuk kepentingan organisasi, tetapi di sini dipakai untuk menyingkirkan orang yang berbeda pendapat. Itulah penyalahgunaan kewenangan. Keputusan juga tidak berpijak pada data kinerja sehingga tidak objektif dan tidak adil. Nilai terkait Akuntabel (\"tidak menyalahgunakan kewenangan jabatan\"), Kolaboratif dan Kompeten (menerima pendapat dan saran, memberi kesempatan orang lain menyampaikan pendapat), serta nilai Adil dan Tanggung Jawab dalam 9 nilai integritas KPK. Integritas pejabat diuji ketika ia memegang kuasa atas bawahan yang berbeda pendapat dengannya. Pemimpin berintegritas menjawab kritik dengan argumen atau perbaikan kebijakan, bukan dengan mutasi. Keputusan kepegawaian yang sah harus dapat dijelaskan secara objektif melalui kinerja dan kebutuhan organisasi. Jebakan TWK Kata kewenangan adalah umpan. Kewenangan yang sah belum tentu digunakan secara sah. Selalu uji dua hal: apakah ada dasar objektif, dan apa tujuan sebenarnya dari keputusan itu. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-002",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Pada pertengahan 1960-an, Sri Sultan Hamengku Buwono IX melanggar rambu jalan satu arah di Pekalongan. Brigadir Royadin yang menghentikannya sempat ragu setelah tahu siapa yang ia tindak. Sultan justru meminta dibuatkan surat tilang. Tak lama kemudian, Sultan meminta Royadin bertugas di Yogyakarta dan menaikkan pangkatnya satu tingkat. Keputusan Sultan terhadap Royadin paling tepat dimaknai sebagai …",
+      "pilihan": {
+        "A": "Penghargaan pemimpin kepada aparat yang menegakkan aturan tanpa memandang kedudukan",
+        "B": "Upaya Sultan menebus rasa bersalah atas pelanggaran yang ia lakukan",
+        "C": "Penggunaan kewenangan Sultan untuk membalas jasa kepada orang yang dikenalnya",
+        "D": "Bukti bahwa aparat yang menindak pejabat selalu layak mendapat kenaikan pangkat",
+        "E": "Cara Sultan menjaga wibawanya setelah ditindak di depan umum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konteks Sultan mengakui kesalahannya, meminta ditilang, lalu mengangkat Royadin bertugas di Yogyakarta dengan kenaikan pangkat satu tingkat. Alasannya, Royadin dinilai sebagai polisi yang berani dan tegas. Cek opsi ✓ A. Kenaikan pangkat diberikan karena keberanian dan ketegasan Royadin menegakkan aturan tanpa memandang siapa pelanggarnya. Ini penghargaan berbasis sikap kerja, sekaligus bukti bahwa Sultan tidak merasa kebal hukum (no immunity). ✗ B. Sultan sudah menebus kesalahannya dengan mengaku bersalah dan menerima tilang. Kenaikan pangkat tidak berfungsi sebagai penebusan, dan tidak ada keterangan yang menunjukkan rasa bersalah yang perlu ditebus. ✗ C. Sultan baru mengenal Royadin ketika ditindak. Karena itu keputusan tersebut bukan balas jasa kepada orang yang dikenal, melainkan pengakuan atas kinerja. Pilihan ini menggeser makna penghargaan berbasis prestasi menjadi nepotisme. ✗ D. Kata selalu membuat pernyataan ini terlalu umum. Kenaikan pangkat bergantung pada penilaian yang objektif, bukan otomatis diberikan kepada setiap aparat yang menindak pejabat. ✗ E. Sultan sama sekali tidak mempersoalkan wibawanya. Kisahnya justru menegaskan tidak ada sikap mentang-mentang berkuasa. Nilai terkait Adil, Tanggung Jawab, dan Berani (pada diri Royadin). Soal ini memuat dua pelajaran sekaligus. Pelanggar yang berkedudukan tinggi tetap tunduk pada aturan yang sama, dan pemimpin yang berintegritas menghargai bawahan yang tegas, bukan membalas atau membungkamnya. Jebakan TWK Bedakan penghargaan berbasis kinerja (merit) dengan balas jasa pribadi (nepotisme atau kolusi). Soal nomor 1 dan nomor 2 sama-sama tentang kewenangan atasan terhadap bawahan, tetapi arahnya berlawanan: di nomor 1 kewenangan dipakai untuk menghukum pengkritik, sedangkan di nomor 2 kewenangan dipakai untuk menghargai penegak aturan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-003",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Sepekan sebelum ujian SKD, Raka menerima kiriman file yang disebut sebagai bocoran soal dari grup obrolan. Tidak ada yang tahu ia sudah menerimanya, dan anggota grup lain berkata file itu hanya untuk bahan belajar. Sikap yang paling mencerminkan integritas adalah …",
+      "pilihan": {
+        "A": "Membaca file itu sekadar mencocokkan materi yang sudah ia pelajari",
+        "B": "Membagikan file itu ke teman lain agar semua peserta memiliki peluang yang sama",
+        "C": "Keluar dari grup diam-diam tanpa membuka file tersebut",
+        "D": "Mengabaikan file itu karena belum tentu soal tersebut asli",
+        "E": "Tidak menggunakan file itu dan melaporkan peredarannya kepada panitia seleksi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konteks Menurut KPK, integritas membuat seseorang tetap jujur walau tidak ada yang melihat. Soal ini sengaja menghilangkan pengawasan: tidak ada yang tahu Raka menerima file, dan teman-temannya membenarkan penggunaannya. Integritas #1 Cek opsi ✗ A. Membaca file bocoran berarti menikmati keuntungan yang tidak adil. Alasan \"sekadar mencocokkan materi\" hanyalah rasionalisasi, karena isi bocoran sudah terlanjur diketahui. ✗ B. Membagikan file berarti ikut menyebarkan kecurangan. Kesetaraan peluang tidak boleh dicapai dengan cara yang melanggar aturan. ✗ C. Tidak membuka file memang tepat, tetapi keluar grup secara diam-diam adalah sikap menghindar. Nilai Jujur menuntut berani menolak ketidakjujuran sekaligus menegur atau melaporkannya. ✗ D. Alasan \"belum tentu asli\" membuat Raka menolak berdasarkan keraguan, bukan prinsip. Bila ternyata asli, ia tetap berada di posisi yang merugikan peserta lain, dan ia juga tidak melaporkan apa pun. ✓ E. Tidak menggunakan file dan melaporkan peredarannya kepada panitia menunjukkan kejujuran, keberanian, dan kepedulian pada keadilan bagi peserta lain. Nilai terkait Jujur (menolak ketidakjujuran, melapor), Berani, Adil, dan Peduli. Opsi C dan E sama-sama menghindari file, tetapi hanya E yang menyertakan langkah tindak lanjut melalui jalur resmi. Integritas tidak berhenti pada \"saya tidak ikut\", tetapi berlanjut pada \"saya melaporkan agar kecurangan dihentikan\". Jebakan TWK Pola jawaban terbaik untuk kecurangan umumnya adalah menolak ditambah melaporkan melalui jalur yang berwenang, bukan sekadar menghindar atau membiarkan. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-004",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Di loket sebuah kantor pelayanan, pemohon biasa menyelipkan \"uang rokok\" lima sampai sepuluh ribu rupiah agar berkasnya diproses. Para petugas menganggapnya wajar karena nilainya kecil dan diberikan dengan sukarela. Sikap memaklumi praktik tersebut paling berbahaya karena …",
+      "pilihan": {
+        "A": "Kerugian keuangan negara yang ditimbulkan sangat besar bila dijumlahkan",
+        "B": "Pelanggaran kecil yang dibiarkan menjadi kebiasaan sehingga dianggap wajar oleh pegawai",
+        "C": "Melanggar standar operasional prosedur pelayanan di loket",
+        "D": "Membuat antrean pemohon menjadi tidak tertib dan sulit diawasi",
+        "E": "Menambah beban kerja pengawas internal di kantor tersebut"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Uang yang diselipkan agar berkas diproses adalah pungutan liar atau gratifikasi terkait pelayanan. Dalih \"nilainya kecil dan sukarela\" tidak menghapus sifat pelanggarannya. Soal menanyakan bahaya dari sikap memaklumi, bukan bahaya dari uangnya semata. Cek opsi ✗ A. Opsi ini keliru sasaran. Uang rokok diberikan pemohon kepada petugas, bukan uang negara yang dikorupsi, sehingga rumusan \"kerugian keuangan negara sangat besar\" kurang tepat. Selain itu, yang ditanyakan adalah bahaya sikap memaklumi, bukan total nominal. ✓ B. Pelanggaran kecil yang dibiarkan akan menjadi kebiasaan, lalu menjadi budaya yang dianggap wajar. Batas moral pegawai bergeser, sehingga pelanggaran yang lebih besar menjadi lebih mudah diterima. Di antara faktor penyebab korupsi, budaya permisif terhadap pelanggaran dan lemahnya keteladanan pimpinan termasuk yang utama. ✗ C. Melanggar SOP benar, tetapi sifatnya administratif dan tidak menjelaskan mengapa sikap memaklumi itu paling berbahaya. ✗ D. Antrean yang tidak tertib adalah dampak teknis pelayanan, bukan dampak terhadap integritas pegawai. Integritas #1 ✗ E. Beban kerja pengawas internal adalah dampak yang sangat kecil dibandingkan rusaknya budaya kerja. Nilai terkait Jujur (tidak mengambil yang bukan hak), Disiplin, dan Adil (pelayanan sama tanpa pungutan). Dalam BerAKHLAK: Akuntabel, yaitu menolak segala bentuk gratifikasi, korupsi, kolusi, dan nepotisme. Tanggung jawab dan kejujuran dibentuk dari hal-hal kecil. Korupsi besar jarang muncul tiba-tiba. Ia tumbuh dari kebiasaan kecil yang tidak pernah dikoreksi. Jebakan TWK Jawaban yang memuat angka besar atau akibat teknis sering menggoda. Cari opsi yang menyentuh akar masalah, yaitu perubahan cara pandang pegawai terhadap pelanggaran. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-005",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Pak Bayu, kepala bagian umum, ditunjuk menjadi anggota tim penilai tender pengadaan kendaraan dinas. Saat membuka dokumen penawaran, ia mendapati salah satu peserta tender adalah perusahaan milik adik iparnya. Ia yakin bisa tetap menilai secara objektif. Sikap yang paling tepat dilakukan Pak Bayu adalah …",
+      "pilihan": {
+        "A": "Menyatakan hubungan keluarga tersebut kepada pimpinan dan mundur dari penilaian tender itu",
+        "B": "Tetap menilai karena ia yakin mampu bersikap objektif terhadap semua peserta",
+        "C": "Memberi nilai lebih rendah kepada perusahaan iparnya agar tidak dituduh memihak",
+        "D": "Meminta adik iparnya menarik diri dari tender agar proses berjalan lancar",
+        "E": "Merahasiakan hubungan itu agar tidak menimbulkan kecurigaan di antara anggota tim"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konteks Perusahaan milik adik ipar adalah peserta tender. Pak Bayu merasa mampu objektif, tetapi soal menanyakan sikap yang paling tepat. Dalam integritas, yang dinilai bukan hanya apa yang ia rasakan, melainkan apakah keputusannya bebas dari kepentingan pribadi dan tampak bebas di mata orang lain. Cek opsi ✓ A. Ia mengungkapkan hubungan keluarga kepada pimpinan dan mundur dari penilaian. Cara ini transparan, mencegah benturan kepentingan, dan melindungi keabsahan tender. ✗ B. Keyakinan diri tidak cukup. Konflik kepentingan menyangkut potensi pengaruh, bukan kemampuan pribadi. Penilaian yang objektif harus dapat dipertanggungjawabkan, bukan bergantung pada klaim sendiri. ✗ C. Memberi nilai lebih rendah dengan sengaja adalah ketidakjujuran dari arah sebaliknya. Penilaian tetap harus berdasarkan kriteria, bukan siasat menghindari tuduhan. ✗ D. Meminta adik ipar menarik diri berarti memakai posisi untuk memengaruhi peserta. Peserta yang memenuhi syarat berhak ikut. Masalahnya ada pada Pak Bayu sebagai penilai, bukan pada peserta. ✗ E. Merahasiakan hubungan adalah menyembunyikan konflik kepentingan. Jika terungkap kemudian, proses tender dapat dipertanyakan dan integritas Pak Bayu rusak. Nilai terkait Akuntabel (\"mengambil keputusan dengan objektif saat terjadi konflik kepentingan\"), Jujur (transparansi), dan Adil (mencegah konflik kepentingan yang menjadi cikal bakal korupsi). Hubungan keluarga yang menguntungkan kerabat termasuk ranah nepotisme menurut UU No. 28 Tahun 1999. Integritas #1 Rumus penanganan konflik kepentingan adalah ungkapkan, lalu menjauh dari keputusan. Pak Bayu tetap boleh dipercaya mengerjakan tugas lain, tetapi tidak pada proses yang menyangkut kerabatnya. Jebakan TWK Waspadai kalimat \"ia yakin bisa objektif\". Soal TWK memakai kalimat itu untuk menggoda Anda memilih opsi B. Jawaban benar hampir selalu transparan dan menjauh dari keputusan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-006",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Haji Agus Salim pernah menjabat menteri luar negeri, tetapi ia berpindah-pindah rumah kontrakan dan datang ke pertemuan diplomat dengan jas bertambal. Mohammad Roem menyebut kesahajaan itu sebagai wujud prinsip leiden is lijden, memimpin adalah menderita. Makna prinsip tersebut yang paling relevan bagi pejabat publik saat ini adalah …",
+      "pilihan": {
+        "A": "Pemimpin harus hidup miskin agar memperoleh kepercayaan rakyat",
+        "B": "Pejabat sebaiknya menolak gaji dan fasilitas resmi yang diberikan negara",
+        "C": "Kesulitan hidup seorang pemimpin perlu ditunjukkan kepada publik sebagai teladan",
+        "D": "Jabatan menuntut pengorbanan kepentingan pribadi demi melayani rakyat",
+        "E": "Pemimpin harus siap dipenjara ketika memperjuangkan kepentingan bangsa"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konteks Schermerhorn menyebut Agus Salim hidup melarat, sedangkan Mohammad Roem menyebutnya perwujudan leiden is lijden (memimpin adalah menderita), istilah yang dipopulerkan Kasman Singodimejo. Roem menegaskan penderitaan itu tidak hanya berupa penjara, tetapi juga kepahitan hidup. Agus Salim bahkan tidak punya rumah tetap dan berpindah-pindah kontrakan. Cek opsi ✗ A. Soal tidak mengatakan pemimpin harus miskin. Kesederhanaan adalah pilihan, bukan kemiskinan. Kata harus dan agar memperoleh kepercayaan menjadikan pilihan ini keliru. ✗ B. Menolak gaji dan fasilitas resmi bukan makna prinsip tersebut. Pejabat boleh menerima hak resmi yang sah, asalkan tidak menyalahgunakan jabatan. ✗ C. Agus Salim tidak mempertontonkan kesulitannya. Ia hanya hidup apa adanya. Menunjukkan kesulitan sebagai pencitraan justru bertentangan dengan kesahajaan. ✓ D. Memimpin menuntut kerelaan mengorbankan kepentingan pribadi demi rakyat. Inilah makna yang tetap relevan bagi pejabat masa kini: jabatan adalah amanah untuk melayani, bukan sarana memperkaya diri. ✗ E. Dipenjara hanya satu bentuk penderitaan. Roem sendiri menyebut penderitaan tidak sebatas penjara. Nilai terkait Sederhana, Tanggung Jawab, dan Peduli. Kata kunci dalam stem adalah makna yang paling relevan bagi pejabat publik saat ini. Artinya, jawaban harus berupa prinsip yang bisa diterapkan sekarang, bukan meniru kondisi hidup Agus Salim secara harfiah. Jebakan TWK Jangan menyamakan kesederhanaan dengan kemiskinan, dan jangan mengambil makna yang harfiah. Pilih makna yang menjadi prinsip: mengutamakan kepentingan publik di atas kepentingan pribadi. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-007",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Hasil survei kepuasan masyarakat di sebuah kantor pelayanan hanya 78 persen, padahal targetnya 90 persen. Seorang rekan menyarankan agar laporan hanya memuat jawaban responden yang puas supaya target tercapai. Dampak paling serius jika saran itu diikuti adalah …",
+      "pilihan": {
+        "A": "Instansi akan langsung dijatuhi sanksi oleh kementerian terkait",
+        "B": "Laporan tersebut dipastikan tidak lolos pemeriksaan auditor",
+        "C": "Pegawai kehilangan tunjangan kinerja pada tahun berikutnya",
+        "D": "Masyarakat segera mengetahui kecurangan dalam laporan itu",
+        "E": "Instansi kehilangan gambaran nyata untuk memperbaiki layanan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konteks Saran rekan adalah memanipulasi laporan agar target tercapai. Ini kecurangan data. Soal menanyakan dampak paling serius, dan dampak paling serius adalah dampak pada tujuan organisasi, yaitu pelayanan kepada masyarakat. Cek opsi ✗ A. Kata langsung membuat pernyataan ini spekulatif. Tidak ada kepastian instansi akan langsung dijatuhi sanksi. ✗ B. Kata dipastikan tidak dapat dibenarkan. Laporan manipulatif belum tentu terdeteksi auditor. ✗ C. Kehilangan tunjangan kinerja adalah prediksi yang tidak pasti dan hanya dampak bagi pegawai, bukan bagi pelayanan publik. ✗ D. Kata segera juga spekulatif. Lagi pula, terungkapnya kecurangan bukan dampak yang membuat organisasi lebih buruk. ✓ E. Survei dimaksudkan untuk memotret kekurangan layanan. Jika hanya jawaban yang puas yang dilaporkan, instansi buta terhadap masalah nyata dan tidak punya dasar untuk memperbaiki. Masyarakat tetap dirugikan karena layanan tidak membaik. Nilai terkait Jujur (tidak curang, transparan, akuntabel), serta Berorientasi Pelayanan dalam BerAKHLAK: menindaklanjuti kritik dan saran, melakukan perbaikan tiada henti. Angka 78 persen adalah informasi berharga, bukan aib. Pemimpin berintegritas menjadikannya bahan evaluasi, bukan sesuatu yang disembunyikan demi memenuhi target. Jebakan TWK Opsi yang memuat kata langsung, dipastikan, atau segera biasanya meramalkan hal yang belum pasti. Pilih dampak yang pasti terjadi dan paling substantif. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-008",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Saat pindah ke rumah dinas barunya, keluarga Hoegeng mendapati rumah itu dipenuhi barang-barang mewah yang bukan inventaris kantor. Ia menolak tinggal di sana sampai semua barang itu dikeluarkan, karena curiga barang tersebut berasal dari pihak yang ingin menyuapnya. Sikap Hoegeng ini adalah contoh integritas dalam menghadapi …",
+      "pilihan": {
+        "A": "Godaan untuk menikmati fasilitas tambahan selama tidak diminta secara langsung",
+        "B": "Gratifikasi terselubung yang disamarkan sebagai fasilitas rumah dinas",
+        "C": "Tuntutan profesional untuk hidup sesuai standar jabatannya yang baru",
+        "D": "Risiko keamanan karena barang asing bisa membahayakan keluarganya",
+        "E": "Kewajiban administratif untuk melaporkan inventaris kantor secara berkala"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Hoegeng menjabat Kepala Direktorat Reserse dan Kriminal Polda Sumatera Utara pada 1956. Rumah dinas penuh barang mewah. Ia mencurigainya karena ia belum mengenal siapa pun di tempat baru itu. Belakangan diketahui barang tersebut berasal dari bandar judi yang hendak menyuapnya. Cek opsi ✗ A. Opsi ini justru kebalikan sikap Hoegeng. Ia menolak menikmati fasilitas tambahan, bahkan ketika tidak ada yang memintanya melakukan apa pun. ✓ B. Barang mewah itu adalah pemberian yang disamarkan sebagai kelengkapan rumah dinas, dari pihak yang berkepentingan terhadap tugasnya. Itu gratifikasi terselubung. Hoegeng mengeluarkan semua barang ke tepi jalan. Integritas #1 ✗ C. Rumah dinas dengan inventaris kantor memang standar jabatan. Persoalannya adalah barang mewah yang bukan inventaris dan tidak jelas asalnya. ✗ D. Alasan Hoegeng bukan keamanan, melainkan kecurigaan akan suap. ✗ E. Pelaporan inventaris adalah urusan administratif, bukan inti kisah ini. Nilai terkait Jujur, Sederhana, Berani, dan Akuntabel (menolak gratifikasi, menggunakan fasilitas negara sesuai peruntukan). Pemberian yang tidak jelas asal-usulnya kepada pejabat baru layak dicurigai. Integritas berarti menolak sebelum terikat budi, bukan menunggu sampai diminta membalas. Jebakan TWK Bentuk gratifikasi tidak selalu berupa uang. Fasilitas, barang, dan layanan juga dapat menjadi gratifikasi, apalagi bila disamarkan sebagai hal yang wajar. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-009",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Ki Hadjar Dewantara terbiasa membeli perabotan bekas dari pelelangan rumah warga Belanda yang pulang ke negaranya, karena baginya nilai suatu benda terletak pada manfaatnya, bukan pada usianya. Sikap ini relevan diteladani generasi sekarang terutama dalam konteks …",
+      "pilihan": {
+        "A": "Mendorong semua pejabat untuk hanya memakai barang bekas demi citra sederhana",
+        "B": "Menilai kepantasan diri bukan dari kemewahan barang yang dimiliki, melainkan dari kebermanfaatannya",
+        "C": "Melarang pembelian barang baru oleh instansi pemerintah untuk menekan anggaran seefektif mungkin",
+        "D": "Mendukung industri barang bekas sebagai bentuk kepedulian lingkungan dan menghargai sekitar",
+        "E": "Menunjukkan bahwa pejabat bangsawan tidak boleh hidup mewah sama sekali dan harus mawas diri"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Ki Hadjar berasal dari keluarga bangsawan, tetapi tidak sungkan membeli perabotan bekas. Bagi beliau, derajat seseorang tidak ditentukan oleh kekuasaan dan kekayaan, melainkan oleh perbuatan dan kebermanfaatannya. Cek opsi ✗ A. Ini generalisasi yang berlebihan. Tidak ada tuntutan agar semua pejabat memakai barang bekas, dan tujuannya bukan citra sederhana. ✓ B. Inti teladannya adalah nilai diri tidak diukur dari kemewahan barang, melainkan dari kebermanfaatan. Ini wujud nilai Sederhana, yang selaras dengan ucapan beliau agar apa pun yang dikerjakan bermanfaat bagi diri, bangsa, dan dunia. ✗ C. Melarang pembelian barang baru oleh instansi tidak masuk akal dan tidak ada dalam kisah tersebut. ✗ D. Isu lingkungan dan industri barang bekas tidak muncul dalam kisah. Pilihan ini mengganti nilai kesederhanaan dengan tema yang tidak diminta. ✗ E. Kata sama sekali dan harus terlalu mutlak. Kisahnya bukan larangan hidup mewah bagi bangsawan, melainkan pilihan pribadi Ki Hadjar. Nilai terkait Sederhana (tidak menjadikan keinginan sebagai kebutuhan, menggunakan harta sesuai kebutuhan). Kesederhanaan adalah soal sikap terhadap benda, bukan aturan tentang benda apa yang boleh dimiliki. Integritas #1 Jebakan TWK Opsi dengan kata semua, melarang, atau tidak boleh sama sekali hampir selalu terlalu ekstrem. Pilih nilai yang dapat diteladani siapa saja. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-010",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Putri Jaksa Agung Soeprapto senang menerima sepasang gelang emas dari seorang pria tak dikenal. Namun ayahnya marah besar dan menyuruhnya mengembalikan gelang itu, belakangan diketahui pemberinya adalah pengusaha asal Pakistan yang kasusnya ditangani Soeprapto dan berkali-kali ditolak bertemu. Hal tersebut paling tepat menunjukkan bahwa …",
+      "pilihan": {
+        "A": "Anak-anak pejabat dilarang menerima hadiah apa pun dari siapa pun tanpa terkecuali",
+        "B": "Soeprapto khawatir gelang itu berasal dari hasil kejahatan yang perlu diselidiki lebih lanjut",
+        "C": "Gratifikasi dapat menyasar siapa pun di sekitar pejabat",
+        "D": "Putrinya seharusnya lebih berhati-hati memilih pemberi hadiah sebelum menerimanya",
+        "E": "Soeprapto marah karena gelang tersebut jauh lebih mahal daripada kemampuannya membelikan hadiah serupa"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konteks Pengusaha yang kasusnya ditangani Soeprapto berkali-kali ditolak bertemu. Setelah gagal, ia memberikan gelang emas kepada putri sang Jaksa Agung. Soeprapto marah dan menyuruh gelang itu dikembalikan. Cek opsi ✗ A. Larangan menerima hadiah \"apa pun dari siapa pun tanpa terkecuali\" terlalu mutlak. Masalahnya bukan pada semua hadiah, melainkan pada hadiah dari pihak yang berkepentingan terhadap perkara. ✗ B. Soeprapto tidak mempersoalkan asal gelang sebagai hasil kejahatan. Ia marah karena pemberinya punya kepentingan atas kasus yang ia tangani. ✓ C. Karena jalur langsung ditutup, pemberi memakai jalur lain, yaitu anak pejabat. Gratifikasi bisa menyasar keluarga, ajudan, atau siapa pun di sekitar pejabat. ✗ D. Pilihan ini menyalahkan sang anak, yang tidak tahu siapa pemberinya. Bukan itu pelajaran kisahnya. ✗ E. Harga gelang bukan penyebab kemarahan Soeprapto. Nilai terkait Jujur, Tanggung Jawab, dan Adil. Sikap serupa terlihat pada Baharuddin Lopa yang menyatakan dirinya tidak perlu diberi hadiah karena sudah menerima gaji. Pejabat bertanggung jawab tidak hanya atas dirinya, tetapi juga atas lingkungan terdekatnya. Karena itu keluarga perlu dibekali pemahaman tentang gratifikasi. Jebakan TWK Soal tentang gratifikasi sering menguji pemahaman bahwa gratifikasi tidak harus diterima oleh pejabat itu sendiri. Perhatikan siapa yang menerima dan siapa yang berkepentingan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-011",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pegawai pemerintah memperoleh informasi bahwa rekannya menggunakan kendaraan dinas untuk kepentingan pribadi setiap akhir pekan. Ketika ditegur, rekannya menjelaskan bahwa penggunaan tersebut tidak mengganggu pekerjaan dan bahan bakar dibeli menggunakan uang pribadi. Pegawai tersebut kemudian diminta untuk tidak mempermasalahkannya karena mereka telah bekerja dalam satu tim selama bertahun-tahun. Sikap paling tepat adalah …",
+      "pilihan": {
+        "A": "Membiarkan penggunaan kendaraan selama tidak ada pengaduan dari masyarakat",
+        "B": "Mengingatkan dan melaporkan apabila praktik tersebut terus berlangsung",
+        "C": "Meminta rekan tersebut mengganti seluruh biaya operasional kendaraan agar penggunaan pribadi tidak merugikan negara",
+        "D": "Menyampaikan persoalan kepada seluruh anggota tim agar penggunaan kendaraan dinas dapat diawasi bersama",
+        "E": "Mengusulkan agar kendaraan dinas diberikan kepada pegawai yang lebih membutuhkan fasilitas transportasi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Rekan memakai kendaraan dinas untuk kepentingan pribadi setiap akhir pekan. Pembelaannya ada dua: tidak mengganggu pekerjaan dan BBM memakai uang pribadi. Tekanan tambahannya adalah persahabatan satu tim selama bertahun-tahun. Integritas #1 Cek opsi ✗ A. Membiarkan berarti permisif. Pelanggaran tidak menjadi benar hanya karena tidak ada pengaduan. ✓ B. Urutannya tepat: mengingatkan lebih dulu (menjaga hubungan baik), lalu melaporkan bila praktik berlanjut. Ini sesuai nilai Jujur (menegur atau melaporkan ketidakjujuran) dan Akuntabel (memanfaatkan barang milik negara sesuai peruntukan). ✗ C. Mengganti biaya tidak menghilangkan pelanggaran. Barang milik negara tetap dipakai di luar peruntukannya. ✗ D. Menyampaikan ke seluruh tim bukan jalur yang tepat. Cara ini tidak prosedural dan dapat menjadi pencemaran nama baik, bukan penyelesaian. ✗ E. Mengusulkan kendaraan diberikan ke pegawai lain tidak menyelesaikan masalah penyalahgunaan yang sudah terjadi. Nilai terkait Jujur, Adil (tidak memihak karena pertemanan), Berani, dan Harmonis. Contoh serupa: Baharuddin Lopa tetap mengusut kasus yang melibatkan sahabatnya sendiri. Persahabatan tidak boleh menjadi alasan membiarkan pelanggaran. Integritas menuntut keberanian melaksanakan hal yang benar meski tidak nyaman secara sosial. Jebakan TWK Pembenaran seperti \"tidak mengganggu pekerjaan\" dan \"pakai uang pribadi\" adalah rasionalisasi. Penggunaan aset negara untuk kepentingan pribadi tetap pelanggaran apa pun alasannya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-012",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Sebelum dilantik sebagai Kapolri, Widodo Budidarmo mengumpulkan seluruh keluarganya dan mewanti-wanti agar tidak memakai nama atau jabatannya untuk keperluan pribadi. Anak-anaknya pun lebih sering naik angkutan umum daripada diantar sopir dinas. Pesan ini penting dibedakan dari sekadar larangan formal karena …",
+      "pilihan": {
+        "A": "Larangan itu hanya berlaku selama masa jabatannya sebagai Kapolri, bukan seterusnya",
+        "B": "Widodo ingin anak-anaknya belajar hidup mandiri secara ekonomi sejak dini",
+        "C": "Ia mengantisipasi potensi penyalahgunaan nama jabatan oleh orang terdekatnya",
+        "D": "Angkutan umum dianggap lebih aman daripada mobil dinas pada masa itu",
+        "E": "Ia khawatir sopir dinas akan kelelahan jika harus mengantar seluruh anggota keluarga"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konteks Widodo Budidarmo meminta keluarga tidak menggunakan nama dan jabatannya untuk keperluan pribadi. Anak-anaknya hanya sesekali diantar sopir dan lebih sering naik angkutan umum. Cek opsi ✗ A. Tidak ada petunjuk bahwa larangan itu hanya berlaku selama menjabat. Opsi ini mengarang batas waktu. ✗ B. Kemandirian ekonomi mungkin merupakan efek samping, tetapi bukan alasan utama maklumat tersebut. ✓ C. Orang terdekat adalah pihak yang paling mungkin memanfaatkan nama jabatan. Maklumat tersebut adalah pencegahan sejak awal terhadap penyalahgunaan nama dan fasilitas jabatan. ✗ D. Alasan keamanan tidak disebut dan bukan inti pesan. ✗ E. Kelelahan sopir tidak relevan dengan pesan integritas. Integritas #1 Nilai terkait Sederhana, Tanggung Jawab, dan Adil (tidak memberi keistimewaan kepada keluarga). Kisah yang sama menunjukkan sikap Widodo menyerahkan anaknya ke proses hukum ketika terjadi insiden penembakan. Perbedaan larangan formal dan pesan integritas ada pada kesadaran. Larangan formal dipatuhi karena ada aturan, sedangkan pesan integritas dijaga karena menyadari bahwa jabatan rawan disalahgunakan, termasuk oleh orang yang dicintai. Jebakan TWK Alasan yang mengarah pada logistik, keamanan, atau keuangan keluarga biasanya pengecoh. Cari alasan yang berkaitan dengan pencegahan penyalahgunaan kewenangan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-013",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Seorang pegawai menerima hadiah dari peserta seleksi yang berkasnya sedang ia verifikasi. Pemberi hadiah mengaku hanya ingin menunjukkan rasa terima kasih. Sikap paling tepat adalah …",
+      "pilihan": {
+        "A": "Menerima selama tidak ada permintaan khusus dari pemberi",
+        "B": "Menerima kemudian membagikannya kepada rekan satu tim",
+        "C": "Menolak dan melaporkan pemberian tersebut sesuai ketentuan",
+        "D": "Mengembalikan hadiah setelah proses seleksi selesai",
+        "E": "Menerima apabila nilainya tidak melebihi batas kewajaran hadiah pribadi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konteks Pemberi hadiah adalah peserta seleksi yang berkasnya sedang diverifikasi oleh pegawai tersebut. Ada kepentingan langsung antara pemberi dan penerima, apa pun alasan \"terima kasih\" yang disampaikan. Cek opsi ✗ A. Gratifikasi tidak harus diminta. Pemberian dari pihak yang berkepentingan terhadap keputusan tetap bermasalah. ✗ B. Membagikan hadiah kepada tim tidak menghilangkan masalah dan justru menyeret rekan lain ke dalam konflik kepentingan. ✓ C. Menolak sejak awal dan melaporkan sesuai ketentuan adalah sikap yang tepat. Jika pemberian tidak dapat ditolak, penerima wajib melapor kepada KPK paling lambat 30 hari kerja sejak diterima (UU No. 20 Tahun 2001, Pasal 12C). ✗ D. Mengembalikan setelah proses selesai berarti objektivitas sudah terganggu selama verifikasi. Penolakan harus dilakukan pada saat pemberian. ✗ E. Batas kewajaran hanya relevan bagi pemberian yang tidak berhubungan dengan jabatan. Hadiah dari peserta yang sedang diverifikasi berkasnya tidak bisa dianggap hadiah pribadi. Nilai terkait Jujur, Adil, dan Akuntabel (menolak segala bentuk gratifikasi). Rumus praktisnya adalah tolak, lalu laporkan. Hubungan antara penerima dan pemberi menentukan apakah suatu hadiah boleh diterima, bukan nominalnya. Jebakan TWK Pilihan dengan kata selama, apabila nilainya wajar, atau setelah proses selesai adalah bentuk kompromi terhadap gratifikasi. Pada hubungan yang berkepentingan terhadap keputusan, tidak ada kompromi. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-014",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Laras melakukan kesalahan dalam penginputan data yang menyebabkan keterlambatan pelayanan. Ia segera mengakui kesalahannya dan melakukan perbaikan. Sikap Laras mencerminkan …",
+      "pilihan": {
+        "A": "Akuntabilitas dan tanggung jawab terhadap pekerjaan",
+        "B": "Loyalitas terhadap organisasi dan pimpinan",
+        "C": "Kepatuhan terhadap prosedur administrasi",
+        "D": "Kemampuan mengendalikan risiko pekerjaan",
+        "E": "Profesionalisme dalam membangun hubungan kerja"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konteks Laras melakukan kesalahan, mengakuinya, dan memperbaikinya. Dua perilaku kunci itu, mengakui dan memperbaiki, merupakan ciri nilai Tanggung Jawab dalam 9 nilai integritas KPK dan nilai Akuntabel dalam BerAKHLAK. Cek opsi ✓ A. Berani mengakui kesalahan dan memperbaikinya adalah karakter utama orang yang bertanggung jawab. Pada ASN, sikap ini disebut akuntabel: bertanggung jawab atas hasil kerja dan bersedia dievaluasi. ✗ B. Loyalitas berkaitan dengan dedikasi kepada bangsa dan negara, menjaga nama baik instansi, dan menjaga rahasia jabatan. ✗ C. Soal tidak menyebut pelanggaran atau kepatuhan prosedur. Yang menonjol adalah sikap setelah kesalahan terjadi. ✗ D. Pengendalian risiko berarti mencegah sebelum terjadi, bukan menyikapi setelah terjadi. ✗ E. Soal tidak membahas hubungan kerja. Nilai terkait Tanggung Jawab dan Jujur. Soal pencocokan nilai dijawab dengan mencocokkan perilaku dalam kasus dengan ciri-ciri nilai. Pola \"mengakui kesalahan dan memperbaikinya\" selalu mengarah pada tanggung jawab atau akuntabel. Jebakan TWK Hindari memilih jawaban yang terdengar sopan atau umum. Gunakan daftar ciri-ciri nilai integritas sebagai alat pencocok. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-015",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Saat jam makan siang, Andini menemukan dokumen rahasia yang tertinggal di ruang rapat. Tidak ada orang lain di ruangan tersebut. Tindakan paling tepat adalah …",
+      "pilihan": {
+        "A": "Membaca dokumen untuk mengetahui identitas pemiliknya",
+        "B": "Menyerahkan dokumen kepada pihak berwenang sesuai prosedur pengamanan informasi",
+        "C": "Menyimpan dokumen sampai pemiliknya datang mencari",
+        "D": "Memotret dokumen sebagai bukti sebelum menyerahkannya",
+        "E": "Menanyakan isi dokumen kepada rekan kerja yang menghadiri rapat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Dokumen rahasia tertinggal dan tidak ada orang lain di ruangan. Seperti pada soal nomor 3, situasi ini menguji apa yang dilakukan seseorang ketika tidak ada yang mengawasi. Cek opsi ✗ A. Membaca dokumen rahasia bukan hak Andini, apa pun alasannya. Mengetahui identitas pemilik tidak membutuhkan pembacaan isi. ✓ B. Dokumen diserahkan kepada pihak berwenang sesuai prosedur pengamanan informasi. Ini sesuai nilai Loyal: menjaga rahasia jabatan dan negara, serta membagikan informasi rahasia hanya kepada pihak yang berwenang. ✗ C. Menyimpan sendiri dokumen berarti membawa informasi rahasia di luar sistem pengamanan. Menunggu pemilik datang juga tidak menjamin keamanan. Integritas #1 ✗ D. Memotret berarti menggandakan informasi rahasia tanpa kewenangan. Bukti tidak diperlukan untuk menyerahkan dokumen yang tertinggal. ✗ E. Menanyakan isi kepada rekan kerja membuka rahasia kepada pihak yang belum tentu berwenang. Nilai terkait Loyal (BerAKHLAK) dan Jujur (tidak mengambil yang bukan hak). Langkah yang benar adalah menyerahkan dokumen dalam keadaan tertutup kepada pihak yang bertanggung jawab atas pengamanan informasi, bukan mencari tahu isinya. Jebakan TWK Opsi A, D, dan E terdengar \"membantu\" tetapi masing-masing membuka isi dokumen. Dalam soal kerahasiaan, semakin sedikit pihak yang mengetahui isi, semakin tepat jawabannya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-016",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Amelia, salah satu panitia seleksi rekrutmen pegawai, menemukan bahwa salah satu peserta ternyata merupakan mantan rekan satu organisasinya. Peserta tersebut memperoleh nilai yang cukup tinggi berdasarkan hasil tes. Sikap paling tepat adalah …",
+      "pilihan": {
+        "A": "Melanjutkan penilaian secara jujur dan objektif karena hubungan organisasi tidak memengaruhi hasil tes",
+        "B": "Memberitahukan hubungan tersebut kepada panitia dan mengikuti mekanisme penanganan konflik kepentingan",
+        "C": "Meminta peserta tersebut menjalani tes ulang untuk memastikan objektivitas hasil seleksi yang telah dilaksanakan supaya adil",
+        "D": "Menyerahkan penilaian peserta tersebut kepada anggota panitia yang memperoleh nilai tertinggi dalam evaluasi",
+        "E": "Tidak membicarakan hubungan tersebut selama tidak ada pihak yang mempertanyakannya dan melanjutkan penilaian peserta"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Peserta adalah mantan rekan satu organisasi Amelia dan memperoleh nilai tinggi. Hubungan pertemanan atau afiliasi berpotensi memunculkan kecurigaan bahwa nilai dipengaruhi kedekatan. Cek opsi ✗ A. Meski jujur secara pribadi, Amelia tetap berada pada posisi yang berpotensi bias dan dapat memunculkan kecurigaan. Ia tidak boleh memutuskan sendiri bahwa konflik itu tidak berpengaruh. ✓ B. Memberitahukan hubungan kepada panitia dan mengikuti mekanisme penanganan konflik kepentingan membuat proses transparan dan terlindungi dari kecurigaan. ✗ C. Meminta peserta mengulang tes merugikan peserta yang tidak bersalah dan mengabaikan hasil yang sah. Pihak yang perlu menyesuaikan diri adalah Amelia, bukan peserta. ✗ D. Menyerahkan penilaian kepada anggota dengan nilai tertinggi adalah kriteria yang tidak berdasar. Mekanisme konflik kepentingan ditentukan panitia, bukan nilai evaluasi. ✗ E. Diam sampai ada yang bertanya sama dengan menyembunyikan konflik kepentingan. Nilai terkait Adil, Jujur (transparansi), dan Akuntabel (mengambil keputusan objektif saat terjadi konflik kepentingan). Soal ini adalah versi lain dari soal nomor 5. Prinsip yang sama berlaku: ungkapkan, lalu ikuti mekanisme yang berlaku. Integritas #1 Jebakan TWK Konflik kepentingan tidak harus berupa hubungan keluarga. Teman, mantan rekan, dan afiliasi organisasi juga termasuk. Jawaban yang tepat selalu mengandung unsur keterbukaan kepada pihak yang berwenang. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-017",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Saat meninggalkan Istana pada 1967, Soekarno mengingatkan anak-anaknya agar tidak membawa lukisan maupun barang lain yang merupakan milik negara. Sikap tersebut paling tepat dimaknai sebagai …",
+      "pilihan": {
+        "A": "Kesadaran membedakan kepemilikan pribadi dengan aset yang melekat pada jabatan",
+        "B": "Kesediaan menerima perubahan kedudukan tanpa mempertahankan fasilitas jabatan",
+        "C": "Penghormatan terhadap lembaga negara meskipun tidak lagi menjabat sebagai presiden",
+        "D": "Keputusan untuk tidak memanfaatkan fasilitas negara setelah kehilangan kewenangan",
+        "E": "Bentuk keteladanan seorang pemimpin dalam menghadapi pergantian kekuasaan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konteks Soekarno meninggalkan Istana pada 1967 dengan sangat sederhana. Kepada Guruh dan para ajudan ia berpesan agar tidak mengambil lukisan atau barang lain, karena semuanya milik negara. Cek opsi ✓ A. Inti pesannya adalah batas antara kepemilikan pribadi dan aset yang melekat pada jabatan. Pesan ini langsung menyangkut sikap tidak menganggap milik negara sebagai milik pribadi. ✗ B. Opsi ini menekankan kesediaan meninggalkan fasilitas jabatan, bukan persoalan kepemilikan barang. ✗ C. Penghormatan terhadap lembaga negara memang relevan, tetapi terlalu umum dan tidak menjawab inti soal. ✗ D. Opsi ini menitikberatkan pada tidak memanfaatkan fasilitas, bukan pada tidak mengambil aset negara. ✗ E. Opsi ini menekankan keteladanan saat pergantian kekuasaan, bukan inti persoalan kepemilikan. Nilai terkait Jujur (tidak mengambil yang bukan hak), Tanggung Jawab, dan Akuntabel (menggunakan barang milik negara sesuai peruntukan). Perhatikan kalimat kunci dalam stem: tidak membawa lukisan maupun barang lain yang merupakan milik negara. Fokusnya adalah barang yang dibawa, sehingga jawaban harus berbicara tentang kepemilikan. Jebakan TWK Jangan menyamakan kesederhanaan dengan integritas. Orang bisa hidup sederhana, tetapi belum tentu jujur dalam mengelola aset negara. Pada kasus ini, inti jawabannya adalah tidak menganggap milik negara sebagai milik pribadi. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-018",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Menjelang wafatnya, Ki Hadjar Dewantara meminta putranya agar tidak memengaruhi penilaian orang terhadap dirinya melalui penulisan biografi. Ia juga mengingatkan keluarganya agar tidak marah apabila ada orang yang memberikan penilaian negatif terhadap dirinya. Sikap tersebut mencerminkan …",
+      "pilihan": {
+        "A": "Kesediaan menerima kritik dan perbedaan penilaian tanpa memanipulasi pandangan publik",
+        "B": "Penghormatan terhadap kebebasan masyarakat dalam menentukan tokoh panutannya",
+        "C": "Kesadaran bahwa pencapaian seseorang harus dinilai berdasarkan bukti sejarah",
+        "D": "Sikap tidak ingin memperoleh penghargaan berlebihan setelah menyelesaikan pengabdian",
+        "E": "Kemampuan memisahkan kepentingan keluarga dari kepentingan lembaga yang didirikannya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konteks Menjelang wafat, Ki Hadjar meminta agar penilaian orang terhadap dirinya tidak dipengaruhi melalui biografi, dan meminta keluarga tidak marah bila ada penilaian negatif. Dua permintaan itu menunjukkan dua hal: tidak mengatur citra, dan siap menerima kritik. Integritas #1 Cek opsi ✓ A. Opsi ini mencakup dua sikap sekaligus: kesediaan menerima kritik dan perbedaan penilaian, serta penolakan terhadap manipulasi pandangan publik. ✗ B. Kebebasan masyarakat menilai tokoh memang tersirat, tetapi fokus soal adalah sikap pribadi Ki Hadjar, bukan hak masyarakat. Tidak ada pembahasan khusus tentang pengkultusan tokoh atau ketergantungan organisasi. ✗ C. Penilaian berdasarkan bukti sejarah benar secara umum, tetapi opsi ini menekankan objektivitas penilaian sejarah, bukan sikap pribadi beliau terhadap kritik. ✗ D. Opsi ini terlalu berfokus pada penghargaan setelah meninggal, sedangkan inti soal bukan soal menolak penghargaan. ✗ E. Pemisahan kepentingan keluarga dan lembaga tidak berkaitan langsung dengan isi pesan. Nilai terkait Jujur, Tanggung Jawab, Sederhana, dan Adil. Integritas mencakup konsistensi saat tidak ada yang melihat dan saat sudah tidak berkuasa. Ki Hadjar tidak berusaha mengendalikan bagaimana sejarah mengingatnya. Jebakan TWK Jangan langsung memilih opsi tentang kerendahan hati hanya karena tokohnya tidak ingin dibuatkan biografi. Rumusan yang paling lengkap mencakup menerima kritik dan tidak memanipulasi. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-019",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Pada 19 September 1945, ketika berlangsung rapat raksasa di Lapangan Ikada, Ki Hadjar Dewantara bersama Achmad Subarjo dan Iwa Kusumasumantri secara sukarela menawarkan diri untuk membuka jalan menembus barikade tentara Jepang. Tindakan tersebut paling mencerminkan …",
+      "pilihan": {
+        "A": "Keberanian mengambil tanggung jawab demi kepentingan umum meskipun menghadapi risiko pribadi",
+        "B": "Kesediaan pemimpin memberikan perlindungan langsung kepada masyarakat dalam keadaan berbahaya",
+        "C": "Keteguhan mempertahankan identitas bangsa di hadapan kekuatan asing",
+        "D": "Kemampuan mengambil keputusan cepat ketika keselamatan masyarakat terancam",
+        "E": "Konsistensi pemimpin dalam menjalankan amanat perjuangan yang telah disepakati"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konteks Pada rapat raksasa di Lapangan Ikada, 19 September 1945, Ki Hadjar bersama Achmad Subarjo dan Iwa Kusumasumantri secara sukarela menawarkan diri membuka jalan menembus barikade tentara Jepang. Kata kuncinya adalah sukarela dan risiko pribadi. Ketika diingatkan usianya yang sudah tua, beliau menjawab bahwa justru karena itulah, mati pun tak mengapa. Cek opsi ✓ A. Opsi ini menggabungkan keberanian, tanggung jawab demi kepentingan umum, dan kesediaan menanggung risiko pribadi. ✗ B. Fokus opsi ini pada perlindungan masyarakat, padahal konteks utamanya adalah membuka jalan bagi rombongan pemerintah. ✗ C. Opsi ini masuk akal, tetapi lebih menekankan nasionalisme dan bela negara daripada integritas pribadi. ✗ D. Peristiwa tersebut bukan terutama tentang kecepatan mengambil keputusan. ✗ E. Opsi ini berkaitan dengan konsistensi perjuangan, tetapi tidak menggambarkan kesediaan mengambil risiko. Nilai terkait Berani, Tanggung Jawab, dan Peduli. Integritas #1 Bila dikaitkan dengan integritas, peristiwa ini menguji empat hal: keberanian memikul tanggung jawab, kesediaan menghadapi risiko pribadi, konsistensi antara komitmen perjuangan dan tindakan nyata, serta tidak melempar tanggung jawab kepada orang lain ketika situasi sulit. Jebakan TWK Peristiwa sejarah dapat dibaca dari beberapa sudut (nasionalisme, bela negara, integritas). Perhatikan materi yang sedang diuji. Pada tema integritas, pilih opsi tentang nilai personal seperti keberanian dan tanggung jawab, bukan opsi tentang nasionalisme. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-INTEGRITAS-01-020",
+      "kategori": "TWK",
+      "subkategori": "Integritas",
+      "pertanyaan": "Artidjo Alkostar pernah tidak lagi makan di sebuah restoran langganannya setelah mengetahui bahwa tagihan makanannya telah dibayarkan oleh seseorang yang tidak dikenalnya. Keputusan tersebut paling tepat dimaknai sebagai …",
+      "pilihan": {
+        "A": "Penolakan terhadap fasilitas yang tidak diketahui asal-usulnya meskipun tidak diminta sebelumnya",
+        "B": "Pencegahan timbulnya rasa berutang budi yang dapat memengaruhi independensi",
+        "C": "Upaya menjaga jarak dengan pihak yang berpotensi memiliki kepentingan dalam perkara",
+        "D": "Pengendalian diri agar tidak terbiasa memperoleh keuntungan di luar haknya",
+        "E": "Kesadaran bahwa pemberian tanpa identitas dapat menimbulkan persepsi negatif masyarakat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konteks Artidjo tidak lagi makan di restoran langganannya setelah mengetahui tagihannya dibayar orang tak dikenal. Ia tidak meminta dan tidak mengetahui pembayaran tersebut sebelumnya. Yang menonjol adalah sikap preventifnya terhadap potensi pengaruh dari pemberian. Cek opsi ✗ A. Fokus opsi ini hanya pada tidak mengetahui asal fasilitas, padahal inti kisah adalah potensi pengaruh dari pemberian. ✓ B. Rasa berutang budi dapat memengaruhi independensi di kemudian hari. Dengan menjauh dari pemberi yang tidak dikenal, Artidjo menjaga independensinya sebelum ada masalah. ✗ C. Opsi ini benar secara umum, tetapi menekankan hubungan dengan pihak yang berkepentingan dalam perkara, padahal soal tidak menyebut adanya perkara. ✗ D. Pengendalian diri atas keuntungan pribadi hanya sebagian makna. Inti kisahnya adalah potensi pengaruh dari pemberian. ✗ E. Opsi ini berkaitan dengan citra dan persepsi publik, bukan alasan utama tindakan Artidjo. Nilai terkait Jujur, Mandiri, dan Adil. Dalam BerAKHLAK: Akuntabel, yaitu menolak segala bentuk gratifikasi. Dalam kisah ini kita tidak dapat menyimpulkan bahwa Artidjo melakukan pelanggaran hukum, karena ia tidak meminta dan tidak mengetahui pembayaran tersebut sebelumnya. Yang ditonjolkan adalah sikap preventifnya untuk menghindari potensi gratifikasi dan ketergantungan moral kepada pemberi. Jebakan TWK Jangan menyamakan semua pemberian dengan suap. Suap melibatkan maksud memengaruhi tindakan atau keputusan tertentu, sedangkan gratifikasi memiliki cakupan pemberian yang lebih luas dan penilaiannya bergantung pada konteks serta ketentuan hukum. ✓ Jawaban: B Integritas #1 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Integritas\\Integritas Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

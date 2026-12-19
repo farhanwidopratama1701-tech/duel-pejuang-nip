@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-10",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 10.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-10-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah mengklaim swasembada delapan komoditas pangan telah tercapai lebih cepat dari target, namun organisasi petani mencatat kebutuhan gula industri, kedelai, serta bahan baku pupuk dan pestisida masih bergantung pada impor. Ditinjau dari prinsip Nasionalisme Ekonomi, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ketidaksinkronan data cadangan pangan antara kementerian teknis dan asosiasi petani di daerah sentra produksi.",
+        "B": "Tingginya fluktuasi harga komoditas pangan di pasar domestik akibat panjangnya rantai distribusi antarwilayah.",
+        "C": "Kerapuhan kedaulatan pangan karena kemandirian produksi di hilir belum ditopang penguasaan sarana produksi di hulu.",
+        "D": "Lemahnya pengawasan kuota impor bahan pangan industri sehingga produk petani lokal kalah bersaing di pasar.",
+        "E": "Keterbatasan anggaran subsidi sarana pertanian yang menyebabkan biaya tanam petani terus meningkat setiap musim."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kedaulatan pangan sejati menuntut kemandirian dari hulu ke hilir; panen di hilir tetap rapuh jika pupuk, pestisida, dan bahan baku industri masih dikuasai pasokan impor. Cek opsi ✗ A. Perbedaan data memang terjadi, tetapi hanya persoalan pencatatan statistik, bukan inti struktur kemandirian pangan. ✗ B. Fluktuasi harga di pasar adalah masalah distribusi hilir, bukan ketergantungan bahan baku hulu. ✓ C. Tepat! Mengklaim swasembada di hilir sementara bahan baku pupuk dan input industri masih impor berarti kedaulatan pangan belum kokoh dari hulu. ✗ D. Pengawasan kuota impor adalah instrumen pengendalian perdagangan, belum menyentuh pembangunan industri sarana produksi dalam negeri. ✗ E. Subsidi sarana pertanian bersifat penopang biaya jangka pendek tanpa memutus ketergantungan impor bahan baku. Unsur terkait Nasionalisme Ekonomi & Kedaulatan Pangan. Kelima opsi sama-sama masalah nyata di sektor pertanian! Kuncinya ada di kontras soal: klaim swasembada komoditas (hilir) vs impor bahan baku pupuk/pestisida/gula industri (hulu) → maka titik beratnya adalah kerapuhan kedaulatan karena hulu belum mandiri (C). Jebakan TWK Opsi A ('ketidaksinkronan data') dan D ('pengawasan kuota impor') sangat kuat mengecoh karena keduanya sering dibahas dalam debat swasembada pangan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Realisasi investasi nasional tercatat menembus ribuan triliun rupiah dengan jutaan lapangan kerja baru, namun kajian ekonomi menunjukkan setiap satu persen pertumbuhan ekonomi kini menyerap tenaga kerja jauh lebih sedikit dibandingkan dua tahun sebelumnya. Ditinjau dari prinsip Nasionalisme Ekonomi dan keadilan sosial, implikasi paling tepat dari tren tersebut adalah ....",
+      "pilihan": {
+        "A": "Melemahnya daya ungkit pertumbuhan terhadap perluasan kerja formal bagi warga.",
+        "B": "Meningkatnya kebutuhan program pelatihan vokasi agar lulusan sekolah mampu bersaing di sektor industri modern.",
+        "C": "Menurunnya kontribusi sektor usaha mikro terhadap pembentukan produk domestik bruto di tingkat nasional.",
+        "D": "Terganggunya keseimbangan neraca perdagangan daerah akibat bergesernya investasi menuju sektor padat modal.",
+        "E": "Berkurangnya minat masyarakat usia produktif untuk bekerja di sektor pertanian dan manufaktur tradisional."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ekonomi kerakyatan menilai kualitas pertumbuhan dari kemampuannya menyerap tenaga kerja secara luas dan layak, bukan sekadar besarnya nilai modal yang masuk. Cek opsi ✓ A. Tepat! Penurunan rasio serapan kerja tiap 1% pertumbuhan menunjukkan daya ungkit investasi terhadap pekerjaan layak makin melemah. ✗ B. Pelatihan vokasi adalah solusi penyiapan SDM, bukan implikasi langsung dari menurunnya serapan kerja per persen pertumbuhan. Campuran #10 ✗ C. Soal menyoroti penurunan serapan tenaga kerja dari investasi dan pertumbuhan, bukan kontribusi PDB usaha mikro. ✗ D. Neraca perdagangan daerah lebih terkait ekspor-impor wilayah, bukan fokus ketenagakerjaan rakyat. ✗ E. Minat usia produktif adalah faktor perilaku pencari kerja, bukan dampak struktural pola investasi. Unsur terkait Nasionalisme Ekonomi & Ketenagakerjaan. Semua opsi terdengar seperti analisis ekonomi makro yang cerdas! Pegang fokus soal: 'serapan tenaga kerja per 1% pertumbuhan terus turun' → artinya daya ungkit pertumbuhan terhadap penciptaan kerja layak bagi rakyat melemah (A). Jebakan TWK Opsi B ('pelatihan vokasi') terdengar sangat solutif, padahal pertanyaan menanyakan implikasi tren ekonomi, bukan rekomendasi pelatihan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penghentian layanan penerbangan perintis di wilayah pedalaman Papua mengakibatkan pasien darurat seperti ibu hamil gagal dirujuk tepat waktu hingga meninggal dunia karena pesawat menjadi satu-satunya jalur keluar. Ditinjau dari semangat Persatuan Indonesia dan keadilan wilayah NKRI, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Keterbatasan jumlah tenaga medis spesialis yang bersedia bertugas menetap di fasilitas kesehatan daerah tertinggal.",
+        "B": "Tingginya biaya operasional subsidi transportasi udara sehingga pemerintah daerah kesulitan menjaga keberlanjutan rute.",
+        "C": "Kurangnya koordinasi antarinstansi kesehatan dalam menyiapkan sistem rujukan darurat berbasis jalur darat dan sungai.",
+        "D": "Belum meratanya pembangunan jaringan komunikasi satelit untuk mempercepat laporan kondisi darurat dari kampung.",
+        "E": "Terputusnya akses konektivitas antarwilayah yang menjadi penopang utama layanan dasar warga terpencil."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Dalam negara kesatuan kepulauan, konektivitas perintis bukan sekadar urusan bisnis transportasi, melainkan urat nadi kehadiran negara untuk menjamin hak hidup warga di daerah 3T. Cek opsi ✗ A. Keterbatasan dokter spesialis memang ada, tetapi pemicu langsung tragedi di soal adalah terhentinya akses transportasi rujukan. ✗ B. Tingginya biaya operasional adalah kendala teknis fiskal yang seharusnya tidak mengorbankan hak hidup warga negara. ✗ C. Wilayah seperti Yahukimo sangat bergantung pada jalur udara karena medan geografis tidak memungkinkan jalur darat cepat. ✗ D. Jaringan komunikasi penting, namun laporan cepat tetap buntu bila pesawat perintis sebagai satu-satunya jalur evakuasi berhenti. ✓ E. Tepat! Menghentikan konektivitas perintis di wilayah terisolasi sama dengan memutus kehadiran negara dalam melindungi hak hidup warganya. Unsur terkait Persatuan Indonesia & Keadilan Wilayah NKRI. Kelima opsi sama-sama memotret kendala nyata di Papua! Bedakan antara kendala teknis (biaya subsidi B, komunikasi D) dengan prinsip kebangsaan NKRI: menjaga konektivitas wilayah demi hak hidup setiap warga negara (E). Campuran #10 Jebakan TWK Opsi A ('keterbatasan dokter spesialis') dan B ('biaya subsidi udara tinggi') adalah alasan teknokratis yang sangat sering dijadikan pembenaran. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada masa pergerakan nasional, Partai Indonesia Raya (Parindra) menempuh jalur kooperatif di Dewan Rakyat (Volksraad) sekaligus mendirikan Rukun Tani dan Rukun Pelayaran Indonesia untuk membantu petani dan pelayar pribumi. Jika strategi organisasi lama tersebut diterapkan untuk memperkuat daya saing bangsa saat ini, langkah paling sejalan adalah ....",
+      "pilihan": {
+        "A": "Memprioritaskan lobi parlemen guna mempercepat pengesahan undang-undang perlindungan pelaku usaha nasional.",
+        "B": "Memadukan perjuangan kebijakan di lembaga resmi dengan penguatan kelembagaan ekonomi rakyat di lapangan.",
+        "C": "Membentuk koperasi pelayaran dan pertanian modern agar produk lokal mampu menekan biaya distribusi antarpulau.",
+        "D": "Mendorong keterlibatan aktif cendekiawan daerah dalam merumuskan arah kebijakan pembangunan ekonomi wilayah.",
+        "E": "Mengoptimalkan program pendidikan karakter pemuda agar siap mengisi posisi strategis di lembaga pemerintahan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Strategi Parindra membuktikan bahwa perjuangan kebangsaan paling efektif ketika jalur kebijakan formal (Volksraad) berjalan beriringan dengan pemberdayaan ekonomi rakyat nyata (Rukun Tani dan Rukun Pelayaran). Cek opsi ✗ A. Lobi parlemen saja hanya mengambil satu sisi strategi Parindra di Volksraad tanpa penguatan ekonomi rakyat. ✓ B. Tepat! Menggabungkan perjuangan kebijakan formal dan penguatan ekonomi rakyat meneruskan strategi ganda Parindra secara utuh. ✗ C. Koperasi pelayaran dan pertanian baru menyentuh sisi ekonomi lapangan tanpa dimensi perjuangan kebijakan. ✗ D. Peran cendekiawan daerah penting dalam perumusan ide, namun belum menggabungkan dua jalur aksi kebijakan dan ekonomi rakyat. ✗ E. Pendidikan karakter pemuda (seperti Surya Wirawan) hanya satu komponen sosial, bukan inti perpaduan politik dan ekonomi. Unsur terkait Nasionalisme & Strategi Pergerakan (Parindra). Kelima opsi mengambil potongan nyata dari sejarah Parindra! Ada yang fokus Volksraad (A), ekonomi rakyat (C), cendekiawan (D), atau Surya Wirawan (E). Yang paling tepat merangkum strategi ganda di soal adalah opsi B. Jebakan TWK Opsi A ('lobi parlemen') dan C ('koperasi pelayaran dan pertanian') sama-sama ciri asli Parindra, sehingga sangat kuat mengecoh. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kebijakan kenaikan tarif pengurusan pelepasan status Warga Negara Indonesia menuai kritik karena dinilai memberatkan warga yang berpindah kewarganegaraan akibat alasan keluarga atau pekerjaan, sementara sebagian warga di perbatasan masih kesulitan mengurus dokumen status sipil dasar. Ditinjau dari prinsip Nasionalisme dan negara hukum, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ketidakseimbangan antara beban biaya administrasi negara dan jaminan pemenuhan hak pelayanan sipil yang setara bagi warga.",
+        "B": "Minimnya transparansi pengelolaan penerimaan negara bukan pajak di balik penyesuaian tarif layanan imigrasi.",
+        "C": "Potensi meningkatnya jumlah diaspora berbakat yang menunda pengurusan dokumen resmi karena pertimbangan biaya tinggi.",
+        "D": "Urgensi memastikan kebijakan tarif layanan kewarganegaraan tetap adil sekaligus tidak mengabaikan hak dasar administrasi warga.",
+        "E": "Lemahnya pengawasan terhadap praktik percaloan dokumen kependudukan bagi keluarga campuran di wilayah perbatasan negara."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Prinsip negara hukum menempatkan layanan administrasi kewarganegaraan sebagai pemenuhan hak sipil yang adil dan proporsional, bukan sekadar instrumen pungutan fiskal. Cek opsi ✗ A. Kalimat A cukup dekat, tetapi hanya menyoroti beban biaya tanpa merangkum sisi keadilan tarif sekaligus hak dasar administrasi di perbatasan. ✗ B. Sosialisasi PNBP adalah isu komunikasi publik, bukan substansi keadilan kewarganegaraan. ✗ C. Penundaan dokumen oleh diaspora adalah efek perilaku individu, bukan titik berat kebijakan konstitusional. ✓ D. Tepat! Kebijakan kewarganegaraan harus menjaga keadilan tarif sekaligus memprioritaskan pemenuhan hak dasar status sipil seluruh warga. ✗ E. Praktik percaloan adalah pelanggaran teknis lapangan, bukan inti desain kebijakan tarif negara. Unsur terkait Nasionalisme & Pelayanan Hak Sipil (Pasal 27 UUD 1945). Perhatikan kemiripan A dan D! Keduanya sama-sama membahas keadilan biaya dan hak sipil. Bedanya, soal menyebut dua isu sekaligus: kenaikan tarif pelepasan WNI + kesulitan hak dasar dokumen warga → opsi D merangkum keduanya secara paling tepat. Jebakan TWK Opsi A sengaja dibuat sangat mirip dengan kunci D sebagai pengecoh tingkat tinggi. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada akhir dekade 1930-an, Gerakan Rakyat Indonesia (Gerindo) memilih sikap realistis dengan menunda sementara konfrontasi terhadap pemerintah kolonial demi membendung ancaman fasisme global yang dinilai jauh lebih berbahaya, sembari tetap memperjuangkan nasib rakyat kecil melalui Dewan Rakyat. Jika pelajaran taktis dari sejarah organisasi tersebut diterapkan dalam menghadapi ancaman krisis global masa kini, langkah paling tepat adalah ....",
+      "pilihan": {
+        "A": "Menutup ruang kerja sama dengan pihak luar negeri agar kedaulatan politik nasional tetap terjaga penuh.",
+        "B": "Mengutamakan pemulihan stabilitas politik internal sebelum merespons dinamika ancaman geopolitik dunia.",
+        "C": "Menentukan skala prioritas ancaman terbesar sambil tetap mengawal kepentingan dasar rakyat di dalam negeri.",
+        "D": "Memusatkan seluruh anggaran negara pada penguatan pertahanan militer guna mengantisipasi konflik kawasan.",
+        "E": "Mengikuti kebijakan aliansi negara besar secara penuh agar keamanan nasional terlindungi dari ancaman luar."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kebijaksanaan strategis dalam kebangsaan menuntut kemampuan membaca peta ancaman terbesar secara realistis tanpa mengorbankan pembelaan terhadap kepentingan rakyat kecil. Cek opsi ✗ A. Menutup kerja sama luar negeri bersifat isolasionis dan bertentangan dengan strategi taktis Gerindo membaca situasi global. ✗ B. Menunda respons atas ancaman global justru membuat bangsa tertinggal menghadapi bahaya yang lebih besar. ✓ C. Tepat! Memilih prioritas ancaman terbesar sekaligus tetap mengawal nasib rakyat kecil adalah inti pelajaran strategis Gerindo. ✗ D. Memusatkan seluruh anggaran ke militer mengabaikan kesejahteraan dan kepentingan dasar rakyat. ✗ E. Mengikuti aliansi negara besar secara penuh menghilangkan kemandirian posisi nasional. Campuran #10 Unsur terkait Nasionalisme & Strategi Kebangsaan (Gerindo). Semua opsi membahas cara negara merespons ancaman luar dan dalam negeri! Pegang dua hal yang dilakukan Gerindo di soal: membaca bahaya fasisme sebagai prioritas ancaman + tetap memperjuangkan rakyat kecil di Volksraad (C). Jebakan TWK Opsi B ('stabilitas internal dulu') dan D ('fokus pertahanan militer') terdengar sangat tegas dan aman, padahal mengabaikan keseimbangan prioritas global dan kepentingan rakyat. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Komisi terkait di DPR memasukkan revisi Undang-Undang Perlindungan Anak dan Sistem Peradilan Pidana Anak ke dalam prioritas legislasi untuk merespons maraknya perundungan di ruang digital. Jika dikaitkan dengan amanat konstitusi dalam melindungi generasi muda, prinsip hukum yang paling tepat diutamakan dalam pembaruan aturan tersebut adalah ....",
+      "pilihan": {
+        "A": "Memperjelas sanksi hukum terhadap penyebaran konten perundungan agar menimbulkan efek jera di kalangan pengguna media sosial.",
+        "B": "Memperkuat perlindungan korban di ruang digital sekaligus menjaga pendekatan pembinaan yang proporsional bagi pelaku anak.",
+        "C": "Mewajibkan sekolah dan penyedia platform digital bekerja sama menyediakan mekanisme pelaporan cepat atas konten merugikan.",
+        "D": "Memperluas literasi etika bermedia sosial dalam kurikulum sekolah agar siswa memahami konsekuensi hukum di ruang maya.",
+        "E": "Membentuk satuan tugas khusus di tingkat daerah untuk memantau dan menindaklanjuti aduan kekerasan digital terhadap pelajar."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Pembaruan hukum perlindungan anak harus menyeimbangkan dua amanat sekaligus: melindungi korban dari kejahatan digital baru dan mempertahankan asas pembinaan dalam peradilan anak. Cek opsi ✗ A. Efek jera melalui sanksi penting bagi perlindungan korban, namun belum menyentuh asas pembinaan dalam UU SPPA. ✓ B. Tepat! Revisi UU harus menutup celah perlindungan korban di ruang siber tanpa mengorbankan prinsip pembinaan proporsional bagi anak. ✗ C. Kerja sama pelaporan cepat dengan platform digital bersifat teknis operasional, bukan prinsip utama pembaruan dua UU tersebut. ✗ D. Literasi etika digital adalah langkah pencegahan edukatif, belum merumuskan prinsip keseimbangan hukum kedua UU. ✗ E. Satuan tugas daerah adalah instrumen pelaksana di lapangan, bukan prinsip hukum utama dalam revisi undang-undang. Unsur terkait Pasal 28B Ayat (2) UUD 1945 & Sistem Peradilan Pidana Anak. Kelima opsi terdengar seperti usulan legislasi! Kunci soal menyebut dua UU sekaligus: UU Perlindungan Anak (fokus korban/pencegahan) dan UU SPPA (fokus penanganan pelaku anak) → cari opsi yang menjaga keseimbangan keduanya (B). Jebakan TWK Opsi A ('sanksi setara dewasa') dan C ('hapus akun pelajar') tampak tegas, padahal bertentangan dengan prinsip perlindungan anak. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ketika tokoh utama Partai Nasional Indonesia (PNI) dan kemudian Partindo ditangkap serta dibatasi ruang geraknya oleh pemerintah kolonial, sebagian pengikut merasa takut dan memilih membubarkan diri, sementara sebagian lainnya tetap menyuarakan kritik melalui pers dan komite pertahanan. Pelajaran integritas paling relevan dari dinamika sejarah tersebut bagi aparatur dan organisasi publik masa kini adalah ....",
+      "pilihan": {
+        "A": "Menjalankan amanah tanggung jawab secara teguh sesuai prinsip kebenaran meski berada dalam situasi sulit.",
+        "B": "Memperkuat solidaritas internal antaranggota agar roda pelayanan lembaga tetap berjalan kompak setiap saat.",
+        "C": "Menyiapkan sistem regenerasi kepemimpinan yang tertata supaya organisasi tidak bergantung pada satu figur.",
+        "D": "Mengedepankan komunikasi terbuka kepada masyarakat untuk menjaga kepercayaan publik di masa krisis.",
+        "E": "Menjaga ketenangan sikap dalam merespons tekanan eksternal agar keputusan lembaga tetap terukur."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Integritas organisasi tidak diuji saat kondisi aman, melainkan ketika menghadapi tekanan; prinsip kebenaran harus tetap tegak tanpa bergantung semata pada satu figur pemimpin. Cek opsi ✓ A. Tepat! Menjalankan amanah dan prinsip kebenaran di bawah tekanan adalah inti integritas yang membedakan keteguhan sikap dari rasa takut. ✗ B. Solidaritas internal penting untuk kekompakan, namun belum menyentuh keteguhan prinsip kebenaran saat menghadapi tekanan. ✗ C. Sistem regenerasi kepemimpinan adalah solusi manajerial organisasi, bukan inti sikap integritas pribadi maupun kolektif. ✗ D. Komunikasi terbuka menjaga citra kepercayaan publik, tetapi bukan inti keteguhan sikap saat terancam. ✗ E. Ketenangan mengambil keputusan bersifat taktis, belum menegaskan keberanian berpegang pada prinsip kebenaran. Unsur terkait Integritas & Sejarah Pergerakan (PNI & Partindo). Semua opsi terdengar seperti nilai kepemimpinan yang sangat positif! Kuncinya ada pada frasa 'pelajaran integritas': menghadapi tekanan bukan dengan takut atau sekadar kompak, melainkan teguh menjalankan amanah sesuai prinsip kebenaran (A). Jebakan TWK Opsi C ('regenerasi kepemimpinan') dan D ('komunikasi terbuka di masa krisis') sangat sering dipilih karena langsung menyambung kata 'tokoh utama ditangkap' di soal. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Laporan pemantauan pendidikan mencatat puluhan ribu pelajar mengalami keracunan setelah mengonsumsi makanan dari program makan bergizi hingga pertengahan tahun 2026. Ditinjau dari prinsip integritas pelayanan publik dalam program sosial negara, implikasi paling tepat dari berulangnya kasus tersebut adalah ....",
+      "pilihan": {
+        "A": "Meningkatnya keraguan masyarakat terhadap kesiapan infrastruktur dapur penyedia dalam menjamin kelayakan konsumsi harian.",
+        "B": "Melambatnya pencapaian target perbaikan gizi nasional karena pelaksanaan distribusi makanan di beberapa daerah harus dievaluasi.",
+        "C": "Melemahnya koordinasi antara badan pengelola gizi pusat dan dinas kesehatan daerah dalam melakukan inspeksi mendadak.",
+        "D": "Terganggunya kepercayaan publik dan tujuan kesehatan program akibat lemahnya pengawasan mutu serta standar keamanan pangan.",
+        "E": "Meningkatnya kebutuhan pembaruan protokol distribusi makanan agar kesegaran bahan pangan tetap terjaga hingga tiba di sekolah."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Integritas pelayanan publik menuntut program berniat baik tetap dikawal dengan standar keselamatan dan pengawasan mutu yang ketat; kelalaian mutu justru merusak tujuan program dan kepercayaan warga. Cek opsi ✗ A. Keraguan atas infrastruktur dapur baru menyentuh satu aspek fisik, belum merangkum tujuan kesehatan dan standar mutu. ✗ B. Melambatnya distribusi akibat evaluasi adalah konsekuensi penyesuaian teknis, bukan inti integritas pelayanan. ✗ C. Lemahnya koordinasi inspeksi adalah salah satu penyebab teknis, bukan implikasi menyeluruh bagi pelayanan publik. Campuran #10 ✓ D. Tepat! Niat baik program gizi menjadi kontraproduktif dan kehilangan kepercayaan publik ketika standar keamanan pangan gagal diawasi. ✗ E. Pembaruan protokol distribusi hanya fokus pada aspek pengantaran, belum mencakup pengawasan mutu menyeluruh. Unsur terkait Integritas Pelayanan Publik & Keselamatan Warga. Semua opsi adalah dampak nyata dari kasus keracunan MBG! Fokus pertanyaannya adalah 'integritas pelayanan publik dalam program sosial negara' → intinya ada pada lemahnya pengawasan standar mutu yang meruntuhkan tujuan dan kepercayaan publik (D). Jebakan TWK Opsi A ('keraguan infrastruktur dapur') dan C ('lemahnya koordinasi inspeksi') sama-sama realistis dan dekat dengan isu mutu, sehingga sangat kuat mengecoh. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam pidato kenegaraan, pemerintah pusat mengingatkan birokrasi hingga tingkat kabupaten agar tidak menutup informasi dan mau mendengarkan suara rakyat karena banyak program negara sering kali tidak sampai ke warga. Ditinjau dari integritas birokrasi pelayanan publik, langkah paling strategis untuk mewujudkan hal tersebut adalah ....",
+      "pilihan": {
+        "A": "Menambah agenda kunjungan kerja pejabat daerah ke desa-desa setiap akhir bulan guna menyerap keluhan warga secara langsung.",
+        "B": "Menerbitkan buletin capaian kinerja pemerintah daerah secara berkala melalui papan pengumuman di setiap kantor kecamatan.",
+        "C": "Membentuk satuan tugas pengawasan internal di lingkungan inspektorat daerah untuk memeriksa laporan penyaluran bantuan.",
+        "D": "Membangun kanal pengaduan publik beserta kewajiban tindak lanjut terukur dari setiap instansi pelaksana.",
+        "E": "Menyelenggarakan survei kepuasan masyarakat tahunan melalui lembaga independen sebagai bahan evaluasi kinerja kepala dinas."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Mendengarkan suara rakyat dalam birokrasi modern bukan sekadar seremonial kunjungan atau buletin satu arah, melainkan sistem aduan terbuka yang menjamin setiap keluhan ditindaklanjuti secara akuntabel. Cek opsi ✗ A. Kunjungan kerja pejabat bagus secara simbolik, tetapi jangkauannya terbatas dan belum tentu menjamin tindak lanjut sistematis. ✗ B. Buletin kinerja bersifat komunikasi satu arah dari pemerintah ke warga, bukan saluran mendengarkan suara rakyat. ✗ C. Inspektorat adalah pengawasan internal birokrasi, bukan mekanisme partisipasi suara rakyat secara langsung. ✓ D. Tepat! Kanal aduan transparan dengan kewajiban tindak lanjut terukur memastikan suara rakyat benar-benar didengar dan program sampai ke sasaran. ✗ E. Survei tahunan hanya memotret persepsi secara periodik, terlambat untuk mengoreksi program yang macet di tengah jalan. Unsur terkait Integritas Birokrasi & Partisipasi Publik. Semua opsi adalah cara birokrasi berkomunikasi dan mengawasi program! Bedakan mana yang komunikasi satu arah (B), seremonial (A), pengawasan internal (C), atau periodik (E) vs sistem partisipasi rakyat yang langsung berdampak (D). Campuran #10 Jebakan TWK Opsi A ('kunjungan kerja ke desa') dan C ('satgas inspektorat daerah') terdengar sangat pro-rakyat dan tegas, padahal belum membangun sistem akuntabilitas suara warga. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah merencanakan pengadaan fasilitas kesehatan berskala besar hingga ambulans udara di berbagai wilayah, namun kajian pemantauan anggaran mengingatkan potensi defisit Jaminan Kesehatan Nasional (BPJS Kesehatan) yang mencapai triliunan rupiah belum tertangani. Ditinjau dari Sila Kelima Pancasila, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Rendahnya kesadaran peserta mandiri kelas menengah untuk membayar iuran jaminan kesehatan secara rutin setiap bulan.",
+        "B": "Keterlambatan rumah sakit daerah dalam mengajukan klaim pembiayaan layanan medis kepada badan penyelenggara jaminan.",
+        "C": "Kurangnya sosialisasi mengenai perbedaan cakupan layanan antara program cek kesehatan gratis dan skema asuransi nasional.",
+        "D": "Tingginya biaya pemeliharaan alat diagnostik medis modern yang ditempatkan di wilayah dengan jumlah penduduk sedikit.",
+        "E": "Urgensi menjaga keberlanjutan jaminan kesehatan yang merata sebelum memperluas belanja fasilitas baru."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sila Kelima menuntut keadilan sosial yang berkelanjutan: menjaga jaring pengaman kesehatan yang menyentuh seluruh lapisan masyarakat harus diprioritaskan di atas proyek pengadaan baru. Cek opsi ✗ A. Kepatuhan iuran peserta adalah faktor perilaku pembayar, bukan titik berat pilihan prioritas anggaran kesehatan negara. ✗ B. Keterlambatan klaim rumah sakit adalah persoalan teknis administrasi penagihan. ✗ C. Sosialisasi program tidak menyelesaikan ancaman defisit keuangan Jaminan Kesehatan Nasional. ✗ D. Biaya pemeliharaan alat adalah rincian operasional, bukan inti dilema keadilan sosial antara JKN dan proyek baru. ✓ E. Tepat! Mengamankan keberlanjutan JKN yang melindungi seluruh rakyat adalah wujud keadilan sosial sebelum mengejar ekspansi belanja fasilitas baru. Unsur terkait Sila Kelima Pancasila & Jaminan Sosial Kesehatan. Semua opsi menggunakan istilah kesehatan yang sangat relevan! Fokusnya adalah kontras antara proyek fasilitas baru vs ancaman defisit JKN → Sila Kelima mengutamakan keberlanjutan jaminan dasar bagi seluruh rakyat (E). Jebakan TWK Opsi A ('kesadaran bayar iuran') dan D ('biaya pemeliharaan alat') terdengar sangat logis sebagai penyebab masalah anggaran, padahal menggeser fokus prioritas negara. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menyikapi berulangnya kasus perundungan berat di sekolah, pejabat keamanan nasional menyatakan bahwa regulasi pencegahan dan penanganan kekerasan di satuan pendidikan sebenarnya sudah tersedia, namun pelaksanaannya di lapangan masih lemah. Dikaitkan dengan prinsip negara hukum dalam UUD 1945, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Perlunya penambahan pasal sanksi pidana yang lebih berat agar memberikan efek jera bagi seluruh pelaku kekerasan remaja.",
+        "B": "Kurangnya sosialisasi menyeluruh mengenai isi peraturan menteri kepada pengurus komite sekolah dan organisasi siswa di tingkat daerah.",
+        "C": "Terbatasnya jumlah penyidik khusus perlindungan anak di kepolisian daerah untuk menangani laporan kekerasan sekolah.",
+        "D": "Ketidakseragaman tata tertib internal antar-sekolah negeri dan swasta dalam menindak pelanggaran disiplin siswa.",
+        "E": "Lemahnya daya ikat dan pengawasan penegakan aturan sehingga jaminan perlindungan hukum gagal hadir di ruang nyata."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Negara hukum tidak cukup hanya memiliki aturan tertulis di atas kertas; supremasi hukum baru bermakna ketika aturan tersebut diawasi dan ditegakkan secara nyata melindungi warga. Cek opsi ✗ A. Menambah pasal pidana tidak menjawab masalah utama soal, yaitu aturan yang sudah ada saja belum dijalankan. Campuran #10 ✗ B. Sosialisasi saja tidak menjamin kepatuhan jika mekanisme pengawasan dan akuntabilitas pelaksanaannya lemah. ✗ C. Jumlah penyidik berkaitan dengan penindakan pascakejadian, bukan pencegahan di satuan pendidikan. ✗ D. Tata tertib internal tetap mengacu pada regulasi nasional yang justru sudah tersedia namun macet di pelaksanaan. ✓ E. Tepat! Kesenjangan antara aturan tertulis dan pelaksanaan membuat perlindungan hukum hanya berhenti sebagai dokumen formal. Unsur terkait Pasal 1 Ayat (3) UUD 1945 (Negara Hukum & Perlindungan Anak). Semua opsi membahas penanggulangan kekerasan di sekolah! Pegang pernyataan inti soal: 'regulasi sudah tersedia, namun pelaksanaannya lemah' → artinya masalah negara hukumnya ada pada pengawasan dan penegakan aturan agar tidak sekadar dokumen kertas (E). Jebakan TWK Opsi A ('tambah sanksi pidana lebih berat') adalah jebakan klasik yang sering dipilih padahal aturannya sudah ada. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam kasus penyiraman air keras secara terencana terhadap aktivis HAM, muncul perbedaan pandangan antara penerapan pasal penganiayaan berat dan percobaan pembunuhan berencana dalam KUHP Nasional yang baru berlaku. Ditinjau dari prinsip keadilan hukum Pancasila, titik berat penyelesaian perkara tersebut adalah ....",
+      "pilihan": {
+        "A": "Memastikan proses penyidikan berjalan transparan agar publik dapat mengikuti perkembangan pengungkapan motif pelaku secara terbuka.",
+        "B": "Memberikan perlindungan keamanan yang maksimal bagi korban serta saksi selama rangkaian pemeriksaan perkara berlangsung.",
+        "C": "Menyelaraskan pandangan antara penyidik kepolisian dan jaksa penuntut umum dalam menyusun kelengkapan berkas perkara.",
+        "D": "Menguji seluruh unsur niat serta perencanaan pelaku secara objektif agar pasal yang diterapkan sepadan dengan bahaya perbuatan.",
+        "E": "Menghadirkan keterangan ahli medis dan forensik guna menjelaskan dampak luka fisik yang diderita korban di persidangan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Keadilan hukum Pancasila menuntut penegak hukum menerapkan pasal secara objektif berdasarkan pembuktian unsur niat, persiapan, dan risiko perbuatan—bukan karena tekanan opini atau meringankan secara sepihak. Cek opsi ✗ A. Transparansi penyidikan penting untuk akuntabilitas publik, namun tidak menjawab perdebatan pemilihan pasal pidana. ✗ B. Perlindungan korban dan saksi wajib dilakukan, tetapi belum menyelesaikan perbedaan kualifikasi pasal dalam KUHP Nasional. ✗ C. Koordinasi penyidik dan jaksa adalah prosedur administratif penuntutan, bukan dasar substantif penentuan pasal. ✓ D. Tepat! Menguji unsur perencanaan dan risiko nyawa secara objektif menjamin ketepatan pasal dan keadilan bagi korban maupun kepastian hukum. ✗ E. Keterangan ahli medis merupakan salah satu alat bukti, sedangkan penentuan pasal menuntut pengujian menyeluruh atas unsur niat dan perencanaan. Unsur terkait Sila Kedua & Kelima Pancasila (Keadilan Hukum). Campuran #10 Semua opsi menggunakan bahasa hukum acara yang rapi! Pegang prinsip peradilan yang adil: bukan ikut tekanan publik (B) dan bukan memilih yang teringan (A), melainkan menguji unsur niat dan bahaya secara objektif (D). Jebakan TWK Opsi A ('kehati-hatian pilih pasal ringan') dan B ('pulihkan kepercayaan publik') terdengar sangat bijaksana, padahal melanggar asas objektivitas pembuktian. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sejarah perjuangan kemerdekaan, pembentukan Pembela Tanah Air (PETA) didukung tokoh agama karena menjaga tanah air dari perampasan hasil panen dan penindasan dipandang selaras dengan nilai moral keagamaan untuk melindungi kesejahteraan warga. Jika nilai sejarah tersebut dimaknai dalam konteks bela negara masa kini, prinsip paling tepat adalah ....",
+      "pilihan": {
+        "A": "Menguatkan pendidikan keagamaan di lembaga pertahanan agar prajurit memiliki landasan moral yang kokoh.",
+        "B": "Menempatkan perlindungan ruang penghidupan dan kesejahteraan warga sebagai inti kesatuan nilai kebangsaan dan moral.",
+        "C": "Mendorong organisasi keagamaan membentuk satuan relawan tanggap bencana untuk membantu masyarakat di daerah rawan.",
+        "D": "Menjaga kelestarian simbol perjuangan kemerdekaan sebagai pengingat sejarah pengorbanan para pahlawan bangsa.",
+        "E": "Memprioritaskan pengamanan wilayah perbatasan negara dari ancaman pengambilan kekayaan alam secara ilegal."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Bela negara dalam tradisi kebangsaan Indonesia tidak bertentangan dengan nilai moral keagamaan karena keduanya sama-sama bertujuan melindungi kehidupan, persatuan, dan kesejahteraan rakyat di tanah air sendiri. Cek opsi ✗ A. Pendidikan moral di lembaga pertahanan hanya menyentuh kalangan militer, belum menjadi prinsip bela negara warga secara luas. ✓ B. Tepat! Melindungi ruang penghidupan dan kesejahteraan rakyat merupakan titik temu antara nilai kebangsaan, moral agama, dan bela negara. ✗ C. Relawan tanggap bencana adalah salah satu aksi sosial keagamaan, belum merumuskan prinsip kesatuan bela negara dan kesejahteraan. ✗ D. Pelestarian simbol sejarah bersifat mengenang masa lalu, bukan implementasi aktif perlindungan penghidupan warga. ✗ E. Pengamanan perbatasan hanya berfokus pada aspek teritorial fisik, belum mencakup dimensi kesejahteraan warga secara menyeluruh. Unsur terkait Pancasila (Sila Pertama & Ketiga) dan Bela Negara. Kelima opsi bernada sangat baik dan menyentuh agama maupun pertahanan! Pegang inti bacaan soal: menjaga tanah air dari perampasan hasil panen → melindungi kesejahteraan dan ruang penghidupan warga (B). Jebakan TWK Opsi C ('relawan tanggap bencana') dan E ('pengamanan sumber daya perbatasan') terdengar sangat nyata sebagai bela negara, padahal terlalu sempit. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah besarnya alokasi anggaran program makan bergizi yang melampaui porsi dana pendidikan murni, sejumlah pengamat menyoroti masih terbatasnya anggaran peningkatan kompetensi guru, akses teknologi, dan pemerataan fasilitas sekolah dasar. Jika dikaitkan dengan amanat Pasal 31 UUD 1945, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Perlunya sinkronisasi program pemenuhan gizi siswa dengan peningkatan kualitas sarana belajar agar keduanya saling menopang.",
+        "B": "Keterbatasan dukungan anggaran daerah dalam mempercepat perbaikan gedung sekolah rusak serta peningkatan mutu pengajar.",
+        "C": "Risiko terhambatnya pemenuhan kualitas inti pendidikan nasional apabila porsi dana utama terserap oleh program penunjang.",
+        "D": "Ketidakmerataan akses teknologi pembelajaran yang membuat sekolah di wilayah terpencil tertinggal dalam transformasi digital.",
+        "E": "Tantangan memastikan setiap alokasi belanja pendidikan benar-benar berdampak langsung pada peningkatan kompetensi peserta didik."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 31 Ayat (4) UUD 1945 memprioritaskan anggaran pendidikan minimal 20% untuk memajukan mutu inti pendidikan—guru, fasilitas belajar, dan akses ilmu—bukan tergerus oleh pos penunjang. Cek opsi ✗ A. Sinkronisasi program memang ideal, tetapi tidak menyoroti ketimpangan porsi anggaran di mana dana penunjang melampaui dana pendidikan murni. ✗ B. Keterbatasan anggaran daerah adalah dampak turunan, bukan akar persoalan pembagian prioritas anggaran nasional. ✓ C. Tepat! Ketika pos penunjang menyerap porsi utama anggaran pendidikan, pembiayaan mutu inti seperti guru dan fasilitas sekolah berisiko terhambat. ✗ D. Ketidakmerataan teknologi hanya satu komponen masalah di dalam soal, bukan inti dilema prioritas alokasi anggaran. ✗ E. Efektivitas belanja pendidikan bersifat umum, belum menangkap benturan antara pos program gizi dan pos mutu inti pendidikan. Unsur terkait Pasal 31 Ayat (4) UUD 1945 & Prioritas Pendidikan. Kelima opsi sama-sama isu pendidikan yang nyata! Kuncinya ada di kontras anggaran soal: program gizi (penunjang) jauh lebih besar dibanding dana pendidikan murni (guru, teknologi, fasilitas) → titik beratnya ada pada tergerusnya pemenuhan kualitas inti pendidikan (C). Jebakan TWK Opsi B ('standar upah guru') dan E ('kesenjangan hasil ujian') sangat dekat dengan persoalan pendidikan, tetapi belum menangkap benturan alokasi anggaran. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di beberapa daerah terpencil seperti wilayah kepulauan Nusa Tenggara Timur, masih ditemukan guru honorer yang berjalan kaki berkilo-kilometer ke sekolah dengan penghasilan ratusan ribu rupiah per bulan, sementara pemerintah menaikkan tunjangan kinerja sejumlah instansi lain. Ditinjau dari nilai bela negara dan keadilan sosial, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "Terbatasnya jumlah formasi pengangkatan aparatur sipil negara yang dialokasikan pemerintah pusat untuk sekolah pedalaman.",
+        "B": "Ketimpangan penghargaan negara terhadap pengabdian guru di wilayah terdepan yang menjadi ujung tombak pencerdasan bangsa.",
+        "C": "Tingginya beban biaya transportasi dan kebutuhan pokok di daerah kepulauan dibandingkan dengan wilayah perkotaan besar.",
+        "D": "Kurangnya dukungan anggaran operasional sekolah dari pemerintah kabupaten untuk membantu biaya perjalanan guru pengajar.",
+        "E": "Menurunnya minat lulusan perguruan tinggi keguruan untuk mendaftar sebagai tenaga pengajar di wilayah perbatasan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Guru di daerah terpencil menjalankan bela negara nyata dalam mencerdaskan kehidupan bangsa; keadilan sosial menuntut negara memberi penghargaan layak secara proporsional atas pengabdian tersebut. Cek opsi ✗ A. Formasi ASN adalah salah satu mekanisme kepegawaian, tetapi inti persoalannya lebih luas pada ketimpangan penghargaan pengabdian. ✓ B. Tepat! Membiarkan guru di ujung tombak pencerdasan bangsa berpenghasilan jauh di bawah layak sambil menaikkan instansi lain mencerminkan ketimpangan penghargaan. ✗ C. Biaya hidup di kepulauan memang faktor pendukung, namun gaji ratusan ribu per bulan tidak layak di mana pun. Campuran #10 ✗ D. Bantuan biaya jalan dari kabupaten hanya tambal sulam jika standar penghargaan profesinya tetap terabaikan. ✗ E. Menurunnya minat lulusan keguruan ke perbatasan adalah akibat jangka panjang dari ketimpangan penghargaan tersebut. Unsur terkait Bela Negara & Keadilan Sosial Profesi Pendidik. Kelima opsi sama-sama menyentuh nasib guru honorer! Kuncinya ada di perbandingan dalam soal: pengabdian guru di 3T vs kenaikan tunjangan instansi lain → titik berat keadilan sosialnya adalah ketimpangan penghargaan negara terhadap ujung tombak pencerdasan bangsa (B). Jebakan TWK Opsi A ('terbatasnya formasi ASN') dan E ('menurunnya minat lulusan keguruan') sangat sering mengecoh karena sama-sama benar secara faktual. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menanggapi target pendirian puluhan ribu Koperasi Desa Merah Putih dalam waktu singkat, lembaga antirasuah mengingatkan potensi manipulasi data yang dapat berujung pada munculnya koperasi fiktif di berbagai daerah. Langkah integritas pencegahan yang paling tepat untuk menutup celah tersebut adalah ....",
+      "pilihan": {
+        "A": "Mewajibkan seluruh pengurus koperasi menandatangani pakta integritas bermeterai sebelum menerima penyaluran dana modal.",
+        "B": "Memusatkan proses penerbitan akta pendirian koperasi di kementerian pusat agar jumlah unit terdaftar lebih mudah dikontrol.",
+        "C": "Menerapkan verifikasi faktual keanggotaan dan keterbukaan laporan keuangan koperasi secara berkala yang dapat diaudit publik.",
+        "D": "Menjatuhkan sanksi pengembalian dana secara penuh apabila omzet koperasi tidak mencapai target pada tahun pertama operasi.",
+        "E": "Memprioritaskan pendirian koperasi hanya di desa berstatus mandiri agar kesiapan sumber daya pengelolanya lebih terjamin."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pencegahan lembaga fiktif menuntut bukti keberadaan nyata (verifikasi faktual anggota dan aktivitas) serta transparansi keuangan yang terbuka diawasi, bukan sekadar dokumen tanda tangan. Cek opsi ✗ A. Pakta integritas hanya bersifat komitmen di atas kertas tanpa membuktikan apakah koperasi dan anggotanya benar-benar ada. ✗ B. Sentralisasi akta di pusat tidak menjamin kondisi riil koperasi di desa bebas dari manipulasi data daerah. ✓ C. Tepat! Verifikasi faktual anggota di lapangan dan keterbukaan laporan keuangan menutup peluang manipulasi data maupun koperasi fiktif. ✗ D. Sanksi pengembalian dana bersifat reaktif di belakang dan berisiko menghukum desa yang usahanya gagal secara wajar. ✗ E. Membatasi hanya di desa mandiri justru meninggalkan desa tertinggal yang sebenarnya paling butuh akses ekonomi. Unsur terkait Integritas Pencegahan Korupsi & Tata Kelola Koperasi. Kelima opsi terdengar seperti kebijakan antikorupsi yang serius! Bedakan antara pencegahan simbolik (pakta integritas A, sentralisasi akta B) dengan pencegahan substantif yang langsung memutus manipulasi data: verifikasi faktual + keterbukaan laporan (C). Campuran #10 Jebakan TWK Opsi A ('pakta integritas bermeterai') dan B ('pusatkan akta di kementerian') adalah jebakan administratif yang sangat sering dipilih. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sistem hukum Indonesia, tata urutan peraturan perundang-undangan menempatkan UUD 1945 sebagai hukum dasar tertinggi di atas undang-undang dan peraturan daerah. Jika prinsip hierarki hukum tersebut diterapkan untuk menjaga kebebasan warga menyampaikan kritik terhadap kebijakan publik, konsekuensi paling tepat adalah ....",
+      "pilihan": {
+        "A": "Setiap aturan teknis di tingkat kementerian atau daerah wajib selaras dengan jaminan hak warga dalam konstitusi.",
+        "B": "Pemerintah daerah perlu melibatkan tokoh masyarakat setempat dalam menyusun aturan ketertiban ruang publik.",
+        "C": "Aparat penegak hukum harus mengutamakan pendekatan persuasif ketika menangani perbedaan pendapat di ruang publik.",
+        "D": "Lembaga legislatif daerah berhak meninjau ulang peraturan daerah lama agar sesuai perkembangan aspirasi warga.",
+        "E": "Warga negara dapat menyampaikan kritik kebijakan secara santun melalui jalur resmi yang disediakan instansi pemerintah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Asas lex superior derogat legi inferiori menegaskan bahwa aturan di bawah (peraturan menteri maupun perda) wajib tunduk dan tidak boleh bertentangan dengan jaminan hak dalam UUD 1945. Cek opsi ✓ A. Tepat! Aturan teknis bawahan tidak boleh menyimpang atau memangkas hak kebebasan berpendapat yang dijamin konstitusi. ✗ B. Melibatkan tokoh masyarakat adalah praktik partisipasi penyusunan aturan, bukan konsekuensi langsung asas hierarki hukum. ✗ C. Pendekatan persuasif aparat adalah etika penegakan ketertiban, bukan prinsip tata urutan peraturan. ✗ D. Peninjauan ulang perda oleh legislatif daerah adalah fungsi legislasi rutin, bukan inti hubungan hierarkis dengan UUD 1945. ✗ E. Menyampaikan kritik secara santun adalah etika berdemokrasi warga, bukan konsekuensi tata urutan hukum. Unsur terkait Hierarki Peraturan & Pasal 28E UUD 1945. Kelima opsi sama-sama bernada demokratis dan benar! Kuncinya ada di kalimat soal tentang 'prinsip hierarki hukum (UUD 1945 di atas UU dan perda)' → maka konsekuensinya adalah aturan teknis di bawah wajib selaras dengan konstitusi (A). Jebakan TWK Opsi C ('pendekatan persuasif aparat') dan D ('legislatif daerah meninjau ulang perda') terdengar sangat konstitusional, sehingga kuat mengecoh. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ki Hajar Dewantara mendirikan Taman Siswa dengan prinsip pendidikan yang menuntun kodrat anak sesuai akar budaya bangsa agar merdeka lahir dan batin. Jika nilai organisasi pergerakan tersebut diterapkan dalam menghadapi tuntutan standarisasi teknologi dan kompetensi global saat ini, pendekatan paling tepat adalah ....",
+      "pilihan": {
+        "A": "Menjadikan nilai budaya bangsa sebagai pijakan utama dalam membimbing siswa menguasai kecakapan global.",
+        "B": "Memperluas akses pelatihan teknologi informasi di sekolah daerah agar lulusan siap bersaing di pasar kerja global.",
+        "C": "Mengembangkan kurikulum berbasis proyek sosial guna menumbuhkan kepekaan siswa terhadap persoalan lingkungan sekitar.",
+        "D": "Meningkatkan pertukaran pelajar antardaerah agar generasi muda saling mengenal keragaman tradisi Nusantara sejak dini.",
+        "E": "Menyelaraskan standar mutu pembelajaran nasional supaya lulusan dari berbagai wilayah memiliki daya saing yang setara."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Pendidikan Taman Siswa memadukan keterbukaan terhadap kemajuan ilmu pengetahuan zaman dengan keteguhan pada akar karakter dan budaya bangsa sendiri. Cek opsi ✓ A. Tepat! Menguasai kompetensi modern sambil berakar pada karakter dan budaya bangsa adalah sintesis sejati gagasan Ki Hajar Dewantara. Campuran #10 ✗ B. Pelatihan teknologi untuk pasar kerja global berfokus pada kompetensi zaman, namun belum mengikatkannya dengan akar budaya bangsa. ✗ C. Proyek sosial menumbuhkan empati lingkungan, tetapi belum mencakup penguasaan standarisasi teknologi dan budaya secara utuh. ✗ D. Pertukaran pelajar mempererat wawasan Nusantara, namun belum menjawab tuntutan kompetensi global. ✗ E. Penyelarasan mutu nasional penting secara administratif, tetapi tidak menonjolkan integrasi budaya lokal dan kodrat anak. Unsur terkait Nasionalisme & Pendidikan Kebangsaan (Taman Siswa). Semua opsi terdengar seperti kebijakan pendidikan yang serius! Pegang filosofi Taman Siswa: mendidik sesuai 'kodrat alam' (budaya bangsa) DAN 'kodrat zaman' (keterampilan modern) → gabungkan keduanya di opsi A. Jebakan TWK Opsi B ('fokus teknologi & pasar kerja') dan E ('standar seragam kota-desa') tampak sangat modern dan adil, tetapi melupakan akar budaya Taman Siswa. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-10-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di sejumlah wilayah, unit koperasi desa yang baru didirikan untuk mengejar target puluhan ribu unit dilaporkan hanya membukukan omzet harian sangat kecil sehingga terancam tidak bertahan lama. Ditinjau dari integritas perencanaan kebijakan publik, implikasi paling tepat dari pola kebijakan yang mengejar target kuantitas tersebut adalah ....",
+      "pilihan": {
+        "A": "Menurunnya kepercayaan anggota koperasi untuk menyimpan dana pribadinya karena melihat perputaran usaha masih lambat.",
+        "B": "Meningkatnya persaingan usaha yang kurang sehat antara koperasi desa baru dan warung kelontong milik warga sekitar.",
+        "C": "Terhambatnya proses pelatihan manajemen bisnis bagi pengurus koperasi akibat jadwal pendirian unit baru terlalu padat.",
+        "D": "Berkurangnya minat perbankan daerah menyalurkan kredit usaha rakyat kepada koperasi yang baru beroperasi beberapa bulan.",
+        "E": "Terjadinya pemborosan sumber daya publik karena kelembagaan dibentuk secara formalitas tanpa kesiapan ekosistem usaha."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Integritas perencanaan kebijakan publik menuntut setiap pembentukan lembaga berbasis kelayakan dan kebutuhan nyata, bukan sekadar mengejar angka target kuantitas yang berakhir pada pemborosan anggaran. Cek opsi ✗ A. Kepercayaan anggota adalah dampak lanjutan di tingkat mikro setelah kinerja koperasi terlihat buruk. ✗ B. Persaingan dengan warung warga adalah risiko desain model bisnis, bukan implikasi utama dari pola kejar target kuantitas. ✗ C. Jadwal pelatihan yang padat adalah kendala teknis pendampingan, bukan inti pemborosan kebijakan. ✗ D. Kehati-hatian perbankan adalah respons wajar lembaga keuangan, bukan akar masalah perencanaan negara. ✓ E. Tepat! Mengejar angka puluhan ribu unit tanpa kesiapan ekosistem usaha membuat dana publik habis untuk formalitas kelembagaan yang rapuh. Unsur terkait Integritas Perencanaan Kebijakan & Efektivitas Anggaran. Campuran #10 Semua opsi menggambarkan masalah nyata koperasi desa! Pegang frasa soal: 'integritas perencanaan kebijakan yang mengejar target kuantitas' → implikasi utamanya adalah pemborosan sumber daya publik akibat formalitas tanpa kesiapan usaha (E). Jebakan TWK Opsi A ('kepercayaan anggota turun') dan B ('persaingan dengan warung warga') terdengar sangat membumi, padahal bukan inti evaluasi perencanaan kebijakan. ✓ Jawaban: E Campuran #10 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 10.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

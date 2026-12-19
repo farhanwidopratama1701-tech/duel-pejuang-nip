@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-bela-negara-02",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-BELA-02-001",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Kenaikan air laut dan abrasi akibat perubahan iklim mengancam garis pantai serta wilayah maritim Indonesia. Perwujudan sikap cinta dan bela negara dalam menyikapi hal tersebut adalah ....",
+      "pilihan": {
+        "A": "Memantau dan melaporkan perubahan iklim karena dapat memengaruhi warga.",
+        "B": "Mengikuti sosialisasi dampak pemanasan global untuk meningkatkan kewaspadaan masyarakat.",
+        "C": "Membersihkan pantai secara rutin demi menjaga kelestarian dan keutuhan wilayah Indonesia.",
+        "D": "Mendukung penuh kebijakan pemerintah terkait abrasi agar penanganannya berjalan efektif.",
+        "E": "Membatasi aktivitas wisata di pesisir supaya ekosistem laut tidak semakin terganggu."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Cinta tanah air dalam bela negara bukan sekadar kepedulian ekologis biasa, melainkan tindakan nyata menjaga ruang wilayah NKRI (termasuk garis pantai dan wilayah maritim) sebagai bagian dari kedaulatan negara. Cek opsi ✗ A. Terdengar aktif dan peduli, tetapi klausa penjelasnya ('dapat memengaruhi warga') terlalu umum dan hanya menyoroti dampak sosial harian, bukan keutuhan wilayah atau kedaulatan. ✗ B. Mengikuti sosialisasi masih bersifat pasif dan baru sebatas pemahaman, belum berupa aksi nyata mempertahankan kelestarian ruang wilayah. ✓ C. Memadukan aksi nyata di lapangan (membersihkan pantai secara rutin) dengan orientasi bela negara yang tepat sasaran, yakni menjaga kelestarian sekaligus keutuhan wilayah Indonesia. ✗ D. Mendukung kebijakan pemerintah bersifat pasif dan normatif tanpa menunjukkan kontribusi langsung warga negara di pesisir. ✗ E. Fokus pada pembatasan wisata menyempit ke sektor pariwisata dan bersifat larangan sepihak, bukan aksi pemeliharaan wilayah maritim. Unsur terkait Cinta Tanah Air, yaitu menjaga dan melestarikan lingkungan hidup serta seluruh ruang wilayah NKRI. Dua pertanyaan penguji: apa aksi nyatanya, dan apakah alasan di akhir kalimat menyentuh kedaulatan/keutuhan wilayah? Pada C, aksi membersihkan pantai langsung dihubungkan dengan menjaga keutuhan wilayah Indonesia. Jebakan TWK Opsi pengecoh HOTS sering memakai tindakan positif (memantau, mengikuti sosialisasi, mendukung kebijakan) lalu menutupnya dengan alasan umum seperti 'memengaruhi warga' atau 'berjalan efektif'. Selalu cek klausa penjelasnya! ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-002",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Ketergantungan tinggi pada satu komoditas pangan impor membuat stabilitas nasional rentan terhadap gejolak pasar global. Wujud bela negara yang paling tepat untuk mengatasi kerentanan tersebut adalah ....",
+      "pilihan": {
+        "A": "Memaksa seluruh daerah di Indonesia mencetak sawah padi baru meskipun kondisi tanahnya tidak sesuai.",
+        "B": "Memberikan subsidi harga pangan impor secara terus-menerus agar daya beli masyarakat tetap terjaga.",
+        "C": "Melarang peredaran makanan siap saji asal luar negeri di seluruh pusat perbelanjaan kota besar.",
+        "D": "Mengimpor cadangan pangan dalam jumlah besar sebelum harga di pasar internasional melonjak.",
+        "E": "Mengembangkan konsumsi pangan pokok lokal berbasis kearifan daerah guna memperkuat kemandirian bangsa."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Program 'Sagu untuk Bangsa' adalah contoh aksi bela negara: diversifikasi pangan berbasis kearifan lokal mengurangi ketergantungan impor sekaligus mempererat kebhinnekaan. Cek opsi ✗ A. Memaksakan satu jenis tanaman (padi) di lahan yang tidak cocok mengabaikan keanekaragaman hayati dan kearifan lokal. ✗ B. Subsidi terus-menerus pada barang impor membebani anggaran negara tanpa menyelesaikan akar ketergantungan. Bela Negara #3 ✗ C. Pelarangan restoran luar negeri tidak menjawab persoalan ketersediaan bahan pangan pokok nasional. ✗ D. Memperbanyak impor justru memperdalam ketergantungan terhadap negara lain saat krisis global. ✓ E. Pemanfaatan pangan lokal sesuai kearifan daerah membangun kemandirian pangan dan mengurangi kerentanan terhadap tekanan ekonomi luar. Unsur terkait Kemampuan Awal Bela Negara (memberdayakan SDA & kearifan lokal) & Ketahanan Ekonomi. Kemandirian pangan tidak berarti menyeragamkan makanan pokok, melainkan memberdayakan potensi lokal masing-masing daerah agar bangsa tidak mudah ditekan negara pengekspor. Jebakan TWK Jangan terkecoh dengan opsi yang tampak solutif jangka pendek seperti 'cadangan impor besar' atau 'subsidi harga', karena keduanya tetap membuat bangsa bergantung pada asing. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-003",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Limbah rumah tangga yang dibuang ke sungai memicu kerusakan ekosistem air yang berdampak hingga ke wilayah hilir. Tindakan warga yang mencerminkan kesadaran bela negara dalam kasus ini adalah ....",
+      "pilihan": {
+        "A": "Menginisiasi pengolahan limbah komunal bersama warga demi menjaga kelestarian lingkungan hidup nasional.",
+        "B": "Menggunakan air kemasan untuk kebutuhan sehari-hari agar kesehatan keluarga tetap terlindungi.",
+        "C": "Memindahkan lokasi pembuangan sampah ke lahan kosong di luar batas wilayah rukun tetangga.",
+        "D": "Menunggu jadwal program pembersihan sungai tahunan dari dinas terkait agar pelaksanaannya terkoordinasi.",
+        "E": "Memviralkan kondisi sungai yang tercemar di media sosial agar pemerintah daerah segera turun tangan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Bela negara dimulai dari inisiatif nyata warga dalam menjaga lingkungan hidup sebagai ruang bersama, bukan sekadar mengeluh, menghindar, atau memindahkan masalah. Cek opsi ✓ A. Menginisiasi solusi kolektif (pengolahan limbah komunal) menunjukkan gotong royong dan tanggung jawab nyata menjaga ekosistem nasional. ✗ B. Beralih ke air kemasan adalah sikap individualistis yang hanya menyelamatkan diri sendiri tanpa memulihkan lingkungan. ✗ C. Memindahkan sampah ke wilayah lain justru egois dan merusak daerah tetangga. ✗ D. Menunggu program tahunan bersifat pasif terhadap ancaman kerusakan lingkungan yang berlangsung setiap hari. ✗ E. Memviralkan masalah hanya berhenti pada tahap keluhan digital tanpa aksi perbaikan langsung di lingkungan. Unsur terkait Cinta Tanah Air & Sadar Berbangsa dan Bernegara (gotong royong). Ancaman lingkungan hidup memerlukan partisipasi aktif masyarakat dari hulu. Opsi A menggabungkan inisiatif, gotong royong, dan tujuan pelestarian lingkungan nasional. Jebakan TWK Opsi seperti 'melaporkan/memviralkan agar pemerintah turun tangan' terdengar partisipatif, tetapi kalah bernilai dibanding aksi gotong royong yang langsung menyelesaikan akar masalah. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-004",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Penangkapan ikan ilegal oleh kapal asing di perairan Nusantara tidak hanya merugikan nelayan, tetapi juga mengancam kedaulatan ekonomi laut. Peran bela negara yang tepat bagi warga sipil pesisir adalah ....",
+      "pilihan": {
+        "A": "Menghalau kapal asing secara paksa dengan perahu nelayan meskipun berisiko menimbulkan bentrokan fisik.",
+        "B": "Membeli hasil tangkapan kapal asing dengan harga murah guna membantu kebutuhan pangan warga pesisir.",
+        "C": "Membiarkan aktivitas tersebut selama kapal asing tidak mengganggu jalur pelayaran nelayan lokal.",
+        "D": "Melaporkan keberadaan kapal asing mencurigakan kepada aparat berwenang demi menjaga kedaulatan sumber daya laut.",
+        "E": "Merekam aktivitas kapal asing tersebut untuk diunggah ke internet sebagai bukti lemahnya pengawasan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Warga negara berperan sebagai mata dan telinga pertahanan (komponen pendukung/kewaspadaan) dengan melaporkan ancaman kedaulatan kepada aparat berwenang sesuai koridor hukum. Cek opsi ✗ A. Aksi main hakim sendiri (menghalau paksa) berisiko tinggi dan melampaui kewenangan penegakan hukum di laut. ✗ B. Membeli hasil tangkapan ilegal berarti turut mendukung praktik kejahatan lintas negara. ✗ C. Sikap acuh tak acuh (membiarkan) bertentangan dengan kewajiban warga negara menjaga keutuhan wilayah dan kekayaan alam. ✓ D. Melapor kepada aparat berwenang adalah langkah konstitusional, aman, dan berorientasi langsung pada perlindungan kedaulatan sumber daya laut Indonesia. ✗ E. Mengunggah ke internet dengan narasi menyalahkan aparat hanya memicu kegaduhan tanpa tindakan penegakan hukum yang cepat. Unsur terkait Bela Negara (melaporkan ancaman kepada pihak berwenang) & Cinta Tanah Air. Dalam menghadapi kejahatan lintas negara (illegal fishing), warga sipil tidak bertindak main hakim sendiri, melainkan bersinergi dengan aparat penegak hukum demi kedaulatan. Jebakan TWK Hati-hati memilih opsi yang terkesan 'berani' (menghalau paksa) jika tindakan itu melanggar prosedur hukum dan membahayakan keselamatan warga sipil. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-005",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Posisi Indonesia di kawasan cincin api Pasifik menjadikan gempa dan tsunami sebagai ancaman faktual bidang geografi. Wujud kesiapsiagaan bela negara di tingkat",
+      "pilihan": {
+        "A": "Menggalang dana bantuan secara masif setiap kali bencana besar terjadi di daerah lain.",
+        "B": "Menyusun jalur evakuasi dan melatih simulasi tanggap bencana secara rutin demi keselamatan bersama.",
+        "C": "Menghindari pembangunan permukiman di seluruh wilayah pesisir Indonesia agar terhindar dari tsunami.",
+        "D": "Menyerahkan sepenuhnya urusan mitigasi bencana kepada BNPB dan TNI karena memiliki peralatan lengkap.",
+        "E": "Mengkritik tata ruang pemerintah daerah melalui petisi daring setelah bencana menimbulkan korban."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Dalam Sishankamrata, penanggulangan ancaman geografis menuntut kesiapsiagaan dini dan keterlibatan aktif seluruh elemen masyarakat (pelatihan mitigasi), bukan sekadar respons pascabencana. Cek opsi ✗ A. Penggalangan dana pascabencana memang mulia, tetapi bersifat kuratif (setelah kejadian), bukan kesiapsiagaan mitigasi. ✓ B. Penyusunan jalur evakuasi dan simulasi rutin adalah aksi preventif nyata yang membangun ketangguhan masyarakat terhadap ancaman geografis. ✗ C. Menghindari seluruh pesisir tidak realistis bagi negara kepulauan dan mematikan ekonomi maritim. ✗ D. Menyerahkan sepenuhnya kepada aparat mengabaikan prinsip kesemestaan dalam bela negara. ✗ E. Kritik pascabencana tanpa keterlibatan mitigasi tidak membangun kesiapsiagaan warga di lapangan. Unsur terkait Kemampuan Awal Bela Negara & Penanganan Ancaman Bidang Geografi. Bela Negara #3 Kunci soal ada pada kata 'kesiapsiagaan' menghadapi ancaman faktual geografi. Tindakan preventif dan terlatih di tingkat komunitas (B) adalah jawabannya. Jebakan TWK Bantuan sosial atau donasi pascabencana sering dijadikan pengecoh karena bernada empati tinggi, padahal konteksnya menuntut mitigasi sebelum bencana terjadi. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-006",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Praktik pembukaan lahan dengan cara membakar sering memicu kabut asap lintas negara yang merusak ekosistem dan martabat bangsa. Sikap bela negara yang tepat bagi pelaku usaha tani adalah ....",
+      "pilihan": {
+        "A": "Membakar lahan pada malam hari saat angin tenang agar asapnya tidak terdeteksi oleh satelit.",
+        "B": "Menunggu bantuan alat berat gratis dari pemerintah sebelum memulai musim tanam berikutnya.",
+        "C": "Menjual hasil kebun ke luar negeri agar memperoleh modal untuk menyewa lahan di daerah lain.",
+        "D": "Menggunakan masker standar kesehatan saat kabut asap terjadi agar aktivitas kerja tidak terhenti.",
+        "E": "Membuka lahan secara bertahap dengan metode ramah lingkungan meski memerlukan biaya dan tenaga lebih."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Cinta tanah air dan rela berkorban dalam profesi terwujud saat warga memilih cara yang benar dan ramah lingkungan demi kepentingan bangsa, meski harus menanggung biaya atau tenaga tambahan. Cek opsi ✗ A. Membakar secara sembunyi-sembunyi adalah pelanggaran hukum yang merusak lingkungan dan mencoreng integritas. ✗ B. Sikap pasif menunggu bantuan gratis mencerminkan ketergantungan (moral hazard). ✗ C. Menjual ke luar negeri untuk pindah lahan tidak menyelesaikan praktik perusakan lingkungan. ✗ D. Memakai masker hanya melindungi diri sendiri dari dampak, bukan mencegah penyebab kerusakan. ✓ E. Memilih metode ramah lingkungan meski lebih berat menunjukkan pengorbanan pribadi demi kelestarian ekosistem dan nama baik bangsa. Unsur terkait Cinta Tanah Air (menjaga nama baik bangsa & lingkungan) serta Rela Berkorban. Unsur pengorbanan terlihat dari kesediaan menanggung biaya/tenaga lebih demi menghindari kerusakan lingkungan yang mempermalukan bangsa di mata internasional. Jebakan TWK Waspadai opsi yang sekadar meminimalkan risiko ketahuan (A) atau melindungi diri sendiri dari dampak (D). ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-007",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Pasal 68 UU No. 39 Tahun 1999 menegaskan setiap warga negara dengan beragam kelebihan dan kekurangannya wajib ikut serta dalam pembelaan negara. Implementasi kebijakan yang paling tepat untuk mendukung prinsip tersebut adalah ....",
+      "pilihan": {
+        "A": "Mengarahkan penyandang disabilitas hanya pada pekerjaan administratif ringan tanpa target kinerja.",
+        "B": "Memberikan tunjangan hidup bulanan bagi penyandang disabilitas agar tidak perlu bekerja di sektor publik.",
+        "C": "Menyediakan fasilitas kerja yang aksesibel dan pelatihan keterampilan setara agar mereka berkarya bagi bangsa.",
+        "D": "Membentuk perkampungan khusus penyandang disabilitas supaya keamanan dan kenyamanannya lebih terjamin.",
+        "E": "Membebaskan kelompok difabel dari seluruh kewajiban hukum dan sosial sebagai bentuk empati negara."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Bela negara bersifat inklusif: penyandang disabilitas (differently able) memiliki potensi, kreativitas, dan semangat juang yang harus diberi ruang setara untuk berkontribusi dalam bela negara. Cek opsi ✗ A. Pembatasan pada pekerjaan ringan tanpa target meremehkan kapasitas profesional kelompok difabel. ✗ B. Tunjangan pasif tanpa pemberdayaan justru meminggirkan peran aktif mereka sebagai subjek pembangunan. Bela Negara #3 ✓ C. Aksesibilitas dan pelatihan setara memberdayakan potensi mereka untuk mengabdi sesuai profesi dan kemampuan masing-masing. ✗ D. Pemisahan tempat tinggal (segregasi) bertentangan dengan prinsip kesetaraan dan integrasi sosial. ✗ E. Membebaskan dari seluruh kewajiban warga negara justru mengingkari hak dan kehormatan mereka dalam bela negara. Unsur terkait Sadar Berbangsa dan Bernegara (kesetaraan hak dan kewajiban warga negara). Bela negara bersifat inklusif. Negara dan masyarakat wajib membuka akses (C) agar setiap warga, termasuk difabel, dapat berperan aktif sesuai kapasitasnya. Jebakan TWK Opsi yang bernada 'kasihan' atau 'melindungi secara berlebihan' (memberi tunjangan agar tidak perlu bekerja, memisahkan tempat tinggal) sebenarnya bersifat diskriminatif. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-008",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang warga menemukan kejanggalan dalam proyek fasilitas umum di daerahnya. Sikap yang paling mencerminkan kesadaran berbangsa dan bernegara yang bertanggung jawab adalah ....",
+      "pilihan": {
+        "A": "Mengajak warga sekitar menghentikan proyek secara paksa sebelum pihak kontraktor memberi penjelasan.",
+        "B": "Mendiamkan temuan tersebut karena pembangunan infrastruktur merupakan wewenang penuh pemerintah.",
+        "C": "Melaporkan temuan hanya kepada tokoh masyarakat setempat untuk menghindari risiko hukum pribadi.",
+        "D": "Mengumpulkan bukti objektif lalu menyampaikannya melalui kanal pengaduan resmi dan jalur konstitusional.",
+        "E": "Menyebarkan dugaan tersebut secara anonim di media sosial agar pejabat terkait langsung merasa malu."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Kesadaran bernegara menjunjung tinggi prinsip negara hukum (supremasi hukum): kritik dan pengawasan publik adalah hak warga, tetapi harus disampaikan secara bertanggung jawab, berbasis data, dan melalui mekanisme konstitusional. Cek opsi ✗ A. Menghentikan proyek secara paksa adalah tindakan main hakim sendiri yang melanggar ketertiban hukum. ✗ B. Sikap apatis (mendiamkan) membiarkan potensi penyimpangan atau korupsi yang merugikan negara. ✗ C. Melapor secara terbatas tanpa menindaklanjuti ke saluran resmi tidak menyelesaikan persoalan tata kelola proyek. ✓ D. Menggabungkan kepedulian mengawasi keuangan/fasilitas negara dengan kepatuhan pada mekanisme hukum dan bukti objektif. ✗ E. Penyebaran anonim tanpa verifikasi resmi rawan menjadi fitnah, pencemaran nama baik, atau kegaduhan sosial. Unsur terkait Sadar Berbangsa dan Bernegara (menjalankan hak dan kewajiban sesuai aturan hukum). Warga negara yang sadar hukum tidak bersikap apatis dan tidak pula bertindak anarkis. Jalur konstitusional berbasis bukti (D) menjaga stabilitas sekaligus integritas publik. Jebakan TWK Hati-hati dengan opsi yang terlihat 'berani melawan' (menghentikan paksa atau memviralkan secara anonim) karena keduanya mengabaikan prosedur hukum. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-009",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Menjelang pemilihan umum, praktik politik uang kerap dibungkus sebagai bantuan sosial kepada warga. Sikap pemilih yang mencerminkan kesadaran bela negara adalah ....",
+      "pilihan": {
+        "A": "Menolak pemberian tersebut dan memilih pemimpin berdasarkan integritas serta rekam jejak kebangsaannya.",
+        "B": "Menerima uang bantuan tersebut karena dianggap sebagai rezeki, namun tetap memilih sesuai hati nurani.",
+        "C": "Memilih tidak menggunakan hak suara (golput) sebagai bentuk protes terhadap buruknya sistem politik.",
+        "D": "Menerima bantuan dari seluruh kandidat secara merata supaya tidak memicu",
+        "E": "Memilih kandidat yang berasal dari suku atau golongan yang sama agar aspirasi warga lebih didengar."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Politik uang adalah ancaman faktual bidang politik yang merusak demokrasi dan melahirkan pemimpin korup. Menolaknya secara tegas menjaga kedaulatan rakyat. Cek opsi ✓ A. Penolakan tegas memutus rantai transaksional dan memastikan pemimpin terpilih memiliki integritas untuk kepentingan bangsa. ✗ B. Menerima uangnya meski memilih orang lain tetap melanggengkan budaya politik uang dan mencoreng integritas moral pemilih. ✗ C. Golput justru melemahkan partisipasi demokratis dan membuka peluang terpilihnya kandidat yang bermasalah. ✗ D. Menerima dari semua pihak adalah sikap pragmatis yang membenarkan praktik penyuapan dalam pemilu. ✗ E. Memilih berdasarkan kesamaan suku/golongan (politik identitas) mengancam persatuan dan objektivitas demokrasi. Unsur terkait Sadar Berbangsa dan Bernegara & Penanganan Ancaman Bidang Politik. Integritas demokrasi menuntut konsistensi antara hati nurani dan tindakan. Menerima suap sambil berdalih 'tetap pilih sesuai hati nurani' adalah kompromi moral yang keliru. Jebakan TWK Opsi B adalah jebakan paling klasik di soal TWK! Banyak yang menganggapnya 'cerdik', padahal menerima uang politik berarti ikut melegitimasi praktik korup. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-010",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Pembangunan nasional sering terhambat bukan karena kurangnya aturan, melainkan rendahnya kepatuhan warga saat tidak diawasi. Perilaku yang paling mencerminkan disiplin nasional dalam bela negara adalah ....",
+      "pilihan": {
+        "A": "Menaati seluruh peraturan berkendara secara ketat setiap kali melintasi pos penjagaan petugas kepolisian.",
+        "B": "Membayar pajak penghasilan tepat waktu apabila pemerintah sedang membuka program penghapusan denda.",
+        "C": "Menegur tetangga yang melanggar aturan lingkungan secara terbuka di grup percakapan agar jera.",
+        "D": "Menjaga ketertiban hanya di lingkungan tempat tinggal sendiri karena di luar merupakan tanggung jawab aparat.",
+        "E": "Mematuhi rambu lalu lintas dan membayar pajak tepat waktu sebagai wujud kesadaran warga negara hukum."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Disiplin perlu dibedakan menjadi disiplin pribadi, sosial, dan nasional. Disiplin nasional lahir dari kesadaran dan komitmen batiniah warga untuk taat norma hukum demi tujuan bersama, tanpa bergantung pada pengawasan. Cek opsi ✗ A. Kepatuhan hanya saat ada petugas bersifat semu (situasional), bukan disiplin nasional yang mengakar. ✗ B. Membayar pajak hanya saat ada pemutihan denda menunjukkan sikap menunda kewajiban konstitusional. ✗ C. Menegur secara terbuka di grup berpotensi mempermalukan orang lain dan memicu konflik sosial. ✗ D. Membatasi ketertiban di wilayah sendiri mengabaikan tanggung jawab bersama sebagai warga negara di ruang publik. Bela Negara #3 ✓ E. Kepatuhan hukum dan pajak yang dilakukan atas dasar kesadaran sebagai warga negara hukum menopang stabilitas dan pembiayaan pembangunan nasional. Unsur terkait Sadar Berbangsa dan Bernegara (disiplin dan tanggung jawab terhadap hukum). Disiplin sejati tidak membutuhkan pengawas. Opsi E menegaskan motif kesadaran hukum dalam menunaikan kewajiban publik. Jebakan TWK Perhatikan kata kunci kondisional seperti 'setiap kali ada petugas' atau 'apabila ada program denda'—itu tanda kepatuhan yang tidak tulus. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-011",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Seorang profesional muda Indonesia diundang menjadi pembicara pada forum internasional. Sikap yang paling tepat untuk menjaga identitas nasional sekaligus menunjukkan wawasan global adalah ....",
+      "pilihan": {
+        "A": "Menghindari pembahasan mengenai kondisi dalam negeri agar citra Indonesia selalu tampak sempurna.",
+        "B": "Mengenalkan kekayaan budaya dan pencapaian bangsa Indonesia dengan percaya diri tanpa merendahkan negara lain.",
+        "C": "Menggunakan istilah dan gaya komunikasi negara Barat sepenuhnya agar dianggap setara oleh peserta asing.",
+        "D": "Menolak bekerja sama dengan mitra asing yang memiliki perbedaan nilai budaya dengan masyarakat Indonesia.",
+        "E": "Membanggakan keunggulan sejarah Indonesia sambil mengkritik keras kebijakan pembangunan negara peserta lain."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme dan kesadaran berbangsa di kancah internasional menuntut rasa bangga atas identitas nasional yang sehat, terbuka, serta mampu membawa nama baik Indonesia secara bermartabat. Cek opsi ✗ A. Menutup-nutupi fakta bukanlah sikap jujur dan dewasa; kebanggaan bangsa tetap harus berpijak pada objektivitas. ✓ B. Menunjukkan jati diri bangsa secara percaya diri dan bermartabat sambil menghormati bangsa lain (sesuai politik bebas aktif dan persahabatan dunia). ✗ C. Meniru gaya luar sepenuhnya hingga menanggalkan jati diri mencerminkan krisis kepercayaan diri sebagai bangsa (westernisasi). ✗ D. Menolak kerja sama karena perbedaan budaya menghambat diplomasi dan kontribusi Indonesia di kancah global. ✗ E. Mengkritik keras negara lain secara arogan menunjukkan nasionalisme sempit yang merusak hubungan internasional. Unsur terkait Sadar Berbangsa dan Bernegara & Nasionalisme. Menjadi warga dunia tidak berarti kehilangan keindonesiaan. Opsi B menyeimbangkan kepercayaan diri nasional dengan etika pergaulan internasional. Jebakan TWK Hindari opsi yang berujung pada arogansi nasional (chauvinisme) maupun peleburan identitas total (kehilangan jati diri). ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-012",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Kekeringan panjang memicu perebutan sumber mata air bersih antarwarga di perbatasan dua desa. Tindakan yang paling mencerminkan sikap bela negara adalah ....",
+      "pilihan": {
+        "A": "Meminta aparat keamanan berjaga di sekitar mata air sepanjang musim kemarau.",
+        "B": "Mendahulukan warga desa asal agar kebutuhan pokok keluarga tetap terpenuhi.",
+        "C": "Membeli air tangki secara mandiri supaya tidak terlibat antrean dan gesekan.",
+        "D": "Mengatur jadwal pembagian air secara adil bersama perwakilan kedua desa.",
+        "E": "Memasang portal di jalur menuju mata air guna mencegah antrean panjang."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Kesadaran berbangsa dan bernegara mengutamakan musyawarah mufakat, gotong royong, dan keadilan sosial lintas wilayah untuk mencegah konflik horizontal. Cek opsi ✗ A. Mengandalkan aparat sepenuhnya bersifat pasif tanpa membangun kesepakatan sosial antarwarga. ✗ B. Mendahulukan desa asal menunjukkan sikap kedaerahan sempit (primordialisme) yang memicu konflik. ✗ C. Membeli air sendiri hanya menyelamatkan kepentingan pribadi tanpa menyelesaikan persoalan bersama. ✓ D. Pembagian air yang disepakati bersama mencerminkan gotong royong, keadilan sosial, dan upaya meredam perpecahan. ✗ E. Memasang portal sepihak justru memicu ketegangan dan menghalangi akses warga lain. Unsur terkait Sadar Berbangsa dan Bernegara (Gotong Royong & Musyawarah). Konflik sumber daya antarwilayah diselesaikan melalui kolaborasi dan keadilan distributif (D), bukan egoisme lokal atau tindakan sepihak. Jebakan TWK Opsi C tampak 'cinta damai' karena menghindari gesekan, padahal sikap individualistis tersebut mengabaikan solidaritas sosial. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-013",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Sri Sultan Hamengkubuwono IX rela meleburkan kedaulatan kerajaannya ke dalam NKRI serta menyumbangkan kekayaan pribadinya demi berdirinya republik. Wujud keteladanan sikap tersebut bagi warga negara masa kini adalah ....",
+      "pilihan": {
+        "A": "Mengesampingkan ambisi pribadi dan kepentingan golongan demi keutuhan serta kemajuan kepentingan nasional.",
+        "B": "Mempertahankan hak istimewa komunitas asal agar tetap memiliki posisi tawar kuat di tingkat pusat.",
+        "C": "Mengumpulkan dukungan massa agar diangkat menjadi pemimpin daerah demi melanjutkan perjuangan leluhur.",
+        "D": "Membayar iuran warga secara rutin agar mendapat pengakuan sosial sebagai tokoh yang dermawan.",
+        "E": "Menyumbangkan sebagian dana pribadi untuk kegiatan sosial dengan syarat pencantuman nama sebagai donatur utama."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Esensi sikap Sri Sultan HB IX adalah puncak patriotisme dan kerelaan berkorban tanpa pamrih: menundukkan ego, kekuasaan, dan harta pribadi di bawah kepentingan NKRI. Cek opsi ✓ A. Mengesampingkan ambisi pribadi/golongan demi kepentingan nasional mencerminkan esensi pengorbanan tulus tanpa pamrih. ✗ B. Mempertahankan hak istimewa golongan justru bertentangan dengan teladan meleburkan diri ke dalam kepentingan bangsa. ✗ C. Mengejar jabatan kekuasaan berorientasi pada ambisi pribadi, bukan pengabdian. ✗ D. Orientasi pada 'pengakuan sosial sebagai dermawan' bukanlah keikhlasan bela negara. ✗ E. Adanya syarat pencantuman nama menunjukkan pamrih dan orientasi citra pribadi. Unsur terkait Rela Berkorban untuk Bangsa dan Negara. Bela Negara #3 Keteladanan tokoh bangsa harus ditarik pada nilai intinya, yakni mendahulukan kepentingan nasional di atas kepentingan pribadi dan golongan tanpa pamrih. Jebakan TWK Perhatikan motif terselubung di akhir kalimat opsi pengecoh ('syarat pencantuman nama', 'pengakuan sosial', 'posisi tawar kuat'). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-014",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Pada hari besar keagamaan tertentu, arus lalu lintas di sekitar rumah ibadah kerap padat dan rawan gesekan. Sikap bela negara yang tepat sesuai semangat Bhinneka Tunggal Ika adalah ....",
+      "pilihan": {
+        "A": "Ikut melaksanakan seluruh tata cara ritual ibadah umat agama lain tersebut sebagai bukti persatuan.",
+        "B": "Menyarankan pengurus rumah ibadah memindahkan lokasi acara ke luar kawasan permukiman yang padat.",
+        "C": "Tetap berada di dalam rumah sepanjang hari supaya tidak terjadi interaksi yang memicu kesalahpahaman.",
+        "D": "Membagikan selebaran ajaran keyakinan sendiri di sekitar lokasi guna memperluas wawasan keagamaan warga.",
+        "E": "Membantu mengatur ketertiban lalu lintas di sekitar lokasi."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Bhinneka Tunggal Ika berarti bersatu dalam keberagaman dengan tetap menghormati kekhasan keyakinan masing-masing (toleransi aktif), bukan mencampuradukkan akidah (sinkretisme) atau menghindar. Cek opsi ✗ A. Mengikuti ritual ibadah lintas agama (sinkretisme) justru mengaburkan batas keyakinan yang dilindungi konstitusi. ✗ B. Memindahkan acara ke luar permukiman membatasi hak warga dalam menjalankan ibadahnya. ✗ C. Mengurung diri di rumah adalah sikap pasif yang tidak membangun kerukunan sosial. ✗ D. Membagikan ajaran sendiri di tengah ibadah umat lain tidak etis dan rawan memicu konflik SARA. ✓ E. Menjaga keamanan dan ketertiban ibadah umat lain adalah wujud nyata toleransi aktif dan solidaritas kebangsaan. Unsur terkait Yakin Pancasila sebagai Ideologi Negara (Sila ke-1 & Sila ke-3) & Sadar Berbangsa. Toleransi dalam bela negara menuntut kontribusi menjaga ruang aman bagi sesama warga negara tanpa mengorbankan keyakinan masing-masing. Jebakan TWK Opsi A adalah jebakan sinkretisme: ikut beribadah lintas agama sering disalahartikan sebagai toleransi tertinggi, padahal Bhinneka Tunggal Ika menghargai perbedaan keyakinan. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-015",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Perlindungan pemerintah melalui subsidi terkadang membuat sebagian produsen enggan berinovasi dan bergantung pada bantuan saat merugi. Sikap pelaku usaha yang mencerminkan bela negara adalah ....",
+      "pilihan": {
+        "A": "Membentuk kartel bersama pesaing lokal guna menetapkan harga jual seragam yang menguntungkan.",
+        "B": "Mengurangi kualitas bahan baku produksi supaya margin keuntungan tetap stabil saat subsidi dicabut.",
+        "C": "Terus meningkatkan efisiensi dan mutu produk secara mandiri tanpa bergantung pada proteksi.",
+        "D": "Mengajukan proposal perpanjangan subsidi setiap tahun kepada kementerian agar harga jual tetap rendah.",
+        "E": "Menjual bahan baku bersubsidi ke pasar gelap untuk menutupi tingginya biaya operasional usaha."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Bahaya 'moral hazard' adalah rendahnya kemauan memperbaiki diri secara mandiri karena merasa selalu dilindungi negara. Bela negara menuntut jiwa kewirausahaan yang mandiri dan tangguh. Cek opsi ✗ A. Praktik kartel merusak persaingan sehat dan merugikan konsumen. ✗ B. Menurunkan kualitas produk merusak kepercayaan pasar dan melemahkan daya saing bangsa. Bela Negara #3 ✓ C. Berinovasi dan meningkatkan efisiensi secara mandiri memperkuat struktur ekonomi nasional tanpa membebani negara. ✗ D. Bergantung terus-menerus pada subsidi melanggengkan sikap manja (moral hazard) dan menghambat kedewasaan industri. ✗ E. Menjual barang subsidi ke pasar gelap adalah tindak pidana yang merugikan keuangan negara dan rakyat. Unsur terkait Rela Berkorban (kemandirian & daya saing kreatif) & Ketahanan Ekonomi. Kemandirian ekonomi tercapai ketika pelaku usaha mau berjuang meningkatkan kapasitasnya sendiri (C), bukan memeras fasilitas negara secara terus-menerus. Jebakan TWK Mengajukan perpanjangan subsidi (D) terdengar seperti prosedur resmi agar harga murah, tetapi dalam konteks kemandirian ekonomi, ketergantungan permanen adalah kelemahan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-016",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Sebagian oknum pengusaha memilih melobi pejabat untuk memonopoli izin impor daripada membangun pabrik pengolahan di dalam negeri. Mengapa perilaku tersebut bertentangan dengan semangat bela negara?",
+      "pilihan": {
+        "A": "Karena lobi kebijakan kepada pejabat publik dilarang mutlak dalam sistem demokrasi perwakilan.",
+        "B": "Karena pembangunan pabrik pengolahan selalu membutuhkan tenaga kerja asing dalam jumlah besar.",
+        "C": "Karena lobi izin impor memerlukan biaya sosial yang tinggi sehingga mengurangi keuntungan bersih perusahaan.",
+        "D": "Karena perburuan rente tanpa kegiatan produktif merusak keadilan ekonomi serta menghambat kemandirian bangsa.",
+        "E": "Karena kegiatan impor hanya boleh dilakukan oleh badan usaha milik negara tanpa melibatkan pihak swasta."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Praktik ini disebut Directly Unproductive Profit Seeking (DUP) activities: mencari untung lewat lobi monopoli atau tarif tanpa menciptakan nilai tambah produktif bagi rakyat. Cek opsi ✗ A. Penyampaian aspirasi kebijakan secara legal diperbolehkan; yang salah adalah lobi transaksional untuk memonopoli pasar. ✗ B. Pernyataan faktual yang keliru dan tidak relevan dengan alasan pelanggaran nilai bela negara. ✗ C. Alasan ini hanya berfokus pada rugi-laba perusahaan sendiri, bukan kepentingan bangsa. ✓ D. Perburuan rente mematikan persaingan sehat, menciptakan ekonomi biaya tinggi, dan menghalangi kemandirian produksi nasional. ✗ E. Swasta tetap boleh berperan dalam perdagangan sesuai aturan; masalahnya bukan siapa yang mengimpor, melainkan praktik monopolinya. Unsur terkait Setia pada Pancasila (Keadilan Sosial) & Kemandirian Ekonomi. Bela negara di dunia usaha menuntut penciptaan nilai tambah nyata (produksi, lapangan kerja, inovasi), bukan memburu keuntungan instan melalui monopoli atau kedekatan kekuasaan. Jebakan TWK Perhatikan opsi C yang menggunakan istilah 'biaya sosial' namun ujungnya tetap berorientasi pada 'keuntungan bersih perusahaan'. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-017",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) memiliki ciri kerakyatan, kesemestaan, dan kewilayahan. Makna paling tepat dari ciri 'kesemestaan' dalam menghadapi krisis nasional adalah ....",
+      "pilihan": {
+        "A": "Orientasi seluruh kebijakan pertahanan negara semata-mata diabdikan untuk kepentingan rakyat.",
+        "B": "Gelar kekuatan pertahanan disebar secara merata di seluruh wilayah kepulauan Nusantara.",
+        "C": "Seluruh warga negara, sumber daya alam, dan sarana nasional didayagunakan secara terpadu untuk pertahanan.",
+        "D": "Seluruh warga sipil diwajibkan mengikuti latihan tempur bersenjata untuk menggantikan peran tentara.",
+        "E": "TNI dan Polri memusatkan seluruh kekuatan utama di ibu kota negara sebagai pusat pemerintahan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Menurut UU No. 3 Tahun 2002: Kerakyatan = oleh dan untuk rakyat; Kesemestaan = seluruh sumber daya nasional didayagunakan; Kewilayahan = gelar kekuatan menyebar di seluruh wilayah NKRI. Cek opsi ✗ A. Diabdikan untuk kepentingan seluruh rakyat adalah definisi dari ciri KERAKYATAN, bukan kesemestaan. ✗ B. Penyebaran kekuatan di seluruh wilayah kepulauan adalah definisi dari ciri KEWILAYAHAN. ✓ C. Pelibatan total seluruh warga, SDA, dan sarana prasarana nasional secara terpadu merupakan inti dari ciri KESEMESTAAN. ✗ D. Warga sipil tidak menggantikan peran TNI sebagai komponen utama, melainkan mendukung sesuai bidang dan mekanisme UU. ✗ E. Pemusatan di ibu kota bertentangan dengan ciri kewilayahan negara kepulauan. Unsur terkait Sistem Pertahanan Negara (Sishankamrata). Ketiga ciri Sishankamrata sering dipertukarkan dalam opsi jawaban. Ingat kata kuncinya: Semesta = seluruh sumber daya nasional didayagunakan bersama. Jebakan TWK A dan B adalah definisi resmi yang benar dari ciri Sishankamrata, tetapi untuk ciri yang berbeda (Kerakyatan dan Kewilayahan). Jangan tertukar! ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-018",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Kehadiran TNI di masa damai tidak berarti fungsi pertahanan berhenti. Kegiatan berikut yang merupakan wujud nyata Operasi Militer Selain Perang (OMSP) dalam kerangka bela negara adalah ....",
+      "pilihan": {
+        "A": "Melakukan serangan balasan terhadap pangkalan militer negara asing setelah adanya deklarasi perang resmi.",
+        "B": "Mengamankan wilayah perbatasan, objek vital nasional, serta membantu penanggulangan bencana alam.",
+        "C": "Memberlakukan blokade laut penuh terhadap pelabuhan negara tetangga yang melakukan agresi bersenjata.",
+        "D": "Mengerahkan seluruh divisi tempur untuk menduduki wilayah negara lawan guna menghentikan invasi.",
+        "E": "Menjalankan pengadilan militer darurat bagi warga sipil yang mengkritik kebijakan anggaran pertahanan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Tugas OMSP (UU TNI No. 34/2004 jo. UU No. 3/2025) antara lain mengatasi separatisme/terorisme, mengamankan perbatasan dan objek vital strategis, misi perdamaian dunia, membantu pemda/Polri, serta menanggulangi bencana dan SAR. Cek opsi ✗ A. Serangan balasan setelah deklarasi perang adalah Operasi Militer untuk Perang (OMP). ✓ B. Pengamanan perbatasan, objek vital strategis, dan penanggulangan bencana alam termasuk dalam tugas pokok OMSP. ✗ C. Blokade laut terhadap negara agresor merupakan bagian dari skenario OMP. ✗ D. Pengerahan tempur melawan invasi negara lain adalah inti dari OMP. ✗ E. Mengadili warga sipil yang mengkritik anggaran melalui pengadilan militer bertentangan dengan negara hukum demokratis. Unsur terkait Pertahanan Negara (OMP dan OMSP). Bela Negara #3 OMP hanya dilakukan untuk melawan agresi militer negara lain dengan pernyataan perang. Di luar itu (termasuk keamanan perbatasan dan bencana), penugasannya adalah OMSP. Jebakan TWK Jangan sampai menganggap pengamanan perbatasan atau objek vital sebagai OMP hanya karena memakai kekuatan TNI. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-019",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Sebagian orang beranggapan bahwa membela negara hanyalah kewajiban formal karena",
+      "pilihan": {
+        "A": "Karena negara adalah persekutuan hidup bersama tempat manusia mengembangkan diri secara utuh.",
+        "B": "Karena tanpa pembelaan dari warga, pemerintah akan kehilangan sumber pendapatan pajak tahunan.",
+        "C": "Karena warga negara berhak menuntut imbalan materi dan jabatan jika telah ikut serta membela negara.",
+        "D": "Karena konstitusi mewajibkan setiap negara memiliki pasukan cadangan yang setara dengan negara lain.",
+        "E": "Karena setiap warga negara yang menolak membela negara pasti akan dijatuhi hukuman pidana berat."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Manusia adalah homo sociale yang hanya dapat menyempurnakan dirinya (personisasi) di dalam negara; jika negara runtuh, eksistensi warganya ikut terancam. Cek opsi ✓ A. Negara melekat pada kehidupan sosial manusia sebagai wadah pengembangan diri; membela negara berarti menjaga kelangsungan hidup dan martabat diri sendiri. ✗ B. Memandang negara hanya sebagai pemungut pajak mereduksi makna filosofis kebangsaan. ✗ C. Bela negara adalah kehormatan tanpa pamrih, bukan transaksi untuk menuntut imbalan materi. ✗ D. Alasan perlombaan kekuatan militer dengan negara lain tidak menjawab pertanyaan filosofis-sosiologis tentang hakikat manusia. ✗ E. Fokus pada ancaman hukuman pidana hanyalah pandangan legal-formal (kepatuhan karena takut sanksi), bukan kesadaran eksistensial. Unsur terkait Landasan Filosofis dan Sosiologis Bela Negara. Menolak membela negara secara filosofis sama artinya dengan menolak mempertahankan ruang hidup dan kemanusiaan diri sendiri (A). Jebakan TWK Opsi E terdengar kuat secara hukum, tetapi soal secara eksplisit menanyakan 'landasan filosofis-sosiologis', bukan sanksi yuridis. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BELA-02-020",
+      "kategori": "TWK",
+      "subkategori": "Bela Negara",
+      "pertanyaan": "Menguatnya politik identitas dan polarisasi SARA di dalam negeri kerap dimanfaatkan pihak luar sebagai celah untuk menekan kedaulatan kebijakan Indonesia. Langkah pertahanan politik yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Mengganti sistem musyawarah perwakilan dengan sistem komando terpusat agar konflik segera mereda.",
+        "B": "Menegakkan hukum secara transparan tanpa tebang pilih serta memperkuat pendidikan politik yang inklusif.",
+        "C": "Membekukan hak pilih kelompok masyarakat yang kerap berbeda pandangan dengan kebijakan pemerintah.",
+        "D": "Membatasi liputan media massa terkait isu demokrasi dan hak asasi manusia agar tidak disorot negara lain.",
+        "E": "Membiarkan praktik politik dinasti di daerah selama kepala daerah tersebut mampu menjaga stabilitas keamanan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ancaman politik (politisasi SARA, pragmatisme, intervensi isu global) dapat dibelokkan menjadi tirani jika tidak ditangani dengan penegakan hukum transparan dan penguatan demokrasi Pancasila. Cek opsi ✗ A. Mengganti demokrasi dengan sistem komando otoriter bertentangan dengan UUD 1945. Bela Negara #3 ✓ B. Hukum yang adil dan pendidikan politik inklusif menutup celah perpecahan internal sekaligus memperkuat legitimasi negara di mata dunia. ✗ C. Membekukan hak pilih warga melanggar konstitusi dan hak asasi manusia. ✗ D. Membungkam media atas isu HAM/demokrasi justru merusak transparansi dan memicu kecurigaan publik maupun internasional. ✗ E. Membiarkan politik dinasti dan oligarki melemahkan kualitas demokrasi serta kepercayaan rakyat. Unsur terkait Penanganan Ancaman Bidang Politik & Demokrasi Pancasila. Ketahanan politik dibangun lewat keadilan hukum dan pendewasaan warga (B), bukan dengan membungkam kebebasan atau mengorbankan prinsip demokrasi. Jebakan TWK Membatasi liputan media demi menjaga citra di mata negara lain (D) adalah solusi semu yang bertentangan dengan prinsip keterbukaan informasi. ✓ Jawaban: B Bela Negara #3 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Bela Negara Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20,
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-konsensus-campuran-02",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pancasila, UUD NRI 1945, NKRI, dan Bhinneka Tunggal Ika disebut sebagai penyangga bangsa. Pemahaman yang paling tepat mengenai hubungan kedudukan keempatnya adalah ....",
+      "pilihan": {
+        "A": "NKRI dan Bhinneka Tunggal Ika berdiri terpisah di luar konstitusi agar dapat menyesuaikan dinamika daerah.",
+        "B": "Bhinneka Tunggal Ika menjadi dasar hukum utama karena keberagaman sudah ada sebelum negara Indonesia berdiri.",
+        "C": "Keempat konsensus memiliki kedudukan hukum yang sama tinggi karena sama-sama menopang berdirinya negara.",
+        "D": "Pancasila berkedudukan sebagai sumber nilai di atas tiga konsensus lain yang menjadi penjabaran dan wadahnya.",
+        "E": "UUD NRI 1945 berada di posisi tertinggi karena memuat rumusan tertulis mengenai Pancasila, NKRI, dan semboyan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sama-sama menjadi penyangga bangsa tidak berarti keempatnya sederajat. Pancasila sebagai ideologi dan dasar negara berada di atas tiga konsensus lain sebagai penuntun nilai. Cek opsi ✗ A. Salah: NKRI dan Bhinneka Tunggal Ika justru sudah terkandung di dalam UUD 1945, lalu dieksplisitkan secara preventif. ✗ B. Bhinneka Tunggal Ika adalah semboyan pemersatu dan modal sosial, bukan sumber hukum tertinggi. ✗ C. Salah kaprah umum: sama-sama menjadi penyangga bukan berarti kedudukan keempatnya sederajat. ✓ D. Tepat: Pancasila adalah sumber nilai/dasar negara di puncak, sementara UUD, NKRI, dan Bhinneka Tunggal Ika adalah penjabaran konstitusional, wadah negara, dan perekatnya. ✗ E. Meskipun tertulis dalam Pembukaan UUD 1945, secara filosofis-yuridis Pancasila (staatsfundamentalnorm) lebih tinggi daripada UUD. Unsur terkait Kedudukan Empat Konsensus Kebangsaan. Tiap konsensus punya tingkat dan fungsi berbeda: Pancasila menjadi pedoman penuntun bagi konsensus lainnya. Jebakan TWK Opsi C ('sama tinggi karena sama-sama menopang') dan E ('UUD tertinggi karena tertulis') adalah jebakan logika formal yang mengabaikan hierarki filosofis Pancasila. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam pidato 1 Juni 1945, Soekarno menawarkan pemerasan Pancasila menjadi Trisila hingga Ekasila 'gotong royong'. Makna filosofis paling mendalam dari penyederhanaan menjadi Ekasila tersebut adalah ....",
+      "pilihan": {
+        "A": "Mengganti lima sila Pancasila menjadi satu sila saja agar lebih mudah dihafal oleh seluruh lapisan rakyat.",
+        "B": "Menegaskan bahwa semangat kerja sama dinamis untuk kepentingan bersama harus menjiwai kelima sila Pancasila.",
+        "C": "Menjadikan paham kekeluargaan statis sebagai satu-satunya pedoman ekonomi dalam penyelenggaraan negara.",
+        "D": "Menghapus unsur ketuhanan dan demokrasi apabila terjadi perbedaan pendapat di antara golongan kebangsaan.",
+        "E": "Menunjukkan bahwa jumlah sila dalam dasar negara dapat berubah sewaktu-waktu sesuai kebutuhan politik."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ekasila 'gotong royong' bukan bermaksud menghapus lima sila, melainkan menegaskan roh pemersatu yang dinamis ('satu usaha, satu amal, satu pekerjaan untuk semua') yang melandasi setiap sila. Cek opsi ✗ A. Bukan untuk mempermudah hafalan atau mengganti lima sila yang telah menjadi konsensus final. ✓ B. Tepat: Soekarno menekankan bahwa ketuhanan, kemanusiaan, persatuan, demokrasi, dan keadilan harus berjiwa gotong royong yang dinamis. ✗ C. Soekarno justru membedakan gotong royong (paham dinamis) dari kekeluargaan (paham statis). ✗ D. Tidak pernah dimaksudkan untuk menghapus unsur ketuhanan atau demokrasi. ✗ E. Rumusan final Pancasila pada 18 Agustus 1945 bersifat tetap dan mengikat, bukan berubah-ubah. Unsur terkait Sejarah Lahirnya Pancasila (Pidato 1 Juni 1945). Campuran #2 Setiap sila Pancasila yang berjiwa gotong royong menolak egoisme agama, penindasan kemanusiaan, penolakan perbedaan, dikte mayoritas/minoritas, dan kapitalisme individualistis. Jebakan TWK Jangan terkecoh dengan istilah 'kekeluargaan' pada opsi C—dalam pidato 1 Juni, Soekarno secara spesifik menyebut gotong royong lebih dinamis daripada kekeluargaan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pembukaan UUD NRI 1945 alinea keempat memuat lima sila dasar negara, namun kata 'Pancasila' tidak tertulis secara eksplisit di dalamnya. Implikasi ketatanegaraan dari fakta tersebut adalah ....",
+      "pilihan": {
+        "A": "Pemerintah perlu melakukan amandemen Pembukaan UUD 1945 untuk memasukkan kata 'Pancasila' secara tertulis.",
+        "B": "Dasar negara Indonesia secara resmi hanya merujuk pada pasal-pasal batang tubuh UUD NRI 1945.",
+        "C": "Setiap daerah berwenang menafsirkan urutan sila Pancasila sesuai kearifan lokal masing-masing.",
+        "D": "Pancasila hanya berfungsi sebagai pedoman moral pribadi masyarakat dan tidak mengikat lembaga negara.",
+        "E": "Pancasila secara yuridis-konstitusional tetap sah dan mengikat karena kelima silanya tercantum utuh dalam Pembukaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Meski nama 'Pancasila' tidak tertulis eksplisit di alinea keempat Pembukaan UUD 1945, lima nilai dasar yang tercantum di sana secara ideologis dan konstitusional adalah Pancasila. Cek opsi ✗ A. Pembukaan UUD 1945 disepakati tidak diubah; tata urutan resmi juga telah ditegaskan lewat Inpres No. 12/1968 dan UU No. 12/2011. ✗ B. Salah: Batang tubuh/pasal justru merupakan penjabaran dari pokok pikiran Pembukaan. ✗ C. Urutan dan rumusan Pancasila bersifat tunggal dan final, tidak bisa diubah-ubah tiap daerah. ✗ D. Salah: Pancasila mengikat secara hukum seluruh lembaga negara, masyarakat, dan warga negara tanpa kecuali. ✓ E. Tepat: Pembukaan memuat cita-cita kenegaraan (staatsidee) dan lima sila secara utuh sehingga sah dan mengikat secara konstitusional. Unsur terkait Rumusan Pancasila & Pembukaan UUD 1945. Rumusan lima nilai dasar di alinea keempat adalah Pancasila yang sah dan mengikat dalam hukum positif Indonesia. Jebakan TWK Jebakan soal terletak pada fakta tekstual ('tidak tertulis eksplisit') yang sering memancing peserta mengira kekuatan hukumnya lemah atau perlu diamandemen. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada era Orde Baru, penafsiran Pancasila dilakukan secara tunggal melalui P4 yang kemudian dicabut lewat TAP MPR No. XVIII/MPR/1998. Pelajaran penting bagi aktualisasi Pancasila di era reformasi adalah ....",
+      "pilihan": {
+        "A": "Pancasila harus dijadikan ideologi terbuka yang mampu berdialog dengan dinamika zaman tanpa mengubah nilai dasarnya.",
+        "B": "Pancasila sebaiknya tidak lagi diajarkan di lembaga pendidikan formal agar tidak terkesan indoktrinatif.",
+        "C": "Setiap kelompok masyarakat bebas mengubah nilai dasar Pancasila agar relevan dengan perkembangan teknologi global.",
+        "D": "Pemerintah perlu menyerahkan penafsiran ideologi sepenuhnya kepada pasar dan media sosial agar lebih demokratis.",
+        "E": "Pancasila hanya perlu dijadikan simbol kenegaraan tanpa perlu dikaitkan dengan kritik kebijakan publik."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Pancasila perlu dijadikan ideologi terbuka melalui wacana dan dialog terbuka, sambil menjaga nilai dasarnya tetap kokoh. Cek opsi ✓ A. Tepat: ideologi terbuka berarti nilai dasarnya tetap, tetapi penjabaran operasionalnya terus berdialog menjawab tantangan zaman. Campuran #2 ✗ B. Menghentikan pendidikan Pancasila justru membuat generasi muda kehilangan pegangan nilai kebangsaan. ✗ C. Nilai dasar Pancasila bersifat final; yang bersifat terbuka dan dinamis adalah aktualisasi instrumental/praksisnya. ✗ D. Menyerahkan ke pasar dan media sosial tanpa pedoman etik justru menyuburkan hoaks dan liberalisme ekstrem. ✗ E. Pancasila justru harus melayani kepentingan horizontal dan menjadi alat kritik kebijakan negara. Unsur terkait Pancasila sebagai Ideologi Negara & TAP MPR XVIII/MPR/1998. Pancasila bukan dogma kaku yang hanya melayani kepentingan penguasa (vertikal), melainkan bintang penuntun dinamis (leitstar) yang mengawal kebijakan publik demi rakyat. Jebakan TWK Pencabutan P4 sering disalahpahami seolah-olah Pancasila tidak perlu lagi dipelajari atau diaktualisasikan (B). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Bung Karno menyatakan dirinya bukanlah pencipta Pancasila, melainkan sekadar penggali nilai-nilai yang telah hidup ratusan tahun dalam kalbu bangsa Indonesia. Makna strategis pernyataan tersebut bagi warga negara saat ini adalah ....",
+      "pilihan": {
+        "A": "Ketentuan hukum tertulis tidak lagi diperlukan apabila seluruh warga telah memahami nilai budaya leluhur.",
+        "B": "Nilai Pancasila tidak perlu diperjuangkan karena sudah otomatis melekat dalam perilaku setiap orang Indonesia.",
+        "C": "Pancasila berakar kuat pada kepribadian bangsa sehingga pengamalannya terasa alamiah sekaligus mengikat secara moral.",
+        "D": "Pancasila hanya cocok diterapkan pada masyarakat tradisional pedesaan dan kurang relevan bagi masyarakat kota modern.",
+        "E": "Warga negara keturunan asing tidak terikat oleh nilai Pancasila karena digali dari tradisi lokal Nusantara."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Karena digali dari bumi dan kepribadian bangsa sendiri (kausa materialis), Pancasila bukan ideologi impor yang asing, melainkan perjanjian luhur yang sesuai watak seluruh warga Indonesia. Cek opsi ✗ A. Negara hukum tetap memerlukan aturan positif untuk menjamin ketertiban dan kepastian hukum. ✗ B. Nilai luhur tetap harus disadarkan, dibina, dan diamalkan secara konsisten agar tidak tergerus globalisasi. ✓ C. Tepat: akar kultural membuat Pancasila kokoh, selaras dengan kepribadian bangsa, dan menjadi komitmen moral bersama. ✗ D. Justru nilai Pancasila bersifat universal dan visioner untuk membangun masyarakat modern yang adil. ✗ E. Pancasila mengikat seluruh warga negara Indonesia tanpa memandang etnis, agama, maupun asal-usul (Pasal 26 UUD 1945). Unsur terkait Pancasila sebagai Pandangan Hidup & Kepribadian Bangsa. Pancasila memadukan kearifan lokal Nusantara dengan cita-cita kemanusiaan modern, sehingga relevan sepanjang zaman bagi seluruh komponen bangsa. Jebakan TWK Waspadai opsi B yang menganggap nilai kebangsaan otomatis terjaga tanpa usaha sadar (taken for granted). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kelima sila Pancasila merupakan satu kesatuan yang saling mengunci dan tidak dapat dipisah-pisahkan. Tolok ukur paling konkret untuk menilai otentisitas pengamalan keempat sila sebelumnya adalah ....",
+      "pilihan": {
+        "A": "Besarnya persentase suara yang diperoleh partai pemenang dalam pemilihan umum legislatif.",
+        "B": "Meningkatnya angka pertumbuhan ekonomi makro meskipun kesenjangan antardaerah masih cukup lebar.",
+        "C": "Tingginya jumlah rumah ibadah yang dibangun di setiap wilayah perkotaan dan pedesaan.",
+        "D": "Terwujudnya keadilan sosial yang merata dalam pemenuhan kebutuhan jasmani dan rohani seluruh rakyat.",
+        "E": "Seringnya pelaksanaan upacara bendera dan seminar kebangsaan di seluruh instansi pemerintahan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sila kelima (Keadilan Sosial) adalah perwujudan paling konkret dari prinsip Pancasila; otentisitas pengamalan sila lainnya ditakar dari terwujudnya keadilan sosial. Cek opsi ✗ A. Persentase suara pemilu hanya mengukur kemenangan elektoral, bukan keadilan sosial. ✗ B. Pertumbuhan ekonomi yang disertai kesenjangan lebar justru bertentangan dengan Sila Kelima. ✗ C. Pembangunan fisik rumah ibadah baru menyentuh aspek prasarana keagamaan, belum tentu mencerminkan keadilan sosial menyeluruh. ✓ D. Tepat: keadilan sosial mencerminkan imperatif etis ketuhanan, kemanusiaan, persatuan, dan demokrasi secara nyata bagi rakyat. ✗ E. Kegiatan seremonial dan seminar tidak menjamin substansi kesejahteraan dan keadilan telah tercapai. Unsur terkait Kesatuan Sila-Sila Pancasila (Sila Kelima sebagai Muara). Sila Pertama menerangi sila lainnya dari segi etik-religius, sedangkan Sila Kelima menjadi muara konkret yang membuktikan apakah nilai ketuhanan, kemanusiaan, persatuan, dan kerakyatan benar-benar bekerja untuk rakyat. Jebakan TWK Opsi B sangat mengecoh secara teknokratis karena menyebut 'pertumbuhan ekonomi makro', padahal klausa akhirnya ('kesenjangan masih lebar') menggugurkan nilai keadilan sosial. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Berdasarkan Sila Ketuhanan Yang Maha Esa dan Pasal 29 UUD NRI 1945, hubungan antara agama dan negara di Indonesia menganut prinsip 'toleransi kembar' (twin tolerations). Makna penerapan prinsip tersebut adalah ....",
+      "pilihan": {
+        "A": "Negara menjadikan hukum salah satu agama mayoritas sebagai satu-satunya hukum positif yang mengikat semua warga.",
+        "B": "Negara tidak mewakili satu agama tertentu, tetapi melindungi semua agama dan memandu etika publik dengan nilai ketuhanan.",
+        "C": "Lembaga keagamaan berhak membatalkan undang-undang yang disahkan DPR apabila dianggap tidak sesuai tafsir kelompoknya.",
+        "D": "Pemerintah menentukan aliran kepercayaan mana saja yang boleh diakui dan dianut oleh warga negara di daerah.",
+        "E": "Negara memisahkan agama secara mutlak dari ruang publik dan membatasinya hanya pada urusan privat individu."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Indonesia adalah religious nation state—bukan negara sekuler ekstrem (separation/privatization) dan bukan negara agama. Negara dan agama dibedakan (differentiation) namun saling menopang dalam batas otoritas masing-masing. Cek opsi ✗ A. Menjadikan satu agama sebagai hukum negara bertentangan dengan kesetaraan warga negara di Indonesia yang majemuk. ✓ B. Tepat: negara mengambil jarak yang sama terhadap semua agama, menjamin kebebasan beribadah, dan menyerap nilai etik agama untuk kebaikan publik. ✗ C. Kewenangan menguji undang-undang ada pada Mahkamah Konstitusi berdasarkan UUD NRI 1945. ✗ D. Negara menjamin kemerdekaan beragama dan berkepercayaan, bukan membatasi keyakinan warga secara sepihak. ✗ E. Pemisahan mutlak ke ruang privat adalah ciri sekularisme ekstrem, bukan Pancasila. Campuran #2 Unsur terkait Sila Pertama Pancasila & Pasal 29 UUD NRI 1945. Dalam konsep public religion Pancasila, agama berperan memperkuat etika sosial, sedangkan negara menjamin ruang aman yang adil bagi seluruh pemeluk agama tanpa egoisme agama. Jebakan TWK Hati-hati dengan opsi E yang sering dianggap 'netral dan modern', padahal sekularisme ekstrem justru ditolak oleh alam pemikiran Pancasila. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mohammad Hatta menegaskan bahwa demokrasi Indonesia bukanlah demokrasi liberal yang hanya menghitung suara terbanyak. Dalam Sila Keempat, mekanisme 'hikmat kebijaksanaan' berfungsi penting untuk ....",
+      "pilihan": {
+        "A": "Menghapuskan mekanisme pemilihan umum langsung karena berpotensi memicu konflik horizontal di masyarakat.",
+        "B": "Memastikan seluruh keputusan legislatif diambil secara tertutup oleh kelompok pakar agar lebih rasional.",
+        "C": "Mengutamakan kepentingan kelompok pemodal besar supaya pertumbuhan ekonomi nasional berjalan stabil.",
+        "D": "Memberikan hak veto mutlak kepada pemimpin tertinggi negara apabila rapat perwakilan mengalami jalan buntu.",
+        "E": "Mencegah kekuasaan didikte oleh tirani mayoritas (mayorokrasi) maupun segelintir elit pemodal (minorokrasi)."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Orientasi etis 'hikmat-kebijaksanaan' melalui rasionalitas deliberatif dan konsensus mencegah dominasi mayoritas (mayorokrasi) maupun elit penguasa-pemodal (minorokrasi). Cek opsi ✗ A. Pemilu langsung adalah amanat konstitusi Pasal 22E UUD 1945. ✗ B. Keputusan tertutup tanpa partisipasi publik bertentangan dengan asas demokrasi dan transparansi. ✗ C. Mengutamakan pemodal besar justru melanggengkan minorokrasi dan mengabaikan keadilan sosial. ✗ D. Hak veto mutlak pemimpin mengarah pada otoritarianisme yang bertentangan dengan kedaulatan rakyat. ✓ E. Tepat: hikmat kebijaksanaan menjaga agar suara minoritas tetap didengar dan kepentingan publik tidak dibajak oleh kekuatan uang atau jumlah massa semata. Unsur terkait Sila Keempat Pancasila (Demokrasi Permusyawaratan). Demokrasi Pancasila menggabungkan daulat rakyat, permusyawaratan, dan hikmat kebijaksanaan. Voting hanya ditempatkan sebagai pilihan terakhir setelah musyawarah inklusif ditempuh. Jebakan TWK Opsi B terdengar 'rasional dan tenang', padahal elitisme tertutup bertentangan dengan prinsip demokrasi deliberatif. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Untuk menjembatani kesenjangan ekonomi tanpa mematikan semangat berusaha, sistem ekonomi Pancasila mengembangkan konsep 'kompetisi yang kooperatif' (coopetition). Wujud kebijakan yang mencerminkan hal tersebut adalah ....",
+      "pilihan": {
+        "A": "Mewajibkan usaha besar membangun kemitraan setara dengan koperasi dan UMKM dalam rantai pasok industri.",
+        "B": "Membiarkan perusahaan multinasional bersaing bebas secara langsung melawan pedagang pasar tradisional tanpa regulasi.",
+        "C": "Menetapkan seluruh harga barang kebutuhan pokok secara seragam dan melarang keterlibatan pedagang swasta.",
+        "D": "Memberikan hak monopoli distribusi pangan nasional kepada satu perusahaan swasta terbesar agar efisien.",
+        "E": "Menghapus seluruh koperasi simpan pinjam dan menggantinya dengan sistem perbankan komersial murni."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ekonomi Pancasila (Pasal 33 UUD 1945) disusun sebagai usaha bersama berdasar asas kekeluargaan dan efisiensi berkeadilan—pelaku usaha didorong bersinergi dan bermitra setara, bukan saling mematikan atau dimonopoli. Campuran #2 Cek opsi ✓ A. Tepat: kemitraan setara antara usaha besar, koperasi, dan UMKM mewujudkan kompetisi sehat yang saling menguatkan (asas kekeluargaan). ✗ B. Persaingan bebas tanpa perlindungan bagi yang lemah adalah free fight liberalism. ✗ C. Melarang peran swasta sepenuhnya mengarah pada etatisme. ✗ D. Monopoli oleh satu pihak swasta bertentangan dengan demokrasi ekonomi. ✗ E. Koperasi adalah sokoguru usaha bersama yang justru harus diperkuat, bukan dihapus. Unsur terkait Sila Kelima Pancasila & Pasal 33 UUD NRI 1945. Ekonomi Pancasila menentang tiga hal: free fight liberalism, etatisme, dan monopoli. Jebakan TWK Opsi D memakai alasan 'agar efisien' untuk membenarkan monopoli—ingat, Pasal 33 ayat (4) mensyaratkan 'efisiensi berkeadilan', bukan efisiensi monopolistik. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia menganut paham konstitusionalisme yang menegaskan bahwa negara berdasarkan atas hukum (rechtsstaat), bukan kekuasaan belaka (machtsstaat). Fungsi paling esensial dari konstitusi dalam paham tersebut adalah ....",
+      "pilihan": {
+        "A": "Menggantikan seluruh norma adat dan nilai moral masyarakat dengan peraturan tertulis yang dibuat oleh eksekutif.",
+        "B": "Menjamin bahwa kebijakan presiden tidak dapat digugat oleh warga negara melalui lembaga peradilan mana pun.",
+        "C": "Membatasi kekuasaan organ-organ negara agar tidak bertindak sewenang-wenang serta melindungi hak asasi warga.",
+        "D": "Memperkuat kewenangan pemerintah pusat agar mampu membubarkan organisasi masyarakat tanpa melalui proses peradilan.",
+        "E": "Menjadikan kehendak pemimpin terpilih sebagai sumber hukum tertinggi selama didukung oleh mayoritas parlemen."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Konstitusionalisme mengemban prinsip 'the limited state' (negara terbatas): kekuasaan resmi dikelilingi hukum agar berubah menjadi wewenang yang terukur dan tidak sewenang-wenang. Cek opsi ✗ A. Konstitusi justru mengakui masyarakat hukum adat (Pasal 18B) dan bukan dibuat sepihak oleh eksekutif. ✗ B. Dalam negara hukum, tidak ada kekuasaan yang kebal dari kontrol hukum dan peradilan. ✓ C. Tepat: tiga fungsi pokok konstitusi adalah membatasi kekuasaan organ negara, mengatur hubungan antarlembaga, dan melindungi hak warga negara. ✗ D. Pembubaran tanpa proses hukum yang adil bertentangan dengan prinsip rule of law. ✗ E. Kehendak penguasa atau mayoritas parlemen tetap dibatasi oleh konstitusi (bukan hukum tertinggi). Unsur terkait UUD NRI 1945 & Paham Konstitusionalisme. Dalam Pasal 1 ayat (2) dan (3) UUD 1945, kedaulatan rakyat dijalankan menurut UUD—artinya kekuasaan rakyat sendiri diikat dan disalurkan melalui batas-batas konstitusi. Jebakan TWK Opsi E sering mengecoh karena menyebut 'didukung mayoritas parlemen', padahal konstitusionalisme justru membatasi kekuasaan mayoritas agar tidak menjadi tirani. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada periode 27 Desember 1949–17 Agustus 1950, Indonesia sempat menerapkan Konstitusi RIS dengan bentuk negara serikat. Mengapa bentuk negara federal tersebut tidak bertahan lama dan segera ditinggalkan oleh rakyat Indonesia?",
+      "pilihan": {
+        "A": "Karena seluruh negara bagian mengalami kebangkrutan ekonomi sehingga meminta dibubarkan oleh Perserikatan Bangsa-Bangsa.",
+        "B": "Karena Konstitusi RIS melarang Presiden Soekarno dan Mohammad Hatta menjabat dalam pemerintahan federal.",
+        "C": "Karena pemerintah Belanda membatalkan secara sepihak hasil Konferensi Meja Bundar setelah satu tahun berjalan.",
+        "D": "Karena UUD 1945 dinyatakan tetap berlaku di seluruh wilayah negara bagian tanpa kecuali.",
+        "E": "Karena bentuk negara federal merupakan rekayasa kolonial (politik pecah belah) yang melemahkan persatuan dan wibawa pemerintahan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Negara serikat produk rekayasa van Mook (hasil KMB) memicu pergolakan dan melemahkan wibawa pusat, sehingga 16 negara bagian melebur kembali menjadi 3 hingga akhirnya kembali ke NKRI. Cek opsi ✗ A. Penggabungan kembali dipicu kesadaran politik kebangsaan untuk bersatu, bukan pembubaran oleh PBB. ✗ B. Dalam RIS, Soekarno menjabat Presiden dan Hatta menjabat Perdana Menteri. ✗ C. KMB tidak dibatalkan sepihak setelah setahun; justru rakyat Indonesia yang mendorong kembali ke negara kesatuan lewat Mosi Integral. ✗ D. Selama periode RIS, UUD 1945 hanya berlaku di negara bagian Republik Indonesia (wilayah Renville), bukan seluruh Indonesia. ✓ E. Tepat: negara federal bertentangan dengan semangat persatuan Proklamasi 1945 dan dirasakan sebagai warisan politik pecah belah kolonial. Unsur terkait Sejarah Keberlakuan Konstitusi (Periode RIS 1949–1950). Kesadaran daerah-daerah untuk menggabungkan diri membuktikan bahwa kehendak bersatu dalam Negara Kesatuan lebih kuat daripada rekayasa federalisme kolonial. Jebakan TWK Opsi D adalah jebakan sejarah: saat RIS berdiri, UUD 1945 TIDAK berlaku untuk seluruh Indonesia, melainkan hanya untuk negara bagian RI. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Amandemen UUD NRI 1945 menambahkan ayat (4) pada Pasal 33 tentang demokrasi ekonomi dengan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, dan kemandirian. Dampak perubahan ini terhadap penafsiran ekonomi nasional adalah ....",
+      "pilihan": {
+        "A": "Kemandirian ekonomi berarti memutus seluruh kerja sama perdagangan dengan negara lain di kawasan regional.",
+        "B": "Ayat (1)–(3) kini harus ditafsirkan selaras dengan efisiensi berkeadilan dan keberlanjutan, menolak etatisme maupun pasar bebas murni.",
+        "C": "Negara harus melepaskan seluruh BUMN ke pihak swasta agar mekanisme pasar bekerja secara efisien tanpa intervensi.",
+        "D": "Pemerintah pusat berhak mengendalikan seluruh harga komoditas secara terpusat tanpa melibatkan pelaku usaha swasta.",
+        "E": "Pertimbangan lingkungan hidup dapat diabaikan sementara apabila suatu"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ayat (4) dan (5) menjadi kualifikasi bagi ayat (1)–(3): ekonomi tidak boleh dijalankan secara etatisme/sentralistis dan tidak pula lepas bebas mengikuti hukum pasar murni. Cek opsi ✗ A. Kemandirian tidak sama dengan menutup diri (autarki). ✓ B. Tepat: memadukan kekuatan pasar yang sehat dengan intervensi demokratis negara demi keadilan, lingkungan, dan kemandirian. ✗ C. Pelepasan seluruh BUMN ke swasta melanggar Pasal 33 ayat (2) tentang cabang produksi penting yang menguasai hajat hidup orang banyak. ✗ D. Pengendalian terpusat tanpa swasta adalah pendekatan etatisme yang ditolak. ✗ E. Mengabaikan lingkungan hidup melanggar prinsip 'berkelanjutan' dan 'berwawasan lingkungan' pada ayat (4). Campuran #2 Unsur terkait UUD NRI 1945 Pasal 33 (Perekonomian Nasional). Penambahan frasa 'efisiensi berkeadilan' dan 'berwawasan lingkungan' memperbarui wajah ekonomi konstitusional Indonesia agar adaptif di era modern namun tetap berpihak pada rakyat. Jebakan TWK Opsi C memakai istilah 'efisien' untuk menipu peserta yang lupa bahwa konstitusi kita mensyaratkan 'efisiensi BERKEADILAN'. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 6A ayat (3) UUD NRI 1945 mensyaratkan pasangan Presiden dan Wakil Presiden terpilih memperoleh >50% suara nasional sekaligus minimal 20% suara di lebih dari setengah jumlah provinsi. Tujuan filosofis aturan ini adalah ....",
+      "pilihan": {
+        "A": "Membatasi peluang calon dari partai kecil agar sistem kepartaian di Indonesia segera menyusut menjadi dua partai.",
+        "B": "Menghilangkan peran Dewan Perwakilan Daerah dalam mengawasi jalannya pemerintahan di tingkat provinsi.",
+        "C": "Menjamin bahwa kepala daerah yang mencalonkan diri sebagai presiden selalu memenangkan suara di provinsinya.",
+        "D": "Memastikan pemimpin nasional memiliki legitimasi luas dari seluruh wilayah kepulauan, bukan hanya terpusat di daerah padat penduduk.",
+        "E": "Mempermudah proses penghitungan suara di tingkat pusat sehingga pemilu presiden selalu selesai dalam satu putaran."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Karena penduduk Indonesia tersebar tidak merata di ribuan pulau, syarat sebaran provinsi menjamin Presiden adalah simbol persatuan nasional bagi segenap bangsa, bukan hanya pemenang di pulau tertentu. Cek opsi ✗ A. Tujuan utamanya adalah legitimasi integrasi nasional, bukan penyusutan jumlah partai. ✗ B. Tidak berkaitan dengan pengurangan peran pengawasan DPD. ✗ C. Tidak ada kaitannya dengan jaminan kemenangan kepala daerah. ✓ D. Tepat: mencegah terpilihnya presiden yang hanya mengandalkan suara padat di satu-dua pulau tanpa dukungan representatif dari wilayah lain. ✗ E. Aturan ini justru memungkinkan terjadinya putaran kedua jika syarat sebaran tidak terpenuhi. Unsur terkait UUD NRI 1945 (Pasal 6A ayat 3 & Integrasi Bangsa). Rekayasa konstitusional dalam Pasal 6A ayat (3) adalah bentuk konkret menjaga keutuhan NKRI dan kebhinnekaan wilayah dalam sistem demokrasi langsung. Jebakan TWK Banyak peserta mengira syarat 50%+1 sudah cukup secara demokratis, padahal tanpa syarat sebaran 20% di >50% provinsi, daerah berpenduduk sedikit akan terabaikan secara politik. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Para pendiri bangsa memilih bentuk negara kesatuan, namun sepakat bahwa negara sebesar Indonesia tidak mungkin dikelola secara sentralistis. Prinsip pengelolaan yang tepat menurut gagasan Mohammad Hatta dan Muhammad Yamin adalah ....",
+      "pilihan": {
+        "A": "Menjalankan asas desentralisasi dan dekonsentrasi dengan melibatkan peran aktif daerah sesuai potensi masing-masing.",
+        "B": "Menyeragamkan seluruh sistem pemerintahan desa dan kota dari pusat agar administrasi nasional mudah dikendalikan.",
+        "C": "Mengubah bentuk negara menjadi serikat secara de facto agar setiap provinsi bebas membuat mata uang sendiri.",
+        "D": "Memusatkan seluruh pengelolaan anggaran pendapatan daerah di ibu kota negara demi mencegah korupsi daerah.",
+        "E": "Membebaskan daerah membuat kebijakan luar negeri dan pertahanan sendiri untuk mempercepat investasi asing."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Menurut Hatta, negara perlu 'dikelola secara bergotong-royong', sedangkan Yamin menggagas negara kesatuan yang melangsungkan prinsip dekonsentrasi dan desentralisasi. Tujuannya agar daerah menjadi subjek pembangunan, bukan sekadar objek. Campuran #2 Cek opsi ✓ A. Tepat: kesatuan nasional tetap terjaga, sementara daerah diberdayakan melalui desentralisasi dan dekonsentrasi sesuai kekhasan lokal. ✗ B. Penyeragaman sistem desa/daerah di masa lalu (UU 5/1974 & 5/1979) justru dikritik karena mengabaikan keragaman lokal. ✗ C. Mata uang, pertahanan, dan politik luar negeri adalah kewenangan mutlak pusat. ✗ D. Sentralisasi penuh anggaran di pusat mengabaikan asas otonomi daerah dan keadilan perimbangan keuangan. ✗ E. Pertahanan dan politik luar negeri tidak boleh didesentralisasikan ke daerah. Unsur terkait NKRI & Asas Otonomi Daerah. Belajar dari sentralisme masa lalu yang memicu ketimpangan, NKRI modern memadukan kedaulatan tunggal dengan otonomi seluas-luasnya dalam bingkai kesatuan. Jebakan TWK Opsi B terdengar rapi secara administratif ('mudah dikendalikan'), padahal penyeragaman sentralistis itulah yang pernah memicu gejolak daerah. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah KMB membentuk Republik Indonesia Serikat, muncul pergolakan daerah yang mengancam keutuhan bangsa. Mohammad Natsir mengajukan Mosi Integral pada 3 April 1950. Esensi utama dari mosi tersebut adalah ....",
+      "pilihan": {
+        "A": "Meminta campur tangan Belanda untuk menengahi konflik antara pemerintah federal dan negara-negara bagian.",
+        "B": "Menetapkan hukum darurat perang di seluruh wilayah Nusantara selama lima tahun untuk menumpas oposisi.",
+        "C": "Menyatukan kehendak jiwa seluruh elemen bangsa untuk menyelesaikan krisis secara menyeluruh demi keselamatan negara.",
+        "D": "Menuntut pembubaran parlemen RIS secara paksa dengan mengerahkan kekuatan militer di seluruh negara bagian.",
+        "E": "Mempertahankan sistem federal dengan menambah jumlah negara bagian agar pembagian kekuasaan lebih merata."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Mosi Integral Natsir bersifat netral dari sekadar debat unitarisme vs federalisme; kata 'integral' berarti penyelesaian menyeluruh berdasarkan persatuan kehendak jiwa untuk menyelamatkan negara, yang akhirnya mengantarkan kembali ke NKRI. Cek opsi ✗ A. Tidak ada permintaan campur tangan Belanda. ✗ B. Bukan penetapan darurat perang selama lima tahun. ✓ C. Tepat: fokus utamanya adalah persatuan dan penyelesaian komprehensif demi keselamatan bangsa dari disintegrasi. ✗ D. Mosi ditempuh melalui jalur konstitusional parlemen yang damai, bukan pengerahan militer. ✗ E. Justru kesadaran persatuan dari mosi ini bermuara pada peleburan negara bagian kembali ke NKRI pada 17 Agustus 1950. Unsur terkait Sejarah NKRI (Mosi Integral Natsir 1950). Mosi Integral Natsir menjadi monumen sejarah bagaimana perbedaan politik di parlemen dapat disatukan oleh kesadaran menyelamatkan eksistensi bangsa. Campuran #2 Jebakan TWK Banyak yang mengira Mosi Integral Natsir langsung berisi tuntutan 'balkanisasi/pembubaran paksa', padahal kekuatannya terletak pada seruan persatuan menyeluruh (integral). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam merumuskan konsep bangsa Indonesia, Soekarno melengkapi teori kehendak bersatu (Ernest Renan) dan persamaan nasib/watak (Otto Bauer) dengan teori geopolitik. Alasan utama perlunya unsur geopolitik tersebut adalah ....",
+      "pilihan": {
+        "A": "Letak geografis Indonesia yang terpisah oleh lautan menuntut setiap pulau mendirikan pemerintahan berdaulat sendiri.",
+        "B": "Faktor keturunan biologis dan kesamaan bahasa ibu merupakan syarat mutlak berdirinya sebuah negara modern.",
+        "C": "Kekayaan alam di suatu pulau hanya boleh dinikmati oleh penduduk yang lahir dan menetap di pulau tersebut.",
+        "D": "Batas wilayah suatu negara ditentukan semata-mata oleh kekuatan militer tanpa memerlukan pengakuan peta geografis.",
+        "E": "Kesamaan kehendak satu suku di daerah tertentu saja belum membentuk satu bangsa tanpa kesatuan ruang wilayah tanah air."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Menurut Bung Karno, rakyat Minangkabau, Sunda, atau Yogya masing-masing punya kehendak bersatu (le desir d'etre ensemble), tetapi mereka hanyalah bagian kecil; bangsa Indonesia adalah seluruh manusia yang berdiam di satu kesatuan geopolitik Nusantara dari Sabang hingga Merauke. Cek opsi ✗ A. Lautan justru dipandang sebagai pemersatu kesatuan wilayah, bukan pemisah kedaulatan pulau. ✗ B. Bangsa Indonesia terdiri atas ribuan suku dan ratusan bahasa yang dipersatukan oleh tekad bersama, bukan kesamaan biologis. ✗ C. Kekayaan alam di seluruh wilayah geopolitik NKRI diperuntukkan bagi kemakmuran seluruh rakyat Indonesia. ✗ D. Geopolitik justru bertumpu pada kesatuan peta geografis tanah dan air beserta kehidupan politiknya. ✓ E. Tepat: geopolitik mengikat ikatan jiwa dan persamaan nasib ke dalam satu wadah wilayah kepulauan Indonesia yang utuh. Unsur terkait NKRI & Teori Geopolitik Kebangsaan. Integrasi antara jiwa (Renan), watak senasib (Bauer), dan ruang hidup Nusantara (Geopolitik) melahirkan konsepsi NKRI sebagai negara kepulauan yang utuh. Jebakan TWK Pengecoh A membalik makna laut dari 'pemersatu' menjadi 'pemisah pulau'. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebelum Deklarasi Djuanda 13 Desember 1957, laut antarpulau Indonesia berstatus perairan internasional karena batas laut teritorial hanya diukur 3 mil dari garis pantai. Dampak strategis paling besar dari Deklarasi Djuanda yang kemudian diakui UNCLOS 1982 adalah ....",
+      "pilihan": {
+        "A": "Laut di antara pulau-pulau Indonesia berubah menjadi perairan nasional yang menyatukan wilayah daratan sebagai satu negara kepulauan.",
+        "B": "Seluruh kapal dagang asing dilarang melintasi perairan Indonesia.",
+        "C": "Batas wilayah daratan Indonesia meluas hingga mencakup seluruh semenanjung daratan Asia Tenggara.",
+        "D": "Setiap provinsi pesisir memperoleh kewenangan penuh menyewakan pulau-pulau kecil kepada negara lain.",
+        "E": "Indonesia tidak lagi memerlukan perjanjian batas maritim dengan negara tetangga karena sudah diakui PBB."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Deklarasi Djuanda mengubah paradigma: laut bukan lagi pemisah, melainkan pemersatu wilayah NKRI dengan batas laut teritorial 12 mil dari garis pangkal terluar, menambah luas wilayah Indonesia sekitar 2 juta km² (dikukuhkan di Pasal 25A UUD 1945). Cek opsi ✓ A. Tepat: mengakui konsep negara kepulauan (archipelagic state) sehingga perairan antarpulau berada di bawah kedaulatan penuh Indonesia. ✗ B. UNCLOS 1982 tetap menjamin hak lintas damai dan alur laut kepulauan (ALKI) sesuai hukum laut internasional. ✗ C. Deklarasi Djuanda menyatukan perairan antarpulau Indonesia, bukan mencaplok daratan negara lain. Campuran #2 ✗ D. Kedaulatan wilayah berada di tangan negara kesatuan, tidak bisa disewakan sepihak oleh provinsi. ✗ E. Penetapan batas maritim (seperti ZEE dan landas kontinen) dengan negara tetangga tetap memerlukan perundingan bilateral/regional. Unsur terkait NKRI sebagai Negara Kepulauan (Pasal 25A UUD 1945). Pasal 25A UUD 1945 mengukuhkan Indonesia sebagai negara kepulauan berciri Nusantara agar batas geografis negara memiliki landasan konstitusional yang kuat. Jebakan TWK Opsi B ('melarang seluruh kapal dagang asing melintas') terdengar sangat berdaulat, padahal bertentangan dengan ketentuan hak lintas damai dalam UNCLOS 1982. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meskipun Indonesia telah kembali ke bentuk NKRI pada 17 Agustus 1950, kurun 1950–1958 tetap diwarnai berbagai pemberontakan daerah (seperti RMS, Andi Azis, dan PRRI/Permesta). Akar masalah yang dapat dipetik sebagai pelajaran menjaga NKRI saat ini adalah ....",
+      "pilihan": {
+        "A": "Keberhasilan sistem pemerintahan presidensial saat itu dalam meredam seluruh aspirasi politik daerah.",
+        "B": "Tidak adanya pengakuan internasional terhadap kemerdekaan Indonesia setelah Konferensi Meja Bundar.",
+        "C": "Kesepakatan seluruh partai politik untuk membubarkan diri demi membentuk satu partai tunggal nasional.",
+        "D": "Ketidakselarasan hubungan pusat–daerah, ketimpangan pembangunan, serta pertentangan ideologi yang tidak dikelola secara adil.",
+        "E": "Terlalu besarnya porsi anggaran pembangunan yang diberikan pemerintah pusat kepada wilayah di luar Pulau Jawa."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Pergolakan dan pemberontakan pasca-kemerdekaan dipicu ketimpangan, penyalahgunaan kekuasaan, konflik vertikal pusat–daerah, dan pertentangan ideologi. Cek opsi ✗ A. Pada periode 1950–1958 sistem yang berlaku di bawah UUDS 1950 adalah parlementer, bukan presidensial. ✗ B. Setelah KMB (27 Desember 1949), kedaulatan Indonesia justru telah diakui secara internasional. ✗ C. Periode tersebut justru diwarnai sistem multipartai yang terfragmentasi. ✓ D. Tepat: ketidakadilan pembangunan dan ketegangan pusat–daerah menjadi pelajaran agar otonomi dan keadilan ekonomi terus dijaga. ✗ E. Justru keluhan daerah saat itu antara lain dipicu ketimpangan perhatian pembangunan di luar pusat. Unsur terkait Sejarah NKRI & Pencegahan Disintegrasi. Menjaga NKRI menuntut kepekaan terhadap aspirasi daerah dan pemerataan hasil pembangunan agar tidak muncul perasaan dianaktirikan. Jebakan TWK Perhatikan fakta historis sistem pemerintahan pada opsi A (UUDS 1950 menganut sistem parlementer, bukan presidensial). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Secara etimologis, kata toleransi berasal dari bahasa Latin 'tollere' yang berarti mengangkat atau memikul bersama. Berdasarkan pemaknaan tersebut, sikap toleransi yang sejati dalam masyarakat majemuk menuntut adanya ....",
+      "pilihan": {
+        "A": "Kesepakatan untuk tidak pernah membicarakan isu sosial maupun kemasyarakatan dalam forum warga desa.",
+        "B": "Penyerahan seluruh pengambilan keputusan lingkungan kepada satu kelompok saja demi menghindari perdebatan.",
+        "C": "Kesediaan aktif memulai sikap menghargai orang lain dari diri sendiri yang dibangun secara dua arah dan timbal balik.",
+        "D": "Sikap membiarkan tetangga yang berbeda latar belakang asalkan mereka tidak pernah berinteraksi dengan kita.",
+        "E": "Tuntutan agar pihak lain menghargai keyakinan kita terlebih dahulu sebelum kita bersedia menghormati hak mereka."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Toleransi meniscayakan sikap aktif memulai menghargai dari diri sendiri (bukan menunggu dihargai dulu), lalu bermakna penuh bila berjalan dua arah dan timbal balik. Cek opsi ✗ A. Menghindari diskusi masalah bersama tidak menyelesaikan persoalan warga. ✗ B. Menyerahkan keputusan hanya kepada satu kelompok mengabaikan prinsip kesetaraan dan musyawarah. ✓ C. Tepat: toleransi aktif berarti ikut memikul beban kebersamaan, dimulai dari diri sendiri, dan saling menghormati secara timbal balik. ✗ D. Membiarkan tanpa mau berinteraksi adalah sikap acuh tak acuh (toleransi pasif/isolasi), bukan memikul bersama. ✗ E. Menuntut orang lain menghargai kita dulu justru menghambat lahirnya kerukunan. Unsur terkait Bhinneka Tunggal Ika & Toleransi Sosial. Toleransi bukan sekadar 'tidak mengganggu', melainkan kesediaan tulus hadir, bekerja sama, dan saling menopang di tengah perbedaan. Jebakan TWK Opsi D sering dianggap sudah cukup sebagai definisi toleransi ('yang penting tidak mengganggu'), padahal makna sejati 'tollere' jauh lebih aktif. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KONSENSUS-CAMPURAN-02-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kemajemukan bangsa Indonesia ditandai oleh perbedaan horizontal (suku, agama, ras, bahasa) serta perbedaan vertikal (capaian prestasi, tingkat pendidikan, kondisi ekonomi). Kebijakan publik yang tepat menyikapi kedua dimensi tersebut adalah ....",
+      "pilihan": {
+        "A": "Menyamakan seluruh capaian prestasi individu secara paksa tanpa memperhatikan usaha dan kompetensi kerja.",
+        "B": "Menghormati perbedaan horizontal sebagai kekayaan setara, sekaligus mempersempit kesenjangan vertikal melalui akses pendidikan dan ekonomi.",
+        "C": "Menghapus perbedaan horizontal melalui asimilasi paksa dan membiarkan kesenjangan vertikal berjalan sesuai hukum alam.",
+        "D": "Memberikan hak politik lebih besar kepada kelompok berpendidikan tinggi dan kaya raya dalam pemilihan umum.",
+        "E": "Mengelompokkan permukiman warga berdasarkan tingkat pendapatan agar tata kelola keamanan lingkungan lebih mudah."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Keragaman horizontal (kultural yang setara) berbeda dari keragaman vertikal (strata sosial-ekonomi akibat akses/prestasi). Negara harus merawat keragaman horizontal dan menjembatani ketimpangan vertikal lewat keadilan sosial. Cek opsi ✗ A. Menyamakan hasil tanpa menghargai kerja keras mematikan motivasi dan inovasi; yang harus disamakan adalah kesempatan dan aksesnya. ✓ B. Tepat: perbedaan suku/agama dirawat dalam kesetaraan, sementara kesenjangan ekonomi/pendidikan dijembatani lewat pemerataan akses. ✗ C. Terbalik total: merusak keragaman budaya dan membiarkan kemiskinan struktural. ✗ D. Hak pilih warga negara bersifat setara (satu orang satu suara), tidak dibedakan berdasar kekayaan atau ijazah. ✗ E. Pengelompokan permukiman berdasar kelas ekonomi memperlebar segregasi sosial. Campuran #2 Unsur terkait Bhinneka Tunggal Ika & Keadilan Sosial. Membedakan mana perbedaan yang harus dilestarikan (horizontal/budaya) dan mana kesenjangan yang harus dipersempit (vertikal/kemiskinan) adalah kunci kebijakan kebangsaan. Jebakan TWK Opsi A adalah jebakan egalitarianisme keliru ('menyamakan hasil secara paksa'), padahal tugas negara adalah pemerataan akses dan kesempatan. ✓ Jawaban: B Campuran #2 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Campuran Paket 2.pdf.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20,
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

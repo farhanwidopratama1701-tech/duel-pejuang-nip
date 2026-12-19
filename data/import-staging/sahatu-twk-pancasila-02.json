@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-pancasila-02",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-001",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Seorang pengendara menuntut jalan raya yang mulus dan aman, namun ia sendiri kerap menerobos lampu lalu lintas dan memarkir kendaraan di trotoar pejalan kaki. Perilaku tersebut bertentangan dengan nilai sila kelima karena mengabaikan …",
+      "pilihan": {
+        "A": "Keseimbangan antara hak yang dituntut dan kewajiban yang harus dijalankan",
+        "B": "Hak asasi warga negara untuk menggunakan fasilitas jalan secara bebas",
+        "C": "Pentingnya musyawarah warga sebelum menetapkan aturan lalu lintas",
+        "D": "Kebebasan individu dalam memanfaatkan ruang publik di perkotaan",
+        "E": "Upaya menjaga persatuan antarpengguna jalan di kawasan padat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Salah satu butir sila kelima adalah menjaga keseimbangan antara hak dan kewajiban serta menghormati hak orang lain. Menuntut jalan mulus adalah hak, sedangkan mematuhi lampu lalu lintas dan tidak memarkir di trotoar adalah kewajiban. Pengendara menuntut haknya tetapi mengabaikan kewajibannya. Cek opsi ✓ A. Pengendara mengabaikan keseimbangan antara hak yang dituntut dan kewajiban yang harus dijalankan. ✗ B. Hak menggunakan jalan tidak diabaikan. Yang diabaikan adalah kewajiban mematuhi aturan. ✗ C. Musyawarah tidak relevan dengan perilaku individu menerobos lampu lalu lintas. ✗ D. Kebebasan individu bukan nilai yang diabaikan. Justru perilaku pengendara menyalahgunakan kebebasan. ✗ E. Persatuan antarpengguna jalan bukan inti masalah. Unsur terkait Butir sila kelima: keseimbangan hak dan kewajiban. Struktur kasus: menuntut (hak), tetapi kerap menerobos dan memarkir sembarangan (mengabaikan kewajiban). Pola ini selalu menunjuk pada keseimbangan hak dan kewajiban. Jebakan TWK Opsi B dan D memakai kata hak dan kebebasan agar terlihat membela pengendara. Waspadai opsi yang membenarkan perilaku yang dikritik dalam soal. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-002",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Sebuah koperasi memberikan pinjaman modal tanpa bunga serta pendampingan usaha bagi pedagang kecil agar mereka mampu berdikari dan lepas dari jerat rentenir. Langkah ini mencerminkan butir sila kelima, yaitu …",
+      "pilihan": {
+        "A": "Suka memberi pertolongan kepada orang lain agar dapat berdiri mandiri",
+        "B": "Mengembangkan sikap tenggang rasa dalam pergaulan antarindividu",
+        "C": "Mengutamakan musyawarah mufakat dalam setiap pengambilan keputusan",
+        "D": "Membina kerukunan hidup di antara sesama umat beragama",
+        "E": "Memajukan pergaulan demi persatuan dan kesatuan bangsa"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Salah satu butir sila kelima adalah suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri. Pinjaman modal tanpa bunga dan pendampingan usaha membantu pedagang kecil menjadi mandiri dan lepas dari rentenir. Ini bentuk kekeluargaan dan keadilan sosial yang sekaligus memberdayakan. Cek opsi ✓ A. Koperasi memberi pertolongan agar pedagang kecil dapat berdiri mandiri. ✗ B. Tenggang rasa adalah butir sila kedua, bukan inti tindakan memberi modal. ✗ C. Musyawarah mufakat adalah butir sila keempat dan tidak disebut dalam kasus. ✗ D. Kerukunan antarumat beragama adalah butir sila pertama. Pancasila #2 ✗ E. Persatuan dan kesatuan bangsa adalah butir sila ketiga. Unsur terkait Butir sila kelima: memberi pertolongan agar orang lain berdiri sendiri. Kata kunci pada soal: mampu berdikari dan lepas dari jerat rentenir. Keduanya cocok dengan butir yang menyebut agar dapat berdiri sendiri. Jebakan TWK Pada soal yang menanyakan butir sila, seluruh opsi biasanya berasal dari butir sila lain. Cukup cocokkan kata kunci kasus dengan butir yang paling mirip. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-003",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Warga kelurahan melakukan kolaborasi membangun saluran irigasi lingkungan dan perpustakaan kampung secara swadaya agar seluruh warga memperoleh manfaat yang sama. Kegiatan tersebut mencerminkan pengamalan sila kelima karena …",
+      "pilihan": {
+        "A": "Mengembangkan suasana kekeluargaan dan kegotongroyongan demi kemajuan merata",
+        "B": "Menunjukkan kemandirian warga tanpa perlu mematuhi peraturan daerah",
+        "C": "Mengutamakan penghargaan terhadap martabat individu dalam pergaulan",
+        "D": "Membina kerukunan antarumat beragama melalui kegiatan sosial bersama",
+        "E": "Mengedepankan musyawarah mufakat dalam menyelesaikan sengketa warga"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Butir sila kelima: mengembangkan perbuatan luhur yang mencerminkan sikap dan suasana kekeluargaan dan kegotongroyongan, serta bersama-sama mewujudkan kemajuan yang merata dan berkeadilan. Warga yang membangun irigasi dan perpustakaan secara swadaya agar seluruh warga memperoleh manfaat sama mencerminkan butir tersebut. Cek opsi ✓ A. Kegiatan itu mengembangkan kekeluargaan dan kegotongroyongan demi kemajuan yang merata. ✗ B. Kemandirian warga tidak berarti tidak perlu mematuhi peraturan daerah. Opsi ini membenarkan pelanggaran aturan. ✗ C. Penghargaan terhadap martabat individu berkaitan dengan sila kedua. ✗ D. Soal tidak menyebut kerukunan antarumat beragama, yang merupakan sila pertama. ✗ E. Penyelesaian sengketa tidak disebut dalam kasus, dan musyawarah mufakat adalah sila keempat. Unsur terkait Butir sila kelima: gotong royong dan kemajuan merata. Kata kunci pada soal: kolaborasi, swadaya, dan manfaat yang sama bagi seluruh warga. Itulah gotong royong dan pemerataan. Jebakan TWK Opsi B memuat kata kemandirian agar terkesan sejalan dengan swadaya, tetapi menambahkan kalimat yang melanggar aturan. Waspadai kalimat benar yang disisipi klaim salah. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-004",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Pelestarian bahasa daerah oleh pemerintah daerah yang berjalan beriringan dengan penggunaan bahasa Indonesia sebagai bahasa negara di forum resmi mencerminkan pengamalan sila ketiga karena …",
+      "pilihan": {
+        "A": "Menempatkan bahasa daerah sebagai pengganti bahasa persatuan secara bertahap",
+        "B": "Merawat keragaman budaya lokal sebagai kekayaan yang memperkokoh persatuan",
+        "C": "Membatasi penggunaan bahasa asing dalam kegiatan pendidikan dan ilmu pengetahuan",
+        "D": "Menyeragamkan dialek masyarakat agar komunikasi antarwilayah lebih efisien",
+        "E": "Menjadikan pelestarian tradisi sebagai urusan kelompok budayawan semata"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Sila ketiga mengajarkan persatuan atas dasar Bhinneka Tunggal Ika. Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional (Pasal 32 ayat 2 UUD 1945), sedangkan bahasa negara adalah Bahasa Indonesia (Pasal 36) yang menjadi bahasa persatuan sejak Sumpah Pemuda 1928. Keduanya berjalan bersama: keragaman dirawat, persatuan diperkokoh. Cek opsi ✗ A. Bahasa daerah tidak menggantikan bahasa persatuan. Keduanya berfungsi berbeda dan berdampingan. ✓ B. Pelestarian bahasa daerah merawat keragaman budaya lokal sebagai kekayaan yang memperkokoh persatuan. ✗ C. Soal tidak menyangkut pembatasan bahasa asing, dan pembatasan itu bukan nilai sila ketiga. ✗ D. Menyeragamkan dialek bertentangan dengan Bhinneka Tunggal Ika dan menghapus keragaman. ✗ E. Pelestarian tradisi adalah tanggung jawab seluruh masyarakat dan pemerintah, bukan hanya budayawan. Unsur terkait Sila ketiga, Pasal 32 dan 36 UUD 1945, serta Bhinneka Tunggal Ika. Kata kunci: beriringan. Persatuan yang dimaksud sila ketiga adalah persatuan dalam keberagaman, bukan penyeragaman dan bukan penggantian. Jebakan TWK Opsi A dan D ekstrem ke dua arah: mengganti dan menyeragamkan. Jawaban benar menjaga keduanya sekaligus. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-005",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Perhatikan upaya berikut dalam membumikan Pancasila di kalangan generasi muda! (1) Membatasi akses generasi muda terhadap perkembangan teknologi digital (2) Menghadirkan keteladanan nyata tokoh publik dalam bersikap jujur dan adil (3) Mendiskusikan studi kasus aktual seperti intoleransi dan ketimpangan sosial (4) Mewajibkan hafalan seluruh butir Pancasila untuk menanamkan nilai-nilai Pancasila di kalangan generasi muda (5) Mengemas nilai Pancasila melalui konten kreatif yang dekat dengan keseharian Upaya yang paling efektif ditunjukkan oleh nomor …",
+      "pilihan": {
+        "A": "(1), (2), dan (4)",
+        "B": "(1), (3), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(2), (3), dan (5)",
+        "E": "(1), (2), dan (3)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Penanaman nilai pada generasi muda efektif bila bersifat teladan, kontekstual, dan dekat dengan keseharian. Keteladanan memberi contoh nyata, diskusi kasus aktual melatih penerapan nilai pada masalah nyata, dan konten kreatif menjangkau mereka dengan bahasa yang akrab. Pembatasan paksa dan hafalan semata tidak menumbuhkan penghayatan. Telaah tiap nomor (1) Membatasi akses teknologi digital tidak realistis dan menutup peluang, sehingga tidak efektif (tidak sesuai). (2) Keteladanan nyata tokoh publik (sesuai). (3) Diskusi studi kasus aktual (sesuai). (4) Mewajibkan hafalan hanya menanamkan pengetahuan, bukan penghayatan dan perilaku (kurang efektif). (5) Konten kreatif yang dekat dengan keseharian (sesuai). Pancasila #2 Cek opsi ✗ A. Memuat nomor (1) dan (4). ✗ B. Memuat nomor (1). ✗ C. Memuat nomor (4). ✓ D. Nomor (2), (3), dan (5) paling efektif. ✗ E. Memuat nomor (1). Unsur terkait Pengamalan Pancasila sebagai nilai praksis dan pandangan hidup. Soal meminta yang paling efektif. Pilih upaya yang mengubah pengalaman dan perilaku (teladan, diskusi, konten), bukan yang hanya mengatur atau menghafalkan. Jebakan TWK Nomor (4) tampak resmi dan tegas, tetapi hafalan tidak otomatis melahirkan penghayatan. Nomor (1) tampak protektif, tetapi membatasi tidak menyelesaikan masalah. Pada soal \"paling efektif\", hindari opsi yang melarang atau memaksa. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-006",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Seorang saksi kunci tetap memberikan kesaksian yang jujur di pengadilan meskipun mendapat tekanan dari pihak berpengaruh demi membela korban ketidakadilan. Tindakan saksi tersebut mencerminkan butir sila kedua, yaitu …",
+      "pilihan": {
+        "A": "Mengutamakan musyawarah untuk menyelesaikan perkara di luar pengadilan",
+        "B": "Berani membela kebenaran dan keadilan demi tegaknya martabat manusia",
+        "C": "Menjaga persatuan dengan menghindari konflik terbuka antarwarga",
+        "D": "Mewujudkan pemerataan kesejahteraan ekonomi bagi masyarakat sekitar",
+        "E": "Menghormati kebebasan berkeyakinan setiap pihak yang berperkara"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Salah satu butir sila kedua adalah berani membela kebenaran dan keadilan. Saksi yang tetap jujur meski ditekan pihak berpengaruh membela korban dan menegakkan martabat manusia. Cek opsi ✗ A. Musyawarah di luar pengadilan bukan tindakan saksi. Saksi memberi keterangan di muka pengadilan. ✓ B. Saksi berani membela kebenaran dan keadilan demi tegaknya martabat manusia. ✗ C. Menghindari konflik terbuka bertolak belakang dengan keberanian saksi menghadapi tekanan. ✗ D. Pemerataan kesejahteraan ekonomi tidak berkaitan dengan kesaksian. ✗ E. Kebebasan berkeyakinan tidak menjadi isu dalam kasus. Unsur terkait Butir sila kedua: berani membela kebenaran dan keadilan. Kata kunci pada soal: tetap jujur, tekanan, membela korban ketidakadilan. Semuanya merujuk pada keberanian membela kebenaran dan keadilan. Jebakan TWK Opsi C menawarkan damai, tetapi dengan cara menghindari kebenaran. Perdamaian yang dibangun dengan mengorbankan keadilan bukan jawaban. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-007",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Perhatikan perilaku berikut dalam kehidupan bermasyarakat yang majemuk! (1) Membina kerukunan hidup di antara sesama umat beragama dan berkepercayaan (2) Tidak memaksakan suatu agama dan kepercayaan kepada orang lain (3) Menghormati kebebasan menjalankan ibadah sesuai keyakinan masing-masing (4) Mengikuti ritual ibadah agama lain sebagai bentuk toleransi dan mempelajari keragaman agama di Indonesia (5) Mengapresiasi lukisan bertema religi karya pelukis asal Indonesia Sikap yang sesuai dengan pengamalan sila pertama ditunjukkan oleh nomor …",
+      "pilihan": {
+        "A": "(1), (2), dan (4)",
+        "B": "(1), (3), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(1), (2), dan (3)",
+        "E": "(2), (4), dan (5)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Butir sila pertama: percaya dan takwa kepada Tuhan YME sesuai agama dan kepercayaan masing-masing, hormat-menghormati dan bekerja sama antarpemeluk agama, membina kerukunan hidup antarumat beragama, saling menghormati kebebasan beribadah, dan tidak memaksakan agama atau kepercayaan kepada orang lain. Telaah tiap nomor (1) Membina kerukunan antarumat beragama dan berkepercayaan (sesuai). (2) Tidak memaksakan agama kepada orang lain (sesuai). (3) Menghormati kebebasan beribadah masing-masing (sesuai). (4) Mengikuti ritual ibadah agama lain melampaui batas toleransi, karena toleransi berarti menghormati, bukan ikut beribadah menurut agama lain (tidak sesuai). (5) Mengapresiasi lukisan bertema religi adalah sikap apresiasi seni, bukan butir pengamalan sila pertama (tidak sesuai). Cek opsi ✗ A. Memuat nomor (4). ✗ B. Memuat nomor (5). ✗ C. Memuat nomor (4). ✓ D. Nomor (1), (2), dan (3) seluruhnya sesuai. ✗ E. Memuat nomor (4) dan (5). Unsur terkait Butir sila pertama dan toleransi beragama. Nomor (1), (2), dan (3) adalah butir yang bunyinya hampir sama dengan butir pengamalan sila pertama, sehingga mudah dikenali. Dua nomor pengecoh baru muncul pada (4) dan (5). Jebakan TWK Nomor (4) memakai alasan toleransi agar terlihat benar. Batas toleransi adalah menghormati, bukan mencampuradukkan ibadah. Nomor (5) benar sebagai sikap pribadi, tetapi bukan butir sila pertama. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-008",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Dalam musyawarah desa, usulan seorang warga mengenai lokasi pembangunan balai pertemuan tidak terpilih karena mayoritas peserta menilai lokasi lain lebih strategis bagi semua dusun. Sikap paling tepat yang mencerminkan sila keempat adalah …",
+      "pilihan": {
+        "A": "Mengajukan keberatan berulang kali agar rapat diulang kembali",
+        "B": "Menarik diri dari seluruh kegiatan pembangunan desa sebagai bentuk protes",
+        "C": "Menerima dan ikut menyukseskan keputusan bersama dengan iktikad baik",
+        "D": "Membentuk kelompok tandingan untuk membangun fasilitas di lokasi usulannya",
+        "E": "Meminta kepala desa membatalkan hasil rapat demi menjaga perasaan warga"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Butir sila keempat: menghormati dan menjunjung tinggi setiap keputusan hasil musyawarah, serta menerima dan melaksanakannya dengan iktikad baik dan rasa tanggung jawab. Usulan yang tidak terpilih tidak boleh dijadikan alasan memprotes atau menolak keputusan. Keputusan ini diambil karena lebih bermanfaat bagi semua dusun. Cek opsi ✗ A. Mengajukan keberatan berulang agar rapat diulang tidak menghormati hasil musyawarah. Pancasila #2 ✗ B. Menarik diri dari seluruh kegiatan merugikan kepentingan bersama dan menunjukkan sikap egois. ✓ C. Menerima dan ikut menyukseskan keputusan bersama dengan iktikad baik. ✗ D. Membentuk kelompok tandingan memecah kebersamaan. ✗ E. Meminta pembatalan hasil rapat demi perasaan pribadi mengutamakan kepentingan pribadi atas keputusan bersama. Unsur terkait Butir sila keempat: menghormati keputusan musyawarah dengan iktikad baik. Setelah musyawarah selesai, sikap yang sesuai adalah menerima dan melaksanakan. Opsi yang mempertahankan kepentingan pribadi (A, B, D, E) otomatis gugur. Jebakan TWK Opsi A, B, D, dan E semuanya berbentuk penolakan, dengan tingkat berbeda. Hanya satu opsi yang berbentuk menerima dan berpartisipasi. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-009",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Aparatur pelayanan publik dilarang membeda-bedakan perlakuan terhadap masyarakat berdasarkan status ekonomi, latar belakang suku, maupun penampilan fisik. Mengapa hal tersebut diatur dalam Pancasila?",
+      "pilihan": {
+        "A": "Karena setiap manusia memiliki harkat dan martabat luhur yang setara sejak lahir",
+        "B": "Karena kesetaraan sosial menuntut penyeragaman peran dan profesi seluruh warga negara",
+        "C": "Karena pelayanan publik harus diprioritaskan bagi kelompok masyarakat yang paling membutuhkan",
+        "D": "Karena perbedaan latar belakang budaya berpotensi menghambat efektivitas administrasi pemerintahan",
+        "E": "Karena negara bertanggung jawab menjamin kesamaan tingkat pendapatan bagi setiap penduduk"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sila kedua mengakui persamaan derajat, hak, dan kewajiban setiap manusia tanpa membeda-bedakan suku, keturunan, agama, kedudukan sosial, dan sebagainya. Aparatur pelayanan publik dilarang membeda-bedakan karena setiap manusia memiliki harkat dan martabat luhur yang setara sejak lahir. Cek opsi ✓ A. Setiap manusia memiliki harkat dan martabat luhur yang setara sejak lahir. Inilah dasar filosofis larangan diskriminasi. ✗ B. Kesetaraan tidak berarti penyeragaman peran dan profesi. Setiap orang tetap boleh berbeda peran. ✗ C. Memprioritaskan kelompok yang paling membutuhkan adalah kebijakan afirmatif yang berbeda, dan bukan alasan larangan diskriminasi. ✗ D. Perbedaan budaya bukan penghambat. Menjadikannya alasan justru membenarkan diskriminasi. ✗ E. Negara tidak menjamin kesamaan tingkat pendapatan setiap penduduk. Yang dijamin adalah kesamaan perlakuan dan kesempatan. Unsur terkait Sila kedua: persamaan derajat dan hak asasi. Pada soal mengapa diatur dalam Pancasila, jawaban benar memuat alasan filosofis (nilai dasar), bukan alasan teknis atau administratif. Pancasila #2 Jebakan TWK Opsi B dan E menukar kesetaraan perlakuan dengan kesamaan hasil. Opsi D memberi alasan administratif yang bukan nilai Pancasila. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-010",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Upaya diplomasi Indonesia memperjuangkan konsep negara kepulauan hingga diakui dalam hukum laut internasional (UNCLOS 1982) menyatukan wilayah darat dan laut menjadi satu kesatuan utuh NKRI. Pencapaian tersebut mengaktualisasikan sila ketiga karena …",
+      "pilihan": {
+        "A": "Menutup seluruh jalur pelayaran internasional di perairan nusantara",
+        "B": "Memperkokoh persatuan wilayah tanah air sebagai satu kesatuan bangsa",
+        "C": "Mengutamakan kepentingan ekonomi maritim di atas kedaulatan hukum",
+        "D": "Menyeragamkan tata kelola pemerintahan seluruh provinsi kepulauan",
+        "E": "Mengalihkan tanggung jawab pengamanan laut kepada organisasi regional"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Konsep negara kepulauan diperjuangkan sejak Deklarasi Djuanda 1957 dan diakui dalam UNCLOS 1982. Pengakuan ini menyatukan darat dan laut menjadi satu kesatuan wilayah NKRI, sehingga laut menjadi pemersatu pulau-pulau. Hal ini sejalan dengan sila ketiga dan Wawasan Nusantara, yang mengutamakan persatuan bangsa dan wilayah. Cek opsi ✗ A. Pengakuan negara kepulauan tidak menutup jalur pelayaran internasional. Kapal asing tetap memiliki hak lintas. ✓ B. Pengakuan memperkokoh persatuan wilayah tanah air sebagai satu kesatuan bangsa. ✗ C. Kedaulatan hukum justru diperkuat, bukan dinomorduakan di bawah kepentingan ekonomi. ✗ D. Pengakuan hukum laut tidak berkaitan dengan penyeragaman tata kelola pemerintahan provinsi. ✗ E. Tanggung jawab pengamanan laut tidak dialihkan kepada organisasi regional. Unsur terkait Sila ketiga, Wawasan Nusantara, dan UNCLOS 1982. Kata kunci pada soal: menyatukan wilayah darat dan laut. Padukan dengan sila ketiga: persatuan, dalam hal ini persatuan wilayah. Jebakan TWK Opsi A dan E berlebihan dan keliru secara hukum laut. Opsi C mengorbankan kedaulatan, sedangkan pengakuan UNCLOS justru memperkuatnya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-011",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Dalam situasi konflik kepentingan antarwilayah, setiap warga negara dituntut menempatkan persatuan dan keselamatan bangsa di atas kepentingan pribadi maupun golongan. Mengapa hal tersebut diatur dalam Pancasila?",
+      "pilihan": {
+        "A": "Karena kepentingan individu tidak memperoleh perlindungan hukum apabila berhadapan dengan kebijakan negara",
+        "B": "Karena seluruh organisasi kemasyarakatan daerah wajib dilebur ke dalam satu wadah nasional",
+        "C": "Karena perbedaan identitas lokal harus dikurangi agar tercipta stabilitas keamanan yang seragam",
+        "D": "Karena keputusan pemerintah pusat tidak dapat dikritik oleh masyarakat di tingkat daerah",
+        "E": "Karena keutuhan bangsa yang majemuk merupakan prasyarat utama tegaknya kedaulatan negara"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sila ketiga menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa di atas kepentingan pribadi dan golongan. Bangsa Indonesia sangat majemuk, sehingga keutuhannya merupakan prasyarat bagi tegaknya kedaulatan negara. Karena itu ketika kepentingan antarwilayah bertabrakan, persatuan diutamakan. Cek opsi ✗ A. Kepentingan individu tetap dilindungi hukum. Mengutamakan persatuan tidak menghapus perlindungan itu. Pancasila #2 ✗ B. Organisasi kemasyarakatan daerah tidak wajib dilebur. Keragaman dihormati dalam Bhinneka Tunggal Ika. ✗ C. Identitas lokal tidak perlu dikurangi. Persatuan dalam keragaman, bukan penyeragaman. ✗ D. Keputusan pemerintah pusat dapat dikritik dalam negara demokrasi. ✓ E. Keutuhan bangsa yang majemuk adalah prasyarat utama tegaknya kedaulatan negara. Unsur terkait Sila ketiga, persatuan, dan kedaulatan negara. Opsi yang benar memberi alasan mengapa persatuan diutamakan, yaitu kedaulatan. Opsi yang salah menghapus keragaman (B, C), meniadakan hak (A), atau menolak kritik (D). Jebakan TWK Opsi A, C, dan D mengubah prinsip mengutamakan menjadi meniadakan. Mengutamakan bukan berarti menghapus kepentingan lain. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-012",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Pemimpin forum musyawarah tidak diperbolehkan memaksakan kehendak pribadinya meskipun memiliki kewenangan struktural lebih tinggi daripada peserta rapat lainnya. Mengapa hal tersebut diatur dalam Pancasila?",
+      "pilihan": {
+        "A": "Karena pengambilan keputusan melalui pemungutan suara terbanyak selalu menghasilkan kebijakan terbaik",
+        "B": "Karena kedaulatan rakyat menuntut kebijaksanaan kolektif yang menghormati suara setiap warga secara setara",
+        "C": "Karena pemimpin rapat hanya bertugas mencatat usulan tanpa memiliki hak menyampaikan pendapat",
+        "D": "Karena musyawarah bertujuan menghindari perdebatan panjang yang memperlambat pelaksanaan program",
+        "E": "Karena setiap warga negara memiliki hak veto untuk membatalkan kesepakatan yang sudah ditetapkan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Sila keempat menempatkan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan. Butir pengamalannya: tidak memaksakan kehendak, mengutamakan musyawarah, dan mengutamakan kepentingan bersama. Pemimpin forum memiliki kewenangan struktural, tetapi kedaulatan ada di tangan rakyat, sehingga keputusan lahir dari kebijaksanaan kolektif yang menghormati suara setiap peserta secara setara. Cek opsi ✗ A. Suara terbanyak tidak selalu menghasilkan kebijakan terbaik, dan Pancasila mengutamakan mufakat. Kata selalu membuat opsi ini keliru. ✓ B. Kedaulatan rakyat menuntut kebijaksanaan kolektif yang menghormati suara setiap warga secara setara. ✗ C. Pemimpin rapat tetap boleh menyampaikan pendapat. Yang dilarang hanya memaksakan kehendak. ✗ D. Tujuan musyawarah bukan menghindari perdebatan, tetapi mencapai mufakat yang bijak. ✗ E. Hak veto bagi setiap warga tidak dikenal dan akan melumpuhkan pengambilan keputusan. Unsur terkait Sila keempat, kedaulatan rakyat, dan butir tidak memaksakan kehendak. Soal menanyakan mengapa pemimpin tidak boleh memaksakan kehendak. Alasan mendasarnya adalah kedaulatan ada pada rakyat dan setiap suara setara. Pancasila #2 Jebakan TWK Opsi C dan E berlebihan: meniadakan hak pemimpin atau memberi hak veto. Opsi A memakai kata mutlak selalu. Opsi D menyederhanakan tujuan musyawarah menjadi soal kecepatan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-013",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Perhatikan pernyataan berikut dalam interaksi sosial sehari-hari! (1) Mengakui persamaan derajat, hak, dan kewajiban tanpa membeda-bedakan (2) Mengembangkan sikap saling tenggang rasa dan tepa selira (3) Berani membela kebenaran dan keadilan bagi pihak yang tertindas (4) Mengutamakan kepentingan bersama saat terjadi perbedaan (5) Mematuhi prosedur pemungutan suara dalam pemilihan umum Implementasi nilai sila kedua ditunjukkan oleh nomor …",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (4)",
+        "C": "(1), (3), dan (5)",
+        "D": "(2), (4), dan (5)",
+        "E": "(3), (4), dan (5)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Butir sila kedua antara lain: mengakui persamaan derajat, hak, dan kewajiban tanpa membeda-bedakan; mengembangkan sikap saling mencintai, tenggang rasa, dan tepa selira; tidak semena-mena terhadap orang lain; dan berani membela kebenaran dan keadilan. Telaah tiap nomor (1) Mengakui persamaan derajat, hak, dan kewajiban (sila kedua). (2) Tenggang rasa dan tepa selira (sila kedua). (3) Berani membela kebenaran dan keadilan (sila kedua). (4) Mengutamakan kepentingan bersama saat terjadi perbedaan menunjukkan kepentingan bersama di atas pribadi atau golongan (sila ketiga dan keempat). (5) Mematuhi prosedur pemungutan suara dalam pemilu adalah partisipasi dalam kedaulatan rakyat (sila keempat). Cek opsi ✓ A. Nomor (1), (2), dan (3) seluruhnya sila kedua. ✗ B. Memuat nomor (4). ✗ C. Memuat nomor (5). ✗ D. Memuat nomor (4) dan (5). ✗ E. Memuat nomor (4) dan (5). Unsur terkait Butir pengamalan sila kedua. Dua nomor pengecoh, (4) dan (5), berkaitan dengan musyawarah, persatuan, dan pemilu. Tandai keduanya, lalu pilih opsi yang tidak memuatnya. Jebakan TWK Nomor (4) dan (5) tampak baik secara umum, tetapi milik sila lain. Pada soal pencocokan sila, uji setiap pernyataan dengan satu pertanyaan: sila mana yang butirnya paling dekat dengan pernyataan ini? ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-014",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Sekelompok pihak mengusulkan penggantian Pancasila dengan ideologi lain karena menganggap rumusan dasar negara saat ini sudah tidak relevan dengan perkembangan zaman. Usulan tersebut berbahaya bagi kelangsungan bangsa karena …",
+      "pilihan": {
+        "A": "Proses perubahan dasar negara memerlukan anggaran politik yang sangat besar",
+        "B": "Ideologi pengganti belum tentu mendapat dukungan seluruh partai politik",
+        "C": "Pancasila telah diakui secara formal sebagai satu-satunya ideologi dunia",
+        "D": "Mengganti dasar negara berarti meruntuhkan fondasi dan perjanjian luhur bangsa",
+        "E": "Masyarakat belum memiliki literasi politik yang memadai untuk memilih ideologi"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Pancasila adalah dasar negara dan perjanjian luhur bangsa. Negara dibangun di atas dasar itu, sehingga mengubahnya sama dengan meruntuhkan bangunan negara. Pancasila juga disebut sumber dari segala sumber hukum, sehingga seluruh peraturan berpijak padanya. Pancasila sebagai ideologi terbuka memang dinamis dan menyesuaikan zaman, tetapi yang disesuaikan adalah penjabarannya, bukan nilai dasarnya. Kesepakatan MPR dalam perubahan UUD juga tidak mengubah Pembukaan yang memuat Pancasila. Cek opsi ✗ A. Anggaran politik bukan alasan utama. Bahaya penggantian bersifat mendasar, bukan soal biaya. ✗ B. Dukungan partai bukan inti bahayanya. Yang berbahaya adalah hilangnya fondasi negara. ✗ C. Pancasila tidak diakui sebagai satu-satunya ideologi dunia. Pernyataan ini keliru secara fakta. ✓ D. Mengganti dasar negara berarti meruntuhkan fondasi dan perjanjian luhur bangsa. ✗ E. Literasi politik masyarakat bukan alasan konstitusional. Soal tidak menanyakan kesiapan memilih ideologi. Unsur terkait Pancasila sebagai dasar negara dan perjanjian luhur. Pertanyaan soal adalah berbahaya karena. Jawabannya harus menyentuh hakikat Pancasila, bukan hal teknis atau politis. Jebakan TWK Opsi A, B, dan E terdengar realistis tetapi sepele dibanding hakikat dasar negara. Opsi C memuat klaim keliru (satu-satunya ideologi dunia). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-015",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Perhatikan sikap-sikap warga negara berikut di era keterbukaan informasi! (1) Menyaring pengaruh budaya asing agar selaras dengan kepribadian bangsa (2) Menyerap seluruh nilai dan gaya hidup global seluruhnya demi mengikuti perkembangan zaman (3) Mengembangkan kehidupan demokrasi sesuai kebutuhan zaman dan nilai luhur (4) Bersikap terbuka terhadap inovasi ilmu pengetahuan demi kemaslahatan (5) Menyesuaikan nilai dasar Pancasila setiap kali terjadi pergantian kepemimpinan Sikap positif terhadap Pancasila sebagai ideologi terbuka ditunjukkan oleh nomor …",
+      "pilihan": {
+        "A": "(1), (2), dan (4)",
+        "B": "(1), (2), dan (3)",
+        "C": "(1), (3), dan (4)",
+        "D": "(2), (4), dan (5)",
+        "E": "(3), (4), dan (5)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pancasila sebagai ideologi terbuka memiliki nilai dasar yang tetap, sementara nilai instrumental dan praksisnya dapat berkembang sesuai zaman. Keterbukaan itu memiliki batas: memperhatikan stabilitas nasional yang dinamis, mencegah paham yang bertentangan, dan norma baru harus lahir melalui kesepakatan. Dimensi fleksibilitas memungkinkan pemikiran baru tanpa meninggalkan jati diri. Pancasila #2 Telaah tiap nomor (1) Menyaring budaya asing agar selaras kepribadian bangsa menjaga jati diri (sesuai). (2) Menyerap seluruh nilai dan gaya hidup global tanpa seleksi mengabaikan kepribadian bangsa (tidak sesuai). (3) Mengembangkan demokrasi sesuai kebutuhan zaman dan nilai luhur menyesuaikan penjabaran tanpa mengubah nilai dasar (sesuai). (4) Terbuka terhadap inovasi ilmu pengetahuan (sesuai). (5) Mengubah nilai dasar setiap pergantian kepemimpinan melanggar sifat nilai dasar yang tetap (tidak sesuai). Cek opsi ✗ A. Memuat nomor (2). ✗ B. Memuat nomor (2). ✓ C. Nomor (1), (3), dan (4) seluruhnya sesuai. ✗ D. Memuat nomor (2) dan (5). ✗ E. Memuat nomor (5). Unsur terkait Ideologi terbuka, dimensi fleksibilitas, serta nilai dasar, instrumental, dan praksis. Aturan dasarnya: terbuka pada penjabaran, tertutup pada nilai dasar. Dua nomor pengecoh, (2) dan (5), masing-masing melanggar salah satu sisi: tanpa seleksi, dan mengubah nilai dasar. Jebakan TWK Kata seluruhnya pada nomor (2) menandakan penerimaan tanpa seleksi. Keterbukaan bukan berarti menerima segalanya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-016",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Indonesia secara konsisten mengirimkan bantuan kemanusiaan serta tenaga medis ke wilayah konflik dan bencana di negara lain tanpa memihak blok kekuatan tertentu. Sikap ini merupakan wujud pengamalan sila kedua karena …",
+      "pilihan": {
+        "A": "Menunjukkan keunggulan sumber daya ekonomi Indonesia di kawasan global",
+        "B": "Mengutamakan penyelesaian persoalan luar negeri dibandingkan masalah domestik",
+        "C": "Memenuhi kewajiban keanggotaan internasional secara administratif",
+        "D": "Mengembangkan kerja sama militer untuk memperkuat pengaruh regional",
+        "E": "Memandang bangsa Indonesia sebagai bagian dari seluruh umat manusia"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Salah satu butir sila kedua, Kemanusiaan yang Adil dan Beradab, adalah bangsa Indonesia merasa dirinya sebagai bagian dari seluruh umat manusia, dan mengembangkan sikap hormat-menghormati serta bekerja sama dengan bangsa lain. Bantuan kemanusiaan dan tenaga medis ke negara yang tertimpa konflik atau bencana adalah wujud butir itu, sejalan dengan politik luar negeri bebas aktif yang tidak memihak blok. Cek opsi ✗ A. Menunjukkan keunggulan ekonomi adalah motif unjuk kekuatan, bukan nilai kemanusiaan. ✗ B. Sila kedua tidak mempertentangkan urusan luar negeri dan dalam negeri. Soal juga tidak menyebut adanya pengabaian masalah domestik. ✗ C. Soal menyebut sikap konsisten dan sukarela. Memenuhi kewajiban secara administratif mengubah tindakan kemanusiaan menjadi formalitas. ✗ D. Kerja sama militer untuk memperkuat pengaruh regional bertentangan dengan sikap tidak memihak dan dengan semangat kemanusiaan. ✓ E. Indonesia memandang diri sebagai bagian dari seluruh umat manusia, sehingga menolong bangsa lain yang menderita. Pancasila #2 Unsur terkait Butir sila kedua dan politik luar negeri bebas aktif. Kata kunci pada soal: bantuan kemanusiaan, tenaga medis, dan tanpa memihak. Semuanya menunjuk pada solidaritas antarmanusia, bukan kepentingan ekonomi atau politik. Jebakan TWK Opsi A dan D tampak masuk akal secara geopolitik, tetapi motifnya kepentingan nasional, bukan kemanusiaan. Pada soal \"wujud sila X karena\", pilih alasan yang sesuai butir sila itu. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-017",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Dalam sistem demokrasi perwakilan, warga menyampaikan aspirasi secara konstruktif melalui saluran konstitusional serta mengawal kinerja wakil rakyat yang telah dipilih secara sah. Hal ini mencerminkan pengamalan sila keempat berupa …",
+      "pilihan": {
+        "A": "Menyerahkan seluruh keputusan publik tanpa perlu pengawasan masyarakat",
+        "B": "Mengutamakan pemungutan suara dalam setiap perbedaan pendapat di masyarakat",
+        "C": "Membatasi hak warga negara untuk mengkritik kebijakan lembaga perwakilan",
+        "D": "Mewajibkan setiap kebijakan disahkan melalui referendum nasional",
+        "E": "Memberikan kepercayaan kepada wakil-wakil terpilih untuk bermusyawarah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Salah satu butir sila keempat adalah memberikan kepercayaan kepada wakil-wakil yang dipercayai untuk melaksanakan permusyawaratan. Dalam demokrasi perwakilan, rakyat memilih wakil, lalu menyampaikan aspirasi dan mengawal kinerjanya melalui saluran konstitusional. Kepercayaan kepada wakil tidak berarti menghentikan pengawasan. Cek opsi ✗ A. Pengawasan masyarakat tetap diperlukan. Opsi ini bertentangan dengan isi soal, yaitu warga mengawal kinerja wakil. ✗ B. Pemungutan suara bukan tujuan utama. Musyawarah mufakat diutamakan. ✗ C. Hak kritik warga justru dijamin, bukan dibatasi. ✗ D. Referendum untuk setiap kebijakan tidak diatur dan tidak praktis dalam demokrasi perwakilan. ✓ E. Memberikan kepercayaan kepada wakil terpilih untuk bermusyawarah adalah butir sila keempat. Unsur terkait Butir sila keempat dan demokrasi perwakilan. Soal menyebut wakil rakyat yang telah dipilih secara sah dan demokrasi perwakilan. Butir sila keempat yang berkaitan langsung adalah kepercayaan kepada wakil. Jebakan TWK Opsi A tampak mirip opsi E (soal kepercayaan), tetapi menghapus pengawasan. Jawaban yang benar tetap menjaga keseimbangan antara percaya dan mengawal. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-018",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Saat terjadi bencana alam besar, sekelompok relawan menunda agenda internal organisasinya untuk bergabung dalam posko terpadu lintas lembaga demi mempercepat penyaluran logistik. Sikap ini selaras dengan sila ketiga karena …",
+      "pilihan": {
+        "A": "Menunjukkan kemampuan organisasi dalam mengelola anggaran darurat",
+        "B": "Menggantikan fungsi pemerintah daerah dalam penanggulangan bencana",
+        "C": "Menempatkan kepentingan dan keselamatan bersama di atas kepentingan golongan",
+        "D": "Menghapus perbedaan identitas setiap lembaga sosial yang terlibat",
+        "E": "Membatasi bantuan hanya bagi wilayah yang mudah dijangkau relawan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Sila ketiga mengajarkan menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa sebagai kepentingan bersama di atas kepentingan pribadi dan golongan, serta rela berkorban untuk kepentingan bersama. Relawan yang menunda agenda internal demi bergabung dalam posko terpadu mengutamakan keselamatan bersama di atas kepentingan organisasinya. Cek opsi ✗ A. Soal tidak menyoroti pengelolaan anggaran darurat. ✗ B. Relawan membantu, bukan menggantikan fungsi pemerintah daerah. ✓ C. Mereka menempatkan kepentingan dan keselamatan bersama di atas kepentingan golongan. ✗ D. Perbedaan identitas lembaga tidak dihapus. Mereka hanya bekerja sama dalam satu posko. ✗ E. Membatasi bantuan hanya bagi wilayah yang mudah dijangkau bertentangan dengan semangat bantuan yang merata. Unsur terkait Butir sila ketiga: kepentingan bersama di atas kepentingan golongan dan rela berkorban. Kata kunci: menunda agenda internal. Itu adalah pengorbanan kepentingan golongan demi kepentingan bersama. Jebakan TWK Opsi D tampak mirip persatuan, tetapi persatuan bukan menghapus identitas. Kerja sama lintas lembaga berlangsung dengan identitas masing-masing tetap ada. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-019",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Seorang kreator konten mencantumkan sumber asli dan meminta izin sebelum mengutip karya riset orang lain untuk materi edukasinya. Bentuk apresiasi terhadap karya sesama tersebut merupakan pengamalan …",
+      "pilihan": {
+        "A": "Sila kelima, karena menghargai hasil karya orang lain yang bermanfaat",
+        "B": "Sila pertama, karena menjunjung kejujuran sebagai kewajiban keagamaan",
+        "C": "Sila ketiga, karena memperkuat solidaritas antarkreator di ruang digital",
+        "D": "Sila keempat, karena menghormati perbedaan pendapat dalam karya ilmiah",
+        "E": "Sila kedua, karena menolong sesama kreator yang mengalami kesulitan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Salah satu butir sila kelima adalah suka menghargai hasil karya orang lain yang bermanfaat bagi kemajuan dan kesejahteraan bersama. Mencantumkan sumber dan meminta izin sebelum mengutip karya riset adalah bentuk penghargaan terhadap hasil karya orang lain. Cek opsi ✓ A. Sikap kreator menghargai hasil karya orang lain yang bermanfaat, sesuai butir sila kelima. ✗ B. Kejujuran memang nilai baik, tetapi soal menekankan apresiasi atas karya, dan alasan kewajiban keagamaan tidak disebut dalam kasus. ✗ C. Soal tidak menyebut solidaritas atau persatuan antarkreator. ✗ D. Tidak ada perbedaan pendapat atau musyawarah dalam kasus. ✗ E. Tidak ada tindakan menolong kreator yang kesulitan dalam kasus. Unsur terkait Butir sila kelima: menghargai hasil karya orang lain. Pancasila #2 Soal sudah menyebut kata kuncinya: bentuk apresiasi terhadap karya sesama. Cocokkan dengan butir yang memuat kata menghargai hasil karya. Jebakan TWK Opsi B menggoda karena kejujuran sering dikaitkan dengan agama. Namun soal bertanya tentang apresiasi karya, dan jawaban harus mengikuti kalimat soal. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-PANCASILA-02-020",
+      "kategori": "TWK",
+      "subkategori": "Pancasila",
+      "pertanyaan": "Sebuah usaha konveksi mempekerjakan anak-anak di bawah umur dengan jam kerja panjang dan upah minim demi menekan biaya produksi. Praktik tersebut bertentangan dengan sila kedua karena …",
+      "pilihan": {
+        "A": "Mengurangi efisiensi distribusi produk ke pasar nasional",
+        "B": "Mengabaikan mekanisme musyawarah antara pemilik dan pekerja",
+        "C": "Merampas hak tumbuh kembang dan merendahkan martabat kemanusiaan",
+        "D": "Menghambat penyeragaman standar upah di tingkat daerah",
+        "E": "Memicu persaingan tidak sehat antarperusahaan sejenis"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Sila kedua menuntut memperlakukan manusia sesuai harkat dan martabatnya, tidak semena-mena, serta menjunjung tinggi nilai kemanusiaan. Pasal 28B ayat (2) UUD 1945 menjamin hak anak atas kelangsungan hidup, tumbuh, dan berkembang serta perlindungan dari kekerasan dan diskriminasi. Mempekerjakan anak dengan jam panjang dan upah minim merampas hak tumbuh kembang dan merendahkan martabat. Undang-undang ketenagakerjaan juga melarang mempekerjakan anak untuk pekerjaan yang membahayakan. Cek opsi ✗ A. Efisiensi distribusi bukan inti pelanggaran nilai kemanusiaan. ✗ B. Musyawarah pemilik dan pekerja berkaitan dengan sila keempat, dan pekerja anak tidak dapat dibenarkan walau ada kesepakatan. ✓ C. Praktik itu merampas hak tumbuh kembang anak dan merendahkan martabat kemanusiaan. ✗ D. Penyeragaman standar upah bukan nilai sila kedua. ✗ E. Persaingan tidak sehat adalah isu ekonomi, bukan inti pelanggaran sila kedua. Unsur terkait Sila kedua dan Pasal 28B ayat (2) UUD 1945. Soal menanyakan pertentangan dengan sila kedua, sehingga jawaban harus menyebut martabat dan hak manusia, bukan akibat ekonomi. Jebakan TWK Opsi A, D, dan E bernuansa bisnis dan tampak logis, tetapi tidak menyentuh nilai kemanusiaan. Pada soal sila kedua, korban dan martabatnya harus muncul dalam jawaban. ✓ Jawaban: C Pancasila #2 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "4 Konsensus Kebangsaan\\Pancasila Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

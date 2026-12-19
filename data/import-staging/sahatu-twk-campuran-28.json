@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-28",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 28.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-28-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam pelaksanaan tugas negara kesatuan berbentuk republik menurut Pasal 1 ayat (1) UUD NRI Tahun 1945, berbagai tindakan lembaga negara dijalankan di lingkungan peradilan. Wujud paling inti dari fungsi keadilan negara adalah ....",
+      "pilihan": {
+        "A": "penyediaan layanan bantuan hukum cuma-cuma bagi warga tidak mampu yang berperkara",
+        "B": "penetapan putusan atas sengketa hukum warga negara secara objektif dan berimbang",
+        "C": "penerbitan peraturan teknis pemeriksaan perkara agar alur sidang berjalan tertib",
+        "D": "pengamanan lingkungan ruang persidangan guna mencegah intimidasi terhadap saksi",
+        "E": "pelaksanaan evaluasi administratif terhadap kedisiplinan aparatur penegak hukum"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Esensi fungsi keadilan (yudikatif) dalam negara hukum yang demokratis. Cek opsi ✗ A. Termasuk layanan akses hukum dan fungsi kesejahteraan sosial negara (legal aid), bukan inti tindakan memutus perkara. ✓ B. Tepat! menetapkan putusan atas sengketa secara objektif, imparsial, dan berimbang merupakan inti langsung fungsi keadilan negara. ✗ C. Bersifat administratif-prosedural (fungsi pengaturan tata tertib internal sidang), bukan substansi keadilan itu sendiri. ✗ D. Menjalankan fungsi keamanan dan ketertiban ruang sidang (polisi/aparat pengamanan), bukan memutus perkara. ✗ E. Merupakan fungsi pengawasan dan pembinaan kepegawaian (manajemen internal aparatur). Unsur terkait Pasal 1 ayat (1) dan (3), Pasal 24 ayat (1) UUD NRI Tahun 1945; ajaran klasik fungsi negara (keadilan, ketertiban, keamanan, kesejahteraan). Setiap lembaga di lingkungan peradilan menjalankan banyak aktivitas pendukung sekaligus—mulai dari keamanan sidang, bantuan hukum, tata tertib teknis, hingga pengawasan disiplin pegawai. Namun dalam teori ketatanegaraan maupun Pasal 24 ayat (1) UUD NRI Tahun 1945, kekuasaan kehakiman adalah kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan. Inti paling pokok dari fungsi keadilan itu terletak pada tindakan memutus sengketa hukum secara objektif dan berimbang tanpa keberpihakan kepada siapa pun. Jebakan TWK Kelima opsi sengaja berada di lokasi yang sama (lingkungan peradilan) tanpa kata kunci mencolok seperti 'hakim', 'vonis', atau 'pidana'. Peserta yang terburu-buru kerap memilih bantuan hukum (A) karena terdengar paling sosial atau pengamanan saksi (D) karena tampak konkret. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 28J ayat (2) UUD NRI Tahun 1945 memperbolehkan pembatasan hak dan kebebasan warga negara melalui undang-undang. Dalam masyarakat yang demokratis, syarat paling pokok yang membenarkan pembatasan tersebut adalah ....",
+      "pilihan": {
+        "A": "penjaminan penghormatan atas hak orang lain serta pemenuhan tuntutan yang adil",
+        "B": "penyelarasan pelaksanaan hak warga negara dengan kebijakan ketertiban umum pemerintah",
+        "C": "penyesuaian ruang kebebasan berekspresi terhadap norma kesopanan masyarakat setempat",
+        "D": "pengaturan batas kebebasan berpendapat demi menjaga efektivitas jalannya pemerintahan",
+        "E": "penguatan perlindungan hak kolektif agar tidak berbenturan dengan program pembangunan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Klausul pembatasan HAM konstitusional menurut teks eksplisit Pasal 28J ayat (2) UUD NRI Tahun 1945. Cek opsi ✓ A. Tepat! selaras langsung dengan rumusan Pasal 28J ayat (2): menjamin pengakuan serta penghormatan hak/kebebasan orang lain dan memenuhi tuntutan yang adil. ✗ B. Menambahkan frasa 'kebijakan ketertiban umum pemerintah' yang lebih sempit dan rentan ditafsirkan sebagai kepentingan penguasa semata. ✗ C. Hanya menyebut 'norma kesopanan' secara parsial; tidak mencakup ukuran utama penghormatan hak orang lain dan tuntutan keadilan. ✗ D. Menggeser tujuan pembatasan menjadi 'efektivitas pemerintahan', bukan perlindungan hak orang lain sebagaimana diamanatkan konstitusi. ✗ E. Menempatkan 'program pembangunan' di atas hak individu; bukan rumusan syarat pembatasan HAM dalam Pasal 28J ayat (2). Unsur terkait Pasal 28J ayat (1)–(2) UUD NRI Tahun 1945 (wajib menghormati HAM orang lain; pembatasan ditetapkan dengan undang-undang). Pasal 28J ayat (2) UUD NRI Tahun 1945 menegaskan bahwa dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai dengan pertimbangan moral, nilai-nilai agama, keamanan, dan ketertiban umum dalam suatu masyarakat demokratis. Kata 'semata-mata' menunjukkan bahwa tujuan utama pembatasan tidak boleh diarahkan untuk melindungi kenyamanan kekuasaan atau melancarkan kebijakan sepihak. Jebakan TWK Jebakan khas TWK pada pasal HAM adalah menyelipkan kata yang terdengar masuk akal ('efektivitas pemerintahan', 'program pembangunan', 'norma kesopanan'). Pegang kata kunci teks asli konstitusi: penghormatan hak orang lain + tuntutan yang adil. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah Presiden menetapkan peraturan pemerintah sebagai pengganti undang-undang (Perppu) dalam hal ihwal kegentingan yang memaksa menurut Pasal 22 UUD NRI Tahun 1945, keberlakuan jangka panjang aturan tersebut ditentukan oleh ....",
+      "pilihan": {
+        "A": "putusan uji materiil Mahkamah Konstitusi atas permohonan lembaga negara terkait",
+        "B": "evaluasi berkala pemerintah bersama menteri koordinator di bidang politik hukum",
+        "C": "kesepakatan rapat gabungan Dewan Perwakilan Rakyat dan Dewan Perwakilan Daerah",
+        "D": "persetujuan Dewan Perwakilan Rakyat dalam masa persidangan yang berikut",
+        "E": "pertimbangan hukum Mahkamah Agung mengenai keselarasan norma peraturan tersebut"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Mekanisme checks and balances legislatif terhadap Perppu dalam Pasal 22 ayat (1)–(3) UUD NRI Tahun 1945. Cek opsi ✗ A. MK berwenang menguji konstitusionalitas norma yang berlaku, bukan syarat persetujuan politik agar Perppu menjadi undang-undang. ✗ B. Evaluasi internal kabinet bersifat manajerial eksekutif dan tidak memiliki kewenangan mengesahkan Perppu menjadi UU. ✗ C. DPD tidak memiliki kewenangan menyetujui atau menolak Perppu menjadi undang-undang; kewenangan penuh ada di DPR. ✓ D. Tepat! Pasal 22 ayat (2) mewajibkan Perppu mendapat persetujuan DPR pada masa persidangan berikutnya. ✗ E. MA menguji peraturan di bawah UU terhadap UU, bukan memberi persetujuan atas Perppu yang setara dengan undang-undang. Unsur terkait Pasal 22 ayat (1), (2), dan (3) UUD NRI Tahun 1945; tata urutan peraturan perundang-undangan UU No. 12 Tahun 2011. Pasal 22 UUD NRI Tahun 1945 memberi Presiden hak subjektif untuk menetapkan Perppu dalam hal ihwal kegentingan yang memaksa. Akan tetapi, hak luar biasa ini segera diimbangi mekanisme pengawasan konstitusional: pada ayat (2) dinyatakan bahwa peraturan pemerintah itu harus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut. Apabila tidak mendapat persetujuan, ayat (3) memerintahkan secara tegas bahwa peraturan pemerintah itu harus dicabut. Dengan demikian, nasib jangka panjang Perppu berada di tangan DPR. Jebakan TWK Peserta sering terkecoh oleh opsi MK (A) karena pernah mendengar MK bisa menguji Perppu. Bedakan fungsi: uji materiil MK adalah kontrol yudikatif atas permohonan warga/lembaga, sedangkan syarat konstitusional agar Perppu tetap berlaku adalah persetujuan DPR. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 7 UUD NRI Tahun 1945 membatasi masa jabatan Presiden dan Wakil Presiden maksimal dua periode lima tahunan. Dalam sistem presidensial yang sehat, rasionalitas utama pembatasan masa jabatan eksekutif tersebut adalah ....",
+      "pilihan": {
+        "A": "menjamin kepastian rotasi kabinet agar kinerja kementerian tetap produktif",
+        "B": "mencegah akumulasi kekuasaan eksekutif sekaligus menjaga sirkulasi kepemimpinan",
+        "C": "memberi kepastian jadwal evaluasi dukungan koalisi partai politik di parlemen",
+        "D": "membuka ruang regenerasi kepemimpinan partai politik peserta pemilihan umum",
+        "E": "memperkuat efektivitas pengawasan anggaran negara oleh lembaga legislatif"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Rasion d'être pembatasan periodisasi kekuasaan eksekutif pascaamandemen pertama UUD NRI Tahun 1945. Cek opsi ✗ A. Rotasi kabinet merupakan hak prerogatif Presiden dan dapat dilakukan kapan saja tanpa menunggu batas dua periode. ✓ B. Tepat! mencegah pemusatan kekuasaan eksekutif berkepanjangan (antikepemimpinan otoriter) serta menjamin sirkulasi elite nasional. ✗ C. Sistem presidensial Indonesia tidak menggantungkan masa jabatan Presiden pada evaluasi dukungan koalisi parlemen (bukan sistem parlementer). ✗ D. Regenerasi partai politik adalah urusan internal partai, bukan tujuan utama pembatasan konstitusional jabatan Presiden. ✗ E. Pengawasan anggaran adalah fungsi rutin DPR setiap tahun anggaran (APBN), tidak bergantung pada batas dua periode Presiden. Unsur terkait Pasal 7 UUD NRI Tahun 1945 (Amandemen Pertama tahun 1999); prinsip konstitusionalisme dan pembatasan kekuasaan. Sebelum amandemen, Pasal 7 UUD 1945 menyatakan Presiden dan Wakil Presiden memegang jabatan selama lima tahun dan 'sesudahnya dapat dipilih kembali' tanpa batas tegas, sehingga membuka peluang kekuasaan berlangsung sangat lama. Perubahan pertama tahun 1999 mengunci batas maksimal dua kali masa jabatan dalam jabatan yang sama. Secara teori konstitusionalisme, inti pembatasan kekuasaan (limited government) adalah mencegah akumulasi kekuasaan personal sekaligus menjamin sirkulasi kepemimpinan yang sehat dan demokratis. Jebakan TWK Semua opsi menggambarkan hal positif dalam sistem politik. Cara menyingkirkan pengecoh: tanyakan mana yang merupakan alasan utama lahirnya aturan pembatasan periode (mencegah akumulasi kekuasaan), bukan efek sampingnya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 37 UUD NRI Tahun 1945 mengatur mekanisme ketat untuk mengubah pasal-pasal undang-undang dasar guna menjaga stabilitas ketatanegaraan. Syarat sah pengambilan putusan perubahan pasal dalam sidang MPR adalah ....",
+      "pilihan": {
+        "A": "dihadiri paling sedikit 2/3 anggota MPR dan disetujui 2/3 dari anggota yang hadir",
+        "B": "dihadiri paling sedikit 1/2 anggota MPR dan disetujui 50% ditambah 1 yang hadir",
+        "C": "dihadiri paling sedikit 2/3 anggota MPR dan disetujui 50% ditambah 1 seluruh anggota",
+        "D": "dihadiri paling sedikit 3/4 anggota MPR dan disetujui 2/3 dari seluruh anggota MPR",
+        "E": "dihadiri paling sedikit 1/3 anggota MPR dan disetujui 50% ditambah 1 seluruh anggota"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kuorum kehadiran dan ambang suara pengesahan perubahan pasal konstitusi berdasarkan Pasal 37 ayat (1)–(5) UUD NRI Tahun 1945. Cek opsi ✗ A. Jebakan klasik! Mencampur kuorum 2/3 hadir dengan syarat suara '2/3 yang hadir' (aturan lama/beda dengan ayat 4 yang mensyaratkan '50%+1 seluruh anggota'). ✗ B. Angka 1/2 hadir terlalu rendah untuk sidang perubahan konstitusi. ✓ C. Tepat! ayat (3) mensyaratkan hadir sekurang-kurangnya 2/3 jumlah anggota MPR; ayat (4) mensyaratkan disetujui sekurang-kurangnya 50% + 1 dari seluruh anggota MPR. ✗ D. Angka 3/4 dan 2/3 seluruh anggota lebih tinggi dari ketentuan tertulis Pasal 37 UUD NRI Tahun 1945. ✗ E. Angka 1/3 adalah syarat minimal pengajuan usul perubahan pasal (ayat 1), bukan syarat kehadiran sidang pengesahan. Unsur terkait Pasal 37 ayat (1) usul 1/3, ayat (3) hadir 2/3, ayat (4) setuju 50%+1 seluruh anggota, ayat (5) bentuk NKRI tidak dapat diubah. Prosedur perubahan UUD NRI Tahun 1945 dibuat kaku (rigid) dengan tiga lapis angka yang berbeda agar konstitusi tidak mudah diubah karena kepentingan sesaat: (1) usul perubahan diagendakan bila diajukan minimal 1/3 dari jumlah anggota MPR; (2) sidang MPR untuk mengubah pasal harus dihadiri minimal 2/3 dari jumlah anggota MPR; (3) putusan mengubah pasal disetujui sekurang-kurangnya 50% ditambah satu dari seluruh anggota MPR (bukan sekadar yang hadir). Selain itu, Pasal 37 ayat (5) mengunci bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Jebakan TWK Tiga jebakan angka sekaligus! Peserta paling sering tertukar antara '1/3' (usul), '2/3' (hadir), dan frasa 'dari anggota yang hadir' vs 'dari seluruh anggota MPR'. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam penyelenggaraan negara kesejahteraan berdasarkan Pancasila, pemerintah menyalurkan bantuan pendidikan dan subsidi kesehatan lebih besar bagi keluarga berpendapatan rendah dibandingkan kelompok mampu. Bentuk keadilan yang paling tepat menggambarkan hubungan negara dengan warga tersebut adalah ....",
+      "pilihan": {
+        "A": "keadilan yang menuntut kesamaan perlakuan timbal balik tanpa memandang status sosial",
+        "B": "keadilan yang mewajibkan warga memenuhi tanggung jawab hukum demi kepentingan umum",
+        "C": "keadilan yang menjamin setiap individu memperoleh porsi manfaat dalam jumlah sama persis",
+        "D": "keadilan yang menyelaraskan hak dan kewajiban sosial sesuai kontribusi pajak tahunan",
+        "E": "keadilan yang membagi manfaat negara secara proporsional menurut kebutuhan dan kelayakan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Tiga bentuk keadilan menurut teori Notonagoro (distributif, komutatif, dan legal/bertaat). Cek opsi ✗ A. Mendefinisikan keadilan komutatif — hubungan timbal balik antarwarga dengan ukuran sama rata tanpa melihat perbedaan status sosial. ✗ B. Mendefinisikan keadilan legal (bertaat) — kewajiban warga negara menaati aturan dan berbakti kepada kepentingan negara. ✗ C. Kesamaan porsi absolut (egalitarianisme kaku), bertentangan dengan prinsip proporsionalitas bantuan bagi kelompok rentan. ✗ D. Menjadikan besaran pajak sebagai ukuran utama layanan sosial; keliru karena warga miskin justru berhak menerima manfaat lebih besar. ✓ E. Tepat! definisi murni keadilan distributif: negara membagikan hak, bantuan, dan manfaat secara proporsional menurut kebutuhan serta kelayakan warga. Unsur terkait Trias keadilan Notonagoro dalam kajian filsafat Pancasila (sila kelima); konsep keadilan distributif (negara → warga), legal (warga → negara), komutatif (warga ↔ warga). Notonagoro memetakan tiga pola keadilan dalam kehidupan bernegara: pertama, keadilan distributif, yakni kewajiban negara memberikan kepada warga apa yang menjadi haknya secara proporsional berdasarkan kebutuhan, jasa, dan kelayakan; kedua, keadilan bertaat (legal), yakni kewajiban warga menaati peraturan demi kebaikan bersama; ketiga, keadilan komutatif, yakni hubungan antarwarga dengan asas kesamaan timbal balik tanpa memandang perbedaan kedudukan. Kebijakan subsidi pendidikan dan kesehatan yang lebih besar bagi warga berpendapatan rendah merupakan wujud nyata keadilan distributif. Jebakan TWK Karena istilah 'distributif', 'komutatif', dan 'legal' sengaja tidak disebutkan di opsi, peserta wajib memahami arah hubungannya (negara kepada warga) dan kata kunci 'proporsional menurut kebutuhan', bukan 'sama rata'. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menurut teori jenjang norma hukum Hans Nawiasky, Pembukaan UUD NRI Tahun 1945 yang memuat Pancasila tidak dapat diubah melalui prosedur perubahan pasal konstitusi biasa serta menjadi sumber validitas bagi norma di bawahnya. Kedudukan yuridis Pembukaan UUD NRI Tahun 1945 tersebut termasuk kelompok ....",
+      "pilihan": {
+        "A": "staatsfundamentalnorm",
+        "B": "staatsgrundgesetz",
+        "C": "formell gesetz",
+        "D": "verordnung",
+        "E": "autonome satzung"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Klasifikasi empat kelompok jenjang norma hukum negara menurut Hans Nawiasky (Die Theorie vom Stufenordnung der Rechtsnormen). Cek opsi ✓ A. Tepat! staatsfundamentalnorm (norma fundamental negara), yakni puncak norma hukum yang mencakup Pancasila dan Pembukaan UUD NRI Tahun 1945. ✗ B. staatsgrundgesetz (aturan dasar/pokok negara), yakni Batang Tubuh UUD NRI Tahun 1945 dan Ketetapan MPR. ✗ C. formell gesetz (undang-undang formal), yaitu UU yang dibentuk bersama oleh lembaga legislatif dan eksekutif. ✗ D. verordnung (peraturan pelaksana), contohnya Peraturan Pemerintah (PP) dan Peraturan Presiden (Perpres). ✗ E. autonome satzung (aturan otonom), contohnya Peraturan Daerah (Perda) provinsi/kabupaten/kota. Unsur terkait Teori Stufenordnung der Rechtsnormen (Hans Nawiasky); kedudukan Pancasila sebagai sumber dari segala sumber hukum negara (Pasal 2 UU No. 12 Tahun 2011). Hans Nawiasky menyusun empat lapisan norma hukum dalam sebuah negara dari yang paling tinggi hingga pelaksana: (1) Staatsfundamentalnorm (norma fundamental negara) yang tidak mudah diubah dan menjadi dasar pembentukan konstitusi—di Indonesia berupa Pancasila dan Pembukaan UUD NRI Tahun 1945; (2) Staatsgrundgesetz (aturan dasar/pokok negara) seperti Batang Tubuh UUD NRI Tahun 1945 dan TAP MPR; (3) Formell Gesetz (undang-undang formal); serta (4) Verordnung dan Autonome Satzung (peraturan pelaksana dan peraturan otonom daerah). Jebakan TWK Kelima opsi memakai istilah asli bahasa Jerman tanpa tambahan arti apa pun. Jebakan terbesar terjadi antara Staatsfundamentalnorm (Pembukaan UUD 1945 & Pancasila) dengan Staatsgrundgesetz (Batang Tubuh UUD 1945). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah maraknya konten provokatif bernuansa suku dan kedaerahan di media sosial, tindakan warga negara yang paling langsung mencerminkan nilai sila ketiga Pancasila adalah ....",
+      "pilihan": {
+        "A": "memilih tidak membagikan informasi belum terverifikasi demi menjaga ketenangan publik",
+        "B": "menyampaikan pandangan berbeda dengan bahasa santun guna menghindari kesalahpahaman",
+        "C": "merawat kerukunan lintas daerah dengan menolak terpecah oleh narasi bernuansa etnis",
+        "D": "mengajak warganet mengedepankan dialog rasional saat membahas isu kebangsaan",
+        "E": "mendukung upaya literasi digital agar ruang diskusi publik tetap sehat dan tertib"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pemetaan perilaku digital terhadap butir inti sila ketiga Pancasila (Persatuan Indonesia). Cek opsi ✗ A. Lebih menekankan kehati-hatian informasi/etika verifikasi umum (mencegah dampak hoaks), belum langsung menyasar isu persatuan lintas etnis. ✗ B. Mencerminkan kesantunan berkomunikasi dan penghormatan antarindividu (cenderung irisan sila kedua). ✓ C. Tepat! secara eksplisit menjaga kerukunan lintas daerah dan menolak polarisasi etnis, selaras langsung dengan substansi sila ketiga. ✗ D. Menekankan dialog/musyawarah rasional dalam perbedaan pendapat (cenderung inti sila keempat). ✗ E. Aktivitas dukungan literasi digital bersifat umum dan lintas sila, tidak spesifik mengunci persatuan bangsa. Unsur terkait Butir pengamalan sila ketiga Pancasila: menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa di atas kepentingan pribadi/golongan. Semua tindakan pada opsi A–E bernilai positif di ruang digital. Namun pada soal pengamalan sila Pancasila, kunci ketepatan ditentukan oleh kesesuaian langsung antara masalah pada stimulus ('provokatif bernuansa suku dan kedaerahan') dan nilai utama sila yang ditanyakan (sila ketiga: Persatuan Indonesia). Menolak terpecah oleh sentimen etnis dan menjaga kerukunan antardaerah merupakan respons paling presisi terhadap ancaman perpecahan bangsa. Jebakan TWK Jebakan 'semua opsi benar': hati-hati agar tidak terjebak memilih sila kedua (santun) atau sila keempat (dialog rasional). Kunci soal selalu menunjuk pada inti sila yang diminta. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ungkapan 'tan hana dharma mangrwa' dalam Kitab Sutasoma yang serangkai dengan semboyan Bhinneka Tunggal Ika memiliki makna filosofis yang relevan bagi negara hukum modern, yaitu ....",
+      "pilihan": {
+        "A": "pengakuan terhadap keragaman norma adat dalam satu sistem hukum nasional",
+        "B": "penerapan prinsip kemanusiaan yang setara tanpa memandang latar belakang etnis",
+        "C": "kewajiban menjaga keseimbangan antara hak individu dan kepentingan masyarakat",
+        "D": "kesatuan ukuran kebenaran dan keadilan hukum yang berlaku tanpa standar ganda",
+        "E": "penghormatan atas perbedaan tafsir keyakinan dalam kehidupan bermasyarakat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Makna etimologis-filosofis kutipan lengkap Kitab Sutasoma karya Mpu Tantular. Cek opsi ✗ A. Menggambarkan pluralisme hukum adat dalam negara kesatuan, bukan makna harfiah 'tan hana dharma mangrwa'. ✗ B. Nilai kesetaraan kemanusiaan (sila kedua / persamaan di depan hukum secara umum). ✗ C. Prinsip keseimbangan hak dan kewajiban (dimensi keadilan sosial), bukan arti ungkapan 'dharma tidak mendua'. ✓ D. Tepat! 'tan hana dharma mangrwa' berarti 'tidak ada kebenaran yang mendua'; dalam negara hukum bermakna satu ukuran kebenaran tanpa standar ganda. ✗ E. Bentuk toleransi beragama sebagai bagian keragaman sosial, bukan terjemahan filosofis langsung frasa 'mangrwa'. Unsur terkait Kitab Sutasoma (Mpu Tantular), pupuh 139 bait 5: 'Bhinneka tunggal ika, tan hana dharma mangrwa'. Semboyan negara 'Bhinneka Tunggal Ika' berasal dari kalimat utuh 'Bhinneka tunggal ika, tan hana dharma mangrwa'. Secara harfiah, 'tan hana' berarti tidak ada, 'dharma' berarti kebenaran atau pengabdian, dan 'mangrwa' berarti mendua atau terbagi dua. Dalam konteks negara hukum modern, filosofi tersebut menegaskan bahwa kendati masyarakat sangat majemuk secara suku, agama, dan budaya, ukuran kebenaran, hukum, serta keadilan tetap satu—tidak boleh berlaku standar ganda berdasarkan kedekatan sosial atau golongan. Jebakan TWK Banyak peserta mengira bagian kedua kalimat Sutasoma hanya mengulang makna 'toleransi' atau 'beragam adat'. Pegang arti literal kata 'dharma mangrwa' = kebenaran yang mendua. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam desain otonomi daerah NKRI, enam urusan pemerintahan absolut seperti pertahanan, politik luar negeri, dan moneter tetap dipegang pemerintah pusat. Pertimbangan utama yang mendasari pengaturan tersebut adalah ....",
+      "pilihan": {
+        "A": "menjaga keutuhan kedaulatan dan kesatuan arah kebijakan nasional secara menyeluruh",
+        "B": "menjamin keselarasan standar pelayanan publik minimal di seluruh wilayah provinsi",
+        "C": "mengoptimalkan keterpaduan perencanaan pembangunan ekonomi pusat dan daerah",
+        "D": "menghindari tumpang tindih kewenangan regulasi antara kementerian dan daerah",
+        "E": "meningkatkan efektivitas pengawasan tata kelola keuangan di lingkungan daerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Rasionalitas pembagian urusan pemerintahan absolut menurut UU No. 23 Tahun 2014 tentang Pemerintahan Daerah. Cek opsi ✓ A. Tepat! keenam urusan absolut menyangkut eksistensi, kedaulatan, dan identitas tunggal negara sehingga wajib terpusat. ✗ B. Standar Pelayanan Minimal (SPM) merupakan kerangka untuk urusan pemerintahan wajib/konkuren yang sebagian didesentralisasikan. ✗ C. Perencanaan pembangunan daerah (RPJMD–RPJMN) adalah urusan koordinatif/konkuren, bukan alasan utama sentralisasi absolut. ✗ D. Harmonisasi regulasi bersifat teknis-administratif untuk semua jenis urusan, bukan dasar filosofis urusan absolut. ✗ E. Pengawasan keuangan daerah adalah fungsi pembinaan/inspeksi, tidak menjelaskan mengapa politik luar negeri atau pertahanan tidak boleh dibagi ke daerah. Unsur terkait Pasal 18 UUD NRI Tahun 1945; Pasal 10 UU No. 23 Tahun 2014 (6 urusan absolut: politik luar negeri, pertahanan, keamanan, yustisi, moneter/fiskal nasional, agama). Pasal 10 UU No. 23 Tahun 2014 menetapkan enam urusan pemerintahan absolut yang sepenuhnya menjadi kewenangan Pemerintah Pusat: politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama. Dalam negara kesatuan (unitary state), keenam urusan ini mustahil diserahkan kepada daerah karena perbedaan kebijakan di bidang-bidang tersebut akan memecah kedaulatan, mengancam keamanan nasional, dan menghilangkan kesatuan arah Republik Indonesia. Jebakan TWK Jangan tertukar antara alasan urusan 'absolut' (eksistensi kedaulatan negara) dengan alasan pembinaan urusan 'konkuren' (keselarasan layanan dasar, koordinasi perencanaan, atau pengawasan anggaran). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sikap mengagungkan bangsa sendiri secara berlebihan hingga meyakini bahwa bangsa lain pantas tunduk dan berada di bawah dominasinya merupakan bentuk penyimpangan dari nasionalisme yang disebut ....",
+      "pilihan": {
+        "A": "etnosentrisme yang menjadikan budaya suku sendiri sebagai standar menilai budaya lain",
+        "B": "ultranasionalisme lunak yang menekankan kemandirian ekonomi di atas kerja sama",
+        "C": "primordialisme yang menempatkan kesetiaan asal kelompok di atas kepentingan umum",
+        "D": "patriotisme sempit yang menolak segala bentuk pengaruh budaya asing ke dalam negeri",
+        "E": "chauvinisme yang menempatkan keunggulan bangsa sendiri di atas derajat bangsa lain"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Distingsi konseptual antara penyimpangan rasa kebangsaan (chauvinisme, etnosentrisme, primordialisme, proteksionisme budaya). Cek opsi ✗ A. Etnosentrisme berpusat pada penilaian budaya berdasarkan ukuran suku/etnis sendiri, belum tentu merujuk dominasi antarnegara. ✗ B. Istilah campuran yang lebih dekat dengan proteksionisme ekonomi daripada keyakinan menundukkan bangsa lain. ✗ C. Primordialisme menekankan ikatan asal (keluarga, daerah, suku, darah) secara kaku di atas kepentingan bersama. ✗ D. Menolak pengaruh budaya asing lebih tepat menggambarkan sikap isolasionis/xenofobia kultural. ✓ E. Tepat! chauvinisme adalah pengagungan bangsa sendiri secara berlebihan disertai sikap merendahkan atau ingin mendominasi bangsa lain. Unsur terkait Konsep Nasionalisme dan Nasionalisme Indonesia (nilai kebangsaan yang berkeadilan dan terbuka vs chauvinisme). Nasionalisme Indonesia berlandaskan nilai kemanusiaan yang adil dan beradab—artinya cinta tanah air tidak boleh menjelma kebencian atau keinginan menguasai bangsa lain. Penyimpangan berupa kebanggaan berlebihan atas bangsa sendiri sambil memandang rendah bangsa lain dan menganggap mereka pantas berada di bawah dominasi dikenal secara luas sebagai chauvinisme. Istilah ini lahir dari nama Nicolas Chauvin, seorang prajurit Prancis yang mengagungkan negaranya secara ekstrem. Jebakan TWK Jebakan istilah berdekatan: etnosentrisme (skala budaya suku), primordialisme (skala ikatan asal kelompok), dan chauvinisme (skala bangsa/negara dengan hasrat superioritas dan dominasi). ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Saat menjatuhkan sanksi disiplin terhadap bawahannya, seorang pejabat daerah menilai bobot kesalahan pegawai, memberi ruang pembelaan diri, sekaligus menjaga kepentingan layanan masyarakat. Prinsip UU No. 28 Tahun 1999 yang paling akurat tercermin dari tindakan tersebut adalah ....",
+      "pilihan": {
+        "A": "asas kepastian hukum",
+        "B": "asas proporsionalitas",
+        "C": "asas profesionalitas",
+        "D": "asas akuntabilitas",
+        "E": "asas kepentingan umum"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Asas-asas Umum Penyelenggaraan Negara menurut Pasal 3 UU No. 28 Tahun 1999. Cek opsi ✗ A. Kepastian hukum mengutamakan landasan peraturan perundang-undangan, kepatutan, dan keadilan dalam setiap kebijakan. ✓ B. Tepat! asas proporsionalitas mengutamakan keseimbangan antara hak dan kewajiban penyelenggara/pegawai serta bobot tindakan. ✗ C. Profesionalitas mengutamakan keahlian berlandaskan kode etik dan ketentuan peraturan perundang-undangan. ✗ D. Akuntabilitas menentukan bahwa setiap kegiatan dan hasil akhir harus dapat dipertanggungjawabkan kepada masyarakat. ✗ E. Kepentingan umum mendahulukan kesejahteraan umum dengan cara yang aspiratif, akomodatif, dan selektif. Unsur terkait Pasal 3 UU No. 28 Tahun 1999 tentang Penyelenggara Negara yang Bersih dan Bebas dari KKN. Pada stimulus soal, terdapat tiga unsur yang ditimbang secara serempak: bobot kesalahan pegawai, ruang pembelaan diri (hak), serta terjaganya kepentingan layanan masyarakat (kewajiban/dampak). Menempatkan hak dan kewajiban serta besarnya sanksi dalam takaran yang seimbang adalah esensi asas proporsionalitas. Kelima asas di opsi memang saling terkait dalam praktik birokrasi, namun hanya proporsionalitas yang langsung menjawab kata kunci 'menimbang bobot secara berimbang'. Jebakan TWK Karena opsi hanya menampilkan lima nama asas resmi tanpa bocoran definisi, peserta yang belum hafal batas pengertian Pasal 3 UU No. 28/1999 sering tertukar antara kepastian hukum (A), profesionalitas (C), dan kepentingan umum (E). ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di era ruang digital, penyebaran disinformasi terstruktur yang dirancang memicu polarisasi sosial merupakan bentuk ancaman nirmiliter. Upaya bela negara warga sipil yang paling tepat sasaran untuk memutus ancaman tersebut adalah ....",
+      "pilihan": {
+        "A": "menjaga etika komunikasi daring agar perbedaan pandangan tidak berubah menjadi konflik",
+        "B": "melaporkan konten bermuatan hasutan melalui mekanisme aduan resmi yang tersedia",
+        "C": "mengikuti kampanye literasi digital guna mengenali pola manipulasi opini publik",
+        "D": "memverifikasi akurasi sumber informasi sebelum membagikannya ke ruang percakapan",
+        "E": "mendukung kebijakan penertiban konten berbahaya oleh kementerian terkait secara aktif"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Peran warga negara dalam menghadapi ancaman nirmiliter di bidang informasi/sosial budaya. Cek opsi ✗ A. Menjaga kesopanan diskusi itu penting, tetapi tidak otomatis memutus peredaran kabar bohong terstruktur. ✗ B. Pelaporan konten bersifat kuratif/responsif setelah konten terlanjur menyebar di platform. ✗ C. Mengikuti kampanye literasi bersifat peningkatan kapasitas jangka panjang, belum langsung menghentikan rantai sebar. ✓ D. Tepat! verifikasi sumber sebelum membagikan langsung memutus rantai propagasi disinformasi di titik paling dini (hulu warga). ✗ E. Sikap dukungan pasif terhadap regulasi pemerintah; bukan aksi nyata langsung dari warga untuk memutus arus sebar. Unsur terkait UU No. 23 Tahun 2019 (Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara); klasifikasi ancaman nirmiliter (dimensi ideologi, informasi, sosial budaya). Ancaman nirmiliter berupa disinformasi terstruktur bekerja dengan memanfaatkan kecepatan distribusi ulang (resharing) oleh pengguna biasa sebelum sempat diverifikasi. Oleh karena itu, intervensi warga sipil yang paling efektif dan tepat sasaran untuk 'memutus rantai' ancaman adalah menerapkan prinsip saring sebelum sharing—memeriksa akurasi dan kredibilitas sumber terlebih dahulu sebelum meneruskannya ke grup atau media sosial. Jebakan TWK Perhatikan kata kerja utama di pertanyaan: 'memutus ancaman'. Bedakan antara tindakan pasif/dukungan (E), edukasi jangka panjang (C), respons setelah viral (B), dan pemutusan langsung di sumber distribusi (D). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Apabila Presiden dan Wakil Presiden mangkat, berhenti, atau diberhentikan secara bersamaan dalam masa jabatannya menurut Pasal 8 ayat (3) UUD NRI Tahun 1945, pelaksana tugas kepresidenan sementara waktu dipegang secara bersama-sama oleh ....",
+      "pilihan": {
+        "A": "Ketua MPR, Ketua DPR, dan Ketua Mahkamah Konstitusi paling lama tiga puluh hari",
+        "B": "Menteri Koordinator Politik Hukum, Menteri Sekretaris Negara, dan Panglima TNI",
+        "C": "Menteri Dalam Negeri, Menteri Keuangan, dan Menteri Hukum paling lama enam puluh hari",
+        "D": "Ketua Mahkamah Agung, Ketua DPR, dan Menteri Luar Negeri hingga pelantikan baru",
+        "E": "Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan paling lama tiga puluh hari"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Ketentuan suksesi darurat kepresidenan (triumvirat) dalam Pasal 8 ayat (3) UUD NRI Tahun 1945. Cek opsi ✗ A. Salah secara lembaga — pimpinan lembaga legislatif dan yudikatif tidak boleh mengambil alih kekuasaan eksekutif (melanggar pemisahan kekuasaan). ✗ B. Kombinasi jabatan yang tidak dikenal dalam teks Pasal 8 ayat (3) UUD NRI Tahun 1945. ✗ C. Keliru baik susunan menteri (bukan Menkeu/Menkum) maupun batas waktu (bukan 60 hari). ✗ D. Mencampur unsur yudikatif (Ketua MA) dan legislatif (Ketua DPR) ke jabatan sementara eksekutif. ✓ E. Tepat! triumvirat Menlu, Mendagri, dan Menhan secara bersama-sama; paling lama 30 hari kemudian MPR memilih Presiden dan Wapres baru. Unsur terkait Pasal 8 ayat (1), (2), dan (3) UUD NRI Tahun 1945 (suksesi Presiden dan Wakil Presiden). Pasal 8 ayat (3) UUD NRI Tahun 1945 mengatur kondisi paling darurat dalam ketatanegaraan eksekutif, yaitu kekosongan jabatan Presiden dan Wakil Presiden secara bersamaan. Pelaksana tugas kepresidenan dijalankan bersama-sama oleh tiga menteri yang mewakili tiga fungsi vital negara: Menteri Luar Negeri (diplomasi & kedaulatan eksternal), Menteri Dalam Negeri (pemerintahan & stabilitas internal), serta Menteri Pertahanan (keamanan negara). Selambat-lambatnya 30 hari setelah itu, MPR bersidang memilih Presiden dan Wakil Presiden dari dua paket calon partai/gabungan partai peraih suara terbanyak pertama dan kedua pada pemilu sebelumnya. Jebakan TWK Jebakan ganda: kombinasi nama menteri/pimpinan lembaga dan angka batas hari (30 hari vs 60 hari). Hafalkan urutannya: Luar Negeri – Dalam Negeri – Pertahanan, batas 30 hari. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam penyelenggaraan negara kepulauan Indonesia, salah satu asas Wawasan Nusantara menuntut pembagian hasil pembangunan yang proporsional bagi seluruh daerah tanpa mengutamakan kepentingan kelompok tertentu. Asas yang paling tepat menggambarkan prinsip tersebut adalah ....",
+      "pilihan": {
+        "A": "asas kepentingan yang sama",
+        "B": "asas solidaritas",
+        "C": "asas keadilan",
+        "D": "asas kerja sama",
+        "E": "asas kesetiaan terhadap kesepakatan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Enam asas resmi Wawasan Nusantara (kepentingan yang sama, keadilan, kejujuran, solidaritas, kerja sama, dan kesetiaan terhadap kesepakatan bersama). Cek opsi ✗ A. Asas kepentingan yang sama menekankan kesamaan tujuan dan arah perjuangan seluruh komponen bangsa dalam menghadapi ancaman bersama. ✗ B. Asas solidaritas menekankan rasa setia kawan, kesediaan memberi dan berkorban bagi sesama tanpa meninggalkan ciri budaya masing-masing. ✓ C. Tepat! asas keadilan menuntut kesesuaian pembagian hasil secara proporsional serta tidak merugikan atau mengutamakan kelompok/golongan tertentu. ✗ D. Asas kerja sama menuntut adanya koordinasi dan saling pengertian antarunsur bangsa guna mencapai tujuan bersama. ✗ E. Asas kesetiaan terhadap kesepakatan menekankan komitmen menjaga konsensus kebangsaan yang telah disepakati bersama sejak pendirian negara. Unsur terkait Wawasan Nusantara: enam asas Wawasan Nusantara dalam doktrin geopolitik Indonesia. Dalam konsep Wawasan Nusantara, keenam asas bekerja saling melengkapi untuk menjaga persatuan dan keutuhan negara kepulauan: (1) asas kepentingan yang sama (tujuan bersama); (2) asas keadilan (pembagian hasil pembangunan proporsional tanpa memihak kelompok tertentu); (3) asas kejujuran (berpikir, berkata, dan bertindak sesuai realitas dan kebenaran); (4) asas solidaritas (setia kawan dan rela berkorban); (5) asas kerja sama (koordinasi dan gotong royong); serta (6) asas kesetiaan terhadap kesepakatan bersama (menjaga tonggak Sumpah Pemuda, Proklamasi, dan konsensus negara). Rumusan 'pembagian hasil proporsional tanpa mengutamakan kelompok tertentu' secara langsung mengunci asas keadilan. Jebakan TWK Tanpa menyisipkan definisi atau kata 'adil' di stimulus maupun di opsi, kelima nama asas resmi Wawasan Nusantara ini tampak sama-sama relevan bagi persatuan nasional. Peserta kerap terkecoh memilih 'asas kepentingan yang sama' (A) atau 'asas solidaritas' (B) karena sama-sama bernuansa kebersamaan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah asosiasi warga hendak menggugat peraturan menteri karena dinilai bertentangan dengan undang-undang di atasnya. Sesuai pembagian kewenangan yudikatif UUD NRI Tahun 1945, mekanisme hukum yang paling tepat ditempuh adalah ....",
+      "pilihan": {
+        "A": "mengajukan permohonan hak uji materiil kepada Mahkamah Agung atas peraturan tersebut",
+        "B": "mengajukan permohonan pengujian norma kepada Mahkamah Konstitusi selaku pengawal UUD",
+        "C": "mengajukan gugatan pembatalan keputusan tata usaha negara ke Pengadilan TUN",
+        "D": "menyampaikan pengaduan pelanggaran asas peradilan kepada Komisi Yudisial Republik",
+        "E": "mengusulkan peninjauan kembali norma hukum tersebut melalui rapat kerja DPR RI"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Pembagian kompetensi pengujian peraturan perundang-undangan antara Mahkamah Agung (MA) dan Mahkamah Konstitusi (MK). Cek opsi ✓ A. Tepat! Pasal 24A ayat (1) UUD NRI Tahun 1945 memberi MA kewenangan menguji peraturan perundang-undangan di bawah UU terhadap UU. ✗ B. MK hanya berwenang menguji undang-undang terhadap UUD NRI Tahun 1945 (Pasal 24C ayat 1), bukan peraturan menteri. ✗ C. PTUN mengadili sengketa Keputusan Tata Usaha Negara (KTUN) yang bersifat individual, konkret, dan final — bukan peraturan menteri yang bersifat umum/abstrak. ✗ D. Komisi Yudisial bertugas menjaga kehormatan, keluhuran martabat, dan perilaku hakim serta mengusulkan pengangkatan hakim agung — tidak menguji norma. ✗ E. DPR menjalankan fungsi legislasi dan pengawasan politik, bukan lembaga peradilan uji materiil peraturan menteri. Unsur terkait Pasal 24A ayat (1), Pasal 24B, dan Pasal 24C ayat (1) UUD NRI Tahun 1945; UU No. 51 Tahun 2009 tentang Peradilan TUN. Dalam sistem peradilan Indonesia terdapat pemisahan ketat objek pengujian: (1) MK menguji Undang-Undang (UU) terhadap UUD NRI Tahun 1945; (2) MA menguji peraturan perundang-undangan di bawah UU (termasuk PP, Perpres, Permen, hingga Perda) terhadap UU; (3) PTUN menguji Keputusan Tata Usaha Negara (KTUN) yang sifatnya individual-konkret seperti SK pemberhentian pegawai atau pencabutan izin. Karena peraturan menteri berada di bawah undang-undang dan bersifat mengikat umum, jalur hukum resminya adalah hak uji materiil ke Mahkamah Agung. Jebakan TWK Jebakan paling sering di TWK tata negara: tertukar antara objek pengujian MA (peraturan di bawah UU → UU), MK (UU → UUD), dan PTUN (keputusan individual/KTUN). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penerbitan undang-undang jaminan sosial nasional sebagai penjabaran operasional sila kelima Pancasila guna melindungi kesejahteraan warga merupakan perwujudan dari tingkatan nilai Pancasila yang bersifat ....",
+      "pilihan": {
+        "A": "dasar yang memuat prinsip filosofis tetap sepanjang kehidupan berbangsa dan bernegara",
+        "B": "praksis yang hidup dalam wujud gotong royong dan tolong-menolong di masyarakat",
+        "C": "historis yang lahir dari penggalian nilai luhur bangsa pada sidang perumusan dasar",
+        "D": "instrumental yang menerjemahkan nilai dasar menjadi norma hukum yang operasional",
+        "E": "idealistis yang mengarahkan cita-cita kesejahteraan masyarakat adil dan makmur"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Tiga tingkatan nilai dalam ideologi terbuka Pancasila (dasar, instrumental, dan praksis). Cek opsi ✗ A. Nilai dasar adalah esensi lima sila yang abstrak, filosofis, dan tidak berubah sepanjang masa — bukan wujud aturan turunannya. ✗ B. Nilai praksis merupakan pengamalan nyata sehari-hari oleh warga/aparat (misalnya gotong royong, toleransi langsung). ✗ C. Aspek historis menjelaskan asal-usul pembentukan Pancasila pada sidang BPUPK/PPKI, bukan klasifikasi norma hukum turunan. ✓ D. Tepat! nilai instrumental adalah penjabaran nilai dasar ke dalam kebijakan dan peraturan perundang-undangan tertulis seperti UUD, TAP MPR, dan UU. ✗ E. Dimensi idealistis menggambarkan cita-cita luhur ideologi Pancasila (visi masa depan), bukan perangkat hukum operasional. Unsur terkait Kajian Pancasila sebagai ideologi terbuka (Alfian / Moerdiono): tiga nilai (dasar, instrumental, praksis) dan tiga dimensi (realitas, idealitas, fleksibilitas). Agar tetap relevan tanpa kehilangan jati diri, ideologi Pancasila memiliki tiga lapis nilai: (1) Nilai Dasar berupa hakikat lima sila yang tetap dan tidak berubah; (2) Nilai Instrumental berupa arahan, kebijakan, strategi, serta peraturan perundang-undangan tertulis (seperti UUD, TAP MPR, UU, PP) yang menerjemahkan nilai dasar agar bisa dijalankan; dan (3) Nilai Praksis berupa realisasi nyata dalam perilaku keseharian warga negara. Undang-undang jaminan sosial nasional tepat menempati posisi nilai instrumental. Jebakan TWK Jangan samakan 'nilai' (dasar–instrumental–praksis) dengan 'dimensi' (realitas–idealitas– fleksibilitas). Setiap produk hukum tertulis di bawah Pancasila adalah wujud nilai instrumental. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan pemakaian tanda koma (,) dan tanda titik koma (;) dalam lima kalimat berikut! Manakah kalimat yang seluruh tanda bacanya digunakan secara tepat sesuai kaidah EYD Edisi V?",
+      "pilihan": {
+        "A": "Pemerintah mempercepat pembangunan infrastruktur di kawasan timur, namun; disparitas logistik antarpulau masih menjadi tantangan besar bagi stabilitas harga.",
+        "B": "Panitia seleksi mewajibkan tiga syarat administratif: (1) warga negara Indonesia; (2) berusia paling rendah dua puluh tahun; dan (3) bebas dari catatan pidana.",
+        "C": "Kementerian terkait menaikkan anggaran perlindungan sosial, sedangkan, belanja rutin operasional dipangkas agar defisit anggaran tetap terkendali.",
+        "D": "Pengawasan ruang digital membutuhkan regulasi yang transparan; oleh karena itu pemerintah perlu melibatkan lembaga independen dalam evaluasi konten.",
+        "E": "Laporan tahunan lembaga itu mencatat bahwa daya beli masyarakat meningkat, tetapi; ketimpangan pendapatan antarwilayah justru melebar secara signifikan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Kaidah tanda koma (,), tanda titik dua (:), dan tanda titik koma (;) pada EYD Edisi V. Cek opsi ✗ A. Salah — 'namun' adalah konjungsi antarkalimat (seharusnya diawali titik dan diikuti koma: '. Namun,'), bukan ', namun;'. ✓ B. Tepat! pernyataan lengkap diikuti tanda titik dua (:), lalu perincian sejajar dipisahkan titik koma (;) dengan diakhiri tanda titik. ✗ C. Salah — konjungsi intrakalimat pertentangan 'sedangkan' didahului koma, tetapi TIDAK diikuti koma sesudahnya. ✗ D. Salah — setelah konjungsi antarkalimat 'oleh karena itu' wajib dibubuhi tanda koma ('oleh karena itu,'). ✗ E. Salah — konjungsi intrakalimat 'tetapi' cukup didahului tanda koma (,) saja, bukan diikuti titik koma (;). Unsur terkait Kaidah EYD Edisi V: pemakaian tanda titik dua (:), tanda koma (,) sebelum konjungsi intrakalimat & setelah konjungsi antarkalimat, serta tanda titik koma (;) untuk perincian sejajar. EYD Edisi V mengatur pemakaian titik koma (;) secara tegas, antara lain untuk memisahkan bagian-bagian perincian yang berupa klausa/frasa sejajar dalam satu kalimat majemuk dan mengakhiri perincian sesudah tanda titik dua (:). Di sisi lain, konjungsi antarkalimat (oleh karena itu, namun, akan tetapi, meskipun demikian) harus diawali titik dan diikuti koma, sedangkan konjungsi intrakalimat (tetapi, sedangkan, melainkan) cukup didahului koma tanpa koma di belakangnya. Jebakan TWK Banyak pembaca terbiasa memakai koma setelah 'sedangkan' atau lupa koma setelah 'oleh karena itu'. Pastikan membaca seluruh tanda baca dari awal sampai akhir kalimat satu per satu. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan penulisan huruf kapital pada lima kalimat resmi berikut! Manakah kalimat yang seluruh penulisan huruf kapitalnya tepat sesuai kaidah EYD Edisi V?",
+      "pilihan": {
+        "A": "Dalam rapat koordinasi pembangunan wilayah kemarin, seorang Gubernur menegaskan bahwa pemetaan jalur sungai memerlukan penerapan hukum Newton serta pasokan listrik sebesar 220 volt.",
+        "B": "Dalam pameran kerajinan Nusantara tahun ini, perajin daerah menampilkan tenun songket palembang dan hidangan soto Banjar di samping kajian ilmiah mengenai penerapan teori Keynes di sektor riil.",
+        "C": "Sebelum menutup sambutan resmi di balai desa, pejabat itu berpesan agar seluruh warga menghormati Bapak dan Ibu kita serta menjaga kelestarian hutan adat di sekitar hulu sungai.",
+        "D": "Artikel berjudul \"Ketika Hutan Hilang Dari Hulu Sungai\" mengulas peran penting Badan Pengawas Pemilihan Umum dalam mengawasi integritas proses demokrasi di wilayah pesisir terpencil.",
+        "E": "Menurut laporan resmi kementerian, seorang gubernur di Sumatra menyerahkan bibit ikan mujair, paket kopi Gayo, serta buku panduan tentang hukum Newton kepada warga yang mengunjungi ibunya di posko."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Aturan penulisan huruf kapital EYD Edisi V untuk jabatan, nama jenis/satuan, asal daerah, kata kekerabatan, dan judul artikel. Cek opsi ✗ A. Salah — kata jabatan 'Gubernur' yang tidak diikuti nama orang atau nama wilayah seharusnya ditulis dengan huruf kecil ('gubernur'). ✗ B. Salah — 'songket palembang' menunjukkan asal daerah sehingga unsur geografinya wajib kapital ('songket Palembang'). ✗ C. Salah — kata kekerabatan 'Bapak dan Ibu kita' yang diikuti penanda milik tidak digunakan sebagai sapaan/acuan, sehingga ditulis kecil ('bapak dan ibu kita'). ✗ D. Salah — kata tugas 'Dari' yang tidak berada di awal judul artikel wajib ditulis dengan huruf kecil ('dari'). ✓ E. Tepat! 'gubernur' kecil (tanpa nama), 'Sumatra' kapital, 'ikan mujair' kecil (nama jenis), 'kopi Gayo' kapital pada asal daerah, 'hukum Newton' kecil–kapital, dan 'ibunya' kecil (diikuti -nya). Unsur terkait Kaidah EYD Edisi V: Huruf Kapital (jabatan tanpa/dengan nama, nama orang menjadi satuan/jenis, nama teori/hukum, asal daerah, judul, dan kata kekerabatan). Kaidah huruf kapital EYD V sering menjebak karena menguji beberapa pengecualian halus sekaligus dalam satu kalimat panjang: (1) jabatan tanpa nama ditulis kecil ('seorang gubernur'), sedangkan diikuti nama menjadi kapital ('Gubernur Aceh'); (2) nama orang yang menjadi nama jenis/satuan ditulis kecil ('ikan mujair', '220 volt'), sedangkan dalam nama hukum/teori ditulis kecil–kapital ('hukum Newton', 'teori Keynes'); (3) nama geografi penanda asal produk ditulis kecil–kapital ('kopi Gayo', 'songket Palembang'); (4) kata tugas di tengah judul ditulis kecil ('dari'); serta (5) kata kekerabatan diikuti -nya atau kata ganti milik ditulis kecil ('ibunya', 'bapak dan ibu kita'). Jebakan TWK Tiap opsi distractor sengaja hanya menyelipkan SATU kesalahan huruf kapital kecil sambil menulis bagian lainnya dengan benar. Periksa setiap kata yang berpotensi kapital satu per satu. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-28-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan penulisan gabungan kata, kata depan, dan singkatan umum pada lima kalimat naskah dinas berikut! Manakah kalimat yang seluruh penulisannya tepat sesuai kaidah EYD Edisi V?",
+      "pilihan": {
+        "A": "Panitia seleksi diminta segera menindak lanjuti berkas pengaduan warga yang dikirimkan a.n. ketua kelompok masyarakat dengan melampirkan salinan dokumen resmi sebelum batas waktu verifikasi berakhir.",
+        "B": "Seluruh anggota tim wajib bertanggungjawab atas ketepatan data lapangan yang disampaikan s.d. akhir pekan ini melalui sistem pelaporan terpadu milik instansi daerah terkait.",
+        "C": "Laporan pertanggungjawaban yang telah ditandatangani oleh kepala dinas itu wajib dikirimkan u.p. bagian administrasi umum paling lambat Jumat pukul 16.00 di gedung utama kompleks perkantoran.",
+        "D": "Demi meningkatkan efisiensi layanan, pimpinan unit kerja mengimbau seluruh staf untuk bekerjasama dalam menyusun dokumen evaluasi tahunan yang akan diserahkan d.a. alamat sekretariat panitia pusat.",
+        "E": "Nota kesepahaman mengenai penyusunan daftar kosa kata hukum daerah tersebut perlu Anda tanda tangani sebelum dikirimkan ke kantor pusat untuk arsip dokumentasi resmi kementerian."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Aturan penulisan gabungan kata berimbuhan/padu, kata depan tempat, dan singkatan umum dua huruf menurut EYD Edisi V. Cek opsi ✗ A. Salah — 'menindak lanjuti' mendapat awalan + akhiran sekaligus (me- + -i), sehingga wajib ditulis serangkai: 'menindaklanjuti'. ✗ B. Salah — 'bertanggungjawab' hanya mendapat awalan (ber-) tanpa akhiran, sehingga wajib ditulis terpisah: 'bertanggung jawab'. ✓ C. Tepat! 'pertanggungjawaban' dan 'ditandatangani' serangkai (awalan + akhiran), singkatan 'u.p.' tepat dua titik, dan kata depan tempat 'di gedung' ditulis terpisah. ✗ D. Salah — 'bekerjasama' hanya mendapat awalan (be-) tanpa akhiran, sehingga wajib ditulis terpisah: 'bekerja sama'. ✗ E. Salah — 'kosa kata' merupakan gabungan kata padu yang menurut EYD V dan KBBI wajib ditulis serangkai: 'kosakata'. Unsur terkait Kaidah EYD Edisi V: Penulisan Gabungan Kata (serangkai vs terpisah), Kata Depan (di, ke, dari), dan Singkatan Umum dua huruf (a.n., s.d., u.p., d.a.). Trik cepat gabungan kata EYD V: lihat jumlah imbuhannya. Bila gabungan kata mendapat awalan DAN akhiran sekaligus, tulis serangkai ('pertanggungjawaban', 'ditandatangani', 'menindaklanjuti', 'menyebarluaskan'). Bila hanya mendapat awalan saja atau akhiran saja, tulis terpisah ('bertanggung jawab', 'bekerja sama', 'tanda tangani', 'sebar luaskan'). Adapun gabungan yang sudah padu seperti 'kosakata', 'olahraga', 'dukacita', dan 'sukarela' selalu ditulis serangkai. Singkatan umum dua huruf (a.n., s.d., u.p., d.a.) wajib diberi titik di setiap huruf. Jebakan TWK Kesalahan paling sering pada naskah dinas sehari-hari adalah menulis 'bertanggungjawab' dan 'bekerjasama' serangkai, atau sebaliknya memisah 'menindak lanjuti'. Jangan mengandalkan kebiasaan visual surat lama — cek imbuhannya! ✓ Jawaban: C Campuran #28 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 28.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

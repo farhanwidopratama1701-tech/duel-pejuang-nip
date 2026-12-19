@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-bahasa-indonesia-01",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 2,
+    "itemsWithDuplicateCandidates": 2
+  },
+  "duplicateCandidates": {
+    "SAHATU-TWK-BAHASA-01-007": [
+      {
+        "id": "SAHATU-TWK-BAHASA-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Kalimat efektif terdapat pada …"
+      }
+    ],
+    "SAHATU-TWK-BAHASA-01-012": [
+      {
+        "id": "SAHATU-TWK-BAHASA-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Kalimat efektif terdapat pada …"
+      },
+      {
+        "id": "SAHATU-TWK-BAHASA-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Kalimat efektif terdapat pada …"
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-BAHASA-01-001",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat yang TIDAK efektif adalah …",
+      "pilihan": {
+        "A": "Sup kaleng cenderung tinggi natrium.",
+        "B": "Memasak sendiri membuat takaran bumbu dapat diatur.",
+        "C": "Pisang menyediakan kalium dan vitamin B6.",
+        "D": "Mang Aduy menjuarai kompetisi di Manchester.",
+        "E": "Para peserta-peserta kompetisi itu saling bersalaman satu sama lain dengan hangat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Kalimat ini sudah efektif, singkat, dan jelas. Pilihan ini bukan jawaban karena soal meminta kalimat yang tidak efektif. ✗ B. Kalimat ini efektif, struktur dan maknanya jelas, tidak ada pemborosan kata. ✗ C. Kalimat ini efektif, hemat, dan tepat. ✗ D. Kalimat ini efektif, dengan subjek, predikat, objek, dan keterangan tempat yang jelas. ✓ E. Kalimat ini tidak efektif karena memuat dua pemborosan: para peserta-peserta (jamak ganda) dan saling ... satu sama lain (makna timbal balik yang dinyatakan dua kali). Pada soal bentuk negatif seperti TIDAK efektif, empat pilihan adalah kalimat yang benar. Cari satu pilihan yang mengandung pemborosan. Dua jenis pemborosan yang paling sering diuji adalah jamak ganda dan kata bermakna sama yang dipakai bersamaan, misalnya saling ... satu sama lain, naik ke atas, dan mundur ke belakang. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-002",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kutipan berikut. Ketika banjir melanda desa, Pak Joko yang hidup sederhana membantu tetangganya menyelamatkan barang dan mendirikan tempat penampungan sementara. Nilai sosial yang terkandung dalam kutipan tersebut adalah …",
+      "pilihan": {
+        "A": "gotong royong dan kepedulian terhadap sesama",
+        "B": "pentingnya semangat belajar",
+        "C": "penyebaran ajaran agama",
+        "D": "pelestarian adat istiadat",
+        "E": "kesabaran menanti keturunan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Pak Joko membantu tetangga menyelamatkan barang dan mendirikan penampungan sementara. Tindakan bersama untuk meringankan beban orang lain ini mencerminkan gotong royong dan kepedulian terhadap sesama. ✗ B. Tidak ada unsur belajar atau pendidikan dalam kutipan. ✗ C. Tidak ada kegiatan menyebarkan ajaran agama dalam kutipan. ✗ D. Kutipan tidak membahas adat istiadat atau tradisi. ✗ E. Kutipan tidak menyinggung soal keturunan atau penantian. Nilai sosial berkaitan dengan hubungan antarmanusia, misalnya gotong royong, tolong-menolong, dan kepedulian. Untuk mengenalinya, perhatikan tindakan tokoh terhadap orang lain. Kata hidup sederhana menggambarkan watak tokoh, sedangkan membantu tetangga di tengah banjir menunjukkan nilai sosialnya. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-003",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Deretan kata yang seluruhnya merupakan kata baku adalah …",
+      "pilihan": {
+        "A": "apotik, aktifitas, nasehat",
+        "B": "apotek, aktifitas, nasihat",
+        "C": "apotek, aktivitas, nasihat",
+        "D": "apotik, aktivitas, nasehat",
+        "E": "apotek, aktivitas, nasehat"
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Ketiganya tidak baku. Bentuk bakunya apotek, aktivitas, dan nasihat. Bahasa Indonesia #1 ✗ B. Aktifitas tidak baku. Bentuk bakunya aktivitas. ✓ C. Ketiga kata ditulis sesuai bentuk baku dalam KBBI. ✗ D. Apotik dan nasehat tidak baku. Bentuk bakunya apotek dan nasihat. ✗ E. Nasehat tidak baku. Bentuk bakunya nasihat. Periksa kata satu per satu. Satu kata yang tidak baku sudah cukup untuk menggugurkan pilihan. Pasangan yang sering tertukar: apotek (bukan apotik), aktivitas (bukan aktifitas), dan nasihat (bukan nasehat). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8,
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-004",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Protein dibutuhkan untuk membentuk dan memelihara sistem kekebalan tubuh. Selain itu, seng dan zat besi pada jenis ikan tertentu juga mendukung fungsi kekebalan. Seng berperan dalam pertumbuhan dan fungsi sistem imun. Zat besi diperlukan untuk pembentukan sel darah merah. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Zat gizi pada ikan mendukung sistem kekebalan tubuh.",
+        "B": "Zat besi hanya berfungsi membentuk sel darah merah.",
+        "C": "Ikan adalah satu-satunya sumber protein.",
+        "D": "Seng hanya diperlukan oleh anak-anak.",
+        "E": "Protein tidak dapat memelihara kekebalan tubuh."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Paragraf menyebut protein, seng, dan zat besi sebagai zat gizi, dan sebagian besar kalimat membahas kaitannya dengan sistem kekebalan tubuh. Pilihan ini mencakup gagasan utama. ✗ B. Kata hanya terlalu mutlak, dan informasi zat besi hanyalah salah satu penjelas. ✗ C. Paragraf tidak menyatakan ikan sebagai satu-satunya sumber protein. ✗ D. Paragraf tidak membatasi kebutuhan seng hanya untuk anak-anak. ✗ E. Kalimat pertama menyatakan sebaliknya, yaitu protein dibutuhkan untuk memelihara kekebalan tubuh. Ide pokok adalah gagasan yang menaungi seluruh isi paragraf. Kalimat yang berisi perincian, seperti fungsi seng dan zat besi, hanyalah penjelas. Waspadai pilihan dengan kata mutlak seperti hanya, satu-satunya, dan tidak dapat, karena biasanya tidak sesuai dengan isi bacaan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-005",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kehamilan membawa perubahan pada tubuh perempuan, termasuk kondisi kulit. Perubahan hormon dapat memicu jerawat, kulit kering, hingga bercak kehitaman. Masalah kulit tersebut tidak sama pada setiap perempuan. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Jerawat adalah masalah kulit paling sering saat hamil.",
+        "B": "Kulit kering hanya muncul pada trimester akhir.",
+        "C": "Kehamilan memengaruhi kondisi kulit perempuan akibat perubahan hormon.",
+        "D": "Bercak kehitaman tidak dapat dihilangkan.",
+        "E": "Semua perempuan hamil mengalami masalah kulit yang sama."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Paragraf menyebut jerawat sebagai salah satu contoh, bukan yang paling sering. ✗ B. Paragraf tidak membahas waktu munculnya kulit kering (trimester). ✓ C. Kalimat pertama menyatakan kehamilan mengubah kondisi kulit, dan kalimat berikutnya menjelaskan bahwa perubahan hormon menjadi pemicunya. ✗ D. Paragraf tidak menyatakan bercak kehitaman tidak dapat dihilangkan. ✗ E. Pilihan ini bertentangan dengan kalimat terakhir yang menyebut masalah kulit tidak sama pada setiap perempuan. Bahasa Indonesia #1 Ide pokok ada pada kalimat pertama (kehamilan mengubah kondisi kulit), dan kalimat lain menjelaskan penyebab (hormon) serta contoh (jerawat, kulit kering, bercak). Pilihan A, B, dan D mengambil detail, sedangkan pilihan E salah karena bertentangan dengan isi. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-006",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat efektif terdapat pada …",
+      "pilihan": {
+        "A": "Beberapa buah dan sayuran sebaiknya dimakan bersama dengan kulitnya, hal itu disebabkan karena kulitnya mengandung serat.",
+        "B": "Beberapa buah dan sayuran sebaiknya dimakan bersama kulitnya, hal ini dikarenakan oleh kulitnya mengandung serat.",
+        "C": "Buah dan sayuran beberapa sebaiknya dimakan kulitnya bersama, karena serat.",
+        "D": "Beberapa buah dan sayuran-sayuran sebaiknya dimakan bersama kulitnya karena mengandung serat melimpah daripada isinya.",
+        "E": "Beberapa buah dan sayuran sebaiknya dimakan bersama kulitnya karena kulitnya mengandung banyak serat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Disebabkan karena adalah pemborosan karena disebabkan dan karena sama-sama menyatakan sebab. Frasa bersama dengan juga berlebihan. ✗ B. Dikarenakan oleh tidak baku dan berlebihan. Kalimat juga memakai hal ini yang tidak perlu. ✗ C. Susunan kata kacau (sayuran beberapa, kulitnya bersama) dan tidak jelas karena kalimat berakhir dengan karena serat. ✗ D. Sayuran-sayuran jamak ganda, dan melimpah daripada isinya tidak lengkap sebagai perbandingan (seharusnya lebih melimpah daripada isinya). ✓ E. Hubungan sebab dinyatakan dengan satu kata, yaitu karena, dan seluruh kalimat padat serta jelas. Pada soal kalimat efektif dengan hubungan sebab, hindari disebabkan karena, dikarenakan oleh, dan alasannya adalah karena. Pilih satu kata hubung saja. Struktur kalimat dengan induk kalimat dan anak kalimat juga harus jelas. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-007",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat efektif terdapat pada …",
+      "pilihan": {
+        "A": "Mikroplastik adalah merupakan partikel plastik yang ukurannya kurang dari lima milimeter.",
+        "B": "Mikroplastik ialah partikel plastik berukuran kurang dari lima milimeter.",
+        "C": "Mikroplastik, partikel plastik, yang ukuran dari kurang lima milimeter.",
+        "D": "Partikel plastik yang berukuran kurang dari lima milimeter itu adalah yang disebut mikroplastik-mikroplastik.",
+        "E": "Kurang dari lima milimeter, mikroplastik adalah partikel yang plastik."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Adalah merupakan memakai dua kata penghubung sekaligus, sehingga berlebihan. Frasa yang ukurannya juga boros. ✓ B. Ialah digunakan sebelum definisi, dan berukuran membuat kalimat singkat serta jelas. ✗ C. Kalimat tidak memiliki predikat yang jelas dan susunan ukuran dari kurang lima milimeter tidak gramatikal. ✗ D. Kalimat berbelit, memakai itu adalah yang disebut, dan mikroplastik-mikroplastik jamak ganda yang tidak perlu. ✗ E. Urutan kata tidak logis (partikel yang plastik) dan tidak sesuai kaidah. Dalam kalimat definisi, gunakan satu kata penghubung, yaitu adalah, ialah, atau yaitu, dan jangan dua-duanya. Frasa adalah merupakan termasuk kesalahan yang sering diuji karena dua kata penghubung dipakai bersamaan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-008",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Sinonim kata signifikan pada kalimat \"Konsumsi serat secara rutin memberikan pengaruh yang signifikan bagi kesehatan\" adalah …",
+      "pilihan": {
+        "A": "sementara",
+        "B": "berarti",
+        "C": "samar",
+        "D": "terbatas",
+        "E": "kebetulan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Sementara berarti tidak lama, tidak berkaitan dengan besar kecilnya pengaruh. ✓ B. Signifikan berarti penting atau berarti, sehingga cocok menggantikan kata dalam kalimat. ✗ C. Samar berarti tidak jelas, cenderung berlawanan dengan signifikan. ✗ D. Terbatas menunjukkan pengaruh yang sempit atau kecil, bukan pengaruh yang berarti. ✗ E. Kebetulan menyatakan sesuatu terjadi tanpa direncanakan. Masukkan setiap pilihan ke dalam kalimat. \"Pengaruh yang berarti bagi kesehatan\" mempertahankan makna kalimat asal. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-009",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Antonim kata langka pada kalimat \"Komodo termasuk satwa langka yang perlu dilindungi\" adalah …",
+      "pilihan": {
+        "A": "punah",
+        "B": "unik",
+        "C": "liar",
+        "D": "melimpah",
+        "E": "terlindung"
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Punah berarti sudah habis atau tidak ada lagi, bukan lawan dari langka. ✗ B. Unik berarti lain daripada yang lain, tidak menyatakan jumlah. ✗ C. Liar berkaitan dengan cara hidup hewan, bukan jumlahnya. ✓ D. Langka berarti jarang atau sedikit jumlahnya, sehingga lawannya melimpah. ✗ E. Terlindung berkaitan dengan keamanan, bukan jumlah. Antonim adalah kata yang maknanya berlawanan. Tentukan dulu apa yang diukur kata dalam soal. Langka berbicara tentang jumlah, jadi lawannya juga harus tentang jumlah. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-010",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Komodo asal Indonesia kini menjadi daya tarik baru di sebuah kebun binatang di Jepang. Kehadiran reptil terbesar di dunia itu merupakan hasil negosiasi panjang selama 11 tahun. Dua ekor komodo, Ariru dan Aichan, berasal dari Kebun Binatang Surabaya. Keduanya diperkenalkan kepada publik pada 31 Oktober 2026. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Kebun Binatang Surabaya mengirim banyak hewan ke luar negeri.",
+        "B": "Dua komodo asal Indonesia menjadi daya tarik baru di kebun binatang Jepang setelah negosiasi 11 tahun.",
+        "C": "Komodo adalah reptil terbesar di dunia.",
+        "D": "Publik Jepang menyukai semua hewan dari Indonesia.",
+        "E": "Ariru dan Aichan lahir pada 31 Oktober 2026."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Paragraf tidak menyatakan Kebun Binatang Surabaya mengirim banyak hewan, hanya dua ekor komodo. ✓ B. Kalimat pertama menyatakan komodo menjadi daya tarik baru di kebun binatang Jepang, dan kalimat sesudahnya menjelaskan negosiasi 11 tahun, asal komodo, dan perkenalan kepada publik. Semua melengkapi gagasan ini. ✗ C. Komodo sebagai reptil terbesar hanyalah keterangan tambahan, bukan inti paragraf. ✗ D. Pernyataan semua hewan adalah generalisasi yang tidak ada dalam paragraf. ✗ E. Tanggal 31 Oktober 2026 adalah tanggal diperkenalkan kepada publik, bukan tanggal lahir. Bahasa Indonesia #1 Paragraf ini berpola deduktif karena ide pokok ada di kalimat pertama dan kalimat berikutnya adalah penjelas. Pilihan yang benar harus menggabungkan inti kalimat pertama dengan unsur utama pendukungnya. Perhatikan pilihan yang salah menafsirkan detail, seperti tanggal pada pilihan E. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-011",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Sup kaleng cenderung tinggi natrium. Sup berbahan dasar krim mengandung lebih banyak lemak jenuh. Mi instan kuah juga tinggi natrium. Jadi, jenis sup tertentu dapat membebani kesehatan jika dikonsumsi berlebihan. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Mi instan kuah lebih sehat daripada sup kaleng.",
+        "B": "Lemak jenuh hanya terdapat pada sup krim.",
+        "C": "Semua sup sebaiknya dihindari.",
+        "D": "Sup kaleng, sup krim, dan mi instan kuah dapat membebani kesehatan jika berlebihan.",
+        "E": "Natrium tidak berbahaya bagi tubuh."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Paragraf menyebut mi instan kuah tinggi natrium, sehingga tidak dapat dikatakan lebih sehat. ✗ B. Kata hanya tidak sesuai, karena paragraf menyebut lemak jenuh sebagai ciri sup krim tanpa menyatakan hanya sup krim yang mengandungnya. ✗ C. Paragraf menyatakan jenis tertentu dapat membebani kesehatan jika berlebihan, bukan seluruh sup harus dihindari. ✓ D. Pilihan ini merangkum jenis-jenis yang disebut dan simpulan pada kalimat terakhir. ✗ E. Paragraf menyiratkan natrium tinggi sebagai masalah, sehingga pilihan ini bertentangan. Paragraf ini berpola induktif, yaitu rincian terlebih dahulu dan ide pokok di akhir yang ditandai kata jadi. Kata penghubung simpulan seperti jadi, karena itu, dan dengan demikian sering menandai kalimat utama di akhir paragraf. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-012",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat efektif terdapat pada …",
+      "pilihan": {
+        "A": "Rutin mengonsumsi serat 30 gram per hari dapat menurunkan risiko penyakit jantung, kanker, dan demensia.",
+        "B": "Rutin mengonsumsi serat sebanyak 30 gram setiap per hari dapat menurunkan risiko penyakit jantung, kanker, dan demensia.",
+        "C": "Dengan rutin mengonsumsi serat 30 gram per hari, maka dapat menurunkan risiko penyakit jantung, kanker, dan demensia.",
+        "D": "Serat 30 gram per hari yang rutin dikonsumsi adalah menurunkan risiko-risiko penyakit.",
+        "E": "Rutin serat 30 gram per hari mengonsumsi menurunkan risiko penyakit jantung kanker demensia."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kalimat hemat dan jelas. Subjek berupa frasa rutin mengonsumsi serat 30 gram per hari, predikat dapat menurunkan, dan objek risiko penyakit jantung, kanker, dan demensia. ✗ B. Sebanyak tidak diperlukan, dan setiap per hari adalah pemborosan karena setiap dan per sama-sama bermakna tiap satuan. ✗ C. Kalimat tidak memiliki subjek karena anak kalimat Dengan rutin mengonsumsi ... diikuti maka dapat .... Kata maka juga tidak perlu. ✗ D. Adalah dipakai sebelum kata kerja, dan risiko-risiko jamak ganda. Susunan juga berbelit. ✗ E. Urutan kata tidak logis dan unsur dalam rincian (jantung kanker demensia) tidak dipisahkan dengan tanda koma serta kata dan. Kalimat efektif harus memiliki subjek dan predikat yang jelas. Anak kalimat yang diawali dengan tanpa induk yang jelas membuat subjek hilang. Pada rincian, gunakan tanda koma dan dan sebelum unsur terakhir. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-013",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kata selain pada kalimat \"Selain pisang, buah seperti semangka … juga tergolong rendah asam\" berfungsi untuk …",
+      "pilihan": {
+        "A": "menambahkan informasi",
+        "B": "menyatakan pertentangan",
+        "C": "menyatakan sebab",
+        "D": "menyatakan syarat",
+        "E": "menyimpulkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kata selain menyatakan penambahan: selain pisang, ada buah lain (semangka) yang juga tergolong rendah asam. Kata juga pada kalimat memperkuat makna penambahan itu. ✗ B. Pertentangan dinyatakan dengan kata seperti tetapi, namun, atau sedangkan. Kalimat ini tidak mempertentangkan pisang dengan semangka, keduanya sama-sama rendah asam. ✗ C. Sebab dinyatakan dengan karena atau sebab. Kalimat tidak menjelaskan alasan. ✗ D. Syarat dinyatakan dengan jika, apabila, atau asalkan. Tidak ada syarat dalam kalimat ini. ✗ E. Simpulan dinyatakan dengan jadi, oleh karena itu, atau dengan demikian. Kalimat ini bukan kesimpulan. Konjungsi (kata penghubung) memiliki fungsi yang berbeda-beda. Selain setara dengan di samping dan berfungsi menambahkan. Petunjuk lain berupa kata juga di dalam kalimat yang sama yang menegaskan adanya penambahan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-014",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat yang merupakan opini adalah …",
+      "pilihan": {
+        "A": "Studi itu mengamati 3.635 orang berusia di atas 50 tahun selama 12 tahun.",
+        "B": "Mang Aduy menjuarai UK&I Filter Championship 2026 di Manchester.",
+        "C": "Pisang mengandung kalium dan vitamin B6.",
+        "D": "Sebaiknya setiap orang membaca buku minimal sepuluh menit setiap hari.",
+        "E": "Pada skala pH, angka 7 dianggap netral."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Kalimat berisi data penelitian yang dapat dibuktikan, yaitu jumlah orang, usia, dan lama pengamatan. Ini fakta. ✗ B. Hasil kejuaraan adalah peristiwa yang dapat diverifikasi. Ini fakta. ✗ C. Kandungan zat gizi pisang dapat dibuktikan melalui analisis. Ini fakta. ✓ D. Kata sebaiknya menunjukkan saran atau penilaian pribadi. Hal ini tidak dapat dibuktikan benar atau salah secara objektif. ✗ E. Penetapan angka 7 sebagai netral pada skala pH adalah ketentuan ilmiah. Ini fakta. Fakta adalah pernyataan yang dapat dibuktikan melalui data atau pengamatan. Opini berisi pendapat, penilaian, atau saran. Penanda opini yang umum adalah sebaiknya, seharusnya, mungkin, menurut saya, pasti, serta bentuk perbandingan seperti paling dan terbaik. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-015",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat yang merupakan fakta adalah …",
+      "pilihan": {
+        "A": "Studi yang dipimpin Avni Bavishi mengamati 3.635 orang selama 12 tahun.",
+        "B": "Menurut saya, sup buatan sendiri pasti paling enak.",
+        "C": "Seharusnya semua orang berhenti makan sup kaleng.",
+        "D": "Mungkin membaca buku adalah hobi terbaik di dunia.",
+        "E": "Barista tunanetra sebaiknya lebih sering mengikuti lomba."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kalimat menyebut peneliti, jumlah subjek, dan lama penelitian. Semuanya dapat diperiksa melalui laporan penelitian, sehingga ini fakta. ✗ B. Menurut saya dan kata pasti paling enak menunjukkan penilaian subjektif. ✗ C. Seharusnya menunjukkan anjuran atau tuntutan, bukan fakta. ✗ D. Mungkin menyatakan ketidakpastian, dan hobi terbaik adalah penilaian subjektif. Bahasa Indonesia #1 ✗ E. Sebaiknya menunjukkan saran atau pendapat. Cara cepat mencari fakta adalah mencari kalimat yang bebas dari kata penilaian atau saran dan memuat data yang dapat diperiksa. Empat opsi lain memuat penanda opini yang jelas. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-016",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Tingkat keasaman buah diukur dengan skala pH, dan angka 7 dianggap netral. Buah seperti pisang, pepaya, dan alpukat tergolong rendah asam. Karena itu, buah-buahan tersebut relatif aman bagi penderita masalah lambung. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Skala pH hanya digunakan untuk menilai buah.",
+        "B": "Pisang adalah buah paling sehat.",
+        "C": "Alpukat mengandung lemak sehat.",
+        "D": "Penderita masalah lambung tidak boleh makan buah.",
+        "E": "Buah rendah asam relatif aman bagi penderita masalah lambung."
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Kata hanya tidak sesuai, karena paragraf tidak menyatakan skala pH hanya untuk buah. ✗ B. Paling sehat adalah penilaian yang tidak dinyatakan dalam paragraf. ✗ C. Lemak sehat pada alpukat tidak disebut dalam paragraf. ✗ D. Pilihan ini bertentangan dengan isi paragraf yang menyebut buah rendah asam relatif aman bagi penderita masalah lambung. ✓ E. Pilihan ini sesuai dengan kalimat simpulan yang diawali Karena itu, dan menaungi penjelasan pH serta contoh buah. Kalimat pertama dan kedua memberi dasar (skala pH dan contoh buah), sedangkan kalimat ketiga dengan Karena itu menyampaikan simpulan yang menjadi ide pokok. Pilih pernyataan yang menggabungkan sebab dan akibat dalam paragraf. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-017",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kata tidak baku terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Sekolah menyusun jadual membaca setiap pagi.",
+        "B": "Dokter memberikan nasihat kepada pasien.",
+        "C": "Apotek itu buka setiap hari.",
+        "D": "Analisis data dilakukan secara teliti.",
+        "E": "Kualitas makanan harus selalu dijaga."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Jadual tidak baku. Bentuk bakunya jadwal. ✗ B. Nasihat dan pasien merupakan kata baku. ✗ C. Apotek merupakan kata baku. Bentuk tidak bakunya apotik. ✗ D. Analisis merupakan kata baku. Bentuk tidak bakunya analisa. ✗ E. Kualitas merupakan kata baku. Bentuk tidak bakunya kwalitas. Soal meminta kata yang tidak baku, jadi empat pilihan lain memakai bentuk baku. Perhatikan pasangan yang sering tertukar seperti jadwal dan jadual, analisis dan analisa, serta kualitas dan kwalitas. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-018",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Makna kata otomatis pada kalimat \"Sup yang memakai sumber protein … otomatis menambah pasokan protein\" adalah …",
+      "pilihan": {
+        "A": "cepat",
+        "B": "bekerja dengan mesin",
+        "C": "terpaksa",
+        "D": "disengaja",
+        "E": "dengan sendirinya"
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Cepat menyatakan kecepatan. Dalam kalimat, sup tidak sedang dibicarakan soal kecepatannya menambah protein, melainkan soal protein yang bertambah sebagai akibat langsung dari bahan yang dipakai. ✗ B. Bekerja dengan mesin adalah makna yang cenderung dekat dengan kata mekanis atau bermesin. Sup tidak bekerja dengan mesin, sehingga makna ini tidak cocok dengan konteks. ✗ C. Terpaksa berarti dilakukan karena keadaan memaksa. Hal itu tidak sesuai, sebab sup tidak berada dalam situasi terpaksa. ✗ D. Disengaja berarti dilakukan dengan sadar dan sengaja oleh pelaku. Dalam kalimat, penambahan protein terjadi sebagai konsekuensi alami, bukan karena niat tertentu. ✓ E. Menurut kamus, otomatis berarti bekerja atau terjadi dengan sendirinya. Penambahan pasokan protein terjadi dengan sendirinya sebagai akibat dari bahan yang dipakai. Dalam soal makna kata, uji setiap pilihan dengan memasukkannya ke dalam kalimat. Kata otomatis dalam penggunaan sehari-hari sering dikaitkan dengan mesin, tetapi dalam kalimat ini konteksnya akibat yang terjadi tanpa perlu diatur lagi. Jangan terpaku pada makna yang paling populer, tetapi pilih yang sesuai konteks. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-019",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat \"Dalam rangka untuk meningkatkan minat baca, sekolah mengadakan program membaca sepuluh menit setiap hari\" tidak efektif. Perbaikan yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Dalam rangka untuk meningkatkan minat baca, maka sekolah mengadakan program membaca sepuluh menit setiap hari.",
+        "B": "Dalam rangka meningkatkan minat baca, sekolah mengadakan program membaca sepuluh menit setiap hari.",
+        "C": "Untuk dalam rangka meningkatkan minat baca, sekolah mengadakan program membaca sepuluh menit setiap hari.",
+        "D": "Dalam rangka untuk meningkatkan minat baca di dalam sekolah, mengadakan program membaca sepuluh menit.",
+        "E": "Sekolah dalam rangka untuk meningkatkan minat baca dengan mengadakan program membaca sepuluh menit."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Dalam rangka untuk masih berlebihan, dan kata maka setelah anak kalimat tidak diperlukan. ✓ B. Dalam rangka sudah cukup untuk menyatakan tujuan atau maksud kegiatan. Subjek sekolah tetap jelas. ✗ C. Untuk dalam rangka menyalahi susunan kata dan tetap mengandung dua kata tugas yang bermakna sama. ✗ D. Kalimat kehilangan subjek karena kata mengadakan tidak memiliki pelaku. Frasa di dalam sekolah juga berlebihan. ✗ E. Dalam rangka untuk masih berlebihan, dan kalimat tidak memiliki predikat yang jelas karena subjek sekolah diikuti oleh frasa dan dengan mengadakan. Frasa dalam rangka memiliki makna sama dengan untuk, sehingga keduanya tidak dipakai bersamaan. Pilihlah salah satu. Kalimat perbaikan juga harus tetap lengkap, yaitu masih memiliki subjek dan predikat. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-01-020",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Makna istilah imunitas pada kalimat \"Asupan gizi seimbang membantu menjaga imunitas\" adalah …",
+      "pilihan": {
+        "A": "kemampuan tubuh mencerna makanan",
+        "B": "proses pertumbuhan tulang dan otot",
+        "C": "jumlah energi yang dibutuhkan tubuh",
+        "D": "keadaan tubuh yang kekurangan cairan",
+        "E": "kekebalan tubuh terhadap penyakit"
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Kemampuan mencerna makanan berkaitan dengan pencernaan, bukan imunitas. ✗ B. Pertumbuhan tulang dan otot bukan makna imunitas. ✗ C. Kebutuhan energi tidak sama dengan imunitas. ✗ D. Kekurangan cairan disebut dehidrasi. ✓ E. Imunitas berarti kekebalan, dalam konteks ini kekebalan tubuh terhadap penyakit. Cari padanan istilah serapan dalam bahasa sehari-hari. Imunitas berkaitan dengan kata imun, yaitu kebal terhadap penyakit. ✓ Jawaban: E Bahasa Indonesia #1 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 18,
+    "heldQuestions": 2,
+    "heldItems": [
+      {
+        "id": "SAHATU-TWK-BAHASA-01-007",
+        "reason": "Stem identik dengan SAHATU-TWK-BAHASA-01-006; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "SAHATU-TWK-BAHASA-01-012",
+        "reason": "Stem identik dengan SAHATU-TWK-BAHASA-01-006; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      }
+    ],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

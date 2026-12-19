@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-05",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 5.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-05-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Rapat DPRD membahas rencana penampungan sementara pengungsi luar negeri di dekat permukiman warga. Fraksi X mengutamakan kenyamanan warga setempat, sedangkan Fraksi Y mengutamakan kemanusiaan tanpa syarat. Pandangan yang paling sejalan dengan nasionalisme Indonesia adalah …",
+      "pilihan": {
+        "A": "Mengutamakan perlindungan warga setempat, sebab tujuan negara yang pertama adalah melindungi segenap bangsa Indonesia",
+        "B": "Menerima pengungsi atas dasar kemanusiaan, sebab Indonesia ikut melaksanakan ketertiban dunia berdasarkan perdamaian abadi",
+        "C": "Menyeimbangkan perlindungan warga dengan tanggung jawab kemanusiaan sehingga hak warga terjaga dan martabat pengungsi tetap dihormati",
+        "D": "Menyerahkan penanganan kepada lembaga internasional yang berwenang, sebab Indonesia belum meratifikasi Konvensi Pengungsi 1951",
+        "E": "Menampung pengungsi dengan syarat ketat dan pengawasan aparat agar ketertiban di sekitar lokasi tetap terjaga"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia adalah nasionalisme dalam arti luas: mencintai dan melindungi bangsa sendiri tanpa menutup diri dari nilai kemanusiaan. Pembukaan UUD 1945 memuat keduanya sekaligus, yaitu melindungi segenap bangsa Indonesia dan ikut melaksanakan ketertiban dunia. Sila kedua juga menjiwai nasionalisme kita. Karena itu, jawaban yang sejalan dengan nasionalisme Indonesia biasanya tidak berat sebelah, tetapi menyeimbangkan kepentingan bangsa dan kemanusiaan. Cek opsi ✗ A. Dasarnya benar (tujuan negara pertama), tetapi hanya memegang satu sisi. Kalau hanya kenyamanan warga yang diutamakan, nasionalisme bisa bergeser menjadi tertutup. ✗ B. Dasarnya juga benar (ketertiban dunia), tetapi juga hanya satu sisi. Kemanusiaan tanpa memperhatikan warga sendiri mengabaikan tugas negara melindungi rakyatnya. ✓ C. Kedua kepentingan dirangkul: warga tetap terlindungi dan pengungsi tetap dihormati martabatnya. Inilah wajah nasionalisme Indonesia yang berperikemanusiaan. ✗ D. Fakta tentang konvensi itu benar. Namun, \"menyerahkan\" berarti lepas tangan, padahal Indonesia tetap menangani pengungsi bersama lembaga internasional. ✗ E. Langkah pengamanan itu wajar, tetapi fokusnya hanya pada ketertiban. Martabat pengungsi dan sudut pandang kemanusiaan tidak tersentuh. Unsur terkait Nasionalisme dalam arti luas; tujuan negara dalam Pembukaan UUD 1945; sila kedua. Opsi A dan B sengaja diberi landasan dari Pembukaan UUD 1945 agar sama-sama terlihat kuat. Perhatikan bahwa keduanya hanya memilih salah satu kubu, yaitu Fraksi X atau Fraksi Y. Soal ini sebenarnya menguji apakah kita mengenali ciri nasionalisme Indonesia yang tidak sempit dan tidak kehilangan pijakan. Opsi D lepas tangan, dan E hanya memperhatikan keamanan. Satu-satunya opsi yang menyatukan dua tujuan negara itu adalah C. Jebakan TWK Opsi A dan B berbahaya karena mengutip tujuan negara yang benar. Dalil yang benar belum tentu membuat kesimpulan yang tepat. Kalau soal menampilkan dua kubu yang sama-sama punya alasan baik, jawaban terbaik sering kali yang menyeimbangkan keduanya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perubahan iklim menyebabkan naiknya permukaan air laut yang berpotensi menenggelamkan pulau-pulau kecil dan menggerus garis pantai wilayah Indonesia. Sikap cinta tanah air dan bela negara yang paling tepat bagi warga pesisir dalam menghadapi hal tersebut adalah …",
+      "pilihan": {
+        "A": "Memantau perubahan garis pantai dan melaporkannya kepada instansi terkait sebagai bahan kebijakan",
+        "B": "Mengampanyekan bahaya perubahan iklim melalui media sosial agar kesadaran publik meningkat",
+        "C": "Mendorong pemerintah memperkuat diplomasi agar batas wilayah laut Indonesia tetap diakui dunia",
+        "D": "Mendukung pembangunan tanggul laut oleh pemerintah di wilayah pesisir yang rawan abrasi",
+        "E": "Menanam mangrove dan menjaga ekosistem pesisir sebagai benteng alami garis pantai secara berkelanjutan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Bela negara dijalankan sesuai kemampuan dan posisi masing-masing warga. Salah satu indikator cinta tanah air adalah mencintai, menjaga, dan melestarikan lingkungan hidup. Untuk soal \"paling tepat bagi kelompok tertentu\", carilah tindakan yang paling bisa dilakukan sendiri oleh kelompok itu, berdampak langsung, dan berkelanjutan. Cek opsi ✗ A. Memantau dan melaporkan itu berguna. Namun, warga hanya menjadi pemberi informasi, sedangkan tindakan menjaga garis pantai diserahkan kepada pihak lain. ✗ B. Kampanye meningkatkan kesadaran, tetapi tidak melindungi garis pantai secara langsung. ✗ C. Diplomasi batas wilayah adalah kewenangan negara. Warga pesisir hanya bisa mendorong, tidak menjalankannya. ✗ D. Tanggul laut adalah program pemerintah. Mendukung itu baik, tetapi peran warga di sini pasif. ✓ E. Warga pesisir bisa melakukannya sendiri, manfaatnya langsung menahan abrasi, dan bersifat berkelanjutan karena mangrove adalah benteng alami. Opsi ini juga persis indikator cinta tanah air: menjaga lingkungan. Unsur terkait Nilai cinta tanah air; bela negara sesuai kemampuan; ancaman lingkungan. Semua opsi adalah kontribusi yang baik. Saringlah dengan tiga ukuran. Pertama, apakah bisa dilakukan sendiri oleh warga pesisir? C dan D tidak, karena bergantung pada pemerintah. Kedua, apakah langsung melindungi garis pantai? A dan B tidak, karena hanya memberi informasi atau kesadaran. Ketiga, apakah berkelanjutan? E memenuhi ketiganya. Jebakan TWK Opsi C terdengar paling strategis karena menyangkut batas wilayah. Namun, soal menanyakan sikap yang paling tepat bagi warga pesisir, dan diplomasi bukan peran yang bisa mereka jalankan sendiri. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang kepala badan menunjuk keponakannya sebagai kepala bidang. Ia berdalih keponakannya memenuhi syarat administratif dan tidak ada aturan yang dilanggar. Namun, pengisian jabatan dilakukan tanpa membuka kesempatan bagi pegawai lain. Persoalan utama kasus ini adalah …",
+      "pilihan": {
+        "A": "Pengabaian sistem merit karena jabatan diisi tanpa kompetisi yang terbuka dan adil",
+        "B": "Potensi benturan kepentingan karena kepala badan kelak menilai kinerja kerabatnya sendiri",
+        "C": "Pelanggaran prinsip transparansi karena proses pengisian jabatan tidak diumumkan",
+        "D": "Penyalahgunaan wewenang karena jabatan dipakai untuk menguntungkan keluarga",
+        "E": "Rusaknya motivasi pegawai lain karena peluang kariernya tertutup oleh hubungan keluarga"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sistem merit adalah cara mengelola ASN berdasarkan kualifikasi, kompetensi, dan kinerja secara adil, tanpa membedakan latar belakang, termasuk hubungan keluarga. Salah satu wujudnya adalah pengisian jabatan melalui seleksi yang terbuka dan kompetitif, agar semua pegawai yang memenuhi syarat punya kesempatan yang sama. Memenuhi syarat administratif saja belum cukup. Yang dibutuhkan adalah orang terbaik dari proses yang adil. Campuran #5 Cek opsi ✓ A. Soal sudah memberi petunjuk lewat kata \"Namun\": jabatan diisi tanpa membuka kesempatan bagi pegawai lain. Ini tepat di jantung sistem merit, yaitu kompetisi yang terbuka dan adil. ✗ B. Benturan kepentingan memang mungkin muncul, tetapi itu risiko di masa depan. Persoalan yang sudah terjadi adalah proses pengisian jabatannya. ✗ C. Kurangnya transparansi adalah bagian dari masalah, tetapi lebih sempit. Proses yang diumumkan pun tetap salah jika tidak ada kompetisi. ✗ D. Penyalahgunaan wewenang adalah istilah hukum yang perlu pembuktian lebih lanjut. Soal hanya memberi petunjuk tentang proses yang tidak terbuka. ✗ E. Rusaknya motivasi pegawai adalah dampak, bukan persoalan utamanya. Unsur terkait Sistem merit dalam manajemen ASN; nepotisme; nilai integritas adil. Semua opsi menyebut hal yang buruk tentang kasus ini, jadi carilah persoalan utama. Baca ulang soalnya. Dalih si kepala badan adalah \"memenuhi syarat dan tidak melanggar aturan\". Lalu soal membantahnya dengan kata \"Namun …\" yang diikuti \"tanpa membuka kesempatan bagi pegawai lain\". Kalimat setelah kata \"namun\" adalah petunjuk letak masalahnya, yaitu tidak ada kompetisi terbuka. Ini persis rumusan opsi A. Jebakan TWK Opsi D dan B terdengar lebih tajam dan serius. Namun, keduanya menuduh lebih jauh dari fakta yang diberikan soal. Jawablah sesuai fakta yang tertulis, bukan dugaan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang warga merasa dirugikan oleh sebuah peraturan daerah yang dinilai bertentangan dengan undang-undang dan nilai-nilai Pancasila. Langkah hukum yang dapat ia tempuh secara langsung dan paling tepat adalah …",
+      "pilihan": {
+        "A": "Mengajukan pengujian ke Mahkamah Konstitusi karena perda tersebut bertentangan dengan nilai Pancasila",
+        "B": "Mengadukan perda tersebut kepada Menteri Dalam Negeri agar dibatalkan melalui keputusan menteri",
+        "C": "Meminta DPRD bersama kepala daerah mengubah atau mencabut perda melalui mekanisme legislatif",
+        "D": "Mengajukan permohonan uji materi ke Mahkamah Agung agar perda diuji terhadap undang-undang di atasnya",
+        "E": "Melaporkan perda tersebut kepada Ombudsman sebagai bentuk maladministrasi dalam pembentukan peraturan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nilai instrumental Pancasila adalah penjabaran Pancasila ke dalam peraturan. Peraturan yang lebih rendah tidak boleh bertentangan dengan yang lebih tinggi. Pembagian tugas pengujiannya perlu dihafal. Mahkamah Konstitusi menguji undang-undang terhadap UUD 1945. Mahkamah Agung menguji peraturan di bawah undang-undang, termasuk perda, terhadap undang-undang. Sejak putusan MK tahun 2017, pemerintah pusat tidak lagi bisa membatalkan perda yang sudah berlaku. Jalurnya harus melalui Mahkamah Agung. Cek opsi ✗ A. MK menguji undang-undang terhadap UUD, bukan perda. Menyebut nilai Pancasila tidak membuat perda masuk ke wewenang MK. ✗ B. Pembatalan perda melalui keputusan menteri sudah dinyatakan tidak berlaku oleh Mahkamah Konstitusi. Jalur ini tidak lagi tersedia. ✗ C. Perubahan oleh DPRD dan kepala daerah memang sah. Namun, warga hanya bisa meminta, dan keputusannya bukan di tangan warga. Ini bukan langkah hukum yang bisa ditempuh langsung oleh warga. Campuran #5 ✓ D. Perda diuji terhadap undang-undang di Mahkamah Agung. Warga yang dirugikan bisa mengajukan permohonan ini secara langsung. ✗ E. Ombudsman menangani maladministrasi pelayanan publik, bukan menguji isi peraturan. Unsur terkait Nilai instrumental Pancasila; hierarki peraturan; kewenangan MA dan MK. Ada dua petunjuk penting di soal. Pertama, perda bertentangan dengan undang-undang, sehingga batu ujinya adalah undang-undang, dan itu wilayah Mahkamah Agung. Kedua, frasa \"secara langsung\" menyingkirkan opsi C karena keputusan ada di tangan DPRD. Opsi A salah lembaga, B sudah tidak berlaku, dan E salah fungsi. Jawabannya D. Jebakan TWK Opsi A menjebak karena soal menyebut \"nilai-nilai Pancasila\", sehingga orang langsung teringat MK sebagai penjaga konstitusi. Ingat rumusnya: undang-undang diuji di MK, sedangkan peraturan di bawah undang-undang diuji di MA. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang sidang PPKI 18 Agustus 1945, Bung Hatta menerima keberatan dari wakil-wakil Indonesia bagian timur terhadap rumusan \"Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\" dalam Piagam Jakarta. Ia lalu berdialog dengan sejumlah tokoh Islam hingga rumusan sila pertama diubah menjadi \"Ketuhanan Yang Maha Esa\". Ditinjau dari nasionalisme, sikap Hatta paling tepat dipandang sebagai …",
+      "pilihan": {
+        "A": "Penyeimbangan kepentingan golongan mayoritas dan minoritas agar keduanya merasa terwakili dalam dasar negara",
+        "B": "Pengedepanan persatuan dan kepentingan bangsa di atas kepentingan golongan agar negara yang baru lahir tetap utuh",
+        "C": "Pengutamaan musyawarah untuk mufakat sebagai cara bangsa Indonesia menyelesaikan perbedaan pendapat",
+        "D": "Kepekaan terhadap aspirasi daerah agar wilayah Indonesia bagian timur tidak memisahkan diri dari Republik",
+        "E": "Penghormatan terhadap kebebasan beragama setiap warga negara dalam rumusan dasar negara"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme menempatkan persatuan dan kepentingan bangsa di atas kepentingan golongan. Peristiwa 18 Agustus 1945 adalah contoh terkuatnya. Rumusan Piagam Jakarta sebenarnya sudah disepakati, tetapi demi negara yang baru sehari merdeka agar tetap utuh dan diterima semua golongan, para tokoh Islam dengan lapang dada menerima perubahan sila pertama. Hatta menjadi jembatan dialognya. Cek opsi ✗ A. Perubahan ini bukan pembagian jatah agar mayoritas dan minoritas sama-sama terwakili. Perubahan ini adalah pengorbanan sebagian golongan demi seluruh bangsa. ✓ B. Opsi ini menangkap inti peristiwa: kepentingan golongan dikalahkan oleh kepentingan bangsa yang lebih besar, yaitu persatuan dan keutuhan negara. Ini juga sesuai dengan sudut pandang nasionalisme yang diminta soal. ✗ C. Musyawarah memang menjadi caranya. Namun, cara (sila keempat) berbeda dengan nilai yang diperjuangkan. Soal meminta tinjauan dari nasionalisme. ✗ D. Kekhawatiran akan perpecahan memang ada. Namun, opsi ini memandangnya sebagai sikap mengalah karena takut ancaman, bukan sebagai komitmen persatuan. ✗ E. Perubahan itu memang membuat dasar negara lebih inklusif bagi semua pemeluk agama. Namun, motif utamanya adalah persatuan bangsa, dan kebebasan beragama lebih dekat ke sila pertama, bukan ke nasionalisme. Unsur terkait Sejarah perumusan Pancasila; nasionalisme (persatuan di atas golongan). Campuran #5 Semua opsi menangkap sebagian kebenaran tentang peristiwa ini. Pegang kata kunci \"ditinjau dari nasionalisme\". Nilai inti nasionalisme adalah persatuan dan kepentingan bangsa di atas golongan. Lalu periksa opsi lain. C berbicara tentang cara (musyawarah), E tentang kebebasan beragama, D tentang ketakutan terhadap separatisme, dan A tentang perwakilan. Yang tepat berada di inti nasionalisme hanya B. Jebakan TWK Opsi C sangat menggoda karena peristiwa ini memang diselesaikan lewat dialog. Bedakan cara dan nilai. Musyawarah adalah cara yang ditempuh, sedangkan persatuan adalah nilai yang diperjuangkan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Hari Bela Negara diperingati setiap 19 Desember untuk mengenang pembentukan Pemerintahan Darurat Republik Indonesia (PDRI) di Sumatra Barat, ketika ibu kota Yogyakarta diduduki dan para pemimpin RI ditawan Belanda. Nilai utama yang paling relevan diteladani dari peristiwa tersebut adalah …",
+      "pilihan": {
+        "A": "Kesiapan mengambil alih kepemimpinan secara cepat ketika pemimpin utama tidak dapat menjalankan tugas",
+        "B": "Keberanian melanjutkan perjuangan meskipun pusat pemerintahan telah dikuasai musuh",
+        "C": "Kemampuan membangun dukungan internasional melalui siaran radio tentang keberadaan Republik",
+        "D": "Komitmen menjaga kelangsungan hidup negara dan pemerintahan yang sah dalam kondisi darurat",
+        "E": "Kesetiaan daerah sebagai benteng terakhir perjuangan ketika pusat kekuasaan jatuh"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Pada Agresi Militer II (19 Desember 1948), Belanda menduduki Yogyakarta dan menawan Soekarno, Hatta, serta sejumlah menteri. Belanda ingin dunia percaya bahwa Republik Indonesia sudah tidak ada. Pada hari yang sama, Syafruddin Prawiranegara membentuk PDRI di Sumatra Barat. Dengan begitu, Republik tetap punya pemerintahan yang sah dan negara tetap hidup. Inti bela negara pun sama: menjamin kelangsungan hidup bangsa dan negara. Cek opsi ✗ A. Pengambilalihan kepemimpinan memang terjadi, tetapi itu mekanisme atau cara. Nilai yang dijaga dengan cara itu adalah kelangsungan negara. ✗ B. Keberanian memang ada, tetapi terlalu umum dan bisa berlaku untuk perjuangan mana pun. Kekhasan PDRI adalah menjaga pemerintahan tetap ada. ✗ C. Siaran radio PDRI memang membantu dunia tahu bahwa Republik masih ada. Namun, siaran itu alat, bukan nilai utama. ✓ D. Yang membuat PDRI istimewa adalah pemerintahan yang sah tetap berdiri saat pusatnya lumpuh. Inilah komitmen menjaga kelangsungan hidup negara, yang juga inti bela negara. ✗ E. PDRI bukan gerakan daerah, melainkan pemerintahan Republik yang sah. Kata \"kesetiaan daerah\" menggeser makna peristiwa. Unsur terkait Sejarah Hari Bela Negara; pengertian dan tujuan bela negara. Kelima opsi adalah fakta atau kesan yang benar tentang PDRI. Bedakan antara cara, alat, dan nilai. Opsi A adalah cara, C adalah alat, B adalah sikap yang umum, dan E menggeser makna. Nilai yang dijaga dengan semua cara itu adalah kelangsungan hidup negara dan pemerintahan yang sah, yaitu opsi D. Ini juga sesuai dengan definisi bela negara itu sendiri. Campuran #5 Jebakan TWK Opsi B terasa paling heroik. Namun, untuk soal \"nilai utama\", pilihlah yang paling khas bagi peristiwa itu. Keberanian ada di banyak peristiwa, sedangkan menyelamatkan keberadaan negara adalah kekhasan PDRI. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Survei menunjukkan sebagian masyarakat enggan membayar pajak karena tidak yakin uangnya dikelola dengan benar. Kondisi ini paling menunjukkan bahwa integritas penyelenggara negara berfungsi sebagai …",
+      "pilihan": {
+        "A": "Syarat keberhasilan reformasi birokrasi yang menjadi agenda pemerintah",
+        "B": "Ukuran kinerja aparatur dalam mengelola keuangan negara secara akuntabel",
+        "C": "Benteng pencegahan korupsi di lingkungan instansi pengelola keuangan negara",
+        "D": "Standar moral yang menuntut pejabat bersikap jujur dalam setiap kebijakan",
+        "E": "Fondasi kepercayaan publik yang menopang partisipasi masyarakat terhadap negara"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Salah satu tujuan integritas adalah menjaga kepercayaan publik. Hubungan negara dan rakyat ibarat hubungan orang yang menitipkan uang dan orang yang dititipi. Kalau yang dititipi dikenal jujur, orang mau menitip. Kalau tidak, orang enggan. Pajak bekerja dengan cara yang sama: rakyat mau berpartisipasi kalau percaya uangnya dikelola dengan jujur. Cek opsi ✗ A. Integritas memang syarat reformasi birokrasi, tetapi survei di soal tidak membahas reformasi birokrasi. ✗ B. Akuntabilitas memang ukuran kinerja, tetapi fokus survei adalah sikap masyarakat, bukan penilaian kinerja aparatur. ✗ C. Integritas memang mencegah korupsi, tetapi survei tidak membahas korupsi di instansi. Yang dibahas adalah keengganan masyarakat. ✗ D. Integritas memang standar moral, tetapi opsi ini tidak menjelaskan hubungannya dengan keengganan masyarakat membayar pajak. ✓ E. Rantainya lengkap: integritas menumbuhkan kepercayaan, dan kepercayaan mendorong partisipasi (bayar pajak). Survei menunjukkan rantai ini terputus. Unsur terkait Tujuan integritas: menjaga kepercayaan publik; partisipasi masyarakat. Semua opsi adalah fungsi integritas yang benar, jadi semuanya terdengar tepat. Kuncinya ada pada kata \"kondisi ini paling menunjukkan\". Jawaban harus menjelaskan fakta di survei. Faktanya: tidak percaya, lalu enggan berpartisipasi. Opsi yang menyebut kepercayaan dan partisipasi sekaligus hanya E. Jebakan TWK Opsi B dan C sangat masuk akal karena topiknya keuangan negara. Namun, survei berbicara tentang perilaku masyarakat, bukan tentang aparatur atau korupsi di dalam instansi. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sila ketiga mendorong pergaulan demi persatuan dan kesatuan bangsa yang berbhineka. Upaya yang paling tepat, khususnya bagi mahasiswa perantau di kota besar, adalah …",
+      "pilihan": {
+        "A": "Bergabung dengan paguyuban daerah asal sambil tetap membuka diri terhadap teman dari daerah lain",
+        "B": "Memperkenalkan budaya daerah asalnya kepada teman-teman kampus melalui media sosial",
+        "C": "Aktif dalam kegiatan kampus yang mempertemukan mahasiswa dari berbagai daerah dan latar belakang",
+        "D": "Mempelajari bahasa dan kebiasaan masyarakat setempat agar mudah beradaptasi di tanah rantau",
+        "E": "Menghormati adat istiadat masyarakat di kota tempatnya menuntut ilmu"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Salah satu butir sila ketiga berbunyi: memajukan pergaulan demi persatuan dan kesatuan bangsa. Kata kuncinya pergaulan, yaitu interaksi dua arah dan langsung dengan orang dari berbagai latar belakang. Persatuan tumbuh ketika orang yang berbeda sering bertemu, bekerja sama, dan saling mengenal. Cek opsi ✗ A. Paguyuban itu sah dan baik. Namun, lingkaran utamanya tetap sesama daerah, sedangkan \"membuka diri\" hanya tambahan. Pergaulan lintas daerah belum menjadi kegiatan utamanya. ✗ B. Memperkenalkan budaya bersifat satu arah, yaitu menampilkan diri. Itu belum termasuk pergaulan yang mempertemukan orang. ✓ C. Kegiatan yang mempertemukan mahasiswa dari berbagai daerah adalah wujud langsung dari memajukan pergaulan dalam keberagaman. ✗ D. Beradaptasi dengan masyarakat setempat itu baik, tetapi hanya menghubungkan dengan satu kelompok budaya, yaitu tuan rumah. ✗ E. Menghormati adat setempat adalah sikap yang benar, tetapi sifatnya pasif dan juga hanya terhadap satu kelompok budaya. Unsur terkait Butir sila ketiga: memajukan pergaulan demi persatuan; Bhinneka Tunggal Ika. Semua opsi adalah sikap baik seorang perantau. Saring dengan dua ukuran dari soal. Pertama, apakah ada pergaulan (interaksi dua arah)? B dan E kurang. Kedua, apakah melibatkan keberagaman (banyak latar belakang)? A, D, dan E hanya melibatkan satu kelompok. Satu-satunya yang lolos kedua ukuran adalah C. Jebakan TWK Opsi A sudah diberi tambahan \"sambil tetap membuka diri\" agar terlihat seimbang. Namun, pusat kegiatannya tetap kelompok sedaerah. Bandingkan dengan C yang memang dirancang untuk bertemu orang dari banyak daerah. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam Kongres Pemuda II tahun 1928, perwakilan Jong Java, Jong Sumatranen Bond, Jong Celebes, dan organisasi pemuda dari berbagai daerah lainnya bersepakat mengikrarkan Sumpah Pemuda. Makna terpenting peristiwa tersebut bagi nasionalisme adalah …",
+      "pilihan": {
+        "A": "Peleburan semangat kedaerahan menjadi kesadaran sebagai satu bangsa Indonesia",
+        "B": "Pengakuan bahasa Indonesia sebagai bahasa persatuan bagi seluruh organisasi pemuda",
+        "C": "Lahirnya gagasan kemerdekaan sebagai tujuan bersama seluruh organisasi pergerakan",
+        "D": "Penegasan satu tanah air Indonesia sebagai wilayah perjuangan bersama para pemuda",
+        "E": "Pembentukan wadah bersama yang menyatukan seluruh organisasi pemuda kedaerahan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sebelum 1928, organisasi pemuda masih berbasis daerah: Jong Java, Jong Sumatranen Bond, Jong Celebes, dan lainnya. Sumpah Pemuda adalah titik balik ketika para pemuda itu menyatakan diri satu tanah air, satu bangsa, dan menjunjung satu bahasa persatuan, yaitu Indonesia. Ketiga ikrar itu adalah rincian isinya. Makna terbesarnya adalah perubahan cara pandang: dari \"aku orang Jawa, Sumatra, atau Sulawesi\" menjadi \"kita bangsa Indonesia\". Campuran #5 Cek opsi ✓ A. Organisasi kedaerahan bersepakat menyatakan diri satu bangsa. Inilah makna terbesar yang mencakup seluruh ikrar. ✗ B. Pengakuan bahasa persatuan memang isi ikrar ketiga. Namun, itu hanya satu bagian dari peristiwa, bukan makna keseluruhannya. ✗ C. Gagasan kemerdekaan sudah muncul sebelum 1928 dalam organisasi pergerakan lain, sehingga bukan lahir pada peristiwa ini. ✗ D. Satu tanah air memang isi ikrar pertama, tetapi juga hanya satu bagian dari tiga ikrar. ✗ E. Peleburan organisasi pemuda menjadi satu wadah terjadi beberapa tahun setelah kongres, bukan pada saat Sumpah Pemuda diikrarkan. Unsur terkait Sejarah Sumpah Pemuda; perkembangan nasionalisme masa pergerakan. Opsi B dan D adalah isi ikrar yang benar, sehingga terasa tepat. Tanyakan apakah yang ditanyakan isi atau makna. Soal menanyakan makna terpenting, yaitu gambaran besarnya. Gambaran besarnya terlihat dari kalimat pembuka soal: organisasi dari berbagai daerah bersepakat. Artinya, semangat kedaerahan melebur menjadi kesadaran sebagai satu bangsa, yaitu opsi A. Opsi C dan E keliru dari sisi waktu kejadian. Jebakan TWK Ketika soal menanyakan \"makna terpenting\", opsi yang hanya menyebut satu bagian dari isi peristiwa, seperti B dan D, biasanya bukan jawaban. Pilih opsi yang merangkum keseluruhan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kerusakan terumbu karang di perairan Indonesia semakin mengkhawatirkan dan berdampak pada hasil tangkapan nelayan. Wujud cinta tanah air yang paling tepat, khususnya bagi pelaku wisata bahari, adalah …",
+      "pilihan": {
+        "A": "Mengajak wisatawan ikut serta dalam program transplantasi karang di lokasi wisata",
+        "B": "Menerapkan wisata ramah lingkungan dengan membatasi kunjungan dan aturan menyelam yang menjaga ekosistem",
+        "C": "Mengedukasi wisatawan tentang pentingnya terumbu karang sebelum mereka menyelam",
+        "D": "Menyisihkan sebagian keuntungan usaha untuk mendanai kegiatan konservasi laut",
+        "E": "Bekerja sama dengan pemerintah dan nelayan untuk menetapkan zona perlindungan terumbu karang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Bela negara dan cinta tanah air diwujudkan sesuai profesi masing-masing. Bagi pelaku wisata bahari, kegiatan usahanya sendiri bisa menjadi penyebab kerusakan, misalnya penyelam yang menginjak karang, kapal yang membuang jangkar sembarangan, atau kunjungan yang melebihi daya dukung. Wujud terbaiknya adalah mengubah cara berusaha agar tidak merusak. Inilah yang disebut wisata ramah lingkungan atau berkelanjutan. Cek opsi ✗ A. Transplantasi karang memulihkan karang yang sudah rusak. Itu baik, tetapi tidak mencegah kerusakan baru dari kegiatan wisata itu sendiri. ✓ B. Pembatasan kunjungan dan aturan menyelam mencegah kerusakan langsung dari sumbernya, yaitu kegiatan wisata. Opsi ini juga sudah mencakup edukasi dan pengawasan. ✗ C. Edukasi memang penting, tetapi hanya salah satu bagian dari praktik wisata ramah lingkungan. Tanpa aturan dan pembatasan, edukasi saja tidak cukup. ✗ D. Menyumbang dana itu baik, tetapi tidak langsung dan tidak mengubah praktik usaha yang mungkin merusak. ✗ E. Penetapan zona perlindungan adalah kewenangan pemerintah. Pelaku wisata hanya mendukung, bukan penentu. Campuran #5 Unsur terkait Nilai cinta tanah air; bela negara sesuai profesi; pelestarian lingkungan. Kelima opsi adalah kontribusi nyata. Pegang kata \"khususnya bagi pelaku wisata bahari\". Tanyakan: apa peran yang paling khas dan paling langsung bagi mereka? Jawabannya adalah menjalankan usahanya sendiri tanpa merusak. Opsi B menyentuh sumber kerusakan, mencakup C, dan bisa dilakukan sendiri tanpa menunggu pihak lain (berbeda dengan E). Jebakan TWK Opsi A sangat menarik karena tindakannya nyata dan sering diberitakan. Namun, memulihkan setelah rusak tidak sebaik mencegah dari sumbernya. Untuk soal \"paling tepat\", pencegahan dari akar biasanya lebih unggul daripada pemulihan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Nilai sederhana menuntut pejabat untuk tidak bermewah-mewah. Perhatikan perilaku berikut! (1) Memakai kendaraan dinas yang ada sesuai standar tanpa meminta penggantian dengan tipe yang lebih baru (2) Menolak pengadaan perabot kantor baru selama perabot lama masih layak digunakan (3) Menggelar resepsi pernikahan anak secara mewah karena seluruh biayanya berasal dari harta pribadi yang sah (4) Membagikan foto liburan keluarga ke luar negeri di media sosial sebagai bentuk keterbukaan kepada publik (5) Hadir dalam acara resmi dengan pakaian yang pantas tanpa aksesori yang berlebihan Perilaku yang mencerminkan nilai sederhana adalah …",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (3), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(2), (4), dan (5)",
+        "E": "(1), (2), dan (5)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Nilai sederhana berarti bersahaja dan tidak berlebih-lebihan: memakai sesuatu sesuai kebutuhan, punya skala prioritas, dan tidak pamer. Bagi pejabat, kesederhanaan bukan hanya soal asal uangnya. Kesederhanaan juga soal kepantasan, karena rakyat melihat dan menilai gaya hidup pejabat. Hidup mewah, meskipun dengan uang sendiri, menimbulkan kesenjangan dan bisa memicu dorongan memperkaya diri. Telaah tiap nomor (1) Memakai kendaraan sesuai standar tanpa minta yang lebih baru: sesuai. (2) Menolak perabot baru selama yang lama layak: sesuai. (3) Resepsi mewah dengan harta pribadi yang sah: tidak sesuai, karena sumber dana yang sah tidak mengubah fakta bahwa acaranya bermewah-mewah. (4) Memamerkan liburan luar negeri dengan dalih keterbukaan: tidak sesuai, karena keterbukaan harta dilakukan lewat laporan kekayaan resmi, bukan dengan memamerkan gaya hidup. (5) Pakaian pantas tanpa berlebihan: sesuai. Cek opsi ✗ A. Memuat nomor (3). ✗ B. Memuat nomor (3). ✗ C. Memuat nomor (3) dan (4). ✗ D. Memuat nomor (4). ✓ E. Nomor (1), (2), dan (5) seluruhnya mencerminkan nilai sederhana. Unsur terkait Nilai integritas sederhana; keteladanan pejabat publik. Nomor (3) dan (4) sengaja diberi alasan yang terdengar sah, yaitu \"harta pribadi yang sah\" dan \"keterbukaan kepada publik\". Uji dengan pertanyaan inti nilai sederhana: apakah perilakunya bermewah-mewah atau pamer? Untuk (3) dan (4), jawabannya ya, apa pun alasannya. Setelah keduanya dicoret, tersisa (1), (2), dan (5), yaitu opsi E. Campuran #5 Jebakan TWK Alasan yang terdengar benar bisa menutupi perilaku yang salah. Pisahkan perilaku dari pembenarannya. Nilai sederhana menilai perilakunya, bukan alasan yang ditempelkan. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Salah satu butir sila pertama menyatakan bahwa ketakwaan kepada Tuhan Yang Maha Esa dijalankan sesuai agama dan kepercayaan masing-masing menurut dasar kemanusiaan yang adil dan beradab. Hal ini berarti …",
+      "pilihan": {
+        "A": "Negara wajib mengatur kehidupan beragama agar tidak bertentangan dengan hak asasi manusia",
+        "B": "Setiap pemeluk agama perlu menghormati pemeluk agama lain yang sedang beribadah",
+        "C": "Kehidupan beragama perlu menyesuaikan diri dengan nilai-nilai kemanusiaan yang berkembang di masyarakat",
+        "D": "Pengamalan agama tidak boleh dijadikan alasan untuk merendahkan harkat dan martabat orang lain",
+        "E": "Kebebasan beragama setiap orang dibatasi oleh kewajiban menghormati hak orang lain"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Butir ini menjelaskan hubungan sila pertama dan sila kedua. Sila-sila Pancasila saling menjiwai. Ketakwaan (sila pertama) dijalankan dengan cara yang adil dan beradab (sila kedua). Artinya, beragama tidak boleh menjadi alasan untuk menyakiti, menghina, atau merendahkan orang lain. Butir ini tidak berarti kemanusiaan lebih tinggi daripada agama, dan juga tidak berarti negara mengatur isi ajaran agama. Cek opsi ✗ A. Butir ini berbicara tentang cara setiap orang menjalankan ketakwaan, bukan tentang wewenang negara mengatur agama. ✗ B. Menghormati orang yang beribadah memang benar, tetapi itu butir lain tentang saling menghormati. Butir yang ditanyakan berbicara tentang cara menjalankan ketakwaan kita sendiri. ✗ C. Opsi ini menempatkan agama di bawah nilai yang \"berkembang di masyarakat\", seolah ajaran agama harus mengikuti tren. Ini bukan makna butir tersebut. ✓ D. Ketakwaan dijalankan secara beradab, sehingga pengamalan agama tidak boleh menjadi alat untuk merendahkan martabat manusia. Inilah titik temu sila pertama dan sila kedua. ✗ E. Pembatasan kebebasan oleh hak orang lain adalah prinsip hak asasi yang benar, tetapi bukan makna butir ini. Butir ini membahas cara menjalankan ketakwaan, bukan batas kebebasan. Unsur terkait Butir-butir sila pertama; sila-sila yang saling menjiwai; harkat dan martabat manusia. Pecah kalimat butirnya: (a) ketakwaan dijalankan sesuai agama masing-masing; (b) menurut dasar kemanusiaan yang adil dan beradab. Bagian (b) adalah kuncinya: cara beragama harus beradab. Lalu cari opsi yang membicarakan cara menjalankan agama dan unsur kemanusiaan. B dan E membahas hal lain. C keliru karena membalik kedudukan agama. A membahas negara. Jawabannya D. Jebakan TWK Opsi E dan B adalah pernyataan yang benar di bidang lain, sehingga mudah dipilih. Opsi C paling licin karena memakai kata \"kemanusiaan\", padahal maknanya menyimpang. Kata \"menyesuaikan diri dengan nilai yang berkembang\" membuat agama seolah harus mengikuti tren. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah mengampanyekan \"Bangga Buatan Indonesia\", tetapi sebagian konsumen tetap memilih produk impor karena kualitasnya dinilai lebih baik. Sikap yang paling tepat dari sudut pandang nasionalisme adalah …",
+      "pilihan": {
+        "A": "Konsumen sebaiknya memilih produk lokal sebagai bentuk dukungan nyata terhadap perekonomian bangsa",
+        "B": "Pemerintah perlu memperketat impor agar produk dalam negeri memiliki ruang tumbuh di pasar",
+        "C": "Mengutamakan produk dalam negeri sambil mendorong produsen terus meningkatkan mutu agar mampu bersaing",
+        "D": "Pilihan konsumen perlu dihormati karena membeli barang berkualitas merupakan hak setiap warga negara",
+        "E": "Produsen lokal perlu berbenah lebih dahulu sebelum masyarakat diminta mengutamakan produk dalam negeri"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nasionalisme di bidang ekonomi punya dua sisi. Sisi konsumen adalah mencintai dan mengutamakan produk dalam negeri. Sisi produsen adalah membangun kemandirian dan daya saing. Nasionalisme Indonesia tidak buta. Kita mendukung produk sendiri sambil menuntut kualitasnya terus naik, sehingga produk itu dipilih karena bangga sekaligus karena memang bagus. Cek opsi ✗ A. Dukungan konsumen itu penting, tetapi opsi ini mengabaikan masalah yang disebut soal, yaitu kualitas. Hanya satu sisi yang dikerjakan. ✗ B. Memperketat impor adalah kebijakan proteksi. Langkah ini bisa membantu, tetapi berisiko membuat produsen lokal malas berbenah, dan tidak menjawab soal kualitas. ✓ C. Kedua sisi dijawab: konsumen mengutamakan produk lokal, dan produsen didorong meningkatkan mutu. Masalah kualitas di soal ikut terselesaikan. ✗ D. Hak memilih memang dijamin. Namun, opsi ini menyerahkan semuanya kepada selera pasar dan melepas semangat nasionalisme yang ditanyakan. ✗ E. Meminta produsen berbenah itu benar. Namun, kata \"lebih dahulu\" membuat dukungan masyarakat ditunda, padahal produsen justru butuh pasar untuk tumbuh. Unsur terkait Nasionalisme di bidang ekonomi; kemandirian dan daya saing bangsa. Soal menyebut dua hal: ada kampanye cinta produk lokal, dan ada masalah kualitas. Jawaban terbaik harus menjawab keduanya. A hanya menjawab kampanye. E hanya menjawab kualitas, dan itu pun dengan menunda. D melepas nasionalisme. B memakai cara lain. C menjawab keduanya sekaligus. Jebakan TWK Opsi A terdengar paling nasionalis. Namun, nasionalisme yang mengabaikan mutu bukan sikap terbaik, karena membiarkan produk kita tidak berkembang. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Melestarikan budaya merupakan salah satu tujuan bela negara. Namun, sebagian generasi muda menganggap budaya tradisional kuno dan tidak relevan. Upaya yang paling efektif untuk mengatasi hal tersebut adalah …",
+      "pilihan": {
+        "A": "Mengemas budaya tradisional secara kreatif dan dekat dengan dunia generasi muda tanpa menghilangkan nilainya",
+        "B": "Memasukkan muatan lokal budaya daerah secara wajib dalam kurikulum di seluruh jenjang sekolah",
+        "C": "Menggelar festival budaya daerah secara rutin pada setiap peringatan hari besar nasional",
+        "D": "Memperkuat penyaringan budaya asing di media digital agar budaya tradisional tidak tergeser",
+        "E": "Memberikan penghargaan kepada generasi muda yang berprestasi dalam melestarikan budaya daerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Salah satu tujuan bela negara adalah melestarikan budaya. Untuk generasi muda, nilai luhur perlu dijaga isinya, tetapi kemasannya boleh diperbarui. Kunci soal ini adalah akar masalahnya, yaitu anggapan bahwa budaya itu kuno dan tidak relevan. Anggapan adalah soal persepsi. Persepsi berubah ketika anak muda melihat budaya itu hadir dalam dunia mereka, misalnya lewat musik, gim, film pendek, mode, atau konten digital. Campuran #5 Cek opsi ✓ A. Opsi ini langsung menyerang akar masalah, yaitu anggapan kuno. Kemasan baru mengubah persepsi, sedangkan nilainya tetap dijaga. ✗ B. Kewajiban di kurikulum menambah pengetahuan. Namun, sesuatu yang diwajibkan belum tentu dirasa relevan, dan cara ini bisa saja memperkuat kesan kuno. ✗ C. Festival rutin memang memperkenalkan budaya, tetapi jika kemasannya tetap sama, anggapan kuno tidak berubah. ✗ D. Menyaring budaya asing adalah sikap bertahan. Cara ini tidak membuat budaya tradisional terasa lebih menarik. ✗ E. Penghargaan memotivasi segelintir orang yang sudah tertarik, tetapi tidak mengubah pandangan mayoritas yang menganggapnya kuno. Unsur terkait Tujuan bela negara: melestarikan budaya; pewarisan nilai kepada generasi muda. Semua opsi adalah program pelestarian budaya yang sah. Tanyakan: apa masalah yang disebut soal? Bukan kurangnya pengetahuan atau acara, melainkan anggapan bahwa budaya itu kuno. Solusi yang efektif harus mengubah anggapan itu. Hanya A yang bekerja langsung pada persepsi. Opsi lain bekerja pada pengetahuan (B), acara (C), pertahanan (D), atau penghargaan (E). Jebakan TWK Opsi B terasa paling sistematis dan resmi. Namun, efektif berarti tepat sasaran, bukan paling resmi. Mewajibkan tidak sama dengan membuat orang tertarik. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada 1956, Mohammad Hatta mengundurkan diri sebagai wakil presiden karena tidak lagi sejalan dengan arah pemerintahan, meskipun jabatan tersebut menjanjikan kedudukan dan fasilitas. Hal ini menunjukkan bahwa …",
+      "pilihan": {
+        "A": "Seorang pejabat sebaiknya mundur ketika tidak lagi sepakat dengan arah kebijakan pemerintah",
+        "B": "Keteguhan memegang prinsip lebih ia utamakan daripada mempertahankan jabatan dan fasilitasnya",
+        "C": "Kesediaan berkorban secara pribadi demi menjaga keutuhan hubungan antarpemimpin bangsa",
+        "D": "Kesadaran bahwa kritik terhadap pemerintah akan lebih leluasa disampaikan dari luar kekuasaan",
+        "E": "Tanggung jawab moral seorang pemimpin untuk tidak ikut menjalankan kebijakan yang tidak ia yakini"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Integritas berarti konsisten antara keyakinan dan tindakan, terutama ketika konsistensi itu mahal harganya. Hatta merasa arah pemerintahan tidak lagi sejalan dengan prinsipnya. Ia memilih melepas jabatan tertinggi kedua di negeri ini beserta kedudukan dan fasilitasnya, daripada bertahan dan mengkhianati prinsip. Soal sengaja menyebut kata \"meskipun\" untuk menunjukkan apa yang ia korbankan. Cek opsi ✗ A. Ini kesimpulan umum yang berlebihan. Kisah Hatta tidak mengajarkan bahwa setiap perbedaan harus diselesaikan dengan mundur. Ada banyak cara lain yang sah untuk berbeda pendapat. ✓ B. Opsi ini menangkap pilihan inti dalam kisah: prinsip di satu sisi, jabatan dan fasilitas di sisi lain. Hatta memilih prinsip. Kedua hal yang dibandingkan juga persis disebut dalam soal. ✗ C. Pengunduran diri Hatta bukan untuk menjaga hubungan antarpemimpin. Alasannya adalah perbedaan arah pemerintahan. ✗ D. Ini dugaan tentang motif yang tidak disebut soal. Kita tidak boleh menambahkan alasan yang tidak ada dalam teks. Campuran #5 ✗ E. Opsi ini dekat dengan kebenaran, tetapi tidak menyebut hal yang sengaja ditonjolkan soal, yaitu pengorbanan kedudukan dan fasilitas. Unsur terkait Nilai integritas: konsisten pada prinsip; keteladanan tokoh bangsa. Untuk soal kisah tokoh, cari bagian kalimat yang paling ditekankan. Di soal ini, bagian itu ditandai kata \"meskipun\": meskipun jabatan menjanjikan kedudukan dan fasilitas. Artinya, pelajaran utamanya adalah memilih prinsip di atas jabatan. Opsi yang memuat perbandingan itu secara utuh hanya B. Opsi E dekat, tetapi kehilangan sisi pengorbanannya. Jebakan TWK Opsi A tampak sebagai pelajaran praktis. Namun, mengubah teladan satu tokoh menjadi aturan umum (\"sebaiknya mundur\") adalah kesimpulan berlebihan. Opsi E licin karena isinya benar, tetapi tidak lengkap. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sila-sila Pancasila merupakan satu kesatuan yang utuh dan saling menjiwai. Seseorang yang rajin beribadah tetapi gemar menyebarkan ujaran kebencian terhadap kelompok lain menunjukkan …",
+      "pilihan": {
+        "A": "Pengamalan sila pertama yang belum disertai pengamalan sila ketiga tentang persatuan",
+        "B": "Pelanggaran terhadap sila kedua karena merendahkan martabat kelompok lain",
+        "C": "Ketaatan beragama yang belum disertai pemahaman toleransi antarumat",
+        "D": "Penyalahgunaan kebebasan berpendapat yang dijamin dalam semangat sila keempat",
+        "E": "Pengamalan Pancasila yang parsial karena sila-sila yang diamalkan tidak saling menjiwai"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pancasila adalah satu kesatuan yang bulat dan utuh. Setiap sila menjiwai dan dijiwai sila lainnya. Ketuhanan yang benar akan tampak dalam kemanusiaan, persatuan, kerakyatan, dan keadilan. Jika seseorang tampak taat beribadah tetapi merusak persatuan dan martabat orang lain, pengamalan Pancasilanya terputus-putus atau parsial. Cek opsi ✗ A. Benar bahwa sila ketiga dilanggar, tetapi opsi ini memandang sila satu per satu secara terpisah, padahal soal dibuka dengan prinsip satu kesatuan. ✗ B. Benar bahwa martabat kelompok lain direndahkan, tetapi opsi ini juga hanya menunjuk satu sila. ✗ C. Toleransi memang kurang. Namun, opsi ini menggeser persoalan menjadi urusan pemahaman agama, bukan pengamalan Pancasila sebagai satu kesatuan. ✗ D. Ujaran kebencian memang penyalahgunaan kebebasan berpendapat, tetapi lagi-lagi hanya satu sila yang ditunjuk. ✓ E. Opsi ini menjawab dari sudut yang diberikan soal: sila-sila tidak saling menjiwai, sehingga pengamalannya parsial. Seluruh pelanggaran di opsi lain tercakup di sini. Unsur terkait Pancasila sebagai satu kesatuan yang utuh dan saling menjiwai. Opsi A, B, dan D masing-masing benar sebagian, karena orang itu memang melanggar sila kedua, ketiga, dan keempat sekaligus. Justru karena pelanggarannya lebih dari satu, jawabannya tidak bisa menunjuk satu sila saja. Lihat kalimat pertama soal: \"satu kesatuan yang utuh dan saling menjiwai\". Kalimat itu adalah petunjuk sudut pandang jawaban. Opsi yang memakai sudut pandang itu hanya E. Campuran #5 Jebakan TWK Ketika soal dibuka dengan sebuah prinsip, prinsip itu biasanya menjadi kunci jawaban. Opsi yang hanya menunjuk satu sila terasa tepat karena memang benar, tetapi tidak menjawab dari sudut yang diminta. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada 1913, Ki Hajar Dewantara menulis artikel Als ik eens Nederlander was (Seandainya Aku Seorang Belanda). Artikel itu menyindir pemerintah kolonial yang merayakan kemerdekaan Belanda dari Prancis dengan dana yang dipungut dari rakyat jajahan. Akibat tulisan tersebut, ia diasingkan. Sikap Ki Hajar Dewantara menunjukkan nasionalisme yang diwujudkan melalui …",
+      "pilihan": {
+        "A": "Keberanian menentang pemerintah kolonial meskipun harus menanggung hukuman pengasingan",
+        "B": "Perjuangan melalui organisasi politik yang menuntut kemerdekaan bagi rakyat Hindia",
+        "C": "Kepedulian terhadap rakyat jajahan yang dibebani biaya perayaan bangsa penjajah",
+        "D": "Kritik tertulis yang tajam untuk membangkitkan kesadaran bangsa yang sedang terjajah",
+        "E": "Pengorbanan diri demi kepentingan rakyat yang tertindas oleh kebijakan kolonial"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Pada masa pergerakan, nasionalisme diperjuangkan lewat banyak jalan: organisasi, pendidikan, pers atau tulisan, dan diplomasi. Ki Hajar Dewantara menempuh banyak jalan itu sepanjang hidupnya. Namun, peristiwa yang disebut soal adalah sebuah artikel. Ia memakai pena sebagai senjata: menyindir ketidakadilan kolonial agar rakyat dan dunia sadar bahwa penjajahan itu tidak adil. Cek opsi ✗ A. Keberanian memang terlihat. Namun, keberanian adalah sikapnya, sedangkan soal bertanya \"diwujudkan melalui\" apa, yaitu sarana atau jalannya. ✗ B. Ki Hajar memang aktif di organisasi politik pada masa itu. Namun, peristiwa di soal adalah tulisan, bukan kegiatan organisasi. ✗ C. Kepedulian adalah motif yang mendorongnya menulis, bukan sarana perwujudan nasionalismenya. ✓ D. Kata \"melalui\" di soal menanyakan sarana. Sarananya adalah tulisan kritik yang tajam, dan tujuannya membangkitkan kesadaran bangsa. ✗ E. Pengasingan adalah akibat yang ia tanggung, bukan sarana yang ia pilih untuk berjuang. Unsur terkait Nasionalisme masa pergerakan; perjuangan melalui pers dan tulisan. Kelima opsi adalah gambaran yang benar tentang Ki Hajar. Bedakan apa yang ditanyakan. Ada sikap (berani), motif (peduli), akibat (diasingkan atau berkorban), organisasi, dan sarana (tulisan). Kata kunci soal adalah \"diwujudkan melalui\", yang menanyakan sarana. Peristiwanya adalah sebuah artikel, sehingga jawabannya D. Jebakan TWK Opsi A dan E terasa paling kuat karena kisahnya berakhir dengan pengasingan. Namun, pengasingan hanyalah akibat. Perhatikan kata tanya di akhir soal: \"melalui\" menanyakan sarana, bukan sikap atau akibat. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia pada prinsipnya menganut asas kewarganegaraan tunggal, tetapi memberikan kewarganegaraan ganda terbatas bagi anak hasil perkawinan campuran hingga batas usia tertentu. Tujuan utama kebijakan tersebut adalah …",
+      "pilihan": {
+        "A": "Menjaga asas kewarganegaraan tunggal tetap berlaku bagi orang dewasa melalui pengecualian yang terbatas",
+        "B": "Menerapkan asas keturunan dari pihak ibu sebagai wujud kesetaraan hak laki-laki dan perempuan",
+        "C": "Melindungi hak anak agar tidak kehilangan kewarganegaraan sebelum mampu memilih sendiri",
+        "D": "Menyesuaikan diri dengan aturan kewarganegaraan di negara asal salah satu orang tua",
+        "E": "Memberikan kepastian hukum bagi keluarga perkawinan campuran yang tinggal di Indonesia"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Indonesia menganut asas kewarganegaraan tunggal. Namun, menurut UU Nomor 12 Tahun 2006, anak dari perkawinan campuran boleh memiliki dua kewarganegaraan untuk sementara. Setelah berusia 18 tahun atau menikah, anak tersebut wajib memilih salah satu kewarganegaraan, dengan batas waktu tertentu. Alasannya, anak belum cukup dewasa untuk memutuskan sendiri. Negara melindungi haknya agar tidak tiba-tiba kehilangan kewarganegaraan dari salah satu orang tuanya. Cek opsi ✗ A. Ini menggambarkan cara kerja kebijakannya (pengecualian yang terbatas), bukan tujuannya. Soal menanyakan tujuan utama. ✗ B. UU Kewarganegaraan memang mengakui keturunan dari pihak ibu sebagai bentuk kesetaraan. Namun, itu ketentuan lain, bukan tujuan diberikannya kewarganegaraan ganda terbatas. ✓ C. Tujuannya adalah perlindungan anak: anak tidak dipaksa memilih saat belum mampu, dan baru memilih setelah dewasa. ✗ D. Kebijakan ini dibuat untuk kepentingan anak, bukan untuk menyesuaikan diri dengan aturan negara lain. ✗ E. Kepastian hukum memang manfaat ikutan, tetapi yang dilindungi secara khusus adalah anak, bukan keluarga secara umum, dan tidak terbatas pada yang tinggal di Indonesia. Unsur terkait Asas kewarganegaraan; UU Nomor 12 Tahun 2006; perlindungan hak anak. Perhatikan bahwa kebijakan ini hanya untuk anak dan hanya sampai usia tertentu. Kedua batasan itu adalah petunjuk tujuannya. Mengapa hanya anak? Karena anak belum bisa memilih. Mengapa sampai usia tertentu? Karena setelah dewasa ia dianggap mampu memilih. Jadi, tujuan kebijakan ini adalah melindungi anak sampai ia mampu memilih sendiri, yaitu opsi C. Opsi A menjelaskan cara kerjanya, bukan tujuannya. Jebakan TWK Opsi A sangat menggoda karena kalimatnya akurat. Namun, perhatikan kata tanya \"tujuan utama\". Menjelaskan bagaimana sebuah aturan bekerja berbeda dengan menjelaskan untuk apa aturan itu dibuat. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Gus Dur pernah berkelakar bahwa hanya ada tiga polisi jujur di Indonesia: patung polisi, polisi tidur, dan Hoegeng. Kelakar ini paling tepat dimaknai sebagai …",
+      "pilihan": {
+        "A": "Kritik atas langkanya teladan kejujuran yang perlu dibangun di institusi penegak hukum",
+        "B": "Pujian bahwa Hoegeng merupakan sosok polisi paling jujur sepanjang sejarah kepolisian",
+        "C": "Sindiran bahwa hampir semua polisi tidak jujur sehingga institusi kepolisian tidak layak dipercaya",
+        "D": "Ajakan kepada masyarakat untuk mengawasi perilaku aparat kepolisian secara lebih ketat",
+        "E": "Pengakuan bahwa integritas seorang pemimpin menjadi penentu kualitas institusi yang dipimpinnya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Campuran #5 Konsep kunci Kelakar atau humor sering dipakai untuk menyampaikan kritik dengan cara yang lebih mudah diterima. Untuk memahaminya, jangan membacanya secara harfiah. Carilah pesan di baliknya. Hoegeng dikenal sebagai polisi yang sangat jujur, misalnya menolak hadiah, menolak barang mewah dari bandar judi, dan menutup toko bunga keluarganya. Dengan menyandingkan Hoegeng dengan benda mati, Gus Dur menyindir betapa langkanya sosok seperti Hoegeng. Cek opsi ✓ A. Pesan di balik humor ini adalah kritik bahwa teladan kejujuran sangat langka. Kritik ini sekaligus mengandung harapan agar keteladanan seperti Hoegeng dibangun kembali. ✗ B. Pujian untuk Hoegeng memang ada, tetapi itu hanya permukaan. Kalau tujuannya sekadar memuji, Gus Dur tidak perlu menyebut patung dan polisi tidur. ✗ C. Ini pembacaan harfiah yang berlebihan. Humor sengaja melebih-lebihkan, sehingga tidak boleh disimpulkan bahwa seluruh institusi tidak layak dipercaya. ✗ D. Kelakar ini tidak berisi ajakan kepada masyarakat untuk mengawasi. ✗ E. Pernyataan ini benar secara umum, tetapi tidak tergambar dari kelakarnya. Kelakar itu tidak membahas hubungan pemimpin dan institusi. Unsur terkait Keteladanan integritas tokoh (Hoegeng); budaya kejujuran di institusi penegak hukum. Langkah 1: humor sengaja melebih-lebihkan, sehingga jangan dibaca harfiah (ini menyingkirkan C). Langkah 2: mengapa Hoegeng disandingkan dengan patung dan polisi tidur? Untuk menunjukkan bahwa orang jujur sama langkanya dengan polisi yang tidak bisa disuap karena memang benda mati. Langkah 3: pesannya adalah kritik atas kelangkaan teladan. Opsi A merangkum hal itu. B hanya permukaan, dan D serta E menambahkan hal yang tidak ada. Jebakan TWK Opsi C adalah jebakan pembaca harfiah. Kalimatnya terdengar seperti terjemahan langsung dari kelakar itu. Namun, humor adalah sindiran yang dilebih-lebihkan, bukan pernyataan statistik. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-05-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan upaya berikut! (1) Mengemas nilai Pancasila dalam konten kreatif yang dekat dengan persoalan keseharian anak muda (2) Menghadirkan keteladanan tokoh publik dan pejabat yang perilakunya sejalan dengan Pancasila (3) Mewajibkan siswa menghafal butir-butir pengamalan Pancasila agar memiliki landasan pengetahuan yang kuat (4) Memperbanyak lomba cerdas cermat dan upacara peringatan Hari Lahir Pancasila di sekolah (5) Mendiskusikan kasus nyata seperti intoleransi dan korupsi untuk dianalisis dari sudut Pancasila Upaya yang paling efektif menanamkan Pancasila pada generasi muda adalah …",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (2), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(3), (4), dan (5)",
+        "E": "(1), (4), dan (5)"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Menanamkan nilai berbeda dengan menambah hafalan. Nilai tertanam ketika seseorang merasakan relevansinya, melihat contoh nyata, dan berlatih menerapkannya. Pancasila sebagai pandangan hidup harus hadir dalam sikap sehari-hari, bukan hanya diucapkan. Ada tiga jalan yang efektif: kemasan yang dekat dengan keseharian, keteladanan, dan latihan berpikir lewat kasus nyata. Campuran #5 Telaah tiap nomor (1) Konten kreatif yang dekat dengan keseharian: membuat Pancasila terasa relevan, jadi efektif. (2) Keteladanan tokoh dan pejabat: nilai paling kuat ditiru dari contoh, jadi efektif. (3) Menghafal butir: memberi pengetahuan, tetapi hafal tidak sama dengan menghayati, jadi kurang efektif. (4) Lomba cerdas cermat dan upacara: menambah kegiatan seremonial dan hafalan, jadi kurang efektif untuk menanamkan nilai. (5) Diskusi kasus nyata: melatih menerapkan nilai pada masalah sungguhan, jadi efektif. Cek opsi ✗ A. Memuat nomor (3). ✓ B. Nomor (1), (2), dan (5) seluruhnya menanamkan nilai melalui relevansi, keteladanan, dan penerapan. ✗ C. Memuat nomor (3) dan (4). ✗ D. Memuat nomor (3) dan (4). ✗ E. Memuat nomor (4). Unsur terkait Pancasila sebagai pandangan hidup; pewarisan nilai kepada generasi muda. Nomor (3) dan (4) sengaja diberi alasan yang meyakinkan, yaitu \"landasan pengetahuan yang kuat\" dan kegiatan resmi sekolah. Ujilah dengan pertanyaan: apakah kegiatan ini membuat orang menghayati dan menerapkan nilai, atau hanya mengetahui dan mengikuti acara? Nomor (3) dan (4) berhenti di \"mengetahui dan mengikuti\". Nomor (1), (2), dan (5) sampai ke \"menghayati dan menerapkan\". Jawabannya B. Jebakan TWK Kegiatan hafalan dan seremonial terdengar sangat Pancasilais karena memang sering dilakukan di sekolah. Kata kunci soal adalah \"paling efektif menanamkan\". Menanamkan nilai berarti membuatnya hidup dalam sikap, bukan sekadar diingat. ✓ Jawaban: B Campuran #5 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 5.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          25,
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

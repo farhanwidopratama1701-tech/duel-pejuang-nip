@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-12",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 12.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-12-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mahasiswa diingatkan agar tidak pernah malu memiliki orang tua yang bekerja sebagai pengumpul sampah atau pedagang kaki lima, karena pekerjaan halal mereka jauh lebih mulia daripada pejabat bergelar tinggi yang memperkaya diri dari uang rakyat. Pesan moral tersebut menegaskan nilai integritas bahwa ....",
+      "pilihan": {
+        "A": "penghormatan terhadap kerja keras orang tua dalam menafkahi keluarga",
+        "B": "kesadaran bahwa keberkahan profesi tidak ditentukan oleh status sosial",
+        "C": "keteguhan menempatkan kejujuran di atas kedudukan maupun gelar",
+        "D": "tanggung jawab moral kalangan terdidik untuk menjaga amanah publik",
+        "E": "penolakan terhadap segala bentuk penyalahgunaan wewenang di pemerintahan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Inti integritas adalah kejujuran dalam mencari nafkah dan menjalankan amanah. Jabatan tinggi dan gelar akademik kehilangan martabatnya jika dipakai untuk korupsi, sedangkan pekerjaan sederhana yang halal justru jauh lebih terhormat. Cek opsi ✗ A. Menghormati kerja keras orang tua adalah sikap bakti anak, belum merangkum perbandingan moral dengan pejabat bergelar yang korup. ✗ B. Kesadaran atas nilai profesi tanpa memandang status sosial sudah dekat, tetapi belum menonjolkan kontras kejujuran melawan korupsi pejabat. ✓ C. Tepat! Membandingkan pekerjaan halal sederhana dengan pejabat bergelar tinggi yang korup menegaskan bahwa kejujuran lebih tinggi nilainya daripada kedudukan maupun gelar. ✗ D. Tanggung jawab menjaga amanah adalah nasihat lanjutan bagi mahasiswa sebagai calon pemimpin, bukan inti perbandingan pada kalimat soal. ✗ E. Penolakan penyalahgunaan wewenang baru menyoroti sisi pejabat korup, belum menyertakan kemuliaan kerja halal orang tua. Unsur terkait Integritas (Kejujuran & Martabat Kerja). Langkah 1 – Ambil kata kunci soal: 'pekerjaan halal jauh lebih mulia daripada pejabat bergelar tinggi yang memperkaya diri'. Langkah 2 – Kelima opsi sama-sama bernilai moral tinggi. Cari opsi yang memadukan dua hal yang dibandingkan di soal: kejujuran atau kehalalan kerja melawan kedudukan atau gelar tinggi. Langkah 3 – Hanya opsi C yang memuat kedua sisi perbandingan itu sekaligus. Jebakan TWK Opsi B ('keberkahan profesi tidak ditentukan status sosial') dan D ('tanggung jawab kalangan terdidik') sangat dekat maknanya sehingga kuat mengecoh. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada masa perang kemerdekaan ketika negara belum memiliki anggaran belanja dan pasukan tidak digaji, petani di desa, nelayan, serta pekerja secara sukarela memberi makan para pejuang. Mengingat kembali pengorbanan tersebut menegaskan prinsip bahwa ....",
+      "pilihan": {
+        "A": "pertahanan negara bertumpu pada solidaritas masyarakat desa",
+        "B": "kekuasaan negara bersumber dari rakyat dan bekerja untuk rakyat",
+        "C": "ketahanan pangan menjadi kunci keberhasilan perjuangan fisik",
+        "D": "keberlanjutan negara membutuhkan gotong royong seluruh golongan",
+        "E": "kesejahteraan kelompok pekerja harus diprioritaskan dalam anggaran"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Pengorbanan rakyat kecil (wong cilik) yang menghidupi republik saat negara belum punya anggaran membuktikan secara historis bahwa pemilik sah republik dan kekuasaan tertinggi adalah rakyat, sehingga pemimpin wajib bekerja kembali untuk rakyat. Cek opsi ✗ A. Solidaritas masyarakat desa adalah bukti sejarahnya, bukan prinsip kedaulatan politik yang ditegaskan darinya. ✓ B. Tepat! Fakta rakyat kecil mendirikan dan menghidupi republik menegaskan bahwa kekuasaan bersumber dari rakyat dan wajib bekerja untuk rakyat. ✗ C. Ketahanan pangan hanyalah satu bentuk sumbangan logistik saat perang. ✗ D. Gotong royong adalah cara perjuangannya, belum menyentuh hubungan kekuasaan antara pemimpin dan rakyat. ✗ E. Prioritas kesejahteraan pekerja adalah kebijakan turunannya setelah pemimpin sadar kekuasaan berasal dari rakyat. Unsur terkait Pasal 1 Ayat (2) UUD 1945 (Kedaulatan Rakyat). Langkah 1 – Ambil kata kunci soal: 'belum memiliki anggaran', 'petani, nelayan, pekerja memberi makan pejuang'. Langkah 2 – Tanyakan: kenapa kisah mereka terus diangkat dalam pidato kenegaraan? Bukan sekadar cerita haru, melainkan pengingat keras bagi setiap pejabat. Langkah 3 – Republik ini hidup dari pengorbanan rakyat kecil, jadi kekuasaan itu milik rakyat dan harus bekerja untuk rakyat (B). Jebakan TWK Opsi D ('gotong royong seluruh golongan') dan E ('prioritas kesejahteraan pekerja') sama-sama benar sehingga sangat mengecoh. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang kepala daerah berpesan kepada remaja yang fasih berbahasa Inggris agar tetap percaya diri berbicara tanpa takut salah tata bahasa, karena bahasa Inggris adalah bahasa kedua sementara bahasa pertamanya tetap bahasa Indonesia. Pesan tersebut mencerminkan prinsip ....",
+      "pilihan": {
+        "A": "penghargaan terhadap keberanian berkomunikasi di ruang publik",
+        "B": "penguatan posisi bahasa Indonesia di tengah pergaulan internasional",
+        "C": "dorongan meningkatkan kecakapan berbahasa asing bagi generasi muda",
+        "D": "penyelarasan penguasaan kompetensi global dengan jati diri bangsa",
+        "E": "pembentukan rasa percaya diri pelajar dalam berinteraksi lintas budaya"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Dalam nasionalisme modern, menguasai bahasa asing adalah bekal bersaing di dunia global, sementara menjaga bahasa Indonesia sebagai bahasa pertama adalah pengikat jati diri bangsa—keduanya berjalan selaras. Cek opsi ✗ A. Keberanian berkomunikasi di ruang publik hanya menangkap sisi psikologis tampil berbicara, belum memuat posisi bahasa Indonesia. ✗ B. Penguatan posisi bahasa Indonesia di pergaulan internasional belum merangkum dorongan agar remaja percaya diri memakai bahasa Inggris sebagai bahasa kedua. ✗ C. Dorongan kecakapan berbahasa asing baru mencakup separuh pesan, tanpa menyentuh kedudukan bahasa Indonesia sebagai bahasa pertama. ✓ D. Tepat! Mendorong keberanian berbahasa Inggris sambil menegaskan bahasa Indonesia sebagai bahasa pertama mencerminkan penyelarasan kompetensi global dan jati diri bangsa. ✗ E. Rasa percaya diri berinteraksi lintas budaya adalah efek baik yang diharapkan, belum merangkum dua kutub bahasa dalam pesan tersebut. Unsur terkait Nasionalisme & Bahasa Negara (Pasal 36 UUD 1945). Langkah 1 – Ambil kata kunci soal: 'percaya diri berbicara (bahasa Inggris)', 'bahasa kedua', 'bahasa pertamanya tetap bahasa Indonesia'. Langkah 2 – Kelima opsi semuanya positif dan relevan. Pilih opsi yang mengikat dua sisi pesan secara utuh. Langkah 3 – Dua sisi itu adalah bahasa Inggris (kompetensi global) dan bahasa Indonesia sebagai bahasa pertama (jati diri bangsa). Keduanya diselaraskan dalam opsi D. Jebakan TWK Opsi C ('kecakapan berbahasa asing') dan E ('percaya diri lintas budaya') sama-sama benar tetapi hanya menangkap satu sisi pesan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Lembaga perlindungan konsumen mendesak pembebasan Pajak Pertambahan Nilai atas pembalut wanita karena merupakan kebutuhan dasar biologis yang membebani kelompok berpenghasilan rendah. Jika dikaitkan dengan Sila Kelima Pancasila, titik berat persoalan tersebut adalah ....",
+      "pilihan": {
+        "A": "perlindungan hak kesehatan konsumen dalam pemenuhan kebutuhan dasar",
+        "B": "upaya memastikan kesetaraan beban ekonomi bagi warga berpenghasilan rendah",
+        "C": "keseimbangan antara target penerimaan negara dan daya beli masyarakat",
+        "D": "pentingnya klasifikasi objek pajak yang membedakan kebutuhan pokok dan mewah",
+        "E": "keadilan kebijakan fiskal yang melindungi kelompok rentan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sila Kelima Pancasila menuntut keadilan sosial dalam kebijakan negara, termasuk pajak. Memajaki kebutuhan biologis yang tidak bisa dihindari berdampak lebih berat bagi perempuan miskin dibandingkan kelompok kaya (bersifat regresif), sehingga tidak mencerminkan keadilan bagi kelompok rentan. Cek opsi ✗ A. Perlindungan hak kesehatan konsumen adalah satu sudut pandang konsumen, belum merangkum aspek kebijakan pajaknya dalam Sila Kelima. ✗ B. Kesetaraan beban ekonomi warga miskin adalah tujuan sosialnya, sedangkan fokus pertanyaan ada pada sisi kebijakan pajaknya (PPN). ✗ C. Keseimbangan target penerimaan dan daya beli bersifat umum bagi semua jenis pajak. ✗ D. Klasifikasi kebutuhan pokok dan mewah adalah teknis pengelompokan barang, sedangkan Sila Kelima menuntut keadilan fiskal bagi kelompok rentan. ✓ E. Tepat! Membebaskan kebutuhan dasar biologis dari PPN mencerminkan keadilan kebijakan fiskal yang melindungi kelompok rentan. Unsur terkait Sila Kelima Pancasila & Keadilan Fiskal. Langkah 1 – Ambil kata kunci soal: 'kebutuhan dasar biologis', 'membebani kelompok berpenghasilan rendah', 'Sila Kelima'. Langkah 2 – Semua opsi membahas ekonomi dan konsumen. Pegang arah analisisnya: barang bukan mewah + kebutuhan dasar biologis + memberatkan kelompok berpenghasilan rendah. Langkah 3 – Dalam Sila Kelima, kebijakan pajak tidak boleh menekan kelompok rentan (E). Jebakan TWK Opsi B ('kesetaraan beban ekonomi') dan C ('keseimbangan penerimaan dan daya beli') sama-sama dekat dengan topik PPN dan warga berpenghasilan rendah. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ketika kursi Wakil Presiden lowong, Majelis Permusyawaratan Rakyat menggelar rapat paripurna guna menentukan mekanisme pemilihan pengganti di tengah dinamika suara koalisi dan daerah yang beragam. Dalam prinsip demokrasi konstitusional Indonesia, titik berat proses tersebut adalah ....",
+      "pilihan": {
+        "A": "penyerapan aspirasi rakyat melalui utusan parlemen",
+        "B": "penjagaan stabilitas politik nasional selama masa transisi",
+        "C": "ketaatan pada tata cara sah perwakilan rakyat",
+        "D": "perwujudan kerja sama antarfraksi di lembaga negara",
+        "E": "pemastian kesinambungan agenda pembangunan pemerintahan pusat"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 8 Ayat (2) UUD 1945 secara tegas menyerahkan pengisian kekosongan Wakil Presiden kepada sidang MPR. Di tengah perbedaan dukungan politik yang sulit bulat 100%, kunci keabsahan demokrasi konstitusional adalah tunduk pada mekanisme sah di lembaga perwakilan rakyat. Cek opsi ✗ A. Aspirasi daerah lewat DPD memang ikut hadir di MPR, tetapi titik berat mekanismenya mencakup seluruh anggota MPR (DPR dan DPD) sesuai prosedur konstitusi. ✗ B. Stabilitas politik adalah hasil baik yang diharapkan dari proses tersebut, bukan dasar utama keabsahannya. ✓ C. Tepat! Di tengah suara koalisi yang beragam, keabsahan pengisian jabatan bertumpu pada ketaatan terhadap tata cara sah di lembaga perwakilan rakyat (MPR). ✗ D. Kerja sama antarfraksi adalah dinamika lobi politiknya, sedangkan prinsip utamanya tetap kepatuhan pada mekanisme konstitusi. ✗ E. Kesinambungan program pemerintah adalah dampak operasional setelah wakil presiden terpilih. Unsur terkait Pasal 8 Ayat (2) UUD 1945 (Demokrasi Konstitusional). Langkah 1 – Ambil kata kunci soal: 'kursi Wakil Presiden lowong', 'rapat paripurna MPR', 'dinamika suara koalisi dan daerah yang beragam'. Ketiganya menunjuk ke satu keadaan: suara berbeda-beda, tetapi jabatan tetap harus diisi. Langkah 2 – Baca kalimat penutup soal: 'titik berat proses tersebut adalah ....'. Artinya kita mencari pegangan utama yang membuat proses itu sah, bukan hasil baik yang muncul sesudahnya. Langkah 3 – Kelima opsi semuanya hal baik dalam proses di MPR. Saat suara tidak mungkin bulat 100%, pegangan demokrasi konstitusional yang sah adalah taat pada tata cara resmi di lembaga perwakilan rakyat (C). Jebakan TWK Opsi B ('stabilitas politik') dan D ('kerja sama antarfraksi') sangat sering dipilih karena langsung menanggapi kata 'dinamika suara koalisi'. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah mengucapkan sumpah mempertahankan UUD 1945, kepala negara menegaskan komitmen memimpin dengan tulus dan mengutamakan kepentingan seluruh rakyat termasuk warga yang tidak memilihnya. Sikap tersebut menegaskan prinsip konstitusi bahwa ....",
+      "pilihan": {
+        "A": "pemimpin negara harus menjaga stabilitas politik pascapemilu",
+        "B": "keberhasilan pemerintahan diukur dari dukungan seluruh golongan",
+        "C": "setiap warga berhak menyampaikan aspirasi kepada kepala negara",
+        "D": "mandat konstitusi mengikat pemimpin bekerja bagi semua warga",
+        "E": "kewenangan presiden mencakup seluruh wilayah kedaulatan negara"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Begitu dilantik dan bersumpah atas nama UUD 1945, seorang pemimpin negara bukan lagi milik partai atau pemilihnya semata, melainkan terikat oleh mandat konstitusi untuk melayani seluruh rakyat Indonesia secara adil. Cek opsi ✗ A. Stabilitas politik pascapemilu adalah dampak baiknya, bukan inti makna sumpah melayani yang tidak memilih. ✗ B. Keberhasilan pemerintahan diukur dari kesejahteraan rakyat, bukan sekadar dukungan politik. ✗ C. Hak menyampaikan aspirasi adalah hak warga negara, sedangkan soal menyoroti kewajiban pemimpin. ✓ D. Tepat! Sumpah atas UUD 1945 mengikat pemimpin secara konstitusional untuk bekerja bagi seluruh warga tanpa memandang pilihan politik. ✗ E. Wilayah kedaulatan berbicara tentang batas geografis kekuasaan. Unsur terkait Pasal 9 UUD 1945 & Kedaulatan Rakyat. Langkah 1 – Ambil kata kunci soal: 'sumpah mempertahankan UUD 1945', 'mengutamakan seluruh rakyat termasuk yang tidak memilihnya'. Langkah 2 – Semua opsi benar tentang kepemimpinan. Kuncinya ada pada kalimat 'mengutamakan kepentingan seluruh rakyat termasuk mereka yang tidak memilih'. Langkah 3 – Mengapa? Karena setelah disumpah berdasarkan UUD 1945, mandat konstitusi mengikat pemimpin untuk bekerja bagi seluruh warga negara (D). Jebakan TWK Opsi A ('stabilitas pascapemilu') sangat dekat karena terkait suasana setelah pemilihan presiden. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemimpin dan warga bangsa diajak tidak menutup mata atas kesulitan negara, melainkan berani menatap ancaman secara jujur dan bersatu mencari jalan keluar bersama. Nilai bela negara dan integritas yang tercermin adalah ....",
+      "pilihan": {
+        "A": "kesiapan mental menjaga stabilitas keamanan di dalam negeri",
+        "B": "keberanian moral mengakui realitas dan tanggung jawab kolektif",
+        "C": "semangat optimisme membangun kepercayaan diri bangsa merdeka",
+        "D": "kemampuan merumuskan strategi jangka panjang menghadapi krisis",
+        "E": "kesadaran pentingnya persatuan antara pemerintah dan masyarakat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Menghindari sikap seperti 'burung unta yang memasukkan kepala ke tanah' menuntut keberanian moral mengakui masalah secara jujur (tidak pura-pura baik-baik saja) dan memikul tanggung jawab bersama mencari solusi. Cek opsi ✗ A. Kesiapan keamanan hanya melihat satu aspek pertahanan fisik. ✓ B. Tepat! Menatap ancaman tanpa menutup mata lalu bersatu mencari jalan keluar mencerminkan keberanian moral mengakui realitas dan tanggung jawab kolektif. ✗ C. Optimisme tanpa keberanian mengakui masalah nyata justru mudah membuat lengah. ✗ D. Merumuskan strategi adalah langkah lanjutan setelah berani mengakui tantangan. ✗ E. Persatuan pemerintah dan masyarakat baru menangkap bagian 'bersatu', belum menangkap 'keberanian menatap kesulitan'. Unsur terkait Integritas (Keberanian) & Bela Negara. Langkah 1 – Ambil kata kunci soal: 'tidak menutup mata atas kesulitan', 'berani menatap ancaman jujur', 'bersatu mencari jalan keluar'. Langkah 2 – Pegang dua hal di soal: (1) berani menatap ancaman berarti keberanian moral mengakui realitas, (2) bersatu mencari jalan keluar berarti tanggung jawab kolektif. Langkah 3 – Pilihan B mengunci keduanya dengan sangat presisi. Jebakan TWK Opsi D ('strategi jangka panjang') dan E ('persatuan pemerintah-masyarakat') sama-sama benar sehingga kuat mengecoh. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Saat melihat seorang warga negara asing berdiri di tengah jalur rel kereta api aktif tanpa menyadari bahaya, seorang remaja segera menegurnya dengan bahasa asing hingga orang tersebut menepi ke tempat aman. Sikap remaja tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "keberanian berkomunikasi lintas bahasa dengan wisatawan asing",
+        "B": "kepatuhan warga terhadap aturan keselamatan transportasi umum",
+        "C": "tanggung jawab sosial menjaga keselamatan sesama di ruang publik",
+        "D": "kemampuan memanfaatkan pengetahuan untuk menolong sesama manusia",
+        "E": "keramahan masyarakat Indonesia dalam menyambut tamu mancanegara"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sila Kedua Pancasila (Kemanusiaan yang Adil dan Beradab) menuntut kepekaan menolong siapa saja yang berada dalam bahaya tanpa membedakan asal negara, dengan memanfaatkan kemampuan terbaik yang dimiliki. Cek opsi ✗ A. Keberanian berkomunikasi lintas bahasa hanyalah alat yang dipakai, bukan tujuan kemanusiaannya. ✗ B. Kepatuhan aturan keselamatan berlaku untuk diri sendiri, sedangkan remaja ini aktif menyelamatkan orang lain. ✗ C. Tanggung jawab sosial di ruang publik sangat dekat, tetapi belum menonjolkan pemanfaatan keahlian bahasa asingnya untuk menolong. ✓ D. Tepat! Menegur WNA di rel aktif menggunakan bahasa yang dikuasai mencerminkan kemampuan memanfaatkan pengetahuan untuk menolong sesama manusia. ✗ E. Keramahan menyambut tamu adalah etika pergaulan wisata, sedangkan situasi ini adalah penyelamatan dari bahaya kereta. Unsur terkait Sila Kedua Pancasila (Kemanusiaan) & Kepedulian Sosial. Langkah 1 – Ambil kata kunci soal: 'berdiri di jalur rel aktif', 'menegurnya dengan bahasa asing', 'menepi ke tempat aman'. Langkah 2 – Kelima opsi sama-sama positif. Pilih yang paling utuh memadukan dua fakta di soal. Langkah 3 – Remaja itu punya pengetahuan bahasa asing dan memakainya langsung untuk menolong sesama dari bahaya (D). Jebakan TWK Opsi C ('tanggung jawab sosial di ruang publik') sengaja dibuat sangat dekat dengan kunci D sebagai pengecoh utama. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Badan Legislasi DPR menyetujui rancangan pembaruan Undang-Undang Perlindungan Anak dan Sistem Peradilan Pidana Anak menjadi usul inisiatif DPR guna merespons tantangan kekerasan anak terkini. Langkah legislasi tersebut merupakan perwujudan ....",
+      "pilihan": {
+        "A": "komitmen parlemen memperbarui regulasi sesuai dinamika sosial",
+        "B": "penguatan kewenangan aparat dalam menindak pelanggaran remaja",
+        "C": "upaya meningkatkan efektivitas pengawasan anggaran pendidikan",
+        "D": "penyesuaian tata tertib sekolah dengan aturan hukum nasional",
+        "E": "tanggung jawab negara memperbarui jaminan hukum generasi muda"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Hukum harus hidup mengikuti tantangan zaman (seperti bentuk kekerasan baru pada anak). Inisiatif DPR memperbarui dua undang-undang perlindungan anak adalah bentuk nyata tanggung jawab negara menjaga payung hukum bagi generasi muda. Cek opsi ✗ A. Memperbarui regulasi sesuai dinamika sosial adalah tugas legislasi secara umum, belum menonjolkan subjek khusus perlindungan generasi muda. ✗ B. UU Perlindungan Anak dan SPPA tidak hanya soal menindak pelaku, melainkan melindungi korban dan pembinaan anak. ✗ C. Pengawasan anggaran pendidikan tidak berkaitan langsung dengan RUU SPPA. ✗ D. Tata tertib sekolah hanyalah aturan internal satuan pendidikan. ✓ E. Tepat! Memperbarui UU Perlindungan Anak dan SPPA adalah wujud tanggung jawab konstitusional negara menjaga jaminan hukum bagi generasi muda. Unsur terkait Pasal 20 & Pasal 28B Ayat (2) UUD 1945. Langkah 1 – Ambil kata kunci soal: 'usul inisiatif DPR', 'pembaruan UU Perlindungan Anak dan SPPA', 'tantangan kekerasan anak terkini'. Langkah 2 – Lihat kombinasi dua hal di soal: DPR mengambil inisiatif legislasi, dan itu untuk merespons tantangan kekerasan anak terkini. Langkah 3 – Itu langsung menunjukkan tanggung jawab aktif negara memperbarui payung hukum pelindung generasi muda (E). Jebakan TWK Opsi B ('menindak pelanggaran remaja') hanya melihat sisi hukuman saja, mengabaikan aspek perlindungan anak. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sebuah pidato akademik, diungkapkan bahwa penerapan Pasal 33 dan Pasal 34 UUD 1945 kerap mendapat perlawanan dari kelompok mafia ekonomi yang memanfaatkan dana ilegal, hoaks, dan kerusuhan bayaran. Menghadapi tantangan tersebut, sikap kebangsaan paling tepat adalah ....",
+      "pilihan": {
+        "A": "menjaga keteguhan prinsip konstitusi dan ketahanan ruang publik",
+        "B": "memperkuat solidaritas masyarakat dalam mengawasi kebijakan ekonomi",
+        "C": "mendorong penegakan hukum yang adil terhadap pelanggaran ekonomi",
+        "D": "membangun kewaspadaan kolektif terhadap penyebaran informasi menyesatkan",
+        "E": "mengutamakan stabilitas sosial demi kelancaran agenda pembangunan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ketika amanat konstitusi (Pasal 33 & 34) dihadang oleh uang ilegal, kerusuhan, dan hoaks, sikap kebangsaan menuntut keteguhan menjaga aturan konstitusi sekaligus memperkuat ketahanan ruang publik agar tidak terpecah oleh hoaks. Cek opsi ✓ A. Tepat! Melawan mafia ekonomi sekaligus meredam hoaks dan kerusuhan bayaran menuntut keteguhan prinsip konstitusi dan ketahanan ruang publik. ✗ B. Solidaritas mengawasi kebijakan ekonomi merupakan partisipasi warga, belum mencakup penangkalan hoaks dan kerusuhan bayaran. ✗ C. Penegakan hukum atas pelanggaran ekonomi hanya menjawab aspek mafia dan dana ilegal, belum menyentuh ancaman hoaks. ✗ D. Kewaspadaan terhadap informasi menyesatkan hanya menjawab sisi hoaks, belum menyentuh penegakan Pasal 33 dan 34. ✗ E. Stabilitas sosial adalah kondisi umum yang diharapkan, bukan jawaban langsung atas perlawanan terhadap mandat konstitusi. Unsur terkait Pasal 33, 34 UUD 1945 & Ketahanan Nasional. Langkah 1 – Ambil kata kunci soal: 'penerapan Pasal 33 dan 34', 'mafia ekonomi', 'hoaks, dan kerusuhan bayaran'. Langkah 2 – Kelima opsi sama-sama benar sebagai sikap kebangsaan. Namun C hanya menyentuh sisi hukum ekonomi dan D hanya menyentuh sisi hoaks. Langkah 3 – Pilihan A paling lengkap karena mengunci keteguhan prinsip konstitusi (melawan mafia) dan ketahanan ruang publik (melawan hoaks dan kerusuhan) (A). Jebakan TWK Opsi C ('penegakan hukum ekonomi') dan D ('kewaspadaan informasi menyesatkan') masing-masing benar tetapi hanya menjawab separuh tantangan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Demokrasi Indonesia menekankan bahwa perbedaan pendapat harus disampaikan tanpa permusuhan, koreksi dilakukan tanpa caci maki, dan kontestasi dijalankan tanpa kecurangan maupun adu domba. Gagasan tersebut mencerminkan prinsip ....",
+      "pilihan": {
+        "A": "kewajiban menjaga ketertiban umum di ruang publik",
+        "B": "pelaksanaan kebebasan berpendapat yang bertanggung jawab",
+        "C": "penghormatan terhadap hak politik seluruh warga negara",
+        "D": "upaya mencegah polarisasi sosial di masyarakat majemuk",
+        "E": "penyelarasan praktik demokrasi dengan jati diri budaya bangsa"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Demokrasi Pancasila memiliki ciri khas yang membedakannya dari demokrasi liberal yang serba bebas atau saling menjatuhkan. Di Indonesia, demokrasi dijalankan di atas landasan adab, musyawarah, sopan santun, dan kearifan budaya bangsa sendiri sehingga kritik tidak berubah menjadi permusuhan. Cek opsi ✗ A. Menjaga ketertiban umum lebih berkaitan dengan aturan keamanan fisik di jalan atau ruang publik, bukan adab cara menyampaikan perbedaan pendapat. ✗ B. Kebebasan berpendapat yang bertanggung jawab lebih menekankan batas hukum agar tidak memfitnah individu, belum menangkap karakter khas demokrasi Indonesia yang berakar pada adat santun. ✗ C. Penghormatan hak politik adalah jaminan ikut memilih dan dipilih, belum menjelaskan bagaimana kontestasi harus dijalankan tanpa caci maki. ✗ D. Mencegah polarisasi sosial adalah hasil baik yang tercipta di masyarakat apabila adab demokrasi santun tersebut dijalankan. ✓ E. Tepat! Berbeda pendapat tanpa permusuhan dan mengoreksi tanpa caci maki adalah wujud penyelarasan praktik demokrasi dengan adab dan jati diri budaya bangsa. Unsur terkait Demokrasi Pancasila (Sila Keempat & Budaya Bangsa). Langkah 1 – Ambil kata kunci soal: 'tanpa permusuhan', 'tanpa caci maki', 'tanpa adu domba'. Langkah 2 – Kenapa semua opsi terasa benar? Karena semuanya memang bagian dari demokrasi. Cara membedakannya: tanyakan 'ciri khas apa yang ditonjolkan oleh kata santun, tanpa caci maki, tanpa permusuhan?'. Langkah 3 – Itu adalah adab dan jati diri budaya bangsa Indonesia yang diselaraskan ke dalam praktik demokrasi (E). Jebakan TWK Opsi B ('kebebasan bertanggung jawab') dan D ('mencegah polarisasi') sangat dekat maknanya sehingga mudah tertukar. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menghadapi risiko ketegangan dan konflik global yang dapat memutus pasokan energi dunia, pemanfaatan potensi domestik seperti sawit, singkong, sagu, panas bumi, dan sumber air dikedepankan. Dalam kerangka bela negara, langkah strategis tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "pembangunan ketahanan nasional berbasis kemandirian sumber daya",
+        "B": "upaya mempercepat transisi menuju energi ramah lingkungan",
+        "C": "optimalisasi kekayaan alam untuk meningkatkan ekspor nasional",
+        "D": "diversifikasi bahan bakar guna menekan biaya subsidi negara",
+        "E": "pengembangan teknologi energi alternatif di berbagai daerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Dalam situasi krisis atau perang global, negara lain akan memprioritaskan energinya sendiri. Bela negara di sektor strategis menuntut Indonesia mampu berdiri di atas kaki sendiri dengan mengolah keragaman sumber energi yang dimilikinya. Cek opsi ✓ A. Tepat! Memanfaatkan potensi domestik agar tidak lumpuh saat pasokan global terputus mencerminkan pembangunan ketahanan nasional berbasis kemandirian. ✗ B. Transisi energi ramah lingkungan adalah manfaat ekologis tambahan, belum menjawab kesiapan menghadapi kemungkinan perang global. ✗ C. Soal fokus pada pemenuhan kebutuhan energi sendiri saat impor sulit, bukan orientasi ekspor. ✗ D. Menekan subsidi adalah sisi fiskal jangka pendek. ✗ E. Pengembangan teknologi energi adalah instrumen teknisnya. Unsur terkait Bela Negara & Ketahanan Energi Nasional. Langkah 1 – Ambil kata kunci soal: 'konflik global dapat memutus pasokan energi', 'pemanfaatan potensi domestik'. Langkah 2 – Lihat situasi pemicu di soal: pasokan energi dunia bisa terputus, jadi yang dibutuhkan adalah kemampuan berdiri sendiri. Langkah 3 – Tujuan bela negaranya bukan sekadar ramah lingkungan (B) atau ekspor (C), melainkan membangun ketahanan nasional agar mandiri dari sumber daya sendiri (A). Jebakan TWK Opsi B ('energi ramah lingkungan') dan D ('menekan biaya subsidi') sangat logis sehingga sering dipilih peserta. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menanggapi mencuatnya isu sensitif dugaan penyadapan ilegal dan makar yang menyeret nama tokoh publik, pemerintah dan sejumlah pakar meminta masyarakat menunggu hasil penyelidikan serta pembuktian resmi kepolisian. Sikap tersebut mencerminkan prinsip ....",
+      "pilihan": {
+        "A": "kewajiban warga menjaga kerukunan di tengah perbedaan opini",
+        "B": "pentingnya keterbukaan informasi dalam penanganan perkara publik",
+        "C": "penghormatan terhadap proses hukum dan asas praduga tak bersalah",
+        "D": "peran lembaga penegak hukum menjaga keamanan dalam negeri",
+        "E": "kehati-hatian media massa dalam memberitakan isu politik sensitif"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam negara hukum (Pasal 1 Ayat 3 UUD 1945), tuduhan serius tidak boleh dihakimi lewat opini publik sebelum ada pembuktian hukum yang sah; menunggu proses resmi penyidikan adalah wujud penghormatan pada due process of law dan asas praduga tak bersalah. Cek opsi ✗ A. Menjaga kerukunan adalah imbauan sosial umum, belum menyentuh alasan hukum di balik sikap menunggu penyidikan. ✗ B. Keterbukaan informasi penting setelah fakta hukum teruji, bukan menghakimi sebelum proses berjalan. ✓ C. Tepat! Menunggu proses penyelidikan resmi Polri mencerminkan penghormatan pada mekanisme hukum dan asas praduga tak bersalah. ✗ D. Peran kepolisian menjaga keamanan adalah tugas institusinya, bukan prinsip sikap yang ditunjukkan oleh imbauan tersebut. ✗ E. Kehati-hatian media adalah etika jurnalistik. Unsur terkait Pasal 1 Ayat (3) UUD 1945 (Negara Hukum). Langkah 1 – Ambil kata kunci soal: 'menunggu hasil penyelidikan serta pembuktian resmi kepolisian'. Langkah 2 – Saat muncul isu tuduhan berat di ruang publik, sikap konstitusionalnya bukan langsung memvonis lewat gosip politik, melainkan menyerahkan pada proses penyelidikan resmi. Langkah 3 – Itulah inti penghormatan proses hukum dan asas praduga tak bersalah (C). Jebakan TWK Opsi D ('peran penegak hukum menjaga keamanan') terdengar sangat resmi karena menyebut Polri, padahal fokus soal ada pada sikap menunggu proses pembuktian. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Bacalah paragraf berikut! Kebiasaan tidur larut malam secara terus-menerus dapat mengganggu ritme sirkadian tubuh yang berperan penting dalam proses regenerasi sel hati. Pada malam hari, terutama pukul 23.00 hingga 03.00, organ hati bekerja lebih optimal menyaring racun dan memperbaiki jaringan yang rusak. Ketika waktu istirahat tersebut terganggu, kadar enzim SGOT dan SGPT dalam darah cenderung meningkat sebagai penanda adanya stres atau peradangan pada sel hati. Oleh karena itu, membiasakan tidur tepat waktu merupakan langkah sederhana yang efektif untuk menjaga fungsi hati tetap stabil dan menekan risiko lonjakan SGOT maupun SGPT. Ide pokok paragraf tersebut adalah ....",
+      "pilihan": {
+        "A": "mekanisme kerja organ hati dalam menyaring racun pada malam hari",
+        "B": "pentingnya menjaga waktu tidur demi kestabilan fungsi hati dan enzim",
+        "C": "dampak peningkatan kadar SGOT dan SGPT terhadap jaringan tubuh",
+        "D": "peranan ritme sirkadian dalam mendukung proses metabolisme harian",
+        "E": "keterkaitan pola istirahat malam dengan proses pemulihan organ dalam"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ide pokok adalah hal terpenting yang ingin disampaikan penulis dalam satu paragraf. Anggap saja 'judul' paragraf yang ditulis dalam satu kalimat. Ide pokok sering ada di kalimat awal, atau di kalimat penutup yang diawali kata seperti 'oleh karena itu', 'jadi', atau 'dengan demikian'. Cek opsi ✗ A. Ini hanya isi kalimat kedua (hati menyaring racun di malam hari). Isinya penjelasan, bukan hal terpenting yang ingin disampaikan paragraf. ✓ B. Tepat! Sama dengan kalimat penutup: tidur tepat waktu penting agar hati stabil dan SGOT dan SGPT tidak melonjak. Kalimat lain hanya alasan di balik pesan ini. ✗ C. Naiknya SGOT dan SGPT hanya satu akibat yang disebut di kalimat ketiga. Itu bukan hal utama yang dibahas seluruh paragraf. ✗ D. 'Ritme sirkadian' hanya disebut sekilas di kalimat pertama sebagai pengantar. ✗ E. Terlalu luas. 'Organ dalam' itu banyak, padahal paragraf hanya membahas satu organ, yaitu hati. Unsur terkait Bahasa Indonesia (Menentukan Ide Pokok Paragraf). Langkah 1 – Pahami dulu yang ditanya. 'Ide pokok' artinya hal paling penting yang mau disampaikan paragraf. Jadi kita tidak mencari detail, melainkan pesan besarnya. Langkah 2 – Baca paragraf pelan-pelan, lalu ringkas tiap kalimat dengan bahasa sendiri. (1) Tidur larut malam mengganggu jam biologis tubuh yang membantu hati memperbarui sel. (2) Malam hari adalah waktu kerja terbaik hati untuk membersihkan racun. (3) Kalau waktu istirahat terganggu, tanda stres pada hati (SGOT dan SGPT) naik. (4) Karena itu, biasakan tidur tepat waktu supaya hati tetap stabil. Langkah 3 – Cari kalimat yang diawali 'Oleh karena itu'. Kata ini berarti 'jadi, kesimpulannya'. Kalimat (4) adalah kesimpulan, sedangkan kalimat (1) sampai (3) hanya alasan untuk kesimpulan itu. Jadi ide pokoknya ada di kalimat (4): tidur tepat waktu supaya hati stabil. Langkah 4 – Cocokkan dengan pilihan. Hanya B yang sama dengan kesimpulan itu. A, C, dan D hanyalah isi salah satu kalimat penjelas, sedangkan E terlalu luas karena tidak menyebut hati. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah kesibukan sebagai ibu rumah tangga dan kader Dasawisma di lingkungan gang padat, seorang ibu tetap tekun membagi waktu belajar, ibadah, dan istirahat keempat anaknya hingga tumbuh berprestasi. Kontribusi tersebut menunjukkan bahwa bela negara di tingkat keluarga berwujud ....",
+      "pilihan": {
+        "A": "kepatuhan warga mengikuti program pemberdayaan masyarakat setempat",
+        "B": "kemampuan mengatur ekonomi rumah tangga di tengah keterbatasan",
+        "C": "kerja sama antara orang tua dan pihak sekolah dalam memantau nilai",
+        "D": "keaktifan warga dalam menjaga kebersihan lingkungan permukiman",
+        "E": "pembinaan karakter dan disiplin generasi muda sejak dari rumah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Keluarga adalah benteng pertama ketahanan bangsa. Menanamkan disiplin waktu, ibadah, dan semangat belajar sejak dari rumah melahirkan generasi penerus yang tangguh dan berkarakter. Cek opsi ✗ A. Mengikuti program warga adalah partisipasi sosial umum di RT/RW. ✗ B. Mengatur ekonomi rumah tangga adalah manajemen keuangan keluarga, belum menyentuh pembinaan anak. ✗ C. Kerja sama dengan sekolah adalah koordinasi lanjutan di luar rumah. ✗ D. Kebersihan lingkungan adalah satu aspek fisik permukiman. ✓ E. Tepat! Mendisiplinkan waktu belajar, ibadah, dan istirahat anak sejak dini mencerminkan pembinaan karakter dan disiplin generasi muda dari rumah. Unsur terkait Bela Negara Berbasis Keluarga & Pendidikan Karakter. Langkah 1 – Ambil kata kunci soal: 'tekun membagi waktu belajar, ibadah, dan istirahat keempat anaknya hingga berprestasi'. Langkah 2 – Fokusnya ada pada pembentukan kebiasaan baik dan karakter anak di dalam rumah. Langkah 3 – Jadi bela negara di tingkat keluarga berwujud pembinaan karakter dan disiplin generasi muda sejak dari rumah (E). Jebakan TWK Opsi A ('program pemberdayaan masyarakat') mengecoh karena soal menyebut 'kader Dasawisma'. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kebijakan mengolah seluruh komoditas alam di dalam negeri sebelum dipasarkan bertujuan agar kekayaan nasional tidak diambil murah pihak luar dan nilai tambahnya memperkuat ekonomi rakyat. Dikaitkan dengan Pasal 33 UUD 1945, titik berat kebijakan tersebut adalah ....",
+      "pilihan": {
+        "A": "peningkatan daya saing produk industri manufaktur nasional",
+        "B": "pembatasan peran perusahaan asing dalam sektor pertambangan",
+        "C": "penguasaan nilai tambah kekayaan alam demi kesejahteraan rakyat",
+        "D": "perluasan kerja sama investasi pembangunan pabrik pengolahan",
+        "E": "penguatan penerimaan devisa negara dari sektor nonmigas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 33 Ayat (3) UUD 1945 menyatakan bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat. Hilirisasi memastikan keuntungan terbesar dari pengolahan bahan mentah tidak lari ke luar negeri, melainkan kembali ke rakyat Indonesia. Cek opsi ✗ A. Daya saing manufaktur adalah efek industri, belum menekankan siapa pemilik manfaat kemakmurannya. ✗ B. Hilirisasi tetap membuka investasi yang adil sepanjang pengolahannya di dalam negeri, bukan melarang total pihak asing. ✓ C. Tepat! Menahan kekayaan agar tidak diambil murah dan mengembalikan nilai tambahnya ke rakyat adalah inti Pasal 33 UUD 1945. ✗ D. Kerja sama investasi pabrik hanyalah cara membangun fasilitas pengolahannya. ✗ E. Penerimaan devisa negara adalah hasil fiskal makro yang seharusnya bermuara pada kesejahteraan rakyat. Unsur terkait Pasal 33 Ayat (3) UUD 1945 (Kedaulatan Ekonomi). Langkah 1 – Ambil kata kunci soal: 'tidak diambil murah pihak luar', 'nilai tambah memperkuat ekonomi rakyat', 'Pasal 33 UUD 1945'. Langkah 2 – Kelima opsi terdengar seperti tujuan ekonomi hilirisasi. Namun saat dikaitkan dengan Pasal 33 UUD 1945, kata kunci konstitusinya selalu satu: 'untuk sebesar-besar kemakmuran rakyat'. Langkah 3 – Jadi titik beratnya adalah menguasai nilai tambah kekayaan alam demi kesejahteraan rakyat (C). Jebakan TWK Opsi A ('daya saing manufaktur') dan E ('penerimaan devisa nonmigas') sangat teknokratis sehingga kuat mengecoh. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Generasi muda diajak untuk tidak tergoda bergabung dengan pihak yang mencari keuntungan lewat cara kotor dan penyebaran hoaks, melainkan tetap memilih jalan lurus yang benar meski tantangannya berat. Sikap tersebut mencerminkan nilai integritas berupa ....",
+      "pilihan": {
+        "A": "kewaspadaan terhadap berbagai informasi palsu di media sosial",
+        "B": "semangat menjaga persatuan di lingkungan kampus dan masyarakat",
+        "C": "kesiapan berkorban harta benda demi kepentingan umum bangsa",
+        "D": "keteguhan moral mempertahankan kebenaran meski penuh tekanan",
+        "E": "kepatuhan terhadap nasihat tokoh masyarakat dan pendidik"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Integritas sejati diuji ketika jalan kebenaran terasa berat dan jalan kotor tampak menguntungkan. Memilih jalan lurus meski penuh tantangan adalah inti keteguhan moral. Cek opsi ✗ A. Kewaspadaan terhadap hoaks hanya mencakup satu jenis godaan yang disebut. ✗ B. Menjaga persatuan adalah nilai sosial umum. ✗ C. Berkorban harta benda tidak disebut dalam konteks menolak jalan kotor. ✓ D. Tepat! Tetap memilih jalan lurus dan benar meski tantangannya berat mencerminkan keteguhan moral mempertahankan kebenaran. ✗ E. Kepatuhan terhadap nasihat adalah sikap hormat, bukan inti keteguhan integritas pribadi. Unsur terkait Integritas (Keteguhan Moral & Kejujuran). Langkah 1 – Ambil kata kunci soal: 'tetap memilih jalan lurus yang benar meski tantangannya berat'. Langkah 2 – Semua opsi terdengar baik. Namun yang paling persis menggambarkan ketahanan prinsip menolak cara kotor di bawah tekanan adalah keteguhan moral. Langkah 3 – Itulah keteguhan moral mempertahankan kebenaran (D). Jebakan TWK Opsi A ('kewaspadaan informasi palsu') dan C ('kesiapan berkorban') sangat sering dipilih peserta. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Tumbuh dalam keluarga sederhana di kontrakan sempit, seorang pelajar tetap tekun menguasai bahasa asing secara otodidak dan menjaga disiplin waktu belajar setiap hari hingga berpeluang meraih beasiswa kuliah. Sikap pelajar tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "ketangguhan individu dalam mengembangkan kapasitas diri",
+        "B": "ketekunan memanfaatkan sumber belajar yang terjangkau",
+        "C": "kesiapan menghadapi persaingan kompetensi di tingkat global",
+        "D": "kedisiplinan menjalankan pola hidup teratur setiap hari",
+        "E": "komitmen mewujudkan harapan orang tua melalui pendidikan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Bela negara bagi pelajar diwujudkan melalui ketangguhan pribadi untuk terus mengasah kapasitas diri secara mandiri tanpa menjadikan keterbatasan kondisi sebagai penghalang berprestasi. Cek opsi ✓ A. Tepat! Belajar secara otodidak dan konsisten di tengah kondisi terbatas mencerminkan ketangguhan individu dalam mengembangkan kapasitas diri. ✗ B. Memanfaatkan sumber belajar terjangkau adalah cara teknisnya, belum merangkum daya tahan mental menghadapi keterbatasan. ✗ C. Kesiapan bersaing global merupakan dampak dari penguasaan bahasa asing, bukan inti ketangguhan sikapnya. ✗ D. Pola hidup teratur adalah salah satu kebiasaan pendukung, sedangkan fokus utamanya adalah upaya meningkatkan kapasitas diri hingga berpeluang meraih beasiswa. ✗ E. Mewujudkan harapan orang tua adalah dorongan moral keluarga, bukan inti kemandirian belajar pelajar tersebut. Unsur terkait Bela Negara Pelajar & Ketangguhan Diri. Langkah 1 – Ambil kata kunci soal: 'keluarga sederhana', 'otodidak', 'disiplin waktu belajar', 'berpeluang meraih beasiswa'. Langkah 2 – Kelima opsi sama-sama positif dan menggambarkan kisah pelajar tersebut. Bedakan aspek pendukung (cara belajar, pola hidup teratur, harapan orang tua) dari inti bela negara pelajar. Langkah 3 – Intinya adalah ketangguhan individu mengembangkan kapasitas diri di tengah keterbatasan (A). Jebakan TWK Opsi B ('sumber belajar terjangkau') dan D ('pola hidup teratur') sangat dekat dengan fakta di soal sehingga efektif mengecoh. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Alih-alih menarik pungutan dari kebutuhan pokok warga berpenghasilan rendah, pemerintah didorong menggali penerimaan negara dengan memperluas jangkauan wajib pajak mampu serta menertibkan penyimpangan setoran. Pendekatan tata kelola tersebut mencerminkan prinsip ....",
+      "pilihan": {
+        "A": "efisiensi pemungutan penerimaan negara secara digital",
+        "B": "keadilan progresif yang bertumpu pada kepatuhan dan integritas",
+        "C": "kemandirian anggaran nasional dalam membiayai belanja publik",
+        "D": "sinergi pengawasan antara lembaga pajak dan aparat hukum",
+        "E": "modernisasi sistem administrasi perpajakan tingkat nasional"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Pajak yang adil tidak mengejar jalan pintas dengan memajaki kebutuhan dasar rakyat kecil, melainkan menuntut integritas menutup kebocoran serta menegakkan kepatuhan wajib pajak yang mampu secara progresif. Cek opsi ✗ A. Efisiensi digital adalah alat teknis pemungutannya, belum mencerminkan sisi keadilan dan integritas. ✓ B. Tepat! Memperluas basis pajak, menegakkan kepatuhan, dan menutup kebocoran tanpa membebani rakyat rentan mencerminkan keadilan progresif dan integritas. ✗ C. Kemandirian anggaran adalah tujuan makro APBN secara umum. ✗ D. Sinergi pengawasan adalah kerja sama antarinstansi. ✗ E. Modernisasi administrasi adalah pembaruan sistem teknis. Unsur terkait Sila Kelima Pancasila & Integritas Fiskal. Langkah 1 – Ambil kata kunci soal: 'alih-alih memungut dari kebutuhan pokok warga rendah', 'perluas wajib pajak mampu', 'menertibkan penyimpangan'. Langkah 2 – Perhatikan kontrasnya: bukan memungut dari warga berpenghasilan rendah, melainkan memperluas basis wajib pajak mampu, menegakkan kepatuhan, dan menutup kebocoran. Langkah 3 – Itu kombinasi langsung dari keadilan progresif dan integritas tata kelola (B). Jebakan TWK Opsi A ('efisiensi digital') dan C ('kemandirian anggaran') sangat sering mengecoh karena terdengar modern dan positif. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-12-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan lima kalimat berikut yang mengulas perjuangan pendidikan seorang remaja di Jakarta. Kalimat yang paling memenuhi kaidah kalimat efektif bahasa Indonesia (hemat, logis, dan tidak bermakna ganda) adalah ....",
+      "pilihan": {
+        "A": "Meskipun berasal dari keluarga sederhana, Fahry tetap tekun belajar bahasa Inggris secara mandiri.",
+        "B": "Walaupun berasal dari keluarga sederhana, namun Fahry tetap tekun belajar bahasa Inggris.",
+        "C": "Bagi seluruh para siswa yang berprestasi akan segera diberikan bantuan beasiswa pendidikan.",
+        "D": "Kemampuan berbahasa Inggrisnya dia dapatkan karena sering menonton berbagai macam film.",
+        "E": "Pemerintah daerah siap untuk mengawal pendidikan Fahry agar supaya bisa sampai kuliah."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Kalimat efektif adalah kalimat yang jelas dan hemat: pesannya langsung sampai tanpa kata yang mengulang arti yang sama. Contoh pengulangan arti: 'agar supaya', 'walaupun ... namun', 'seluruh para', 'berbagai macam'. Kalau ada dua kata yang artinya sama dalam satu kalimat, cukup pakai salah satunya. Cek opsi ✓ A. Tepat! Hanya memakai satu kata penghubung ('Meskipun') dan tidak ada kata yang artinya sama dipakai dua kali. Kalimatnya jelas dan hemat. ✗ B. 'Walaupun' dan 'namun' sama-sama menunjukkan pertentangan, tetapi dipakai berdua. Cukup salah satu saja, jadi kalimat ini boros. ✗ C. 'Seluruh' dan 'para' sama-sama berarti banyak orang. Dipakai berdua jadi boros. ✗ D. 'Berbagai' dan 'macam' sama-sama berarti beraneka ragam. Dipakai berdua jadi boros. ✗ E. 'Agar' dan 'supaya' artinya sama (sama-sama menyatakan tujuan). Dipakai berdua jadi boros. Unsur terkait Bahasa Indonesia (Kalimat Efektif). Langkah 1 – Pahami dulu yang ditanya. 'Kalimat efektif' artinya kalimat yang enak dan jelas dibaca, tidak bertele-tele. Soal menyebut tiga cirinya: hemat (tidak boros kata), logis (masuk akal), dan tidak bermakna ganda. Langkah 2 – Pakai satu trik sederhana: cari kata yang artinya sama tetapi dipakai berdua dalam satu kalimat. Kalau ketemu, kalimat itu boros, jadi bukan kalimat efektif. Langkah 3 – Periksa satu per satu. B punya 'walaupun' dan 'namun'. C punya 'seluruh' dan 'para'. D punya 'berbagai' dan 'macam'. E punya 'agar' dan 'supaya'. Keempatnya ketahuan boros, jadi dicoret. Langkah 4 – Tinggal A. Baca A: 'Meskipun ..., Fahry tetap tekun ...'. Hanya ada satu kata penghubung dan tidak ada kata kembar, jadi A adalah kalimat efektif. ✓ Jawaban: A Campuran #12 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 12.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

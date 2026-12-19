@@ -53,7 +53,12 @@ def validate_item(item, filename):
         raise ValueError(f"{filename}:{item_id}: pilihan harus A-E berurutan.")
     if any(not str(value).strip() for value in choices.values()):
         raise ValueError(f"{filename}:{item_id}: ada opsi kosong.")
-    if len({str(value).strip().casefold() for value in choices.values()}) != 5:
+    choice_key = (
+        (lambda value: " ".join(str(value).split()))
+        if item["kategori"] == "TWK"
+        else (lambda value: " ".join(str(value).split()).casefold())
+    )
+    if len({choice_key(value) for value in choices.values()}) != 5:
         raise ValueError(f"{filename}:{item_id}: ada opsi dengan teks kembar.")
     source = item.get("source")
     if not isinstance(source, dict):

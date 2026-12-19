@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-24",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 24.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-24-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Untuk mengurai kemacetan parah di kawasan Sawangan, pemerintah kota memadukan rekayasa satu arah oleh dinas perhubungan, pelebaran simpang jalan oleh dinas pekerjaan umum, serta peluncuran koridor baru angkutan massal. Langkah terpadu tersebut paling tepat dilandasi oleh komitmen aparatur untuk ....",
+      "pilihan": {
+        "A": "mengutamakan kepuasan masyarakat melalui layanan yang responsif",
+        "B": "membangun keterpaduan kerja antarunsur demi tujuan bersama",
+        "C": "menjamin pelaksanaan program kerja secara cermat dan tertib",
+        "D": "menghadirkan pembaruan tata kelola yang adaptif terhadap dinamika",
+        "E": "memastikan pencapaian mutu kerja sesuai standar keahlian"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nilai Kolaboratif ('Kami saling bersinergi dalam bekerja sama') memiliki tiga panduan perilaku: (1) memberi kesempatan kepada berbagai pihak untuk berkontribusi; (2) terbuka dalam bekerja sama untuk menghasilkan nilai tambah; dan (3) menggerakkan pemanfaatan berbagai sumber daya untuk tujuan bersama—yang diwujudkan antara lain dengan bersinergi bersama pihak-pihak terkait dalam menyelesaikan pekerjaan. Cek opsi ✗ A. Menggambarkan nilai Berorientasi Pelayanan ('memenuhi kebutuhan masyarakat dengan responsif'). Memang penguraian macet pada akhirnya melayani warga, tetapi narasi soal menyoroti cara kerja terpadu lintas unsur, bukan interaksi langsung pelayanan warga. ✓ B. Tepat! Mengapa B paling tepat? Perwujudan perilaku Kolaboratif mencakup 'bersinergi dengan pihak-pihak terkait dalam menyelesaikan pekerjaan' serta 'mengoptimalkan sumber daya yang mendukung pencapaian kinerja instansi'. Di soal, aksi utamanya adalah memadukan kerja dinas perhubungan, dinas pekerjaan umum, dan layanan angkutan massal. ✗ C. Menggambarkan nilai Akuntabel ('melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin dan berintegritas tinggi'). ✗ D. Menggambarkan nilai Adaptif ('cepat menyesuaikan diri menghadapi perubahan' dan 'membuat inovasi yang mendukung tujuan instansi'). ✗ E. Menggambarkan nilai Kompeten ('melaksanakan tugas dengan kualitas terbaik' dan 'menyelesaikan masalah secara komprehensif dan tuntas'). Unsur terkait Integritas — Core Values ASN BerAKHLAK (Nilai Kolaboratif). Pembeda utama agar tidak rancu terletak pada 'perwujudan perilaku' yang menjadi fokus narasi soal. Kalimat kedua menanyakan 'Langkah terpadu tersebut...', yang merujuk langsung pada penggabungan kerja tiga unsur sekaligus (dishub, dinas PU, dan angkutan massal). Bersinergi dengan pihak terkait dan menggerakkan berbagai sumber daya untuk tujuan bersama adalah ciri khas Kolaboratif. Jebakan TWK Pengecoh Berorientasi Pelayanan dan Adaptif sangat rapat karena hasil akhirnya dirasakan warga dan memakai rekayasa lalu lintas, padahal inti pertanyaannya adalah keterpaduan kerja lintas unsur. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang pejabat penegak hukum terbukti menyalahgunakan akses perangkat teknologi dinas untuk melakukan penyadapan di luar prosedur resmi. Pelanggaran etik tersebut terjadi karena yang bersangkutan mengabaikan prinsip dasar aparatur dalam ....",
+      "pilihan": {
+        "A": "menumbuhkan saling percaya dan keharmonisan di lingkungan kerja",
+        "B": "memelihara marwah institusi melalui keteladanan sikap kedinasan",
+        "C": "menerapkan kecakapan profesional dalam setiap penugasan",
+        "D": "menjalankan amanah kekuasaan jabatan serta fasilitas negara tanpa penyimpangan",
+        "E": "mengoptimalkan pemanfaatan sarana modern secara bijaksana"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nilai Akuntabel ('Kami mampu mengemban amanat dan kepercayaan yang diberikan dengan penuh tanggung jawab') memiliki tiga panduan perilaku: (1) melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi; (2) menggunakan kekayaan dan Barang Milik Negara secara bertanggung jawab, efektif, dan efisien; serta (3) tidak menyalahgunakan kewenangan jabatan. Cek opsi ✗ A. Menumbuhkan keharmonisan kerja merujuk pada nilai Harmonis ('menjaga hubungan yang baik dengan rekan kerja, atasan, bawahan dan stakeholder'). ✗ B. Memelihara marwah institusi merujuk pada nilai Loyal ('bersikap dan berperilaku yang melindungi nama baik serta citra instansi'). Pelanggaran di soal memang mencoreng citra lembaga, tetapi akar pelanggaran yang disorot adalah penyalahgunaan akses perangkat dinas dan kewenangan di luar prosedur. ✗ C. Menerapkan kecakapan profesional merujuk pada nilai Kompeten; pelaku justru cakap secara teknis namun menyalahgunakan aksesnya. ✓ D. Tepat! Mengapa jawaban ini paling tepat? Perwujudan perilaku Akuntabel secara eksplisit meliputi 'melaksanakan pekerjaan sesuai dengan prosedur dan ketentuan yang berlaku' dan 'memanfaatkan fasilitas BMN sesuai dengan peruntukannya', serta larangan 'menyalahgunakan kewenangan jabatan'. Ketiga unsur itu dilanggar langsung dalam kasus penyadapan ilegal dengan perangkat dinas tersebut. ✗ E. Pemanfaatan sarana modern lebih dekat pada nilai Adaptif ('menguasai dinamika perkembangan teknologi' dan 'menjalankan sistem kerja yang berbasis teknologi informasi'), bukan batas penyalahgunaan wewenang. Unsur terkait Integritas — Core Values ASN BerAKHLAK (Nilai Akuntabel). Cara paling tegas membedakan Akuntabel dan Loyal adalah melihat perilaku yang dilanggar: Loyal berfokus pada kesetiaan terhadap Pancasila/UUD/NKRI, menjaga nama baik, dan menjaga rahasia jabatan/negara. Sementara itu, memakai perangkat teknologi dinas (Barang Milik Negara) di luar prosedur serta menyalahgunakan kewenangan jabatan secara langsung melanggar perwujudan perilaku Akuntabel. Jebakan TWK Pengecoh nilai Loyal sangat kuat karena penyalahgunaan wewenang pejabat penegak hukum pasti berdampak pada citra dan nama baik instansi. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah keterbatasan anggaran perpustakaan daerah, seorang pedagang keliling di Bandung menggelar tikar berisi ratusan buku bacaan gratis bagi siapa pun tanpa memandang latar belakang pendidikan. Gerakan warga tersebut mencerminkan semangat nasionalisme karena ....",
+      "pilihan": {
+        "A": "menumbuhkan kesadaran kolektif atas hak mencerdaskan kehidupan bersama",
+        "B": "menghidupkan budaya literasi di tengah keterbatasan fasilitas umum",
+        "C": "memperkuat kepedulian sosial antarkelompok masyarakat di ruang publik",
+        "D": "mendorong kemandirian warga dalam menjawab persoalan lingkungan sekitar",
+        "E": "memupuk rasa memiliki terhadap kemajuan kualitas sumber daya manusia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Nasionalisme sipil berakar pada kesadaran bahwa seluruh warga negara memiliki hak yang sama untuk bertumbuh secara intelektual tanpa sekat strata sosial maupun pendidikan, sejalan dengan amanat mencerdaskan kehidupan bangsa. Cek opsi ✓ A. Tepat! Perhatikan pesan utama di soal: buku disediakan gratis 'bagi siapa pun tanpa memandang latar belakang pendidikan'. Dalam kerangka nasionalisme, tindakan itu menumbuhkan kesadaran kolektif bahwa hak untuk cerdas dan belajar adalah milik bersama seluruh warga negara. ✗ B. Menghidupkan budaya literasi di tengah keterbatasan fasilitas baru menggambarkan aktivitas teknis penyediaan bukunya. ✗ C. Memperkuat kepedulian sosial antarkelompok benar terjadi sebagai dampak ikutan, namun belum menangkap dimensi pencerdasan warga tanpa sekat pendidikan. ✗ D. Kemandirian warga menjawab persoalan sekitar bersifat umum untuk berbagai aksi sosial. ✗ E. Rasa memiliki terhadap kualitas SDM terdengar terlalu teknokratis dibanding semangat egaliter yang ditunjukkan pedagang keliling. Unsur terkait Nasionalisme (Hak Warga & Pencerdasan Kehidupan Bangsa). Opsi sengaja disamarkan tanpa kata 'setara' atau 'gratis'. Kunci soal ada pada frasa 'bagi siapa pun tanpa memandang latar belakang pendidikan' yang bermuara pada hak bersama untuk mencerdaskan kehidupan bangsa. Jebakan TWK Pengecoh menghidupkan budaya literasi dan memperkuat kepedulian sosial sama-sama benar, sehingga mudah mengecoh jika tidak melihat dimensi hak kebangsaannya. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menurut pengamatan pegiat literasi nasional, persoalan mendasar literasi di Indonesia bukanlah rendahnya minat baca, melainkan ketimpangan distribusi buku hingga satu buku harus ditunggu puluhan orang. Upaya komunitas membuka taman baca di pasar dan gang sempit bermakna bagi nasionalisme karena ....",
+      "pilihan": {
+        "A": "memperluas partisipasi publik dalam menjaga mutu generasi penerus",
+        "B": "memperkuat daya tahan budaya baca di tengah arus digitalisasi",
+        "C": "membangun ruang perjumpaan warga yang inklusif dan produktif",
+        "D": "menggerakkan solidaritas kemandirian masyarakat dalam bidang pendidikan",
+        "E": "menghapus sekat ketimpangan akses kemajuan di lapisan akar rumput"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia menghendaki pemerataan kesempatan berkembang bagi seluruh rakyat hingga ke lapisan paling bawah, sehingga ketimpangan akses pengetahuan tidak memisahkan warga dari kemajuan bangsa. Cek opsi ✗ A. Menjaga mutu generasi penerus hanya menyasar kelompok usia muda, padahal taman baca pasar diakses berbagai usia. ✗ B. Daya tahan budaya baca di tengah digitalisasi kurang tepat karena soal tidak membahas persaingan dengan media digital, melainkan kurangnya ketersediaan buku. ✗ C. Ruang perjumpaan inklusif baru menyoroti fungsi sosial tempatnya. ✗ D. Solidaritas kemandirian pendidikan menyoroti pola gotong royong pengelolanya, belum langsung menjawab persoalan ketimpangan distribusi. ✓ E. Tepat! Mengapa jawaban ini paling tepat? Masalah yang disorot di soal adalah 'ketimpangan distribusi buku' di tingkat nasional. Ketika komunitas membuka taman baca di pasar dan gang sempit, mereka secara langsung menghapus sekat ketimpangan akses kemajuan di lapisan akar rumput. Unsur terkait Nasionalisme (Pemerataan Akses & Keadilan Sosial Bidang Literasi). Hubungkan dua kalimat di soal: masalahnya adalah 'ketimpangan distribusi buku' secara nasional, dan solusinya adalah hadir langsung di pasar serta gang sempit. Maka makna nasionalismenya adalah menghapus sekat ketimpangan akses kemajuan di akar rumput. Jebakan TWK Pengecoh menggerakkan solidaritas kemandirian masyarakat dan membangun ruang perjumpaan inklusif sangat rapat karena keduanya nyata dalam gerakan taman baca tersebut. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam aksi penyampaian aspirasi publik di ruang terbuka, para mahasiswa memilih melepas atribut almamater kampus agar dapat membaur dengan buruh, petani, nelayan, dan pekerja kantoran yang memiliki keresahan serupa. Tindakan tersebut mencerminkan prinsip nasionalisme berupa ....",
+      "pilihan": {
+        "A": "penyelarasan agenda perjuangan lintas profesi di ruang publik",
+        "B": "penguatan solidaritas sosial antarunsur masyarakat yang terdampak",
+        "C": "kesadaran kolektif yang melampaui sekat identitas golongan",
+        "D": "penghapusan jarak komunikasi antara kalangan terdidik dan pekerja",
+        "E": "penggalangan dukungan bersama guna memperkuat tuntutan warga"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia berlandaskan persatuan lintas golongan, profesi, dan kelas sosial—menempatkan kesadaran sebagai satu bangsa di atas identitas sektoral atau simbol almamater masing-masing. Cek opsi ✗ A. Penyelarasan agenda perjuangan lebih menyoroti kesamaan isi tuntutan aksi, bukan peleburan identitas kelompok. ✗ B. Penguatan solidaritas sosial antarunsur masyarakat memang terjadi di lapangan, tetapi belum menjelaskan makna simbolik tindakan melepas atribut almamater. ✓ C. Tepat! Perhatikan tindakan intinya: mahasiswa sengaja 'melepas atribut almamater kampus' supaya bisa melebur bersama buruh, petani, nelayan, dan pekerja kantoran. Melepas simbol kelompok demi menyatu sebagai satu kesadaran bersama adalah inti nasionalisme yang melampaui sekat identitas golongan. ✗ D. Penghapusan jarak komunikasi antara kalangan terdidik dan pekerja baru menyentuh aspek cara berinteraksi secara teknis. ✗ E. Penggalangan dukungan bersama berorientasi pada strategi memperbesar massa aksi, bukan kesadaran kebangsaan tanpa sekat. Unsur terkait Nasionalisme (Persatuan Lintas Golongan & Kesadaran Kolektif Bangsa). Kelima opsi sengaja dibuat sama-sama bernuansa persatuan dan kebersamaan! Untuk membedakannya, pegang satu kata kunci di soal: 'melepas atribut almamater'. Mengapa atribut dilepas? Agar tidak ada sekat identitas golongan antara mahasiswa dan pekerja lainnya—itulah kesadaran kolektif yang melampaui sekat identitas golongan. Jebakan TWK Semua opsi pengecoh tampak benar karena sama-sama menyinggung kebersamaan lintas profesi dan solidaritas sosial. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Peluncuran koridor baru angkutan massal terintegrasi dari kawasan pinggiran menuju pusat kota dirancang agar warga tidak lagi bergantung pada kendaraan pribadi. Kebijakan transportasi publik tersebut selaras dengan nilai nasionalisme karena ....",
+      "pilihan": {
+        "A": "menumbuhkan kesadaran bersama dalam merawat sarana pelayanan publik",
+        "B": "mendorong perubahan budaya bermobilitas yang lebih tertib dan kolektif",
+        "C": "memperkuat integrasi ruang aktivitas ekonomi antara pinggiran dan pusat",
+        "D": "memeratakan hak keterhubungan wilayah bagi segenap masyarakat",
+        "E": "meningkatkan kualitas tata kelola ruang kota yang berwawasan lingkungan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nasionalisme berkeadilan memandang infrastruktur publik harus membuka akses mobilitas yang setara bagi warga di wilayah pinggiran maupun pusat kota tanpa mensyaratkan kepemilikan kendaraan pribadi. Cek opsi ✗ A. Merawat sarana pelayanan publik adalah kewajiban warga setelah layanan berjalan. ✗ B. Perubahan budaya bermobilitas lebih menyoroti perilaku pengguna transportasi. ✗ C. Integrasi ruang aktivitas ekonomi hanya melihat sisi perputaran ekonomi antarkawasan. ✓ D. Tepat! Mengapa jawaban ini paling tepat? Narasi soal menyoroti koridor terintegrasi 'dari kawasan pinggiran menuju pusat kota' agar warga 'tidak lagi bergantung pada kendaraan pribadi'. Dalam kacamata nasionalisme, kebijakan itu memeratakan hak keterhubungan wilayah bagi seluruh masyarakat. ✗ E. Tata kelola ruang kota berwawasan lingkungan melihatnya dari sudut pandang ekologis perkotaan. Unsur terkait Nasionalisme (Pemerataan Hak Keterhubungan Wilayah). Kelima opsi sama-sama berada pada level konseptual kebijakan publik! Untuk memilih yang paling tepat, pegang kata kunci 'dari kawasan pinggiran menuju pusat kota' dan 'tidak bergantung pada kendaraan pribadi' yang menunjuk pada pemerataan hak keterhubungan wilayah. Jebakan TWK Pengecoh memperkuat integrasi ruang aktivitas ekonomi antara pinggiran dan pusat sangat menjebak karena sama-sama menyinggung relasi pinggiran-pusat. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam dinamika demokrasi elektoral, penentuan figur pimpinan nasional kerap lebih mempertimbangkan daya tarik pendulang suara sesaat daripada kecakapan mengelola urusan publik. Jika pola tersebut mengemuka, tantangan serius yang mengancam semangat nasionalisme bernegara adalah ....",
+      "pilihan": {
+        "A": "melemahnya partisipasi masyarakat dalam mengawasi jalannya pemerintahan",
+        "B": "mengendurnya komitmen memajukan kepentingan bangsa di atas kalkulasi kekuasaan",
+        "C": "berkurangnya efektivitas koordinasi antarlembaga dalam merumuskan kebijakan",
+        "D": "menurunnya kepercayaan publik terhadap proses pemilihan umum yang demokratis",
+        "E": "terhambatnya kaderisasi pemimpin muda yang berintegritas di tingkat daerah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme dalam bernegara menuntut agar jabatan publik dan kepemimpinan nasional ditempatkan sebagai amanah untuk memajukan kesejahteraan seluruh bangsa—bukan sekadar alat hitung-hitungan elektoral untuk memenangkan kekuasaan. Cek opsi ✗ A. Melemahnya partisipasi pengawasan masyarakat merupakan dampak sosial-politik sekunder, bukan akar nilai nasionalisme yang tergerus oleh orientasi elektoral. ✓ B. Tepat! Inti persoalan yang disorot di soal adalah mendahulukan 'daya tarik pendulang suara sesaat' ketimbang 'kecakapan mengelola urusan publik'. Dalam perspektif nasionalisme bernegara, sikap mengutamakan hitung-hitungan menang pemilu di atas kualitas pengabdian berarti mengendurnya komitmen memajukan kepentingan bangsa di atas kalkulasi kekuasaan. ✗ C. Berkurangnya efektivitas koordinasi antarlembaga lebih merupakan dampak teknis tata kelola birokrasi/kabinet setelah pemerintahan berjalan. ✗ D. Menurunnya kepercayaan terhadap proses pemilu berfokus pada legitimasi prosedural demokrasi, padahal pemilu tetap sah secara prosedur namun mengorbankan kualitas pengabdian kebangsaan. ✗ E. Terhambatnya kaderisasi pemimpin muda di daerah hanya menyoroti aspek regenerasi lokal, bukan ancaman utama di tingkat nasionalisme bernegara. Unsur terkait Nasionalisme (Etika Kebangsaan & Pengabdian di Atas Kalkulasi Kekuasaan). Soal ini mengangkat kritik mengenai fenomena pemilihan figur sekadar sebagai 'pendulang suara' (vote getter) tanpa menimbang kapasitas kepemimpinan. Untuk menjawab soal Nasionalisme ini, hubungkan kontras 'pendulang suara sesaat' vs 'kecakapan mengurus publik': itu berarti mengendurnya komitmen memajukan kepentingan bangsa di atas kalkulasi kekuasaan. Jebakan TWK Pengecoh menurunnya kepercayaan publik terhadap pemilu dan berkurangnya efektivitas koordinasi antarlembaga sangat rapat karena keduanya merupakan risiko nyata dalam praktik politik. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah menunda rencana pemindahan badak jawa dari Ujung Kulon sebelum tuntasnya kajian ilmiah mengenai daya dukung habitat, kualitas air, dan risiko persaingan satwa. Sikap kehati-hatian tersebut mencerminkan nilai bela negara berupa ....",
+      "pilihan": {
+        "A": "memperkuat tata kelola kawasan lindung secara terukur dan partisipatif",
+        "B": "menjamin akuntabilitas pengambilan keputusan publik berbasis bukti ilmiah",
+        "C": "menghormati keseimbangan kepentingan konservasi dan aspirasi wilayah",
+        "D": "mencegah dampak kerugian jangka panjang akibat kebijakan yang tergesa",
+        "E": "melindungi ketahanan keanekaragaman hayati dari risiko kepunahan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Dalam bela negara nonmiliter, melindungi keanekaragaman hayati dan satwa endemik yang hampir punah berarti menjaga kelestarian ruang hidup, kedaulatan ekologis, serta kekayaan hayati (plasma nutfah) bangsa Indonesia. Cek opsi ✗ A. Tata kelola kawasan lindung secara partisipatif berfokus pada manajemen kelembagaan tamannya. ✗ B. Akuntabilitas pengambilan keputusan berbasis bukti ilmiah memang benar sebagai cara kerja birokrasi yang baik, tetapi sifatnya masih prosedural-metodologis dan belum menyentuh substansi bela negara (apa yang sedang diselamatkan). ✗ C. Keseimbangan konservasi dan aspirasi wilayah lebih menyoroti aspek kompromi sosial-politik daerah, padahal soal secara spesifik menekankan faktor ekologis (habitat, air, persaingan satwa). ✗ D. Mencegah dampak kerugian akibat kebijakan tergesa terlalu umum dan bisa berlaku untuk kebijakan apa pun (keuangan, infrastruktur, maupun perdagangan). ✓ E. Tepat! Mengapa opsi ini paling tepat dibanding keempat opsi lainnya? Perhatikan objek yang dilindungi dan alasan penundaannya: objeknya adalah badak jawa (satwa endemik Indonesia yang sangat terancam punah), sedangkan parameter kajian yang diminta adalah 'daya dukung habitat, kualitas air, dan risiko persaingan satwa'—ketiganya adalah syarat hidup biologis agar satwa tidak mati saat dipindahkan. Jadi, tujuan bela negara dari penundaan itu bukan sekadar tertib administrasi riset, melainkan melindungi ketahanan keanekaragaman hayati warisan bangsa dari risiko kepunahan. Unsur terkait Bela Negara (Ketahanan Ekologis & Keanekaragaman Hayati). Agar tidak terkecoh oleh opsi 'pengambilan keputusan berbasis bukti ilmiah', bedakan antara ALAT/CARA dan TUJUAN BELA NEGARA. Kajian ilmiah tentang daya dukung habitat, kualitas air, dan persaingan satwa adalah alat/cara verifikasinya; sedangkan tujuan bela negaranya adalah memastikan satwa endemik bangsa tidak punah—yakni melindungi ketahanan keanekaragaman hayati dari risiko kepunahan. Jebakan TWK Pengecoh akuntabilitas pengambilan keputusan berbasis bukti ilmiah sangat menjebak karena frasa 'kajian ilmiah' muncul langsung di soal. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Alih-alih membuka kawasan hutan baru untuk mengejar target bahan bakar nabati, kajian akademisi kehutanan menyarankan peningkatan produktivitas kebun rakyat melalui peremajaan tanaman dan perbaikan tata kelola tanah. Gagasan tersebut relevan dengan bela negara karena berorientasi pada ....",
+      "pilihan": {
+        "A": "memadukan kemandirian energi strategis dengan daya dukung lingkungan",
+        "B": "menguatkan ketahanan ekonomi kerakyatan di sektor perkebunan nasional",
+        "C": "mengoptimalkan pemanfaatan sumber daya terbarukan secara berkelanjutan",
+        "D": "mengurangi kerentanan pasokan bahan bakar terhadap gejolak pasar global",
+        "E": "mendorong transformasi tata kelola agraria berbasis riset dan inovasi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Bela negara menuntut keseimbangan antara kemandirian strategis bangsa (ketahanan energi) dan perlindungan lingkungan hidup agar pemenuhan kebutuhan masa kini tidak merusak hutan sebagai penopang hidup generasi mendatang. Cek opsi ✓ A. Tepat! Mengapa opsi ini paling tepat? Lihat dua kutub yang sengaja dipertemukan oleh kalimat soal: di satu sisi ada 'target bahan bakar nabati' (kemandirian energi strategis), dan di sisi lain ada larangan 'membuka kawasan hutan baru' yang diganti dengan perbaikan kebun rakyat (menjaga daya dukung lingkungan). Hanya opsi ini yang merangkum kedua kutub tersebut secara utuh tanpa membuang salah satunya. ✗ B. Menguatkan ketahanan ekonomi kerakyatan di sektor perkebunan hanya menangkap satu efek samping (kesejahteraan petani), tetapi melewatkan target bahan bakar nabati (energi) dan pencegahan pembukaan hutan baru. ✗ C. Mengoptimalkan sumber daya terbarukan hanya menyoroti sifat bahan bakar nabatinya tanpa menonjolkan upaya menghindari pembukaan kawasan hutan baru. ✗ D. Mengurangi kerentanan pasokan bahan bakar terhadap pasar global hanya melihat sisi keamanan pasokan energi semata. ✗ E. Transformasi tata kelola agraria berbasis riset baru menyentuh metode teknis peremajaan dan tata kelola tanah. Unsur terkait Bela Negara (Kemandirian Energi & Daya Dukung Lingkungan). Pola soal yang memakai frasa 'Alih-alih X untuk mengejar Y, disarankan Z' selalu menuntut jawaban yang menyatukan kedua kepentingan tersebut. Dalam kasus ini: target bahan bakar nabati (kemandirian energi strategis) tetap tercapai, sekaligus hutan baru tidak dibuka (daya dukung lingkungan tetap terjaga). Jebakan TWK Pengecoh menguatkan ketahanan ekonomi kerakyatan dan mengurangi kerentanan pasokan bahan bakar sangat kuat karena masing-masing benar secara parsial. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kelompok pemantau lingkungan mendesak pemerintah membuka peta sebaran lahan kritis secara transparan karena ekosistem gambut yang terdegradasi sekalipun masih menyimpan cadangan karbon besar. Partisipasi warga mengawal keterbukaan data tersebut merupakan wujud bela negara dalam aspek ....",
+      "pilihan": {
+        "A": "peningkatan ketahanan masyarakat terhadap kerentanan kerusakan lahan",
+        "B": "penguatan transparansi tata kelola sumber daya alam berbasis data publik",
+        "C": "penjagaan keselamatan ekologis wilayah dari risiko krisis lingkungan",
+        "D": "penjaminan hak konstitusional warga atas keterbukaan informasi negara",
+        "E": "pencegahan potensi konflik pemanfaatan ruang di kawasan rawan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam konsep bela negara modern, ancaman nonmiliter mencakup krisis ekologis, kerusakan ekosistem penyimpan karbon, dan bencana iklim; partisipasi warga menjaga lahan gambut adalah upaya langsung melindungi keselamatan wilayah negara. Cek opsi ✗ A. Peningkatan ketahanan masyarakat terhadap kerusakan lahan cakupannya terlalu sempit pada adaptasi warga lokal, belum menangkap skala cadangan karbon gambut bagi krisis lingkungan luas. ✗ B. Penguatan transparansi tata kelola berbasis data publik memang benar terjadi, tetapi itu adalah MEKANISME/ALAT pengawasannya (tata kelola pemerintahan), bukan aspek ancaman ekologis yang dijaga dalam bela negara. ✓ C. Tepat! Mengapa opsi ini yang paling tepat padahal kelima opsi terlihat benar semua? Kuncinya ada pada jenis pertanyaan ('wujud bela negara dalam aspek...') dan anak kalimat sebab ('karena ekosistem gambut yang terdegradasi sekalipun masih menyimpan cadangan karbon besar'). Dalam Bela Negara, yang diuji adalah ANCAMAN terhadap negara dan keselamatan ruang hidupnya: jika cadangan karbon gambut lepas akibat salah kelola, risikonya adalah krisis iklim dan kebakaran hebat lintas wilayah. Maka aspek bela negara yang paling inti adalah penjagaan keselamatan ekologis wilayah dari risiko krisis lingkungan. ✗ D. Penjaminan hak warga atas keterbukaan informasi negara adalah aspek HAK KONSTITUSIONAL/HAM (Pasal 28F UUD 1945), bukan fokus aspek bela negara atas ancaman karbon gambut. ✗ E. Pencegahan konflik pemanfaatan ruang merupakan dampak sosial-agraria yang mungkin muncul, tetapi tidak disebut sebagai alasan utama dalam kalimat soal. Unsur terkait Bela Negara (Ancaman Nonmiliter: Keselamatan Ekologis Wilayah). Jika kelima opsi sama-sama benar, gunakan tiga saringan cepat: (1) Apa topik soalnya? Bela Negara (fokus pada perlindungan wilayah/rakyat dari ancaman nyata); (2) Apa alatnya? Membuka peta secara transparan (ini hanya sarana, sehingga opsi transparansi dan hak informasi gugur sebagai inti); (3) Apa ancaman utamanya di soal? 'Cadangan karbon besar' pada gambut terdegradasi. Saringan itu mengunci jawaban pada penjagaan keselamatan ekologis wilayah dari risiko krisis lingkungan. Jebakan TWK Pengecoh transparansi tata kelola berbasis data publik dan hak keterbukaan informasi sangat rapat karena aksi yang tampak di permukaan adalah desakan membuka peta. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Warga Kampung Laut di Segara Anakan telah menanam ratusan ribu bibit mangrove secara swadaya, tetapi laju sedimentasi dari sungai lintas provinsi terus menimbun laguna dan mengancam hilangnya ruang hidup mereka. Dalam perspektif bela negara yang komprehensif, langkah strategis yang paling tepat dilakukan adalah ....",
+      "pilihan": {
+        "A": "mengembangkan sistem peringatan dini perubahan pasang surut bagi masyarakat pesisir",
+        "B": "mempercepat pengerukan sedimen secara berkala di seluruh muara laguna yang mendangkal",
+        "C": "memperluas zona sabuk hijau mangrove melalui keterlibatan aktif komunitas lintas desa",
+        "D": "memperketat pengawasan terhadap aktivitas alih fungsi lahan di sekitar kawasan laguna",
+        "E": "mengintegrasikan aksi swadaya pesisir dengan pemulihan daerah aliran sungai di hulu"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Bela negara dalam menghadapi ancaman nonmiliter berupa krisis ekologis menuntut pendekatan menyeluruh (hulu–hilir) serta sinergi antara partisipasi swadaya warga dan kebijakan tata kelola lingkungan lintas wilayah agar akar persoalan—yakni erosi dan sedimentasi dari hulu—dapat diselesaikan secara berkelanjutan. Cek opsi ✗ A. Sistem peringatan dini pasang surut hanya bersifat adaptasi/mitigasi dampak bagi warga, bukan langkah strategis untuk menghentikan ancaman pendangkalan laguna. ✗ B. Pengerukan sedimen di muara laguna terdengar solutif, tetapi hanya mengatasi gejala penumpukan di hilir; selama erosi dari hulu tidak dipulihkan, lumpur akan terus menimbun kembali. ✗ C. Memperluas sabuk hijau mangrove lintas desa tetap berfokus pada penguatan di wilayah hilir/pesisir dan belum memutus kiriman sedimen dari sungai lintas provinsi. ✗ D. Memperketat pengawasan alih fungsi lahan di sekitar kawasan laguna hanya menyentuh area lokal sekitar pesisir, padahal sumber utama sedimen berasal dari hulu di provinsi lain. ✓ E. Tepat! Soal menegaskan akar ancaman di Segara Anakan bukan sekadar kurangnya pohon di hilir, melainkan 'laju sedimentasi dari sungai lintas provinsi' (70%–80% berasal dari Sungai Citanduy di hulu). Maka dalam perspektif bela negara yang komprehensif, aksi swadaya warga di pesisir wajib diintegrasikan dengan pemulihan daerah aliran sungai di hulu. Unsur terkait Bela Negara (Penanganan Ancaman Ekologis Secara Komprehensif Hulu–Hilir). Kelima opsi sama-sama bernuansa program lingkungan yang masuk akal! Cara memilih jawaban paling tepat adalah membaca penyebab ancamannya di soal: 'laju sedimentasi dari sungai lintas provinsi terus menimbun laguna'. Opsi lain hanya bekerja di hilir (pengerukan muara, perluasan mangrove lokal, pengawasan sekitar laguna, atau peringatan dini), sedangkan hanya opsi ini yang menghubungkan aksi pesisir dengan pemulihan daerah aliran sungai di hulu. Jebakan TWK Pengecoh pengerukan sedimen di muara dan perluasan sabuk hijau mangrove sangat menjebak karena keduanya tampak langsung menyentuh masalah laguna. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Koalisi masyarakat sipil dan akademisi antikorupsi mengkritisi hilangnya aturan perampasan harta kekayaan pejabat yang tidak wajar dalam rancangan undang-undang. Keterlibatan warga mengawal aturan tersebut termasuk bela negara karena bertujuan ....",
+      "pilihan": {
+        "A": "menjaga ketertiban proses pembahasan rancangan undang-undang di lembaga perwakilan",
+        "B": "menyelamatkan kekayaan negara dari kebocoran korupsi demi ketahanan ekonomi rakyat",
+        "C": "meningkatkan pengetahuan hukum masyarakat dalam mengawasi perilaku pejabat",
+        "D": "memenuhi standar penilaian tata kelola pemerintahan bersih dari lembaga internasional",
+        "E": "menyalurkan kebebasan warga negara untuk menyampaikan pendapat di ruang publik"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Sederhananya, bela negara tidak hanya melawan musuh bersenjata, tetapi juga melindungi uang dan kekayaan negara dari ancaman korupsi. Jika aturan perampasan harta tak wajar pejabat hilang, uang hasil korupsi tidak bisa dikembalikan kepada negara—padahal uang itu seharusnya dipakai untuk ketahanan ekonomi dan kesejahteraan rakyat. Cek opsi ✗ A. Salah karena terlalu sempit pada prosedur rapat! Soal bukan mengkritik cara anggota dewan rapat atau jadwal sidangnya, melainkan mengkritik HILANGNYA isi aturan perampasan harta korupsi. ✓ B. Tepat! Begini logikanya langkah demi langkah: apa yang diperjuangkan di soal? Aturan 'perampasan harta kekayaan pejabat yang tidak wajar' (harta yang dicurigai dari korupsi). Untuk apa harta itu dirampas? Agar uang rakyat yang bocor bisa kembali ke kas negara dan dipakai membiayai kebutuhan bangsa. Itulah mengapa tujuannya adalah menyelamatkan kekayaan negara dari kebocoran korupsi demi ketahanan ekonomi rakyat. ✗ C. Salah karena baru sebatas edukasi! Meningkatkan pengetahuan hukum warga memang baik, tetapi tidak menjawab bahaya langsung jika harta koruptor dibiarkan tidak bisa dirampas. ✗ D. Salah karena motifnya keliru! Indonesia memberantas korupsi dan merampas aset koruptor bukan sekadar demi mengejar nilai bagus atau pujian lembaga luar negeri, melainkan untuk melindungi kekayaan bangsa sendiri. ✗ E. Salah karena tertukar antara CARA dan TUJUAN! Menyampaikan pendapat/kritik adalah CARA (hak demokrasi) yang dipakai warga; sedangkan TUJUAN bela negaranya adalah menyelamatkan kekayaan negara dari korupsi. Unsur terkait Bela Negara (Perlindungan Kekayaan Negara & Ketahanan Ekonomi dari Korupsi). Cara paling gampang memahaminya: bayangkan uang negara bocor karena korupsi. Warga menuntut agar aturan perampasan harta koruptor tetap ada di undang-undang supaya uang itu bisa balik lagi untuk rakyat. Pilihan lain salah karena hanya membahas cara rapat di dewan, edukasi hukum, pujian luar negeri, atau sekadar cara menyampaikan kritik—bukan tujuan utama menyelamatkan kekayaan negara. Jebakan TWK Pengecoh 'ketertiban proses pembahasan' dan 'kebebasan menyampaikan pendapat' sering mengecoh karena keduanya memang terlihat di permukaan saat masyarakat sipil mengkritisi RUU. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ketika suatu keputusan tata usaha negara telah dibatalkan oleh putusan kasasi Mahkamah Agung yang berkekuatan hukum tetap, pengadilan tingkat pertama di bawahnya tidak berwenang memeriksa ulang atau menganulir putusan tersebut. Prinsip dalam UUD NRI Tahun 1945 yang tercermin dari ketentuan itu adalah ....",
+      "pilihan": {
+        "A": "keseimbangan kewenangan antarlembaga dalam memeriksa sengketa publik",
+        "B": "jaminan akses keadilan yang merata bagi setiap pencari kebenaran",
+        "C": "kemandirian kekuasaan kehakiman dari segala bentuk intervensi luar",
+        "D": "penghormatan terhadap kepastian hukum dan kekuatan mengikat putusan akhir",
+        "E": "kepatuhan penyelenggara negara terhadap ketentuan hukum tata usaha"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Dalam UUD NRI Tahun 1945, Pasal 24 ayat (1) menegaskan kekuasaan kehakiman yang merdeka untuk menegakkan hukum dan keadilan; Pasal 24 ayat (2) menetapkan bahwa kekuasaan kehakiman dilakukan oleh sebuah Mahkamah Agung dan badan peradilan yang berada di bawahnya (termasuk lingkungan peradilan tata usaha negara); Pasal 24A ayat (1) memberi wewenang kepada Mahkamah Agung mengadili pada tingkat kasasi; serta Pasal 28D ayat (1) menjamin setiap orang berhak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil. Cek opsi ✗ A. Keseimbangan kewenangan antarlembaga merujuk pada relasi antarcabang kekuasaan (legislatif-eksekutif-yudikatif), bukan hierarki internal peradilan di bawah MA. ✗ B. Jaminan akses keadilan tetap terbuka sesuai jenjang peradilan, tetapi dibatasi asas ne bis in idem setelah putusan berkekuatan hukum tetap. ✗ C. Kemandirian kekuasaan kehakiman (Pasal 24 ayat 1 UUD 1945) berarti bebas dari intervensi pihak luar, bukan kewenangan mengabaikan putusan kasasi pengadilan tertinggi. ✓ D. Tepat! Mengapa jawaban ini paling tepat? Merujuk Pasal 24 ayat (2) dan Pasal 24A ayat (1) UUD NRI 1945, Mahkamah Agung berada pada puncak lingkungan peradilan di bawahnya (termasuk PTUN) dengan wewenang memutus pada tingkat kasasi. Apabila putusan kasasi MA yang telah berkekuatan hukum tetap masih diperiksa ulang atau dianulir oleh PTUN tingkat pertama, maka jaminan kepastian hukum yang adil dalam Pasal 28D ayat (1) akan runtuh. ✗ E. Kepatuhan penyelenggara negara menyoroti posisi pihak eksekutif sebagai tergugat, bukan batas kewenangan pengadilan tingkat pertama. Unsur terkait UUD NRI 1945 (Pasal 24 Ayat 1–2, Pasal 24A Ayat 1 & Pasal 28D Ayat 1). Kaitkan narasi soal langsung dengan teks UUD NRI 1945: (1) Pasal 24 ayat (2) dan Pasal 24A ayat (1) menempatkan Mahkamah Agung sebagai pengadilan kasasi di atas badan peradilan di bawahnya; (2) Pasal 28D ayat (1) menjamin kepastian hukum yang adil. Oleh karena itu, putusan kasasi MA bersifat mengikat dan tidak boleh dianulir pengadilan tingkat pertama. Jebakan TWK Pengecoh kemandirian kekuasaan kehakiman (Pasal 24 ayat 1) sangat kuat karena sama-sama bersumber dari pasal tentang kekuasaan kehakiman. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sistem ketatanegaraan Indonesia, usul Dewan Perwakilan Rakyat untuk memberhentikan wakil presiden karena tidak lagi memenuhi syarat jabatan wajib terlebih dahulu diperiksa, diadili, dan diputus oleh Mahkamah Konstitusi sebelum diteruskan kepada Majelis Permusyawaratan Rakyat. Mekanisme berjenjang tersebut menegaskan prinsip UUD NRI Tahun 1945 tentang ....",
+      "pilihan": {
+        "A": "pembatasan kekuasaan politik melalui uji yuridis konstitusional yang adil",
+        "B": "pelaksanaan fungsi pengawasan parlemen terhadap penyelenggaraan pemerintahan",
+        "C": "perlindungan legitimasi pemimpin nasional yang dipilih langsung oleh rakyat",
+        "D": "kewenangan majelis permusyawaratan memberhentikan kepala negara secara bebas",
+        "E": "supremasi lembaga yudikatif di atas seluruh lembaga perwakilan rakyat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Merujuk Pasal 7A dan Pasal 7B UUD NRI Tahun 1945: (1) Pasal 7A mengatur Presiden dan/atau Wakil Presiden dapat diberhentikan oleh MPR atas usul DPR jika terbukti melakukan pelanggaran hukum atau tidak lagi memenuhi syarat; (2) Pasal 7B ayat (1) mewajibkan DPR terlebih dahulu mengajukan permintaan kepada Mahkamah Konstitusi untuk memeriksa, mengadili, dan memutus pendapat DPR tersebut (dengan syarat dukungan sekurang-kurangnya 2/3 anggota yang hadir dalam paripurna dihadiri min. 2/3 anggota DPR pada ayat 3); (3) Pasal 7B ayat (4) mewajibkan MK memutus paling lama 90 hari; dan (4) Pasal 7B ayat (5)–(7) mengatur jika MK memutuskan terbukti, DPR meneruskan usul ke MPR yang wajib bersidang paling lambat 30 hari dengan kuorum 3/4 dan persetujuan min. 2/3 anggota hadir. Cek opsi ✓ A. Tepat! Mengapa jawaban ini paling tepat? Sesuai Pasal 7B ayat (1) dan ayat (4) UUD NRI 1945, DPR tidak dapat langsung meminta MPR memberhentikan Presiden/Wakil Presiden semata-mata atas dasar suara politik parlemen. Pendapat DPR wajib diuji terlebih dahulu oleh Mahkamah Konstitusi secara yuridis konstitusional paling lama 90 hari—inilah wujud pembatasan kekuasaan politik agar pemakzulan tetap berlandaskan hukum dan keadilan. ✗ B. Fungsi pengawasan DPR memang menjadi dasar pendapat DPR menurut Pasal 7B ayat (2) UUD 1945, tetapi tidak menjelaskan mengapa Mahkamah Konstitusi wajib memeriksa dan memutus lebih dulu sebelum ke MPR. ✗ C. Legitimasi pemilihan langsung (Pasal 6A ayat 1) menjadi latar belakang mengapa syarat pemakzulan diperketat, namun tidak merangkum peran uji yuridis MK di dalam alur Pasal 7B. ✗ D. Keliru secara konstitusional! Menurut Pasal 3 ayat (3) dan Pasal 7B UUD 1945, MPR tidak dapat memberhentikan secara bebas tanpa usul DPR yang sudah diputus terbukti oleh MK. ✗ E. Keliru secara konstitusional! MK tidak berada di atas DPR dan MPR; setiap lembaga memiliki kewenangan berimbang sesuai Pasal 7B ayat (1)–(7). Unsur terkait UUD NRI 1945 (Pasal 7A, Pasal 7B Ayat 1–7 & Pasal 3 Ayat 3). Perhatikan kesesuaian alur di soal dengan Pasal 7B UUD NRI 1945: DPR (fungsi pengawasan, kuorum 2/3) -> Mahkamah Konstitusi (wajib memeriksa, mengadili, memutus maks. 90 hari) -> DPR paripurna -> MPR (sidang maks. 30 hari, hadir min. 3/4, setuju min. 2/3). Kehadiran MK di tengah proses politik DPR dan MPR membuktikan bahwa proses pemberhentian tidak boleh semata-mata keputusan politik, melainkan dibatasi uji yuridis konstitusional. Jebakan TWK Pengecoh fungsi pengawasan parlemen (Pasal 7B ayat 2) dan legitimasi pemilihan langsung sangat dekat, tetapi melewatkan peran kunci Mahkamah Konstitusi dalam alur Pasal 7B ayat (1). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah izin perusahaan tambang swasta di Papua Tengah dicabut akibat perambahan hutan, konsesi tersebut dialihkan ke perusahaan milik negara sementara tingkat kemiskinan warga sekitar tetap tinggi dan lingkungan belum dipulihkan. Ditinjau dari Pancasila dan amanat konstitusi, kebijakan ideal yang seharusnya diutamakan adalah ....",
+      "pilihan": {
+        "A": "menjamin kepatuhan pengelola baru terhadap seluruh ketentuan tata ruang kehutanan",
+        "B": "memastikan penguasaan negara atas sumber daya alam berdampak pada penerimaan publik",
+        "C": "menjadikan kesejahteraan rakyat dan kelestarian ruang hidup sebagai tolok ukur utama",
+        "D": "memperluas kesempatan kerja serta pemberdayaan ekonomi masyarakat setempat",
+        "E": "menciptakan kepastian tata kelola usaha tambang yang tertib dan berkelanjutan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Sila Kelima Pancasila (Keadilan Sosial bagi Seluruh Rakyat Indonesia) yang dijabarkan dalam Pasal 33 ayat (3) dan ayat (4) UUD NRI Tahun 1945 menegaskan bahwa bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat, serta perekonomian nasional diselenggarakan berdasarkan prinsip efisiensi berkeadilan, berkelanjutan, dan berwawasan lingkungan. Cek opsi ✗ A. Kepatuhan tata ruang kehutanan baru menyentuh aspek legalitas administratif pengelola baru. ✗ B. Penerimaan publik dari negara hanya berfokus pada pemasukan kas negara tanpa menjamin perbaikan kemiskinan warga sekitar tambang. ✓ C. Tepat! Mengapa jawaban ini paling tepat? Masalah di soal ada dua sekaligus: 'kemiskinan warga sekitar tetap tinggi' dan 'lingkungan belum dipulihkan' meski pengelola berganti ke BUMN. Sesuai Sila Kelima Pancasila serta Pasal 33 ayat (3)–(4) UUD 1945 ('sebesar-besar kemakmuran rakyat' dan 'berkelanjutan, berwawasan lingkungan'), ukuran keberhasilan pengelolaan alam adalah kesejahteraan rakyat dan kelestarian ruang hidup. ✗ D. Kesempatan kerja lokal baru menjawab sisi ekonomi sebagian warga, belum menyentuh pemulihan lingkungan yang rusak. ✗ E. Kepastian tata kelola usaha tambang berorientasi pada stabilitas operasional bisnis. Unsur terkait Pancasila (Sila Kelima) & UUD NRI 1945 (Pasal 33 Ayat 3–4). Cocokkan dua masalah di soal—kemiskinan warga sekitar tinggi dan lingkungan belum pulih —dengan amanat Sila Kelima Pancasila serta Pasal 33 ayat (3) dan ayat (4) UUD NRI 1945: 'sebesar-besar kemakmuran rakyat' dan prinsip 'berkelanjutan, berwawasan lingkungan'. Jebakan TWK Pengecoh memperluas kesempatan kerja masyarakat setempat dan tata kelola usaha berkelanjutan sangat rapat karena keduanya terasa positif. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perwakilan masyarakat adat menggugat alih fungsi ratusan ribu hektare hutan adat untuk proyek pangan dan energi karena bagi mereka lahan basah bukan sekadar aset ekonomi, melainkan ruang relasi budaya dan spiritual. Prinsip Bhinneka Tunggal Ika yang sejalan dengan konstitusi menuntut negara untuk ....",
+      "pilihan": {
+        "A": "menyelaraskan target ketahanan pangan dengan perlindungan ekosistem lahan basah",
+        "B": "menjamin kompensasi yang adil bagi warga yang ruang hidupnya terdampak",
+        "C": "membangun dialog partisipatif mengenai manfaat strategis proyek nasional",
+        "D": "menyediakan saluran penyelesaian sengketa agraria yang transparan dan setara",
+        "E": "menghormati nilai kultural dan hak asal-usul komunitas dalam kebijakan publik"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Bhinneka Tunggal Ika yang dijamin dalam Pasal 18B ayat (2) dan Pasal 28I ayat (3) UUD NRI Tahun 1945 menegaskan bahwa negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya serta menghormati identitas budaya dan hak masyarakat tradisional selaras dengan perkembangan zaman dan peradaban. Cek opsi ✗ A. Penyelarasan ketahanan pangan dengan ekosistem lahan basah tepat secara ekologis, tetapi melewatkan dimensi kultural dan spiritual masyarakat adat. ✗ B. Kompensasi materiil masih memandang hubungan masyarakat adat dengan hutannya sebatas nilai ganti rugi ekonomi. ✗ C. Dialog mengenai manfaat proyek nasional tetap menempatkan cara pandang ekonomi proyek di atas nilai budaya komunitas. ✗ D. Saluran penyelesaian sengketa agraria adalah mekanisme prosedural hukumnya. ✓ E. Tepat! Mengapa jawaban ini paling tepat? Soal menegaskan hutan adat adalah 'ruang relasi budaya dan spiritual'. Sejalan dengan semangat Bhinneka Tunggal Ika serta amanat Pasal 18B ayat (2) dan Pasal 28I ayat (3) UUD NRI 1945, negara wajib menghormati identitas budaya, nilai kultural, serta hak tradisional/asal-usul masyarakat adat dalam setiap kebijakan pembangunan. Unsur terkait Bhinneka Tunggal Ika & UUD NRI 1945 (Pasal 18B Ayat 2 & Pasal 28I Ayat 3). Lihat bagaimana konstitusi menguatkan Bhinneka Tunggal Ika: Pasal 18B ayat (2) mengakui kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya, dan Pasal 28I ayat (3) menghormati identitas budaya masyarakat tradisional. Itulah dasar mengapa nilai kultural dan hak asal-usul komunitas wajib dihormati dalam kebijakan publik. Jebakan TWK Pengecoh menyelaraskan ketahanan pangan dengan perlindungan ekosistem lahan basah sangat kuat karena sesuai dengan fakta kasus di Papua Selatan. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penyelamatan laguna Segara Anakan di Jawa Tengah menghadapi kendala kewenangan karena 70%–80% sedimen berasal dari aliran sungai di wilayah Jawa Barat, sementara pemerintah kabupaten di lokasi tidak memiliki kewenangan mengelola kawasan hutan dan laut. Dalam kerangka NKRI sesuai UUD NRI Tahun 1945, penyelesaian persoalan tersebut harus berpijak pada ....",
+      "pilihan": {
+        "A": "penguatan kewenangan pemerintah provinsi sebagai wakil pusat di daerah",
+        "B": "penyelarasan kewenangan pusat dan antardaerah secara adil serta selaras",
+        "C": "pemberian keleluasaan otonomi daerah hilir dalam mengelola kawasan pesisir",
+        "D": "pembentukan badan koordinasi khusus di bawah kendali pemerintah kabupaten",
+        "E": "pengintegrasian anggaran daerah hulu guna membiayai rehabilitasi kawasan hilir"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Merujuk Pasal 1 ayat (1) dan Pasal 18A ayat (1)–(2) UUD NRI Tahun 1945, Negara Kesatuan Republik Indonesia mengatur hubungan wewenang antara pemerintah pusat dan pemerintahan daerah (serta antardaerah) dengan memperhatikan kekhususan daerah, dan dilaksanakan secara adil dan selaras berdasarkan undang-undang, termasuk dalam pemanfaatan sumber daya alam dan lingkungan. Cek opsi ✗ A. Penguatan kewenangan satu pemerintah provinsi saja tetap tidak cukup karena masalahnya melintasi dua provinsi berbeda (Jawa Barat dan Jawa Tengah) serta menyangkut kewenangan pemerintah pusat atas hutan dan laut. ✓ B. Tepat! Masalah Segara Anakan melibatkan lintas batas: lokasinya di Jawa Tengah, sumber sedimennya dari Jawa Barat, dan kewenangan hutan/laut ada di provinsi/pusat. Sesuai Pasal 18A ayat (1)–(2) UUD NRI 1945, penyelesaian dalam NKRI menuntut penyelarasan kewenangan antara pemerintah pusat dan antardaerah (hulu–hilir) secara adil dan selaras. ✗ C. Keleluasaan otonomi daerah hilir tidak dapat menjangkau sumber sedimentasi sungai yang hulunya berada di provinsi lain. ✗ D. Badan koordinasi di bawah kendali pemerintah kabupaten tetap terbentur batas yurisdiksi karena kabupaten tidak membawahi provinsi tetangga maupun otoritas pusat. ✗ E. Pengintegrasian anggaran daerah hulu saja hanya menyentuh aspek pembiayaan dan berisiko tumpang tindih jika pembagian kewenangan pusat–daerahnya belum diselaraskan. Unsur terkait NKRI & UUD NRI 1945 (Pasal 1 Ayat 1 & Pasal 18A Ayat 1–2). Semua opsi terdengar teknokratis dan konstitusional! Kuncinya ada pada teks Pasal 18A ayat (1) dan (2) UUD NRI 1945: hubungan wewenang antara pusat dan daerah serta pemanfaatan sumber daya alam harus dilaksanakan secara 'adil dan selaras'—bukan sekadar mengandalkan satu provinsi, otonomi daerah hilir, badan tingkat kabupaten, atau pemindahan anggaran sepihak. Jebakan TWK Kelima opsi sama-sama menggunakan istilah tata kelola pemerintahan dan otonomi daerah sehingga sangat rapat jika tidak mengacu pada bunyi Pasal 18A UUD NRI 1945. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan kalimat tidak efektif berikut: 'Bagi para penumpang-penumpang yang akan menuju Terminal Depok diharapkan agar supaya memanfaatkan layanan bus baru tersebut.' Perbaikan kalimat tersebut agar menjadi kalimat efektif sesuai kaidah adalah ....",
+      "pilihan": {
+        "A": "Para penumpang yang akan menuju Terminal Depok diharapkan agar supaya memanfaatkan layanan bus baru tersebut.",
+        "B": "Bagi para penumpang yang akan menuju Terminal Depok diharapkan memanfaatkan layanan bus baru tersebut.",
+        "C": "Para penumpang-penumpang yang akan menuju Terminal Depok diharapkan memanfaatkan layanan bus baru tersebut.",
+        "D": "Para penumpang yang akan menuju Terminal Depok diharapkan memanfaatkan layanan bus baru tersebut.",
+        "E": "Bagi penumpang yang akan menuju ke Terminal Depok yang diharapkan memanfaatkan layanan bus baru tersebut."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Kalimat efektif wajib memenuhi dua syarat penting: (1) Kesepadanan struktur—kalimat harus memiliki Subjek (S) dan Predikat (P) yang jelas, sehingga preposisi ('bagi, untuk, di, dalam, kepada, menurut') tidak boleh diletakkan di depan Subjek dan kata 'yang' tidak boleh memisahkan Subjek dari Predikat; (2) Kehematan kata—menghindari bentuk jamak ganda ('para penumpang-penumpang') dan sinonim ganda ('agar supaya'). Cek opsi ✗ A. Tidak efektif karena masih memakai dua kata bersinonim secara bersamaan, yaitu 'agar supaya' (melanggar kehematan kata). ✗ B. Tidak efektif karena masih meletakkan preposisi 'Bagi' di depan subjek, sehingga kalimat kehilangan unsur Subjek (tidak memenuhi kesepadanan struktur). ✗ C. Tidak efektif karena masih memuat bentuk jamak ganda 'Para penumpang-penumpang' (melanggar kehematan kata). ✓ D. Tepat! Seluruh kesalahan sudah diperbaiki tuntas: preposisi 'Bagi' di awal kalimat dihapus agar 'Para penumpang yang akan menuju Terminal Depok' sah menjadi Subjek; bentuk jamak ganda 'para penumpang-penumpang' diringkas menjadi 'Para penumpang'; dan sinonim ganda 'agar supaya' dihapus sehingga Predikat 'diharapkan memanfaatkan' tersambung langsung dengan lugas. ✗ E. Tidak efektif ganda: masih memakai 'Bagi' di awal kalimat dan menyisipkan 'yang' di depan predikat 'diharapkan' sehingga predikat berubah menjadi perluasan subjek. Unsur terkait Bahasa Indonesia (Kalimat Efektif: Kesepadanan Struktur & Kehematan Kata). Langkah cepat membedah kalimat soal: (1) Coret 'Bagi' di awal kalimat karena kata depan membuat subjek berubah menjadi keterangan; (2) Pilih salah satu penanda jamak—'Para penumpang', bukan 'para penumpang-penumpang'; (3) Hapus 'agar supaya' karena mubazir dan berulang secara makna. Ketiga perbaikan itu hanya terpenuhi sempurna pada satu pilihan. Jebakan TWK Pengecoh A, B, dan C sangat sering dipilih peserta karena sekilas terdengar halus saat dibaca lisan, padahal masing-masing masih menyisakan satu cacat kaidah. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Manakah di antara kalimat berikut yang seluruh pilihan katanya baku dan penulisannya tepat sesuai kaidah Kamus Besar Bahasa Indonesia (KBBI)?",
+      "pilihan": {
+        "A": "Kajian sistematis mengenai risiko lingkungan tersebut memengaruhi pemerintah untuk mengubah praktik tata kelola pesisir.",
+        "B": "Kajian sistimatis mengenai resiko lingkungan tersebut mempengaruhi pemerintah untuk merubah praktik tata kelola pesisir.",
+        "C": "Kajian sistematis mengenai risiko lingkungan tersebut mempengaruhi pemerintah untuk mengubah praktek tata kelola pesisir.",
+        "D": "Kajian sistematis mengenai resiko lingkungan tersebut memengaruhi pemerintah untuk mengubah praktik tata kelola pesisir.",
+        "E": "Kajian sistimatis mengenai risiko lingkungan tersebut memengaruhi pemerintah untuk merubah praktik tata kelola pesisir."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sesuai kaidah KBBI: (1) kata baku yang benar adalah 'sistematis' (bukan 'sistimatis'), 'risiko' (bukan 'resiko'), dan 'praktik' (bukan 'praktek'); (2) kaidah peluluhan fonem awal k, t, s, p pada imbuhan meN- mewajibkan kata dasar 'pengaruh' (berawalan p-) luluh menjadi 'memengaruhi' (bukan 'mempengaruhi'); dan (3) kata dasar 'ubah' jika diberi imbuhan meN- menjadi 'mengubah' (bukan 'merubah'). Cek opsi ✓ A. Tepat! Seluruh kata baku dan bentukan imbuhannya tepat sesuai KBBI: 'sistematis', 'risiko', 'memengaruhi' (huruf p pada 'pengaruh' luluh), 'mengubah' (dari kata dasar 'ubah'), dan 'praktik'. ✗ B. Memuat empat kesalahan sekaligus: 'sistimatis' (tidak baku), 'resiko' (tidak baku), 'mempengaruhi' (gagal luluh), dan 'merubah' (bentuk tidak baku dari 'mengubah'). ✗ C. Salah pada 'mempengaruhi' (seharusnya luluh menjadi 'memengaruhi') dan 'praktek' (bentuk bakunya 'praktik'). ✗ D. Salah pada penulisan 'resiko' (bentuk bakunya adalah 'risiko'). ✗ E. Salah pada penulisan 'sistimatis' (bakunya 'sistematis') dan 'merubah' (bakunya 'mengubah'). Unsur terkait Bahasa Indonesia (Kaidah KBBI: Kata Baku & Peluluhan Imbuhan meN-). Uji cepat 5 jebakan klasik KBBI dalam satu kalimat: 'sistematis' (pakai e), 'risiko' (pakai i), 'praktik' (pakai i), 'ubah -> mengubah' (bukan merubah), dan kaidah peluluhan K-T-S-P ('memengaruhi' dari dasar 'pengaruh', bukan 'mempengaruhi'). Hanya satu kalimat yang bersih dari kelima jebakan tersebut. Jebakan TWK Pengecoh 'mempengaruhi', 'resiko', dan 'merubah' sangat sering terasa wajar dalam percakapan sehari-hari, padahal ketiganya tidak baku menurut KBBI. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-24-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penulisan kalimat yang seluruhnya sesuai dengan kaidah Ejaan Bahasa Indonesia yang Disempurnakan Edisi V (EYD V) adalah ....",
+      "pilihan": {
+        "A": "Wali Kota Depok Supian Suri bekerjasama dengan berbagai pihak agar keluhan warga apa pun bentuknya segera ditindaklanjuti.",
+        "B": "Wali kota Depok Supian Suri bekerja sama dengan berbagai pihak agar keluhan warga apa pun bentuknya segera ditindaklanjuti.",
+        "C": "Wali Kota Depok Supian Suri bekerja sama dengan berbagai pihak agar keluhan warga apa pun bentuknya segera ditindaklanjuti.",
+        "D": "Wali Kota Depok Supian Suri bekerja sama dengan berbagai pihak agar keluhan warga apapun bentuknya segera ditindaklanjuti.",
+        "E": "Wali Kota Depok Supian Suri bekerja sama dengan berbagai pihak agar keluhan warga apa pun bentuknya segera ditindak lanjuti."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam EYD V berlaku empat kaidah penting yang diuji di sini: (1) Huruf kapital dipakai pada huruf pertama unsur nama jabatan yang diikuti nama orang, nama instansi, atau nama tempat ('Wali Kota Depok Supian Suri'); (2) Gabungan kata yang hanya mendapat awalan atau akhiran saja ditulis terpisah ('bekerja sama'); (3) Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai ('ditindaklanjuti'); (4) Partikel 'pun' ditulis terpisah dari kata yang mendahuluinya ('apa pun'), kecuali pada kata penghubung yang sudah padu seperti 'walaupun' atau 'maupun'. Cek opsi ✗ A. Salah pada penulisan 'bekerjasama'—gabungan kata dasar 'kerja sama' hanya mendapat awalan be-, sehingga wajib ditulis terpisah ('bekerja sama'). ✗ B. Salah pada penulisan 'Wali kota'—kata 'kota' seharusnya berhuruf kapital ('Wali Kota') karena merupakan bagian nama jabatan yang diikuti nama daerah dan nama orang. ✓ C. Tepat! Seluruh kaidah EYD V terpenuhi: 'Wali Kota Depok Supian Suri' ditulis kapital di awal tiap unsur jabatan yang diikuti nama tempat dan nama orang; 'bekerja sama' ditulis terpisah karena hanya berawalan ber-; 'apa pun' ditulis terpisah; dan 'ditindaklanjuti' ditulis serangkai karena mendapat awalan di- serta akhiran -i sekaligus. ✗ D. Salah pada penulisan 'apapun'—partikel 'pun' pada 'apa pun' bukan kata penghubung padu, sehingga wajib ditulis terpisah. ✗ E. Salah pada penulisan 'ditindak lanjuti'—karena 'tindak lanjut' mendapat awalan di- dan akhiran -i sekaligus (konfiks/imbuhan gabung), penulisannya wajib dirangkai menjadi 'ditindaklanjuti'. Unsur terkait Bahasa Indonesia (EYD V: Huruf Kapital Jabatan, Gabungan Kata & Partikel 'pun'). Ingat rumus cepat EYD V: (1) Jabatan + nama orang/tempat = Kapital Semua ('Wali Kota Depok Supian Suri'); (2) Gabungan kata berimbuhan satu sisi (awalan saja atau akhiran saja) = Pisah ('bekerja sama', 'tanggung jawabkan'); (3) Gabungan kata berimbuhan dua sisi (awalan + akhiran sekaligus) = Serangkai ('ditindaklanjuti', 'dipertanggungjawabkan'); (4) Partikel 'pun' = Pisah ('apa pun', 'siapa pun'), kecuali penghubung padu ('maupun', 'meskipun'). Jebakan TWK Pengecoh 'bekerjasama' dan 'apapun' sangat sering dianggap baku karena sering muncul di media massa, padahal keduanya keliru menurut EYD V. ✓ Jawaban: C Campuran #24 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 24.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

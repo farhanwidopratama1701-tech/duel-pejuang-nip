@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-01",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-01-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah maraknya produk impor berharga murah, Latifa, seorang desainer muda memilih mengolah kain tenun tradisional menjadi busana kerja modern yang diminati pasar dalam negeri. Perilaku tersebut mencerminkan nilai sila ketiga Pancasila berupa ....",
+      "pilihan": {
+        "A": "Mengembangkan rasa cinta kepada tanah air dan bangsa melalui pelestarian karya lokal",
+        "B": "Menjauhi sikap pemerasan terhadap orang lain dalam menjalankan kegiatan usaha",
+        "C": "Mengakui persamaan derajat dan hak asasi setiap pelaku usaha di bidang kreatif",
+        "D": "Menghormati keputusan bersama mengenai standar harga produk tekstil nasional",
+        "E": "Mengembangkan perbuatan luhur yang mencerminkan suasana kekeluargaan di lingkungan kerja"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Pancasila punya lima sila. Sila ketiga berbunyi \"Persatuan Indonesia\". Isinya antara lain: cinta tanah air dan bangsa, bangga menjadi orang Indonesia, rela berkorban untuk bangsa, dan menjaga persatuan. Jadi kalau di soal ada tokoh yang bangga dan menjaga karya bangsanya sendiri, itu masuk sila ketiga. Cek opsi ✓ A. Latifa mengolah kain tenun tradisional (karya bangsa sendiri) supaya diminati pasar dalam negeri. Itu bentuk cinta tanah air melalui pelestarian karya lokal, sesuai sila ketiga. ✗ B. \"Menjauhi pemerasan\" adalah butir sila kelima (keadilan sosial). Di soal tidak ada cerita tentang pemerasan. ✗ C. \"Mengakui persamaan derajat dan hak asasi\" adalah butir sila kedua (kemanusiaan). Soal tidak membahas perlakuan yang berbeda antarpelaku usaha. ✗ D. \"Menghormati keputusan bersama\" mengarah ke sila keempat (musyawarah). Di soal tidak ada keputusan bersama soal harga. ✗ E. \"Perbuatan luhur, kekeluargaan\" adalah butir sila kelima. Latifa tidak sedang membahas suasana kerja. Unsur terkait Sila ketiga Pancasila (Persatuan Indonesia) dan cinta tanah air. Caranya tiga langkah. Pertama, lihat apa yang dilakukan tokoh: Latifa memilih mengolah tenun tradisional, padahal barang impor lagi murah dan banyak. Kedua, tanyakan nilainya apa: ia menjaga dan membanggakan karya bangsanya sendiri. Ketiga, cocokkan dengan sila: bangga dan menjaga karya bangsa berarti cinta tanah air, yaitu sila ketiga. Jebakan TWK Opsi B sampai E adalah kalimat butir sila yang benar, tetapi milik sila lain. Jangan tergoda hanya karena kalimatnya terdengar bagus. Cocokkan isinya dengan kejadian di soal. Hafalan singkat yang membantu: sila 1 ketuhanan, sila 2 kemanusiaan, sila 3 persatuan dan cinta tanah air, sila 4 musyawarah, sila 5 keadilan dan kekeluargaan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah peraturan daerah yang membatasi hak akses layanan pendidikan bagi kelompok masyarakat tertentu dibatalkan karena bertentangan dengan nilai-nilai Pancasila. Peristiwa tersebut menegaskan kedudukan Pancasila sebagai ....",
+      "pilihan": {
+        "A": "Perjanjian luhur yang disepakati oleh seluruh organisasi kemasyarakatan",
+        "B": "Kepribadian bangsa yang membedakan Indonesia dengan negara lain di dunia",
+        "C": "Sumber dari segala sumber hukum yang menjiwai seluruh peraturan perundang-undangan",
+        "D": "Paradigma pembangunan fisik di wilayah tertinggal, terdepan, dan terluar",
+        "E": "Instrumen politik pemerintah untuk menyelaraskan program kerja antardaerah"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pancasila disebut sumber dari segala sumber hukum. Artinya, semua aturan di Indonesia (undang-undang, peraturan daerah, dan seterusnya) harus lahir dari nilai Pancasila dan tidak boleh bertentangan dengannya. Aturan yang bertentangan dapat dibatalkan. Ibaratnya, Pancasila adalah \"penggaris\" untuk menguji aturan lain. Cek opsi ✗ A. Perjanjian luhur memang salah satu fungsi Pancasila, tetapi itu kesepakatan seluruh bangsa Indonesia, bukan kesepakatan organisasi kemasyarakatan. Dan fungsi ini tidak menjelaskan pembatalan aturan. ✗ B. Kepribadian bangsa artinya Pancasila adalah ciri khas Indonesia. Itu benar, tetapi tidak menjelaskan mengapa sebuah aturan dibatalkan. ✓ C. Aturan dibatalkan karena bertentangan dengan Pancasila. Ini menunjukkan semua peraturan harus bersumber dari Pancasila dan tidak boleh melawannya. ✗ D. Pancasila adalah nilai dasar dan arah pembangunan secara umum, bukan khusus pembangunan fisik di daerah 3T (tertinggal, terdepan, terluar). ✗ E. Pancasila bukan alat politik pemerintah. Ia dasar negara yang dipakai untuk menilai aturan pemerintah juga. Unsur terkait Fungsi Pancasila sebagai sumber dari segala sumber hukum. Perhatikan kata kunci di soal: \"dibatalkan karena bertentangan dengan nilai Pancasila\". Kalau sebuah aturan bisa dibatalkan karena melawan Pancasila, berarti Pancasila dipakai sebagai ukuran atau sumber bagi semua aturan. Itu yang disebut sumber dari segala sumber hukum. Jebakan TWK Semua opsi adalah istilah tentang Pancasila yang terdengar benar. Cara menyaringnya: tanyakan, \"Istilah mana yang menjelaskan kejadian di soal?\" Kejadian di soal adalah pembatalan aturan, jadi cari istilah yang berhubungan dengan hukum. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah lembaga filantropi berbasis keagamaan menyalurkan dana sedekah umat tidak hanya dalam bentuk sembako sesaat, tetapi juga berupa pelatihan keterampilan kerja bagi warga prasejahtera agar mandiri secara ekonomi. Langkah tersebut memadukan pengamalan nilai Pancasila pada sila ....",
+      "pilihan": {
+        "A": "Pertama dan kedua, karena menyalurkan bantuan kemanusiaan bagi korban bencana alam",
+        "B": "Kedua dan ketiga, karena mempererat solidaritas warga dari berbagai daerah asal",
+        "C": "Ketiga dan keempat, karena melibatkan musyawarah warga dalam menentukan penerima bantuan",
+        "D": "Keempat dan kelima, karena mengutamakan keadilan dalam proses pengambilan keputusan publik",
+        "E": "Pertama dan kelima, karena mengaktualisasikan ibadah sosial untuk kemandirian kesejahteraan rakyat"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sila pertama (Ketuhanan Yang Maha Esa) mengajarkan menjalankan ibadah dan nilai agama. Sedekah adalah ibadah yang bermanfaat bagi orang lain. Sila kelima (Keadilan Sosial) mengajarkan suka menolong, bekerja keras, dan bersama-sama mewujudkan kemajuan yang merata dan berkeadilan. Pelatihan kerja supaya warga mandiri termasuk usaha menyejahterakan rakyat. Cek opsi ✗ A. Sila pertama dan kedua terlihat cocok, tetapi alasannya salah. Di soal tidak ada korban bencana alam. Yang dibantu adalah warga prasejahtera. ✗ B. Alasan \"warga dari berbagai daerah asal\" tidak ada di cerita. Soal tidak membahas persatuan antardaerah. ✗ C. Tidak ada musyawarah untuk menentukan penerima bantuan di soal. Alasan ini dikarang. ✗ D. Lembaga filantropi tidak sedang mengambil keputusan publik. Alasan ini juga tidak ada di cerita. ✓ E. Sila pertama cocok karena sedekah adalah ibadah sosial. Sila kelima cocok karena tujuan akhirnya kemandirian dan kesejahteraan rakyat. Dua-duanya sesuai cerita. Unsur terkait Sila pertama (Ketuhanan) dan sila kelima (Keadilan sosial). Setiap opsi punya dua bagian: pasangan sila dan alasan setelah kata \"karena\". Keduanya harus cocok dengan cerita. Cerita ini punya dua unsur: lembaga keagamaan yang menyalurkan sedekah (ibadah, sila pertama) dan pelatihan agar warga mandiri dan sejahtera (keadilan sosial, sila kelima). Hanya opsi E yang memuat keduanya dengan alasan yang benar. Jebakan TWK Opsi A sampai D memilih pasangan sila yang kelihatan pantas, tetapi alasannya mengarang hal yang tidak ada di soal: bencana, daerah asal, musyawarah, keputusan publik. Biasakan mengecek alasan di setiap opsi, jangan hanya membaca pasangan silanya. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kementerian Pendidikan menyelenggarakan program pertukaran pelajar antarpulau agar siswa mengenal langsung kekayaan adat, bahasa, dan kuliner daerah lain. Program tersebut merupakan wujud nyata implementasi butir sila ketiga Pancasila, yaitu ....",
+      "pilihan": {
+        "A": "Menghormati hak milik orang lain yang bermanfaat bagi kemajuan bersama",
+        "B": "Mengembangkan sikap tenggang rasa terhadap korban bencana alam di daerah lain",
+        "C": "Memajukan pergaulan demi persatuan dan kesatuan bangsa yang berbhineka tunggal ika",
+        "D": "Melakukan musyawarah dengan akal sehat dan sesuai hati nurani yang luhur",
+        "E": "Menjaga keseimbangan antara hak dan kewajiban sebagai warga negara yang baik"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Sila ketiga (Persatuan Indonesia) punya butir \"memajukan pergaulan demi persatuan dan kesatuan bangsa yang berbhineka\". Maksudnya, orang dari berbagai daerah dan latar belakang perlu saling bergaul dan saling kenal supaya bangsa tetap bersatu. \"Bhineka\" artinya beragam. Cek opsi ✗ A. \"Menghormati hak milik orang lain\" adalah butir sila kelima. Soal tidak membahas hak milik. ✗ B. \"Tenggang rasa\" adalah butir sila kedua (kemanusiaan), dan soal tidak membahas korban bencana. ✓ C. Pertukaran pelajar membuat siswa dari berbagai pulau saling bergaul dan mengenal budaya lain. Itu memajukan pergaulan demi persatuan. ✗ D. \"Musyawarah dengan akal sehat dan hati nurani\" adalah butir sila keempat. Program ini bukan kegiatan bermusyawarah. ✗ E. \"Keseimbangan hak dan kewajiban\" adalah butir sila kelima. Soal tidak membahas hak dan kewajiban. Unsur terkait Butir-butir pengamalan sila ketiga Pancasila. Kata kunci di soal: \"antarpulau\" dan \"mengenal langsung kekayaan adat, bahasa, dan kuliner daerah lain\". Siswa bertemu dan bergaul dengan teman dari daerah lain. Pergaulan yang dimajukan demi persatuan dalam keberagaman adalah butir sila ketiga. Jebakan TWK Semua opsi adalah butir sila yang sungguhan, jadi terdengar meyakinkan. Cara aman: cari kata di opsi yang muncul juga di soal. Di soal ada \"antarpulau\" dan \"daerah lain\", dan hanya opsi C yang bicara tentang pergaulan dan persatuan bangsa. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang mahasiswa menyampaikan kritik tajam mengenai kebijakan transportasi kampus melalui tulisan berbasis data dalam forum dialog terbuka bersama pimpinan rektorat. Etika berpendapat tersebut sesuai dengan nilai sila keempat Pancasila karena ....",
+      "pilihan": {
+        "A": "Mengutamakan pemungutan suara mahasiswa untuk membatalkan keputusan pimpinan kampus",
+        "B": "Menyampaikan aspirasi secara rasional, beradab, dan mengedepankan dialog konstruktif",
+        "C": "Memaksakan perubahan kebijakan secara sepihak demi memenuhi tuntutan kelompok mahasiswa",
+        "D": "Menghindari perdebatan akademik agar stabilitas kegiatan perkuliahan tetap terjaga",
+        "E": "Menyerahkan penyelesaian persoalan fasilitas kampus sepenuhnya kepada pihak luar"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Sila keempat (Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan) mengutamakan musyawarah. Ciri-cirinya: tidak memaksakan kehendak, berpendapat dengan akal sehat dan hati nurani yang tulus, serta mau menerima hasil keputusan bersama. Kritik boleh, asal disampaikan dengan cara yang baik. Cek opsi ✗ A. Soal tidak bercerita tentang pemungutan suara. Sila keempat juga mengutamakan musyawarah, bukan memakai suara untuk menekan atau membatalkan keputusan. ✓ B. Mahasiswa memakai data (rasional), menulis (beradab), dan menyampaikannya dalam forum dialog terbuka (dialog konstruktif). Inilah etika berpendapat menurut sila keempat. ✗ C. Memaksakan perubahan sepihak bertentangan dengan sila keempat yang melarang memaksakan kehendak. Mahasiswa dalam cerita tidak memaksa. ✗ D. Perbedaan pendapat tidak perlu dihindari. Justru sila keempat mendorong kita membicarakannya lewat dialog. ✗ E. Mahasiswa sudah berdialog langsung dengan rektorat, jadi tidak ada penyerahan masalah kepada pihak luar. Unsur terkait Sila keempat Pancasila (musyawarah dan etika berpendapat). Perhatikan tiga hal di cerita: kritiknya berbasis data, disampaikan lewat tulisan, dan di forum dialog terbuka. Tiga hal ini cocok dengan ciri sila keempat: berpendapat dengan akal sehat, tidak memaksa, dan mengutamakan dialog. Opsi B merangkum ketiganya. Jebakan TWK Kata \"tajam\" pada kritik bisa membuat kita mengira mahasiswa bersikap kasar. Padahal yang dinilai adalah caranya: berbasis data dan lewat dialog. Kritik yang tajam isinya tetap boleh asal cara menyampaikannya baik. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Praktik korupsi dana bantuan bencana tidak hanya merugikan keuangan negara, tetapi juga mencederai rasa kemanusiaan sekaligus mengingkari nilai ketuhanan yang diajarkan setiap agama. Hal ini membuktikan bahwa sila-sila dalam Pancasila bersifat ....",
+      "pilihan": {
+        "A": "Otonom dan berdiri sendiri sehingga setiap sila mengatur bidang kehidupan yang terpisah",
+        "B": "Fleksibel sehingga penerapan salah satu sila dapat mengabaikan ketentuan pada sila lainnya",
+        "C": "Hierarkis administratif yang menempatkan kepentingan ekonomi di atas nilai moralitas",
+        "D": "Satu kesatuan organik hierarkis piramidal yang saling menjiwai dan tidak dapat dipisahkan",
+        "E": "Sementara sehingga urutan prioritas antar-sila dapat diubah sesuai kebutuhan pembangunan negeri"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Kelima sila Pancasila tidak berdiri sendiri-sendiri. Sila-sila itu satu kesatuan yang utuh. Urutannya bertingkat seperti piramida (hierarkis piramidal): sila pertama menjadi dasar bagi sila-sila di bawahnya. Setiap sila juga saling menjiwai. Karena itu satu perbuatan yang melanggar satu sila biasanya melanggar sila yang lain juga. Cek opsi ✗ A. Kalau sila berdiri sendiri-sendiri, korupsi dana bencana tidak mungkin melanggar kemanusiaan dan ketuhanan sekaligus. Faktanya melanggar keduanya. ✗ B. Sila tidak boleh dipilih-pilih. Mengabaikan sila lain berarti Pancasila tidak diamalkan utuh. ✗ C. Pancasila tidak menempatkan ekonomi di atas moral. Justru sila pertama (ketuhanan) menjadi dasar yang menjiwai sila lain. ✓ D. Korupsi dana bencana melanggar kemanusiaan (sila kedua), ketuhanan (sila pertama), dan keadilan (sila kelima) sekaligus. Itu bukti sila-sila saling menjiwai dan tidak terpisahkan. ✗ E. Urutan sila tetap dan tidak bisa diubah sesuai kebutuhan. Pancasila juga bukan aturan sementara. Unsur terkait Kedudukan sila-sila Pancasila sebagai satu kesatuan. Soal menyebut satu perbuatan (korupsi) yang melukai beberapa nilai sekaligus: keuangan negara, kemanusiaan, dan ketuhanan. Jika satu perbuatan melanggar banyak sila, berarti sila-sila itu saling berkaitan dan tidak bisa dipisah. Itulah \"satu kesatuan yang saling menjiwai\". Jebakan TWK Perhatikan kata-kata yang terlalu mutlak atau melonggarkan, seperti \"berdiri sendiri\", \"dapat mengabaikan\", \"sementara\", dan \"dapat diubah\". Kata-kata seperti ini hampir selalu bertentangan dengan sifat Pancasila yang utuh dan tetap. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penanggulangan terorisme tidak hanya mengandalkan penindakan oleh aparat, tetapi juga melibatkan tokoh agama, sekolah, keluarga, dan mantan narapidana terorisme. Pendekatan tersebut paling tepat menunjukkan bahwa ....",
+      "pilihan": {
+        "A": "Penindakan hukum terhadap pelaku terorisme tidak lagi diperlukan",
+        "B": "Tanggung jawab penanggulangan terorisme beralih dari negara ke masyarakat",
+        "C": "Akar terorisme perlu ditangani menyeluruh melalui pendekatan lunak dan keras",
+        "D": "Mantan narapidana terorisme lebih efektif daripada aparat dalam penindakan",
+        "E": "Terorisme semata-mata merupakan persoalan pendidikan keagamaan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Terorisme adalah tindakan kekerasan yang menyebarkan rasa takut dan mengancam keselamatan bangsa. Menanganinya butuh dua jalur. Pendekatan keras: penindakan hukum oleh aparat. Pendekatan lunak: pencegahan dan pembinaan, misalnya lewat keluarga, sekolah, tokoh agama, serta pembinaan bagi orang yang sudah terpapar paham radikal agar kembali ke masyarakat. Paham radikal yang dibiarkan bisa menjadi bibit terorisme, sehingga akarnya perlu dicegah. Cek opsi ✗ A. Soal berkata \"tidak hanya\" mengandalkan aparat, bukan \"tidak perlu lagi\". Penindakan tetap diperlukan. ✗ B. Negara tetap bertanggung jawab. Masyarakat hanya ikut membantu, bukan mengambil alih. ✓ C. Aparat (pendekatan keras) bekerja bersama keluarga, sekolah, tokoh agama, dan mantan narapidana (pendekatan lunak) untuk menangani sampai ke akarnya. ✗ D. Soal tidak membandingkan siapa yang lebih efektif. Peran mantan narapidana adalah membantu pencegahan, bukan menggantikan aparat. ✗ E. Kata \"semata-mata\" terlalu mutlak. Terorisme punya banyak penyebab, tidak hanya pendidikan keagamaan. Unsur terkait Penanggulangan terorisme: pendekatan keras dan lunak, pencegahan dan pembinaan. Lihat siapa saja yang terlibat di soal: aparat (penindakan) dan juga tokoh agama, sekolah, keluarga, mantan narapidana (pencegahan dan pembinaan). Gabungan dua jenis peran ini berarti masalahnya ditangani dari dua sisi, yaitu menindak dan mencegah. Itu yang dimaksud menyeluruh. Jebakan TWK Opsi A, B, D, dan E memakai kata yang terlalu ekstrem: \"tidak lagi\", \"beralih\", \"lebih efektif daripada\", \"semata-mata\". Dalam soal TWK, jawaban benar biasanya seimbang dan menyeluruh, bukan menghapus satu pihak atau menyalahkan satu penyebab. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kenaikan permukaan air laut akibat perubahan iklim mengancam tenggelamnya sejumlah pulau kecil di Indonesia. Bagi Indonesia sebagai negara kepulauan, ancaman tersebut paling serius karena dapat ....",
+      "pilihan": {
+        "A": "Mengurangi jumlah destinasi wisata bahari yang dipromosikan pemerintah",
+        "B": "Meningkatkan biaya perawatan kapal perang di wilayah perairan dangkal",
+        "C": "Mempersulit pendataan jumlah penduduk yang tinggal di kawasan pesisir",
+        "D": "Mengaburkan titik dasar batas wilayah sehingga memengaruhi luas wilayah laut",
+        "E": "Mengubah pola musim tanam padi di wilayah dataran tinggi pedalaman"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Indonesia adalah negara kepulauan. Luas wilayah lautnya diukur dari garis yang ditarik antar titik dasar, yaitu titik-titik di pulau terluar. Kalau pulau kecil tenggelam, titik dasar bisa hilang atau bergeser. Akibatnya batas dan luas wilayah laut bisa berubah. Ini menyangkut kedaulatan negara, yaitu hak negara mengatur wilayahnya. Cek opsi ✗ A. Wisata bahari memang bisa terdampak, tetapi itu urusan ekonomi. Bukan ancaman paling serius bagi negara kepulauan. ✗ B. Biaya perawatan kapal perang adalah urusan teknis dan tidak berhubungan langsung dengan tenggelamnya pulau. ✗ C. Pendataan penduduk bisa lebih sulit, tetapi ini masalah administrasi, bukan ancaman terhadap wilayah negara. ✓ D. Hilangnya pulau dapat mengaburkan titik dasar sehingga luas wilayah laut ikut terpengaruh. Ini menyangkut kedaulatan, jadi paling serius. ✗ E. Pola tanam di dataran tinggi pedalaman tidak berkaitan langsung dengan pulau kecil yang tenggelam. Unsur terkait Wawasan Nusantara, negara kepulauan, dan kedaulatan wilayah. Soal minta \"paling serius\" untuk negara kepulauan. Pikirkan: apa yang paling berharga bagi sebuah negara kepulauan? Wilayahnya. Opsi yang menyangkut hilangnya atau berubahnya wilayah adalah D. Opsi lain hanya berdampak pada wisata, biaya, data, atau pertanian. Jebakan TWK Semua opsi bisa saja terjadi akibat air laut naik, jadi terasa benar. Tapi kata \"paling serius\" meminta kita memilih dampak yang terbesar. Urutan keseriusan dalam TWK biasanya: wilayah dan kedaulatan dulu, baru ekonomi dan urusan teknis. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Letak Indonesia di antara dua benua dan dua samudra menjadikannya jalur perdagangan dunia yang strategis. Dalam perspektif ketahanan nasional, posisi geografis tersebut paling tepat dipahami sebagai ....",
+      "pilihan": {
+        "A": "Keuntungan mutlak yang menjamin kesejahteraan bangsa tanpa upaya lain",
+        "B": "Kelemahan permanen karena wilayahnya mudah dimasuki pihak asing",
+        "C": "Faktor yang hanya berpengaruh pada sektor perdagangan dan pelayaran",
+        "D": "Alasan untuk membatasi hubungan dengan negara-negara di sekitarnya",
+        "E": "Peluang sekaligus kerentanan yang menuntut kewaspadaan dan pengelolaan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Ketahanan nasional adalah kondisi bangsa yang dinamis (selalu berubah) dan berisi keuletan serta ketangguhan menghadapi tantangan. Salah satu unsurnya adalah letak geografis. Letak Indonesia strategis, sehingga membuka peluang, misalnya perdagangan. Tetapi letak itu juga membuka kerentanan, misalnya jalur laut yang mudah dilintasi kapal asing atau dimasuki pihak yang tidak bertanggung jawab. Karena itu perlu dikelola. Cek opsi ✗ A. Kata \"mutlak\" dan \"tanpa upaya lain\" salah. Letak strategis tidak otomatis membuat sejahtera. ✗ B. Kata \"permanen\" terlalu pesimis. Letak strategis juga membawa keuntungan, dan kerentanannya bisa dikelola. ✗ C. Kata \"hanya\" membuatnya salah. Letak geografis memengaruhi banyak hal, seperti pertahanan, ekonomi, dan politik. ✗ D. Membatasi hubungan dengan negara tetangga tidak sejalan dengan posisi Indonesia yang terbuka sebagai jalur dunia. ✓ E. Peluang (jalur perdagangan) dan kerentanan (mudah dilintasi) sama-sama ada, sehingga perlu kewaspadaan dan pengelolaan. Unsur terkait Ketahanan nasional dan unsur letak geografis (Trigatra). Pertanyaannya: bagaimana kita sebaiknya memandang posisi geografis Indonesia? Jawaban TWK yang aman adalah memandangnya seimbang: ada untungnya, ada risikonya, dan keduanya perlu diurus. Satu-satunya opsi yang berpikir dua sisi seperti itu adalah E. Jebakan TWK Opsi A dan B saling berlawanan, tapi sama-sama ekstrem (hanya untung atau hanya rugi). Jika dua opsi yang saling berlawanan sama-sama ekstrem, biasanya jawaban benar ada di opsi yang seimbang. Waspadai kata \"mutlak\", \"permanen\", dan \"hanya\". ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah daerah memiliki kekayaan alam melimpah dan penduduk yang besar, tetapi tetap rawan konflik karena lemahnya kehidupan politik dan sosial budayanya. Kasus ini paling tepat menunjukkan bahwa dalam konsep astagatra ....",
+      "pilihan": {
+        "A": "Kekayaan alam merupakan faktor penentu tunggal ketahanan nasional",
+        "B": "Trigatra yang kuat belum menjamin ketahanan tanpa pancagatra yang kokoh",
+        "C": "Pancagatra bersifat statis sehingga sulit diperbaiki dalam waktu singkat",
+        "D": "Jumlah penduduk yang besar selalu menjadi beban bagi ketahanan wilayah",
+        "E": "Unsur geografi lebih menentukan daripada unsur ideologi dan politik"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Astagatra adalah delapan unsur ketahanan nasional (asta = delapan). Trigatra (tri = tiga) adalah unsur alamiah: letak geografis, kekayaan alam, dan kependudukan. Pancagatra (panca = lima) adalah unsur kehidupan sosial: ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan. Ketahanan nasional baik jika kedelapan unsur ini saling menopang. Cek opsi ✗ A. Soal justru menunjukkan kekayaan alam melimpah tidak menjamin aman. Jadi bukan penentu tunggal. ✓ B. Kekayaan alam dan penduduk besar adalah trigatra. Politik dan sosial budaya adalah pancagatra. Trigatra sudah kuat, tetapi daerah itu tetap rawan konflik karena pancagatra lemah. ✗ C. Pancagatra dapat dibina dan diperbaiki, bukan statis. Soal juga tidak membahas lamanya perbaikan. ✗ D. Penduduk besar bisa menjadi modal. Kata \"selalu beban\" salah. ✗ E. Soal menunjukkan unsur politik dan sosial budaya (bukan geografi) yang menentukan rawan atau tidaknya konflik di daerah itu. Unsur terkait Astagatra: Trigatra dan Pancagatra dalam ketahanan nasional. Tulis dulu dua kelompok dari cerita. Yang kuat: kekayaan alam dan jumlah penduduk (trigatra). Yang lemah: politik dan sosial budaya (pancagatra). Hasil akhirnya tetap rawan konflik. Kesimpulan: unsur alamiah yang kuat tidak cukup kalau unsur kehidupan sosialnya lemah. Jebakan TWK Opsi A dan E mengajak kita menyimpulkan satu unsur paling menentukan. Padahal ide astagatra adalah semua unsur saling melengkapi. Jawaban yang menyebut satu unsur \"penentu tunggal\" atau \"lebih menentukan\" biasanya keliru. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang kepala dinas mengerahkan pegawai dan fasilitas kantornya untuk mendukung salah satu calon kepala daerah. Dalam perspektif bela negara, ketidaknetralan aparatur seperti ini paling berbahaya karena ....",
+      "pilihan": {
+        "A": "Mengurangi jumlah pegawai yang hadir selama jam kerja kantor",
+        "B": "Menjadikan alat negara sarana kepentingan golongan dan memecah masyarakat",
+        "C": "Menambah beban anggaran pengawasan pemilihan di tingkat daerah",
+        "D": "Mengurangi peluang calon lain untuk berkampanye di media massa",
+        "E": "Mempercepat proses mutasi pegawai setelah pemilihan selesai"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Aparatur negara (misalnya ASN) wajib netral dalam politik: tidak terlibat dan tidak memihak. Alasannya, mereka digaji dari uang rakyat untuk melayani semua warga, apa pun pilihan politiknya. Kalau aparatur memihak, kepercayaan masyarakat turun, persatuan terganggu, dan demokrasi bisa rusak. Menjaga netralitas termasuk bagian dari menjaga negara. Cek opsi ✗ A. Pegawai yang kurang hadir adalah dampak kecil dan bersifat teknis. ✓ B. Pegawai dan fasilitas kantor adalah alat negara. Memakainya untuk satu calon berarti negara dipakai untuk golongan tertentu, dan masyarakat bisa terpecah. ✗ C. Beban anggaran memang bisa naik, tetapi itu soal biaya, bukan bahaya utama bagi negara. ✗ D. Peluang kampanye di media massa tidak berhubungan langsung dengan penggunaan pegawai dan fasilitas kantor. ✗ E. Mutasi pegawai adalah urusan kepegawaian, bukan bahaya utama bagi negara. Unsur terkait Netralitas ASN dalam politik dan nilai bela negara. Soal minta \"paling berbahaya\" dari sisi bela negara. Bela negara berarti menjaga negara dan persatuan bangsa. Jadi cari dampak yang menyangkut negara dan persatuan. Opsi B menyebut dua hal itu: alat negara dipakai untuk satu golongan dan masyarakat terpecah. Jebakan TWK Opsi A, C, D, dan E adalah dampak administratif atau teknis. Pada soal \"paling berbahaya\" dalam perspektif bela negara, pilih dampak yang menyentuh kepentingan bangsa, bukan urusan kantor. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 33 UUD 1945 menghendaki cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh negara. Kebijakan berikut yang paling bertentangan dengan amanat tersebut adalah ....",
+      "pilihan": {
+        "A": "Memberikan subsidi listrik bagi rumah tangga berpenghasilan rendah",
+        "B": "Mengembangkan koperasi sebagai penggerak ekonomi di pedesaan",
+        "C": "Menugaskan BUMN mengelola distribusi bahan bakar secara nasional",
+        "D": "Melibatkan swasta melalui kemitraan yang tetap diawasi negara",
+        "E": "Menjual seluruh saham negara di perusahaan listrik kepada pemodal asing"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pasal 33 UUD 1945 mengatur perekonomian. Ayat 1: ekonomi disusun sebagai usaha bersama berdasar asas kekeluargaan. Ayat 2: produksi yang penting dan menguasai hajat hidup orang banyak (misalnya listrik dan bahan bakar) dikuasai negara. Ayat 3: bumi, air, dan kekayaan alam dikuasai negara untuk kemakmuran rakyat. \"Dikuasai\" artinya negara memegang kendali, supaya kebutuhan orang banyak tidak bergantung pada pihak swasta atau asing semata. Cek opsi ✗ A. Subsidi listrik adalah cara negara hadir agar listrik terjangkau. Ini sejalan dengan Pasal 33. ✗ B. Koperasi sesuai dengan asas kekeluargaan di ayat 1, jadi sejalan. ✗ C. BUMN adalah perusahaan milik negara. Menugaskannya mengelola distribusi bahan bakar berarti negara memegang kendali. Sejalan. ✗ D. Swasta boleh ikut, selama diawasi negara. Kendali tetap ada pada negara, jadi tidak bertentangan. ✓ E. Menjual seluruh saham listrik ke pemodal asing berarti negara melepas kendali atas cabang produksi yang menguasai hajat hidup orang banyak. Inilah yang paling bertentangan. Unsur terkait Pasal 33 UUD 1945 (perekonomian dan penguasaan oleh negara). Soal minta yang BERTENTANGAN, jadi kita cari yang paling melepas kendali negara. Cek satu per satu: A, B, C, D semuanya masih menjaga peran negara. Hanya E yang menyerahkan seluruh kepemilikan ke pihak asing untuk sesuatu yang dibutuhkan banyak orang, yaitu listrik. Jebakan TWK Soal model \"yang bertentangan\" mudah terbalik, karena empat opsi terdengar baik. Beri tanda dulu: yang kita cari adalah satu opsi yang buruk, bukan yang baik. Kata \"seluruh\" dan \"asing\" juga petunjuk bahwa opsi itu ekstrem. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pembangunan infrastruktur, industri, dan layanan publik selama bertahun-tahun lebih terpusat di Pulau Jawa dibandingkan wilayah timur Indonesia. Dalam kerangka Wawasan Nusantara, kondisi tersebut paling berpotensi ....",
+      "pilihan": {
+        "A": "Melemahkan rasa kesatuan ekonomi dan persatuan sebagai satu bangsa",
+        "B": "Mempercepat pertumbuhan ekonomi nasional secara merata ke seluruh wilayah",
+        "C": "Meningkatkan minat investor asing berinvestasi di wilayah timur",
+        "D": "Mengurangi beban anggaran pemerintah daerah di luar Pulau Jawa",
+        "E": "Memperkuat identitas budaya daerah di wilayah timur Indonesia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Wawasan Nusantara adalah cara pandang bangsa Indonesia terhadap dirinya dan lingkungannya yang mengutamakan persatuan dan kesatuan wilayah. Seluruh wilayah dipandang sebagai satu kesatuan, baik politik, ekonomi, sosial budaya, maupun pertahanan keamanan. Salah satu penerapannya adalah mendorong pemerataan pembangunan, agar semua daerah merasa menjadi bagian yang sama dari Indonesia. Cek opsi ✓ A. Pembangunan yang timpang membuat wilayah timur merasa tertinggal. Rasa satu bangsa dan satu kesatuan ekonomi pun melemah. ✗ B. Kebalikan dari kenyataan. Pembangunan yang terpusat justru tidak merata. ✗ C. Investor tertarik ke wilayah yang infrastrukturnya sudah baik. Wilayah yang tertinggal biasanya kurang diminati. ✗ D. Tidak ada hubungan sebab-akibat yang jelas antara ketimpangan pembangunan dan berkurangnya beban anggaran daerah. ✗ E. Identitas budaya daerah tidak otomatis menguat karena pembangunan timpang, dan soal tidak menanyakan hal ini. Unsur terkait Wawasan Nusantara: kesatuan ekonomi dan pemerataan pembangunan. Pikirkan seperti ini. Kalau satu keluarga hanya membangun satu kamar bagus dan membiarkan kamar lain rusak, penghuni kamar yang rusak akan merasa tidak diperhatikan. Begitu juga daerah. Daerah yang tertinggal bisa merasa kurang menjadi bagian dari bangsa. Itu melemahkan rasa persatuan, sehingga jawabannya A. Jebakan TWK Opsi B terdengar positif, tetapi bertolak belakang dengan isi soal. Selalu cocokkan arah opsi dengan kondisi di soal: kondisinya tidak merata, jadi dampaknya tidak mungkin \"merata\". ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ribuan hektare sawah produktif setiap tahun beralih fungsi menjadi kawasan perumahan dan industri. Apabila tidak dikendalikan, konsekuensi jangka panjang yang paling mengancam ketahanan nasional adalah ....",
+      "pilihan": {
+        "A": "Meningkatnya harga rumah di kawasan pinggiran kota-kota besar",
+        "B": "Melemahnya kemandirian pangan dan meningkatnya ketergantungan impor",
+        "C": "Berkurangnya jumlah tenaga kerja di sektor industri manufaktur",
+        "D": "Bertambahnya kemacetan lalu lintas di jalur penghubung antarkota",
+        "E": "Menurunnya minat investor untuk membangun kawasan industri baru"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ketahanan nasional berarti bangsa kuat menghadapi berbagai ancaman. Pangan adalah kebutuhan paling dasar. Jika sawah terus berkurang, hasil panen turun. Negara terpaksa membeli pangan dari luar negeri (impor) dan bergantung pada negara lain. Kalau pasokan dari luar terganggu, rakyat bisa kekurangan pangan dan stabilitas negara terancam. Cek opsi ✗ A. Harga rumah naik adalah dampak ekonomi biasa, bukan ancaman bagi ketahanan nasional. ✓ B. Sawah berkurang membuat produksi pangan turun. Negara makin bergantung impor, sehingga kemandirian pangan melemah. Ini langsung menyangkut ketahanan nasional. ✗ C. Sawah berkurang tidak otomatis mengurangi tenaga kerja industri. Justru industri bertambah. ✗ D. Kemacetan adalah masalah transportasi, bukan ancaman ketahanan nasional. ✗ E. Alih fungsi lahan justru membuat kawasan industri bertambah, bukan investor menurun. Unsur terkait Ketahanan nasional, kemandirian pangan, dan alih fungsi lahan. Hubungkan sebab dan akibat: sawah berkurang, panen berkurang, impor bertambah, kemandirian pangan melemah. Lalu tanyakan: apakah dampak ini mengancam ketahanan bangsa? Ya, karena pangan menyangkut hidup semua orang. Jebakan TWK Semua opsi adalah dampak yang masuk akal. Kata \"paling mengancam ketahanan nasional\" menyuruh kita memilih yang menyangkut kebutuhan dasar rakyat dan kemandirian negara, yaitu pangan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam misi menembus blokade laut Belanda dengan kapal The Outlaw, Laksamana Muda John Lie berhasil membawa hasil bumi untuk ditukar senjata dan logistik perjuangan RI tanpa pernah mengambil sepeser pun keuntungan pribadi. Nilai integritas utama dari kiprah John Lie adalah ....",
+      "pilihan": {
+        "A": "Ketelitian menghitung selisih kurs perdagangan antarnegara",
+        "B": "Kesederhanaan dalam memilih jenis armada kapal angkut logistik",
+        "C": "Kejujuran dan tanggung jawab penuh menjaga amanah logistik negara",
+        "D": "Kemandirian membangun pelabuhan dagang tanpa bantuan pemerintah",
+        "E": "Kedisiplinan mencatat jadwal pelayaran di perairan internasional"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Integritas artinya selaras antara pikiran, ucapan, dan perbuatan. Dua nilai intinya: jujur (perkataan dan perbuatan konsisten, berpegang pada kebenaran) dan tanggung jawab (berbuat yang terbaik, menerima konsekuensi, dan menjaga amanah). Amanah artinya kepercayaan yang dititipkan kepada kita. Cek opsi ✗ A. Soal tidak membahas menghitung kurs. Fokus soal ada pada tidak mengambil keuntungan pribadi. ✗ B. Memilih armada kapal tidak ada kaitannya dengan cerita. Kesederhanaan juga tidak digambarkan di sini. ✓ C. Ia menjaga hasil bumi dan logistik negara dan tidak mengambil keuntungan pribadi. Itulah jujur dan bertanggung jawab menjaga amanah. ✗ D. Soal tidak menyebut membangun pelabuhan atau bekerja tanpa bantuan pemerintah. ✗ E. Soal tidak membahas pencatatan jadwal pelayaran. Unsur terkait Nilai integritas: jujur dan tanggung jawab (amanah). Baca kata kunci: \"tanpa pernah mengambil sepeser pun keuntungan pribadi\". Orang yang tidak mengambil yang bukan haknya disebut jujur. Ia juga memegang barang titipan negara (hasil bumi dan logistik) dengan penuh, itu tanggung jawab atau amanah. Jebakan TWK Opsi A, B, D, E berisi nilai yang bagus (teliti, sederhana, mandiri, disiplin), tetapi tidak ada bukti di cerita. Pilih nilai yang didukung langsung oleh kalimat di soal, bukan nilai yang sekadar baik. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ketika ditahan pemerintah kolonial Belanda menjelang Perundingan Roem-Royen, Mohammad Roem menolak tawaran pembebasan pribadi bersyarat dan tetap berpegang teguh pada mandat kedaulatan Republik Indonesia. Sikap ini menunjukkan ....",
+      "pilihan": {
+        "A": "Kekakuan dalam berdiplomasi dengan pihak lawan di meja perundingan",
+        "B": "Upaya meraih simpati publik internasional melalui penahanan diri",
+        "C": "Kemandirian mengambil keputusan tanpa menunggu arahan pimpinan",
+        "D": "Tanggung jawab dan kejujuran menjaga amanah perjuangan bangsa",
+        "E": "Kedisiplinan mematuhi tata tertib selama menjalani masa pengasingan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Tanggung jawab dalam integritas berarti menjaga amanah, yaitu tugas atau kepercayaan yang diberikan kepada kita. Orang yang jujur dan bertanggung jawab tidak menukar amanah dengan keuntungan pribadi. Mandat artinya tugas dan wewenang yang diberikan dari pihak yang mempercayainya, dalam soal ini mandat mempertahankan kedaulatan Republik. Campuran #1 Cek opsi ✗ A. Menolak tawaran demi mandat bukan kaku. Ia setia pada tugas yang dipercayakan. ✗ B. Soal tidak menyebut tujuan mencari simpati. Ini tuduhan yang dikarang. ✗ C. Ia justru berpegang pada mandat. Menurut soal ia tidak bertindak lepas dari amanah yang diberikan. ✓ D. Menolak tawaran pembebasan pribadi demi memegang mandat kedaulatan berarti menjaga amanah dengan jujur dan bertanggung jawab. ✗ E. Soal tidak membahas mematuhi tata tertib pengasingan. Unsur terkait Nilai integritas: tanggung jawab dan jujur menjaga amanah. Ada dua pilihan bagi tokoh: menerima pembebasan pribadi (menguntungkan diri) atau tetap memegang mandat kedaulatan (menjaga tugas). Ia memilih yang kedua. Memilih tugas di atas keuntungan pribadi adalah ciri orang yang bertanggung jawab dan jujur. Jebakan TWK Opsi C terdengar mirip nilai \"mandiri\", tetapi kata \"tanpa menunggu arahan\" bertentangan dengan cerita: tokoh justru berpegang pada mandat. Selalu uji kata-kata tambahan di opsi, bukan hanya nama nilainya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "W.R. Supratman tetap berani memperdengarkan lagu Indonesia Raya pada Kongres Pemuda II tahun 1928 meski berada di bawah pengawasan ketat polisi rahasia Belanda yang siap menangkapnya. Tindakan tersebut mencerminkan nilai integritas berupa ....",
+      "pilihan": {
+        "A": "Kerja keras mengaransemen ulang lagu daerah menjadi lagu nasional",
+        "B": "Keberanian mengambil risiko pribadi demi membangkitkan persatuan bangsa",
+        "C": "Kepedulian terhadap perkembangan seni musik di kalangan pelajar",
+        "D": "Kemandirian berkarya tanpa dukungan fasilitas dari panitia kongres",
+        "E": "Kepatuhan terhadap izin keramaian yang dikeluarkan pemerintah kolonial"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Berani termasuk nilai integritas. Artinya tidak gentar dan pantang mundur untuk membela kebenaran, walaupun ada risiko. Keberanian yang dimaksud bukan nekat tanpa tujuan, tetapi berani demi tujuan baik bersama, di sini persatuan bangsa. Cek opsi ✗ A. Soal tidak bercerita tentang mengaransemen lagu daerah. Indonesia Raya adalah lagu kebangsaan. ✓ B. Ia tetap tampil walau diawasi dan terancam ditangkap. Itu keberanian mengambil risiko demi persatuan bangsa. ✗ C. Soal tidak membicarakan seni musik di kalangan pelajar. ✗ D. Soal tidak membahas fasilitas dari panitia atau berkarya sendirian. ✗ E. Ia berada di bawah pengawasan polisi rahasia dan siap ditangkap. Cerita tidak menyebut izin keramaian, dan sikap berani tidak sama dengan patuh pada penjajah. Campuran #1 Unsur terkait Nilai integritas: berani. Kata kunci: \"tetap berani\", \"pengawasan ketat polisi rahasia\", dan \"siap menangkapnya\". Tiga petunjuk ini menunjukkan ada risiko besar, tetapi tokoh tetap melakukannya demi persatuan. Itu keberanian. Jebakan TWK Kalau soal sudah memakai kata \"berani\" atau \"tetap\" di tengah ancaman, hampir pasti nilai yang ditanyakan adalah keberanian. Jangan tergoda opsi lain yang hanya terdengar baik tanpa dukungan cerita. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sepanjang pengembaraannya memperjuangkan kemerdekaan Indonesia di berbagai negara, Tan Malaka tetap hidup dalam kesederhanaan ekstrem dan tidak pernah memanfaatkan jaringan perjuangan untuk memperkaya diri. Sikap hidup tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Kesederhanaan dan konsistensi antara gagasan perjuangan dan laku hidup",
+        "B": "Ketidakmampuan beradaptasi dengan sistem ekonomi modern saat itu",
+        "C": "Upaya menghindari pencatatan identitas oleh aparat keamanan kolonial",
+        "D": "Kepatuhan terhadap aturan hidup hemat bagi seluruh aktivis pergerakan",
+        "E": "Kemandirian mencari suaka politik tanpa bantuan tokoh nasional lain"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sederhana berarti rendah hati dan tidak bermewah-mewah. Dalam integritas, kesederhanaan diuji ketika seseorang punya kesempatan memperkaya diri tetapi memilih tidak. Orang yang hidup sesuai dengan apa yang ia perjuangkan juga disebut konsisten, yaitu perkataan dan perbuatan selaras. Cek opsi ✓ A. Hidup sederhana dan tidak memperkaya diri, sejalan dengan gagasan perjuangannya. Itulah kesederhanaan dan konsistensi. ✗ B. Soal menyebut ia memilih hidup sederhana dan tidak memanfaatkan jaringan untuk memperkaya diri. Itu pilihan, bukan ketidakmampuan. ✗ C. Soal tidak menyebut upaya menghindari pencatatan identitas. ✗ D. Tidak disebut ada aturan hidup hemat untuk seluruh aktivis. Ini dikarang. ✗ E. Soal tidak membahas suaka politik. Unsur terkait Nilai integritas: sederhana dan konsisten. Kata kunci: \"kesederhanaan ekstrem\" dan \"tidak pernah memanfaatkan jaringan perjuangan untuk memperkaya diri\". Ia punya peluang tapi memilih tidak memperkaya diri. Itu sederhana, dan hidupnya selaras dengan perjuangannya, itu konsisten. Campuran #1 Jebakan TWK Opsi B sampai E menjelaskan hidup sederhana sebagai hal buruk atau punya alasan tersembunyi. Pada soal integritas tokoh, jawaban yang tepat biasanya menilai positif sesuai petunjuk di soal, bukan membuat dugaan baru. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sidang perumusan dasar negara tahun 1945, Ki Bagus Hadikusumo bersedia mengesampingkan ego kelompok dan menerima rumusan Pancasila demi menjaga keutuhan serta persatuan seluruh wilayah Indonesia. Sikap kenegarawanan ini mencerminkan nilai ....",
+      "pilihan": {
+        "A": "Kepatuhan mutlak pada usulan mayoritas anggota sidang tanpa diskusi",
+        "B": "Keadilan dan tanggung jawab mengutamakan persatuan nasional",
+        "C": "Keberanian mempertahankan pandangan pribadi hingga akhir persidangan",
+        "D": "Kemandirian dalam merumuskan naskah pembukaan undang-undang dasar",
+        "E": "Kedisiplinan mengikuti jadwal persidangan yang ditetapkan ketua panitia"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Adil artinya tidak berat sebelah dan mengutamakan kepentingan bersama. Tanggung jawab artinya peduli pada akibat dari sikap kita. Seorang negarawan mengutamakan bangsa di atas golongannya sendiri. Rela mengesampingkan ego kelompok demi persatuan adalah wujud keadilan dan tanggung jawab. Cek opsi ✗ A. Soal berkata ia bersedia mengesampingkan ego, bukan sekadar patuh tanpa diskusi. ✓ B. Ia mengesampingkan ego kelompok dan menerima rumusan demi persatuan. Itu adil (kepentingan bersama di atas golongan) dan bertanggung jawab (menjaga keutuhan bangsa). ✗ C. Kebalikan dari cerita. Ia bersedia mengalah, bukan mempertahankan pandangan pribadi hingga akhir. ✗ D. Soal tidak membicarakan siapa yang merumuskan naskah. ✗ E. Soal tidak membahas jadwal sidang. Unsur terkait Nilai integritas: adil dan tanggung jawab. Kata kunci: \"mengesampingkan ego kelompok\" dan \"demi menjaga keutuhan serta persatuan\". Mengalah untuk kepentingan yang lebih besar menunjukkan ia adil kepada semua pihak dan bertanggung jawab menjaga bangsa. Jebakan TWK Opsi A dan C saling berlawanan (patuh buta atau keras kepala). Dua-duanya salah karena tokoh dalam cerita memilih jalan tengah: mengalah demi persatuan setelah memahami pentingnya hal itu. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-01-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Selama menjalani masa pembuangan di Ende dan Bengkulu, Ir. Soekarno tidak berhenti belajar, berdiskusi, dan menulis gagasan kebangsaan guna mempersiapkan fondasi kemerdekaan Indonesia. Etos tersebut relevan bagi ASN masa kini dalam wujud ....",
+      "pilihan": {
+        "A": "Kemandirian bekerja tanpa perlu berkolaborasi dengan unit kerja lain",
+        "B": "Kesederhanaan fasilitas ruang kerja agar fokus pada tugas administratif",
+        "C": "Kerja keras dan tanggung jawab untuk terus berkontribusi di situasi sulit",
+        "D": "Keberanian menolak penempatan tugas di daerah terpencil dan terisolasi",
+        "E": "Kepatuhan menjalani masa pembinaan tanpa melakukan inovasi kerja"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kerja keras artinya gigih dan berorientasi pada tujuan. Tanggung jawab artinya terus berbuat yang terbaik meskipun keadaan tidak mudah. Orang yang punya etos ini tidak berhenti berkarya saat dalam keadaan sulit. Bagi ASN, etos ini berarti tetap bekerja dan memberi manfaat walau sumber daya terbatas atau situasi sulit. Cek opsi ✗ A. Soekarno berdiskusi dengan orang lain, jadi ia tidak bekerja sendirian tanpa kolaborasi. ✗ B. Soal tidak menyoroti fasilitas ruang kerja yang sederhana. ✓ C. Soekarno tidak berhenti belajar, berdiskusi, dan menulis meski dibuang. Bagi ASN, ini berarti terus berkontribusi di situasi sulit. ✗ D. Menolak penugasan di daerah terpencil adalah kebalikan dari etos pantang menyerah dalam keadaan sulit. ✗ E. Soekarno aktif belajar dan menulis gagasan. Pasif tanpa inovasi bertentangan dengan cerita. Unsur terkait Nilai etos kerja: kerja keras dan tanggung jawab. Ubah cerita menjadi pelajaran: tokoh dalam keadaan sulit (diasingkan) tetap belajar, berdiskusi, dan menulis. Pelajaran untuk ASN: dalam keadaan sulit pun tetap bekerja sungguh-sungguh dan bertanggung jawab memberi kontribusi. Jebakan TWK Soal \"relevan bagi ASN masa kini\" meminta kita menerapkan pelajaran tokoh ke dunia kerja. Cek tiap opsi: apakah isinya selaras dengan perilaku tokoh? Opsi D dan E justru berlawanan dengan perilaku tokoh, sehingga mudah dicoret. ✓ Jawaban: C Campuran #1 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 1.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

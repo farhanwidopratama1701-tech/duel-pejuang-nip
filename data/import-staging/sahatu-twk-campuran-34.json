@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-34",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 34.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 1,
+    "itemsWithDuplicateCandidates": 1
+  },
+  "duplicateCandidates": {
+    "SAHATU-TWK-MIX-34-019": [
+      {
+        "id": "SRC-YUDI-TWK-BAHASA-INDONESIA-012",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Manakah kalimat berikut yang paling efektif?"
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-34-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Berikut ini yang termasuk wujud cinta tanah air adalah .... (1) Memilih batik buatan perajin lokal untuk acara resmi kantor. (2) Bersedia meninggalkan pekerjaan untuk mempertahankan wilayah saat negara diserang. (3) Bergabung dalam gerakan menanam bakau di pesisir kampung halaman. (4) Menolak pemberian rekanan proyek meskipun nilainya kecil. (5) Mengajarkan tari daerah kepada anak-anak di sanggar desa.",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(2), (4), dan (5)",
+        "C": "(1), (3), dan (5)",
+        "D": "(1), (3), dan (4)",
+        "E": "(3), (4), dan (5)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pembedaan nasionalisme, cinta tanah air, dan patriotisme. Cinta tanah air bersifat emosional dan kultural, wujudnya memakai produk dalam negeri, melestarikan budaya, dan menjaga lingkungan. Cek opsi ✗ A. Keliru karena memuat (2), yang merupakan patriotisme. ✗ B. Keliru karena memuat (2) patriotisme dan (4) integritas. ✓ C. Tepat! ketiganya wujud cinta tanah air menurut materi: memakai produk dalam negeri, menjaga lingkungan, dan melestarikan budaya. ✗ D. Keliru karena memuat (4), yang merupakan nilai integritas. ✗ E. Keliru karena memuat (4), yang merupakan nilai integritas. Soal ini menguji kemampuan membedakan cinta tanah air dari patriotisme dan integritas. Semua pernyataan terdengar positif, tetapi tidak semuanya wujud cinta tanah air. Istilah penting. Cinta tanah air: perasaan sayang pada negeri sendiri yang mendorong berbuat sesuatu untuknya; sifatnya sukarela, spontan, dan ekspresif. Patriotisme: kesediaan mengorbankan jiwa, raga, waktu, dan harta, terutama saat negara terancam. Integritas: keselarasan pikiran, perkataan, dan perbuatan, misalnya jujur dan menolak suap. Pernyataan (1) – benar. Memakai produk perajin lokal adalah wujud cinta tanah air: memakai produk dalam negeri. Pernyataan (2) – bukan. Rela meninggalkan pekerjaan demi mempertahankan wilayah saat negara diserang adalah patriotisme. Materi menyebut patriotisme berunsur keberanian dan rela berkorban, terutama saat negara terancam. Pernyataan (3) – benar. Menanam bakau adalah wujud cinta tanah air: menjaga lingkungan. Pernyataan (4) – bukan. Menolak pemberian rekanan adalah nilai integritas (jujur dan menolak gratifikasi), bukan cinta tanah air. Pernyataan (5) – benar. Mengajarkan tari daerah adalah wujud cinta tanah air: melestarikan budaya. Simpulan. Pernyataan yang tepat adalah (1), (3), dan (5), yaitu C. Jebakan TWK Pernyataan (2) paling menjebak karena patriotisme dekat dengan cinta tanah air. Ingat pembeda dalam materi: cinta tanah air adalah berbuat karena sayang dalam keseharian, sedangkan patriotisme adalah rela berkorban, terutama saat negara terancam. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah menetapkan 17 Desember sebagai Hari Pantun Nasional, bertepatan dengan pengakuan pantun oleh UNESCO pada 2020. Penetapan itu diikuti kegiatan berpantun di sekolah dan ruang publik. Langkah tersebut paling tepat mencerminkan ....",
+      "pilihan": {
+        "A": "kebanggaan atas pengakuan dunia terhadap warisan budaya bangsa",
+        "B": "identitas nasional dirawat dengan menghidupkan tradisi dalam keseharian",
+        "C": "pelestarian sastra lisan sebagai kekayaan budaya Nusantara",
+        "D": "pemajuan kebudayaan nasional di tengah peradaban dunia",
+        "E": "penguatan diplomasi budaya Indonesia di forum internasional"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme: identitas nasional dan kebanggaan terhadap budaya bangsa yang dihidupkan dalam praktik keseharian. Cek opsi ✗ A. Pengecoh terkuat. Benar karena tanggalnya mengacu pada pengakuan UNESCO, tetapi stimulus menonjolkan kegiatan berpantun dalam keseharian. ✓ B. Tepat! penetapan hari nasional diikuti kegiatan berpantun di sekolah dan ruang publik. Tradisi tidak hanya diakui, tetapi dihidupkan kembali sebagai bagian identitas bangsa. ✗ C. Benar, tetapi kurang spesifik; belum menangkap makna kebangsaan dari penetapan hari nasional. ✗ D. Benar sebagai amanat Pasal 32 ayat (1), tetapi terlalu umum. ✗ E. Tidak tergambar; kegiatannya justru berlangsung di dalam negeri. Melalui Keputusan Menteri Kebudayaan Nomor 163/M/2025, pemerintah menetapkan 17 Desember sebagai Hari Pantun Nasional. Tanggal itu mengacu pada masuknya pantun ke dalam daftar warisan budaya takbenda UNESCO pada 17 Desember 2020. Istilah penting. Pantun: puisi lama Melayu berima a-b-a-b yang terdiri atas sampiran dan isi. Sastra lisan: karya sastra yang diwariskan secara lisan. Warisan budaya takbenda: praktik, ekspresi, dan pengetahuan budaya yang diwariskan lintas generasi. Identitas nasional: ciri khas yang dimiliki dan dibanggakan suatu bangsa. Langkah 1 – Cari unsur yang ditonjolkan. Stimulus tidak berhenti pada pengakuan UNESCO, tetapi menyebut kegiatan berpantun di sekolah dan ruang publik. Artinya, tradisi dihidupkan dalam keseharian warga. Langkah 2 – Hubungkan dengan materi. Materi nasionalisme menyebut identitas sebagai prinsip nasionalisme. Identitas tidak cukup dibanggakan karena diakui dunia; identitas harus dipraktikkan agar tetap hidup. Langkah 3 – Simpulkan. Langkah tersebut paling tepat mencerminkan identitas nasional dirawat dengan menghidupkan tradisi dalam keseharian (B). Jebakan TWK Opsi A (kebanggaan atas pengakuan dunia) menggoda karena tanggalnya terkait UNESCO. Namun kalimat kedua stimulus menegaskan arah langkahnya: tradisi dipraktikkan dalam keseharian. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menyambut 100 tahun Sumpah Pemuda pada 2028, pemerintah menyusun cetak biru pembangunan kepemudaan untuk satu abad ke depan. Langkah tersebut paling tepat dimaknai bahwa semangat Sumpah Pemuda ....",
+      "pilihan": {
+        "A": "dijaga melalui penguatan persatuan pemuda lintas daerah",
+        "B": "diwujudkan dalam prestasi pemuda di tingkat internasional",
+        "C": "dirawat dengan menanamkan rasa bangga sebagai bangsa",
+        "D": "diteruskan dengan menyiapkan pemuda menghadapi tantangan zamannya",
+        "E": "diperkuat melalui keterlibatan pemuda dalam pembangunan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nasionalisme dan kesadaran berbangsa: semangat persatuan Sumpah Pemuda yang diteruskan dalam konteks zaman. Cek opsi ✗ A. Benar sebagai semangat Sumpah Pemuda, tetapi stimulus menonjolkan perencanaan jangka panjang. ✗ B. Benar sebagai prinsip prestasi dalam nasionalisme, tetapi tidak tergambar dalam stimulus. ✗ C. Benar sebagai prinsip kepribadian dan identitas, tetapi kurang spesifik. ✓ D. Tepat! cetak biru untuk satu abad ke depan berarti semangat 1928 diteruskan dengan menyiapkan pemuda bagi tantangan masa depan. ✗ E. Pengecoh terkuat. Benar, tetapi menekankan peran pemuda saat ini; stimulus menekankan persiapan untuk satu abad ke depan. Menjelang satu abad Sumpah Pemuda pada 2028, pemerintah menyiapkan cetak biru pembangunan kepemudaan nasional untuk seratus tahun ke depan. Istilah penting. Cetak biru (blueprint): rencana induk jangka panjang. Sumpah Pemuda: ikrar pemuda pada 28 Oktober 1928 tentang satu tanah air, satu bangsa, dan menjunjung bahasa persatuan. Nasionalisme: paham dan sikap cinta tanah air yang diwujudkan dalam kesadaran berbangsa dan bernegara. Langkah 1 – Perhatikan arah waktu. Stimulus berbicara tentang rencana untuk satu abad ke depan. Jadi maknanya bukan mengenang, tetapi meneruskan. Langkah 2 – Hubungkan dengan materi. Materi nasionalisme menekankan bahwa semangat kebangsaan harus diwujudkan sesuai tantangan zaman. Pemuda 1928 menjawab tantangan penjajahan dengan persatuan; pemuda kini dipersiapkan menjawab tantangan zamannya. Langkah 3 – Simpulkan. Langkah tersebut paling tepat dimaknai bahwa semangat Sumpah Pemuda diteruskan dengan menyiapkan pemuda menghadapi tantangan zamannya (D). Jebakan TWK Opsi E sangat dekat karena juga berbicara tentang peran pemuda. Kata kunci stimulus adalah 'cetak biru untuk satu abad ke depan', yang menunjuk persiapan masa depan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pegawai menolak meneken daftar lembur fiktif meski rekan setimnya menganggapnya wajar. Sikap ini menonjolkan ....",
+      "pilihan": {
+        "A": "kejujuran dalam melaporkan hasil pekerjaan sesuai kenyataan",
+        "B": "disiplin menaati aturan kepegawaian yang berlaku",
+        "C": "tanggung jawab menjaga penggunaan anggaran instansi",
+        "D": "kesederhanaan dalam menerima imbalan pekerjaan",
+        "E": "keberanian memegang kebenaran walau berbeda dari kelompok"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sembilan nilai integritas KPK; nilai berani: tak gentar dan pantang mundur untuk kebenaran. Cek opsi ✗ A. Pengecoh terkuat. Benar karena lembur fiktif adalah laporan tidak jujur, tetapi stimulus menonjolkan sikapnya di tengah tekanan kelompok. ✗ B. Benar secara umum, tetapi stimulus tidak menonjolkan ketaatan pada aturan. ✗ C. Benar sebagai dampak, tetapi bukan sikap yang ditonjolkan. ✗ D. Masuk akal, tetapi menolak uang lembur fiktif bukan soal gaya hidup. ✓ E. Tepat! inti stimulus ada pada frasa 'meski rekan setimnya menganggapnya wajar'. Ia berani berkata tidak walau sendirian. Materi menyebutnya nilai berani: mau bilang 'itu salah' walau sendirian. Lembur fiktif adalah klaim lembur yang tidak pernah dikerjakan agar mendapat uang lembur. Praktik ini termasuk perbuatan curang yang merugikan keuangan negara. Istilah penting. Lembur fiktif: lembur yang dilaporkan padahal tidak dikerjakan. Fiktif: tidak nyata, rekaan. Nilai berani: tak gentar dan pantang mundur untuk kebenaran. Nilai jujur: konsisten antara perkataan dan perbuatan serta tidak curang. Langkah 1 – Cari penekanan. Frasa 'meski rekan setimnya menganggapnya wajar' menunjukkan tekanan kelompok. Yang diuji adalah sikapnya menghadapi tekanan itu. Langkah 2 – Bedakan jujur dan berani. Jujur berarti tidak curang. Berani berarti tetap memegang kebenaran walau sendirian. Stimulus menonjolkan keberanian karena ia berbeda sikap dari kelompoknya. Langkah 3 – Simpulkan. Sikap tersebut paling menonjolkan keberanian memegang kebenaran walau berbeda dari kelompok (E). Jebakan TWK Opsi A (kejujuran) memang benar, tetapi semua penolakan kecurangan mengandung kejujuran. Yang khas dari stimulus adalah tekanan kelompok, sehingga nilai yang paling menonjol adalah berani. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang Hari Antikorupsi Sedunia 2026, KPK melelang barang rampasan dari perkara korupsi bekerja sama dengan kantor lelang negara di berbagai daerah. Langkah tersebut paling tepat dimaknai sebagai upaya ....",
+      "pilihan": {
+        "A": "memastikan pelaku tidak menikmati hasil kejahatannya",
+        "B": "menunjukkan keterbukaan pengelolaan aset hasil perkara",
+        "C": "memiskinkan koruptor agar menimbulkan efek jera",
+        "D": "mengembalikan nilai kekayaan yang hilang akibat korupsi",
+        "E": "menuntaskan eksekusi putusan yang berkekuatan hukum tetap"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Pemulihan aset (asset recovery) sebagai bagian strategi pemberantasan korupsi; uang pengganti dan perampasan barang hasil korupsi (UU Tipikor). Cek opsi ✗ A. Pengecoh terkuat. Benar sebagai tujuan perampasan, tetapi barang sudah dirampas; lelang adalah tahap pemulihan nilainya bagi negara. ✗ B. Benar karena lelang bersifat terbuka, tetapi itu cara pelaksanaannya. ✗ C. Benar sebagai tujuan perampasan aset, tetapi bukan makna khusus lelang. ✓ D. Tepat! lelang mengubah barang rampasan menjadi uang bagi negara. Inti langkah ini adalah pemulihan aset (asset recovery). ✗ E. Benar sebagai dasar hukum, tetapi belum menjelaskan tujuan. Dalam rangkaian Hakordia 2026, KPK menggelar lelang barang rampasan negara pada 7–8 Desember 2026 bekerja sama dengan 13 Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL). Istilah penting. Barang rampasan: barang yang dirampas untuk negara berdasarkan putusan pengadilan. Lelang: penjualan terbuka kepada penawar tertinggi. Pemulihan aset: upaya mengembalikan kekayaan negara yang hilang akibat tindak pidana. Berkekuatan hukum tetap (inkrah): putusan yang tidak dapat diubah lagi karena tidak ada upaya hukum yang tersisa. Langkah 1 – Perhatikan tahapnya. Barang sudah dirampas sebelumnya. Yang dilakukan sekarang adalah mengubahnya menjadi uang dan menyetorkannya ke kas negara. Langkah 2 – Bedakan tujuan perampasan dan tujuan lelang. Efek jera dan memutus motif ekonomi adalah tujuan perampasan secara umum. Lelang yang hasilnya disetor ke kas negara secara khusus bertujuan memulihkan kerugian keuangan negara. Langkah 3 – Simpulkan. Langkah tersebut paling tepat dimaknai sebagai upaya mengembalikan nilai kekayaan yang hilang akibat korupsi (D). Jebakan TWK Opsi A, C, dan E benar untuk perampasan aset secara umum. Lelang adalah tahap setelah perampasan yang bertujuan memulihkan nilai kekayaan negara. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menteri PANRB menegaskan bahwa tidak ada pihak yang dapat menjamin kelulusan seleksi CPNS 2026, dan asas itu berlaku tidak hanya bagi peserta, tetapi juga bagi seluruh penyelenggara seleksi. Penegasan tersebut paling tepat mencerminkan bahwa ....",
+      "pilihan": {
+        "A": "seleksi ASN dijalankan berdasarkan kualifikasi dan kompetensi",
+        "B": "aturan seleksi tidak mengistimewakan pihak mana pun",
+        "C": "kelulusan peserta sepenuhnya ditentukan oleh nilai ambang batas",
+        "D": "penyelenggara seleksi wajib menghindari benturan kepentingan",
+        "E": "pelamar dilindungi dari praktik penipuan berkedok kelulusan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Integritas dan sistem merit dalam manajemen ASN; integritas sebagai komitmen yang berlaku bagi semua pihak. Cek opsi ✗ A. Benar sebagai sistem merit, tetapi tidak menjelaskan mengapa asas juga berlaku bagi penyelenggara. ✓ B. Tepat! asas itu berlaku bagi peserta dan penyelenggara. Tidak ada pihak yang berada di atas aturan seleksi. ✗ C. Benar sebagai mekanisme SKD, tetapi bukan inti penegasan. ✗ D. Pengecoh terkuat. Benar, tetapi hanya menyentuh sisi penyelenggara. ✗ E. Benar sebagai tujuan imbauan, tetapi tidak menangkap pesan bahwa asas mengikat semua pihak. Pendaftaran CPNS 2026 dibuka pada akhir November 2026. Menteri PANRB menegaskan tidak ada pihak yang dapat menjamin kelulusan, dan asas itu berlaku bagi peserta maupun seluruh penyelenggara Panselnas. Istilah penting. Panselnas: Panitia Seleksi Nasional pengadaan ASN. Sistem merit: pengelolaan ASN berdasarkan kualifikasi, kompetensi, dan kinerja tanpa membedakan latar belakang. Benturan kepentingan: keadaan ketika kepentingan pribadi dapat memengaruhi keputusan jabatan. Calo: perantara yang menjanjikan kelulusan dengan imbalan. Langkah 1 – Cari unsur khusus. Unsur pembedanya adalah frasa 'tidak hanya bagi peserta, tetapi juga bagi seluruh penyelenggara'. Penegasan ini sengaja menyebut kedua pihak. Langkah 2 – Uji opsi. Opsi tentang peserta hanya benar untuk satu sisi, opsi tentang penyelenggara juga hanya satu sisi. Sistem merit dan CAT benar, tetapi tidak menjawab inti penegasan. Langkah 3 – Simpulkan. Penegasan tersebut paling tepat mencerminkan bahwa aturan seleksi tidak mengistimewakan pihak mana pun (B). Jebakan TWK Opsi D dan E masing-masing benar untuk satu pihak saja. Stimulus menyebut peserta dan penyelenggara, sehingga intinya adalah tidak ada pihak yang diistimewakan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pegawai melaporkan kelebihan transfer tunjangan yang kecil kemungkinan terdeteksi. Sikap ini menunjukkan ....",
+      "pilihan": {
+        "A": "kejujuran yang tidak bergantung pada ada atau tidaknya pengawasan",
+        "B": "tanggung jawab menjaga ketepatan pengelolaan keuangan negara",
+        "C": "kepatuhan terhadap prosedur administrasi kepegawaian",
+        "D": "kepedulian terhadap kerugian yang dialami instansi",
+        "E": "kesadaran bahwa menahan uang negara dapat berujung pidana korupsi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Integritas sebagai keselarasan pikiran, perkataan, dan perbuatan, termasuk ketika tidak ada yang melihat; nilai jujur. Cek opsi ✓ A. Tepat! kata kunci 'kecil kemungkinan terdeteksi'. Ia tetap jujur meskipun bisa saja tidak ketahuan. Itulah inti integritas. ✗ B. Benar sebagai dampak, tetapi stimulus menonjolkan sikap pribadi saat tidak diawasi. ✗ C. Tidak tergambar; melapor kelebihan transfer bukan soal prosedur. ✗ D. Masuk akal, tetapi kurang spesifik. ✗ E. Pengecoh terkuat. Benar, tetapi menjelaskan motif takut hukuman, sedangkan stimulus menunjukkan kejujuran saat tidak ada yang mengawasi. Kelebihan transfer akibat kesalahan sistem bukan hak pegawai dan wajib dikembalikan. Yang menarik dari stimulus adalah kesalahan itu kecil kemungkinan ketahuan. Istilah penting. Tunjangan: tambahan penghasilan di luar gaji pokok. Integritas: keselarasan pikiran, perkataan, dan perbuatan. Pengawasan: kegiatan memantau agar pekerjaan sesuai aturan. Langkah 1 – Cari kata kunci. 'Kecil kemungkinan terdeteksi' berarti ia bisa saja diam tanpa ketahuan. Ia tetap melapor. Langkah 2 – Hubungkan dengan materi. Materi menyebut integritas tampak ketika seseorang tetap jujur walau tidak ada yang melihat. Sikap takut dipidana berbeda karena didorong pengawasan dari luar. Langkah 3 – Simpulkan. Sikap tersebut paling tepat menunjukkan kejujuran yang tidak bergantung pada ada atau tidaknya pengawasan (A). Jebakan TWK Opsi E benar secara hukum, tetapi menggambarkan motif takut sanksi. Stimulus sengaja menyebut kesalahan itu kecil kemungkinan terdeteksi, sehingga yang ditonjolkan adalah kejujuran dari dalam diri. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kementerian Pertahanan memperingati Hari Disabilitas Internasional 2026 dengan mengusung semangat kemandirian dan kesetaraan penyandang disabilitas dalam bela negara. Semangat tersebut paling tepat dimaknai bahwa bela negara ....",
+      "pilihan": {
+        "A": "merupakan hak sekaligus kewajiban setiap warga negara",
+        "B": "tidak selalu menuntut kekuatan fisik dan senjata",
+        "C": "diwujudkan sesuai kemampuan dan profesi masing-masing warga",
+        "D": "menuntut negara menghapus hambatan partisipasi warga",
+        "E": "dijalankan atas dasar kesadaran dan kesukarelaan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Bela negara sebagai hak dan kewajiban setiap warga (Pasal 27 ayat (3) UUD NRI 1945), diwujudkan sesuai profesi dan kemampuan (UU No. 23 Tahun 2019). Cek opsi ✗ A. Benar (Pasal 27 ayat (3)), tetapi tidak menjelaskan bagaimana penyandang disabilitas terlibat. ✗ B. Pengecoh terkuat. Benar, tetapi hanya menyatakan apa yang tidak dituntut, bukan cara bela negara diwujudkan. ✓ C. Tepat! materi bela negara menyebut bela negara diwujudkan sesuai profesi dan kemampuan. Karena itu penyandang disabilitas pun setara dalam bela negara. ✗ D. Benar sebagai kewajiban negara, tetapi bukan makna bela negara. ✗ E. Benar sebagai sifat bela negara, tetapi tidak menangkap pesan kesetaraan. Pada 5 Desember 2026, Kementerian Pertahanan memperingati Hari Disabilitas Internasional dengan mengangkat semangat kemandirian dan kesetaraan penyandang disabilitas dalam bela negara. Istilah penting. Penyandang disabilitas: orang yang mengalami keterbatasan fisik, intelektual, mental, atau sensorik dalam jangka lama. Kesetaraan: kesamaan kedudukan dan kesempatan. Bela negara nonfisik: bela negara tanpa senjata, sesuai profesi dan kemampuan. Langkah 1 – Cari pesan kuncinya. Kata 'kesetaraan' menunjukkan bahwa penyandang disabilitas memiliki kedudukan yang sama dalam bela negara. Langkah 2 – Hubungkan dengan materi. Materi bela negara menyebut bela negara dilakukan sesuai profesi dan kemampuan masing-masing. Karena itu, setiap warga, termasuk penyandang disabilitas, dapat ikut serta dengan caranya sendiri. Langkah 3 – Simpulkan. Semangat tersebut paling tepat dimaknai bahwa bela negara diwujudkan sesuai kemampuan dan profesi masing-masing warga (C). Jebakan TWK Opsi B dan A benar tentang bela negara, tetapi pesan kesetaraan penyandang disabilitas paling tepat dijelaskan oleh prinsip bela negara sesuai kemampuan dan profesi. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah Provinsi Kalimantan Tengah mengerahkan sekitar 2.200 anggota Masyarakat Peduli Api untuk patroli, deteksi dini, dan penanganan awal titik api di lingkungan mereka. Dalam nilai dasar bela negara, peran tersebut paling tepat mencerminkan ....",
+      "pilihan": {
+        "A": "kepekaan dan kesiapsiagaan menghadapi bahaya di sekitarnya",
+        "B": "kerelaan menyumbangkan tenaga tanpa mengharapkan imbalan",
+        "C": "kecintaan menjaga kelestarian lingkungan hidup tanah air",
+        "D": "kesadaran mendahulukan kepentingan umum di atas pribadi",
+        "E": "kepedulian melindungi kesehatan warga dari bencana asap"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Lima nilai dasar bela negara: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara (sehat, deteksi dini, SDA, EQ dan IQ). Cek opsi ✓ A. Tepat! patroli dan deteksi dini adalah wujud kemampuan awal bela negara: peka dan siap menghadapi ancaman di lingkungan sendiri. ✗ B. Benar sebagai nilai rela berkorban, tetapi stimulus menonjolkan deteksi dini. ✗ C. Pengecoh terkuat karena lingkungan hidup adalah kata kunci cinta tanah air. Namun aktivitas yang ditonjolkan adalah patroli dan deteksi dini. ✗ D. Benar sebagai nilai sadar berbangsa, tetapi kurang spesifik. ✗ E. Benar sebagai dampak, tetapi bukan nilai dasar bela negara. Pada Agustus 2026, Pemprov Kalimantan Tengah mengerahkan sekitar 2.200 personel Masyarakat Peduli Api untuk memperketat patroli, deteksi dini, dan penanganan awal titik api. Istilah penting. Masyarakat Peduli Api (MPA): kelompok warga yang dilatih membantu mencegah dan menangani awal kebakaran hutan dan lahan. Deteksi dini: kemampuan cepat mengenali tanda bahaya sebelum meluas. Kemampuan awal bela negara: bekal dasar dalam diri agar siap saat dibutuhkan. Langkah 1 – Cari kata kunci. Patroli, deteksi dini, dan penanganan awal. Semuanya berkaitan dengan kesiapan mengenali dan menangani ancaman sejak dini. Langkah 2 – Cocokkan dengan tabel nilai dasar. Materi menyebut kata kunci kemampuan awal bela negara: sehat mental dan fisik, deteksi dini, SDA, EQ dan IQ. Lingkungan hidup memang kata kunci cinta tanah air, tetapi stimulus menonjolkan deteksi dini. Langkah 3 – Simpulkan. Peran tersebut paling tepat mencerminkan kepekaan dan kesiapsiagaan menghadapi bahaya di sekitarnya (A). Jebakan TWK Opsi C menjebak karena 'lingkungan hidup' memang kata kunci cinta tanah air. Namun kegiatan yang ditonjolkan adalah patroli dan deteksi dini, yaitu kemampuan awal bela negara. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pada puncak peringatan Hari HAM Sedunia 2026, Kementerian HAM mengajak masyarakat membumikan HAM dalam kehidupan sehari-hari melalui penghormatan terhadap hak setiap orang. Ajakan tersebut paling sejalan dengan nilai Pancasila berupa ....",
+      "pilihan": {
+        "A": "mengakui persamaan hak setiap manusia tanpa membeda-bedakan",
+        "B": "saling mencintai dan tidak semena-mena terhadap orang lain",
+        "C": "menjunjung nilai kemanusiaan melalui kegiatan sosial",
+        "D": "berani membela kebenaran dan keadilan bagi sesama",
+        "E": "merasa sebagai bagian dari seluruh umat manusia"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sila kedua Pancasila, Kemanusiaan yang adil dan beradab, dan butir-butirnya. Cek opsi ✓ A. Tepat! menghormati hak setiap orang berangkat dari pengakuan bahwa setiap manusia memiliki hak yang sama. Ini butir pertama sila kedua. ✗ B. Pengecoh terkuat. Juga butir sila kedua, tetapi menekankan sikap terhadap orang lain, bukan pengakuan hak setiap orang. ✗ C. Butir sila kedua, tetapi stimulus tidak berbicara tentang kegiatan kemanusiaan. ✗ D. Butir sila kedua, tetapi menekankan keberanian membela. ✗ E. Butir sila kedua, tetapi menyangkut hubungan antarbangsa. Puncak peringatan Hari HAM Sedunia ke-78 digelar di Jakarta pada 10 Desember 2026. Menteri HAM menyampaikan bahwa membumikan HAM perlu diwujudkan dalam kehidupan sehari-hari melalui penghormatan terhadap hak setiap orang. Istilah penting. Membumikan: membuat sesuatu yang abstrak menjadi nyata dalam kehidupan sehari-hari. HAM (hak asasi manusia): hak dasar yang melekat pada setiap manusia sejak lahir. Butir Pancasila: rincian nilai tiap sila sebagai pedoman sikap. Langkah 1 – Tentukan silanya. Penghormatan terhadap hak setiap orang berkaitan dengan sila kedua, Kemanusiaan yang adil dan beradab. Langkah 2 – Pilih butir paling tepat. Butir sila kedua mencakup pengakuan persamaan derajat, sikap tidak semena-mena, berani membela kebenaran, dan kerja sama dengan bangsa lain. Yang paling dekat dengan 'menghormati hak setiap orang' adalah pengakuan persamaan derajat. Langkah 3 – Simpulkan. Ajakan tersebut paling sejalan dengan butir sila kedua: mengakui persamaan hak setiap manusia tanpa membeda-bedakan (A). Jebakan TWK Kelima opsi adalah butir sila kedua. Kuncinya ada pada frasa 'penghormatan terhadap hak setiap orang', yang paling tepat dijelaskan oleh pengakuan persamaan hak. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kafe wajib membayar royalti atas lagu yang diputar untuk pengunjung. Hal ini paling sejalan dengan butir sila kelima, yaitu ....",
+      "pilihan": {
+        "A": "menghargai hasil karya orang lain",
+        "B": "menjaga keseimbangan antara hak dan kewajiban",
+        "C": "bersikap adil terhadap sesama warga",
+        "D": "tidak merugikan kepentingan umum",
+        "E": "suka bekerja keras dan menghargai proses"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Butir-butir sila kelima Pancasila, antara lain menghargai karya orang lain dan menjaga keseimbangan hak dan kewajiban. Cek opsi ✓ A. Tepat! royalti adalah bentuk penghargaan kepada pencipta lagu atas karyanya yang dimanfaatkan secara komersial. ✗ B. Pengecoh terkuat. Benar karena pemilik usaha memperoleh manfaat lalu menunaikan kewajiban, tetapi objek ketentuan ini secara khusus adalah karya cipta. ✗ C. Benar secara umum, tetapi kurang spesifik. ✗ D. Masuk akal, tetapi royalti melindungi kepentingan pencipta, bukan kepentingan umum. ✗ E. Tidak tergambar dalam stimulus. Pelaku usaha yang memutar lagu untuk kepentingan komersial, seperti kafe dan restoran, wajib membayar royalti kepada pencipta melalui lembaga manajemen kolektif. Istilah penting. Royalti: imbalan atas pemanfaatan hak cipta yang diterima pencipta. Hak cipta: hak eksklusif pencipta atas karyanya. Komersial: digunakan untuk mendapatkan keuntungan. Langkah 1 – Tentukan objeknya. Yang dibayar adalah pemanfaatan lagu, yaitu karya cipta orang lain. Langkah 2 – Pilih butir paling spesifik. Butir sila kelima mencakup menghargai karya orang lain, menjaga keseimbangan hak dan kewajiban, bersikap adil, dan tidak merugikan kepentingan umum. Yang paling spesifik untuk royalti lagu adalah menghargai karya orang lain. Langkah 3 – Simpulkan. Hal ini paling sejalan dengan butir menghargai hasil karya orang lain (A). Jebakan TWK Opsi B (keseimbangan hak dan kewajiban) benar dan dekat. Namun objek ketentuan ini adalah karya cipta, sehingga butir yang paling spesifik adalah menghargai karya orang lain. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Wakil Menteri HAM menyatakan bahwa pemenuhan kebutuhan pangan, perumahan, pekerjaan, pendidikan, dan kesehatan juga merupakan bagian dari pemenuhan HAM. Pernyataan tersebut paling tepat menunjukkan bahwa pemenuhan HAM menuntut ....",
+      "pilihan": {
+        "A": "sikap negara menahan diri dari tindakan sewenang-wenang",
+        "B": "kehadiran negara menyediakan kebutuhan dasar warganya",
+        "C": "pembatasan hak melalui undang-undang demi ketertiban umum",
+        "D": "partisipasi warga dalam mengawasi kebijakan pemerintah",
+        "E": "penghormatan setiap orang terhadap hak asasi orang lain"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Hak ekonomi, sosial, dan budaya dalam UUD NRI 1945: Pasal 27 ayat (2), 28C ayat (1), 28H ayat (1), dan 31; tanggung jawab negara dalam Pasal 28I ayat (4). Cek opsi ✗ A. Benar untuk hak sipil dan politik, misalnya kebebasan berpendapat. Namun hak yang disebut dalam pernyataan justru menuntut negara bertindak aktif. ✓ B. Tepat! pangan, perumahan, pekerjaan, pendidikan, dan kesehatan adalah hak ekonomi, sosial, dan budaya. Pemenuhannya menuntut negara aktif menyediakan, bukan sekadar membiarkan. ✗ C. Benar (Pasal 28J ayat (2)), tetapi tidak berkaitan dengan pernyataan. ✗ D. Benar sebagai prinsip demokrasi, tetapi bukan makna pernyataan. ✗ E. Benar (Pasal 28J ayat (1)), tetapi itu kewajiban warga, sedangkan pernyataan menekankan pemenuhan oleh negara. Pada peringatan Hari HAM 10 Desember 2026, Wakil Menteri HAM menjelaskan bahwa pemenuhan pangan, papan, pekerjaan, pendidikan, dan kesehatan juga bagian dari pemenuhan HAM. Istilah penting. Hak sipil dan politik: hak yang menuntut negara tidak mencampuri kebebasan warga, misalnya kebebasan berpendapat dan beragama. Hak ekonomi, sosial, dan budaya: hak yang menuntut negara aktif menyediakan, misalnya pekerjaan, pendidikan, dan kesehatan. Universal: berlaku untuk semua manusia. Langkah 1 – Kenali jenis haknya. Semua yang disebut (pangan, perumahan, pekerjaan, pendidikan, kesehatan) adalah hak ekonomi, sosial, dan budaya. UUD menjaminnya dalam Pasal 27 ayat (2), 28C ayat (1), 28H ayat (1), dan 31. Langkah 2 – Pahami konsekuensinya. Berbeda dengan hak sipil yang menuntut negara menahan diri, hak ekonomi dan sosial menuntut negara bertindak aktif menyediakan kebutuhan dasar. Langkah 3 – Simpulkan. Pernyataan tersebut paling tepat menunjukkan bahwa pemenuhan HAM menuntut kehadiran negara menyediakan kebutuhan dasar warganya (B). Jebakan TWK Opsi A paling menjebak karena juga kewajiban negara terhadap HAM. Bedanya, menahan diri berlaku untuk hak sipil dan politik, sedangkan pangan, perumahan, dan pekerjaan menuntut negara aktif menyediakan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kementerian Sekretariat Negara menggelar diskusi tentang implikasi putusan Mahkamah Konstitusi terhadap perumusan kebijakan publik di kementerian dan lembaga. Kegiatan semacam ini penting karena putusan Mahkamah Konstitusi ....",
+      "pilihan": {
+        "A": "bersifat final sehingga tidak tersedia upaya hukum lain",
+        "B": "mengikat semua pihak, termasuk pembentuk kebijakan",
+        "C": "menjadi wujud pengawasan yudisial terhadap undang-undang",
+        "D": "berlaku sejak diucapkan dalam sidang pleno terbuka",
+        "E": "menjaga konsistensi peraturan dengan konstitusi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Pasal 24C ayat (1) UUD NRI 1945: putusan MK bersifat final; putusan pengujian undang-undang mengikat semua pihak (erga omnes). Cek opsi ✗ A. Pengecoh terkuat. Benar (Pasal 24C ayat (1)), tetapi sifat final menjelaskan tidak adanya banding, bukan keharusan pemerintah menyesuaikan kebijakan. ✓ B. Tepat! putusan MK berlaku bagi semua pihak, bukan hanya pemohon. Karena itu pemerintah perlu memahami dan menyesuaikan kebijakannya. ✗ C. Benar sebagai fungsi MK, tetapi tidak menjelaskan pentingnya diseminasi. ✗ D. Benar, tetapi menjelaskan waktu berlakunya. ✗ E. Benar sebagai tujuan pengujian, tetapi kurang spesifik. Pada 8 Desember 2026, Kemensetneg menggelar diskusi kelompok terpumpun tentang diseminasi putusan MK dan implikasinya terhadap kebijakan publik. Istilah penting. Final: tidak ada upaya hukum lanjutan setelah putusan. Mengikat (binding): wajib dipatuhi. Erga omnes: berlaku bagi semua orang, bukan hanya pihak yang berperkara. Diseminasi: penyebarluasan informasi. Langkah 1 – Pahami alasan kegiatan. Diskusi diadakan agar pembuat kebijakan memahami dampak putusan MK. Artinya, putusan MK berpengaruh langsung pada kebijakan pemerintah. Langkah 2 – Bedakan final dan mengikat. Final berarti tidak dapat dibanding. Mengikat semua pihak berarti setiap lembaga, termasuk pemerintah, wajib menyesuaikan diri. Yang menjelaskan pentingnya diskusi ini adalah sifat mengikat. Langkah 3 – Simpulkan. Kegiatan semacam ini penting karena putusan MK mengikat semua pihak, termasuk pembentuk kebijakan (B). Jebakan TWK Opsi A (final) sering dipilih karena frasa 'final dan mengikat' biasa disebut bersamaan. Ingat, alasan pemerintah perlu menyesuaikan kebijakan adalah sifat mengikat semua pihak. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Organisasi jurnalis mencatat 51 kasus kekerasan terhadap jurnalis sepanjang Januari–November 2026. Dalam perspektif hak warga negara secara luas, perlindungan terhadap jurnalis paling tepat dimaksudkan untuk menjamin hak setiap orang ....",
+      "pilihan": {
+        "A": "hidup tenteram tanpa ancaman terhadap keselamatan dirinya",
+        "B": "menyampaikan pandangan secara terbuka di muka umum",
+        "C": "mengetahui peristiwa dan kebijakan yang menyangkut kehidupannya",
+        "D": "memperoleh perlindungan hukum yang setara dan adil",
+        "E": "bebas dari perlakuan yang merendahkan martabatnya"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 28F UUD NRI 1945: setiap orang berhak berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosialnya. Cek opsi ✗ A. Pengecoh terkuat (Pasal 28G ayat (1)). Benar untuk jurnalis sebagai korban, tetapi pertanyaan meminta perspektif hak warga secara luas. ✗ B. Benar (Pasal 28E ayat (3)), tetapi kerja jurnalistik terutama melayani hak publik atas informasi. ✓ C. Tepat! jurnalis menyampaikan peristiwa dan kebijakan kepada publik. Bila jurnalis ditekan, hak setiap orang atas informasi (Pasal 28F) ikut terancam. ✗ D. Benar (Pasal 28D ayat (1)), tetapi tidak menjelaskan alasan khusus perlindungan jurnalis. ✗ E. Benar (Pasal 28G ayat (2)), tetapi kurang spesifik. Dalam catatan akhir tahun HAM 2026, Aliansi Jurnalis Independen mencatat 51 kasus kekerasan terhadap jurnalis sepanjang Januari–November 2026. Istilah penting. Jurnalis: orang yang melakukan kegiatan jurnalistik, yaitu mencari, mengolah, dan menyampaikan berita. Hak atas informasi: hak setiap orang mencari, memperoleh, dan menyampaikan informasi (Pasal 28F). Pers: lembaga yang menjalankan kegiatan jurnalistik. Langkah 1 – Perhatikan sudut pandang. Pertanyaan meminta perspektif hak warga negara secara luas, bukan hak jurnalis sebagai korban. Jadi yang dicari adalah hak publik yang terganggu. Langkah 2 – Hubungkan. Jurnalis menyampaikan informasi kepada masyarakat. Bila jurnalis ditekan, masyarakat kehilangan informasi. Hak itu dijamin Pasal 28F. Langkah 3 – Simpulkan. Perlindungan jurnalis paling tepat dimaksudkan untuk menjamin hak setiap orang mengetahui peristiwa dan kebijakan yang menyangkut kehidupannya (C), yaitu hak atas informasi dalam Pasal 28F. Jebakan TWK Opsi A (hidup tenteram) dan B (menyampaikan pandangan) sama-sama hak yang dekat dengan kerja jurnalis. Frasa 'hak warga negara secara luas' mengarahkan pada hak publik untuk mengetahui informasi. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia mengumumkan pencalonan kembali sebagai anggota tidak tetap Dewan Keamanan PBB dengan mengusung komitmen pada perdamaian dan kerja sama multilateral. Langkah tersebut paling tepat mencerminkan amanat Pembukaan UUD NRI Tahun 1945 untuk ....",
+      "pilihan": {
+        "A": "menentang segala penjajahan yang tidak sesuai dengan perikemanusiaan",
+        "B": "memajukan kesejahteraan umum melalui kerja sama global",
+        "C": "turut menata hubungan antarbangsa yang damai dan adil",
+        "D": "melindungi kepentingan bangsa di tengah pergaulan internasional",
+        "E": "mempertahankan kemerdekaan sebagai hak segala bangsa"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Alinea keempat Pembukaan UUD NRI 1945: ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Cek opsi ✗ A. Benar (alinea pertama), tetapi pencalonan di Dewan Keamanan tidak secara khusus berkaitan dengan penjajahan. ✗ B. Pengecoh terkuat. Memajukan kesejahteraan umum memang tujuan negara, tetapi komitmen yang diusung adalah perdamaian, bukan kesejahteraan. ✓ C. Tepat! ini makna tujuan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial (alinea keempat). ✗ D. Benar sebagai tujuan diplomasi, tetapi tidak sesuai dengan komitmen perdamaian dan kerja sama multilateral. ✗ E. Benar (alinea pertama), tetapi tidak berkaitan langsung dengan peran di Dewan Keamanan. Dalam Pernyataan Pers Tahunan Menteri Luar Negeri 2026, Indonesia mengumumkan pencalonan sebagai anggota tidak tetap Dewan Keamanan PBB. Istilah penting. Dewan Keamanan PBB: organ PBB yang bertanggung jawab memelihara perdamaian dan keamanan internasional. Anggota tidak tetap: sepuluh negara yang dipilih Majelis Umum PBB untuk masa jabatan dua tahun. Multilateral: melibatkan banyak negara. Langkah 1 – Petakan tujuan negara. Alinea keempat memuat empat tujuan: melindungi segenap bangsa, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia. Langkah 2 – Cocokkan. Menjadi anggota Dewan Keamanan berarti terlibat langsung dalam menjaga perdamaian dunia. Itu paling sesuai dengan tujuan ikut melaksanakan ketertiban dunia. Langkah 3 – Simpulkan. Langkah tersebut paling tepat mencerminkan amanat Pembukaan untuk turut menata hubungan antarbangsa yang damai dan adil (C), yaitu ikut melaksanakan ketertiban dunia. Jebakan TWK Opsi B menggoda karena memuat frasa 'kerja sama global'. Namun komitmen yang diusung adalah perdamaian, yang sesuai dengan tujuan ikut melaksanakan ketertiban dunia. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Lembaga pengelola perbatasan kini juga bertugas mengelola daerah terpencil, dengan penegasan bahwa mandatnya tidak hanya batas wilayah, tetapi juga kesejahteraan masyarakat. Perluasan mandat tersebut paling tepat mencerminkan pemahaman bahwa keutuhan NKRI ....",
+      "pilihan": {
+        "A": "bertumpu pada kepastian garis batas dengan negara tetangga",
+        "B": "memerlukan kekuatan pertahanan yang memadai di perbatasan",
+        "C": "ditopang pembangunan yang adil antara pusat dan daerah",
+        "D": "terwujud melalui otonomi daerah yang seluas-luasnya",
+        "E": "dirawat dengan kehadiran negara hingga wilayah terjauh"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Keutuhan NKRI dan paradigma pengelolaan perbatasan: dari pendekatan keamanan menuju pendekatan kesejahteraan. Cek opsi ✗ A. Benar, tetapi perluasan mandat justru menekankan hal di luar garis batas. ✗ B. Benar sebagai pendekatan keamanan, tetapi stimulus menekankan kesejahteraan. ✗ C. Pengecoh terkuat. Benar, tetapi terlalu umum; tidak menangkap fokus pada wilayah terpencil dan perbatasan. ✗ D. Benar sebagai prinsip Pasal 18 ayat (5), tetapi tidak berkaitan dengan stimulus. ✓ E. Tepat! keutuhan negara tidak cukup dijaga di garis batas, tetapi juga dengan memastikan warga di daerah terpencil merasakan kehadiran negara. Pada November 2026, kepala Badan Nasional Pengelola Perbatasan dan Daerah Terpencil (BNPPDT) menegaskan bahwa mandat lembaganya mencakup pengelolaan batas wilayah dan daerah terpencil dengan memperhatikan kesejahteraan masyarakat. Istilah penting. Daerah terpencil: wilayah yang sulit dijangkau dan tertinggal dalam akses layanan. Pendekatan keamanan (security approach): menjaga perbatasan terutama dengan kekuatan pertahanan. Pendekatan kesejahteraan (prosperity approach): menjaga perbatasan dengan meningkatkan kesejahteraan warganya. Langkah 1 – Cari arah perubahan. Mandat diperluas dari batas wilayah ke daerah terpencil dan kesejahteraan warga. Fokusnya bergeser ke kehadiran negara bagi warga di wilayah jauh. Langkah 2 – Hubungkan dengan materi. Materi NKRI menyebut keutuhan negara dapat terancam oleh ketimpangan dan rasa terabaikan. Warga yang merasakan kehadiran negara akan merasa memiliki negara. Langkah 3 – Simpulkan. Perluasan mandat tersebut paling tepat mencerminkan bahwa keutuhan NKRI dirawat dengan kehadiran negara hingga wilayah terjauh (E). Jebakan TWK Opsi C (pembangunan adil pusat dan daerah) sangat dekat, tetapi terlalu umum. Stimulus secara khusus menyorot perbatasan dan daerah terpencil. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang Natal dan Tahun Baru, Kementerian Agama Jawa Barat menyiapkan 208 masjid ramah pemudik yang fasilitas istirahat, toilet, dan air bersihnya dapat dimanfaatkan pemudik lintas agama. Kebijakan tersebut paling tepat mencerminkan prinsip Bhinneka Tunggal Ika yang ....",
+      "pilihan": {
+        "A": "upaya mencari persamaan di tengah perbedaan keyakinan warga",
+        "B": "kesediaan mencari titik temu tanpa membesar-besarkan perbedaan",
+        "C": "keberlakuan nilai persatuan bagi seluruh lapisan masyarakat",
+        "D": "pengutamaan persatuan di atas kepentingan golongan",
+        "E": "sikap terbuka yang tidak hanya melayani kelompok sendiri"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Prinsip Bhinneka Tunggal Ika: common denominator (mencari persamaan di tengah perbedaan), inklusif, dan konvergen (mencari titik temu). Cek opsi ✗ A. Pengecoh terkuat (common denominator). Benar sebagai prinsip, tetapi stimulus tidak menggambarkan upaya mencari persamaan; yang tampak adalah keterbukaan fasilitas bagi semua. ✗ B. Benar sebagai prinsip konvergen, tetapi stimulus tidak menggambarkan perbedaan yang perlu dipertemukan. ✗ C. Benar sebagai prinsip universal dan menyeluruh, tetapi kurang spesifik. ✗ D. Benar sebagai butir sila ketiga, tetapi bukan prinsip Bhinneka Tunggal Ika yang paling tepat. ✓ E. Tepat! rumah ibadah satu agama membuka fasilitasnya bagi pemudik dari agama mana pun. Inilah prinsip inklusif dan tidak sektarian: terbuka bagi semua, tidak hanya untuk kelompok sendiri. Pada Desember 2025, Kanwil Kemenag Jawa Barat menyiapkan 208 masjid ramah pemudik di 27 kabupaten/kota. Fasilitas istirahat, toilet, dan air bersih dapat dimanfaatkan pemudik lintas agama selama libur Natal dan Tahun Baru. Istilah penting. Inklusif: terbuka dan merangkul semua pihak. Sektarian: sikap yang membatasi diri pada kelompok sendiri. Common denominator: prinsip mencari persamaan di tengah perbedaan. Konvergen: perbedaan tidak dibesar-besarkan, tetapi dicari titik temunya. Langkah 1 – Cari unsur khas. Masjid adalah rumah ibadah umat Islam, tetapi fasilitasnya dibuka bagi pemudik lintas agama yang merayakan Natal dan Tahun Baru. Yang menonjol adalah keterbukaan yang tidak terbatas pada kelompok sendiri. Langkah 2 – Cocokkan dengan prinsip. Materi menyebut empat prinsip: common denominator (mencari persamaan), inklusif dan tidak sektarian (terbuka bagi semua kelompok, tidak memaksakan standar kelompoknya), universal dan menyeluruh, serta konvergen (mencari titik temu). Masjid yang membuka fasilitasnya bagi pemudik lintas agama paling tepat mencerminkan sikap inklusif dan tidak sektarian. Langkah 3 – Simpulkan. Kebijakan tersebut paling tepat mencerminkan prinsip inklusif dan tidak sektarian, yaitu sikap terbuka yang tidak hanya melayani kelompok sendiri (E). Jebakan TWK Opsi A (common denominator) dan B (konvergen) sama-sama prinsip Bhinneka Tunggal Ika. Kuncinya: fasilitas rumah ibadah satu agama dibuka bagi semua pemudik, sehingga yang paling tampak adalah sikap inklusif, tidak sektarian. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Manakah kalimat yang penulisan partikelnya tepat sesuai EYD Edisi V?",
+      "pilihan": {
+        "A": "Walau pun formasinya terbatas, jumlah pelamar tetap membeludak.",
+        "B": "Pendaftaran ditutup per-21 Desember 2026 melalui laman resmi.",
+        "C": "Laporkan lah setiap tawaran jalur khusus kelulusan kepada panitia.",
+        "D": "Apa pun hasil seleksinya, peserta wajib menerima keputusan panitia.",
+        "E": "Satu kali pun ia tidak tergoda, meski pun banyak tawaran datang."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci EYD Edisi V tentang partikel: -lah, -kah, -tah serangkai; pun terpisah kecuali yang sudah menjadi kata penghubung; per ('mulai', 'tiap') terpisah. Cek opsi ✗ A. Keliru. 'Walaupun' adalah kata penghubung sehingga ditulis serangkai. ✗ B. Keliru. Per yang berarti 'mulai' ditulis terpisah tanpa tanda hubung: per 21 Desember. ✗ C. Keliru. Partikel -lah ditulis serangkai: laporkanlah. ✓ D. Tepat! pun yang tidak berfungsi sebagai kata penghubung ditulis terpisah: apa pun. ✗ E. Keliru. 'Satu kali pun' benar, tetapi 'meskipun' adalah kata penghubung sehingga ditulis serangkai. Partikel adalah kata tugas pendek yang menegaskan atau mengubah makna kata sebelumnya. Istilah penting. Partikel: kata tugas seperti -lah, -kah, -tah, pun, dan per. Kata penghubung (konjungsi): kata yang menghubungkan kata atau kalimat, misalnya walaupun dan meskipun. Serangkai: ditulis menyatu dengan kata sebelumnya. Aturan 1 – -lah, -kah, -tah. Ditulis serangkai: laporkanlah, siapakah. Jadi 'laporkan lah' keliru. Aturan 2 – pun. Ditulis terpisah: apa pun, satu kali pun. Kecuali yang sudah menjadi kata penghubung, ditulis serangkai: walaupun, meskipun, adapun, sekalipun ('meskipun'). Aturan 3 – per. Per yang berarti 'mulai', 'tiap', atau 'demi' ditulis terpisah tanpa tanda hubung: per 21 Desember. Simpulan. Kalimat yang tepat adalah D. Jebakan TWK Opsi E menjebak karena bagian pertamanya ('satu kali pun') benar. Periksa seluruh kalimat: 'meski pun' seharusnya 'meskipun'. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Manakah kalimat berikut yang paling efektif?",
+      "pilihan": {
+        "A": "Para petugas-petugas segera memadamkan api sebelum merambat ke permukiman.",
+        "B": "Api dipadamkan petugas agar supaya tidak merambat ke permukiman warga.",
+        "C": "Sejak dari pagi petugas berusaha memadamkan api di lahan gambut.",
+        "D": "Petugas segera memadamkan api sebelum merambat ke permukiman warga.",
+        "E": "Petugas memadamkan api demi untuk mencegah asap meluas ke permukiman."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Ciri kalimat efektif: kehematan, yaitu tidak memakai kata yang bermakna sama secara berulang (pleonasme) dan tidak menjamakkan kata yang sudah jamak. Cek opsi ✗ A. Keliru. 'Para' sudah menyatakan jamak, sehingga kata ulang 'petugas-petugas' mubazir. ✗ B. Keliru. 'Agar' dan 'supaya' bermakna sama; cukup salah satu. ✗ C. Keliru. 'Sejak' dan 'dari' bermakna sama; cukup 'sejak pagi'. ✓ D. Tepat! kalimat hemat, jelas, dan logis. ✗ E. Keliru. 'Demi' dan 'untuk' bermakna sama; cukup salah satu. Kalimat efektif menyampaikan maksud dengan jelas dan hemat. Salah satu cirinya adalah kehematan: tidak ada kata yang maknanya sudah terkandung dalam kata lain. Istilah penting. Kehematan: tidak memakai kata yang tidak perlu. Pleonasme: pemakaian kata berlebihan karena maknanya sudah terwakili kata lain, misalnya 'agar supaya' atau 'demi untuk'. Penanda jamak: kata yang sudah menyatakan banyak, misalnya 'para', 'semua', dan 'beberapa'. Cek tiap kalimat. 'Para petugas-petugas' menjamakkan dua kali. 'Agar supaya', 'sejak dari', dan 'demi untuk' adalah pasangan kata bermakna sama. Hanya satu kalimat yang bebas dari pemborosan kata. Simpulan. Kalimat yang paling efektif adalah D. Jebakan TWK Keempat kalimat keliru tampak wajar karena pasangan kata seperti 'agar supaya' dan 'sejak dari' sering dipakai sehari-hari. Periksa setiap kata penghubung dan penanda jamak. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-34-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Bacalah teks berikut! Deklarasi Djuanda 1957 menyatakan bahwa laut di antara pulau-pulau Indonesia merupakan bagian dari wilayah negara. Sebelumnya, laut antarpulau di luar batas tiga mil dari pantai dianggap perairan bebas. Gagasan itu kemudian diakui dalam UNCLOS 1982, sehingga luas wilayah Indonesia bertambah sekitar 2,5 kali lipat. Simpulan yang paling tepat dari teks tersebut adalah ....",
+      "pilihan": {
+        "A": "Luas wilayah Indonesia bertambah sekitar 2,5 kali lipat setelah tahun 1982.",
+        "B": "Indonesia merupakan negara kepulauan terbesar di dunia sejak tahun 1957.",
+        "C": "Hukum laut internasional selalu mengikuti gagasan negara-negara kepulauan.",
+        "D": "Sebelum tahun 1957, laut antarpulau berstatus sebagai perairan bebas.",
+        "E": "Deklarasi Djuanda mengubah kedudukan laut antarpulau dan memperluas wilayah Indonesia."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Kesimpulan mencakup seluruh isi teks; tiga jebakan: terlalu sempit, terlalu luas, dan informasi baru. Cek opsi ✗ A. Terlalu sempit; hanya mengambil satu rincian angka. ✗ B. Informasi baru yang tidak ada dalam teks. ✗ C. Terlalu luas dan menggeneralisasi. ✗ D. Terlalu sempit; hanya mengambil satu rincian. ✓ E. Tepat! simpulan ini merangkum seluruh isi: perubahan status laut antarpulau dan akibatnya pada luas wilayah. Kesimpulan adalah pernyataan singkat yang merangkum seluruh isi teks, tidak lebih dan tidak kurang. Istilah penting. Simpulan: pernyataan yang merangkum inti seluruh teks. Deklarasi Djuanda: pernyataan pemerintah pada 13 Desember 1957 bahwa laut antarpulau merupakan bagian wilayah Indonesia. UNCLOS 1982: Konvensi PBB tentang Hukum Laut yang mengakui konsep negara kepulauan. Langkah 1 – Petakan isi. Kalimat 1: isi Deklarasi Djuanda. Kalimat 2: keadaan sebelumnya. Kalimat 3: pengakuan internasional dan akibatnya pada luas wilayah. Langkah 2 – Saring jebakan. Opsi angka 2,5 kali dan opsi perairan bebas hanya mengambil satu rincian (terlalu sempit). Opsi negara kepulauan terbesar memuat informasi baru. Opsi hukum laut 'selalu' terlalu luas. Langkah 3 – Simpulkan. Simpulan yang mencakup seluruh isi adalah E. Jebakan TWK Opsi B terdengar benar secara umum, tetapi tidak tertulis dalam teks. Simpulan harus diambil dari isi teks, bukan pengetahuan di luar teks. ✓ Jawaban: E Campuran #34 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 34.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 19,
+    "heldQuestions": 1,
+    "heldItems": [
+      {
+        "id": "SAHATU-TWK-MIX-34-019",
+        "reason": "Stem identik dengan SRC-YUDI-TWK-BAHASA-INDONESIA-012; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      }
+    ],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

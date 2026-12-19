@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-13",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 13.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-13-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sekelompok pemuda secara sukarela menyusun kamus daring dan memproduksi konten edukasi berbahasa daerah agar kosakata lokal tetap digunakan oleh generasi muda di tengah dominasi bahasa pergaulan global. Langkah tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Pemanfaatan teknologi informasi untuk memperluas akses pendidikan.",
+        "B": "Perawatan kekayaan budaya lokal sebagai pengikat jati diri bangsa.",
+        "C": "Pengembangan kreativitas generasi muda dalam industri konten digital.",
+        "D": "Penyesuaian tradisi masyarakat daerah dengan perkembangan zaman modern.",
+        "E": "Penguatan interaksi sosial antarkomunitas pengguna bahasa daerah."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Bahasa daerah adalah bagian dari kekayaan budaya bangsa. UUD 1945 Pasal 32 Ayat (2) menyebut negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. Jadi, kalau warga ikut menjaga bahasa daerah agar tidak hilang, itu sama dengan ikut menjaga jati diri bangsa. Cek opsi ✗ A. Teknologi memang dipakai, tetapi teknologi hanya alatnya. Soal tidak sedang membahas akses pendidikan, melainkan upaya agar kosakata lokal tidak hilang. ✓ B. Kata 'kosakata lokal' di soal sama dengan 'budaya lokal' di opsi ini. Tujuan pemuda adalah merawat bahasa daerah agar tetap dipakai, dan bahasa daerah adalah bagian dari jati diri bangsa. ✗ C. Membuat konten memang butuh kreativitas, tetapi soal tidak membahas industri atau bisnis konten. Ini hanya cara kerjanya, bukan nilai yang dijaga. ✗ D. Membawa bahasa daerah ke internet memang terlihat seperti 'menyesuaikan dengan zaman', tetapi itu hanya caranya. Inti soalnya adalah menjaga agar bahasa itu tidak hilang. ✗ E. Interaksi antarkomunitas bisa saja terjadi sebagai efek samping, tetapi soal tidak menyebut tujuan itu sama sekali. Unsur terkait Nasionalisme dan Bhinneka Tunggal Ika (menjaga kekayaan budaya daerah sebagai bagian dari budaya nasional). Cara mudah mengerjakan: cari tujuan dari tindakan di soal. Tujuannya tertulis jelas, yaitu 'agar kosakata lokal tetap digunakan oleh generasi muda di tengah dominasi bahasa global'. Artinya, pemuda sedang menjaga budaya lokal supaya tidak tergeser budaya luar. Opsi yang menyebut tujuan itu hanya B. Opsi A, C, dan D membahas alat atau cara (teknologi, konten, penyesuaian zaman), sedangkan E membahas efek samping. Jebakan TWK Opsi yang menyebut alat atau cara (teknologi, konten digital) sering terasa benar karena memang ada di cerita soal. Ingat: TWK biasanya menanyakan nilai atau tujuan, bukan alatnya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meski produk impor ditawarkan dengan harga lebih murah dan kemasan menarik, sebagian warga tetap memilih membeli barang buatan pelaku usaha kecil di dalam negeri guna menjaga keberlangsungan lapangan kerja nasional. Sikap warga tersebut merupakan wujud ....",
+      "pilihan": {
+        "A": "Dukungan terhadap peningkatan daya saing produk manufaktur.",
+        "B": "Kesadaran menjaga kualitas barang produksi dalam negeri.",
+        "C": "Keberpihakan konsumen terhadap stabilitas harga pasar domestik.",
+        "D": "Tanggung jawab warga dalam menopang ketahanan ekonomi bangsa.",
+        "E": "Upaya mendorong kemandirian pelaku usaha menuju pasar ekspor."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Bela negara tidak selalu berarti mengangkat senjata. Warga biasa juga bisa membela negara di bidang ekonomi, misalnya dengan membeli produk dalam negeri. Uang yang dibelanjakan berputar di dalam negeri sehingga usaha lokal tetap hidup dan orang-orang tetap punya pekerjaan. Cek opsi ✗ A. Daya saing manufaktur adalah urusan produsen dan pabrik. Soal membahas warga sebagai pembeli, bukan sebagai produsen. ✗ B. Menjaga kualitas barang adalah tugas pembuat barang. Warga di soal hanya membeli, mereka tidak ikut membuat atau mengawasi kualitas. ✗ C. Soal justru menyebut produk lokal lebih mahal. Jadi alasan warga bukan soal harga pasar, melainkan menjaga lapangan kerja. ✓ D. Kata 'nasional' di soal sejalan dengan 'bangsa' di opsi ini. Warga rela membayar lebih mahal agar lapangan kerja di dalam negeri tetap ada, artinya mereka ikut menopang ketahanan ekonomi bangsa. ✗ E. Pasar ekspor berarti menjual ke luar negeri. Soal hanya membahas warga yang berbelanja di dalam negeri, tidak ada hubungannya dengan ekspor. Unsur terkait Bela Negara di bidang ekonomi dan Ketahanan Ekonomi Nasional. Lihat dua hal: siapa pelakunya dan apa tujuannya. Pelakunya warga sebagai pembeli. Tujuannya 'menjaga keberlangsungan lapangan kerja nasional'. Opsi yang pelakunya warga dan tujuannya untuk ekonomi bangsa hanya D. Opsi A, B, dan E sebenarnya membahas tugas pengusaha, sedangkan C bertentangan dengan soal karena produk lokal justru lebih mahal. Jebakan TWK Semua opsi memakai istilah ekonomi sehingga terasa benar. Jangan terpancing istilah keren seperti 'daya saing' atau 'pasar ekspor'. Cocokkan dulu siapa pelakunya di soal. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kerusakan jalan umum yang dibiarkan berlarut-larut mendorong warga sekitar melakukan perbaikan darurat secara swadaya guna mencegah jatuhnya korban kecelakaan lalu lintas. Inisiatif kolektif masyarakat tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Kepedulian sosial warga dalam menjaga keselamatan bersama pengguna ruang publik.",
+        "B": "Partisipasi aktif warga dalam mendukung kelancaran aktivitas ekonomi daerah.",
+        "C": "Semangat gotong royong sebagai wujud ketertiban masyarakat di lingkungan permukiman.",
+        "D": "Kesadaran masyarakat terhadap pentingnya pemeliharaan fasilitas umum secara mandiri.",
+        "E": "Tanggung jawab bersama dalam menciptakan kenyamanan berlalu lintas bagi pengguna jalan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Swadaya artinya dikerjakan dengan tenaga dan biaya sendiri. Ketika warga bergerak bersama untuk melindungi orang lain dari bahaya, itu mencerminkan kepedulian sosial dan rasa kemanusiaan (Sila Kedua) serta kebersamaan (Sila Ketiga). Cek opsi ✓ A. Kata 'mencegah jatuhnya korban' di soal sama maknanya dengan 'menjaga keselamatan' di opsi ini. Jalan umum adalah ruang publik, jadi opsi ini paling pas dengan tujuan warga. ✗ B. Jalan yang bagus memang membuat ekonomi lancar, tetapi soal tidak menyebut tujuan ekonomi. Tujuan yang tertulis adalah mencegah kecelakaan. ✗ C. Gotong royong memang terjadi, tetapi kata 'ketertiban di lingkungan permukiman' tidak cocok. Tujuannya keselamatan di jalan umum, bukan ketertiban kampung. ✗ D. Kata 'secara mandiri' membuat opsi ini keliru. Memelihara jalan umum adalah tugas pemerintah. Warga hanya memperbaiki sementara karena keadaan darurat, bukan mengambil alih tugas itu. ✗ E. Kenyamanan berlalu lintas lebih ringan daripada keselamatan nyawa. Soal jelas menyebut tujuan mencegah korban, bukan agar perjalanan terasa nyaman. Unsur terkait Sila Kedua dan Ketiga Pancasila (kepedulian sosial dan gotong royong). Selalu cari kata 'guna', 'agar', atau 'demi' di soal, karena di situlah tujuannya. Di soal ini: 'guna mencegah jatuhnya korban kecelakaan'. Tujuannya keselamatan orang banyak, jadi jawabannya A. Opsi lain menyebut tujuan yang berbeda (ekonomi, ketertiban, kenyamanan) atau salah menempatkan tanggung jawab (D). Jebakan TWK Opsi C sangat menggoda karena kata 'gotong royong' memang cocok dengan kegiatan warga. Namun lanjutan kalimatnya ('ketertiban di permukiman') melenceng dari tujuan soal. Baca opsi sampai habis! ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah ramainya perdebatan kebijakan publik di media sosial, seorang warga tetap menyampaikan kritik berbasis data secara santun dan menahan diri untuk tidak menyebarkan cemoohan terhadap kelompok yang berbeda pandangan. Sikap tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Pemanfaatan ruang digital untuk menyuarakan aspirasi publik.",
+        "B": "Ketelitian mengolah informasi sebelum berpendapat di media sosial.",
+        "C": "Upaya menjaga kerukunan antarwarga di tengah perbedaan opini.",
+        "D": "Komitmen menggunakan kebebasan berbicara sesuai norma hukum berlaku.",
+        "E": "Kedewasaan berdemokrasi dalam menyikapi keragaman gagasan publik."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Dalam demokrasi, warga boleh mengkritik kebijakan. Kritik yang dewasa punya dua ciri: isinya berdasarkan data (bukan asal bicara) dan cara menyampaikannya sopan tanpa menghina orang yang berbeda pendapat. Cek opsi ✗ A. Media sosial hanya tempatnya. Opsi ini tidak menjelaskan bagaimana sikap warga tersebut, yaitu kritis tetapi tetap santun. ✗ B. Memakai data memang menunjukkan ketelitian, tetapi opsi ini hanya mencakup separuh sikap warga. Sikap menahan diri dari mencemooh tidak terwakili. ✗ C. Tidak mencemooh memang menjaga kerukunan, tetapi opsi ini melupakan bagian pentingnya: warga tetap berani mengkritik kebijakan. ✗ D. Soal tidak menunjukkan warga takut melanggar hukum. Ia bersikap santun karena kesadarannya sendiri, bukan karena ancaman aturan. ✓ E. Kata 'berbeda pandangan' di soal sejalan dengan 'keragaman gagasan' di opsi ini. Mengkritik dengan data sekaligus menghormati pendapat lain adalah ciri warga yang dewasa dalam berdemokrasi. Unsur terkait Demokrasi Pancasila (Sila Keempat) dan etika berpendapat di ruang publik. Soal ini menggambarkan dua sikap sekaligus: (1) tetap kritis dengan data, dan (2) tetap santun, tidak mencemooh. Pilih opsi yang mencakup keduanya. Opsi B hanya mencakup sikap pertama, opsi C hanya mencakup sikap kedua. Opsi E mencakup keduanya karena orang yang dewasa berdemokrasi berani berbeda pendapat tetapi tetap menghormati perbedaan. Jebakan TWK Opsi yang hanya benar separuh (B dan C) adalah pengecoh favorit TWK. Kalau soal menggambarkan dua sikap, jawaban yang tepat biasanya merangkum keduanya. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meskipun memiliki peluang karier yang lebih mapan di kota besar, seorang tenaga medis memilih mengabdi di puskesmas pulau terluar dengan keterbatasan fasilitas demi memastikan warga perbatasan memperoleh layanan kesehatan yang layak. Pilihan tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Kesiapan tenaga profesional menjalankan tugas di berbagai wilayah.",
+        "B": "Komitmen mendukung peningkatan kualitas layanan kesehatan masyarakat.",
+        "C": "Pengabdian tulus guna menjamin pemenuhan hak dasar warga negara.",
+        "D": "Kepedulian terhadap kondisi kesejahteraan masyarakat di daerah terpencil.",
+        "E": "Keberanian mengambil peran strategis dalam pembangunan sektor publik."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Mendapat layanan kesehatan adalah hak dasar setiap warga negara (UUD 1945 Pasal 28H Ayat 1), termasuk warga di perbatasan. Orang yang rela melepas kenyamanan pribadi agar hak warga lain terpenuhi sedang menunjukkan pengabdian dan rela berkorban. Cek opsi ✗ A. Kesiapan bertugas di mana saja terdengar seperti kewajiban kerja biasa. Opsi ini tidak menangkap bahwa tenaga medis itu memilih sendiri dan rela melepas karier di kota. ✗ B. Kualitas layanan kesehatan memang ikut membaik, tetapi itu hasil dari pengabdiannya, bukan sikap yang ditunjukkan dalam soal. ✓ C. Kata 'mengabdi' di soal muncul lagi sebagai 'pengabdian' di opsi ini. 'Layanan kesehatan yang layak' adalah hak dasar warga negara. Ia mengorbankan karier demi hak warga, jadi opsi ini paling lengkap. ✗ D. Kesejahteraan masyarakat itu luas (ekonomi, pendidikan, dan lain-lain). Soal hanya membahas layanan kesehatan, jadi opsi ini terlalu umum. ✗ E. Soal tidak membahas jabatan atau peran strategis. Yang ditonjolkan justru pilihan sederhana untuk melayani warga di tempat sulit. Unsur terkait Bela Negara sesuai profesi, Rela Berkorban, dan Keadilan Sosial (Sila Kelima). Perhatikan kata 'meskipun' di awal soal. Kata ini menunjukkan ada pengorbanan: ia meninggalkan karier yang lebih mapan. Lalu lihat tujuannya: 'memastikan warga perbatasan memperoleh layanan kesehatan yang layak'. Pengorbanan + tujuan memenuhi hak warga = pengabdian tulus untuk hak dasar warga negara (C). Jebakan TWK Opsi D terasa sangat cocok karena ada kata 'daerah terpencil'. Namun 'kesejahteraan' terlalu luas. Soal fokus pada layanan kesehatan, yang merupakan hak dasar warga. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam mekanisme pengisian kekosongan jabatan Wakil Presiden oleh MPR, panitia menetapkan pengambilan keputusan didahului musyawarah mufakat sebelum menempuh pemungutan suara tertutup apabila belum tercapai kesepakatan bulat. Prosedur ketatanegaraan tersebut menegaskan ....",
+      "pilihan": {
+        "A": "Pelaksanaan prinsip kedaulatan rakyat melalui lembaga permusyawaratan negara.",
+        "B": "Penghormatan terhadap asas musyawarah sebelum menempuh pemungutan suara.",
+        "C": "Penegasan hak pilih setiap anggota majelis secara bebas dan rahasia.",
+        "D": "Perwujudan kesetaraan kedudukan antarunsur perwakilan politik dan daerah.",
+        "E": "Kepastian hukum dalam menjaga kelangsungan mekanisme suksesi kepemimpinan nasional."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Sila Keempat Pancasila mengajarkan bahwa keputusan bersama diusahakan lebih dulu lewat musyawarah untuk mufakat (semua setuju). Kalau mufakat tidak tercapai, barulah dilakukan pemungutan suara (voting). Jadi urutannya: musyawarah dulu, voting kemudian. Cek opsi ✗ A. Benar bahwa MPR menjalankan kedaulatan rakyat, tetapi ini penjelasan umum tentang MPR. Soal sedang membahas urutan cara mengambil keputusan. ✓ B. Kata 'pemungutan suara' di soal muncul persis di opsi ini, begitu juga 'musyawarah'. Mendahulukan musyawarah lalu voting sebagai jalan terakhir adalah penghormatan pada asas musyawarah. ✗ C. Voting tertutup memang menjamin pilihan bebas dan rahasia, tetapi opsi ini hanya membahas tahap kedua (voting) dan melupakan tahap pertama (musyawarah). ✗ D. Kesetaraan unsur DPR dan DPD menjelaskan susunan anggota MPR, bukan cara MPR mengambil keputusan. ✗ E. Mengisi kekosongan Wakil Presiden memang menjaga kepastian hukum, tetapi itu tujuan besarnya. Soal menanyakan makna dari urutan prosedurnya. Unsur terkait Sila Keempat Pancasila dan UUD 1945 Pasal 8 Ayat (2) (pengisian jabatan Wakil Presiden oleh MPR). Bagian penting soal ini adalah urutan: 'didahului musyawarah mufakat sebelum menempuh pemungutan suara'. Pertanyaannya: prosedur ini menegaskan apa? Jawabannya harus menjelaskan urutan tersebut, yaitu musyawarah didahulukan sebelum voting (B). Opsi lain benar tentang MPR, tetapi tidak menjelaskan urutan itu. Jebakan TWK Opsi C terdengar resmi dan benar ('bebas dan rahasia'), tetapi hanya menjelaskan tahap voting. Opsi yang hanya membahas sebagian proses biasanya bukan jawaban. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Untuk membiayai program pembangunan publik yang berdampak luas, pemerintah daerah mengoptimalkan potensi pajak daerah serta penataan aset media luar ruang secara profesional dan transparan. Kebijakan fiskal tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Penguatan kemandirian fiskal daerah untuk membiayai kepentingan masyarakat luas.",
+        "B": "Penertiban tata kelola aset publik agar sesuai ketentuan perundang-undangan.",
+        "C": "Peningkatan efektivitas penyelenggaraan otonomi daerah dalam sektor pelayanan.",
+        "D": "Optimalisasi peran pemerintah daerah dalam mendorong pertumbuhan ekonomi lokal.",
+        "E": "Perluasan basis penerimaan daerah guna menjaga kesinambungan anggaran tahunan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Fiskal artinya urusan keuangan negara atau daerah (pendapatan dan belanja). Daerah disebut mandiri secara fiskal kalau bisa membiayai pembangunannya dari pendapatan sendiri, misalnya pajak daerah dan pengelolaan aset, tanpa terlalu bergantung pada bantuan pusat. Cek opsi ✓ A. Kata 'berdampak luas' di soal sejalan dengan 'masyarakat luas' di opsi ini. Opsi ini memuat dua hal sekaligus: sumber dana dari daerah sendiri (mandiri) dan tujuannya untuk masyarakat. ✗ B. Penataan aset memang ada di soal, tetapi opsi ini hanya melihat sisi kepatuhan aturan. Tujuan utama, yaitu membiayai pembangunan, tidak disebut. ✗ C. Pelayanan yang lebih baik adalah hasil setelah dana tersedia. Soal sedang membahas cara mencari dana, belum sampai ke hasil pelayanannya. ✗ D. Pertumbuhan ekonomi lokal adalah sasaran yang lebih luas. Soal hanya membahas pembiayaan program pembangunan publik. ✗ E. Opsi ini paling mirip karena membahas penerimaan daerah. Namun tujuannya 'kesinambungan anggaran tahunan', yaitu agar kas daerah aman, bukan untuk kepentingan masyarakat seperti yang disebut soal. Unsur terkait Otonomi Daerah dan kemandirian keuangan daerah. Kalimat pertama soal sudah memberi tahu tujuannya: 'untuk membiayai program pembangunan publik yang berdampak luas'. Caranya: mengoptimalkan pajak dan aset daerah sendiri. Cara (dana sendiri) + tujuan (untuk publik) = kemandirian fiskal untuk kepentingan masyarakat luas (A). Opsi E punya cara yang sama, tetapi tujuannya berbeda. Jebakan TWK Opsi E sangat mirip karena sama-sama membahas pendapatan daerah. Bedanya ada di ujung kalimat: tujuan E adalah kas daerah, sedangkan soal menekankan manfaat untuk publik. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Alih-alih melakukan tindakan perusakan saat menilai suatu pasal undang-undang berpotensi merugikan hak warga, koalisi masyarakat sipil mengajukan permohonan uji materi secara resmi ke Mahkamah Konstitusi. Langkah tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Kepercayaan warga terhadap efektivitas lembaga peradilan nasional.",
+        "B": "Kepatuhan warga negara dalam menjaga ketertiban umum selama berpendapat.",
+        "C": "Partisipasi aktif masyarakat dalam mengawal proses pembentukan regulasi.",
+        "D": "Penghormatan terhadap mekanisme koreksi hukum dalam negara demokrasi.",
+        "E": "Pemanfaatan hak konstitusional untuk memperjuangkan kepentingan kelompok."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Indonesia adalah negara hukum (UUD 1945 Pasal 1 Ayat 3). Kalau ada undang-undang yang dianggap merugikan hak warga, jalan yang sah adalah mengajukan uji materi ke Mahkamah Konstitusi (Pasal 24C). Uji materi adalah cara resmi untuk memperbaiki (mengoreksi) aturan yang dianggap bertentangan dengan UUD. Cek opsi ✗ A. Mengajukan gugatan memang menunjukkan warga percaya pada peradilan, tetapi itu hanya perasaan di baliknya. Opsi ini tidak menjelaskan fungsi uji materi. ✗ B. Tidak merusak memang menjaga ketertiban, tetapi itu hanya akibatnya. Inti tindakan warga adalah memakai jalur hukum resmi. ✗ C. Kata 'pembentukan' membuat opsi ini keliru. Mengawal pembentukan aturan terjadi saat undang-undang masih dibahas. Uji materi dilakukan setelah undang-undang sudah berlaku. ✓ D. Kata 'secara resmi' di soal sejalan dengan 'mekanisme' di opsi ini. Uji materi adalah jalur resmi untuk mengoreksi undang-undang, dan memilihnya berarti menghormati cara yang disediakan negara hukum. ✗ E. Soal menyebut 'hak warga' secara umum, bukan kepentingan satu kelompok saja. Kata 'kepentingan kelompok' mempersempit tujuan mereka. Unsur terkait Negara Hukum (UUD 1945 Pasal 1 Ayat 3) dan kewenangan Mahkamah Konstitusi (Pasal 24C). Perhatikan kata 'alih-alih', artinya 'bukannya'. Soal membandingkan dua jalan: merusak (cara salah) dan uji materi (cara benar). Warga memilih jalan resmi yang memang disediakan untuk memperbaiki undang-undang. Itulah penghormatan terhadap mekanisme koreksi hukum (D). Jebakan TWK Opsi C terdengar mirip karena sama-sama soal aturan. Ingat bedanya: 'pembentukan' itu sebelum undang-undang jadi, sedangkan uji materi dilakukan sesudah undang-undang jadi. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Upaya percepatan pembangunan fasilitas kelistrikan di wilayah kepulauan terluar kerap menghadapi kendala keterbatasan lahan yang sah untuk lokasi pembangkit. Dalam prinsip negara hukum, penyelesaian hambatan tersebut menuntut ....",
+      "pilihan": {
+        "A": "Percepatan pemerataan jaringan listrik demi memenuhi hak dasar masyarakat kepulauan.",
+        "B": "Penguatan koordinasi antara penyedia listrik negara dan pemerintah daerah setempat.",
+        "C": "Keseimbangan antara kepentingan pembangunan infrastruktur listrik dan kepastian hak lahan.",
+        "D": "Penataan tata ruang wilayah kepulauan untuk mendukung keberlanjutan pasokan energi.",
+        "E": "Kepastian hukum dalam penyediaan sarana kelistrikan yang aman dan terjangkau."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam negara hukum, pembangunan untuk kepentingan umum tetap harus menghormati hak milik warga. UUD 1945 Pasal 28H Ayat (4) menyebut hak milik pribadi tidak boleh diambil alih secara sewenang-wenang. Jadi pembangunan dan hak atas lahan harus berjalan seimbang. Cek opsi ✗ A. Pemerataan listrik adalah tujuan akhirnya. Opsi ini tidak menjawab bagaimana masalah lahan diselesaikan. ✗ B. Koordinasi antarlembaga memang membantu, tetapi itu cara kerja teknis. Opsi ini tidak menyentuh inti masalahnya, yaitu status hukum lahan. ✓ C. Kata 'lahan yang sah' di soal muncul lagi sebagai 'kepastian hak lahan' di opsi ini. Opsi ini menjawab masalah lahan tanpa melupakan kepentingan pembangunan listrik. ✗ D. Tata ruang mengatur letak pembangunan, tetapi tidak menyelesaikan persoalan siapa pemilik sah lahan tersebut. ✗ E. Opsi ini memakai kata 'kepastian hukum' sehingga terdengar cocok, tetapi kepastian hukumnya ditujukan pada layanan listrik yang aman dan terjangkau, bukan pada masalah lahan. Unsur terkait Negara Hukum (UUD 1945 Pasal 1 Ayat 3) dan perlindungan hak milik (Pasal 28H Ayat 4). Masalah di soal adalah 'keterbatasan lahan yang sah'. Pertanyaannya meminta solusi 'dalam prinsip negara hukum'. Jadi jawabannya harus menyelesaikan masalah lahan dengan cara yang adil secara hukum. Opsi C menyeimbangkan pembangunan dengan kepastian hak atas lahan, sehingga paling tepat. Jebakan TWK Opsi E memakai kata 'kepastian hukum' yang juga ada di pertanyaan. Jangan langsung memilih karena ada kata yang sama. Cek dulu apakah opsi itu menjawab masalah utamanya (lahan). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sebuah aksi penyampaian aspirasi di jalan protokol, koordinator lapangan memastikan peserta tetap menyisakan jalur bagi kendaraan darurat serta menjaga kebersihan taman kota di sekitar lokasi. Sikap tersebut selaras dengan prinsip konstitusi berupa ....",
+      "pilihan": {
+        "A": "Kewajiban menjaga fasilitas umum selama menyampaikan kritik kebijakan.",
+        "B": "Tanggung jawab sosial warga menjaga kenyamanan lingkungan perkotaan.",
+        "C": "Kesadaran peserta aksi menaati arahan petugas pengamanan di lapangan.",
+        "D": "Penegakan etika demokrasi dalam menyalurkan aspirasi di ruang terbuka.",
+        "E": "Pelaksanaan kebebasan warga yang menghormati hak asasi orang lain."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci UUD 1945 menjamin kebebasan menyampaikan pendapat (Pasal 28E Ayat 3). Namun Pasal 28J Ayat (1) mengingatkan: saat memakai hak kita, kita wajib menghormati hak asasi orang lain. Singkatnya, kebebasan kita dibatasi oleh hak orang lain. Cek opsi ✗ A. Menjaga fasilitas umum hanya cocok dengan bagian 'menjaga kebersihan taman'. Bagian menyisakan jalur kendaraan darurat tidak tercakup. ✗ B. Kenyamanan lingkungan kota terlalu ringan. Jalur kendaraan darurat menyangkut keselamatan nyawa orang lain, bukan sekadar kenyamanan. ✗ C. Soal tidak menyebut ada arahan dari petugas. Yang memastikan ketertiban justru koordinator aksi sendiri. ✗ D. Etika demokrasi memang benar secara umum, tetapi pertanyaan meminta 'prinsip konstitusi'. Opsi ini tidak menunjuk aturan dalam UUD tentang batas hak. ✓ E. Kata 'aspirasi' di soal adalah bentuk kebebasan berpendapat. Peserta tetap berpendapat (memakai kebebasan) sambil menjaga hak orang lain, seperti hak pasien di kendaraan darurat. Inilah isi Pasal 28J Ayat (1). Unsur terkait UUD 1945 Pasal 28E Ayat (3) (kebebasan berpendapat) dan Pasal 28J Ayat (1) (wajib menghormati hak orang lain). Soal menggambarkan dua hal: warga sedang memakai haknya (menyampaikan aspirasi) dan pada saat yang sama menjaga hak orang lain (jalur darurat dan taman kota). Pertanyaan meminta 'prinsip konstitusi'. Prinsip yang menggabungkan hak dan batasnya adalah kebebasan yang menghormati hak asasi orang lain (E). Jebakan TWK Opsi A dan D terlihat benar karena memang cocok dengan sebagian isi soal. Namun A hanya mencakup taman, dan D tidak menunjuk prinsip konstitusi. Pilih opsi yang mencakup seluruh tindakan di soal. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan lima kalimat berikut yang mengulas pembaruan layanan kependudukan daerah. Kalimat yang paling memenuhi kaidah kalimat efektif bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "Sejak dari bulan lalu, pemerintah kota telah menerapkan sistem antrean daring bagi seluruh warga.",
+        "B": "Pemerintah daerah mempercepat proses penerbitan dokumen agar warga memperoleh kepastian layanan.",
+        "C": "Bagi setiap pemohon layanan kependudukan wajib melampirkan salinan kartu keluarga yang masih berlaku.",
+        "D": "Para petugas loket masing-masing memeriksa berkas permohonan warga dengan secara cermat.",
+        "E": "Daftar rincian persyaratan pengurusan akta kelahiran sudah diumumkan melalui papan informasi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Kalimat efektif adalah kalimat yang jelas, hemat kata, dan strukturnya lengkap (minimal punya subjek dan predikat). Kesalahan yang paling sering: (1) memakai dua kata yang artinya sama sekaligus (pemborosan), dan (2) kata depan seperti 'bagi' atau 'dalam' di awal kalimat sehingga subjeknya hilang. Cek opsi ✗ A. 'Sejak' dan 'dari' artinya sama-sama menunjukkan awal waktu. Cukup pakai salah satu: 'Sejak bulan lalu, ...'. ✓ B. Strukturnya lengkap: subjek (Pemerintah daerah), predikat (mempercepat), objek (proses penerbitan dokumen), dan keterangan tujuan (agar warga ...). Tidak ada kata yang mubazir. ✗ C. Kata 'Bagi' di awal membuat 'setiap pemohon' menjadi keterangan, bukan subjek. Akibatnya kalimat tidak punya subjek. Perbaikannya: 'Setiap pemohon ... wajib melampirkan ...'. ✗ D. Ada dua pemborosan: 'para' dan 'masing-masing' sama-sama menunjukkan banyak orang, lalu 'dengan' dan 'secara' bertumpuk. Perbaikannya: 'Petugas loket memeriksa berkas ... dengan cermat'. ✗ E. 'Daftar' dan 'rincian' bermakna mirip sehingga boros. Cukup tulis 'Daftar persyaratan ...' atau 'Rincian persyaratan ...'. Unsur terkait Bahasa Indonesia (kalimat efektif: kehematan kata dan kelengkapan struktur). Cara mengerjakan soal kalimat efektif: periksa satu per satu dengan dua pertanyaan. Pertama, apakah ada dua kata yang artinya sama? (A, D, dan E punya masalah ini.) Kedua, apakah kalimat diawali kata depan sehingga subjeknya hilang? (C punya masalah ini.) Kalimat yang lolos dari kedua pemeriksaan hanya B. Jebakan TWK Opsi A ('sejak dari') dan E ('daftar rincian') sering lolos karena terdengar wajar dalam percakapan sehari-hari. Dalam soal kalimat efektif, ukurannya kaidah, bukan kebiasaan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menyadari meningkatnya risiko kebocoran informasi di era layanan daring, instansi pemerintah menerapkan enkripsi berlapis dan membatasi akses internal terhadap data kependudukan warga. Kebijakan tersebut mencerminkan prinsip ....",
+      "pilihan": {
+        "A": "Penguatan sistem keamanan teknologi pada layanan administrasi daring.",
+        "B": "Penertiban tata kelola akses pegawai terhadap arsip digital negara.",
+        "C": "Upaya membangun kepercayaan publik melalui pembaruan sistem layanan.",
+        "D": "Kewajiban negara menjamin keamanan dan kerahasiaan hak privasi warga.",
+        "E": "Kesigapan aparatur mengantisipasi potensi ancaman kejahatan siber."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci UUD 1945 Pasal 28G Ayat (1) menjamin hak setiap orang atas perlindungan diri pribadi. Data pribadi seperti data kependudukan termasuk hal yang harus dilindungi. Karena negara yang menyimpan data itu, negara wajib menjaganya agar tidak bocor. Cek opsi ✗ A. Enkripsi memang teknologi keamanan, tetapi itu hanya alatnya. Pertanyaan meminta 'prinsip', yaitu alasan dasar mengapa alat itu dipakai. ✗ B. Membatasi akses pegawai hanya satu bagian dari kebijakan. Opsi ini tidak menyebut siapa yang sebenarnya dilindungi, yaitu warga. ✗ C. Kepercayaan publik adalah hasil yang diharapkan, bukan prinsip yang mendasari kebijakan. ✓ D. Kata 'data kependudukan warga' di soal sejalan dengan 'hak privasi warga' di opsi ini. Opsi ini menjelaskan dasar kebijakan: negara wajib melindungi hak warga. ✗ E. Kejahatan siber adalah ancamannya, dan kesigapan adalah respons kerjanya. Opsi ini tidak menyebut hak warga sebagai pihak yang dilindungi. Unsur terkait UUD 1945 Pasal 28G Ayat (1) (perlindungan diri pribadi) dan perlindungan data pribadi. Pertanyaan meminta 'prinsip', artinya alasan paling dasar. Tanyakan: mengapa data dienkripsi dan aksesnya dibatasi? Karena data itu milik warga dan menyangkut privasi mereka, sedangkan negara wajib melindunginya. Opsi A, B, dan E membahas cara atau ancaman, sedangkan C membahas hasil. Hanya D yang menyebut prinsip dasarnya. Jebakan TWK Opsi A dan E terdengar teknis dan modern sehingga cocok dengan suasana soal. Kalau pertanyaan memakai kata 'prinsip', cari jawaban yang menyebut hak atau kewajiban dasar, bukan alat teknisnya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meskipun masyarakat telah melakukan perbaikan darurat pada ruas jalan umum yang rusak, warga tetap mengharapkan perbaikan permanen dari dinas terkait. Harapan tersebut menegaskan prinsip tata kelola pemerintahan bahwa ....",
+      "pilihan": {
+        "A": "Kewajiban pemeliharaan infrastruktur publik tetap menjadi tanggung jawab negara.",
+        "B": "Partisipasi swadaya warga perlu terus didorong agar beban anggaran pemerintah berkurang.",
+        "C": "Penyediaan sarana umum yang layak memerlukan koordinasi antara warga dan pemerintah.",
+        "D": "Kualitas pelayanan publik mencerminkan efektivitas pengelolaan anggaran pembangunan daerah.",
+        "E": "Keberlanjutan fungsi fasilitas umum bergantung pada ketepatan respons instansi berwenang."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Warga boleh dan baik membantu, misalnya memperbaiki jalan sementara. Namun bantuan warga tidak menghapus kewajiban pemerintah. Membangun dan merawat jalan umum tetap tugas negara yang dibiayai dari anggaran publik, termasuk dari pajak warga. Cek opsi ✓ A. Kata 'tetap' di soal muncul lagi di opsi ini. Walaupun warga sudah membantu, perbaikan permanen tetap diharapkan dari dinas karena memang itu kewajiban negara. ✗ B. Opsi ini justru berlawanan dengan isi soal. Warga meminta dinas turun tangan, bukan ingin swadaya diperbanyak agar pemerintah lebih hemat. ✗ C. Kerja sama warga dan pemerintah memang baik, tetapi soal menekankan siapa yang wajib memperbaiki secara permanen, yaitu dinas. ✗ D. Pengelolaan anggaran adalah penilaian internal pemerintah. Soal tidak membahas apakah anggaran dikelola dengan baik atau tidak. ✗ E. Kecepatan respons dinas memang penting, tetapi opsi ini hanya membahas waktu. Soal membahas dasar tanggung jawabnya: siapa yang wajib. Unsur terkait Pelayanan publik dan tanggung jawab negara terhadap fasilitas umum. Kata kunci soal adalah 'meskipun' dan 'tetap'. Walaupun warga sudah berbuat sesuatu, mereka tetap meminta dinas memperbaiki secara permanen. Ini menunjukkan bahwa tanggung jawab utama tidak berpindah ke warga. Prinsip yang ditegaskan: merawat infrastruktur publik tetap tanggung jawab negara (A). Jebakan TWK Opsi C terdengar paling harmonis ('koordinasi warga dan pemerintah'), tetapi soal tidak sedang membahas kerja sama. Soal menegaskan pembagian tugas: yang permanen adalah tugas negara. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Bacalah paragraf berikut! Percepatan diversifikasi pangan berbasis sumber daya lokal menjadi langkah strategis untuk memperkuat ketahanan pangan nasional secara berkelanjutan. Ketergantungan masyarakat yang terlalu tinggi pada satu jenis bahan pangan pokok, seperti beras, membuat pasokan pangan rentan terguncang saat terjadi perubahan iklim ekstrem. Padahal, Indonesia memiliki beragam sumber karbohidrat lokal bernilai gizi tinggi, antara lain sagu, jagung, singkong, dan ubi jalar yang mampu tumbuh baik di berbagai kondisi lahan. Pengembangan pengolahan pangan lokal melalui inovasi kuliner yang menarik juga dapat memperluas pilihan konsumsi harian masyarakat yang sehat. Ide pokok paragraf tersebut adalah ....",
+      "pilihan": {
+        "A": "Kerentanan pasokan beras nasional akibat perubahan iklim ekstrem.",
+        "B": "Kekayaan jenis sumber karbohidrat lokal yang tumbuh di Indonesia.",
+        "C": "Strategi penguatan ketahanan pangan melalui diversifikasi pangan lokal.",
+        "D": "Peran inovasi kuliner dalam meningkatkan minat konsumsi pangan sehat.",
+        "E": "Pentingnya mengurangi ketergantungan masyarakat terhadap satu jenis pangan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Ide pokok adalah gagasan utama yang dibahas seluruh paragraf. Kalimat lain dalam paragraf hanya menjelaskan atau mendukung ide pokok itu. Jika ide pokok ada di kalimat pertama, paragrafnya disebut paragraf deduktif. Cek opsi ✗ A. Ini isi kalimat kedua, yang menjelaskan alasan mengapa diversifikasi dibutuhkan. Hanya kalimat pendukung. ✗ B. Ini isi kalimat ketiga, berupa contoh bahan pangan lokal yang bisa dipakai. Hanya kalimat pendukung. ✓ C. Ini isi kalimat pertama, dan kalimat kedua sampai keempat semuanya menjelaskan kalimat ini (alasannya, contohnya, caranya). Jadi inilah ide pokoknya. ✗ D. Ini isi kalimat keempat (terakhir), yang memberi satu cara tambahan. Hanya kalimat pendukung. ✗ E. Opsi ini hanya menangkap masalahnya (ketergantungan pada satu jenis pangan). Solusi diversifikasi dan tujuan ketahanan pangan tidak disebut. Unsur terkait Bahasa Indonesia (menentukan ide pokok paragraf). Cara cepat: coba hubungkan setiap kalimat dengan kalimat pertama. Kalimat 2 menjawab 'mengapa perlu diversifikasi?' Kalimat 3 menjawab 'pakai bahan apa?' Kalimat 4 menjawab 'bagaimana caranya?' Semua kalimat menjelaskan kalimat pertama, jadi ide pokoknya ada di kalimat pertama: strategi ketahanan pangan melalui diversifikasi pangan lokal (C). Jebakan TWK Opsi E sangat mengecoh karena isinya benar dan memang tersirat di paragraf. Namun E hanya menyebut masalahnya, belum mencakup solusi dan tujuannya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sebuah keterangan pers mengenai penggalian pajak dan optimalisasi aset kota untuk pembangunan, seorang gubernur menggunakan istilah populer yang sehari-hari bermakna negatif (mengejar keuntungan pribadi), namun membingkainya ulang sebagai upaya serius mencari dana demi kepentingan warga. Fenomena kebahasaan tersebut menunjukkan ....",
+      "pilihan": {
+        "A": "Penggunaan ragam bahasa santai agar program kerja mudah dipahami masyarakat.",
+        "B": "Penyederhanaan istilah ekonomi yang rumit dalam pidato kepala daerah.",
+        "C": "Penyesuaian gaya komunikasi pimpinan daerah dengan selera media massa.",
+        "D": "Penghindaran istilah hukum yang kaku saat menjelaskan aturan pajak daerah.",
+        "E": "Pergeseran konotasi istilah dari kepentingan pribadi menuju kepentingan publik."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Konotasi adalah 'rasa' atau nilai sebuah kata, bisa positif atau negatif. Kata yang biasanya berkonotasi negatif bisa berubah rasanya jika dipakai dalam konteks baru. Contoh di soal: kata yang biasanya berarti 'mencari untung untuk diri sendiri' dipakai untuk 'mencari dana demi warga', sehingga rasanya menjadi positif. Cek opsi ✗ A. Kata itu memang populer dan santai, tetapi opsi ini hanya menjelaskan gaya bicaranya. Perubahan nilai kata dari negatif ke positif tidak dijelaskan. ✗ B. Kata yang dipakai bukan istilah ekonomi yang rumit, melainkan kata pergaulan sehari-hari. Jadi tidak ada istilah rumit yang disederhanakan. ✗ C. Soal tidak menyebut gubernur mengikuti selera media. Yang dibahas adalah perubahan makna kata itu sendiri. ✗ D. Soal tidak menyebut adanya istilah hukum yang dihindari. Opsi ini juga tidak menjelaskan mengapa kata bernilai negatif justru dipilih. ✓ E. Kata 'kepentingan' muncul di soal ('kepentingan warga') dan di opsi ini. Kata yang awalnya bernilai negatif (untuk pribadi) diberi makna baru yang positif (untuk publik). Itulah pergeseran konotasi. Unsur terkait Bahasa Indonesia (makna kata: konotasi dan pergeseran makna). Pertanyaannya tentang 'fenomena kebahasaan', jadi fokus pada apa yang terjadi pada kata tersebut. Soal menjelaskan dua keadaan: makna sehari-hari (negatif, untuk pribadi) lalu makna baru (positif, untuk warga). Perubahan dari satu nilai ke nilai lain disebut pergeseran konotasi (E). Opsi lain membahas gaya bicara gubernur, bukan perubahan makna katanya. Jebakan TWK Opsi A terasa cocok karena kata populer memang termasuk bahasa santai. Namun soal sengaja menjelaskan makna lama dan makna baru, dan itu petunjuk bahwa yang ditanyakan adalah perubahan makna. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Arus globalisasi mendorong pertukaran budaya dan gaya hidup lintas negara secara cepat melalui media digital. Dalam menghadapi fenomena tersebut, sikap nasionalisme generasi muda Indonesia paling tepat diwujudkan melalui ....",
+      "pilihan": {
+        "A": "Penguasaan kompetensi teknologi guna meningkatkan daya saing di tingkat internasional.",
+        "B": "Penguatan jati diri budaya nasional sebagai filter dalam pergaulan global.",
+        "C": "Keterbukaan terhadap perkembangan ilmu pengetahuan dan inovasi dari negara lain.",
+        "D": "Pemanfaatan media digital untuk memperkenalkan potensi daerah ke kancah dunia.",
+        "E": "Penjagaan sikap toleransi terhadap keberagaman budaya masyarakat dunia."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme di era global bukan berarti menolak semua hal dari luar. Generasi muda tetap boleh terbuka, tetapi memakai jati diri bangsa (nilai Pancasila dan budaya nasional) sebagai penyaring: yang baik diterima, yang tidak sesuai ditolak. Cek opsi ✗ A. Menguasai teknologi itu penting, tetapi soal membahas masuknya budaya dan gaya hidup asing. Teknologi tidak menjawab tantangan budaya tersebut. ✓ B. Kata 'budaya' di soal muncul lagi di opsi ini, dan 'lintas negara' sejalan dengan 'pergaulan global'. Menjadikan jati diri bangsa sebagai penyaring langsung menjawab tantangan budaya asing. ✗ C. Terbuka pada ilmu pengetahuan memang baik, tetapi soal membahas budaya dan gaya hidup, bukan ilmu pengetahuan. ✗ D. Memperkenalkan potensi daerah adalah promosi ke luar. Soal membahas cara menghadapi budaya yang masuk dari luar. ✗ E. Toleransi terhadap budaya bangsa lain itu baik, tetapi opsi ini tidak menunjukkan upaya memperkuat identitas bangsa sendiri, padahal pertanyaannya tentang nasionalisme. Unsur terkait Nasionalisme dan ketahanan budaya nasional. Masalah di soal adalah 'pertukaran budaya dan gaya hidup lintas negara secara cepat'. Pertanyaannya: bagaimana sikap nasionalisme yang paling tepat? Jawabannya harus (1) berhubungan dengan budaya dan (2) memperkuat identitas bangsa. Hanya B yang memenuhi keduanya. Jebakan TWK Opsi A dan D sering dipilih karena terdengar modern dan cocok dengan kata 'media digital' di soal. Ingat, inti soal adalah budaya, bukan teknologi. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pembangunan pembangkit listrik tenaga surya di wilayah kepulauan terpencil masih menghadapi gangguan kestabilan pasokan ketika intensitas sinar matahari menurun akibat cuaca mendung. Kondisi tersebut menegaskan pentingnya ....",
+      "pilihan": {
+        "A": "Pemanfaatan energi terbarukan yang selaras dengan potensi alam wilayah kepulauan.",
+        "B": "Peningkatan kesadaran masyarakat dalam menjaga efisiensi konsumsi energi harian.",
+        "C": "Pemerataan pembangunan infrastruktur ketenagalistrikan di seluruh wilayah terluar.",
+        "D": "Pengembangan inovasi teknologi energi agar layanan publik tidak terkendala faktor alam.",
+        "E": "Penyelarasan kebijakan transisi energi bersih dengan kebutuhan dasar rumah tangga."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Listrik adalah layanan dasar yang harus tersedia terus-menerus. Pembangkit tenaga surya bergantung pada sinar matahari, jadi saat mendung pasokannya terganggu. Masalah seperti ini diatasi dengan teknologi, misalnya baterai penyimpan listrik atau pembangkit cadangan. Cek opsi ✗ A. Tenaga surya sudah memanfaatkan potensi alam. Justru pemanfaatan itulah yang sedang menghadapi masalah, jadi opsi ini bukan jalan keluarnya. ✗ B. Hemat listrik memang membantu, tetapi tidak membuat listrik tetap menyala saat matahari tertutup awan. ✗ C. Pemerataan berarti membangun di lebih banyak tempat. Masalahnya bukan kurang tempat, melainkan pasokan yang tidak stabil. ✓ D. Kata 'cuaca mendung' di soal termasuk 'faktor alam' di opsi ini. Inovasi teknologi (seperti penyimpan daya) langsung menjawab masalah agar listrik tetap tersedia. ✗ E. Penyelarasan kebijakan masih sangat umum dan tidak menyelesaikan masalah teknis pasokan yang terganggu saat mendung. Unsur terkait Pelayanan publik yang berkelanjutan dan ketahanan energi. Temukan masalah utamanya: pasokan listrik terganggu saat mendung. Lalu cari opsi yang benar-benar menyelesaikan masalah itu. Pembangkit sudah ada (A dan C tidak perlu), hemat energi tidak cukup (B), dan kebijakan umum tidak spesifik (E). Yang tersisa adalah inovasi teknologi agar layanan tidak bergantung pada cuaca (D). Jebakan TWK Opsi A terdengar sangat cocok dengan topik tenaga surya. Namun A sudah dilakukan. Soal meminta jalan keluar dari masalah yang muncul setelahnya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sidang paripurna pemilihan Wakil Presiden yang diikuti seluruh anggota DPR dan DPD, setiap keputusan strategis lembaga negara tersebut dirancang agar mencerminkan suara rakyat secara politik sekaligus suara wilayah dari seluruh provinsi. Susunan tersebut mewujudkan ....",
+      "pilihan": {
+        "A": "Penguatan fungsi lembaga perwakilan dalam mengawasi jalannya pemerintahan.",
+        "B": "Pelaksanaan kedaulatan rakyat melalui lembaga permusyawaratan negara.",
+        "C": "Pemerataan kesempatan setiap provinsi dalam menentukan pejabat negara.",
+        "D": "Penegasan kesetaraan kedudukan antarlembaga negara dalam sistem ketatanegaraan.",
+        "E": "Perpaduan representasi politik nasional dan aspirasi daerah secara seimbang."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Menurut UUD 1945 Pasal 2 Ayat (1), MPR terdiri atas anggota DPR dan anggota DPD. Anggota DPR dipilih melalui partai politik (mewakili rakyat secara politik), sedangkan anggota DPD dipilih per provinsi (mewakili daerah). Gabungan keduanya membuat keputusan MPR mewakili rakyat dan daerah sekaligus. Cek opsi ✗ A. Mengawasi pemerintah adalah fungsi DPR. Soal tidak membahas pengawasan, melainkan susunan anggota yang mewakili dua jenis suara. ✗ B. Benar bahwa MPR menjalankan kedaulatan rakyat, tetapi opsi ini terlalu umum. Opsi ini tidak menjelaskan mengapa MPR berisi dua unsur, DPR dan DPD. ✗ C. Opsi ini hanya membahas suara provinsi (unsur DPD). Suara rakyat secara politik (unsur DPR) tidak disebut. ✗ D. Kesetaraan antarlembaga negara membahas hubungan MPR dengan lembaga lain. Soal membahas susunan di dalam MPR sendiri. ✓ E. Kata 'secara politik' dan 'suara wilayah' di soal muncul lagi sebagai 'representasi politik' dan 'aspirasi daerah' di opsi ini. Opsi ini mencakup DPR dan DPD sekaligus. Unsur terkait UUD 1945 Pasal 2 Ayat (1) (susunan keanggotaan MPR). Soal menyebut dua hal dengan jelas: 'suara rakyat secara politik' (DPR) dan 'suara wilayah dari seluruh provinsi' (DPD). Kata 'sekaligus' menunjukkan keduanya digabung. Jadi pilih opsi yang memuat dua unsur itu bersama-sama: perpaduan representasi politik dan aspirasi daerah (E). Opsi C hanya memuat satu unsur, opsi B terlalu umum. Jebakan TWK Opsi B terdengar paling 'resmi' karena menyebut kedaulatan rakyat. Kalau soal menyebut dua unsur dengan jelas, jawaban yang tepat biasanya memuat kedua unsur itu. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pembangunan infrastruktur transportasi dan energi yang menjangkau wilayah pinggiran bertujuan membuka akses ekonomi serta memperlancar mobilitas masyarakat secara merata. Kebijakan pembangunan tersebut mencerminkan penerapan prinsip ....",
+      "pilihan": {
+        "A": "Pemerataan hasil pembangunan nasional untuk mewujudkan keadilan sosial bagi seluruh rakyat.",
+        "B": "Peningkatan konektivitas antarwilayah guna mempercepat pertumbuhan ekonomi nasional.",
+        "C": "Pemenuhan hak mobilitas warga negara sebagai bagian dari pelayanan publik.",
+        "D": "Penguatan integrasi wilayah dalam menjaga keutuhan Negara Kesatuan Republik Indonesia.",
+        "E": "Optimalisasi potensi ekonomi daerah tertinggal melalui dukungan sarana fisik."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sila Kelima Pancasila, 'Keadilan sosial bagi seluruh rakyat Indonesia', menuntut agar hasil pembangunan bisa dinikmati semua warga, bukan hanya warga kota besar. Membangun sampai ke wilayah pinggiran adalah cara mengurangi kesenjangan antardaerah. Cek opsi ✓ A. Kata 'merata' di soal muncul lagi sebagai 'pemerataan' di opsi ini. Membangun hingga wilayah pinggiran agar semua warga mendapat akses adalah wujud keadilan sosial. ✗ B. Konektivitas memang meningkat, tetapi tujuan opsi ini adalah pertumbuhan ekonomi. Soal menekankan pemerataan, bukan sekadar pertumbuhan. ✗ C. Hak mobilitas hanya mencakup transportasi. Soal juga menyebut infrastruktur energi dan akses ekonomi, jadi opsi ini terlalu sempit. ✗ D. Integrasi wilayah berkaitan dengan persatuan NKRI. Soal tidak membahas persatuan, melainkan pemerataan akses. ✗ E. Opsi ini hanya menyebut daerah tertinggal dan potensi ekonominya. Prinsip yang lebih tepat adalah keadilan bagi seluruh rakyat. Unsur terkait Sila Kelima Pancasila (keadilan sosial bagi seluruh rakyat Indonesia). Kata 'merata' dan 'wilayah pinggiran' adalah ciri khas Sila Kelima. Pertanyaannya meminta 'prinsip', jadi pilih yang menyebut nilai dasar, yaitu keadilan sosial. Opsi B, C, D, dan E masing-masing hanya menyebut satu manfaat (ekonomi, mobilitas, persatuan, daerah tertinggal), sedangkan A merangkum semuanya dalam prinsip pemerataan untuk keadilan sosial. Jebakan TWK Opsi B dan D sering dipilih karena 'konektivitas' dan 'integrasi wilayah' memang manfaat nyata dari infrastruktur. Tetapi soal menekankan kata 'merata', dan itu mengarah ke keadilan sosial. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-13-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah menerima masukan bahwa aturan baru di dinasnya justru menyulitkan pelaku usaha kecil mengurus izin, seorang kepala dinas segera mengakui kekeliruan teknis tersebut secara terbuka dan merevisi kebijakan agar lebih berpihak pada warga. Sikap pemimpin tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "Keterbukaan pimpinan dalam menampung aspirasi pelaku usaha daerah.",
+        "B": "Kecepatan respons birokrasi terhadap dinamika permasalahan di lapangan.",
+        "C": "Akuntabilitas moral pemimpin yang mengutamakan kemaslahatan publik.",
+        "D": "Keluwesan tata kelola peraturan daerah menghadapi kebutuhan masyarakat.",
+        "E": "Upaya memperbaiki citra pelayanan instansi melalui pembaruan regulasi."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Akuntabilitas artinya siap bertanggung jawab atas keputusan sendiri. Pemimpin yang berintegritas tidak gengsi mengakui kesalahan. Ia mengakuinya secara terbuka lalu memperbaikinya demi kepentingan warga (kemaslahatan publik). Cek opsi ✗ A. Menampung masukan hanya langkah awal. Opsi ini tidak mencakup bagian terpentingnya: berani mengakui kesalahan dan merevisi aturan. ✗ B. Kata 'segera' memang menunjukkan kecepatan, tetapi itu hanya sisi waktunya. Keberanian moral mengakui kesalahan tidak tercakup. ✓ C. Kata 'warga' di soal sejalan dengan 'publik' di opsi ini. Mengakui kesalahan secara terbuka adalah bentuk tanggung jawab (akuntabilitas), dan merevisi aturan demi warga adalah mengutamakan kemaslahatan publik. ✗ D. Keluwesan adalah sifat aturannya. Soal menanyakan sikap pemimpinnya, bukan sifat aturannya. ✗ E. Soal tidak menyebut tujuan memperbaiki citra. Revisi dilakukan agar warga tidak kesulitan, bukan agar instansi terlihat baik. Unsur terkait Integritas (tanggung jawab dan keteladanan pemimpin) dan akuntabilitas publik. Pertanyaan menanyakan 'sikap pemimpin'. Sikap yang paling menonjol ada dua: mengakui kekeliruan secara terbuka, lalu memperbaiki aturan demi warga. Keduanya terangkum dalam akuntabilitas moral yang mengutamakan kepentingan publik (C). Opsi A dan B benar, tetapi hanya menggambarkan sebagian kecil sikapnya. Jebakan TWK Opsi A ('menampung aspirasi') dan B ('respons cepat') sangat dekat karena memang terjadi dalam cerita. Pilih opsi yang mencakup bagian paling berat dari sikap pemimpin, yaitu mengakui kesalahan. ✓ Jawaban: C Campuran #13 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 13.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

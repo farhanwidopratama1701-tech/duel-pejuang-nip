@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-bahasa-indonesia-03",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 1,
+    "itemsWithDuplicateCandidates": 1
+  },
+  "duplicateCandidates": {
+    "SAHATU-TWK-BAHASA-03-005": [
+      {
+        "id": "JAL-P1-TWK-28",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Penggunaan huruf kapital yang tepat terdapat pada kalimat..."
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-BAHASA-03-001",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat efektif terdapat pada …",
+      "pilihan": {
+        "A": "Pemerintah mewajibkan pelaku industri nikel membangun fasilitas pengolahan di dalam negeri.",
+        "B": "Pemerintah mewajibkan kepada pelaku industri nikel untuk membangun fasilitas pengolahan di dalam negeri.",
+        "C": "Bagi pelaku industri nikel diwajibkan membangun fasilitas pengolahan di dalam negeri.",
+        "D": "Para pelaku-pelaku industri nikel diwajibkan membangun fasilitas pengolahan di dalam negeri.",
+        "E": "Pelaku industri nikel diwajibkan pemerintah membangun fasilitas pengolahan di dalam negeri agar supaya nilai tambahnya meningkat."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Pemerintah mewajibkan pelaku industri nikel membangun fasilitas pengolahan di dalam negeri. Subjek (pemerintah), predikat (mewajibkan), dan objek (pelaku industri nikel) lengkap. Tidak ada kata yang mubazir. ✗ B. Pemerintah mewajibkan kepada pelaku industri nikel untuk membangun fasilitas pengolahan di dalam negeri. Kata mewajibkan langsung diikuti objek. Kata kepada dan untuk tidak diperlukan. Pilihan ini paling mengecoh karena terdengar wajar. ✗ C. Bagi pelaku industri nikel diwajibkan membangun fasilitas pengolahan di dalam negeri. Kata bagi di depan subjek membuat kalimat kehilangan subjek. ✗ D. Para pelaku-pelaku industri nikel diwajibkan membangun fasilitas pengolahan di dalam negeri. Para sudah bermakna jamak, jadi pelaku-pelaku merupakan jamak ganda. ✗ E. Pelaku industri nikel diwajibkan pemerintah membangun fasilitas pengolahan di dalam negeri agar supaya nilai tambahnya meningkat. Agar supaya adalah dua kata bermakna sama yang dipakai bersamaan. Pada soal memilih kalimat efektif, cek tiga hal secara berurutan: kelengkapan subjek dan predikat, kata yang mubazir, dan kata yang dobel makna. Kata kerja transitif seperti mewajibkan, membahas, mendiskusikan langsung diikuti objek tanpa kata depan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-002",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Dalam rapat koordinasi pascabanjir, BNPB memaparkan rencana pembangunan kembali jalan dan jembatan kepada pemerintah provinsi dan kabupaten dengan bahasa Indonesia. Fungsi bahasa Indonesia yang tampak dalam situasi tersebut adalah …",
+      "pilihan": {
+        "A": "alat perhubungan antarbudaya dan antardaerah",
+        "B": "bahasa pengantar di lembaga pendidikan",
+        "C": "bahasa resmi dalam perhubungan tingkat nasional",
+        "D": "alat pemersatu berbagai suku bangsa",
+        "E": "lambang identitas nasional"
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. alat perhubungan antarbudaya dan antardaerah Pengecoh karena ada kata provinsi dan kabupaten. Namun, fungsi ini milik kedudukan bahasa nasional dan berkaitan dengan komunikasi antarwarga yang berbeda budaya, bukan urusan resmi pemerintahan. ✗ B. bahasa pengantar di lembaga pendidikan Fungsi ini sama-sama milik kedudukan bahasa negara, tetapi berlaku di sekolah dan perguruan tinggi, bukan dalam rapat pemerintahan. ✓ C. bahasa resmi dalam perhubungan tingkat nasional Lembaga pusat dan pemerintah daerah membahas rencana membangun kembali jalan dan jembatan. Ini urusan perencanaan pembangunan dan pemerintahan di tingkat nasional. ✗ D. alat pemersatu berbagai suku bangsa Fungsi ini berkaitan dengan rasa persatuan warga yang berbeda latar belakang, bukan dengan urusan resmi pemerintah. Bahasa Indonesia #3 ✗ E. lambang identitas nasional Fungsi ini berkaitan dengan ciri yang membedakan bangsa Indonesia dari bangsa lain. Pisahkan dulu dua kelompok. Kata kunci resmi, pemerintahan, pembangunan, pendidikan, iptek mengarah ke fungsi bahasa negara. Kata kunci bangga, identitas, menyatukan, antardaerah mengarah ke fungsi bahasa nasional. Setelah itu, pilih fungsi yang paling spesifik. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8,
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-003",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Deretan kata yang seluruhnya baku adalah …",
+      "pilihan": {
+        "A": "sekretaris, survey, meterai, nekat",
+        "B": "sekertaris, survei, meterai, nekat",
+        "C": "sekretaris, survei, materai, nekat",
+        "D": "sekretaris, survei, meterai, nekad",
+        "E": "sekretaris, survei, meterai, nekat"
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. sekretaris, survey, meterai, nekat Survey tidak baku. Bentuk bakunya survei. ✗ B. sekertaris, survei, meterai, nekat Sekertaris tidak baku. Bentuk bakunya sekretaris. ✗ C. sekretaris, survei, materai, nekat Materai tidak baku. Bentuk bakunya meterai. Kata ini sering lolos dari perhatian karena lazim dipakai sehari-hari. ✗ D. sekretaris, survei, meterai, nekad Nekad tidak baku. Bentuk bakunya nekat. ✓ E. sekretaris, survei, meterai, nekat Keempat kata ditulis sesuai bentuk baku dalam KBBI. Pilihan yang hanya berbeda satu kata adalah pola pengecoh yang paling sering muncul. Periksa kata per kata, jangan menilai deretan secara sekilas. Satu kata tidak baku sudah cukup untuk menggugurkan pilihan. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-004",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Sampah plastik yang terbawa arus sungai menumpuk di pesisir utara Jawa. Nelayan di beberapa desa melaporkan jaring mereka sering tersangkut kantong plastik. Ikan tangkapan pun berkurang karena terumbu di sekitar pantai tertutup sampah. Di sisi lain, biaya perbaikan perahu dan jaring terus meningkat. Oleh karena itu, pencemaran plastik di pesisir telah menekan penghasilan nelayan. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Sampah plastik menumpuk di pesisir utara Jawa.",
+        "B": "Jaring nelayan sering tersangkut kantong plastik.",
+        "C": "Biaya perbaikan perahu meningkat setiap tahun.",
+        "D": "Pencemaran plastik di pesisir menekan penghasilan nelayan.",
+        "E": "Pemerintah perlu melarang penggunaan kantong plastik."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Sampah plastik menumpuk di pesisir utara Jawa. Pengecoh utama karena letaknya di kalimat pertama. Kalimat ini hanya membuka cerita, belum menyampaikan inti. ✗ B. Jaring nelayan sering tersangkut kantong plastik. Ini salah satu rincian yang menjelaskan ide pokok. ✗ C. Biaya perbaikan perahu meningkat setiap tahun. Paragraf tidak menyebut setiap tahun. Rincian ini juga hanya penjelas. ✓ D. Pencemaran plastik di pesisir menekan penghasilan nelayan. Kalimat terakhir diawali oleh karena itu dan merangkum seluruh rincian sebelumnya. ✗ E. Pemerintah perlu melarang penggunaan kantong plastik. Saran ini tidak ada dalam paragraf, jadi merupakan informasi baru. Bahasa Indonesia #3 Paragraf ini berpola induktif: rincian dulu, ide pokok di akhir. Penanda seperti oleh karena itu, jadi, dengan demikian biasanya mengawali kalimat utama. Jangan terburu-buru memilih kalimat pertama. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-005",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan huruf kapital yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Ia baru saja dilantik menjadi Menteri.",
+        "B": "Kopi Gayo dan songket Palembang dipamerkan pada hari Jumat.",
+        "C": "Kami berlibur ke danau Toba saat libur Natal.",
+        "D": "Warga menyeberangi Sungai untuk mencapai posko.",
+        "E": "Bahasa Indonesia dipakai oleh Suku Batak dan Suku Bugis."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Ia baru saja dilantik menjadi Menteri. Nama jabatan yang tidak diikuti nama orang, instansi, atau tempat ditulis kecil: menteri. ✓ B. Kopi Gayo dan songket Palembang dipamerkan pada hari Jumat. Nama geografi yang menunjukkan asal daerah ditulis kapital (Gayo, Palembang), sedangkan nama jenisnya tetap kecil (kopi, songket). Nama hari juga kapital, tetapi kata hari kecil. ✗ C. Kami berlibur ke danau Toba saat libur Natal. Danau adalah bagian nama geografi sehingga harus kapital: Danau Toba. Kata Natal sudah benar, jadi pilihan ini terlihat hampir benar. ✗ D. Warga menyeberangi Sungai untuk mencapai posko. Unsur geografi yang tidak diikuti nama diri ditulis kecil: sungai. ✗ E. Bahasa Indonesia dipakai oleh Suku Batak dan Suku Bugis. Kata suku ditulis kecil. Yang kapital hanya namanya: suku Batak, suku Bugis. Untuk nama tempat, bedakan dua hal. Unsur geografi yang menjadi bagian nama (Danau Toba, Sungai Musi) ditulis kapital. Kata bangsa, suku, bahasa, dan unsur geografi tanpa nama ditulis kecil. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-006",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan tanda koma yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Puadi, anggota Bawaslu RI, mengingatkan bahaya politik uang.",
+        "B": "Banjir bandang mudah terjadi, jika hutan di hulu gundul.",
+        "C": "Produksi nikel melimpah tetapi, industri baterainya belum berkembang.",
+        "D": "“Kapan draf itu selesai?”, tanya wartawan.",
+        "E": "Stok beras melimpah. Oleh karena itu harga relatif stabil."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Puadi, anggota Bawaslu RI, mengingatkan bahaya politik uang. Keterangan tambahan (aposisi) anggota Bawaslu RI diapit dua tanda koma. ✗ B. Banjir bandang mudah terjadi, jika hutan di hulu gundul. Induk kalimat berada di depan anak kalimat, jadi tidak perlu koma sebelum jika. ✗ C. Produksi nikel melimpah tetapi, industri baterainya belum berkembang. Koma seharusnya diletakkan sebelum tetapi, bukan sesudahnya. ✗ D. “Kapan draf itu selesai?”, tanya wartawan. Petikan yang diakhiri tanda tanya tidak diikuti koma. ✗ E. Stok beras melimpah. Oleh karena itu harga relatif stabil. Penghubung antarkalimat oleh karena itu harus diikuti koma. Hafalkan empat pola koma yang paling sering diuji: sebelum tetapi/melainkan, setelah anak kalimat yang mendahului induk kalimat, setelah penghubung antarkalimat, dan mengapit keterangan tambahan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-007",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat yang TIDAK efektif adalah …",
+      "pilihan": {
+        "A": "Relawan membersihkan lumpur, mendirikan tenda, dan membagikan makanan.",
+        "B": "Warga yang rumahnya rusak mendapat bantuan dana perbaikan.",
+        "C": "Jembatan darurat dipasang agar distribusi logistik lancar.",
+        "D": "Pemerintah daerah menetapkan status tanggap darurat selama empat belas hari.",
+        "E": "Tim SAR menyisir sungai, mengevakuasi korban, dan pendataan pengungsi."
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Relawan membersihkan lumpur, mendirikan tenda, dan membagikan makanan. Ketiga perincian sama-sama berawalan me-, jadi kalimat ini sejajar dan efektif. ✗ B. Warga yang rumahnya rusak mendapat bantuan dana perbaikan. Subjek dan predikat jelas. Kata yang di sini menjadi bagian subjek, bukan pengganggu predikat. ✗ C. Jembatan darurat dipasang agar distribusi logistik lancar. Kalimat lengkap, hemat, dan logis. ✗ D. Pemerintah daerah menetapkan status tanggap darurat selama empat belas hari. Kalimat efektif. Bilangan dua kata memang boleh ditulis dengan huruf. ✓ E. Tim SAR menyisir sungai, mengevakuasi korban, dan pendataan pengungsi. Perinciannya tidak sejajar. Dua kata berbentuk kata kerja (menyisir, mengevakuasi), sedangkan pendataan kata benda. Seharusnya mendata pengungsi. Pada soal bentuk negatif, empat pilihan adalah kalimat yang benar. Kesalahan kesejajaran mudah terlewat karena kalimatnya tetap bisa dipahami. Biasakan memeriksa awalan setiap unsur dalam perincian. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-008",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan kata yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Bantuan pasca bencana segera disalurkan.",
+        "B": "Kerja sama antar lembaga perlu ditingkatkan.",
+        "C": "Pemerintah bertanggung jawab atas pemulihan pascabencana.",
+        "D": "Panitia akan menindak lanjuti laporan itu.",
+        "E": "Hasil rapat itu harus segera disebar luaskan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Bantuan pasca bencana segera disalurkan. Bentuk terikat pasca- ditulis serangkai: pascabencana. ✗ B. Kerja sama antar lembaga perlu ditingkatkan. Kerja sama sudah benar, tetapi antar- adalah bentuk terikat sehingga ditulis antarlembaga. Pengecoh ini menjebak karena separuhnya benar. ✓ C. Pemerintah bertanggung jawab atas pemulihan pascabencana. Bertanggung jawab hanya mendapat awalan, jadi ditulis terpisah. Pascabencana memakai bentuk terikat, jadi ditulis serangkai. ✗ D. Panitia akan menindak lanjuti laporan itu. Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai: menindaklanjuti. ✗ E. Hasil rapat itu harus segera disebar luaskan. Mendapat awalan di- dan akhiran -kan sekaligus, jadi ditulis disebarluaskan. Pegang satu patokan untuk gabungan kata. Jika mendapat awalan dan akhiran sekaligus, tulis serangkai. Jika hanya awalan atau hanya akhiran, tulis terpisah. Bentuk terikat seperti pasca-, antar-, non-, pra- selalu serangkai, kecuali diikuti huruf kapital. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-009",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan bilangan yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "57 juta siswa menerima makan bergizi gratis.",
+        "B": "Bulog menyerap 4,4 juta ton beras dari petani.",
+        "C": "Tim SAR menyisir 2 desa terdampak longsor.",
+        "D": "Penduduk desa itu mencapai 1250 jiwa.",
+        "E": "Kongres Pemuda ke-II digelar pada 1928."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. 57 juta siswa menerima makan bergizi gratis. Angka di awal kalimat harus didahului kata seperti sebanyak, atau susunan kalimatnya diubah. ✓ B. Bulog menyerap 4,4 juta ton beras dari petani. Bilangan besar boleh ditulis sebagian dengan huruf (juta), dan desimal dipisahkan dengan koma. ✗ C. Tim SAR menyisir 2 desa terdampak longsor. Bilangan yang dapat ditulis dengan satu kata ditulis dengan huruf: dua desa. ✗ D. Penduduk desa itu mencapai 1250 jiwa. Bilangan ribuan yang menyatakan jumlah diberi titik: 1.250. ✗ E. Kongres Pemuda ke-II digelar pada 1928. Awalan ke- dipakai dengan angka Arab (ke-2), bukan angka Romawi. Bentuk yang benar: Kongres Pemuda II atau Kongres Pemuda Ke-2. Pengecoh pada soal bilangan biasanya memadukan dua aturan. Pada bilangan tingkat, pilih salah satu: angka Romawi tanpa ke-, atau ke- dengan angka Arab. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-010",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Banyak bahasa daerah di Indonesia kini kehilangan penuturnya. Anak-anak di kota lebih sering memakai bahasa Indonesia atau bahasa asing di rumah. Penutur yang fasih umumnya berasal dari generasi tua yang jumlahnya terus berkurang. Selain itu, bahasa daerah jarang dipakai di media sosial yang akrab dengan anak muda. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Banyak bahasa daerah di Indonesia kehilangan penuturnya.",
+        "B": "Anak-anak di kota lebih suka memakai bahasa asing.",
+        "C": "Media sosial menjadi penyebab utama punahnya bahasa daerah.",
+        "D": "Bahasa Indonesia mengancam keberadaan bahasa daerah.",
+        "E": "Generasi tua wajib mengajarkan bahasa daerah kepada anak."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Banyak bahasa daerah di Indonesia kehilangan penuturnya. Kalimat pertama bersifat umum, dan ketiga kalimat lain menjelaskan penyebabnya. ✗ B. Anak-anak di kota lebih suka memakai bahasa asing. Paragraf menyebut bahasa Indonesia atau bahasa asing, dan ini hanya rincian. ✗ C. Media sosial menjadi penyebab utama punahnya bahasa daerah. Paragraf tidak menyebut media sosial sebagai penyebab utama. Kata selain itu menunjukkan bahwa itu hanya sebab tambahan. ✗ D. Bahasa Indonesia mengancam keberadaan bahasa daerah. Ini tafsiran pembaca, bukan isi paragraf. Paragraf juga tidak menyalahkan bahasa Indonesia. ✗ E. Generasi tua wajib mengajarkan bahasa daerah kepada anak. Saran ini tidak ada dalam paragraf. Paragraf ini berpola deduktif. Pengecoh yang paling berbahaya adalah pilihan yang memakai kata utama, satu-satunya, atau mengancam, karena terdengar seperti inti padahal melebihi isi teks. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-011",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan huruf kapital yang SALAH terdapat pada kalimat …",
+      "pilihan": {
+        "A": "“Kapan Ibu kembali ke posko?” tanya Rani.",
+        "B": "Hormatilah bapak dan ibu kita.",
+        "C": "Sudahkah Anda mendaftar ulang?",
+        "D": "Ia mengunjungi Ibunya di Padang.",
+        "E": "Dewi bertanya, “Itu apa, Bu?”"
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. “Kapan Ibu kembali ke posko?” tanya Rani. Kata Ibu dipakai sebagai sapaan, jadi kapital sudah tepat. ✗ B. Hormatilah bapak dan ibu kita. Kata kekerabatan yang diikuti penanda milik (kita) ditulis kecil. Kalimat ini benar meskipun terlihat janggal. ✗ C. Sudahkah Anda mendaftar ulang? Kata Anda selalu diawali huruf kapital. ✓ D. Ia mengunjungi Ibunya di Padang. Kata kekerabatan yang diikuti -nya ditulis kecil: ibunya. ✗ E. Dewi bertanya, “Itu apa, Bu?” Bu dipakai sebagai sapaan, jadi kapital sudah tepat. Kata kekerabatan seperti bapak, ibu, kakak, adik ditulis kapital jika menjadi sapaan atau acuan. Jika diikuti -nya atau penanda milik, tulis dengan huruf kecil. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-012",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat “Sejak dari awal masa kampanye, para calon-calon kepala daerah dihimbau menghindari politik uang” tidak efektif. Perbaikan yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Sejak awal masa kampanye, para calon- calon kepala daerah diimbau menghindari politik uang.",
+        "B": "Sejak awal masa kampanye, para calon kepala daerah diimbau menghindari politik uang.",
+        "C": "Sejak dari awal masa kampanye, para calon kepala daerah diimbau menghindari politik uang.",
+        "D": "Sejak awal masa kampanye, para calon kepala daerah dihimbau menghindari politik uang.",
+        "E": "Sejak awal masa kampanye, calon-calon kepala daerah diimbau untuk menghindari daripada politik uang."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Sejak awal masa kampanye, para calon-calon kepala daerah diimbau menghindari politik uang. Jamak ganda para calon-calon belum diperbaiki. ✓ B. Sejak awal masa kampanye, para calon kepala daerah diimbau menghindari politik uang. Ketiga kesalahan diperbaiki: sejak dari menjadi sejak, calon-calon menjadi calon, dan dihimbau menjadi diimbau. ✗ C. Sejak dari awal masa kampanye, para calon kepala daerah diimbau menghindari politik uang. Sejak dari masih merupakan sinonim ganda. ✗ D. Sejak awal masa kampanye, para calon kepala daerah dihimbau menghindari politik uang. Pengecoh paling kuat. Strukturnya sudah benar, tetapi dihimbau tidak baku. ✗ E. Sejak awal masa kampanye, calon-calon kepala daerah diimbau untuk menghindari daripada politik uang. Daripada hanya untuk perbandingan, dan untuk di sini mubazir. Soal perbaikan sering menyembunyikan lebih dari satu kesalahan, termasuk kesalahan ejaan. Daftar semua kesalahan pada kalimat soal terlebih dahulu, lalu cari pilihan yang memperbaiki semuanya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-013",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kata tidak baku terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Panitia sudah menyiapkan jadwal pengambilan rapor.",
+        "B": "Petugas mengimbau warga agar tidak panik.",
+        "C": "Analisis dampak lingkungan wajib dilakukan sebelum tambang beroperasi.",
+        "D": "Ia mengubah jadwal rapat menjadi hari Jumat.",
+        "E": "Dokter mendiagnosa pasien itu terkena demam berdarah."
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Panitia sudah menyiapkan jadwal pengambilan rapor. Jadwal dan rapor sama-sama baku. ✗ B. Petugas mengimbau warga agar tidak panik. Mengimbau baku. Bentuk menghimbau justru yang tidak baku. ✗ C. Analisis dampak lingkungan wajib dilakukan sebelum tambang beroperasi. Analisis baku. Bentuk tidak bakunya analisa. ✗ D. Ia mengubah jadwal rapat menjadi hari Jumat. Mengubah dan Jumat sama-sama baku. Bentuk tidak bakunya merubah dan Jum'at. ✓ E. Dokter mendiagnosa pasien itu terkena demam berdarah. Diagnosa tidak baku. Bentuk bakunya diagnosis, sehingga kata kerjanya mendiagnosis. Kata berakhiran -is seperti analisis, diagnosis, hipotesis, sintesis sering ditulis keliru dengan akhiran -a. Ingat juga bentuk kata kerjanya: menganalisis, mendiagnosis. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-014",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Pemenggalan kata yang tepat adalah …",
+      "pilihan": {
+        "A": "ma-sya-ra-kat",
+        "B": "in-st-ru-men",
+        "C": "sa-u-da-ra",
+        "D": "ban-yak",
+        "E": "pen-am-bang-an"
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. ma-sya-ra-kat Gabungan huruf sy melambangkan satu bunyi, jadi tidak dipenggal dan ikut suku kata berikutnya. ✗ B. in-st-ru-men Tiga konsonan berurutan dipenggal di antara konsonan pertama dan kedua: in-stru-men. ✗ C. sa-u-da-ra Au adalah diftong dan tidak dipenggal: sau-da-ra. ✗ D. ban-yak Ny melambangkan satu bunyi: ba-nyak. ✗ E. pen-am-bang-an Bentuk dasarnya luluh (tambang menjadi nambang), jadi dipenggal seperti kata dasar: pe-nam- bang-an. Gabungan huruf ng, ny, sy, kh dan diftong ai, au, ei, oi tidak boleh dipisah. Pada kata berimbuhan yang bentuk dasarnya luluh, pemenggalan mengikuti suku kata, bukan batas imbuhan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-015",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penjualan motor listrik di sebuah kota meningkat tajam setelah pemerintah daerah memberikan potongan pajak. Banyak pengemudi ojek beralih karena biaya pengisian daya lebih murah daripada membeli bensin. Namun, jumlah stasiun pengisian umum di kota itu tidak bertambah. Pengemudi harus antre lama, terutama pada sore hari. Sebagian dari mereka akhirnya kembali memakai motor berbahan bakar bensin. Kesimpulan yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Motor listrik lebih hemat daripada motor bensin.",
+        "B": "Pemerintah daerah harus segera membangun seratus stasiun pengisian.",
+        "C": "Insentif pajak mendorong peralihan ke motor listrik, tetapi minimnya stasiun pengisian membuat sebagian pengguna kembali ke motor bensin.",
+        "D": "Pengemudi ojek tidak menyukai motor listrik.",
+        "E": "Antrean di stasiun pengisian terjadi setiap sore di seluruh Indonesia."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Motor listrik lebih hemat daripada motor bensin. Terlalu sempit. Ini hanya rincian dari paragraf pertama. Bahasa Indonesia #3 ✗ B. Pemerintah daerah harus segera membangun seratus stasiun pengisian. Informasi baru. Teks tidak menyebut angka maupun saran itu. ✓ C. Insentif pajak mendorong peralihan ke motor listrik, tetapi minimnya stasiun pengisian membuat sebagian pengguna kembali ke motor bensin. Pilihan ini mencakup kedua paragraf: dampak insentif dan hambatan stasiun pengisian. ✗ D. Pengemudi ojek tidak menyukai motor listrik. Bertentangan dengan teks. Banyak pengemudi justru beralih ke motor listrik. ✗ E. Antrean di stasiun pengisian terjadi setiap sore di seluruh Indonesia. Terlalu luas. Teks hanya membahas satu kota. Kesimpulan teks dua paragraf harus merangkum kedua paragraf. Kata namun di awal paragraf kedua menandakan pertentangan, dan pertentangan itu harus ikut muncul dalam kesimpulan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-016",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan singkatan dan akronim yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Laporan itu disusun oleh Rina, dkk",
+        "B": "Ia membeli 5 kg. beras di pasar.",
+        "C": "Penyelenggaraan pemilu diawasi oleh BAWASLU.",
+        "D": "Peserta wajib membawa KTP dan berkas s.d. pukul 10.00.",
+        "E": "Pasien itu dirujuk ke Puskesmas terdekat."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Laporan itu disusun oleh Rina, dkk Singkatan umum tiga huruf diakhiri satu titik: dkk. ✗ B. Ia membeli 5 kg. beras di pasar. Singkatan satuan ukuran tidak diberi titik: 5 kg beras. ✗ C. Penyelenggaraan pemilu diawasi oleh BAWASLU. Bawaslu adalah akronim nama diri dari gabungan suku kata, jadi hanya huruf awalnya kapital. Pemilu sudah benar ditulis kecil. ✓ D. Peserta wajib membawa KTP dan berkas s.d. pukul 10.00. KTP ditulis kapital tanpa titik, s.d. diberi titik di setiap huruf, dan jam dipisahkan dengan titik. ✗ E. Pasien itu dirujuk ke Puskesmas terdekat. Puskesmas di sini bukan nama diri, jadi ditulis kecil: puskesmas. Pengecoh ini menjebak karena kata ini sering ditulis kapital. Bedakan tiga kelompok. Singkatan huruf awal (KTP, DPR) ditulis kapital tanpa titik. Akronim nama diri (Bawaslu, Bulog) hanya huruf awalnya kapital. Akronim bukan nama diri (pemilu, puskesmas) ditulis kecil seluruhnya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-017",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan huruf miring yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Ia bekerja di PT Vale Indonesia.",
+        "B": "Nama ilmiah padi adalah Oryza sativa.",
+        "C": "Petani menanam padi jenis unggul.",
+        "D": "Warga Aceh bergotong royong membersihkan lumpur.",
+        "E": "Saya membaca novel Laut Bercerita semalam."
+      },
+      "jawaban": "E",
+      "pembahasan": "Cek opsi ✗ A. Ia bekerja di PT Vale Indonesia. Nama diri, termasuk nama perusahaan berbahasa asing, tidak dimiringkan. ✗ B. Nama ilmiah padi adalah Oryza sativa. Nama ilmiah harus dimiringkan seluruhnya: Oryza sativa. Pengecoh ini menjebak karena sebagiannya sudah benar. Bahasa Indonesia #3 ✗ C. Petani menanam padi jenis unggul. Padi adalah kata bahasa Indonesia dan tidak sedang ditegaskan, jadi tidak perlu dimiringkan. ✗ D. Warga Aceh bergotong royong membersihkan lumpur. Nama tempat tidak dimiringkan. ✓ E. Saya membaca novel Laut Bercerita semalam. Judul buku yang dikutip dalam kalimat ditulis miring. Huruf miring dipakai untuk tiga hal: judul karya dan nama media yang dikutip, penegasan, serta kata bahasa daerah atau asing. Nama diri tetap tegak walaupun berbahasa asing. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-018",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat yang penulisannya SALAH adalah …",
+      "pilihan": {
+        "A": "Apa pun hasilnya, keputusan itu harus dihormati.",
+        "B": "Meskipun hujan deras, relawan tetap bekerja.",
+        "C": "Ia belum sekalipun datang ke posko pengungsian.",
+        "D": "Harga cabai mencapai Rp60.000,00 per kilogram.",
+        "E": "Bantuan itu disimpan di gudang milik desa."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Apa pun hasilnya, keputusan itu harus dihormati. Partikel pun ditulis terpisah. Kalimat ini benar. ✗ B. Meskipun hujan deras, relawan tetap bekerja. Meskipun adalah kata penghubung, jadi memang ditulis serangkai. ✓ C. Ia belum sekalipun datang ke posko pengungsian. Maknanya 'satu kali pun', jadi ditulis terpisah: sekali pun. Sekalipun yang ditulis serangkai bermakna 'meskipun'. ✗ D. Harga cabai mencapai Rp60.000,00 per kilogram. Per yang bermakna 'tiap' ditulis terpisah. Kalimat ini benar. ✗ E. Bantuan itu disimpan di gudang milik desa. Disimpan adalah kata kerja pasif (serangkai), sedangkan di gudang menunjukkan tempat (terpisah). Keduanya benar. Pasangan sekalipun dan sekali pun paling sering menjebak. Uji dengan mengganti kata: jika bisa diganti meskipun, tulis serangkai. Jika bermakna 'satu kali pun', tulis terpisah. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-019",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penggunaan tanda baca yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Pengungsi membutuhkan: makanan, pakaian, dan obat.",
+        "B": "Petani menanam padi, Bulog; menyerap gabahnya.",
+        "C": "Skala peta itu 1;50.000.",
+        "D": "Bantuan berisi beras, gula, dan minyak; tenda, selimut, dan terpal; obat, masker, dan vitamin.",
+        "E": "Tahun anggaran 2026-2027 dimulai bulan depan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Pengungsi membutuhkan: makanan, pakaian, dan obat. Perincian ini melengkapi kalimat (objek dari membutuhkan), jadi tidak perlu titik dua. ✗ B. Petani menanam padi, Bulog; menyerap gabahnya. Titik koma diletakkan di tempat yang salah. Seharusnya: Petani menanam padi; Bulog menyerap gabahnya. ✗ C. Skala peta itu 1;50.000. Rasio ditulis dengan titik dua: 1:50.000. Bahasa Indonesia #3 ✓ D. Bantuan berisi beras, gula, dan minyak; tenda, selimut, dan terpal; obat, masker, dan vitamin. Titik koma memisahkan kelompok perincian yang di dalamnya sudah memakai koma. ✗ E. Tahun anggaran 2026-2027 dimulai bulan depan. Tahun anggaran yang mencakup dua tahun takwim ditulis dengan garis miring: 2026/2027. Titik dua hanya dipakai setelah pernyataan lengkap. Jika perincian langsung menyambung kata kerja seperti membutuhkan, meliputi, terdiri atas, titik dua tidak diperlukan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-03-020",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Sejak 2022, warga Desa Pantai Indah menanam ribuan bibit mangrove di sepanjang garis pantai. Dua tahun kemudian, abrasi yang biasanya menggerus belasan meter daratan setiap musim angin barat mulai berkurang. Kepiting dan udang kembali mudah ditemukan di sela akar mangrove, sehingga sebagian warga memperoleh penghasilan tambahan. Kawasan itu kini juga dikunjungi wisatawan setiap akhir pekan. Simpulan yang TIDAK sesuai dengan isi paragraf adalah …",
+      "pilihan": {
+        "A": "Penanaman mangrove membantu mengurangi abrasi.",
+        "B": "Abrasi di Desa Pantai Indah telah berhenti sepenuhnya sejak 2022.",
+        "C": "Mangrove memberi manfaat ekonomi bagi sebagian warga.",
+        "D": "Kawasan mangrove menarik kunjungan wisatawan.",
+        "E": "Penanaman mangrove memberi manfaat lingkungan sekaligus ekonomi bagi warga desa."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Penanaman mangrove membantu mengurangi abrasi. Sesuai dengan kalimat kedua. ✓ B. Abrasi di Desa Pantai Indah telah berhenti sepenuhnya sejak 2022. Paragraf menyatakan abrasi mulai berkurang, dan itu terjadi dua tahun setelah 2022. Kata berhenti sepenuhnya dan tahun 2022 sama-sama tidak sesuai. ✗ C. Mangrove memberi manfaat ekonomi bagi sebagian warga. Sesuai dengan kalimat ketiga tentang penghasilan tambahan. ✗ D. Kawasan mangrove menarik kunjungan wisatawan. Sesuai dengan kalimat terakhir. ✗ E. Penanaman mangrove memberi manfaat lingkungan sekaligus ekonomi bagi warga desa. Sesuai, dan justru merupakan kesimpulan paling lengkap. Pengecoh bagi yang tidak membaca kata TIDAK pada soal. Garis bawahi kata TIDAK pada soal. Lalu cari pilihan yang memakai kata mutlak (sepenuhnya, selalu, semua) atau salah menyebut waktu. Dua jebakan itu paling sering dipakai pada soal simpulan negatif. ✓ Jawaban: B Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia\\Bahasa Indonesia Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 16,
+    "heldQuestions": 4,
+    "heldItems": [
+      {
+        "id": "SAHATU-TWK-BAHASA-03-001",
+        "reason": "Stem identik dengan SAHATU-TWK-BAHASA-01-006; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "SAHATU-TWK-BAHASA-03-005",
+        "reason": "Stem identik dengan JAL-P1-TWK-28; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "SAHATU-TWK-BAHASA-03-007",
+        "reason": "Stem identik dengan SAHATU-TWK-BAHASA-01-001; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "SAHATU-TWK-BAHASA-03-013",
+        "reason": "Stem identik dengan SAHATU-TWK-BAHASA-01-017; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      }
+    ],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

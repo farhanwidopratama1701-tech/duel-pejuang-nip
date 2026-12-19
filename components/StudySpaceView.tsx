@@ -15,6 +15,7 @@ import {
   ChevronRight,
   Clock,
   Download,
+  ExternalLink,
   Flame,
   GraduationCap,
   Layers,
@@ -1112,6 +1113,29 @@ export default function StudySpaceView({
               </ul>
             </div>
           ))}
+
+          {mod.sourceMaterials && mod.sourceMaterials.length > 0 && (
+            <div className="rounded-2xl border border-sky-300/50 bg-sky-50 p-4">
+              <p className="font-display text-sm font-black text-sky-900">Materi Lengkap</p>
+              <p className="mt-1 text-xs leading-relaxed text-sky-800">
+                Buka dokumen sumber untuk tabel, ilustrasi, dan pembahasan lengkap.
+              </p>
+              <div className="mt-3 flex flex-col gap-2">
+                {mod.sourceMaterials.map((source) => (
+                  <a
+                    key={source.href}
+                    href={source.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex min-h-11 items-center justify-between gap-3 rounded-xl border border-sky-200 bg-white px-3 py-2 text-xs font-extrabold text-sky-800 hover:border-sky-400 sm:text-sm"
+                  >
+                    <span>{source.title}</span>
+                    <ExternalLink className="h-4 w-4 flex-shrink-0" />
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
 
           {/* Trap Warning */}
           <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-3.5 flex items-start gap-2.5">

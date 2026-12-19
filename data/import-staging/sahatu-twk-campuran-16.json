@@ -1,0 +1,638 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-16",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 16.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-16-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meski usianya kian menua dengan kondisi penglihatan yang mulai rabun di hutan belantara Aceh, Cut Nyak Dien tetap teguh memimpin pasukan perlawanan dan menolak menyerah kepada penjajah. Keteladanan integritas paling utama dari sikap pahlawan perempuan tersebut adalah ....",
+      "pilihan": {
+        "A": "Keteguhan menjaga semangat juang pasukan di tengah keterbatasan kondisi pribadi.",
+        "B": "Komitmen memikul tanggung jawab kepemimpinan hingga akhir masa perjuangan.",
+        "C": "Keberanian mempertahankan prinsip kemerdekaan tanpa tunduk pada tekanan lawan.",
+        "D": "Ketabahan menghadapi pengorbanan hidup berat demi membela martabat rakyat.",
+        "E": "Kesetiaan mengutamakan kepentingan perjuangan bangsa di atas kenyamanan pribadi."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nilai keberanian dalam integritas tampak pada keteguhan prinsip Cut Nyak Dien yang menolak tunduk atau berkompromi dengan penjajah, bahkan saat kondisi fisiknya melemah. Perhatikan frasa paling keras di soal: 'menolak menyerah kepada penjajah'. Itulah sikap yang paling spesifik dan harus tertangkap oleh jawaban. Cek opsi ✗ A. Menjaga semangat pasukan adalah dampak kepemimpinannya di lapangan, belum langsung mengunci sikap menolak menyerah kepada penjajah. ✗ B. Memikul tanggung jawab hingga akhir sangat dekat, tetapi belum menyoroti penolakan terhadap tekanan lawan. ✓ C. Tetap melawan dan menolak menyerah meski menua dan rabun mencerminkan keberanian mempertahankan prinsip tanpa tunduk pada tekanan lawan. ✗ D. Ketabahan menghadapi pengorbanan berat baru menggambarkan daya tahan penderitaan, belum menonjolkan ketegasan sikap melawan penjajah. ✗ E. Mengutamakan perjuangan di atas kenyamanan pribadi benar, tetapi lebih umum dibanding keberanian pantang menyerah di bawah tekanan lawan. Unsur terkait Integritas Sikap (Berani, Teguh Prinsip, & Tanggung Jawab). Langkah 1 - Tandai kata kunci. 'Tetap teguh memimpin pasukan perlawanan' dan 'menolak menyerah kepada penjajah'. Langkah 2 - Cari kata paling spesifik. Bagian paling menentukan ada di akhir kalimat: menolak menyerah. Opsi yang benar harus memuat gagasan 'tidak tunduk pada lawan'. Langkah 3 - Periksa opsi satu per satu. Hanya C yang menyebut 'tanpa tunduk pada tekanan lawan'. A, B, D, E menyebut semangat pasukan, tanggung jawab, ketabahan, dan pengorbanan, yang benar tetapi bisa berlaku untuk pejuang mana saja. Langkah 4 - Rumus cepat. Bila lima opsi sama-sama mulia, pilih yang paling spesifik terhadap kata kunci soal. Jebakan TWK Opsi A dan B sangat rapat karena sama-sama benar mengenai Cut Nyak Dien. Perbedaannya: keduanya berlaku umum bagi pemimpin pasukan, sedangkan C hanya cocok untuk tokoh yang menolak menyerah. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah tidak lagi menjabat Menteri Agama, Saifuddin Zuhri memilih berjualan beras setiap pagi hingga siang hari di pasar rakyat tanpa mengandalkan fasilitas negara atau bantuan pihak lain. Sikap mantan pejabat publik tersebut terutama mencerminkan nilai integritas berupa ....",
+      "pilihan": {
+        "A": "Ketekunan membangun kemitraan usaha bersama pelaku ekonomi rakyat di pasar.",
+        "B": "Kerja keras dan kemandirian untuk mencukupi kebutuhan hidup secara terhormat.",
+        "C": "Kedisiplinan mengelola kegiatan perdagangan bahan pangan secara tertib dan jujur.",
+        "D": "Tanggung jawab menjaga keberlangsungan ekonomi keluarga setelah masa jabatan berakhir.",
+        "E": "Semangat tetap berkarya secara produktif di tengah kehidupan bermasyarakat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Integritas tidak berhenti saat seseorang selesai menjabat. Setelah purnatugas, Saifuddin Zuhri tetap bekerja keras mencari nafkah halal secara mandiri tanpa bergantung pada jabatan lama. Dua petunjuk utama di soal: ia berjualan setiap pagi hingga siang (kerja keras) dan tidak mengandalkan fasilitas negara atau bantuan pihak lain (kemandirian). Cek opsi ✗ A. Membangun kemitraan dengan pelaku pasar adalah kegiatan dagangnya. Opsi ini belum menyentuh nilai kemandirian tanpa fasilitas negara. ✓ B. Berjualan setiap hari tanpa mengandalkan fasilitas negara menunjukkan kerja keras dan kemandirian untuk hidup terhormat. Opsi ini mengunci dua nilai yang tampak di soal. ✗ C. Kedisiplinan mengelola perdagangan menyoroti tata cara berdagang, belum menangkap esensi mantan pejabat yang mau bekerja keras sendiri. ✗ D. Menjaga ekonomi keluarga sudah sangat dekat, tetapi belum menekankan cara mencukupinya, yaitu kerja keras mandiri tanpa bergantung pihak lain. ✗ E. Berkarya secara produktif terlalu umum dan tidak spesifik pada perjuangan mencari nafkah secara mandiri. Unsur terkait Integritas Etos (Kerja Keras & Mandiri). Langkah 1 - Tandai kata kunci. 'Memilih berjualan beras setiap pagi hingga siang' dan 'tanpa mengandalkan fasilitas negara atau bantuan pihak lain'. Langkah 2 - Ingat siapa pelakunya. Seorang mantan menteri, yang tidak gengsi bekerja keras sendiri dari pagi sampai siang di pasar tanpa meminta bantuan siapa pun. Langkah 3 - Ubah kata kunci menjadi nilai. 'Setiap pagi hingga siang' menjadi kerja keras. 'Tanpa bantuan' menjadi kemandirian. Cari opsi yang memuat kedua nilai itu. Langkah 4 - Uji opsi lain. A, C, E hanya menjelaskan kegiatan dagang atau sifat umum. D menyebut tujuan, tetapi tidak menyebut cara mandirinya. Hanya B yang lengkap. Jebakan TWK Opsi C dan D sangat rapat karena sama-sama benar dalam kisah tersebut. Jebakannya: keduanya menjelaskan sebagian cerita, sedangkan soal meminta nilai yang paling mencerminkan seluruh sikapnya. Cari opsi yang menggabungkan dua petunjuk utama di soal. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Warga negara berhak membentuk organisasi kemasyarakatan serta menyampaikan aspirasi publik secara damai sesuai koridor hukum yang berlaku. Jaminan hak tersebut tertuang dalam UUD NRI Tahun 1945 untuk memastikan ....",
+      "pilihan": {
+        "A": "Kesetaraan kedudukan warga negara dalam menyampaikan masukan kepada pemerintah.",
+        "B": "Keterbukaan ruang publik bagi masyarakat untuk menyalurkan aspirasi secara tertib.",
+        "C": "Partisipasi warga dalam kehidupan demokrasi terlindungi secara konstitusional.",
+        "D": "Keseimbangan antara hak berorganisasi dan kepatuhan terhadap aturan hukum.",
+        "E": "Jaminan kebebasan berkomunikasi dalam membangun masyarakat sipil yang aktif."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 28 dan Pasal 28E UUD NRI Tahun 1945 menjamin kemerdekaan berserikat, berkumpul, dan mengeluarkan pendapat secara damai sebagai pilar demokrasi konstitusional. Soal menanyakan tujuan dari dimasukkannya jaminan itu ke dalam UUD, sehingga jawabannya harus menekankan perlindungan secara konstitusional. Cek opsi ✗ A. Kesetaraan menyampaikan masukan adalah salah satu aspeknya, tetapi belum mencakup kebebasan membentuk organisasi. ✗ B. Keterbukaan ruang publik menggambarkan suasananya, belum menegaskan posisi jaminan konstitusional dalam demokrasi. ✓ C. Jaminan kebebasan berserikat dan berpendapat secara damai memastikan partisipasi warga dalam demokrasi terlindungi oleh konstitusi. ✗ D. Keseimbangan hak dan aturan adalah prinsip pelaksanaannya, bukan tujuan utama dimasukkannya jaminan hak ke dalam UUD. ✗ E. Kebebasan berkomunikasi terlalu sempit untuk menggambarkan hak berserikat dan berpendapat. Unsur terkait Empat Konsensus Kebangsaan - UUD NRI Tahun 1945 (Pasal 28 & 28E). Langkah 1 - Tandai kata kunci. 'Membentuk organisasi' dan 'menyampaikan aspirasi secara damai' (dua hak), serta 'tertuang dalam UUD NRI Tahun 1945'. Langkah 2 - Baca ujung soal. '... untuk memastikan ....' Yang dicari adalah tujuan dari hak itu ditulis di konstitusi. Langkah 3 - Tujuan penulisan di UUD adalah perlindungan. Hak yang tertulis di UUD tidak mudah dicabut. Artinya partisipasi demokratis warga terlindungi secara sah. Langkah 4 - Uji opsi lain. A, B, E menyebut sebagian aspek (masukan, ruang publik, komunikasi). D tentang cara pelaksanaan hak. Jebakan TWK Opsi B dan D sangat rapat karena keduanya bagian dari kebebasan berpendapat. Namun keduanya menjelaskan suasana atau batas pelaksanaan, bukan tujuan konstitusionalnya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Keterlibatan komunitas warga menanam pohon di daerah resapan air dan menjaga kebersihan sungai perkotaan berperan mencegah banjir serta krisis air bersih pada musim kemarau. Aksi lingkungan tersebut termasuk wujud bela negara karena ....",
+      "pilihan": {
+        "A": "Mendorong kesadaran kolektif warga terhadap pentingnya tata kelola lingkungan.",
+        "B": "Mendukung program pemerintah daerah dalam menata kawasan hijau perkotaan.",
+        "C": "Menjaga keberlanjutan daya dukung alam demi keselamatan dan kelangsungan hidup warga.",
+        "D": "Memperkuat gotong royong masyarakat dalam merawat kebersihan fasilitas umum.",
+        "E": "Menumbuhkan kepedulian generasi muda terhadap kelestarian ekosistem sekitar."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kerusakan lingkungan yang memicu banjir dan kekeringan adalah ancaman nyata nonmiliter. Menjaga daerah resapan berarti melindungi keselamatan hidup warga bangsa. Kuncinya ada di pertanyaan 'mengapa termasuk bela negara': jawabannya harus menyangkut keselamatan dan kelangsungan hidup, bukan sekadar manfaat lingkungan. Cek opsi ✗ A. Kesadaran tata kelola lingkungan masih sikap umum warga, belum menjelaskan alasan keselamatan dalam bela negara. ✗ B. Mendukung program pemda menata kawasan hijau terlalu sempit pada sisi tata kota. ✓ C. Menanam pohon di resapan air dan menjaga sungai melindungi daya dukung alam demi keselamatan serta kelangsungan hidup warga. Opsi ini menjawab 'mengapa bela negara'. ✗ D. Gotong royong merawat fasilitas umum tidak langsung menjawab ancaman banjir dan krisis air bersih. ✗ E. Kepedulian generasi muda hanyalah efek edukatif, bukan alasan strategis mengapa aksi itu disebut bela negara. Unsur terkait Bela Negara (Cinta Tanah Air & Ketahanan Lingkungan). Langkah 1 - Tandai kata kunci. 'Mencegah banjir serta krisis air bersih' dan 'termasuk wujud bela negara'. Langkah 2 - Tentukan jenis jawaban. Soal berakhir dengan 'karena ....'. Jadi kita memilih alasan yang menjelaskan mengapa kegiatan lingkungan ini masuk kategori bela negara. Langkah 3 - Cari alasan tingkat bangsa. Banjir dan kekeringan mengancam keselamatan dan kelangsungan hidup warga. Melindunginya adalah inti bela negara. Itu isi C. Langkah 4 - Singkirkan alasan yang hanya manfaat sosial. A, D, E tentang kesadaran, gotong royong, dan kepedulian. B tentang mendukung program pemda. Jebakan TWK Opsi A dan E sangat rapat karena sama-sama bertema lingkungan. Namun keduanya berhenti pada sikap, bukan pada ancaman keselamatan yang menjadikan aksi ini bela negara. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Keikutsertaan pelajar dan seniman muda Indonesia memperkenalkan seni tari, musik tradisional, dan kuliner Nusantara dalam festival internasional turut memperkuat citra positif bangsa di mata dunia. Aktivitas tersebut mencerminkan nasionalisme berupa ....",
+      "pilihan": {
+        "A": "Kemampuan beradaptasi dengan pergaulan global melalui pertukaran seni budaya.",
+        "B": "Kepedulian melestarikan tradisi kesenian Nusantara agar dikenal lintas generasi.",
+        "C": "Kontribusi generasi muda mendukung promosi pariwisata nasional di luar negeri.",
+        "D": "Keterampilan menampilkan kekayaan seni daerah secara kreatif di panggung dunia.",
+        "E": "Kebanggaan memperkenalkan identitas budaya bangsa secara bermartabat di kancah global."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Diplomasi budaya di forum internasional adalah wujud rasa bangga atas jati diri bangsa yang ditampilkan secara elegan dan bermartabat. Soal menanyakan 'nasionalisme berupa apa', yaitu sikap batin atau nilai di balik aktivitas, bukan keterampilan atau manfaat ekonominya. Cek opsi ✗ A. Adaptasi pergaulan global menyoroti kemampuan bergaul di luar negeri, bukan ekspresi cinta pada identitas bangsa. ✗ B. Melestarikan tradisi lintas generasi berfokus pada pewarisan di dalam negeri, bukan panggung internasional. ✗ C. Promosi pariwisata adalah dampak ekonomi lanjutan, bukan makna batin nasionalisme generasi muda. ✗ D. Keterampilan tampil kreatif menyoroti sisi teknik pertunjukan, bukan sikap kebanggaan nasionalnya. ✓ E. Memperkenalkan seni dan kuliner Nusantara di festival internasional adalah wujud kebanggaan atas identitas budaya bangsa secara bermartabat. Unsur terkait Nasionalisme (Identitas Nasional & Cinta Tanah Air). Langkah 1 - Tandai kata kunci. 'Memperkenalkan seni tari, musik, dan kuliner Nusantara' dan 'festival internasional'. Langkah 2 - Baca pertanyaan akhir. 'Mencerminkan nasionalisme berupa ....' Kita mencari nilai kebangsaan, bukan kemampuan atau dampak. Langkah 3 - Sortir opsi. A (adaptasi) dan D (keterampilan) adalah kemampuan. C (pariwisata) adalah dampak ekonomi. B (melestarikan) berfokus ke dalam negeri. E adalah sikap batin: bangga pada identitas bangsa. Langkah 4 - Cocokkan dengan panggung. 'Di kancah global' pada opsi E cocok dengan 'festival internasional' pada soal. Jebakan TWK Opsi B dan C sangat rapat karena keduanya memang terjadi dalam diplomasi budaya. Pembedanya: soal menanyakan nilai nasionalisme, bukan hasil atau kegiatan pendukung. Hindari opsi yang menjelaskan akibat atau teknik. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pembentukan koperasi produsen oleh petani kopi daerah memungkinkan hasil panen diolah dan dipasarkan langsung tanpa terjebak tengkulak sehingga pendapatan anggota meningkat merata. Praktik ekonomi kerakyatan tersebut mencerminkan nilai Pancasila, yaitu ....",
+      "pilihan": {
+        "A": "Mewujudkan keadilan ekonomi melalui usaha bersama yang berasas kekeluargaan.",
+        "B": "Meningkatkan posisi tawar petani dalam rantai distribusi komoditas unggulan daerah.",
+        "C": "Mendorong kemandirian ekonomi masyarakat desa melalui pengelolaan usaha terpadu.",
+        "D": "Memperkuat solidaritas antarpelaku usaha lokal agar mampu bersaing di pasar.",
+        "E": "Mengembangkan potensi komoditas pertanian daerah untuk meningkatkan taraf hidup warga."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Koperasi adalah sokoguru ekonomi Pancasila (Sila Kelima dan Pasal 33 UUD 1945) yang mengutamakan usaha bersama dan asas kekeluargaan demi kesejahteraan yang merata. Soal menanyakan 'nilai Pancasila', jadi kita mencari rumusan nilai, bukan sekadar manfaat bisnis. Cek opsi ✓ A. Koperasi petani yang meningkatkan pendapatan secara merata mencerminkan keadilan ekonomi lewat usaha bersama berasas kekeluargaan. ✗ B. Meningkatkan posisi tawar adalah manfaat bisnis koperasi, belum merumuskan nilai dasar Pancasila. ✗ C. Kemandirian ekonomi desa sudah dekat, tetapi belum menonjolkan asas usaha bersama dan kekeluargaan. ✗ D. Solidaritas agar mampu bersaing berorientasi pada kompetisi dagang, bukan pemerataan keadilan bagi anggota. ✗ E. Mengembangkan komoditas pertanian adalah tujuan ekonomi sektoral, belum mengunci konsep Pancasila. Unsur terkait Empat Konsensus Kebangsaan - Pancasila (Sila Kelima). Langkah 1 - Tandai kata kunci. 'Pembentukan koperasi produsen', 'pendapatan anggota meningkat merata', dan 'nilai Pancasila'. Langkah 2 - Kenali pola soal Pancasila. Bila soal meminta 'nilai Pancasila', carilah opsi yang memakai bahasa nilai (keadilan, kekeluargaan, gotong royong), bukan bahasa bisnis (posisi tawar, komoditas, bersaing). Langkah 3 - Hubungkan dengan 'merata'. Pendapatan naik merata untuk semua anggota adalah ciri keadilan ekonomi. Koperasi adalah usaha bersama dengan asas kekeluargaan. Langkah 4 - Uji opsi. B dan E bahasa bisnis. D tentang bersaing. C tentang kemandirian desa tanpa menyebut kebersamaan. A menyebut keadilan ekonomi dan kekeluargaan. Jebakan TWK Opsi B dan C sangat rapat karena sama-sama hasil nyata dari koperasi. Namun hasil nyata belum tentu nilai Pancasila. Selalu cek apakah opsi memuat kata nilai khas, seperti keadilan atau kekeluargaan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Maraknya tawaran kerja palsu di luar negeri melalui media sosial mendorong komunitas relawan muda aktif mengedukasi pencari kerja di desa agar tidak terjebak tindak pidana perdagangan orang. Langkah preventif tersebut merupakan wujud bela negara karena ....",
+      "pilihan": {
+        "A": "Kepedulian sosial meningkatkan literasi kerja aman bagi masyarakat di pedesaan.",
+        "B": "Peran aktif generasi muda mendukung upaya pencegahan kejahatan berbasis digital.",
+        "C": "Tanggung jawab moral menyebarkan informasi lowongan kerja resmi yang terpercaya.",
+        "D": "Melindungi martabat serta keselamatan sesama warga bangsa dari kejahatan lintas negara.",
+        "E": "Solidaritas kemanusiaan membantu warga desa mengambil keputusan ekonomi yang bijak."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Melindungi warga dari penipuan dan perdagangan orang (TPPO) adalah wujud nyata kerelaan berkorban dan kepedulian membela keselamatan sesama anak bangsa. Soal berbentuk 'mengapa bela negara', jadi alasan terbaik harus menyentuh perlindungan warga dan martabat bangsa. Cek opsi ✗ A. Literasi kerja aman adalah sarana edukasinya, sedangkan tujuan akhir dalam bela negara adalah keselamatan warga. ✗ B. Pencegahan kejahatan digital baru menyentuh medianya (media sosial), belum menonjolkan bahaya perdagangan orang. ✗ C. Menyebarkan lowongan resmi hanya satu bagian teknis informasi, belum merangkum perlindungan dari kejahatan lintas negara. ✓ D. Mengedukasi pencari kerja agar terhindar dari perdagangan orang berarti melindungi keselamatan dan martabat sesama warga bangsa. ✗ E. Membantu keputusan ekonomi yang bijak terlalu ringan untuk menggambarkan kejahatan serius perdagangan orang. Unsur terkait Bela Negara (Kerelaan Berkorban & Perlindungan Warga Bangsa). Langkah 1 - Tandai kata kunci. 'Mengedukasi pencari kerja di desa' dan 'tidak terjebak tindak pidana perdagangan orang'. Langkah 2 - Ingat jenis soalnya. '... merupakan wujud bela negara karena ....' Kita memilih alasan, dan alasan bela negara harus menyangkut keselamatan atau martabat warga bangsa. Langkah 3 - Ukur tingkat kejahatannya. Perdagangan orang adalah kejahatan serius yang mengancam nyawa dan harga diri warga. Alasan yang paling kuat adalah melindungi keselamatan dan martabat sesama warga. Langkah 4 - Singkirkan alasan yang hanya cara. A (literasi), B (media digital), C (informasi lowongan) adalah cara atau alat. E terlalu ringan dibanding bobot kejahatannya. Jebakan TWK Opsi A dan B sangat rapat karena keduanya bagian dari aksi relawan. Namun keduanya menjelaskan 'bagaimana' aksinya, sedangkan soal menanyakan 'mengapa' aksi itu bela negara. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah persaingan pasar bebas yang memungkinkan produk luar negeri masuk dengan harga murah, pelaku usaha lokal dituntut terus berinovasi meningkatkan mutu agar tetap menjadi pilihan utama di negeri sendiri. Langkah tersebut memperkuat nasionalisme karena ....",
+      "pilihan": {
+        "A": "Membangun kemandirian dan kebanggaan bangsa melalui daya saing karya sendiri.",
+        "B": "Memperluas jangkauan pemasaran produk unggulan daerah di pasar nasional.",
+        "C": "Meningkatkan kepercayaan konsumen dalam negeri terhadap mutu industri lokal.",
+        "D": "Mendorong pertumbuhan usaha kecil agar mampu bertahan menghadapi persaingan.",
+        "E": "Memperkuat keterlibatan tenaga kerja lokal dalam rantai produksi nasional."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Nasionalisme ekonomi modern bertumpu pada peningkatan kualitas, inovasi, dan daya saing produk dalam negeri agar mampu berdiri sejajar dan membanggakan bangsa. Soal ini berbentuk 'mengapa': kita diminta alasan mengapa langkah inovasi pelaku usaha memperkuat nasionalisme, bukan manfaat bisnisnya. Cek opsi ✓ A. Inovasi mutu produk lokal memperkuat kemandirian dan kebanggaan bangsa di tengah persaingan pasar bebas. Opsi ini menghubungkan langkah pelaku usaha dengan nilai nasionalisme. ✗ B. Memperluas pemasaran lebih berfokus pada strategi distribusi, belum menyentuh makna kebangsaan di era pasar bebas. ✗ C. Kepercayaan konsumen adalah akibat lanjutan dari peningkatan mutu, bukan alasan utama yang memperkuat nasionalisme. ✗ D. Bertahan menghadapi persaingan masih bersifat bertahan hidup secara bisnis, belum menonjolkan kemandirian dan kebanggaan bangsa. ✗ E. Penyerapan tenaga kerja lokal adalah manfaat sosial ekonomi tambahan yang tidak disebut di soal. Unsur terkait Nasionalisme (Cinta Tanah Air & Kemandirian Ekonomi). Langkah 1 - Baca ujung soal. '... memperkuat nasionalisme karena ....' Artinya jawaban harus memuat unsur nasionalisme, seperti kemandirian dan kebanggaan bangsa. Langkah 2 - Tandai kata kunci. 'Terus berinovasi meningkatkan mutu' dan 'tetap menjadi pilihan utama di negeri sendiri'. Langkah 3 - Pisahkan manfaat bisnis dari nilai kebangsaan. B, C, D, E semuanya manfaat atau akibat usaha (pemasaran, kepercayaan, bertahan, tenaga kerja). Hanya A yang menyebut nilai kebangsaan. Langkah 4 - Konfirmasi. Memakai dan membuat karya sendiri yang unggul membuat bangsa mandiri dan bangga. Itu inti nasionalisme ekonomi. Jebakan TWK Opsi C dan D sangat rapat karena keduanya dampak langsung peningkatan mutu. Namun dampak bisnis belum tentu nilai nasionalisme. Selalu cek apakah opsi menyebut nilai yang ditanyakan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Cermati kalimat berikut: \"Bagi para peserta seleksi yang telah mendaftar diwajibkan untuk mengunggah berkas, memeriksa kelengkapan data, dan melakukan pencetakan kartu ujian.\" Perbaikan paling tepat agar kalimat tersebut efektif dan sejajar adalah ....",
+      "pilihan": {
+        "A": "Bagi para peserta seleksi yang telah mendaftar diwajibkan mengunggah berkas, memeriksa kelengkapan data, dan mencetak kartu ujian.",
+        "B": "Para peserta seleksi yang telah mendaftar diwajibkan untuk mengunggah berkas, memeriksa kelengkapan data, dan melakukan pencetakan kartu ujian.",
+        "C": "Peserta seleksi yang telah mendaftar diwajibkan mengunggah berkas, memeriksa kelengkapan data, dan mencetak kartu ujian.",
+        "D": "Kepada peserta seleksi yang telah mendaftar diwajibkan mengunggah berkas, periksa kelengkapan data, dan mencetak kartu ujian.",
+        "E": "Peserta seleksi yang telah mendaftar mewajibkan mengunggah berkas, memeriksa kelengkapan data, dan mencetak kartu ujian."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Kalimat awal memiliki dua kesalahan. Pertama, kata depan 'Bagi' di awal kalimat membuat kalimat kehilangan subjek. Kedua, perincian 'mengunggah, memeriksa, melakukan pencetakan' tidak sejajar; seharusnya semuanya berimbuhan me-: mengunggah, memeriksa, mencetak. Kalimat efektif harus subjeknya jelas, hemat kata, dan perincian sejajar. Cek opsi ✗ A. Masih salah karena kata depan 'Bagi' di awal kalimat membuat fungsi subjek hilang (berubah menjadi keterangan). ✗ B. Masih kurang efektif karena memakai 'diwajibkan untuk' (boros) dan belum sejajar pada 'melakukan pencetakan'. ✓ C. Subjeknya jelas ('Peserta seleksi yang telah mendaftar'), predikatnya tepat ('diwajibkan'), dan perinciannya sejajar ('mengunggah, memeriksa, dan mencetak'). ✗ D. Salah karena memakai kata depan 'Kepada' di awal kalimat (menghilangkan subjek) dan bentuk kata tidak sejajar ('periksa'). ✗ E. Salah makna karena predikat aktif 'mewajibkan' membuat peserta seolah-olah mewajibkan orang lain, padahal seharusnya pasif 'diwajibkan'. Unsur terkait Bahasa Indonesia (Kalimat Efektif: Kelengkapan Subjek & Paralelisme). Langkah 1 - Cari subjek. Tanyakan 'siapa yang diwajibkan?'. Jawabannya 'peserta seleksi'. Namun di kalimat awal ada 'Bagi' di depannya, sehingga subjeknya menjadi keterangan. Kata depan seperti 'Bagi', 'Untuk', 'Kepada', atau 'Di' tidak boleh ditaruh di depan subjek. Langkah 2 - Cek kesejajaran (paralelisme). Tiga kegiatan yang dirinci harus berbentuk sama. 'Mengunggah' (me-), 'memeriksa' (me-), maka yang ketiga harus 'mencetak' (me-), bukan 'melakukan pencetakan'. Langkah 3 - Cek kehematan. 'Diwajibkan untuk mengunggah' boros karena kata 'untuk' tidak diperlukan. Langkah 4 - Eliminasi. A dan D masih memakai 'Bagi' atau 'Kepada'. B masih boros dan tidak sejajar. E mengubah 'diwajibkan' menjadi 'mewajibkan' sehingga maknanya terbalik. Hanya C yang lolos semua ujian. Jebakan TWK Opsi A sangat sering menjebak karena bagian belakangnya sudah sejajar. Namun ia masih menyisakan kata depan 'Bagi' di awal. Selalu periksa awal kalimat sebelum menilai bagian belakangnya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ketika terjadi musibah kebakaran yang menimpa rumah ibadah salah satu umat di suatu daerah, warga lintas agama segera bergotong royong membersihkan puing dan membantu perbaikan sementara. Solidaritas lintas iman tersebut mencerminkan prinsip Bhinneka Tunggal Ika berupa ....",
+      "pilihan": {
+        "A": "Persaudaraan kemanusiaan yang melampaui perbedaan keyakinan demi kerukunan bersama.",
+        "B": "Kesadaran menjaga keharmonisan hubungan sosial di tengah masyarakat yang majemuk.",
+        "C": "Semangat gotong royong warga dalam memulihkan fasilitas umum yang terdampak musibah.",
+        "D": "Sikap saling menghormati antarwarga yang tumbuh dari pergaulan sehari-hari.",
+        "E": "Kepedulian sosial masyarakat untuk mempercepat pemulihan kondisi lingkungan sekitar."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Bhinneka Tunggal Ika menumbuhkan toleransi aktif dan persaudaraan kemanusiaan: meski berbeda keyakinan, warga bersatu saling menolong saat sesama tertimpa musibah. Unsur khas pada soal: yang dibantu adalah rumah ibadah umat tertentu, dan yang membantu adalah warga lintas agama. Cek opsi ✓ A. Warga lintas agama bergotong royong membantu saat musibah mencerminkan persaudaraan kemanusiaan yang melampaui sekat keyakinan. ✗ B. Harmoni hubungan sosial masih bersifat umum dan belum menonjolkan aksi nyata menolong lintas keyakinan saat musibah. ✗ C. Memulihkan fasilitas umum kurang tepat karena yang dibantu adalah rumah ibadah umat tertentu, sehingga unsur lintas imannya sangat kuat. ✗ D. Saling menghormati dalam pergaulan harian belum setinggi solidaritas aktif saat terjadi musibah berat. ✗ E. Pemulihan kondisi lingkungan terlalu teknis dan mengabaikan dimensi kerukunan antarumat beragama. Unsur terkait Empat Konsensus Kebangsaan - Bhinneka Tunggal Ika (Toleransi & Solidaritas). Langkah 1 - Tandai kata kunci. 'Rumah ibadah salah satu umat', 'warga lintas agama', dan 'bergotong royong'. Langkah 2 - Ceklis dua unsur. Unsur lintas keyakinan (berbeda) dan unsur menolong bersama (bersatu). Opsi yang benar harus memuat dua-duanya. Langkah 3 - Uji opsi. C dan E hanya bicara pemulihan fisik tanpa lintas iman. B dan D bicara harmoni atau menghormati secara umum, bukan aksi menolong. A menyebut persaudaraan yang melampaui perbedaan keyakinan. Langkah 4 - Perhatikan kata sifat. 'Melampaui perbedaan keyakinan' persis menggambarkan 'warga lintas agama saling menolong'. Jebakan TWK Opsi B dan D sangat rapat karena sama-sama bernuansa toleransi. Perbedaannya: keduanya sikap umum sehari-hari, sedangkan soal menggambarkan aksi nyata saat musibah. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang pemimpin daerah menerima kritik keras dari mahasiswa terkait kebijakan tata ruang dengan membuka forum audiensi terbuka serta memaparkan data kajian secara santun. Sikap pemimpin tersebut mencerminkan nilai Pancasila dalam aspek ....",
+      "pilihan": {
+        "A": "Kesiapan pemimpin mempertanggungjawabkan kebijakan secara transparan berbasis data.",
+        "B": "Penghormatan terhadap hak masyarakat untuk menyampaikan kritik secara konstruktif.",
+        "C": "Komitmen membangun komunikasi publik yang sejuk antara pemerintah dan mahasiswa.",
+        "D": "Upaya mencari titik temu kebijakan melalui dialog yang melibatkan berbagai pihak.",
+        "E": "Keterbukaan demokratis yang menjunjung etika beradab dalam menyikapi perbedaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Menghadapi kritik dengan dialog terbuka dan data yang santun memadukan prinsip demokrasi (Sila Keempat) dan adab kemanusiaan yang beradab (Sila Kedua). Soal membawa dua petunjuk: forum audiensi terbuka (demokratis) dan memaparkan data secara santun (beradab). Cek opsi ✗ A. Pertanggungjawaban berbasis data baru menyoroti sisi transparansi teknis, belum menyentuh kesantunan beradab menghadapi kritik keras. ✗ B. Menghormati hak kritik hanya menangkap sisi penerimaannya, belum merangkum dialog terbuka yang santun. ✗ C. Komunikasi sejuk antara pemerintah dan mahasiswa adalah manfaat suasananya, bukan rumusan nilai Pancasila. ✗ D. Mencari titik temu melalui dialog sudah cukup dekat, tetapi belum memasukkan unsur kesantunan dan adab dalam menyikapi kritik keras. ✓ E. Membuka audiensi terbuka dan memaparkan data secara santun mencerminkan keterbukaan demokratis (Sila Keempat) serta etika beradab (Sila Kedua). Unsur terkait Empat Konsensus Kebangsaan - Pancasila (Sila Kedua & Keempat). Langkah 1 - Tandai kata kunci. 'Kritik keras', 'forum audiensi terbuka', dan 'memaparkan data kajian secara santun'. Langkah 2 - Bagi sikap pemimpin menjadi dua nilai. Mau berdialog terbuka berarti demokratis (Sila Keempat). Menjawab dengan sopan berarti beradab (Sila Kedua). Langkah 3 - Cek opsi. A hanya data dan transparansi. B hanya penerimaan kritik. D hanya dialog titik temu. C hanya suasana sejuk. Hanya E yang memuat keterbukaan demokratis dan etika beradab. Langkah 4 - Prinsip. Bila soal memuat dua ciri perilaku, nilai yang tepat adalah yang merangkum dua ciri itu. Jebakan TWK Opsi A dan D sangat rapat karena sama-sama benar dalam peristiwa tersebut. Jebakannya: keduanya mengabaikan unsur kesantunan, padahal soal sengaja menyebut 'secara santun'. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perbedaan pilihan dalam pemilihan umum sering memicu ketegangan di lingkungan kerja maupun permukiman apabila warga tidak mampu memisahkan kontestasi sesaat dari ikatan kebangsaan. Sikap nasionalis yang tepat setelah pemilu berakhir adalah ....",
+      "pilihan": {
+        "A": "Menghormati perbedaan pandangan politik sebagai bagian dari dinamika demokrasi.",
+        "B": "Mengutamakan sikap dewasa dalam menyikapi hasil pemilihan umum secara damai.",
+        "C": "Menjaga etika komunikasi yang santun di lingkungan kerja maupun permukiman.",
+        "D": "Merajut kembali kebersamaan sosial demi kelancaran pembangunan untuk semua.",
+        "E": "Mendukung terciptanya suasana lingkungan yang kondusif pascakontestasi politik."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Dalam nasionalisme Indonesia, kompetisi politik bersifat sementara, sedangkan persaudaraan sebangsa bersifat permanen. Karena itu rekonsiliasi sosial menjadi kunci. Soal menanyakan sikap 'setelah pemilu berakhir', yaitu tahap pemulihan, sehingga jawaban terbaik adalah tindakan aktif menyatukan kembali warga. Cek opsi ✗ A. Menghormati perbedaan pandangan adalah sikap dasar selama proses pemilu, belum berupa langkah pemulihan setelah ketegangan terjadi. ✗ B. Menyikapi hasil secara damai masih berfokus pada penerimaan hasil di tingkat pribadi. ✗ C. Etika komunikasi yang santun membantu mencegah konflik, tetapi belum aktif menyatukan kembali warga yang sempat tegang. ✓ D. Merajut kembali kebersamaan pascapemilu menegaskan bahwa persatuan dan pembangunan bersama lebih utama daripada perbedaan sesaat. ✗ E. Mendukung suasana kondusif bersifat umum dan pasif, sedangkan merajut kebersamaan adalah aksi pemersatu. Unsur terkait Nasionalisme (Persatuan & Kesadaran Berbangsa). Langkah 1 - Tandai kata kunci. 'Memicu ketegangan di lingkungan kerja maupun permukiman' dan 'memisahkan kontestasi sesaat dari ikatan kebangsaan'. Langkah 2 - Perhatikan waktunya. 'Setelah pemilu berakhir'. Ketegangan sudah terjadi, jadi yang dibutuhkan adalah langkah memperbaiki hubungan, bukan sekadar mencegah. Langkah 3 - Nilai kata kerja opsi. 'Menghormati', 'menyikapi', 'menjaga', 'mendukung' bersifat sikap atau pencegahan. 'Merajut kembali' adalah tindakan memperbaiki yang aktif. Langkah 4 - Hubungkan dengan nasionalisme. Persaudaraan sebangsa permanen, pemilu hanya sesaat. Menyatukan kembali warga adalah bukti mendahulukan ikatan kebangsaan. Jebakan TWK Opsi A dan B sangat rapat karena sama-sama etika berdemokrasi. Namun keduanya berlaku sebelum atau saat pemilu, sedangkan soal menanyakan sikap sesudahnya. Selalu perhatikan keterangan waktu di soal. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Warga perumahan secara bergiliran melakukan ronda malam dan memanfaatkan grup komunikasi lingkungan untuk mencegah tindak pencurian serta kerawanan sosial. Kegiatan swadaya tersebut selaras dengan konsep bela negara dalam aspek ....",
+      "pilihan": {
+        "A": "Kepedulian warga menciptakan suasana permukiman yang nyaman dan tenteram.",
+        "B": "Kemampuan awal menjaga ketertiban dan keamanan lingkungan secara gotong royong.",
+        "C": "Sinergi masyarakat dalam mendukung tugas pencegahan gangguan keamanan daerah.",
+        "D": "Solidaritas sosial antarwarga yang mempererat hubungan bertetangga di kompleks.",
+        "E": "Kesadaran kolektif mencegah potensi kerawanan melalui komunikasi yang responsif."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Menjaga keamanan lingkungan secara swadaya (siskamling) adalah bentuk partisipasi warga dalam ketahanan wilayah dan merupakan kemampuan awal bela negara. Soal menanyakan 'aspek bela negara', yaitu kategori konsep resmi, sehingga jawabannya perlu memakai istilah bela negara yang tepat. Cek opsi ✗ A. Suasana permukiman nyaman dan tenteram adalah hasil yang diharapkan, bukan istilah aspek bela negaranya. ✓ B. Ronda malam dan koordinasi warga secara swadaya mencerminkan kemampuan awal menjaga keamanan lingkungan lewat gotong royong. ✗ C. Sinergi mendukung tugas aparat sudah dekat, tetapi soal menekankan inisiatif swadaya warga yang bergiliran. ✗ D. Solidaritas bertetangga adalah manfaat sosial tambahan, bukan inti pencegahan pencurian dan kerawanan. ✗ E. Komunikasi responsif hanya menangkap penggunaan grup pesan, belum merangkum aksi ronda malamnya. Unsur terkait Bela Negara (Kemampuan Awal Bela Negara & Gotong Royong). Langkah 1 - Tandai kata kunci. 'Bergiliran melakukan ronda malam', 'mencegah pencurian serta kerawanan sosial', dan 'aspek bela negara'. Langkah 2 - Tentukan jenis jawaban. Soal meminta 'aspek bela negara'. Jadi kita memilih istilah yang sesuai konsep bela negara, yaitu kemampuan awal bela negara, bukan sekadar manfaat sosial. Langkah 3 - Pastikan kegiatannya tercakup. Ronda adalah menjaga ketertiban dan keamanan secara swadaya dan bergiliran (gotong royong). B memuat semuanya. Langkah 4 - Singkirkan 'hasil' dan 'alat'. A (suasana nyaman) adalah hasil. E (komunikasi responsif) adalah alat. D (solidaritas) adalah manfaat tambahan. Jebakan TWK Opsi C dan E sangat rapat karena sama-sama membahas keamanan. Perhatikan bahwa C menempatkan warga sebagai pendukung aparat, padahal soal menekankan kegiatan swadaya, dan E hanya menangkap grup komunikasinya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemilihan kepala daerah secara langsung memberi kesempatan warga menentukan pemimpin wilayahnya yang paling memahami kebutuhan lokal tanpa melepaskan ikatan koordinasi dengan pemerintah pusat. Mekanisme tersebut menegaskan bahwa NKRI ....",
+      "pilihan": {
+        "A": "Memberikan ruang bagi warga memilih pemimpin yang memahami kebutuhan daerahnya.",
+        "B": "Memperkuat akuntabilitas penyelenggaraan pemerintahan daerah kepada masyarakat setempat.",
+        "C": "Menyelaraskan program pembangunan wilayah dengan prioritas kebijakan nasional.",
+        "D": "Menerapkan prinsip desentralisasi demokratis yang tetap menjaga keutuhan nasional.",
+        "E": "Mendorong efektivitas pelayanan publik melalui kedekatan antara pemimpin dan warga."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci NKRI menganut negara kesatuan dengan sistem desentralisasi (Pasal 18 UUD 1945): daerah mengurus kepentingan lokal secara demokratis, tetapi tetap dalam satu kedaulatan negara kesatuan. Soal menggabungkan dua sisi: daerah memilih sendiri pemimpinnya, dan tetap berkoordinasi dengan pusat. Cek opsi ✗ A. Memilih pemimpin yang memahami kebutuhan daerah hanya mengulang kalimat awal soal, belum menyimpulkan prinsip ketatanegaraan NKRI. ✗ B. Akuntabilitas kepada masyarakat setempat hanya melihat sisi lokal, melupakan unsur koordinasi pusat. ✗ C. Menyelaraskan program dengan kebijakan nasional hanya melihat dari sisi pusat, belum merangkum sisi pemilihan demokratis lokal. ✓ D. Pilkada langsung di bawah koordinasi pusat menegaskan penerapan desentralisasi demokratis yang tetap menjaga keutuhan NKRI. Dua sisi di soal terangkum. ✗ E. Efektivitas pelayanan publik adalah dampak operasional, bukan prinsip dasar susunan negara kesatuan. Unsur terkait Empat Konsensus Kebangsaan - NKRI (Desentralisasi & Pasal 18 UUD 1945). Langkah 1 - Tandai dua sisi di soal. Sisi daerah: 'menentukan pemimpin wilayahnya yang memahami kebutuhan lokal'. Sisi pusat: 'tanpa melepaskan ikatan koordinasi dengan pemerintah pusat'. Langkah 2 - Periksa tiap opsi memuat sisi mana. A dan B hanya sisi daerah. C hanya sisi pusat. E hanya manfaat pelayanan. D memuat desentralisasi demokratis (daerah) dan keutuhan nasional (pusat). Langkah 3 - Perhatikan pertanyaannya. 'Mekanisme tersebut menegaskan bahwa NKRI ....' Yang dicari adalah prinsip susunan negara, bukan manfaat. Langkah 4 - Patokan. Bila soal menggabungkan dua kutub, jawaban benar biasanya menggabungkan kedua kutub itu. Jebakan TWK Opsi B dan C sangat rapat karena masing-masing benar separuh. Jangan terkecoh: benar separuh tidak cukup bila soal menyuruh menggabungkan dua sisi. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah kondisi perjuangan tahun 1948 saat Sjafruddin Prawiranegara mengemban tugas negara, istrinya Tengku Halimah tetap berjualan sukun goreng demi menopang ekonomi keluarga dan menegaskan bahwa kerja keras halal jauh lebih mulia daripada meminta pertolongan pejabat. Nilai integritas yang menonjol dalam kisah tersebut adalah ....",
+      "pilihan": {
+        "A": "Kesadaran menjaga kehormatan keluarga dengan mengandalkan usaha sendiri.",
+        "B": "Ketabahan mendampingi pengabdian pasangan dalam situasi perjuangan yang berat.",
+        "C": "Kemandirian mengelola sumber penghasilan halal untuk menopang rumah tangga.",
+        "D": "Keuletan menghadapi kesulitan ekonomi dengan menjaga martabat serta kemandirian.",
+        "E": "Keteguhan menanamkan nilai kejujuran dan harga diri kepada generasi penerus."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Kemandirian dan kerja keras menjaga martabat keluarga pejabat agar tidak bergantung pada belas kasihan atau keistimewaan kekuasaan. Kisah ini memuat dua pesan sekaligus: pertama, ulet menghadapi kesulitan ekonomi (berjualan sukun goreng). Kedua, menjaga martabat dan kemandirian (tidak mau meminta bantuan pejabat). Cek opsi ✗ A. Menjaga kehormatan dengan usaha sendiri sudah dekat, tetapi belum menyertakan unsur keuletan menghadapi kesulitan ekonomi masa perjuangan. ✗ B. Ketabahan mendampingi pasangan hanya menggambarkan dukungan batin, belum menyoroti kerja keras berjualan sukun goreng. ✗ C. Kemandirian mengelola penghasilan halal cukup rapat, tetapi belum merangkum ketegasan menjaga martabat di tengah kesulitan. ✓ D. Memilih berjualan sukun goreng daripada meminta bantuan pejabat menunjukkan keuletan bekerja keras sekaligus menjaga martabat dan kemandirian. Dua pesan cerita terangkum. ✗ E. Menanamkan harga diri kepada anak adalah efek pendidikannya. Soal tidak membahas anak, melainkan keteladanan kerja keras yang bermartabat itu sendiri. Unsur terkait Integritas Etos (Kerja Keras, Mandiri, & Harga Diri Halal). Langkah 1 - Tandai kata kunci. 'Tetap berjualan sukun goreng' dan 'kerja keras halal jauh lebih mulia daripada meminta pertolongan pejabat'. Langkah 2 - Pecah cerita menjadi dua pesan. Pesan satu: tetap bekerja di tengah kesulitan (ulet). Pesan dua: tidak mau meminta pertolongan demi martabat dan kemandirian. Langkah 3 - Cek setiap opsi dengan dua pesan itu. A dan C hanya memuat sisi usaha sendiri. B hanya sisi dukungan batin. E tentang anak. D memuat keuletan menghadapi kesulitan sekaligus martabat dan kemandirian. Langkah 4 - Patokan. Bila cerita membawa dua pesan, jawaban terbaik biasanya yang merangkum dua-duanya. Jebakan TWK Opsi A dan C sangat rapat karena sama-sama menangkap inti pesan kisah. Namun masing-masing hanya setengah. Waspadai opsi yang benar tetapi tidak lengkap. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pengenalan kisah perjuangan tokoh-tokoh dari berbagai daerah di Indonesia dalam pembelajaran nasional berperan penting menumbuhkan rasa memiliki bahwa kemerdekaan diraih lewat pengorbanan bersama seluruh wilayah. Nilai strategis dari upaya tersebut adalah ....",
+      "pilihan": {
+        "A": "Menumbuhkan kebanggaan generasi muda terhadap kekayaan sejarah di daerahnya.",
+        "B": "Memperlihatkan bahwa setiap daerah memiliki kontribusi setara dalam membentuk bangsa.",
+        "C": "Memperkaya pemahaman warga mengenai beragam strategi perjuangan kemerdekaan.",
+        "D": "Menghargai jasa para pejuang lokal yang telah mengorbankan jiwa dan raga.",
+        "E": "Memperkuat kesadaran kolektif akan pentingnya merawat warisan nilai kepahlawanan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Kemerdekaan Indonesia adalah hasil perjuangan kolektif dari seluruh penjuru Nusantara. Mengakui kontribusi tiap daerah memperkuat rasa persatuan dan kesetaraan nasional. Kata kunci soal: 'pengorbanan bersama seluruh wilayah'. Nilai strategisnya harus berkaitan dengan peran semua wilayah, bukan hanya satu daerah. Cek opsi ✗ A. Kebanggaan terhadap sejarah daerah sendiri masih berpusat pada lingkup lokal, belum menghubungkannya dengan pengorbanan bersama seluruh wilayah. ✓ B. Mengangkat kisah tokoh dari berbagai daerah menegaskan bahwa setiap wilayah memiliki kontribusi setara dalam membentuk bangsa Indonesia. ✗ C. Memperkaya pemahaman strategi perjuangan berfokus pada pengetahuan sejarah teknis, bukan rasa memiliki bersama. ✗ D. Menghargai jasa pejuang lokal adalah sikap penghormatan moral, belum menjawab dimensi kesetaraan antardaerah. ✗ E. Merawat nilai kepahlawanan masih umum dan tidak menyoroti keterwakilan seluruh wilayah Nusantara. Unsur terkait Nasionalisme (Penghargaan Keberagaman & Sejarah Bersama). Langkah 1 - Tandai kata kunci. 'Tokoh dari berbagai daerah' dan 'kemerdekaan diraih lewat pengorbanan bersama seluruh wilayah'. Langkah 2 - Cari kata 'seluruh' dan 'bersama'. Soal menekankan semua wilayah berkontribusi. Opsi yang benar harus mengandung gagasan 'semua daerah' atau 'setara'. Langkah 3 - Uji opsi. A dan D hanya menyebut sejarah atau pejuang di daerah sendiri. C menyebut strategi perjuangan. E menyebut nilai kepahlawanan secara umum. B menyebut setiap daerah berkontribusi setara. Langkah 4 - Hubungkan ke 'nilai strategis'. Mengakui kesetaraan kontribusi daerah mempersatukan, dan itulah nilai strategis bagi bangsa. Jebakan TWK Opsi A dan D sangat rapat karena sama-sama mengangkat tokoh daerah. Jebakannya: keduanya berhenti di tingkat daerah atau penghormatan, tidak sampai pada kesetaraan seluruh wilayah dalam membentuk bangsa. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meski sempat menghadapi keterbatasan biaya dan penolakan lingkungan adat, Dewi Sartika tetap bekerja keras mendirikan Sakola Istri agar kaum perempuan pribumi memperoleh keterampilan serta pendidikan yang layak. Nilai integritas paling utama dari perjuangan tokoh perempuan tersebut adalah ....",
+      "pilihan": {
+        "A": "Keberanian mendobrak keterbatasan tradisi demi memperluas akses pendidikan warga.",
+        "B": "Keteguhan menjaga kemandirian lembaga pendidikan di tengah keterbatasan dana.",
+        "C": "Komitmen memberdayakan keterampilan masyarakat lokal agar lebih mandiri.",
+        "D": "Tanggung jawab moral memperjuangkan kemajuan sosial melalui jalur pendidikan.",
+        "E": "Ketekunan membangun kesadaran masyarakat akan pentingnya peran perempuan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Integritas Dewi Sartika memadukan keberanian menembus penolakan tradisi dengan kerja keras memperluas akses pendidikan bagi kelompok yang terpinggirkan. Kata 'paling utama' menyuruh kita memilih nilai yang paling menonjol dari tantangan terberat di cerita, yaitu penolakan lingkungan adat. Cek opsi ✓ A. Bekerja keras menembus penolakan adat dan keterbatasan biaya demi membuka sekolah mencerminkan keberanian mendobrak keterbatasan demi memperluas akses pendidikan. ✗ B. Menjaga kemandirian lembaga di tengah keterbatasan dana baru menangkap sisi pengelolaan biaya, belum menyentuh keberanian menghadapi penolakan adat. ✗ C. Memberdayakan keterampilan masyarakat adalah salah satu tujuan belajar di kelas, bukan inti keberanian mendirikan sekolah di tengah penolakan. ✗ D. Tanggung jawab moral melalui pendidikan sangat rapat, tetapi kurang menonjolkan pergulatan menghadapi penolakan lingkungan adat. ✗ E. Membangun kesadaran peran perempuan adalah dampak jangka panjang, bukan nilai keberanian langsung saat menghadapi hambatan awal. Unsur terkait Integritas Sosial & Sikap (Berani, Peduli, & Kerja Keras). Langkah 1 - Tandai tantangan di soal. Ada dua: 'keterbatasan biaya' dan 'penolakan lingkungan adat'. Yang kedua adalah hambatan yang paling berat karena berasal dari tradisi sekitar. Langkah 2 - Tandai tindakannya. 'Tetap bekerja keras mendirikan Sakola Istri'. Artinya ia maju terus walau ditolak. Langkah 3 - Cari nilai yang menjawab tantangan terberat. Menembus penolakan tradisi membutuhkan keberanian. Opsi A menyebut langsung 'mendobrak keterbatasan tradisi'. Langkah 4 - Uji B dan D. B hanya menjawab tantangan dana, D hanya menyebut jalur pendidikan. Keduanya tidak menyentuh penolakan adat. Jebakan TWK Opsi B dan D sangat rapat karena sama-sama benar dalam kisah Dewi Sartika. Jebakannya: keduanya mengabaikan tantangan paling menonjol dalam soal. Pada pertanyaan 'paling utama', cari tantangan terberat, lalu cari nilai yang menjawabnya. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Selama menjalankan tugas sebagai dokter pemerintah di berbagai daerah, Dr. Soetomo kerap memberikan pengobatan gratis kepada rakyat miskin sekaligus menggerakkan kesadaran kebangsaan melalui organisasi modern pertama. Sikap tokoh tersebut mencerminkan nilai integritas berupa ....",
+      "pilihan": {
+        "A": "Ketulusan membangun solidaritas sosial bersama kelompok masyarakat terpelajar.",
+        "B": "Kedisiplinan menjalankan tugas profesi kesehatan sesuai etika kedokteran.",
+        "C": "Kemandirian membiayai kegiatan sosial kemasyarakatan di luar jam dinas.",
+        "D": "Tanggung jawab menjaga kepercayaan masyarakat terhadap layanan kesehatan publik.",
+        "E": "Kepedulian kemanusiaan dan pengabdian profesi untuk mengangkat martabat rakyat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Integritas profesi Dr. Soetomo memadukan kepedulian nyata kepada rakyat kecil lewat layanan kesehatan tanpa pamrih dengan pengabdian untuk memajukan martabat bangsa. Soal memuat dua kegiatan: mengobati rakyat miskin secara gratis dan menggerakkan kesadaran kebangsaan. Jawaban terbaik harus menaungi keduanya. Cek opsi ✗ A. Solidaritas dengan kelompok terpelajar hanya menangkap sisi organisasi, belum merangkum pengobatan gratis bagi rakyat miskin. ✗ B. Menjalankan tugas sesuai etika kedokteran adalah kewajiban standar profesi, belum menonjolkan kerelaan mengobati rakyat miskin secara gratis. ✗ C. Kemandirian membiayai kegiatan di luar jam dinas bukan fokus utama. Fokusnya adalah empati sosial kepada warga kurang mampu. ✗ D. Kepercayaan terhadap layanan kesehatan publik adalah dampak positif, bukan dorongan batin kepedulian tokohnya. ✓ E. Mengobati rakyat miskin secara gratis sambil menggerakkan kebangkitan bangsa mencerminkan kepedulian kemanusiaan dan pengabdian profesi. Dua kegiatan di soal terangkum. Unsur terkait Integritas Sosial (Peduli & Pengabdian Profesi). Langkah 1 - Tandai kata kunci. 'Pengobatan gratis kepada rakyat miskin' dan 'menggerakkan kesadaran kebangsaan'. Langkah 2 - Bayangkan sosoknya. Seorang dokter yang tidak hanya mengobati orang mampu, tetapi juga mengobati rakyat miskin tanpa bayaran, sekaligus membangkitkan semangat kemajuan bangsanya. Langkah 3 - Gabungkan dua kegiatan menjadi satu nilai. Mengobati tanpa bayaran adalah kepedulian kemanusiaan. Menggerakkan kesadaran bangsa adalah pengabdian untuk martabat rakyat. Langkah 4 - Singkirkan opsi yang hanya soal profesi. B (etika kedokteran) dan D (kepercayaan layanan kesehatan) bicara soal dokter secara umum, bukan kepedulian yang menonjol dalam kisah ini. Jebakan TWK Opsi B dan D sangat rapat karena sama-sama berkaitan dengan profesi dokter. Namun etika standar dan kepercayaan publik berlaku bagi dokter mana pun. Soal ini menanyakan sikap khas tokohnya, yaitu kepedulian kepada rakyat miskin. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kepatuhan tenaga medis dan pekerja industri menerapkan standar keselamatan kerja secara ketat tidak hanya melindungi diri sendiri, tetapi juga menjaga kelangsungan layanan vital bagi masyarakat. Sikap profesional tersebut mencerminkan nilai bela negara berupa ....",
+      "pilihan": {
+        "A": "Kedisiplinan mematuhi standar operasional prosedur di lingkungan kerja masing-masing.",
+        "B": "Ketelitian menjaga kualitas layanan publik agar tetap optimal setiap hari.",
+        "C": "Kesadaran melindungi rekan kerja dari potensi risiko kecelakaan di lapangan.",
+        "D": "Komitmen mewujudkan budaya kerja yang profesional, tertib, dan aman.",
+        "E": "Tanggung jawab menjaga keselamatan diri dan keberlangsungan fungsi layanan bangsa."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Bela negara sesuai profesi menuntut pekerja menjaga keselamatan agar layanan publik dan produksi vital negara tidak lumpuh akibat kelalaian. Soal menyebut dua manfaat: melindungi diri sendiri dan menjaga kelangsungan layanan vital bagi masyarakat. Opsi terbaik harus memuat kedua manfaat itu. Cek opsi ✗ A. Mematuhi SOP hanya aspek kedisiplinan internal, belum menyoroti dampak bagi layanan vital masyarakat. ✗ B. Ketelitian menjaga kualitas layanan adalah etos kerja umum, belum menyentuh aspek keselamatan kerja. ✗ C. Melindungi rekan kerja hanya mencakup lingkup internal tim, belum sampai ke masyarakat luas. ✗ D. Budaya kerja profesional dan aman adalah kondisi ideal tempat kerja, belum menghubungkannya dengan fungsi vital bangsa. ✓ E. Menjaga keselamatan kerja berarti melindungi diri sekaligus memastikan layanan vital bagi masyarakat terus berjalan. Dua hal di soal terangkum. Unsur terkait Bela Negara (Pengabdian Sesuai Profesi & Tanggung Jawab). Langkah 1 - Tandai kata kunci. 'Melindungi diri sendiri' dan 'menjaga kelangsungan layanan vital bagi masyarakat'. Dua hal, diikat oleh 'tidak hanya ..., tetapi juga ....'. Langkah 2 - Gunakan kata 'tidak hanya ..., tetapi juga' sebagai ceklis. Opsi yang benar harus memuat sisi pribadi (diri sendiri) dan sisi publik (layanan bagi masyarakat). Langkah 3 - Cek opsi. A, B, C, D hanya berbicara tentang lingkup kerja atau kantor. Hanya E yang menyebut 'keselamatan diri' dan 'keberlangsungan fungsi layanan bangsa'. Langkah 4 - Hubungkan ke bela negara. Layanan vital yang berhenti bisa merugikan banyak orang, sehingga menjaganya adalah bentuk pengabdian. Jebakan TWK Opsi A dan D sangat rapat karena sama-sama berhubungan dengan keselamatan kerja. Namun keduanya berhenti di lingkungan kerja, tidak sampai ke dampaknya bagi bangsa. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-16-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Cermati kalimat berikut: \"Untuk meningkatkan kwalitas pelayanan publik, instansi tersebut mengubah sistim antrean serta memberi ijin akses pengaduan berdasar azas keterbukaan.\" Perbaikan seluruh kata tidak baku dalam kalimat tersebut sesuai KBBI adalah ....",
+      "pilihan": {
+        "A": "kualitas, sistim, izin, asas",
+        "B": "kualitas, sistem, izin, asas",
+        "C": "kwalitas, sistem, izin, azas",
+        "D": "kualitas, sistem, ijin, asas",
+        "E": "kualitas, sistem, izin, azas"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Menurut KBBI dan kaidah EYD V, bentuk baku adalah 'kualitas' (bukan kwalitas), 'sistem' (bukan sistim), 'izin' (bukan ijin), dan 'asas' (bukan azas). Soal meminta perbaikan seluruh kata tidak baku, jadi jawaban yang benar harus benar pada keempat kata sekaligus. Satu kata keliru saja membuat opsi gugur. Cek opsi ✗ A. Salah pada kata 'sistim'; bentuk bakunya adalah 'sistem' (huruf e, seperti apotek dan atlet). ✓ B. Keempat bentuk bakunya menurut KBBI adalah kualitas, sistem, izin, dan asas. Seluruh kata tidak baku di kalimat sudah diperbaiki. ✗ C. Salah pada 'kwalitas' (bakunya kualitas) dan 'azas' (bakunya asas). ✗ D. Salah pada 'ijin'; huruf yang baku adalah z ('izin', bukan j). ✗ E. Salah pada 'azas'; bentuk bakunya memakai huruf s: 'asas' (seperti hakikat dan nasihat). Unsur terkait Bahasa Indonesia (Penulisan Kata Baku & EYD V). Langkah 1 - Daftar kata yang dicurigai. Dari kalimat: 'kwalitas', 'sistim', 'ijin', 'azas'. Langkah 2 - Perbaiki satu per satu. 'Kwalitas' menjadi 'kualitas' (pakai u, bukan w; seperti kuitansi dan jadwal). 'Sistim' menjadi 'sistem' (pakai e, seperti ekosistem). 'Ijin' menjadi 'izin' (pakai z, bukan j; seperti zaman dan ijazah). 'Azas' menjadi 'asas' (pakai s, bukan z). Langkah 3 - Cocokkan kombinasi. Hasil perbaikan: kualitas, sistem, izin, asas. Cari opsi yang urutannya persis seperti itu. Langkah 4 - Eliminasi cepat. A salah di kata kedua. C salah di kata pertama dan keempat. D salah di kata ketiga. E salah di kata keempat. Hanya B yang benar semua. Jebakan TWK Opsi E sangat sering mengecoh karena banyak orang mengira kata 'asas' ditulis dengan huruf z. Teknik aman: periksa keempat kata satu per satu, jangan berhenti ketika tiga kata sudah benar. ✓ Jawaban: B Campuran #16 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 16.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

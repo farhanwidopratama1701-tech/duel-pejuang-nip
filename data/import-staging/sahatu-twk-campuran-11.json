@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-11",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 11.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-11-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sistem pemerintahan presidensial menurut UUD 1945, Presiden dipilih langsung oleh rakyat dengan masa jabatan tetap sebagai kepala negara sekaligus kepala pemerintahan. Pengaturan kedudukan tersebut terutama dimaksudkan untuk ....",
+      "pilihan": {
+        "A": "memperkuat legitimasi politik pemerintahan terpilih",
+        "B": "menjaga stabilitas pemerintahan selama masa jabatan",
+        "C": "menegaskan kedaulatan rakyat dalam pemilihan pemimpin",
+        "D": "memperjelas tanggung jawab eksekutif kepada rakyat",
+        "E": "menyelaraskan pelaksanaan program pembangunan nasional"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Dalam sistem presidensial, Presiden dipilih langsung oleh rakyat dan menjabat selama masa yang sudah ditetapkan (di Indonesia 5 tahun). Pegang satu kata kunci: masa jabatan tetap. Selama masa itu berjalan, Presiden tidak bisa dijatuhkan begitu saja oleh DPR hanya karena berbeda sikap politik. Bayangkan kontrak kerja lima tahun yang tidak bisa diputus di tengah jalan hanya karena ada yang tidak suka. Dengan begitu pemerintahan bisa bekerja tenang sampai periode selesai, dan itulah yang disebut stabil. Cek opsi ✗ A. Legitimasi politik berarti pemerintah punya dasar yang kuat karena dipilih rakyat. Itu benar, tetapi asalnya dari frasa 'dipilih langsung oleh rakyat', bukan dari frasa 'masa jabatan tetap' yang menjadi pusat pertanyaan. ✓ B. Tepat! 'Masa jabatan tetap' membuat Presiden bekerja sampai akhir periode tanpa mudah diganti di tengah jalan, sehingga pemerintahan stabil. ✗ C. Kedaulatan rakyat terlihat dari pemilihan langsung. Sekali lagi, ini jawaban untuk frasa 'dipilih langsung', bukan untuk frasa 'masa jabatan tetap'. ✗ D. Tanggung jawab kepada rakyat adalah akibat dari dipilih langsung oleh rakyat. Ia bukan alasan mengapa masa jabatannya dibuat tetap. ✗ E. Menyelaraskan program pembangunan adalah pekerjaan koordinasi kabinet sehari-hari. Itu urusan menjalankan pemerintahan, bukan tujuan dari cara sistem presidensial disusun. Unsur terkait Pasal 4 dan Pasal 7 UUD 1945 (Sistem Presidensial). Langkah 1 – Pecah kalimat soal menjadi potongan-potongan. Ada tiga: (1) dipilih langsung oleh rakyat, (2) masa jabatan tetap, (3) kepala negara sekaligus kepala pemerintahan. Langkah 2 – Baca kalimat penutup soal: 'pengaturan kedudukan tersebut terutama dimaksudkan untuk ....'. Artinya kita mencari tujuan dari susunan jabatan presiden. Dari tiga potongan tadi, ciri yang paling khas pada sistem presidensial adalah masa jabatan tetap. Langkah 3 – Bandingkan dengan sistem lain agar maknanya terasa. Pada sistem parlementer, perdana menteri bisa jatuh kapan saja lewat mosi tidak percaya. Pada sistem presidensial, Presiden punya masa jabatan tetap. Hasil yang ingin dicapai: pemerintahan tidak mudah goyah, yaitu stabil (B). Langkah 4 – Cocokkan tiap opsi dengan potongan soal. A, C, dan D adalah akibat dari 'dipilih langsung'. E adalah urusan teknis kabinet. Hanya B yang nyambung dengan 'masa jabatan tetap'. Jebakan TWK Opsi A dan C berasal dari potongan 'dipilih langsung', bukan dari potongan 'masa jabatan tetap'. Pengecoh model ini benar secara isi, tetapi menjawab bagian soal yang keliru. Biasakan bertanya: opsi ini sedang menjawab bagian soal yang mana? ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          8,
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Negara Indonesia berkomitmen memajukan kesejahteraan umum serta mencerdaskan kehidupan bangsa sebagai bagian dari cita-cita kemerdekaan dalam Pembukaan UUD 1945. Komitmen konstitusional tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "kewajiban negara melindungi segenap tumpah darah",
+        "B": "semangat persatuan dalam kehidupan berbangsa",
+        "C": "pelaksanaan kedaulatan rakyat secara demokratis",
+        "D": "perwujudan negara hukum yang berkeadilan",
+        "E": "tanggung jawab mewujudkan keadilan sosial"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pembukaan UUD 1945 Alinea IV memuat empat tujuan negara. Dua di antaranya adalah memajukan kesejahteraan umum (soal kehidupan ekonomi rakyat) dan mencerdaskan kehidupan bangsa (soal pendidikan). Keduanya sama-sama bertujuan agar seluruh rakyat hidup layak dan terdidik secara adil. Itulah yang disebut keadilan sosial bagi seluruh rakyat Indonesia. Cek opsi ✗ A. Melindungi segenap tumpah darah memang kalimat dari Pembukaan UUD 1945 Alinea IV juga, tetapi isinya tentang pertahanan dan keamanan wilayah, bukan tentang kesejahteraan dan pendidikan. ✗ B. Semangat persatuan dikaitkan dengan Sila Ketiga Pancasila. Soal tidak membicarakan persatuan, melainkan kesejahteraan umum dan pencerdasan bangsa. ✗ C. Kedaulatan rakyat secara demokratis dikaitkan dengan Sila Keempat serta mekanisme pemilu dan perwakilan. Tidak ada kata di soal yang menunjuk ke sana. ✗ D. Negara hukum berkeadilan lebih dekat dengan penegakan aturan, pengadilan merdeka, dan perlindungan hak sipil, bukan dengan urusan kesejahteraan dan pendidikan. ✓ E. Tepat! Memajukan kesejahteraan umum dan mencerdaskan kehidupan bangsa adalah tanggung jawab utama negara untuk mewujudkan keadilan sosial. Unsur terkait Pembukaan UUD 1945 Alinea IV dan Sila Kelima Pancasila. Langkah 1 – Garis bawahi dua frasa di soal: 'memajukan kesejahteraan umum' dan 'mencerdaskan kehidupan bangsa'. Keduanya adalah tujuan negara yang tertulis di Pembukaan UUD 1945 Alinea IV. Langkah 2 – Tanyakan: dua frasa ini sedang membicarakan apa? Kesejahteraan umum berarti ekonomi rakyat, mencerdaskan berarti pendidikan. Keduanya soal memenuhi kebutuhan rakyat, dan hasil akhirnya adalah keadilan sosial bagi seluruh rakyat (E). Langkah 3 – Buat 'peta kecil' di kepala supaya tidak tertukar antar-tujuan negara. Kalau soal menyebut pertahanan atau keamanan, itu 'melindungi segenap tumpah darah' (A). Kalau soal menyebut ekonomi dan pendidikan, itu bermuara pada keadilan sosial (E). Jebakan TWK Opsi A sangat sering mengecoh karena kalimatnya juga persis dari Pembukaan UUD 1945 Alinea IV. Benar sebagai kutipan, tetapi isinya bukan yang ditanyakan. Cocokkan isi, jangan hanya mengandalkan rasa 'kok familiar'. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 atas permohonan warga negara. Kewenangan tersebut berfungsi utama untuk ....",
+      "pilihan": {
+        "A": "menjaga supremasi konstitusi dalam sistem hukum",
+        "B": "melindungi hak asasi setiap warga negara",
+        "C": "menegakkan keadilan melalui lembaga peradilan merdeka",
+        "D": "menjamin kepastian hukum bagi penyelenggaraan negara",
+        "E": "mewujudkan tata kelola perundang-undangan yang tertib"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci UUD 1945 adalah hukum paling tinggi di Indonesia. Kalau DPR dan Presiden membuat undang-undang yang isinya bertentangan dengan UUD 1945, Mahkamah Konstitusi berhak membatalkannya lewat uji materi (judicial review). Tujuannya agar kedudukan konstitusi tetap yang tertinggi. Itu disebut supremasi konstitusi. Cek opsi ✓ A. Tepat! Menguji undang-undang terhadap UUD 1945 fungsi utamanya adalah menjaga supremasi (keunggulan tertinggi) konstitusi dalam sistem hukum. ✗ B. Melindungi hak asasi warga adalah manfaat baik yang dirasakan ketika pasal yang merugikan dibatalkan. Namun tugas langsung MK adalah mengawal UUD 1945, sedangkan perlindungan hak adalah hasilnya. ✗ C. Peradilan merdeka adalah sifat umum kekuasaan kehakiman (baik MA maupun MK), bukan fungsi khusus pengujian undang-undang. ✗ D. Kepastian hukum adalah hasil yang ikut terjaga setelah norma diuji, bukan fungsi khas dari pengujian terhadap UUD. ✗ E. Tata kelola perundang-undangan yang tertib melibatkan penyusunan di DPR, pemerintah, dan harmonisasi kementerian. Itu proses membuat undang-undang, sedangkan MK menguji undang-undang terhadap UUD. Unsur terkait Pasal 24C Ayat (1) UUD 1945 (Supremasi Konstitusi). Langkah 1 – Bayangkan UUD 1945 sebagai 'aturan main utama' dalam sebuah permainan, dan undang-undang sebagai aturan tambahan di bawahnya. Aturan tambahan tidak boleh bertentangan dengan aturan utama. Langkah 2 – Siapa wasit kalau aturan tambahan melenceng? Mahkamah Konstitusi. Jadi tugas inti MK di soal ini adalah menjaga agar aturan utama (UUD 1945) tetap yang paling tinggi, yaitu supremasi konstitusi (A). Langkah 3 – Perhatikan kata 'berfungsi utama'. Fungsi utama berarti tugas yang langsung. Hak asasi, kepastian hukum, dan ketertiban memang baik, tetapi semuanya muncul sebagai hasil sesudah konstitusi dijaga. Jebakan TWK Opsi B menggoda karena soal menyebut 'atas permohonan warga negara'. Siapa yang mengajukan hanya menjelaskan pintu masuk perkaranya, sedangkan yang ditanyakan adalah fungsi utama kewenangan MK. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setiap rancangan undang-undang dibahas bersama oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama sebelum disahkan. Mekanisme ketatanegaraan tersebut merupakan perwujudan dari ....",
+      "pilihan": {
+        "A": "kerja sama antarlembaga tinggi negara",
+        "B": "penyerapan aspirasi rakyat melalui wakilnya",
+        "C": "pelaksanaan fungsi legislasi secara demokratis",
+        "D": "prinsip saling mengawasi dan mengimbangi kekuasaan",
+        "E": "tata cara pembentukan hukum nasional yang sah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Menurut Pasal 20 Ayat (2) UUD 1945, rancangan undang-undang harus mendapat persetujuan bersama DPR dan Presiden. DPR tidak bisa mengesahkan undang-undang sendirian tanpa Presiden, dan Presiden juga tidak bisa membuat undang-undang sendirian tanpa DPR. Inilah prinsip checks and balances, yaitu saling mengawasi dan mengimbangi. Cek opsi ✗ A. 'Kerja sama antarlembaga' baru menggambarkan bentuk luarnya saja. Ia belum menjelaskan prinsip ketatanegaraan mengapa kedua lembaga wajib sepakat. ✗ B. Menyerap aspirasi rakyat adalah tugas DPR sebagai wakil rakyat. Opsi ini belum menjelaskan mengapa Presiden juga harus ikut memberi persetujuan. ✗ C. Fungsi legislasi yang demokratis terlalu umum dan tidak menjelaskan hubungan saling mengontrol antara dua cabang kekuasaan. ✓ D. Tepat! Keharusan persetujuan bersama DPR (legislatif) dan Presiden (eksekutif) adalah perwujudan prinsip saling mengawasi dan mengimbangi (checks and balances). ✗ E. Tata cara pembentukan hukum yang sah hanya menyebut sisi prosedurnya, bukan prinsip pembatasan kekuasaan yang ada di baliknya. Unsur terkait Pasal 20 Ayat (2) UUD 1945 (Checks and Balances). Langkah 1 – Temukan detail paling istimewa di soal: undang-undang dibahas 'bersama' dan butuh 'persetujuan bersama' DPR dan Presiden. Pertanyaan pentingnya: mengapa tidak cukup satu lembaga saja? Langkah 2 – Bayangkan kalau hanya satu lembaga yang menentukan aturan. Ia bisa membuat aturan semaunya sendiri. Dengan dua lembaga yang harus sama-sama setuju, masing-masing menjadi 'pengerem' bagi yang lain, sehingga tidak ada yang terlalu berkuasa. Itulah saling mengawasi dan mengimbangi (D). Langkah 3 – Waspadai opsi yang benar menurut bahasa sehari-hari tetapi 'terlalu umum'. Kerja sama (A) dan fungsi legislasi (C) memang benar, tetapi tidak menjawab 'mengapa keduanya wajib sepakat'. Dalam TWK, pilih istilah ketatanegaraan yang paling tajam. Jebakan TWK Opsi A dan C sama-sama benar menurut bahasa sehari-hari, tetapi kalah tajam dibanding istilah ketatanegaraan 'saling mengawasi dan mengimbangi'. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah daerah diberi kewenangan mengurus urusan pemerintahan menurut asas otonomi dan tugas pembantuan dalam bingkai Negara Kesatuan Republik Indonesia. Penerapan asas tersebut terutama bertujuan untuk ....",
+      "pilihan": {
+        "A": "menggali potensi ekonomi unggulan tiap wilayah",
+        "B": "menghormati keragaman budaya masyarakat setempat",
+        "C": "mempercepat kesejahteraan melalui pelayanan publik dekat",
+        "D": "mendorong partisipasi warga dalam pembangunan daerah",
+        "E": "memperkuat tata kelola pemerintahan di tingkat lokal"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Menurut Pasal 18 UUD 1945, pemerintah daerah diberi otonomi supaya keputusan dan layanan pemerintah tidak perlu menunggu proses panjang dari Jakarta. Dengan layanan yang dekat dengan warga, kesejahteraan bisa tercapai lebih cepat. Jadi inti tujuan otonomi: pelayanan publik yang dekat dan cepat. Cek opsi ✗ A. Menggali potensi ekonomi unggulan adalah salah satu hal yang dikerjakan daerah setelah otonomi berjalan. Itu cara, bukan tujuan utama diberikannya otonomi. ✗ B. Menghormati keragaman budaya adalah prinsip yang wajib dijaga selama otonomi berjalan, sedangkan tujuan utamanya adalah pelayanan dan kesejahteraan rakyat. ✓ C. Tepat! Otonomi daerah terutama bertujuan mempercepat terwujudnya kesejahteraan masyarakat melalui pelayanan publik yang dekat dengan kebutuhan lokal. ✗ D. Mendorong partisipasi warga adalah sarana pendukung agar pembangunan lokal berjalan baik, bukan tujuan pokok. ✗ E. Memperkuat tata kelola pemerintahan lokal adalah alat manajerial agar pelayanan publik dapat dijalankan dengan baik, bukan tujuan pokok. Unsur terkait Pasal 18 UUD 1945 (Otonomi Daerah dan NKRI). Langkah 1 – Mulai dari pertanyaan sederhana: untuk apa negara kesatuan repot-repot membagi kewenangan kepada gubernur, bupati, dan wali kota? Jawab dengan akal sehat: negara ini luas, dan kalau semua urusan warga harus diurus pusat, rakyat akan menunggu lama. Langkah 2 – Karena itu hasil akhir yang dikejar adalah kesejahteraan yang lebih cepat lewat layanan yang dekat dengan warga (C). Langkah 3 – Pakai trik tiga lapisan. Tujuan menjawab 'untuk apa'. Cara menjawab 'bagaimana'. Prinsip pendukung menjawab 'apa yang harus dijaga'. A, D, dan E adalah cara atau alat pendukung. B adalah prinsip yang dijaga. C adalah tujuan. Soal bertanya 'bertujuan untuk', jadi pilih tujuan. Jebakan TWK Opsi A dan D sama-sama positif, tetapi posisinya sebagai cara atau pendukung. Kata 'terutama bertujuan' meminta kita memilih tujuan pokok, bukan alat untuk mencapainya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kemerdekaan pers dijamin sebagai hak asasi warga negara agar media massa dapat menyampaikan informasi publik secara bebas dan bertanggung jawab. Keberadaan pers yang merdeka menjadi penting dalam demokrasi karena ....",
+      "pilihan": {
+        "A": "sarana edukasi publik mengenai isu kenegaraan",
+        "B": "instrumen kontrol sosial atas penyelenggaraan kekuasaan",
+        "C": "saluran penyampaian aspirasi masyarakat kepada pemerintah",
+        "D": "penghubung komunikasi antara negara dan warga",
+        "E": "pendorong keterbukaan informasi di ruang publik"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Alasan pers harus merdeka (bebas dari sensor dan pembredelan pemerintah) adalah agar pers berani mengawasi kekuasaan tanpa rasa takut. Fungsi itu disebut kontrol sosial, dan karena itu pers dijuluki pilar keempat demokrasi. Cek opsi ✗ A. Edukasi publik tetap bisa berjalan walaupun media dikontrol negara, jadi bukan alasan utama mengapa pers wajib merdeka. ✓ B. Tepat! Tanpa kemerdekaan dari tekanan pemerintah, pers tidak akan berani menjalankan kontrol sosial atas penyimpangan kekuasaan. ✗ C. Saluran aspirasi sudah dijalankan oleh DPR, DPD, dan forum musyawarah. Pers punya tugas khusus yang berbeda, yaitu pengawasan yang independen. ✗ D. Media yang menjadi corong pemerintah pun masih bisa menjadi penghubung komunikasi, tetapi tidak bisa mengkritisi penguasa. ✗ E. Keterbukaan informasi adalah bahan baku beritanya, sedangkan tujuan politiknya dalam demokrasi adalah mengawasi kekuasaan. Unsur terkait Pasal 28F UUD 1945 dan Demokrasi (Pilar Keempat). Langkah 1 – Kata kunci soal ini adalah 'merdeka'. Merdeka dari siapa? Dari tekanan penguasa. Maka pertanyaannya: fungsi pers yang mana yang paling terancam kalau pers tidak merdeka? Langkah 2 – Pakai 'uji MATI'. Bayangkan pers disensor penguasa. Edukasi (A) dan komunikasi dua arah (D) masih bisa berjalan walaupun media dikontrol. Yang pasti mati adalah kemampuan mengawasi dan mengkritik penguasa (B). Langkah 3 – Karena fungsi kontrol adalah yang paling bergantung pada kemerdekaan pers, itulah alasan paling kuat mengapa pers yang merdeka penting dalam demokrasi. Jebakan TWK Opsi C dan E sangat dekat dan sering menjebak. Aspirasi dan keterbukaan informasi memang bagian dari peran media, tetapi tidak ada yang sekuat 'mengawasi kekuasaan' sebagai alasan mengapa pers harus merdeka. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan beribadat menurut agama serta kepercayaannya itu. Ketentuan konstitusi tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "semangat toleransi antarumat beragama di masyarakat",
+        "B": "penghormatan terhadap nilai moral dan ketuhanan",
+        "C": "upaya menjaga kerukunan hidup dalam keberagaman",
+        "D": "pengakuan atas kemajemukan keyakinan bangsa Indonesia",
+        "E": "perlindungan negara atas hak asasi berkeyakinan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pasal 29 Ayat (2) UUD 1945 dibuka dengan kata 'Negara menjamin'. Artinya negara adalah pihak yang wajib melindungi kebebasan setiap penduduk untuk memeluk agama dan beribadat. Dalam bahasa hak asasi manusia, ini adalah perlindungan negara atas hak asasi berkeyakinan. Cek opsi ✗ A. Toleransi adalah sikap saling menghormati antarwarga di masyarakat, sedangkan ayat ini berbicara tentang kewajiban hukum negara. ✗ B. Nilai moral dan ketuhanan sebagai dasar negara lebih tepat dikaitkan dengan Sila Pertama Pancasila dan Pasal 29 Ayat (1). ✗ C. Menjaga kerukunan hidup adalah suasana sosial yang diharapkan, bukan tindakan hukum langsung dari frasa 'negara menjamin'. ✗ D. Pengakuan atas kemajemukan baru mengakui bahwa keyakinan di Indonesia beragam. Belum ada penegasan bahwa negara menjamin dan melindungi. ✓ E. Tepat! Kata 'Negara menjamin kemerdekaan tiap-tiap penduduk' secara langsung mencerminkan perlindungan negara atas hak asasi berkeyakinan. Unsur terkait Pasal 29 Ayat (2) dan Pasal 28E UUD 1945. Langkah 1 – Cari 'pelaku' dan 'kata kerja' di kalimat soal. Pelakunya: Negara. Kata kerjanya: menjamin kemerdekaan tiap penduduk. Langkah 2 – Cari opsi yang memakai pelaku dan pekerjaan yang sama. Opsi A, C, dan D menyorot sikap warga atau suasana masyarakat. Hanya E yang menempatkan negara sebagai pelindung hak. Langkah 3 – Cara cepatnya: kalau subjek soal adalah negara dan kata kerjanya 'menjamin', pilih jawaban yang berbunyi 'perlindungan negara atas hak', bukan 'sikap saling menghormati antarwarga'. Jebakan TWK Opsi A dan C sangat kuat mengecoh karena sama-sama membahas agama. Ingat, yang ditanya bukan topik agamanya, melainkan siapa yang berkewajiban: negara. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kekuasaan kehakiman merupakan kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan di Indonesia. Prinsip kemandirian peradilan tersebut sangat penting untuk ....",
+      "pilihan": {
+        "A": "menjamin objektivitas putusan bebas intervensi kekuasaan",
+        "B": "meningkatkan kepercayaan publik terhadap lembaga hukum",
+        "C": "mewujudkan ketertiban sosial dalam kehidupan bermasyarakat",
+        "D": "memberikan kepastian hukum bagi pencari keadilan",
+        "E": "menjaga wibawa aparat penegak hukum negara"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Dalam Pasal 24 Ayat (1) UUD 1945, kata 'merdeka' berarti kekuasaan kehakiman berdiri sendiri dan tidak boleh didikte oleh Presiden, DPR, maupun pihak berkepentingan lainnya saat memeriksa dan memutus perkara. Cek opsi ✓ A. Tepat! Kemandirian peradilan secara langsung menjamin setiap putusan hakim objektif berdasarkan hukum dan bebas dari intervensi kekuasaan. ✗ B. Kepercayaan publik adalah akibat baik yang muncul setelah masyarakat melihat putusan pengadilan berjalan adil dan objektif. ✗ C. Ketertiban sosial adalah tujuan umum seluruh sistem hukum dan norma masyarakat, bukan kekhususan prinsip kemandirian hakim. ✗ D. Kepastian hukum adalah tujuan aturan tertulis secara umum, sedangkan makna khusus 'merdeka' adalah bebas dari campur tangan pihak lain. ✗ E. Wibawa aparat penegak hukum adalah dampak yang terbangun dari konsistensi integritas peradilan. Unsur terkait Pasal 24 Ayat (1) UUD 1945 (Negara Hukum). Langkah 1 – Mulai dari makna kata 'merdeka': bebas dari tekanan pihak lain. Jadi kemandirian peradilan adalah soal siapa yang tidak boleh mempengaruhi hakim. Langkah 2 – Bayangkan seorang hakim bisa ditelepon atau ditekan pejabat agar memenangkan pihak tertentu. Keadilan pasti hancur. Karena itu kemandirian penting terutama agar putusan objektif dan bebas intervensi kekuasaan (A). Langkah 3 – Pakai urutan sebab-akibat. Hakim merdeka, lalu putusan objektif, baru kemudian muncul kepercayaan publik, kepastian hukum, ketertiban, dan wibawa aparat. A adalah 'sebab langsung', sedangkan B, C, D, E adalah 'akibat'. Pilih yang paling dekat dengan sebabnya. Jebakan TWK Opsi B dan D benar sebagai dampak dari peradilan yang baik. Namun soal bertanya mengapa kemandirian 'sangat penting', yaitu alasan terdekatnya, bukan dampak-dampak yang muncul sesudahnya. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Badan Pemeriksa Keuangan yang bebas dan mandiri bertugas memeriksa pengelolaan serta tanggung jawab keuangan negara lalu melaporkan hasilnya kepada lembaga perwakilan. Mekanisme tersebut terutama mencerminkan ....",
+      "pilihan": {
+        "A": "tertib administrasi dalam penyusunan anggaran negara",
+        "B": "efisiensi penggunaan belanja pemerintah pusat dan daerah",
+        "C": "sinergi pengawasan antarlembaga tinggi negara",
+        "D": "akuntabilitas dan transparansi pengelolaan keuangan publik",
+        "E": "pencegahan kebocoran anggaran dalam proyek pembangunan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Uang negara berasal dari rakyat melalui pajak dan sumber daya publik. Karena itu pemerintah tidak boleh memeriksa uangnya sendiri. Harus ada lembaga independen (BPK) yang memeriksa, lalu melaporkan hasilnya kepada wakil rakyat sebagai bentuk pertanggungjawaban yang terbuka. Cek opsi ✗ A. Penyusunan anggaran adalah tahap awal yang dilakukan pemerintah bersama DPR, sedangkan BPK memeriksa pengelolaan dan tanggung jawab setelah anggaran dijalankan. ✗ B. Efisiensi belanja hanyalah salah satu aspek dalam audit kinerja, belum merangkum makna pelaporan resmi kepada wakil rakyat. ✗ C. Sinergi pengawasan antarlembaga baru menggambarkan hubungan kerjanya, bukan prinsip utama pengelolaan uang rakyat. ✓ D. Tepat! Pemeriksaan oleh BPK yang mandiri dan pelaporannya kepada DPR/DPD/DPRD mencerminkan akuntabilitas dan transparansi pengelolaan keuangan publik. ✗ E. Pencegahan kebocoran adalah salah satu manfaat praktis dari pemeriksaan, yang berdiri di atas prinsip akuntabilitas dan transparansi. Unsur terkait Pasal 23E UUD 1945 (Akuntabilitas Keuangan Negara). Langkah 1 – Ikuti alurnya satu per satu: pemerintah mengelola uang rakyat, lalu BPK yang bebas dan mandiri memeriksa, lalu hasilnya diserahkan kepada wakil rakyat (DPR/DPD/DPRD). Langkah 2 – Beri nama untuk alur itu. Pengelola uang harus bisa mempertanggungjawabkan pengelolaannya, itu akuntabilitas. Pengelolaannya juga terbuka untuk diperiksa dan diketahui, itu transparansi. Itulah D. Langkah 3 – Perhatikan kata 'terutama mencerminkan'. Efisiensi (B) dan pencegahan kebocoran (E) adalah manfaat yang bisa lahir dari pemeriksaan. Tetapi mekanisme 'diperiksa mandiri lalu dilaporkan kepada wakil rakyat' secara langsung adalah akuntabilitas dan transparansi. Jebakan TWK Opsi B dan E sama-sama valid karena pemeriksaan keuangan memang membantu efisiensi dan mencegah kebocoran. Namun keduanya adalah manfaat, sedangkan soal menanyakan prinsip yang tercermin dari mekanismenya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali untuk memilih wakil rakyat dan pimpinan negara. Pelaksanaan pemilu berkala tersebut merupakan perwujudan dari ....",
+      "pilihan": {
+        "A": "hak politik warga negara dalam memilih",
+        "B": "pendidikan demokrasi bagi seluruh lapisan masyarakat",
+        "C": "mekanisme peralihan kekuasaan damai berlegitimasi rakyat",
+        "D": "keterlibatan partai politik dalam sistem pemerintahan",
+        "E": "upaya menjaga stabilitas politik nasional berkala"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam negara demokrasi konstitusional, kekuasaan tidak boleh diwariskan atau dipertahankan selamanya tanpa batas. Pemilu lima tahunan yang langsung, umum, bebas, rahasia, jujur, dan adil adalah cara resmi agar pergantian pemimpin berlangsung damai tanpa pertumpahan darah, sekaligus mendapat mandat yang sah dari rakyat. Cek opsi ✗ A. Hak politik warga dalam memilih baru melihat dari satu sisi (hak individu pemilih), belum merangkum fungsi pemilu berkala bagi negara. ✗ B. Pendidikan demokrasi adalah manfaat sosial yang menyertai pemilu, bukan tujuan ketatanegaraan utamanya. ✓ C. Tepat! Pemilu berkala dengan asas yang luber dan jurdil adalah mekanisme peralihan kekuasaan secara damai yang memperoleh legitimasi langsung dari rakyat. ✗ D. Keterlibatan partai politik hanyalah bagian dari mekanisme pencalonan peserta pemilu, bukan hakikat kedaulatan rakyat. ✗ E. Stabilitas politik nasional adalah kondisi yang ikut terjaga apabila proses peralihan kekuasaan berjalan jujur dan adil. Unsur terkait Pasal 22E UUD 1945 (Demokrasi dan Sirkulasi Kekuasaan). Langkah 1 – Ubah soal menjadi pertanyaan 'mengapa': mengapa pemilu harus diulang rutin setiap lima tahun untuk memilih pemimpin? Langkah 2 – Jawab dengan akal sehat. Kalau tidak ada pemilu berkala, pemimpin bisa bertahan tanpa batas, atau diganti lewat cara yang tidak damai. Pemilu berkala menjadi jalan resmi agar kekuasaan berganti dengan damai dan pemimpin baru punya dasar yang sah dari rakyat. Itulah C. Langkah 3 – Semua opsi memang 'berhubungan' dengan pemilu. Bedakan jenisnya: A adalah hak, B adalah manfaat sosial, D adalah bagian proses, E adalah hasil sampingan. Hanya C yang menjelaskan alasan paling mendasar mengapa pemilu berkala ada dalam sistem negara. Jebakan TWK Opsi A dan B sangat dekat dan sering mengecoh karena nyambung dengan pemilu. Namun A hanya melihat dari sisi pemilih dan B hanya manfaat sosial, bukan fungsi pemilu bagi sistem negara. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pengambilan keputusan bersama di lembaga permusyawaratan mengutamakan musyawarah untuk mencapai mufakat dengan mendengarkan pandangan seluruh perwakilan. Tata cara pengambilan keputusan tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "semangat kekeluargaan dalam kehidupan berbangsa",
+        "B": "penghormatan kesetaraan pendapat demi keadilan bersama",
+        "C": "upaya menjaga keharmonisan hubungan antaranggota rapat",
+        "D": "keterbukaan ruang dialog dalam merumuskan kebijakan",
+        "E": "tanggung jawab moral wakil rakyat kepada pemilih"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Dalam Sila Keempat Pancasila, musyawarah mufakat bukan sekadar duduk berkumpul. Intinya adalah memastikan setiap kelompok, baik besar maupun kecil, didengarkan pendapatnya secara setara sehingga keputusan akhir terasa adil bagi semua pihak. Cek opsi ✗ A. Semangat kekeluargaan adalah nilai umum hubungan sosial bangsa Indonesia, sedangkan frasa 'mendengarkan pandangan seluruh perwakilan' lebih spesifik menunjuk pada kesetaraan pendapat. ✓ B. Tepat! Mengutamakan mufakat dengan mendengar seluruh perwakilan mencerminkan penghormatan kesetaraan pendapat untuk melahirkan keadilan bersama. ✗ C. Keharmonisan hubungan anggota rapat adalah suasana kerja yang baik, bukan prinsip filosofis utama pengambilan keputusan. ✗ D. Keterbukaan ruang dialog adalah sarana teknis agar musyawarah berjalan, belum menyentuh tujuan keadilan bersama. ✗ E. Tanggung jawab moral wakil rakyat adalah kewajiban etis perwakilan secara umum, bukan ciri khas tata cara mufakat. Unsur terkait Sila Keempat Pancasila (Kerakyatan dan Permusyawaratan). Langkah 1 – Tandai frasa kunci di soal: 'mendengarkan pandangan seluruh perwakilan'. Perhatikan kata 'seluruh': tidak ada yang dilewati. Langkah 2 – Kenapa tidak langsung voting saja dari awal? Karena kalau langsung voting, suara kecil akan selalu kalah oleh suara besar. Dengan bermusyawarah dan mendengar semua pandangan lebih dulu, setiap pendapat dihormati setara sehingga keputusan akhirnya adil untuk bersama (B). Langkah 3 – Cocokkan potongan soal dengan opsi. 'Mendengar semua' sama dengan 'kesetaraan pendapat'. 'Keputusan yang diterima semua pihak' sama dengan 'keadilan bersama'. Kedua potongan itu hanya ada di B. Jebakan TWK Opsi A dan D sangat mirip maknanya dengan musyawarah, tetapi A terlalu umum (nilai kekeluargaan) dan D hanya sarana (ruang dialog). Cari opsi yang menangkap alasan mengapa semua pihak didengar. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya sekaligus menetapkan bahasa Indonesia sebagai bahasa persatuan nasional. Kebijakan konstitusional tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "penghargaan terhadap warisan leluhur di setiap daerah",
+        "B": "penguatan jati diri bangsa dalam pergaulan global",
+        "C": "perlindungan hak budaya masyarakat adat Nusantara",
+        "D": "upaya memajukan kebudayaan nasional di tengah zaman",
+        "E": "keselarasan keragaman lokal dan identitas persatuan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pasal 32 Ayat (2) dan Pasal 36 UUD 1945 menerapkan prinsip Bhinneka Tunggal Ika di bidang bahasa. Bahasa daerah tidak dihapus agar keragaman lokal tetap hidup, sementara bahasa Indonesia dikukuhkan agar seluruh suku tetap punya satu bahasa pemersatu. Cek opsi ✗ A. Penghargaan terhadap warisan leluhur di daerah baru menjelaskan setengah isi soal, yaitu bagian 'memelihara bahasa daerah' saja. ✗ B. Penguatan jati diri di pergaulan global tidak dibahas dalam hubungan antara bahasa daerah dan bahasa Indonesia. ✗ C. Perlindungan hak budaya masyarakat adat juga baru mewakili sisi pelestarian lokal tanpa sisi pemersatunya. ✗ D. Upaya memajukan kebudayaan nasional bersifat umum dan belum menunjukkan pasangan seimbang antara daerah dan nasional. ✓ E. Tepat! Kebijakan tersebut memadukan dua kutub secara selaras: keragaman lokal (bahasa daerah) dan identitas persatuan (bahasa Indonesia). Unsur terkait Bhinneka Tunggal Ika dan Pasal 32 serta Pasal 36 UUD 1945. Langkah 1 – Hitung berapa hal yang disebut soal. Ada dua: (1) memelihara bahasa daerah, dan (2) bahasa Indonesia sebagai bahasa persatuan. Langkah 2 – Pakai aturan untuk soal berpasangan: kalau soal menyebut dua sisi sekaligus, jawaban terbaik harus menyebut kedua sisi itu secara seimbang. Sisi pertama adalah keragaman lokal, sisi kedua adalah identitas persatuan. Langkah 3 – Periksa tiap opsi dengan pertanyaan 'apakah opsi ini mencakup dua-duanya?'. A dan C hanya menyentuh sisi daerah. B dan D tidak menyebut pasangan daerah dan nasional. Hanya E yang memuat keduanya (E). Jebakan TWK Opsi A dan D sering menjebak karena terdengar indah, padahal masing-masing hanya menangkap satu sisi dari dua sisi yang disebut soal. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia menjalin persahabatan dengan berbagai negara tanpa terikat pakta militer tertentu serta aktif memprakarsai dialog perdamaian dunia. Sikap diplomasi tersebut merupakan penerapan dari ....",
+      "pilihan": {
+        "A": "kemandirian menentukan sikap demi kepentingan nasional",
+        "B": "keterlibatan aktif menjaga ketertiban kawasan global",
+        "C": "penghormatan terhadap kedaulatan setiap negara merdeka",
+        "D": "kerja sama internasional di bidang ekonomi dan budaya",
+        "E": "komitmen menyelesaikan sengketa global secara damai"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Politik luar negeri Indonesia bersifat bebas aktif. 'Bebas' berarti tidak terikat pakta militer atau blok kekuatan asing mana pun, sehingga Indonesia mandiri menentukan sikap. 'Aktif' berarti ikut memprakarsai perdamaian dunia demi kepentingan nasional dan ketertiban global. Cek opsi ✓ A. Tepat! Menolak terikat pakta militer namun aktif berdiplomasi menunjukkan kemandirian bangsa menentukan sikap internasionalnya sendiri. ✗ B. Keterlibatan menjaga ketertiban global hanya menggambarkan kata 'aktif', belum mencakup prinsip 'bebas' dari pakta militer. ✗ C. Penghormatan terhadap kedaulatan negara lain adalah prinsip umum hukum internasional, bukan ciri khas bebas aktif. ✗ D. Kerja sama ekonomi dan budaya hanyalah salah satu bidang hubungan luar negeri. ✗ E. Penyelesaian sengketa secara damai merupakan salah satu metode diplomasi, belum merangkum kemandirian dari blok militer. Unsur terkait Pembukaan UUD 1945 Alinea IV (Politik Bebas Aktif). Langkah 1 – Pecah soal menjadi dua bukti. Bukti pertama: 'tanpa terikat pakta militer tertentu' (ini sisi bebas). Bukti kedua: 'aktif memprakarsai dialog perdamaian dunia' (ini sisi aktif). Langkah 2 – Cari opsi yang menjelaskan kedua bukti sekaligus. Kalau memilih B atau E, kamu baru menjawab sisi 'aktif'-nya saja. Opsi A menangkap inti bebas aktif: negara mandiri menentukan sikap sendiri demi kepentingan nasional. Langkah 3 – Latihan cepat untuk soal seperti ini: kalau sebuah opsi hanya cocok dengan satu bukti, opsi itu belum lengkap. Pilih opsi yang bisa menampung semua bukti di soal (A). Jebakan TWK Opsi B dan E dekat sekali karena soal menyebut dialog perdamaian. Namun itu baru separuh cerita (sisi aktif). Bagian 'tanpa terikat pakta militer' tidak ikut terjawab. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh negara untuk sebesar-besarnya kemakmuran rakyat. Ketentuan konstitusi tersebut menegaskan bahwa ....",
+      "pilihan": {
+        "A": "negara berperan menjaga stabilitas harga kebutuhan pokok",
+        "B": "sumber daya alam dikelola secara berkelanjutan",
+        "C": "koperasi dan usaha rakyat didorong tumbuh mandiri",
+        "D": "penguasaan negara menjadi sarana mewujudkan kesejahteraan rakyat",
+        "E": "perekonomian nasional disusun atas asas kekeluargaan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Dalam Pasal 33 Ayat (2) UUD 1945, negara menguasai cabang produksi yang vital (seperti listrik, air, dan energi) bukan untuk memonopoli keuntungan kas pemerintah semata, melainkan sebagai alat agar kebutuhan dasar rakyat terjamin secara adil. Cek opsi ✗ A. Menjaga stabilitas harga adalah salah satu kebijakan teknis pasar oleh pemerintah, bukan bunyi prinsip penguasaan cabang produksi. ✗ B. Pengelolaan berkelanjutan merujuk pada prinsip lingkungan dalam Pasal 33 Ayat (4), bukan Ayat (2). ✗ C. Koperasi dan usaha rakyat lebih merujuk pada bangun usaha sesuai asas kekeluargaan pada Ayat (1). ✓ D. Tepat! Pasal ini menegaskan bahwa penguasaan negara adalah sarana atau alat untuk mewujudkan kesejahteraan seluruh rakyat. ✗ E. Asas kekeluargaan adalah bunyi Pasal 33 Ayat (1), sedangkan soal mengutip Ayat (2) tentang penguasaan negara untuk kemakmuran rakyat. Unsur terkait Pasal 33 Ayat (2) UUD 1945 (Demokrasi Ekonomi). Langkah 1 – Perhatikan bahwa banyak opsi terdengar berasal dari Pasal 33 atau dari konsep ekonomi Indonesia. Karena itu jangan memilih hanya berdasarkan rasa 'familiar'. Cocokkan persis dengan kalimat soal. Langkah 2 – Kalimat soal punya dua potongan: 'dikuasai oleh negara' dan 'untuk sebesar-besarnya kemakmuran rakyat'. Hubungkan keduanya: negara menguasai, supaya rakyat makmur. Artinya penguasaan negara adalah alat, dan kemakmuran rakyat adalah tujuannya (D). Langkah 3 – Cek nomor ayat. Soal ini mengutip Ayat (2). Opsi E berasal dari Ayat (1) dan opsi B dari Ayat (4). Opsi yang sesuai dengan ayat yang dikutip soal adalah D. Jebakan TWK Opsi E ('asas kekeluargaan') adalah pengecoh paling kuat karena sama-sama berada di Pasal 33 UUD 1945, hanya saja di Ayat (1), bukan Ayat (2). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Hubungan keuangan antara pemerintah pusat dan pemerintah daerah diatur serta dilaksanakan secara adil dan selaras berdasarkan undang-undang dalam bingkai NKRI. Pengaturan konstitusional tersebut terutama bertujuan untuk ....",
+      "pilihan": {
+        "A": "meningkatkan pendapatan asli daerah di setiap provinsi",
+        "B": "memperkuat koordinasi perencanaan pembangunan pusat dan daerah",
+        "C": "menjamin pemerataan pembangunan dan keadilan antarwilayah",
+        "D": "mendorong kemandirian pengelolaan anggaran di tingkat lokal",
+        "E": "mempercepat penyediaan layanan dasar bagi masyarakat daerah"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Menurut Pasal 18A Ayat (2) UUD 1945, hubungan keuangan pusat dan daerah wajib diatur secara adil dan selaras. Alasannya, kekayaan alam dan pajak tiap daerah tidak sama. Daerah yang miskin sumber daya tetap harus dibantu agar tidak tertinggal dari daerah yang kaya. Cek opsi ✗ A. Pendapatan asli daerah (PAD) bergantung pada potensi ekonomi masing-masing provinsi, bukan tujuan utama pengaturan perimbangan keuangan pusat dan daerah. ✗ B. Koordinasi perencanaan pembangunan adalah mekanisme kerja birokrasi, bukan tujuan keadilan pembagian keuangan. ✓ C. Tepat! Pengaturan hubungan keuangan yang adil dan selaras dalam NKRI bertujuan menjamin pemerataan pembangunan dan keadilan antarwilayah. ✗ D. Kemandirian pengelolaan anggaran adalah prinsip manajemen APBD, belum menjawab masalah ketimpangan antardaerah. ✗ E. Percepatan layanan dasar adalah manfaat lanjutan yang dapat dibiayai setelah pembagian anggaran antarwilayah berjalan adil. Unsur terkait Pasal 18A Ayat (2) UUD 1945 (NKRI dan Keadilan Wilayah). Langkah 1 – Garis bawahi kata 'adil dan selaras'. Kata 'adil' menandakan ada masalah ketidakmerataan. Pertanyaan berikutnya: ketidakmerataan antara siapa dengan siapa? Jawabannya: antardaerah. Langkah 2 – Bayangkan kalau tiap daerah hanya boleh memakai uang pajaknya sendiri. Daerah industri akan sangat kaya, sedangkan daerah kepulauan terpencil terus tertinggal. Pengaturan 'adil dan selaras' ada supaya itu tidak terjadi. Hasilnya adalah pemerataan dan keadilan antarwilayah (C). Langkah 3 – Lihat juga frasa 'dalam bingkai NKRI'. Negara kesatuan berarti seluruh daerah adalah satu keluarga besar, jadi tujuan akhirnya adalah keadilan bagi semua wilayah, bukan keuntungan satu daerah saja. Jebakan TWK Opsi B dan D sangat sering dipilih karena sama-sama membahas tata kelola pusat dan daerah. Padahal keduanya adalah cara kerja (koordinasi dan kemandirian), bukan tujuan keadilan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Aparatur Sipil Negara wajib bersikap netral dan bebas dari pengaruh politik praktis dalam menjalankan tugas pelayanan kepada masyarakat. Prinsip integritas tersebut dijaga terutama untuk ....",
+      "pilihan": {
+        "A": "memelihara disiplin dan etika kerja aparatur",
+        "B": "menjaga keharmonisan lingkungan kerja di instansi",
+        "C": "mendukung kelancaran agenda pemerintahan yang sah",
+        "D": "menumbuhkan wibawa birokrasi di mata masyarakat",
+        "E": "menjamin pelayanan publik adil tanpa diskriminasi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci ASN digaji oleh pajak seluruh rakyat tanpa memandang pilihan partai politiknya. Jika ASN ikut berpolitik praktis atau memihak kandidat tertentu, ada risiko layanan publik hanya diprioritaskan bagi pendukungnya dan menganaktirikan warga yang berbeda pilihan. Cek opsi ✗ A. Memelihara disiplin dan etika kerja baru menyentuh kepatuhan internal pegawai, belum menyentuh hak warga yang dilayani. ✗ B. Keharmonisan lingkungan kerja adalah manfaat internal di dalam kantor agar rekan kerja tidak terbelah. ✗ C. Kelancaran agenda pemerintahan tetap dijaga, namun fokus utama aturan netralitas adalah melindungi keadilan bagi publik. ✗ D. Wibawa birokrasi adalah hasil dari kepercayaan yang tumbuh setelah layanan dirasakan adil. ✓ E. Tepat! Netralitas ASN terutama dijaga untuk menjamin pelayanan publik berlangsung adil bagi seluruh warga tanpa diskriminasi politik. Unsur terkait Integritas ASN dan Pelayanan Publik. Langkah 1 – Perhatikan frasa penutup soal: 'dalam menjalankan tugas pelayanan kepada masyarakat'. Siapa yang paling terdampak kalau ASN tidak netral? Masyarakat yang dilayani. Langkah 2 – Pisahkan dampak 'di dalam kantor' dan 'di luar kantor kepada rakyat'. Disiplin (A) dan keharmonisan kerja (B) adalah dampak di dalam kantor. Layanan yang adil bagi semua warga (E) adalah dampak di luar kantor, langsung kepada rakyat. Langkah 3 – Karena tugas utama ASN adalah melayani masyarakat, alasan paling mendasar mengapa ASN harus netral adalah menjamin seluruh rakyat dilayani secara adil tanpa diskriminasi (E). Jebakan TWK Opsi A dan D sering mengecoh karena terdengar penting bagi aparatur. Namun keduanya berbicara tentang kondisi internal atau citra, bukan hak warga yang dilayani. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ancaman terhadap ketahanan bangsa di era modern tidak lagi semata bersifat fisik, tetapi juga berupa penyebaran disinformasi yang memicu perpecahan sosial. Wujud bela negara yang paling tepat dalam menghadapi kondisi tersebut adalah ....",
+      "pilihan": {
+        "A": "meningkatkan kepedulian sosial di lingkungan tempat tinggal",
+        "B": "memperkuat literasi digital dan ketahanan berpikir kritis",
+        "C": "mengikuti kegiatan sosial kemasyarakatan secara aktif",
+        "D": "menjaga kerukunan antarwarga dalam kehidupan sehari-hari",
+        "E": "mendukung program pembangunan pemerintah di daerah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Dalam konsep pertahanan nonmiliter modern, disinformasi (hoaks dan adu domba digital) menyerang pikiran dan emosi warga. Senjata bela negara yang paling efektif untuk mematahkan serangan ini adalah literasi digital serta kemampuan berpikir kritis untuk memeriksa kebenaran informasi. Cek opsi ✗ A. Kepedulian sosial di lingkungan tempat tinggal adalah sikap baik sehari-hari, tetapi belum langsung menyaring berita bohong di ruang digital. ✓ B. Tepat! Memperkuat literasi digital dan berpikir kritis langsung menangkal akar ancaman disinformasi sebelum memicu perpecahan. ✗ C. Mengikuti kegiatan kemasyarakatan adalah bentuk partisipasi warga secara umum, bukan langkah khusus menangkal kabar bohong. ✗ D. Menjaga kerukunan antarwarga sangat baik, namun tanpa literasi dan nalar kritis warga tetap mudah terprovokasi kabar palsu. ✗ E. Mendukung program pembangunan daerah bukan langkah khusus untuk mematahkan penyebaran disinformasi. Unsur terkait Bela Negara Nonmiliter dan Ketahanan Nasional. Langkah 1 – Temukan 'senjata' si penyerang di soal: penyebaran disinformasi. Akibat yang ditimbulkan: perpecahan sosial. Langkah 2 – Pakai prinsip obat dan penyakit. Obat yang tepat harus menyerang penyebab penyakit, bukan sekadar meredakan gejalanya. Penyebabnya disinformasi, jadi obatnya harus mematahkan disinformasi: literasi digital dan berpikir kritis (B). Langkah 3 – Uji opsi D (kerukunan). Kerukunan menjawab akibatnya (perpecahan), tetapi tidak menutup sumbernya (kabar palsu). Selama sumbernya masih terbuka, warga mudah terprovokasi lagi. Jebakan TWK Opsi D terdengar sangat relevan karena soal menyebut perpecahan sosial, padahal akar masalahnya adalah disinformasi. Biasakan menangani akar masalah yang disebut soal, bukan sekadar akibatnya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pengisian jabatan di lingkungan birokrasi pemerintahan wajib didasarkan pada kualifikasi, kompetensi, dan kinerja secara adil tanpa membedakan latar belakang politik maupun kedekatan pribadi. Penerapan sistem merit tersebut terutama dimaksudkan untuk ....",
+      "pilihan": {
+        "A": "menghadirkan birokrasi profesional yang berintegritas tinggi",
+        "B": "menjaga kesinambungan pelaksanaan program pembangunan",
+        "C": "meningkatkan motivasi kerja pegawai di instansi",
+        "D": "memperkuat kepercayaan publik terhadap kinerja pemerintah",
+        "E": "mendorong persaingan sehat antarpegawai dalam berkarya"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sistem merit adalah prinsip manajemen ASN yang menempatkan orang yang tepat di posisi yang tepat berdasarkan kemampuan dan integritasnya, bukan karena jual-beli jabatan, nepotisme, atau balas jasa politik. Cek opsi ✓ A. Tepat! Tujuan utama sistem merit (berbasis kualifikasi, kompetensi, dan kinerja) adalah melahirkan birokrasi profesional yang berintegritas tinggi. ✗ B. Kesinambungan program pembangunan adalah hasil positif jangka panjang setelah birokrasi diisi oleh orang-orang yang kompeten. ✗ C. Peningkatan motivasi kerja pegawai adalah dampak psikologis internal karena promosi terasa adil. ✗ D. Kepercayaan publik terhadap pemerintah tumbuh sebagai buah dari kinerja birokrasi yang profesional. ✗ E. Persaingan sehat antarpegawai adalah suasana kerja yang tercipta dari sistem penilaian merit. Unsur terkait Integritas Birokrasi dan Manajemen ASN (Sistem Merit). Langkah 1 – Baca syaratnya di soal: jabatan diisi berdasarkan 'kualifikasi, kompetensi, dan kinerja', 'tanpa membedakan latar belakang politik maupun kedekatan pribadi'. Hasil langsung yang dituju: orang yang mengisi jabatan memang layak dan berintegritas. Langkah 2 – Susun rantai sebab-akibat. Seleksi berdasarkan merit, lalu birokrasi diisi orang yang layak dan berintegritas (A). Barulah muncul efek turunan: motivasi naik (C), persaingan sehat (E), program berkesinambungan (B), kepercayaan publik (D). Langkah 3 – Soal berkata 'terutama dimaksudkan untuk'. Pilih mata rantai pertama, yaitu A, bukan efek-efek turunan di ujung rantai. Jebakan TWK Opsi D dan E sangat dekat maknanya sehingga mudah mengecoh. Keduanya adalah efek turunan di ujung rantai, sedangkan A adalah tujuan inti yang langsung. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setiap pejabat negara sebelum memangku jabatannya wajib mengucapkan sumpah atau janji untuk memegang teguh UUD 1945 serta mengabdi kepada bangsa dan negara. Kewajiban konstitusional tersebut bermakna utama sebagai ....",
+      "pilihan": {
+        "A": "tanda dimulainya masa tugas resmi pejabat negara",
+        "B": "simbol penghormatan terhadap tradisi ketatanegaraan bangsa",
+        "C": "bentuk kesiapan moral menjalankan tugas kenegaraan",
+        "D": "ikatan tanggung jawab etik dan konstitusional jabatan",
+        "E": "ajakan menjaga persatuan di lingkungan lembaga negara"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Menurut Pasal 9 UUD 1945, pejabat negara bersumpah atau berjanji di hadapan Tuhan dan rakyat untuk memegang teguh UUD 1945 serta menjalankan segala undang-undang selurus-lurusnya. Jadi sumpah itu bukan sekadar seremoni, melainkan ikatan pertanggungjawaban etik dan konstitusional. Cek opsi ✗ A. Tanda dimulainya masa tugas hanyalah penanda waktu formal saat pelantikan. ✗ B. Sumpah jabatan bukan sekadar simbol penghormatan tradisi, melainkan janji hukum dan moral yang mengikat selama menjabat. ✗ C. Kesiapan moral adalah sikap batin pribadi, sedangkan sumpah jabatan di hadapan publik dan konstitusi melahirkan ikatan tanggung jawab etik serta konstitusional. ✓ D. Tepat! Sumpah memegang teguh UUD 1945 bermakna utama sebagai ikatan tanggung jawab etik dan konstitusional dalam menjalankan jabatan. ✗ E. Ajakan menjaga persatuan adalah nilai tambahan yang baik, bukan inti makna sumpah jabatan. Unsur terkait Integritas Jabatan dan Pasal 9 UUD 1945. Langkah 1 – Bedakan 'hati' dan 'ikatan'. Kesiapan moral (C) ada di dalam hati seseorang. Sumpah diucapkan di hadapan publik dan konstitusi, sehingga menjadi ikatan resmi yang bisa dituntut pertanggungjawabannya. Langkah 2 – Perhatikan isi sumpahnya: 'memegang teguh UUD 1945' dan 'mengabdi kepada bangsa dan negara'. Mengikat diri pada UUD 1945 adalah ikatan konstitusional. Berjanji mengabdi adalah ikatan etik. Dua unsur ini bertemu di D. Langkah 3 – Opsi A dan B hanya menjelaskan sisi seremoni (tanda mulai dan simbol tradisi). Soal meminta 'makna utama', yaitu isi dari sumpahnya, bukan bentuk upacaranya. Jebakan TWK Opsi C sengaja dibuat sangat dekat dengan D. Bedanya, C berhenti pada sikap batin pribadi, sedangkan D memuat ikatan resmi yang bersifat etik sekaligus konstitusional. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-11-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ikatan kebangsaan Indonesia dibangun di atas kesepakatan hidup bersama dalam konstitusi yang melampaui perbedaan suku, agama, dan asal-usul keturunan. Konsekuensi utama dari prinsip nasionalisme tersebut adalah ....",
+      "pilihan": {
+        "A": "tumbuhnya rasa bangga terhadap kekayaan budaya bangsa",
+        "B": "terjalinnya kerja sama sosial antarwarga di daerah",
+        "C": "kesetaraan hak dan kewajiban seluruh warga negara",
+        "D": "terpeliharanya kerukunan hidup di lingkungan masyarakat",
+        "E": "komitmen menjaga keutuhan wilayah kedaulatan negara"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Ada dua jenis ikatan bangsa: berdasarkan darah atau keturunan (etnis), dan berdasarkan kesepakatan hukum atau konstitusi (sipil). Karena Indonesia memilih ikatan kesepakatan konstitusi yang melampaui asal keturunan, maka tidak ada warga kelas satu atau kelas dua. Semuanya setara hak dan kewajibannya. Cek opsi ✗ A. Rasa bangga terhadap kekayaan budaya adalah wujud cinta tanah air di bidang kebudayaan, belum menjadi konsekuensi hukum dari kesepakatan konstitusi. ✗ B. Kerja sama sosial antarwarga adalah praktik gotong royong sehari-hari di masyarakat. ✓ C. Tepat! Nasionalisme yang berdiri di atas kesepakatan konstitusi dan melampaui asal-usul berkonsekuensi utama pada kesetaraan hak dan kewajiban seluruh warga negara. ✗ D. Kerukunan hidup adalah suasana harmonis yang terwujud apabila kesetaraan hak warga benar-benar dihormati. ✗ E. Komitmen menjaga keutuhan wilayah lebih merujuk pada aspek pertahanan teritorial NKRI. Unsur terkait Nasionalisme dan Pasal 27 Ayat (1) UUD 1945. Langkah 1 – Tangkap pola 'sebab, lalu konsekuensi'. Sebabnya: ikatan bangsa dibangun di atas kesepakatan konstitusi, melampaui suku, agama, dan keturunan. Yang diminta: konsekuensi langsungnya. Langkah 2 – Tanyakan: kalau sebuah bangsa tidak diikat oleh asal-usul yang sama, apa yang pasti berlaku bagi semua orang? Aturan dan hak-kewajiban yang sama. Itulah kesetaraan hak dan kewajiban seluruh warga negara (C). Langkah 3 – Susun urutannya. Kesetaraan hak dan kewajiban adalah konsekuensi langsung. Kerukunan (D) adalah suasana yang terwujud sesudah kesetaraan dihormati. Bangga budaya (A) dan kerja sama (B) adalah sikap sehari-hari. Keutuhan wilayah (E) adalah urusan pertahanan wilayah. Jebakan TWK Opsi D dan E terdengar sangat kuat sebagai konsep TWK. Padahal D adalah suasana yang lahir setelah kesetaraan, dan E berbicara tentang wilayah, bukan tentang hubungan antarwarga. ✓ Jawaban: C Campuran #11 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 11.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

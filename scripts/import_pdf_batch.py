@@ -12,6 +12,13 @@ from pathlib import Path
 NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})[.)](?!\d)\s*(.*)$")
 OPTION_LINE = re.compile(r"^\s*([A-Ea-e])(?:\s*[.)]\s*|\s*\|\s*)(.*)$")
 OPTION_MARKER = re.compile(r"(?<!\S)([A-Ea-e])(?:\s*[.)]\s*|\s*\|\s*)")
+SOURCE_WATERMARK = re.compile(
+    r"©\s*SAHATU\s*Academy.*$|Khusus pembeli,?\s*dilarang disebarluaskan.*$|"
+    r"Halaman\s+\d+.*$|(?:Campuran|Pancasila|UUD NRI Tahun 1945|Bahasa Indonesia|"
+    r"Bela Negara|Ketahanan Nasional|Integritas|Nasionalisme|Hubungan Internasional|"
+    r"NKRI\s*&\s*BTI)\s*(?:·\s*)?#\s*\d+\s*$",
+    re.I,
+)
 ANSWER_LINE = re.compile(r"^\s*\d{1,3}\.\s*Jawaban(?:\s+Tepat)?\s*:\s*([A-E])\b", re.I)
 SUPERSCRIPT_FLAG = 1
 SUPERSCRIPT_TRANSLATION = str.maketrans("0123456789+-=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾")
@@ -224,6 +231,16 @@ def normalized_layout_text(lines):
     return re.sub(r"\n{2,}", "\n", result).strip()
 
 
+def strip_source_watermarks(text):
+    value = str(text or "")
+    while True:
+        cleaned = SOURCE_WATERMARK.sub("", value)
+        if cleaned == value:
+            break
+        value = cleaned
+    return re.sub(r"\s+", " ", value).strip()
+
+
 def is_section_heading(line):
     cleaned = clean_line(line)
     return (
@@ -332,8 +349,8 @@ def parse_question(block):
     if missing:
         raise ValueError(f"Soal {block['number']} kehilangan opsi: {', '.join(missing)}.")
 
-    stem = normalized_layout_text(stem_lines)
-    choices = {key: normalized_layout_text(pilihan[key]) for key in OPTIONS}
+    stem = strip_source_watermarks(normalized_layout_text(stem_lines))
+    choices = {key: strip_source_watermarks(normalized_layout_text(pilihan[key])) for key in OPTIONS}
     if not stem or any(not value for value in choices.values()):
         raise ValueError(f"Pertanyaan atau opsi kosong pada soal {block['number']}.")
     return stem, choices

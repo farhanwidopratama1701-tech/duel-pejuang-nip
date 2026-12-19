@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-22",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 22.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-22-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Cermati kalimat tidak efektif berikut: \"Berdasarkan hasil pemantauan di lapangan menunjukkan bahwa masih banyak pengendara yang saling salip-menyalip di tikungan tajam sehingga sangat membahayakan sekali bagi keselamatan.\" Perbaikan kalimat tersebut agar menjadi kalimat efektif yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Hasil pemantauan di lapangan menunjukkan bahwa masih banyak pengendara yang salip-menyalip di tikungan tajam sehingga sangat membahayakan keselamatan.",
+        "B": "Berdasarkan hasil pemantauan di lapangan menunjukkan bahwa masih banyak pengendara yang salip- menyalip di tikungan tajam sehingga sangat membahayakan keselamatan.",
+        "C": "Hasil pemantauan di lapangan menunjukkan bahwa masih banyak pengendara yang saling salip- menyalip di tikungan tajam sehingga membahayakan keselamatan.",
+        "D": "Hasil pemantauan di lapangan menunjukkan bahwa masih banyak pengendara yang salip-menyalip di tikungan tajam sehingga sangat membahayakan sekali keselamatan.",
+        "E": "Berdasarkan hasil pemantauan di lapangan, menunjukkan bahwa masih banyak pengendara yang saling salip-menyalip di tikungan tajam sehingga membahayakan bagi keselamatan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Kalimat efektif harus memiliki subjek yang jelas (hapus 'Berdasarkan' sebelum predikat 'menunjukkan'), menghindari pleonasme ('saling salip-menyalip' cukup 'salip-menyalip'; 'sangat membahayakan sekali' cukup 'sangat membahayakan'), dan tidak menyisipkan kata depan 'bagi' sebelum objek langsung. Cek opsi ✓ A. Tepat! Menghapus 'Berdasarkan', menghilangkan pleonasme 'saling' dan 'sekali', serta membuang preposisi 'bagi' sebelum objek 'keselamatan'. ✗ B. Masih salah karena kata 'Berdasarkan' di awal membuat kalimat tidak memiliki subjek. ✗ C. Masih boros karena mempertahankan bentuk ganda 'saling salip-menyalip' (kata ulang berimbuhan me- sudah bermakna saling). ✗ D. Masih boros karena mempertahankan ungkapan ganda 'sangat ... sekali'. ✗ E. Masih salah karena meletakkan tanda koma sebelum predikat 'menunjukkan' tanpa subjek yang jelas dan mempertahankan 'saling salip-menyalip'. Unsur terkait Bahasa Indonesia (Kalimat Efektif: Kejelasan Subjek & Penghindaran Pleonasme). Pembahasan singkat: Tiga jebakan digabung sekaligus di kalimat ini: (1) 'Berdasarkan ... menunjukkan' tidak bersubjek—hapus 'Berdasarkan'; (2) 'saling salip-menyalip' boros—cukup 'salip-menyalip'; (3) 'sangat membahayakan sekali' boros—cukup 'sangat membahayakan'. Langkah 1 – Pahami dulu soalnya: kita memperbaiki kalimat yang tidak efektif. Tidak efektif berarti tidak jelas atau boros kata. Periksa kalimat asli untuk tiga masalah. Langkah 2 – Masalah 1: 'Berdasarkan hasil pemantauan ... menunjukkan ...' tidak punya subjek, karena 'Berdasarkan' membuat 'hasil pemantauan' hanya keterangan. Hapus 'Berdasarkan' agar 'Hasil pemantauan' menjadi subjek. Opsi B dan E gugur. Langkah 3 – Masalah 2 dan 3: 'saling salip-menyalip' boros karena 'saling' sudah terkandung dalam 'salip-menyalip', dan 'sangat membahayakan sekali' boros karena 'sangat' dan 'sekali' sama-sama menyatakan tingkat. Opsi C dan D gugur karena masih memuat salah satunya. Langkah 4 – Masalah 4: 'membahayakan bagi keselamatan' tidak perlu 'bagi' karena 'membahayakan' sudah langsung bertemu objek. Opsi A memperbaiki semuanya, jadi jawabannya A. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang pelatih cabang olahraga nasional memilih tetap membina bibit atlet di daerah terpencil meski mendapat tawaran melatih di luar negeri. Sikap tersebut paling kuat mencerminkan semangat patriotisme berupa ....",
+      "pilihan": {
+        "A": "kebanggaan mengenakan identitas nasional dalam berbagai kejuaraan resmi berskala internasional",
+        "B": "keinginan kuat meningkatkan prestasi olahraga nasional agar mampu bersaing di tingkat dunia",
+        "C": "kepedulian terhadap pengembangan bakat generasi muda di wilayah yang minim sarana pembinaan",
+        "D": "komitmen menjaga kesinambungan regenerasi atlet berprestasi untuk masa depan olahraga tanah air",
+        "E": "kerelaan berkorban mendahulukan pengabdian bagi kehormatan bangsa di atas keuntungan pribadi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Patriotisme merupakan sikap rela berkorban untuk tanah air—termasuk melepas peluang lebih nyaman atau menguntungkan di luar negeri demi membina generasi penerus bangsa. Cek opsi ✗ A. Kebanggaan mengenakan identitas nasional menyoroti ekspresi simbolik saat bertanding. ✗ B. Meningkatkan prestasi olahraga di tingkat dunia adalah target capaian kompetitif. ✗ C. Kepedulian terhadap bakat generasi muda menyoroti empati pembinaan lokal. ✗ D. Menjaga regenerasi atlet berprestasi merupakan tujuan jangka panjang pembinaan olahraga. ✓ E. Tepat! Tetap membina atlet di daerah terpencil meski ada tawaran di luar negeri mencerminkan inti patriotisme: kerelaan berkorban mendahulukan pengabdian bangsa di atas keuntungan pribadi. Unsur terkait Patriotisme (Kerelaan Berkorban demi Bangsa). Pembahasan singkat: Kelima opsi sama-sama positif! Meski konteks soal disampaikan secara ringkas, pilihan tetap membina di daerah terpencil saat ada tawaran luar negeri langsung menunjukkan inti patriotisme: kerelaan berkorban mendahulukan pengabdian bagi bangsa di atas keuntungan pribadi. Langkah 1 – Tandai pilihan pelatih: tetap membina atlet di daerah terpencil meski ada tawaran melatih di luar negeri. Ada sesuatu yang ia lepaskan. Langkah 2 – Patriotisme berarti rela berkorban demi tanah air. Jadi cari opsi yang menyebut pengorbanan atau mendahulukan bangsa di atas keuntungan pribadi. Langkah 3 – Opsi E menyebut kerelaan berkorban mendahulukan pengabdian bagi bangsa (E). Opsi A sampai D hanya menyoroti kebanggaan, prestasi, kepedulian bakat, dan regenerasi tanpa menyebut pengorbanan. Jebakan TWK Pengecoh komitmen regenerasi atlet dan kepedulian bakat generasi muda sangat rapat karena keduanya juga tergambar dalam pilihan sang pelatih. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang agenda nasional penting, beredar rekaman audio manipulatif berbasis kecerdasan buatan yang mengadu domba kelompok masyarakat tertentu demi memicu kerusuhan sosial. Sikap bela negara paling tepat yang harus ditunjukkan warga adalah ....",
+      "pilihan": {
+        "A": "mengedepankan dialog terbuka lintas kelompok masyarakat untuk meredam prasangka sebelum konflik meluas",
+        "B": "memperkuat literasi teknologi kecerdasan buatan agar masyarakat mengenali ciri rekayasa audio digital",
+        "C": "menahan diri tidak menyebarkan ulang serta menguji keaslian informasi demi menjaga ketahanan sosial",
+        "D": "merujuk pada klarifikasi resmi lembaga berwenang dan media terverifikasi sebagai sumber rujukan utama",
+        "E": "melaporkan temuan konten provokatif kepada otoritas terkait agar penindakan hukum berjalan efektif"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Menghadapi serangan disinformasi yang memecah belah, peran bela negara warga yang paling menentukan adalah memutus rantai penyebaran hoaks dengan verifikasi demi menjaga ketahanan sosial. Cek opsi ✗ A. Dialog lintas kelompok adalah upaya rekonsiliasi sosial di tingkat komunitas. ✗ B. Literasi ciri rekayasa audio merupakan bekal pengetahuan teknis jangka panjang. ✓ C. Tepat! Menahan diri tidak menyebarkan dan menguji keaslian informasi langsung memutus provokasi adu domba demi menjaga ketahanan sosial. ✗ D. Merujuk klarifikasi resmi dan media terverifikasi adalah langkah pembandingan sumber. ✗ E. Melaporkan konten provokatif kepada otoritas adalah tindak lanjut penegakan hukum setelah konten teridentifikasi. Unsur terkait Bela Negara (Ketahanan Sosial & Daya Tangkal Disinformasi). Pembahasan singkat: Semua opsi positif dan aman! Namun soal menanyakan sikap paling tepat menghadapi 'rekaman audio manipulatif yang mengadu domba'. Tindakan paling menentukan dari warga adalah menahan diri tidak menyebarkan ulang dan menguji keasliannya. Langkah 1 – Tandai ancaman: rekaman audio manipulatif berbasis AI yang mengadu domba kelompok. Soal meminta sikap warga yang paling tepat, jadi cari tindakan yang paling langsung bisa dilakukan setiap warga. Langkah 2 – Rekaman itu berbahaya jika menyebar. Tindakan yang langsung memutus penyebarannya adalah menahan diri tidak membagikan ulang dan menguji keasliannya. Langkah 3 – Opsi A (dialog), B (literasi jangka panjang), D (merujuk klarifikasi), dan E (melapor) adalah langkah baik tetapi lebih lambat atau berupa tindak lanjut (C). Jebakan TWK Pengecoh melaporkan konten kepada otoritas dan merujuk klarifikasi resmi tampak benar, tetapi menahan diri serta memverifikasi sejak awal lebih aktif memutus rantai provokasi. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 28E ayat (3) UUD NRI Tahun 1945 menjamin bahwa setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Penempatan jaminan tersebut sebagai hak konstitusional dalam negara demokrasi mengandung makna filosofis bahwa ....",
+      "pilihan": {
+        "A": "hubungan antara negara dan warga dibangun melalui dialog terbuka yang dijamin oleh supremasi hukum",
+        "B": "keberagaman aspirasi masyarakat diakui negara sebagai bagian wajar dari dinamika kehidupan berbangsa",
+        "C": "keseimbangan antara kebebasan berpendapat dan ketertiban umum menjadi landasan stabilitas kehidupan bernegara",
+        "D": "partisipasi kritis warga dalam mengawal kekuasaan merupakan syarat hidupnya kedaulatan rakyat",
+        "E": "hak warga membentuk perkumpulan mencerminkan penghormatan konstitusi terhadap kemandirian masyarakat sipil"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Dalam negara demokrasi konstitusional, kebebasan berserikat dan berpendapat bukan sekadar izin teknis berkumpul, melainkan prasyarat agar kedaulatan rakyat tetap hidup mengawal kekuasaan. Cek opsi ✗ A. Dialog terbuka berbasis supremasi hukum menyoroti mekanisme relasi prosedural negara dan warga. ✗ B. Pengakuan atas keberagaman aspirasi menekankan aspek toleransi sosial-politik. ✗ C. Keseimbangan kebebasan dan ketertiban menekankan aspek stabilitas penyelenggaraan negara. ✓ D. Tepat! Menjelaskan makna filosofis kebebasan berserikat dan berpendapat sebagai syarat hidupnya kedaulatan rakyat dalam mengawal kekuasaan. ✗ E. Penghormatan terhadap kemandirian masyarakat sipil baru menyoroti sisi kebebasan berorganisasi tanpa menautkannya pada pengawalan kedaulatan rakyat. Unsur terkait UUD NRI 1945 (Pasal 28E Ayat 3: Kebebasan Berserikat & Berpendapat). Pembahasan singkat: Kelima opsi sama-sama benar secara hukum dan demokrasi! Perhatikan pertanyaan spesifiknya: 'mengandung makna filosofis bahwa ....'. Jawaban filosofis menjelaskan mengapa hak tersebut penting bagi eksistensi kedaulatan rakyat, bukan sekadar prosedur izin atau ketertiban. Langkah 1 – Tandai pertanyaan: 'mengandung makna filosofis bahwa ....'. Makna filosofis menjelaskan mengapa hak itu penting, bukan bagaimana prosedur atau batasnya. Langkah 2 – Pasal 28E ayat (3) menjamin kebebasan berserikat, berkumpul, dan berpendapat. Dalam negara demokrasi, hak ini penting karena rakyat berdaulat harus bisa mengawal kekuasaan. Langkah 3 – Opsi D menyebut partisipasi kritis warga mengawal kekuasaan sebagai syarat hidupnya kedaulatan rakyat (D). Opsi A, B, C, dan E menyoroti mekanisme, toleransi, stabilitas, atau organisasi. Jebakan TWK Pengecoh tentang keseimbangan kebebasan-ketertiban dan dialog berbasis supremasi hukum sangat rapat karena keduanya memang melekat pada pembahasan Pasal 28E ayat (3). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Aparat penegak hukum bersama otoritas keuangan dan pertanahan membentuk satuan tugas terpadu untuk memutus jaringan perjudian daring lintas batas, menelusuri aliran pencucian uang, serta menyelamatkan aset lahan masyarakat dari praktik mafia pertanahan. Langkah terpadu tersebut paling kuat mencerminkan pengamalan nilai Pancasila berupa ....",
+      "pilihan": {
+        "A": "kemanusiaan yang adil dan beradab dengan memulihkan martabat warga yang dirugikan praktik ilegal",
+        "B": "keadilan sosial melalui perlindungan hak ekonomi dan aset warga dari pemerasan pihak tak bertanggung jawab",
+        "C": "persatuan Indonesia melalui sinergi lintas lembaga negara menjaga ketertiban kehidupan bermasyarakat",
+        "D": "kerakyatan yang dipimpin hikmat kebijaksanaan dengan menegakkan aturan hukum demi kepentingan rakyat",
+        "E": "ketuhanan yang maha esa melalui penegakan nilai moral kejujuran dalam pengelolaan sumber daya ekonomi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Sila kelima Pancasila (Keadilan sosial bagi seluruh rakyat Indonesia) berfokus pada pemerataan kesejahteraan dan perlindungan hak-hak ekonomi warga—termasuk menjaga kepemilikan aset tanah serta mencegah perampasan atau pemerasan finansial oleh sindikat terorganisasi. Cek opsi ✗ A. Kemanusiaan yang adil dan beradab (Sila ke-2) lebih menekankan pengakuan harkat, hak asasi dasar, dan perlakuan bermartabat antarmanusia secara moral, sedangkan objek utama kasus ini adalah penyelamatan aset lahan dan kerugian finansial masyarakat. ✓ B. Tepat! Kejahatan judi daring, pencucian uang, dan mafia tanah secara langsung merampas hak ekonomi serta kepemilikan aset lahan warga; menghentikannya adalah wujud konkret keadilan sosial (Sila ke-5) dalam melindungi kesejahteraan rakyat dari eksploitasi. ✗ C. Persatuan Indonesia (Sila ke-3) memang tampak dari sinergi lintas lembaga negara, tetapi sinergi itu adalah cara kerja aparat, bukan substansi tujuan perlindungan hak ekonomi warga. ✗ D. Kerakyatan yang dipimpin hikmat kebijaksanaan (Sila ke-4) berkaitan dengan musyawarah dan representasi kedaulatan rakyat dalam pengambilan keputusan publik, bukan penindakan sindikat kejahatan aset. ✗ E. Ketuhanan yang Maha Esa (Sila ke-1) menjadi landasan etik moral kejujuran secara spiritual, namun belum secara spesifik menjelaskan dimensi distribusi keadilan atas aset dan ekonomi masyarakat. Unsur terkait Pancasila (Sila ke-5: Keadilan Sosial bagi Seluruh Rakyat Indonesia). Pembahasan singkat: Kelima opsi sengaja disusun dari lima sila Pancasila yang semuanya benar secara normatif sehingga sangat menjebak. Cara membedakannya adalah melihat objek utama yang dilindungi dalam studi kasus: penelusuran pencucian uang dan penyelamatan bidang tanah warga dari mafia pertanahan berpusat pada perlindungan hak ekonomi serta kesejahteraan material masyarakat—domain khas Sila ke-5 (Keadilan Sosial), bukan sekadar moral individu (Sila ke-1), martabat kemanusiaan umum (Sila ke-2), ataupun mekanisme koordinasi aparat (Sila ke-3). Langkah 1 – Tandai tiga kegiatan satgas: memutus judi daring, menelusuri pencucian uang, dan menyelamatkan aset lahan warga dari mafia tanah. Objek yang dilindungi adalah hak ekonomi dan aset warga. Langkah 2 – Cocokkan dengan sila. Perlindungan kesejahteraan material dan kepemilikan aset adalah ranah Sila Kelima (keadilan sosial). Langkah 3 – Opsi A (Sila Kedua) dan C (Sila Ketiga) hanya dampak dan metode kerja satgas, D (Sila Keempat) tentang musyawarah, E (Sila Pertama) tentang moral. Hanya B yang menyebut perlindungan hak ekonomi dan aset warga (B). Jebakan TWK Pengecoh Sila ke-2 (memulihkan martabat warga) dan Sila ke-3 (sinergi lintas lembaga) sangat kuat karena keduanya memang hadir sebagai dampak dan metode kerja satgas, padahal inti materi kasusnya adalah penyelamatan aset ekonomi warga. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menghadapi gugatan pencemaran kabut asap lintas batas dari otoritas negara tetangga, perusahaan perkebunan yang beroperasi di dalam negeri diwajibkan membuktikan langkah pencegahan kebakaran lahan sekaligus mematuhi batasan hukum nasional dalam setiap penyampaian dokumen. Prinsip tersebut mencerminkan upaya bela negara dalam menjaga ....",
+      "pilihan": {
+        "A": "keutuhan tata tertib nasional dan keberlangsungan daya dukung wilayah dari gangguan eksternal",
+        "B": "kredibilitas komitmen keberlanjutan pelaku usaha agar selaras dengan tata kelola kawasan",
+        "C": "keharmonisan interaksi lintas batas yang bertumpu pada prinsip saling menghormati antarnegara",
+        "D": "ketahanan daya saing komoditas strategis nasional di tengah pengawasan standar pasar dunia",
+        "E": "kesiapan sistem pengawasan serta pencegahan dini terhadap potensi krisis ekologis di daerah"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Bela negara dalam isu lingkungan lintas batas memadukan dua hal: melindungi daya dukung ruang hidup rakyat dari bencana ekologis sekaligus menjaga keutuhan tata tertib hukum nasional terhadap tekanan yurisdiksi asing. Cek opsi ✓ A. Tepat! Mewajibkan pencegahan kebakaran lahan sekaligus kepatuhan pada batasan hukum nasional menjaga keutuhan tata tertib nasional serta keberlangsungan daya dukung wilayah. ✗ B. Kredibilitas komitmen keberlanjutan pelaku usaha baru menyentuh aspek reputasi tata kelola korporasi. ✗ C. Keharmonisan interaksi lintas batas merupakan dimensi hubungan diplomatik antarnegara. ✗ D. Daya saing komoditas strategis di pasar dunia adalah manfaat ekonomi perdagangan ekspor. ✗ E. Kesiapan sistem pengawasan dan pencegahan dini merupakan langkah teknis operasional di daerah. Unsur terkait Bela Negara (Keutuhan Tata Tertib Nasional & Daya Dukung Wilayah). Pembahasan singkat: Semua opsi kini berada pada tingkat konsep yang sejajar tanpa mengulang kata kunci soal! Fokuskan pada dua unsur yang dijaga sekaligus: ketaatan pada aturan hukum domestik (keutuhan tata tertib nasional) dan pencegahan kerusakan lahan (keberlangsungan daya dukung wilayah). Langkah 1 – Tandai dua kewajiban perusahaan: membuktikan pencegahan kebakaran lahan dan mematuhi batasan hukum nasional dalam penyampaian dokumen, saat digugat negara tetangga. Langkah 2 – Soal meminta apa yang dijaga oleh prinsip itu dalam bela negara. Ada dua sisi: tata tertib hukum nasional dan daya dukung wilayah (lahan). Langkah 3 – Opsi A memuat keduanya: keutuhan tata tertib nasional dan keberlangsungan daya dukung wilayah (A). Opsi B, C, D, dan E hanya menyentuh reputasi, diplomasi, ekspor, atau teknis pengawasan. Jebakan TWK Pengecoh kredibilitas komitmen keberlanjutan dan kesiapan pengawasan krisis ekologis sangat menjebak karena keduanya memang bagian dari isu kabut asap lintas batas. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah kota mewajibkan seluruh gedung pelayanan publik menyediakan fasilitas aksesibilitas fisik, layanan juru bahasa isyarat, serta informasi ramah disabilitas agar warga difabel dapat mengakses layanan setara dengan warga lainnya. Kebijakan tersebut mencerminkan semangat Bhinneka Tunggal Ika karena ....",
+      "pilihan": {
+        "A": "meningkatkan kualitas standar sarana prasarana gedung pemerintahan di tingkat daerah secara berkelanjutan",
+        "B": "memenuhi hak warga difabel untuk memperoleh pelayanan administrasi publik secara nyaman dan mandiri",
+        "C": "mengakui keragaman kondisi warga negara dengan menjamin kesetaraan ruang partisipasi dalam kehidupan bersama",
+        "D": "menumbuhkan kepedulian sosial aparatur dan masyarakat terhadap kebutuhan saudara sebangsa yang rentan",
+        "E": "mewujudkan tata kelola pemerintahan daerah yang modern, responsif, dan berorientasi pada kepuasan publik"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Bhinneka Tunggal Ika tidak hanya menyangkut suku dan agama, tetapi juga mengakui keberagaman kondisi fisik serta kebutuhan warga agar semua memperoleh kesetaraan ruang partisipasi sebagai satu bangsa. Cek opsi ✗ A. Peningkatan standar sarana prasarana gedung adalah aspek teknis fisik fasilitas daerah. ✗ B. Pemenuhan hak layanan administrasi secara mandiri baru menyentuh aspek hak pengguna layanan publik. ✓ C. Tepat! Mengakui keragaman kondisi warga (Bhinneka) sekaligus menjamin kesetaraan partisipasi dalam kehidupan bersama (Tunggal Ika). ✗ D. Kepedulian sosial aparatur menekankan dimensi empati personal. ✗ E. Tata kelola modern dan responsif adalah prinsip manajemen birokrasi umum. Unsur terkait Bhinneka Tunggal Ika (Inklusivitas & Kesetaraan Keragaman Warga). Pembahasan singkat: Semua opsi bernilai sangat positif! Kuncinya adalah mengaitkan kebijakan aksesibilitas difabel dengan semangat Bhinneka Tunggal Ika: mengakui keragaman kondisi warga negara sekaligus menjamin kesetaraan ruang partisipasi bersama. Langkah 1 – Tandai kebijakan: gedung layanan publik wajib menyediakan aksesibilitas fisik, juru bahasa isyarat, dan informasi ramah disabilitas. Tujuannya agar warga difabel dapat mengakses layanan setara. Langkah 2 – Ingat dua kutub semboyan: Bhinneka (mengakui keragaman, termasuk kondisi warga) dan Tunggal Ika (satu bangsa dengan ruang partisipasi yang setara). Langkah 3 – Opsi C memuat keduanya (C). Opsi A, B, D, dan E hanya aspek sarana, hak pengguna layanan, empati aparatur, atau tata kelola yang modern. Jebakan TWK Pengecoh pemenuhan hak layanan nyaman dan kepedulian sosial terhadap kelompok rentan sangat rapat karena sama-sama membela hak difabel. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ketika muncul polemik publik mengenai batas aktivitas tambahan pejabat daerah di luar tugas pemerintahan karena belum dirinci secara eksplisit dalam undang-undang, sekelompok warga mengajukan permohonan uji materi ke Mahkamah Konstitusi, sementara pihak terkait memilih menghormati proses peradilan sembari tetap menjalankan tugas pokoknya. Penyelesaian perbedaan penafsiran aturan melalui jalur tersebut mencerminkan prinsip UUD NRI Tahun 1945 bahwa ....",
+      "pilihan": {
+        "A": "warga negara memiliki hak menyampaikan aspirasi korektif terhadap penyelenggaraan kekuasaan daerah",
+        "B": "mekanisme peradilan konstitusional menjadi jalan sah menjaga kemurnian norma hukum dalam negara hukum",
+        "C": "pejabat publik wajib mendahulukan pelaksanaan tugas pokok pemerintahan di atas kepentingan pribadi",
+        "D": "peraturan perundang-undangan perlu terus disempurnakan agar selaras dengan dinamika tata kelola",
+        "E": "akuntabilitas etika jabatan pemerintahan harus ditegakkan secara terbuka di hadapan masyarakat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Berdasarkan Pasal 1 ayat (3) dan Pasal 24C ayat (1) UUD NRI Tahun 1945, Indonesia adalah negara hukum yang menyediakan mekanisme pengujian undang-undang di Mahkamah Konstitusi sebagai saluran konstitusional yang sah dan wajib dihormati semua pihak. Cek opsi ✗ A. Hak warga menyampaikan aspirasi baru menyoroti sisi partisipasi pemohon, belum mencakup sikap menghormati putusan konstitusi. ✓ B. Tepat! Mengajukan uji materi dan menghormati prosesnya menegaskan mekanisme peradilan konstitusional sebagai jalan sah menjaga kemurnian norma hukum dalam negara hukum. ✗ C. Mendahulukan tugas pokok pemerintahan adalah etika kerja pejabat secara individual. ✗ D. Penyempurnaan undang-undang merupakan tindak lanjut legislasi jangka panjang. ✗ E. Akuntabilitas etika jabatan berfokus pada pengawasan moral aparatur publik. Unsur terkait UUD NRI 1945 (Pasal 1 Ayat 3 & Pasal 24C Ayat 1: Negara Hukum & Uji Materi MK). Pembahasan singkat: Kelima opsi sama-sama benar dan positif dalam tata negara! Fokus pertanyaan ada pada 'penyelesaian perbedaan penafsiran aturan melalui jalur uji materi ke MK dan sikap menghormati prosesnya'—inti negara hukum adalah menjadikan peradilan konstitusional sebagai jalan sah menjaga kemurnian norma. Langkah 1 – Tandai tindakan para pihak: warga mengajukan uji materi ke Mahkamah Konstitusi, dan pihak terkait menghormati proses peradilan sambil tetap bekerja. Langkah 2 – Soal menanyakan prinsip UUD yang tercermin. Ingat Pasal 1 ayat (3) (negara hukum) dan Pasal 24C ayat (1) (MK menguji undang-undang terhadap UUD). Langkah 3 – Perbedaan tafsir aturan diselesaikan lewat jalur peradilan konstitusional yang sah (B). Opsi A, C, D, dan E (aspirasi, tugas pokok, penyempurnaan UU, akuntabilitas etika) bukan inti penyelesaian lewat jalur itu. Jebakan TWK Pengecoh hak aspirasi korektif warga dan kewajiban mendahulukan tugas pokok sangat menjebak karena keduanya memang muncul pada kasus tersebut. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Manakah di antara kalimat berikut yang merupakan kalimat efektif sesuai kaidah bahasa Indonesia?",
+      "pilihan": {
+        "A": "Pemerintah daerah berupaya meningkatkan kualitas layanan publik, memperluas jaringan transportasi, dan perbaikan sistem perizinan daring.",
+        "B": "Dalam rapat koordinasi tersebut membahas strategi pengendalian harga pangan menjelang hari besar keagamaan.",
+        "C": "Para hadirin sekalian dimohon untuk segera memasuki ruang sidang karena acara akan segera dimulai.",
+        "D": "Kementerian terkait menyiapkan skema subsidi tepat sasaran guna menjaga daya beli masyarakat berpenghasilan rendah.",
+        "E": "Waktu dan tempat kami persilakan kepada narasumber utama untuk menyampaikan paparan materinya."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Kalimat efektif harus memiliki unsur subjek-predikat yang jelas, hemat kata (tanpa pleonasme), sejajar bentuk katanya (paralelisme), dan logis maknanya. Cek opsi ✗ A. Tidak efektif karena tidak sejajar: menggunakan verba 'meningkatkan', 'memperluas', lalu berubah menjadi nomina 'perbaikan' (seharusnya 'memperbaiki'). ✗ B. Tidak efektif karena tidak bersubjek; kata depan 'Dalam' di awal membuat frasa menjadi keterangan sebelum predikat 'membahas'. ✗ C. Tidak efektif karena boros (pleonasme) pada 'Para hadirin sekalian' dan pengulangan 'segera ... segera'. ✓ D. Tepat! Memiliki subjek ('Kementerian terkait') dan predikat ('menyiapkan') yang jelas, hemat kata, sejajar, serta logis. ✗ E. Tidak efektif karena tidak logis: yang dipersilakan seharusnya narasumber, bukan 'waktu dan tempat'. Unsur terkait Bahasa Indonesia (Kalimat Efektif: Struktur, Kehematan, Kesejajaran & Kelogisan). Pembahasan singkat: Cek empat penyakit kalimat sekaligus: 'Dalam ... membahas' hilang subjek; 'Para hadirin sekalian' boros; 'meningkatkan, memperluas, dan perbaikan' tidak paralel; 'Waktu dan tempat kami persilakan' tidak logis. Hanya satu kalimat yang bersih dari keempatnya! Langkah 1 – Pahami dulu soalnya: pilih kalimat yang sudah efektif. Jadi empat kalimat lain pasti punya penyakit. Cek satu per satu dengan tiga pertanyaan: ada subjek? hemat? sejajar dan logis? Langkah 2 – Kalimat A: daftar 'meningkatkan', 'memperluas', 'perbaikan' tidak sejajar (dua kata kerja, satu kata benda). Kalimat B: 'Dalam rapat ... membahas' tidak punya subjek. Kalimat C: 'Para hadirin sekalian' boros dan 'segera' dua kali. Kalimat E: 'Waktu dan tempat kami persilakan' tidak logis karena yang dipersilakan seharusnya narasumber. Langkah 3 – Kalimat D: subjeknya 'Kementerian terkait', predikatnya 'menyiapkan', tidak ada kata yang boros, dan maknanya logis. Jadi jawabannya D. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pasal 18B ayat (1) UUD NRI Tahun 1945 mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau istimewa yang diatur dengan undang-undang. Pengakuan tersebut dalam sistem Negara Kesatuan Republik Indonesia bermakna bahwa ....",
+      "pilihan": {
+        "A": "keberagaman struktur pemerintahan lokal memperkaya khazanah praktik demokrasi di berbagai wilayah Indonesia",
+        "B": "pemerintah daerah khusus diberi ruang menjaga pranata tradisional setempat sesuai amanat undang- undang",
+        "C": "penghormatan terhadap sejarah asal-usul daerah memperkuat legitimasi pemerintahan di tingkat lokal",
+        "D": "undang-undang nasional menjadi instrumen hukum untuk menjaga keserasian hubungan antara pusat dan daerah",
+        "E": "kesatuan negara tidak mengharuskan penyeragaman mutlak selama tetap berada dalam koridor konstitusi nasional"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Dalam NKRI, negara kesatuan bersifat dinamis dan menghormati kekhasan historis daerah; otonomi khusus atau keistimewaan tetap sah selama diatur undang-undang dan tunduk pada konstitusi nasional. Cek opsi ✗ A. Pengayaan praktik demokrasi lokal adalah nilai tambah variasi sistem daerah. ✗ B. Ruang menjaga pranata tradisional berfokus pada pelestarian adat lokal di daerah khusus tersebut. ✗ C. Legitimasi pemerintahan lokal merupakan dampak politis-sosiologis di daerah tersebut. ✗ D. Undang-undang sebagai instrumen keserasian baru menyentuh alat hukumnya, bukan prinsip filosofis kekhususan dalam kesatuan. ✓ E. Tepat! Menjelaskan makna ketatanegaraan Pasal 18B ayat (1): negara kesatuan tidak berarti penyeragaman mutlak, selama tetap berada dalam koridor konstitusi nasional. Unsur terkait NKRI (Pasal 18B Ayat 1: Otonomi Khusus & Keistimewaan Daerah). Pembahasan singkat: Kelima opsi sama-sama positif mengenai pemerintahan daerah khusus/istimewa! Fokuskan pada makna filosofisnya dalam sistem NKRI: negara kesatuan tidak menuntut penyeragaman mutlak asalkan tetap dalam koridor konstitusi nasional. Langkah 1 – Tandai isi pasal di soal: Pasal 18B ayat (1) mengakui dan menghormati satuan pemerintahan daerah yang bersifat khusus atau istimewa yang diatur dengan undang-undang. Langkah 2 – Soal menanyakan makna pengakuan itu dalam sistem negara kesatuan. Pertanyaan yang muncul: apakah negara kesatuan berarti semua daerah harus sama? Langkah 3 – Tidak. Kekhususan daerah sah selama berada dalam koridor konstitusi (E). Opsi A, B, C, dan D menyoroti demokrasi lokal, adat, legitimasi, atau alat hukum, bukan prinsip kesatuan yang dijelaskan. Jebakan TWK Pengecoh tentang ruang menjaga pranata tradisional dan peran undang-undang nasional sangat rapat karena keduanya dekat dengan bunyi Pasal 18B ayat (1). ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah komunitas pemerhati sejarah menemukan koleksi surat kabar perjuangan dan catatan logistik rakyat masa kemerdekaan yang mulai lapuk di gudang pelabuhan tua. Bersama lembaga kearsipan, mereka merestorasi, mendigitalisasi, serta membukanya menjadi ruang baca lintas generasi. Langkah tersebut mencerminkan nilai nasionalisme karena bertujuan ....",
+      "pilihan": {
+        "A": "menggerakkan kolaborasi sukarela antara komunitas warga dan lembaga negara dalam pelayanan informasi",
+        "B": "menumbuhkan kepedulian masyarakat terhadap pelestarian benda peninggalan bersejarah di lingkungan sekitar",
+        "C": "memperkaya sumber rujukan pembelajaran sejarah bagi pelajar serta peneliti lintas perguruan tinggi",
+        "D": "merawat kesinambungan memori kolektif agar jati diri perjuangan bangsa tetap hidup di tengah perubahan zaman",
+        "E": "memastikan warisan catatan perjuangan rakyat daerah terdokumentasi secara tertib sebagai kekayaan publik"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nasionalisme tidak hanya diwujudkan melalui simbol seremonial, tetapi juga lewat penjagaan memori kolektif perjuangan rakyat agar jati diri kebangsaan terus diwariskan antargenerasi. Cek opsi ✗ A. Kolaborasi komunitas dan lembaga negara adalah metode kerja pelaksanaan penyelamatan dokumen. ✗ B. Kepedulian terhadap benda peninggalan baru menyentuh aspek pelestarian fisik artefak lokal. ✗ C. Memperkaya rujukan pelajar dan peneliti merupakan manfaat akademis sektoral. ✓ D. Tepat! Restorasi catatan perjuangan dan pembukaan ruang baca lintas generasi bertujuan merawat kesinambungan memori kolektif serta jati diri perjuangan bangsa. ✗ E. Dokumentasi tertib kekayaan publik merupakan langkah administratif pengarsipan. Unsur terkait Nasionalisme (Memori Kolektif & Jati Diri Perjuangan Bangsa). Pembahasan singkat: Kelima opsi sama-sama positif dan relevan dengan penyelamatan dokumen sejarah! Fokus pertanyaan adalah makna nasionalisme di balik pembukaan ruang baca lintas generasi: merawat kesinambungan memori kolektif agar jati diri perjuangan bangsa tetap hidup. Langkah 1 – Tandai kegiatan komunitas: merestorasi, mendigitalisasi, dan membuka ruang baca lintas generasi atas surat kabar dan catatan masa perjuangan. Langkah 2 – Soal menanyakan tujuan langkah itu dalam kerangka nasionalisme. Jangan tertarik pada cara kerja (A), pelestarian benda (B), manfaat akademis (C), atau pengarsipan tertib (E), sebab semuanya hanya akibat atau teknis. Langkah 3 – Tujuan yang paling dalam: agar ingatan tentang perjuangan bangsa tetap hidup dan diwariskan, sehingga jati diri bangsa terjaga (D). Jebakan TWK Pengecoh rujukan pembelajaran sejarah dan dokumentasi kekayaan publik sangat rapat karena keduanya memang terjadi secara nyata dalam kasus tersebut. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Melalui mekanisme dana transfer ke daerah, wilayah dengan kapasitas fiskal tinggi turut menopang pembangunan infrastruktur dasar dan layanan pendidikan di daerah tertinggal agar tidak terjadi ketimpangan tajam antarprovinsi. Kebijakan tersebut mencerminkan semangat nasionalisme karena ....",
+      "pilihan": {
+        "A": "memelihara stabilitas penyelenggaraan pemerintahan yang harmonis di seluruh penjuru negeri",
+        "B": "mempercepat pemerataan pembangunan sarana dasar agar kesenjangan sosial semakin menyempit",
+        "C": "mengoptimalkan tata kelola alokasi sumber daya publik agar tepat sasaran di tingkat lokal",
+        "D": "memperkuat kapasitas kemandirian daerah dalam mengelola potensi pembangunan setempat",
+        "E": "menempatkan kemajuan bersama sebagai tanggung jawab kolektif seluruh bagian bangsa"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia berakar pada kesadaran senasib sepenanggungan: daerah yang lebih maju secara fiskal turut menopang kemajuan daerah lain demi keutuhan bangsa. Cek opsi ✗ A. Stabilitas pemerintahan harmonis merupakan dampak tata kelola politik daerah. ✗ B. Pemerataan sarana dasar menyoroti hasil fisik pembangunan ekonomi. ✗ C. Tata kelola alokasi sumber daya adalah aspek teknis administrasi keuangan publik. ✗ D. Penguatan kapasitas kemandirian daerah berfokus pada kemampuan masing-masing daerah. ✓ E. Tepat! Mekanisme daerah berkapasitas tinggi membantu daerah tertinggal menempatkan kemajuan bersama sebagai tanggung jawab kolektif seluruh bagian bangsa. Unsur terkait Nasionalisme (Kesatuan Nasib & Solidaritas Antardaerah). Pembahasan singkat: Kelima opsi bernilai positif dalam tata kelola daerah! Kata kunci soal adalah 'wilayah berkapasitas tinggi turut menopang daerah tertinggal' dan 'semangat nasionalisme'—yakni kesadaran satu kesatuan nasib yang saling menopang. Langkah 1 – Tandai inti kasus: daerah yang fiskalnya kuat ikut menopang daerah tertinggal lewat dana transfer, supaya tidak timpang antarprovinsi. Langkah 2 – Soal menanyakan mengapa itu nasionalisme. Nasionalisme berarti merasa senasib sepenanggungan: yang kuat membantu yang lemah demi kemajuan bersama. Langkah 3 – Opsi E menyebut kemajuan bersama sebagai tanggung jawab seluruh bagian bangsa (E). Opsi A sampai D membahas hasil atau teknis (stabilitas, pemerataan sarana, tata kelola, kemandirian daerah). Jebakan TWK Pengecoh percepatan pertumbuhan ekonomi daerah tertinggal sangat kuat karena memang menjadi target nyata dana transfer daerah. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Tim pengelola sistem informasi pemerintah daerah secara rutin melakukan audit keamanan jaringan, pencadangan data terenkripsi, serta simulasi pemulihan layanan kependudukan untuk mengantisipasi serangan peretasan yang dapat melumpuhkan administrasi warga. Langkah tersebut merupakan wujud bela negara karena berfokus pada ....",
+      "pilihan": {
+        "A": "menegakkan kepatuhan tata kelola sistem elektronik instansi terhadap standar keamanan nasional",
+        "B": "memastikan keandalan akses pelayanan administrasi publik agar berjalan lancar setiap saat",
+        "C": "menjaga kesinambungan penyelenggaraan tugas pokok pemerintahan dari potensi kelumpuhan sistem",
+        "D": "memelihara kepercayaan masyarakat atas jaminan perlindungan data pribadi warga negara",
+        "E": "meningkatkan kesiapan aparatur pengelola teknologi dalam mengantisipasi gangguan operasional"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam konsep bela negara modern, serangan siber yang berpotensi melumpuhkan data kependudukan dan layanan publik termasuk ancaman nonmiliter terhadap fungsi vital negara. Cek opsi ✗ A. Kepatuhan tata kelola sistem elektronik merupakan standar teknis administratif instansi. ✗ B. Keandalan akses pelayanan berfokus pada kelancaran operasional harian bagi pengguna. ✓ C. Tepat! Audit keamanan dan simulasi pemulihan untuk mengantisipasi peretasan berfokus pada kesinambungan penyelenggaraan tugas pemerintahan dari potensi kelumpuhan sistem. ✗ D. Kepercayaan masyarakat atas perlindungan data adalah dampak reputasi dan rasa aman warga. ✗ E. Kesiapan aparatur pengelola teknologi merupakan peningkatan kapasitas SDM internal. Unsur terkait Bela Negara (Ketahanan Siber & Perlindungan Fungsi Vital Negara). Pembahasan singkat: Semua opsi bernilai benar dan positif! Pembedanya terletak pada kerangka 'bela negara' dalam mengantisipasi serangan peretasan yang dapat melumpuhkan administrasi warga: melindungi keberlangsungan fungsi vital negara dari ancaman nonmiliter. Langkah 1 – Tandai kegiatan tim: audit keamanan jaringan, pencadangan data terenkripsi, dan simulasi pemulihan layanan untuk mengantisipasi peretasan yang bisa melumpuhkan administrasi warga. Langkah 2 – Ancamannya adalah serangan siber, termasuk ancaman nonmiliter terhadap fungsi vital negara. Bela negaranya: menjaga agar pemerintahan tetap berjalan. Langkah 3 – Opsi C menyebut kesinambungan penyelenggaraan tugas pemerintahan dari potensi kelumpuhan sistem (C). Opsi A, B, D, dan E hanya aspek teknis, operasional, reputasi, atau SDM. Jebakan TWK Pengecoh ketertiban arsip elektronik dan kepercayaan masyarakat pada layanan daring sangat dekat karena keduanya juga ikut terjaga oleh audit keamanan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang pengumuman kebijakan baru yang masih berupa draf internal, seorang aparatur diminta kerabatnya mengirimkan cuplikan isi draf tersebut agar dapat bersiap lebih awal. Ia menolak permintaan itu secara halus dan meminta menunggu rilis resmi instansi. Sikap tersebut paling tepat mencerminkan prinsip kerja untuk ....",
+      "pilihan": {
+        "A": "menegakkan dedikasi pengabdian kepada negara dengan menjaga marwah serta kepercayaan institusi",
+        "B": "memegang teguh kepastian prosedur penyampaian kebijakan agar tidak menimbulkan perlakuan istimewa",
+        "C": "menjamin kesetaraan akses informasi publik bagi seluruh warga pada waktu yang bersamaan",
+        "D": "menjaga keutuhan kualitas perumusan kebijakan hingga seluruh tahap kajian dinyatakan tuntas",
+        "E": "memelihara batas peran profesional dalam relasi sosial agar suasana kerja tetap kondusif"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Dalam Core Values ASN BerAKHLAK, nilai Loyal menuntut aparatur berdedikasi tinggi, memegang teguh ideologi negara, serta menjaga nama baik instansi dan kerahasiaan informasi—termasuk tidak membocorkan dokumen kantor kepada keluarga atau media sosial. Cek opsi ✓ A. Tepat! Dalam Core Values ASN BerAKHLAK, dedikasi pengabdian dengan menjaga marwah serta kepercayaan institusi (melindungi kerahasiaan informasi kantor dari pihak luar/keluarga) adalah inti nilai Loyal. ✗ B. Lebih mengarah pada nilai Akuntabel (kepatuhan prosedur dan menolak perlakuan istimewa). ✗ C. Menggambarkan nilai Berorientasi Pelayanan (kesetaraan akses informasi publik), yang berkaitan dengan aspek layanan kepada warga. ✗ D. Menggambarkan nilai Kompeten (menjaga kualitas kajian hingga tuntas), yang berfokus pada mutu substansi kebijakan. ✗ E. Menggambarkan nilai Harmonis (menjaga suasana kerja kondusif dan batas relasi sosial). Unsur terkait Integritas — Core Values ASN BerAKHLAK (Nilai Loyal). Pembahasan singkat: Kelima opsi sama-sama benar dan selaras dengan Core Values ASN BerAKHLAK! Kuncinya ada pada penolakan memberikan cuplikan draf internal kepada kerabat: dalam BerAKHLAK, menjaga nama baik/marwah instansi serta kerahasiaan informasi kantor dari grup keluarga maupun pihak luar merupakan wujud langsung nilai Loyal. Langkah 1 – Tandai tindakan: aparatur menolak mengirim cuplikan draf kebijakan yang masih internal kepada kerabat, lalu meminta menunggu rilis resmi. Yang dijaga adalah informasi internal instansi. Langkah 2 – Hubungkan dengan tujuh nilai BerAKHLAK. Menjaga kerahasiaan dan nama baik instansi adalah ciri nilai Loyal. Langkah 3 – Periksa opsi: B (Akuntabel), C (Berorientasi Pelayanan), D (Kompeten), dan E (Harmonis) memang nilai yang baik, tetapi masing-masing menggambarkan nilai lain. Hanya A yang menyebut dedikasi dan marwah serta kepercayaan institusi, yaitu nilai Loyal (A). Jebakan TWK Opsi kepastian prosedur tanpa perlakuan istimewa (Akuntabel) dan kesetaraan akses informasi (Berorientasi Pelayanan) sangat menjebak karena keduanya juga merupakan dampak positif dari sikap tersebut. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah memperkuat kapasitas puskesmas dalam deteksi dini dan pemantauan penyakit kronis agar penanganan berjalan optimal di tingkat dasar, sekaligus memastikan setiap pasien yang memerlukan fasilitas lanjutan tetap memperoleh rujukan rumah sakit sesuai indikasi klinis. Kebijakan tersebut paling kuat mencerminkan nilai Pancasila berupa ....",
+      "pilihan": {
+        "A": "kerakyatan yang dipimpin hikmat kebijaksanaan melalui perumusan kebijakan kesehatan yang berpihak pada rakyat",
+        "B": "keadilan sosial melalui pemerataan mutu pelayanan kesehatan bagi seluruh lapisan masyarakat",
+        "C": "persatuan Indonesia dengan menjamin setiap warga di berbagai daerah memperoleh standar layanan setara",
+        "D": "kemanusiaan yang adil dan beradab dengan menempatkan keselamatan jiwa setiap pasien sebagai prioritas utama",
+        "E": "ketuhanan yang maha esa dengan menumbuhkan sikap kasih sayang dan kepedulian terhadap sesama yang sakit"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sila kedua Pancasila (Kemanusiaan yang adil dan beradab) menegaskan bahwa keselamatan jiwa, kesehatan, dan martabat manusia tidak boleh dikorbankan oleh pembatasan administratif; keputusan medis wajib berpihak pada kebutuhan klinis pasien. Cek opsi ✗ A. Kerakyatan yang dipimpin hikmat kebijaksanaan (Sila ke-4) menekankan proses perumusan kebijakan yang partisipatif dan aspiratif, bukan prinsip etis pelayanan medis terhadap jiwa pasien. ✗ B. Keadilan sosial (Sila ke-5) lebih berfokus pada aspek distribusi sumber daya, pemerataan fasilitas kesehatan, dan keterjangkauan pembiayaan bagi seluruh kelompok ekonomi, bukan penentuan prioritas keselamatan klinis di atas batasan administratif. ✗ C. Persatuan Indonesia (Sila ke-3) menyoroti kesetaraan layanan antarwilayah guna menjaga kohesi nasional, padahal penekanan kasus ini ada pada ketepatan penanganan klinis tiap individu pasien. ✓ D. Tepat! Penegasan bahwa rujukan ke rumah sakit tetap diberikan sesuai indikasi klinis—tidak dibatasi secara kaku demi efisiensi biaya—menunjukkan prinsip Sila ke-2: menempatkan keselamatan jiwa dan martabat pasien sebagai prioritas tertinggi. ✗ E. Ketuhanan yang Maha Esa (Sila ke-1) mendorong sikap kasih sayang dan empati personal, sedangkan kebijakan rujukan klinis merupakan norma perlindungan hak hidup manusia (Sila ke-2). Unsur terkait Pancasila (Sila ke-2: Kemanusiaan yang Adil dan Beradab). Pembahasan singkat: Semua opsi A–E benar karena merepresentasikan kelima sila Pancasila! Untuk memilih yang paling tepat, cermati ketegangan utama dalam kasus: antara penguatan layanan primer di puskesmas dengan keharusan tetap merujuk pasien ke rumah sakit berdasarkan indikasi klinis. Keputusan mendahulukan keselamatan jiwa pasien di atas pertimbangan administratif atau penghematan semata adalah wujud paling murni dari Sila ke-2 (Kemanusiaan yang Adil dan Beradab). Langkah 1 – Tandai dua hal di soal: puskesmas diperkuat untuk deteksi dini, namun pasien yang memerlukan tetap dirujuk ke rumah sakit sesuai indikasi klinis. Langkah 2 – Kata kuncinya adalah 'sesuai indikasi klinis': keselamatan jiwa pasien didahulukan, tidak dibatasi oleh pertimbangan administratif atau penghematan. Langkah 3 – Prinsip itu adalah Sila Kedua (kemanusiaan). Opsi B (Sila Kelima) menarik karena soal kesehatan, tetapi fokusnya pemerataan mutu, sedangkan soal menekankan keselamatan jiwa pasien (D). Jebakan TWK Pengecoh Sila ke-5 (pemerataan mutu pelayanan kesehatan) sangat rapat karena sistem jaminan kesehatan memang lekat dengan isu keadilan sosial, tetapi fokus spesifik soal ada pada jaminan keselamatan jiwa sesuai indikasi klinis. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Cermati lima kalimat berikut: (1) Seluruh peserta upacara mengenakan pakaian adat dari berbagai daerah di Indonesia. (2) Walaupun hujan turun cukup deras, kegiatan bakti sosial tersebut tetap berjalan lancar. (3) Setiap warga negara berhak memperoleh perlindungan hukum tanpa memandang latar belakang apapun. (4) Kementerian Pendidikan Dasar dan Menengah menyelenggarakan pelatihan literasi bagi guru di tingkat kabupaten. (5) Para relawan bekerja bahu-membahu membersihkan material longsor yang menutup akses jalan utama. Berdasarkan EYD V, kalimat yang penulisannya belum tepat adalah ....",
+      "pilihan": {
+        "A": "kalimat (2) karena partikel 'pun' pada kata 'Walaupun' seharusnya ditulis terpisah",
+        "B": "kalimat (3) karena partikel 'pun' pada gabungan 'apa pun' harus ditulis terpisah",
+        "C": "kalimat (1) karena kata 'Indonesia' sebagai penjelas daerah tidak perlu diawali 'di'",
+        "D": "kalimat (4) karena kata 'kabupaten' di akhir kalimat seharusnya ditulis huruf kapital",
+        "E": "kalimat (5) karena bentuk ulang 'bahu-membahu' seharusnya ditulis tanpa tanda hubung"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Berdasarkan EYD V, partikel 'pun' ditulis terpisah dari kata yang mendahuluinya (seperti 'apa pun', 'siapa pun', 'kapan pun'), kecuali pada kata penghubung baku yang sudah padu seperti 'walaupun', 'meskipun', 'adapun', dan 'maupun'. Cek opsi ✗ A. Kalimat (2) sudah benar karena 'Walaupun' termasuk kata penghubung yang penulisan 'pun'-nya dirangkai. ✓ B. Tepat! Pada kalimat (3), penulisan 'apapun' tidak sesuai EYD V karena seharusnya ditulis terpisah menjadi 'apa pun'. ✗ C. Kalimat (1) sudah benar secara struktur kata depan lokasi 'di Indonesia'. ✗ D. Kalimat (4) sudah benar karena kata 'kabupaten' tidak diikuti nama wilayah spesifik sehingga ditulis huruf kecil. ✗ E. Kalimat (5) sudah benar karena kata ulang berimbuhan 'bahu-membahu' wajib memakai tanda hubung. Unsur terkait Bahasa Indonesia (EYD V: Penulisan Partikel 'Pun', Kapital, & Kata Ulang). Pembahasan singkat: Ingat aturan EYD V tentang partikel 'pun': yang dirangkai hanya kata penghubung padu seperti 'walaupun', 'meskipun', 'adapun', 'maupun', 'kendatipun'. Sedangkan 'apa pun', 'siapa pun', 'di mana pun' wajib dipisah! Jadi kalimat (3) yang salah. Langkah 1 – Pahami dulu soalnya: cari satu kalimat yang penulisannya salah. Jadi periksa lima kalimat, empat benar dan satu salah. Langkah 2 – Kalimat (1), (2), (4), (5) benar: 'di Indonesia' (di sebagai kata depan, dipisah), 'Walaupun' (padu, serangkai), 'kabupaten' tanpa nama wilayah (huruf kecil), dan 'bahu-membahu' (kata ulang, pakai tanda hubung). Langkah 3 – Kalimat (3) salah: 'apapun' harus ditulis apa pun (terpisah). Aturannya: 'pun' dirangkai hanya pada kata penghubung padu seperti 'walaupun', 'meskipun', 'adapun', dan 'maupun'. Selebihnya dipisah, contohnya 'apa pun', 'siapa pun', 'kapan pun'. Langkah 4 – Jadi jawabannya B. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di tengah ketidakpastian ekonomi global, pemerintah mendorong hilirisasi komoditas strategis serta penguatan industri padat karya berbasis sumber daya alam dalam negeri agar posisi Indonesia dalam rantai pasok dunia tetap kokoh dan menyerap tenaga kerja nasional. Kebijakan tersebut mencerminkan upaya bela negara di bidang ekonomi karena bertujuan ....",
+      "pilihan": {
+        "A": "mengoptimalkan pemanfaatan kekayaan alam nusantara bagi pertumbuhan ekonomi berkelanjutan",
+        "B": "menarik arus investasi asing jangka panjang ke sektor pengolahan industri dalam negeri",
+        "C": "meningkatkan nilai tambah komoditas ekspor agar penerimaan devisa negara semakin optimal",
+        "D": "membuka lapangan kerja produktif yang menopang kesejahteraan keluarga pekerja Indonesia",
+        "E": "memperkokoh daya tahan kemandirian ekonomi bangsa menghadapi gejolak eksternal"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Dalam perspektif bela negara nonmiliter, ketahanan ekonomi dicapai dengan mengolah sumber daya strategis di dalam negeri agar bangsa memiliki daya tahan terhadap guncangan ekonomi global. Cek opsi ✗ A. Optimalisasi kekayaan alam merupakan prinsip pengelolaan sumber daya pembangunan. ✗ B. Menarik investasi asing adalah sarana permodalan pelaksanaan hilirisasi. ✗ C. Peningkatan nilai tambah ekspor dan devisa merupakan hasil perdagangan internasional. ✗ D. Penyerapan lapangan kerja adalah dampak sosial-ekonomi di tingkat rumah tangga. ✓ E. Tepat! Hilirisasi dan industri padat karya domestik di tengah gejolak global bertujuan memperkokoh daya tahan kemandirian ekonomi bangsa. Unsur terkait Bela Negara (Ketahanan Ekonomi Strategis). Pembahasan singkat: Kelima opsi sama-sama positif dan nyata dalam kebijakan hilirisasi! Fokus pertanyaan ada pada konteks 'ketidakpastian ekonomi global' dan kerangka bela negara: memperkokoh daya tahan kemandirian ekonomi bangsa menghadapi gejolak eksternal. Langkah 1 – Tandai konteks: ketidakpastian ekonomi global dan kebijakan hilirisasi serta industri padat karya berbasis sumber daya dalam negeri. Langkah 2 – Soal meminta tujuan dari sisi bela negara di bidang ekonomi. Kerangkanya adalah ketahanan menghadapi guncangan dari luar. Langkah 3 – Opsi E menyebut memperkokoh daya tahan kemandirian ekonomi bangsa menghadapi gejolak eksternal (E). Opsi A, B, C, dan D (pemanfaatan alam, investasi, devisa, lapangan kerja) adalah hasil atau sarana kebijakan. Jebakan TWK Pengecoh nilai tambah ekspor dan pembukaan lapangan kerja sangat rapat karena keduanya disebut langsung dalam logika kebijakan hilirisasi. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Untuk membuka keterisolasian pulau-pulau terluar yang kerap terhambat cuaca, pemerintah menggandeng industri galangan kapal dalam negeri guna merancang dan membangun armada perintis berteknologi nasional. Langkah tersebut mencerminkan semangat nasionalisme karena berorientasi pada ....",
+      "pilihan": {
+        "A": "mempercepat pemerataan arus pasokan kebutuhan dasar bagi masyarakat di kawasan terpencil",
+        "B": "meneguhkan kemandirian bangsa dalam merajut persatuan seluruh wilayah nusantara",
+        "C": "mendorong daya saing sektor produksi dalam negeri agar sejajar di tingkat kawasan",
+        "D": "memperluas kesempatan berkarya bagi tenaga ahli rekayasa lulusan perguruan tinggi lokal",
+        "E": "menopang dinamika pergerakan warga guna menggerakkan pertumbuhan ekonomi antarwilayah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia sebagai negara kepulauan memadukan upaya menjaga keterhubungan seluruh wilayah—termasuk pulau terluar—dengan kemandirian karya dan teknologi bangsa sendiri. Cek opsi ✗ A. Pemerataan pasokan kebutuhan dasar adalah manfaat operasional logistik. ✓ B. Tepat! Membangun armada penghubung pulau terluar lewat galangan lokal menegaskan kemandirian bangsa dalam merajut persatuan seluruh wilayah nusantara. ✗ C. Daya saing sektor produksi dalam negeri berfokus pada ekspansi pasar kawasan. ✗ D. Kesempatan berkarya bagi tenaga ahli rekayasa merupakan dampak ketenagakerjaan. ✗ E. Pergerakan warga untuk pertumbuhan ekonomi menyoroti aspek aktivitas harian. Unsur terkait Nasionalisme (Konektivitas Wilayah & Kemandirian Karya Bangsa). Pembahasan singkat: Kelima opsi sama-sama positif dan nyata dalam pembangunan armada perintis! Fokuskan pada dua unsur kunci di soal: membuka keterisolasian pulau terluar (keutuhan konektivitas) melalui galangan dalam negeri (kemandirian daya cipta bangsa). Langkah 1 – Tandai dua unsur soal: (1) membuka keterisolasian pulau terluar, dan (2) merancang dan membangun armada oleh galangan dalam negeri dengan teknologi nasional. Langkah 2 – Pertanyaannya: langkah itu berorientasi pada apa dalam nasionalisme? Unsur pertama berarti menyatukan wilayah (keterhubungan), unsur kedua berarti kemandirian karya bangsa. Langkah 3 – Opsi B memuat keduanya: kemandirian bangsa dan merajut persatuan seluruh wilayah (B). Opsi A, C, D, dan E hanya manfaat logistik, daya saing, tenaga kerja, atau ekonomi. Jebakan TWK Pengecoh efisiensi distribusi logistik dan daya saing industri maritim sangat rapat karena keduanya juga merupakan tujuan program kapal perintis. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam gelombang penyampaian aspirasi warga di sejumlah kota besar, sebagian peserta aksi berinisiatif menjaga barisan agar tetap tertib dan mencegah perusakan sarana transportasi umum maupun fasilitas milik warga lain. Sikap menjaga ketertiban selama menyampaikan pendapat tersebut mencerminkan kesadaran nasionalisme karena ....",
+      "pilihan": {
+        "A": "menghormati hak hidup bersama di ruang publik di atas luapan emosi sesaat",
+        "B": "menjaga kelancaran aktivitas ekonomi harian masyarakat agar tidak terganggu oleh unjuk rasa",
+        "C": "mendukung tugas aparat keamanan dalam memelihara ketenteraman wilayah perkotaan",
+        "D": "menunjukkan kedewasaan berpolitik warga melalui penyampaian gagasan secara santun dan damai",
+        "E": "melindungi sarana umum yang dibiayai bersama agar tetap dapat dimanfaatkan oleh seluruh lapisan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Nasionalisme dalam kehidupan bermasyarakat menuntut warga menjaga keutuhan ruang hidup bersama—termasuk menahan diri agar penyampaian aspirasi tidak merusak fasilitas umum milik sesama warga. Cek opsi ✓ A. Tepat! Menjaga barisan tetap tertib dan mencegah perusakan fasilitas umum mencerminkan penghormatan terhadap hak hidup bersama di ruang publik di atas luapan emosi sesaat. ✗ B. Kelancaran aktivitas ekonomi harian baru menyoroti dampak usaha dan perdagangan lokal. ✗ C. Mendukung tugas aparat keamanan lebih menyoroti aspek ketertiban operasional di lapangan. ✗ D. Kedewasaan berpolitik melalui gagasan santun menyoroti etika penyampaian pendapat. ✗ E. Melindungi sarana umum yang dibiayai bersama baru menyentuh aspek perawatan aset fisik. Unsur terkait Nasionalisme (Menghormati Hak Hidup Bersama di Ruang Publik). Pembahasan singkat: Kelima opsi sama-sama benar dan positif! Pegang inti sikap peserta aksi dalam soal: tidak ikut merusak sarana transportasi umum dan fasilitas warga lain demi menghormati hak hidup bersama di ruang publik. Langkah 1 – Tandai sikap peserta aksi: menjaga barisan tertib dan mencegah perusakan sarana transportasi umum serta fasilitas milik warga lain. Langkah 2 – Yang dijaga adalah milik dan kepentingan sesama warga di ruang publik. Soal menanyakan kesadaran nasionalisme di balik sikap itu: menghormati hak hidup bersama. Langkah 3 – Opsi A menyebut menghormati hak hidup bersama di ruang publik di atas luapan emosi sesaat (A). Opsi B, C, D, dan E hanya menyoroti dampak ekonomi, tugas aparat, etika, atau perawatan aset. Jebakan TWK Pengecoh melindungi sarana umum yang dibiayai bersama dan kedewasaan berpolitik sangat rapat karena keduanya memang tampak dalam tindakan peserta aksi. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-22-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Setelah menuntaskan verifikasi berkas perizinan tepat waktu tanpa biaya tambahan, seorang aparatur menerima titipan bingkisan ucapan terima kasih dari pihak pemohon. Ia mengembalikan titipan tersebut secara santun serta mencatat penyelesaian layanan dalam sistem resmi. Tindakan aparatur tersebut paling tepat didorong oleh kesadaran untuk ....",
+      "pilihan": {
+        "A": "memelihara kehormatan korps aparatur negara sebagai teladan ketertiban tata kelola",
+        "B": "menjaga kepastian standar pelayanan publik agar tetap adil dan bebas perlakuan khusus",
+        "C": "memastikan pelaksanaan tugas publik tetap bertumpu pada pertanggungjawaban moral jabatan",
+        "D": "menunjukkan kematangan profesionalitas kerja dalam menuntaskan mandat layanan secara tuntas",
+        "E": "membangun relasi pelayanan yang bermartabat serta saling menghormati batas peran"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Dalam Core Values ASN BerAKHLAK (Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif), menolak pemberian pribadi dari pengguna layanan dan mencatatnya secara terbuka merupakan inti nilai Akuntabel: bertanggung jawab atas tugas, cermat, jujur, dan berintegritas tinggi, termasuk tidak menerima pemberian dari pengguna layanan. Cek opsi ✗ A. Lebih dekat pada nilai Loyal (memelihara nama baik dan kehormatan korps instansi). ✗ B. Lebih menekankan nilai Berorientasi Pelayanan (kepastian dan keadilan standar layanan bagi masyarakat), yang juga baik tetapi bukan alasan utama menolak bingkisan. ✓ C. Tepat! Dalam Core Values ASN BerAKHLAK, pertanggungjawaban moral jabatan (jujur, berintegritas tinggi, menolak gratifikasi) merupakan inti nilai Akuntabel. ✗ D. Menggambarkan nilai Kompeten (profesionalitas menuntaskan tugas secara tuntas), yang tercermin pada proses verifikasi, bukan pengembalian bingkisan. ✗ E. Menggambarkan nilai Harmonis dan Kolaboratif (relasi bermartabat dan saling menghormati batas peran). Unsur terkait Integritas — Core Values ASN BerAKHLAK (Nilai Akuntabel). Pembahasan singkat: Core Values ASN BerAKHLAK mencakup tujuh nilai: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif. Kelima opsi di atas sama-sama benar dan berbobot tinggi! Namun, pengembalian bingkisan ucapan terima kasih serta pencatatan resmi paling tepat bertumpu pada nilai Akuntabel: pertanggungjawaban moral jabatan yang jujur dan bebas gratifikasi. Langkah 1 – Tandai tindakan aparatur: mengembalikan bingkisan secara santun dan mencatat penyelesaian layanan di sistem resmi. Perhatikan bahwa pelayanannya sendiri sudah tepat waktu dan tanpa biaya tambahan, jadi masalahnya ada pada bingkisan. Langkah 2 – Pertanyaannya: tindakan itu didorong kesadaran untuk apa? Tanyakan pada tiap opsi: 'Apakah ini alasan menolak bingkisan?' Opsi A (korps), B (standar layanan), D (profesionalitas), dan E (relasi) baik, tetapi tidak menjelaskan penolakan itu. Langkah 3 – Menolak pemberian dan mencatat secara resmi berarti bertanggung jawab secara moral atas jabatan. Itu inti nilai Akuntabel pada BerAKHLAK (C). Jebakan TWK Opsi kepastian standar pelayanan yang adil (Berorientasi Pelayanan) dan kehormatan korps (Loyal) sangat rapat karena keduanya juga ikut terjaga oleh tindakan aparatur tersebut. ✓ Jawaban: C Campuran #22 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 22.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

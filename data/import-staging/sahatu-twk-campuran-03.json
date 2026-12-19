@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-03",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 3.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-03-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah sekolah melarang siswa dari agama minoritas beribadah di lingkungan sekolah dengan alasan menjaga persatuan. Kebijakan ini bertentangan dengan prinsip nasionalisme, yaitu …",
+      "pilihan": {
+        "A": "Kesamaan kedudukan hukum yang menuntut semua siswa mengikuti aturan yang seragam",
+        "B": "Kepribadian dan identitas yang menjadikan nilai mayoritas sebagai ciri sekolah",
+        "C": "Prestasi yang menuntut siswa mengutamakan kemajuan akademik di atas kegiatan keagamaan",
+        "D": "Kesatuan dalam wilayah tanah air yang diwujudkan melalui keseragaman praktik di sekolah",
+        "E": "Kebebasan beragama yang dijamin tanpa mengorbankan kesatuan sebagai satu bangsa"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia punya lima prinsip yang sering muncul di soal: kesatuan (unity), kebebasan (liberty), kesamaan (equality), kepribadian (identity), dan prestasi (achievement). Prinsip kebebasan berarti setiap warga bebas berpendapat, berserikat, dan menjalankan ibadah. Hak beribadah dijamin Pasal 28E ayat (1) dan Pasal 29 ayat (2) UUD 1945. Satu hal penting: persatuan versi Indonesia adalah Bhinneka Tunggal Ika, yaitu bersatu dalam perbedaan. Persatuan tidak sama dengan keseragaman. Cek opsi ✗ A. Kesamaan berarti semua siswa punya hak yang sama, termasuk hak siswa minoritas untuk beribadah. Kalau aturan seragam justru menghapus hak itu, aturan tersebut berlawanan dengan prinsip kesamaan. ✗ B. Kepribadian yang dimaksud adalah identitas bangsa Indonesia, bukan identitas kelompok mayoritas di satu sekolah. ✗ C. Prestasi tidak ada hubungannya dengan kasus ini. Lagi pula, ibadah dan kemajuan akademik tidak perlu dipertentangkan. ✗ D. Kesatuan bukan keseragaman. Memaksa semua orang berperilaku sama justru menyalahartikan prinsip kesatuan. ✓ E. Yang dilanggar adalah hak siswa untuk beribadah, yaitu prinsip kebebasan. Opsi ini juga meluruskan salah paham sekolah: kebebasan beragama tidak mengancam kesatuan bangsa. Unsur terkait Prinsip-prinsip nasionalisme; Pasal 28E ayat (1) dan Pasal 29 ayat (2) UUD 1945; Bhinneka Tunggal Ika. Langkah 1: tanyakan, hak apa yang dirampas dari siswa? Jawabannya hak beribadah, jadi masalahnya ada pada prinsip kebebasan. Langkah 2: perhatikan alasan sekolah, yaitu menjaga persatuan. Alasan ini keliru karena persatuan Indonesia dibangun di atas perbedaan, bukan dengan menghapus perbedaan. Langkah 3: cari opsi yang menyebut kebebasan beragama dan tetap menjaga persatuan. Hanya opsi E yang memenuhi keduanya. Jebakan TWK Opsi A dan D memakai nama prinsip nasionalisme yang benar (kesamaan dan kesatuan), tetapi isinya dipelintir menjadi \"seragam\". Ingat rumusnya: bersatu tidak sama dengan seragam. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang pemilu, beredar video hasil rekayasa kecerdasan buatan (deepfake) yang menampilkan pejabat negara menyampaikan pernyataan provokatif. Sebagai warga negara, wujud bela negara yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Membagikan video tersebut disertai peringatan agar masyarakat lebih waspada",
+        "B": "Memverifikasi keaslian video dan melaporkannya sebagai konten rekayasa melalui kanal resmi",
+        "C": "Menunggu klarifikasi resmi pemerintah sebelum memberikan tanggapan apa pun",
+        "D": "Menghapus video dari perangkat pribadi agar tidak ikut tersebar lebih luas",
+        "E": "Menuntut platform media sosial memblokir seluruh konten politik selama masa pemilu"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Hoaks, disinformasi, dan video rekayasa termasuk ancaman nonmiliter karena bisa memecah belah masyarakat, apalagi menjelang pemilu. Salah satu nilai dasar bela negara adalah kemampuan awal bela negara, yaitu kesiapan mengenali dan mengatasi ancaman di sekitar kita. Di dunia digital, wujudnya sederhana: periksa dulu sebelum percaya atau membagikan, lalu laporkan konten bermasalah lewat jalur resmi, misalnya fitur lapor di platform atau kanal aduan konten milik pemerintah. Cek opsi ✗ A. Meskipun disertai peringatan, membagikan video tetap membuat video itu ditonton lebih banyak orang. Banyak orang hanya menonton videonya dan tidak membaca peringatannya. ✓ B. Ada dua tindakan sekaligus: memastikan kebenaran (verifikasi) dan mencegah penyebaran (lapor lewat kanal resmi). Inilah sikap aktif dan bertanggung jawab. ✗ C. Menunggu tanpa berbuat apa-apa adalah sikap pasif. Bela negara menuntut peran aktif, bukan sekadar menunggu. ✗ D. Menghapus dari perangkat sendiri hanya menyelesaikan masalah di diri kita. Video tetap beredar luas di luar sana. ✗ E. Memblokir seluruh konten politik berlebihan karena ikut menutup informasi politik yang benar dan dibutuhkan pemilih. Unsur terkait Ancaman nonmiliter di era digital; nilai kemampuan awal bela negara; literasi digital. Untuk soal \"paling tepat\" seperti ini, pakai dua ukuran. Pertama, apakah tindakan itu tidak ikut menyebarkan hoaks? Kedua, apakah tindakan itu aktif menghentikan hoaks? Opsi A gagal di ukuran pertama. Opsi C dan D lolos ukuran pertama tetapi gagal di ukuran kedua karena pasif. Opsi E aktif, tetapi caranya berlebihan dan merugikan hak orang lain. Hanya B yang lolos kedua ukuran. Jebakan TWK Opsi A terlihat peduli karena ada peringatan. Namun, ketika kita menyebarkan hoaks, kita tetap membantu hoaks itu menyebar meskipun niatnya baik. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Baharuddin Lopa dikenal menolak segala bentuk pemberian, bahkan dari kawan dekatnya sendiri, dan tetap memproses perkara yang melibatkan orang yang dikenalnya. Tantangan utama meneladani sikap tersebut di lingkungan birokrasi saat ini adalah …",
+      "pilihan": {
+        "A": "Budaya sungkan yang membuat pelanggaran orang dekat sulit ditindak",
+        "B": "Rendahnya penghasilan aparatur dibanding kebutuhan hidup",
+        "C": "Minimnya aturan tentang batasan penerimaan hadiah",
+        "D": "Tekanan politik dari kelompok penguasa terhadap birokrasi",
+        "E": "Kurangnya figur teladan di kalangan penegak hukum"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Baharuddin Lopa pernah mengusut tuntas kasus yang melibatkan sahabat akrabnya sendiri, padahal sahabat itu berkali-kali memohon agar kasusnya tidak diproses. Sikap ini mencerminkan nilai integritas adil (tidak memihak karena hubungan pertemanan) dan berani. Di Indonesia, ada perasaan yang membuat sikap seperti ini terasa berat, yaitu sungkan atau ewuh pakewuh. Akibatnya, orang merasa tidak enak menindak teman, atasan, atau kerabat. Campuran #3 Cek opsi ✓ A. Inti kisah Lopa adalah keberaniannya tetap tegas kepada orang dekat. Hambatan terbesar untuk meniru sikap ini adalah rasa sungkan kepada orang dekat. ✗ B. Gaji rendah sering disebut sebagai pemicu korupsi secara umum, tetapi tidak menjelaskan mengapa orang sulit menindak orang dekat. ✗ C. Aturan tentang gratifikasi sudah ada dan cukup jelas, termasuk kewajiban melaporkannya. Masalahnya bukan pada kurangnya aturan. ✗ D. Tekanan politik tidak disebut dalam kasus. Kisah ini menyoroti hubungan pribadi, bukan kekuasaan politik. ✗ E. Kurangnya teladan memang masalah, tetapi bukan tantangan yang paling terkait dengan sikap tegas kepada orang dekat. Unsur terkait Nilai integritas adil dan berani; konflik kepentingan; budaya sungkan (ewuh pakewuh). Kuncinya, cocokkan tantangan dengan inti kisah. Baca lagi soalnya: Lopa menolak pemberian kawan dekat dan memproses perkara orang yang dikenalnya. Semua kata kunci menunjuk pada hubungan pribadi. Jadi, tantangan yang paling nyambung adalah sesuatu yang membuat orang berat menindak orang dekat, yaitu budaya sungkan. Jebakan TWK Opsi B dan D adalah masalah nyata di birokrasi sehingga terasa benar. Namun, soal bertanya tentang tantangan meneladani sikap tersebut. Jawaban harus berkaitan langsung dengan sikap yang dicontohkan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sila pertama mengajarkan sikap hormat-menghormati dan kerja sama antarpemeluk agama tanpa memaksakan keyakinan. Aktualisasi sila ini yang kurang tepat adalah …",
+      "pilihan": {
+        "A": "Warga ikut menjaga keamanan saat umat agama lain beribadah",
+        "B": "Forum lintas agama menggelar dialog rutin tentang isu sosial",
+        "C": "Mengajak teman yang berbeda agama mengikuti ritual ibadahnya agar lebih akrab",
+        "D": "Mengatur jadwal kegiatan lingkungan agar tidak bertabrakan dengan waktu ibadah warga",
+        "E": "Membantu korban bencana tanpa memandang agama mereka"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Toleransi beragama punya dua wilayah. Di wilayah sosial (keamanan, kebersihan, bencana, dialog isu bersama), kita dianjurkan bekerja sama seerat mungkin. Di wilayah keyakinan dan ritual ibadah, setiap orang menjalankan agamanya masing-masing tanpa dicampur dan tanpa dipaksa. Salah satu butir sila pertama berbunyi: tidak memaksakan suatu agama dan kepercayaan kepada orang lain. Cek opsi ✗ A. Menjaga keamanan ibadah umat lain adalah wujud hormat-menghormati. Ini aktualisasi yang tepat, jadi bukan jawaban. ✗ B. Dialog lintas agama tentang isu sosial adalah kerja sama di wilayah sosial. Ini tepat, jadi bukan jawaban. ✓ C. Mengajak orang yang berbeda agama mengikuti ritual ibadah kita sudah masuk wilayah keyakinan. Meskipun niatnya agar akrab, ajakan ini bisa membuat orang merasa ditekan. Inilah aktualisasi yang kurang tepat. ✗ D. Menyesuaikan jadwal kegiatan dengan waktu ibadah warga adalah bentuk menghormati kebebasan beribadah. Ini tepat. Campuran #3 ✗ E. Menolong tanpa memandang agama adalah kerja sama kemanusiaan. Ini tepat. Unsur terkait Butir-butir sila pertama; batas toleransi (wilayah sosial dan wilayah ibadah). Untuk soal \"kurang tepat\", carilah satu opsi yang salah, karena empat opsi lainnya benar. Gunakan rumus sederhana: kerja sama dalam urusan sosial boleh dan dianjurkan, sedangkan ikut ritual ibadah agama lain tidak. Opsi A, B, D, dan E semuanya ada di wilayah sosial. Hanya C yang menyeberang ke wilayah ritual. Jebakan TWK Opsi C memakai alasan yang baik, yaitu \"agar lebih akrab\". Niat baik tidak mengubah fakta bahwa ritual ibadah adalah wilayah keyakinan masing-masing. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam forum warga, seorang peserta mengkritik kebijakan pemerintah soal impor. Peserta lain menuduhnya tidak nasionalis karena dianggap menjelekkan negara. Tuduhan ini keliru karena …",
+      "pilihan": {
+        "A": "Kritik hanya sah jika disampaikan oleh pihak yang memiliki keahlian di bidang tersebut",
+        "B": "Nasionalisme menuntut warga mendukung kebijakan pemerintah selama sudah sesuai prosedur",
+        "C": "Sikap kritis harus diarahkan melalui lembaga resmi agar tidak mengganggu stabilitas",
+        "D": "Kritik dapat diterima sepanjang tidak menurunkan kepercayaan publik pada negara",
+        "E": "Nasionalisme menjamin kebebasan berpendapat selama tetap dalam semangat kesatuan dan kepentingan bangsa"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Salah satu prinsip nasionalisme Indonesia adalah kebebasan, termasuk bebas mengeluarkan pendapat (Pasal 28E ayat (3) UUD 1945). Mencintai negara tidak berarti selalu setuju dengan pemerintah. Negara dan pemerintah adalah dua hal berbeda: kita bisa sangat cinta Indonesia sambil mengkritik satu kebijakan pemerintah. Kritik yang tulus justru tanda peduli pada kemajuan bangsa. Cek opsi ✗ A. Hak berpendapat dimiliki setiap warga, bukan hanya para ahli. Warga biasa yang merasakan dampak kebijakan juga berhak bersuara. ✗ B. Nasionalisme tidak menuntut warga selalu mendukung. Kebijakan yang sudah sesuai prosedur pun tetap boleh dikritik isinya. ✗ C. Lembaga resmi memang salah satu saluran, tetapi forum warga juga saluran yang sah. Opsi ini justru ikut membatasi kritik. ✗ D. Syarat \"tidak menurunkan kepercayaan\" keliru. Kalau ada kebijakan yang bermasalah, kritik yang jujur bisa saja membuat publik ragu, dan itu wajar. ✓ E. Opsi ini menjelaskan bahwa berpendapat dijamin dalam nasionalisme, dengan batas yang wajar: tetap untuk kepentingan bangsa. Inilah alasan tuduhan tersebut keliru. Unsur terkait Prinsip kebebasan dalam nasionalisme; Pasal 28E ayat (3) UUD 1945; beda negara dan pemerintah. Baca arah soal: kita diminta mencari alasan mengapa tuduhan \"tidak nasionalis\" itu salah. Jadi, jawabannya harus membela bahwa mengkritik pun bisa nasionalis. Periksa tiap opsi: A, B, C, dan D semuanya membatasi kritik sehingga malah mendukung si penuduh. Hanya E yang menegaskan bahwa kritik adalah bagian dari kebebasan dalam nasionalisme. Campuran #3 Jebakan TWK Opsi B, C, dan D terdengar bijak dan tertib. Namun, ketiganya mempersempit ruang kritik, padahal soal meminta alasan untuk membela si pengkritik. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Warga pesisir menanam mangrove secara swadaya dan menolak pembukaan tambak ilegal yang merusak hutan bakau, karena abrasi telah menggerus garis pantai desa mereka. Dalam perspektif bela negara, tindakan tersebut …",
+      "pilihan": {
+        "A": "Mencerminkan cinta tanah air melalui upaya menjaga dan melestarikan lingkungan hidup",
+        "B": "Merupakan kegiatan pelestarian alam yang berdiri terpisah dari konsep bela negara",
+        "C": "Termasuk bela negara hanya jika dilakukan bersama aparat pemerintah daerah",
+        "D": "Mencerminkan kemampuan awal bela negara karena warga memberdayakan sumber daya alam",
+        "E": "Merupakan bela negara fisik karena warga mempertahankan wilayah dari ancaman abrasi"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Bela negara tidak selalu berarti angkat senjata. Ada spektrum lunak dan keras. Nilai dasar pertama bela negara adalah cinta tanah air, dan salah satu indikatornya adalah mencintai, menjaga, serta melestarikan lingkungan hidup. Menanam mangrove dan menolak perusakan hutan bakau adalah contoh nyata menjaga tanah air. Cek opsi ✓ A. Warga menjaga lingkungan (menanam) dan melindunginya dari kerusakan (menolak tambak ilegal). Ini persis indikator cinta tanah air. ✗ B. Keliru. Pelestarian lingkungan justru termasuk bela negara, yaitu indikator cinta tanah air. ✗ C. Bela negara tidak harus didampingi aparat. Kata \"hanya jika\" membuat opsi ini salah. ✗ D. Memberdayakan sumber daya alam berarti mengolahnya agar bermanfaat, misalnya secara ekonomi. Warga di kasus ini sedang menjaga dan memulihkan, bukan mengolah untuk dimanfaatkan. ✗ E. Abrasi adalah ancaman alam, bukan serangan bersenjata. Istilah bela negara fisik atau militer tidak tepat di sini. Unsur terkait Nilai dasar bela negara: cinta tanah air; spektrum bela negara. Fokus pada kata kerja dalam kasus: menanam dan menolak perusakan. Keduanya berarti menjaga dan melestarikan. Lalu cari nilai bela negara yang indikatornya berbunyi menjaga dan melestarikan lingkungan, yaitu cinta tanah air. Opsi D memang menyebut nilai bela negara yang lain, tetapi kata kerjanya (memberdayakan) tidak cocok dengan kasus. Jebakan TWK Opsi D paling menjebak karena menyebut nilai bela negara yang benar-benar ada. Bandingkan kata kerjanya: memberdayakan tidak sama dengan menjaga dan melestarikan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang auditor internal menemukan indikasi mark-up anggaran yang melibatkan pejabat senior. Rekan-rekannya menyarankan agar temuan itu \"dirapikan\" demi menjaga nama baik instansi. Sikap yang paling mencerminkan integritas adalah …",
+      "pilihan": {
+        "A": "Menunda pelaporan hingga pejabat tersebut pensiun agar tidak terjadi konflik",
+        "B": "Melaporkan temuan sesuai prosedur meskipun berisiko terhadap kariernya",
+        "C": "Mendiskusikan temuan secara informal dengan pejabat tersebut terlebih dahulu",
+        "D": "Mengunggah temuan ke media sosial agar publik ikut mengawasi",
+        "E": "Menyerahkan keputusan kepada rekan-rekan agar tidak bertindak sendiri"
+      },
+      "jawaban": "B",
+      "pembahasan": "Campuran #3 Konsep kunci Integritas berarti pikiran, ucapan, dan tindakan selaras dengan hati nurani dan aturan, terutama saat sedang ditekan. Untuk kasus ini, ada tiga nilai yang bekerja: jujur (tidak menutupi temuan), berani (siap menanggung risiko), dan tanggung jawab (menjalankan tugas auditor sampai tuntas). Caranya pun harus benar, yaitu melalui prosedur resmi seperti laporan audit atau saluran pengaduan pelanggaran (whistleblowing system). Cek opsi ✗ A. Menunda laporan sampai pejabat pensiun sama saja dengan menutupi temuan. Bukti bisa hilang dan kerugian negara terus berjalan. ✓ B. Jujur, berani, dan memakai jalur yang benar. Risiko karier tidak menghentikannya. Inilah wujud integritas yang utuh. ✗ C. Bicara empat mata dengan pihak yang diduga terlibat bisa membuka peluang negosiasi atau penghilangan bukti. Klarifikasi seharusnya dilakukan dalam prosedur resmi. ✗ D. Membuka temuan ke media sosial melanggar prosedur, mengabaikan asas praduga tak bersalah, dan bisa membocorkan informasi yang belum diverifikasi. ✗ E. Menyerahkan keputusan kepada rekan, padahal rekan-rekannya justru menyarankan menutupi, sama saja melepas tanggung jawab. Unsur terkait Nilai integritas jujur, berani, dan tanggung jawab; pelaporan pelanggaran sesuai prosedur. Pakai dua ukuran: apakah temuan disampaikan, dan apakah caranya benar? Opsi A dan E gagal di ukuran pertama karena temuan tidak disampaikan. Opsi C dan D gagal di ukuran kedua karena caranya tidak sesuai prosedur. Hanya B yang lolos dua ukuran tersebut. Jebakan TWK Opsi C terlihat santun karena memberi kesempatan klarifikasi. Namun, dalam urusan audit, menemui pihak terduga secara informal justru membahayakan proses. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sila kelima mengajarkan agar setiap orang tidak merugikan kepentingan umum. Seorang pemilik usaha memasang pagar yang menutup sebagian trotoar agar area parkir pelanggannya lebih luas. Tindakan tersebut bertentangan dengan sila kelima karena …",
+      "pilihan": {
+        "A": "Pemilik usaha tidak meminta izin kepada pemerintah setempat",
+        "B": "Pelanggan lain dirugikan oleh terbatasnya lahan parkir",
+        "C": "Usaha tersebut memperoleh keuntungan lebih besar daripada pesaingnya",
+        "D": "Tindakan itu melanggar peraturan daerah tentang tata ruang",
+        "E": "Hak pejalan kaki atas fasilitas umum dikorbankan demi keuntungan pribadi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sila kelima (Keadilan Sosial bagi Seluruh Rakyat Indonesia) punya butir yang sangat relevan: tidak menggunakan hak milik untuk hal-hal yang bertentangan dengan atau merugikan kepentingan umum. Trotoar adalah fasilitas umum milik bersama yang diperuntukkan bagi pejalan kaki. Mengambilnya untuk kepentingan usaha berarti mengambil hak orang banyak. Cek opsi ✗ A. Masalah izin adalah urusan administrasi. Bahkan dengan izin pun, menutup trotoar tetap merugikan pejalan kaki. ✗ B. Pelanggan lain tidak disebut dirugikan. Pihak yang dirugikan sebenarnya adalah pejalan kaki. Campuran #3 ✗ C. Meraih keuntungan lebih besar adalah hal wajar dalam usaha. Masalahnya ada pada cara meraihnya. ✗ D. Pelanggaran perda adalah sudut pandang hukum. Soal menanyakan alasan dari sudut nilai sila kelima. ✓ E. Kepentingan umum (hak pejalan kaki) dikorbankan untuk kepentingan pribadi (parkir usaha). Inilah inti pelanggaran sila kelima. Unsur terkait Butir sila kelima tentang tidak merugikan kepentingan umum; fasilitas umum. Perhatikan bagaimana soal dibuka: \"tidak merugikan kepentingan umum\". Lalu tanyakan dua hal. Siapa yang dirugikan? Pejalan kaki, yaitu publik. Siapa yang diuntungkan? Pemilik usaha, yaitu pribadi. Opsi yang menggambarkan pertukaran tidak adil itu adalah E. Jebakan TWK Opsi A dan D benar secara hukum, tetapi tidak menjawab pertanyaan. Soal yang menanyakan \"bertentangan dengan sila … karena\" harus dijawab dengan nilai, bukan pasal atau prosedur. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan pernyataan berikut! (1) Menggunakan dan menghargai karya anak bangsa (2) Menolak seluruh produk dan teknologi asing (3) Mengembangkan literasi digital dan sikap kritis agar tidak terpecah oleh hoaks (4) Melestarikan budaya daerah dalam kebiasaan sehari-hari (5) Mengutamakan kepentingan kelompok sendiri agar identitas terjaga Sebagai warga negara, sikap yang mencerminkan nasionalisme dalam menghadapi tantangan globalisasi adalah …",
+      "pilihan": {
+        "A": "(1), (2), dan (4)",
+        "B": "(2), (3), dan (5)",
+        "C": "(1), (4), dan (5)",
+        "D": "(1), (3), dan (4)",
+        "E": "(2), (3), dan (4)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nasionalisme yang dianut Indonesia adalah nasionalisme dalam arti luas: bangga dan cinta pada bangsa sendiri tanpa menutup diri dan tanpa merendahkan bangsa lain. Menghadapi globalisasi, sikapnya adalah menyaring, bukan menolak semuanya. Ada dua sikap yang justru bertentangan dengan nasionalisme: chauvinisme (merasa bangsa sendiri paling hebat dan menutup diri) dan primordialisme (mementingkan suku atau kelompok sendiri). Telaah tiap nomor (1) Menghargai karya anak bangsa: sesuai. (2) Menolak seluruh produk dan teknologi asing: tidak sesuai, karena kata \"seluruh\" menunjukkan sikap menutup diri. (3) Literasi digital agar tidak terpecah oleh hoaks: sesuai, karena menjaga persatuan. (4) Melestarikan budaya daerah: sesuai, karena memperkuat identitas nasional. (5) Mengutamakan kelompok sendiri: tidak sesuai, karena itu primordialisme. Cek opsi ✗ A. Memuat nomor (2). ✗ B. Memuat nomor (2) dan (5). ✗ C. Memuat nomor (5). ✓ D. Nomor (1), (3), dan (4) seluruhnya sesuai. ✗ E. Memuat nomor (2). Unsur terkait Nasionalisme dalam arti luas; sikap yang bertentangan dengan nasionalisme (chauvinisme, primordialisme). Campuran #3 Untuk soal pernyataan bernomor, tandai dulu setiap nomor benar atau salah, lalu coret opsi yang memuat nomor salah. Nomor yang salah adalah (2) dan (5). Opsi A, B, C, dan E semuanya memuat salah satu dari nomor itu. Yang tersisa hanya D. Jebakan TWK Nomor (2) tampak sangat nasionalis. Namun, menolak seluruh produk dan teknologi asing adalah sikap tertutup yang justru membuat bangsa tertinggal. Waspadai kata mutlak seperti \"seluruh\". ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kemampuan awal bela negara menuntut kesiapan diri warga negara sebelum menghadapi ancaman. Perhatikan aktivitas berikut! (1) Rutin berolahraga dan menjaga pola makan agar tubuh tetap prima (2) Menggunakan produk UMKM lokal untuk kebutuhan acara kantor (3) Mengikuti konseling saat mengalami tekanan agar tetap mampu bekerja dengan baik (4) Mengikuti kerja bakti membersihkan saluran air di lingkungan tempat tinggal (5) Mengatur pola tidur yang tepat Aktivitas yang mencerminkan kesiapan tersebut adalah …",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(1), (3), dan (5)",
+        "C": "(2), (3), dan (4)",
+        "D": "(2), (4), dan (5)",
+        "E": "(1), (4), dan (5)"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Kemampuan awal bela negara adalah kesiapan setiap warga, baik fisik maupun psikis (mental), untuk ikut membela negara sesuai kemampuannya. Indikatornya antara lain menjaga kesehatan fisik dan mental, memiliki kecerdasan emosional, dan mampu mengenali ancaman. Bayangkan seperti atlet sebelum bertanding: yang dipersiapkan adalah dirinya sendiri. Telaah tiap nomor (1) Olahraga dan pola makan: kesiapan fisik, sesuai. (2) Memakai produk UMKM: perbuatan baik, tetapi termasuk cinta tanah air, bukan kesiapan diri. (3) Konseling saat tertekan: kesiapan mental, sesuai. (4) Kerja bakti: perbuatan baik, tetapi termasuk gotong royong atau rela berkorban, bukan menyiapkan diri. (5) Pola tidur: kesiapan fisik, sesuai. Cek opsi ✗ A. Memuat nomor (2). ✓ B. Nomor (1), (3), dan (5) seluruhnya tentang menyiapkan fisik dan mental diri sendiri. ✗ C. Memuat nomor (2) dan (4). ✗ D. Memuat nomor (2) dan (4). ✗ E. Memuat nomor (4). Unsur terkait Nilai dasar bela negara: kemampuan awal bela negara (kesiapan fisik dan psikis). Kata kunci soal adalah \"kesiapan diri\". Tanyakan pada setiap nomor: apakah kegiatan ini menyiapkan diriku sendiri? Nomor (1), (3), dan (5) jelas ya. Nomor (2) dan (4) memang baik, tetapi manfaatnya diarahkan ke luar diri (ekonomi lokal dan lingkungan), sehingga masuk nilai bela negara yang lain. Jebakan TWK Semua kegiatan di soal ini adalah perbuatan baik, sehingga mudah tergoda memilih yang terdengar paling mulia. Tetap cocokkan dengan kata kunci soal, yaitu kesiapan diri. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Atasan meminta seorang staf keuangan mengubah tanggal kuitansi agar anggaran terserap sebelum akhir tahun. Alasannya, dana tersebut tetap digunakan untuk kegiatan kantor. Sikap yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Mengikuti perintah karena dana tetap dipakai untuk kepentingan kantor",
+        "B": "Mengikuti perintah dengan meminta perintah tertulis sebagai perlindungan",
+        "C": "Menolak secara diam-diam dengan menunda pekerjaan tersebut",
+        "D": "Menolak dengan menjelaskan risikonya dan menawarkan solusi sesuai aturan",
+        "E": "Mengubah kuitansi lalu mencatatnya sebagai koreksi administratif"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Mengubah tanggal kuitansi berarti membuat dokumen pertanggungjawaban yang tidak sesuai kenyataan, dan itu termasuk pemalsuan. Tujuan yang baik (dipakai untuk kantor) tidak membenarkan cara yang salah. ASN wajib akuntabel dan loyal, tetapi loyal artinya melaksanakan keputusan pimpinan yang sesuai norma dan aturan. Perintah yang melanggar aturan tidak wajib diikuti. Meski begitu, menolak sebaiknya disertai solusi, misalnya revisi anggaran atau mengembalikan sisa dana sesuai ketentuan. Cek opsi ✗ A. Niat baik tidak menghapus fakta bahwa dokumen dipalsukan. Staf tetap ikut melanggar. ✗ B. Perintah tertulis tidak membuat pemalsuan menjadi sah. Staf yang mengerjakannya tetap ikut bertanggung jawab. ✗ C. Menolak diam-diam dengan menunda pekerjaan tidak jujur dan tidak tuntas. Masalahnya tidak selesai, hanya ditunda. ✓ D. Berani menolak, jujur menjelaskan risikonya, dan tetap membantu dengan solusi yang sah. Integritas dan sikap melayani berjalan bersama. ✗ E. Menyebut pemalsuan sebagai \"koreksi administratif\" hanya menyamarkan pelanggaran. Unsur terkait Nilai integritas jujur dan berani; nilai ASN akuntabel dan loyal; pertanggungjawaban keuangan negara. Langkah 1: apakah perintah itu sah? Tidak, karena mengubah tanggal kuitansi berarti memalsukan dokumen. Maka opsi A, B, dan E (yang tetap mengikuti perintah) gugur. Langkah 2: dari opsi yang menolak (C dan D), mana yang menolak dengan benar? C menolak secara diam-diam, sedangkan D menolak secara terbuka sambil memberi jalan keluar. Jawabannya D. Jebakan TWK Opsi B terlihat cerdas karena seolah melindungi diri dengan perintah tertulis. Namun, perlindungan itu semu: siapa pun yang mengerjakan pemalsuan tetap menjadi pelaku. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mahkamah Konstitusi pernah membatalkan sejumlah pasal undang-undang karena dinilai bertentangan dengan UUD 1945 sebagai penjabaran Pancasila. Hal ini menunjukkan bahwa …",
+      "pilihan": {
+        "A": "Mahkamah Konstitusi memiliki kedudukan lebih tinggi daripada DPR",
+        "B": "Setiap produk hukum harus bersumber dari dan tidak bertentangan dengan Pancasila",
+        "C": "Undang-undang buatan DPR selalu memiliki kelemahan",
+        "D": "Pancasila dapat diubah melalui putusan Mahkamah Konstitusi",
+        "E": "UUD 1945 memiliki kedudukan lebih tinggi daripada Pancasila"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Pancasila adalah sumber dari segala sumber hukum negara (Pasal 2 UU Nomor 12 Tahun 2011). Bayangkan sebuah piramida. Di dasarnya ada Pancasila sebagai sumber nilai. Nilai itu dijabarkan dalam UUD 1945, lalu dijabarkan lagi dalam undang-undang dan peraturan di bawahnya. Peraturan yang lebih rendah tidak boleh bertentangan dengan yang lebih tinggi. Mahkamah Konstitusi bertugas menguji undang-undang terhadap UUD 1945. Campuran #3 Cek opsi ✗ A. MK dan DPR sama-sama lembaga negara dengan fungsi berbeda. Membatalkan pasal tidak berarti MK lebih tinggi. Yang lebih tinggi adalah UUD-nya. ✓ B. Pembatalan pasal menunjukkan bahwa semua produk hukum harus sejalan dengan UUD 1945, yang bersumber dari Pancasila. ✗ C. Kata \"selalu\" berlebihan. Hanya sebagian pasal yang dibatalkan, bukan semua undang-undang. ✗ D. MK tidak berwenang mengubah Pancasila. MK justru memakai UUD 1945 (penjabaran Pancasila) sebagai batu uji. ✗ E. Pancasila adalah sumber dari UUD 1945, sehingga UUD tidak lebih tinggi daripada Pancasila. Unsur terkait Pancasila sebagai sumber dari segala sumber hukum; hierarki peraturan perundang-undangan; kewenangan MK. Tanyakan, mengapa pasal itu dibatalkan? Karena bertentangan dengan UUD 1945. Artinya, ada aturan yang lebih tinggi yang menjadi ukuran, dan semua aturan di bawahnya harus menyesuaikan. Karena UUD 1945 adalah penjabaran Pancasila, kesimpulan yang paling tepat adalah B. Jebakan TWK Opsi A sering dipilih karena orang mengira lembaga yang membatalkan berarti lebih berkuasa. Ingat, MK hanya menjadi penjaga konstitusi. Yang diunggulkan adalah UUD 1945, bukan lembaga MK. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Ki Hajar Dewantara mendirikan Taman Siswa di Yogyakarta dan membuka pendidikan bagi anak-anak rakyat biasa, tidak hanya anak bangsawan atau pegawai pemerintah kolonial. Langkah tersebut mencerminkan prinsip nasionalisme berupa …",
+      "pilihan": {
+        "A": "Kesatuan, karena sekolah menyatukan murid dari berbagai daerah",
+        "B": "Kepribadian dan identitas, karena sekolah menumbuhkan harga diri sebagai bangsa terjajah",
+        "C": "Prestasi, karena sekolah melahirkan lulusan yang berkontribusi bagi kemuliaan bangsa",
+        "D": "Kesamaan hak, karena pendidikan dibuka bagi semua lapisan tanpa membedakan kedudukan sosial",
+        "E": "Kebebasan berpendapat, karena siswa dilatih berpikir merdeka"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Prinsip kesamaan (equality) dalam nasionalisme berarti semua warga punya kedudukan, hak, dan kewajiban yang sama. Prinsip ini lahir sebagai perlawanan terhadap politik kolonial yang diskriminatif. Pada zaman Belanda, pendidikan bermutu lebih banyak dinikmati anak bangsawan dan anak pegawai. Taman Siswa (1922) mendobrak batas itu dengan membuka sekolah untuk rakyat biasa. Cek opsi ✗ A. Kasus tidak menyebut murid dari berbagai daerah. Kata kuncinya adalah lapisan sosial, bukan asal daerah. ✗ B. Taman Siswa memang menanamkan jiwa kebangsaan. Namun, yang disorot soal adalah pembukaan akses bagi rakyat biasa, bukan penanaman harga diri. ✗ C. Prestasi lulusan tidak dibahas dalam kasus. ✓ D. Pendidikan dibuka untuk semua lapisan tanpa membedakan status sosial. Inilah wujud prinsip kesamaan hak. Campuran #3 ✗ E. Berpikir merdeka adalah ciri pendidikan Taman Siswa, tetapi bukan hal yang ditonjolkan soal ini. Unsur terkait Prinsip nasionalisme: kesamaan (equality); sejarah Taman Siswa. Garis bawahi kalimat kunci: \"rakyat biasa, tidak hanya anak bangsawan atau pegawai pemerintah kolonial\". Kalimat ini membandingkan lapisan sosial. Ketika yang ditonjolkan adalah penghapusan beda perlakuan antarlapisan, prinsip yang sesuai adalah kesamaan. Jebakan TWK Opsi B dan E adalah fakta yang benar tentang Taman Siswa, sehingga terasa tepat. Namun, jawaban harus cocok dengan bagian kisah yang disorot soal, bukan sekadar benar secara umum. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia pernah dinilai memiliki ketahanan pangan yang baik, tetapi kondisi itu melemah ketika terjadi gagal panen akibat fenomena El Nino. Hal ini menunjukkan bahwa ketahanan nasional …",
+      "pilihan": {
+        "A": "Bergantung sepenuhnya pada kekuatan sektor pertanian",
+        "B": "Bersifat tetap setelah suatu negara mencapai swasembada",
+        "C": "Harus terus dibina menyesuaikan perkembangan ancaman",
+        "D": "Ditentukan oleh letak geografis dan kondisi iklim wilayah",
+        "E": "Berubah mengikuti pergantian kepemimpinan nasional"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Ketahanan nasional adalah kondisi dinamis bangsa Indonesia yang berisi keuletan dan ketangguhan dalam menghadapi ancaman, tantangan, hambatan, dan gangguan (ATHG). Kata kuncinya dinamis, artinya bisa naik dan turun. Karena itu, ketahanan nasional tidak boleh dianggap selesai. Ia harus terus dibina dan diperkuat sesuai perkembangan ancaman. Cek opsi ✗ A. Ketahanan nasional terdiri atas delapan gatra (Astagatra) yang saling terkait. Kata \"sepenuhnya\" membuat opsi ini salah. ✗ B. Kata \"tetap\" bertentangan dengan sifat ketahanan nasional yang dinamis. Kasus ini malah membuktikan bahwa kondisi yang baik bisa melemah. ✓ C. Kondisi yang tadinya kuat bisa melemah ketika muncul ancaman baru. Maka ketahanan nasional harus terus dibina. ✗ D. Geografi dan iklim memang berpengaruh, tetapi tidak menjadi penentu tunggal. Bangsa tetap bisa mengantisipasinya. ✗ E. Pergantian pemimpin tidak disebut dalam kasus. Penyebab melemahnya adalah gagal panen akibat iklim. Unsur terkait Pengertian dan sifat ketahanan nasional (dinamis); Astagatra. Lihat alur kasusnya: awalnya baik, lalu melemah karena faktor baru. Dari alur ini, kesimpulan yang wajar adalah bahwa ketahanan nasional bisa berubah, sehingga harus dijaga dan dibina terus. Hanya C yang menangkap pelajaran itu. Campuran #3 Jebakan TWK Opsi D terdengar masuk akal karena El Nino adalah fenomena iklim. Namun, kata \"ditentukan\" berarti iklim dianggap penentu utama, padahal pelajarannya adalah perlunya pembinaan yang terus-menerus. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penerapan integritas di birokrasi menghadapi berbagai tantangan. Perhatikan pernyataan berikut! (1) Intervensi kepentingan politik dalam pengisian jabatan (2) Sikap memaklumi pelanggaran kecil yang dianggap lumrah (3) Digitalisasi layanan yang mengurangi interaksi tatap muka (4) Meningkatnya tuntutan masyarakat terhadap kecepatan layanan (5) Pimpinan yang tidak memberi contoh perilaku jujur Yang termasuk tantangan penerapan integritas adalah …",
+      "pilihan": {
+        "A": "(1), (3), dan (4)",
+        "B": "(1), (2), dan (3)",
+        "C": "(2), (3), dan (4)",
+        "D": "(3), (4), dan (5)",
+        "E": "(1), (2), dan (5)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Tantangan integritas adalah hal-hal yang mendorong orang berbuat tidak jujur atau membuat perbuatan tidak jujur terasa wajar. Contohnya kepentingan politik yang menekan, budaya permisif (\"ah, cuma sedikit\"), dan pimpinan yang tidak memberi teladan. Sebaliknya, ada hal yang menantang dari sisi pelayanan, tetapi tidak mengancam kejujuran. Telaah tiap nomor (1) Intervensi politik dalam jabatan: mendorong keputusan tidak objektif, jadi termasuk tantangan. (2) Memaklumi pelanggaran kecil: membuat ketidakjujuran dianggap biasa, jadi termasuk tantangan. (3) Digitalisasi yang mengurangi tatap muka: justru mengurangi peluang pungutan liar, jadi lebih banyak mendukung integritas. (4) Tuntutan kecepatan layanan: tantangan kualitas pelayanan, bukan tantangan kejujuran. (5) Pimpinan tidak memberi contoh: merusak teladan, jadi termasuk tantangan. Cek opsi ✗ A. Memuat nomor (3) dan (4). ✗ B. Memuat nomor (3). ✗ C. Memuat nomor (3) dan (4). ✗ D. Memuat nomor (3) dan (4). ✓ E. Nomor (1), (2), dan (5) seluruhnya merupakan tantangan integritas. Unsur terkait Pengertian integritas; budaya permisif; keteladanan pimpinan. Bedakan dua jenis masalah. Masalah integritas menyangkut jujur atau tidak jujur, sedangkan masalah pelayanan menyangkut cepat atau lambat. Nomor (1), (2), dan (5) menyangkut kejujuran. Nomor (4) menyangkut kecepatan, sedangkan nomor (3) malah membantu kejujuran. Jadi, jawabannya (1), (2), dan (5). Jebakan TWK Nomor (3) dan (4) terdengar seperti \"tantangan\" karena memang menuntut penyesuaian. Namun, keduanya tidak mendorong orang untuk berbuat curang. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sila kedua mengakui persamaan derajat, hak, dan kewajiban setiap manusia. Aktualisasi sila ini yang paling tepat bagi penyedia layanan publik terhadap penyandang disabilitas adalah …",
+      "pilihan": {
+        "A": "Menyediakan fasilitas yang aksesibel agar mereka dapat menggunakan layanan secara mandiri",
+        "B": "Memberikan layanan gratis sebagai bentuk belas kasihan",
+        "C": "Membuat loket khusus yang terpisah dari pengguna layanan lain",
+        "D": "Meminta keluarga selalu mendampingi saat mereka mengurus layanan",
+        "E": "Mendahulukan mereka dalam setiap antrean tanpa kecuali"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Sila kedua (Kemanusiaan yang Adil dan Beradab) memandang setiap orang punya derajat dan hak yang sama. Penyandang disabilitas tidak perlu dikasihani, tetapi diberi akses yang setara agar bisa menggunakan haknya seperti warga lain. Fasilitas yang aksesibel misalnya jalur landai (ramp), huruf braille, juru bahasa isyarat, atau situs web yang ramah pembaca layar. Fasilitas seperti ini membuat mereka bisa mandiri. Cek opsi ✓ A. Aksesibilitas membuat penyandang disabilitas bisa memakai layanan yang sama secara mandiri. Inilah wujud persamaan hak. ✗ B. Kata \"belas kasihan\" menempatkan mereka sebagai pihak yang dikasihani, bukan sebagai warga yang setara. ✗ C. Loket terpisah berarti memisahkan (segregasi), bukan menyetarakan. ✗ D. Mewajibkan pendamping keluarga membuat mereka bergantung pada orang lain dan mengurangi kemandirian. ✗ E. Layanan prioritas memang boleh diberikan, tetapi kata \"tanpa kecuali\" berlebihan dan bukan inti persamaan hak. Unsur terkait Sila kedua: persamaan derajat dan hak; aksesibilitas bagi penyandang disabilitas. Ukurannya sederhana: apakah tindakan itu membuat penyandang disabilitas setara dan mandiri? A membuat mereka setara dan mandiri. B mengasihani, C memisahkan, D membuat bergantung, dan E berlebihan. Jadi, jawabannya A. Jebakan TWK Opsi B dan E terlihat sangat baik hati. Namun, kesetaraan yang dimaksud sila kedua adalah memberi akses yang setara, bukan perlakuan berlebihan karena kasihan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Banyak papan nama pusat perbelanjaan dan kompleks perumahan baru menggunakan istilah asing agar terkesan modern. Dikaitkan dengan semangat Sumpah Pemuda, fenomena tersebut menunjukkan …",
+      "pilihan": {
+        "A": "Melemahnya penghargaan terhadap bahasa Indonesia sebagai bahasa persatuan",
+        "B": "Wajarnya penggunaan bahasa asing dalam menghadapi persaingan global",
+        "C": "Kurangnya pengawasan pemerintah terhadap penamaan fasilitas ruang publik",
+        "D": "Berkembangnya kreativitas para pelaku usaha dalam memasarkan produknya",
+        "E": "Lunturnya rasa bangga terhadap budaya daerah di kalangan masyarakat kota"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ikrar ketiga Sumpah Pemuda 1928 berbunyi: menjunjung bahasa persatuan, bahasa Indonesia. Menjunjung berarti menempatkannya di posisi terhormat. Semangat ini dikuatkan oleh UU Nomor 24 Tahun 2009 yang mewajibkan bahasa Indonesia dipakai untuk nama bangunan, kompleks perumahan, perkantoran, dan pusat perdagangan. Kalau nama asing dipilih karena dianggap lebih bergengsi, itu tanda bahasa sendiri kurang dihargai. Cek opsi ✓ A. Memilih istilah asing karena dianggap lebih modern menunjukkan bahasa Indonesia dipandang kurang bergengsi. Ini melemahnya penghargaan terhadap bahasa persatuan. Campuran #3 ✗ B. Menganggap hal ini wajar justru bertolak belakang dengan semangat Sumpah Pemuda yang ditanyakan soal. ✗ C. Pengawasan adalah soal penegakan aturan. Soal meminta kaitan dengan semangat Sumpah Pemuda. ✗ D. Opsi ini memandang fenomena itu dari sisi pemasaran dan membenarkannya. Kaitannya dengan Sumpah Pemuda tidak ada. ✗ E. Yang tergeser oleh istilah asing adalah bahasa Indonesia, bukan budaya daerah. Unsur terkait Ikrar ketiga Sumpah Pemuda; bahasa Indonesia sebagai bahasa persatuan. Langkah 1: ingat isi Sumpah Pemuda yang berhubungan dengan bahasa, yaitu menjunjung bahasa persatuan. Langkah 2: apa yang terjadi di kasus? Bahasa Indonesia dikalahkan oleh istilah asing demi gengsi. Langkah 3: kesimpulannya, penghargaan terhadap bahasa persatuan melemah, yaitu opsi A. Jebakan TWK Opsi E menjebak karena sama-sama bicara soal lunturnya kebanggaan. Bedanya, objek yang tergeser dalam kasus adalah bahasa Indonesia, bukan budaya daerah. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kesadaran berbangsa dan bernegara salah satunya diwujudkan dengan mendahulukan kepentingan umum di atas kepentingan pribadi dan golongan. Tantangan penerapan nilai ini dalam birokrasi pemerintahan adalah …",
+      "pilihan": {
+        "A": "Rendahnya kompetensi aparatur dalam memberikan pelayanan",
+        "B": "Terbatasnya anggaran untuk program pelayanan masyarakat",
+        "C": "Ego sektoral yang mengutamakan kepentingan instansi masing-masing",
+        "D": "Pesatnya digitalisasi yang menuntut adaptasi aparatur",
+        "E": "Lambatnya proses birokrasi dalam pengambilan kebijakan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nilai sadar berbangsa dan bernegara meminta kita menaruh kepentingan umum di atas kepentingan pribadi dan golongan. Di birokrasi, \"golongan\" bisa berupa instansi atau unit kerja. Ego sektoral adalah sikap ketika setiap instansi hanya memikirkan programnya sendiri, enggan berbagi data, atau tidak mau berkoordinasi. Akibatnya, kepentingan masyarakat luas dikorbankan. Cek opsi ✗ A. Kompetensi rendah adalah masalah kemampuan, bukan masalah mendahulukan kepentingan golongan. ✗ B. Anggaran terbatas adalah masalah sumber daya, bukan masalah sikap. ✓ C. Instansi mendahulukan kepentingannya sendiri di atas kepentingan umum. Ini kebalikan langsung dari nilai yang ditanyakan. ✗ D. Digitalisasi adalah perubahan zaman yang menuntut adaptasi, bukan soal kepentingan golongan. ✗ E. Lambatnya birokrasi adalah masalah efisiensi, bukan masalah kepentingan golongan. Unsur terkait Nilai dasar bela negara: sadar berbangsa dan bernegara; ego sektoral. Soal sudah memberi petunjuk: nilainya adalah mendahulukan kepentingan umum di atas golongan. Maka tantangannya pasti sikap mendahulukan golongan. Cari opsi yang mengandung unsur \"kepentingan kelompok\". Hanya C yang memuatnya, yaitu kepentingan instansi masing-masing. Campuran #3 Jebakan TWK Opsi A, B, D, dan E adalah masalah nyata birokrasi, tetapi semuanya masalah teknis. Soal menanyakan tantangan pada nilai, yaitu soal sikap terhadap kepentingan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Baharuddin Lopa menolak pemberian kecil seperti bensin gratis, meskipun nilainya tidak seberapa dan pemberinya tidak meminta imbalan. Sikap ini menunjukkan bahwa …",
+      "pilihan": {
+        "A": "Pejabat harus menolak seluruh pemberian dari siapa pun tanpa kecuali",
+        "B": "Besarnya nilai pemberian menentukan berat ringannya pelanggaran integritas",
+        "C": "Penolakan hadiah merupakan kewajiban yang diatur secara rinci oleh undang-undang",
+        "D": "Integritas justru diuji pada godaan kecil yang kerap dianggap wajar",
+        "E": "Kesederhanaan hidup lebih penting daripada kesejahteraan pejabat"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Suatu ketika mobil Lopa diisi bensin oleh pejabat setempat tanpa sepengetahuannya. Begitu tahu, Lopa meminta bensin itu dikembalikan karena ia sudah punya uang perjalanan dinas sendiri. Pelajarannya: pemberian yang berkaitan dengan jabatan, sekecil apa pun, bisa menjadi awal rasa \"berutang budi\". Itulah sebabnya gratifikasi diartikan sebagai pemberian dalam arti luas, tidak dilihat dari besar kecilnya nilai. Cek opsi ✗ A. Kata \"tanpa kecuali\" terlalu mutlak. Aturan gratifikasi mengenal pengecualian tertentu, misalnya pemberian dari keluarga yang tidak terkait jabatan. ✗ B. Kisah ini justru membuktikan sebaliknya: pemberian kecil pun ditolak, sehingga integritas tidak diukur dari besarnya nilai. ✗ C. Lopa bertindak karena prinsip pribadinya, bukan semata karena perintah undang-undang. Kisah ini tidak membahas rincian aturan. ✓ D. Bensin gratis adalah godaan kecil yang biasa dianggap lumrah. Lopa tetap menolaknya. Inilah bukti bahwa integritas diuji justru pada hal kecil. ✗ E. Kisah ini tidak membandingkan kesederhanaan dengan kesejahteraan pejabat. Unsur terkait Nilai integritas jujur; gratifikasi; keteladanan tokoh. Perhatikan tiga petunjuk di soal: nilainya kecil, pemberi tidak minta imbalan, dan Lopa tetap menolak. Semua petunjuk mengarah pada satu pesan: hal kecil yang terasa wajar tetap tidak boleh diremehkan. Opsi D menyatakan pesan itu dengan tepat. Jebakan TWK Opsi A terdengar tegas dan heroik. Namun, kata mutlak \"seluruh … tanpa kecuali\" melampaui isi kisah. Waspadai opsi yang menarik kesimpulan berlebihan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-03-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan kondisi berikut! (1) Ketimpangan akses pendidikan antara kota dan desa (2) Program bantuan sosial yang tepat sasaran (3) Praktik monopoli usaha oleh segelintir kelompok (4) Gaya hidup konsumtif dan pamer kemewahan (5) Penerapan pajak progresif bagi penghasilan tinggi Yang merupakan tantangan penerapan sila kelima adalah …",
+      "pilihan": {
+        "A": "(1), (2), dan (3)",
+        "B": "(2), (4), dan (5)",
+        "C": "(1), (3), dan (4)",
+        "D": "(2), (3), dan (5)",
+        "E": "(1), (2), dan (5)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Sila kelima bercita-cita mewujudkan keadilan sosial: kesejahteraan yang merata, tidak ada pemerasan, dan tidak ada gaya hidup mewah yang memperlebar jurang sosial. Untuk menjawab soal seperti ini, bedakan dua hal. Tantangan adalah masalah yang menghalangi keadilan sosial. Upaya adalah langkah yang justru mewujudkan keadilan sosial. Campuran #3 Telaah tiap nomor (1) Ketimpangan pendidikan kota-desa: masalah pemerataan, jadi tantangan. (2) Bansos tepat sasaran: solusi, jadi upaya, bukan tantangan. (3) Monopoli usaha: kekayaan menumpuk pada segelintir orang, jadi tantangan. (4) Gaya hidup konsumtif dan pamer: bertentangan dengan butir \"tidak boros dan tidak bergaya hidup mewah\", jadi tantangan. (5) Pajak progresif: alat pemerataan, jadi upaya, bukan tantangan. Cek opsi ✗ A. Memuat nomor (2). ✗ B. Memuat nomor (2) dan (5). ✓ C. Nomor (1), (3), dan (4) seluruhnya merupakan masalah yang menghalangi keadilan sosial. ✗ D. Memuat nomor (2) dan (5). ✗ E. Memuat nomor (2) dan (5). Unsur terkait Butir-butir sila kelima; perbedaan tantangan dan upaya. Beri tanda \"masalah\" atau \"solusi\" pada setiap nomor. Nomor (2) dan (5) adalah solusi karena keduanya kebijakan untuk pemerataan. Nomor (1), (3), dan (4) adalah masalah. Karena yang ditanyakan tantangan, pilih (1), (3), dan (4). Jebakan TWK Nomor (2) dan (5) memang berhubungan erat dengan sila kelima, sehingga mudah ikut terpilih. Ingat, soal tidak menanyakan apa yang berhubungan dengan sila kelima, melainkan apa yang menjadi tantangannya. ✓ Jawaban: C Campuran #3 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23,
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

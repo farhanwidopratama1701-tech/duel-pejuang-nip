@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-nasionalisme-02",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-001",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Perkembangan pergerakan nasional dari berdirinya Budi Utomo (1908) yang awalnya berfokus pada kemajuan pendidikan dan budaya di Jawa hingga ikrar Sumpah Pemuda (1928) mencerminkan dinamika penting dalam sejarah nasionalisme Indonesia, yaitu …",
+      "pilihan": {
+        "A": "Kegagalan organisasi pergerakan awal dalam merespons perubahan sosial di masyarakat kolonial",
+        "B": "Proses pematangan kesadaran kebangsaan dari ikatan kultural-kedaerahan menuju identitas nasional yang menyatu",
+        "C": "Pertentangan yang tidak terdamaikan antara kepentingan masyarakat daerah dan cita-cita persatuan Indonesia",
+        "D": "Pergeseran strategi perjuangan dari jalur organisasi modern menuju perlawanan bersenjata terbuka",
+        "E": "Dominasi kepentingan golongan terpelajar perkotaan yang mengesampingkan aspirasi rakyat pedesaan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Budi Utomo berdiri pada 20 Mei 1908, digagas dr. Wahidin Sudirohusodo dan didirikan oleh dr. Sutomo bersama para pelajar. Perjuangannya waktu itu berfokus pada pendidikan dan kebudayaan, dan pada awalnya masih berbasis lingkungan Jawa. Ini adalah ciri periode awal pergerakan, yaitu memperbaiki keadaan sosial budaya. Politik Etis melahirkan golongan terpelajar pribumi yang kemudian mengorganisasi diri. Pada 28 Oktober 1928, pemuda dari berbagai organisasi kedaerahan (Jong Java, Jong Sumatranen Bond, Jong Ambon, dan lainnya) mengikrarkan satu tanah air, satu bangsa, dan satu bahasa. Rentang 1908 sampai 1928 adalah perjalanan dari ikatan kedaerahan dan kultural menuju identitas kebangsaan yang menyatu. Cek opsi ✗ A. Organisasi awal tidak gagal. Budi Utomo justru membuka jalan bagi organisasi-organisasi sesudahnya dan menumbuhkan kesadaran berorganisasi secara modern. ✓ B. Dari fokus budaya dan kedaerahan, kesadaran itu matang menjadi identitas nasional yang menyatu dalam Sumpah Pemuda. ✗ C. Sumpah Pemuda membuktikan kepentingan daerah dan cita-cita persatuan dapat dipadukan, bukan dipertentangkan. Organisasi pemuda daerah sendirilah yang berikrar bersatu. ✗ D. Perjuangan pada rentang waktu ini tetap bertumpu pada organisasi modern, pendidikan, dan politik. Tidak ada pergeseran ke perlawanan bersenjata terbuka. ✗ E. Sumpah Pemuda mengikrarkan persatuan seluruh bangsa, bukan kepentingan satu golongan terpelajar. Unsur terkait Nasionalisme masa pergerakan; pilar kesatuan (unity). Kata penting soal adalah dinamika, yakni perubahan dari titik awal ke titik akhir. Titik awalnya fokus budaya dan pendidikan yang bersifat kedaerahan, titik akhirnya ikrar satu tanah air, bangsa, dan bahasa. Perubahan itu adalah pematangan kesadaran kebangsaan. Jebakan TWK Opsi A, C, D, dan E semuanya bernada negatif atau konflik. Dalam soal sejarah pergerakan, perhatikan kecenderungan umum bahwa proses tersebut berjalan ke arah persatuan. ✓ Jawaban: B Nasionalisme · Paket #2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-002",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Sebagai garda terdepan penyelenggaraan negara, aparatur pelayanan publik memiliki posisi strategis dalam merawat rasa kebangsaan masyarakat. Perilaku aparatur yang paling konkret mewujudkan semangat nasionalisme dalam tugas kesehariannya adalah …",
+      "pilihan": {
+        "A": "Memberikan prioritas layanan kepada warga yang memiliki kesamaan latar belakang daerah atau jaringan pribadi",
+        "B": "Menunjukkan dukungan terbuka terhadap kontestan politik tertentu demi menjaga stabilitas birokrasi",
+        "C": "Menjaga netralitas serta memberikan pelayanan yang adil, transparan, dan non-diskriminatif kepada seluruh lapisan masyarakat",
+        "D": "Membatasi akses informasi publik mengenai prosedur layanan agar kewibawaan instansi tetap terjaga",
+        "E": "Menyeragamkan pendekatan pelayanan tanpa mempertimbangkan kebutuhan khusus kelompok rentan dan wilayah terpencil"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Aparatur pelayanan publik adalah wajah negara di mata masyarakat. Menurut UU Nomor 25 Tahun 2009 tentang Pelayanan Publik, asas pelayanan mencakup kesamaan hak, keterbukaan, persamaan perlakuan atau tidak diskriminatif, serta perlakuan khusus bagi kelompok rentan. UU ASN juga menegaskan netralitas aparatur. Aparatur yang netral, adil, transparan, dan tidak diskriminatif menegakkan pilar kesamaan dan menumbuhkan rasa memiliki masyarakat terhadap negara. Cek opsi ✗ A. Mendahulukan warga sedaerah atau berjaringan pribadi adalah favoritisme dan diskriminasi. ✗ B. Dukungan terbuka terhadap kontestan politik melanggar netralitas aparatur. ✓ C. Netral serta adil, transparan, dan non-diskriminatif kepada seluruh lapisan masyarakat adalah perilaku konkret yang mewujudkan nasionalisme. ✗ D. Membatasi informasi layanan bertentangan dengan asas keterbukaan. ✗ E. Menyeragamkan pelayanan tanpa memperhatikan kelompok rentan dan daerah terpencil bertentangan dengan asas perlakuan khusus bagi yang membutuhkan. Unsur terkait Pilar kesamaan; netralitas aparatur; pelayanan publik. Nasionalisme aparatur diwujudkan dalam perilaku sehari-hari: melayani setiap warga secara setara dan terbuka tanpa memandang latar belakang atau dukungan politik. Hanya opsi C yang memuat semua unsur itu. Jebakan TWK Opsi E memakai kata \"menyeragamkan\" yang terdengar adil, tetapi keadilan dalam pelayanan berarti memberi kebutuhan khusus perhatian yang sesuai. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-003",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Pemanfaatan isu agama dan etnis secara sempit dalam kontestasi politik (politik identitas) kerap memicu ketegangan sosial yang tajam. Fenomena ini mengancam sendi-sendi nasionalisme Indonesia karena …",
+      "pilihan": {
+        "A": "Mendorong pemilih untuk menguji rekam jejak dan kualitas program kerja setiap kandidat secara objektif",
+        "B": "Memperkuat dialog antarkelompok dalam merumuskan kebijakan publik yang inklusif bagi semua",
+        "C": "Mereduksi identitas kebangsaan yang menyatukan menjadi sekat-sekat kelompok eksklusif yang saling curiga",
+        "D": "Meningkatkan kesadaran masyarakat mengenai pentingnya menjaga netralitas aparatur pelayanan publik",
+        "E": "Menegaskan prinsip kesamaan kedudukan setiap warga negara di hadapan hukum dan pemerintahan Nasionalisme · Paket #2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Identitas kebangsaan mempersatukan semua warga lintas suku, agama, dan golongan. Pilar nasionalisme meliputi kesatuan dan kesamaan (equality), yaitu kedudukan yang setara bagi semua warga. Politik identitas yang memakai isu agama dan etnis secara sempit memecah masyarakat ke dalam kelompok-kelompok eksklusif yang saling curiga, sehingga identitas kebangsaan terkikis. Hal ini juga berkaitan dengan primordialisme, yakni mementingkan kelompok sendiri di atas kepentingan bangsa. Nasionalisme · Paket #2 Cek opsi ✗ A. Politik identitas justru mengalihkan penilaian pemilih dari rekam jejak dan program ke sentimen kelompok. ✗ B. Isu identitas yang dipolitisasi melemahkan dialog dan menyuburkan prasangka. ✓ C. Identitas kebangsaan yang menyatukan direduksi menjadi sekat kelompok eksklusif yang saling curiga. ✗ D. Politik identitas cenderung mendorong keberpihakan, termasuk aparatur, bukan menjaga netralitas. ✗ E. Politik identitas menegasi kesamaan kedudukan warga karena memperlakukan orang berdasarkan kelompoknya. Unsur terkait Primordialisme; pilar kesatuan dan kesamaan. Soal meminta alasan mengapa politik identitas mengancam nasionalisme. Jawabannya terletak pada hubungan sebab-akibat: ia menyempitkan identitas bersama menjadi identitas kelompok. Jebakan TWK Opsi A, B, D, dan E berisi hal-hal positif. Soal menanyakan ancaman, jadi opsi yang memuat dampak baik pasti keliru. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-004",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Di satu sisi, primordialisme yang berlebihan membuat individu terkurung dalam loyalitas kelompok asal secara sempit; di sisi lain, xenofobia melahirkan ketakutan dan kebencian irasional terhadap segala sesuatu yang berasal dari luar. Keduanya sama-sama menghambat kedewasaan nasionalisme karena …",
+      "pilihan": {
+        "A": "Mendorong masyarakat untuk terlalu terbuka terhadap seluruh pengaruh budaya global tanpa seleksi",
+        "B": "Menutup ruang perjumpaan yang sehat dan membangun sikap defensif yang bertentangan dengan karakter inklusif bangsa",
+        "C": "Menghapuskan seluruh identitas budaya lokal demi mengejar keseragaman gaya hidup modern",
+        "D": "Mengutamakan kepentingan kemanusiaan universal di atas perlindungan hak-hak dasar warga negara",
+        "E": "Meningkatkan partisipasi warga negara dalam kegiatan gotong royong lintas latar belakang sosial"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Primordialisme adalah sikap mementingkan daerah, suku, agama, ras, atau golongan sendiri. Xenofobia adalah ketakutan dan kebencian irasional terhadap segala yang berasal dari luar. Keduanya sama-sama bersifat tertutup dan defensif. Nasionalisme Indonesia yang dewasa bersifat inklusif: berani berjumpa dengan perbedaan, baik di dalam maupun dari luar negeri, tanpa kehilangan jati diri. Cek opsi ✗ A. Keterbukaan tanpa seleksi justru bukan akibat primordialisme maupun xenofobia, yang keduanya cenderung menutup diri. ✓ B. Keduanya menutup ruang perjumpaan yang sehat dan membangun sikap defensif yang bertentangan dengan karakter inklusif bangsa. ✗ C. Keduanya tidak berniat menghapus identitas lokal, bahkan primordialisme justru memperkuat identitas sempit. ✗ D. Kemanusiaan universal tidak berbenturan dengan perlindungan hak dasar warga, dan itu bukan akibat dua sikap tersebut. Nasionalisme · Paket #2 ✗ E. Gotong royong lintas latar belakang adalah hal positif yang justru dihambat oleh kedua sikap itu. Unsur terkait Primordialisme, etnosentrisme, dan sikap lain yang bertentangan dengan nasionalisme; sifat inklusif. Persamaan kedua sikap adalah menutup diri. Hanya opsi B yang menggambarkan akibat penutupan itu, yaitu hilangnya ruang perjumpaan dan terbentuknya sikap defensif. Jebakan TWK Opsi A tampak berlawanan sehingga bisa dipilih oleh yang membaca terburu-buru, tetapi ia tidak menggambarkan akibat dua sikap yang sama-sama tertutup. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-005",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Soekarno menegaskan bahwa nasionalisme Indonesia bukanlah jingo-nasionalisme atau chauvinisme yang mengagungkan bangsa sendiri secara berlebihan sambil merendahkan bangsa lain. Alasan filosofis di balik penegasan tersebut adalah …",
+      "pilihan": {
+        "A": "Bangsa Indonesia belum memiliki pencapaian peradaban yang layak dibanggakan di hadapan dunia",
+        "B": "Sikap merendahkan diri di hadapan bangsa lain diperlukan agar memperoleh bantuan pembangunan",
+        "C": "Pemuliaan bangsa secara berlebihan bertentangan dengan nilai kemanusiaan universal dan persaudaraan antarbangsa",
+        "D": "Persatuan di dalam negeri hanya dapat terwujud apabila standar budaya luar dijadikan acuan utama",
+        "E": "Kebanggaan terhadap identitas nasional berisiko menghambat proses integrasi ekonomi global"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nasionalisme dalam arti sempit atau chauvinisme (disebut juga jingo-nasionalisme) adalah cinta bangsa yang berlebihan dan memandang rendah bangsa lain. Nasionalisme dalam arti luas adalah bangga pada tanah air tanpa merendahkan bangsa lain. Soekarno menolak chauvinisme dan menegaskan bahwa kebangsaan Indonesia harus hidup dalam taman sari internasionalisme, yakni peri-kemanusiaan dan persaudaraan antarbangsa. Gagasan ini sejalan dengan sila kedua Pancasila dan Pembukaan UUD NRI 1945 yang menolak penjajahan karena tidak sesuai perikemanusiaan dan perikeadilan. Cek opsi ✗ A. Bangsa Indonesia memiliki peradaban dan kebudayaan yang layak dibanggakan. Penolakan chauvinisme bukan karena tidak ada yang dibanggakan. ✗ B. Nasionalisme yang sehat bukan sikap merendahkan diri. Rasa percaya diri sebagai bangsa justru menjadi tujuan nasionalisme Soekarno. ✓ C. Mengagungkan bangsa sendiri secara berlebihan dan merendahkan bangsa lain bertentangan dengan kemanusiaan universal dan persaudaraan antarbangsa. ✗ D. Persatuan dalam negeri bertumpu pada kepribadian bangsa sendiri, bukan pada standar budaya luar. ✗ E. Kebanggaan nasional tidak menghambat integrasi global. Indonesia bahkan aktif dalam kerja sama internasional. Unsur terkait Nasionalisme arti luas dan arti sempit; sila kedua Pancasila. Nasionalisme · Paket #2 Soal menanyakan alasan filosofis, yaitu nilai dasar di balik penolakan chauvinisme. Nilai itu adalah kemanusiaan: setiap bangsa setara, sehingga mengagungkan diri sambil merendahkan yang lain tidak dapat dibenarkan. Jebakan TWK Opsi A dan B memutarbalikkan makna dengan menyiratkan bahwa bangsa harus rendah diri. Menolak chauvinisme tidak sama dengan menolak rasa bangga. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-006",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Integrasi kawasan seperti Masyarakat Ekonomi ASEAN (MEA) membuka arus bebas barang, jasa, dan tenaga kerja terampil antarnegara anggota. Sikap nasionalisme yang tepat bagi tenaga kerja dan pelaku usaha Indonesia dalam menghadapi dinamika tersebut adalah …",
+      "pilihan": {
+        "A": "Menolak seluruh bentuk kerja sama ekonomi kawasan karena dianggap mengancam kedaulatan politik",
+        "B": "Mengandalkan perlindungan regulasi semata tanpa berupaya meningkatkan kompetensi dan kualitas kerja",
+        "C": "Meningkatkan keahlian, standar mutu, dan kolaborasi kreatif agar mampu bersaing sekaligus menjaga kepentingan ekonomi nasional",
+        "D": "Menyerahkan pengelolaan sektor-sektor strategis nasional sepenuhnya kepada investor asing demi efisiensi",
+        "E": "Membatasi pertukaran pengetahuan dan teknologi dengan negara-negara mitra di kawasan Asia Tenggara"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Masyarakat Ekonomi ASEAN (MEA) dicetuskan pada KTT ASEAN 2003 di Bali dan resmi berlaku akhir 2015. Tujuannya menciptakan pasar tunggal dan basis produksi dengan menghilangkan hambatan tarif dan nontarif, membangun kawasan ekonomi berdaya saing tinggi, pertumbuhan ekonomi yang merata, dan integrasi dengan ekonomi global untuk menghadapi persaingan dunia. Nasionalisme yang tepat bukan menutup diri, melainkan siap bersaing: meningkatkan keahlian, mutu, dan kolaborasi sambil menjaga kepentingan ekonomi nasional. Cek opsi ✗ A. Menolak seluruh kerja sama kawasan adalah isolasi. Indonesia adalah salah satu pendiri ASEAN, dan kerja sama ini tidak menghilangkan kedaulatan politik. ✗ B. Hambatan perdagangan dikurangi dalam MEA, sehingga hanya mengandalkan regulasi tanpa meningkatkan kompetensi akan membuat tenaga kerja kalah bersaing. ✓ C. Meningkatkan keahlian, standar mutu, dan kolaborasi kreatif membuat bangsa mampu bersaing sekaligus menjaga kepentingan nasional. ✗ D. Sektor strategis dikuasai negara menurut Pasal 33 UUD NRI 1945, dan tidak boleh diserahkan sepenuhnya kepada investor asing. ✗ E. Membatasi pertukaran pengetahuan dan teknologi menghambat kemajuan bangsa sendiri. Unsur terkait MEA; kemandirian bangsa; daya saing. Dalam era integrasi, nasionalisme ekonomi diwujudkan dengan kesiapan, bukan penolakan. Opsi C menggabungkan kesiapan bersaing (keahlian, mutu, kolaborasi) dengan penjagaan kepentingan nasional. Jebakan TWK Opsi A tampak \"nasionalis\" karena menolak asing, tetapi nasionalisme yang dewasa tidak menutup diri dari kerja sama. Nasionalisme · Paket #2 ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-007",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Ketimpangan pembangunan ekonomi dan infrastruktur antarwilayah sering kali memicu perasaan terpinggirkan pada masyarakat di daerah tertinggal. Dalam perspektif menjaga keutuhan nasionalisme, kondisi ini menegaskan bahwa …",
+      "pilihan": {
+        "A": "Semangat persatuan bangsa cukup dipelihara melalui kampanye simbolik tanpa intervensi kebijakan ekonomi",
+        "B": "Kesenjangan pembangunan antarwilayah merupakan proses alami yang tidak perlu dikoreksi oleh negara Nasionalisme · Paket #2",
+        "C": "Pembangunan yang merata dan inklusif merupakan syarat material penting agar seluruh warga merasakan kehadiran dan keadilan negara",
+        "D": "Loyalitas masyarakat daerah terhadap negara tidak dipengaruhi oleh akses layanan pendidikan dan kesehatan",
+        "E": "Percepatan pembangunan sebaiknya difokuskan pada wilayah yang sudah maju agar pertumbuhan nasional tinggi"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nasionalisme tidak hanya berupa semboyan, tetapi juga dirasakan lewat kehadiran dan keadilan negara. Ketimpangan antarwilayah memicu rasa terpinggirkan. Wawasan Nusantara di bidang ekonomi menuntut pemerataan pembangunan, dan sila kelima Pancasila menuntut keadilan sosial bagi seluruh rakyat Indonesia. Pembangunan yang merata dan inklusif adalah syarat material agar semua warga merasa menjadi bagian dari bangsa. Cek opsi ✗ A. Persatuan tidak cukup dengan kampanye simbolik. Warga daerah tertinggal perlu merasakan manfaat nyata. ✗ B. Kesenjangan bukan proses alami yang dibiarkan. Negara berkewajiban mengoreksinya sesuai prinsip keadilan sosial. ✓ C. Pembangunan yang merata dan inklusif adalah syarat agar semua warga merasakan kehadiran dan keadilan negara. ✗ D. Akses pendidikan dan kesehatan sangat memengaruhi rasa memiliki dan loyalitas warga terhadap negara. ✗ E. Memfokuskan pembangunan di wilayah maju memperlebar kesenjangan. Unsur terkait Wawasan Nusantara bidang ekonomi; sila kelima; pilar kesamaan. Soal meminta apa yang ditegaskan oleh kondisi ketimpangan terhadap upaya menjaga nasionalisme. Penegasannya adalah perlunya kebijakan pembangunan yang adil dan merata. Jebakan TWK Opsi A, B, D, dan E sama-sama membiarkan ketimpangan. Jawaban yang benar selalu berpihak pada keadilan sosial dan pemerataan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-008",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Generasi muda memiliki kedekatan alami dengan teknologi digital dan media sosial yang dapat menjadi pedang bermata dua bagi kebangsaan. Upaya paling strategis untuk mengarahkan potensi generasi muda dalam merawat nasionalisme adalah …",
+      "pilihan": {
+        "A": "Melarang generasi muda mengakses platform digital global hingga mencapai batas usia tertentu",
+        "B": "Mengarahkan pemanfaatan media sosial semata-mata untuk konten hiburan agar terhindar dari isu sosial",
+        "C": "Memberdayakan generasi muda sebagai kreator konten positif yang mempromosikan literasi, toleransi, dan prestasi bangsa",
+        "D": "Mewajibkan seluruh akun media sosial anak muda membagikan unggahan seremonial instansi pemerintah",
+        "E": "Menggantikan seluruh kegiatan sosial tatap muka dengan interaksi daring yang dianggap lebih efisien"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nasionalisme · Paket #2 Konsep kunci Generasi muda adalah pengguna teknologi dan media sosial yang paling aktif. Teknologi itu seperti pedang bermata dua: bisa menyebarkan hoaks, ujaran kebencian, dan paham ekstrem, tetapi juga bisa menjadi wadah mempromosikan toleransi dan prestasi bangsa. Di era modern, nasionalisme dijalankan secara nonfisik, antara lain dengan sikap kritis, literasi digital, dan tanggung jawab dalam bermedia sosial. Upaya paling strategis adalah memberdayakan mereka sebagai pelaku, bukan hanya membatasi mereka. Cek opsi ✗ A. Melarang akses hingga usia tertentu tidak menyelesaikan masalah dan menutup peluang belajar serta berprestasi. ✗ B. Membatasi pada hiburan menjauhkan generasi muda dari kepedulian sosial. ✓ C. Menjadikan mereka kreator konten positif yang mengusung literasi, toleransi, dan prestasi mengarahkan potensi digital ke penguatan nasionalisme. ✗ D. Mewajibkan unggahan seremonial bersifat paksaan dan tidak menumbuhkan kesadaran. ✗ E. Menggantikan seluruh interaksi tatap muka dengan daring melemahkan ikatan sosial. Unsur terkait Bentuk bela negara nonfisik; literasi digital; tantangan nasionalisme. Kata paling strategis meminta cara yang memanfaatkan potensi generasi muda dan sekaligus mengurangi risikonya. Hanya pemberdayaan yang mampu melakukannya, sedangkan pelarangan dan pemaksaan hanya menghindari masalah. Jebakan TWK Opsi A, B, D, dan E bersifat membatasi, memaksa, atau menggantikan. Jawaban yang benar umumnya memberdayakan dan mengarahkan, bukan melarang. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-009",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Sifat inklusif merupakan ciri fundamental nasionalisme Indonesia yang membedakannya dari nasionalisme berbasis homogenitas etnis. Dalam praktik bermasyarakat sehari-hari, sikap inklusif tersebut paling tepat diwujudkan melalui …",
+      "pilihan": {
+        "A": "Menuntut kelompok minoritas meleburkan seluruh tradisi khasnya ke dalam kebiasaan kelompok mayoritas",
+        "B": "Membatasi pergaulan sosial pada lingkungan yang memiliki kesamaan latar belakang budaya dan keyakinan",
+        "C": "Menerima keberagaman suku, agama, dan budaya sebagai kekuatan pemersatu yang setara dalam bingkai keindonesiaan",
+        "D": "Menyeragamkan seluruh ekspresi seni dan bahasa daerah agar tidak memicu perbedaan penafsiran",
+        "E": "Mengutamakan solidaritas kelompok asal di atas kepentingan publik demi menjaga keharmonisan internal"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia tidak berdasarkan kesamaan etnis, melainkan kesadaran bersama sebagai satu bangsa dalam keberagaman (Bhinneka Tunggal Ika, sila ketiga). Salah satu pilarnya adalah kesatuan, tetapi persatuan tidak boleh disamakan dengan penyeragaman. Inklusif berarti menerima, menghargai, dan memberi tempat setara bagi semua kelompok. Sikap yang bertentangan antara lain primordialisme (mementingkan suku, agama, ras, dan golongan sendiri) dan etnosentrisme (menjadikan budaya sendiri sebagai standar). Cek opsi ✗ A. Menuntut minoritas melebur tradisinya adalah asimilasi paksa yang meniadakan kesetaraan. ✗ B. Membatasi pergaulan pada yang sama latar belakang adalah sikap eksklusif. Nasionalisme · Paket #2 ✓ C. Menerima keberagaman sebagai kekuatan pemersatu yang setara dalam bingkai keindonesiaan adalah wujud inklusivitas. ✗ D. Penyeragaman ekspresi seni dan bahasa menghilangkan kekayaan budaya, padahal persatuan tidak sama dengan penyeragaman. ✗ E. Mengutamakan kelompok asal di atas kepentingan publik adalah primordialisme. Unsur terkait Pilar kesatuan; sila ketiga; bentuk sikap yang bertentangan dengan nasionalisme. Inklusif adalah kebalikan dari eksklusif dan seragam. Hanya opsi C yang memberi ruang bagi semua perbedaan secara setara sambil tetap dalam bingkai satu Indonesia. Jebakan TWK Opsi A dan D tampak mendukung persatuan, tetapi caranya dengan menyeragamkan. Ingat selalu bahwa persatuan tidak sama dengan penyeragaman. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-010",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Nasionalisme dan patriotisme sering digunakan secara beriringan, namun keduanya memiliki perbedaan titik tekan yang jelas. Perbedaan mendasar antara keduanya ketika negara berada dalam situasi krisis adalah …",
+      "pilihan": {
+        "A": "Nasionalisme berorientasi pada pelestarian lingkungan alam, sedangkan patriotisme berfokus pada kepatuhan membayar pajak",
+        "B": "Nasionalisme hanya muncul pada masa damai, sedangkan patriotisme hanya relevan pada masa perang bersenjata",
+        "C": "Nasionalisme bersifat emosional terhadap tempat kelahiran, sedangkan patriotisme bersifat rasional terhadap aturan hukum",
+        "D": "Nasionalisme berakar pada kesadaran identitas kolektif sebagai satu bangsa, sedangkan patriotisme terwujud dalam keberanian berkorban melampaui batas kewajiban formal",
+        "E": "Nasionalisme menolak segala bentuk kerja sama internasional, sedangkan patriotisme mengutamakan diplomasi global Nasionalisme · Paket #2"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Nasionalisme bersifat pemikiran dan kesadaran identitas: rasa bangga dan memiliki terhadap bangsa dan negara (\"saya cinta Indonesia\"). Patriotisme adalah salah satu wujud nasionalisme berupa sikap bersedia mengorbankan segalanya (jiwa, raga, waktu, harta) untuk kejayaan dan kemakmuran tanah air. Sifatnya tindakan nyata di luar kewajiban formal, dengan unsur keberanian, dan terutama menonjol ketika negara terancam (\"saya maju mempertahankan Indonesia\"). Cek opsi ✗ A. Kedua istilah tidak dibedakan dengan lingkungan alam dan pajak. Membayar pajak justru bentuk kewajiban formal. ✗ B. Nasionalisme tidak hanya muncul pada masa damai, dan patriotisme tidak terbatas pada perang bersenjata. Patriotisme bisa berupa pengorbanan waktu, tenaga, dan harta dalam kehidupan sehari-hari. ✗ C. Perasaan alamiah terhadap tempat lahir lebih dekat pada cinta tanah air, dan patriotisme bukan sikap rasional terhadap aturan hukum. ✓ D. Nasionalisme berakar pada kesadaran identitas kolektif, sedangkan patriotisme terwujud dalam keberanian berkorban melampaui kewajiban formal. ✗ E. Nasionalisme tidak otomatis menolak kerja sama internasional, dan patriotisme tidak identik dengan diplomasi. Unsur terkait Nasionalisme, patriotisme, cinta tanah air, dan bela negara. Nasionalisme · Paket #2 Pembeda utama ada pada pikiran dan identitas (nasionalisme) dibandingkan tindakan nyata dan pengorbanan (patriotisme). Situasi krisis membuat perbedaan itu paling terlihat: kesadaran identitas lahir dari rasa memiliki, sedangkan pengorbanan nyata menjadi tindakan keberanian. Jebakan TWK Opsi C memakai pasangan \"emosional\" dan \"rasional\" yang terdengar akademis, tetapi tidak sesuai dengan definisi kedua konsep. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-011",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Pada Kongres Nasional Centrale Sarekat Islam (CSI) tahun 1916 di Bandung, H.O.S. Tjokroaminoto menggunakan istilah \"nasional\" untuk menggalang persatuan pergerakan. Langkah tersebut memiliki arti strategis dalam perjalanan nasionalisme Indonesia karena …",
+      "pilihan": {
+        "A": "Menggantikan seluruh aspirasi kerakyatan dengan agenda politik elektoral parlemen kolonial",
+        "B": "Membatasi keanggotaan organisasi pergerakan hanya pada kalangan pedagang di pusat kota",
+        "C": "Menyamakan konsep kebangsaan Indonesia dengan sistem pemerintahan monarki konstitusional Barat",
+        "D": "Memperluas cakrawala perjuangan berbasis solidaritas umat dan rakyat menjadi gerakan persatuan kebangsaan yang melampaui sekat lokal",
+        "E": "Menjadikan Sarekat Islam sebagai satu-satunya wadah organisasi yang diakui secara hukum oleh Belanda"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sarekat Islam berkembang dari Sarekat Dagang Islam menjadi gerakan massa. Pada Kongres Nasional pertama Central Sarekat Islam (CSI) di Bandung tahun 1916, H.O.S. Tjokroaminoto memakai kata nasional untuk menyatukan cabang-cabang SI dan seluruh penduduk Hindia, dengan semangat menuntut pemerintahan sendiri. Dengan demikian dasar perjuangannya yang semula solidaritas umat, pedagang, dan rakyat kecil, diperluas menjadi persatuan kebangsaan yang melampaui sekat lokal. Cek opsi ✗ A. CSI tidak menggantikan aspirasi rakyat dengan agenda parlemen kolonial. Ia justru gerakan massa yang berbasis rakyat. ✗ B. Istilah \"nasional\" justru memperluas, bukan membatasi, keanggotaan. SI menjangkau banyak lapisan masyarakat di berbagai daerah. ✗ C. Gagasan kebangsaan Indonesia tidak disamakan dengan monarki konstitusional Barat. Itu tidak ada kaitannya dengan makna istilah nasional dalam kongres tersebut. ✓ D. Penggunaan istilah nasional memperluas cakrawala perjuangan dari solidaritas umat dan rakyat menjadi persatuan kebangsaan yang melampaui sekat lokal. ✗ E. Banyak organisasi pergerakan lain yang berdiri pada masa itu, sehingga SI bukan satu-satunya wadah yang diakui. Unsur terkait Nasionalisme masa pergerakan (periode radikal); pilar kesatuan. Soal meminta arti strategis penggunaan istilah nasional. Strategisnya terletak pada perubahan skala perjuangan: dari kelompok tertentu menjadi seluruh bangsa. Hanya opsi D yang menjelaskan perluasan itu. Jebakan TWK Opsi A, C, dan E memuat istilah-istilah yang seolah berkaitan dengan politik kolonial (parlemen, monarki, pengakuan hukum Belanda) agar tampak ilmiah, tetapi tidak sesuai fakta. Nasionalisme · Paket #2 ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-012",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Penderitaan panjang di bidang ekonomi, pendidikan, hukum, dan politik selama masa penjajahan menjadi faktor internal utama pendorong lahirnya nasionalisme Indonesia. Mekanisme psikologis yang mengubah penderitaan tersebut menjadi kekuatan kebangsaan adalah …",
+      "pilihan": {
+        "A": "Persaingan antarwilayah untuk memperoleh perlakuan istimewa dari pemerintah kolonial Belanda",
+        "B": "Tumbuhnya perasaan senasib sepenanggungan yang menyadarkan berbagai kelompok bahwa nasib mereka saling terikat",
+        "C": "Keinginan setiap daerah untuk memisahkan diri dan membentuk pemerintahan lokal yang berdiri sendiri",
+        "D": "Ketergantungan masyarakat pribumi pada bantuan ekonomi dari negara-negara kolonial pesaing",
+        "E": "Penolakan terhadap seluruh bentuk organisasi modern karena dianggap bagian dari budaya penjajah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Faktor internal utama lahirnya nasionalisme Indonesia adalah penderitaan panjang akibat penjajahan di bidang ekonomi, pendidikan, hukum, dan politik. Penderitaan itu tidak otomatis menjadi kekuatan, melainkan lewat proses psikologis: rakyat dari berbagai daerah dan golongan menyadari bahwa mereka mengalami nasib yang sama dan karena itu saling terikat. Perasaan senasib sepenanggungan inilah yang mengikat dan menumbuhkan kehendak bersama untuk merdeka. Cek opsi ✗ A. Berebut perlakuan istimewa dari penjajah memecah, bukan menyatukan, dan tidak mengubah penderitaan menjadi kekuatan kebangsaan. ✓ B. Kesadaran bahwa nasib semua kelompok saling terikat melahirkan solidaritas dan rasa kebangsaan. ✗ C. Keinginan memisahkan diri adalah semangat separatis, bukan kekuatan kebangsaan. ✗ D. Bantuan ekonomi dari negara kolonial pesaing tidak pernah menjadi dasar kebangkitan nasional. ✗ E. Pergerakan nasional justru memakai organisasi modern sebagai alat perjuangan. Unsur terkait Faktor pendorong nasionalisme; pergerakan nasional. Kata mekanisme psikologis menunjuk pada perasaan atau kesadaran bersama. Satu-satunya opsi yang berupa perasaan bersama adalah senasib sepenanggungan. Jebakan TWK Opsi A, C, dan D berisi perilaku yang justru memecah atau menggantungkan diri. Pilih jawaban yang menggambarkan persatuan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-013",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Karakteristik nasionalisme Indonesia yang berkemanusiaan menuntut konsistensi sikap baik dalam kehidupan domestik maupun pergaulan internasional. Wujud konkret dari karakter tersebut dalam menyikapi persoalan global adalah …",
+      "pilihan": {
+        "A": "Mengabaikan pelanggaran hak asasi manusia di luar negeri demi menjaga keuntungan perdagangan bilateral",
+        "B": "Memaksakan sistem politik dan budaya Indonesia kepada negara lain melalui tekanan diplomatik",
+        "C": "Menutup diri dari seluruh organisasi multilateral agar tidak terbebani tanggung jawab kemanusiaan global",
+        "D": "Berperan aktif mendukung perdamaian dunia dan menolak segala bentuk penjajahan serta penindasan atas dasar kemanusiaan yang adil",
+        "E": "Menempatkan kepentingan geopolitik negara adidaya di atas prinsip kedaulatan dan kemanusiaan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nasionalisme · Paket #2 Konsep kunci Politik luar negeri Indonesia bebas aktif. Bebas berarti menentukan sikap sendiri terhadap persoalan internasional dan tidak mengikatkan diri secara a priori pada satu kekuatan dunia. Aktif berarti memberi sumbangan pemikiran dan partisipasi nyata. Dasarnya adalah Pembukaan UUD NRI 1945 (alinea I dan IV) dan sila kedua serta ketiga Pancasila, yaitu ikut menjaga ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial. Wujud nyatanya antara lain Pasukan Garuda dalam misi perdamaian dan peran dalam organisasi kemanusiaan dunia, yang sekaligus membangun reputasi dan kehormatan bangsa. Cek opsi ✗ A. Mengabaikan pelanggaran HAM demi dagang bertentangan dengan sila kedua dan sifat berkemanusiaan. ✗ B. Memaksakan sistem politik dan budaya sendiri adalah perilaku chauvinistik dan melanggar prinsip kedaulatan serta saling menghormati. ✗ C. Menutup diri dari organisasi multilateral berlawanan dengan sifat aktif politik luar negeri dan amanat ikut menjaga ketertiban dunia. ✓ D. Mendukung perdamaian dunia dan menolak penjajahan serta penindasan adalah wujud nasionalisme yang berkemanusiaan dan sejalan dengan Pembukaan UUD NRI 1945. ✗ E. Menempatkan kepentingan negara adidaya di atas kedaulatan dan kemanusiaan bertentangan dengan prinsip bebas aktif. Unsur terkait Politik luar negeri bebas aktif; sila kedua Pancasila; Pembukaan UUD NRI 1945. Karakter berkemanusiaan yang diterapkan ke luar negeri berarti ikut memperjuangkan perdamaian dan keadilan bagi semua bangsa. Opsi D menggabungkan peran aktif untuk perdamaian dengan penolakan penindasan. Jebakan TWK Opsi B menggoda karena terdengar \"mempromosikan Indonesia\", padahal memaksakan kehendak kepada negara lain adalah bentuk chauvinisme. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-014",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Arus informasi yang penuh polemik kerap membuat sebagian warga bersikap apatis dan enggan peduli terhadap persoalan publik. Jika ditinjau dari semangat nasionalisme, sikap apatis tersebut berbahaya bagi kelangsungan bangsa karena …",
+      "pilihan": {
+        "A": "Mendorong warga negara untuk terlalu aktif mengawasi jalannya roda pemerintahan",
+        "B": "Melemahkan partisipasi kritis dan kepedulian kolektif yang dibutuhkan untuk memperbaiki kualitas kehidupan berbangsa Nasionalisme · Paket #2",
+        "C": "Meningkatkan kepercayaan masyarakat terhadap seluruh kebijakan publik tanpa perlu evaluasi",
+        "D": "Memperkuat ikatan solidaritas sosial di tengah perbedaan pandangan politik masyarakat",
+        "E": "Mempercepat tercapainya konsensus nasional dalam menyelesaikan persoalan pembangunan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Salah satu unsur nasionalisme adalah kepedulian sosial, yakni mengutamakan kesejahteraan masyarakat dan berpartisipasi aktif dalam pembangunan negara. Salah satu tujuan nasionalisme juga mendorong warga berpartisipasi aktif membangun bangsa. Sikap apatis berarti tidak peduli, sehingga partisipasi kritis dan kepedulian kolektif yang dibutuhkan untuk memperbaiki kehidupan berbangsa melemah. Jika banyak warga acuh, kualitas kehidupan berbangsa sulit membaik. Nasionalisme · Paket #2 Cek opsi ✗ A. Apatis berarti tidak peduli, bukan terlalu aktif. ✓ B. Apatisme melemahkan partisipasi kritis dan kepedulian kolektif yang dibutuhkan untuk memperbaiki kualitas kehidupan berbangsa. ✗ C. Apatis tidak sama dengan percaya. Warga yang acuh tidak menilai kebijakan sama sekali. ✗ D. Apatisme melemahkan, bukan memperkuat, solidaritas sosial. ✗ E. Konsensus nasional dicapai lewat partisipasi dan musyawarah, sehingga apatisme tidak mempercepatnya. Unsur terkait Unsur kepedulian sosial; partisipasi warga. Soal meminta alasan sikap apatis berbahaya. Bahayanya terletak pada hilangnya partisipasi dan kepedulian yang menjadi tenaga penggerak perbaikan bangsa. Jebakan TWK Opsi A, C, D, dan E semuanya menggambarkan dampak positif, padahal soal bertanya tentang bahaya. Waspadai opsi yang berlawanan dengan arah pertanyaan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-015",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Tokoh-tokoh pendiri bangsa seperti Mohammad Hatta dan Haji Agus Salim dikenal tetap teguh memegang integritas, kesederhanaan, dan keberpihakan pada kepentingan rakyat meskipun berada dalam keterbatasan. Tantangan utama generasi masa kini dalam meneladani karakter tersebut adalah …",
+      "pilihan": {
+        "A": "Kurangnya akses terhadap catatan biografi dan pemikiran para tokoh pergerakan nasional",
+        "B": "Ketiadaan ruang partisipasi publik bagi warga negara untuk berkontribusi dalam pembangunan",
+        "C": "Menjaga konsistensi prinsip etika dan mendahulukan kepentingan umum di tengah budaya konsumerisme",
+        "D": "Tingginya tekanan kolonialisme fisik yang membatasi kebebasan berpikir masyarakat modern",
+        "E": "Terbatasnya perkembangan ilmu pengetahuan untuk menjawab persoalan ekonomi masyarakat"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Mohammad Hatta dan Haji Agus Salim dikenal hidup sederhana, jujur, dan berpihak kepada rakyat, meskipun menduduki jabatan penting dan hidup dalam keterbatasan. Keteladanan seperti ini adalah wujud nasionalisme berupa integritas, kesederhanaan, dan kepedulian sosial. Tantangan masa kini bukan penjajahan fisik atau ketiadaan informasi, melainkan godaan gaya hidup konsumtif dan hedonis yang menguji konsistensi prinsip etika dan kesediaan mendahulukan kepentingan umum. Cek opsi ✗ A. Informasi tentang biografi dan pemikiran tokoh mudah diakses. Kesulitannya bukan di akses, melainkan di kemauan meneladani. ✗ B. Ruang partisipasi publik tersedia, dan demokrasi justru membuka kesempatan luas bagi warga. ✓ C. Menjaga konsistensi prinsip etika dan mendahulukan kepentingan umum di tengah budaya konsumerisme adalah tantangan utama masa kini. ✗ D. Kolonialisme fisik sudah berakhir, sehingga bukan lagi tantangan utama. ✗ E. Ilmu pengetahuan berkembang pesat, dan keterbatasannya bukan penghalang meneladani karakter tokoh. Nasionalisme · Paket #2 Unsur terkait Keteladanan tokoh bangsa; integritas; kepedulian sosial. Karakter yang diteladani adalah integritas dan kesederhanaan. Tantangan paling nyata bagi karakter itu pada masa kini adalah godaan materi dan gaya hidup konsumtif. Jebakan TWK Opsi A, B, D, dan E menyebut keterbatasan yang tidak sesuai kenyataan zaman sekarang. Cocokkan tantangan dengan kondisi masa kini. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-016",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Kondisi objektif geografis Indonesia sebagai wilayah kepulauan yang luas pada awalnya dimanfaatkan penjajah melalui politik pecah belah (devide et impera). Namun, dalam perkembangan pergerakan nasional, faktor geografis tersebut justru menjadi pendorong nasionalisme ketika …",
+      "pilihan": {
+        "A": "Setiap pulau mengembangkan sistem ekonomi tertutup yang mandiri dan tidak bergantung pada wilayah lain",
+        "B": "Pemerintah kolonial memusatkan seluruh aktivitas perdagangan hanya pada satu pelabuhan utama",
+        "C": "Masyarakat pesisir membatasi interaksi dengan penduduk pedalaman demi menjaga stabilitas lokal dan mempertahankan hubungan lokal",
+        "D": "Kaum pergerakan membangun koneksitas gagasan, organisasi, dan jaringan komunikasi yang menyatukan kepulauan sebagai satu tanah air",
+        "E": "Perbedaan kondisi alam antarpulau dijadikan alasan untuk memisahkan struktur perjuangan daerah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Penjajah memanfaatkan keadaan kepulauan yang terpisah laut dan beragam untuk politik pecah belah (devide et impera). Kaum pergerakan membalik keadaan itu dengan membangun jaringan gagasan, organisasi, dan komunikasi lintas pulau, sehingga laut dipahami sebagai penghubung, bukan pemisah. Sumpah Pemuda mengikrarkan satu tanah air, dan kemudian Deklarasi Djuanda 1957 menegaskan laut antarpulau sebagai bagian dari wilayah nasional. Cek opsi ✗ A. Ekonomi tertutup tiap pulau justru memperkuat keterpisahan. ✗ B. Memusatkan perdagangan pada satu pelabuhan adalah kebijakan kolonial yang tidak membangun persatuan antardaerah. ✗ C. Membatasi interaksi pesisir dan pedalaman memperkuat sekat lokal. ✓ D. Jaringan gagasan, organisasi, dan komunikasi menyatukan kepulauan sebagai satu tanah air. ✗ E. Menjadikan perbedaan alam alasan memisahkan perjuangan adalah politik pecah belah, bukan pendorong nasionalisme. Unsur terkait Wawasan Nusantara; sila ketiga; pilar kesatuan wilayah tanah air. Kata justru dalam soal menandakan pembalikan: faktor yang tadinya memecah berubah menjadi pemersatu. Pembalik itu adalah konektivitas yang dibangun kaum pergerakan. Jebakan TWK Opsi A, C, dan E meneruskan pemisahan. Opsi yang benar harus memuat gerakan menyatukan. ✓ Jawaban: D Nasionalisme · Paket #2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-017",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Korupsi yang terjadi secara berulang di berbagai sektor pemerintahan dan pelayanan publik menjadi salah satu tantangan paling serius bagi nasionalisme kontemporer. Dampak paling merusak dari praktik korupsi terhadap kesadaran kebangsaan masyarakat adalah …",
+      "pilihan": {
+        "A": "Menurunnya minat generasi muda untuk mempelajari sejarah perjuangan kemerdekaan di sekolah",
+        "B": "Mengikis kepercayaan publik terhadap institusi negara sehingga melemahkan ikatan solidaritas dan rasa memiliki warga negara",
+        "C": "Menghambat penggunaan bahasa Indonesia dalam penyusunan dokumen resmi lembaga pemerintahan",
+        "D": "Meningkatkan ketergantungan masyarakat pada produk seni dan hiburan dari luar negeri",
+        "E": "Mempercepat perubahan sistem pemerintahan Indonesia dari negara kesatuan menjadi negara serikat Nasionalisme · Paket #2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nasionalisme bertumpu pada rasa memiliki dan kepercayaan warga terhadap negaranya. Korupsi yang berulang di pemerintahan dan pelayanan publik menunjukkan negara tidak adil dan tidak amanah, sehingga kepercayaan publik terkikis. Bila warga tidak lagi percaya kepada institusi negara, ikatan solidaritas dan rasa memiliki ikut melemah. Itu adalah kerusakan terbesar bagi kesadaran kebangsaan. Cek opsi ✗ A. Minat mempelajari sejarah di sekolah tidak berkaitan langsung dengan korupsi. ✓ B. Kepercayaan publik terhadap institusi negara runtuh, dan solidaritas serta rasa memiliki ikut melemah. ✗ C. Korupsi tidak menghambat penggunaan bahasa Indonesia dalam dokumen resmi. ✗ D. Ketergantungan pada produk seni luar negeri tidak berkaitan sebab-akibat dengan korupsi. ✗ E. Perubahan bentuk negara dari kesatuan menjadi serikat tidak terjadi akibat korupsi. Unsur terkait Tantangan nasionalisme kontemporer; integritas. Soal menanyakan dampak terhadap kesadaran kebangsaan. Kesadaran itu tumbuh dari kepercayaan dan rasa memiliki terhadap negara. Opsi B menjelaskan bagaimana korupsi merusak keduanya. Jebakan TWK Opsi A, C, D, dan E menyebut hal-hal kebangsaan (sejarah, bahasa, seni, bentuk negara), tetapi tanpa hubungan sebab-akibat yang nyata dengan korupsi. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-018",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Paham radikalisme dan ekstremisme yang menghendaki perubahan tatanan sosial-politik secara drastis dan anarkis merupakan ancaman nyata bagi nasionalisme Indonesia. Akar bahaya dari paham tersebut terletak pada …",
+      "pilihan": {
+        "A": "Dorongan untuk melakukan pembaruan kebijakan publik melalui mekanisme konstitusional yang sah",
+        "B": "Pemaksaan satu tafsir kebenaran secara absolut yang menolak keberagaman dan konsensus dasar bernegara",
+        "C": "Keterlibatan aktif kelompok masyarakat sipil dalam mengawasi transparansi anggaran pembangunan",
+        "D": "Upaya melestarikan tradisi keagamaan dan kearifan lokal di tengah arus modernisasi kehidupan",
+        "E": "Penolakan terhadap praktik korupsi dan penyalahgunaan wewenang oleh penyelenggara negara"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Radikalisme dan ekstremisme menghendaki perubahan drastis, sering dengan cara anarkis. Ekstremisme adalah sikap keras mempertahankan pendirian dengan menghalalkan segala cara. Akar bahayanya adalah keyakinan bahwa hanya satu tafsir kebenaran yang sah dan harus dipaksakan, sehingga menolak keberagaman dan kesepakatan dasar bernegara (Pancasila, UUD NRI 1945, NKRI, Bhinneka Tunggal Ika). Nasionalisme · Paket #2 Cek opsi ✗ A. Pembaruan kebijakan lewat mekanisme konstitusional yang sah adalah hal yang wajar dalam demokrasi, bukan bahaya. ✓ B. Pemaksaan tafsir tunggal yang menolak keberagaman dan konsensus dasar adalah inti bahaya radikalisme. ✗ C. Pengawasan masyarakat sipil terhadap anggaran adalah partisipasi yang sehat. ✗ D. Melestarikan tradisi keagamaan dan kearifan lokal justru positif dan sejalan dengan nasionalisme. ✗ E. Menolak korupsi adalah sikap baik yang mendukung negara. Unsur terkait Sikap yang bertentangan dengan nasionalisme (ekstremisme, terorisme). Kata akar bahaya mencari sumber persoalan, bukan gejala. Sumbernya adalah klaim kebenaran absolut yang tidak mau menerima perbedaan. Jebakan TWK Opsi A, C, D, dan E semuanya perilaku positif yang diselipkan sebagai pengecoh. Soal menanyakan bahaya, sehingga jawabannya pasti berupa sikap negatif. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-019",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Indonesia memiliki ratusan bahasa daerah sekaligus menetapkan bahasa Indonesia sebagai bahasa persatuan sejak Sumpah Pemuda 1928. Kebijakan kebahasaan yang paling mencerminkan semangat nasionalisme inklusif adalah …",
+      "pilihan": {
+        "A": "Menggantikan penggunaan bahasa daerah dalam komunikasi keluarga dengan bahasa Indonesia sepenuhnya",
+        "B": "Menggunakan bahasa asing sebagai bahasa pengantar utama di seluruh jenjang pendidikan dasar nasional",
+        "C": "Mewajibkan seluruh daerah menggunakan dialek satu suku tertentu sebagai standar komunikasi pemerintahan",
+        "D": "Mengutamakan bahasa Indonesia sebagai pemersatu ruang publik nasional sambil tetap memelihara bahasa daerah sebagai kekayaan budaya bangsa",
+        "E": "Membatasi penerjemahan karya sastra daerah ke dalam bahasa Indonesia agar keasliannya tetap tertutup"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Sumpah Pemuda 1928 menetapkan bahasa Indonesia sebagai bahasa persatuan, sementara Indonesia memiliki ratusan bahasa daerah. Pasal 32 ayat (2) UUD NRI 1945 menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. Bahasa Indonesia dipakai aktif sebagai pemersatu di ruang publik, sambil tetap menghargai bahasa daerah dan bahasa asing. Kebijakan seperti ini mencerminkan prinsip bahwa persatuan tidak sama dengan penyeragaman. Cek opsi ✗ A. Menggantikan bahasa daerah sepenuhnya mematikan kekayaan budaya dan meniadakan keberagaman. ✗ B. Bahasa asing sebagai pengantar utama mengesampingkan bahasa persatuan sendiri. ✗ C. Mewajibkan dialek satu suku sebagai standar menguntungkan satu kelompok dan bersifat etnosentris. ✓ D. Bahasa Indonesia sebagai pemersatu ruang publik sambil memelihara bahasa daerah sebagai kekayaan budaya adalah bentuk nasionalisme inklusif. ✗ E. Membatasi penerjemahan karya sastra daerah menutup kesempatan bangsa mengenal kekayaan budayanya. Nasionalisme · Paket #2 Unsur terkait Bahasa Indonesia sebagai pemersatu; pilar identitas; pelestarian budaya lokal. Inklusif berarti memberi tempat bagi yang sama-sama penting: satu bahasa bersama untuk berkomunikasi lintas daerah dan banyak bahasa daerah sebagai identitas lokal. Opsi D memuat keduanya. Jebakan TWK Opsi A tampak mendukung persatuan dengan satu bahasa, tetapi meniadakan bahasa daerah. Opsi yang benar memelihara keduanya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-NASIONALISME-02-020",
+      "kategori": "TWK",
+      "subkategori": "Nasionalisme",
+      "pertanyaan": "Penguatan institusi demokrasi dan penegakan hukum yang adil serta tidak tebang pilih menjadi pilar krusial dalam mempertahankan nasionalisme modern. Keterkaitan langsung antara penegakan hukum yang berintegritas dengan nasionalisme terletak pada …",
+      "pilihan": {
+        "A": "Kemampuan hukum untuk membatasi seluruh ruang kritik warga negara terhadap kebijakan publik",
+        "B": "Pemberian kelonggaran hukum bagi pejabat publik demi menjaga kewibawaan institusi pemerintahan",
+        "C": "Terbangunnya keyakinan warga bahwa negara menjamin keadilan secara setara tanpa memandang status atau kekuasaan",
+        "D": "Pengalihan fungsi lembaga peradilan kepada forum musyawarah masyarakat di tingkat lokal",
+        "E": "Penyeragaman seluruh peraturan daerah tanpa memperhatikan kekhususan dan kearifan lokal"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 27 ayat (1) UUD NRI 1945 menyatakan segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan, dan Pasal 28D ayat (1) menjamin perlakuan yang sama di hadapan hukum. Kesamaan (equality) adalah salah satu pilar nasionalisme dan berlawanan dengan politik kolonial yang diskriminatif. Penegakan hukum yang adil dan tidak tebang pilih membuat warga yakin bahwa negara memperlakukan mereka setara, apa pun status atau kekuasaannya. Keyakinan itu memperkuat rasa memiliki terhadap negara. Cek opsi ✗ A. Hukum tidak boleh membatasi seluruh kritik warga. Kebebasan berpendapat adalah bagian dari nasionalisme. ✗ B. Kelonggaran bagi pejabat bertentangan dengan asas kesamaan di depan hukum. ✓ C. Warga yakin negara menjamin keadilan yang setara tanpa memandang status atau kekuasaan. ✗ D. Mengalihkan fungsi lembaga peradilan kepada forum lokal tidak sesuai sistem negara hukum. ✗ E. Menyeragamkan peraturan daerah tanpa memperhatikan kekhususan bertentangan dengan penghargaan terhadap keberagaman. Unsur terkait Pilar kesamaan (equality); Pasal 27 ayat (1) dan Pasal 28D ayat (1) UUD NRI 1945; negara hukum. Hubungan langsungnya adalah keyakinan warga akan keadilan. Warga yang yakin hukum berlaku setara merasa dihargai sebagai bagian bangsa, sehingga ikatan kebangsaan menguat. Nasionalisme · Paket #2 Jebakan TWK Opsi B menggunakan kata \"kewibawaan\" untuk membenarkan ketidakadilan. Kewibawaan negara tumbuh dari keadilan, bukan dari kekebalan pejabat. ✓ Jawaban: C Nasionalisme · Paket #2 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Nasionalisme\\Nasionalisme Paket 2.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          25,
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

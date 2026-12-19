@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { AlertTriangle, ArrowLeft, BookOpen, Clock, Play, Swords } from 'lucide-react';
+import { AlertTriangle, ArrowLeft, BookOpen, Clock, ExternalLink, Play, Swords } from 'lucide-react';
 import { PublicFooter, PublicNavbar } from '@/components/seo/PublicChrome';
 import {
   getExtraTrackQuestions,
@@ -162,6 +162,30 @@ export default async function MateriDetailPage({
               </ul>
             </section>
           ))}
+
+          {mod.sourceMaterials && mod.sourceMaterials.length > 0 && (
+            <section className="rounded-2xl border border-sky-500/30 bg-sky-500/10 p-5">
+              <h2 className="font-display text-lg font-black text-sky-200">Materi Lengkap</h2>
+              <p className="mt-1 text-sm leading-relaxed text-slate-300">
+                Buka dokumen sumber untuk membaca penjelasan lengkap beserta tabel dan ilustrasinya.
+              </p>
+              <ul className="mt-3 flex flex-col gap-2">
+                {mod.sourceMaterials.map((source) => (
+                  <li key={source.href}>
+                    <a
+                      href={source.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex min-h-11 w-full items-center justify-between gap-3 rounded-xl border border-sky-500/30 bg-[#11192c] px-4 py-2.5 text-sm font-bold text-sky-200 hover:border-sky-300"
+                    >
+                      <span>{source.title}</span>
+                      <ExternalLink className="h-4 w-4 flex-shrink-0" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <section className="flex items-start gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-5">
             <AlertTriangle className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-400" />

@@ -6,6 +6,11 @@ export interface StudyMaterialSection {
   points: string[];
 }
 
+export interface StudySourceMaterial {
+  title: string;
+  href: string;
+}
+
 export interface StudyMaterialModule {
   id: string;
   kategori: Kategori;
@@ -17,6 +22,7 @@ export interface StudyMaterialModule {
   subcategories: string[];
   sections: StudyMaterialSection[];
   trapWarning: string;
+  sourceMaterials?: StudySourceMaterial[];
 }
 
 export const STUDY_MATERIALS: StudyMaterialModule[] = [
@@ -58,6 +64,9 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Jangan tertukar 1 Juni (Hari Lahir Pancasila), 22 Juni (Piagam Jakarta), 18 Agustus (Pengesahan resmi di Pembukaan UUD 1945), dan 1 Oktober (Hari Kesaktian Pancasila).',
+    sourceMaterials: [
+      { title: 'Materi Lengkap 4 Konsensus Kebangsaan', href: '/materials/sahatu-twk/4-konsensus-kebangsaan.pdf' },
+    ],
   },
   {
     id: 'twk-uud-tatanegara',
@@ -90,6 +99,10 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Hati-hati membedakan Pasal 27 ayat (3) (Bela Negara) dengan Pasal 30 ayat (1) (Pertahanan & Keamanan), serta ingat KY tidak memutus perkara pengadilan.',
+    sourceMaterials: [
+      { title: 'Materi Lengkap 4 Konsensus Kebangsaan', href: '/materials/sahatu-twk/4-konsensus-kebangsaan.pdf' },
+      { title: 'Tata Negara & Hubungan Internasional', href: '/materials/sahatu-twk/tata-negara-hubungan-internasional.pdf' },
+    ],
   },
   {
     id: 'twk-nasionalisme-bela-nkri',
@@ -123,6 +136,11 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Di soal TWK penalaran, jawaban bela negara bagi warga sipil/ASN hampir selalu berupa aksi profesional dan kepatuhan hukum, bukan angkat senjata.',
+    sourceMaterials: [
+      { title: 'Materi Lengkap 4 Konsensus Kebangsaan', href: '/materials/sahatu-twk/4-konsensus-kebangsaan.pdf' },
+      { title: 'Materi Bela Negara', href: '/materials/sahatu-twk/bela-negara.pdf' },
+      { title: 'Materi Nasionalisme', href: '/materials/sahatu-twk/nasionalisme.pdf' },
+    ],
   },
   {
     id: 'twk-sejarah',
@@ -172,6 +190,10 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Bila atasan memerintahkan pelanggaran hukum/manipulasi data, jawaban berintegritas selalu menolak dengan santun disertai data faktual — bukan patuh buta dan bukan langsung membocorkan ke media sosial.',
+    sourceMaterials: [
+      { title: 'Materi Integritas', href: '/materials/sahatu-twk/integritas.pdf' },
+      { title: 'Materi Bahasa Indonesia', href: '/materials/sahatu-twk/bahasa-indonesia.pdf' },
+    ],
   },
 
   // ── TIU ────────────────────────────────────────────────────────────────

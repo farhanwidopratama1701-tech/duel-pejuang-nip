@@ -1,0 +1,650 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-bahasa-indonesia-02",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 19,
+    "excludedQuestions": 1,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [
+    {
+      "number": 9,
+      "reason": "Opsi B dan E identik pada sumber PDF; ditahan agar pilihan ganda tidak menyesatkan.",
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "questionLines": [
+          "9.",
+          "Kata yang penulisannya sudah sesuai",
+          "dengan bentuk baku adalah …",
+          "A.",
+          "Hipertensi, anemia, dan obesitas.",
+          "B.",
+          "Hipertensi, anemia, dan obessitas.",
+          "C.",
+          "Hipertensi, anemi, dan obesitas.",
+          "D.",
+          "Hipertensi, anemi, dan obessitas.",
+          "E.",
+          "Hipertensi, anemia, dan obessitas.",
+          "Bahasa Indonesia #2",
+          "© SAHATU Academy · Khusus pembeli, dilarang disebarluaskan",
+          "Halaman 5"
+        ],
+        "explanationLines": [
+          "Nomor 9 · Kata baku",
+          "Cek opsi",
+          "✓ A. Kata hipertensi, anemia, dan obesitas merupakan bentuk penulisan yang tepat.",
+          "✗ B. Bentuk obessitas tidak baku. Penulisan yang benar adalah obesitas.",
+          "✗ C. Bentuk bakunya adalah anemia, bukan anemi.",
+          "✗ D. Kedua kata anemi dan obessitas tidak ditulis dalam bentuk baku.",
+          "✗ E. Kata obessitas tidak baku karena terdapat kesalahan penulisan huruf.",
+          "Perhatikan ketepatan ejaan istilah kesehatan. Kesalahan satu huruf saja dapat menyebabkan kata",
+          "menjadi tidak baku.",
+          "✓ Jawaban: A"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "SAHATU-TWK-BAHASA-02-001",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Konsumsi gula tambahan secara berlebihan dapat meningkatkan risiko gangguan kesehatan. Namun, penggunaan pemanis nonnutritif juga tidak sepenuhnya bebas dari risiko. Sejumlah penelitian menduga bahwa konsumsi pemanis tersebut berkaitan dengan peningkatan risiko diabetes tipe 2 melalui perubahan komposisi bakteri usus dan gangguan pengaturan gula darah. Ide pokok paragraf tersebut adalah …",
+      "pilihan": {
+        "A": "Kandungan kalori dalam pemanis nonnutritif lebih rendah dibandingkan gula tambahan.",
+        "B": "Konsumsi gula tambahan dan pemanis nonnutritif sama-sama perlu diperhatikan karena berpotensi menimbulkan risiko kesehatan.",
+        "C": "Perubahan bakteri usus merupakan penyebab utama seseorang mengalami diabetes tipe 2.",
+        "D": "Pemanis nonnutritif merupakan alternatif terbaik untuk menggantikan gula tambahan.",
+        "E": "Diabetes tipe 2 hanya dapat dialami oleh orang yang mengonsumsi gula secara berlebihan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Informasi mengenai kandungan kalori tidak dibahas dalam paragraf. Pilihan ini juga terlalu spesifik dan tidak mencakup keseluruhan isi. ✓ B. Paragraf membahas risiko kesehatan dari dua hal, yaitu konsumsi gula tambahan secara berlebihan dan penggunaan pemanis nonnutritif. Keduanya menjadi pokok pembahasan. ✗ C. Perubahan komposisi bakteri usus hanya disebut sebagai salah satu dugaan mekanisme yang berkaitan dengan risiko diabetes tipe 2, bukan sebagai penyebab utama yang sudah dipastikan. ✗ D. Paragraf justru menjelaskan bahwa pemanis nonnutritif juga tidak sepenuhnya bebas dari risiko. Dengan demikian, tidak ada pernyataan bahwa pemanis tersebut merupakan alternatif terbaik. ✗ E. Pernyataan ini terlalu mutlak. Paragraf tidak menyebut bahwa diabetes tipe 2 hanya dialami oleh orang yang mengonsumsi gula berlebihan. Ide pokok merupakan inti pembahasan yang menaungi seluruh informasi dalam paragraf. Jangan terkecoh oleh kalimat yang memuat informasi khusus atau contoh penjelas. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-002",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan kata baku terdapat pada pilihan …",
+      "pilihan": {
+        "A": "Resiko konsumsi pemanis tersebut masih diteliti.",
+        "B": "Penelitian itu menggunakan metode yang berkwalitas tinggi.",
+        "C": "Pemanis nonnutritif dapat memengaruhi metabolisme tubuh.",
+        "D": "Konsumsi gula berlebih dapat menyebabkan diabetis.",
+        "E": "Hasil penelitian tersebut perlu dianalisa kembali."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Bentuk bakunya adalah risiko, bukan resiko. ✗ B. Bentuk bakunya adalah berkualitas, bukan berkwalitas. ✓ C. Kata memengaruhi merupakan bentuk baku dari kata dasar pengaruh yang mendapat imbuhan meN-. ✗ D. Bentuk bakunya adalah diabetes, bukan diabetis. ✗ E. Bentuk bakunya adalah dianalisis, bukan dianalisa. Soal kata baku menguji ketepatan bentuk kata berdasarkan kaidah bahasa Indonesia. Jangan hanya mengandalkan kata yang sering digunakan dalam percakapan sehari-hari karena kata yang lazim digunakan belum tentu merupakan bentuk baku. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-003",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Penggunaan pemanis nonnutritif diduga berpotensi dapat meningkatkan risiko diabetes tipe 2. Perbaikan kalimat tersebut agar menjadi efektif adalah …",
+      "pilihan": {
+        "A": "Penggunaan pemanis nonnutritif diduga dapat meningkatkan risiko diabetes tipe 2.",
+        "B": "Penggunaan pemanis nonnutritif diduga berpotensi untuk dapat meningkatkan risiko diabetes tipe 2.",
+        "C": "Pemanis nonnutritif diduga berpotensi dapat berisiko meningkatkan diabetes tipe 2.",
+        "D": "Penggunaan pemanis nonnutritif merupakan suatu hal yang diduga dapat berpotensi meningkatkan risiko diabetes tipe 2.",
+        "E": "Risiko diabetes tipe 2 diduga berpotensi dapat meningkat karena adanya penggunaan pemanis nonnutritif."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kata diduga sudah menyatakan adanya ketidakpastian atau dugaan. Kata berpotensi dan dapat tidak perlu digunakan bersamaan karena menimbulkan pemborosan makna. ✗ B. Penggunaan kata diduga, berpotensi, dan dapat membuat kalimat menjadi berlebihan. Kata untuk juga tidak diperlukan. ✗ C. Frasa berpotensi dapat berisiko mengandung beberapa penanda kemungkinan yang bertumpuk. Susunan ini tidak hemat dan kurang jelas. ✗ D. Frasa merupakan suatu hal yang diduga dapat berpotensi terlalu panjang. Maknanya dapat disampaikan secara lebih sederhana. ✗ E. Subjek kalimat bergeser dari penggunaan pemanis menjadi risiko diabetes. Selain itu, penggunaan diduga berpotensi dapat tetap menunjukkan pemborosan kata. Prinsip kalimat efektif adalah hemat kata, jelas, dan tidak mengulang makna yang sama. Apabila satu kata sudah cukup mewakili suatu gagasan, hindari menambahkan kata lain yang fungsinya serupa. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-004",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kalimat berikut yang menggunakan kata baku secara tepat adalah …",
+      "pilihan": {
+        "A": "Rambut memerlukan nutrisi yang cukup untuk mendukung pertumbuhannya.",
+        "B": "Aktifitas perawatan rambut perlu dilakukan secara konsisten.",
+        "C": "Tubuh membutuhkan vitamin sebagai bagian dari proses metabolisma yang optimal.",
+        "D": "Setiap orang memiliki resiko kerontokan rambut yang berbeda.",
+        "E": "Informasi mengenai nutrisi perlu dianalisa secara menyeluruh."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kata nutrisi dan bentuk kata lainnya dalam kalimat tersebut telah ditulis dengan benar. ✗ B. Bentuk bakunya adalah aktivitas, bukan aktifitas. ✗ C. Bentuk bakunya adalah metabolisme, bukan metabolisma. ✗ D. Bentuk bakunya adalah risiko, bukan resiko. ✗ E. Bentuk bakunya adalah dianalisis, bukan dianalisa. Perhatikan perbedaan antara bentuk yang sering terdengar dan bentuk yang diakui sebagai kata baku. Pada soal ini, satu huruf yang berbeda dapat menentukan ketepatan penulisan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-005",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Selain melakukan perawatan rambut dari luar, kita juga harus memperhatikan terhadap asupan makanan. Perbaikan kalimat tersebut agar menjadi efektif adalah …",
+      "pilihan": {
+        "A": "Selain melakukan perawatan rambut dari luar, kita juga harus memperhatikan terhadap makanan yang dikonsumsi.",
+        "B": "Selain perawatan rambut dari luar, kita juga harus memperhatikan asupan makanan sehari-hari.",
+        "C": "Selain daripada melakukan perawatan dari luar, asupan makanan juga harus kita perhatikan.",
+        "D": "Kita juga harus memperhatikan terhadap asupan makanan selain melakukan perawatan rambut dari luar.",
+        "E": "Perawatan rambut dari luar selain itu juga harus memperhatikan asupan makanan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Penggunaan frasa memperhatikan terhadap tidak tepat karena kata kerja memperhatikan langsung diikuti objek tanpa kata depan terhadap. ✓ B. Kalimat ini lebih ringkas, jelas, dan tidak mengandung kata yang berlebihan. Frasa memperhatikan asupan makanan juga sudah tepat. ✗ C. Penggunaan selain daripada tidak hemat karena kedua unsur tersebut memiliki fungsi yang berdekatan. Susunan kalimatnya juga kurang efektif. Bahasa Indonesia #2 ✗ D. Kesalahan penggunaan frasa memperhatikan terhadap masih dipertahankan. ✗ E. Subjek kalimat menjadi tidak logis karena seolah-olah perawatan rambut dari luar yang harus memperhatikan asupan makanan. Ketika memperbaiki kalimat, perhatikan hubungan antara predikat dan objeknya. Kata kerja memperhatikan langsung diikuti objek, misalnya memperhatikan pola makan, bukan memperhatikan terhadap pola makan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-006",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat-kalimat berikut! (1) Rambut sebagian besar tersusun atas protein bernama keratin. (2) Tubuh membutuhkan protein, vitamin, dan mineral dalam jumlah cukup. (3) Nutrisi tersebut mendukung kebutuhan tubuh dalam proses pertumbuhan rambut. (4) Oleh sebab itu, makanan sehari-hari perlu diperhatikan untuk menjaga kesehatan rambut. Urutan kalimat yang tepat agar membentuk paragraf yang padu adalah …",
+      "pilihan": {
+        "A": "(1) – (3) – (2) – (4)",
+        "B": "(2) – (1) – (4) – (3)",
+        "C": "(3) – (2) – (1) – (4)",
+        "D": "(1) – (2) – (3) – (4)",
+        "E": "(4) – (1) – (3) – (2)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Kalimat (3) menggunakan frasa nutrisi tersebut, tetapi informasi mengenai nutrisi baru dijelaskan pada kalimat (2). Urutannya menjadi tidak padu. ✗ B. Kalimat (3) diletakkan setelah kalimat (4), padahal kalimat (4) merupakan simpulan yang seharusnya berada di akhir. ✗ C. Kalimat (3) muncul sebelum informasi yang menjadi rujukannya pada kalimat (2). Selain itu, alur penjelasan menjadi kurang logis. ✓ D. Kalimat (1) memperkenalkan keratin sebagai penyusun rambut. Kalimat (2) menjelaskan kebutuhan nutrisi, kalimat (3) menerangkan fungsi nutrisi tersebut, dan kalimat (4) menjadi simpulan. ✗ E. Kalimat (4) diawali ungkapan oleh sebab itu yang menandakan simpulan. Kalimat tersebut tidak tepat diletakkan di awal paragraf karena belum ada penjelasan sebelumnya. Perhatikan kata rujukan seperti tersebut, ini, dan itu, serta konjungsi sebab-akibat seperti oleh sebab itu. Kata-kata tersebut dapat menjadi petunjuk hubungan antarkalimat. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-007",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan kata baku terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Gejala alergi tersebut membutuhkan diagnosa lebih lanjut.",
+        "B": "Bayi mengalami gangguan pencernaan akibat alergi protein susu sapi.",
+        "C": "Ibu perlu memperhatikan resiko alergi pada masa awal kehidupan.",
+        "D": "Hasil pemeriksaan perlu dianalisa sebelum menentukan tindakan.",
+        "E": "Gejala tersebut dapat memengaruhi aktifitas bayi sehari-hari."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Bentuk bakunya adalah diagnosis, bukan diagnosa. ✓ B. Kata bayi, gangguan, pencernaan, dan alergi ditulis dengan benar. Istilah protein susu sapi juga tepat. ✗ C. Bentuk bakunya adalah risiko, bukan resiko. ✗ D. Bentuk bakunya adalah dianalisis, bukan dianalisa. ✗ E. Bentuk bakunya adalah aktivitas, bukan aktifitas. Pilihan B merupakan satu-satunya kalimat yang tidak memuat kesalahan bentuk kata. Perhatikan kata-kata serapan yang sering mengalami perubahan bentuk dalam penggunaan sehari-hari. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-008",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan angka dan satuan yang tepat sesuai kaidah bahasa Indonesia adalah …",
+      "pilihan": {
+        "A": "Kondisi tersebut dialami sekitar 2-5% anak di dunia.",
+        "B": "Kondisi tersebut dialami sekitar 2 sampai 5 persen% anak di dunia.",
+        "C": "Kondisi tersebut dialami sekitar 2—5 persen anak di dunia.",
+        "D": "Kondisi tersebut dialami sekitar dua hingga lima% anak di dunia.",
+        "E": "Kondisi tersebut dialami sekitar 2 s/d 5% anak didunia."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Rentang bilangan tidak ditulis menggunakan tanda hubung (-), melainkan tanda pisah (—) sesuai kaidah penulisan rentang. ✗ B. Penulisan persen% mengulang lambang satuan. Gunakan salah satu bentuk saja, yaitu persen atau %. ✓ C. Penulisan 2—5 persen menggunakan angka untuk menunjukkan rentang dan kata persen untuk menyatakan satuan persentase. ✗ D. Penulisan bilangan dengan huruf seharusnya diikuti kata persen, bukan lambang persen (%). Bentuk yang tepat adalah dua hingga lima persen. ✗ E. Singkatan s/d tidak sesuai dengan kaidah singkatan s.d. Selain itu, kata depan di pada di dunia harus ditulis terpisah. EYD V memperbolehkan penulisan persentase menggunakan lambang, seperti 5%, maupun kata, seperti 7 persen. Untuk menunjukkan rentang dua bilangan, digunakan tanda pisah. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-010",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Gejala alergi tersebut dapat muncul dengan cepat atau lambat dan juga dapat melibatkan lebih dari satu sistem organ tubuh. Perbaikan kalimat yang paling efektif adalah …",
+      "pilihan": {
+        "A": "Gejala alergi tersebut dapat muncul dengan cepat atau lambat serta melibatkan lebih dari satu sistem organ.",
+        "B": "Gejala alergi tersebut dapat muncul cepat, lambat, dan juga serta melibatkan lebih dari satu sistem organ tubuh.",
+        "C": "Gejala alergi tersebut merupakan gejala yang dapat muncul dengan cepat maupun lambat serta juga dapat melibatkan organ.",
+        "D": "Gejala alergi tersebut dapat muncul secara cepat atau lambat dan juga melibatkan lebih dari satu sistem organ tubuh yang ada.",
+        "E": "Gejala alergi tersebut merupakan kondisi yang muncul cepat atau lambat dan melibatkan organ tubuh lainnya juga."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kalimat ini menghilangkan pengulangan kata dapat dan mengganti hubungan antargagasan dengan serta sehingga lebih ringkas dan tetap mempertahankan makna. ✗ B. Penggunaan dan juga serta merupakan penumpukan konjungsi yang tidak diperlukan. ✗ C. Frasa merupakan gejala terasa berulang karena subjeknya sudah berupa gejala alergi. Penggunaan serta juga juga tidak hemat. ✗ D. Frasa yang ada tidak memberikan informasi tambahan yang penting. Penggunaan dan juga masih dapat disederhanakan. Bahasa Indonesia #2 ✗ E. Kalimat mengubah fokus dari gejala alergi menjadi kondisi secara umum. Frasa organ tubuh lainnya juga juga kurang jelas. Kalimat efektif tidak berarti harus selalu pendek, tetapi setiap unsur di dalamnya harus memiliki fungsi yang jelas. Hapus kata yang tidak menambahkan informasi baru. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-011",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan singkatan dan nama lembaga yang tepat terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Kementrian Pendidikan Tinggi, Sains, dan Teknologi bersama kemenkes melakukan pencegahan perundungan.",
+        "B": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi bersama Kemenkes melakukan pencegahan perundungan.",
+        "C": "Kementerian pendidikan Tinggi, Sains, dan Teknologi bersama Kemenkes melakukan pencegahan perundungan.",
+        "D": "Kementerian Pendidikan Tinggi, Sains, Dan Teknologi bersama Kemenkes melakukan pencegahan perundungan.",
+        "E": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi bersama kementrian kesehatan melakukan pencegahan perundungan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Penulisan Kementrian tidak baku; bentuk yang benar adalah Kementerian. Singkatan kemenkes juga harus ditulis dengan huruf kapital awal, yaitu Kemenkes. ✓ B. Nama lembaga ditulis dengan huruf kapital pada unsur nama dirinya, sedangkan singkatan Kemenkes ditulis dengan huruf kapital awal. ✗ C. Kata Pendidikan merupakan bagian dari nama resmi kementerian sehingga huruf awalnya harus kapital. ✗ D. Kata dan merupakan kata penghubung sehingga tidak ditulis dengan huruf kapital di tengah nama lembaga. ✗ E. Bentuk kementrian merupakan penulisan yang tidak baku. Nama resmi lembaga juga seharusnya ditulis Kementerian Kesehatan. Penulisan nama lembaga harus memperhatikan ejaan nama resminya dan penggunaan huruf kapital. Kata penghubung seperti dan tetap ditulis dengan huruf kecil. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-012",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Bacalah teks berikut! Kementerian Pendidikan Tinggi, Sains, dan Teknologi bersama Kementerian Kesehatan menegaskan bahwa segala bentuk kekerasan, termasuk perundungan, tidak dapat ditoleransi dalam Program Pendidikan Dokter Spesialis (PPDS). Pemerintah menyatakan bahwa pencegahan kekerasan harus dilakukan secara konsisten. Setiap laporan yang diterima juga harus ditangani dengan cepat, tepat, adil, dan sesuai dengan ketentuan yang berlaku. Selain penanganan laporan, upaya pencegahan perlu menjadi perhatian utama. Salah satu aspek yang dinilai perlu dibenahi adalah budaya senioritas di lingkungan pendidikan dokter spesialis. Hubungan antara senior dan junior seharusnya tidak menjadi alasan untuk membenarkan tindakan yang merugikan pihak lain. Gagasan utama teks tersebut adalah …",
+      "pilihan": {
+        "A": "Pencegahan dan penanganan kekerasan serta pembenahan budaya senioritas di lingkungan PPDS.",
+        "B": "Program Pendidikan Dokter Spesialis hanya dapat berjalan dengan adanya hubungan senioritas.",
+        "C": "Penanganan laporan kekerasan merupakan satu-satunya cara untuk menciptakan lingkungan pendidikan yang aman.",
+        "D": "Setiap peserta PPDS wajib menaati seluruh perintah senior tanpa pengecualian.",
+        "E": "Kementerian Kesehatan bertanggung jawab sepenuhnya atas seluruh kegiatan pendidikan dokter spesialis."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Teks membahas pencegahan kekerasan, penanganan laporan, dan pembenahan budaya senioritas di lingkungan PPDS. Pilihan ini mencakup keseluruhan isi teks. ✗ B. Teks tidak menyatakan bahwa senioritas diperlukan agar PPDS berjalan. Sebaliknya, budaya senioritas justru disebut sebagai salah satu aspek yang perlu dibenahi. ✗ C. Penanganan laporan bukan satu-satunya upaya yang dibahas. Teks juga menekankan pencegahan dan pembenahan budaya senioritas. ✗ D. Teks tidak membenarkan kepatuhan tanpa pengecualian terhadap perintah senior. Justru hubungan senior dan junior tidak boleh menjadi alasan untuk membenarkan tindakan yang merugikan. ✗ E. Teks menyebut dua kementerian yang terlibat, bukan menyatakan bahwa seluruh tanggung jawab berada pada Kementerian Kesehatan. Bahasa Indonesia #2 Gagasan utama harus mewakili keseluruhan teks, bukan hanya satu paragraf atau satu informasi pendukung. Pilih jawaban yang cakupannya paling luas dan tetap sesuai isi bacaan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-013",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Pencegahan harus konsisten dan setiap laporan harus dengan cepat, tepat, adil, serta sesuai ketentuan ditangani. Perbaikan susunan kalimat agar menjadi efektif adalah …",
+      "pilihan": {
+        "A": "Pencegahan harus konsisten serta setiap laporan harus cepat, tepat, adil, dan sesuai ketentuan.",
+        "B": "Pencegahan harus dilakukan secara konsisten, sedangkan setiap laporan harus ditangani dengan cepat, tepat, dan adil sesuai ketentuan.",
+        "C": "Pencegahan harus konsisten dan laporan yang ditangani harus sesuai dengan cepat, tepat, adil.",
+        "D": "Setiap laporan harus ditangani secara konsisten dan pencegahan harus cepat, tepat, serta adil.",
+        "E": "Pencegahan harus dilakukan secara konsisten serta setiap laporan dengan cepat, tepat, adil, dan sesuai ketentuan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Cek opsi ✗ A. Kalimat belum menjelaskan tindakan yang harus dilakukan terhadap laporan. Laporan tidak cukup hanya disebut harus cepat, tepat, dan adil; laporan tersebut harus ditangani dengan cara demikian. ✓ B. Kalimat membedakan dua gagasan dengan jelas: pencegahan harus konsisten, sedangkan laporan harus ditangani secara cepat, tepat, dan adil sesuai ketentuan. ✗ C. Susunan laporan yang ditangani harus sesuai dengan cepat, tepat, adil tidak logis. Frasa sesuai dengan juga tidak memiliki pelengkap yang tepat. ✗ D. Sifat cepat, tepat, dan adil ditempatkan pada pencegahan, sedangkan konsistensi justru dilekatkan pada penanganan laporan. Hubungan maknanya menjadi tidak tepat. ✗ E. Kalimat tidak memiliki predikat yang jelas pada bagian setiap laporan dengan cepat, tepat, adil, dan sesuai ketentuan. Kata ditangani justru dihilangkan. Kalimat efektif harus memiliki struktur yang jelas dan hubungan makna yang tepat. Pada soal ini, kata ditangani penting untuk menjelaskan tindakan terhadap laporan, sedangkan kata konsisten menerangkan pelaksanaan pencegahan. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-014",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Penulisan kalimat langsung yang tepat adalah …",
+      "pilihan": {
+        "A": "Direktur Jenderal Pendidikan Tinggi mengatakan, \"Pencegahan harus konsisten dan setiap laporan ditangani secara adil\".",
+        "B": "Direktur Jenderal Pendidikan Tinggi mengatakan \"Pencegahan harus konsisten dan setiap laporan ditangani secara adil.\"",
+        "C": "Direktur Jenderal Pendidikan Tinggi mengatakan, \"pencegahan harus konsisten dan setiap laporan ditangani secara adil.\"",
+        "D": "Direktur Jenderal Pendidikan Tinggi mengatakan, \"Pencegahan harus konsisten dan setiap laporan ditangani secara adil.\"",
+        "E": "Direktur Jenderal Pendidikan Tinggi, mengatakan: \"Pencegahan harus konsisten dan setiap laporan ditangani secara adil.\""
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Tanda titik diletakkan setelah tanda petik penutup. Dalam penulisan petikan langsung yang mengakhiri kalimat, tanda titik diletakkan sebelum tanda petik penutup. ✗ B. Tidak terdapat tanda koma yang memisahkan pengantar petikan langsung dengan kutipan. ✗ C. Huruf pertama petikan langsung seharusnya menggunakan huruf kapital karena kutipan tersebut merupakan kalimat utuh. ✓ D. Tanda koma digunakan setelah kata mengatakan, huruf pertama kutipan ditulis kapital, dan tanda titik diletakkan sebelum tanda petik penutup. ✗ E. Tanda koma setelah subjek Direktur Jenderal Pendidikan Tinggi tidak diperlukan. Penggunaan tanda titik dua setelah kata mengatakan juga tidak tepat dalam susunan tersebut. Dalam kalimat langsung, tanda petik mengapit ucapan yang dikutip. Perhatikan penempatan tanda koma sebelum kutipan dan tanda titik di bagian akhir kutipan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-015",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Karena ditemukan adanya beberapa faktor risiko pada kehamilan ibu bayi tersebut, maka pihak puskesmas kemudian melakukan tindakan berupa merujuk pasien ke RSUD Tanjung Priok. Perbaikan kalimat yang paling efektif adalah …",
+      "pilihan": {
+        "A": "Karena ditemukan faktor risiko kehamilan, pihak puskesmas merujuk pasien ke RSUD Tanjung Priok.",
+        "B": "Karena adanya faktor risiko, maka puskesmas kemudian melakukan rujukan terhadap pasien ke rumah sakit.",
+        "C": "Pihak puskesmas merujuk pasien karena ditemukan adanya faktor risiko kehamilan, maka dari itu pasien dibawa ke rumah sakit.",
+        "D": "Ditemukannya beberapa faktor risiko pada kehamilan menyebabkan pihak puskesmas kemudian melakukan tindakan merujuk pasien.",
+        "E": "Karena adanya beberapa faktor risiko kehamilan, maka pasien tersebut kemudian dirujuk oleh pihak puskesmas untuk dilakukan pemeriksaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kalimat menyampaikan penyebab dan tindakan secara jelas, ringkas, serta tidak mengandung pengulangan makna. ✗ B. Penggunaan karena yang diikuti maka membuat susunan kurang hemat. Kata kemudian juga tidak diperlukan. ✗ C. Terdapat pengulangan hubungan sebab-akibat melalui penggunaan karena dan maka dari itu. Kalimat juga terlalu panjang. ✗ D. Frasa kemudian melakukan tindakan merujuk tidak hemat. Kata tindakan tidak diperlukan karena kata kerja merujuk sudah menjelaskan tindakan yang dilakukan. ✗ E. Penggunaan karena dan maka secara bersamaan membuat kalimat kurang efektif. Kata kemudian juga tidak diperlukan. Kalimat sebab-akibat perlu disusun secara hemat. Hindari penggunaan konjungsi yang berlebihan serta kata-kata yang tidak menambah makna. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-016",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kesalahan penggunaan kata depan terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Ibu bayi memeriksakan kehamilannya di Puskesmas Tanjung Priok.",
+        "B": "Bayi tersebut menjalani perawatan di rumah sakit.",
+        "C": "Pemeriksaan dilakukan untuk mengetahui kondisi kesehatan ibu.",
+        "D": "Pasien dirujuk kerumah sakit untuk pemeriksaan lebih lanjut.",
+        "E": "Informasi disampaikan dalam rapat bersama DPRD DKI Jakarta."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Penulisannya benar, sehingga bukan jawaban. Kata depan di pada frasa di Puskesmas Tanjung Priok menunjukkan tempat sehingga ditulis terpisah. ✗ B. Penulisannya benar, sehingga bukan jawaban. Frasa di rumah sakit menunjukkan lokasi. Kata depan di ditulis terpisah dari kata yang mengikutinya. ✗ C. Penulisannya benar, sehingga bukan jawaban. Kata untuk merupakan kata depan yang menyatakan tujuan dan penggunaannya sudah tepat. ✓ D. Penulisannya salah, sehingga menjadi jawaban. Penulisan kerumah sakit tidak tepat. Kata ke merupakan kata depan yang menunjukkan arah atau tujuan sehingga harus ditulis terpisah: ke rumah sakit. ✗ E. Penulisannya benar, sehingga bukan jawaban. Kata dalam menunjukkan tempat atau lingkup kegiatan dan ditulis terpisah dari kata berikutnya. Kata depan di, ke, dan dari ditulis terpisah jika menunjukkan tempat, arah, atau asal. Jangan tertukar dengan imbuhan di- yang ditulis serangkai pada kata kerja, seperti ditangani dan dilakukan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-017",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Peran aktif pemerintah daerah merupakan salah satu kunci utama yang sangat penting untuk dapat mempercepat pertumbuhan ekonomi nasional. Perbaikan kalimat tersebut agar menjadi efektif adalah …",
+      "pilihan": {
+        "A": "Peran aktif pemerintah daerah merupakan salah satu kunci untuk mempercepat pertumbuhan ekonomi nasional.",
+        "B": "Peran aktif pemerintah daerah adalah merupakan kunci utama yang penting dalam mempercepat pertumbuhan ekonomi nasional.",
+        "C": "Pemerintah daerah memiliki peran aktif yang merupakan salah satu kunci utama penting untuk mempercepat ekonomi nasional.",
+        "D": "Salah satu kunci utama yang sangat penting dalam mempercepat pertumbuhan ekonomi nasional adalah merupakan peran pemerintah daerah.",
+        "E": "Peran pemerintah daerah secara aktif menjadi salah satu hal yang dapat untuk mempercepat pertumbuhan ekonomi nasional."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kalimat ini menghilangkan kata-kata berlebihan, seperti utama yang sangat penting dan untuk dapat. Gagasan tetap tersampaikan dengan jelas. ✗ B. Penggunaan adalah merupakan merupakan pengulangan fungsi predikat yang tidak diperlukan. ✗ C. Frasa kunci utama penting mengandung pemborosan makna karena kata utama dan penting memiliki fungsi penegasan yang bertumpuk. ✗ D. Kalimat tetap menggunakan bentuk adalah merupakan yang tidak hemat serta frasa kunci utama yang sangat penting yang berlebihan. ✗ E. Penggunaan dapat untuk mempercepat tidak efektif. Kata dapat sudah menunjukkan kemampuan sehingga tidak perlu diikuti untuk dalam susunan tersebut. Kalimat efektif menghindari pemborosan kata, pengulangan makna, dan penggunaan predikat yang bertumpuk. Pertahankan unsur yang benar-benar diperlukan untuk menyampaikan gagasan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-018",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Kata tidak baku terdapat pada kalimat …",
+      "pilihan": {
+        "A": "Pemerintah daerah perlu mengoptimalkan potensi ekonomi wilayahnya.",
+        "B": "Sinergi antara pemerintah pusat dan daerah diperlukan dalam pembangunan.",
+        "C": "Kinerja pemerintah daerah berpengaruh terhadap capaian ekonomi nasional.",
+        "D": "Aktifitas ekonomi masyarakat perlu didukung oleh kebijakan yang tepat.",
+        "E": "Kolaborasi antarlembaga dapat mempercepat pencapaian tujuan pembangunan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Cek opsi ✗ A. Penulisannya benar, sehingga bukan jawaban. Kata mengoptimalkan dan potensi merupakan kata baku. ✗ B. Penulisannya benar, sehingga bukan jawaban. Kata sinergi, pemerintah, dan pembangunan ditulis dengan tepat. ✗ C. Penulisannya benar, sehingga bukan jawaban. Kata kinerja, berpengaruh, dan capaian merupakan bentuk yang tepat. ✓ D. Penulisannya salah, sehingga menjadi jawaban. Kata aktifitas merupakan bentuk tidak baku. Bentuk bakunya adalah aktivitas. ✗ E. Penulisannya benar, sehingga bukan jawaban. Kata antarlembaga ditulis serangkai. Unsur antar- merupakan bentuk terikat yang penulisannya digabung dengan kata yang mengikutinya. Bentuk baku yang perlu diingat adalah aktivitas, bukan aktifitas. Sementara itu, antarlembaga justru merupakan penulisan yang benar karena bentuk terikat antar- ditulis serangkai dengan kata setelahnya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-019",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Vinales masih ingin untuk tetap melanjutkan kiprahnya di MotoGP meskipun belum mendapatkan kursi untuk musim 2027. Perbaikan kalimat agar menjadi efektif adalah …",
+      "pilihan": {
+        "A": "Vinales masih ingin tetap melanjutkan kiprahnya di MotoGP meskipun belum mendapatkan kursi untuk musim 2027.",
+        "B": "Vinales masih ingin untuk melanjutkan kiprahnya tetap di MotoGP meskipun belum mendapatkan kursi untuk musim 2027.",
+        "C": "Vinales masih tetap ingin untuk dapat melanjutkan kiprahnya di MotoGP walaupun meskipun belum mendapatkan kursi.",
+        "D": "Meskipun belum mendapatkan kursi, tetapi Vinales masih ingin tetap melanjutkan kiprahnya di MotoGP.",
+        "E": "Vinales ingin melanjutkan kiprahnya di MotoGP dan masih tetap ingin untuk mendapatkan kursi pada musim 2027."
+      },
+      "jawaban": "A",
+      "pembahasan": "Cek opsi ✓ A. Kata untuk dihilangkan karena tidak diperlukan setelah kata ingin. Susunan kalimat menjadi lebih hemat dan tetap mempertahankan makna. ✗ B. Penempatan kata tetap membuat susunan melanjutkan kiprahnya tetap di MotoGP kurang tepat. ✗ C. Terdapat pemborosan pada frasa masih tetap ingin untuk dapat serta penggunaan dua konjungsi pertentangan walaupun dan meskipun secara bersamaan. ✗ D. Konjungsi meskipun tidak perlu dipasangkan dengan tetapi dalam susunan tersebut. ✗ E. Frasa masih tetap ingin untuk mendapatkan mengandung pemborosan kata dan susunan yang kurang efektif. Hindari penggunaan kata yang memiliki fungsi sama secara bertumpuk. Dalam kalimat ini, kata ingin sudah cukup untuk menyatakan kehendak sehingga tidak memerlukan kata untuk. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-BAHASA-02-020",
+      "kategori": "TWK",
+      "subkategori": "Bahasa Indonesia",
+      "pertanyaan": "Perhatikan kalimat berikut! Selama berkarier di MotoGP, Vinales telah mengoleksi 10 kemenangan dan 35 podium serta pernah menang bersama tiga pabrikan berbeda. Kesalahan penggunaan kalimat tersebut apabila ditinjau dari keefektifan bahasa adalah …",
+      "pilihan": {
+        "A": "Penggunaan kata selama tidak tepat karena menunjukkan hubungan waktu.",
+        "B": "Penggunaan kata serta tidak tepat karena harus diikuti anak kalimat.",
+        "C": "Tidak terdapat kesalahan karena kalimat tersebut telah memiliki struktur dan hubungan antargagasan yang jelas.",
+        "D": "Kata mengoleksi tidak dapat digunakan untuk menjelaskan pencapaian olahraga.",
+        "E": "Kata berbeda seharusnya diganti dengan kata bervariasi agar lebih baku."
+      },
+      "jawaban": "C",
+      "pembahasan": "Cek opsi ✗ A. Kata selama tepat digunakan untuk menunjukkan rentang waktu atau periode ketika Vinales berkarier di MotoGP. ✗ B. Kata serta dapat digunakan untuk menghubungkan unsur-unsur yang setara, termasuk dua gagasan dalam kalimat tersebut. ✓ C. Kalimat memiliki subjek yang jelas, yaitu Vinales, serta rangkaian informasi yang saling berhubungan: jumlah kemenangan, jumlah podium, dan keberhasilan bersama tiga pabrikan. ✗ D. Kata mengoleksi dapat digunakan secara kiasan untuk menggambarkan pencapaian atau perolehan prestasi dalam konteks olahraga. ✗ E. Kata berbeda sudah tepat untuk menunjukkan bahwa Vinales pernah meraih kemenangan bersama tiga pabrikan yang tidak sama. Kata bervariasi tidak diperlukan. Kalimat tersebut tidak memiliki kesalahan keefektifan yang berarti. Jangan menganggap suatu kata salah hanya karena terdapat pilihan kata lain yang juga mungkin digunakan. Perhatikan apakah kata tersebut sesuai dengan konteks dan apakah hubungan antargagasannya jelas. ✓ Jawaban: C Bahasa Indonesia #2 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bahasa Indonesia/Bahasa Indonesia Paket 2.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 18,
+    "heldQuestions": 1,
+    "heldItems": [
+      {
+        "id": "SAHATU-TWK-BAHASA-02-018",
+        "reason": "Stem identik dengan SAHATU-TWK-BAHASA-01-017; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      }
+    ],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

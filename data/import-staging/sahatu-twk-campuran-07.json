@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-07",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 7.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-07-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Beredar video viral seorang hakim berlibur ke luar negeri yang diduga dibiayai salah satu pihak yang perkaranya sedang ia tangani. Warganet ramai meminta Komisi Yudisial membatalkan putusan hakim tersebut. Pernyataan yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Komisi Yudisial berwenang membatalkan putusan karena putusan itu diduga lahir dari pelanggaran etik",
+        "B": "Laporan sebaiknya diajukan ke Mahkamah Konstitusi karena menyangkut kehormatan lembaga peradilan",
+        "C": "Komisi Yudisial dapat memeriksa dugaan pelanggaran perilaku hakim, tetapi tidak berwenang mengubah atau membatalkan putusannya",
+        "D": "Komisi Yudisial tidak dapat menerima laporan masyarakat karena pengawasan hakim hanya dilakukan Mahkamah Agung",
+        "E": "Hakim tersebut otomatis diberhentikan oleh Presiden setelah videonya terbukti viral"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Komisi Yudisial (KY) bertugas menjaga dan menegakkan kehormatan, keluhuran martabat, serta PERILAKU hakim. KY menerima laporan masyarakat, lalu memverifikasi, mengklarifikasi, sampai menginvestigasi. Batasnya tegas: KY TIDAK BOLEH mengubah, membatalkan, atau mencampuri ISI PUTUSAN. Putusan hanya dapat dikoreksi melalui upaya hukum (banding, kasasi, peninjauan kembali). MA juga punya pengawasan internal terhadap hakim. Gampangnya: KY mengurus “kelakuan hakimnya”, bukan “isi vonisnya”. Cek opsi A. KY tidak berwenang membatalkan putusan, seberat apa pun dugaan pelanggaran etiknya. B. MK tidak menangani perilaku hakim di peradilan umum. MK menguji UU terhadap UUD dan perkara konstitusional lain. C. Tepat: perilaku hakim diperiksa KY, sedangkan isi putusan tidak disentuh KY. D. Keliru: KY justru bertugas menerima laporan masyarakat. MA punya pengawasan internal, tetapi KY tetap mengawasi dari luar. E. Tidak ada pemberhentian otomatis karena viral. Harus melalui pemeriksaan dan mekanisme yang diatur hukum. Unsur terkait Komisi Yudisial (Pasal 24B UUD 1945); pengawasan internal MA; upaya hukum. Pisahkan dua masalah di cerita: (1) perilaku hakim yang menerima fasilitas dari pihak berperkara, dan (2) tuntutan warganet membatalkan putusan. Masalah (1) adalah wilayah KY. Masalah (2) bukan wilayah KY, melainkan jalur upaya hukum. Opsi yang memisahkan dua hal itu dengan benar adalah C. Jebakan TWK Opsi A terasa adil secara moral: kalau hakimnya tidak jujur, wajar putusannya dibatalkan. Tetapi pembatalan putusan bukan kewenangan KY. Di TWK, kewenangan lembaga selalu mengalahkan rasa keadilan pribadi. Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di sebuah negara Eropa, muncul gerakan yang menuntut negara sendiri karena bahasa dan budayanya berbeda dari mayoritas. Seorang mahasiswa bertanya apakah logika serupa berlaku bagi Indonesia yang memiliki ratusan suku. Tanggapan dosen yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Dapat diterapkan, karena setiap suku bangsa berhak membentuk negara yang sesuai dengan budayanya",
+        "B": "Dapat diterapkan sebagian, asalkan dilakukan melalui referendum yang damai dan diawasi lembaga internasional",
+        "C": "Tidak dapat diterapkan, karena keragaman budaya Indonesia tidak sebesar keragaman di negara-negara Eropa",
+        "D": "Tidak perlu dibahas di kelas, karena membicarakan pemikiran semacam itu dapat dianggap mendukung separatisme",
+        "E": "Gagasan bahwa batas budaya harus sama dengan batas negara tidak sesuai Indonesia, yang mempersatukan keberagaman dalam NKRI berdasarkan Bhinneka Tunggal Ika"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Ernest Gellner melihat nasionalisme sebagai gejala politik: muncul keinginan agar BATAS BUDAYA SELARAS dengan BATAS NEGARA. Indonesia justru dibangun dengan cara pandang berbeda: berbagai suku dan budaya bersatu dalam satu negara (Sumpah Pemuda, Bhinneka Tunggal Ika). Separatisme adalah tantangan dan ancaman bagi NKRI, dan bentuk NKRI tidak dapat diubah (Pasal 37 ayat 5). Gampangnya: Gellner = “satu budaya, satu negara”; Indonesia = “banyak budaya, satu negara”. Campuran #7 Cek opsi A. Logika ini berarti Indonesia bisa pecah menjadi ratusan negara. Bertentangan dengan NKRI dan semangat persatuan. B. Kata “damai” dan “diawasi” membuatnya terdengar demokratis, tetapi tetap membuka jalan bagi pemisahan wilayah yang bertentangan dengan NKRI. C. Kesimpulannya benar, tetapi alasannya salah fakta: Indonesia justru sangat beragam. D. Menutup diskusi akademik bukan sikap yang tepat. Memahami teori justru membantu menolak separatisme dengan argumen yang benar. E. Tepat: mengenali gagasan Gellner dan menjelaskan mengapa Indonesia memakai prinsip berbeda, yaitu persatuan dalam keberagaman. Unsur terkait Pemikiran Ernest Gellner; Bhinneka Tunggal Ika; NKRI; separatisme sebagai ancaman. Pertanyaan mahasiswa adalah pertanyaan akademik, jadi jawaban dosen harus benar secara teori dan tepat secara nilai. A dan B membuka jalan bagi pemisahan. C benar kesimpulan tetapi salah alasan. D menolak berdiskusi. E menjelaskan teorinya dan mengapa tidak cocok bagi Indonesia. Jebakan TWK Opsi D terasa “aman” dan sangat menjaga NKRI. Tetapi TWK menilai sikap yang tepat, bukan yang paling takut. Menolak berdiskusi bukan cara terbaik menjaga persatuan; menjelaskan dengan benar adalah caranya. Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Warga sebuah kelurahan mengeluh sulit mengetahui ke mana anggaran kelurahan dipakai. Informasi rinci hanya diberikan kepada warga yang “kenal orang dalam”. Langkah lurah yang paling tepat sesuai asas keterbukaan adalah …",
+      "pilihan": {
+        "A": "Menempelkan dan mengunggah rincian anggaran serta realisasinya di papan informasi dan kanal resmi yang dapat diakses semua warga",
+        "B": "Menyampaikan laporan pertanggungjawaban anggaran kepada camat secara tepat waktu setiap akhir tahun",
+        "C": "Melayani pertanyaan warga satu per satu jika mereka datang langsung ke kantor dengan membawa surat permohonan",
+        "D": "Membentuk tim audit internal untuk memeriksa penggunaan anggaran kelurahan",
+        "E": "Mengundang para tokoh masyarakat untuk diberi penjelasan anggaran dalam pertemuan tertutup"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Asas KETERBUKAAN (UU No. 28 Tahun 1999) berarti membuka diri terhadap HAK MASYARAKAT memperoleh informasi yang benar, jujur, dan TIDAK DISKRIMINATIF. Bedakan dengan AKUNTABILITAS: setiap kegiatan dapat dipertanggungjawabkan. Gampangnya: keterbukaan itu semua warga bisa melihat, tanpa harus kenal siapa pun dan tanpa dipersulit. Cek opsi A. Informasi tersedia untuk semua warga dengan cara yang sama dan mudah diakses. Masalah “kenal orang dalam” langsung hilang. B. Ini akuntabilitas kepada atasan. Warga tetap tidak bisa melihat informasinya. C. Lebih baik daripada sebelumnya, tetapi syarat surat dan harus datang sendiri masih mempersulit, sehingga belum terbuka bagi semua. D. Audit internal memperkuat pengawasan, tetapi hasilnya belum tentu sampai ke warga. E. Pertemuan tertutup dengan sebagian orang justru mengulang masalah: informasi hanya untuk kalangan tertentu. Campuran #7 Unsur terkait Asas penyelenggaraan negara: keterbukaan dan akuntabilitas (UU No. 28 Tahun 1999); BerAKHLAK: Akuntabel. Inti keluhan warga: informasi diberikan secara diskriminatif (hanya untuk yang kenal orang dalam). Jadi langkah terbaik harus membuat informasi tersedia bagi SEMUA warga dengan cara yang SAMA. B dan D bagus tetapi arahnya ke atasan atau ke dalam. C dan E masih membatasi. Hanya A yang menjawab inti masalah. Jebakan TWK Opsi B dan D sangat “benar secara birokrasi”. Tetapi pertanyaannya tentang asas keterbukaan, yaitu hak warga melihat informasi. Pertanggungjawaban ke atasan dan audit internal tidak sama dengan keterbukaan. Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah desa di wilayah perbatasan rutin mengikuti latihan evakuasi dan membantu logistik aparat ketika ada ancaman keamanan. Kepala desa berkata, “Kita ini bagian dari sistem pertahanan negara, tetapi bukan pengganti tentara.” Kedudukan warga desa tersebut paling tepat dijelaskan sebagai …",
+      "pilihan": {
+        "A": "Kekuatan utama dalam Sishankamrata, karena pertahanan rakyat semesta bertumpu pada rakyat",
+        "B": "Pelaksana Pasal 27 ayat (3) yang menempatkan rakyat sebagai komponen utama pertahanan",
+        "C": "Kekuatan pendukung dalam Sishankamrata, sedangkan TNI dan Polri menjadi kekuatan utama",
+        "D": "Kekuatan cadangan yang dapat menggantikan TNI apabila ancaman militer meningkat",
+        "E": "Bagian dari sistem keamanan Polri sehingga berwenang melakukan penindakan hukum"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pasal 30 ayat (2) UUD 1945: usaha pertahanan dan keamanan dilaksanakan melalui Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata). TNI dan Polri adalah KEKUATAN UTAMA, rakyat adalah KEKUATAN PENDUKUNG. Kata “semesta” artinya semua ikut ambil bagian, tetapi perannya berbeda-beda. Pasal 27 ayat (3) berisi hak dan kewajiban ikut UPAYA PEMBELAAN NEGARA; Pasal 30 ayat (1) berisi hak dan kewajiban ikut USAHA PERTAHANAN DAN KEAMANAN. Gampangnya: di lapangan bola, TNI-Polri pemain inti, rakyat suporter dan tim pendukung yang tetap penting. Cek opsi A. Kata “rakyat semesta” sering disalahartikan sebagai rakyat kekuatan utama. Menurut Pasal 30 ayat (2), kekuatan utamanya TNI dan Polri. B. Pasal 27 ayat (3) mengatur hak dan kewajiban bela negara, bukan pembagian kekuatan utama dan pendukung. C. Tepat sesuai Pasal 30 ayat (2) dan sesuai ucapan kepala desa: bagian dari sistem, tetapi bukan pengganti tentara. D. Rakyat tidak menggantikan TNI. Ucapan kepala desa di soal juga menolak gagasan ini. E. Penindakan hukum adalah kewenangan aparat penegak hukum, bukan warga. Unsur terkait Pasal 30 ayat (1) dan (2), Pasal 27 ayat (3) UUD 1945; Sishankamrata. Ucapan kepala desa adalah petunjuk: “bagian dari sistem” (berarti rakyat ikut serta) dan “bukan pengganti tentara” (berarti bukan kekuatan utama). Gabungan keduanya = kekuatan pendukung. Opsi A, B, dan D menaikkan rakyat menjadi kekuatan utama atau pengganti, sedangkan E memberi wewenang yang tidak dimiliki warga. Campuran #7 Jebakan TWK Opsi A terdengar paling “benar” karena nama sistemnya memuat kata “rakyat”. Hafalkan rumus Pasal 30 ayat (2): utama = TNI dan Polri, pendukung = rakyat. Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah kapal berisi ratusan pengungsi Rohingya, termasuk anak-anak dan perempuan, terdampar di pantai sebuah kecamatan. Sebagian warga menolak dan meminta kapal itu didorong kembali ke laut. Sebagai camat, langkah yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Memberi bekal makanan dan bahan bakar, lalu mengarahkan kapal kembali ke laut sesuai permintaan warga",
+        "B": "Menyelamatkan dan menampung sementara secara layak, berkoordinasi dengan pusat dan UNHCR, sambil menenangkan warga dan menjaga ketertiban",
+        "C": "Menampung mereka secara permanen dan segera mengurus KTP agar mereka bisa hidup normal",
+        "D": "Menyerahkan keputusan kepada warga melalui musyawarah desa karena warga yang paling terdampak",
+        "E": "Menutup akses ke lokasi dan menunggu instruksi pemerintah pusat tanpa melakukan tindakan apa pun"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci UNHCR adalah badan PBB untuk pengungsi. Prinsipnya: menyelamatkan nyawa, melindungi hak, dan tidak mengirim pengungsi kembali ke tempat mereka bisa dianiaya. Indonesia bukan pihak Konvensi Pengungsi 1951, tetapi tetap MENAMPUNG SEMENTARA atas dasar KEMANUSIAAN (diatur Perpres No. 125 Tahun 2016). Contoh di materi persis: tolong dulu atas dasar kemanusiaan, lalu tangani bersama pemerintah dan UNHCR sesuai aturan. Gampangnya: selamatkan dulu, urus sesuai aturan, dan tenangkan warga. Cek opsi A. Mendorong kembali ke laut membahayakan nyawa, terutama anak-anak dan perempuan, dan bertentangan dengan sila kedua. B. Tepat: kemanusiaan didahulukan, penanganan sesuai aturan bersama pusat dan UNHCR, dan kekhawatiran warga dijawab. C. Penampungan bersifat sementara. Camat tidak berwenang memberi KTP kepada pengungsi. D. Nyawa manusia dan aturan negara tidak bisa ditentukan lewat musyawarah desa. E. Diam menunggu membiarkan orang dalam bahaya. Pertolongan pertama tetap harus diberikan. Unsur terkait UNHCR; Perpres No. 125 Tahun 2016; sila kedua; nasionalisme yang berperikemanusiaan. Opsi A dan E membiarkan bahaya, C melampaui wewenang, D salah mekanisme. Opsi B menyeimbangkan kemanusiaan, aturan, dan ketertiban warga. Jebakan TWK Opsi D terdengar demokratis karena memakai musyawarah. Tetapi musyawarah tidak dipakai untuk menentukan nasib nyawa orang dan tidak menggantikan aturan negara. Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sepasang suami istri dari negara X (hanya menganut ius soli) bekerja di negara Y (hanya menganut ius sanguinis) dan memiliki anak yang lahir di negara Y. Tanpa aturan pengecualian, pernyataan paling tepat tentang status anak itu adalah …",
+      "pilihan": {
+        "A": "Anak berpotensi apatride, karena X hanya memberi kewarganegaraan berdasarkan tempat lahir, sedangkan Y hanya berdasarkan keturunan",
+        "B": "Anak berpotensi bipatride, karena memperoleh kewarganegaraan dari tempat lahir sekaligus dari orang tuanya",
+        "C": "Anak otomatis menjadi warga negara Y, karena ia lahir di wilayah negara Y",
+        "D": "Anak otomatis menjadi warga negara X, karena kedua orang tuanya adalah warga negara X",
+        "E": "Anak dapat menggunakan hak repudiasi untuk memilih menjadi warga negara Y"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ius soli = kewarganegaraan berdasarkan TEMPAT LAHIR. Ius sanguinis = berdasarkan KETURUNAN. Apatride = tidak punya kewarganegaraan. Bipatride = punya dua kewarganegaraan. Repudiasi = hak MENOLAK suatu kewarganegaraan (bukan hak memilih atau meminta). Gampangnya: uji dua jalur, “apakah negara tempat lahir memberi?” dan “apakah negara orang tua memberi?”. Campuran #7 Cek opsi A. Jalur tempat lahir: Y tidak memakai ius soli, jadi tidak memberi. Jalur keturunan: X tidak memakai ius sanguinis, jadi tidak memberi. Hasilnya tidak ada yang memberi: apatride. B. Kebalikannya. Bipatride terjadi jika kedua jalur sama-sama memberi. C. Y hanya menganut ius sanguinis, jadi lahir di Y tidak cukup. D. X hanya menganut ius soli, jadi keturunan warga X tidak cukup. E. Repudiasi adalah hak menolak kewarganegaraan, bukan cara mendapatkan kewarganegaraan negara yang tidak memberi. Unsur terkait Asas kewarganegaraan; apatride, bipatride, repudiasi; UU No. 12 Tahun 2006. Kerjakan seperti tabel. Kolom 1, negara tempat lahir (Y) memakai ius sanguinis: anak bukan keturunan warga Y, jadi tidak dapat. Kolom 2, negara orang tua (X) memakai ius soli: anak tidak lahir di X, jadi tidak dapat. Dua kolom kosong = apatride. Jebakan TWK Opsi C dan D masing-masing memakai satu logika yang terdengar wajar (“lahir di sana” atau “orang tuanya warga sana”), tetapi memakai asas yang tidak dianut negara tersebut. Selalu cocokkan asas dengan negaranya. Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang terpidana mati mengajukan grasi kepada Presiden. Di media sosial, warganet terbelah, lalu sebuah akun besar membuat jajak pendapat dan mendesak Presiden mengikuti hasilnya. Langkah Presiden yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Mengikuti hasil jajak pendapat warganet, karena kedaulatan berada di tangan rakyat",
+        "B": "Meminta persetujuan DPR, karena grasi menyangkut kepentingan seluruh rakyat",
+        "C": "Menyerahkan keputusan kepada Mahkamah Konstitusi agar putusannya final dan mengikat",
+        "D": "Menolak semua permohonan grasi terpidana mati agar terlihat tegas dalam penegakan hukum",
+        "E": "Memutus permohonan grasi setelah memperhatikan pertimbangan Mahkamah Agung, dengan menilai alasan kemanusiaan dan keadilan secara objektif"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Sebagai kepala negara, Presiden memberi GRASI dan REHABILITASI dengan memperhatikan PERTIMBANGAN MAHKAMAH AGUNG, sedangkan AMNESTI dan ABOLISI dengan memperhatikan pertimbangan DPR (Pasal 14 UUD 1945). Kedaulatan rakyat dilaksanakan menurut UUD, bukan lewat jajak pendapat daring. Gampangnya: grasi menyangkut putusan pengadilan, jadi Presiden mendengar lembaga peradilan tertinggi. Cek opsi A. Kedaulatan rakyat dilaksanakan menurut UUD, bukan lewat polling media sosial. B. Pertimbangan DPR untuk amnesti dan abolisi, bukan grasi. C. MK tidak berwenang memutus permohonan grasi. D. Menolak semua permohonan tanpa menilai alasannya bukan sikap adil dan objektif. E. Tepat: grasi diputus Presiden dengan memperhatikan pertimbangan MA, dinilai secara objektif. Unsur terkait Kewenangan Presiden: grasi (Pasal 14 UUD 1945); kedaulatan rakyat menurut UUD. Opsi A memakai prinsip yang terdengar demokratis tetapi salah cara. Opsi B dan C salah lembaga. Opsi D salah sikap. Hanya E yang benar lembaga dan sikapnya. Campuran #7 Jebakan TWK Opsi B menjebak karena DPR memang memberi pertimbangan untuk amnesti dan abolisi. Ingat pasangannya: grasi dan rehabilitasi → MA; amnesti dan abolisi → DPR. Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Nelayan di sebuah pulau terluar sering melihat kapal asing yang mencurigakan, misalnya mematikan sistem pelacak atau berlabuh di luar jalur pelayaran, tetapi mereka bingung harus berbuat apa. Program yang paling tepat untuk membangun kemampuan awal bela negara para nelayan tersebut adalah …",
+      "pilihan": {
+        "A": "Membagikan bendera Merah Putih untuk dipasang di setiap perahu sebagai simbol kedaulatan wilayah",
+        "B": "Melatih nelayan mengenali tanda-tanda kapal mencurigakan dan cara melaporkannya dengan cepat kepada Bakamla dan TNI AL",
+        "C": "Membekali nelayan dengan senjata agar mampu mengusir sendiri kapal asing yang masuk wilayah",
+        "D": "Mengadakan upacara bendera rutin di pulau terluar pada setiap hari besar nasional",
+        "E": "Memberikan insentif kepada nelayan yang bersedia berlayar lebih jauh hingga batas ZEE"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Indikator KEMAMPUAN AWAL BELA NEGARA: menjaga kesehatan fisik dan mental, DETEKSI DINI (cepat mengenali) ancaman di lingkungan sekitar, mampu memberdayakan SDA, serta memiliki EQ dan IQ yang baik. Dalam Sishankamrata, rakyat adalah kekuatan pendukung; penindakan di laut tetap tugas TNI AL dan Bakamla. Gampangnya: warga dibekali “mata yang awas dan cara melapor yang benar”, bukan disuruh bertempur sendiri. Cek opsi A. Simbol kedaulatan baik untuk semangat, tetapi tidak membekali nelayan kemampuan apa pun saat melihat kapal mencurigakan. B. Tepat: membangun deteksi dini dan jalur pelaporan, sesuai peran rakyat sebagai pendukung aparat. C. Penindakan adalah tugas aparat. Mempersenjatai nelayan berbahaya, melanggar hukum, dan menyalahi peran rakyat dalam Sishankamrata. D. Upacara memupuk semangat kebangsaan, tetapi tidak menjawab kebingungan nelayan saat menghadapi kapal asing. E. Berlayar lebih jauh menambah risiko bagi nelayan tanpa membekali mereka kemampuan mengenali dan melaporkan ancaman. Unsur terkait Kemampuan awal bela negara (deteksi dini); Sishankamrata (rakyat sebagai kekuatan pendukung); ancaman terhadap wilayah laut. Masalah di soal adalah “nelayan bingung harus berbuat apa”. Jadi programnya harus menjawab kebingungan itu sesuai peran nelayan. A dan D hanya simbolik. C memberi peran yang salah. E menambah risiko. Hanya B yang membangun kemampuan nyata: mengenali dan melaporkan. Jebakan TWK Opsi C terasa paling “membela negara” karena ada tindakan langsung mengusir. Ingat, bela negara harus sesuai peran dan peraturan. Rakyat mendukung, aparat yang menindak. Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kapal-kapal ikan asing kembali mencuri ikan di Zona Ekonomi Eksklusif (ZEE) Laut Natuna Utara, kali ini dikawal kapal penjaga pantai negaranya. Respons pemerintah yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Menindak kapal pencuri ikan lewat aparat berwenang sesuai hak berdaulat di ZEE, sambil memprotes secara diplomatik kehadiran kapal penjaga pantai asing",
+        "B": "Menembak setiap kapal asing yang memasuki ZEE karena wilayah itu merupakan wilayah kedaulatan penuh Indonesia",
+        "C": "Membiarkan kapal-kapal tersebut karena ZEE berada di luar laut teritorial sehingga bukan urusan Indonesia",
+        "D": "Menyerahkan penyelesaian kepada ASEAN karena kawasan tersebut menyangkut beberapa negara",
+        "E": "Menutup ZEE bagi seluruh kapal asing, termasuk kapal yang hanya melintas"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Konsep negara kepulauan diperjuangkan lewat Deklarasi Djuanda dan diakui dalam UNCLOS 1982. Di laut teritorial Indonesia berdaulat penuh. Di ZEE, Indonesia memiliki HAK BERDAULAT atas sumber daya alam, sehingga pencurian ikan dapat ditindak, tetapi kapal asing tetap boleh melintas. UNCLOS menjadi dasar hukum bagi TNI AL dan Bakamla menindak kapal asing yang mencuri ikan. Gampangnya: jalannya boleh dilewati, buahnya tidak boleh dipetik. Cek opsi A. Tepat: tegas menegakkan hak berdaulat atas SDA, dan tetap menempuh jalur diplomasi terhadap kapal negara lain. B. Berlebihan dan salah konsep: ZEE bukan wilayah kedaulatan penuh, dan kekerasan tanpa prosedur memperburuk posisi Indonesia. C. Keliru: hak berdaulat atas SDA di ZEE memberi Indonesia wewenang menindak pencurian ikan. D. Penegakan hak berdaulat adalah urusan Indonesia sendiri. ASEAN bukan lembaga penegak hukum di wilayah Indonesia. E. Kapal asing tetap memiliki hak melintas di ZEE. Menutup total melanggar hukum laut internasional. Unsur terkait Wawasan Nusantara; Deklarasi Djuanda dan UNCLOS 1982; hak berdaulat di ZEE; politik luar negeri bebas aktif. Opsi B dan E terlalu jauh (menganggap ZEE kedaulatan penuh). Opsi C terlalu lemah. Opsi D salah alamat. Opsi A tegas tetapi sesuai hukum: penegakan hukum + diplomasi. Jebakan TWK Opsi B terasa paling “bela negara”. Tetapi bela negara harus sesuai hukum. Tindakan yang melampaui hukum internasional justru melemahkan posisi Indonesia di mata dunia. Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia pernah membekukan keanggotaannya di OPEC (2016) karena diminta memangkas produksi yang merugikan kepentingan nasional. Jika hal serupa terjadi di organisasi internasional lain, sikap yang paling sesuai dengan politik bebas aktif adalah …",
+      "pilihan": {
+        "A": "Tetap mematuhi kebijakan itu demi menjaga solidaritas dengan sesama anggota organisasi",
+        "B": "Langsung keluar dari organisasi dan memutus hubungan dengan negara-negara anggotanya",
+        "C": "Tetap menjadi anggota, tetapi diam-diam tidak menjalankan kebijakan tersebut",
+        "D": "Menyampaikan keberatan di forum, lalu memutuskan secara mandiri, termasuk membekukan keanggotaan bila perlu, sambil tetap menjaga hubungan baik",
+        "E": "Meminta PBB memutuskan apakah Indonesia wajib mengikuti kebijakan organisasi tersebut"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Politik luar negeri BEBAS AKTIF: BEBAS menentukan sikap sendiri, tidak terikat pada satu kekuatan; AKTIF memberi sumbangan pikiran dan ikut menyelesaikan masalah dunia. Bebas aktif tidak berarti netral atau menutup diri. Dalam organisasi internasional, Indonesia ikut aktif berpendapat, tetapi keputusan akhir tetap menjaga kepentingan nasional. Kasus OPEC 2016 adalah contohnya. Gampangnya: berani bicara di forum, berani memutuskan sendiri, tetapi tetap bersahabat. Cek opsi A. Patuh pada kebijakan yang merugikan berarti kehilangan kebebasan menentukan sikap. Campuran #7 B. Keluar boleh, tetapi memutus hubungan dengan semua anggota bertentangan dengan semangat aktif dan bersahabat. C. Tidak jujur dan merusak kepercayaan internasional. Integritas dalam diplomasi tetap penting. D. Tepat: aktif menyampaikan pendapat, bebas mengambil keputusan, dan tetap menjaga hubungan baik. E. Keanggotaan dalam organisasi adalah keputusan berdaulat Indonesia sendiri, bukan keputusan PBB. Unsur terkait Politik luar negeri bebas aktif; kepentingan nasional; pengalaman Indonesia di OPEC. Opsi A kehilangan sisi “bebas”. Opsi B kehilangan sisi “aktif” dan bersahabat. Opsi C tidak jujur. Opsi E menyerahkan kedaulatan. Opsi D memegang kedua sisi bebas aktif. Jebakan TWK Opsi C terlihat cerdik: tetap anggota, tetapi kepentingan nasional aman. Padahal sikap tidak jujur merusak kepercayaan dan martabat diplomasi Indonesia. Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mahasiswa relawan mengajar di daerah tertinggal. Selain membaca dan berhitung, mereka mengenalkan lagu daerah dan sejarah setempat karena yakin cinta bangsa tumbuh lewat pendidikan dan kebudayaan. Pandangan mereka paling sejalan dengan pemikiran …",
+      "pilihan": {
+        "A": "Soekarno, karena nasionalisme adalah perasaan satu bangsa dengan satu tanah air dan satu tujuan",
+        "B": "Ernest Renan, karena bangsa terbentuk dari kenangan masa lalu yang dimiliki bersama",
+        "C": "Hans Kohn, karena nasionalisme menuntut kesetiaan tertinggi kepada negara",
+        "D": "Otto Bauer, karena persamaan nasib menumbuhkan persatuan karakter",
+        "E": "Ki Hajar Dewantara, karena cinta tanah air perlu diwujudkan melalui pendidikan, kebudayaan, dan pengabdian"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Ki Hajar Dewantara memandang nasionalisme sebagai rasa cinta tanah air yang tumbuh alami dan perlu DIWUJUDKAN melalui PENDIDIKAN, KEBUDAYAAN, dan PENGABDIAN kepada masyarakat. Wujud nyatanya adalah Taman Siswa (1922). Soekarno lebih menekankan rasa satu bangsa di satu tanah air dengan satu tujuan. Renan menekankan kemauan hidup bersama dan kenangan bersama. Gampangnya: kalau ceritanya tentang sekolah, mengajar, dan budaya, ingat Ki Hajar. Cek opsi A. Pemikiran Soekarno benar, tetapi tidak menonjolkan jalur pendidikan dan kebudayaan seperti cerita. B. Sejarah setempat memang mirip “kenangan bersama”, tetapi inti cerita adalah cara menumbuhkan cinta bangsa, yaitu lewat pendidikan. C. Cerita tidak membicarakan kesetiaan tertinggi kepada negara. D. Cerita tidak menonjolkan persamaan nasib. E. Pendidikan, kebudayaan (lagu daerah), dan pengabdian (relawan) ada semua dalam cerita, persis gagasan Ki Hajar Dewantara. Unsur terkait Pemikiran tokoh nasionalisme; Ki Hajar Dewantara dan Taman Siswa (1922). Kalimat terakhir di soal adalah kuncinya: rasa cinta pada bangsa “harus ditumbuhkan lewat pendidikan dan kebudayaan”. Ditambah status mereka sebagai relawan (pengabdian). Tiga kata kunci ini adalah “tanda tangan” Ki Hajar Dewantara. Campuran #7 Jebakan TWK Opsi B menggoda karena cerita menyebut “sejarah perjuangan”. Namun sejarah hanya salah satu materi yang diajarkan; yang ditekankan adalah jalur pendidikan sebagai cara menumbuhkan nasionalisme. Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang kepala dinas hanya memilih pegawai yang satu almamater dengannya untuk tim proyek dengan alasan “koordinasinya lebih mudah”. Pegawai lain yang lebih berpengalaman tidak diberi kesempatan. Penilaian yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Dapat dibenarkan, karena kemudahan koordinasi akan mempercepat penyelesaian proyek",
+        "B": "Termasuk nepotisme jenis college tribalism, sehingga anggota tim seharusnya dipilih secara terbuka berdasarkan kompetensi dan kinerja",
+        "C": "Dapat dibenarkan, selama alumni yang dipilih memenuhi syarat administrasi jabatan",
+        "D": "Termasuk kolusi, karena kepala dinas dan para alumni memiliki kepentingan yang sama",
+        "E": "Tidak bermasalah secara hukum, hanya kurang etis sehingga cukup diingatkan secara lisan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Nepotisme (UU No. 28 Tahun 1999) adalah perbuatan melawan hukum yang menguntungkan keluarga dan/atau kroni di atas kepentingan masyarakat. Jenisnya: ikatan kekeluargaan; COLLEGE TRIBALISM (mengutamakan teman satu sekolah atau kampus); organizational tribalism (satu organisasi, partai, atau profesi); institutional tribalism (satu lembaga). Lawannya adalah SISTEM MERIT: memilih berdasarkan kualifikasi, kompetensi, dan kinerja. Gampangnya: memilih orang karena “sealmamater” sama salahnya dengan memilih karena “saudara”. Cek opsi A. Alasan efisiensi tidak membenarkan cara memilih yang menutup kesempatan pegawai lain yang lebih berpengalaman. B. Tepat: menyebut jenis nepotismenya dan memberi jalan keluar yang benar, yaitu seleksi terbuka berbasis merit. C. Memenuhi syarat administrasi tidak cukup. Masalahnya adalah kesempatan tertutup bagi yang lain. D. Kolusi butuh kerja sama rahasia untuk keuntungan bersama secara melawan hukum. Di soal, yang terjadi adalah pengutamaan kelompok almamater. E. Meremehkan masalah. Nepotisme termasuk perbuatan yang dilarang, bukan sekadar soal etika ringan. Unsur terkait Nepotisme dan jenis-jenisnya; sistem merit; nilai integritas adil. Pisahkan opsi yang membenarkan (A, C) dan yang menyalahkan (B, D, E). Opsi yang membenarkan gugur karena pegawai lain yang lebih berpengalaman tidak diberi kesempatan. Di kelompok yang menyalahkan, cek ketepatannya: D salah jenis pelanggaran, E meremehkan. B tepat menamai pelanggarannya dan memberi solusi. Jebakan TWK Opsi C mirip dalih dalam kasus nepotisme pada umumnya: “yang dipilih kan memenuhi syarat”. Ingat, memenuhi syarat tidak sama dengan dipilih secara adil. Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Banyak warga perbatasan bersekolah dan berobat ke negara tetangga karena fasilitasnya lebih dekat dan lebih baik. Dengan anggaran terbatas, pemda harus memilih: membangun gerbang perbatasan yang megah atau membenahi sekolah dan puskesmas. Kebijakan paling sejalan dengan nasionalisme dan tujuan nasional adalah …",
+      "pilihan": {
+        "A": "Mendahulukan gerbang perbatasan yang megah sebagai simbol kedaulatan agar warga bangga sebagai orang Indonesia",
+        "B": "Melarang warga menyeberang ke negara tetangga untuk sekolah dan berobat agar tidak kehilangan rasa kebangsaan",
+        "C": "Meminta bantuan negara tetangga agar fasilitas mereka dapat dipakai warga perbatasan secara gratis",
+        "D": "Memprioritaskan sekolah dan puskesmas agar warga terlindungi dan sejahtera di tanah airnya, sambil membenahi perbatasan secara bertahap",
+        "E": "Menggiatkan kampanye cinta tanah air melalui baliho dan upacara rutin di wilayah perbatasan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Tujuan nasional dalam alinea keempat Pembukaan UUD 1945 antara lain MELINDUNGI segenap bangsa, MEMAJUKAN KESEJAHTERAAN umum, dan MENCERDASKAN kehidupan bangsa. Nasionalisme adalah rasa memiliki terhadap bangsa, dan rasa itu tumbuh kuat ketika warga merasakan kehadiran negaranya. Cara bernalar soal nasionalisme di materi: pilih yang sejalan dengan cita-cita dan tujuan nasional, menjaga identitas, dan berupa tindakan nyata. Gampangnya: warga perbatasan lebih bangga pada negara yang hadir di sekolah dan puskesmasnya daripada pada gerbang yang megah. Cek opsi A. Simbol penting, tetapi tidak menjawab masalah nyata warga. Rasa bangga tidak tumbuh dari bangunan bila kebutuhan dasar tidak dipenuhi. B. Melarang tanpa menyediakan alternatif justru merugikan warga dan melanggar hak mereka atas pendidikan dan kesehatan. C. Menggantungkan layanan dasar warga pada negara lain melemahkan kehadiran negara sendiri. D. Tepat: menjalankan tujuan nasional (melindungi, menyejahterakan, mencerdaskan) dan menumbuhkan rasa memiliki lewat kehadiran negara yang nyata. E. Kampanye tanpa perbaikan layanan hanya menyentuh kulit masalah. Unsur terkait Tujuan nasional (alinea keempat Pembukaan UUD 1945); nasionalisme dan rasa memiliki; Wawasan Nusantara (pembangunan merata). Masalahnya adalah warga mencari layanan dasar ke negara lain. Opsi A dan E menjawab dengan simbol, B dengan larangan, C dengan ketergantungan. Hanya D yang menjawab akar masalah sesuai tujuan nasional. Jebakan TWK Opsi A terasa paling nasionalis karena menyangkut simbol kedaulatan. Ingat cara bernalar di materi: pilih yang berupa tindakan nyata sesuai tujuan nasional, bukan yang paling simbolis. Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Indonesia sudah memiliki undang-undang pelindungan data pribadi. Namun, warganet masih sering menyebarkan foto KTP, nomor telepon, atau wajah anak orang lain tanpa izin. Upaya yang paling tepat untuk memperkuat nilai praksis Pancasila dalam persoalan ini adalah …",
+      "pilihan": {
+        "A": "Mendorong DPR membuat undang-undang baru dengan sanksi yang jauh lebih berat",
+        "B": "Mengusulkan penambahan butir baru tentang data pribadi pada sila kedua Pancasila",
+        "C": "Mewajibkan pelajar menghafal isi undang-undang pelindungan data pribadi",
+        "D": "Menyerahkan sepenuhnya urusan ini kepada kementerian yang mengurus ruang digital",
+        "E": "Membiasakan diri dan mengajak sekitar untuk tidak menyebarkan data orang lain, misalnya meminta izin dan menyamarkan wajah anak"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Nilai Pancasila punya tiga tingkat. Nilai DASAR: sila 1–5 (tetap). Nilai INSTRUMENTAL: aturan tertulis penjabarannya, seperti UUD, UU, PP, dan Perda. Nilai PRAKSIS: penerapan nyata dalam kehidupan sehari-hari. Masalah di soal ada di tingkat praksis: aturannya sudah ada, tetapi kebiasaan belum berubah. Gampangnya: aturannya sudah tertulis, sekarang tinggal kelakuannya. Cek opsi A. Ini memperkuat nilai instrumental, padahal aturannya sudah ada. Masalahnya ada pada kebiasaan. Campuran #7 B. Nilai dasar bersifat tetap. Penjabarannya dilakukan lewat aturan dan praktik, bukan menambah butir sila. C. Hafalan tidak otomatis mengubah kebiasaan. D. Pemerintah berperan, tetapi nilai praksis justru menuntut keterlibatan setiap warga. E. Tepat: mengubah kebiasaan nyata sehari-hari, yaitu tingkat praksis. Unsur terkait Tiga tingkat nilai Pancasila: dasar, instrumental, praksis; sila kedua. Tentukan dulu masalahnya ada di tingkat mana. Aturannya sudah ada (instrumental sudah beres), tetapi kebiasaan masyarakat bermasalah (praksis). Jadi solusinya harus di tingkat praksis: E. A bekerja di tingkat instrumental, B keliru menyentuh nilai dasar. Jebakan TWK Opsi A terlihat paling tegas. Tetapi soal menekankan bahwa undang-undangnya SUDAH ada. Menambah aturan tidak menyelesaikan masalah kebiasaan. Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Di media sosial ramai perdebatan tentang pemain naturalisasi berdarah campuran yang membela Timnas Indonesia. Ada akun yang menulis: “Mereka bukan orang Indonesia asli, jadi kemenangan Timnas bukan kebanggaan kita.” Pandangan yang paling sejalan dengan nasionalisme Indonesia adalah …",
+      "pilihan": {
+        "A": "Status sebagai warga negara yang sah dan komitmen membela Indonesia menjadikan pemain naturalisasi bagian dari bangsa",
+        "B": "Hanya pemain yang memiliki garis keturunan Indonesia yang layak disebut bagian dari bangsa Indonesia",
+        "C": "Pemain naturalisasi baru dapat diterima sebagai bagian bangsa setelah fasih berbahasa Indonesia dan memahami budaya daerah",
+        "D": "Naturalisasi sebaiknya dihentikan karena melemahkan identitas nasional dan menutup kesempatan pemain lokal",
+        "E": "Naturalisasi sah demi mengejar prestasi, sehingga soal identitas kebangsaan tidak perlu dipersoalkan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Nasionalisme Indonesia bersifat inklusif. Sejak Sumpah Pemuda, bangsa Indonesia tidak dibangun di atas satu suku atau satu darah, tetapi di atas tekad bersama sebagai satu bangsa. Dalam teori bentuk nasionalisme, ini paling dekat dengan nasionalisme kewarganegaraan (sipil): yang mengikat adalah status sebagai sesama warga negara dan keterlibatan aktifnya, bukan asal keturunan. Gampangnya: menjadi orang Indonesia itu soal “mau dan sah menjadi bagian”, bukan soal “darahnya dari mana”. Cek opsi A. Sejalan dengan nasionalisme kewarganegaraan dan semangat Sumpah Pemuda: status sah sebagai warga dan komitmen membela bangsa. B. Ini cara pandang nasionalisme etnis (berdasarkan keturunan), yang tidak sejalan dengan karakter bangsa Indonesia yang majemuk. C. Bahasa dan budaya memang penting, tetapi menjadikannya syarat agar “diterima sebagai bangsa” adalah sikap eksklusif. Kewarganegaraan diatur hukum, bukan oleh ujian budaya dari warganet. D. Sikap tertutup. Kekhawatiran soal pemain lokal adalah isu pembinaan olahraga, bukan alasan untuk menolak sesama warga negara. E. Benar bahwa naturalisasi sah, tetapi mengatakan identitas “tidak perlu dipersoalkan” mengabaikan nasionalisme. Komitmen kebangsaan tetap penting. Unsur terkait Bentuk nasionalisme (kewarganegaraan vs etnis vs budaya); Sumpah Pemuda; kewarganegaraan menurut hukum. Campuran #7 Opsi B, C, dan D mempersempit siapa yang dianggap “bangsa” (berdasarkan darah, budaya, atau sikap menolak). Opsi E melebarkan ke arah sebaliknya: identitas dianggap tidak penting. Jawaban terbaik harus menghargai identitas kebangsaan sekaligus inklusif. Itu A. Jebakan TWK Opsi E menjebak karena mendukung naturalisasi, sama seperti A. Bedanya ada pada alasan: E hanya pragmatis (demi prestasi) dan menganggap identitas tidak penting, sedangkan A menempatkan komitmen kebangsaan sebagai dasarnya. Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang jaksa menangani perkara korupsi yang salah satu tersangkanya adalah teman lamanya. Teman itu datang membawa parsel mahal dan berpesan, “Tolong perkaraku diperhatikan.” Belajar dari keteladanan Baharuddin Lopa, sikap jaksa yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Menerima parsel demi menghormati pertemanan, tetapi tetap menangani perkara secara objektif",
+        "B": "Menolak parsel, tetapi memberi keringanan tuntutan karena sudah lama berteman",
+        "C": "Menolak parsel, menegaskan bahwa perkara diproses sesuai hukum tanpa perlakuan istimewa, dan menjaga jarak selama proses berjalan",
+        "D": "Menerima parsel, lalu melaporkannya kepada KPK dalam waktu tiga puluh hari kerja",
+        "E": "Mengusir temannya dan mengunggah kejadian itu ke media sosial sebagai peringatan bagi pihak lain"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Baharuddin Lopa adalah teladan integritas: jujur, bertanggung jawab, MENOLAK GRATIFIKASI (bensin, uang, hadiah), dan ADIL (TIDAK MEMIHAK TEMAN). Pemberian dari pihak yang perkaranya sedang ditangani jelas terkait jabatan dan sebaiknya DITOLAK sejak awal. Pelaporan gratifikasi ke KPK adalah jalan bila pemberian tidak dapat ditolak. Gampangnya: teman tetap teman, tetapi perkara tetap perkara. Cek opsi A. Menerima pemberian dari pihak berperkara sudah membuka konflik kepentingan, walau berniat objektif. B. Menolak hadiah tetapi memihak teman dalam tuntutan tetap melanggar nilai adil. C. Tepat: menolak gratifikasi, menegakkan keadilan tanpa memihak teman, dan menjaga jarak agar proses bersih. D. Pelaporan berlaku bila pemberian tidak dapat ditolak. Di sini jaksa bisa menolak langsung, dan pemberinya pihak berperkara. E. Tegas, tetapi mempermalukan di media sosial melanggar etika dan bisa mengganggu proses hukum. Unsur terkait Integritas tokoh bangsa: Baharuddin Lopa; nilai jujur dan adil; gratifikasi; benturan kepentingan. Pisahkan dua godaan: hadiah (gratifikasi) dan pertemanan (memihak). Opsi A dan D gagal di godaan pertama. Opsi B gagal di godaan kedua. Opsi E lolos keduanya, tetapi caranya keliru. Opsi C lolos keduanya dengan cara yang tepat. Jebakan TWK Opsi D menggoda karena prosedur pelaporan gratifikasi memang ada. Tetapi jika pemberian bisa ditolak, apalagi dari pihak berperkara, menolak adalah sikap terbaik. Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Seorang influencer dilaporkan ke polisi karena kontennya merendahkan sebuah kelompok agama. Ia membela diri: “Kebebasan berpendapat itu mutlak! Melaporkan saya sama dengan membungkam demokrasi.” Penilaian yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Pembelaan itu benar, karena di negara demokrasi setiap pendapat harus dilindungi tanpa kecuali",
+        "B": "Konten yang merendahkan sebaiknya dibalas dengan konten serupa terhadap kelompok sang influencer agar seimbang",
+        "C": "Setiap konten yang menyinggung perasaan siapa pun harus dipidanakan agar media sosial menjadi tertib",
+        "D": "Kebebasan berpendapat dijamin, tetapi dijalankan dengan menghormati hak dan martabat orang lain; kritik diperbolehkan, merendahkan kelompok tidak",
+        "E": "Platform media sosial wajib langsung menghapus akun sang influencer secara permanen tanpa proses apa pun"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci UUD 1945 menjamin kebebasan menyatakan pendapat, tetapi juga mewajibkan setiap orang menghormati hak asasi orang lain, dan pelaksanaan hak tunduk pada pembatasan undang-undang. Butir sila kedua: saling mencintai, tidak semena-mena, mengakui persamaan derajat. Butir sila pertama: hormat-menghormati antarpemeluk agama. Gampangnya: bebasmu berhenti di tempat martabat orang lain dimulai. Cek opsi A. Kebebasan berpendapat bukan hak tanpa batas. Hak orang lain tetap harus dihormati. B. Membalas hinaan dengan hinaan memperkeruh suasana dan melanggar nilai yang sama. C. Berlebihan. Kritik dan perbedaan pendapat yang sah tidak boleh dipidanakan hanya karena ada yang tersinggung. D. Tepat: membedakan kritik (dilindungi) dan merendahkan kelompok (melanggar hak orang lain). E. Tindakan tanpa proses bertentangan dengan prinsip negara hukum. Unsur terkait Kebebasan berpendapat dan pembatasannya; sila pertama dan kedua; negara hukum. Soal menghadirkan dua kutub: kebebasan mutlak (A) dan pembatasan berlebihan (C, E). Opsi B adalah reaksi emosional. Opsi D berada di posisi yang benar: hak dijamin, batasnya jelas. Jebakan TWK Opsi C terdengar seperti membela kelompok yang dihina. Namun, memidanakan setiap hal yang “menyinggung perasaan” justru mengancam kebebasan berpendapat yang sah. Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Video sekelompok turis asal Indonesia yang melanggar aturan adat di sebuah tempat suci di negara lain viral dan memicu kemarahan warga setempat. Sebagai sesama WNI, sikap yang paling mencerminkan nilai cinta tanah air adalah …",
+      "pilihan": {
+        "A": "Membela mereka habis-habisan di media sosial karena sesama orang Indonesia harus saling melindungi",
+        "B": "Ikut menghujat dan menyebarkan identitas pribadi para turis itu agar mereka jera",
+        "C": "Membuat konten yang menyatakan bahwa mereka bukan cerminan “orang Indonesia asli”",
+        "D": "Mengakui kesalahan itu, mengingatkan sesama WNI untuk menghormati hukum dan adat setempat, serta menjaga perilaku karena membawa nama baik Indonesia",
+        "E": "Menyarankan WNI tidak usah bepergian ke luar negeri agar tidak ada lagi kejadian memalukan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Indikator CINTA TANAH AIR: mencintai dan melestarikan lingkungan, menghargai karya anak bangsa, menjaga ruang wilayah, dan MENJAGA NAMA BAIK BANGSA. Cinta tanah air tidak berarti membela kesalahan sesama warga; justru mengakui kesalahan dan memperbaiki perilaku adalah cara menjaga nama baik. Gampangnya: sayang keluarga bukan berarti membela anggota keluarga yang salah, tetapi mengingatkannya. Cek opsi A. Membela yang salah justru memperburuk citra bangsa. Ini kesetiaan buta, bukan cinta tanah air. B. Menyebarkan identitas pribadi melanggar hak orang lain dan menambah masalah baru. C. Menyangkal kewarganegaraan mereka tidak menyelesaikan masalah dan tidak jujur. D. Tepat: jujur mengakui, mengajak memperbaiki perilaku, dan sadar bahwa setiap WNI membawa nama baik bangsa. Campuran #7 E. Membatasi orang bepergian berlebihan dan tidak menyentuh akar masalah, yaitu perilaku. Unsur terkait Lima nilai dasar bela negara: cinta tanah air (menjaga nama baik bangsa); bertanggung jawab di media sosial. Opsi A dan C “melindungi” nama Indonesia dengan cara keliru (membela kesalahan atau menyangkal). Opsi B dan E bereaksi berlebihan. Opsi D menjaga nama baik dengan cara yang benar: jujur dan memperbaiki. Jebakan TWK Opsi A terasa nasionalis karena solidaritas sesama warga. Ingat, nama baik bangsa tidak dijaga dengan menutupi kesalahan, tetapi dengan menunjukkan sikap bertanggung jawab. Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menjelang pilkada, seorang ASN menyukai dan membagikan ulang unggahan kampanye satu pasangan calon di akun pribadinya. Ia berdalih, “Ini akun pribadi, saya cuma menekan tombol suka.” Penilaian yang paling tepat adalah …",
+      "pilihan": {
+        "A": "Tidak melanggar, karena ASN tetap memiliki hak pilih yang dijamin konstitusi",
+        "B": "Melanggar hanya apabila dilakukan pada jam kerja atau menggunakan fasilitas kantor",
+        "C": "Tetap melanggar asas netralitas, karena ASN wajib menjaga jarak dari aktivitas politik praktis, termasuk dukungan di media sosial",
+        "D": "Tidak melanggar selama akun tersebut tidak mencantumkan identitas sebagai ASN",
+        "E": "Melanggar, karena ASN dilarang memiliki pilihan politik selama masih aktif bekerja"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Netral artinya tidak memihak. ASN melayani SEMUA warga, apa pun pilihan politiknya. Karena itu, ASN harus menjaga jarak dari aktivitas politik praktis, baik di dunia nyata maupun di media sosial. Menyukai, berkomentar mendukung, atau membagikan ulang konten kampanye dianggap bentuk keberpihakan. Tetapi ingat: ASN TETAP punya hak pilih. Yang dilarang adalah menunjukkan dukungan secara terbuka, bukan memilih di bilik suara. Gampangnya: ASN boleh punya pilihan di hati dan di bilik suara, tapi tidak boleh “berkampanye”, walau cuma lewat jempol. Cek opsi A. Hak pilih memang dijamin, tetapi yang dipersoalkan bukan memilih, melainkan menunjukkan dukungan di depan publik. B. Netralitas tidak hanya berlaku di jam kerja. ASN tetap ASN di luar kantor dan di media sosial pribadinya. C. Tepat: dukungan lewat like dan share tetap bentuk keberpihakan, sehingga melanggar netralitas walaupun dilakukan di akun pribadi. D. Identitas ASN tidak hilang hanya karena tidak dicantumkan di profil. Kewajiban netral melekat pada statusnya. E. Keliru: ASN tidak dilarang punya pilihan. ASN tetap menggunakan hak pilih secara rahasia. Unsur terkait Netralitas ASN dalam politik; BerAKHLAK: Loyal; pemilu luber dan jurdil. Dalih ASN di soal berisi tiga alasan yang terdengar masuk akal: akun pribadi, tidak berseragam, “cuma like”. Opsi A, B, dan D masing-masing membenarkan salah satu dalih itu. Opsi E kebablasan ke arah sebaliknya, seolah ASN tidak boleh punya pilihan. Yang proporsional hanya C: ASN tetap punya hak pilih, tetapi dukungan terbuka (termasuk lewat media sosial) melanggar netralitas. Campuran #7 Jebakan TWK Opsi E terdengar paling tegas sehingga dipilih orang yang ingin “aman”. Padahal salah fakta: ASN memiliki hak pilih. Hati-hati dengan opsi yang benar arahnya tetapi berlebihan isinya. Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-07-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pemerintah membangun jalur tol laut dan program satu harga agar harga kebutuhan pokok di Papua tidak jauh berbeda dengan di Jawa. Kebijakan ini paling tepat dipandang sebagai penerapan …",
+      "pilihan": {
+        "A": "Ketahanan nasional gatra ekonomi, karena merupakan kondisi dinamis keuletan bangsa di bidang ekonomi",
+        "B": "Wawasan Nusantara sebagai rambu kebijakan di bidang ekonomi, yaitu mendorong pembangunan yang merata",
+        "C": "Wawasan Nusantara di bidang politik, karena menjamin hak yang sama bagi seluruh warga",
+        "D": "Sistem Pertahanan dan Keamanan Rakyat Semesta, karena melibatkan seluruh wilayah",
+        "E": "Trigatra letak geografis, karena berkaitan dengan posisi Papua yang jauh dari pusat"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Wawasan Nusantara adalah CARA PANDANG bangsa yang melihat seluruh wilayah sebagai satu kesatuan. Fungsinya sebagai rambu-rambu kebijakan: di bidang ekonomi, pembangunan didorong merata; di bidang politik, hak politik sama (misalnya pemilu luber dan jurdil); di bidang sosial budaya, adat dilestarikan. Ketahanan nasional adalah KONDISI dinamis berupa keuletan dan ketangguhan bangsa. Gampangnya: Wawasan Nusantara = “cara memandang” (dasar kebijakan), ketahanan nasional = “kondisi kuatnya” (hasil). Cek opsi A. Kebijakan ini memang memperkuat ketahanan ekonomi, tetapi ketahanan nasional adalah kondisi, bukan cara pandang yang mendasari kebijakan pemerataan. B. Tepat: memandang Papua dan Jawa sebagai satu kesatuan sehingga pembangunan ekonominya diusahakan merata. C. Program ini menyangkut harga barang (ekonomi), bukan hak politik. D. Sishankamrata adalah sistem pertahanan dan keamanan, bukan kebijakan ekonomi. E. Letak geografis adalah unsur trigatra (modal alamiah), bukan kebijakan. Unsur terkait Wawasan Nusantara dan fungsinya; ketahanan nasional; Astagatra. Soal ini menguji beda “cara pandang” dan “kondisi”. Kebijakan pemerataan lahir dari cara pandang bahwa Papua dan Jawa adalah satu kesatuan. Itulah Wawasan Nusantara di bidang ekonomi. Ketahanan nasional akan menjadi jawaban kalau soal bertanya tentang daya tahan atau kondisi bangsa menghadapi tekanan. Jebakan TWK Opsi A sangat dekat karena kata “ekonomi” dan “ketahanan” terasa nyambung. Ingat pembeda di materi: Wawasan Nusantara adalah cara memandang, ketahanan nasional adalah kondisi kuatnya. Jawaban: B Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 7.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

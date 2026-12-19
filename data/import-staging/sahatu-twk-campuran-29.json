@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-campuran-29",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "# Campuran\\Campuran Paket 29.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-MIX-29-001",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perselisihan kepengurusan di sebuah organisasi nasional perempuan yang memunculkan saling klaim keabsahan akhirnya dibawa ke jalur peradilan tata usaha negara dan perdata sambil menanti putusan akhir. Menempatkan putusan pengadilan sebagai penentu akhir dalam konflik tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "upaya menjaga stabilitas politik dan ketertiban umum",
+        "B": "penegakan supremasi hukum melalui lembaga peradilan",
+        "C": "jaminan kepastian hukum dalam penyelesaian sengketa",
+        "D": "penghormatan terhadap kewenangan lembaga kementerian",
+        "E": "penguatan akuntabilitas tata kelola organisasi kemasyarakatan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Penerapan prinsip negara hukum dalam penyelesaian sengketa organisasi melalui putusan pengadilan yang berkekuatan hukum tetap. Cek opsi ✗ A. Benar sebagai tujuan kehidupan bernegara, tetapi lebih merupakan dampak tidak langsung dari redanya konflik, bukan inti fungsi putusan hakim. ✗ B. Benar dan sangat dekat maknanya, tetapi supremasi hukum lebih menekankan kedudukan hukum di atas kekuasaan; pada sengketa dua pihak yang sama-sama memegang dokumen, kata kuncinya adalah kepastian siapa yang sah. ✓ C. Tepat! inti utama menanti putusan akhir pengadilan atas saling klaim keabsahan adalah mewujudkan kepastian hukum yang mengikat kedua belah pihak. ✗ D. Benar dalam konteks menghormati fungsi administrasi negara, tetapi pengadilan justru menguji keabsahan surat keputusan kementerian tersebut. ✗ E. Benar sebagai tujuan reformasi internal organisasi, namun tidak langsung menjawab peran putusan pengadilan sebagai penentu akhir. Ketika dua kubu sama-sama mengantongi dokumen administratif dan klaim dukungan mayoritas versi masing-masing, status kepengurusan organisasi menjadi tidak jelas. Membawa perkara ke peradilan tata usaha negara dan perdata bertujuan mengakhiri ketidakjelasan itu melalui putusan yang mengikat semua pihak. Langkah 1 – Tandai keadaannya. Dua kubu di organisasi perempuan itu sama-sama mengaku sah. Karena tidak ada yang mau mengalah, perkaranya dibawa ke pengadilan dan semua pihak menunggu putusan akhir. Langkah 2 – Tanyakan gunanya putusan akhir. Gunanya supaya jelas siapa yang sah dan semua pihak wajib menerimanya. Kejelasan status yang mengikat inilah yang disebut kepastian hukum. Langkah 3 – Hubungkan dengan prinsip negara hukum. Pasal 1 ayat (3) UUD NRI 1945 menegaskan Indonesia adalah negara hukum. Artinya, sengketa diselesaikan melalui jalur hukum, bukan adu klaim atau adu kekuatan massa. Sengketa atas surat keputusan pejabat diuji di peradilan tata usaha negara, sedangkan sengketa keperdataan diperiksa di peradilan umum. Langkah 4 – Pahami arti 'penentu akhir'. Putusan yang sudah berkekuatan hukum tetap wajib dilaksanakan kedua kubu dan tidak bisa lagi diperdebatkan. Selama putusan belum ada, para pihak menahan diri dan menunggu. Sikap menjadikan putusan itu sebagai kata akhir mencerminkan jaminan kepastian hukum dalam penyelesaian sengketa (C). Jebakan TWK Semua opsi sengaja dibuat positif dan tanpa kalimat yang jelas salah. Pembeda paling tajam ada antara 'supremasi hukum' (B — hukum di atas kekuasaan) dan 'kepastian hukum' (C — kejelasan hak dan status hukum yang mengikat dalam sengketa). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-002",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kepercayaan yang diberikan kepada organisasi perempuan Indonesia untuk memimpin forum regional Asia Tenggara membuka ruang kerja sama lintas negara dalam isu kesetaraan dan pemberdayaan. Peran tersebut menjadi sangat penting bagi kepentingan nasional Indonesia, yaitu ....",
+      "pilihan": {
+        "A": "memperkuat posisi dan citra positif bangsa di kawasan",
+        "B": "mendorong solidaritas sosial antarnegara anggota kawasan",
+        "C": "memperluas partisipasi masyarakat dalam diplomasi luar negeri",
+        "D": "meningkatkan pertukaran gagasan pembangunan lintas budaya",
+        "E": "memperkokoh persahabatan dan saling pengertian antarmasyarakat"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Nilai strategis kepemimpinan organisasi masyarakat sipil Indonesia di forum kawasan bagi kepentingan nasional. Cek opsi ✓ A. Tepat! fokus pertanyaan adalah manfaat bagi 'kepentingan nasional Indonesia', yakni menguatnya posisi tawar, pengaruh, dan citra positif bangsa di kawasan ASEAN. ✗ B. Benar sebagai manfaat bersama di tingkat regional, tetapi masih berorientasi pada hubungan antaranggotanya secara umum, bukan kepentingan strategis Indonesia secara khusus. ✗ C. Benar sebagai bentuk pelaksanaannya (cara/mekanisme), bukan dampak utama bagi kepentingan nasional. ✗ D. Benar sebagai aktivitas positif forum kawasan, namun masih bersifat teknis-programatik. ✗ E. Benar sebagai nilai luhur hubungan antarbangsa, tetapi lebih bersifat umum dibanding penguatan posisi Indonesia. Diplomasi tidak hanya dijalankan pemerintah. Organisasi masyarakat sipil yang dipercaya memimpin forum kawasan ikut membawa nama Indonesia di mata negara lain. Fokus soal ini ada pada frasa akhir: manfaatnya bagi 'kepentingan nasional Indonesia'. Langkah 1 – Tandai kejadiannya. Organisasi perempuan Indonesia dipercaya memimpin forum regional Asia Tenggara. Forum itu membuka kerja sama lintas negara untuk isu kesetaraan dan pemberdayaan. Langkah 2 – Baca kalimat akhir soal. Soal menanyakan hal yang penting bagi 'kepentingan nasional Indonesia'. Jadi jawabannya harus berupa keuntungan bagi Indonesia, bukan keuntungan bagi semua negara anggota. Langkah 3 – Pahami arti 'dipercaya memimpin'. Kepercayaan memimpin forum kawasan berarti Indonesia dipandang mampu dan layak didengar. Peran organisasi masyarakat seperti ini disebut diplomasi antarmasyarakat (people-to-people diplomacy), yang melengkapi diplomasi pemerintah dalam politik luar negeri bebas aktif. Langkah 4 – Hubungkan dengan amanat konstitusi. Pembukaan UUD NRI 1945 alinea keempat mengamanatkan Indonesia ikut melaksanakan ketertiban dunia. Memimpin forum kawasan adalah salah satu wujud keikutsertaan aktif itu, dan hasil langsungnya bagi bangsa adalah menguatnya posisi dan citra positif Indonesia di kawasan (A). Jebakan TWK Jebakan 'semua opsi benar': opsi B, C, D, dan E semuanya tepat menggambarkan manfaat forum tersebut, tetapi hanya opsi A yang langsung menjawab dampak strategis bagi kepentingan nasional Indonesia. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-003",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam penyelidikan dugaan ketidakbenaran isi dokumen persyaratan pencalonan pejabat publik, penyidik menelusuri arsip lintas tahun serta memanggil saksi dan penyelenggara pemilu untuk mencocokkan fakta. Langkah penegakan hukum tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "penguatan pengawasan administratif lembaga penyelenggara pemilu",
+        "B": "penegakan prinsip transparansi dalam rekrutmen kepemimpinan",
+        "C": "pemenuhan hak masyarakat memperoleh informasi yang akurat",
+        "D": "komitmen menjaga akuntabilitas dan kejujuran publik",
+        "E": "penyelarasan prosedur verifikasi dokumen di setiap jenjang"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Makna integritas penegakan hukum dalam memastikan kebenaran faktual dokumen persyaratan pejabat publik. Cek opsi ✗ A. Benar sebagai bagian dari proses yang ikut tersentuh, namun penyidikan dilakukan untuk mengungkap kebenaran fakta dugaan pelanggaran, bukan sekadar supervisi administrasi. ✗ B. Benar dan sangat dekat maknanya, tetapi transparansi menekankan keterbukaan akses informasi; inti dari memeriksa kebenaran isi dokumen adalah kejujuran dan akuntabilitas. ✗ C. Benar sebagai manfaat bagi warga, namun bukan fokus langsung tindakan penyidik mencocokkan arsip dan memeriksa saksi. ✓ D. Tepat! menelusuri arsip lintas tahun atas dugaan ketidakbenaran substansi dokumen merupakan wujud langsung menjaga kejujuran serta akuntabilitas jabatan publik. ✗ E. Benar sebagai manfaat teknis bagi sistem pemilu ke depan, tetapi bukan esensi nilai penegakan hukum. Dokumen persyaratan pencalonan adalah pernyataan calon kepada publik. Ketika isinya diduga tidak benar, yang dipertaruhkan adalah kepercayaan rakyat kepada pejabat dan institusi negara. Karena itu, penyidik memeriksa kebenaran isi dokumen secara menyeluruh. Langkah 1 – Tandai tindakannya. Penyidik menelusuri arsip lintas tahun, memanggil saksi dan penyelenggara pemilu, lalu mencocokkan fakta. Semua itu untuk menjawab satu pertanyaan: isi dokumen persyaratan pencalonan itu benar atau tidak? Langkah 2 – Ingat arti integritas. Integritas berarti satunya kata dan perbuatan: jujur dan siap bertanggung jawab. Penyidik membongkar dugaan ketidakbenaran isi dokumen agar pejabat publik tidak berbohong kepada rakyat dan bisa dimintai pertanggungjawaban. Langkah 3 – Lihat cara penyidik bekerja. Penyidik tidak berhenti pada dokumen yang disodorkan, melainkan menelusuri arsip bertahun-tahun ke belakang dan memeriksa banyak pihak. Ketelitian ini memastikan fakta terungkap secara objektif, sehingga siapa pun yang terbukti tidak jujur dapat dimintai pertanggungjawaban. Langkah 4 – Hubungkan dengan negara hukum. Pasal 1 ayat (3) UUD NRI 1945 menegaskan Indonesia negara hukum, dan Pasal 27 ayat (1) mewajibkan setiap warga negara menjunjung hukum tanpa kecuali, termasuk calon pejabat publik. Jabatan publik adalah amanat rakyat, sehingga penegakan hukum atas dugaan ketidakbenaran dokumen mencerminkan komitmen menjaga akuntabilitas dan kejujuran publik (D). Jebakan TWK Hati-hati membedakan antara tujuan teknis (penyelarasan prosedur/pengawasan administrasi) dan nilai inti integritas (kejujuran dan akuntabilitas publik). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-004",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penindakan tegas terhadap penambangan pasir timah tanpa izin dan penyelundupannya ke luar negeri terus digencarkan aparat di wilayah kepulauan penghasil tambang. Kebijakan tersebut menjadi sangat penting dalam kerangka NKRI, yaitu ....",
+      "pilihan": {
+        "A": "menjaga keberlanjutan lingkungan hidup di wilayah kepulauan",
+        "B": "menjamin kekayaan alam dikelola untuk kesejahteraan rakyat",
+        "C": "memperkuat kepatuhan hukum pelaku usaha di sektor energi",
+        "D": "melindungi potensi penerimaan negara dari praktik ilegal",
+        "E": "mendorong tata kelola sumber daya alam yang transparan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Amanat konstitusional Pasal 33 ayat (3) UUD NRI Tahun 1945 tentang hak menguasai negara atas kekayaan alam. Cek opsi ✗ A. Benar secara ekologis, tetapi lebih merupakan dampak lingkungan turunan dibanding amanat utama kerangka NKRI Pasal 33 ayat (3). ✓ B. Tepat! merangkum esensi paling mendasar Pasal 33 ayat (3) UUD NRI Tahun 1945: kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat. ✗ C. Benar sebagai sasaran penegakan hukum teknis terhadap perusahaan, namun terlalu sempit dibanding tujuan bernegara. ✗ D. Benar secara fiskal (bagian dari tujuan pengelolaan), tetapi penerimaan negara hanyalah sarana menuju kesejahteraan rakyat. ✗ E. Benar sebagai prinsip tata kelola yang baik, namun bukan tujuan akhir konstitusional sumber daya alam. Penambangan ilegal dan penyelundupan timah merugikan banyak sisi sekaligus: ekologi, kepatuhan hukum, penerimaan negara, dan tata kelola. Namun ketika pertanyaan mengaitkannya dengan 'kerangka NKRI', pijakan paling mendasar dan mencakup semuanya adalah amanat Pasal 33 ayat (3) UUD NRI 1945. Langkah 1 – Tandai tindakannya. Aparat menindak penambangan pasir timah tanpa izin dan penyelundupannya ke luar negeri di wilayah kepulauan penghasil tambang. Langkah 2 – Lihat batasan 'dalam kerangka NKRI'. Jawabannya harus nilai paling besar bagi negara, bukan efek kecil. Pasal 33 ayat (3) UUD NRI 1945 menyatakan bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Langkah 3 – Pahami arti 'dikuasai negara'. Dikuasai negara bukan berarti dimiliki pemerintah untuk kepentingannya sendiri. Negara mengatur, mengelola, dan mengawasi kekayaan alam agar hasilnya kembali kepada rakyat. Penambangan tanpa izin dan penyelundupan membuat negara kehilangan kendali atas kekayaan itu. Langkah 4 – Hubungkan. Pasir timah yang digali tanpa izin lalu diselundupkan ke luar negeri berarti nilainya hanya dinikmati segelintir pihak, bukan rakyat banyak. Menindaknya adalah menjaga agar kekayaan alam dikelola untuk kesejahteraan rakyat (B). Jebakan TWK Semua opsi sangat benar dan saling terkait! Bedakan antara 'cara/dampak antara' (kepatuhan hukum, penerimaan negara, transparansi) dengan 'tujuan konstitusional puncak' (kesejahteraan rakyat). ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-005",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam menghadapi kejahatan keuangan, perdagangan orang, hingga penyalahgunaan jasa pengiriman untuk narkotika, aparat penegak hukum menjalin perjanjian kerja sama lintas kementerian, badan usaha, dan asosiasi. Pendekatan tersebut menunjukkan pentingnya ....",
+      "pilihan": {
+        "A": "peningkatan pertukaran data antarinstansi pengawas negara",
+        "B": "penguatan koordinasi pencegahan di tingkat hulu masyarakat",
+        "C": "perluasan peran mitra strategis dalam pelayanan publik",
+        "D": "optimalisasi pemanfaatan sumber daya setiap kementerian",
+        "E": "sinergi lintas sektor untuk memperkuat keamanan nasional"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pentingnya kolaborasi lintas sektor dalam menghadapi kejahatan modern yang bersifat kompleks. Cek opsi ✗ A. Benar, namun pertukaran data hanyalah salah satu instrumen teknis di dalam kerja sama lintas sektor. ✗ B. Benar, tetapi konteks mencakup pencegahan sekaligus penindakan kejahatan di berbagai sektor. ✗ C. Benar secara umum dalam tata kelola, namun terlalu luas dan tidak mengunci tujuan pemberantasan kejahatan. ✗ D. Benar sebagai efek efisiensi kerja sama, tetapi bukan alasan strategis utamanya. ✓ E. Tepat! memayungi seluruh upaya (pencegahan, data, penindakan, sumber daya) untuk memperkuat keamanan nasional dari kejahatan kompleks. Kejahatan keuangan, perdagangan orang, dan peredaran narkotika lewat jasa pengiriman bukan kejahatan sederhana. Pelakunya memanfaatkan banyak jalur sekaligus, sehingga penanganannya pun tidak bisa dilakukan satu lembaga saja. Langkah 1 – Hitung masalahnya. Ada kejahatan keuangan, perdagangan orang, dan penyalahgunaan jasa pengiriman untuk narkotika. Jenisnya banyak, dan pelakunya memakai jalur keuangan, jalur pengiriman barang, sampai jaringan lintas daerah. Langkah 2 – Hitung pihak yang bekerja sama. Aparat menggandeng kementerian, badan usaha, dan asosiasi. Banyak jenis kejahatan dan banyak pihak berarti jawabannya harus menaungi semuanya. Langkah 3 – Pahami kenapa harus bersinergi. Kejahatan seperti ini hidup di celah antarlembaga: uang bergerak lewat sistem keuangan, barang terlarang lewat jasa pengiriman. Tidak ada satu instansi pun yang mampu menutup semua celah itu sendirian. Karena itu, tiap pihak menyumbang data, kewenangan, dan sumber daya sesuai bidangnya. Langkah 4 – Kaitkan dengan tujuan bernegara. Pembukaan UUD NRI 1945 alinea keempat menegaskan tujuan negara melindungi segenap bangsa Indonesia. Pasal 30 ayat (2) juga menempatkan usaha pertahanan dan keamanan dalam sistem semesta, dengan TNI dan Polri sebagai kekuatan utama serta rakyat sebagai kekuatan pendukung. Kerja sama aparat dengan kementerian, dunia usaha, dan asosiasi adalah wujud sinergi lintas sektor untuk memperkuat keamanan nasional (E). Jebakan TWK Pola soal tingkat tinggi: empat opsi pengecoh adalah 'anak kalimat' atau sub-manfaat yang memang benar terjadi, sedangkan satu opsi tepat adalah payung konseptual utamanya. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-006",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Pelaksanaan sidang kode etik terhadap seorang mantan pejabat tinggi dengan penegasan bahwa setiap anggota memiliki kedudukan yang sama tanpa memandang pangkat mencerminkan ....",
+      "pilihan": {
+        "A": "upaya menjaga wibawa dan kepercayaan masyarakat terhadap institusi",
+        "B": "komitmen menegakkan disiplin serta etika profesi aparatur",
+        "C": "penerapan supremasi hukum secara objektif dan setara",
+        "D": "pelaksanaan fungsi pengawasan internal secara berjenjang",
+        "E": "penguatan akuntabilitas kinerja pimpinan di lingkungan dinas"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Prinsip equality before the law dalam penegakan kode etik tanpa memandang jabatan atau pangkat. Cek opsi ✗ A. Benar sebagai dampak sosial yang diharapkan, namun bukan makna langsung kalimat 'kedudukan sama tanpa memandang pangkat'. ✗ B. Benar sebagai konteks sidang etik, namun kurang menangkap unsur kunci kesetaraan kedudukan tanpa pandang pangkat. ✓ C. Tepat! langsung mengunci inti equality before the law: penegakan aturan objektif dan setara bagi setiap anggota. ✗ D. Benar sebagai mekanisme strukturalnya, bukan nilai hukum yang tercermin dari kesetaraan pangkat. ✗ E. Benar dalam konteks evaluasi jabatan, tetapi lebih sempit dari prinsip kesetaraan hukum universal. Frasa kunci soal ini adalah 'setiap anggota memiliki kedudukan yang sama tanpa memandang pangkat'. Frasa itu menunjuk penerapan aturan secara objektif dan setara kepada siapa pun, termasuk kepada orang yang pernah memegang jabatan tinggi. Langkah 1 – Tandai kalimat kuncinya. 'Setiap anggota memiliki kedudukan yang sama tanpa memandang pangkat.' Seorang mantan pejabat tinggi disidang dengan aturan yang sama seperti anggota lain. Langkah 2 – Cari nilainya. Semua orang sama di depan aturan. Pasal 27 ayat (1) UUD NRI 1945 menyatakan segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya. Langkah 3 – Pahami makna 'mantan pejabat tinggi'. Menyidang orang yang pernah berpangkat tinggi menunjukkan bahwa jabatan atau pangkat bukan tameng. Aturan dijalankan apa adanya, sama seperti kepada anggota berpangkat rendah. Inilah prinsip persamaan di hadapan hukum (equality before the law), salah satu ciri negara hukum sebagaimana Pasal 1 ayat (3) UUD NRI 1945. Langkah 4 – Simpulkan. Ketika aturan ditegakkan tanpa pandang bulu, yang tercermin adalah penerapan supremasi hukum secara objektif dan setara (C). Jebakan TWK Opsi A ('kepercayaan masyarakat') dan B ('disiplin serta etika profesi') sangat memikat. Pastikan jawabanmu mengunci kata kunci 'kedudukan yang sama tanpa memandang pangkat'. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-007",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Menghadapi lambatnya kepatuhan platform teknologi global terhadap aturan perlindungan anak di dalam negeri, pemerintah menggalang kerja sama regulasi bersama negara-negara kawasan dan forum internasional. Langkah tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "komitmen memperluas kerja sama internasional bidang teknologi",
+        "B": "penguatan daya tawar bangsa demi melindungi kepentingan rakyat",
+        "C": "adaptasi kebijakan nasional terhadap dinamika ruang digital",
+        "D": "partisipasi aktif Indonesia dalam merumuskan standar global",
+        "E": "upaya membangun kesadaran publik tentang keamanan siber"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Strategi diplomasi multilateral untuk melindungi kepentingan nasional dan hak anak di ruang digital. Cek opsi ✗ A. Benar secara bentuk kegiatan, tetapi belum menekankan tujuan perlindungan warga negara. ✓ B. Tepat! menjawab langsung alasan menggalang koalisi ASEAN/PBB saat satu negara kurang kuat menekan korporasi global: memperkuat daya tawar demi melindungi rakyat. ✗ C. Benar sebagai sikap responsif pemerintah, namun terlalu umum dibanding strategi koalisi kawasan. ✗ D. Benar sebagai peran Indonesia di forum PBB, tetapi merupakan sarana untuk mencapai perlindungan rakyat di dalam negeri. ✗ E. Benar sebagai program pendukung domestik, namun fokus konteks adalah diplomasi lintas negara terhadap platform global. Kalimat kunci soal ini adalah 'lambatnya kepatuhan platform global' lalu 'menggalang kerja sama kawasan'. Rangkaian itu menunjukkan pemerintah sedang memperkuat posisi tawarnya agar keselamatan anak-anak Indonesia di ruang digital tetap terlindungi. Langkah 1 – Tandai masalahnya. Platform teknologi global lambat mematuhi aturan perlindungan anak di Indonesia. Perusahaan seperti ini berkantor pusat di luar negeri dan beroperasi di banyak negara, sehingga tidak selalu mudah dipaksa tunduk pada aturan satu negara saja. Langkah 2 – Tandai langkah pemerintah. Pemerintah tidak bertindak sendirian, tetapi menggalang kerja sama regulasi dengan negara-negara kawasan dan forum internasional. Mengapa harus bersama-sama? Satu negara saja kurang kuat menekan perusahaan global, sedangkan bersama-sama suaranya lebih diperhitungkan. Itulah daya tawar. Langkah 3 – Cari tujuan akhirnya. Daya tawar dikuatkan demi melindungi anak-anak Indonesia, yang berarti melindungi rakyat. Ini sejalan dengan Pembukaan UUD NRI 1945 alinea keempat yang menyebut negara melindungi segenap bangsa Indonesia dan ikut melaksanakan ketertiban dunia. Politik luar negeri bebas aktif dipakai untuk memperjuangkan kepentingan rakyat di dalam negeri. Jawabannya B. Jebakan TWK Jangan hanya memilih opsi yang menyebut 'kerja sama internasional' (A) atau 'standar global' (D) jika opsi tersebut tidak memuat inti tujuan: melindungi kepentingan rakyat. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-008",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penjelasan aparat bahwa izin keramaian cukup memenuhi persyaratan administratif tanpa kewajiban menyetorkan materi pertunjukan seni sebelumnya bertujuan menjaga keseimbangan hak warga dan ketertiban. Kebijakan tersebut mencerminkan ....",
+      "pilihan": {
+        "A": "penghormatan hak berekspresi warga dalam batas konstitusi",
+        "B": "jaminan kepastian hukum dalam pelayanan kegiatan masyarakat",
+        "C": "penegakan ketertiban umum secara proporsional di ruang publik",
+        "D": "pembatasan kewenangan aparat demi menjamin kenyamanan warga",
+        "E": "perlindungan kebebasan berpendapat yang selaras dengan norma sosial"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Keseimbangan hak konstitusional berekspresi (Pasal 28E ayat 3) dan pembatasan proporsional berdasarkan hukum (Pasal 28J ayat 2). Cek opsi ✓ A. Tepat! secara presisi mengintegrasikan dua unsur inti sekaligus: hak berekspresi warga (tanpa penyetoran materi di muka) dan batas konstitusi (ketertiban hukum). ✗ B. Benar sebagai nilai administratif layanan izin, tetapi hanya menyoroti prosedur hukum tanpa menangkap hak kebebasan berekspresi. ✗ C. Benar dan sangat berdekatan maknanya, namun penekanannya condong pada aspek ketertiban umum sehingga sisi perlindungan hak berekspresi tidak tercermin utuh. ✗ D. Benar secara normatif dalam negara hukum, tetapi istilah 'kenyamanan warga' terlalu lunak dibanding substansi perlindungan hak konstitusional dan ketertiban. ✗ E. Benar secara sosiologis, tetapi ukuran pembatasan hak di ruang publik dalam negara hukum bersandar pada konstitusi/undang-undang, bukan semata norma sosial. Soal ini memuat dua unsur sekaligus: aparat tidak mewajibkan penyetoran materi pertunjukan di muka (hak berekspresi dihormati), tetapi izin keramaian tetap memakai syarat administratif (ada batas demi ketertiban). Jawaban yang tepat harus memuat kedua unsur itu. Langkah 1 – Tandai dua hal di soal. Pertama, aparat tidak mewajibkan penyetoran materi pertunjukan di muka, jadi karya seni tidak disensor lebih dulu. Kedua, izin keramaian tetap memakai syarat administratif. Langkah 2 – Ubah jadi dua konsep. Pasal 28E ayat (3) UUD NRI 1945 menjamin kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Pasal 28J ayat (2) membolehkan pembatasan hak hanya lewat undang-undang demi menghormati hak orang lain dan menjaga ketertiban umum. Jadi ada 'hak' dan ada 'batas konstitusi'. Langkah 3 – Pahami arti 'tanpa menyetorkan materi'. Mewajibkan penyetoran materi sebelum tampil sama dengan memeriksa isi karya lebih dulu, semacam sensor di muka. Dengan cukup memenuhi syarat administratif (waktu, tempat, perkiraan jumlah penonton, dan pengamanan), aparat tetap bisa menjaga ketertiban tanpa mencampuri isi ekspresi warga. Langkah 4 – Simpulkan. Hak berekspresi dihormati, tetapi tetap dijalankan dalam koridor yang diatur undang-undang demi ketertiban. Perpaduan ini tepat digambarkan sebagai penghormatan hak berekspresi warga dalam batas konstitusi (A). Jebakan TWK Saat kelima opsi terdengar sama-sama benar dan halus, cari pasangan konsep yang paling tepat mewakili DUA unsur utama di stimulus (kebebasan + batas konstitusi) tanpa tergelincir ke istilah lunak seperti 'kenyamanan' atau 'norma sosial'. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-009",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Penempatan personel militer di berbagai wilayah negara melalui mekanisme rotasi jabatan dan wilayah tugas kerap menghadapi tantangan pribadi dari sebagian prajurit. Dalam konteks pengabdian kepada bangsa, konsistensi menjalankan kebijakan tersebut menjadi penting untuk ....",
+      "pilihan": {
+        "A": "memperkaya pengalaman tugas personel di berbagai medan daerah",
+        "B": "menjaga soliditas dan profesionalisme tubuh organisasi militer",
+        "C": "mendukung pelaksanaan pembinaan karier secara berkelanjutan",
+        "D": "memastikan pemerataan kesiapan pertahanan di seluruh wilayah",
+        "E": "menumbuhkan kepekaan sosial prajurit terhadap kondisi lokal"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Tujuan strategis kebijakan rotasi wilayah dan jabatan (TOD/TOA) dalam kerangka pertahanan negara dan bela negara. Cek opsi ✗ A. Benar sebagai manfaat individual bagi pengembangan wawasan prajurit. ✗ B. Benar sebagai manfaat internal kelembagaan, tetapi masih menjadi bagian penopang tujuan pertahanan nasional. ✗ C. Benar sebagai fungsi administratif SDM militer, namun belum sampai pada tujuan puncak pertahanan wilayah NKRI. ✓ D. Tepat! tujuan strategis paling tinggi dari konsistensi penempatan lintas wilayah adalah meratanya kesiapan pertahanan di seluruh penjuru NKRI. ✗ E. Benar sebagai dampak positif sosial kemasyarakatan, tetapi bukan tujuan utama operasi rotasi pertahanan. Soal ini berangkat dari peristiwa beredarnya video seorang prajurit yang menolak ditugaskan ke Papua. TNI AD kemudian menjelaskan bahwa sikap itu muncul karena emosi sesaat, sekaligus menegaskan bagaimana sebenarnya kebijakan rotasi prajurit berjalan. Penjelasan itulah kunci untuk menjawab soal. Langkah 1 – Pahami dua istilahnya. Tour of Duty (TOD) adalah perpindahan penugasan atau jabatan. Tour of Area (TOA) adalah perpindahan wilayah tugas. Menurut TNI AD, keduanya merupakan hal yang biasa dalam pembinaan karier prajurit. Rotasi bukan hukuman dan bukan perlakuan khusus kepada orang tertentu; setiap prajurit cepat atau lambat akan mengalaminya. Langkah 2 – Pahami alasan kebijakannya. Penugasan dan perpindahan wilayah setiap prajurit merupakan bagian dari kebutuhan organisasi, sekaligus menjadi proses pengembangan pengalaman dan profesionalisme prajurit. Jadi rotasi punya dua sisi: organisasi membutuhkan personel di tempat yang tepat, dan prajurit makin matang karena mengenal berbagai jabatan dan medan tugas. Langkah 3 – Pahami tantangannya. Rotasi lintas wilayah tidak selalu mudah. Prajurit bisa harus jauh dari keluarga, beradaptasi dengan medan dan budaya baru, atau ditempatkan di daerah rawan konflik. Itulah 'tantangan pribadi' yang disebut dalam soal. Namun tantangan pribadi tidak boleh membuat kebijakan dijalankan setengah hati, sebab kebutuhan negara akan kehadiran prajurit tidak berhenti. Langkah 4 – Tangkap pesan pengabdiannya. TNI AD menekankan bahwa setiap prajurit pada akhirnya harus memahami bahwa tugas pengabdian menuntut kesiapan untuk ditempatkan di mana saja, sesuai dengan perintah dan kebutuhan organisasi. Di mana pun negara menugaskan, di situlah prajurit harus siap hadir dan melaksanakan tugas dengan penuh tanggung jawab. Langkah 5 – Baca arah pertanyaannya. Soal berbunyi 'dalam konteks pengabdian kepada bangsa' dan menanyakan mengapa konsistensi kebijakan itu penting. Jadi yang dicari adalah tujuan untuk negara, bukan manfaat untuk prajurit atau organisasinya saja. Langkah 6 – Hubungkan dengan tugas TNI. Pasal 30 ayat (3) UUD NRI 1945 menempatkan TNI sebagai alat negara yang bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara. Keutuhan itu mencakup seluruh wilayah NKRI, termasuk daerah perbatasan dan daerah rawan seperti Papua. Jika rotasi dijalankan secara konsisten dan setiap prajurit siap hadir di mana pun dibutuhkan, tidak ada wilayah yang kekurangan kekuatan pertahanan. Hasilnya, kesiapan pertahanan merata di seluruh wilayah (D). Campuran #29 Jebakan TWK Bedakan antara manfaat internal/individu (pengalaman, pembinaan karier, kepekaan sosial) dan tujuan akhir pertahanan negara (pemerataan kesiapan pertahanan seluruh wilayah). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          18,
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-010",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Munculnya petisi masyarakat yang mendorong keterbukaan informasi riwayat pendidikan anggota parlemen setelah ditemukannya perbedaan data antarlembaga menunjukkan dinamika pengawasan publik. Dalam sistem demokrasi Indonesia, partisipasi semacam itu menjadi penting, yaitu ....",
+      "pilihan": {
+        "A": "meningkatkan kesadaran politik warga dalam mengawal pemilu",
+        "B": "memperkuat komunikasi antara masyarakat dan lembaga negara",
+        "C": "melengkapi pengawasan resmi melalui kontrol sosial masyarakat",
+        "D": "menumbuhkan budaya kritis terhadap kualitas pelayanan publik",
+        "E": "mendorong transparansi wakil rakyat dalam memikul amanat publik"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Esensi kontrol publik dalam menjaga transparansi dan akuntabilitas lembaga perwakilan. Cek opsi ✗ A. Benar sebagai efek edukatif bagi warga, namun bukan fokus langsung tuntutan petisi pascapemilu. ✗ B. Benar sebagai jembatan interaksi, tetapi terlalu umum dan belum mengunci tuntutan keterbukaan rekam jejak. ✗ C. Benar dan sangat kuat secara konsep kontrol sosial, tetapi masih menyebut mekanismenya — belum mengunci substansi 'keterbukaan informasi riwayat pendidikan'. ✗ D. Benar sebagai nilai demokrasi secara umum, namun objek sorotan spesifiknya adalah transparansi wakil rakyat. ✓ E. Tepat! paling presisi merangkum inti tuntutan keterbukaan data pendidikan sebagai wujud tanggung jawab wakil rakyat memikul amanat publik. Petisi ini muncul karena ada perbedaan data riwayat pendidikan anggota parlemen antarlembaga. Masyarakat menuntut keterbukaan agar wakil yang mereka pilih dapat dipercaya. Inti tuntutannya adalah transparansi wakil rakyat. Langkah 1 – Tandai kejadiannya. Muncul petisi masyarakat agar riwayat pendidikan anggota parlemen dibuka, karena ditemukan perbedaan data antarlembaga. Langkah 2 – Tentukan siapa yang disorot. Yang disorot adalah wakil rakyat. Mereka dipilih rakyat untuk memikul amanat, sehingga rakyat berhak tahu latar belakangnya. Pasal 28F UUD NRI 1945 menjamin hak setiap orang untuk berkomunikasi dan memperoleh informasi. Langkah 3 – Pahami kenapa riwayat pendidikan penting. Riwayat pendidikan adalah bagian dari rekam jejak yang dipakai rakyat untuk menilai wakilnya. Ketika datanya berbeda-beda, kepercayaan publik terganggu. Keterbukaan data menjadi cara wakil rakyat membuktikan bahwa ia jujur dan layak memegang jabatan. Langkah 4 – Kaitkan dengan kedaulatan rakyat. Pasal 1 ayat (2) UUD NRI 1945 menyatakan kedaulatan berada di tangan rakyat. Anggota DPR menerima mandat itu melalui pemilihan umum (Pasal 19 ayat (1)), sehingga wajib terbuka kepada pemberi mandatnya. Karena itu, petisi tersebut penting untuk mendorong transparansi wakil rakyat dalam memikul amanat publik (E). Jebakan TWK Opsi C ('kontrol sosial') dan E ('transparansi wakil rakyat') sengaja dibuat sangat berdekatan. Cek kata kunci stimulus: 'mendorong keterbukaan informasi riwayat pendidikan'. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-011",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kritik publik terhadap kecenderungan partai politik memilih calon semata karena popularitas dan modal finansial tanpa pembinaan kapasitas yang memadai menyoroti persoalan mendasar dalam sistem perwakilan. Upaya perbaikan kaderisasi partai politik sangat penting guna ....",
+      "pilihan": {
+        "A": "memastikan kualitas kepemimpinan publik lahir melalui proses seleksi yang objektif",
+        "B": "memperkuat legitimasi demokratis wakil rakyat di hadapan konstituen",
+        "C": "menjamin keberlanjutan fungsi artikulasi kepentingan masyarakat secara melembaga",
+        "D": "mendorong kemandirian institusi politik dari pengaruh kekuatan non-institusional",
+        "E": "memelihara kepercayaan publik terhadap proses regenerasi kepemimpinan nasional"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Perbaikan fungsi rekrutmen dan kaderisasi partai politik agar seleksi pemimpin bertumpu pada kualitas dan objektivitas, bukan popularitas/modal. Cek opsi ✓ A. Tepat! langsung menyasar akar persoalan pada kalimat pertama: mengganti seleksi berbasis popularitas dan modal finansial dengan seleksi objektif yang menjamin kualitas kepemimpinan. ✗ B. Benar sebagai dampak lanjutan ketika proses politik membaik, tetapi legitimasi formal sebenarnya bisa tinggi lewat popularitas semata tanpa menjamin kapasitas. ✗ C. Benar sebagai fungsi penting partai politik (artikulasi kepentingan), namun tidak menjawab langsung cacat proses seleksi dan pembinaan kapasitas calon. ✗ D. Benar terkait bahaya oligarki/modal, tetapi terlalu sempit karena hanya menyentuh sisi intervensi eksternal tanpa menekankan pembinaan kapasitas kepemimpinan. ✗ E. Benar sebagai dampak psikologis-sosial jangka panjang, bukan sasaran substantif utama dari perbaikan mekanisme kaderisasi. Masalah yang disorot soal ini adalah cara partai memilih calon: mengandalkan popularitas dan modal finansial tanpa pembinaan kapasitas. Perbaikan kaderisasi harus menyasar langsung akar masalah itu, yaitu proses seleksinya. Langkah 1 – Tandai masalahnya. Partai memilih calon karena populer dan bermodal besar, tanpa membina kemampuan calon. Langkah 2 – Cari akarnya. Salah satu fungsi partai politik adalah pendidikan politik dan rekrutmen politik, sebagaimana diatur dalam UU Nomor 2 Tahun 2008 yang diubah dengan UU Nomor 2 Tahun 2011 tentang Partai Politik. Akar masalahnya ada di cara memilih calon, jadi perbaikannya juga di sana: seleksi yang objektif dan pembinaan kemampuan. Langkah 3 – Pahami peran partai sebagai pintu masuk. Pasal 22E ayat (3) UUD NRI 1945 menetapkan peserta pemilu anggota DPR dan DPRD adalah partai politik. Artinya, hampir semua calon wakil rakyat lahir dari partai. Jika saringan di partai lemah, kualitas lembaga perwakilan ikut lemah. Langkah 4 – Simpulkan arah perbaikan. Calon yang dipilih hanya karena populer atau bermodal bisa saja menang pemilu, tetapi belum tentu mampu membuat kebijakan yang baik. Kaderisasi yang sehat menyeleksi calon berdasarkan rekam jejak, kapasitas, dan integritas, lalu membinanya secara berjenjang. Dengan begitu, kualitas kepemimpinan publik lahir melalui proses seleksi yang objektif (A). Jebakan TWK Waspadai opsi B ('legitimasi demokratis'): calon yang populer dan bermodal besar justru sering memiliki legitimasi elektoral tinggi, tetapi tetap bermasalah dari sisi kapasitas dan objektivitas seleksi. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-012",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan kelogisan, kehematan bentuk, dan kesejajaran bentuk pada lima kalimat resmi berikut! Manakah kalimat yang paling efektif sesuai kaidah bahasa Indonesia baku?",
+      "pilihan": {
+        "A": "Untuk menyingkat waktu, pimpinan sidang segera membacakan keputusan rapat koordinasi lintas kementerian di ruang utama.",
+        "B": "Rumah dinas tersebut berhasil menjual tanahnya dengan harga sedikit di bawah nilai jual objek pajak tahun berjalan.",
+        "C": "Panitia seleksi menugasi seluruh pengawas untuk memeriksa identitas peserta, memverifikasi kelengkapan berkas, dan menandatangani berita acara ujian.",
+        "D": "Demi untuk menjaga transparansi seleksi, panitia mengumumkan seluruh nilai peserta secara terbuka melalui laman resmi instansi.",
+        "E": "Tugas utama tim pengawas meliputi pemeriksaan berkas administrasi, pemantauan jalannya sidang, dan menyusun laporan evaluasi akhir."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Tiga syarat utama kalimat efektif: kelogisan makna, kehematan kata (tanpa pleonasme), dan kesejajaran bentuk (paralelisme imbuhan). Cek opsi ✗ A. Tidak logis — waktu tidak dapat disingkat (seharusnya 'untuk menghemat waktu'). ✗ B. Tidak logis — benda mati ('rumah dinas') tidak mungkin melakukan tindakan aktif 'menjual tanahnya' (seharusnya 'pemilik rumah dinas tersebut...'). ✓ C. Tepat! subjek jelas dan logis, tidak mengandung kata mubazir, serta ketiga unsur rincian sejajar memakai verba aktif 'me-' ('memeriksa', 'memverifikasi', 'menandatangani'). ✗ D. Tidak hemat — preposisi 'demi untuk' bersifat mubazir karena memiliki makna tujuan yang sama (cukup 'demi' atau 'untuk'). ✗ E. Tidak sejajar — 'pemeriksaan' dan 'pemantauan' berbentuk nomina 'pe-...-an', sedangkan 'menyusun' berbentuk verba aktif 'me-' (seharusnya 'penyusunan'). Kalimat efektif wajib memenuhi tiga syarat yang diuji dalam soal ini: logis maknanya, hemat kata, dan sejajar bentuknya. Kalimat yang benar adalah kalimat yang lolos ketiga syarat sekaligus. Langkah 1 – Ingat tiga pertanyaan. Apakah masuk akal (logis)? Apakah hemat kata? Apakah bentuk kata dalam rincian sejajar? Langkah 2 – Pahami kelogisan. Kalimat logis jika maknanya masuk akal dan subjeknya memang bisa melakukan pekerjaan pada predikat. Benda mati tidak bisa bertindak seperti manusia, dan ungkapan harus sesuai kenyataan. Contoh klasik yang tidak logis: 'Waktu dan tempat kami persilakan.' Langkah 3 – Pahami kehematan. Kalimat hemat tidak memakai kata-kata yang maknanya sama secara berurutan. Contoh pemborosan: 'agar supaya', 'demi untuk', 'sangat indah sekali', dan 'para hadirin'. Cukup pakai salah satunya. Langkah 4 – Pahami kesejajaran. Jika kalimat memuat rincian, bentuk katanya harus sama: semua kata kerja ber-me- atau semua kata benda ber-pe-...-an. Contoh sejajar: 'pemeriksaan, pemantauan, dan penyusunan', bukan campuran kata benda dan kata kerja. Langkah 5 – Cek kalimat C. Subjeknya jelas (panitia seleksi), maknanya logis, tidak ada kata mubazir, dan rinciannya sama-sama kata kerja ber-me-: memeriksa, memverifikasi, menandatangani. Jadi jawabannya C. Jebakan TWK Jangan hanya menghafal kesalahan klasik 'waktu dan tempat kami persilakan'. Dalam soal tingkat tinggi, ketidakefektifan sering tersembunyi pada subjek yang tak logis ('rumah dinas menjual') atau preposisi ganda ('demi untuk'). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-013",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan ketepatan penulisan kata baku yang terselip dalam lima kalimat formal berikut! Manakah kalimat yang seluruh katanya ditulis secara baku sesuai KBBI dan EYD Edisi V?",
+      "pilihan": {
+        "A": "Warga desa tetap bertahan di posko pengungsian meskipun hembusan angin dingin dari arah pegunungan semakin kencang menjelang dini hari.",
+        "B": "Panitia seleksi memutuskan membatalkan berkas lamaran tersebut karena tidak ditemukan dokumen otentik yang diterbitkan oleh instansi berwenang.",
+        "C": "Penundaan berkali-kali atas proses pencairan bantuan sosial itu sempat menimbulkan rasa frustasi di kalangan masyarakat terdampak banjir.",
+        "D": "Pengurus masjid di kawasan permukiman padat itu bersepakat menyesuaikan pengeras suara saat waktu adzan berkumandang demi kenyamanan bersama.",
+        "E": "Pemerintah daerah menegaskan bahwa setiap risiko teknis dalam praktik pelayanan publik harus ditangani melalui evaluasi objektif dan nasihat ahli."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Identifikasi kata tidak baku tersembunyi (hembus, otentik, frustasi, adzan) dalam kalimat. Cek opsi ✗ A. Tidak baku — 'hembusan' seharusnya 'embusan' (kata dasar baku KBBI adalah 'embus', tanpa huruf 'h'). ✗ B. Tidak baku — 'otentik' seharusnya 'autentik' (serapan baku menggunakan awalan 'au-'). ✗ C. Tidak baku — 'frustasi' seharusnya 'frustrasi' (wajib memuat dua huruf 'r': frus-tra-si). ✗ D. Tidak baku — 'adzan' seharusnya 'azan' (tanpa huruf 'd'). ✓ E. Tepat! seluruh kata serapan dan baku rawan keliru ('risiko', 'praktik', 'objektif', 'nasihat') ditulis 100% baku sesuai KBBI dan EYD Edisi V. Soal kata baku menguji ketelitian. Setiap kalimat disusun rapi, tetapi menyelipkan satu kata yang sering salah ditulis dalam keseharian. Kalimat yang benar adalah kalimat yang seluruh katanya sesuai KBBI dan EYD Edisi V. Langkah 1 – Periksa kata yang rawan. Setiap kalimat memuat kata yang sering salah ditulis. Cari kata serapan dan kata yang biasa ditulis dengan huruf tambahan. Langkah 2 – Kenali pola kesalahannya. Ada beberapa pola yang sering muncul: (1) huruf h yang ditambahkan, padahal bentuk bakunya tanpa h, misalnya embus dan imbau; (2) serapan berawalan au-, misalnya autentik; (3) huruf yang hilang, misalnya frustrasi yang wajib memuat dua huruf r; (4) huruf dz dari bahasa Arab yang dibakukan menjadi z, misalnya azan dan zikir. Langkah 3 – Cek kalimat E. Kata risiko, praktik, objektif, dan nasihat sudah baku semua. Trik ingat: risiko (bukan resiko), praktik (bukan praktek), objektif (bukan obyektif), nasihat (bukan nasehat). Jadi jawabannya E. Jebakan TWK Setiap kalimat harus diuji satu per satu terhadap kaidah baku KBBI. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-014",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Perhatikan penulisan singkatan dan akronim pada lima kalimat naskah dinas berikut! Manakah kalimat yang seluruh penulisan singkatan dan akronimnya tepat sesuai kaidah EYD Edisi V?",
+      "pilihan": {
+        "A": "Surat peringatan resmi tersebut dikirimkan an. kepala dinas kepada seluruh pengelola usaha agar segera melengkapi izin lingkungan.",
+        "B": "Dokumen perjanjian kerja sama itu berlaku sejak Januari s.d. Desember 2026 dan disimpan di kantor cabang pada lantai 3 gedung utama.",
+        "C": "Menurut laporan B.P.K. tahun ini, sejumlah pemerintah daerah masih memerlukan perbaikan pada sistem pencatatan aset tetap.",
+        "D": "Seluruh berkas pengaduan warga telah diteruskan u/p bagian layanan hukum untuk ditindaklanjuti sesuai prosedur administrasi yang berlaku.",
+        "E": "Rapat kerja lintas kementerian yang membahas penataan tenaga honorer akan digelar di Gedung Nusantara pada tanggal 20 sd 22 Desember."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Kaidah EYD Edisi V tentang singkatan umum dua huruf (a.n., s.d., u.p., d.a.) dan singkatan nama lembaga (BPK, DPR, KPU). Cek opsi ✗ A. Salah — singkatan umum dua huruf 'atas nama' wajib diberi titik pada setiap huruf: 'a.n.', bukan 'an.'. ✓ B. Tepat! singkatan umum dua huruf 's.d.' (sampai dengan) memakai titik pada setiap huruf, sedangkan angka '2026' dan 'lantai 3' sesuai kaidah. ✗ C. Salah — singkatan yang terdiri atas huruf awal setiap kata nama lembaga ditulis kapital tanpa titik: 'BPK', bukan 'B.P.K.'. ✗ D. Salah — singkatan umum 'untuk perhatian' wajib ditulis 'u.p.' dengan titik di tiap huruf, bukan garis miring 'u/p'. ✗ E. Salah — singkatan 'sampai dengan' tidak boleh ditulis tanpa titik ('sd'); bentuk bakunya adalah 's.d.'. Aturan singkatan dalam EYD Edisi V membagi pemakaian tanda titik secara tegas. Begitu ketiga pola ini dihafal, kalimat yang benar bisa dikenali dengan cepat. Langkah 1 – Ingat tiga aturan titik. (1) Singkatan nama lembaga atau organisasi dari huruf awal setiap kata ditulis kapital tanpa titik, misalnya BPK, DPR, KPU, BNPB, dan NKRI. (2) Singkatan umum yang terdiri atas dua huruf diberi titik di setiap huruf, misalnya a.n., s.d., u.p., dan d.a. (3) Singkatan umum lebih dari dua huruf diberi satu titik di akhir, misalnya dkk., dll., hlm., dan yth. Langkah 2 – Kenali bentuk yang sering tertukar. Dalam naskah dinas, singkatan dua huruf paling sering dipakai: a.n. (atas nama), u.p. (untuk perhatian), s.d. (sampai dengan), dan d.a. (dengan alamat). Bentuk dengan garis miring, satu titik saja, atau tanpa titik sama sekali tidak dikenal dalam EYD Edisi V. Langkah 3 – Cek kalimat B. Kalimat B memakai 's.d.' dengan titik di setiap huruf. Penulisan tahun '2026' dan 'lantai 3' dengan angka juga sudah tepat. Jadi jawabannya B. Jebakan TWK Dalam surat-menyurat informal, bentuk 'sd', 'u/p', atau 'an.' sangat lazim dipakai sehingga terasa benar. Pastikan setiap singkatan dua huruf selalu memiliki dua titik. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-015",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Mahkamah Konstitusi diberi kewenangan membatalkan undang-undang yang dinilai bertentangan dengan UUD NRI Tahun 1945 meskipun undang-undang tersebut disusun oleh DPR yang dipilih langsung oleh rakyat. Alasan paling rasional dari desain ketatanegaraan tersebut adalah ....",
+      "pilihan": {
+        "A": "Keputusan mayoritas politik di parlemen tidak selalu selaras dengan prinsip dan norma hukum dasar konstitusi.",
+        "B": "Pengujian norma undang-undang memperkuat keselarasan hierarki peraturan perundang-undangan nasional.",
+        "C": "Lembaga peradilan konstitusi berperan menjaga tafsir tunggal atas ketentuan Undang-Undang Dasar.",
+        "D": "Kewenangan pengadilan menyeimbangkan dominasi kepentingan politik dalam proses pembentukan hukum.",
+        "E": "Mekanisme koreksi hukum melindungi hak konstitusional warga negara dari potensi cacat legislasi."
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Fungsi Mahkamah Konstitusi sebagai organ counter-majoritarian dalam sistem checks and balances (Pasal 24C ayat 1). Cek opsi ✓ A. Tepat! secara langsung menjawab paradoks 'mengapa UU buatan DPR pilihan rakyat dapat dibatalkan MK': karena keputusan mayoritas politik tidak selalu sejalan dengan hukum dasar konstitusi. ✗ B. Benar sebagai dampak umum tata urutan perundang-undangan, tetapi belum menjawab langsung paradoks mayoritas DPR vs hakim MK. ✗ C. Benar sebagai fungsi MK (final interpreter of the constitution), namun lebih menekankan keseragaman tafsir daripada koreksi atas produk mayoritas. ✗ D. Benar dan sangat dekat maknanya, tetapi rumusan 'menyeimbangkan dominasi politik' masih kalah presisi dibanding inti counter-majoritarian pada opsi A. ✗ E. Benar sebagai manfaat bagi warga negara, namun berfokus pada dampak akhir perlindungan hak daripada alasan filosofis kewenangannya. Bayangkan satu kelas voting 'boleh nyontek' dan suara terbanyak menang. Tetap saja nyontek melanggar aturan sekolah. Yang membatalkan adalah wasit. Wasit di negara kita adalah Mahkamah Konstitusi (MK). DPR dipilih rakyat, tetapi suara terbanyak belum tentu sesuai UUD. Pasal 1 ayat (2) UUD NRI 1945 menyatakan kedaulatan di tangan rakyat dan dilaksanakan menurut UUD, jadi suara mayoritas pun harus tunduk pada UUD. Karena itu Pasal 24C ayat (1) memberi MK wewenang menguji undang-undang terhadap UUD, dengan putusan pada tingkat pertama dan terakhir yang bersifat final. MK tidak membuat undang-undang baru. MK hanya menyatakan suatu norma bertentangan dengan UUD sehingga tidak berlaku lagi. Dengan cara ini, hasil keputusan politik tetap dihormati, tetapi dikoreksi ketika melampaui batas konstitusi. Jawabannya A: keputusan mayoritas politik di parlemen tidak selalu selaras dengan norma dasar konstitusi. Salah satu landasan politik ketatanegaraannya adalah menjaga agar undang-undang tidak berubah menjadi legitimasi tirani mayoritas wakil rakyat di DPR dan Presiden. Karena itu, MK ditempatkan sebagai organ counter-majoritarian yang memastikan seluruh keputusan demokratis tetap tunduk pada supremasi konstitusi. Jebakan TWK Kelima opsi semuanya BENAR tentang fungsi MK! Untuk memilih yang paling tajam, kaitkan langsung dengan ketegangan di stimulus: 'meskipun disusun oleh DPR yang dipilih langsung oleh rakyat'. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-016",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Dalam sistem presidensial Indonesia pascaamandemen, Pasal 20 ayat (2) UUD NRI Tahun 1945 mengharuskan setiap rancangan undang-undang dibahas dan mendapat persetujuan bersama antara DPR dan Presiden. Analisis paling tepat mengenai konsekuensi ketentuan tersebut terhadap mekanisme checks and balances adalah ....",
+      "pilihan": {
+        "A": "Mendorong kesepahaman politik awal antara pembuat dan pelaksana kebijakan sebelum aturan diberlakukan.",
+        "B": "Memperkuat efektivitas pengawasan administratif Presiden terhadap fungsi legislasi yang dijalankan DPR.",
+        "C": "Menunjukkan tetap terjaganya semangat sinergi kelembagaan agar produk hukum lebih mudah dijalankan bersama.",
+        "D": "Membentuk ketergantungan timbal balik yang menunjukkan pemisahan kekuasaan belum berlangsung secara murni.",
+        "E": "Menjamin keseimbangan legitimasi demokrasi karena kedua cabang kekuasaan sama-sama dipilih langsung oleh rakyat."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Analisis doktrin separation of power vs distribution of power dalam legislasi bersama (Pasal 20 ayat 2–3 UUD NRI Tahun 1945). Cek opsi ✗ A. Salah secara analitis karena hanya mendeskripsikan manfaat praktis/pragmatis (efek samping politik konsensus), bukan konsekuensi struktural terhadap arsitektur checks and balances. Dalam teori ketatanegaraan, kesepahaman politik justru bisa terjadi lewat negosiasi di luar fungsi legislasi bersama; bahkan persetujuan bersama tidak otomatis menjamin konsensus substantif bila salah satu pihak menolak (deadlock). ✗ B. Salah secara doktrinal karena mencampuradukkan konsep pengawasan administratif (supervisi hierarkis) dengan mekanisme checks and balances antarcabang kekuasaan yang sederajat. Presiden tidak berkedudukan sebagai atasan administratif DPR; keterlibatannya dalam Pasal 20 ayat (2) adalah hak ikut membentuk undang-undang (co-legislator), bukan mengawasi administrasi parlemen. ✗ C. Salah secara analitis karena mengaburkan batas fungsi antarlembaga dengan narasi normatif 'sinergi kelembagaan'. Dalil sinergi justru merupakan pembenaran politis atas pembagian kekuasaan (distribution of power), bukan analisis kritis bahwa keterlibatan eksekutif dalam jantung legislasi menyimpang dari model pemisahan kekuasaan (separation of power) presidensial murni. ✓ D. Tepat! Pasal 20 ayat (2) melahirkan 'a system of mutual dependence': RUU mustahil menjadi UU tanpa persetujuan kedua pihak, dan bila gagal tidak boleh diajukan lagi pada masa sidang yang sama (ayat 3). Akibatnya, baik DPR maupun Presiden saling menyandera/bergantung di satu fungsi, membuktikan bahwa pemisahan kekuasaan presidensial belum berlangsung murni (bukan veto Presiden yang bisa di-override parlemen seperti di AS). ✗ E. Salah secara kausalitas logis (non-sequitur). Fakta bahwa Presiden dan DPR sama-sama dipilih langsung oleh rakyat memang memberi legitimasi demokratis yang sejajar (dual democratic legitimacy), tetapi itu bukan konsekuensi dari Pasal 20 ayat (2) — melainkan berasal dari Pasal 6A ayat (1) dan Pasal 19 ayat (1). Dalam presidensial murni seperti Amerika Serikat, kedua cabang juga sama-sama dipilih rakyat, namun fungsi legislasi tetap terpisah dari hak eksekutif membentuk UU. Bayangkan membuat peraturan kelas. Peraturan itu baru sah kalau ketua kelas (DPR) dan wali kelas (Presiden) sama-sama setuju. Kalau salah satu bilang tidak, peraturannya gagal. Itulah isi Pasal 20 ayat (2) UUD NRI 1945: setiap RUU dibahas DPR dan Presiden untuk mendapat persetujuan bersama. Pasal 20 ayat (3) menambahkan: kalau RUU tidak disetujui bersama, RUU itu tidak boleh diajukan lagi pada masa sidang DPR yang sama. Presiden pun berhak mengajukan RUU ke DPR (Pasal 5 ayat (1)), padahal Pasal 20 ayat (1) menyebut DPR sebagai pemegang kekuasaan membentuk undang-undang. Padahal idealnya pembuat aturan (DPR) dan pelaksana aturan (Presiden) terpisah. Di sini mereka sama-sama ikut membuat aturan dan saling butuh, jadi saling menahan. Karena masih bercampur, pemisahan kekuasaannya belum 'murni'. Itu jawabannya, D. Secara analitis, pertanyaan ini meminta KONSEKUENSI STRUKTURAL terhadap mekanisme checks and balances, bukan manfaat praktis atau asal-usul legitimasi. Pada sistem presidensial murni, parlemen memegang monopoli pembentukan UU dan Presiden hanya memiliki hak veto terbatas yang dapat dibatalkan ulang parlemen (override). Di Indonesia, Pasal 20 ayat (2) justru mengunci Presiden sebagai penentu sahnya RUU sejak pembahasan hingga persetujuan bersama; bila salah satu menolak, RUU gugur (ayat 3). Campuran #29 Setelah persetujuan bersama tercapai, Pasal 20 ayat (5) mengatur bahwa RUU yang tidak disahkan Presiden dalam 30 hari tetap sah menjadi undang-undang. Ini menegaskan bahwa titik penentu peran Presiden ada pada tahap persetujuan bersama. Artinya, kedua cabang tidak terpisah tegas, melainkan terikat dalam ketergantungan timbal balik (mutual dependence). Jebakan TWK Uji setiap opsi dengan pertanyaan kunci: 'Apakah ini konsekuensi STRUKTURAL atas arsitektur pemisahan kekuasaan?' Jika hanya menyebut dampak praktis (A/C), keliru secara relasi hierarki (B), atau tertukar sebab-akibat legitimasi (E), coret! ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27,
+          28
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-017",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kebijakan penyatuan atap memindahkan seluruh urusan organisasi, administrasi, dan finansial badan peradilan ke bawah Mahkamah Agung guna memperkuat independensi kehakiman. Alasan paling mendasar dibentuknya Komisi Yudisial pascaamandemen UUD NRI Tahun 1945 adalah ....",
+      "pilihan": {
+        "A": "Menjamin kemandirian institusi peradilan agar terbebas dari tekanan kekuasaan eksekutif maupun politik.",
+        "B": "Mengimbangi konsentrasi kewenangan peradilan satu atap melalui pengawasan etik eksternal yang mandiri.",
+        "C": "Memperkuat akuntabilitas publik terhadap putusan pengadilan melalui evaluasi berkala atas kinerja peradilan.",
+        "D": "Menyatukan standar rekrutmen hakim agung agar selaras dengan aspirasi rakyat melalui keterlibatan parlemen.",
+        "E": "Memelihara integritas aparatur kehakiman melalui pembinaan pengawasan internal secara berjenjang dan objektif."
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Penyeimbang independensi peradilan satu atap (MA) melalui pengawas etik eksternal mandiri (Komisi Yudisial). Cek opsi ✗ A. Salah secara kausalitas — pembebasan peradilan dari tekanan eksekutif adalah tujuan kebijakan 'penyatuan atap' di bawah MA itu sendiri, bukan alasan lahirnya KY. ✓ B. Tepat! justru karena penyatuan atap memusatkan seluruh kewenangan organisasi, administrasi, dan finansial di bawah MA, pembentuk UUD NRI 1945 menghadirkan KY sebagai pengawas etik eksternal mandiri agar independensi tidak berubah menjadi monopoli kekuasaan. ✗ C. Salah secara batas kewenangan — KY tidak mengevaluasi atau mengoreksi substansi putusan pengadilan (independensi yudisial tetap di hakim), melainkan menjaga kehormatan, keluhuran martabat, dan perilaku hakim. ✗ D. Benar bahwa KY ikut mengusulkan calon hakim agung kepada DPR, tetapi itu adalah fungsi pendukung seleksi, bukan alasan struktural penyeimbang penyatuan atap peradilan. ✗ E. Kurang tepat — pengawasan internal secara berjenjang merupakan domain Badan Pengawasan MA sendiri, bukan alasan pembentukan lembaga eksternal mandiri (KY). Semua urusan peradilan dikumpulkan di bawah satu 'kepala', yaitu Mahkamah Agung (MA). Itu baik supaya hakim tidak ditekan pihak luar, sejalan dengan Pasal 24 ayat (1) UUD NRI 1945 yang menyatakan kekuasaan kehakiman merupakan kekuasaan yang merdeka. Kebijakan penyatuan atap ini dimulai dengan UU Nomor 35 Tahun 1999 dan kini ditegaskan dalam UU Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman. Tetapi kalau satu kepala memegang semuanya tanpa pemantau, bisa semena-mena. Karena itu dibentuk Komisi Yudisial (KY), si pemantau perilaku hakim dari luar. Pasal 24B ayat (1) UUD NRI 1945 menyatakan KY bersifat mandiri, berwenang mengusulkan pengangkatan hakim agung, dan mempunyai wewenang lain dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim. KY tidak mengubah isi putusan hakim. Jadi KY lahir untuk mengimbangi kekuasaan MA yang terpusat lewat pengawasan etik dari luar. Itu jawabannya, B. Kata kunci stimulus memperlihatkan dua langkah berurutan. Pertama, penyatuan atap memindahkan kekuasaan penuh ke MA agar merdeka dari eksekutif. Kedua, karena kekuasaan yang terpusat itu berpotensi disalahgunakan tanpa pengawas eksternal, lahirlah KY sebagai penyeimbang etik yang mandiri. Pengawasan dari dalam saja tidak cukup, sebab pengawas dan yang diawasi berada di bawah atap yang sama. Jebakan TWK Jebakan klasik: tertukar antara alasan PENYATUAN ATAP (opsi A: lepas dari eksekutif) dan alasan PEMBENTUKAN KY (opsi B: mengimbangi kekuasaan MA yang terpusat). ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-018",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Sebuah rancangan undang-undang keuangan memberi kewenangan penuh kepada pemerintah mengubah alokasi belanja strategis di tengah tahun tanpa persetujuan ulang parlemen saat terjadi gejolak ekonomi, sedangkan hasil pemeriksaan badan audit baru dapat dibahas setelah tahun anggaran ditutup. Risiko paling mendasar dari rancangan tersebut terhadap sistem checks and balances adalah ....",
+      "pilihan": {
+        "A": "Keseimbangan antara fleksibilitas fiskal pemerintah dan fungsi legislasi anggaran parlemen bergeser ke arah dominasi kebijakan teknis.",
+        "B": "Ruang diskresi pemerintah dalam menghadapi gejolak ekonomi meluas sehingga membutuhkan pedoman pelaksanaan yang lebih terperinci.",
+        "C": "Koordinasi antara penyusun anggaran dan lembaga pemeriksa keuangan memerlukan penyelarasan jadwal pelaporan secara nasional.",
+        "D": "Akuntabilitas penggunaan keuangan negara tetap terjaga secara administratif tetapi rentan kehilangan ketepatan waktu evaluasi publik.",
+        "E": "Hilangnya persetujuan awal parlemen atas perubahan belanja memutus kontrol timbal balik sebelum dana negara dibelanjakan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Kontrol fiskal ex-ante (DPR) vs audit ex-post (BPK) sebagai pilar checks and balances keuangan negara (Pasal 23 & 23E UUD NRI Tahun 1945). Cek opsi ✗ A. Benar menggambarkan pergeseran kecenderungan kebijakan, tetapi bahasannya terlalu lunak ('dominasi kebijakan teknis') dibanding substansi putusnya mekanisme pengawasan kekuasaan fiskal. ✗ B. Benar secara administratif (solusi teknis berupa pedoman rinci), namun tidak mengidentifikasi risiko konstitusional terhadap keseimbangan antarlembaga. ✗ C. Benar sebagai persoalan manajerial pelaporan, padahal masalah utamanya bukan jadwal teknis melainkan hilangnya persetujuan parlemen sebelum uang digunakan. ✗ D. Benar menyoroti aspek keterlambatan evaluasi publik, tetapi terlalu sempit karena hanya menyentuh akibat pascakejadian (ex-post), bukan ketiadaan kontrol sebelum belanja (ex-ante). ✓ E. Tepat! dalam arsitektur checks and balances fiskal, persetujuan parlemen (ex-ante) dan audit BPK (ex-post) harus saling mengunci. Menghapus persetujuan awal parlemen atas perubahan belanja sementara audit baru datang di akhir tahun membuat eksekutif membelanjakan uang negara tanpa rem konstitusional yang aktif saat keputusan dibuat. Bayangkan uang jajan. Orang tua (DPR) harus setuju dulu sebelum anak (pemerintah) memindahkan jatah uang. Di akhir tahun ada pemeriksa (BPK) yang mengecek struk belanja. 'Izin di awal' dan 'cek di akhir' saling mengunci sehingga uang aman. Aturannya: Pasal 23 ayat (1) UUD NRI 1945 menyatakan APBN ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar-besarnya kemakmuran rakyat. Pasal 23 ayat (2) menyatakan RUU APBN diajukan Presiden untuk dibahas bersama DPR. Pasal 20A ayat (1) memberi DPR fungsi anggaran dan pengawasan. Pasal 23E ayat (1) menyatakan pemeriksaan keuangan negara dilakukan BPK, dan menurut ayat (2) hasilnya diserahkan kepada DPR, DPD, dan DPRD. Dalam soal, pemerintah boleh mengubah belanja tanpa izin ulang DPR, sementara pemeriksaan baru datang setelah tahun anggaran ditutup. Artinya uang sudah telanjur habis sebelum ada yang bisa menahan. Putusnya kontrol di awal itu adalah jawaban E. Soal ini menguji apakah peserta memahami bahwa pengawasan keuangan negara tidak cukup hanya mengandalkan audit di belakang (ex-post). Jika pemerintah boleh mengubah pos belanja strategis di tengah tahun tanpa persetujuan parlemen, lalu audit baru dibaca setelah tahun anggaran berakhir, maka muncul 'zona bebas kontrol' pada saat uang negara dibelanjakan. Di situlah esensi checks and balances fiskal terputus: eksekutif kehilangan rem pengimbang tepat ketika kewenangannya paling besar. Jebakan TWK Bedakan antara kritik prosedural/manajerial (B & C), kritik sebagian/dampak lunak (A & D), dan analisis tajam atas putusnya rantai kontrol timbal balik sebelum eksekusi anggaran (E). ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-019",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Kewenangan Presiden mengangkat duta besar, hakim agung, hingga sejumlah pimpinan lembaga negara dalam UUD NRI Tahun 1945 mengharuskan adanya pertimbangan atau persetujuan DPR. Dalam praktik ketatanegaraan Indonesia, risiko struktural yang paling perlu diwaspadai dari mekanisme checks and balances tersebut adalah ....",
+      "pilihan": {
+        "A": "Menguatnya kecenderungan kompromi antarlembaga sehingga memperlambat lahirnya keputusan eksekutif yang bersifat mendesak.",
+        "B": "Timbulnya ketidakseimbangan legitimasi ketika calon pilihan Presiden ditolak meski telah lolos seleksi teknis panitia independen.",
+        "C": "Terbukanya celah dualisme loyalitas pejabat terpilih akibat keterlibatan lebih dari satu cabang kekuasaan dalam pengangkatannya.",
+        "D": "Bergesernya fungsi pengimbangan kekuasaan menjadi transaksi politik yang menggerus independensi pejabat maupun lembaga negara.",
+        "E": "Terbatasnya ruang prerogatif Presiden dalam menentukan arah kebijakan strategis melalui penunjukan pejabat kunci negara."
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Patologi checks and balances pada mekanisme persetujuan/uji kelayakan DPR (politisasi vs akuntabilitas). Cek opsi ✗ A. Benar sebagai risiko efisiensi waktu, namun bukan ancaman struktural paling serius terhadap kemurnian fungsi kenegaraan dan tujuan checks and balances. ✗ B. Benar menggambarkan ketegangan prosedural antara hasil seleksi teknis dan keputusan politik DPR, tetapi belum menyentuh risiko korupsi kelembagaan berupa transaksi politik. ✗ C. Benar secara psikologis-organisatoris (pejabat merasa berutang budi ke dua lembaga), namun sebenarnya merupakan akibat turunan jika prosesnya sudah terseret transaksi politik (opsi D). ✓ D. Tepat! Mekanisme pertimbangan/persetujuan DPR dirancang untuk menjamin kualitas dan akuntabilitas pejabat publik, bukan alat tawar-menawar politik (transaksional) yang merusak independensi lembaga negara. ✗ E. Benar sebagai konsekuensi normal pembatasan prerogatif Presiden, namun justru pembatasan itulah tujuan dasar checks and balances — bukan 'risiko struktural yang merusak sistem'. Presiden memilih pejabat, lalu DPR ikut menilai supaya Presiden tidak asal tunjuk orang. Contohnya Pasal 13 ayat (2) UUD NRI 1945: dalam mengangkat duta, Presiden memperhatikan pertimbangan DPR. Pasal 24A ayat (3): calon hakim agung diusulkan KY kepada DPR untuk mendapat persetujuan, lalu ditetapkan Presiden. Pasal 23F ayat (1): anggota BPK dipilih DPR dengan memperhatikan pertimbangan DPD, lalu diresmikan Presiden. Niatnya bagus: saling menyaring. Bahayanya muncul kalau DPR berkata 'boleh, asal kami dapat jatah'. Itu tawar-menawar. Pejabat yang lahir dari tawar-menawar tidak lagi mandiri, dan lembaganya ikut tersandera kepentingan politik. Itu risiko paling berbahaya, jawabannya D. Keterlibatan DPR dalam pengangkatan pejabat publik dimaksudkan sebagai penyaring kualitas (quality control) agar Presiden tidak menempatkan orang secara subjektif tanpa uji kelayakan. Namun dalam praktik politik kepartaian, risiko paling berbahaya justru terjadi ketika instrumen konstitusional tersebut berubah fungsi menjadi transaksi kepentingan antarelite politik. Akibatnya, pejabat yang lahir dari kompromi transaksional kehilangan independensi, dan lembaga negara yang dipimpinnya tersandera kepentingan politik jangka pendek. Risiko ini disebut struktural karena tidak bergantung pada satu orang atau satu kasus. Selama setiap pengangkatan membutuhkan restu politik, celah tawar-menawar selalu terbuka. Karena itu, uji kelayakan harus berjalan terbuka, berbasis rekam jejak, dan dapat diawasi publik agar mekanisme pengimbangan tetap berfungsi sebagaimana mestinya. Jebakan TWK Opsi A, B, C, dan E semuanya terdengar sangat akademis dan masuk akal! Pembeda paling tajamnya: mekanisme ini memang sengaja membatasi prerogatif (E), namun risiko patologis tertingginya adalah berubahnya fungsi kontrol menjadi transaksi politik yang merusak independensi (D). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-MIX-29-020",
+      "kategori": "TWK",
+      "subkategori": "TWK Campuran",
+      "pertanyaan": "Meskipun parlemen menjalankan fungsi pengawasan resmi terhadap jalannya pemerintahan, sistem checks and balances modern tetap menempatkan pemilu, kemerdekaan pers, dan partisipasi langsung masyarakat sebagai penopang penting. Alasan paling rasional dari pandangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pengawasan resmi lembaga perwakilan memerlukan legitimasi tambahan dari opini publik agar kebijakan yang diawasi memperoleh dukungan sosial.",
+        "B": "Pers bebas dan masyarakat sipil berperan memperluas transparansi kinerja pemerintahan agar informasi kebijakan dapat diakses setara oleh warga.",
+        "C": "Keterwakilan formal di parlemen tidak selalu identik dengan keterwakilan gagasan rakyat sehingga pengawas resmi tetap memerlukan pengawasan balik.",
+        "D": "Pemilihan umum berkala memungkinkan warga mengganti pemegang mandat kekuasaan secara damai ketika kinerja pemerintahan dinilai menurun.",
+        "E": "Partisipasi publik secara langsung memperkuat akuntabilitas eksekutif melalui penyampaian aspirasi di luar siklus pemilihan lima tahunan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Perbedaan representation in presence vs representation in ideas dan prinsip 'who watches the watchmen' dalam checks and balances modern. Cek opsi ✗ A. Benar secara sosiologis-politik, namun fungsi kontrol publik bukan sekadar memberi stempel legitimasi tambahan bagi pengawasan parlemen. ✗ B. Benar mengenai peran informatif dan transparansi pers, tetapi belum menjawab mengapa mekanisme pengawasan resmi parlemen saja masih belum mencukupi. ✓ C. Tepat! perlu dibedakan representation in presence (keterwakilan fisik kursi) dari representation in ideas (keterwakilan gagasan rakyat). Karena pengawas resmi pun dapat menyimpang dari aspirasi pemilihnya, rakyat tetap harus menjalankan pengawasan balik (watching the watchmen). ✗ D. Benar sebagai fungsi utama pemilu berkala, tetapi terlalu sempit karena hanya mencakup pemilu dan belum menjawab peran kemerdekaan pers serta partisipasi langsung di tengah masa jabatan. ✗ E. Benar dan sangat memikat, namun fokusnya hanya mengawasi eksekutif — padahal kontrol publik dalam konteks stimulus diperlukan justru karena keterbatasan pengawasan parlemen sendiri. Wakil kita di parlemen seperti ketua kelas yang kita pilih untuk mengawasi. Tetapi ketua kelas bisa lupa atau menyimpang dari kemauan teman-temannya. Duduk di kursi parlemen tidak sama dengan membawa isi pikiran rakyat. Maka teman-teman (rakyat, pers, pemilu) tetap perlu mengawasi ketua kelas. Inilah 'mengawasi si pengawas'. Pasal 1 ayat (2) UUD NRI 1945 menyatakan kedaulatan berada di tangan rakyat, sehingga rakyat tidak kehilangan haknya mengawasi setelah memilih wakil. Pasal 22E ayat (1) menjamin pemilu diselenggarakan setiap lima tahun sekali. Pasal 28E ayat (3) menjamin kebebasan berserikat, berkumpul, dan mengeluarkan pendapat. Pasal 28F menjamin hak berkomunikasi dan memperoleh informasi, yang menjadi pijakan kemerdekaan pers. Jawabannya C. Untuk menemukan jawaban paling tajam, baca kembali kontras kalimat pertama stimulus: 'meskipun parlemen menjalankan fungsi pengawasan resmi... tetap menempatkan pemilu, pers, dan partisipasi masyarakat'. Jawaban yang secara langsung menjelaskan mengapa pengawas resmi tetap butuh pengawas eksternal adalah ketidaksamaan antara keterwakilan fisik (representation in presence) dan keterwakilan gagasan (representation in ideas). Dengan kata lain, kursi parlemen hanyalah wadah. Isi yang dibawa ke dalamnya bisa sejalan, bisa juga menjauh dari aspirasi pemilih. Pemilu, pers bebas, dan partisipasi langsung masyarakat menjadi alat koreksi agar pengawas resmi tetap setia kepada rakyat yang diwakilinya. Jebakan TWK Opsi E ('memperkuat akuntabilitas eksekutif') adalah pengecoh paling kuat. Namun perhatikan: stimulus menekankan keterbatasan pengawasan RESMI parlemen, sehingga jawaban paling tepat harus mencakup pengawasan balik terhadap pengawas resmi (C). ✓ Jawaban: C Campuran #29 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "# Campuran\\Campuran Paket 29.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batch": "sahatu-twk-ketahanan-nasional-01",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
+    "collectionId": "sahatu-twk",
+    "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-001",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Ancaman ekonomi dapat bersumber dari faktor eksternal maupun internal. Masalah internal paling fundamental yang melemahkan ketahanan ekonomi Indonesia dalam jangka panjang adalah …",
+      "pilihan": {
+        "A": "Rendahnya daya saing sumber daya manusia akibat ketidaksesuaian pendidikan dengan kebutuhan industri",
+        "B": "Fluktuasi harga komoditas tambang dan perkebunan akibat perlambatan ekonomi global",
+        "C": "Kebijakan proteksionisme tarif perdagangan yang diberlakukan oleh negara mitra ekspor",
+        "D": "Spekulasi perdagangan valuta asing di pasar keuangan internasional yang memengaruhi nilai tukar",
+        "E": "Tekanan lembaga keuangan internasional terkait syarat penyaluran pinjaman pembangunan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ancaman ekonomi dibedakan menjadi eksternal dan internal. Yang eksternal antara lain ketergantungan pada modal dan teknologi asing, fluktuasi harga komoditas dunia, proteksionisme negara mitra, spekulasi valuta asing, serta tekanan lembaga keuangan internasional. Yang internal antara lain kemiskinan, pengangguran, rendahnya minat berwirausaha, kebocoran anggaran, infrastruktur yang tidak memadai, dan kualitas sumber daya manusia yang kurang berdaya saing. Fundamental berarti menyangkut akar masalah jangka panjang. Cek opsi ✓ A. Ketidaksesuaian pendidikan dengan kebutuhan industri melahirkan SDM yang kurang kompetitif. Akibatnya produktivitas dan inovasi rendah, dan itu menghambat pertumbuhan jangka panjang di semua sektor. Sumbernya dari dalam negeri dan dapat dibenahi lewat kebijakan pendidikan. ✗ B. Harga komoditas dibentuk oleh pasar dunia dan perlambatan ekonomi global, sehingga ini faktor eksternal. ✗ C. Proteksionisme tarif adalah kebijakan negara lain, jadi eksternal. ✗ D. Spekulasi valuta asing terjadi di pasar keuangan internasional, jadi eksternal. ✗ E. Tekanan dan persyaratan dari lembaga keuangan internasional datang dari luar, jadi eksternal. Unsur terkait Ancaman bidang ekonomi; gatra demografi dan SDM. Soal menuntut dua syarat sekaligus, yaitu internal dan fundamental. Dengan syarat internal, empat opsi gugur karena semuanya bersumber dari pihak atau pasar di luar negeri. Tersisa opsi A, yang juga paling mendasar karena SDM menentukan daya saing semua sektor. Jebakan TWK Opsi eksternal tampak \"serius\" karena sering diberitakan, tetapi soal secara tegas meminta masalah dari dalam. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-002",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Sebagian besar pengguna narkotika di Indonesia berada pada usia produktif. Dalam konteks bonus demografi yang sedang dialami Indonesia, dampak paling berbahaya dari penyalahgunaan narkotika adalah …",
+      "pilihan": {
+        "A": "Menurunnya anggaran negara untuk pembangunan pusat rehabilitasi di daerah",
+        "B": "Bertambahnya beban kerja aparat penegak hukum di wilayah perbatasan negara",
+        "C": "Turunnya peringkat Indonesia dalam indeks daya saing pariwisata global yang berdampak pada ekonomi",
+        "D": "Hilangnya generasi produktif yang seharusnya menjadi motor pembangunan bangsa",
+        "E": "Meningkatnya peredaran uang hasil kejahatan di sektor perbankan nasional"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Bonus demografi terjadi ketika jumlah penduduk usia produktif jauh lebih besar daripada penduduk usia non-produktif. Ia menjadi peluang pertumbuhan hanya bila penduduk produktif itu sehat, terdidik, dan produktif. Demografi dan sumber daya manusia termasuk gatra penting ketahanan nasional. Narkotika termasuk ancaman non-militer karena merusak kesehatan, kecerdasan, dan produktivitas, memicu kriminalitas, dan dapat merenggut nyawa. Bila penyalahgunaannya menyasar usia produktif, bonus demografi berubah menjadi beban. Cek opsi ✗ A. Anggaran rehabilitasi adalah konsekuensi kebijakan, bukan bahaya inti bagi bonus demografi. ✗ B. Beban kerja aparat di perbatasan bersifat sekunder dan tidak berkaitan dengan hilangnya potensi generasi produktif. ✗ C. Peringkat daya saing pariwisata adalah dampak yang jauh dan tidak langsung. ✓ D. Generasi produktif yang seharusnya menjadi penggerak pembangunan justru hilang akibat kecanduan, sakit, atau meninggal. Itulah dampak terberat dalam konteks bonus demografi. ✗ E. Peredaran uang hasil kejahatan terkait pencucian uang dan tidak berkaitan dengan bonus demografi. Unsur terkait Gatra demografi dan SDM; ancaman non-militer; bonus demografi. Frasa dalam konteks bonus demografi menuntut jawaban yang menyangkut manusia produktif. Narkotika menyerang kelompok yang menjadi modal utama bonus demografi, sehingga dampak paling berbahaya adalah hilangnya generasi produktif itu. Jebakan TWK Opsi A, B, C, dan E menyebut dampak yang benar-benar bisa terjadi, tetapi tidak berhubungan dengan konteks yang ditentukan soal. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-003",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Konflik antarkelompok di sejumlah daerah sering berawal dari persoalan sepele, lalu membesar karena dibingkai sebagai pertentangan suku atau agama. Faktor paling mendasar yang membuat masyarakat rentan terhadap konflik semacam itu adalah …",
+      "pilihan": {
+        "A": "Banyaknya jumlah suku dan agama yang dianut oleh masyarakat Indonesia",
+        "B": "Tingginya penggunaan media sosial di kalangan masyarakat pedesaan",
+        "C": "Terbatasnya jumlah personel keamanan di tingkat kecamatan dan desa",
+        "D": "Belum meratanya penyaluran program bantuan sosial dari pemerintah pusat",
+        "E": "Lemahnya rasa saling percaya dan sikap menghargai perbedaan antarkelompok"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Ancaman faktual di bidang sosial budaya mencakup pelunturan identitas nasional dan semangat kebhinekaan yang dicederai oleh manipulasi SARA. Hal ini sering memicu konflik horizontal yang mengorbankan rakyat, terutama generasi muda yang mudah terpengaruh. Kerukunan antarumat beragama adalah salah satu faktor yang memengaruhi ketahanan nasional. Keragaman suku dan agama adalah kekayaan bangsa (Bhinneka Tunggal Ika), bukan sumber konflik. Masalahnya terletak pada lemahnya rasa saling percaya dan sikap menghargai perbedaan. Pengendalian yang paling preventif adalah menanamkan toleransi. Ketahanan Nasional #1 Cek opsi ✗ A. Banyaknya suku dan agama bukan penyebab konflik. Banyak negara majemuk hidup rukun, dan yang menentukan adalah cara perbedaan itu dikelola. ✗ B. Media sosial berperan sebagai alat penyebar provokasi, tetapi ia faktor pemicu, bukan akar masalah. ✗ C. Terbatasnya personel keamanan berkaitan dengan penanganan, bukan sebab mendasar konflik. ✗ D. Penyaluran bantuan sosial yang belum merata dapat menimbulkan kecemburuan, tetapi bukan faktor yang paling mendasar membuat konflik dibingkai sebagai pertentangan suku atau agama. ✓ E. Ketika rasa saling percaya dan penghargaan terhadap perbedaan lemah, persoalan sepele mudah dibesarkan menjadi pertentangan suku atau agama. Unsur terkait Ancaman sosial budaya; Bhinneka Tunggal Ika; toleransi. Kata paling mendasar menunjuk pada akar, bukan pemicu atau alat penyebar. Akar konflik semacam ini adalah kondisi sosial berupa kepercayaan dan sikap saling menghargai yang lemah. Opsi lain lebih tepat disebut pemicu atau faktor pendukung. Jebakan TWK Opsi A tampak logis karena \"banyak perbedaan berarti banyak konflik\". Itu logika yang keliru, sebab keragaman bukan penyebab, melainkan modal bangsa. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-004",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Praktik penambangan ilegal dan pembalakan liar di kawasan hulu daerah aliran sungai memicu bencana banjir bandang sekaligus menghilangkan sumber mata pencaharian petani di hilir. Kasus ini menunjukkan bahwa ancaman di bidang sumber kekayaan alam dan lingkungan hidup berdampak langsung pada …",
+      "pilihan": {
+        "A": "Penurunan jumlah perwakilan diplomatik Indonesia di organisasi lingkungan hidup dunia",
+        "B": "Perubahan sistem pembagian kewenangan pengelolaan tata ruang antara pusat dan daerah",
+        "C": "Meningkatnya ketergantungan sektor pertahanan terhadap pasokan energi fosil impor",
+        "D": "Kerentanan ketahanan pangan, kemiskinan, serta potensi konflik sosial di masyarakat",
+        "E": "Lemahnya penegakan hukum di wilayah zona ekonomi eksklusif perairan perbatasan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Ancaman faktual di bidang sumber kekayaan alam (SKA) dan lingkungan hidup adalah kerusakan lingkungan akibat eksploitasi SKA yang tidak bertanggung jawab. Kerusakan itu memicu bencana seperti kekeringan, banjir, dan longsor, dan juga memicu konflik, kemiskinan, serta wabah penyakit. Kawasan hulu daerah aliran sungai berfungsi menyerap dan menahan air. Bila rusak oleh tambang ilegal dan pembalakan liar, air meluncur deras ke hilir, menimbulkan banjir bandang, dan merusak sawah serta mata pencaharian petani. Cek opsi ✗ A. Jumlah perwakilan diplomatik di organisasi lingkungan dunia tidak berhubungan dengan banjir bandang di hilir. ✗ B. Pembagian kewenangan tata ruang pusat dan daerah ditetapkan oleh peraturan perundang-undangan, bukan akibat kerusakan lingkungan. ✗ C. Pasokan energi fosil untuk sektor pertahanan tidak ada kaitannya dengan penambangan dan pembalakan di hulu sungai. ✓ D. Sawah dan penghasilan petani rusak, sehingga ketahanan pangan dan pendapatan keluarga terganggu. Kemiskinan meningkat, dan perebutan lahan atau sumber air memunculkan potensi konflik sosial. Ketahanan Nasional #1 ✗ E. Zona ekonomi eksklusif adalah wilayah laut, sedangkan kasus ini terjadi di daratan hulu sungai. Lemahnya penegakan hukum juga lebih tepat disebut penyebab, bukan dampak. Unsur terkait Ancaman non-militer bidang SKA dan lingkungan hidup; ketahanan pangan. Kata berdampak langsung meminta kita menelusuri rantai akibat dari kasus. Banjir bandang menghancurkan ladang petani, lalu pangan dan penghasilan terganggu, lalu kemiskinan dan konflik sosial berpotensi muncul. Opsi D menggambarkan rantai itu. Jebakan TWK Opsi E bernuansa lingkungan dan hukum sehingga menggoda, padahal ia salah lokasi dan membalik sebab dengan akibat. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-005",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Gerakan separatis bersenjata di suatu daerah kerap memanfaatkan isu ketimpangan pembangunan dan pelanggaran HAM masa lalu untuk mencari simpati internasional. Langkah penanganan yang paling tepat untuk menjaga keutuhan NKRI sekaligus menghilangkan akar masalah adalah …",
+      "pilihan": {
+        "A": "Memadukan penegakan hukum yang terukur dengan percepatan pembangunan yang berkeadilan",
+        "B": "Mengerahkan operasi militer skala penuh tanpa melibatkan pendekatan kesejahteraan",
+        "C": "Memberikan referendum kemerdekaan agar konflik berkepanjangan dapat dihentikan",
+        "D": "Menutup seluruh akses informasi dari dan ke daerah tersebut selama konflik berlangsung",
+        "E": "Menyerahkan penyelesaian konflik kepada lembaga internasional sebagai penengah tunggal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Separatisme adalah upaya sekelompok orang memisahkan diri dari negara, dan termasuk ancaman faktual yang menuntut daya diplomasi serta penegakan hukum. Akar masalahnya sering berupa ketimpangan pembangunan, rasa ketidakadilan, dan pelanggaran HAM masa lalu yang kemudian dimanfaatkan untuk mencari simpati internasional. NKRI adalah bentuk negara yang final; Pasal 37 ayat (5) UUD NRI 1945 menyatakan bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Penanganan yang tepat memadukan penegakan hukum yang terukur dan akuntabel dengan pembangunan yang berkeadilan dan dialog. Cek opsi ✓ A. Hukum yang terukur menjaga keutuhan wilayah, dan pembangunan yang berkeadilan menghilangkan akar masalah berupa ketimpangan dan rasa ketidakadilan. ✗ B. Operasi militer skala penuh tanpa pendekatan kesejahteraan tidak menyentuh akar masalah. Ia berisiko menimbulkan pelanggaran HAM baru dan justru memperkuat simpati internasional bagi separatis. ✗ C. Referendum kemerdekaan berarti melepas wilayah dan bertentangan dengan prinsip NKRI sebagai bentuk final negara. ✗ D. Menutup seluruh akses informasi melanggar hak atas informasi, menumbuhkan kecurigaan, dan memperkuat narasi separatis. ✗ E. Menjadikan lembaga internasional penengah tunggal mengikis kedaulatan. Padahal internasionalisasi konflik adalah tujuan yang dicari kelompok separatis. Unsur terkait Ancaman bidang politik dan pertahanan; NKRI; keadilan sosial. Soal mengandung dua tuntutan sekaligus: menjaga keutuhan NKRI dan menghilangkan akar masalah. Hanya opsi A yang memenuhi keduanya, yakni hukum untuk menjaga keutuhan dan pembangunan berkeadilan untuk menghapus akar masalah. Ketahanan Nasional #1 Jebakan TWK Opsi B hanya memenuhi tuntutan pertama. Opsi C dan E menghentikan konflik tetapi mengorbankan keutuhan negara. Jawaban yang benar harus memenuhi semua syarat dalam soal. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-006",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Selama puluhan tahun Indonesia mengekspor bijih nikel mentah dengan harga murah, lalu mengimpor kembali produk olahannya dengan harga tinggi. Kebijakan yang paling sejalan dengan penguatan ketahanan ekonomi nasional dalam kasus ini adalah …",
+      "pilihan": {
+        "A": "Mendorong pengolahan bahan mentah di dalam negeri untuk meningkatkan nilai tambah",
+        "B": "Meningkatkan volume ekspor bijih mentah agar devisa negara bertambah lebih cepat",
+        "C": "Menyerahkan pengelolaan tambang sepenuhnya kepada investor asing yang lebih efisien",
+        "D": "Menghentikan seluruh kegiatan pertambangan nasional demi kelestarian lingkungan",
+        "E": "Mengimpor teknologi pengolahan tanpa melibatkan tenaga kerja dalam negeri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Ancaman ekonomi mencakup ketergantungan pada pihak asing, daya saing rendah, dan kebijakan ekonomi yang merugikan rakyat. Mengekspor bahan mentah murah lalu mengimpor produk olahannya dengan harga tinggi berarti nilai tambah dinikmati negara lain. Hilirisasi, yaitu mengolah bahan mentah di dalam negeri, meningkatkan nilai tambah, membuka lapangan kerja, menambah penerimaan negara, dan mendorong alih teknologi. Pasal 33 ayat (3) UUD NRI 1945 mengamanatkan kekayaan alam dipergunakan untuk sebesar-besar kemakmuran rakyat. Cek opsi ✓ A. Pengolahan di dalam negeri memutus pola ekspor murah dan impor mahal, serta memberikan nilai tambah dan lapangan kerja bagi bangsa sendiri. ✗ B. Memperbanyak ekspor bijih mentah mengulang masalah yang sama. Devisa bertambah tetapi kecil dan hanya jangka pendek, sedangkan cadangan alam terkuras. ✗ C. Menyerahkan pengelolaan tambang sepenuhnya kepada investor asing bertentangan dengan penguasaan negara atas kekayaan alam dan mengurangi kedaulatan ekonomi. ✗ D. Menghentikan seluruh pertambangan terlalu ekstrem dan mematikan sumber ekonomi. Yang tepat adalah pengelolaan yang bernilai tambah dan berkelanjutan. ✗ E. Mengimpor teknologi tanpa melibatkan tenaga kerja dalam negeri tidak menghasilkan alih teknologi atau peningkatan SDM, dan malah menciptakan ketergantungan baru. Unsur terkait Ketahanan ekonomi; Pasal 33 UUD NRI 1945; kemandirian ekonomi. Masalah dalam soal adalah nilai tambah yang lari ke luar negeri. Penyelesaian yang sejalan dengan ketahanan ekonomi adalah menahan nilai tambah itu di dalam negeri lewat pengolahan, dan hanya opsi A yang melakukannya. Jebakan TWK Opsi B menggoda karena menjanjikan devisa cepat, tetapi manfaatnya jangka pendek dan mengulang masalah yang ditanyakan. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-007",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Masuknya gaya hidup hedonisme dan individualisme ekstrem akibat arus globalisasi tanpa penyaringan menjadi ancaman non-militer di bidang ideologi. Dampak paling berbahaya dari fenomena tersebut bagi ketahanan nasional adalah …",
+      "pilihan": {
+        "A": "Menurunnya volume ekspor komoditas pertanian ke pasar internasional",
+        "B": "Meningkatnya ketergantungan industri pertahanan terhadap alutsista impor",
+        "C": "Berkurangnya jumlah partisipasi warga negara dalam pelatihan komponen cadangan",
+        "D": "Mengikis norma sosial dan melemahkan konsensus nilai dasar Pancasila dalam bermasyarakat",
+        "E": "Terhambatnya proses alih teknologi digital di sektor pelayanan publik daerah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Ancaman non-militer adalah ancaman yang tidak memakai kekuatan senjata, tetapi dapat melemahkan bangsa dari dalam. Ia hadir di setiap gatra kehidupan: ideologi, politik, ekonomi, sosial budaya, teknologi, serta sumber kekayaan alam dan lingkungan. Pada bidang ideologi, ancaman faktualnya berupa penyebaran paham yang bertentangan dengan Pancasila, seperti komunisme, liberalisme, radikalisme, separatisme, dan hedonisme, serta bergesernya norma masyarakat yang menurunkan rasa bangga dan rasa memiliki sebagai bangsa. Hedonisme menganggap kenikmatan pribadi sebagai nilai hidup tertinggi, sedangkan individualisme mementingkan diri sendiri dan tidak peduli pada orang lain. Keduanya berbenturan langsung dengan gotong royong, kemanusiaan, dan keadilan sosial. Cek opsi ✗ A. Turunnya ekspor komoditas pertanian adalah persoalan perdagangan dan ekonomi. Ia tidak lahir langsung dari perubahan gaya hidup, dan bukan dampak yang khas bagi bidang ideologi. ✗ B. Ketergantungan pada alutsista impor berkaitan dengan kemandirian industri pertahanan. Gaya hidup hedonis tidak menjadi penyebabnya. ✗ C. Partisipasi dalam pelatihan komponen cadangan memang bisa ikut terpengaruh, tetapi itu dampak turunan dan sifatnya sukarela. Opsi ini tidak menyentuh inti ancaman ideologi, yaitu hilangnya nilai bersama. ✓ D. Gaya hidup yang menomorsatukan kesenangan dan kepentingan pribadi mengikis norma sosial, rasa kebersamaan, dan kesepakatan bersama atas nilai Pancasila. Itu adalah kerusakan pada perekat bangsa. ✗ E. Alih teknologi digital di layanan publik daerah adalah persoalan teknologi dan birokrasi, bukan dampak dari pergeseran nilai. Unsur terkait Ancaman non-militer bidang ideologi; ketahanan ideologi. Dua kata kunci soal adalah bidang ideologi dan dampak paling berbahaya bagi ketahanan nasional. Ideologi bekerja pada tataran nilai dan norma, sehingga dampak yang paling berbahaya pun terjadi di tataran itu. Bila norma sosial terkikis dan kesepakatan atas nilai dasar melemah, bangsa kehilangan perekatnya. Ancaman ini berjalan pelan, tetapi akibatnya mendasar. Jebakan TWK Opsi A, B, C, dan E terdengar seperti \"ancaman terhadap ketahanan nasional\", tetapi berada di bidang lain. Cocokkan selalu bidang ancaman dengan bidang dampaknya. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-008",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Pertumbuhan ekonomi nasional cukup tinggi, tetapi kekayaan terkonsentrasi pada segelintir kelompok dan kesenjangan antarwilayah tetap lebar. Konsekuensi paling serius dari kondisi tersebut bagi ketahanan nasional adalah …",
+      "pilihan": {
+        "A": "Meningkatnya penerimaan pajak dari sektor usaha berskala besar",
+        "B": "Bertambahnya jumlah pusat perbelanjaan modern di kota-kota besar",
+        "C": "Tumbuhnya kecemburuan sosial yang dapat memicu disintegrasi bangsa",
+        "D": "Berkurangnya minat masyarakat menabung di lembaga keuangan formal",
+        "E": "Meningkatnya arus wisatawan domestik ke kawasan perkotaan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pertumbuhan ekonomi yang tinggi tidak otomatis berarti kesejahteraan yang merata. Kekayaan yang menumpuk pada segelintir kelompok dan kesenjangan antarwilayah yang lebar bertentangan dengan sila kelima Pancasila dan dengan prinsip Wawasan Nusantara di bidang ekonomi, yaitu mendorong pemerataan pembangunan. Akibatnya timbul kecemburuan sosial dan perasaan dianaktirikan di daerah yang tertinggal. Perasaan ini dapat menjadi bahan bakar konflik, bahkan separatisme. Ketahanan nasional bergantung pada keuletan dan ketangguhan bangsa, dan kesenjangan menggerus kohesi sosial yang menopang keduanya. Cek opsi ✗ A. Naiknya penerimaan pajak dari usaha besar adalah dampak positif bagi fiskal, bukan konsekuensi serius dari kesenjangan. ✗ B. Bertambahnya pusat perbelanjaan di kota besar adalah gejala pembangunan yang terpusat. Ia bukan ancaman bagi ketahanan nasional. ✓ C. Kesenjangan melahirkan kecemburuan sosial, rasa ketidakadilan, dan ketidakpuasan daerah yang dapat berujung pada disintegrasi bangsa. ✗ D. Minat menabung tidak berhubungan langsung dengan kesenjangan dan bukan ancaman serius bagi ketahanan nasional. ✗ E. Arus wisatawan domestik ke kota adalah gejala biasa dan tidak membahayakan ketahanan nasional. Unsur terkait Keadilan sosial; Wawasan Nusantara bidang ekonomi; ketahanan sosial. Soal meminta konsekuensi paling serius bagi ketahanan nasional. Dari semua opsi, hanya kecemburuan sosial yang berpotensi memecah bangsa. Opsi lain berupa gejala ekonomi biasa yang tidak mengancam persatuan. Jebakan TWK Opsi A, B, dan E tampak seperti hal ekonomi yang wajar dan bahkan positif. Cari akibat yang menyangkut persatuan dan keadilan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-009",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Masyarakat di sejumlah wilayah perbatasan darat lebih mudah memperoleh bahan pokok, siaran televisi, dan mata uang dari negara tetangga dibandingkan dari dalam negeri. Kerentanan paling serius dari kondisi tersebut adalah …",
+      "pilihan": {
+        "A": "Meningkatnya kerja sama perdagangan lintas batas yang menguntungkan warga",
+        "B": "Berkurangnya kebutuhan pemerintah membangun infrastruktur di wilayah tersebut",
+        "C": "Bertambahnya pilihan hiburan dan sumber informasi bagi warga perbatasan",
+        "D": "Menurunnya jumlah penduduk yang menetap di kawasan perbatasan negara",
+        "E": "Melemahnya rasa memiliki dan keterikatan warga terhadap negaranya sendiri"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Wilayah perbatasan adalah beranda depan negara. Bila warga lebih mudah memperoleh bahan pokok, siaran televisi, dan mata uang dari negara tetangga daripada dari dalam negeri, terbentuk ketergantungan ekonomi, informasi, dan simbol kedaulatan (mata uang) pada negara lain. Lama-kelamaan rasa memiliki, keterikatan, dan nasionalisme warga terhadap negaranya melemah, dan wilayah itu rawan terhadap pengaruh asing. Jalan keluarnya adalah menghadirkan negara lewat pembangunan wilayah perbatasan: infrastruktur, pasar, listrik, siaran, dan layanan pemerintah. Itu bentuk bela negara non-militer. Kasus Sipadan dan Ligitan, yang diputus Mahkamah Internasional pada 2002 berdasarkan penguasaan efektif, menunjukkan pentingnya kehadiran nyata negara. Cek opsi ✗ A. Kerja sama perdagangan lintas batas yang menguntungkan warga adalah hal yang sah dan positif. Kondisi dalam soal bukan kerja sama setara, melainkan ketergantungan warga pada negara tetangga. ✗ B. Kondisi tersebut justru menunjukkan kebutuhan membangun infrastruktur meningkat, bukan berkurang. ✗ C. Bertambahnya pilihan hiburan dan informasi tampak sebagai manfaat. Bila yang tersedia hanya konten negara tetangga, warga terbentuk orientasinya ke sana, tetapi itu bukan kerentanan yang paling serius. ✗ D. Soal tidak menyebut penurunan penduduk. Warga perbatasan justru tetap bermukim dan beraktivitas di sana. ✓ E. Ketergantungan pada pasokan, siaran, dan mata uang negara tetangga melemahkan rasa memiliki dan keterikatan warga terhadap negaranya sendiri. Unsur terkait Wawasan Nusantara; wilayah perbatasan; nasionalisme; bela negara non-militer. Kerentanan paling serius bukan soal ekonomi semata, melainkan hilangnya ikatan batin warga dengan negara. Bila ikatan itu putus, kedaulatan atas wilayah ikut melemah, dan inilah inti kerentanan yang ditanyakan. Jebakan TWK Opsi A dan C menggambarkan manfaat yang tampak positif. Soal menanyakan kerentanan, jadi cari akibat yang merugikan negara. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-010",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Menguatnya politik identitas, praktik politik uang, dan politisasi SARA dalam kontestasi elektoral merupakan ancaman faktual di bidang politik. Apabila dibiarkan tanpa penegakan hukum yang adil dan transparan, konsekuensi jangka panjang yang paling mengancam demokrasi Pancasila adalah …",
+      "pilihan": {
+        "A": "Berubahnya sistem pemerintahan presidensial menjadi sistem parlementer secara otomatis",
+        "B": "Mendorong apatisme politik masyarakat serta melahirkan tirani minoritas atau diktator mayoritas",
+        "C": "Menghapuskan kewenangan lembaga peradilan dalam memutus perselisihan hasil pemilu",
+        "D": "Meningkatkan ketergantungan anggaran belanja negara terhadap pinjaman luar negeri",
+        "E": "Mengalihkan fungsi partai politik kepada organisasi kemasyarakatan berbasis kedaerahan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ancaman faktual di bidang politik meliputi politik identitas, kampanye hitam, nasionalisme sempit, pragmatisme politik, politik uang, politisasi SARA, apatisme politik dan meningkatnya golput, serta potensi terganggunya netralitas aparatur negara. Bila dibiarkan tanpa penegakan hukum yang transparan dan tidak tebang pilih, rakyat menjadi apatis dan antipati terhadap demokrasi. Cita-cita demokrasi yang bersendikan musyawarah mufakat dan gotong royong dapat berbelok menjadi tirani minoritas atau diktator mayoritas. Cek opsi ✗ A. Sistem pemerintahan presidensial ditetapkan oleh UUD NRI 1945 dan hanya dapat berubah lewat amandemen. Politik uang tidak mengubahnya secara \"otomatis\". ✓ B. Rakyat yang kecewa menjadi apatis, sementara kekuasaan jatuh ke tangan kelompok yang piawai memakai uang dan sentimen identitas. Hasilnya adalah tirani minoritas atau diktator mayoritas. ✗ C. Kewenangan memutus perselisihan hasil pemilu ada pada Mahkamah Konstitusi berdasarkan Pasal 24C ayat (1) UUD NRI 1945. Kecurangan pemilu justru memperbanyak sengketa, bukan menghapus kewenangan itu. ✗ D. Ketergantungan anggaran pada pinjaman luar negeri adalah persoalan fiskal. Politik uang dalam pemilu tidak menjadi sebab langsungnya. ✗ E. Fungsi partai politik diatur undang-undang. Tidak ada hubungan sebab antara politik identitas atau politik uang dengan beralihnya fungsi partai kepada ormas kedaerahan. Unsur terkait Ancaman bidang politik; demokrasi Pancasila (sila keempat). Kalimat soal berpola apabila dibiarkan, konsekuensi jangka panjang yang paling mengancam demokrasi. Jawabannya harus berupa kerusakan pada kualitas demokrasi itu sendiri: partisipasi yang menurun dan kekuasaan yang dikuasai kelompok tertentu. Hanya opsi B yang menggambarkannya. Jebakan TWK Opsi A dan C terdengar \"politis\" karena menyebut sistem pemerintahan dan peradilan pemilu. Keduanya berupa perubahan kelembagaan formal yang diatur konstitusi dan tidak terjadi otomatis. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-011",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Perkembangan teknologi informasi menghadirkan ancaman non-militer berupa serangan siber, pencurian data, serta penyebaran disinformasi masif. Kerentanan struktural yang memperbesar risiko ancaman di bidang teknologi informasi bagi Indonesia adalah …",
+      "pilihan": {
+        "A": "Terbatasnya jumlah pengguna internet dan perangkat seluler di wilayah perkotaan",
+        "B": "Tingginya ketergantungan sebagai konsumen teknologi asing disertai rendahnya literasi keamanan digital",
+        "C": "Ketatnya regulasi perlindungan data pribadi yang menghambat inovasi perusahaan rintisan lokal",
+        "D": "Dominasi produk perangkat lunak buatan dalam negeri yang belum teruji di pasar global",
+        "E": "Rendahnya minat generasi muda dalam memanfaatkan media sosial sebagai sarana komunikasi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Ancaman faktual di bidang IPTEK berupa penyalahgunaan teknologi informasi untuk kejahatan atau serangan siber, penipuan, hoaks, dan ujaran kebencian. Kerentanan strukturalnya adalah kenyataan bahwa sebagian besar masyarakat hanyalah pengguna dan konsumen teknologi, sementara potensi IPTEK anak bangsa yang dapat mencegah ketergantungan pada teknologi asing masih kurang mendapat dukungan. Kerentanan ini diperparah oleh rendahnya literasi keamanan digital, misalnya kewaspadaan terhadap phishing, pengamanan data pribadi, dan kebiasaan memverifikasi informasi. Struktural berarti melekat pada kondisi dasar, bukan insiden sesaat. Cek opsi ✗ A. Penetrasi internet dan perangkat seluler di perkotaan justru tinggi. Lagi pula, jumlah pengguna yang sedikit tidak memperbesar risiko, melainkan menguranginya. ✓ B. Bangsa yang hanya menjadi konsumen teknologi asing bergantung pada sistem yang tidak ia kendalikan. Ditambah pengguna yang kurang melek keamanan digital, celah serangan dan manipulasi menjadi lebar. ✗ C. Regulasi perlindungan data pribadi, seperti UU Nomor 27 Tahun 2022, adalah upaya menutup celah, bukan sumber kerentanan. Menyebutnya sumber kerentanan membalik logika. ✗ D. Kenyataannya yang dominan adalah produk asing, bukan produk perangkat lunak dalam negeri. Opsi ini membalik fakta. ✗ E. Minat generasi muda pada media sosial justru tinggi. Kalaupun rendah, hal itu tidak memperbesar risiko ancaman siber. Unsur terkait Ancaman non-militer bidang teknologi informasi; ketahanan siber. Kata struktural mengarahkan pada kondisi mendasar bangsa, yaitu posisi sebagai konsumen teknologi dan lemahnya literasi keamanan digital. Opsi B menggabungkan keduanya, satu dari sisi penyedia teknologi dan satu dari sisi pengguna. Jebakan TWK Opsi A, C, D, dan E membalik fakta lapangan. Uji setiap opsi dengan satu pertanyaan: apakah pernyataan ini sesuai kenyataan di Indonesia? ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-012",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Indonesia masih mengimpor sebagian besar kebutuhan gandum, kedelai, dan bawang putih, sementara lahan pertanian produktif terus menyusut. Kerentanan paling serius dari kondisi ini terhadap ketahanan nasional adalah …",
+      "pilihan": {
+        "A": "Meningkatnya minat generasi muda untuk bekerja di sektor pertanian modern",
+        "B": "Bertambahnya ragam pilihan pangan yang tersedia bagi konsumen di perkotaan dan dapat disalurkan ke pedesaan",
+        "C": "Gejolak harga global mudah memicu krisis pangan dan keresahan sosial di dalam negeri",
+        "D": "Meningkatnya kebutuhan anggaran subsidi pupuk bagi petani di berbagai daerah",
+        "E": "Menurunnya surplus neraca perdagangan dari sektor komoditas pangan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Pangan termasuk hajat hidup orang banyak. Stabilitas harga kebutuhan pokok merupakan salah satu faktor yang memengaruhi ketahanan nasional. Ketergantungan pada impor pangan strategis, ditambah lahan produktif yang menyusut, membuat Indonesia rentan terhadap gejolak harga global, nilai tukar, kebijakan ekspor negara pemasok, dan gangguan rantai pasok. Ketika harga pangan melonjak, daya beli turun dan keresahan sosial dapat muncul, bahkan krisis pangan. Cek opsi ✗ A. Minat generasi muda bekerja di pertanian modern adalah hal positif, bukan kerentanan. ✗ B. Bertambahnya ragam pilihan pangan adalah manfaat bagi konsumen. Ia bukan kerentanan, dan tidak menjawab persoalan ketergantungan impor. ✓ C. Karena bergantung pada impor, gejolak harga dunia langsung merambat ke dalam negeri. Harga pangan pokok bisa melonjak, memicu krisis pangan dan keresahan sosial. ✗ D. Kebutuhan anggaran subsidi pupuk adalah beban fiskal yang dapat dikelola dan skalanya di bawah krisis pangan, sehingga bukan kerentanan yang paling serius. ✗ E. Untuk komoditas yang disebut soal, Indonesia justru pengimpor, sehingga tidak ada surplus yang bisa menurun. Yang terjadi adalah kebutuhan devisa yang membesar. Dampak neraca perdagangan juga tidak seserius krisis pangan dan keresahan sosial. Unsur terkait Ancaman ekonomi; ketahanan pangan; stabilitas harga kebutuhan pokok. Kata kerentanan paling serius terhadap ketahanan nasional meminta kita mencari dampak yang langsung menyentuh kehidupan rakyat dan stabilitas sosial. Krisis pangan dan keresahan sosial adalah dampak terberat dari ketergantungan impor. Jebakan TWK Opsi D dan E terdengar \"ekonomis\" dan bisa saja terjadi, tetapi skalanya lebih kecil. Pilih dampak yang paling serius bagi ketahanan nasional. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-013",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Pembangunan sistem ekonomi kerakyatan berlandaskan Pasal 33 UUD NRI Tahun 1945 bertujuan mewujudkan kemandirian dan keadilan sosial. Kebijakan ekonomi berikut yang bertentangan dengan prinsip ketahanan ekonomi kerakyatan tersebut adalah …",
+      "pilihan": {
+        "A": "Mengembangkan industri hilirisasi bahan mentah di dalam negeri untuk meningkatkan nilai tambah",
+        "B": "Mewajibkan penggunaan produk dalam negeri dalam pengadaan barang dan jasa pemerintah",
+        "C": "Membangun kemitraan usaha yang setara antara badan usaha besar dengan pelaku UMKM",
+        "D": "Melakukan diversifikasi pangan berbasis kearifan lokal guna mengurangi ketergantungan impor",
+        "E": "Menyerahkan penguasaan sektor strategis air dan energi kepada mekanisme pasar bebas"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Pasal 33 UUD NRI 1945 menyatakan bahwa perekonomian disusun sebagai usaha bersama berdasar asas kekeluargaan (ayat 1), cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh negara (ayat 2), serta bumi, air, dan kekayaan alam di dalamnya dikuasai negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat (ayat 3). Ekonomi kerakyatan bertujuan mewujudkan kemandirian dan kesejahteraan rakyat banyak. Upaya yang selaras dengannya meliputi penguatan BUMN, hilirisasi, kewajiban memakai produk dalam negeri, kemitraan setara dengan UMKM, dan diversifikasi pangan lokal. Ketahanan Nasional #1 Cek opsi ✗ A. Hilirisasi menambah nilai tambah, membuka lapangan kerja, dan mengurangi ekspor bahan mentah. Kebijakan ini selaras dengan ekonomi kerakyatan. ✗ B. Kewajiban memakai produk dalam negeri menciptakan pasar bagi produsen lokal dan UMKM. Kebijakan ini selaras dengan ekonomi kerakyatan. ✗ C. Kemitraan yang setara membuat UMKM tidak tergilas usaha besar. Kebijakan ini selaras dengan ekonomi kerakyatan. ✗ D. Diversifikasi pangan berbasis kearifan lokal mengurangi ketergantungan pada komoditas impor. Kebijakan ini selaras dengan ekonomi kerakyatan. ✓ E. Air dan energi adalah cabang produksi yang menguasai hajat hidup orang banyak. Menyerahkannya kepada pasar bebas bertentangan dengan Pasal 33 ayat (2) dan (3), karena akses rakyat lalu ditentukan oleh kemampuan membeli, bukan oleh prinsip kemakmuran bersama. Unsur terkait Pasal 33 UUD NRI 1945; ketahanan ekonomi; sila kelima Pancasila. Soal berbentuk negatif, yaitu mencari kebijakan yang bertentangan. Empat opsi searah dengan semangat kemandirian dan keadilan sosial, dan satu opsi berlawanan. Satu-satunya yang melepas sektor strategis dari penguasaan negara adalah opsi E. Jebakan TWK Pada soal bentuk \"yang bertentangan\" atau \"kecuali\", jangan terbawa memilih opsi yang paling terdengar baik. Cari yang menyimpang dari prinsip. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-014",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Dalam menyikapi gelombang pengungsi lintas negara yang masuk ke wilayah Indonesia, pemerintah menerapkan kebijakan penampungan sementara berbasis kemanusiaan sembari berkoordinasi dengan UNHCR dan negara asal untuk pemulangan. Pendekatan tersebut mencerminkan sinergi antara politik luar negeri bebas aktif dan bela negara karena …",
+      "pilihan": {
+        "A": "Menyerahkan kedaulatan pengelolaan wilayah perbatasan sepenuhnya kepada lembaga internasional",
+        "B": "Mengutamakan solidaritas kemanusiaan global di atas keselamatan warga negara di dalam negeri",
+        "C": "Menyeimbangkan penghormatan hak asasi manusia secara diplomatis dengan kewaspadaan menjaga stabilitas keamanan domestik",
+        "D": "Menolak seluruh bentuk kerja sama internasional yang berkaitan dengan penanganan isu pengungsi lintas batas",
+        "E": "Menjadikan gelombang pengungsi sebagai sumber tenaga kerja murah untuk mendorong pertumbuhan industri nasional"
+      },
+      "jawaban": "C",
+      "pembahasan": "Konsep kunci Politik luar negeri Indonesia bebas aktif. Pembukaan UUD NRI 1945 mengamanatkan Indonesia ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial, serta menghormati hak asasi manusia yang universal. Di sisi lain, negara berkewajiban melindungi segenap bangsa dan tumpah darah Indonesia, termasuk kedaulatan dan keamanan. Indonesia bukan negara pihak Konvensi Pengungsi 1951, sehingga perannya terbatas pada penampungan sementara dengan koordinasi bersama UNHCR dan negara asal. Pengelolaan yang buruk atas gelombang pengungsi dapat mengancam stabilitas keamanan nasional, misalnya lewat penyelundupan dan perdagangan orang, sehingga isu ini termasuk ancaman non-militer yang ditangani dengan diplomasi dan lembaga terkait. Cek opsi ✗ A. UNHCR hanyalah mitra koordinasi. Kedaulatan atas wilayah dan perbatasan tetap dipegang negara dan tidak diserahkan kepada lembaga internasional. ✗ B. Opsi ini mengorbankan keselamatan warga demi solidaritas global. Padahal kemanusiaan dijalankan tanpa meninggalkan kewajiban negara melindungi warganya sendiri. Ketahanan Nasional #1 ✓ C. Penampungan sementara dan koordinasi dengan UNHCR mencerminkan penghormatan terhadap kemanusiaan dan HAM (sisi bebas aktif). Kewaspadaan terhadap stabilitas keamanan dalam negeri mencerminkan bela negara. ✗ D. Menolak seluruh kerja sama internasional bertentangan dengan sifat aktif politik luar negeri dan dengan fakta bahwa pemerintah justru berkoordinasi dengan UNHCR. ✗ E. Menjadikan pengungsi tenaga kerja murah adalah eksploitasi yang melanggar HAM dan dekat dengan perdagangan orang. Kebijakan seperti itu tidak ada dalam pendekatan kemanusiaan. Unsur terkait Politik luar negeri bebas aktif; bela negara nonfisik; sila kedua Pancasila. Kata kunci soal adalah sinergi antara dua hal, yaitu politik bebas aktif (kemanusiaan, HAM, kerja sama internasional) dan bela negara (menjaga kedaulatan dan keamanan). Jawaban yang tepat harus memuat kedua sisi itu secara seimbang, dan hanya opsi C yang melakukannya. Jebakan TWK Opsi A, B, D, dan E bersifat ekstrem karena mengorbankan salah satu sisi. Soal bertema \"sinergi\" atau \"keseimbangan\" hampir selalu menuntut jawaban yang menggabungkan dua kepentingan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-015",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Banyak partai politik merekrut calon legislatif terutama berdasarkan popularitas dan kemampuan finansial, bukan rekam jejak dan kapasitas. Dalam jangka panjang, kondisi ini paling berpotensi melemahkan ketahanan politik karena …",
+      "pilihan": {
+        "A": "Meningkatkan jumlah partai politik peserta pemilu secara tidak terkendali",
+        "B": "Mendorong perubahan sistem pemilu proporsional terbuka menjadi sistem distrik",
+        "C": "Mengurangi kewenangan Komisi Pemilihan Umum dalam menetapkan daftar calon",
+        "D": "Menghambat pembentukan koalisi pemerintahan setelah pemilu selesai digelar",
+        "E": "Menghasilkan wakil rakyat yang lemah integritas dan rentan terhadap korupsi"
+      },
+      "jawaban": "E",
+      "pembahasan": "Konsep kunci Partai politik berfungsi antara lain sebagai sarana rekrutmen politik dan pendidikan politik. Merekrut calon legislatif berdasarkan popularitas dan kemampuan finansial, bukan rekam jejak dan kapasitas, adalah wujud pragmatisme politik. Biaya politik yang tinggi mendorong terpilihnya wakil rakyat yang mencari pengembalian modal, sehingga rentan melakukan korupsi, sementara kapasitas mereka untuk memperjuangkan aspirasi rakyat lemah. Ketahanan politik adalah kemampuan sistem politik untuk tetap sehat, stabil, dan berintegritas. Cek opsi ✗ A. Jumlah partai peserta pemilu dibatasi syarat verifikasi dalam undang-undang. Kualitas rekrutmen caleg tidak menambah jumlah partai. ✗ B. Sistem pemilu ditentukan oleh undang-undang. Cara partai merekrut caleg tidak otomatis mengubahnya. ✗ C. Kewenangan KPU menetapkan daftar calon diatur undang-undang. Rekrutmen internal partai tidak mengurangi kewenangan itu. ✗ D. Pembentukan koalisi dipengaruhi kalkulasi kepentingan politik, bukan oleh kualitas caleg. ✓ E. Wakil rakyat yang dipilih karena popularitas dan uang cenderung lemah integritas dan kapasitasnya, sehingga mudah tergoda korupsi dan kurang membawa aspirasi rakyat. Unsur terkait Ancaman bidang politik; pragmatisme politik; fungsi partai politik. Ketahanan Nasional #1 Pertanyaannya adalah dampak jangka panjang terhadap ketahanan politik. Kualitas rekrutmen menentukan kualitas wakil rakyat. Wakil rakyat yang lemah integritas menurunkan mutu demokrasi dan kepercayaan publik. Jebakan TWK Opsi A sampai D berupa perubahan teknis atau kelembagaan pemilu yang tidak ada hubungan sebab langsung dengan cara partai merekrut calon. Pilih dampak yang berasal langsung dari penyebabnya. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-016",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Netralitas Aparatur Sipil Negara (ASN), TNI, dan Polri merupakan prinsip krusial dalam menjaga stabilitas politik dan demokrasi. Urgensi menjaga netralitas aparatur negara dalam perspektif bela negara adalah …",
+      "pilihan": {
+        "A": "Membatasi hak politik warga negara yang berprofesi sebagai pelayan publik agar tidak kritis",
+        "B": "Mengurangi beban anggaran negara dalam penyelenggaraan pengawasan pemilihan umum",
+        "C": "Mempercepat proses pergantian kepemimpinan nasional tanpa melalui mekanisme demokrasi",
+        "D": "Mencegah penyalahgunaan instrumen kekuasaan negara yang dapat meruntuhkan persatuan bangsa",
+        "E": "Menjaga jarak antara lembaga pemerintahan dengan aspirasi masyarakat di tingkat daerah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci ASN, TNI, dan Polri adalah alat negara yang melayani seluruh rakyat, bukan kelompok atau partai tertentu. Netralitas ASN diatur dalam UU Nomor 20 Tahun 2023 tentang ASN. Prajurit TNI dilarang terlibat politik praktis menurut UU Nomor 34 Tahun 2004, dan Polri wajib bersikap netral dalam politik menurut UU Nomor 2 Tahun 2002. Aparatur memegang instrumen kekuasaan negara berupa anggaran, birokrasi, kekuatan bersenjata, dan penegakan hukum. Bila instrumen itu dipakai untuk kepentingan politik tertentu, pemilu menjadi tidak adil, masyarakat terbelah, kepercayaan runtuh, dan persatuan bangsa terancam. Cek opsi ✗ A. Netralitas membatasi keterlibatan dalam politik praktis, bukan membungkam sikap kritis. Aparatur tetap memiliki hak pilih dan dapat menyampaikan pendapat lewat jalur yang sah. ✗ B. Efisiensi anggaran bukan tujuan netralitas. Pengawasan pemilu tetap dilakukan oleh lembaga pengawas seperti Bawaslu. ✗ C. Netralitas justru menjaga agar pergantian kepemimpinan berjalan lewat mekanisme demokrasi, yaitu pemilu. ✓ D. Netralitas mencegah penyalahgunaan alat kekuasaan negara untuk memenangkan pihak tertentu, sehingga persatuan bangsa terjaga. ✗ E. Netral tidak berarti menjauh dari rakyat. Aparatur tetap melayani aspirasi masyarakat secara adil dan setara. Unsur terkait Bela negara; sadar berbangsa dan bernegara; stabilitas politik dan demokrasi. Soal meminta urgensi dalam perspektif bela negara, yakni menjaga keutuhan dan persatuan bangsa. Aparatur yang berpihak membuat sebagian rakyat merasa tidak diperlakukan adil, dan itu menggerus persatuan. Opsi D menyebut inti persoalannya, yaitu penyalahgunaan instrumen kekuasaan. Jebakan TWK Opsi A tampak masuk akal karena menyinggung hak politik. Pembatasan bagi aparatur dimaksudkan mencegah penyalahgunaan jabatan, bukan membungkam kritik. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-017",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Ketika negara menghadapi ancaman non-militer berskala nasional seperti pandemi penyakit menular atau krisis pangan ekstrem yang mengancam keselamatan rakyat, prinsip pengerahan unsur pertahanan negara yang tepat adalah …",
+      "pilihan": {
+        "A": "Menempatkan kementerian atau lembaga sipil terkait sebagai unsur utama dengan dukungan kekuatan pertahanan",
+        "B": "Mengalihkan seluruh kendali pemerintahan sipil di pusat dan daerah kepada komando militer darurat",
+        "C": "Menyerahkan penanganan krisis sepenuhnya kepada organisasi kemanusiaan internasional tanpa intervensi negara",
+        "D": "Memfokuskan anggaran negara pada pembelian alutsista guna mengantisipasi dampak sosial krisis",
+        "E": "Membatasi partisipasi masyarakat dan dunia usaha agar penanganan krisis berjalan secara tertutup"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci UU Nomor 3 Tahun 2002 tentang Pertahanan Negara Pasal 7 membedakan dua pola. Menghadapi ancaman militer, TNI menjadi komponen utama dengan dukungan komponen cadangan dan komponen pendukung. Menghadapi ancaman non-militer, lembaga pemerintah di luar bidang pertahanan menjadi unsur utama sesuai bentuk dan sifat ancaman, dengan dukungan unsur-unsur lain dari kekuatan bangsa. Ancaman non-militer tidak dapat dihadapi dengan senjata semata. Contohnya pandemi, di mana sektor kesehatan memimpin dan TNI serta Polri membantu logistik, pengamanan, dan tenaga kesehatan. Cek opsi ✓ A. Kementerian atau lembaga sipil terkait, misalnya sektor kesehatan atau pangan, memimpin penanganan sesuai sifat ancaman, sedangkan kekuatan pertahanan mendukung. ✗ B. Mengalihkan seluruh kendali pemerintahan sipil kepada komando militer mengabaikan prinsip supremasi sipil dan tidak sesuai karakter ancaman. Pandemi dan krisis pangan bukan persoalan yang diselesaikan dengan komando militer. ✗ C. Negara wajib melindungi segenap bangsa. Bantuan organisasi internasional hanya pelengkap, bukan pengganti peran negara. ✗ D. Alutsista dirancang untuk ancaman militer dan tidak menjawab kebutuhan penanganan pandemi atau krisis pangan, misalnya layanan kesehatan dan distribusi pangan. ✗ E. Sistem pertahanan dan keamanan rakyat semesta (Pasal 30 UUD NRI 1945) justru melibatkan seluruh warga, wilayah, dan sumber daya nasional. Penanganan krisis membutuhkan partisipasi masyarakat dan dunia usaha, bukan pembatasan. Unsur terkait Sishankamrata; pertahanan nirmiliter; ancaman non-militer. Kuncinya ada pada kalimat sesuai bentuk dan sifat ancaman. Pandemi bersifat kesehatan, krisis pangan bersifat pertanian dan distribusi, sehingga yang memimpin adalah lembaga yang menguasai bidang itu, dibantu kekuatan pertahanan. Jebakan TWK Opsi B dan D memberi kesan \"tegas\" dan \"siap siaga\", tetapi salah sasaran. Selalu sesuaikan alat penanganan dengan jenis ancamannya. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-018",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Penyebaran ideologi transnasional yang menolak Pancasila kini banyak menyasar pelajar melalui konten keagamaan, gim, dan komunitas daring yang tampak tidak berbahaya. Dampak paling berbahaya dari pola penyebaran tersebut bagi ketahanan ideologi adalah …",
+      "pilihan": {
+        "A": "Menurunnya minat pelajar terhadap kegiatan ekstrakurikuler keagamaan di sekolah",
+        "B": "Meningkatnya pengeluaran rumah tangga untuk membeli perangkat gawai dan kuota",
+        "C": "Bergesernya fokus kurikulum nasional dari pendidikan karakter ke literasi digital",
+        "D": "Tertanamnya sikap menolak dasar negara sejak usia dini secara tidak disadari",
+        "E": "Berkurangnya kepercayaan investor asing terhadap stabilitas pendidikan nasional"
+      },
+      "jawaban": "D",
+      "pembahasan": "Konsep kunci Penyebaran ideologi transnasional yang menolak Pancasila, seperti radikalisme dan ekstremisme, termasuk ancaman non-militer bidang ideologi. Cara penyebarannya halus: lewat konten keagamaan, gim, dan komunitas daring yang tampak tidak berbahaya. Pelajar menjadi sasaran karena identitas dan daya kritis mereka masih berkembang. Pola yang bertahap dan tidak kentara membuat paham itu tertanam tanpa disadari. Hal ini berbenturan dengan nilai dasar bela negara, yakni setia kepada Pancasila sebagai ideologi negara. Cek opsi ✗ A. Penyebaran lewat konten keagamaan tidak berarti minat pada kegiatan keagamaan menurun. Opsi ini juga bukan inti bahaya ideologis. ✗ B. Pengeluaran rumah tangga adalah dampak ekonomi yang sifatnya sekunder dan tidak menyentuh ideologi. ✗ C. Arah kurikulum adalah kebijakan pendidikan, bukan dampak penyebaran ideologi. Literasi digital sendiri justru bagian dari upaya penangkalan. ✓ D. Paham yang menolak dasar negara tertanam sejak muda tanpa disadari, sehingga generasi penerus berpotensi menolak Pancasila. ✗ E. Kepercayaan investor adalah dampak ekonomi yang jauh dan tidak langsung. Unsur terkait Ketahanan ideologi; nilai dasar bela negara (setia kepada Pancasila). Frasa tampak tidak berbahaya menunjuk pada penyusupan yang tidak disadari, dan frasa menyasar pelajar menunjuk pada generasi penerus. Opsi D memadukan keduanya: sikap menolak dasar negara yang tertanam sejak usia dini dan tidak disadari. Jebakan TWK Opsi A, B, C, dan E sama-sama terdengar berkaitan dengan pelajar atau pendidikan, tetapi tidak menjawab dampak ideologis, padahal itulah yang ditanyakan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-019",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Korupsi dalam proyek infrastruktur dasar seperti jalan, sekolah, dan jembatan tidak hanya merugikan keuangan negara. Dampak korupsi tersebut yang paling melemahkan ketahanan nasional adalah …",
+      "pilihan": {
+        "A": "Meningkatnya jumlah perkara yang harus ditangani pengadilan tindak pidana korupsi",
+        "B": "Merosotnya kualitas layanan publik dan kepercayaan rakyat terhadap negara",
+        "C": "Bertambahnya kebutuhan anggaran untuk sosialisasi gerakan antikorupsi nasional",
+        "D": "Berkurangnya minat kontraktor asing untuk mengikuti tender proyek pemerintah",
+        "E": "Meningkatnya beban kerja auditor internal di kementerian dan lembaga negara"
+      },
+      "jawaban": "B",
+      "pembahasan": "Konsep kunci Korupsi di proyek infrastruktur dasar seperti jalan, sekolah, dan jembatan tidak hanya merugikan keuangan negara. Dana yang bocor membuat mutu pekerjaan buruk: jalan cepat rusak, gedung sekolah tidak layak, jembatan rapuh dan membahayakan keselamatan. Layanan publik merosot dan masyarakat kehilangan kepercayaan kepada negara. Kepercayaan rakyat adalah modal sosial utama ketahanan nasional. Kebocoran anggaran pembangunan juga termasuk ancaman ekonomi pada tataran makro. Ketahanan Nasional #1 Cek opsi ✗ A. Bertambahnya perkara di pengadilan Tipikor menandakan penegakan hukum sedang berjalan. Itu dampak teknis, bukan hal yang melemahkan ketahanan nasional. ✓ B. Kualitas layanan publik menurun dan rakyat tidak lagi percaya kepada negara. Keduanya langsung menggerus legitimasi dan daya tahan bangsa. ✗ C. Tambahan anggaran sosialisasi antikorupsi adalah dampak administratif yang kecil. ✗ D. Minat kontraktor asing mengikuti tender tidak berkaitan langsung dengan kesejahteraan dan kepercayaan rakyat. ✗ E. Beban kerja auditor internal adalah dampak administratif di dalam birokrasi. Unsur terkait Ancaman faktual; integritas dan antikorupsi; ketahanan nasional. Kalimat tidak hanya merugikan keuangan negara mengarahkan pada dampak non-finansial. Dampak paling melemahkan ketahanan nasional adalah yang menyentuh rakyat, yaitu mutu layanan publik dan kepercayaan kepada negara. Jebakan TWK Opsi A, C, dan E berupa dampak teknis atau administratif di internal lembaga. Soal menanyakan dampak yang dirasakan rakyat dan memengaruhi ketahanan bangsa. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "SAHATU-TWK-KETAHANAN-01-020",
+      "kategori": "TWK",
+      "subkategori": "Ketahanan Nasional",
+      "pertanyaan": "Kebocoran data kependudukan dalam jumlah besar membuat data jutaan warga diperjualbelikan di forum daring. Dalam perspektif ketahanan nasional, implikasi paling serius dari kejadian ini adalah …",
+      "pilihan": {
+        "A": "Terbukanya celah penipuan, manipulasi, dan ancaman terhadap kedaulatan data negara",
+        "B": "Meningkatnya biaya langganan layanan internet bagi masyarakat umum di perkotaan",
+        "C": "Menurunnya jumlah pengguna aplikasi layanan publik berbasis digital di daerah",
+        "D": "Bertambahnya kebutuhan pegawai administrasi kependudukan di tingkat kecamatan",
+        "E": "Melambatnya pertumbuhan jumlah perusahaan rintisan teknologi milik dalam negeri"
+      },
+      "jawaban": "A",
+      "pembahasan": "Konsep kunci Data kependudukan, seperti NIK, nomor KK, alamat, dan data biometrik, adalah aset strategis negara sekaligus hak pribadi warga yang dilindungi UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. Kebocorannya membuka peluang penipuan, pemalsuan identitas, pinjaman daring ilegal, serta manipulasi dan penyebaran hoaks yang menyasar kelompok tertentu. Data jutaan warga yang jatuh ke tangan pihak lain, termasuk pihak asing, juga mengancam kedaulatan data, yakni kemampuan negara mengendalikan data di wilayahnya. Hal ini termasuk ancaman di bidang teknologi informasi, yaitu serangan siber dan pencurian data. Cek opsi ✓ A. Data yang bocor dapat dipakai untuk menipu, memanipulasi, dan mengancam kedaulatan data negara. Itu implikasi yang menyentuh keamanan warga sekaligus negara. ✗ B. Biaya langganan internet ditentukan penyedia layanan dan tidak berhubungan dengan kebocoran data. ✗ C. Kepercayaan pengguna layanan digital bisa turun, tetapi itu dampak turunan. Implikasi yang paling serius adalah penyalahgunaan data dan ancaman terhadap kedaulatan data. ✗ D. Kebocoran data tidak menambah kebutuhan pegawai administrasi kependudukan. ✗ E. Tidak ada hubungan sebab antara kebocoran data kependudukan dan lambatnya pertumbuhan perusahaan rintisan. Ketahanan Nasional #1 Unsur terkait Ancaman non-militer bidang teknologi informasi; pelindungan data pribadi; kedaulatan data. Dalam perspektif ketahanan nasional, yang paling serius adalah implikasi yang menyangkut keamanan warga dan kedaulatan negara. Opsi A menyebut keduanya sekaligus: penipuan dan manipulasi yang menimpa warga, serta ancaman kedaulatan data. Jebakan TWK Opsi B, D, dan E tidak berhubungan dengan kebocoran data. Opsi C tampak masuk akal tetapi hanya dampak turunan. ✓ Jawaban: A Ketahanan Nasional #1 Penutup Grup belajar WhatsApp: link ada di folder paket ini.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Bela Negara\\Ketahanan Nasional Paket 1.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          25,
+          26,
+          27
+        ],
+        "collectionId": "sahatu-twk",
+        "collectionName": "Paket TWK Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}
