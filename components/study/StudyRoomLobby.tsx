@@ -143,6 +143,7 @@ export default function StudyRoomLobby({
 
   // Voice & Speaker state (supports listening WITHOUT turning on mic!)
   const [micEnabled, setMicEnabled] = useState(false);
+  const [micLoading, setMicLoading] = useState(false);
   const [speakerMuted, setSpeakerMuted] = useState(false);
   const [activeSpeakers, setActiveSpeakers] = useState<string[]>([]);
 
@@ -441,6 +442,7 @@ export default function StudyRoomLobby({
   };
 
   const toggleMicrophone = async () => {
+    if (micLoading) return;
     if (micEnabled) {
       localStreamRef.current?.getTracks().forEach((track) => track.stop());
       localStreamRef.current = null;
@@ -453,6 +455,8 @@ export default function StudyRoomLobby({
       setError('Browser tidak mendukung microphone room.');
       return;
     }
+    setMicLoading(true);
+    setError('');
     try {
       const stream = await navigator.mediaDevices.getUserMedia({
         audio: {
@@ -478,6 +482,8 @@ export default function StudyRoomLobby({
       });
     } catch {
       setError('Akses microphone ditolak atau perangkat microphone tidak tersedia.');
+    } finally {
+      setMicLoading(false);
     }
   };
 
@@ -1693,16 +1699,25 @@ export default function StudyRoomLobby({
           {/* Mic Toggle */}
           <button
             type="button"
+            disabled={micLoading}
             onClick={() => void toggleMicrophone()}
             title="Mic khusus room/lobby ini — terdengar oleh sesama peserta room"
-            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
+            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors disabled:opacity-70 ${
               micEnabled
                 ? 'bg-success text-on-success'
                 : 'bg-surface-2 text-ink hover:bg-primary-soft'
             }`}
           >
-            {micEnabled ? <Mic className="h-3.5 w-3.5" /> : <MicOff className="h-3.5 w-3.5" />}
-            <span className="hidden sm:inline">{micEnabled ? 'Mic Aktif' : 'Buka Mic'}</span>
+            {micLoading ? (
+              <Loader2 className="h-3.5 w-3.5 animate-spin" />
+            ) : micEnabled ? (
+              <Mic className="h-3.5 w-3.5" />
+            ) : (
+              <MicOff className="h-3.5 w-3.5" />
+            )}
+            <span className="hidden sm:inline">
+              {micLoading ? 'Membuka...' : micEnabled ? 'Mic Aktif' : 'Buka Mic'}
+            </span>
           </button>
 
           {/* In-app Tab Share Toggle */}
@@ -1736,46 +1751,53 @@ export default function StudyRoomLobby({
         </div>
       </div>
 
-      {/* Screen Share Stage (Zoom-like presentation frame) */}
-      {hasActiveScreen && (
+      {/* Shared View Stage — NO hall-of-mirrors self-preview for Host! */}
+      {isSharingScreen ? (
+        <div className="rounded-[20px] border border-primary/30 bg-inverse text-on-inverse px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="w-2.5 h-2.5 rounded-full bg-secondary animate-pulse shrink-0" />
+            <div className="min-w-0">
+              <p className="text-xs sm:text-sm font-bold truncate">
+                Layar aplikasi sedang dibagikan ke semua peserta
+              </p>
+              <p className="text-[11px] text-white/75">
+                Pratinjau diri disembunyikan agar tidak berbayang. Peserta tetap bisa mengklik jawaban di soal yang tampil.
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={stopScreenShare}
+            className="px-4 py-1.5 rounded-full bg-danger hover:opacity-90 text-on-danger text-xs font-semibold cursor-pointer shrink-0"
+          >
+            Stop Bagikan
+          </button>
+        </div>
+      ) : hasActiveScreen ? (
         <div className="rounded-[24px] overflow-hidden border border-inverse bg-inverse text-on-inverse">
           <div className="flex items-center justify-between gap-2 px-4 py-2 border-b border-white/10">
             <span className="inline-flex items-center gap-2 text-xs font-semibold">
               <span className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
-              {isSharingScreen
-                ? 'Kamu sedang membagikan layar'
-                : `Layar dibagikan oleh ${remoteScreenPresenter || 'Peserta'}`}
+              Menampilkan layar {remoteScreenPresenter || 'Host'} (klik jawaban tetap aktif di bawah)
             </span>
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={handleFullscreenScreen}
-                className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold cursor-pointer"
-              >
-                <Maximize2 className="w-3.5 h-3.5" /> Layar Penuh
-              </button>
-              {isSharingScreen && (
-                <button
-                  type="button"
-                  onClick={stopScreenShare}
-                  className="px-3 py-1 rounded-full bg-danger text-on-danger text-xs font-semibold cursor-pointer"
-                >
-                  Stop
-                </button>
-              )}
-            </div>
+            <button
+              type="button"
+              onClick={handleFullscreenScreen}
+              className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold cursor-pointer"
+            >
+              <Maximize2 className="w-3.5 h-3.5" /> Layar Penuh
+            </button>
           </div>
           <div className="w-full max-h-[60vh] bg-black flex items-center justify-center">
             <video
               ref={screenVideoRef}
               autoPlay
               playsInline
-              muted={isSharingScreen}
               className="w-full max-h-[60vh] object-contain"
             />
           </div>
         </div>
-      )}
+      ) : null}
 
       <div className="grid flex-1 gap-4 lg:grid-cols-[minmax(0,1fr)_300px] items-start">
         {mode === 'waiting' ? (
