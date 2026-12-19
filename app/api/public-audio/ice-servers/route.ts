@@ -40,7 +40,7 @@ export async function GET(request: Request) {
     .replace(/^https?:\/\//i, '')
     .replace(/\.metered\.live\/?$/i, '')
     .replace(/\/$/, '');
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(appName)) {
+  if (!/^[a-z0-9_-]+$/i.test(appName)) {
     return json({ error: 'Nama app Metered tidak valid. Periksa METERED_APP_NAME di Vercel.' }, 500);
   }
 
