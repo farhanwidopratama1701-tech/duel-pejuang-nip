@@ -35,7 +35,7 @@ export type TryoutFocusCluster =
   | 'tkp_pelayanan'
   | 'tkp_profesional'
   | 'tkp_sosbud';
-export type TryoutSourcePool = 'all' | 'yudi' | 'mixed' | 'irittech';
+export type TryoutSourcePool = 'all' | 'yudi' | 'mixed' | 'sahatu-tiu' | 'sahatu-twk' | 'irittech';
 export type AnswerStatus = 'unanswered' | 'answered' | 'flagged';
 
 export const TRYOUT_SOURCE_INFO: Record<
@@ -56,6 +56,16 @@ export const TRYOUT_SOURCE_INFO: Record<
     label: 'Campuran (Lama + Yudi)',
     shortLabel: 'Campuran',
     hint: 'Gabungan 50% soal CPNS by Yudi + 50% soal Model Lama dalam 1 paket 110 soal.',
+  },
+  'sahatu-tiu': {
+    label: 'Paket TIU Sahatu / Tegar Indera Hidayat',
+    shortLabel: 'Sahatu · TIU',
+    hint: 'Soal TIU dari paket Sahatu/Tegar (1.656 soal). Pada tryout penuh, paket ini mengisi bagian TIU; pilar lain memakai Model Lama.',
+  },
+  'sahatu-twk': {
+    label: 'Paket TWK Sahatu / Tegar Indera Hidayat',
+    shortLabel: 'Sahatu · TWK',
+    hint: 'Soal TWK dari paket Sahatu/Tegar (989 soal). Pada tryout penuh, paket ini mengisi bagian TWK; pilar lain memakai Model Lama.',
   },
   irittech: {
     label: 'Irit Tech ID · SKB Prakom',

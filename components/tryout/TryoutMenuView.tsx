@@ -579,7 +579,7 @@ export default function TryoutMenuView({
               </div>
             )}
 
-            {/* Sumber Soal SKD: Model Lama vs CPNS by Yudi vs Campuran */}
+            {/* Sumber Soal SKD: bank lama, Yudi, dan paket Sahatu/Tegar */}
             {isSkdSelected && (
               <div className="mt-3 pt-3 border-t border-line">
                 <div className="flex items-center justify-between gap-2 mb-2">
@@ -591,8 +591,8 @@ export default function TryoutMenuView({
                     Tetap {activeModeCfg.composition.TOTAL} soal
                   </span>
                 </div>
-                <div className="grid grid-cols-3 gap-1.5">
-                  {(['all', 'yudi', 'mixed'] as TryoutSourcePool[]).map((srcKey) => {
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+                  {(['all', 'yudi', 'mixed', 'sahatu-tiu', 'sahatu-twk'] as TryoutSourcePool[]).map((srcKey) => {
                     const info = TRYOUT_SOURCE_INFO[srcKey];
                     const isSrcActive = selectedSource === srcKey;
                     return (
@@ -609,7 +609,7 @@ export default function TryoutMenuView({
                           isSrcActive
                             ? srcKey === 'yudi'
                               ? 'border-warning bg-warning-soft text-on-warning-soft shadow-sm'
-                              : srcKey === 'mixed'
+                              : srcKey === 'mixed' || srcKey.startsWith('sahatu-')
                                 ? 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
                                 : 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
                             : 'border-line bg-surface-2 text-ink-2 hover:bg-primary-soft/60'
@@ -935,7 +935,7 @@ export default function TryoutMenuView({
                         {srcTag && (
                           <span
                             className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded ${
-                              sesi.sourcePool === 'yudi' || sesi.sourcePool === 'irittech'
+                              sesi.sourcePool === 'yudi' || sesi.sourcePool === 'irittech' || sesi.sourcePool?.startsWith('sahatu-')
                                 ? 'bg-warning-soft text-on-warning-soft'
                                 : 'bg-primary-soft text-on-primary-soft'
                             }`}

@@ -796,7 +796,11 @@ export function selectQuestionsLocal(
       (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
     );
     const yudiPool = skdPool.filter(isYudiTryoutQuestion);
-    const legacyPool = skdPool.filter((q) => !isYudiTryoutQuestion(q));
+    const legacyPool = skdPool.filter(
+      (q) => !isYudiTryoutQuestion(q) && q.sourceCollection !== 'sahatu-tiu' && q.sourceCollection !== 'sahatu-twk'
+    );
+    const sahatuTiuPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-tiu');
+    const sahatuTwkPool = skdPool.filter((q) => q.sourceCollection === 'sahatu-twk');
 
     const pickFromPool = (pool: TryoutQuestion[], kat: Kategori, count: number): TryoutQuestion[] => {
       if (count <= 0 || pool.length === 0) return [];
@@ -818,7 +822,7 @@ export function selectQuestionsLocal(
         if (picked.length < count) {
           const pickedIds = new Set(picked.map((q) => q.id));
           const extra = pickFromPool(
-            skdPool.filter((q) => !pickedIds.has(q.id)),
+            legacyPool.filter((q) => !pickedIds.has(q.id)),
             kat,
             count - picked.length
           );
@@ -835,7 +839,7 @@ export function selectQuestionsLocal(
         if (combined.length < count) {
           const pickedIds = new Set(combined.map((q) => q.id));
           const extra = pickFromPool(
-            skdPool.filter((q) => !pickedIds.has(q.id)),
+            legacyPool.filter((q) => !pickedIds.has(q.id)),
             kat,
             count - combined.length
           );
@@ -843,7 +847,22 @@ export function selectQuestionsLocal(
         }
         return combined;
       }
-      return pickFromPool(skdPool, kat, count);
+      if (sourcePool === 'sahatu-tiu' || sourcePool === 'sahatu-twk') {
+        const sourcePilar = sourcePool === 'sahatu-tiu' ? 'TIU' : 'TWK';
+        const sourceQuestions = sourcePool === 'sahatu-tiu' ? sahatuTiuPool : sahatuTwkPool;
+        const pool = kat === sourcePilar ? sourceQuestions : legacyPool;
+        const picked = pickFromPool(pool, kat, count);
+        if (picked.length < count) {
+          const pickedIds = new Set(picked.map((q) => q.id));
+          return [...picked, ...pickFromPool(
+            legacyPool.filter((q) => !pickedIds.has(q.id)),
+            kat,
+            count - picked.length
+          )];
+        }
+        return picked;
+      }
+      return pickFromPool(legacyPool, kat, count);
     };
 
     const selectedTWK = pickPilar('TWK', composition.TWK);
