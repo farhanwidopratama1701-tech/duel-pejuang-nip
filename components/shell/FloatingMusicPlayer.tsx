@@ -12,6 +12,11 @@ import {
   VolumeX,
   X,
 } from 'lucide-react';
+import {
+  broadcastPublicMusic,
+  getPublicAudioState,
+  subscribePublicMusic,
+} from '@/lib/publicAudio';
 
 interface SavedTrack {
   videoId: string;
@@ -188,12 +193,18 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
   const [volume, setVolume] = useState(65);
   const [muted, setMuted] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const [sharedByLabel, setSharedByLabel] = useState('');
   const [playerReady, setPlayerReady] = useState(false);
   const [hydrated, setHydrated] = useState(false);
 
   const iframeHostRef = useRef<HTMLDivElement | null>(null);
   const playerRef = useRef<YTPlayerInstance | null>(null);
   const pendingVideoRef = useRef<{ videoId: string; autoplay: boolean } | null>(null);
+  const playerReadyRef = useRef(false);
+
+  useEffect(() => {
+    playerReadyRef.current = playerReady;
+  }, [playerReady]);
 
   // Hydrate saved state on mount
   useEffect(() => {
@@ -209,6 +220,36 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
     const onToggle = () => setExpanded((prev) => !prev);
     window.addEventListener('dpn-toggle-yt-music', onToggle);
     return () => window.removeEventListener('dpn-toggle-yt-music', onToggle);
+  }, []);
+
+  // Listen for music shared over Sound Public (no mic required!)
+  useEffect(() => {
+    return subscribePublicMusic((payload) => {
+      const track: SavedTrack = {
+        videoId: payload.videoId,
+        title: payload.title,
+        author: payload.author,
+        thumbnail: payload.thumbnail,
+        url: `https://www.youtube.com/watch?v=${payload.videoId}`,
+      };
+      setErrorMsg('');
+      setSharedByLabel(`Dari ${payload.senderName} (Sound Public)`);
+      setCurrentTrack(track);
+      setRecentTracks((prev) => {
+        const filtered = prev.filter((item) => item.videoId !== track.videoId);
+        return [track, ...filtered].slice(0, 6);
+      });
+      const p = playerRef.current;
+      if (p && playerReadyRef.current) {
+        if (payload.isPlaying) {
+          p.loadVideoById(track.videoId);
+        } else {
+          p.pauseVideo();
+        }
+      } else {
+        pendingVideoRef.current = { videoId: track.videoId, autoplay: payload.isPlaying };
+      }
+    });
   }, []);
 
   // Persist changes
@@ -308,6 +349,7 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
       setIsLoadingMeta(false);
 
       setCurrentTrack(track);
+      setSharedByLabel('');
       setRecentTracks((prev) => {
         const filtered = prev.filter((item) => item.videoId !== track.videoId);
         return [track, ...filtered].slice(0, 6);
@@ -319,6 +361,17 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
       } else {
         pendingVideoRef.current = { videoId: track.videoId, autoplay: true };
       }
+
+      const pub = getPublicAudioState();
+      if (pub.speakerOn || pub.micOn) {
+        broadcastPublicMusic({
+          videoId: track.videoId,
+          title: track.title,
+          author: track.author,
+          thumbnail: track.thumbnail,
+          isPlaying: true,
+        });
+      }
     },
     [playerReady]
   );
@@ -326,11 +379,22 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
   const togglePlayPause = () => {
     const p = playerRef.current;
     if (!p || !currentTrack) return;
+    const nextPlaying = !isPlaying;
     if (isPlaying) {
       p.pauseVideo();
     } else {
       setErrorMsg('');
       p.playVideo();
+    }
+    const pub = getPublicAudioState();
+    if (pub.speakerOn || pub.micOn) {
+      broadcastPublicMusic({
+        videoId: currentTrack.videoId,
+        title: currentTrack.title,
+        author: currentTrack.author,
+        thumbnail: currentTrack.thumbnail,
+        isPlaying: nextPlaying,
+      });
     }
   };
 
@@ -345,6 +409,7 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
     setPlayerReady(false);
     setIsPlaying(false);
     setCurrentTrack(null);
+    setSharedByLabel('');
     setErrorMsg('');
   };
 
@@ -442,7 +507,9 @@ export default function FloatingMusicPlayer({ fullscreen = false }: FloatingMusi
                   <p className="font-display font-extrabold text-xs text-ink truncate">
                     {currentTrack.title}
                   </p>
-                  <p className="text-[11px] text-ink-2 truncate">{currentTrack.author}</p>
+                  <p className="text-[11px] text-ink-2 truncate">
+                    {sharedByLabel ? `${currentTrack.author} · ${sharedByLabel}` : currentTrack.author}
+                  </p>
                 </div>
                 <button
                   type="button"

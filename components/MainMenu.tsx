@@ -13,6 +13,10 @@ import {
   Music,
   Volume2,
   VolumeX,
+  Headphones,
+  Mic,
+  MicOff,
+  Loader2,
   Flame,
   CheckCircle2,
   Gift,
@@ -39,6 +43,13 @@ import {
 import RankBadge from './RankBadge';
 import PlayerAvatar from './PlayerAvatar';
 import { playSound, isSoundMuted, setSoundMuted, isBgmMuted, setBgmMuted } from '@/lib/soundEffects';
+import {
+  getPublicAudioState,
+  subscribePublicAudioState,
+  togglePublicMic,
+  togglePublicSpeaker,
+  type PublicAudioState,
+} from '@/lib/publicAudio';
 
 const HeroShowcaseScene = dynamic(() => import('./HeroShowcaseScene'));
 
@@ -83,6 +94,11 @@ export default function MainMenu({
   const lite3d = useLite3dMode();
   const [muted, setMuted] = useState(false);
   const [bgmMuted, setBgmMutedState] = useState(false);
+  const [pubAudio, setPubAudio] = useState<PublicAudioState>(() => getPublicAudioState());
+
+  useEffect(() => {
+    return subscribePublicAudioState(setPubAudio);
+  }, []);
   const [dailyState, setDailyState] = useState<DailyMissionState | null>(null);
   const [studyStreak, setStudyStreak] = useState<StudyStreakState | null>(null);
 
@@ -166,6 +182,60 @@ export default function MainMenu({
           >
             <Box className="w-3.5 h-3.5" />
             <span className="text-[9px] font-bold leading-none mt-0.5">{lite3d ? '2D' : '3D'}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              if (!muted) playSound('click');
+              togglePublicSpeaker(profile.nickname || 'Pejuang');
+            }}
+            aria-label={pubAudio.speakerOn ? 'Matikan Sound Public' : 'Aktifkan Sound Public (dengar lagu & suara tanpa open mic)'}
+            aria-pressed={pubAudio.speakerOn}
+            title={pubAudio.speakerOn ? 'Sound Public: Aktif (mendengar)' : 'Sound Public: Nonaktif (dengar tanpa open mic)'}
+            className={`relative w-10 h-10 sm:w-11 sm:h-11 rounded-full border flex items-center justify-center transition-colors cursor-pointer ${
+              pubAudio.speakerOn
+                ? 'bg-emerald-600 border-emerald-700 text-white hover:bg-emerald-700'
+                : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
+            }`}
+          >
+            <Headphones className="w-4 h-4" />
+            {pubAudio.speakerOn && pubAudio.activeSpeakers > 0 && (
+              <span className="absolute -top-0.5 -right-0.5 min-w-[16px] h-4 px-1 rounded-full bg-warning text-slate-950 text-[9px] font-black flex items-center justify-center tabular-nums">
+                {pubAudio.activeSpeakers}
+              </span>
+            )}
+          </button>
+          <button
+            type="button"
+            disabled={pubAudio.micLoading}
+            onClick={() => {
+              if (!muted) playSound('click');
+              void togglePublicMic(profile.nickname || 'Pejuang');
+            }}
+            aria-label={pubAudio.micOn ? 'Matikan Mic Public' : 'Aktifkan Mic Public'}
+            aria-pressed={pubAudio.micOn}
+            title={
+              pubAudio.error
+                ? pubAudio.error
+                : pubAudio.micOn
+                  ? 'Mic Public: Aktif'
+                  : 'Mic Public: Nonaktif'
+            }
+            className={`w-10 h-10 sm:w-11 sm:h-11 rounded-full border flex items-center justify-center transition-colors cursor-pointer disabled:opacity-60 ${
+              pubAudio.micOn
+                ? 'bg-emerald-600 border-emerald-700 text-white hover:bg-emerald-700'
+                : pubAudio.error
+                  ? 'bg-danger-soft border-danger/30 text-danger'
+                  : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
+            }`}
+          >
+            {pubAudio.micLoading ? (
+              <Loader2 className="w-4 h-4 animate-spin" />
+            ) : pubAudio.micOn ? (
+              <Mic className="w-4 h-4" />
+            ) : (
+              <MicOff className="w-4 h-4" />
+            )}
           </button>
           <button
             type="button"
