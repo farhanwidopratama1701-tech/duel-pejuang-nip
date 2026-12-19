@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-analitis-paket-3-meja-bundar-dan-meja-persegi-20",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Alfi, Bayu, Citra, Dodi, Erna, dan Fajar, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Alfi duduk berhadapan dengan Dodi. (2) Erna duduk tepat di sebelah kiri Alfi. (3) Bayu duduk tepat di antara Dodi dan Erna. (4) Citra tidak duduk bersebelahan dengan Dodi. Siapa yang duduk tepat di sebelah kanan Alfi?",
+      "pilihan": {
+        "A": "Fajar",
+        "B": "Citra",
+        "C": "Bayu",
+        "D": "Erna",
+        "E": "Dodi"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 1 · Pola 1: Meja bundar 6 kursi · Mudah Maksud soal Susun keenam orang di meja bundar, lalu lihat kursi di kanan Alfi. Diketahui • Alfi ↔ Dodi (berhadapan) • Erna = kiri Alfi • Bayu di antara Dodi dan Erna • Citra tidak di sebelah Dodi Ditanya: orang di kanan Alfi. Penyelesaian\n1. Taruh Alfi di kursi atas dan Dodi di kursi bawah (berhadapan). Kiri Alfi ada di sisi kanan gambar, jadi Erna di kanan-atas gambar.\n2. Bayu di antara Dodi dan Erna, jadi Bayu di kursi kanan-bawah gambar. Tersisa dua kursi di sisi kiri gambar untuk Citra dan Fajar.\n3. Citra tidak boleh bersebelahan dengan Dodi, jadi Citra di kiri-atas gambar (sebelah Alfi) dan Fajar di kiri-bawah. Kursi kiri-atas gambar adalah kanan Alfi. Jalan pintas: Petunjuk “tidak bersebelahan” selalu dipakai terakhir, untuk memilih di antara dua kursi yang tersisa. ✓ Jawaban: B. Citra Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Gani, Hesti, Ivan, Juwita, Krisna, dan Lala, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Hesti duduk tepat di sebelah kanan Gani. (2) Krisna duduk berhadapan dengan Hesti. (3) Ivan duduk tepat di sebelah kiri Krisna. (4) Lala tidak duduk bersebelahan dengan Gani. Siapa yang duduk berhadapan dengan Juwita?",
+      "pilihan": {
+        "A": "Gani",
+        "B": "Hesti",
+        "C": "Ivan",
+        "D": "Lala",
+        "E": "Krisna © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 2 · Pola 1: Meja bundar 6 kursi · Mudah Maksud soal Susun keenam orang, lalu lihat kursi di seberang Juwita. Diketahui • Hesti = kanan Gani • Krisna ↔ Hesti • Ivan = kiri Krisna • Lala tidak di sebelah Gani Ditanya: orang yang berhadapan dengan Juwita. Penyelesaian\n1. Taruh Gani di atas. Kanan Gani ada di sisi kiri gambar, jadi Hesti di kiri-atas gambar. Krisna berhadapan dengan Hesti, jadi Krisna di kanan-bawah gambar.\n2. Kiri Krisna adalah kursi berikutnya searah jarum jam, yaitu kursi bawah. Ivan di kursi bawah. Tersisa kursi kanan-atas dan kiri-bawah gambar.\n3. Lala tidak boleh di sebelah Gani, jadi Lala di kiri-bawah dan Juwita di kanan-atas. Kursi di seberang Juwita adalah kursi Lala. Jalan pintas: Setiap kali menaruh orang di kiri/kanan, bayangkan dirimu duduk di kursinya menghadap ke pusat meja. ✓ Jawaban: D. Lala Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Maya, Nino, Olla, Panji, Rara, dan Satria, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Maya duduk tepat di sebelah kiri Olla. (2) Olla duduk tepat di antara Maya dan Rara. (3) Satria duduk berhadapan dengan Olla. (4) Nino duduk tepat di sebelah kiri Satria. Siapa yang duduk berhadapan dengan Panji?",
+      "pilihan": {
+        "A": "Rara",
+        "B": "Nino",
+        "C": "Maya",
+        "D": "Satria",
+        "E": "Olla"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 3 · Pola 1: Meja bundar 6 kursi · Mudah Maksud soal Susun keenam orang, lalu lihat kursi di seberang Panji. Diketahui • Maya = kiri Olla • Olla di antara Maya dan Rara • Satria ↔ Olla • Nino = kiri Satria Ditanya: orang yang berhadapan dengan Panji. Penyelesaian\n1. Taruh Olla di atas. Maya di kiri Olla (kanan-atas gambar). Olla di antara Maya dan Rara, jadi Rara di kanan Olla (kiri-atas gambar). Satria di bawah.\n2. Kiri Satria adalah kursi berikutnya searah jarum jam, yaitu kiri-bawah gambar. Nino di situ. Panji mengisi kursi terakhir, yaitu kanan-bawah gambar, yang berseberangan dengan Rara. Jalan pintas: Petunjuk (1) dan (2) langsung mengunci tiga orang yang berdampingan. Isi itu dulu. ✓ Jawaban: A. Rara Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Arya, Bening, Cakra, Dinda, Elang, Farah, Galih, dan Hilda, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Arya duduk berhadapan dengan Elang. (2) Bening duduk tepat di sebelah kiri Arya. (3) Dinda duduk tepat di sebelah kanan Arya. (4) Galih duduk berhadapan dengan Bening. (5) Hilda duduk tepat di antara Elang dan Cakra. Siapa yang duduk berhadapan dengan Cakra?",
+      "pilihan": {
+        "A": "Dinda",
+        "B": "Galih",
+        "C": "Hilda",
+        "D": "Bening",
+        "E": "Farah © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 4 · Pola 2: Meja bundar 8 kursi · Mudah Maksud soal Susun kedelapan orang, lalu lihat kursi di seberang Cakra. Diketahui • Arya ↔ Elang • Bening = kiri Arya • Dinda = kanan Arya • Galih ↔ Bening • Hilda di antara Elang dan Cakra Ditanya: orang yang berhadapan dengan Cakra. Penyelesaian\n1. Gambar 4 garis. Arya di atas, Elang di bawah. Bening di kiri Arya, Dinda di kanan Arya. Galih di seberang Bening, yaitu tepat di sebelah Elang.\n2. Hilda harus menempel pada Elang. Sisi Elang yang masih kosong ada di sisi kanan gambar, jadi Hilda di situ, dan Cakra di sebelahnya lagi. Farah mengisi kursi terakhir, yang berseberangan dengan Cakra. Jalan pintas: Pada meja 8 kursi, orang yang berhadapan berjarak 4 kursi. Kerangka 4 garis membuat hal ini langsung terlihat. ✓ Jawaban: E. Farah Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Iwan, Jeje, Kamila, Lukman, Meri, Nadia, Omar, dan Prita, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Iwan duduk berhadapan dengan Meri. (2) Jeje duduk tepat di sebelah kanan Iwan. (3) Nadia duduk berhadapan dengan Jeje. (4) Omar duduk tepat di antara Meri dan Kamila. (5) Prita duduk berhadapan dengan Kamila. Siapa yang duduk tepat di sebelah kiri Prita?",
+      "pilihan": {
+        "A": "Lukman",
+        "B": "Iwan",
+        "C": "Nadia",
+        "D": "Omar",
+        "E": "Kamila"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 5 · Pola 2: Meja bundar 8 kursi · Mudah Maksud soal Susun kedelapan orang, lalu lihat kursi di kiri Prita. Diketahui • Iwan ↔ Meri • Jeje = kanan Iwan • Nadia ↔ Jeje • Omar di antara Meri dan Kamila • Prita ↔ Kamila Ditanya: orang di kiri Prita. Penyelesaian\n1. Iwan di atas, Meri di bawah. Jeje di kanan Iwan (sisi kiri gambar). Nadia di seberang Jeje, yaitu tepat di sebelah Meri di sisi kanan gambar.\n2. Omar harus menempel pada Meri. Sisi Meri yang kosong ada di sisi kiri gambar, jadi Omar di situ, lalu Kamila di sebelahnya. Prita di seberang Kamila. Lukman mengisi kursi terakhir.\n3. Kiri Prita adalah kursi berikutnya searah jarum jam, yaitu kursi Nadia. Jalan pintas: Setelah semua terisi, untuk mencari kiri seseorang cukup bergerak satu kursi searah jarum jam dari orang itu. ✓ Jawaban: C. Nadia Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan anggota panitia, yaitu Aris, Bella, Cahyo, Dita, Eko, Fani, Gusti, dan Hana, duduk mengelilingi meja persegi. Setiap sisi meja berisi dua kursi, dan semua menghadap ke meja. Diketahui: (1) Aris dan Bella duduk di sisi yang sama, dengan Bella tepat di sebelah kiri Aris. (2) Cahyo duduk berhadapan dengan Aris. (3) Dita duduk tepat di sebelah kanan Cahyo. (4) Eko dan Fani duduk di sisi yang sama. Siapa yang duduk berhadapan dengan Dita?",
+      "pilihan": {
+        "A": "Bella",
+        "B": "Aris",
+        "C": "Eko",
+        "D": "Gusti",
+        "E": "Hana © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Paket 3 Meja Tingkat Sedang · Nomor 7–15"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 6 · Pola 6: Meja persegi dan persegi panjang · Mudah Maksud soal Tempatkan Aris, Bella, Cahyo, dan Dita, lalu lihat kursi di seberang Dita. Diketahui • Aris–Bella satu sisi, Bella = kiri Aris • Cahyo ↔ Aris • Dita = kanan Cahyo • Eko–Fani satu sisi Ditanya: orang yang berhadapan dengan Dita. Penyelesaian\n1. Taruh Aris dan Bella di sisi atas. Aris menghadap ke bawah, jadi kirinya ada di sisi kanan gambar: Aris kiri-atas, Bella kanan-atas.\n2. Cahyo duduk lurus di seberang Aris, yaitu sisi bawah bagian kiri gambar. Cahyo menghadap ke atas, jadi kanannya ada di sisi kanan gambar. Dita di sisi bawah bagian kanan gambar, lurus di seberang Bella. Jalan pintas: Pada meja persegi, pasangan yang duduk sesisi berhadapan dengan pasangan sesisi di seberangnya. Kalau Cahyo berhadapan dengan Aris, maka teman sesisi Cahyo berhadapan dengan teman sesisi Aris. ✓ Jawaban: A. Bella Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Arini, Bastian, Cindy, Dafa, Erik, dan Fina, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Arini duduk berhadapan dengan Erik. (2) Bastian duduk tepat di sebelah kiri Erik. (3) Fina duduk tepat di antara Arini dan Dafa. (4) Cindy tidak duduk bersebelahan dengan Erik. Siapa yang duduk di sebelah kanan kedua dari Dafa?",
+      "pilihan": {
+        "A": "Fina",
+        "B": "Bastian",
+        "C": "Erik",
+        "D": "Arini",
+        "E": "Cindy"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 7 · Pola 3: Kiri/kanan kedua dan 7 kursi · Sedang Maksud soal Susun keenam orang, lalu dari Dafa bergerak dua kursi ke arah kanan. Diketahui • Arini ↔ Erik • Bastian = kiri Erik • Fina di antara Arini dan Dafa • Cindy tidak di sebelah Erik Ditanya: orang di kanan kedua Dafa. Penyelesaian\n1. Arini di atas, Erik di bawah. Erik menghadap ke atas, jadi kirinya ada di sisi kiri gambar: Bastian di kiri-bawah gambar.\n2. Fina menempel pada Arini. Kalau Fina di kiri-atas gambar, Dafa harus di kiri-bawah, padahal kursi itu milik Bastian. Jadi Fina di kanan-atas dan Dafa di kanan-bawah (sebelah Erik). Cindy tidak boleh di sebelah Erik, jadi Cindy di kiri-atas.\n3. Kanan Dafa = berlawanan arah jarum jam. Dari Dafa: satu kursi ke kanan adalah Fina, dua kursi ke kanan adalah Arini. Jalan pintas: Kanan kedua = dua langkah berlawanan arah jarum jam. Hitung langkahnya satu per satu di gambar, jangan ditebak. ✓ Jawaban: D. Arini Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Galuh, Hendra, Ines, Joni, Kartika, dan Lukman, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Galuh duduk berhadapan dengan Joni. (2) Hendra duduk bersebelahan dengan Galuh. (3) Kartika duduk berhadapan dengan Hendra. (4) Ines tidak duduk bersebelahan dengan Joni. Jika Ines duduk tepat di sebelah kiri Galuh, siapa yang duduk tepat di sebelah kanan Joni?",
+      "pilihan": {
+        "A": "Lukman",
+        "B": "Hendra",
+        "C": "Kartika",
+        "D": "Ines",
+        "E": "Galuh © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 8 · Pola 5: Pasti benar, pasti salah, jika · Sedang Maksud soal Pakai syarat tambahan (Ines di kiri Galuh), susun semua orang, lalu lihat kanan Joni. Diketahui • Galuh ↔ Joni • Hendra di sebelah Galuh • Kartika ↔ Hendra • Ines tidak di sebelah Joni • syarat: Ines = kiri Galuh Ditanya: orang di kanan Joni. Penyelesaian\n1. Galuh di atas, Joni di bawah. Ines di kiri Galuh (kanan-atas gambar). Hendra juga di sebelah Galuh, jadi Hendra di kanan Galuh (kiri-atas gambar).\n2. Kartika di seberang Hendra, yaitu kanan-bawah gambar. Lukman mengisi kursi terakhir (kiri-bawah). Ines di kanan-atas tidak bersebelahan dengan Joni, jadi aman.\n3. Joni menghadap ke atas, jadi kanannya ada di sisi kanan gambar, yaitu Kartika. Jalan pintas: Untuk orang di kursi bawah (menghadap ke atas), kiri dan kanannya sama dengan kiri dan kanan gambar. ✓ Jawaban: C. Kartika Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Jaya, Kinan, Lestari, Mamat, Nadia, Oki, Pandu, dan Qori, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Jaya duduk berhadapan dengan Nadia. (2) Lestari duduk di sebelah kiri kedua dari Jaya. (3) Pandu duduk tepat di antara Jaya dan Lestari. (4) Oki duduk tepat di sebelah kanan Nadia. (5) Kinan duduk berhadapan dengan Oki. (6) Qori tidak duduk bersebelahan dengan Nadia. Siapa yang duduk di sebelah kiri kedua dari Mamat?",
+      "pilihan": {
+        "A": "Qori",
+        "B": "Oki",
+        "C": "Nadia",
+        "D": "Pandu",
+        "E": "Kinan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Pola 3: Kiri/kanan kedua dan 7 kursi · Sedang Maksud soal Susun kedelapan orang, lalu dari Mamat bergerak dua kursi ke arah kiri. Diketahui • Jaya ↔ Nadia • Lestari = kiri kedua Jaya • Pandu di antara Jaya dan Lestari • Oki = kanan Nadia • Kinan ↔ Oki • Qori tidak di sebelah Nadia Ditanya: orang di kiri kedua Mamat. Penyelesaian\n1. Jaya di atas, Nadia di bawah. Lestari dua kursi searah jarum jam dari Jaya, dan Pandu di antaranya.\n2. Oki di kanan Nadia. Nadia menghadap ke atas, jadi Oki di sisi kanan gambar, tepat di bawah Lestari. Kinan di seberang Oki.\n3. Dua kursi tersisa di sisi kiri gambar: sebelah Nadia dan sebelah Kinan. Qori tidak boleh di sebelah Nadia, jadi Qori di sebelah Kinan dan Mamat di sebelah Nadia. Kiri kedua Mamat (dua kursi searah jarum jam) adalah Kinan. Jalan pintas: Kiri kedua = dua langkah searah jarum jam. Tandai titik awal dengan jari, lalu hitung dua langkah. ✓ Jawaban: E. Kinan Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Ayu, Beni, Cahya, Didi, Evi, Firman, Gilang, dan Hilma, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Ayu duduk berhadapan dengan Evi. (2) Beni duduk tepat di sebelah kiri Ayu. (3) Didi duduk bersebelahan dengan Beni. (4) Hilma duduk tepat di antara Evi dan Firman. (5) Cahya duduk berhadapan dengan Gilang. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Cahya duduk tepat di sebelah kiri Didi.",
+        "B": "Beni duduk berhadapan dengan Hilma.",
+        "C": "Gilang duduk bersebelahan dengan Ayu.",
+        "D": "Firman duduk berhadapan dengan Beni.",
+        "E": "Didi duduk tepat di sebelah kanan Beni. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 10 · Pola 5: Pasti benar, pasti salah, jika · Sedang Maksud soal Petunjuk tidak cukup untuk satu susunan. Gambar semua susunan, lalu cari pernyataan yang benar di semuanya. Diketahui • Ayu ↔ Evi • Beni = kiri Ayu • Didi di sebelah Beni • Hilma di antara Evi dan Firman • Cahya ↔ Gilang Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Ayu di atas, Evi di bawah, Beni di kiri Ayu. Didi di sebelah Beni, dan kursi yang kosong di sebelah Beni hanya satu, jadi Didi di situ.\n2. Hilma menempel pada Evi. Kalau Hilma di sisi Didi, Firman tidak punya tempat yang sesuai. Jadi Hilma di sebelah Evi yang berseberangan dengan Beni, dan Firman di sebelahnya. Dua kursi tersisa (berhadapan) untuk Cahya dan Gilang, yang bisa bertukar.\n3. Di kedua susunan, Beni berhadapan dengan Hilma. Pernyataan lain hanya berlaku di satu susunan atau tidak pernah terjadi. Jalan pintas: Kalau dua orang hanya bisa bertukar tempat (Cahya dan Gilang), pernyataan tentang mereka biasanya hanya mungkin. Cari pernyataan tentang orang yang tempatnya sudah tetap. Penalaran Analitis · Paket 3 Meja ✓ Jawaban: B. Beni duduk berhadapan dengan Hilma.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Rahma, Sandi, Tiwi, Umar, Vino, dan Wulan, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Rahma duduk berhadapan dengan Umar. (2) Sandi duduk tepat di sebelah kiri Rahma. (3) Tiwi tidak duduk bersebelahan dengan Umar. Pernyataan berikut yang pasti salah adalah ...",
+      "pilihan": {
+        "A": "Vino duduk bersebelahan dengan Umar.",
+        "B": "Wulan duduk berhadapan dengan Sandi.",
+        "C": "Tiwi duduk tepat di sebelah kanan Rahma.",
+        "D": "Vino duduk tepat di sebelah kiri Sandi.",
+        "E": "Tiwi duduk berhadapan dengan Sandi."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 11 · Pola 5: Pasti benar, pasti salah, jika · Sedang Maksud soal Cari pernyataan yang tidak terjadi di susunan mana pun. Diketahui • Rahma ↔ Umar • Sandi = kiri Rahma • Tiwi tidak di sebelah Umar Ditanya: pernyataan yang pasti salah. Penyelesaian\n1. Rahma di atas, Umar di bawah, Sandi di kiri Rahma (kanan-atas gambar). Tiwi tidak boleh di sebelah Umar, jadi Tiwi hanya bisa di kiri-atas gambar (kanan Rahma).\n2. Dua kursi di sebelah Umar diisi Vino dan Wulan, yang bisa bertukar.\n3. Tiwi selalu di kiri-atas, sedangkan kursi di seberang Sandi adalah kiri-bawah. Jadi Tiwi tidak pernah berhadapan dengan Sandi. Jalan pintas: Untuk soal pasti salah, cari dulu orang yang tempatnya sudah tetap (di sini Tiwi), lalu cek pernyataan yang menyebut orang itu. ✓ Jawaban: E. Tiwi duduk berhadapan dengan Sandi. Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima orang, yaitu Rizky, Sari, Tomi, Ulfa, dan Vino, duduk mengelilingi meja bundar yang memiliki enam kursi, sehingga ada satu kursi kosong. Semua menghadap ke pusat meja. Diketahui: (1) Sari duduk berhadapan dengan Ulfa. (2) Tomi duduk tepat di sebelah kiri Sari. (3) Rizky duduk berhadapan dengan kursi kosong. (4) Vino tidak duduk bersebelahan dengan Rizky. Kursi kosong berada di antara ...",
+      "pilihan": {
+        "A": "Tomi dan Sari",
+        "B": "Rizky dan Ulfa",
+        "C": "Ulfa dan Vino",
+        "D": "Vino dan Sari",
+        "E": "Tomi dan Rizky © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Paket 3 Meja Informasi berikut digunakan untuk menjawab soal nomor 13 dan 14. Delapan peserta rapat, yaitu Kevin, Lina, Mario, Nisa, Oka, Prita, Rudi, dan Sinta, duduk mengelilingi meja persegi. Setiap sisi meja berisi dua kursi, dan semua menghadap ke meja. Diketahui: (1) Kevin dan Lina duduk di sisi yang sama, dengan Lina tepat di sebelah kiri Kevin. (2) Nisa duduk berhadapan dengan Lina. (3) Mario duduk di sisi yang sama dengan Nisa. (4) Oka duduk berhadapan dengan Prita. (5) Rudi duduk tepat di sebelah kanan Oka."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 12 · Pola 4: Kursi kosong dan aturan tambahan · Sedang Maksud soal Anggap kursi kosong sebagai orang keenam, lalu cari letaknya. Diketahui • 6 kursi, 5 orang, 1 kosong • Sari ↔ Ulfa • Tomi = kiri Sari • Rizky ↔ kosong • Vino tidak di sebelah Rizky Ditanya: dua orang di samping kursi kosong. Penyelesaian\n1. Sari di atas, Ulfa di bawah, Tomi di kiri Sari (kanan-atas gambar). Tersisa tiga kursi: kanan-bawah, kiri-bawah, dan kiri-atas gambar.\n2. Rizky dan kursi kosong harus berhadapan. Satu-satunya pasangan berhadapan di antara tiga kursi itu adalah kanan-bawah dan kiri-atas. Kursi kiri-bawah jadi milik Vino.\n3. Vino (kiri-bawah) tidak boleh bersebelahan dengan Rizky. Kursi kiri-atas menempel pada Vino, jadi Rizky di kanan-bawah dan kursi kosong di kiri-atas. Kursi kosong itu diapit Vino dan Sari. Jalan pintas: Kursi kosong diperlakukan seperti orang. Petunjuk “berhadapan dengan kursi kosong” langsung mengunci sepasang kursi. ✓ Jawaban: D. Vino dan Sari Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Rudi dan Oka duduk di sisi yang sama.",
+        "B": "Oka duduk berhadapan dengan Lina.",
+        "C": "Prita duduk di sisi yang sama dengan Mario.",
+        "D": "Sinta duduk bersebelahan dengan Kevin.",
+        "E": "Rudi duduk bersebelahan dengan Mario."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 13 · Pola 6: Meja persegi dan persegi panjang · Sedang Maksud soal Susun peserta di meja persegi. Kalau ada lebih dari satu susunan, cari pernyataan yang benar di semuanya. Diketahui • Kevin–Lina satu sisi, Lina = kiri Kevin • Nisa ↔ Lina • Mario satu sisi dengan Nisa • Oka ↔ Prita • Rudi = kanan Oka Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Kevin dan Lina di sisi atas: Kevin kiri-atas, Lina kanan-atas gambar. Nisa lurus di seberang Lina (sisi bawah bagian kanan), dan Mario di sebelahnya pada sisi bawah.\n2. Tersisa sisi kanan dan sisi kiri meja. Oka dan Prita harus berhadapan, jadi satu di sisi kanan dan satu di sisi kiri. Rudi di kanan Oka, dan kursi itu harus masih kosong. Hanya ada dua cara.\n3. Di kedua susunan, Rudi dan Oka duduk di sisi yang sama. Pernyataan lain hanya benar di satu susunan atau tidak pernah terjadi. Jalan pintas: Pada meja persegi, cek dulu sisi mana yang sudah penuh. Dua sisi yang tersisa biasanya hanya memberi dua kemungkinan. ✓ Jawaban: A. Rudi dan Oka duduk di sisi yang sama. Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Jika Sinta duduk bersebelahan dengan Kevin, siapa yang duduk tepat di sebelah kiri Mario?",
+      "pilihan": {
+        "A": "Rudi",
+        "B": "Prita",
+        "C": "Sinta",
+        "D": "Oka",
+        "E": "Nisa © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 14 · Pola 6: Meja persegi dan persegi panjang · Sedang Maksud soal Pakai syarat tambahan untuk memilih satu dari dua susunan di nomor 13, lalu lihat kiri Mario. Diketahui • Dua susunan dari nomor 13 • syarat: Sinta di sebelah Kevin Ditanya: orang di kiri Mario. Penyelesaian\n1. Dari nomor 13, kursi di sebelah Kevin (sisi kiri meja, bagian atas) diisi Sinta hanya pada susunan 2. Jadi pakai susunan 2.\n2. Mario di sisi bawah bagian kiri, menghadap ke atas. Kirinya adalah kursi berikutnya searah jarum jam, yaitu kursi sisi kiri meja bagian bawah, milik Prita. Jalan pintas: Kiri tetap berarti searah jarum jam, termasuk di meja persegi. Dari sisi bawah, langkah searah jarum jam pindah ke sisi kiri meja. ✓ Jawaban: B. Prita Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan pejabat, yaitu Bu Ratna, Pak Seno, Bu Tari, Pak Umar, Bu Vivi, Pak Wawan, Bu Yeni, dan Pak Zaki, duduk mengelilingi meja persegi panjang. Ada satu kursi di setiap ujung meja (kepala meja) dan tiga kursi di setiap sisi panjang. Semua menghadap ke meja. Diketahui: (1) Bu Ratna duduk di salah satu kepala meja. (2) Pak Umar duduk berhadapan dengan Bu Ratna. (3) Pak Seno duduk tepat di sebelah kiri Bu Ratna. (4) Bu Tari duduk berhadapan dengan Pak Seno. (5) Bu Vivi duduk di sisi yang sama dengan Pak Seno, tetapi tidak bersebelahan dengannya. (6) Pak Zaki duduk tepat di sebelah kiri Pak Umar. Siapa yang duduk berhadapan dengan Bu Vivi?",
+      "pilihan": {
+        "A": "Bu Tari",
+        "B": "Pak Wawan",
+        "C": "Pak Zaki",
+        "D": "Bu Yeni",
+        "E": "Pak Seno Tingkat Sulit · Nomor 16–20"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 15 · Pola 6: Meja persegi dan persegi panjang · Sedang Maksud soal Tempatkan para pejabat di meja persegi panjang, lalu lihat kursi di seberang Bu Vivi. Diketahui • Bu Ratna = kepala meja • Pak Umar ↔ Bu Ratna (kepala meja seberang) • Pak Seno = kiri Bu Ratna • Bu Tari ↔ Pak Seno • Bu Vivi sesisi dengan Pak Seno, tidak bersebelahan • Pak Zaki = kiri Pak Umar Ditanya: orang yang berhadapan dengan Bu Vivi. Penyelesaian\n1. Bu Ratna di kepala meja kiri gambar, Pak Umar di kepala meja kanan. Bu Ratna menghadap ke kanan, jadi kirinya adalah kursi sisi atas paling kiri. Pak Seno di situ, dan Bu Tari lurus di seberangnya (sisi bawah paling kiri).\n2. Bu Vivi di sisi atas tetapi tidak di sebelah Pak Seno, jadi Bu Vivi di kursi atas paling kanan. Pak Umar menghadap ke kiri, jadi kirinya adalah kursi bawah paling kanan. Pak Zaki di situ, lurus di seberang Bu Vivi. Jalan pintas: Pada meja persegi panjang, kepala meja berhadapan dengan kepala meja, dan kursi di sisi panjang berhadapan lurus dengan kursi di seberangnya. ✓ Jawaban: C. Pak Zaki Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Bagus, Cinta, Dewi, Egi, Fikri, Gendis, Hamzah, dan Intan, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Sepiring kue diedarkan dengan cara setiap orang memberikannya kepada orang yang duduk tepat di sebelah kirinya. Diketahui: (1) Bagus duduk berhadapan dengan Fikri. (2) Cinta duduk tepat di sebelah kiri Bagus dan tepat di antara Bagus dan Hamzah. (3) Hamzah duduk berhadapan dengan Intan. (4) Dewi duduk tepat di sebelah kiri Fikri. (5) Gendis duduk bersebelahan dengan Bagus. Fikri menerima piring kue dari tangan ...",
+      "pilihan": {
+        "A": "Dewi",
+        "B": "Gendis",
+        "C": "Hamzah",
+        "D": "Egi",
+        "E": "Intan © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 16 · Pola 2: Meja bundar 8 kursi · Sulit Maksud soal Kue berpindah ke kiri. Jadi Fikri menerima kue dari orang yang kirinya Fikri, yaitu orang di sebelah kanan Fikri. Diketahui • Bagus ↔ Fikri • Cinta = kiri Bagus; Hamzah = kiri Cinta • Hamzah ↔ Intan • Dewi = kiri Fikri • Gendis di sebelah Bagus • kue diberikan ke kiri Ditanya: orang yang memberi kue kepada Fikri. Penyelesaian\n1. Ubah dulu pertanyaannya. “A memberi ke kiri dan diterima Fikri” berarti Fikri ada di kiri A, atau A ada di kanan Fikri. Jadi yang dicari: orang di kanan Fikri.\n2. Bagus di atas, Fikri di bawah. Cinta di kiri Bagus, Hamzah di kiri Cinta (dua kursi searah jarum jam dari Bagus). Intan di seberang Hamzah. Dewi di kiri Fikri. Gendis di sebelah Bagus, yaitu kanan Bagus karena kiri Bagus sudah Cinta.\n3. Kursi terakhir untuk Egi ada di kanan Fikri. Jadi Egi yang memberikan kue kepada Fikri. Jalan pintas: Soal “mengedarkan ke kiri” hampir selalu menjebak. Penerima ada di kiri pemberi, jadi pemberi ada di kanan penerima. ✓ Jawaban: D. Egi Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh orang, yaitu Jihan, Kamil, Lusi, Mahes, Nadia, Oskar, dan Puspa, duduk mengelilingi meja bundar dengan jarak yang sama dan semuanya menghadap ke pusat meja. Diketahui: (1) Lusi duduk tepat di antara Jihan dan Nadia. (2) Nadia duduk tepat di sebelah kiri Lusi. (3) Mahes duduk di sebelah kiri kedua dari Lusi. (4) Kamil duduk tepat di sebelah kiri Puspa. (5) Oskar tidak duduk bersebelahan dengan Nadia maupun Jihan. Siapa yang duduk di sebelah kanan kedua dari Puspa?",
+      "pilihan": {
+        "A": "Oskar",
+        "B": "Mahes",
+        "C": "Kamil",
+        "D": "Nadia",
+        "E": "Jihan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 17 · Pola 3: Kiri/kanan kedua dan 7 kursi · Sulit Maksud soal Susun ketujuh orang di meja 7 kursi, lalu dari Puspa bergerak dua kursi ke kanan. Diketahui • 7 kursi, tidak ada yang berhadapan • Lusi di antara Jihan dan Nadia • Nadia = kiri Lusi • Mahes = kiri kedua Lusi • Kamil = kiri Puspa • Oskar tidak di sebelah Nadia maupun Jihan Ditanya: orang di kanan kedua Puspa. Penyelesaian\n1. Gambar 7 titik tanpa garis. Lusi di atas. Nadia di kiri Lusi (searah jarum jam), Jihan di kanan Lusi. Mahes dua kursi searah jarum jam dari Lusi, jadi Mahes tepat di sebelah Nadia.\n2. Tersisa tiga kursi berurutan: sesudah Mahes, tengah, dan sebelum Jihan. Oskar tidak boleh di sebelah Jihan (dan sudah jauh dari Nadia), jadi Oskar di kursi sesudah Mahes atau di tengah. Pasangan Puspa → Kamil (Kamil di kiri Puspa) butuh dua kursi berurutan searah jarum jam.\n3. Kalau Oskar di tengah, Puspa–Kamil tidak punya dua kursi berurutan. Jadi Oskar sesudah Mahes, Puspa di tengah, dan Kamil sebelum Jihan. Dari Puspa, dua langkah berlawanan arah jarum jam: Oskar, lalu Mahes. Jalan pintas: Pada meja ganjil, jangan mencari pasangan berhadapan. Gunakan urutan searah jarum jam saja. Penalaran Analitis · Paket 3 Meja ✓ Jawaban: B. Mahes",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Amira, Bagas, Citra, Danu, Elma, Fajri, Gita, dan Harun, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Amira duduk berhadapan dengan Elma. (2) Bagas duduk tepat di sebelah kiri Amira. (3) Bagas duduk tepat di antara Amira dan Citra. (4) Citra duduk berhadapan dengan Gita. (5) Danu tidak duduk bersebelahan dengan Elma. Pernyataan berikut yang pasti salah adalah ...",
+      "pilihan": {
+        "A": "Fajri duduk bersebelahan dengan Citra.",
+        "B": "Harun duduk tepat di sebelah kiri Elma.",
+        "C": "Bagas duduk berhadapan dengan Harun.",
+        "D": "Danu duduk bersebelahan dengan Amira.",
+        "E": "Harun duduk bersebelahan dengan Amira. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Paket 3 Meja"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 18 · Pola 5: Pasti benar, pasti salah, jika · Sulit Maksud soal Cari pernyataan yang tidak terjadi di susunan mana pun. Diketahui • Amira ↔ Elma • Bagas = kiri Amira • Citra = kiri Bagas • Citra ↔ Gita • Danu tidak di sebelah Elma Ditanya: pernyataan yang pasti salah. Penyelesaian\n1. Amira di atas, Elma di bawah. Bagas di kiri Amira, Citra di kiri Bagas. Gita di seberang Citra.\n2. Tersisa tiga kursi: di antara Citra dan Elma, di antara Elma dan Gita, serta di antara Gita dan Amira (kanan Amira). Danu tidak boleh di sebelah Elma, jadi Danu di kanan Amira. Fajri dan Harun mengisi dua kursi di samping Elma dan bisa bertukar.\n3. Kursi di sebelah Amira sudah diisi Bagas dan Danu di kedua susunan. Jadi Harun tidak pernah bersebelahan dengan Amira. Jalan pintas: Pernyataan “X bersebelahan dengan Y” pasti salah kalau kedua kursi di samping Y sudah diisi orang lain yang tempatnya tetap. ✓ Jawaban: E. Harun duduk bersebelahan dengan Amira. Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Irma, Joko, Kiki, Lukas, Mega, Novan, Opi, dan Putra, duduk mengelilingi meja bundar dan semuanya menghadap ke pusat meja. Diketahui: (1) Irma duduk berhadapan dengan Mega. (2) Joko duduk tepat di sebelah kiri Irma. (3) Kiki duduk tepat di antara Mega dan Novan. (4) Lukas duduk berhadapan dengan Opi. (5) Opi tidak duduk bersebelahan dengan Joko. Jika Lukas duduk bersebelahan dengan Irma, siapa yang duduk tepat di sebelah kanan Mega?",
+      "pilihan": {
+        "A": "Opi",
+        "B": "Kiki",
+        "C": "Lukas",
+        "D": "Putra",
+        "E": "Novan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Pola 5: Pasti benar, pasti salah, jika · Sulit Maksud soal Pakai syarat tambahan (Lukas di sebelah Irma), susun semua orang, lalu lihat kanan Mega. Diketahui • Irma ↔ Mega • Joko = kiri Irma • Kiki di antara Mega dan Novan • Lukas ↔ Opi • Opi tidak di sebelah Joko • syarat: Lukas di sebelah Irma Ditanya: orang di kanan Mega. Penyelesaian\n1. Irma di atas, Mega di bawah, Joko di kiri Irma. Lukas di sebelah Irma, dan kiri Irma sudah Joko, jadi Lukas di kanan Irma. Opi di seberang Lukas, tepat di sebelah Mega (sisi kanan gambar).\n2. Kiki harus menempel pada Mega. Sisi Mega yang masih kosong ada di sisi kiri gambar, jadi Kiki di situ dan Novan di sebelahnya. Putra mengisi kursi terakhir. Opi tidak bersebelahan dengan Joko, jadi susunan sah.\n3. Mega menghadap ke atas, jadi kanannya ada di sisi kanan gambar, yaitu Opi. Jalan pintas: Pakai syarat tambahan lebih dulu. Syarat itu biasanya mengunci orang yang tadinya masih punya dua pilihan. ✓ Jawaban: A. Opi Penalaran Analitis · Paket 3 Meja",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-3-MEJA-BUNDAR-DAN-MEJA-PERSEGI-20-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat pasang suami istri, yaitu Adi–Bela, Candra–Dina, Eko–Fani, dan Gilang–Hesti, duduk mengelilingi meja bundar delapan kursi dan semuanya menghadap ke pusat meja. Laki-laki dan perempuan duduk berselang-seling. Diketahui: (1) Tidak ada suami yang duduk bersebelahan dengan istrinya. (2) Adi duduk berhadapan dengan Candra. (3) Bela, istri Adi, duduk tepat di sebelah kiri Eko. Siapa yang duduk berhadapan dengan istri Eko?",
+      "pilihan": {
+        "A": "Bela",
+        "B": "Dina",
+        "C": "Hesti",
+        "D": "Gilang",
+        "E": "Candra © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 20 · Pola 4: Kursi kosong dan aturan tambahan · Sulit Maksud soal Susun empat pasangan dengan pola pria–wanita bergantian, lalu lihat kursi di seberang Fani (istri Eko). Diketahui • Pria–wanita berselang-seling • Suami tidak di sebelah istri • Adi ↔ Candra • Bela = kiri Eko Ditanya: orang yang berhadapan dengan Fani. Penyelesaian\n1. Adi di atas, Candra di bawah. Karena berselang-seling dan 8 kursi, kursi pria adalah kursi nomor genap dari Adi (atas, kanan, bawah, kiri gambar). Eko dan Gilang mengisi kursi pria kanan dan kiri gambar.\n2. Bela di kiri Eko, tetapi Bela tidak boleh bersebelahan dengan Adi. Kursi kiri Eko yang tidak menempel pada Adi hanya ada kalau Eko di sisi kanan gambar (kirinya ke arah Candra). Jadi Eko di kanan gambar, Gilang di kiri gambar.\n3. Kursi wanita yang tersisa diisi Dina, Fani, dan Hesti tanpa ada yang bersebelahan dengan suaminya. Hanya satu susunan yang sah, dan kursi di seberang Fani diisi Hesti. Jalan pintas: Pada soal berselang-seling, tempatkan dulu semua pria (atau semua wanita). Setelah itu larangan bersebelahan langsung menyaring kursi yang tersisa. ✓ Jawaban: C. Hesti Penalaran Analitis · Paket 3 Meja Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-induktif-3-40-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 40,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Di Desa Sukamaju, kelompok tani yang menggunakan bibit bersertifikat memperoleh hasil panen 20% lebih tinggi. Hasil serupa tercatat di Desa Mekarsari dan Desa Tanjungsari. Ketiga desa memiliki jenis tanah dan pola tanam yang berbeda-beda. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Bibit bersertifikat cenderung meningkatkan hasil panen pada berbagai kondisi lahan.",
+        "B": "Harga bibit bersertifikat lebih mahal daripada bibit biasa.",
+        "C": "Kelompok tani yang tidak memakai bibit bersertifikat mengalami gagal panen.",
+        "D": "Kenaikan hasil panen di ketiga desa disebabkan oleh kesamaan jenis tanah.",
+        "E": "Penambahan jumlah pengunjung sama sekali tidak berpengaruh pada lamanya waktu tunggu di kantor itu."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 1 · Pola 1 · Mudah Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: tiga desa berbeda kondisi, semuanya naik setelah memakai bibit bersertifikat. Cek opsi ✓ A. “Bibit bersertifikat cenderung meningkatkan hasil panen…” → sesuai data: didukung tiga desa dengan kondisi berbeda, dan memakai kata \"cenderung\". ✗ B. “Harga bibit bersertifikat lebih mahal daripada…” → tidak dibahas: harga bibit tidak ada di data. ✗ C. “Kelompok tani yang tidak memakai bibit…” → tidak dibahas: data tidak menyebut gagal panen. ✗ D. “Kenaikan hasil panen di ketiga desa…” → berlawanan: data menyebut jenis tanahnya berbeda-beda. ✗ E. “Penambahan jumlah pengunjung sama sekali tidak…” → kata mutlak: \"Pasti\" dan \"seluruh desa di Indonesia\" melebihi tiga desa yang diamati. Pengecoh terkuat: E searah dengan data, tapi \"pasti\" dan \"seluruh desa di Indonesia\" melebihi tiga desa yang diamati. Kata \"cenderung\" pada kunci adalah ciri simpulan induktif. ✓ Jawaban: A Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Catatan sebuah kantor pelayanan dalam satu minggu: hari Senin ada 210 pengunjung dengan waktu tunggu rata-rata 55 menit, hari Rabu 120 pengunjung dengan waktu tunggu 20 menit, dan hari Jumat 95 pengunjung dengan waktu tunggu 15 menit. Jumlah petugas loket sama setiap hari. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Sebagian besar pengunjung hari Senin datang untuk mengurus KTP.",
+        "B": "Kantor itu kekurangan petugas loket pada setiap hari kerja.",
+        "C": "Penambahan jumlah pengunjung tidak berpengaruh pada lamanya waktu tunggu.",
+        "D": "Waktu tunggu akan selalu di bawah 20 menit jika pengunjung kurang dari 120 orang.",
+        "E": "Waktu tunggu cenderung makin lama ketika jumlah pengunjung makin banyak. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 1 · Mudah Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: pengunjung banyak → tunggu lama; pengunjung sedikit → tunggu singkat; petugas tetap. Cek opsi ✗ A. “Sebagian besar pengunjung hari Senin datang…” → tidak dibahas: keperluan pengunjung tidak ada di data. ✗ B. “Kantor itu kekurangan petugas loket pada…” → melebihi data: data hanya menunjukkan antrean panjang di hari Senin, bukan setiap hari. ✗ C. “Penambahan jumlah pengunjung tidak berpengaruh pada…” → berlawanan: data menunjukkan sebaliknya. ✗ D. “Waktu tunggu akan selalu di bawah…” → kata mutlak: \"Selalu\" terlalu yakin untuk data tiga hari. ✓ E. “Waktu tunggu cenderung makin lama ketika…” → sesuai data: sesuai pola tiga hari, dengan petugas yang sama. Pengecoh terkuat: B terasa masuk akal karena antrean Senin panjang. Tapi data hanya menunjukkan masalah di hari Senin, bukan setiap hari. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Tiga perpustakaan desa yang menambah koleksi buku cerita anak mencatat kenaikan jumlah peminjam anak. Dua perpustakaan desa lain yang hanya menambah buku pertanian tidak mencatat kenaikan peminjam anak. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Perpustakaan desa sebaiknya berhenti membeli buku pertanian.",
+        "B": "Anak-anak di desa lebih suka membaca daripada bermain.",
+        "C": "Koleksi buku yang sesuai minat anak berpeluang menarik lebih banyak peminjam anak.",
+        "D": "Buku pertanian tidak pernah dibaca oleh anak-anak di desa.",
+        "E": "Penambahan koleksi buku jenis apa pun selalu menaikkan jumlah peminjam anak."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 3 · Pola 1 · Mudah Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: tambah buku cerita anak → peminjam anak naik; tambah buku pertanian → tidak naik. Cek opsi ✗ A. “Perpustakaan desa sebaiknya berhenti membeli buku…” → tidak dibahas: data tidak membahas kebutuhan pembaca dewasa. ✗ B. “Anak-anak di desa lebih suka membaca…” → tidak dibahas: tidak ada data tentang bermain. ✓ C. “Koleksi buku yang sesuai minat anak…” → sesuai data: didukung perbandingan dua kelompok perpustakaan. ✗ D. “Buku pertanian tidak pernah dibaca oleh…” → kata mutlak: \"Tidak pernah\" melebihi data. Data hanya soal jumlah peminjam. ✗ E. “Penambahan koleksi buku jenis apa pun…” → berlawanan: dua perpustakaan yang menambah buku pertanian tidak naik. Pengecoh terkuat: E gugur karena data pembanding: dua perpustakaan yang menambah buku pertanian justru tidak mengalami kenaikan. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pada empat kali penyelenggaraan festival kuliner di alun-alun, penjualan pedagang di sekitar alun-alun selalu naik selama festival berlangsung. Kenaikan terbesar terjadi pada festival yang digelar bertepatan dengan libur sekolah. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Festival kuliner sebaiknya hanya diadakan pada saat libur sekolah agar keuntungan pedagang selalu paling besar.",
+        "B": "Festival kuliner lebih menguntungkan pedagang luar kota daripada pedagang lokal.",
+        "C": "Penjualan pedagang di sekitar alun-alun pasti naik setiap kali ada keramaian apa pun.",
+        "D": "Festival kuliner berpeluang menaikkan penjualan pedagang sekitar, terutama saat libur sekolah.",
+        "E": "Waktu penyelenggaraan festival tidak memengaruhi besarnya kenaikan penjualan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 4 · Pola 1 · Sedang Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: empat festival → penjualan selalu naik; paling besar saat libur sekolah. Cek opsi ✗ A. “Festival kuliner sebaiknya hanya diadakan pada…” → tidak dibahas: data tidak menunjukkan festival di luar libur merugikan. ✗ B. “Festival kuliner lebih menguntungkan pedagang luar…” → tidak dibahas: pedagang luar kota tidak ada di data. ✗ C. “Penjualan pedagang di sekitar alun-alun pasti…” → melebihi data: data hanya tentang festival kuliner, bukan keramaian apa pun. ✓ D. “Festival kuliner berpeluang menaikkan penjualan pedagang…” → sesuai data: merangkum kedua pola dalam data. ✗ E. “Waktu penyelenggaraan festival tidak memengaruhi besarnya…” → berlawanan: kenaikan terbesar justru saat libur sekolah. Pengecoh terkuat: A terasa sejalan dengan data libur sekolah. Tapi data tidak menunjukkan festival di luar libur merugikan. Penjualan tetap naik. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah kantor mencoba tiga cara mengingatkan pegawai mengisi laporan kinerja: surel, pesan grup, dan pengingat langsung dari atasan. Tingkat kepatuhan tertinggi terjadi pada unit yang memakai pengingat dari atasan. Namun, unit tersebut juga merupakan unit dengan jumlah pegawai paling sedikit. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Pengingat atasan mungkin efektif, tetapi hasilnya bisa juga dipengaruhi kecilnya unit.",
+        "B": "Jumlah pegawai sama sekali tidak memengaruhi tingkat kepatuhan mengisi laporan.",
+        "C": "Pegawai lebih suka diingatkan melalui pesan grup daripada melalui surel.",
+        "D": "Surel merupakan cara pengingat yang paling efektif untuk pegawai.",
+        "E": "Pengingat dari atasan terbukti menjadi cara yang paling efektif untuk diterapkan di semua kantor."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 5 · Pola 1 · Sedang Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: pengingat atasan → kepatuhan tertinggi + tapi unitnya paling kecil (ada faktor lain). Cek opsi ✓ A. “Pengingat atasan mungkin efektif, tetapi hasilnya…” → sesuai data: menyebut temuan sekaligus batasannya. ✗ B. “Jumlah pegawai sama sekali tidak memengaruhi…” → melebihi data: data tidak bisa memastikan itu. Kalimat \"namun\" justru memberi tanda ada pengaruh lain. ✗ C. “Pegawai lebih suka diingatkan melalui pesan…” → tidak dibahas: kesukaan pegawai tidak ada di data. ✗ D. “Surel merupakan cara pengingat yang paling…” → berlawanan: kepatuhan tertinggi justru pada pengingat atasan. ✗ E. “Pengingat dari atasan terbukti menjadi cara…” → kata mutlak: \"Terbukti\" dan \"semua kantor\" melebihi data satu kantor. Pengecoh terkuat: E menelan mentah-mentah hasil tertinggi. Kalimat \"namun\" di teks adalah tanda ada faktor lain, jadi simpulan yang paling aman menyebut keduanya. ✓ Jawaban: A Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Di tiga kecamatan yang menerapkan pembayaran retribusi pasar secara nontunai, setoran retribusi meningkat dibandingkan tahun sebelumnya. Di kecamatan yang masih memakai karcis kertas, setoran retribusi cenderung tetap. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Karcis kertas selalu menyebabkan kebocoran setoran retribusi pasar.",
+        "B": "Setoran retribusi di semua kecamatan meningkat tanpa memandang cara pembayaran.",
+        "C": "Pedagang pasar lebih menyukai pembayaran tunai daripada nontunai.",
+        "D": "Seluruh transaksi jual beli di pasar tradisional sebaiknya dilakukan secara nontunai.",
+        "E": "Pembayaran nontunai berpeluang meningkatkan setoran retribusi pasar. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 6 · Pola 1 · Sedang Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: nontunai → setoran naik; karcis kertas → tetap. Cek opsi ✗ A. “Karcis kertas selalu menyebabkan kebocoran setoran…” → kata mutlak: data tidak menyebut kebocoran, dan \"selalu\" terlalu yakin. ✗ B. “Setoran retribusi di semua kecamatan meningkat…” → berlawanan: kecamatan berkarcis kertas setorannya tetap. ✗ C. “Pedagang pasar lebih menyukai pembayaran tunai…” → tidak dibahas: kesukaan pedagang tidak ada di data. ✗ D. “Seluruh transaksi jual beli di pasar…” → melebihi data: data hanya soal retribusi, bukan seluruh transaksi. ✓ E. “Pembayaran nontunai berpeluang meningkatkan setoran retribusi…” → sesuai data: didukung perbandingan dua kelompok kecamatan. Pengecoh terkuat: A terasa masuk akal karena orang sering menduga ada kebocoran pada karcis. Tapi data tidak menyebut kebocoran, dan kata \"selalu\" melebihi data. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Lima sanggar tari daerah, masing- masing di Bali, Jawa Barat, Sumatera Barat, Sulawesi Selatan, dan Papua, membuka kelas tari secara daring selama dua tahun. Kelima sanggar itu mencatat kenaikan jumlah murid baru yang tinggal di luar daerah asal sanggar. Jumlah murid yang datang langsung ke sanggar relatif tetap. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Biaya kelas daring lebih murah daripada kelas tatap muka.",
+        "B": "Kelas daring membuat murid yang datang langsung ke sanggar berkurang.",
+        "C": "Tari dari Bali merupakan tari yang paling banyak diminati murid luar daerah.",
+        "D": "Kelas daring cenderung membantu sanggar tari daerah menjangkau murid dari luar daerah.",
+        "E": "Seluruh kesenian daerah di Indonesia pasti lebih maju jika diajarkan secara daring."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 7 · Pola 1 · Sulit Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: lima sanggar dari daerah berbeda → kelas daring → murid luar daerah naik; murid tatap muka tetap. Cek opsi ✗ A. “biaya … lebih murah” → tidak dibahas: biaya tidak ada di data. ✗ B. “murid yang datang langsung … berkurang” → berlawanan: data menyebut jumlahnya relatif tetap. ✗ C. “tari dari Bali … paling banyak diminati” → tidak dibahas: data tidak membandingkan minat antardaerah. ✓ D. “menjangkau murid dari luar daerah” → sesuai data: lima sanggar dari daerah berbeda menunjukkan pola yang sama, dan memakai kata \"cenderung\". ✗ E. “pasti lebih maju” → kata mutlak dan melebihi data: data hanya lima sanggar tari. Pengecoh terkuat: E searah dengan data, tetapi \"pasti\" dan \"seluruh kesenian daerah\" jauh melampaui lima sanggar tari yang diamati. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Saat banjir melanda empat kota, sebuah masjid, sebuah gereja, sebuah pura, dan sebuah vihara di kota yang berbeda membuka dapur umum dan tempat menginap bagi korban. Di keempat tempat itu, pengungsi yang datang berasal dari berbagai agama. Rumah ibadah yang tidak membuka layanan serupa hampir tidak didatangi pengungsi. Simpulan yang PALING TEPAT berdasarkan informasi tersebut adalah ...",
+      "pilihan": {
+        "A": "Banjir di keempat kota itu disebabkan oleh buruknya saluran air.",
+        "B": "Semua rumah ibadah di Indonesia selalu dipakai sebagai tempat pengungsian saat banjir.",
+        "C": "Rumah ibadah yang membuka layanan darurat berpeluang menjadi tempat berkumpul warga lintas agama saat bencana.",
+        "D": "Warga lintas agama di keempat kota itu tidak pernah berselisih.",
+        "E": "Pengungsi banjir hanya mau datang ke rumah ibadah agamanya sendiri. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Induktif · Paket 3 Bagian 2 · Simpulan Sebab-Akibat (soal 9–14)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 8 · Pola 1 · Sulit Maksud soal Cari simpulan yang merangkum pola data tanpa melampaui cakupan data. Pola data: empat rumah ibadah dari agama berbeda buka layanan darurat → didatangi pengungsi lintas agama; yang tidak buka → sepi. Cek opsi ✗ A. “buruknya saluran air” → tidak dibahas: penyebab banjir tidak ada di data. ✗ B. “selalu dipakai” → kata mutlak: rumah ibadah yang tidak membuka layanan justru sepi. ✓ C. “berpeluang menjadi tempat berkumpul warga lintas agama” → sesuai data: pola sama di empat tempat berbeda, dan memakai kata \"berpeluang\". ✗ D. “tidak pernah berselisih” → melebihi teks: data hanya tentang saat banjir. ✗ E. “hanya mau datang ke rumah ibadah agamanya sendiri” → berlawanan: pengungsi di keempat tempat berasal dari berbagai agama. Pengecoh terkuat: D terdengar sejalan dengan suasana rukun dalam cerita. Tapi data hanya menggambarkan keadaan saat banjir, bukan sepanjang waktu. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah penelitian di 30 SD menemukan bahwa siswa yang biasa sarapan sebelum berangkat sekolah memiliki nilai matematika rata-rata lebih tinggi daripada siswa yang tidak sarapan. Peneliti mencatat bahwa siswa yang biasa sarapan umumnya berasal dari keluarga berpendapatan lebih tinggi, dan faktor pendapatan ini belum dihitung dalam analisis. Berdasarkan informasi tersebut, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Siswa yang tidak sarapan memiliki nilai matematika rata-rata lebih tinggi.",
+        "B": "Seluruh siswa di Indonesia yang sarapan pasti mendapat nilai matematika di atas rata-rata.",
+        "C": "Sarapan terbukti menjadi penyebab utama tingginya nilai matematika siswa.",
+        "D": "Menu sarapan yang paling baik bagi siswa adalah nasi dan telur.",
+        "E": "Sarapan kemungkinan berkaitan dengan nilai matematika, tetapi pengaruh pendapatan keluarga belum dapat disingkirkan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Pola 2 · Mudah Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: sarapan berhubungan dengan nilai lebih tinggi + ada faktor pendapatan yang belum disingkirkan. Cek opsi ✗ A. “tidak sarapan … lebih tinggi” → berlawanan dengan temuan penelitian. ✗ B. “seluruh siswa di Indonesia … pasti” → melebihi data: penelitian hanya di 30 SD, dan kata \"pasti\" terlalu yakin. ✗ C. “terbukti menjadi penyebab utama” → terlalu pasti: faktor pendapatan belum disingkirkan, jadi belum terbukti. ✗ D. “nasi dan telur” → tidak dibahas: menu sarapan tidak diteliti. ✓ E. “kemungkinan berkaitan … belum dapat disingkirkan” → sesuai teks: menyebut temuan sekaligus batasannya. Pengecoh terkuat: C searah dengan temuan. Namun, kalimat terakhir teks sengaja memberi tahu bahwa faktor lain belum dihitung, jadi kata \"terbukti\" terlalu berani. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Data sebuah provinsi menunjukkan bahwa desa yang memiliki koperasi aktif memiliki angka kemiskinan lebih rendah daripada desa tanpa koperasi. Akan tetapi, sebagian besar desa yang memiliki koperasi aktif juga terletak di tepi jalan provinsi, sedangkan desa tanpa koperasi umumnya berada di daerah terpencil. Berdasarkan informasi tersebut, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Koperasi aktif merupakan satu- satunya penyebab rendahnya angka kemiskinan desa.",
+        "B": "Pembangunan jalan provinsi sama sekali tidak berpengaruh pada kemiskinan desa.",
+        "C": "Koperasi mungkin berperan, tetapi akses jalan juga bisa menjelaskan rendahnya angka kemiskinan.",
+        "D": "Desa terpencil memiliki angka kemiskinan lebih rendah daripada desa di tepi jalan provinsi.",
+        "E": "Pengurus koperasi desa umumnya lulusan perguruan tinggi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 10 · Pola 2 · Mudah Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: koperasi aktif ↔ kemiskinan rendah + desa koperasi juga lebih dekat jalan (akses). Cek opsi ✗ A. “satu-satunya penyebab” → terlalu pasti: ada faktor akses jalan yang juga bisa berperan. ✗ B. “sama sekali tidak berpengaruh” → berlawanan: teks justru memberi tanda akses jalan mungkin berpengaruh. ✓ C. “akses jalan juga bisa menjelaskan” → sesuai teks: kalimat \"akan tetapi\" memberi tanda ada faktor lain. ✗ D. “desa terpencil … lebih rendah” → berlawanan dengan data. ✗ E. “lulusan perguruan tinggi” → tidak dibahas: pendidikan pengurus tidak ada di data. Pengecoh terkuat: A hanya melihat kalimat pertama. Kalimat \"akan tetapi\" di teks adalah tanda ada penjelasan lain, jadi simpulan yang aman menyebut keduanya. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dinas komunikasi sebuah kota melakukan survei kepuasan terhadap aplikasi layanan warga. Survei disebarkan hanya melalui notifikasi di dalam aplikasi itu dan diisi oleh 500 orang. Hasilnya, 90% responden menyatakan puas. Berdasarkan informasi tersebut, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Aplikasi tersebut pasti menjadi aplikasi layanan terbaik di Indonesia.",
+        "B": "Warga yang tidak memakai aplikasi lebih suka datang langsung ke kantor dinas.",
+        "C": "Sembilan dari sepuluh warga kota puas terhadap aplikasi layanan warga.",
+        "D": "Sebagian besar pengguna yang aktif memakai aplikasi merasa puas, tetapi hasil ini belum tentu menggambarkan seluruh warga.",
+        "E": "Aplikasi layanan warga tidak disukai oleh sebagian besar penggunanya."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 11 · Pola 2 · Mudah Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: 90% puas, tetapi responden hanya pengguna aktif aplikasi (sampel terbatas). Cek opsi ✗ A. “pasti … terbaik di Indonesia” → kata mutlak dan tidak ada perbandingan dengan kota lain. ✗ B. “lebih suka datang langsung” → tidak dibahas: warga bukan pengguna tidak disurvei. ✗ C. “sembilan dari sepuluh warga kota” → melebihi teks: responden hanya pengguna aplikasi, bukan seluruh warga. ✓ D. “belum tentu menggambarkan seluruh warga” → sesuai teks: menyebut hasil dan batas sampelnya. ✗ E. “tidak disukai” → berlawanan: 90% responden puas. Pengecoh terkuat: C mengubah \"90% responden\" menjadi \"sembilan dari sepuluh warga kota\". Padahal yang mengisi survei hanya orang yang sudah memakai aplikasi. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kabupaten yang memiliki banyak taman baca masyarakat mencatat minat baca anak yang lebih tinggi. Namun, catatan dinas perpustakaan menunjukkan bahwa taman-taman baca itu umumnya didirikan oleh komunitas pegiat literasi yang sudah lama aktif di kabupaten tersebut. Berdasarkan informasi tersebut, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Kabupaten yang tidak memiliki taman baca pasti tidak memiliki pegiat literasi.",
+        "B": "Pembangunan taman baca pasti menaikkan minat baca anak di kabupaten mana pun.",
+        "C": "Minat baca anak lebih rendah di kabupaten yang memiliki banyak taman baca.",
+        "D": "Anak-anak lebih suka membaca komik daripada buku pelajaran.",
+        "E": "Banyaknya taman baca berkaitan dengan minat baca anak, tetapi belum jelas mana yang lebih dulu memengaruhi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 12 · Pola 2 · Sedang Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: banyak taman baca ↔ minat baca tinggi; tapi taman baca lahir dari komunitas yang sudah ada (urutan belum jelas). Cek opsi ✗ A. “pasti tidak memiliki pegiat literasi” → tidak dibahas dan terlalu pasti. ✗ B. “pasti … di kabupaten mana pun” → terlalu pasti dan melebihi data. ✗ C. “lebih rendah” → berlawanan dengan data. ✗ D. “komik” → tidak dibahas: jenis bacaan tidak ada di data. ✓ E. “belum jelas mana yang lebih dulu” → sesuai teks: komunitas literasi yang sudah ada bisa jadi penyebab keduanya. Pengecoh terkuat: B langsung menganggap taman baca sebagai penyebab. Teks memberi tanda bahwa komunitas literasi sudah aktif lebih dulu, jadi arah pengaruhnya belum pasti. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah kota memilih 40 kelurahan secara acak. Sebanyak 20 kelurahan diberi aplikasi lapor sampah, sedangkan 20 kelurahan lainnya tidak. Setelah enam bulan, keluhan warga tentang sampah turun 35% di kelurahan yang memakai aplikasi dan turun 5% di kelurahan lainnya. Jadwal truk sampah di semua kelurahan sama. Berdasarkan informasi tersebut, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Warga lebih suka melapor masalah sampah melalui telepon.",
+        "B": "Aplikasi lapor sampah kemungkinan besar ikut menurunkan keluhan warga tentang sampah.",
+        "C": "Aplikasi lapor sampah pasti menurunkan keluhan sampah sebesar 35% di semua kota.",
+        "D": "Seluruh layanan kelurahan sebaiknya diganti dengan aplikasi.",
+        "E": "Aplikasi lapor sampah tidak berpengaruh karena keluhan juga turun di kelurahan tanpa aplikasi."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 13 · Pola 2 · Sedang Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: kelompok dipilih acak, jadwal truk sama; aplikasi turun 35% vs tanpa aplikasi 5%. Cek opsi ✗ A. “melalui telepon” → tidak dibahas: cara melapor lain tidak diteliti. ✓ B. “kemungkinan besar ikut menurunkan” → sesuai teks: kelompok dipilih acak dan jadwal truk sama, jadi perbedaan 35% dan 5% paling mungkin karena aplikasi. ✗ C. “pasti … di semua kota” → kata mutlak dan melebihi data satu kota. ✗ D. “seluruh layanan kelurahan” → melebihi teks: data hanya tentang keluhan sampah. ✗ E. “tidak berpengaruh” → berlawanan: penurunannya jauh berbeda, 35% dibanding 5%. Pengecoh terkuat: E memakai fakta yang benar (keluhan turun 5%), tetapi mengabaikan selisihnya. Penurunan 35% jauh lebih besar daripada 5% pada kelompok yang setara. ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah balai latihan kerja mengadakan pelatihan barista untuk tiga pemuda dari Desa Wates. Enam bulan kemudian, dua dari tiga peserta itu membuka kedai kopi sendiri di desanya. Berdasarkan informasi tersebut, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Satu peserta yang tidak membuka kedai gagal mengikuti pelatihan.",
+        "B": "Pemuda di Desa Wates lebih suka minum kopi daripada teh.",
+        "C": "Pelatihan barista pasti membuat dua pertiga pesertanya membuka usaha di mana pun pelatihan itu diadakan.",
+        "D": "Pelatihan itu berpeluang membantu peserta membuka usaha, tetapi jumlah pesertanya terlalu sedikit untuk disimpulkan secara umum.",
+        "E": "Pelatihan barista tidak membantu peserta membuka usaha. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Induktif · Paket 3 Bagian 3 · Penjelasan (soal 15–22)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 14 · Pola 2 · Sulit Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: 2 dari 3 peserta buka usaha; jumlah peserta sangat sedikit. Cek opsi ✗ A. “gagal mengikuti pelatihan” → tidak dibahas: alasan peserta ketiga tidak disebut. ✗ B. “lebih suka minum kopi” → tidak dibahas: selera minum tidak ada di data. ✗ C. “pasti … di mana pun” → terlalu pasti: hanya tiga orang, satu desa. ✓ D. “terlalu sedikit untuk disimpulkan secara umum” → sesuai teks: menyebut temuan dan batas jumlah peserta. ✗ E. “tidak membantu” → berlawanan: dua peserta justru membuka kedai. Pengecoh terkuat: C mengubah \"dua dari tiga\" menjadi aturan umum. Dengan hanya tiga peserta, hasil itu bisa saja kebetulan. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah sebuah kota menambah jalur sepeda, jumlah kecelakaan yang melibatkan pesepeda justru meningkat. Padahal, jalur tersebut dibuat untuk meningkatkan keselamatan pesepeda. Manakah yang PALING MUNGKIN menjelaskan keadaan tersebut?",
+      "pilihan": {
+        "A": "Jumlah pesepeda di kota itu menurun setelah jalur sepeda dibangun.",
+        "B": "Jumlah warga yang bersepeda meningkat tajam setelah jalur sepeda dibangun.",
+        "C": "Pesepeda di kota itu lebih suka bersepeda pada pagi hari.",
+        "D": "Jalur sepeda di kota itu dibangun dengan biaya yang sangat besar.",
+        "E": "Pemerintah kota memasang rambu jalur sepeda di setiap persimpangan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 15 · Pola 3 · Mudah Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: jalur sepeda dibuat agar aman + kecelakaan pesepeda justru naik. Cari yang membuat keduanya masuk akal. Cek opsi ✗ A. “Jumlah pesepeda di kota itu menurun…” → bertentangan dengan fakta: pesepeda berkurang malah membuat kenaikan kecelakaan makin aneh. ✓ B. “Jumlah warga yang bersepeda meningkat tajam…” → menjelaskan kedua fakta: pesepeda jauh lebih banyak, jadi total kecelakaan bisa naik walau jalurnya lebih aman. ✗ C. “Pesepeda di kota itu lebih suka…” → tidak menjelaskan: waktu bersepeda tidak menjelaskan kenaikan. ✗ D. “Jalur sepeda di kota itu dibangun…” → tidak menjelaskan: biaya tidak menjelaskan kenaikan kecelakaan. ✗ E. “Pemerintah kota memasang rambu jalur sepeda…” → tidak menjelaskan: rambu justru seharusnya menurunkan kecelakaan. Pengecoh terkuat: Soal penjelasan dikerjakan dengan mencari opsi yang membuat dua fakta yang tampak bertentangan menjadi masuk akal bersama. Kecelakaan bertambah bukan karena jalurnya tidak aman, tetapi karena pesepedanya jauh lebih banyak. A justru membuat keadaannya makin aneh. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dua puskesmas di kabupaten yang sama memiliki jumlah tenaga kesehatan yang setara. Namun, puskesmas A mencatat kasus demam berdarah jauh lebih banyak daripada puskesmas B. Manakah yang PALING MUNGKIN menjelaskan perbedaan tersebut?",
+      "pilihan": {
+        "A": "Puskesmas B baru saja direnovasi pada awal tahun ini.",
+        "B": "Tenaga kesehatan di puskesmas A lebih sedikit daripada di puskesmas B.",
+        "C": "Wilayah kerja puskesmas A memiliki banyak genangan air dan permukiman yang padat.",
+        "D": "Demam berdarah merupakan penyakit yang ditularkan melalui gigitan nyamuk Aedes aegypti betina.",
+        "E": "Puskesmas A dan puskesmas B sama-sama buka setiap hari kerja. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 16 · Pola 3 · Mudah Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: tenaga kesehatan setara + kasus DBD di A jauh lebih banyak. Cari pembeda antara A dan B. Cek opsi ✗ A. “Puskesmas B baru saja direnovasi pada…” → tidak menjelaskan: renovasi gedung tidak menjelaskan jumlah kasus DBD. ✗ B. “Tenaga kesehatan di puskesmas A lebih…” → bertentangan dengan fakta: bertentangan dengan data: jumlahnya setara. ✓ C. “Wilayah kerja puskesmas A memiliki banyak…” → menjelaskan kedua fakta: ada pembeda yang masuk akal: sarang nyamuk lebih banyak di wilayah A. ✗ D. “Demam berdarah merupakan penyakit yang ditularkan…” → tidak menjelaskan: benar secara umum, tapi berlaku di kedua wilayah. Tidak menjelaskan perbedaan. ✗ E. “Puskesmas A dan puskesmas B sama-sama…” → tidak menjelaskan: kesamaan tidak bisa menjelaskan perbedaan. Pengecoh terkuat: D benar secara ilmu kesehatan, tetapi berlaku untuk kedua puskesmas. Fakta yang sama di dua tempat tidak bisa menjelaskan perbedaan. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah toko buku menurunkan harga seluruh buku sebesar 30%. Anehnya, pendapatan toko pada bulan itu justru lebih rendah daripada bulan sebelumnya. Manakah yang PALING MUNGKIN menjelaskan keadaan tersebut?",
+      "pilihan": {
+        "A": "Jumlah buku yang terjual pada bulan itu meningkat hingga dua kali lipat dibandingkan bulan sebelumnya.",
+        "B": "Diskon 30% merupakan diskon terbesar yang pernah diberikan toko itu.",
+        "C": "Pemilik toko menurunkan harga untuk menghabiskan stok buku lama.",
+        "D": "Jumlah buku yang terjual bulan itu hanya sedikit lebih banyak daripada bulan sebelumnya.",
+        "E": "Toko buku itu terletak di dekat kampus dan sekolah."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 17 · Pola 3 · Mudah Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: harga turun 30% + pendapatan justru turun. Cari yang membuat keduanya masuk akal. Cek opsi ✗ A. “Jumlah buku yang terjual pada bulan…” → bertentangan dengan fakta: kalau terjual dua kali lipat, pendapatan justru naik (2 × 70% = 140%). ✗ B. “Diskon 30% merupakan diskon terbesar yang…” → tidak menjelaskan: besarnya diskon sudah diketahui, tidak menjelaskan apa pun. ✗ C. “Pemilik toko menurunkan harga untuk menghabiskan…” → tidak menjelaskan: alasan memberi diskon tidak menjelaskan turunnya pendapatan. ✓ D. “Jumlah buku yang terjual bulan itu…” → menjelaskan kedua fakta: harga tinggal 70%, sedangkan jumlah terjual hanya naik sedikit, jadi total pendapatan turun. ✗ E. “Toko buku itu terletak di dekat…” → tidak menjelaskan: lokasi tidak menjelaskan turunnya pendapatan. Pengecoh terkuat: Perlu hitungan sederhana. Harga turun 30% berarti pendapatan per buku tinggal 70%. A membuat pendapatan naik, jadi bertentangan dengan fakta. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pada musim panen raya, produksi beras di sebuah kabupaten melimpah. Namun, harga beras di pasar kabupaten itu tidak turun. Manakah yang PALING MUNGKIN menjelaskan keadaan tersebut?",
+      "pilihan": {
+        "A": "Padi yang ditanam petani di kabupaten itu adalah varietas unggul.",
+        "B": "Sebagian besar hasil panen langsung dibeli pedagang besar dan dikirim ke luar kabupaten.",
+        "C": "Permintaan beras dari warga kabupaten itu turun drastis selama musim panen raya berlangsung.",
+        "D": "Harga beras di pasar dicatat oleh petugas dinas perdagangan setiap pekan.",
+        "E": "Musim panen raya di kabupaten itu terjadi pada bulan Maret dan April. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Pola 3 · Sedang Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: beras melimpah + harga tidak turun. Cari alasan berasnya tidak \"melimpah\" di pasar setempat. Cek opsi ✗ A. “Padi yang ditanam petani di kabupaten…” → tidak menjelaskan: varietas padi tidak menjelaskan harga. ✓ B. “Sebagian besar hasil panen langsung dibeli…” → menjelaskan kedua fakta: berasnya keluar daerah, jadi pasokan di pasar setempat tidak bertambah. ✗ C. “Permintaan beras dari warga kabupaten itu…” → bertentangan dengan fakta: permintaan turun justru membuat harga makin turun. ✗ D. “Harga beras di pasar dicatat oleh…” → tidak menjelaskan: cara pencatatan tidak menjelaskan harga. ✗ E. “Musim panen raya di kabupaten itu…” → tidak menjelaskan: waktu panen tidak menjelaskan harga yang tidak turun. Pengecoh terkuat: Kalau barang melimpah, harga biasanya turun. Opsi yang benar harus menjelaskan mengapa beras yang melimpah tidak sampai ke pasar setempat. C justru membuat harga makin turun. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kantor imigrasi di sebuah kota menambah dua loket baru. Setelah itu, jumlah pemohon paspor yang dilayani per hari naik hampir dua kali lipat. Akan tetapi, waktu tunggu pemohon tidak berkurang. Manakah yang PALING MUNGKIN menjelaskan seluruh informasi tersebut?",
+      "pilihan": {
+        "A": "Penambahan loket diumumkan luas sehingga warga dari kota sekitar ikut mengurus paspor di kantor itu.",
+        "B": "Ruang tunggu dilengkapi kursi tambahan dan pendingin ruangan.",
+        "C": "Petugas di loket baru mampu melayani setiap pemohon jauh lebih cepat daripada petugas yang bertugas di loket lama.",
+        "D": "Jumlah pemohon yang datang ke kantor itu menurun setelah loket ditambah.",
+        "E": "Paspor yang diterbitkan kantor itu berlaku selama sepuluh tahun."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Pola 3 · Sedang Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: loket bertambah + yang dilayani naik dua kali lipat + waktu tunggu tetap. Cari yang cocok dengan ketiganya. Cek opsi ✓ A. “Penambahan loket diumumkan luas sehingga warga…” → menjelaskan kedua fakta: pemohon bertambah banyak, jadi yang dilayani naik tetapi antrean tetap panjang. ✗ B. “Ruang tunggu dilengkapi kursi tambahan dan…” → tidak menjelaskan: kenyamanan ruang tunggu tidak menjelaskan angka-angka itu. ✗ C. “Petugas di loket baru mampu melayani…” → hanya menjelaskan sebagian: hanya menjelaskan kenaikan jumlah yang dilayani, tidak menjelaskan waktu tunggu yang tetap. ✗ D. “Jumlah pemohon yang datang ke kantor…” → bertentangan dengan fakta: kalau pemohon berkurang, waktu tunggu seharusnya turun. ✗ E. “Paspor yang diterbitkan kantor itu berlaku…” → tidak menjelaskan: masa berlaku paspor tidak menjelaskan apa pun. Pengecoh terkuat: C menjelaskan kenaikan jumlah yang dilayani, tapi tidak menjelaskan mengapa waktu tunggu tetap. Penjelasan terbaik harus cocok dengan SEMUA fakta. ✓ Jawaban: A Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah daerah memberikan subsidi pupuk kepada petani padi. Petani penerima subsidi memakai pupuk lebih banyak daripada tahun sebelumnya. Anehnya, produksi padi kabupaten itu pada musim tanam yang sama tidak naik. Manakah yang PALING MUNGKIN menjelaskan keadaan tersebut?",
+      "pilihan": {
+        "A": "Petani penerima subsidi justru mengurangi pemakaian pupuk.",
+        "B": "Harga pupuk nonsubsidi di toko pertanian ikut naik.",
+        "C": "Pada musim tanam itu, kabupaten tersebut dilanda kemarau panjang sehingga banyak sawah kekurangan air.",
+        "D": "Jumlah petani penerima subsidi naik dua kali lipat dibanding tahun lalu.",
+        "E": "Subsidi pupuk dibagikan melalui kelompok tani di setiap desa. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 20 · Pola 3 · Sedang Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: pupuk lebih banyak + produksi tidak naik. Cari hal lain yang menahan hasil panen. Cek opsi ✗ A. “mengurangi pemakaian pupuk” → bertentangan dengan fakta: pemakaian pupuk justru bertambah. ✗ B. “pupuk nonsubsidi” → tidak menjelaskan: penerima subsidi tetap memakai pupuk lebih banyak. ✓ C. “kemarau panjang” → menjelaskan kedua fakta: pupuk sudah ditambah, tetapi kekurangan air menahan hasil panen. ✗ D. “naik dua kali lipat” → tidak menjelaskan: makin banyak penerima seharusnya produksi makin naik. ✗ E. “melalui kelompok tani” → tidak menjelaskan: cara membagikan tidak menjelaskan hasil panen. Pengecoh terkuat: D terasa berhubungan dengan subsidi, tetapi justru membuat keadaan makin aneh: penerima bertambah, kok produksinya tidak naik? ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah kamera tilang elektronik dipasang di persimpangan utama sebuah kota, jumlah pelanggaran lalu lintas yang tercatat naik tiga kali lipat. Namun, jumlah kecelakaan di persimpangan itu justru turun. Manakah yang PALING MUNGKIN menjelaskan keadaan tersebut?",
+      "pilihan": {
+        "A": "Kamera itu mencatat pelanggaran yang sebelumnya tidak terpantau oleh petugas.",
+        "B": "Pengendara di kota itu makin sering melanggar lalu lintas setelah kamera dipasang.",
+        "C": "Jumlah kendaraan yang melintas di persimpangan itu tetap setiap hari.",
+        "D": "Kamera tilang elektronik dipasang oleh dinas perhubungan.",
+        "E": "Denda tilang elektronik dibayar melalui bank."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 21 · Pola 3 · Sulit Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: pelanggaran tercatat naik 3× + kecelakaan turun. Cari kenapa angka \"tercatat\" naik walau jalan makin tertib. Cek opsi ✓ A. “sebelumnya tidak terpantau” → menjelaskan kedua fakta: angka tercatat naik karena alat pencatatnya lebih teliti, sementara jalan makin tertib. ✗ B. “makin sering melanggar” → tidak cocok: kalau pelanggaran benar-benar bertambah, kecelakaan sulit turun. ✗ C. “tetap setiap hari” → tidak menjelaskan kenaikan pelanggaran yang tercatat. ✗ D. “dipasang oleh dinas perhubungan” → tidak menjelaskan: pemasang kamera tidak berkaitan dengan angka. ✗ E. “dibayar melalui bank” → tidak menjelaskan: cara membayar denda tidak berkaitan. Pengecoh terkuat: B membaca angka \"tercatat\" sebagai angka \"terjadi\". Kuncinya: setelah ada kamera, lebih banyak pelanggaran yang tercatat, bukan lebih banyak yang terjadi. ✓ Jawaban: A Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah toko kelontong di Desa Karanganyar mencatat penjualan beras turun 40% dalam setahun terakhir. Padahal, jumlah penduduk desa itu bertambah dan kebiasaan warga makan nasi tidak berubah. Manakah yang PALING MUNGKIN menjelaskan keadaan tersebut?",
+      "pilihan": {
+        "A": "Harga beras di toko kelontong itu dicatat setiap pekan.",
+        "B": "Warga desa itu mulai mengganti nasi dengan jagung dan singkong.",
+        "C": "Setahun terakhir, sebuah minimarket yang menjual beras lebih murah dibuka di desa itu.",
+        "D": "Pemilik toko kelontong itu juga menjual gas elpiji.",
+        "E": "Jumlah penduduk desa itu bertambah karena banyak pendatang. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Penalaran Induktif · Paket 3 Bagian 4 · Perkiraan (soal 23–29)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 22 · Pola 3 · Sulit Maksud soal Cari opsi yang membuat semua fakta di teks masuk akal bersamaan. Dua fakta: penjualan beras toko turun + penduduk naik + kebiasaan makan nasi tetap. Cari ke mana warga membeli beras. Cek opsi ✗ A. “dicatat setiap pekan” → tidak menjelaskan: cara mencatat tidak berkaitan. ✗ B. “mengganti nasi” → bertentangan dengan fakta: kebiasaan makan nasi tidak berubah. ✓ C. “minimarket … lebih murah” → menjelaskan semua fakta: kebutuhan beras tetap, tetapi warga pindah membeli di tempat lain. ✗ D. “gas elpiji” → tidak menjelaskan penjualan beras. ✗ E. “banyak pendatang” → tidak menjelaskan: penduduk bertambah justru membuat penurunan makin aneh. Pengecoh terkuat: B memang bisa menurunkan penjualan beras, tetapi bertentangan dengan fakta bahwa kebiasaan makan nasi tidak berubah. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dalam lima tahun terakhir, jumlah penumpang kereta komuter di sebuah kota naik setiap tahun, dari 40 ribu menjadi 65 ribu orang per hari. Pada periode yang sama, jumlah kendaraan pribadi yang masuk ke pusat kota relatif tidak berubah. Berdasarkan informasi tersebut, perkiraan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Jika tren berlanjut, penumpang kereta komuter tahun depan kemungkinan lebih dari 65 ribu per hari.",
+        "B": "Harga tiket kereta komuter akan dinaikkan tahun depan.",
+        "C": "Jumlah penumpang kereta komuter tahun depan akan turun di bawah 40 ribu orang per hari.",
+        "D": "Tahun depan, jumlah penumpang kereta komuter di kota itu pasti mencapai tepat 70 ribu orang per hari.",
+        "E": "Kemacetan di pusat kota akan hilang sepenuhnya mulai tahun depan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 23 · Pola 4 · Mudah Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: penumpang kereta naik terus 5 tahun; kendaraan pribadi tetap. Cek opsi ✓ A. “Jika tren berlanjut, penumpang kereta komuter…” → sesuai data: mengikuti arah tren dengan kata \"kemungkinan\". ✗ B. “Harga tiket kereta komuter akan dinaikkan…” → tidak dibahas: harga tiket tidak ada di data. ✗ C. “Jumlah penumpang kereta komuter tahun depan…” → berlawanan: berlawanan dengan tren naik lima tahun. ✗ D. “Tahun depan, jumlah penumpang kereta komuter…” → kata mutlak: arahnya benar, tapi \"pasti\" dan \"tepat 70 ribu\" tidak bisa didukung data. ✗ E. “Kemacetan di pusat kota akan hilang…” → melebihi data: kendaraan pribadi tidak berkurang, jadi tidak ada dasar untuk kesimpulan ini. Pengecoh terkuat: D searah dengan tren, tetapi angka \"tepat 70 ribu\" dan kata \"pasti\" tidak bisa didukung data. Perkiraan yang baik cukup menyebut arahnya. ✓ Jawaban: A Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah UMKM keripik mencatat penjualan selama enam bulan: Januari 800 bungkus, Februari 820 bungkus, Maret 1.500 bungkus, April 830 bungkus, Mei 810 bungkus, dan Juni 840 bungkus. Pada bulan Maret, UMKM itu mengikuti pameran produk daerah. Jika pada bulan Juli tidak ada pameran, perkiraan penjualan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Penjualan bulan Juli turun menjadi di bawah 500 bungkus.",
+        "B": "UMKM itu akan membuka cabang baru pada bulan Juli.",
+        "C": "Penjualan setiap bulan pasti naik tepat 10 bungkus dari bulan sebelumnya.",
+        "D": "Penjualan bulan Juli sekitar 1.500 bungkus karena penjualan terus meningkat.",
+        "E": "Penjualan bulan Juli berada di kisaran 800-an bungkus. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 24 · Pola 4 · Mudah Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: penjualan stabil sekitar 800-an; lonjakan Maret karena pameran. Cek opsi ✗ A. “Penjualan bulan Juli turun menjadi di…” → berlawanan: tidak ada data yang menunjukkan penurunan tajam. ✗ B. “UMKM itu akan membuka cabang baru…” → tidak dibahas: cabang baru tidak ada di data. ✗ C. “Penjualan setiap bulan pasti naik tepat…” → kata mutlak: data naik-turun, dan kata \"pasti\" terlalu yakin. ✗ D. “Penjualan bulan Juli sekitar 1.500 bungkus…” → berlawanan: lonjakan Maret karena pameran, bukan tren. Penjualan setelahnya kembali ke 800-an. ✓ E. “Penjualan bulan Juli berada di kisaran…” → sesuai data: sesuai pola bulan-bulan tanpa pameran. Pengecoh terkuat: D mengikuti angka tertinggi. Padahal lonjakan Maret terjadi karena pameran, bukan tren. Tanpa pameran, polanya kembali ke sekitar 800-an. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah sekolah mencatat bahwa setiap kali ujian dilaksanakan tepat setelah libur panjang, nilai rata-rata siswa lebih rendah sekitar 5 poin daripada ujian di tengah semester. Pola itu terjadi dalam empat tahun terakhir. Tahun ini, ujian kembali dijadwalkan tepat setelah libur panjang. Berdasarkan informasi tersebut, perkiraan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Semua sekolah di Indonesia mengalami penurunan nilai setelah libur panjang.",
+        "B": "Nilai rata-rata ujian tahun ini akan lebih tinggi daripada ujian tengah semester.",
+        "C": "Nilai rata-rata ujian tahun ini kemungkinan lebih rendah daripada ujian tengah semester.",
+        "D": "Libur panjang sebaiknya dihapus dari kalender sekolah.",
+        "E": "Nilai rata-rata ujian tahun ini pasti turun tepat 5 poin."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 25 · Pola 4 · Mudah Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: 4 tahun berturut-turut: ujian setelah libur → nilai lebih rendah ±5 poin. Tahun ini sama. Cek opsi ✗ A. “Semua sekolah di Indonesia mengalami penurunan…” → melebihi data: data hanya dari satu sekolah. ✗ B. “Nilai rata-rata ujian tahun ini akan…” → berlawanan: berlawanan dengan pola empat tahun. ✓ C. “Nilai rata-rata ujian tahun ini kemungkinan…” → sesuai data: mengikuti pola empat tahun, dengan kata \"kemungkinan\". ✗ D. “Libur panjang sebaiknya dihapus dari kalender…” → tidak dibahas: saran ini tidak didukung data. ✗ E. “Nilai rata-rata ujian tahun ini pasti…” → kata mutlak: data menyebut \"sekitar\", dan \"pasti\" terlalu yakin. Pengecoh terkuat: E searah, tapi kata \"pasti\" dan \"tepat 5 poin\" terlalu yakin. Pola empat tahun membuat penurunan \"kemungkinan\" terjadi, bukan pasti. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah bendungan mencatat ketinggian air naik rata-rata 20 cm per hari selama musim hujan. Saat ini, ketinggian air berada 60 cm di bawah batas siaga. Prakiraan cuaca menyebutkan hujan masih akan turun dengan intensitas yang sama dalam sepekan ke depan. Berdasarkan informasi tersebut, perkiraan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Petugas bendungan akan membuka pintu air tepat pada hari ketiga.",
+        "B": "Ketinggian air kemungkinan mencapai batas siaga dalam sekitar tiga hari.",
+        "C": "Bendungan pasti jebol dalam waktu tiga hari.",
+        "D": "Hujan akan berhenti total dalam tiga hari ke depan.",
+        "E": "Ketinggian air kemungkinan turun dalam sepekan ke depan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 26 · Pola 4 · Sedang Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: naik 20 cm/hari, sisa 60 cm ke batas siaga, hujan tetap → sekitar 3 hari. Cek opsi ✗ A. “Petugas bendungan akan membuka pintu air…” → tidak dibahas: tindakan petugas tidak ada di data. ✓ B. “Ketinggian air kemungkinan mencapai batas siaga…” → sesuai data: 60 cm ÷ 20 cm per hari = 3 hari. ✗ C. “Bendungan pasti jebol dalam waktu tiga…” → melebihi data: mencapai batas siaga tidak sama dengan jebol. ✗ D. “Hujan akan berhenti total dalam tiga…” → berlawanan: prakiraan menyebut hujan masih turun sepekan. ✗ E. “Ketinggian air kemungkinan turun dalam sepekan…” → berlawanan: hujan masih turun dengan intensitas sama, jadi air terus naik. Pengecoh terkuat: C memakai angka \"tiga hari\" yang sama dengan hasil hitungan. Tapi mencapai batas siaga tidak sama dengan jebol. Opsi itu melompat terlalu jauh dari data. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dalam tiga tahun terakhir, setiap kali harga cabai segar naik tajam pada musim hujan, permintaan cabai bubuk dan cabai kering di pasar ikut meningkat. Tahun ini, prakiraan cuaca menyebutkan musim hujan akan berlangsung lebih panjang dari biasanya. Berdasarkan informasi tersebut, perkiraan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Seluruh masyarakat akan berhenti membeli cabai segar.",
+        "B": "Harga cabai segar tahun ini pasti mencapai rekor tertinggi sepanjang sejarah.",
+        "C": "Permintaan cabai kering tahun ini akan turun karena musim hujan.",
+        "D": "Petani cabai sebaiknya beralih menanam tomat pada tahun ini.",
+        "E": "Permintaan cabai bubuk dan cabai kering tahun ini kemungkinan meningkat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 27 · Pola 4 · Sedang Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: musim hujan → cabai segar mahal → permintaan cabai kering naik. Tahun ini hujan lebih panjang. Cek opsi ✗ A. “Seluruh masyarakat akan berhenti membeli cabai…” → melebihi data: \"Seluruh\" dan \"berhenti\" melebihi data. ✗ B. “Harga cabai segar tahun ini pasti…” → kata mutlak: \"Pasti\" dan \"rekor tertinggi\" tidak didukung data. ✗ C. “Permintaan cabai kering tahun ini akan…” → berlawanan: pola tiga tahun menunjukkan permintaan justru naik. ✗ D. “Petani cabai sebaiknya beralih menanam tomat…” → tidak dibahas: saran ini tidak didukung data. ✓ E. “Permintaan cabai bubuk dan cabai kering…” → sesuai data: mengikuti pola tiga tahun, dengan kata \"kemungkinan\". Pengecoh terkuat: B searah dengan pola, tapi kata \"pasti\" dan \"rekor tertinggi\" tidak didukung data. Data tidak menyebut seberapa tinggi harganya. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Penjualan tiket kapal laut rute Surabaya–Makassar menjelang Lebaran tercatat sebagai berikut: H-10 sebanyak 1.200 tiket, H-9 1.500 tiket, H-8 1.800 tiket, dan H-7 2.100 tiket. Kapasitas kapal pada rute itu 2.500 penumpang per hari. Jika pola tersebut berlanjut, perkiraan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Permintaan tiket kemungkinan melampaui kapasitas harian sekitar H-5.",
+        "B": "Harga tiket kapal akan dinaikkan mulai H-5.",
+        "C": "Semua rute kapal laut di Indonesia penuh sejak H-7.",
+        "D": "Permintaan tiket mulai turun pada H-6.",
+        "E": "Tiket untuk H-6 pasti habis terjual. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 28 · Pola 4 · Sedang Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: naik 300 tiket per hari: H-6 ≈ 2.400, H-5 ≈ 2.700 (melewati 2.500). Cek opsi ✓ A. “melampaui kapasitas … sekitar H-5” → sesuai teks: 2.100 + 300 = 2.400 (H-6), lalu 2.700 (H-5) sudah lebih dari 2.500. ✗ B. “harga tiket” → tidak dibahas: harga tiket tidak ada di data. ✗ C. “semua rute” → melebihi teks: data hanya satu rute. ✗ D. “mulai turun” → berlawanan dengan pola yang terus naik. ✗ E. “H-6 pasti habis” → tidak sesuai hitungan: perkiraan H-6 sekitar 2.400, masih di bawah 2.500, dan kata \"pasti\" terlalu yakin. Pengecoh terkuat: E terasa masuk akal karena tiket makin ramai. Tapi kalau dihitung, H-6 baru sekitar 2.400, masih di bawah kapasitas 2.500. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dalam empat tahun terakhir, kemacetan terparah di gerbang tol utama arah timur selalu terjadi pada H-3 Lebaran, ketika sebagian besar pemudik berangkat pada hari yang sama. Tahun ini, pemerintah menetapkan cuti bersama mulai H-7 sehingga pemudik dapat berangkat lebih awal. Berdasarkan informasi tersebut, perkiraan yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "Tidak akan ada kemacetan sama sekali selama musim mudik tahun ini.",
+        "B": "Semua jalan nasional di Pulau Jawa akan lancar selama musim mudik.",
+        "C": "Kemacetan pada H-3 tahun ini akan lebih parah daripada tahun- tahun sebelumnya.",
+        "D": "Tarif tol arah timur akan naik selama musim mudik.",
+        "E": "Kemacetan pada H-3 kemungkinan berkurang karena keberangkatan pemudik lebih tersebar. Bagian 5 · Dua Pendapat (soal 30–34)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 29 · Pola 4 · Sulit Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: macet H-3 karena pemudik berangkat bersamaan; tahun ini penyebabnya diubah (cuti mulai H-7). Cek opsi ✗ A. “tidak akan ada kemacetan sama sekali” → kata mutlak: menyebar keberangkatan tidak berarti macet hilang total. ✗ B. “semua jalan nasional” → melebihi teks: data hanya satu gerbang tol. ✗ C. “lebih parah” → berlawanan: penyebab macet H-3 justru dikurangi. ✗ D. “tarif tol” → tidak dibahas: tarif tidak ada di data. ✓ E. “kemungkinan berkurang” → sesuai teks: syarat yang membuat macet H-3 (berangkat bersamaan) berubah. Pengecoh terkuat: C hanya mengikuti kebiasaan empat tahun. Padahal perkiraan harus memperhatikan perubahan syarat: tahun ini pemudik bisa berangkat lebih awal. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Bu Rina, kepala sekolah, berpendapat bahwa program makan bergizi di sekolahnya membuat kehadiran siswa naik. dr. Hasan, ahli gizi, berpendapat bahwa menu program itu belum memenuhi kebutuhan protein anak. Kemudian diketahui fakta berikut: pengukuran di 20 sekolah menunjukkan menu program rata-rata hanya mengandung separuh kebutuhan protein harian anak. Bagaimana pengaruh fakta tersebut terhadap kedua pendapat?",
+      "pilihan": {
+        "A": "Fakta tersebut memperkuat pendapat Bu Rina.",
+        "B": "Fakta tersebut memperlemah pendapat Bu Rina.",
+        "C": "Fakta tersebut memperkuat pendapat dr. Hasan.",
+        "D": "Fakta tersebut memperlemah pendapat dr. Hasan.",
+        "E": "Fakta tersebut tidak berkaitan dengan kedua pendapat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 30 · Pola 5 · Mudah Maksud soal Tentukan pendapat mana yang diuji oleh fakta, lalu tentukan arahnya. Peta pendapat: Bu Rina → kehadiran; dr. Hasan → kandungan protein. Fakta: protein hanya separuh kebutuhan. Cek opsi ✗ A. Fakta tersebut memperkuat pendapat Bu Rina. → tidak tepat: fakta tidak menyebut kehadiran siswa. ✗ B. Fakta tersebut memperlemah pendapat Bu Rina. → tidak tepat: fakta tidak menyebut kehadiran siswa. ✓ C. Fakta tersebut memperkuat pendapat dr. Hasan. → tepat: fakta membuktikan kekurangan protein, persis seperti kata dr. Hasan. ✗ D. Fakta tersebut memperlemah pendapat dr. Hasan. → tidak tepat: arahnya justru mendukung dr. Hasan. ✗ E. Fakta tersebut tidak berkaitan dengan kedua pendapat. → tidak tepat: fakta itu jelas membahas salah satu pendapat. Pengecoh terkuat: Pilihan \"memperlemah pendapat Bu Rina\" menggoda karena menu yang kurang gizi terdengar buruk. Tapi pendapat Bu Rina tentang kehadiran, bukan tentang gizi. ✓ Jawaban: C Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          21,
+          22
+        ],
+        "explanationPages": [
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kepala Dinas Perhubungan berpendapat bahwa jalur bus khusus (BRT) mengurangi kemacetan di koridor utama kota. Ketua Paguyuban Angkot berpendapat bahwa BRT membuat pendapatan sopir angkot turun. Kemudian diketahui fakta berikut: sejak jalur BRT dibangun, waktu tempuh kendaraan pribadi di koridor utama justru bertambah 10 menit karena satu lajur dipakai khusus untuk BRT. Bagaimana pengaruh fakta tersebut terhadap kedua pendapat?",
+      "pilihan": {
+        "A": "Fakta tersebut memperkuat pendapat Kepala Dinas Perhubungan.",
+        "B": "Fakta tersebut memperlemah pendapat Kepala Dinas Perhubungan.",
+        "C": "Fakta tersebut memperkuat pendapat Ketua Paguyuban Angkot.",
+        "D": "Fakta tersebut memperlemah pendapat Ketua Paguyuban Angkot.",
+        "E": "Fakta tersebut tidak berkaitan dengan kedua pendapat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 31 · Pola 5 · Mudah Maksud soal Tentukan pendapat mana yang diuji oleh fakta, lalu tentukan arahnya. Peta pendapat: Kadishub → BRT kurangi macet; Paguyuban → pendapatan angkot turun. Fakta: waktu tempuh bertambah. Cek opsi ✗ A. Fakta tersebut memperkuat pendapat Kepala Dinas Perhubungan. → tidak tepat: arahnya justru melemahkan klaim Kepala Dinas. ✓ B. Fakta tersebut memperlemah pendapat Kepala Dinas Perhubungan. → tepat: koridor justru makin lambat, berlawanan dengan klaim berkurangnya kemacetan. ✗ C. Fakta tersebut memperkuat pendapat Ketua Paguyuban Angkot. → tidak tepat: fakta tidak menyebut pendapatan sopir angkot. ✗ D. Fakta tersebut memperlemah pendapat Ketua Paguyuban Angkot. → tidak tepat: fakta tidak menyebut pendapatan sopir angkot. ✗ E. Fakta tersebut tidak berkaitan dengan kedua pendapat. → tidak tepat: fakta itu jelas membahas salah satu pendapat. Pengecoh terkuat: Pilihan tentang Paguyuban Angkot menggoda karena BRT terdengar merugikan banyak pihak. Tapi fakta hanya bicara soal waktu tempuh, bukan pendapatan. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          56,
+          57
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pak Darto, pengamat pertanian, berpendapat bahwa kenaikan harga gabah tahun ini disebabkan oleh gagal panen akibat banjir. Bu Wulan, anggota DPRD, berpendapat bahwa pemerintah perlu menambah gudang penyimpanan beras di wilayah timur provinsi. Kemudian diketahui fakta berikut: harga gabah hanya naik di kabupaten yang sawahnya terendam banjir, sedangkan di kabupaten lain harganya tetap. Bagaimana pengaruh fakta tersebut terhadap kedua pendapat?",
+      "pilihan": {
+        "A": "Fakta tersebut memperkuat pendapat Pak Darto.",
+        "B": "Fakta tersebut memperlemah pendapat Pak Darto.",
+        "C": "Fakta tersebut memperkuat pendapat Bu Wulan.",
+        "D": "Fakta tersebut memperlemah pendapat Bu Wulan.",
+        "E": "Fakta tersebut tidak berkaitan dengan kedua pendapat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 32 · Pola 5 · Sedang Maksud soal Tentukan pendapat mana yang diuji oleh fakta, lalu tentukan arahnya. Peta pendapat: Pak Darto → harga naik karena banjir; Bu Wulan → perlu gudang. Fakta: harga naik hanya di daerah banjir. Cek opsi ✓ A. Fakta tersebut memperkuat pendapat Pak Darto. → tepat: harga naik hanya di daerah banjir, jadi banjir sangat mungkin penyebabnya. ✗ B. Fakta tersebut memperlemah pendapat Pak Darto. → tidak tepat: arahnya justru mendukung Pak Darto. ✗ C. Fakta tersebut memperkuat pendapat Bu Wulan. → tidak tepat: fakta tidak menyebut gudang penyimpanan. ✗ D. Fakta tersebut memperlemah pendapat Bu Wulan. → tidak tepat: fakta tidak menyebut gudang penyimpanan. ✗ E. Fakta tersebut tidak berkaitan dengan kedua pendapat. → tidak tepat: fakta itu jelas membahas salah satu pendapat. Pengecoh terkuat: Pilihan \"tidak berkaitan\" menggoda karena fakta tidak menyebut nama siapa pun. Tapi fakta itu persis menguji penyebab yang disebut Pak Darto. ✓ Jawaban: A Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          22,
+          23
+        ],
+        "explanationPages": [
+          57,
+          58
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kepala BKPSDM berpendapat bahwa pelatihan literasi digital membuat ASN lebih jarang membagikan berita bohong. Seorang peneliti media berpendapat bahwa ASN muda lebih sering membagikan berita bohong daripada ASN senior. Kemudian diketahui fakta berikut: survei terhadap 2.000 ASN menunjukkan ASN berusia di atas 50 tahun membagikan berita bohong tiga kali lebih sering daripada ASN berusia di bawah 30 tahun. Bagaimana pengaruh fakta tersebut terhadap kedua pendapat?",
+      "pilihan": {
+        "A": "Fakta tersebut memperkuat pendapat Kepala BKPSDM.",
+        "B": "Fakta tersebut memperlemah pendapat Kepala BKPSDM.",
+        "C": "Fakta tersebut memperkuat pendapat peneliti media.",
+        "D": "Fakta tersebut memperlemah pendapat peneliti media.",
+        "E": "Fakta tersebut tidak berkaitan dengan kedua pendapat."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 33 · Pola 5 · Sedang Maksud soal Tentukan pendapat mana yang diuji oleh fakta, lalu tentukan arahnya. Peta pendapat: Kepala BKPSDM → pelatihan; peneliti → ASN muda lebih sering. Fakta: ASN senior 3× lebih sering. Cek opsi ✗ A. Fakta tersebut memperkuat pendapat Kepala BKPSDM. → tidak tepat: fakta tidak menyebut pelatihan. ✗ B. Fakta tersebut memperlemah pendapat Kepala BKPSDM. → tidak tepat: fakta tidak menyebut pelatihan. ✗ C. Fakta tersebut memperkuat pendapat peneliti media. → tidak tepat: arahnya justru melemahkan pendapat peneliti. ✓ D. Fakta tersebut memperlemah pendapat peneliti media. → tepat: ASN senior justru lebih sering membagikan, berlawanan dengan pendapat peneliti. ✗ E. Fakta tersebut tidak berkaitan dengan kedua pendapat. → tidak tepat: fakta itu jelas membahas salah satu pendapat. Pengecoh terkuat: Pilihan \"memperkuat pendapat peneliti\" muncul kalau terburu-buru membaca \"lebih sering\". Cek siapa yang lebih sering: justru ASN senior. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Panitia festival budaya berpendapat bahwa festival tahunan menaikkan penjualan kerajinan warga setempat. Seorang budayawan berpendapat bahwa festival sebaiknya juga menampilkan kesenian suku-suku pendatang agar lebih inklusif. Kemudian diketahui fakta berikut: festival tahun ini digelar di lapangan yang lebih luas daripada tahun lalu. Bagaimana pengaruh fakta tersebut terhadap kedua pendapat?",
+      "pilihan": {
+        "A": "Fakta tersebut memperkuat pendapat panitia festival.",
+        "B": "Fakta tersebut memperlemah pendapat panitia festival.",
+        "C": "Fakta tersebut memperkuat pendapat budayawan.",
+        "D": "Fakta tersebut memperlemah pendapat budayawan.",
+        "E": "Fakta tersebut tidak berkaitan dengan kedua pendapat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Penalaran Induktif · Paket 3 Bagian 6 · Wacana dan Grafik (soal 35– 40) Wacana A (untuk soal 35–37) Mal Pelayanan Publik (MPP) Kabupaten Sukaraja dibuka pada tahun 2020. Grafik berikut menunjukkan jumlah pengguna MPP setiap tahun. Pada tahun 2025, separuh pengguna mengurus dokumen kependudukan, sedangkan sisanya terbagi sama banyak antara layanan perizinan usaha dan layanan pajak daerah. Bupati menargetkan 40 ribu pengguna pada tahun 2026."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 34 · Pola 5 · Sulit Maksud soal Tentukan pendapat mana yang diuji oleh fakta, lalu tentukan arahnya. Peta pendapat: Panitia → penjualan kerajinan naik; budayawan → tampilkan kesenian pendatang. Fakta: lapangan lebih luas. Cek opsi ✗ A. Fakta tersebut memperkuat pendapat panitia festival. → tidak tepat: lapangan yang lebih luas tidak menunjukkan apa pun tentang penjualan. ✗ B. Fakta tersebut memperlemah pendapat panitia festival. → tidak tepat: lapangan yang lebih luas tidak menunjukkan apa pun tentang penjualan. ✗ C. Fakta tersebut memperkuat pendapat budayawan. → tidak tepat: luas lapangan tidak berkaitan dengan kesenian yang ditampilkan. ✗ D. Fakta tersebut memperlemah pendapat budayawan. → tidak tepat: luas lapangan tidak berkaitan dengan kesenian yang ditampilkan. ✓ E. Fakta tersebut tidak berkaitan dengan kedua pendapat. → tepat: luas lapangan tidak menguji penjualan kerajinan dan tidak menyangkut kesenian pendatang. Pengecoh terkuat: Pilihan \"memperkuat pendapat panitia\" menggoda karena lapangan luas terdengar ramai. Tapi ramai belum tentu penjualan naik, dan fakta tidak menyebut penjualan sama sekali. ✓ Jawaban: E Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          23,
+          24
+        ],
+        "explanationPages": [
+          59,
+          60
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "(Wacana A) Berdasarkan grafik, simpulan yang PALING TEPAT adalah ...",
+      "pilihan": {
+        "A": "Target 40 ribu pengguna pada tahun 2026 pasti tercapai.",
+        "B": "Jumlah pengguna MPP terus naik, tetapi kenaikannya makin kecil setiap tahun.",
+        "C": "MPP Kabupaten Sukaraja adalah MPP dengan pengguna terbanyak di provinsinya.",
+        "D": "Sebagian besar pengguna MPP berasal dari luar Kabupaten Sukaraja.",
+        "E": "Jumlah pengguna MPP naik dengan jumlah yang sama setiap tahun."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 35 · Pola 6 · Mudah Maksud soal Baca angka grafik, lalu cari simpulan yang sesuai dengan polanya. Pola grafik: 12 → 20 → 26 → 30 → 32 → 33: selisih +8, +6, +4, +2, +1. Naik terus, tetapi kenaikannya makin kecil. Cek opsi ✗ A. “pasti tercapai” → kata mutlak: kenaikan terakhir hanya 1 ribu, jauh dari 7 ribu yang dibutuhkan. ✓ B. “kenaikannya makin kecil” → sesuai grafik: selisih 8, 6, 4, 2, 1 ribu. ✗ C. “terbanyak di provinsinya” → tidak dibahas: tidak ada perbandingan dengan MPP lain. ✗ D. “dari luar kabupaten” → tidak dibahas: asal pengguna tidak ada di data. ✗ E. “jumlah yang sama” → berlawanan: selisihnya terus mengecil. Pengecoh terkuat: A menyebut target dari teks, tetapi target bukan tren. Kenaikan terakhir hanya 1 ribu, sedangkan untuk mencapai 40 ribu dibutuhkan kenaikan 7 ribu. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          60,
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "(Wacana A) Jika pola grafik berlanjut, jumlah pengguna MPP tahun 2026 yang PALING MUNGKIN adalah ...",
+      "pilihan": {
+        "A": "tepat 40 ribu orang sesuai target bupati",
+        "B": "di bawah 30 ribu orang",
+        "C": "sekitar 41 ribu orang",
+        "D": "sekitar 33–34 ribu orang",
+        "E": "sekitar 37 ribu orang © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 36 · Pola 6 · Mudah Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: selisih terakhir +2, lalu +1. Kenaikan berikutnya lebih kecil lagi, jadi tahun 2026 sedikit di atas 33 ribu. Cek opsi ✗ A. “tepat 40 ribu” → tidak sesuai pola: target bukan tren, dan kata \"tepat\" terlalu yakin. ✗ B. “di bawah 30 ribu” → berlawanan: grafik tidak pernah turun. ✗ C. “sekitar 41 ribu” → tidak sesuai pola: mengulang kenaikan terbesar (+8 ribu) dari awal grafik. ✓ D. “sekitar 33–34 ribu” → sesuai pola: kenaikan terakhir +1 ribu dan terus mengecil, jadi hanya sedikit di atas 33 ribu. ✗ E. “sekitar 37 ribu” → tidak sesuai pola: memakai kenaikan +4 ribu, padahal kenaikan terakhir sudah +1 ribu. Pengecoh terkuat: C dan E memakai selisih dari tahun-tahun awal. Untuk prediksi, yang dipakai adalah arah selisih terakhir: +2, +1, lalu lebih kecil lagi. ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          24,
+          25
+        ],
+        "explanationPages": [
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "(Wacana A) Berdasarkan wacana dan grafik, pernyataan yang TIDAK MUNGKIN BENAR adalah ...",
+      "pilihan": {
+        "A": "Kenaikan pengguna dari 2020 ke 2021 lebih besar daripada dari 2023 ke 2024.",
+        "B": "Pengguna layanan pajak daerah pada tahun 2025 lebih dari 10 ribu orang.",
+        "C": "Pengguna MPP pada tahun 2024 lebih sedikit daripada tahun 2025.",
+        "D": "Pengguna layanan kependudukan pada tahun 2025 sebanyak 16.500 orang.",
+        "E": "Pengguna layanan perizinan usaha dan layanan pajak pada tahun 2025 sama banyak. Wacana B (untuk soal 38–40) Pemerintah Kota Lembah meluncurkan program bank sampah di semua kelurahan pada awal tahun 2023. Grafik berikut menunjukkan rata-rata sampah plastik yang masuk ke TPA kota per hari. Batang kuning menandai tahun-tahun setelah program berjalan. Wali kota menyatakan bahwa penurunan sampah plastik ke TPA terjadi berkat program bank sampah. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25 Penalaran Induktif · Paket 3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 37 · Pola 6 · Mudah Maksud soal Hitung angka dari teks dan grafik, lalu cari opsi yang melanggarnya. Hitungan: 2025: 33 ribu pengguna. Kependudukan = 16,5 ribu; perizinan = pajak = 16,5 ÷ 2 = 8,25 ribu. Cek opsi ✗ A. “2020 ke 2021 lebih besar” → benar: 8 ribu dibanding 2 ribu. ✓ B. “lebih dari 10 ribu” → tidak mungkin: pengguna pajak hanya 8.250 orang. ✗ C. “2024 lebih sedikit” → benar: 32 ribu dibanding 33 ribu. ✗ D. “16.500 orang” → pasti benar: separuh dari 33 ribu. ✗ E. “sama banyak” → pasti benar: teks menyebut sisanya terbagi sama banyak. Pengecoh terkuat: A perlu dicek di grafik, dan ternyata benar. Hitung dulu pembagian 33 ribu sebelum menilai opsi tentang jumlah per layanan. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          25,
+          26
+        ],
+        "explanationPages": [
+          61,
+          62
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "(Wacana B) Berdasarkan wacana dan grafik, simpulan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Harga plastik daur ulang naik sejak tahun 2023.",
+        "B": "Bank sampah merupakan satu- satunya penyebab turunnya sampah plastik ke TPA.",
+        "C": "Warga Kota Lembah adalah warga yang paling peduli lingkungan di Indonesia.",
+        "D": "Penurunan sampah plastik ke TPA terjadi bersamaan dengan berjalannya program bank sampah.",
+        "E": "Sampah plastik yang masuk ke TPA terus naik dari tahun 2020 sampai 2025."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 38 · Pola 6 · Sedang Maksud soal Cari simpulan yang menyebut temuan, sekaligus memperhatikan celah di data. Temuan dan celah: 2020–2022 naik +6 per tahun; mulai 2023 (bank sampah) turun −8 per tahun. Cek opsi ✗ A. “harga plastik daur ulang” → tidak dibahas: harga tidak ada di data. ✗ B. “satu-satunya penyebab” → terlalu pasti: grafik hanya menunjukkan waktunya bersamaan. ✗ C. “paling peduli lingkungan di Indonesia” → melebihi teks: tidak ada perbandingan dengan kota lain. ✓ D. “terjadi bersamaan” → sesuai grafik: arah berubah tepat sejak 2023, dan kalimatnya tidak melompat ke sebab pasti. ✗ E. “terus naik” → berlawanan: mulai 2023 turun. Pengecoh terkuat: B langsung mengambil klaim wali kota. Grafik hanya menunjukkan perubahan terjadi bersamaan, belum membuktikan bank sampah satu-satunya penyebab. ✓ Jawaban: D Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          62,
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "(Wacana B) Pernyataan manakah yang PALING MEMPERLEMAH pernyataan wali kota?",
+      "pilihan": {
+        "A": "TPA Kota Lembah terletak sekitar 15 km dari pusat kota.",
+        "B": "Mulai awal 2023, Kota Lembah juga melarang kantong plastik sekali pakai di seluruh pasar dan toko modern.",
+        "C": "Bank sampah di Kota Lembah dikelola oleh kader PKK di setiap kelurahan.",
+        "D": "Kelurahan yang bank sampahnya paling aktif mencatat penurunan sampah plastik terbesar.",
+        "E": "Jumlah nasabah bank sampah bertambah setiap tahun sejak 2023."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 39 · Pola 6 · Sedang Maksud soal Cari satu pernyataan yang membuat pernyataan wali kota paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: bank sampah (2023) → sampah plastik ke TPA turun. Bisa salah kalau: ada hal lain yang juga mulai berlaku pada 2023. Celah: ada penyebab lain Cek opsi ✗ A. “15 km dari pusat kota” → TERUS KENAPA? Letak TPA tidak berkaitan dengan klaim. ✓ B. “melarang kantong plastik sekali pakai” → TAPI ada penyebab lain yang mulai berlaku pada waktu yang sama. ✗ C. “dikelola oleh kader PKK” → TERUS KENAPA? Pengelola tidak menguji penyebab penurunan. ✗ D. “paling aktif … penurunan terbesar” → BUKTINYA makin aktif, makin besar penurunannya. Ini justru memperkuat. ✗ E. “nasabah … bertambah” → BUKTINYA program makin dipakai warga. Ini justru memperkuat. Pengecoh terkuat: E dan D terlihat berhubungan dengan bank sampah, tetapi arahnya justru mendukung wali kota. ✓ Jawaban: B Penalaran Induktif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          63,
+          64
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-3-40-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "(Wacana B) Jika pola sejak program bank sampah berjalan bertahan, sampah plastik yang masuk ke TPA pada tahun 2026 PALING MUNGKIN sekitar ...",
+      "pilihan": {
+        "A": "130 ton per hari",
+        "B": "168 ton per hari",
+        "C": "kurang dari 50 ton per hari",
+        "D": "138 ton per hari, sama dengan tahun 2025",
+        "E": "162 ton per hari, kembali seperti tahun 2022 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 26"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 40 · Pola 6 · Sulit Maksud soal Ikuti arah data dan syarat yang disebut, lalu cari perkiraan yang paling wajar. Pola data: sejak 2023 turun 8 ton per tahun: 154 → 146 → 138 → sekitar 130. Cek opsi ✓ A. “130 ton” → sesuai pola: 138 − 8 = 130. ✗ B. “168 ton” → tidak sesuai: memakai pola lama sebelum 2023 yang naik +6 per tahun. ✗ C. “kurang dari 50 ton” → melompat terlalu jauh dari pola −8 ton per tahun. ✗ D. “sama dengan tahun 2025” → tidak sesuai: tiga tahun terakhir selalu turun. ✗ E. “kembali seperti tahun 2022” → tidak ada dasar di data. Pengecoh terkuat: B memakai pola lama. Soal meminta pola sejak program berjalan, yaitu turun 8 ton per tahun. ✓ Jawaban: A Penalaran Induktif · Paket 3 Penutup Grup belajar WhatsApp: link ada di folder Google Drive pembelian Catatan versi & ralat: v1.0 – rilis awal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #3 (40 Soal).pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          64,
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 40,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

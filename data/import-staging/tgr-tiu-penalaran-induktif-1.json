@@ -1,0 +1,1293 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-induktif-1",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 40,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah pemerintah kota mengintegrasikan pembayaran seluruh angkutan umum dengan satu kartu, jumlah penumpang angkutan umum naik 25% dalam setahun. Kepala dinas perhubungan menyimpulkan bahwa integrasi pembayaran itulah yang membuat warga beralih ke angkutan umum. Pernyataan manakah yang PALING MEMPERKUAT kesimpulan kepala dinas perhubungan?",
+      "pilihan": {
+        "A": "Selama periode itu, tarif, jumlah armada, dan rute angkutan umum tidak berubah sama sekali.",
+        "B": "Pada tahun yang sama, harga BBM naik sehingga banyak warga mengurangi pemakaian kendaraan pribadi.",
+        "C": "Kartu pembayaran itu dapat diisi ulang di minimarket dan aplikasi dompet digital.",
+        "D": "Angkutan umum di kota itu terdiri atas bus, angkot, dan kereta komuter.",
+        "E": "Pada tahun yang sama, pemerintah kota juga menambah 40 bus baru di rute-rute yang padat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan kepala dinas perhubungan paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: satu kartu untuk semua angkutan → warga beralih ke angkutan umum. Bisa salah kalau: penumpang naik karena hal lain. Pola: Pola 1 · penyebab lain disingkirkan Cek opsi ✓ A. “tarif, armada, dan rute tidak berubah” → BUKTINYA penyebab lain sudah disingkirkan. ✗ B. “harga BBM naik” → TAPI ada penyebab lain, jadi justru melemahkan. ✗ C. “diisi ulang di minimarket” → TERUS KENAPA? Cara isi ulang tidak membuktikan penyebab kenaikan. ✗ D. “bus, angkot, dan kereta” → TERUS KENAPA? Hanya jenis angkutan. ✗ E. “menambah 40 bus baru” → TAPI ada penyebab lain, jadi justru melemahkan. Pengecoh terkuat: B membahas warga yang meninggalkan kendaraan pribadi sehingga terasa mendukung. Tapi penyebabnya harga BBM, bukan integrasi pembayaran. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Survei daring sebuah lembaga menunjukkan 78% responden mendukung pemindahan pusat pemerintahan ke ibu kota negara yang baru. Lembaga itu menyimpulkan bahwa mayoritas masyarakat Indonesia mendukung pemindahan tersebut. Pernyataan manakah yang PALING MEMPERKUAT kesimpulan lembaga tersebut?",
+      "pilihan": {
+        "A": "Pembangunan ibu kota baru sudah dimulai sejak beberapa tahun yang lalu.",
+        "B": "Kuesioner survei itu terdiri atas 15 pertanyaan pilihan ganda.",
+        "C": "Survei itu disebarkan melalui akun media sosial resmi otorita ibu kota baru.",
+        "D": "Sebagian besar responden survei tinggal di provinsi tempat ibu kota baru dibangun.",
+        "E": "Responden dipilih acak dari semua provinsi dengan proporsi usia, wilayah, dan pekerjaan sesuai data penduduk."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan lembaga tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: 78% responden mendukung → mayoritas masyarakat Indonesia mendukung. Bisa salah kalau: responden tidak mewakili masyarakat Indonesia. Pola: Pola 5 · sampel acak dan mewakili Cek opsi ✗ A. “sudah dimulai” → TERUS KENAPA? Hanya sejarah pembangunan. ✗ B. “15 pertanyaan” → TERUS KENAPA? Jumlah pertanyaan tidak menunjukkan siapa respondennya. ✗ C. “akun resmi otorita” → TAPI respondennya kemungkinan besar pendukung, jadi justru melemahkan. ✗ D. “tinggal di provinsi ibu kota baru” → TAPI responden tidak mewakili seluruh Indonesia, jadi justru melemahkan. ✓ E. “dipilih acak dari semua provinsi” → BUKTINYA responden mewakili masyarakat Indonesia. Pengecoh terkuat: D terlihat seperti data responden biasa. Tapi kalau kebanyakan responden tinggal di dekat ibu kota baru, hasilnya tidak mewakili seluruh Indonesia. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Data sebuah kabupaten menunjukkan bahwa desa yang memiliki BUMDes aktif memiliki angka kemiskinan lebih rendah. Bupati berpendapat bahwa BUMDes membantu menurunkan kemiskinan desa. Bukti manakah yang PALING MENDUKUNG pendapat bupati?",
+      "pilihan": {
+        "A": "BUMDes di kabupaten itu kebanyakan mengelola usaha air bersih dan wisata desa.",
+        "B": "Pengurus BUMDes dipilih melalui musyawarah desa.",
+        "C": "BUMDes umumnya hanya bisa berdiri di desa yang sejak awal sudah mampu menyediakan modal awal usahanya sendiri.",
+        "D": "Desa yang baru mendirikan BUMDes mengalami penurunan angka kemiskinan dalam tiga tahun setelahnya.",
+        "E": "Desa ber-BUMDes aktif sebagian besar terletak di dekat jalan provinsi dan pusat kecamatan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat pendapat bupati paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: desa punya BUMDes aktif → kemiskinan turun. Bisa salah kalau: urutannya terbalik: desa yang sudah mampu yang bisa mendirikan BUMDes. Pola: Pola 2 · urutan sebelum → sesudah terbukti Cek opsi ✗ A. “air bersih dan wisata” → TERUS KENAPA? Hanya jenis usaha. ✗ B. “musyawarah desa” → TERUS KENAPA? Hanya cara memilih pengurus. ✗ C. “sejak awal sudah mampu” → TAPI urutannya terbalik, jadi justru melemahkan. ✓ D. “baru mendirikan … kemiskinan turun” → BUKTINYA ada urutan sebelum dan sesudah. ✗ E. “dekat jalan provinsi” → TAPI ada penyebab lain, yaitu akses, jadi justru melemahkan. Pengecoh terkuat: C membahas modal BUMDes sehingga terasa netral. Padahal isinya menunjukkan desa mampu dulu baru punya BUMDes, jadi arah sebab-akibatnya terbalik. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah berencana membangun sekolah berasrama gratis untuk anak dari keluarga miskin. Menteri yakin program ini akan menurunkan angka putus sekolah. Pernyataan manakah yang PALING MEMPERKUAT keyakinan menteri?",
+      "pilihan": {
+        "A": "Sebagian besar anak putus sekolah di daerah itu berhenti karena harus membantu orang tua bekerja di ladang.",
+        "B": "Survei menunjukkan alasan utama anak keluarga miskin putus sekolah adalah biaya hidup dan jarak sekolah.",
+        "C": "Banyak orang tua enggan melepas anaknya tinggal jauh di asrama.",
+        "D": "Sekolah berasrama itu akan dibangun dengan desain bangunan yang seragam di setiap provinsi.",
+        "E": "Pembangunan sekolah berasrama melibatkan kontraktor dari badan usaha milik negara."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan menteri paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: sekolah berasrama gratis → anak keluarga miskin tidak putus sekolah. Bisa salah kalau: penyebab putus sekolah tidak dijawab oleh asrama. Pola: Pola 4 · syarat rencana terpenuhi Cek opsi ✗ A. “membantu orang tua di ladang” → TAPI asrama justru menjauhkan anak dari ladang, jadi melemahkan. ✓ B. “biaya hidup dan jarak” → BUKTINYA asrama gratis menjawab penyebab utama. ✗ C. “enggan melepas anaknya” → TAPI anak tidak akan didaftarkan, jadi justru melemahkan. ✗ D. “desain seragam” → TERUS KENAPA? Desain bangunan tidak menyentuh putus sekolah. ✗ E. “kontraktor BUMN” → TERUS KENAPA? Hanya pelaksana pembangunan. Pengecoh terkuat: A menyebut penyebab putus sekolah sehingga terasa mendukung. Tapi penyebab itu tidak dijawab oleh asrama, malah membuat anak jauh dari ladang orang tuanya. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah provinsi berencana memberi potongan pajak bagi pabrik yang mempekerjakan warga lokal. Gubernur yakin pendapatan daerah tetap akan naik meskipun ada potongan pajak. Pernyataan manakah yang PALING MEMPERKUAT keyakinan gubernur?",
+      "pilihan": {
+        "A": "Potongan pajak itu diumumkan gubernur dalam sebuah forum investasi daerah.",
+        "B": "Potongan pajak yang diberikan nilainya hampir sama dengan seluruh pajak yang selama ini dibayar pabrik.",
+        "C": "Pabrik di provinsi itu kebanyakan bergerak di bidang pengolahan makanan.",
+        "D": "Pabrik-pabrik di provinsi itu sudah mempekerjakan warga lokal sebelum ada potongan pajak.",
+        "E": "Hitungan dinas menunjukkan tambahan pajak dari pekerja baru lebih besar daripada nilai potongan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan gubernur paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: potongan pajak → pabrik merekrut warga lokal → pendapatan daerah tetap naik. Bisa salah kalau: nilai potongan pajak lebih besar daripada tambahan pendapatan. Pola: Pola 3 · hasil lebih besar dari biaya Cek opsi ✗ A. “forum investasi” → TERUS KENAPA? Hanya tempat pengumuman. ✗ B. “hampir sama dengan seluruh pajak” → TAPI pendapatan yang hilang sangat besar, jadi justru melemahkan. ✗ C. “pengolahan makanan” → TERUS KENAPA? Hanya jenis pabrik. ✗ D. “sudah mempekerjakan warga lokal” → TAPI tidak ada tambahan pekerja, pajak hanya berkurang. ✓ E. “tambahan pajak … lebih besar” → BUKTINYA hasilnya lebih besar daripada biayanya. Pengecoh terkuat: D terdengar seperti kabar baik karena warga lokal sudah bekerja. Justru karena sudah bekerja, potongan pajak tidak menambah pekerja baru, sehingga pendapatan daerah hanya berkurang. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Program kampung iklim di sebuah kota di Jawa Timur berhasil mengurangi genangan di permukiman padat melalui sumur resapan yang dikelola warga. Wali kota di kota lain yakin program yang sama juga akan berhasil di kotanya. Pernyataan manakah yang PALING MEMPERKUAT keyakinan wali kota tersebut?",
+      "pilihan": {
+        "A": "Kedua wali kota sama-sama pernah menjabat sebagai kepala dinas lingkungan hidup.",
+        "B": "Kedua kota sama-sama punya permukiman padat, tanah yang mudah menyerap air, dan warga yang aktif.",
+        "C": "Program kampung iklim dicanangkan oleh pemerintah pusat beberapa tahun lalu.",
+        "D": "Genangan di kota itu terutama disebabkan oleh luapan sungai saat hujan deras, bukan air hujan di permukiman.",
+        "E": "Sebagian besar wilayah kota itu berada di atas tanah lempung yang sulit menyerap air."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan wali kota tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: sumur resapan berhasil di kota pertama → akan berhasil di kota kedua. Bisa salah kalau: kondisi kota kedua berbeda pada hal yang penting. Pola: Pola 6 · kedua hal setara pada hal yang penting Cek opsi ✗ A. “sama-sama pernah menjabat” → TERUS KENAPA? Riwayat jabatan tidak berkaitan dengan genangan. ✓ B. “sama-sama … tanah mudah menyerap air” → BUKTINYA kondisi pentingnya setara. ✗ C. “dicanangkan pemerintah pusat” → TERUS KENAPA? Hanya asal program. ✗ D. “luapan sungai” → TAPI penyebab genangannya berbeda, jadi justru melemahkan. ✗ E. “tanah lempung” → TAPI sumur resapan tidak akan bekerja, jadi justru melemahkan. Pengecoh terkuat: A memakai kata \"sama-sama\" sehingga terasa seperti bukti kesamaan. Tapi riwayat jabatan wali kota tidak berkaitan dengan genangan. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah sebuah provinsi menggratiskan sertifikasi halal bagi usaha mikro, jumlah UMKM yang produknya dibeli hotel dan restoran naik 40%. Kepala dinas koperasi berpendapat bahwa sertifikat halal membuka akses pasar UMKM. Data manakah yang PALING MENDUKUNG pendapat kepala dinas?",
+      "pilihan": {
+        "A": "Pada tahun yang sama, jumlah wisatawan naik tajam sehingga hotel dan restoran membeli lebih banyak dari semua pemasok.",
+        "B": "UMKM di provinsi itu kebanyakan memproduksi makanan ringan dan kue.",
+        "C": "UMKM yang belum bersertifikat juga mengalami kenaikan penjualan ke hotel dalam jumlah yang sama.",
+        "D": "Pengajuan sertifikat halal gratis dapat dilakukan secara daring.",
+        "E": "Hotel dan restoran mensyaratkan sertifikat halal, dan kenaikan pembelian hanya terjadi pada UMKM bersertifikat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat pendapat kepala dinas paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: UMKM punya sertifikat halal → hotel dan restoran mau membeli. Bisa salah kalau: penjualan naik karena hal lain. Pola: Pola 1 · penyebab lain disingkirkan Cek opsi ✗ A. “wisatawan naik tajam” → TAPI ada penyebab lain, jadi justru melemahkan. ✗ B. “makanan ringan dan kue” → TERUS KENAPA? Hanya jenis produk. ✗ C. “belum bersertifikat juga naik” → TAPI tanpa sertifikat pun naik, jadi justru melemahkan. ✗ D. “dilakukan secara daring” → TERUS KENAPA? Hanya cara mendaftar. ✓ E. “hanya … UMKM bersertifikat” → BUKTINYA kenaikan hanya terjadi pada yang bersertifikat. Pengecoh terkuat: A terdengar seperti kabar baik bagi UMKM. Tapi kalau semua pemasok kebagian untung, sertifikat halal bukan penyebabnya. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Warga yang aktif dalam kegiatan gotong royong di lingkungannya lebih jarang terlibat konflik dengan tetangga. Seorang sosiolog berpendapat bahwa gotong royong mempererat hubungan antarwarga. Pernyataan manakah yang PALING MEMPERKUAT pendapat sosiolog?",
+      "pilihan": {
+        "A": "Gotong royong di lingkungan itu biasanya dilakukan pada hari Minggu pagi.",
+        "B": "Istilah gotong royong sudah lama dikenal dalam budaya masyarakat Indonesia.",
+        "C": "Di RT yang baru memulai kerja bakti rutin, laporan perselisihan antartetangga turun setelah enam bulan.",
+        "D": "Warga yang aktif gotong royong umumnya sudah tinggal lebih dari 20 tahun dan saling mengenal di lingkungan itu.",
+        "E": "Warga yang sejak awal sudah akrab dengan tetangganya memang lebih mau ikut gotong royong."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat pendapat sosiolog paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: ikut gotong royong → hubungan antarwarga erat → jarang konflik. Bisa salah kalau: urutannya terbalik: warga yang sudah akrab yang mau ikut gotong royong. Pola: Pola 2 · urutan sebelum → sesudah terbukti Cek opsi ✗ A. “Minggu pagi” → TERUS KENAPA? Hanya jadwal kegiatan. ✗ B. “sudah lama dikenal” → TERUS KENAPA? Hanya latar budaya. ✓ C. “baru memulai … perselisihan turun” → BUKTINYA ada urutan sebelum dan sesudah. ✗ D. “tinggal lebih dari 20 tahun” → TAPI ada penyebab lain, yaitu lamanya bertetangga. ✗ E. “sejak awal sudah akrab” → TAPI urutannya terbalik, jadi justru melemahkan. Pengecoh terkuat: B terdengar positif tentang gotong royong. Tapi sejarah istilah tidak membuktikan gotong royong yang membuat warga akur. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah penelitian terhadap 2.000 pelajar menemukan bahwa 64% pelajar pernah menerima ajakan bermain judi online melalui gim daring. Peneliti menyimpulkan bahwa ajakan judi online sudah menjangkau sebagian besar pelajar di Indonesia. Pernyataan manakah yang PALING MEMPERKUAT kesimpulan peneliti?",
+      "pilihan": {
+        "A": "Penelitian itu dilakukan oleh tim dari sebuah universitas negeri.",
+        "B": "Seluruh responden berasal dari tiga kota besar di Pulau Jawa.",
+        "C": "Ajakan judi online biasanya muncul dalam bentuk iklan atau pesan pribadi.",
+        "D": "Responden diambil acak dari sekolah negeri dan swasta di semua provinsi, baik di desa maupun di kota.",
+        "E": "Responden penelitian direkrut melalui komunitas penggemar gim daring. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan peneliti paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: 64% dari 2.000 responden → sebagian besar pelajar Indonesia. Bisa salah kalau: responden tidak mewakili pelajar Indonesia. Pola: Pola 5 · sampel acak dan mewakili Cek opsi ✗ A. “universitas negeri” → TERUS KENAPA? Asal peneliti tidak membuat sampel mewakili. ✗ B. “tiga kota besar di Jawa” → TAPI tidak mewakili seluruh Indonesia, jadi justru melemahkan. ✗ C. “iklan atau pesan pribadi” → TERUS KENAPA? Hanya bentuk ajakan. ✓ D. “acak … semua provinsi” → BUKTINYA responden mewakili pelajar Indonesia. ✗ E. “komunitas penggemar gim” → TAPI respondennya memang yang paling sering bermain gim. Pengecoh terkuat: A terdengar meyakinkan karena penelitinya dari universitas. Tapi siapa penelitinya tidak menjawab apakah respondennya mewakili. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah desa memutuskan memakai sebagian dana desa untuk membangun jaringan internet gratis di balai desa. Tujuannya agar pelajar dan pelaku usaha di desa dapat mengakses internet tanpa biaya. Alasan manakah yang PALING MENDUKUNG keputusan tersebut?",
+      "pilihan": {
+        "A": "Balai desa itu baru saja dicat ulang dan diberi papan nama baru.",
+        "B": "Kebanyakan rumah di desa itu tidak terjangkau sinyal sehingga warga harus ke kecamatan untuk berinternet.",
+        "C": "Balai desa hanya buka pada jam kerja, ketika pelajar sedang berada di sekolah.",
+        "D": "Sebagian besar warga sudah memiliki paket internet di ponsel dengan sinyal yang baik di rumah masing-masing.",
+        "E": "Dana desa setiap tahun ditransfer oleh pemerintah pusat melalui pemerintah kabupaten."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keputusan tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: internet gratis di balai desa → pelajar dan pelaku usaha bisa mengakses internet. Bisa salah kalau: internet itu tidak dibutuhkan atau tidak bisa dipakai. Pola: Pola 4 · syarat rencana terpenuhi Cek opsi ✗ A. “dicat ulang” → TERUS KENAPA? Tidak berkaitan dengan internet. ✓ B. “tidak terjangkau sinyal” → BUKTINYA kebutuhannya nyata. ✗ C. “hanya buka pada jam kerja” → TAPI pelajar tidak bisa memakainya. ✗ D. “sinyal yang baik di rumah” → TAPI warga tidak membutuhkannya, jadi justru melemahkan. ✗ E. “ditransfer pemerintah pusat” → TERUS KENAPA? Hanya alur dana. Pengecoh terkuat: C sering terlewat karena terdengar seperti info teknis. Padahal kalau balai desa tutup saat pelajar pulang sekolah, tujuan keputusan itu gagal. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah kabupaten berencana mengganti mesin perahu nelayan berbahan bakar solar dengan mesin berbahan bakar gas. Bupati yakin biaya melaut nelayan akan turun. Pernyataan manakah yang PALING MEMPERKUAT keyakinan bupati?",
+      "pilihan": {
+        "A": "Stasiun pengisian gas untuk perahu hanya ada di ibu kota kabupaten yang jauh dari kampung nelayan.",
+        "B": "Mesin perahu berbahan bakar gas menghasilkan suara yang lebih pelan.",
+        "C": "Nelayan harus membayar sendiri biaya perawatan mesin gas yang lebih mahal daripada mesin solar.",
+        "D": "Nelayan di kabupaten itu kebanyakan melaut pada malam hari.",
+        "E": "Biaya gas untuk sekali melaut lebih murah daripada solar, dan alat konversinya diberikan gratis. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan bupati paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: mesin gas → bahan bakar lebih murah → biaya melaut turun. Bisa salah kalau: ada biaya baru yang lebih besar daripada penghematan. Pola: Pola 3 · hasil lebih besar dari biaya Cek opsi ✗ A. “jauh dari kampung nelayan” → TAPI biaya untuk mengisi gas jadi besar. ✗ B. “suara lebih pelan” → TERUS KENAPA? Tidak berkaitan dengan biaya. ✗ C. “perawatan lebih mahal” → TAPI ada biaya baru, jadi justru melemahkan. ✗ D. “malam hari” → TERUS KENAPA? Hanya kebiasaan melaut. ✓ E. “lebih murah … alat gratis” → BUKTINYA biaya turun tanpa biaya baru. Pengecoh terkuat: B terdengar sebagai kelebihan mesin gas. Tapi keyakinan bupati soal biaya, bukan soal suara mesin. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Muatan lokal bahasa daerah di sekolah-sekolah sebuah kota di Jawa Tengah berhasil menambah jumlah pelajar yang fasih berbahasa daerah. Dinas pendidikan sebuah kabupaten di Nusa Tenggara Timur yakin program serupa juga akan berhasil untuk bahasa daerah setempat. Pernyataan manakah yang PALING MEMPERKUAT keyakinan dinas pendidikan tersebut?",
+      "pilihan": {
+        "A": "Bahasa daerah di kabupaten itu belum memiliki buku ajar resmi dan hampir tidak ada guru yang mampu mengajarkannya.",
+        "B": "Bahasa daerah di kabupaten itu masih dipakai di rumah serta sudah punya buku ajar dan guru yang menguasainya.",
+        "C": "Di kabupaten itu terdapat lebih dari sepuluh bahasa daerah yang berbeda-beda di setiap kecamatan.",
+        "D": "Kurikulum muatan lokal ditetapkan oleh pemerintah daerah masing- masing.",
+        "E": "Kedua daerah sama-sama memiliki tarian tradisional yang terkenal. Bagian 2 · Paling Memperlemah (soal 13–24)"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan dinas pendidikan tersebut paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: muatan lokal berhasil di kota pertama → akan berhasil di kabupaten kedua. Bisa salah kalau: kondisi kabupaten kedua berbeda pada hal yang penting. Pola: Pola 6 · kedua hal setara pada hal yang penting Cek opsi ✗ A. “belum ada buku ajar dan guru” → TAPI syarat programnya tidak ada. ✓ B. “dipakai di rumah … buku ajar dan guru” → BUKTINYA kondisi pentingnya setara. ✗ C. “lebih dari sepuluh bahasa” → TAPI satu program sulit diterapkan. ✗ D. “ditetapkan pemerintah daerah” → TERUS KENAPA? Hanya siapa yang menetapkan. ✗ E. “sama-sama … tarian” → TERUS KENAPA? Tarian tidak berkaitan dengan pengajaran bahasa. Pengecoh terkuat: E memakai kata \"sama-sama\" sehingga terasa seperti bukti kesamaan. Tapi kesamaan tarian tidak berkaitan dengan keberhasilan mengajar bahasa. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah sebuah provinsi menerapkan sistem zonasi dalam penerimaan siswa baru, nilai rata-rata ujian di sekolah-sekolah pinggiran naik. Kepala dinas menyimpulkan bahwa zonasi membuat mutu sekolah pinggiran meningkat. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan kepala dinas?",
+      "pilihan": {
+        "A": "Pada tahun yang sama, sekolah pinggiran mendapat tambahan guru bersertifikat dan perbaikan laboratorium.",
+        "B": "Sistem zonasi menuai pro dan kontra di kalangan orang tua siswa.",
+        "C": "Sekolah pinggiran di provinsi tetangga yang belum menerapkan zonasi tidak mengalami kenaikan nilai.",
+        "D": "Sekolah pinggiran kini menerima siswa yang lebih beragam, termasuk siswa berprestasi dari lingkungan sekitar.",
+        "E": "Pendaftaran siswa baru dilakukan secara daring melalui situs dinas pendidikan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan kepala dinas paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: zonasi diterapkan → mutu sekolah pinggiran naik. Bisa salah kalau: nilai naik karena hal lain. Pola: Pola 1 · Ada penyebab lain Cek opsi ✓ A. “tambahan guru dan laboratorium” → TAPI ada penyebab lain kenaikan nilai. ✗ B. “pro dan kontra” → TERUS KENAPA? Pendapat orang tua tidak menyentuh penyebab kenaikan nilai. ✗ C. “provinsi tetangga … tidak naik” → BUKTINYA ada pembanding, jadi memperkuat. ✗ D. “siswa berprestasi dari sekitar” → BUKTINYA cara zonasi bekerja masuk akal, jadi memperkuat. ✗ E. “secara daring” → TERUS KENAPA? Hanya cara mendaftar. Pengecoh terkuat: B terdengar negatif tentang zonasi sehingga terasa memperlemah. Tapi pro-kontra orang tua tidak menunjukkan nilai naik karena hal lain. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Data sebuah kota menunjukkan bahwa keluarga yang anaknya bersekolah di sekolah unggulan memiliki penghasilan lebih tinggi. Seorang pengamat menyimpulkan bahwa menyekolahkan anak di sekolah unggulan membuat penghasilan keluarga meningkat. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan pengamat?",
+      "pilihan": {
+        "A": "Sekolah unggulan di kota itu memiliki laboratorium dan perpustakaan yang lengkap.",
+        "B": "Pengamat itu pernah menulis buku tentang pendidikan dalam keluarga.",
+        "C": "Sekolah unggulan memungut biaya tinggi sehingga hanya keluarga berpenghasilan tinggi yang mampu masuk.",
+        "D": "Keluarga yang awalnya berpenghasilan setara mengalami kenaikan penghasilan setelah anaknya diterima di sekolah unggulan.",
+        "E": "Jumlah pendaftar sekolah unggulan di kota itu meningkat setiap tahun."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan pengamat paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: anak masuk sekolah unggulan → penghasilan keluarga naik. Bisa salah kalau: urutannya terbalik: keluarga yang sudah kaya yang mampu masuk sekolah unggulan. Pola: Pola 2 · Sebab-akibat terbalik Cek opsi ✗ A. “laboratorium dan perpustakaan” → TERUS KENAPA? Fasilitas sekolah tidak menyentuh penghasilan keluarga. ✗ B. “pernah menulis buku” → TERUS KENAPA? Latar pengamat tidak menyentuh isi kesimpulan. ✓ C. “hanya keluarga berpenghasilan tinggi” → TAPI urutannya terbalik. ✗ D. “kenaikan penghasilan setelah anaknya diterima” → BUKTINYA ada urutan sebelum dan sesudah, jadi memperkuat. ✗ E. “pendaftar meningkat” → TERUS KENAPA? Hanya data peminat. Pengecoh terkuat: B kadang dipilih karena dianggap meragukan si pengamat. Tapi yang dinilai adalah kesimpulannya, bukan orangnya. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah yakin bahwa subsidi pupuk bagi petani padi akan meningkatkan pendapatan petani. Pernyataan manakah yang PALING MEMPERLEMAH keyakinan pemerintah?",
+      "pilihan": {
+        "A": "Petani yang mendapat pupuk bersubsidi tahun lalu menghasilkan gabah lebih banyak daripada yang tidak.",
+        "B": "Pupuk bersubsidi diproduksi oleh perusahaan milik negara.",
+        "C": "Biaya pupuk merupakan pengeluaran terbesar petani padi selama satu musim tanam.",
+        "D": "Pupuk bersubsidi sering terlambat datang sehingga petani tetap membeli pupuk nonsubsidi yang mahal.",
+        "E": "Pupuk bersubsidi dikemas dalam karung dengan warna khusus. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan pemerintah paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: subsidi pupuk → biaya tanam turun → pendapatan petani naik. Bisa salah kalau: pupuk subsidi tidak sampai ke petani saat dibutuhkan. Pola: Pola 4 · Syarat rencana tidak terpenuhi Cek opsi ✗ A. “menghasilkan gabah lebih banyak” → BUKTINYA ada hasil nyata, jadi memperkuat. ✗ B. “perusahaan milik negara” → TERUS KENAPA? Hanya produsennya. ✗ C. “pengeluaran terbesar” → BUKTINYA subsidi menyasar beban utama, jadi memperkuat. ✓ D. “sering terlambat datang” → TAPI subsidinya tidak terasa oleh petani. ✗ E. “warna khusus” → TERUS KENAPA? Hanya kemasan. Pengecoh terkuat: B terdengar resmi dan meyakinkan. Tapi siapa produsennya tidak menjawab apakah pupuk sampai ke petani tepat waktu. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah aplikasi transportasi daring merilis survei yang menyatakan 90% mitra pengemudinya puas dengan skema bagi hasil terbaru. Perusahaan menyimpulkan bahwa hampir semua pengemudi menerima skema tersebut. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan perusahaan?",
+      "pilihan": {
+        "A": "Skema bagi hasil itu diumumkan melalui aplikasi dan surel.",
+        "B": "Sebagian pengemudi juga bekerja sebagai kurir paket.",
+        "C": "Survei hanya dikirim kepada pengemudi yang masih aktif, sedangkan ribuan pengemudi yang berhenti tidak disurvei.",
+        "D": "Jumlah pengemudi yang mendaftar justru bertambah setelah skema baru berlaku.",
+        "E": "Survei dilakukan oleh lembaga independen dengan sampel acak dari seluruh kota operasional."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan perusahaan paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 90% pengemudi yang disurvei puas → hampir semua pengemudi menerima. Bisa salah kalau: pengemudi yang disurvei tidak mewakili. Pola: Pola 5 · Sampel tidak mewakili Cek opsi ✗ A. “aplikasi dan surel” → TERUS KENAPA? Hanya cara pengumuman. ✗ B. “kurir paket” → TERUS KENAPA? Pekerjaan sampingan tidak menyentuh hasil survei. ✓ C. “yang berhenti tidak disurvei” → TAPI pengemudi yang tidak puas sudah keluar dan tidak ikut disurvei. ✗ D. “pendaftar bertambah” → BUKTINYA skema itu diterima, jadi memperkuat. ✗ E. “lembaga independen, sampel acak” → BUKTINYA sampel mewakili, jadi memperkuat. Pengecoh terkuat: E dan D membahas survei dan pengemudi, persis inti soal. Tapi keduanya membuat kesimpulan makin meyakinkan, jadi arahnya terbalik. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Program pelatihan keterampilan digital secara daring berhasil meningkatkan keterampilan peserta di kota-kota besar. Pemerintah sebuah kabupaten di daerah terpencil yakin program yang sama juga akan berhasil di wilayahnya. Pernyataan manakah yang PALING MEMPERLEMAH keyakinan pemerintah kabupaten?",
+      "pilihan": {
+        "A": "Kota-kota besar dan kabupaten itu sama-sama memiliki kantor dinas tenaga kerja.",
+        "B": "Sebagian besar warga kabupaten itu tidak memiliki komputer atau ponsel pintar.",
+        "C": "Materi pelatihan dapat diunduh dan dipelajari tanpa koneksi internet.",
+        "D": "Peserta pelatihan di kota besar berusia antara 18 dan 45 tahun.",
+        "E": "Survei desa menunjukkan minat warga kabupaten itu untuk belajar keterampilan digital sangat tinggi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan pemerintah kabupaten paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: pelatihan daring berhasil di kota besar → akan berhasil di kabupaten terpencil. Bisa salah kalau: kondisi kabupaten itu berbeda pada hal yang penting. Pola: Pola 6 · Dua hal tidak setara Cek opsi ✗ A. “sama-sama memiliki kantor” → TERUS KENAPA? Kesamaan yang tidak penting. ✓ B. “tidak memiliki komputer atau ponsel” → TAPI syarat utama pelatihan daring tidak terpenuhi. ✗ C. “tanpa koneksi internet” → BUKTINYA kendala sinyal bisa diatasi, jadi memperkuat. ✗ D. “18 dan 45 tahun” → TERUS KENAPA? Hanya data usia peserta. ✗ E. “minat sangat tinggi” → BUKTINYA ada peminatnya, jadi memperkuat. Pengecoh terkuat: A memakai kata \"sama-sama\" sehingga terasa seperti perbandingan penting. Tapi kantor dinas tidak menentukan bisa atau tidaknya warga ikut pelatihan daring. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah larangan kantong plastik sekali pakai diterapkan di pasar modern sebuah kota, volume sampah plastik di TPA kota itu turun 15%. Wali kota menyimpulkan bahwa larangan tersebut efektif mengurangi sampah plastik. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan wali kota?",
+      "pilihan": {
+        "A": "Pada periode yang sama, kota itu mulai mengirim sebagian sampah plastik ke pabrik daur ulang di luar kota.",
+        "B": "Sebagian pengunjung pasar modern mengeluh harus membawa tas belanja sendiri.",
+        "C": "Larangan kantong plastik diumumkan melalui spanduk di setiap pasar modern.",
+        "D": "Jumlah kantong plastik yang dibagikan pasar modern turun drastis sejak larangan mulai diberlakukan oleh pemerintah kota.",
+        "E": "Di kota tetangga yang tidak menerapkan larangan, volume sampah plastik di TPA tetap."
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan wali kota paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: larangan kantong plastik → sampah plastik di TPA turun. Bisa salah kalau: sampah di TPA turun karena hal lain. Pola: Pola 1 · Ada penyebab lain Cek opsi ✓ A. “dikirim ke pabrik daur ulang” → TAPI sampah tidak lagi masuk TPA karena dikirim ke tempat lain. ✗ B. “mengeluh” → TERUS KENAPA? Keluhan tidak menyentuh jumlah sampah. ✗ C. “spanduk” → TERUS KENAPA? Hanya cara sosialisasi. ✗ D. “turun drastis” → BUKTINYA larangan itu dijalankan, jadi memperkuat. ✗ E. “kota tetangga … tetap” → BUKTINYA ada pembanding, jadi memperkuat. Pengecoh terkuat: B bernada keluhan sehingga terasa memperlemah. Tapi keluhan pengunjung tidak menunjukkan sampah turun karena hal lain. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah membangun rumah susun murah di pinggir kota untuk warga bantaran sungai yang direlokasi. Kepala dinas perumahan yakin warga akan betah tinggal di rumah susun tersebut. Pernyataan manakah yang PALING MEMPERLEMAH keyakinan kepala dinas perumahan?",
+      "pilihan": {
+        "A": "Relokasi dilakukan untuk mendukung program normalisasi sungai.",
+        "B": "Sebagian besar warga berdagang di pusat kota, dan tidak ada angkutan umum dari rumah susun ke sana.",
+        "C": "Rumah susun itu dibangun setinggi lima lantai.",
+        "D": "Sewa rumah susun lebih murah daripada biaya hidup warga di bantaran sungai.",
+        "E": "Rumah susun dilengkapi sekolah, puskesmas, dan pasar di dalam kawasannya. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan kepala dinas perumahan paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: rumah susun murah dan layak → warga betah. Bisa salah kalau: kebutuhan utama warga tidak terpenuhi di lokasi baru. Pola: Pola 4 · Syarat rencana tidak terpenuhi Cek opsi ✗ A. “normalisasi sungai” → TERUS KENAPA? Hanya alasan relokasi. ✓ B. “tidak ada angkutan umum” → TAPI warga kehilangan akses ke tempat mencari nafkah. ✗ C. “lima lantai” → TERUS KENAPA? Hanya ukuran bangunan. ✗ D. “lebih murah” → BUKTINYA lebih hemat, jadi memperkuat. ✗ E. “sekolah, puskesmas, dan pasar” → BUKTINYA fasilitas lengkap, jadi memperkuat. Pengecoh terkuat: A membahas relokasi sehingga terasa nyambung. Tapi alasan relokasi tidak menjawab apakah warga akan betah. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah kota berencana memberlakukan jalan berbayar elektronik di pusat kota. Wali kota yakin kebijakan ini akan mengurangi kemacetan tanpa merugikan warga. Pernyataan manakah yang PALING MEMPERLEMAH keyakinan wali kota?",
+      "pilihan": {
+        "A": "Jalan berbayar elektronik sudah lama diterapkan di beberapa negara tetangga.",
+        "B": "Uji coba di satu ruas jalan menunjukkan volume kendaraan turun 30% tanpa keluhan berarti dari warga sekitar.",
+        "C": "Tidak ada angkutan umum memadai ke pusat kota sehingga warga terpaksa tetap berkendara dan membayar.",
+        "D": "Gerbang jalan berbayar akan dipasang di delapan titik masuk pusat kota.",
+        "E": "Seluruh pendapatan jalan berbayar akan dipakai untuk menambah armada bus kota."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan wali kota paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: jalan berbayar → kendaraan berkurang → macet turun, warga tidak dirugikan. Bisa salah kalau: warga tetap harus lewat dan terbebani biaya. Pola: Pola 3 · Biaya lebih besar dari hasil Cek opsi ✗ A. “negara tetangga” → TERUS KENAPA? Kebijakan negara lain tidak menyentuh kota ini. ✗ B. “turun 30% tanpa keluhan” → BUKTINYA uji coba berhasil, jadi memperkuat. ✓ C. “terpaksa tetap berkendara dan membayar” → TAPI warga dirugikan karena tidak punya pilihan lain. ✗ D. “delapan titik” → TERUS KENAPA? Hanya jumlah gerbang. ✗ E. “menambah armada bus” → BUKTINYA ada pilihan angkutan, jadi memperkuat. Pengecoh terkuat: A terdengar mendukung karena sudah dipakai di negara lain. Arahnya pun tidak memperlemah, jadi bukan jawaban. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-021",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Survei menunjukkan bahwa pelajar yang aktif di organisasi siswa memiliki nilai kepemimpinan yang lebih tinggi. Kepala sekolah menyimpulkan bahwa organisasi siswa membentuk jiwa kepemimpinan. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan kepala sekolah?",
+      "pilihan": {
+        "A": "Organisasi siswa di sekolah itu mengadakan rapat setiap Jumat siang.",
+        "B": "Pelajar yang awalnya pendiam menunjukkan kenaikan nilai kepemimpinan setelah setahun menjadi pengurus.",
+        "C": "Sekolah lain yang memperkuat program organisasi siswanya juga mencatat kenaikan nilai kepemimpinan.",
+        "D": "Pelajar yang sejak awal memang suka memimpin cenderung mendaftar dan terpilih menjadi pengurus.",
+        "E": "Organisasi siswa di sekolah itu sudah berdiri sejak tahun 1990- an. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan kepala sekolah paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: aktif di organisasi siswa → jiwa kepemimpinan terbentuk. Bisa salah kalau: urutannya terbalik: pelajar yang suka memimpin yang masuk organisasi. Pola: Pola 2 · Sebab-akibat terbalik Cek opsi ✗ A. “rapat setiap Jumat” → TERUS KENAPA? Hanya jadwal rapat. ✗ B. “awalnya pendiam … naik” → BUKTINYA ada urutan sebelum dan sesudah, jadi memperkuat. ✗ C. “sekolah lain juga naik” → BUKTINYA polanya berulang, jadi memperkuat. ✓ D. “sejak awal suka memimpin” → TAPI urutannya terbalik. ✗ E. “sejak tahun 1990-an” → TERUS KENAPA? Hanya sejarah organisasi. Pengecoh terkuat: B membahas perubahan pelajar sehingga terasa nyambung. Tapi isinya membuktikan organisasi siswa berpengaruh, jadi memperkuat. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-022",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah partai politik mengklaim 70% generasi muda mendukung program unggulannya. Klaim itu berdasarkan jajak pendapat di akun media sosial resmi partai tersebut. Pernyataan manakah yang PALING MEMPERLEMAH klaim partai tersebut?",
+      "pilihan": {
+        "A": "Jajak pendapat itu dibuka selama tiga hari.",
+        "B": "Jajak pendapat di akun resmi itu kebanyakan diikuti oleh simpatisan partai tersebut.",
+        "C": "Akun media sosial partai itu memiliki lebih dari satu juta pengikut.",
+        "D": "Program unggulan partai itu berkaitan dengan lapangan kerja bagi lulusan baru.",
+        "E": "Survei lembaga independen terhadap anak muda yang dipilih acak menemukan angka dukungan yang hampir sama."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat klaim partai tersebut paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 70% pengisi jajak pendapat mendukung → 70% generasi muda mendukung. Bisa salah kalau: pengisi jajak pendapat tidak mewakili generasi muda. Pola: Pola 5 · Sampel tidak mewakili Cek opsi ✗ A. “tiga hari” → TERUS KENAPA? Hanya lama jajak pendapat. ✓ B. “diikuti simpatisan partai” → TAPI pengisinya memang pendukung, jadi tidak mewakili. ✗ C. “satu juta pengikut” → TERUS KENAPA? Jumlah besar tidak menjamin mewakili. ✗ D. “lapangan kerja” → TERUS KENAPA? Isi program tidak menyentuh keterwakilan data. ✗ E. “lembaga independen … hampir sama” → BUKTINYA hasilnya dikonfirmasi survei lain, jadi memperkuat. Pengecoh terkuat: C terlihat seperti bukti kuat karena jumlah pengikutnya besar. Tapi jumlah besar tetap tidak mewakili kalau isinya kebanyakan simpatisan. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-023",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah desa wisata di Bali berhasil meningkatkan pendapatan warga melalui paket menginap di rumah penduduk. Kepala desa di sebuah desa di Sulawesi yakin paket serupa akan sukses di desanya. Pernyataan manakah yang PALING MEMPERLEMAH keyakinan kepala desa?",
+      "pilihan": {
+        "A": "Desa di Sulawesi itu memiliki pemandangan alam dan tradisi budaya yang menarik bagi wisatawan.",
+        "B": "Warga desa sudah dilatih mengelola penginapan oleh pengelola desa wisata di Bali.",
+        "C": "Paket menginap di desa wisata Bali dijual melalui situs pemesanan daring.",
+        "D": "Desa itu belum punya akses jalan layak dan berjarak delapan jam dari bandara terdekat.",
+        "E": "Kedua desa sama-sama dipimpin oleh kepala desa perempuan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan kepala desa paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: paket menginap sukses di desa Bali → akan sukses di desa Sulawesi. Bisa salah kalau: kondisi desa di Sulawesi berbeda pada hal yang penting. Pola: Pola 6 · Dua hal tidak setara Cek opsi ✗ A. “pemandangan dan tradisi menarik” → BUKTINYA ada daya tarik, jadi memperkuat. ✗ B. “sudah dilatih” → BUKTINYA warganya siap, jadi memperkuat. ✗ C. “situs pemesanan” → TERUS KENAPA? Hanya cara menjual. ✓ D. “delapan jam dari bandara” → TAPI wisatawan sulit datang. ✗ E. “sama-sama … perempuan” → TERUS KENAPA? Kesamaan yang tidak penting. Pengecoh terkuat: E memakai kata \"sama-sama\" sehingga terasa seperti perbandingan penting. Tapi kepala desanya siapa tidak menentukan wisatawan bisa datang atau tidak. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-024",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah kampanye antiperundungan digelar di sekolah-sekolah sebuah kabupaten, jumlah laporan perundungan yang masuk ke dinas pendidikan turun 50%. Dinas menyimpulkan bahwa perundungan di sekolah sudah berkurang. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan dinas pendidikan?",
+      "pilihan": {
+        "A": "Kampanye antiperundungan melibatkan duta pelajar dari setiap sekolah.",
+        "B": "Kampanye itu diakhiri dengan lomba poster antarsekolah.",
+        "C": "Pada periode yang sama, kanal pelaporan dipindahkan ke aplikasi baru yang belum dikenal siswa dan orang tua.",
+        "D": "Guru melaporkan perkelahian dan ejekan di kelas jauh berkurang setelah kampanye.",
+        "E": "Survei rahasia terhadap siswa juga menunjukkan lebih sedikit siswa yang mengaku pernah dirundung dalam setahun terakhir. Bagian 3 · Soal KECUALI (soal 25–32)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan dinas pendidikan paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: kampanye antiperundungan → laporan turun → perundungan berkurang. Bisa salah kalau: laporan turun bukan karena perundungannya berkurang. Pola: Pola 1 · Ada penyebab lain Cek opsi ✗ A. “duta pelajar” → TERUS KENAPA? Hanya pelaksana kampanye. ✗ B. “lomba poster” → TERUS KENAPA? Hanya kegiatan penutup. ✓ C. “kanal dipindahkan” → TAPI laporan turun karena orang tidak tahu cara melapor. ✗ D. “perkelahian dan ejekan berkurang” → BUKTINYA ada pengamatan langsung, jadi memperkuat. ✗ E. “survei rahasia juga turun” → BUKTINYA data lain menunjukkan hal yang sama, jadi memperkuat. Pengecoh terkuat: Soal ini menguji jebakan khas data laporan: angka laporan turun belum tentu berarti kejadiannya berkurang. C menunjukkan penyebab lain turunnya laporan. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-025",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah kota yakin bahwa pemasangan kamera CCTV di setiap persimpangan akan menurunkan angka kejahatan jalanan. Pernyataan berikut memperlemah keyakinan pemerintah kota, KECUALI ...",
+      "pilihan": {
+        "A": "Sebagian besar kejahatan jalanan di kota itu terjadi di gang permukiman, bukan di persimpangan.",
+        "B": "Banyak CCTV yang dipasang tidak berfungsi pada malam hari karena tidak dilengkapi inframerah.",
+        "C": "Rekaman CCTV hanya disimpan tiga hari sehingga sering terhapus sebelum diperiksa polisi.",
+        "D": "Kota lain yang memasang CCTV serupa tidak mengalami penurunan angka kejahatan.",
+        "E": "Pelaku kejahatan yang tertangkap mengaku menghindari lokasi yang terpasang CCTV. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Empat opsi memperlemah keyakinan pemerintah kota. Cari satu yang tidak memperlemah. Pendapat: CCTV di persimpangan → pelaku takut → kejahatan jalanan turun. Bisa salah kalau: CCTV tidak menjangkau tempat kejahatan atau tidak berfungsi. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✗ A. “di gang permukiman” → TAPI CCTV tidak menjangkau lokasi kejahatan. ✗ B. “tidak berfungsi malam hari” → TAPI kejahatan malam tidak terekam. ✗ C. “terhapus sebelum diperiksa” → TAPI rekamannya tidak berguna. ✗ D. “kota lain tidak turun” → TAPI cara ini tidak terbukti di tempat lain. ✓ E. “menghindari lokasi ber-CCTV” → BUKTINYA CCTV membuat pelaku takut. Opsi ini memperkuat, jadi beda sendiri. Pengecoh terkuat: Di soal KECUALI, beri tanda arah di setiap opsi dulu. Empat opsi bertanda ↓ (TAPI), satu opsi bertanda ↑ (BUKTINYA). Yang beda sendiri itulah jawabannya. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-026",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah kementerian menyimpulkan bahwa program beasiswa ke luar negeri meningkatkan kualitas ASN. Dasarnya, kinerja ASN penerima beasiswa lebih baik setelah mereka pulang. Pernyataan berikut memperlemah kesimpulan kementerian, KECUALI ...",
+      "pilihan": {
+        "A": "Beasiswa itu mencakup biaya kuliah, biaya hidup, dan tiket pesawat.",
+        "B": "Setelah pulang, ASN penerima beasiswa langsung mendapat jabatan dan fasilitas kerja yang lebih baik.",
+        "C": "ASN yang dipilih menerima beasiswa adalah ASN yang kinerjanya memang sudah terbaik sebelum berangkat.",
+        "D": "Kinerja ASN penerima beasiswa dinilai oleh atasan yang dulu merekomendasikan mereka.",
+        "E": "ASN yang lolos seleksi beasiswa tetapi batal berangkat juga menunjukkan kinerja yang sama baiknya."
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Empat opsi memperlemah kesimpulan kementerian. Cari satu yang tidak memperlemah. Pendapat: beasiswa luar negeri → kualitas ASN naik. Bisa salah kalau: kinerja bagus karena hal lain. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✓ A. “biaya kuliah, hidup, dan tiket” → TERUS KENAPA? Tidak memperlemah, jadi beda sendiri. ✗ B. “jabatan dan fasilitas lebih baik” → TAPI ada penyebab lain kinerja membaik. ✗ C. “sudah terbaik sebelum berangkat” → TAPI mereka memang sudah bagus sejak awal. ✗ D. “dinilai atasan yang merekomendasikan” → TAPI penilaiannya bisa tidak objektif. ✗ E. “batal berangkat juga sama baik” → TAPI tanpa beasiswa pun hasilnya sama. Pengecoh terkuat: Jawaban soal KECUALI tidak harus memperkuat. Di sini jawabannya opsi yang tidak berhubungan (–), karena empat opsi lain semuanya ↓. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-027",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pengelola sebuah taman nasional yakin bahwa menaikkan harga tiket masuk akan mengurangi kerusakan lingkungan akibat pengunjung. Pernyataan berikut memperlemah keyakinan pengelola taman nasional, KECUALI ...",
+      "pilihan": {
+        "A": "Banyak pengunjung masuk melalui jalur tidak resmi tanpa membeli tiket.",
+        "B": "Kerusakan di taman nasional itu terutama disebabkan oleh pembalakan liar, bukan oleh pengunjung.",
+        "C": "Pendapatan dari tiket akan dipakai untuk menambah petugas pengawas jalur pendakian.",
+        "D": "Sebagian besar pengunjung adalah wisatawan mancanegara yang tidak terpengaruh kenaikan harga tiket.",
+        "E": "Kenaikan harga tiket di taman nasional lain tidak mengurangi jumlah pengunjung. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Empat opsi memperlemah keyakinan pengelola taman nasional. Cari satu yang tidak memperlemah. Pendapat: tiket mahal → pengunjung berkurang → kerusakan berkurang. Bisa salah kalau: kerusakan bukan dari pengunjung, atau pengunjung tidak berkurang. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✗ A. “jalur tidak resmi” → TAPI kenaikan harga tiket tidak berpengaruh bagi mereka. ✗ B. “pembalakan liar” → TAPI sumber kerusakannya lain. ✓ C. “menambah petugas pengawas” → BUKTINYA kerusakan bisa lebih diawasi. Opsi ini memperkuat, jadi beda sendiri. ✗ D. “tidak terpengaruh kenaikan harga” → TAPI jumlah pengunjung tidak berkurang. ✗ E. “tidak mengurangi pengunjung” → TAPI cara ini tidak terbukti di tempat lain. Pengecoh terkuat: C sekilas terlihat seperti info anggaran biasa. Coba sambungkan: \"kerusakan berkurang, BUKTINYA petugas pengawas ditambah\". Pas, jadi opsi ini memperkuat. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          21,
+          22
+        ],
+        "explanationPages": [
+          56,
+          57
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-028",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Seorang ekonom berpendapat bahwa kenaikan upah minimum di sebuah provinsi akan meningkatkan daya beli buruh. Pernyataan berikut memperlemah pendapat ekonom, KECUALI ...",
+      "pilihan": {
+        "A": "Sebagian besar buruh di provinsi itu bekerja di sektor informal yang tidak terikat upah minimum.",
+        "B": "Harga kebutuhan pokok di provinsi itu diperkirakan naik lebih tinggi daripada kenaikan upah.",
+        "C": "Pengusaha berencana mengganti sebagian buruh dengan mesin setelah upah naik.",
+        "D": "Banyak perusahaan di provinsi itu berencana mengurangi jam kerja buruh untuk menekan biaya.",
+        "E": "Kenaikan upah minimum ditetapkan setelah melalui rapat dewan pengupahan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Empat opsi memperlemah pendapat ekonom. Cari satu yang tidak memperlemah. Pendapat: upah minimum naik → penghasilan buruh naik → daya beli naik. Bisa salah kalau: penghasilan tidak benar-benar naik, atau harga ikut naik lebih tinggi. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✗ A. “sektor informal” → TAPI kebanyakan buruh tidak merasakan kenaikan. ✗ B. “harga naik lebih tinggi” → TAPI daya beli justru turun. ✗ C. “diganti mesin” → TAPI sebagian buruh kehilangan penghasilan. ✗ D. “mengurangi jam kerja” → TAPI total penghasilan buruh bisa tidak naik. ✓ E. “rapat dewan pengupahan” → TERUS KENAPA? Tidak memperlemah, jadi beda sendiri. Pengecoh terkuat: E terdengar resmi sehingga terasa mendukung. Tapi proses penetapan upah tidak menyentuh daya beli. Opsi ini tidak memperlemah, jadi itulah yang dicari. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          57,
+          58
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-029",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kepala desa berpendapat bahwa pembangunan pasar desa akan meningkatkan pendapatan petani setempat. Pernyataan berikut memperkuat pendapat kepala desa, KECUALI ...",
+      "pilihan": {
+        "A": "Selama ini petani terpaksa menjual hasil panen kepada tengkulak dengan harga murah karena pasar terdekat sangat jauh.",
+        "B": "Pedagang dari kota sudah menyatakan siap membeli langsung dari petani di pasar desa.",
+        "C": "Biaya angkut hasil panen ke pasar desa jauh lebih murah daripada ke pasar kecamatan.",
+        "D": "Sebagian besar petani desa itu sudah terikat kontrak jual dengan tengkulak selama lima tahun ke depan.",
+        "E": "Petani di desa tetangga yang memiliki pasar desa menjual hasil panen dengan harga lebih tinggi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Empat opsi memperkuat pendapat kepala desa. Cari satu yang tidak memperkuat. Pendapat: ada pasar desa → petani menjual langsung → harga lebih baik → pendapatan naik. Bisa salah kalau: petani tetap tidak bisa menjual di pasar desa. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✗ A. “pasar terdekat sangat jauh” → BUKTINYA masalahnya memang tidak ada pasar dekat. ✗ B. “pedagang kota siap membeli” → BUKTINYA pembelinya ada. ✗ C. “biaya angkut lebih murah” → BUKTINYA ada penghematan. ✓ D. “terikat kontrak lima tahun” → TAPI petani tidak bisa menjual di pasar desa. Opsi ini memperlemah, jadi beda sendiri. ✗ E. “desa tetangga … harga lebih tinggi” → BUKTINYA sudah terbukti di tempat lain. Pengecoh terkuat: Di soal memperkuat KECUALI, cari satu opsi yang terasa pas dengan kata TAPI atau TERUS KENAPA. Di sini D terasa pas dengan TAPI. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          22,
+          23
+        ],
+        "explanationPages": [
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-030",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dinas kesehatan yakin bahwa pemberian tablet tambah darah di sekolah akan menurunkan angka anemia pada remaja putri. Pernyataan berikut memperkuat keyakinan dinas kesehatan, KECUALI ...",
+      "pilihan": {
+        "A": "Di sekolah yang lebih dulu menjalankan program ini, angka anemia turun dalam satu tahun.",
+        "B": "Tablet tambah darah diberikan gratis sehingga semua siswi dapat menerimanya.",
+        "C": "Penyebab utama anemia pada remaja putri di daerah itu adalah kekurangan zat besi.",
+        "D": "Guru memastikan setiap siswi meminum tablet itu di sekolah setiap minggu.",
+        "E": "Tablet tambah darah dikemas dalam strip berisi sepuluh butir."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Empat opsi memperkuat keyakinan dinas kesehatan. Cari satu yang tidak memperkuat. Pendapat: tablet tambah darah diminum rutin → zat besi tercukupi → anemia turun. Bisa salah kalau: penyebab anemianya lain, atau tablet tidak diminum. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✗ A. “sekolah lain turun” → BUKTINYA sudah terbukti di tempat lain. ✗ B. “gratis untuk semua siswi” → BUKTINYA semua siswi terjangkau. ✗ C. “kekurangan zat besi” → BUKTINYA tablet menjawab penyebab utama. ✗ D. “dipastikan diminum” → BUKTINYA tablet benar-benar diminum. ✓ E. “strip sepuluh butir” → TERUS KENAPA? Tidak memperkuat, jadi beda sendiri. Pengecoh terkuat: Jawaban memperkuat KECUALI tidak harus memperlemah. Di sini empat opsi ↑, dan E hanya info kemasan (–). Itulah yang beda sendiri. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-031",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Seorang pengamat berpendapat bahwa debat terbuka antarcalon kepala daerah membantu pemilih menentukan pilihan secara rasional. Pernyataan berikut memperkuat pendapat pengamat, KECUALI ...",
+      "pilihan": {
+        "A": "Sebagian besar pemilih memutuskan pilihannya berdasarkan kedekatan keluarga, bukan isi debat.",
+        "B": "Debat membuat pemilih dapat membandingkan program setiap calon secara langsung.",
+        "C": "Survei menunjukkan banyak pemilih mengubah pilihan setelah menonton debat karena memahami program calon.",
+        "D": "Pemilih yang menonton debat lebih mampu menyebutkan program calon daripada yang tidak menonton.",
+        "E": "Pertanyaan debat disusun panelis ahli berdasarkan masalah nyata di daerah itu. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Empat opsi memperkuat pendapat pengamat. Cari satu yang tidak memperkuat. Pendapat: debat terbuka → pemilih tahu program calon → memilih secara rasional. Bisa salah kalau: pemilih tidak memakai isi debat untuk memilih. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✓ A. “kedekatan keluarga” → TAPI pemilih tidak memakai isi debat. Opsi ini memperlemah, jadi beda sendiri. ✗ B. “membandingkan program” → BUKTINYA cara kerjanya masuk akal. ✗ C. “mengubah pilihan setelah debat” → BUKTINYA debat memengaruhi pilihan. ✗ D. “lebih mampu menyebutkan program” → BUKTINYA ada pembanding. ✗ E. “masalah nyata di daerah” → BUKTINYA isi debat relevan bagi pemilih. Pengecoh terkuat: E paling sering membuat ragu karena terdengar seperti info teknis. Coba sambungkan: \"debat membantu pemilih, BUKTINYA pertanyaannya tentang masalah nyata\". Pas, jadi opsi ini memperkuat. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          23,
+          24
+        ],
+        "explanationPages": [
+          59,
+          60
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-032",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Seorang pemuka agama berpendapat bahwa dialog rutin antartokoh agama di tingkat kecamatan dapat mencegah konflik bernuansa agama. Pernyataan berikut memperkuat pendapat pemuka agama tersebut, KECUALI ...",
+      "pilihan": {
+        "A": "Saat muncul isu sensitif, tokoh agama yang sudah saling kenal lebih cepat berkoordinasi meredam suasana.",
+        "B": "Kecamatan yang rutin mengadakan dialog antartokoh agama lebih jarang mengalami konflik.",
+        "C": "Melalui dialog, kesalahpahaman antarumat dapat diselesaikan sebelum menyebar.",
+        "D": "Dialog antartokoh agama di kecamatan itu biasanya diadakan di balai pertemuan kecamatan.",
+        "E": "Tokoh agama yang ikut dialog meneruskan pesan kerukunan kepada jamaahnya masing- masing. Bagian 4 · Berbasis Data dan Tabel (soal 33–40)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Empat opsi memperkuat pendapat pemuka agama tersebut. Cari satu yang tidak memperkuat. Pendapat: dialog rutin antartokoh agama → saling kenal dan cepat berkoordinasi → konflik tercegah. Bisa salah kalau: dialog tidak menjangkau umat atau tidak berpengaruh. Cara: beri tanda arah di setiap opsi, lalu cari yang beda sendiri. Cek opsi ✗ A. “lebih cepat berkoordinasi” → BUKTINYA dialog membantu saat genting. ✗ B. “lebih jarang konflik” → BUKTINYA ada pembanding. ✗ C. “diselesaikan sebelum menyebar” → BUKTINYA cara kerjanya masuk akal. ✓ D. “balai pertemuan” → TERUS KENAPA? Tidak memperkuat, jadi beda sendiri. ✗ E. “meneruskan kepada jamaah” → BUKTINYA pesannya sampai ke umat. Pengecoh terkuat: D terasa berhubungan karena menyebut dialog. Tapi tempat penyelenggaraan tidak membuat pendapat itu lebih meyakinkan. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          60,
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-033",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kepala dinas sosial menyimpulkan bahwa bantuan modal usaha membuat keluarga miskin lebih cepat keluar dari kemiskinan. Dasarnya, 45% keluarga penerima bantuan berhasil keluar dari kemiskinan dalam dua tahun. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan kepala dinas sosial?",
+      "pilihan": {
+        "A": "Di antara keluarga yang tidak menerima bantuan, hanya 10% yang keluar dari kemiskinan dalam dua tahun.",
+        "B": "Bantuan modal usaha dicairkan dalam dua tahap.",
+        "C": "Jumlah keluarga miskin di kabupaten itu sekitar 12.000 keluarga.",
+        "D": "Keluarga penerima bantuan yang keluar dari kemiskinan rata-rata membuka usaha dari modal tersebut.",
+        "E": "Pada periode yang sama, 42% keluarga miskin yang tidak menerima bantuan juga keluar dari kemiskinan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan kepala dinas sosial paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: 45% penerima bantuan keluar dari kemiskinan → bantuan modal penyebabnya. Bisa salah kalau: tanpa bantuan pun angkanya hampir sama. Pola: Pola 1 · Ada penyebab lain Cek opsi ✗ A. “hanya 10%” → BUKTINYA bedanya besar (45% vs 10%), jadi memperkuat. ✗ B. “dua tahap” → TERUS KENAPA? Hanya cara pencairan. ✗ C. “12.000 keluarga” → TERUS KENAPA? Hanya data jumlah. ✗ D. “membuka usaha dari modal” → BUKTINYA modalnya benar-benar dipakai, jadi memperkuat. ✓ E. “42% … tidak menerima bantuan” → TAPI tanpa bantuan pun hasilnya hampir sama (45% vs 42%). Pengecoh terkuat: Angka 45% terdengar besar, tapi angka tidak berarti apa-apa tanpa pembanding. E dan A sama-sama memberi pembanding dengan arah yang berlawanan. Bandingkan dulu angkanya. ✓ Jawaban: E Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          24,
+          25
+        ],
+        "explanationPages": [
+          61,
+          62
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-034",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Seorang peneliti berpendapat bahwa kegiatan literasi 15 menit sebelum pelajaran meningkatkan kemampuan membaca siswa. Tabel berikut adalah hasil tes membaca di empat sekolah.\nSekolah | Literasi 15 menit | Skor 2023 | Skor 2024\nA | Ya | 62 | 74\nB | Ya | 60 | 71\nC | Tidak | 63 | 64\nD | Tidak | 61 | 62\nPernyataan manakah yang PALING MEMPERKUAT pendapat peneliti?",
+      "pilihan": {
+        "A": "Sekolah A dan B juga menambah jam pelajaran bahasa Indonesia pada tahun 2024.",
+        "B": "Skor membaca diukur dengan skala 0 sampai 100.",
+        "C": "Keempat sekolah memiliki guru, fasilitas, dan latar ekonomi siswa yang hampir sama.",
+        "D": "Kegiatan literasi 15 menit dilakukan di dalam kelas masing- masing.",
+        "E": "Tes membaca 2024 di sekolah A dan B memakai soal yang lebih mudah daripada di sekolah C dan D."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat pendapat peneliti paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: sekolah dengan literasi naik 11–12 poin, tanpa literasi hanya naik 1 poin. Bisa salah kalau: ada perbedaan lain antara sekolah A–B dan C–D. Pola: Pola 1 · penyebab lain disingkirkan Cek opsi ✗ A. “menambah jam pelajaran” → TAPI ada penyebab lain, jadi justru melemahkan. ✗ B. “skala 0 sampai 100” → TERUS KENAPA? Hanya skala pengukuran. ✓ C. “guru, fasilitas … hampir sama” → BUKTINYA pembeda satu-satunya adalah literasi 15 menit. ✗ D. “di dalam kelas” → TERUS KENAPA? Hanya tempat kegiatan. ✗ E. “soal lebih mudah” → TAPI kenaikannya karena soal, jadi justru melemahkan. Pengecoh terkuat: Tabelnya sendiri sudah mendukung pendapat peneliti. Yang dicari adalah info tambahan yang membuatnya makin kuat, yaitu bukti bahwa tidak ada pembeda lain. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          62,
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-035",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah tarif parkir di pusat kota dinaikkan dua kali lipat, jumlah mobil yang parkir di pusat kota turun 20%. Wali kota menyimpulkan bahwa kenaikan tarif parkir berhasil mengurangi kemacetan di pusat kota. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan wali kota?",
+      "pilihan": {
+        "A": "Sebagian pengemudi mengeluh tarif parkir baru terlalu mahal.",
+        "B": "Tarif parkir yang baru dibayar menggunakan aplikasi.",
+        "C": "Kecepatan rata-rata kendaraan di pusat kota naik setelah tarif parkir dinaikkan.",
+        "D": "Jumlah mobil yang melintas di pusat kota tetap, karena banyak pengemudi beralih ke parkir liar di pinggir jalan.",
+        "E": "Penumpang bus menuju pusat kota bertambah sejak tarif parkir naik. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan wali kota paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: tarif parkir naik → mobil yang parkir turun 20% → macet berkurang. Bisa salah kalau: mobil tetap ada di jalan, hanya pindah tempat parkir. Pola: Pola 1 · Ada penyebab lain Cek opsi ✗ A. “terlalu mahal” → TERUS KENAPA? Keluhan tidak menyentuh kemacetan. ✗ B. “menggunakan aplikasi” → TERUS KENAPA? Hanya cara bayar. ✗ C. “kecepatan rata-rata naik” → BUKTINYA lalu lintas lebih lancar, jadi memperkuat. ✓ D. “parkir liar di pinggir jalan” → TAPI mobilnya tetap ada dan malah menyempitkan jalan. ✗ E. “penumpang bus bertambah” → BUKTINYA warga beralih, jadi memperkuat. Pengecoh terkuat: Data \"parkir turun 20%\" belum tentu berarti \"macet berkurang\". D memutus hubungan keduanya. A hanya keluhan dan tidak menyentuh kemacetan. ✓ Jawaban: D Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          25,
+          26
+        ],
+        "explanationPages": [
+          63,
+          64
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-036",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dinas perdagangan berpendapat bahwa pasar murah yang digelar setiap bulan berhasil menahan kenaikan harga telur di kotanya. Tabel berikut menunjukkan harga telur per kilogram.\nBulan | Kota dengan pasar murah | Kota tetangga tanpa pasar murah\nJuli | Rp27.000 | Rp27.000\nAgustus | Rp27.500 | Rp29.000\nSeptember | Rp27.800 | Rp30.500\nPernyataan manakah yang PALING MEMPERKUAT pendapat dinas perdagangan?",
+      "pilihan": {
+        "A": "Kedua kota mendapat pasokan telur dari peternak yang sama dengan biaya angkut yang hampir sama.",
+        "B": "Telur merupakan sumber protein yang murah bagi keluarga.",
+        "C": "Harga telur di kota itu juga tidak naik pada tahun-tahun sebelumnya, ketika belum ada pasar murah.",
+        "D": "Pasar murah digelar di halaman kantor wali kota.",
+        "E": "Pada bulan Agustus, kota tetangga dilanda banjir sehingga distribusi telur terganggu."
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat pendapat dinas perdagangan paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: kota dengan pasar murah naik Rp800, kota tetangga naik Rp3.500. Bisa salah kalau: kedua kota berbeda pada hal lain yang memengaruhi harga. Pola: Pola 6 · kedua hal setara pada hal yang penting Cek opsi ✓ A. “peternak yang sama” → BUKTINYA kondisi kedua kota setara, pembedanya hanya pasar murah. ✗ B. “sumber protein murah” → TERUS KENAPA? Hanya pengetahuan umum. ✗ C. “tidak naik … sebelum ada pasar murah” → TAPI harga memang stabil tanpa pasar murah. ✗ D. “halaman kantor wali kota” → TERUS KENAPA? Hanya tempat kegiatan. ✗ E. “dilanda banjir” → TAPI harga di kota tetangga naik karena banjir, jadi justru melemahkan. Pengecoh terkuat: C perlu dibaca pelan. Kalau harga sudah stabil sebelum ada pasar murah, kestabilan sekarang belum tentu karena pasar murah. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          64,
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-037",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Seorang pejabat menyimpulkan bahwa penyuluhan keuangan menurunkan jumlah warga yang terjerat pinjaman online ilegal. Tabel berikut menunjukkan jumlah laporan korban di sebuah kabupaten.\nTahun | Keterangan | Laporan korban\n2023 | Sebelum penyuluhan | 480\n2024 | Setelah penyuluhan | 310\nPernyataan manakah yang PALING MEMPERLEMAH kesimpulan pejabat tersebut?",
+      "pilihan": {
+        "A": "Penyuluhan keuangan diadakan di balai desa setiap tiga bulan.",
+        "B": "Pada 2024, kantor pengaduan di kabupaten itu tutup selama enam bulan karena renovasi.",
+        "C": "Survei warga menunjukkan lebih sedikit warga yang meminjam di pinjaman online ilegal pada 2024.",
+        "D": "Kabupaten tetangga yang tidak mengadakan penyuluhan justru mengalami kenaikan laporan.",
+        "E": "Pinjaman online ilegal biasanya menawarkan pencairan dana dalam hitungan menit. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 26 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan pejabat tersebut paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: laporan korban turun dari 480 ke 310 setelah penyuluhan. Bisa salah kalau: laporan turun bukan karena korbannya berkurang. Pola: Pola 1 · Ada penyebab lain Cek opsi ✗ A. “setiap tiga bulan” → TERUS KENAPA? Hanya jadwal. ✓ B. “tutup enam bulan” → TAPI laporan turun karena warga tidak bisa melapor. ✗ C. “lebih sedikit yang meminjam” → BUKTINYA data lain menunjukkan hal yang sama, jadi memperkuat. ✗ D. “kabupaten tetangga naik” → BUKTINYA ada pembanding, jadi memperkuat. ✗ E. “hitungan menit” → TERUS KENAPA? Hanya ciri pinjaman online ilegal. Pengecoh terkuat: Sama seperti data laporan perundungan: jumlah laporan bisa turun karena cara melapornya terganggu, bukan karena kejadiannya berkurang. ✓ Jawaban: B Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          26,
+          27
+        ],
+        "explanationPages": [
+          65,
+          66
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-038",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pengelola sebuah bandara yakin bahwa rute penerbangan langsung ke Singapura akan menaikkan jumlah wisatawan mancanegara ke provinsinya. Saat ini, 70% wisatawan mancanegara ke provinsi itu datang dengan transit di Jakarta. Pernyataan manakah yang PALING MEMPERKUAT keyakinan pengelola bandara?",
+      "pilihan": {
+        "A": "Survei wisatawan mancanegara menyebut lamanya transit sebagai alasan utama enggan berkunjung ke provinsi itu.",
+        "B": "Penerbangan dari bandara itu ke Singapura memakan waktu sekitar dua jam.",
+        "C": "Kapasitas hotel di provinsi itu sudah hampir penuh sepanjang tahun.",
+        "D": "Wisatawan mancanegara ke provinsi itu kebanyakan berasal dari Eropa dan jarang sekali transit melalui Singapura.",
+        "E": "Bandara itu memiliki dua terminal penumpang."
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat keyakinan pengelola bandara paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: rute langsung → wisatawan tidak perlu transit → lebih banyak yang datang. Bisa salah kalau: transit bukan penghambat utama, atau wisatawan tidak tertampung. Pola: Pola 4 · syarat rencana terpenuhi Cek opsi ✓ A. “lamanya transit … alasan utama” → BUKTINYA rute langsung menjawab penghambat utama. ✗ B. “sekitar dua jam” → TERUS KENAPA? Hanya lama penerbangan. ✗ C. “hotel hampir penuh” → TAPI tambahan wisatawan tidak tertampung. ✗ D. “jarang melewati Singapura” → TAPI rute baru tidak dipakai wisatawannya. ✗ E. “dua terminal” → TERUS KENAPA? Hanya data bandara. Pengecoh terkuat: Angka 70% di soal hanya latar. Yang menentukan adalah apakah transit benar-benar penghambat wisatawan, dan itu dijawab oleh A. ✓ Jawaban: A Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          27
+        ],
+        "explanationPages": [
+          66,
+          67
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-039",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah lembaga survei menyimpulkan bahwa kepercayaan masyarakat terhadap lembaga peradilan meningkat, karena skor kepercayaan naik dari 61 menjadi 68 dalam setahun. Pernyataan manakah yang PALING MEMPERLEMAH kesimpulan lembaga survei?",
+      "pilihan": {
+        "A": "Survei pada kedua tahun memakai pertanyaan, metode, dan wilayah yang sama.",
+        "B": "Lembaga survei lain juga mencatat kenaikan kepercayaan pada periode yang sama.",
+        "C": "Tahun ini survei hanya dilakukan di kota besar, sedangkan tahun lalu mencakup kota dan desa.",
+        "D": "Survei dilakukan melalui wawancara tatap muka.",
+        "E": "Skor kepercayaan diukur dengan skala 0 sampai 100. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 27 Penalaran Induktif · Paket 1"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat kesimpulan lembaga survei paling diragukan. Opsi yang justru menguatkan ikut dicoret. Pendapat: skor naik dari 61 ke 68 → kepercayaan masyarakat naik. Bisa salah kalau: dua survei itu tidak setara, jadi angkanya tidak bisa dibandingkan. Pola: Pola 6 · Dua hal tidak setara Cek opsi ✗ A. “pertanyaan, metode, dan wilayah sama” → BUKTINYA kedua angka bisa dibandingkan, jadi memperkuat. ✗ B. “lembaga lain juga naik” → BUKTINYA hasilnya dikonfirmasi, jadi memperkuat. ✓ C. “hanya di kota besar” → TAPI dua survei itu tidak setara, jadi tidak bisa dibandingkan. ✗ D. “tatap muka” → TERUS KENAPA? Hanya cara survei, sama di kedua tahun. ✗ E. “skala 0 sampai 100” → TERUS KENAPA? Hanya skala ukur. Pengecoh terkuat: Kenaikan angka hanya berarti kalau cara mengukurnya sama. C menunjukkan cara mengukurnya berubah, sedangkan A justru menegaskan caranya sama. ✓ Jawaban: C Penalaran Induktif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          27,
+          28
+        ],
+        "explanationPages": [
+          67,
+          68
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-1-040",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kepala dinas pariwisata berpendapat bahwa festival budaya tahunan menarik lebih banyak wisatawan ke kabupatennya. Tabel berikut menunjukkan jumlah wisatawan per bulan.\nBulan | 2023 (tanpa festival) | 2024 (festival bulan Juli)\nJuni | 8.000 | 8.200\nJuli | 8.500 | 14.000\nAgustus | 8.100 | 8.400\nPernyataan manakah yang PALING MEMPERKUAT pendapat kepala dinas pariwisata?",
+      "pilihan": {
+        "A": "Pada Juli 2024 tidak ada libur panjang atau acara besar lain di kabupaten itu selain festival.",
+        "B": "Libur sekolah tahun 2024 jatuh pada bulan Juli, sedangkan tahun 2023 jatuh pada bulan Juni.",
+        "C": "Jumlah wisatawan dihitung dari tiket masuk objek wisata.",
+        "D": "Pada Juli 2024, kabupaten itu juga menjadi tuan rumah pertandingan olahraga tingkat nasional selama sepekan.",
+        "E": "Festival budaya itu menampilkan tarian dan kuliner khas daerah. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 28"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu pernyataan yang membuat pendapat kepala dinas pariwisata paling meyakinkan. Opsi yang justru melemahkan ikut dicoret. Pendapat: hanya Juli 2024, saat festival, yang melonjak (8.500 → 14.000). Bisa salah kalau: ada acara lain di bulan Juli 2024. Pola: Pola 1 · penyebab lain disingkirkan Cek opsi ✓ A. “tidak ada acara besar lain” → BUKTINYA penyebab lain sudah disingkirkan. ✗ B. “libur sekolah … Juli” → TAPI lonjakan bisa karena libur sekolah. ✗ C. “tiket masuk” → TERUS KENAPA? Hanya cara menghitung. ✗ D. “pertandingan olahraga nasional” → TAPI ada penyebab lain lonjakan wisatawan. ✗ E. “tarian dan kuliner” → TERUS KENAPA? Hanya isi festival. Pengecoh terkuat: B perlu dibaca pelan. Lonjakan Juli 2024 bisa jadi karena libur sekolah, bukan karena festival. Jadi opsi itu justru melemahkan. ✓ Jawaban: A Penalaran Induktif · Paket 1 Penutup Grup belajar WhatsApp: link ada di folder Google Drive pembelian Catatan versi & ralat: v1.0 – rilis awal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #1 (40 Soal).pdf",
+        "questionPages": [
+          28
+        ],
+        "explanationPages": [
+          68,
+          69
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 40,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

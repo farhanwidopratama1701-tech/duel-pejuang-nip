@@ -133,6 +133,10 @@ def main():
             if item_id in seen_ids:
                 raise ValueError(f"{filename}:{item_id}: ID sudah ada di bank/staging sebelumnya.")
             stem = normalize_stem(item.get("pertanyaan", ""))
+            # Figural packets use the same short instruction for many distinct
+            # image-based questions. The image asset is part of their identity.
+            if item.get("imageSrc"):
+                stem = f"{stem} image:{item['imageSrc']}"
             if stem in seen_stems:
                 held.append({
                     "id": item_id,

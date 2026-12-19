@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-analitis-paket-6-memenuhi-seluruh-ketentuan-25-s",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 25,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai, yaitu Fajar, Gita, Hendra, Indah, dan Joko, akan mempresentasikan laporan kinerja secara bergantian dalam rapat evaluasi. Setiap orang presentasi tepat satu kali. Ketentuannya sebagai berikut. (1) Gita presentasi pertama. (2) Hendra presentasi tepat setelah Joko. (3) Indah tidak presentasi terakhir. (4) Fajar presentasi lebih awal daripada Indah. Urutan presentasi dari pertama sampai terakhir yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Gita, Fajar, Joko, Hendra, Indah",
+        "B": "Fajar, Gita, Indah, Joko, Hendra",
+        "C": "Gita, Fajar, Indah, Joko, Hendra",
+        "D": "Gita, Fajar, Indah, Hendra, Joko",
+        "E": "Gita, Indah, Fajar, Joko, Hendra © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 1 · Pola 1: Urutan Saja · Mudah Maksud soal Cari urutan presentasi yang tidak melanggar satu pun dari empat ketentuan. Diketahui Inisial: F = Fajar, G = Gita, H = Hendra, I = Indah, J = Joko (1) G = 1 (2) [J H] (Hendra menempel sesudah Joko) (3) I ≠ 5 (4) F < I Mulai dari sini Ketentuan (1) dan (3). Keduanya cukup dicek dengan melihat nama paling depan dan paling belakang di setiap opsi. Cara cepat di ujian: uji opsi Opsi (1) (3) (2) (4) Hasil A ✓ ✗ – – gugur B ✗ – – – gugur C ✓ ✓ ✓ ✓ memenuhi D ✓ ✓ ✗ – gugur E ✓ ✓ ✓ ✗ gugur Urutan uji: ketentuan (1) menggugurkan B; ketentuan (3) menggugurkan A; ketentuan (2) menggugurkan D; ketentuan (4) menggugurkan E. Tersisa opsi C. Cara paham: susun bertahap\n1. Gita di urutan 1. Sisa urutan 2–5 untuk F, I, dan blok [J H].\n2. Blok [J H] bisa di 2–3, 3–4, atau 4–5.\n3. Jika [J H] di 2–3, F dan I mengisi 4–5. Karena F < I, Indah jadi terakhir. Gugur karena (3).\n4. Jika [J H] di 3–4, F dan I mengisi 2 dan 5. Indah lagi-lagi terakhir. Gugur. Penalaran Analitis · Modul M6\n5. Jadi [J H] di 4–5, F di 2, dan I di 3. Susunannya G, F, I, J, H, sama dengan opsi C. Sorot jebakannya: Opsi D memasang Hendra dan Joko berdampingan, tetapi terbalik. “Hendra tepat setelah Joko” berarti Joko dulu, baru Hendra. Jalan pintas: Untuk soal urutan, lirik huruf pertama dan terakhir tiap opsi dulu. Ketentuan posisi pasti dan larangan ujung biasanya langsung menggugurkan dua opsi. ✓ Jawaban: C. Gita, Fajar, Indah, Joko, Hendra",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat warga, yaitu Lestari, Mahmud, Nanda, dan Oki, mengambil nomor antrean 1 sampai 4 di kantor kelurahan. Masing-masing mengurus satu layanan yang berbeda: KTP, KK, akta kelahiran, dan surat pindah. Ketentuannya sebagai berikut. (1) Warga yang mengurus KK mendapat nomor antrean 1. (2) Nanda mengurus akta kelahiran. (3) Mahmud mendapat nomor antrean tepat setelah Nanda. (4) Lestari tidak mengurus KTP. Susunan nomor antrean dan layanan yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Oki (KK), Lestari (surat pindah), Nanda (akta kelahiran), Mahmud (KTP)",
+        "B": "Lestari (KK), Mahmud (KTP), Nanda (akta kelahiran), Oki (surat pindah)",
+        "C": "Oki (KK), Nanda (surat pindah), Mahmud (akta kelahiran), Lestari (KTP)",
+        "D": "Lestari (KTP), Nanda (akta kelahiran), Mahmud (KK), Oki (surat pindah)",
+        "E": "Oki (KK), Nanda (akta kelahiran), Mahmud (surat pindah), Lestari (KTP)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 2 · Pola 2: Urutan + Atribut · Mudah Maksud soal Cari susunan nomor antrean sekaligus layanan yang diurus setiap warga, yang cocok dengan semua ketentuan. Diketahui Inisial: L = Lestari, M = Mahmud, N = Nanda, O = Oki (1) nomor 1 = pengurus KK (2) N = akta (3) [N M] (Mahmud menempel sesudah Nanda) (4) L ≠ KTP Mulai dari sini Ketentuan (4). Cukup lihat keterangan di samping nama Lestari. Sekali cek, tiga opsi langsung gugur. Cara cepat di ujian: uji opsi\nOpsi | (4) | (1) | (2) | (3) | Hasil\nA | ✓ | ✓ | ✓ | ✓ | memenuhi\nB ✓ ✓ ✓ ✗ gugur C ✗ – – – gugur D ✗ – – – gugur E ✗ – – – gugur Urutan uji: ketentuan (4) menggugurkan C dan D dan E; ketentuan (3) menggugurkan B. Tersisa opsi A. Penalaran Analitis · Modul M6 Cara paham: susun bertahap\n1. Nanda mengurus akta, dan Mahmud tepat sesudah Nanda. Jadi ada blok [N M].\n2. Nomor 1 harus pengurus KK. Nanda tidak mungkin (ia mengurus akta), Mahmud juga tidak mungkin (Nanda harus di depannya). Jadi nomor 1 milik Lestari atau Oki, dan orang itu mengurus KK.\n3. Lestari bukan pengurus KTP, sehingga KTP milik Mahmud atau Oki.\n4. Opsi A: Oki (KK) di nomor 1, Lestari (surat pindah), Nanda (akta) di nomor 3, Mahmud (KTP) di nomor 4. Semua ketentuan terpenuhi. Sorot jebakannya: Opsi B terlihat benar karena KK di nomor 1 dan Nanda mengurus akta, tetapi Mahmud justru berada di depan Nanda. Jalan pintas: Ketentuan berbentuk “nama + larangan” (Lestari bukan KTP) sering paling banyak menggugurkan. Cek ini sebelum ketentuan urutan. ✓ Jawaban: A. Oki (KK), Lestari (surat pindah), Nanda (akta kelahiran), Mahmud (KTP)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam peserta latsar, yaitu Putri, Qori, Rendi, Sinta, Taufik, dan Umar, dibagi ke dalam dua kelompok diskusi, yaitu Kelompok 1 dan Kelompok 2. Setiap kelompok beranggotakan tepat tiga orang. Ketentuannya sebagai berikut. (1) Putri dan Sinta berada dalam satu kelompok. (2) Rendi dan Taufik tidak berada dalam satu kelompok. (3) Umar masuk Kelompok 2. (4) Qori tidak satu kelompok dengan Putri. Pembagian kelompok yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Kelompok 1: Putri, Sinta, Qori; Kelompok 2: Rendi, Taufik, Umar",
+        "B": "Kelompok 1: Putri, Sinta, Taufik; Kelompok 2: Qori, Rendi, Umar",
+        "C": "Kelompok 1: Qori, Rendi, Umar; Kelompok 2: Putri, Sinta, Taufik",
+        "D": "Kelompok 1: Putri, Rendi, Taufik; Kelompok 2: Qori, Sinta, Umar",
+        "E": "Kelompok 1: Putri, Qori, Sinta; Kelompok 2: Rendi, Taufik, Umar © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 3 · Pola 3: Pembagian Berkapasitas · Mudah Maksud soal Cari pembagian enam peserta ke dua kelompok (masing-masing 3 orang) yang cocok dengan semua ketentuan. Diketahui Inisial: P = Putri, Q = Qori, R = Rendi, S = Sinta, T = Taufik, U = Umar Kapasitas: Kelompok 1 = 3, Kelompok 2 = 3 (1) P bareng S (2) R pisah T (3) U di Kelompok 2 (4) Q pisah P Mulai dari sini Ketentuan (2). Rendi dan Taufik harus pisah, dan ada tiga opsi yang menaruh mereka bersama. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (2) (3) (1) (4) Hasil A ✗ – – – gugur B ✓ ✓ ✓ ✓ memenuhi C ✓ ✗ – – gugur D ✗ – – – gugur E ✗ – – – gugur Urutan uji: ketentuan (2) menggugurkan A dan D dan E; ketentuan (3) menggugurkan C. Tersisa opsi B. Cara paham: susun bertahap\n1. Umar di Kelompok 2. Putri dan Sinta bareng, sedangkan Qori harus pisah dari Putri.\n2. Rendi dan Taufik harus pisah. Artinya, setiap kelompok kebagian tepat satu dari mereka.\n3. Kelompok Putri–Sinta tinggal punya satu kursi, dan kursi itu diisi Rendi atau Taufik. Qori dan Umar ada di kelompok lain. Karena Umar di Kelompok 2, kelompok Putri– Sinta adalah Kelompok 1.\n4. Ada dua kemungkinan: Kelompok 1 {P, S, R} dan Kelompok 2 {Q, T, U}, atau Kelompok 1 {P, S, T} dan Kelompok 2 {Q, R, U}. Opsi B sama dengan kemungkinan kedua. Sorot jebakannya: Isi opsi C sama dengan susunan yang benar, tetapi nama kelompoknya tertukar sehingga Umar masuk Kelompok 1. Pada soal pembagian, cek juga nama kelompoknya, bukan hanya siapa bareng siapa. Jalan pintas: Dua orang yang harus pisah pada dua kelompok pasti tersebar satu di tiap kelompok. Opsi yang menaruh keduanya bersama langsung gugur. ✓ Jawaban: B. Kelompok 1: Putri, Sinta, Taufik; Kelompok 2: Qori, Rendi, Umar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tim pengawas dinas pendidikan akan mengunjungi lima sekolah, yaitu SD Kenari, SD Mangga, SD Nangka, SD Pala, dan SD Salak, dari hari Senin sampai Jumat. Setiap hari hanya satu sekolah yang dikunjungi. Ketentuannya sebagai berikut. (1) SD Pala dikunjungi pada hari Rabu. (2) SD Kenari dikunjungi lebih awal daripada SD Salak. (3) SD Mangga tidak dikunjungi sehari sebelum atau sehari sesudah SD Pala. (4) SD Nangka tidak dikunjungi pada hari Senin. Urutan kunjungan dari Senin sampai Jumat yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "SD Mangga, SD Salak, SD Pala, SD Kenari, SD Nangka",
+        "B": "SD Kenari, SD Mangga, SD Pala, SD Nangka, SD Salak",
+        "C": "SD Nangka, SD Kenari, SD Pala, SD Salak, SD Mangga",
+        "D": "SD Kenari, SD Nangka, SD Salak, SD Pala, SD Mangga",
+        "E": "SD Mangga, SD Kenari, SD Pala, SD Nangka, SD Salak"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 4 · Pola 1: Urutan Saja · Mudah Maksud soal Cari urutan kunjungan Senin–Jumat ke lima SD yang cocok dengan semua ketentuan. Penalaran Analitis · Modul M6 Diketahui Hari: Senin = 1, Selasa = 2, Rabu = 3, Kamis = 4, Jumat = 5 (1) Pala = 3 (2) Kenari < Salak (3) Mangga ≠ 2 dan Mangga ≠ 4 (tidak tepat sebelum atau sesudah Pala) (4) Nangka ≠ 1 Mulai dari sini Ketentuan (1), Pala di hari Rabu. Setelah itu langsung lihat tetangganya, Selasa dan Kamis, untuk ketentuan (3). Cara cepat di ujian: uji opsi Opsi (1) (3) (2) (4) Hasil A ✓ ✓ ✗ – gugur B ✓ ✗ – – gugur C ✓ ✓ ✓ ✗ gugur D ✗ – – – gugur E ✓ ✓ ✓ ✓ memenuhi Urutan uji: ketentuan (1) menggugurkan D; ketentuan (3) menggugurkan B; ketentuan (2) menggugurkan A; ketentuan (4) menggugurkan C. Tersisa opsi E. Cara paham: susun bertahap\n1. Pala di Rabu. Mangga tidak boleh di Selasa atau Kamis, jadi Mangga di Senin atau Jumat.\n2. Nangka tidak boleh di Senin, dan Kenari harus lebih awal daripada Salak.\n3. Jika Mangga di Senin, sisa Selasa, Kamis, dan Jumat diisi Kenari, Nangka, dan Salak dengan Kenari sebelum Salak. Salah satu hasilnya: Mangga, Kenari, Pala, Nangka, Salak.\n4. Susunan itu sama dengan opsi E. Cek ulang: Pala Rabu ✓, Kenari (Selasa) sebelum Salak (Jumat) ✓, Mangga tidak bertetangga dengan Pala ✓, Nangka bukan Senin ✓. Sorot jebakannya: Opsi B menaruh Mangga di Selasa, tepat sebelum Pala. Larangan “sehari sebelum atau sehari sesudah” berlaku ke dua arah. Penalaran Analitis · Modul M6 Jalan pintas: Setelah satu posisi terkunci, cek dulu tetangganya. Ketentuan “tidak berurutan” hampir selalu diuji di sekitar posisi yang sudah pasti. ✓ Jawaban: E. SD Mangga, SD Kenari, SD Pala, SD Nangka, SD Salak",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          26,
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pasien, yaitu Vina, Wahyu, Yusuf, Zahra, dan Rani, menunggu panggilan di poli umum puskesmas. Vina dipanggil paling awal karena datang sejak subuh. Wahyu dipanggil tepat setelah Rani, tetapi Wahyu bukan pasien terakhir. Yusuf dipanggil lebih dulu daripada Zahra. Urutan panggilan pasien yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Vina, Yusuf, Zahra, Rani, Wahyu",
+        "B": "Vina, Wahyu, Rani, Yusuf, Zahra",
+        "C": "Rani, Wahyu, Vina, Yusuf, Zahra",
+        "D": "Vina, Yusuf, Rani, Wahyu, Zahra",
+        "E": "Vina, Zahra, Rani, Wahyu, Yusuf © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 5 · Pola 4: Narasi Paragraf · Mudah Maksud soal Ubah cerita antrean pasien menjadi ketentuan, lalu cari urutan panggilan yang cocok. Diketahui Terjemahkan dulu narasinya: (1) V = 1 (“dipanggil paling awal”) (2) [R W] (Wahyu menempel sesudah Rani) (3) W ≠ 5 (“Wahyu bukan pasien terakhir”) (4) Y < Z Inisial: V = Vina, W = Wahyu, Y = Yusuf, Z = Zahra, R = Rani Mulai dari sini Ketentuan (1). Kata “paling awal” langsung mengunci Vina di urutan 1, dan cukup dicek dari nama pertama tiap opsi. Cara cepat di ujian: uji opsi Opsi (1) (3) (2) (4) Hasil A ✓ ✗ – – gugur B ✓ ✓ ✗ – gugur C ✗ – – – gugur D ✓ ✓ ✓ ✓ memenuhi E ✓ ✓ ✓ ✗ gugur Urutan uji: ketentuan (1) menggugurkan C; ketentuan (3) menggugurkan A; ketentuan (2) menggugurkan B; ketentuan (4) menggugurkan E. Tersisa opsi D. Cara paham: susun bertahap\n1. Vina di urutan 1. Sisa urutan 2–5 untuk blok [R W], Yusuf, dan Zahra.\n2. Blok [R W] tidak boleh di 4–5 karena Wahyu jadi terakhir. Penalaran Analitis · Modul M6\n3. Jika [R W] di 2–3, Yusuf dan Zahra di 4–5: V, R, W, Y, Z.\n4. Jika [R W] di 3–4, Yusuf di 2 dan Zahra di 5: V, Y, R, W, Z. Susunan ini sama dengan opsi D. Sorot jebakannya: Opsi A sudah menaruh Rani lalu Wahyu dengan benar, tetapi Wahyu jadi pasien terakhir. Kalimat “tetapi Wahyu bukan pasien terakhir” mudah terlewat karena menempel di kalimat yang sama. Jalan pintas: Pada soal narasi, satu kalimat bisa berisi dua ketentuan yang disambung “tetapi”. Pecah dulu sebelum menguji opsi. ✓ Jawaban: D. Vina, Yusuf, Rani, Wahyu, Zahra",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Pada bazar kantor, empat stan berjajar diberi nomor 1, 2, 3, dan 4. Stan-stan itu ditempati Kiki, Laras, Maman, dan Nurul. Setiap orang menjual satu produk yang berbeda, yaitu batik, kopi, madu, dan sambal. Ketentuannya sebagai berikut. (1) Nomor stan kopi tepat satu lebih besar daripada nomor stan batik. (2) Laras menempati stan nomor 2. (3) Nurul menjual madu. (4) Maman tidak menempati stan nomor 1 maupun nomor 4. Susunan stan dan produk yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Nurul (madu), Laras (batik), Kiki (kopi), Maman (sambal)",
+        "B": "Kiki (sambal), Laras (batik), Maman (kopi), Nurul (madu)",
+        "C": "Kiki (batik), Laras (kopi), Maman (madu), Nurul (sambal)",
+        "D": "Kiki (kopi), Laras (batik), Maman (sambal), Nurul (madu)",
+        "E": "Kiki (batik), Maman (kopi), Laras (sambal), Nurul (madu)"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 6 · Pola 2: Urutan + Atribut · Mudah Maksud soal Cari susunan pemilik stan sekaligus produknya yang cocok dengan semua ketentuan. Diketahui Inisial: K = Kiki, L = Laras, M = Maman, N = Nurul (1) nomor kopi = nomor batik + 1 (batik dulu, kopi tepat sesudahnya) (2) L = 2 (3) N = madu (4) M ≠ 1 dan M ≠ 4 Mulai dari sini Ketentuan (2) dan (4). Laras di stan 2 dan Maman tidak di ujung, sehingga Maman pasti di stan 3. Cara cepat di ujian: uji opsi Opsi (2) (3) (4) (1) Hasil A ✓ ✓ ✗ – gugur B ✓ ✓ ✓ ✓ memenuhi C ✓ ✗ – – gugur D ✓ ✓ ✓ ✗ gugur E ✗ – – – gugur Penalaran Analitis · Modul M6 Urutan uji: ketentuan (2) menggugurkan E; ketentuan (3) menggugurkan C; ketentuan (4) menggugurkan A; ketentuan (1) menggugurkan D. Tersisa opsi B. Cara paham: susun bertahap\n1. Laras di stan 2. Maman tidak di stan 1 maupun 4, jadi Maman di stan 3.\n2. Kiki dan Nurul mengisi stan 1 dan 4. Nurul menjual madu.\n3. Batik dan kopi harus berurutan dengan batik di depan, dan tidak boleh di stan Nurul.\n4. Opsi B: Kiki (sambal) 1, Laras (batik) 2, Maman (kopi) 3, Nurul (madu) 4. Batik di 2 dan kopi di 3, cocok. Sorot jebakannya: Opsi D menaruh kopi dan batik berdampingan, tetapi terbalik (kopi di 1, batik di 2). “Nomor kopi tepat satu lebih besar” berarti batik dulu. Jalan pintas: Gabungkan dua ketentuan posisi (Laras = 2 dan Maman bukan ujung). Hasilnya Maman terkunci di stan 3, dan opsi yang tidak begitu langsung gugur. ✓ Jawaban: B. Kiki (sambal), Laras (batik), Maman (kopi), Nurul (madu)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai, yaitu Gilang, Hana, Irma, Jaka, dan Kevin, berangkat ke lokasi kegiatan dengan dua mobil dinas. Mobil Putih memuat tepat tiga pegawai dan Mobil Hitam memuat tepat dua pegawai. Ketentuannya sebagai berikut. (1) Hana dan Irma naik mobil yang sama. (2) Gilang naik Mobil Hitam. (3) Jaka tidak semobil dengan Hana. Pembagian penumpang yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Mobil Putih: Hana, Irma, Jaka; Mobil Hitam: Gilang, Kevin",
+        "B": "Mobil Putih: Gilang, Jaka, Kevin; Mobil Hitam: Hana, Irma",
+        "C": "Mobil Putih: Hana, Jaka, Kevin; Mobil Hitam: Gilang, Irma",
+        "D": "Mobil Putih: Irma, Jaka, Kevin; Mobil Hitam: Gilang, Hana",
+        "E": "Mobil Putih: Hana, Irma, Kevin; Mobil Hitam: Gilang, Jaka © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 7 · Pola 3: Pembagian Berkapasitas · Mudah Maksud soal Cari pembagian lima pegawai ke dua mobil (3 kursi dan 2 kursi) yang cocok dengan semua ketentuan. Diketahui Inisial: G = Gilang, H = Hana, I = Irma, J = Jaka, K = Kevin Kapasitas: Putih = 3, Hitam = 2 (1) H bareng I (2) G di Hitam (3) J pisah H Mulai dari sini Ketentuan (2). Gilang di Mobil Hitam, sehingga Mobil Hitam tinggal punya satu kursi. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (2) (1) (3) Hasil A ✓ ✓ ✗ gugur B ✗ – – gugur C ✓ ✗ – gugur D ✓ ✗ – gugur E ✓ ✓ ✓ memenuhi Urutan uji: ketentuan (2) menggugurkan B; ketentuan (1) menggugurkan C dan D; ketentuan (3) menggugurkan A. Tersisa opsi E. Cara paham: susun bertahap\n1. Gilang naik Mobil Hitam. Sisa kursi Hitam tinggal 1.\n2. Hana dan Irma harus bareng dan butuh 2 kursi. Kursi Hitam tidak cukup, jadi mereka pasti di Mobil Putih.\n3. Jaka tidak boleh semobil dengan Hana, jadi Jaka naik Mobil Hitam.\n4. Kevin mengisi kursi terakhir Mobil Putih. Hasilnya Putih {H, I, K} dan Hitam {G, J}, sama dengan opsi E. Sorot jebakannya: Opsi A sudah menaruh Hana dan Irma bersama, tetapi Jaka ikut di mobil yang sama dengan Hana. Jalan pintas: Hitung sisa kursi. Pasangan yang harus bareng hanya muat di kendaraan yang sisa kursinya cukup. ✓ Jawaban: E. Mobil Putih: Hana, Irma, Kevin; Mobil Hitam: Gilang, Jaka",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima rekan kantor, yaitu Lina, Mira, Nico, Oscar, dan Pandu, datang ke resepsi pernikahan atasan mereka pada waktu yang berbeda. Pandu datang lebih dulu daripada semua rekannya, kecuali Mira. Nico datang setelah Oscar, tetapi Nico bukan yang terakhir datang. Urutan kedatangan yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Mira, Pandu, Oscar, Nico, Lina",
+        "B": "Pandu, Mira, Oscar, Nico, Lina",
+        "C": "Mira, Pandu, Nico, Oscar, Lina",
+        "D": "Mira, Pandu, Lina, Oscar, Nico",
+        "E": "Mira, Oscar, Pandu, Nico, Lina Tingkat Sedang · Nomor 9–18"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 8 · Pola 4: Narasi Paragraf · Mudah Maksud soal Ubah cerita kedatangan tamu menjadi ketentuan, lalu cari urutan yang cocok. Diketahui Terjemahkan dulu narasinya: (1) M = 1 dan P = 2 (“Pandu lebih dulu daripada semua, kecuali Mira”) (2) O < N Penalaran Analitis · Modul M6 (3) N ≠ 5 Inisial: L = Lina, M = Mira, N = Nico, O = Oscar, P = Pandu Mulai dari sini Ketentuan (1). Frasa “semua … kecuali Mira” langsung mengunci dua posisi sekaligus. Cara cepat di ujian: uji opsi\nOpsi | (1) | (2) | (3) | Hasil\nA | ✓ | ✓ | ✓ | memenuhi\nB ✗ – – gugur C ✓ ✗ – gugur D ✓ ✓ ✗ gugur E ✗ – – gugur Urutan uji: ketentuan (1) menggugurkan B dan E; ketentuan (2) menggugurkan C; ketentuan (3) menggugurkan D. Tersisa opsi A. Cara paham: susun bertahap\n1. Mira datang pertama dan Pandu kedua.\n2. Sisa urutan 3–5 untuk Lina, Nico, dan Oscar.\n3. Nico setelah Oscar dan bukan yang terakhir. Jadi Oscar 3, Nico 4, dan Lina 5.\n4. Susunannya Mira, Pandu, Oscar, Nico, Lina, sama dengan opsi A. Sorot jebakannya: Opsi B membalik Mira dan Pandu. Pandu hanya kalah cepat dari Mira, jadi Pandu kedua, bukan pertama. Jalan pintas: “X lebih dulu daripada semua, kecuali Y” selalu berarti Y = 1 dan X = 2. ✓ Jawaban: A. Mira, Pandu, Oscar, Nico, Lina",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai, yaitu Fikri, Gina, Hamid, Ines, Jihan, dan Kurnia, mendapat jadwal piket dari hari Senin sampai Sabtu. Setiap hari tepat satu pegawai yang piket dan setiap pegawai piket tepat satu kali. Ketentuannya sebagai berikut. (1) Hamid piket pada hari Kamis. (2) Fikri piket lebih awal daripada Gina dan juga lebih awal daripada Jihan. (3) Di antara hari piket Ines dan hari piket Kurnia ada tepat dua hari lain. (4) Jika Gina piket pada hari Selasa, Jihan piket pada hari Sabtu. (5) Kurnia tidak piket pada hari Sabtu. Jadwal piket dari Senin sampai Sabtu yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Fikri, Gina, Kurnia, Hamid, Jihan, Ines",
+        "B": "Kurnia, Fikri, Gina, Hamid, Ines, Jihan",
+        "C": "Ines, Fikri, Gina, Kurnia, Hamid, Jihan",
+        "D": "Fikri, Kurnia, Gina, Hamid, Ines, Jihan",
+        "E": "Ines, Fikri, Jihan, Hamid, Gina, Kurnia © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 9 · Pola 1: Urutan Saja · Sedang Maksud soal Cari jadwal piket Senin–Sabtu yang cocok dengan lima ketentuan, termasuk satu ketentuan jika–maka. Penalaran Analitis · Modul M6 Diketahui Hari: Senin = 1 … Sabtu = 6 Inisial: F = Fikri, G = Gina, H = Hamid, I = Ines, J = Jihan, K = Kurnia (1) H = 4 (2) F < G dan F < J\n(3) |I − K| = 3 (ada dua hari di antara mereka)\n(4) jika G = 2, maka J = 6 (5) K ≠ 6 Mulai dari sini Ketentuan (1), Hamid di Kamis. Setelah itu ketentuan (3), karena jaraknya mudah dihitung dari nomor hari. Cara cepat di ujian: uji opsi Opsi (1) (3) (4) (2) (5) Hasil A ✓ ✓ ✗ – – gugur B ✓ ✗ – – – gugur C ✗ – – – – gugur D ✓ ✓ ✓ ✓ ✓ memenuhi E ✓ ✗ – – – gugur Urutan uji: ketentuan (1) menggugurkan C; ketentuan (3) menggugurkan B dan E; ketentuan (4) menggugurkan A. Tersisa opsi D. Cara paham: susun bertahap\n1. Hamid di Kamis (hari ke-4).\n2. Pasangan hari Ines–Kurnia yang berjarak 3: (1, 4), (2, 5), atau (3, 6). Hari 4 milik Hamid, jadi tinggal (2, 5) atau (3, 6). Karena Kurnia bukan Sabtu, pada pasangan (3,\n6) Kurnia di Rabu dan Ines di Sabtu.\n3. Fikri harus lebih awal daripada Gina dan Jihan, jadi Fikri di awal minggu.\n4. Ambil pasangan (2, 5): Kurnia Selasa, Ines Jumat. Senin, Rabu, Sabtu untuk Fikri, Gina, Jihan, jadi Fikri Senin. Gina tidak di Selasa, sehingga ketentuan (4) tidak aktif.\n5. Salah satu hasilnya: Fikri, Kurnia, Gina, Hamid, Ines, Jihan. Ini opsi D. Penalaran Analitis · Modul M6 Sorot jebakannya: Di opsi A, Gina piket Selasa. Bagian “jika” terjadi, maka Jihan wajib Sabtu, padahal Jihan di Jumat. Sebaliknya, kalau Gina bukan Selasa, ketentuan (4) otomatis terpenuhi. Jalan pintas: “Di antara ada tepat dua hari lain” berarti selisih nomor hari = 3. Ubah hari ke angka (Senin = 1), lalu hitung selisihnya langsung di opsi. ✓ Jawaban: D. Fikri, Kurnia, Gina, Hamid, Ines, Jihan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          32,
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima warga, yaitu Rizal, Salma, Tomi, Umi, dan Vero, dilayani satu per satu di Mal Pelayanan Publik dengan nomor urut 1 sampai 5. Setiap warga mengurus satu layanan yang berbeda, yaitu paspor, SIM, NPWP, BPJS, dan SKCK. Ketentuannya sebagai berikut. (1) Pemohon paspor dilayani tepat sebelum pemohon SIM. (2) Rizal dilayani pada urutan ketiga. (3) Salma mengurus SKCK dan tidak dilayani pertama. (4) Tomi dilayani lebih awal daripada Rizal, tetapi Tomi tidak mengurus paspor. (5) Umi mengurus BPJS. Susunan urutan dan layanan yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Tomi (NPWP), Salma (SKCK), Rizal (paspor), Umi (SIM), Vero (BPJS)",
+        "B": "Vero (paspor), Tomi (NPWP), Rizal (SIM), Salma (SKCK), Umi (BPJS)",
+        "C": "Tomi (NPWP), Umi (BPJS), Rizal (paspor), Vero (SIM), Salma (SKCK)",
+        "D": "Salma (SKCK), Tomi (NPWP), Rizal (paspor), Vero (SIM), Umi (BPJS)",
+        "E": "Umi (BPJS), Tomi (paspor), Rizal (SIM), Salma (SKCK), Vero (NPWP)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 10 · Pola 2: Urutan + Atribut · Sedang Maksud soal Cari susunan nomor urut dan layanan setiap warga yang cocok dengan semua ketentuan. Diketahui Inisial: R = Rizal, S = Salma, T = Tomi, U = Umi, V = Vero (1) [paspor SIM] (pemohon SIM tepat sesudah pemohon paspor) (2) R = 3 (3) S = SKCK dan S ≠ 1 (4) T < R dan T ≠ paspor (5) U = BPJS Mulai dari sini Ketentuan atribut pasti, (5) lalu (3). Cukup lihat keterangan di samping nama Umi dan Salma. Cara cepat di ujian: uji opsi Opsi (5) (3) (4) (1) (2) Hasil A ✗ – – – – gugur B ✓ ✓ ✓ ✗ – gugur C ✓ ✓ ✓ ✓ ✓ memenuhi D ✓ ✗ – – – gugur E ✓ ✓ ✗ – – gugur Urutan uji: ketentuan (5) menggugurkan A; ketentuan (3) menggugurkan D; ketentuan (4) menggugurkan E; ketentuan (1) menggugurkan B. Tersisa opsi C. Penalaran Analitis · Modul M6 Cara paham: susun bertahap\n1. Rizal di urutan 3, dan Tomi harus di depannya (urutan 1 atau 2).\n2. Pemohon paspor bukan Tomi, bukan Salma (SKCK), dan bukan Umi (BPJS). Jadi paspor milik Rizal atau Vero.\n3. Pemohon SIM harus tepat sesudah pemohon paspor. Jika Rizal yang mengurus paspor, SIM ada di urutan 4.\n4. Opsi C: Tomi (NPWP) 1, Umi (BPJS) 2, Rizal (paspor) 3, Vero (SIM) 4, Salma (SKCK)\n5. Semua ketentuan terpenuhi. Sorot jebakannya: Opsi B punya pemohon paspor dan SIM, tetapi letaknya terpisah (urutan 1 dan 3). “Tepat sebelum” berarti harus berdampingan. Jalan pintas: Untuk ketentuan yang menyebut layanan (bukan nama), cari dulu letak paspor dan SIM di opsi, baru cek posisinya. ✓ Jawaban: C. Tomi (NPWP), Umi (BPJS), Rizal (paspor), Vero (SIM), Salma (SKCK)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh pegawai, yaitu Lukman, Mega, Nadia, Oki, Pras, Rosa, dan Sari, dibagi ke dalam tiga tim panitia. Tim Acara beranggotakan tiga orang, sedangkan Tim Humas dan Tim Logistik masing-masing beranggotakan dua orang. Ketentuannya sebagai berikut. (1) Lukman dan Mega berada dalam satu tim. (2) Nadia tidak satu tim dengan Lukman. (3) Oki masuk Tim Humas. (4) Jika Pras masuk Tim Acara, Rosa masuk Tim Logistik. (5) Sari tidak masuk Tim Logistik. Pembagian tim yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Tim Acara: Lukman, Mega, Sari; Tim Humas: Oki, Nadia; Tim Logistik: Pras, Rosa",
+        "B": "Tim Acara: Pras, Rosa, Sari; Tim Humas: Oki, Nadia; Tim Logistik: Lukman, Mega",
+        "C": "Tim Acara: Lukman, Sari, Rosa; Tim Humas: Oki, Mega; Tim Logistik: Nadia, Pras",
+        "D": "Tim Acara: Lukman, Mega, Nadia; Tim Humas: Oki, Sari; Tim Logistik: Pras, Rosa",
+        "E": "Tim Acara: Lukman, Mega, Rosa; Tim Humas: Oki, Pras; Tim Logistik: Nadia, Sari © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 11 · Pola 3: Pembagian Berkapasitas · Sedang Maksud soal Cari pembagian tujuh pegawai ke tiga tim (3, 2, 2 orang) yang cocok dengan semua ketentuan. Diketahui Inisial: L = Lukman, M = Mega, N = Nadia, O = Oki, P = Pras, R = Rosa, S = Sari Kapasitas: Acara = 3, Humas = 2, Logistik = 2 (1) L bareng M (2) N pisah L (3) O di Humas (4) jika P di Acara, maka R di Logistik (5) S ≠ Logistik Mulai dari sini Ketentuan (1). Pasangan Lukman–Mega mudah dicari di tiap opsi. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi\nOpsi | (1) | (2) | (5) | (4) | (3) | Hasil\nA | ✓ | ✓ | ✓ | ✓ | ✓ | memenuhi\nB ✓ ✓ ✓ ✗ – gugur C ✗ – – – – gugur D ✓ ✗ – – – gugur E ✓ ✓ ✗ – – gugur Urutan uji: ketentuan (1) menggugurkan C; ketentuan (2) menggugurkan D; ketentuan (5) menggugurkan E; ketentuan (4) menggugurkan B. Tersisa opsi A. Cara paham: susun bertahap\n1. Oki di Tim Humas, jadi Humas tinggal punya satu kursi.\n2. Lukman–Mega butuh dua kursi, jadi mereka di Tim Acara atau Tim Logistik. Nadia tidak boleh satu tim dengan mereka.\n3. Sari tidak di Logistik, jadi Sari di Acara atau Humas.\n4. Opsi A: Acara {L, M, S}, Humas {O, N}, Logistik {P, R}. Pras tidak di Acara, jadi ketentuan (4) otomatis terpenuhi. Ketentuan lain juga cocok. Sorot jebakannya: Di opsi B, Pras masuk Tim Acara. Bagian “jika” terjadi, maka Rosa wajib di Logistik, padahal Rosa ikut Acara. Jalan pintas: Untuk jika–maka, cari dulu apakah syaratnya terjadi di opsi. Kalau tidak terjadi, lewati ketentuan itu. ✓ Jawaban: A. Tim Acara: Lukman, Mega, Sari; Tim Humas: Oki, Nadia; Tim Logistik: Pras, Rosa",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam narasumber, yaitu Hesti, Ilham, Johan, Kartika, Lusi, dan Mario, mengisi seminar secara bergantian dari sesi 1 sampai sesi 6. Panitia meminta Johan membuka seminar. Kartika tampil setelah Lusi dengan satu narasumber lain di antara mereka. Hesti tidak ingin didahului oleh Ilham, dan Ilham tampil tepat sebelum Mario. Urutan narasumber dari sesi 1 sampai sesi 6 yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Johan, Lusi, Hesti, Kartika, Mario, Ilham",
+        "B": "Johan, Hesti, Lusi, Kartika, Ilham, Mario",
+        "C": "Johan, Ilham, Mario, Lusi, Hesti, Kartika",
+        "D": "Lusi, Johan, Kartika, Hesti, Ilham, Mario",
+        "E": "Johan, Lusi, Hesti, Kartika, Ilham, Mario"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 12 · Pola 4: Narasi Paragraf · Sedang Maksud soal Ubah cerita jadwal seminar menjadi ketentuan, lalu cari urutan narasumber yang cocok. Diketahui Terjemahkan dulu narasinya: (1) J = 1 (“Johan membuka seminar”) Penalaran Analitis · Modul M6 (2) K = L + 2 (Lusi lebih dulu, satu orang di antara mereka) (3) H < I (“Hesti tidak ingin didahului oleh Ilham”) (4) [I M] (Ilham tampil tepat sebelum Mario) Inisial: H = Hesti, I = Ilham, J = Johan, K = Kartika, L = Lusi, M = Mario Mulai dari sini Ketentuan (1), lalu (4). Pasangan Ilham–Mario mudah dicari dan sering terbalik di opsi. Cara cepat di ujian: uji opsi Opsi (1) (4) (3) (2) Hasil A ✓ ✗ – – gugur B ✓ ✓ ✓ ✗ gugur C ✓ ✓ ✗ – gugur D ✗ – – – gugur E ✓ ✓ ✓ ✓ memenuhi Urutan uji: ketentuan (1) menggugurkan D; ketentuan (4) menggugurkan A; ketentuan (3) menggugurkan C; ketentuan (2) menggugurkan B. Tersisa opsi E. Cara paham: susun bertahap\n1. Johan di sesi 1. Sisa sesi 2–6.\n2. Blok [I M] harus berdampingan, dan Hesti harus sebelum Ilham. Jadi Ilham paling cepat di sesi 3.\n3. Coba Lusi di sesi 2 dan Kartika di sesi 4. Sisa sesi 3, 5, 6 untuk H, I, M. Blok [I M] di 5–6 dan Hesti di 3. Cocok.\n4. Coba Lusi di 3 dan Kartika di 5. Sisa sesi 2, 4, 6 tidak ada yang berdampingan untuk [I M]. Gugur. Lusi di 4 dan Kartika di 6 juga gugur karena [I M] terpaksa di 2–3 tanpa tempat untuk Hesti di depannya.\n5. Satu-satunya susunan: Johan, Lusi, Hesti, Kartika, Ilham, Mario. Ini opsi E. Sorot jebakannya: “Hesti tidak ingin didahului oleh Ilham” berarti Hesti tampil lebih dulu. Opsi C justru menaruh Ilham di depan Hesti. Jalan pintas: “Dengan satu orang di antara mereka” berarti selisih posisi 2. Tulis di coretan sebagai L _ K. Penalaran Analitis · Modul M6 ✓ Jawaban: E. Johan, Lusi, Hesti, Kartika, Ilham, Mario",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          36,
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima mahasiswa, yaitu Galih, Hadi, Ita, Joni, dan Nisa, mengikuti sidang skripsi secara berurutan dari sesi 1 sampai sesi 5. Setiap mahasiswa diuji oleh satu dosen penguji, yaitu Pak Wira, Bu Yanti, atau Pak Zul. Ketentuannya sebagai berikut. (1) Bu Yanti menguji tepat dua mahasiswa, dan kedua sesi itu tidak berurutan. (2) Mahasiswa di sesi 1 diuji Pak Zul. (3) Nisa sidang tepat setelah Galih. (4) Pak Wira tidak menguji Nisa. (5) Hadi sidang di sesi 5 dan diuji Bu Yanti. Susunan sesi sidang dan dosen penguji yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Galih (Pak Zul), Nisa (Bu Yanti), Ita (Pak Wira), Joni (Bu Yanti), Hadi (Bu Yanti)",
+        "B": "Joni (Pak Zul), Galih (Pak Wira), Nisa (Bu Yanti), Ita (Pak Wira), Hadi (Bu Yanti)",
+        "C": "Ita (Pak Zul), Galih (Bu Yanti), Nisa (Pak Wira), Joni (Pak Zul), Hadi (Bu Yanti)",
+        "D": "Ita (Pak Zul), Nisa (Pak Zul), Galih (Bu Yanti), Joni (Pak Wira), Hadi (Bu Yanti)",
+        "E": "Joni (Pak Wira), Galih (Pak Zul), Nisa (Bu Yanti), Ita (Pak Wira), Hadi (Bu Yanti) © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 13 · Pola 2: Urutan + Atribut · Sedang Maksud soal Cari susunan sesi sidang dan dosen penguji setiap mahasiswa yang cocok dengan semua ketentuan. Diketahui Inisial: G = Galih, H = Hadi, I = Ita, J = Joni, N = Nisa; dosen: W = Pak Wira, Y = Bu Yanti, Z = Pak Zul (1) Y menguji tepat 2 mahasiswa, sesinya tidak berurutan (2) sesi 1 diuji Z (3) [G N] (Nisa tepat setelah Galih) (4) N tidak diuji W (5) H = sesi 5 dan diuji Y Mulai dari sini Ketentuan (2), lalu (1). Lihat dosen di sesi pertama, lalu hitung berapa kali Bu Yanti muncul. Cara cepat di ujian: uji opsi Opsi (2) (1) (3) (4) (5) Hasil A ✓ ✗ – – – gugur B ✓ ✓ ✓ ✓ ✓ memenuhi C ✓ ✓ ✓ ✗ – gugur D ✓ ✓ ✗ – – gugur E ✗ – – – – gugur Urutan uji: ketentuan (2) menggugurkan E; ketentuan (1) menggugurkan A; ketentuan (3) menggugurkan D; ketentuan (4) menggugurkan C. Tersisa opsi B. Cara paham: susun bertahap\n1. Hadi di sesi 5 dan diuji Bu Yanti. Bu Yanti hanya boleh menguji satu mahasiswa lagi. Penalaran Analitis · Modul M6\n2. Mahasiswa kedua Bu Yanti tidak boleh di sesi 4 (berurutan dengan sesi 5) dan tidak di sesi 1 (milik Pak Zul). Jadi di sesi 2 atau 3.\n3. Galih–Nisa berdampingan, dan Nisa diuji Bu Yanti atau Pak Zul.\n4. Opsi B: Joni (Zul) 1, Galih (Wira) 2, Nisa (Yanti) 3, Ita (Wira) 4, Hadi (Yanti) 5. Bu Yanti di sesi 3 dan 5, tidak berurutan. Semua ketentuan terpenuhi. Sorot jebakannya: Opsi A menyebut Bu Yanti tiga kali. “Tepat dua” membatasi jumlah, jadi tiga sudah melanggar. Jalan pintas: Ketentuan jumlah cukup dicek dengan menghitung nama dosen di setiap opsi. ✓ Jawaban: B. Joni (Pak Zul), Galih (Pak Wira), Nisa (Bu Yanti), Ita (Pak Wira), Hadi (Bu Yanti)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh perawat, yaitu Fani, Gugun, Heri, Ika, Jeni, Koko, dan Lia, dibagi ke dalam tiga shift jaga. Shift pagi diisi tiga orang, sedangkan shift siang dan shift malam masing- masing diisi dua orang. Ketentuannya sebagai berikut. (1) Fani dan Ika tidak berada di shift yang sama. (2) Gugun berjaga di shift malam. (3) Heri berjaga di shift yang sama dengan Jeni. (4) Jika Koko berjaga di shift pagi, Lia berjaga di shift siang. (5) Ika tidak berjaga di shift malam. Pembagian shift yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Pagi: Heri, Jeni, Ika; Siang: Gugun, Lia; Malam: Fani, Koko",
+        "B": "Pagi: Fani, Heri, Jeni; Siang: Koko, Lia; Malam: Gugun, Ika",
+        "C": "Pagi: Heri, Fani, Koko; Siang: Ika, Lia; Malam: Gugun, Jeni",
+        "D": "Pagi: Heri, Jeni, Ika; Siang: Koko, Lia; Malam: Gugun, Fani",
+        "E": "Pagi: Ika, Koko, Lia; Siang: Heri, Jeni; Malam: Gugun, Fani"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 14 · Pola 3: Pembagian Berkapasitas · Sedang Maksud soal Cari pembagian tujuh perawat ke shift pagi (3), siang (2), dan malam (2) yang cocok dengan semua ketentuan. Diketahui Inisial: F = Fani, G = Gugun, H = Heri, I = Ika, J = Jeni, K = Koko, L = Lia Kapasitas: Pagi = 3, Siang = 2, Malam = 2 (1) F pisah I (2) G = Malam (3) H bareng J (4) jika K = Pagi, maka L = Siang (5) I ≠ Malam Mulai dari sini Ketentuan (2) dan (5). Keduanya cukup dicek dari kolom Malam saja. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (2) (3) (5) (4) (1) Hasil A ✗ – – – – gugur B ✓ ✓ ✗ – – gugur C ✓ ✗ – – – gugur D ✓ ✓ ✓ ✓ ✓ memenuhi E ✓ ✓ ✓ ✗ – gugur Urutan uji: ketentuan (2) menggugurkan A; ketentuan (3) menggugurkan C; ketentuan (5) menggugurkan B; ketentuan (4) menggugurkan E. Tersisa opsi D. Cara paham: susun bertahap\n1. Gugun jaga malam, sehingga shift malam tinggal satu kursi. Ika tidak boleh di kursi itu.\n2. Heri–Jeni butuh dua kursi, jadi mereka di pagi atau siang.\n3. Fani tidak boleh satu shift dengan Ika.\n4. Opsi D: Pagi {H, J, I}, Siang {K, L}, Malam {G, F}. Koko tidak di pagi, sehingga ketentuan (4) otomatis terpenuhi. Fani dan Ika juga terpisah. Sorot jebakannya: Di opsi E, Koko jaga pagi. Bagian “jika” terjadi, maka Lia wajib jaga siang, padahal Lia ikut pagi. Jalan pintas: Kalau ada ketentuan posisi pasti dan larangan di kelompok yang sama (Gugun malam, Ika bukan malam), cek keduanya sekaligus dari satu kolom. ✓ Jawaban: D. Pagi: Heri, Jeni, Ika; Siang: Koko, Lia; Malam: Gugun, Fani",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam mobil dinas milik Mutia, Naufal, Opi, Panji, Qila, dan Raka diparkir berjajar di slot nomor 1 sampai 6. Setiap slot diisi satu mobil. Ketentuannya sebagai berikut. (1) Mobil Panji diparkir di slot bernomor genap. (2) Di antara mobil Mutia dan mobil Raka ada tepat tiga mobil lain. (3) Mobil Opi bersebelahan dengan mobil Qila. (4) Mobil Naufal diparkir di slot bernomor lebih kecil daripada mobil Opi. (5) Mobil Qila tidak diparkir di slot 6. Urutan mobil dari slot 1 sampai slot 6 yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Raka, Panji, Naufal, Qila, Opi, Mutia",
+        "B": "Naufal, Mutia, Panji, Qila, Opi, Raka",
+        "C": "Mutia, Naufal, Qila, Opi, Raka, Panji",
+        "D": "Mutia, Panji, Opi, Qila, Raka, Naufal",
+        "E": "Raka, Naufal, Panji, Opi, Qila, Mutia © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 15 · Pola 1: Urutan Saja · Sedang Maksud soal Cari urutan mobil dari slot 1 sampai 6 yang cocok dengan semua ketentuan. Diketahui Inisial: M = Mutia, N = Naufal, O = Opi, P = Panji, Q = Qila, R = Raka (1) P di slot genap (2, 4, atau 6)\n(2) |M − R| = 4 (tiga mobil di antara)\n(3) O dan Q bersebelahan Penalaran Analitis · Modul M6 (4) N < O (5) Q ≠ 6 Mulai dari sini Ketentuan (1). Cukup lihat posisi nama Panji, dan dua opsi langsung gugur. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (1) (2) (4) (3) (5) Hasil A ✓ ✗ – – – gugur B ✗ – – – – gugur C ✓ ✓ ✓ ✓ ✓ memenuhi D ✓ ✓ ✗ – – gugur E ✗ – – – – gugur Urutan uji: ketentuan (1) menggugurkan B dan E; ketentuan (2) menggugurkan A; ketentuan (4) menggugurkan D. Tersisa opsi C. Cara paham: susun bertahap\n1. Mutia–Raka berjarak 4, jadi menempati slot (1, 5) atau (2, 6).\n2. Panji di slot genap. Opi–Qila berdampingan dengan Qila tidak di slot 6. Naufal harus di slot yang lebih kecil daripada Opi.\n3. Ambil Mutia–Raka di (1, 5). Sisa slot 2, 3, 4, 6. Salah satu kemungkinan: Panji di 6, Naufal di 2, Qila–Opi di 3–4.\n4. Susunannya Mutia, Naufal, Qila, Opi, Raka, Panji. Ini opsi C. Sorot jebakannya: Opsi A menaruh Mutia dan Raka di dua ujung (slot 1 dan 6). Terasa “jauh”, tetapi di antara mereka ada empat mobil, bukan tiga. Jalan pintas: “Tepat tiga mobil di antara” berarti selisih nomor slot 4. Hitung selisihnya, jangan menghitung mobil satu per satu. ✓ Jawaban: C. Mutia, Naufal, Qila, Opi, Raka, Panji",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          40,
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh pegawai, yaitu Sita, Tari, Umar, Vino, Wulan, Yoga, dan Zaki, menyeberang ke pulau wisata dengan tiga perahu kecil. Perahu Biru memuat tiga orang, sedangkan Perahu Hijau dan Perahu Kuning masing-masing memuat dua orang. Sita dan Tari yang bersahabat selalu ingin satu perahu. Umar mudah mabuk laut, jadi ia memilih Perahu Biru yang paling besar. Vino tidak mau satu perahu dengan Umar. Wulan naik Perahu Kuning, sedangkan Yoga tidak naik perahu yang sama dengan Wulan. Pembagian penumpang yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Perahu Biru: Umar, Vino, Zaki; Perahu Hijau: Sita, Tari; Perahu Kuning: Wulan, Yoga",
+        "B": "Perahu Biru: Umar, Yoga, Zaki; Perahu Hijau: Sita, Tari; Perahu Kuning: Wulan, Vino",
+        "C": "Perahu Biru: Umar, Sita, Tari; Perahu Hijau: Vino, Wulan; Perahu Kuning: Yoga, Zaki",
+        "D": "Perahu Biru: Sita, Tari, Vino; Perahu Hijau: Umar, Yoga; Perahu Kuning: Wulan, Zaki",
+        "E": "Perahu Biru: Umar, Sita, Yoga; Perahu Hijau: Tari, Zaki; Perahu Kuning: Wulan, Vino"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 16 · Pola 4: Narasi Paragraf · Sedang Maksud soal Ubah cerita penyeberangan menjadi ketentuan, lalu cari pembagian penumpang ke tiga perahu yang cocok. Diketahui Terjemahkan dulu narasinya: Kapasitas: Biru = 3, Hijau = 2, Kuning = 2 Penalaran Analitis · Modul M6 (1) S bareng T (2) U = Biru (3) V pisah U (4) W = Kuning (5) Y pisah W Inisial: S = Sita, T = Tari, U = Umar, V = Vino, W = Wulan, Y = Yoga, Z = Zaki Mulai dari sini Ketentuan (2) dan (4). Posisi Umar dan Wulan sudah pasti, jadi cukup dicek dari nama perahunya. Cara cepat di ujian: uji opsi Opsi (2) (4) (1) (3) (5) Hasil A ✓ ✓ ✓ ✗ – gugur B ✓ ✓ ✓ ✓ ✓ memenuhi C ✓ ✗ – – – gugur D ✗ – – – – gugur E ✓ ✓ ✗ – – gugur Urutan uji: ketentuan (2) menggugurkan D; ketentuan (4) menggugurkan C; ketentuan (1) menggugurkan E; ketentuan (3) menggugurkan A. Tersisa opsi B. Cara paham: susun bertahap\n1. Umar di Perahu Biru dan Wulan di Perahu Kuning. Kuning tinggal satu kursi.\n2. Sita–Tari butuh dua kursi, jadi mereka di Biru atau Hijau.\n3. Vino tidak di Biru (ada Umar). Yoga tidak di Kuning (ada Wulan).\n4. Jika Sita–Tari di Hijau, Vino terpaksa ke Kuning bersama Wulan. Yoga dan Zaki ikut Umar di Biru. Hasilnya sama dengan opsi B. Sorot jebakannya: Opsi A menaruh Vino satu perahu dengan Umar. Kalimat “Vino tidak mau satu perahu dengan Umar” mudah terbaca sebagai cerita biasa, padahal itu ketentuan. Jalan pintas: Dalam narasi, kalimat yang memuat “selalu”, “tidak mau”, “hanya”, atau “tidak” hampir pasti adalah ketentuan. Tandai sebelum melihat opsi. Penalaran Analitis · Modul M6 ✓ Jawaban: B. Perahu Biru: Umar, Yoga, Zaki; Perahu Hijau: Sita, Tari; Perahu Kuning: Wulan, Vino",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          42,
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima lukisan, yaitu Sawah, Gunung, Pantai, Pasar, dan Candi, dipajang berjajar di dinding galeri pada posisi 1 sampai 5. Setiap lukisan diberi satu bingkai berwarna emas, perak, atau hitam. Ketentuannya sebagai berikut. (1) Tepat dua lukisan berbingkai emas, dan keduanya tidak bersebelahan. (2) Lukisan Candi dipajang di posisi 3 dengan bingkai hitam. (3) Lukisan Gunung bersebelahan dengan lukisan Sawah. (4) Lukisan Pantai berbingkai perak dan tidak dipajang di ujung (posisi 1 atau 5). (5) Lukisan Pasar berbingkai emas. Susunan posisi dan warna bingkai yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Pasar (emas), Pantai (perak), Candi (hitam), Gunung (emas), Sawah (perak)",
+        "B": "Gunung (emas), Sawah (emas), Candi (hitam), Pantai (perak), Pasar (emas)",
+        "C": "Sawah (emas), Pantai (perak), Candi (hitam), Gunung (perak), Pasar (emas)",
+        "D": "Pasar (emas), Pantai (perak), Candi (perak), Sawah (emas), Gunung (hitam)",
+        "E": "Pantai (perak), Pasar (emas), Candi (hitam), Gunung (perak), Sawah (emas) © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 17 · Pola 2: Urutan + Atribut · Sedang Maksud soal Cari susunan lukisan sekaligus warna bingkainya yang cocok dengan semua ketentuan. Diketahui (1) emas tepat 2 lukisan dan tidak berdampingan (2) Candi di posisi 3, bingkai hitam (3) Gunung bersebelahan dengan Sawah (4) Pantai berbingkai perak, tidak di posisi 1 atau 5 (5) Pasar berbingkai emas Mulai dari sini Ketentuan (2). Lihat posisi 3 di setiap opsi dan cek dua hal sekaligus: lukisannya Candi dan bingkainya hitam. Cara cepat di ujian: uji opsi\nOpsi | (2) | (4) | (1) | (3) | (5) | Hasil\nA | ✓ | ✓ | ✓ | ✓ | ✓ | memenuhi\nB ✓ ✓ ✗ – – gugur C ✓ ✓ ✓ ✗ – gugur D ✗ – – – – gugur E ✓ ✗ – – – gugur Urutan uji: ketentuan (2) menggugurkan D; ketentuan (4) menggugurkan E; ketentuan (1) menggugurkan B; ketentuan (3) menggugurkan C. Tersisa opsi A. Cara paham: susun bertahap\n1. Candi di posisi 3 dengan bingkai hitam.\n2. Pantai tidak di ujung dan tidak di 3, jadi Pantai di posisi 2 atau 4.\n3. Gunung–Sawah berdampingan, tetapi tidak bisa melewati posisi 3. Jadi mereka di posisi 1–2 atau 4–5. Sisi lainnya diisi Pantai dan Pasar. Penalaran Analitis · Modul M6\n4. Pasar berbingkai emas. Emas kedua milik Gunung atau Sawah, dan tidak boleh bersebelahan dengan Pasar.\n5. Opsi A: Pasar (emas) 1, Pantai (perak) 2, Candi (hitam) 3, Gunung (emas) 4, Sawah (perak) 5. Emas di posisi 1 dan 4, tidak bersebelahan. Cocok. Sorot jebakannya: Opsi B memakai tiga bingkai emas. “Tepat dua” membatasi jumlah, bukan hanya letaknya. Jalan pintas: Ketentuan dengan dua bagian (posisi + warna) dicek sekaligus. Opsi yang posisinya benar tetapi warnanya salah tetap gugur. ✓ Jawaban: A. Pasar (emas), Pantai (perak), Candi (hitam), Gunung (emas), Sawah (perak)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pasien, yaitu Ferry, Gani, Hilda, Iwan, dan Juli, dipanggil satu per satu dari urutan 1 sampai 5. Setiap pasien menuju salah satu dari tiga poli: poli gigi, poli umum, atau poli KIA. Hanya dua pasien yang ke poli gigi, dan keduanya dipanggil berurutan. Hilda adalah satu-satunya pasien poli KIA dan dipanggil setelah Iwan. Ferry dipanggil pertama, tetapi ia tidak ke poli gigi. Juli ke poli gigi dan dipanggil lebih dulu daripada Gani. Susunan urutan panggilan dan poli yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Ferry (poli umum), Juli (poli gigi), Gani (poli gigi), Hilda (poli KIA), Iwan (poli umum)",
+        "B": "Ferry (poli gigi), Iwan (poli gigi), Juli (poli umum), Hilda (poli KIA), Gani (poli umum)",
+        "C": "Ferry (poli umum), Iwan (poli umum), Juli (poli gigi), Hilda (poli KIA), Gani (poli gigi)",
+        "D": "Ferry (poli umum), Iwan (poli KIA), Hilda (poli KIA), Juli (poli gigi), Gani (poli gigi)",
+        "E": "Ferry (poli umum), Iwan (poli gigi), Juli (poli gigi), Gani (poli umum), Hilda (poli KIA) © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Penalaran Analitis · Modul M6 Tingkat Sulit · Nomor 19–25"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 18 · Pola 4: Narasi Paragraf · Sedang Maksud soal Ubah cerita antrean puskesmas menjadi ketentuan, lalu cari urutan panggilan dan poli yang cocok. Diketahui Terjemahkan dulu narasinya: (1) poli gigi tepat 2 pasien, urutannya berdampingan (2) H satu-satunya pasien KIA (3) I < H (4) F = 1 dan F bukan poli gigi (5) J = poli gigi (6) J < G Inisial: F = Ferry, G = Gani, H = Hilda, I = Iwan, J = Juli Mulai dari sini Ketentuan (4). Cukup lihat pasien pertama di setiap opsi: harus Ferry, dan bukan ke poli gigi. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (4) (1) (2) (3) (5) (6) Hasil A ✓ ✓ ✓ ✗ – – gugur B ✗ – – – – – gugur C ✓ ✗ – – – – gugur D ✓ ✓ ✗ – – – gugur E ✓ ✓ ✓ ✓ ✓ ✓ memenuhi Urutan uji: ketentuan (4) menggugurkan B; ketentuan (1) menggugurkan C; ketentuan (2) menggugurkan D; ketentuan (3) menggugurkan A. Tersisa opsi E. Cara paham: susun bertahap\n1. Ferry di urutan 1. Ia bukan pasien poli gigi dan bukan poli KIA (KIA hanya Hilda), jadi Ferry ke poli umum.\n2. Juli ke poli gigi bersama satu pasien lain, dan keduanya berdampingan.\n3. Hilda dipanggil setelah Iwan, dan Juli sebelum Gani.\n4. Opsi E: Ferry (umum) 1, Iwan (gigi) 2, Juli (gigi) 3, Gani (umum) 4, Hilda (KIA) 5. Poli gigi di urutan 2–3, berdampingan. Semua ketentuan terpenuhi. Sorot jebakannya: Opsi D menaruh Iwan di poli KIA. Kata “satu-satunya” berarti tidak boleh ada pasien lain di poli itu. Jalan pintas: Kata “hanya dua” dan “satu-satunya” adalah ketentuan jumlah. Hitung keterangan di tiap opsi. ✓ Jawaban: E. Ferry (poli umum), Iwan (poli gigi), Juli (poli gigi), Gani (poli umum), Hilda (poli KIA)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan peserta diklat, yaitu Fira, Galang, Hani, Indra, Jaya, Kamila, Luthfi, dan Maya, dibagi ke dalam tiga kelompok praktik. Kelompok I dan Kelompok II masing-masing beranggotakan tiga orang, sedangkan Kelompok III beranggotakan dua orang. Ketentuannya sebagai berikut. (1) Fira dan Galang berada dalam satu kelompok. (2) Hani tidak satu kelompok dengan Indra, dan juga tidak satu kelompok dengan Jaya. (3) Indra dan Jaya tidak berada dalam satu kelompok. (4) Jika Kamila masuk Kelompok I, Luthfi masuk Kelompok III. (5) Maya masuk Kelompok III. Pembagian kelompok yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Kelompok I: Indra, Kamila, Luthfi; Kelompok II: Fira, Galang, Hani; Kelompok III: Jaya, Maya",
+        "B": "Kelompok I: Indra, Kamila, Hani; Kelompok II: Fira, Galang, Jaya; Kelompok III: Luthfi, Maya",
+        "C": "Kelompok I: Fira, Galang, Hani; Kelompok II: Indra, Kamila, Luthfi; Kelompok III: Jaya, Maya",
+        "D": "Kelompok I: Fira, Galang, Hani; Kelompok II: Indra, Jaya, Kamila; Kelompok III: Luthfi, Maya",
+        "E": "Kelompok I: Fira, Galang, Kamila; Kelompok II: Hani, Indra, Luthfi; Kelompok III: Jaya, Maya © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 19 · Pola 3: Pembagian Berkapasitas · Sulit Maksud soal Cari pembagian delapan peserta ke tiga kelompok (3, 3, 2 orang) yang cocok dengan semua ketentuan. Penalaran Analitis · Modul M6 Diketahui Inisial: F = Fira, G = Galang, H = Hani, I = Indra, J = Jaya, K = Kamila, L = Luthfi, M = Maya Kapasitas: I = 3, II = 3, III = 2 (1) F bareng G (2) H pisah I dan H pisah J (3) I pisah J (4) jika K di Kelompok I, maka L di Kelompok III (5) M di Kelompok III Mulai dari sini Ketentuan (2) dan (3). Hani, Indra, dan Jaya saling dipisah, jadi cukup cek apakah dua di antaranya ada di kelompok yang sama. Cara cepat di ujian: uji opsi Opsi (2) (3) (4) (1) (5) Hasil A ✓ ✓ ✗ – – gugur B ✗ – – – – gugur C ✓ ✓ ✓ ✓ ✓ memenuhi D ✓ ✗ – – – gugur E ✗ – – – – gugur Urutan uji: ketentuan (2) menggugurkan B dan E; ketentuan (3) menggugurkan D; ketentuan (4) menggugurkan A. Tersisa opsi C. Cara paham: susun bertahap\n1. Maya di Kelompok III, sehingga Kelompok III tinggal satu kursi.\n2. Hani, Indra, dan Jaya saling terpisah. Artinya, mereka tersebar satu orang di tiap kelompok.\n3. Kursi terakhir Kelompok III pasti milik salah satu dari H, I, atau J. Jadi Luthfi tidak mungkin di Kelompok III.\n4. Baca ketentuan (4) dari belakang: Luthfi tidak di III, maka Kamila tidak di Kelompok I. Jadi Kamila di Kelompok II. Penalaran Analitis · Modul M6\n5. Fira–Galang butuh dua kursi. Kelompok II sudah berisi Kamila dan satu dari H/I/J, jadi Fira–Galang di Kelompok I. Luthfi mengisi Kelompok II.\n6. Polanya: I = {F, G, satu dari H/I/J}, II = {K, L, satu dari H/I/J}, III = {M, satu dari H/I/J}. Opsi C cocok. Sorot jebakannya: Di opsi A, Kamila masuk Kelompok I. Bagian “jika” terjadi, maka Luthfi wajib di Kelompok III, padahal Luthfi ada di Kelompok I. Jalan pintas: Tiga orang yang saling dipisah pada tiga kelompok pasti tersebar satu per kelompok. Gunakan ini untuk menghitung sisa kursi. ✓ Jawaban: C. Kelompok I: Fira, Galang, Hani; Kelompok II: Indra, Kamila, Luthfi; Kelompok III: Jaya, Maya",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          46,
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai, yaitu Nadin, Okta, Pipit, Rahmat, dan Syifa, mendapat giliran piket dari hari Senin sampai Jumat, satu orang per hari. Setiap petugas piket mengerjakan satu tugas, yaitu mengurus arsip, mengurus surat, atau melayani tamu. Ketentuannya sebagai berikut. (1) Tugas melayani tamu dikerjakan tepat dua kali, dan tidak pada dua hari yang berurutan. (2) Tugas arsip dikerjakan pada hari Senin dan tepat satu hari lain. (3) Okta piket pada hari Rabu dan tidak melayani tamu. (4) Syifa piket tepat sehari setelah Rahmat. (5) Jika Nadin mengurus arsip, Nadin piket lebih awal daripada Pipit. Susunan hari piket dan tugas yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Nadin (arsip), Rahmat (tamu), Okta (surat), Syifa (tamu), Pipit (arsip)",
+        "B": "Nadin (arsip), Pipit (surat), Okta (arsip), Rahmat (tamu), Syifa (tamu)",
+        "C": "Rahmat (arsip), Syifa (tamu), Okta (surat), Pipit (tamu), Nadin (arsip)",
+        "D": "Pipit (arsip), Nadin (tamu), Okta (surat), Rahmat (arsip), Syifa (tamu)",
+        "E": "Pipit (surat), Nadin (tamu), Okta (arsip), Rahmat (tamu), Syifa (arsip)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 20 · Pola 2: Urutan + Atribut · Sulit Maksud soal Cari susunan hari piket dan tugas setiap pegawai yang cocok dengan semua ketentuan. Diketahui Hari: Senin = 1 … Jumat = 5 Inisial: N = Nadin, O = Okta, P = Pipit, R = Rahmat, S = Syifa (1) tamu tepat 2 kali, tidak di dua hari berurutan (2) arsip di Senin + tepat satu hari lain (3) O = Rabu dan O bukan tamu (4) S = R + 1 (5) jika N mengurus arsip, maka N < P Mulai dari sini Ketentuan (2). Lihat tugas hari Senin di tiap opsi, lalu hitung jumlah arsip. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (2) (3) (1) (4) (5) Hasil A ✓ ✓ ✓ ✗ – gugur B ✓ ✓ ✗ – – gugur C ✓ ✓ ✓ ✓ ✗ gugur D ✓ ✓ ✓ ✓ ✓ memenuhi E ✗ – – – – gugur Urutan uji: ketentuan (2) menggugurkan E; ketentuan (1) menggugurkan B; ketentuan (4) menggugurkan A; ketentuan (5) menggugurkan C. Tersisa opsi D. Cara paham: susun bertahap\n1. Okta piket Rabu dan tidak melayani tamu. Senin pasti tugas arsip.\n2. Tamu tidak mungkin di Senin (arsip) atau Rabu (Okta). Tamu tinggal di Selasa, Kamis, atau Jumat, dan dua harinya tidak boleh berurutan: (Selasa, Kamis) atau (Selasa, Jumat).\n3. Rahmat–Syifa berurutan dan tidak boleh melewati Rabu: (Senin, Selasa) atau (Kamis, Jumat).\n4. Opsi D: Pipit (arsip) Senin, Nadin (tamu) Selasa, Okta (surat) Rabu, Rahmat (arsip) Kamis, Syifa (tamu) Jumat. Tamu di Selasa dan Jumat, arsip di Senin dan Kamis. Nadin tidak mengurus arsip, jadi ketentuan (5) otomatis terpenuhi. Sorot jebakannya: Di opsi C, Nadin mengurus arsip sehingga ketentuan (5) aktif. Nadin di Jumat dan Pipit di Kamis, jadi Nadin tidak lebih awal. Jalan pintas: Tandai dulu hari yang tidak mungkin diisi tugas tertentu. Di soal ini, tamu tinggal punya tiga hari kemungkinan. ✓ Jawaban: D. Pipit (arsip), Nadin (tamu), Okta (surat), Rahmat (arsip), Syifa (tamu)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-021",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh peserta seleksi, yaitu Tasya, Umar, Vira, Wawan, Yudi, Zidan, dan Rara, dipanggil satu per satu untuk wawancara dari urutan 1 sampai 7. Ketentuannya sebagai berikut. (1) Yudi dipanggil tepat sebelum Zidan. (2) Tasya dipanggil lebih awal daripada Vira, tetapi lebih akhir daripada Rara. (3) Umar tidak dipanggil pada urutan pertama maupun terakhir. (4) Di antara Wawan dan Vira ada tepat satu peserta lain. (5) Zidan dipanggil sebelum Umar. Jika Wawan dipanggil paling akhir, urutan panggilan yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Yudi, Zidan, Rara, Tasya, Wawan, Umar, Vira",
+        "B": "Rara, Tasya, Yudi, Zidan, Vira, Umar, Wawan",
+        "C": "Tasya, Rara, Yudi, Zidan, Vira, Umar, Wawan",
+        "D": "Rara, Tasya, Zidan, Yudi, Vira, Umar, Wawan",
+        "E": "Rara, Yudi, Zidan, Umar, Wawan, Tasya, Vira © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 21 · Pola 1: Urutan Saja · Sulit Maksud soal Pertanyaan menambah syarat baru, yaitu Wawan dipanggil paling akhir. Cari urutan yang memenuhi syarat itu dan kelima ketentuan. Penalaran Analitis · Modul M6 Diketahui Inisial: T = Tasya, U = Umar, V = Vira, W = Wawan, Y = Yudi, Z = Zidan, R = Rara (1) [Y Z] (2) R < T < V (3) U ≠ 1 dan U ≠ 7\n(4) |W − V| = 2\n(5) Z < U (6) syarat soal: W = 7 Mulai dari sini Syarat dari pertanyaan, W = 7. Cukup lihat nama terakhir di tiap opsi, dan dua opsi langsung gugur. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi Syarat (1) (2) (3) (4) (5) Hasil A ✗ – – – – – gugur B ✓ ✓ ✓ ✓ ✓ ✓ memenuhi C ✓ ✓ ✗ – – – gugur D ✓ ✗ – – – – gugur E ✗ – – – – – gugur Urutan uji: syarat soal menggugurkan A dan E; ketentuan (1) menggugurkan D; ketentuan (2) menggugurkan C. Tersisa opsi B. Cara paham: susun bertahap\n1. Wawan di urutan 7. Karena ada tepat satu orang di antara Wawan dan Vira, Vira di urutan 5.\n2. Rara dan Tasya harus sebelum Vira, jadi keduanya di urutan 1–4.\n3. Umar bukan urutan 1 dan harus sesudah Zidan. Sisa urutan 1, 2, 3, 4, 6 untuk R, T, Y, Z, U. Urutan 6 tidak bisa diisi R, T, Y, atau Z, jadi Umar di 6.\n4. Urutan 1–4 untuk R, T, dan blok [Y Z] dengan R sebelum T: (R, T, Y, Z), (R, Y, Z, T), atau (Y, Z, R, T).\n5. Opsi B, yaitu Rara, Tasya, Yudi, Zidan, Vira, Umar, Wawan, sama dengan kemungkinan pertama. Sorot jebakannya: Opsi A dan E memenuhi kelima ketentuan, tetapi Wawan tidak di urutan terakhir. Syarat “Jika …” di pertanyaan adalah ketentuan tambahan yang wajib dicek. Jalan pintas: Pada soal “Jika …, susunan yang memenuhi …”, uji syarat dari pertanyaan lebih dulu. Biasanya ada opsi yang dibuat lolos semua ketentuan, tetapi gagal di syarat itu. ✓ Jawaban: B. Rara, Tasya, Yudi, Zidan, Vira, Umar, Wawan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          49,
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-022",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai, yaitu Gita, Hafiz, Intan, Jefri, Kania, dan Lukas, mengantre di mesin absen sidik jari pada pagi hari, dari urutan 1 sampai 6. Dua di antara mereka datang naik motor, dua naik KRL, satu naik mobil, dan satu naik bus. Kedua pegawai yang naik KRL tiba bersamaan sehingga mengantre berdampingan. Gita yang membawa mobil tidak mau didahului siapa pun. Hafiz naik bus dan mengantre tepat di belakang pengendara motor. Intan bukan pengguna KRL, dan ia mengantre di urutan kelima. Kania mengantre lebih awal daripada Lukas, sedangkan Jefri naik KRL. Susunan urutan antrean dan kendaraan yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Gita (mobil), Jefri (KRL), Kania (KRL), Lukas (motor), Intan (motor), Hafiz (bus)",
+        "B": "Gita (mobil), Kania (motor), Hafiz (bus), Jefri (KRL), Intan (KRL), Lukas (motor)",
+        "C": "Gita (mobil), Jefri (KRL), Lukas (KRL), Kania (motor), Intan (motor), Hafiz (bus)",
+        "D": "Kania (motor), Gita (mobil), Jefri (KRL), Lukas (KRL), Intan (motor), Hafiz (bus)",
+        "E": "Gita (mobil), Kania (KRL), Jefri (KRL), Hafiz (bus), Intan (motor), Lukas (motor)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 22 · Pola 4: Narasi Paragraf · Sulit Penalaran Analitis · Modul M6 Maksud soal Ubah cerita antrean absen menjadi ketentuan, lalu cari urutan dan kendaraan setiap pegawai yang cocok. Diketahui Terjemahkan dulu narasinya: (1) dua pengguna KRL berdampingan (2) G = 1 dan G naik mobil (“tidak mau didahului siapa pun”) (3) H naik bus dan tepat sesudah pengendara motor (“tepat di belakang” dalam antrean) (4) I = 5 dan I bukan KRL (5) K < L (6) J naik KRL (7) jumlah: motor 2, KRL 2, mobil 1, bus 1 Inisial: G = Gita, H = Hafiz, I = Intan, J = Jefri, K = Kania, L = Lukas Mulai dari sini Ketentuan (2) dan (4). Gita di urutan 1 dan Intan di urutan 5, jadi cukup lihat dua tempat itu. Cara cepat di ujian: uji opsi\nOpsi | (2) | (4) | (3) | (5) | (1) | (6) | (7) | Hasil\nA | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | memenuhi\nB ✓ ✗ – – – – – gugur C ✓ ✓ ✓ ✗ – – – gugur D ✗ – – – – – – gugur E ✓ ✓ ✗ – – – – gugur Urutan uji: ketentuan (2) menggugurkan D; ketentuan (4) menggugurkan B; ketentuan (3) menggugurkan E; ketentuan (5) menggugurkan C. Tersisa opsi A. Cara paham: susun bertahap\n1. Gita di urutan 1 dengan mobil. Intan di urutan 5.\n2. Intan bukan KRL, bukan mobil (milik Gita), dan bukan bus (milik Hafiz). Jadi Intan naik motor. Penalaran Analitis · Modul M6\n3. Hafiz harus tepat di belakang pengendara motor. Pengendara motor ada dua, salah satunya Intan.\n4. Jefri naik KRL bersama satu orang lain, dan keduanya berdampingan. Kania di depan Lukas.\n5. Opsi A: Gita (mobil), Jefri (KRL), Kania (KRL), Lukas (motor), Intan (motor), Hafiz (bus). Hafiz tepat di belakang Intan yang naik motor. Semua ketentuan terpenuhi. Sorot jebakannya: Di opsi E, Hafiz memang naik bus, tetapi orang tepat di depannya (Jefri) naik KRL, bukan motor. Jalan pintas: Dalam antrean, “di belakang” berarti urutan sesudahnya. Tulis sebagai [motor H] di coretan supaya arahnya tidak terbalik. ✓ Jawaban: A. Gita (mobil), Jefri (KRL), Kania (KRL), Lukas (motor), Intan (motor), Hafiz (bus)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          51,
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-023",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam tamu undangan, yaitu Mustofa, Nia, Oman, Prita, Rudi, dan Sekar, ditempatkan di tiga meja jamuan, yaitu Meja 1, Meja 2, dan Meja 3. Setiap meja diisi tepat dua tamu. Ketentuannya sebagai berikut. (1) Mustofa dan Nia tidak duduk di meja yang sama. (2) Jika Oman duduk di Meja 1, Prita duduk di Meja 3. (3) Rudi tidak duduk di Meja 2. (4) Sekar duduk satu meja dengan Mustofa atau dengan Nia. Setiap pembagian berikut memenuhi seluruh ketentuan, KECUALI ...",
+      "pilihan": {
+        "A": "Meja 1: Mustofa, Sekar; Meja 2: Nia, Oman; Meja 3: Prita, Rudi",
+        "B": "Meja 1: Nia, Rudi; Meja 2: Mustofa, Sekar; Meja 3: Oman, Prita",
+        "C": "Meja 1: Oman, Rudi; Meja 2: Nia, Sekar; Meja 3: Mustofa, Prita",
+        "D": "Meja 1: Prita, Rudi; Meja 2: Mustofa, Oman; Meja 3: Nia, Sekar",
+        "E": "Meja 1: Oman, Rudi; Meja 2: Mustofa, Prita; Meja 3: Nia, Sekar © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Penalaran Analitis · Modul M6"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 23 · Pola 3: Pembagian Berkapasitas · Sulit Maksud soal Empat opsi memenuhi semua ketentuan. Cari satu opsi yang melanggar. Diketahui Inisial: M = Mustofa, N = Nia, O = Oman, P = Prita, R = Rudi, S = Sekar Kapasitas: tiap meja 2 tamu (1) M pisah N (2) jika O di Meja 1, maka P di Meja 3 (3) R ≠ Meja 2 (4) S bareng M atau S bareng N Mulai dari sini Ketentuan (2), karena jika–maka paling sering dilanggar diam-diam. Cari opsi yang menaruh Oman di Meja 1. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (2) (1) (3) (4) Hasil A ✓ ✓ ✓ ✓ memenuhi B ✓ ✓ ✓ ✓ memenuhi C ✓ ✓ ✓ ✓ memenuhi D ✓ ✓ ✓ ✓ memenuhi E ✗ – – – melanggar Hanya opsi E yang melanggar, yaitu ketentuan (2). Cara paham: susun bertahap\n1. Oman duduk di Meja 1 hanya pada opsi C dan E. Ketentuan (2) cukup dicek di dua opsi itu.\n2. Opsi C: Oman di Meja 1 dan Prita di Meja 3. Cocok.\n3. Opsi E: Oman di Meja 1, tetapi Prita di Meja 2. Ketentuan (2) dilanggar.\n4. Cek singkat opsi lain: Mustofa dan Nia selalu terpisah, Rudi tidak pernah di Meja 2, dan Sekar selalu bersama Mustofa atau Nia. Jadi A, B, C, dan D memenuhi semua ketentuan. Sorot jebakannya: Opsi C juga menaruh Oman di Meja 1, sehingga tampak melanggar. Padahal Prita di Meja 3, jadi bagian “maka” terpenuhi. Jalan pintas: Pada soal “KECUALI”, cari satu pelanggaran saja. Begitu ketemu satu opsi yang melanggar, itulah jawabannya. ✓ Jawaban: E. Meja 1: Oman, Rudi; Meja 2: Mustofa, Prita; Meja 3: Nia, Sekar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-024",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam loker berjajar diberi nomor 1 sampai 6 dan dipakai oleh Rafa, Sasa, Tegar, Ulfa, Vian, dan Wina. Loker-loker itu dicat dengan tiga warna, yaitu merah, biru, dan hijau, masing-masing dua loker. Ketentuannya sebagai berikut. (1) Dua loker yang berwarna sama tidak pernah bersebelahan. (2) Loker nomor 1 berwarna hijau dan dipakai Tegar. (3) Loker Sasa berwarna biru dan bernomor lebih besar daripada loker Ulfa. (4) Jika loker Rafa berwarna merah, loker Wina bernomor 6. (5) Loker Vian tepat di sebelah kanan (nomor tepat satu lebih besar) loker Rafa. (6) Loker nomor 4 berwarna hijau. Susunan pemakai dan warna loker dari nomor 1 sampai 6 yang memenuhi seluruh ketentuan adalah ...",
+      "pilihan": {
+        "A": "Tegar (hijau), Rafa (merah), Vian (biru), Ulfa (hijau), Sasa (merah), Wina (biru)",
+        "B": "Tegar (hijau), Ulfa (biru), Sasa (biru), Rafa (hijau), Vian (merah), Wina (merah)",
+        "C": "Tegar (hijau), Ulfa (merah), Sasa (biru), Rafa (hijau), Wina (merah), Vian (biru)",
+        "D": "Tegar (hijau), Ulfa (merah), Sasa (biru), Rafa (hijau), Vian (merah), Wina (biru)",
+        "E": "Tegar (hijau), Rafa (merah), Vian (biru), Ulfa (hijau), Wina (merah), Sasa (biru)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 24 · Pola 2: Urutan + Atribut · Sulit Maksud soal Cari susunan pemakai dan warna loker 1–6 yang cocok dengan semua ketentuan. Diketahui Inisial: R = Rafa, S = Sasa, T = Tegar, U = Ulfa, V = Vian, W = Wina Warna: merah 2, biru 2, hijau 2 (1) warna sama tidak bersebelahan Penalaran Analitis · Modul M6 (2) loker 1 = hijau, dipakai T (3) S = biru dan S > U (4) jika R merah, maka W = 6 (5) V = R + 1 (6) loker 4 = hijau Mulai dari sini Ketentuan (3). Lihat warna di samping nama Sasa, lalu pastikan Ulfa ada di depannya. Penalaran Analitis · Modul M6 Cara cepat di ujian: uji opsi Opsi (3) (5) (4) (1) (2) (6) Hasil A ✗ – – – – – gugur B ✓ ✓ ✓ ✗ – – gugur C ✓ ✗ – – – – gugur D ✓ ✓ ✓ ✓ ✓ ✓ memenuhi E ✓ ✓ ✗ – – – gugur Urutan uji: ketentuan (3) menggugurkan A; ketentuan (5) menggugurkan C; ketentuan (4) menggugurkan E; ketentuan (1) menggugurkan B. Tersisa opsi D. Cara paham: susun bertahap\n1. Loker 1 (Tegar) dan loker 4 berwarna hijau. Dua warna hijau sudah habis.\n2. Loker 2–3 dan loker 5–6 diisi merah dan biru. Karena warna sama tidak boleh bersebelahan, tiap pasangan harus beda warna.\n3. Rafa dan Vian berurutan (Vian tepat sesudah Rafa). Sasa berwarna biru dan bernomor lebih besar daripada Ulfa.\n4. Jika loker Rafa merah, Wina wajib di loker 6.\n5. Opsi D: Tegar (hijau), Ulfa (merah), Sasa (biru), Rafa (hijau), Vian (merah), Wina (biru). Rafa berwarna hijau, sehingga ketentuan (4) tidak aktif. Semua ketentuan terpenuhi. Sorot jebakannya: Di opsi E, loker Rafa merah, maka Wina wajib di loker 6. Wina justru di loker 5. Jalan pintas: Begitu hijau terkunci di loker 1 dan 4, pasangan loker (2, 3) dan (5, 6) harus beda warna. Opsi dengan dua warna sama berdampingan langsung gugur. ✓ Jawaban: D. Tegar (hijau), Ulfa (merah), Sasa (biru), Rafa (hijau), Vian (merah), Wina (biru)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          54,
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-6-MEMENUHI-SELURUH-KETENTUAN-25-S-025",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam warga, yaitu Hamdan, Ilyas, Jajang, Kosim, Lutfi, dan Maman, dijadwalkan ronda malam pada hari Jumat, Sabtu, dan Minggu. Setiap malam dijaga tepat dua orang dan setiap warga ronda tepat satu malam. Pak RT menetapkan Ilyas berjaga pada malam yang lebih awal daripada Lutfi. Hamdan dan Jajang pernah berselisih, jadi mereka tidak dijadwalkan pada malam yang sama. Kosim hanya bisa ronda pada akhir pekan, yaitu Sabtu atau Minggu. Jika Maman ronda pada hari Jumat, Hamdan ronda pada hari Minggu. Lutfi tidak ronda bersama Kosim. Jadwal ronda yang sesuai dengan keterangan di atas adalah ...",
+      "pilihan": {
+        "A": "Jumat: Ilyas, Maman; Sabtu: Hamdan, Lutfi; Minggu: Jajang, Kosim",
+        "B": "Jumat: Ilyas, Jajang; Sabtu: Lutfi, Kosim; Minggu: Hamdan, Maman",
+        "C": "Jumat: Ilyas, Jajang; Sabtu: Hamdan, Lutfi; Minggu: Kosim, Maman",
+        "D": "Jumat: Kosim, Ilyas; Sabtu: Hamdan, Lutfi; Minggu: Jajang, Maman",
+        "E": "Jumat: Hamdan, Lutfi; Sabtu: Jajang, Ilyas; Minggu: Kosim, Maman © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 25 · Pola 4: Narasi Paragraf · Sulit Penalaran Analitis · Modul M6 Maksud soal Ubah cerita jadwal ronda menjadi ketentuan, lalu cari pembagian warga ke tiga malam (2 orang per malam) yang cocok. Diketahui Terjemahkan dulu narasinya: Kapasitas: Jumat 2, Sabtu 2, Minggu 2 (1) malam I lebih awal daripada malam L (2) H pisah J (3) K = Sabtu atau Minggu (4) jika M = Jumat, maka H = Minggu (5) L pisah K Inisial: H = Hamdan, I = Ilyas, J = Jajang, K = Kosim, L = Lutfi, M = Maman Mulai dari sini Ketentuan (3). Cukup cek apakah Kosim ada di malam Jumat. Cara cepat di ujian: uji opsi Opsi (3) (1) (4) (5) (2) Hasil A ✓ ✓ ✗ – – gugur B ✓ ✓ ✓ ✗ – gugur C ✓ ✓ ✓ ✓ ✓ memenuhi D ✗ – – – – gugur E ✓ ✗ – – – gugur Urutan uji: ketentuan (3) menggugurkan D; ketentuan (1) menggugurkan E; ketentuan (4) menggugurkan A; ketentuan (5) menggugurkan B. Tersisa opsi C. Cara paham: susun bertahap\n1. Kosim tidak ronda Jumat.\n2. Ilyas harus di malam yang lebih awal daripada Lutfi. Jadi Lutfi tidak mungkin Jumat dan Ilyas tidak mungkin Minggu.\n3. Lutfi tidak boleh satu malam dengan Kosim. Hamdan dan Jajang juga harus beda malam.\n4. Jika Maman ronda Jumat, Hamdan wajib Minggu. Penalaran Analitis · Modul M6\n5. Opsi C: Jumat {Ilyas, Jajang}, Sabtu {Hamdan, Lutfi}, Minggu {Kosim, Maman}. Maman tidak di Jumat, sehingga ketentuan (4) otomatis terpenuhi. Semua ketentuan lain cocok. Sorot jebakannya: Di opsi A, Maman ronda Jumat. Bagian “jika” terjadi, maka Hamdan wajib ronda Minggu, padahal Hamdan di Sabtu. Jalan pintas: Pada jadwal per malam, “lebih awal” berarti malamnya harus berbeda. Dua orang di malam yang sama tidak memenuhi ketentuan itu. ✓ Jawaban: C. Jumat: Ilyas, Jajang; Sabtu: Hamdan, Lutfi; Minggu: Kosim, Maman Penalaran Analitis · Modul M6 Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Modul lain: Modul Penalaran Analitis M1 sampai M7 dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (November 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          56,
+          57,
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 25,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-analitis-paket-1-urutan-dan-jadwal-20-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai, yaitu Rangga, Sekar, Tomi, Ulfa, dan Wening, mendapat jadwal piket dari hari Senin sampai Jumat. Setiap hari tepat satu pegawai yang piket dan setiap pegawai piket tepat satu kali. Diketahui: (1) Tomi piket pada hari Selasa. (2) Wening piket sehari setelah Ulfa. (3) Rangga tidak piket pada hari Senin maupun Jumat. (4) Sekar piket lebih awal daripada Ulfa. Siapa yang piket pada hari Kamis?",
+      "pilihan": {
+        "A": "Rangga",
+        "B": "Wening",
+        "C": "Sekar",
+        "D": "Ulfa",
+        "E": "Tomi © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 1 · Pola 4: Jadwal hari · Mudah Maksud soal Susun jadwal Senin–Jumat, lalu lihat hari Kamis. Diketahui • Tomi = Selasa (2) • [Ulfa Wening] • Rangga ≠ Senin, Jumat • Sekar < Ulfa Ditanya: petugas hari Kamis. Penyelesaian\n1. Blok [Ulfa Wening] butuh dua hari berurutan selain Selasa: (Rabu, Kamis) atau (Kamis, Jumat).\n2. Kalau (Rabu, Kamis), sisa Senin dan Jumat untuk Sekar dan Rangga, padahal Rangga tidak boleh di kedua hari itu. Gugur. Jadi Ulfa Kamis, Wening Jumat, Rangga Rabu, Sekar Senin.\nHari | Senin | Selasa | Rabu | Kamis | Jumat\n| | | | Ulfa | Wening\nJalan pintas: Coba setiap letak blok. Letak yang membuat seseorang tidak punya hari langsung gugur. ✓ Jawaban: D. Ulfa Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai, yaitu Agung, Bella, Cahyo, Dara, Evan, dan Fitri, mendapat jadwal piket dari hari Senin sampai Sabtu. Setiap hari tepat satu pegawai yang piket dan setiap pegawai piket tepat satu kali. Evan piket pada hari Rabu dan Agung piket pada hari Sabtu. Diketahui pula: (1) Fitri piket sehari sebelum Dara. (2) Bella piket lebih akhir daripada Dara. (3) Cahyo tidak piket pada hari Kamis. Siapa yang piket pada hari Kamis?",
+      "pilihan": {
+        "A": "Cahyo",
+        "B": "Bella",
+        "C": "Dara",
+        "D": "Fitri",
+        "E": "Evan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 2 · Pola 4: Jadwal hari · Mudah Maksud soal Lengkapi jadwal Senin–Sabtu, lalu lihat hari Kamis. Diketahui • Evan = Rabu (3), Agung = Sabtu (6) • [Fitri Dara] • Bella > Dara • Cahyo ≠ Kamis Ditanya: petugas hari Kamis. Penyelesaian\n1. Hari kosong: Senin, Selasa, Kamis, Jumat. Blok [Fitri Dara] di (Senin, Selasa) atau (Kamis, Jumat).\n2. Kalau di (Kamis, Jumat), Bella harus sesudah Jumat, yaitu Sabtu, padahal Sabtu milik Agung. Gugur. Jadi Fitri Senin, Dara Selasa. Kamis dan Jumat untuk Bella dan Cahyo, dan Cahyo bukan Kamis.\nHari | Senin | Selasa | Rabu | Kamis | Jumat | Sabtu\n| Fitri | Dara | Evan | Bella | |\nJalan pintas: Petunjuk “lebih akhir” membuat blok tidak bisa diletakkan terlalu di belakang. ✓ Jawaban: B. Bella Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pelari, yaitu Galang, Hana, Iqbal, Jelita, Kurnia, dan Lutfi, mengikuti lomba lari 200 meter. Tidak ada dua pelari yang finis bersamaan. Diketahui: (1) Hana finis di urutan ke-2. (2) Iqbal finis tepat setelah Lutfi. (3) Jelita finis setelah Iqbal, tetapi bukan yang terakhir. (4) Kurnia finis lebih dulu daripada Lutfi. Siapa yang finis di urutan ke-4?",
+      "pilihan": {
+        "A": "Lutfi",
+        "B": "Jelita",
+        "C": "Galang",
+        "D": "Kurnia",
+        "E": "Iqbal © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 3 · Pola 1: Urutan dengan posisi pasti · Mudah Maksud soal Susun urutan finis keenam pelari, lalu lihat urutan ke-4. Diketahui • Hana = 2 • [Lutfi Iqbal] • Iqbal < Jelita, Jelita ≠ 6 • Kurnia < Lutfi Ditanya: pelari urutan ke-4. Penyelesaian\n1. Gabungkan menjadi satu rantai: Kurnia < [Lutfi Iqbal] < Jelita. Rantai ini butuh empat posisi, dan Jelita bukan posisi 6.\n2. Posisi kosong: 1, 3, 4, 5, 6. Jelita paling jauh di 5, jadi rantai mengisi 1, 3, 4, 5: Kurnia 1, Lutfi 3, Iqbal 4, Jelita 5. Galang di posisi 6.\nPosisi | 1 | 2 | 3 | 4 | 5 | 6\n| | | | Iqbal | |\nJalan pintas: Gabungkan semua petunjuk “lebih dulu” menjadi satu rantai, lalu cocokkan panjangnya dengan posisi kosong. ✓ Jawaban: E. Iqbal Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima siswa, yaitu Melati, Nanda, Oscar, Putri, dan Reza, diurutkan berdasarkan tinggi badan. Tidak ada dua siswa yang tingginya sama. Diketahui: (1) Oscar lebih tinggi daripada Melati. (2) Nanda lebih tinggi daripada Putri. (3) Reza lebih tinggi daripada Nanda. (4) Putri lebih tinggi daripada Oscar. Siapa yang berada di urutan ke-3 dari yang tertinggi?",
+      "pilihan": {
+        "A": "Putri",
+        "B": "Oscar",
+        "C": "Nanda",
+        "D": "Melati",
+        "E": "Reza"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 4 · Pola 3: Peringkat dan tinggi (rantai) · Mudah Maksud soal Urutkan dari yang tertinggi, lalu lihat urutan ke-3. Diketahui • Oscar > Melati • Nanda > Putri • Reza > Nanda • Putri > Oscar Ditanya: urutan ke-3 dari yang tertinggi. Penyelesaian\n1. Sambungkan semua perbandingan menjadi satu rantai: Reza > Nanda > Putri > Oscar > Melati.\nTertinggi ke- | 1 | 2 | 3 | 4 | 5\n| | | Putri | |\nJalan pintas: Mulai dari orang yang tidak pernah kalah tinggi (Reza), lalu ikuti perbandingannya satu per satu. ✓ Jawaban: A. Putri Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh peserta, yaitu Sinta, Taufan, Umi, Vito, Wulan, Yoga, dan Zahra, mendapat giliran presentasi satu per satu. Diketahui: (1) Yoga tampil paling awal. (2) Sinta tampil tepat setelah Yoga. (3) Di antara Yoga dan Taufan terdapat tepat dua peserta. (4) Umi, Zahra, dan Wulan tampil berturut-turut dengan urutan seperti itu. Siapa yang tampil tepat sebelum Umi?",
+      "pilihan": {
+        "A": "Vito",
+        "B": "Sinta",
+        "C": "Taufan",
+        "D": "Zahra",
+        "E": "Yoga © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 5 · Pola 2: Blok dan jarak · Mudah Maksud soal Susun urutan tampil, lalu lihat orang tepat sebelum Umi. Diketahui • Yoga = 1, Sinta = 2 • Taufan − Yoga = 3 → Taufan = 4 • [Umi Zahra Wulan] Ditanya: orang tepat sebelum Umi. Penyelesaian\n1. Yoga 1, Sinta 2. Di antara Yoga dan Taufan ada dua orang, jadi selisihnya 3: Taufan 4.\n2. Blok tiga orang [Umi Zahra Wulan] butuh tiga posisi berurutan. Yang tersedia hanya 5, 6, 7. Vito mengisi posisi 3. Orang tepat sebelum Umi (posisi 5) adalah Taufan.\nPosisi | 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | | | Taufan | Umi | |\nJalan pintas: “ada k orang di antara” = selisih k + 1. Dari posisi 1, dua orang di antara berarti posisi 4. ✓ Jawaban: C. Taufan Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Gita, Hendra, Ilham, Jasmin, Kiki, dan Leo, mengantre di loket pelayanan. Urutan ke-1 adalah yang paling depan. Diketahui: (1) Kiki dan Leo mengantre di kedua ujung antrean. (2) Leo berada di depan Kiki. (3) Jasmin mengantre bersebelahan dengan Kiki. (4) Ilham mengantre tepat di belakang Gita. (5) Di antara Gita dan Hendra terdapat tepat satu orang. Siapa yang berada di urutan ke-4 dari depan?",
+      "pilihan": {
+        "A": "Hendra",
+        "B": "Ilham",
+        "C": "Jasmin",
+        "D": "Gita",
+        "E": "Kiki Tingkat Sedang · Nomor 7–15"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 6 · Pola 2: Blok dan jarak · Mudah Maksud soal Susun antrean, lalu lihat urutan ke-4. Diketahui • Leo = 1, Kiki = 6 • Jasmin = 5 • [Gita Ilham]\n• |Gita − Hendra| = 2\nDitanya: orang di urutan ke-4. Penyelesaian\n1. Leo di depan, jadi Leo 1 dan Kiki 6. Jasmin di sebelah Kiki: Jasmin 5. Sisa posisi 2, 3, 4.\n2. Blok [Gita Ilham] dan Hendra mengisi 2, 3, 4, dengan Gita–Hendra berselisih 2. Satu- satunya cara: Gita 2, Ilham 3, Hendra 4.\nPosisi | 1 | 2 | 3 | 4 | 5 | 6\n| | | | Hendra | |\nJalan pintas: Setelah ujung terisi, posisi tengah yang tersisa biasanya tinggal sedikit. Coba blok di setiap tempat yang muat. ✓ Jawaban: A. Hendra Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Sebuah lembaga bimbel menjadwalkan lima materi, yaitu TWK, TIU, TKP, Bahasa Inggris, dan Komputer, dari hari Senin sampai Jumat. Setiap hari hanya ada satu materi dan setiap materi diajarkan tepat satu kali. Diketahui: (1) Komputer dijadwalkan pada hari terakhir. (2) TWK dijadwalkan sehari setelah TIU. (3) Di antara TIU dan TKP terdapat tepat satu materi lain. (4) Bahasa Inggris dijadwalkan lebih awal daripada TKP. Materi apa yang dijadwalkan pada hari Kamis?",
+      "pilihan": {
+        "A": "TIU",
+        "B": "TWK",
+        "C": "Komputer",
+        "D": "Bahasa Inggris",
+        "E": "TKP © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 7 · Pola 4: Jadwal hari · Sedang Maksud soal Susun jadwal Senin–Jumat, lalu lihat hari Kamis. Diketahui • Komputer = Jumat (5) • [TIU TWK]\n• |TIU − TKP| = 2\n• B. Inggris < TKP Ditanya: materi hari Kamis. Penyelesaian\n1. Hari 1–4 untuk empat materi. Blok [TIU TWK] bisa di (1, 2), (2, 3), atau (3, 4). TKP berjarak 2 dari TIU.\n2. Cek setiap letak blok.\nBlok TIU–TWK | TKP | B. Inggris | Hasil\n| | | gugur\n| | | sah\n| | | gugur\n3. Jadwalnya: B. Inggris Senin, TIU Selasa, TWK Rabu, TKP Kamis, Komputer Jumat. Jalan pintas: Tulis semua letak blok dalam tabel kecil, lalu coret yang membuat petunjuk lain gagal. ✓ Jawaban: E. TKP Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam peserta seleksi, yaitu Adi, Bunga, Ciko, Dewi, Edo, dan Fani, diberi peringkat berdasarkan nilai dari yang tertinggi (peringkat 1). Tidak ada dua peserta yang nilainya sama. Diketahui: (1) Fani berada di peringkat terakhir. (2) Bunga berada tepat satu peringkat di atas Edo. (3) Di antara Ciko dan Bunga terdapat tepat dua peserta. (4) Nilai Adi lebih tinggi daripada Dewi, dan nilai Dewi lebih tinggi daripada Edo. Berapa banyak peserta yang peringkatnya berada di antara Ciko dan Edo?",
+      "pilihan": {
+        "A": "0 orang",
+        "B": "1 orang",
+        "C": "2 orang",
+        "D": "3 orang",
+        "E": "4 orang"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 8 · Pola 3: Peringkat dan tinggi (rantai) · Sedang Maksud soal Susun peringkat 1–6, lalu hitung orang di antara Ciko dan Edo. Diketahui • Fani = 6 • [Bunga Edo]\n• |Ciko − Bunga| = 3\n• Adi < Dewi < Edo (peringkat) Ditanya: banyak peserta di antara Ciko dan Edo. Penyelesaian\n1. Dewi di atas Edo dan bukan Bunga, jadi Adi dan Dewi di atas Bunga. Bunga paling cepat di peringkat 3.\n2. Kalau Bunga 3, Edo 4, Ciko harus 6 (Fani) atau 0. Gugur. Jadi Bunga 4, Edo 5, Ciko 1, Adi 2, Dewi 3. Di antara Ciko (1) dan Edo (5) ada Adi, Dewi, Bunga.\nPeringkat | 1 | 2 | 3 | 4 | 5 | 6\n| Ciko | Adi | Dewi | Bunga | Edo |\nJalan pintas: Orang di antara posisi a dan b = |a − b| − 1. Di sini 5 − 1 − 1 = 3.\n✓ Jawaban: D. 3 orang Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh peserta pelatihan, yaitu Mira, Novan, Opik, Pras, Qila, Raka, dan Salsa, tiba di lokasi satu per satu pada waktu yang berbeda. Diketahui: (1) Raka tiba pada urutan ke-4. (2) Novan dan Pras tiba lebih awal daripada Raka, dan Novan tiba lebih awal daripada Pras. (3) Mira tiba tepat setelah Salsa. (4) Opik tiba lebih awal daripada Qila, dan di antara keduanya tiba tepat satu peserta. Siapa yang tiba tepat setelah Raka?",
+      "pilihan": {
+        "A": "Qila",
+        "B": "Opik",
+        "C": "Salsa",
+        "D": "Mira",
+        "E": "Pras © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 9 · Pola 1: Urutan dengan posisi pasti · Sedang Maksud soal Susun urutan kedatangan, lalu lihat urutan ke-5. Diketahui • Raka = 4 • Novan < Pras < 4 • [Salsa Mira] • Qila − Opik = 2 Ditanya: peserta urutan ke-5. Penyelesaian\n1. Posisi 1–3 berisi Novan, Pras, dan satu orang lagi. Blok [Salsa Mira] tidak muat di 1–3 bersama Novan dan Pras, jadi Salsa–Mira di posisi 5–7.\n2. Opik dan Qila berselisih 2. Satu-satunya pilihan yang muat: Opik 3, Qila 5. Novan 1, Pras 2, lalu Salsa 6, Mira 7. Peserta tepat setelah Raka adalah Qila.\nPosisi | 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | | Opik | Raka | Qila | |\nJalan pintas: Bagi posisi menjadi dua sisi (sebelum dan sesudah Raka), lalu hitung siapa yang muat di setiap sisi. ✓ Jawaban: A. Qila Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai, yaitu Fajar, Intan, Lukas, Sari, Wahyu, dan Kirana, mendapat jadwal piket dari hari Senin sampai Sabtu. Setiap hari tepat satu pegawai yang piket dan setiap pegawai piket tepat satu kali. Diketahui: (1) Lukas piket pada hari Rabu. (2) Sari piket sehari setelah Intan. (3) Wahyu piket setelah Sari. (4) Fajar tidak piket pada hari Senin maupun Sabtu. (5) Fajar piket lebih awal daripada Wahyu. Jika Kirana piket pada hari Sabtu, siapa yang piket pada hari Jumat?",
+      "pilihan": {
+        "A": "Fajar",
+        "B": "Wahyu",
+        "C": "Sari",
+        "D": "Intan",
+        "E": "Lukas"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 10 · Pola 6: Pasti benar/salah, jika, banyak susunan · Sedang Maksud soal Pakai syarat tambahan (Kirana Sabtu), susun jadwal, lalu lihat hari Jumat. Diketahui • Lukas = Rabu (3) • [Intan Sari] • Sari < Wahyu • Fajar ≠ Senin, Sabtu • Fajar < Wahyu • syarat: Kirana = Sabtu (6) Ditanya: petugas hari Jumat. Penyelesaian\n1. Hari kosong: Senin, Selasa, Kamis, Jumat. Blok [Intan Sari] di (Senin, Selasa) atau (Kamis, Jumat).\n2. Kalau (Kamis, Jumat), Wahyu harus sesudah Jumat, padahal Sabtu milik Kirana. Gugur. Jadi Intan Senin, Sari Selasa. Kamis dan Jumat untuk Fajar dan Wahyu, dengan Fajar lebih awal.\nHari | Senin | Selasa | Rabu | Kamis | Jumat | Sabtu\n| | | | | Wahyu | Kirana\nJalan pintas: Syarat tambahan mengisi satu hari lagi. Setelah itu blok biasanya hanya punya satu tempat. ✓ Jawaban: B. Wahyu Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam petugas, yaitu Dani, Eka, Gita, Hadi, Nurul, dan Teguh, berjaga di loket pelayanan dari hari Senin sampai Rabu. Setiap hari ada dua shift, yaitu pagi dan siang, dan setiap shift dijaga tepat satu petugas. Setiap petugas berjaga tepat satu kali. Diketahui: (1) Dani dan Eka berjaga pada hari yang sama. (2) Gita berjaga pada shift pagi hari Rabu. (3) Hadi berjaga sehari sebelum Gita dan tidak pada shift pagi. (4) Teguh dan Eka sama-sama berjaga pada shift pagi. Siapa yang berjaga pada shift siang hari Senin?",
+      "pilihan": {
+        "A": "Eka",
+        "B": "Nurul",
+        "C": "Dani",
+        "D": "Hadi",
+        "E": "Teguh © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 11 · Pola 5: Jadwal dua arah (hari dan shift) · Sedang Maksud soal Isi tabel 2 shift × 3 hari, lalu lihat shift siang hari Senin. Diketahui • Gita = Rabu pagi • Hadi = Selasa siang • Eka, Teguh = pagi • Dani satu hari dengan Eka Ditanya: petugas Senin siang. Penyelesaian\n1. Gita di Rabu pagi. Hadi sehari sebelum Gita dan bukan pagi, jadi Hadi di Selasa siang.\n2. Shift pagi yang tersisa: Senin dan Selasa, untuk Eka dan Teguh. Dani harus satu hari dengan Eka, dan Dani mengambil shift siang. Selasa siang sudah milik Hadi, jadi Eka di Senin pagi dan Dani di Senin siang. Teguh Selasa pagi, Nurul Rabu siang. Shift Senin Selasa Rabu pagi Eka Teguh Gita siang Dani Hadi Nurul Jalan pintas: Untuk “hari yang sama”, cari hari yang masih punya dua slot kosong. Biasanya hanya satu. ✓ Jawaban: C. Dani Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pegawai, yaitu Bima, Eko, Gina, Kamal, Putri, dan Sekar, diurutkan berdasarkan tinggi badan. Tidak ada dua pegawai yang tingginya sama. Diketahui: (1) Eko adalah yang paling tinggi. (2) Gina lebih tinggi daripada Bima, dan Bima lebih tinggi daripada Kamal. (3) Sekar tepat satu tingkat lebih pendek daripada Putri. (4) Putri lebih pendek daripada Kamal. Siapa yang berada di urutan ke-2 dari yang paling pendek?",
+      "pilihan": {
+        "A": "Sekar",
+        "B": "Kamal",
+        "C": "Bima",
+        "D": "Gina",
+        "E": "Putri"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 12 · Pola 3: Peringkat dan tinggi (rantai) · Sedang Maksud soal Urutkan dari yang tertinggi, lalu hitung dari bawah. Diketahui • Eko = tertinggi • Gina > Bima > Kamal • [Putri Sekar] (Sekar tepat di bawah Putri) • Kamal > Putri Ditanya: urutan ke-2 dari yang paling pendek. Penyelesaian\n1. Rantai lengkap: Eko > Gina > Bima > Kamal > Putri > Sekar.\n2. Dari yang paling pendek: Sekar (ke-1), Putri (ke-2).\nTertinggi ke- | 1 | 2 | 3 | 4 | 5 | 6\n| | | | | Putri |\nJalan pintas: Baca arah pertanyaan dengan teliti. “Ke-2 dari yang paling pendek” sama dengan posisi ke-5 dari yang tertinggi pada 6 orang. ✓ Jawaban: E. Putri Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh peserta, yaitu Danu, Elsa, Galih, Jihan, Oscar, Rani, dan Umar, tiba di lokasi tes satu per satu. Diketahui: (1) Umar tiba paling awal dan Rani tiba paling akhir. (2) Danu tiba tepat sebelum Rani. (3) Galih tiba tepat setelah Elsa. (4) Oscar tiba lebih dulu daripada Jihan, dan di antara keduanya ada tepat dua peserta. Berapa banyak peserta yang tiba di antara Oscar dan Rani?",
+      "pilihan": {
+        "A": "2 orang",
+        "B": "3 orang",
+        "C": "4 orang",
+        "D": "5 orang",
+        "E": "6 orang © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 13 · Pola 2: Blok dan jarak · Sedang Maksud soal Susun urutan kedatangan, lalu hitung peserta di antara Oscar dan Rani. Diketahui • Umar = 1, Rani = 7 • Danu = 6 • [Elsa Galih] • Jihan − Oscar = 3 Ditanya: banyak peserta di antara Oscar dan Rani. Penyelesaian\n1. Posisi tersisa 2–5 untuk Elsa, Galih, Oscar, Jihan. Oscar–Jihan berselisih 3 di dalam 2–5: hanya Oscar 2, Jihan 5. Elsa 3, Galih 4.\nPosisi | 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | Oscar | Elsa Galih Jihan Danu | | | | Rani\n2. Di antara Oscar (2) dan Rani (7) ada 7 − 2 − 1 = 4 peserta. Jalan pintas: Kalau posisi yang tersisa hanya empat berurutan, pasangan berselisih 3 pasti menempati kedua ujungnya. ✓ Jawaban: C. 4 orang Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pelari, yaitu Bagus, Citra, Hamid, Laila, Nando, dan Wina, mengikuti lomba lari. Tidak ada dua pelari yang finis bersamaan. Diketahui: (1) Laila finis tepat setelah Hamid. (2) Citra finis lebih dulu daripada Hamid. (3) Di antara Wina dan Nando terdapat tepat dua pelari. (4) Bagus finis setelah Laila. Pernyataan berikut yang pasti salah adalah ...",
+      "pilihan": {
+        "A": "Nando finis di urutan ke-2.",
+        "B": "Wina finis tepat setelah Laila.",
+        "C": "Citra finis paling awal.",
+        "D": "Bagus finis tepat setelah Laila.",
+        "E": "Wina finis lebih dulu daripada Hamid."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 14 · Pola 6: Pasti benar/salah, jika, banyak susunan · Sedang Maksud soal Cari pernyataan yang tidak terjadi di susunan mana pun. Diketahui • [Hamid Laila] • Citra < Hamid\n• |Wina − Nando| = 3\n• Bagus > Laila Ditanya: pernyataan yang pasti salah. Penyelesaian\n1. Pasangan Wina–Nando berselisih 3: (1, 4), (2, 5), atau (3, 6). Empat posisi sisanya harus memuat Citra < [Hamid Laila] < Bagus.\n2. Hanya pasangan (2, 5) yang menyisakan posisi 1, 3, 4, 6 yang cocok: Citra 1, Hamid 3, Laila 4, Bagus 6. Wina dan Nando bisa bertukar di 2 dan 5.\nSusunan | 1 | 2 | 3 | 4 | 5 | 6\n| | | | Laila | Wina | Bagus\n| | | | Laila | Nando | Bagus\n3. Bagus selalu di posisi 6, sedangkan Laila di posisi 4. Jadi Bagus tidak pernah tepat setelah Laila. Jalan pintas: Untuk pasangan berjarak tetap, daftar semua letaknya. Biasanya hanya satu letak yang menyisakan ruang cukup untuk rantai lainnya. ✓ Jawaban: D. Bagus finis tepat setelah Laila. Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima peserta, yaitu Ilham, Nisa, Ophi, Rizal, dan Vivi, tampil presentasi secara bergiliran. Diketahui: (1) Ilham tampil pada giliran ke-3. (2) Nisa tampil lebih dulu daripada Rizal. (3) Ophi tampil tepat setelah Vivi. Banyak kemungkinan urutan tampil yang memenuhi semua keterangan adalah ...",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "6 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Paket 1 Urutan Tingkat Sulit · Nomor 16–20"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 15 · Pola 6: Pasti benar/salah, jika, banyak susunan · Sedang Maksud soal Hitung semua urutan yang memenuhi ketiga ketentuan. Diketahui • Ilham = 3 • Nisa < Rizal • [Vivi Ophi] Ditanya: banyak urutan. Penyelesaian\n1. Blok [Vivi Ophi] butuh dua giliran berurutan selain 3: (1, 2) atau (4, 5).\n2. Di setiap letak blok, dua giliran sisanya diisi Nisa lalu Rizal (urutannya tetap). Jadi setiap letak hanya memberi 1 urutan.\nLetak blok | Urutan | Banyak\n| | 1\n| | 1\n| | 2\nJalan pintas: Blok yang urutannya sudah ditentukan (Vivi lalu Ophi) tidak dikali 2. ✓ Jawaban: B. 2 Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan petugas, yaitu Aldi, Bening, Cakra, Dara, Elang, Fira, Galih, dan Hana, berjaga dari hari Senin sampai Kamis. Setiap hari ada shift pagi dan shift siang, dan setiap shift dijaga tepat satu petugas. Setiap petugas berjaga tepat satu kali. Diketahui: (1) Aldi dan Bening berjaga pada hari yang sama. (2) Cakra berjaga pada shift pagi hari Rabu. (3) Dara berjaga sehari setelah Cakra. (4) Elang berjaga pada shift siang. (5) Fira berjaga pada hari yang lebih awal daripada Elang. (6) Galih tidak berjaga pada hari Senin. (7) Hana berjaga pada shift pagi. Jika Galih berjaga pada shift siang di hari yang sama dengan Hana, siapa yang berjaga pada shift siang hari Rabu?",
+      "pilihan": {
+        "A": "Fira",
+        "B": "Elang",
+        "C": "Galih",
+        "D": "Dara",
+        "E": "Hana"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 16 · Pola 5: Jadwal dua arah (hari dan shift) · Sulit Maksud soal Pakai syarat tambahan, isi tabel 2 shift × 4 hari, lalu lihat Rabu siang. Diketahui • Cakra = Rabu pagi • Dara = Kamis • Aldi dan Bening satu hari • Elang = siang • hari Fira < hari Elang • Galih ≠ Senin • Hana = pagi • syarat: Hana pagi dan Galih siang di hari yang sama Ditanya: petugas Rabu siang. Penyelesaian\n1. Hana–Galih butuh satu hari dengan dua slot kosong, dan bukan Senin. Rabu sudah ada Cakra, Kamis sudah ada Dara. Jadi Hana–Galih di hari Selasa.\n2. Aldi–Bening juga butuh satu hari penuh. Yang tersisa hanya Senin.\n3. Slot tersisa: Rabu siang dan satu slot di Kamis (Dara mengisi yang lain). Elang di shift siang dan Fira harus di hari lebih awal daripada Elang. Kalau Elang di Rabu siang, Fira harus sebelum Rabu, padahal Senin dan Selasa sudah penuh. Jadi Elang di Kamis siang, Dara Kamis pagi, dan Fira di Rabu siang.\nShift | Senin | Selasa | Rabu | Kamis\n| | Hana | |\n| | Galih | Fira |\nJalan pintas: Untuk petunjuk “hari yang sama”, hitung hari yang masih punya dua slot kosong. Kalau hanya satu, langsung isi. Penalaran Analitis · Paket 1 Urutan ✓ Jawaban: A. Fira",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam pelari, yaitu Arsy, Bonita, Cakra, Delon, Elvan, dan Fiona, mengikuti lomba lari. Tidak ada dua pelari yang finis bersamaan. Diketahui: (1) Cakra finis tepat setelah Arsy. (2) Di antara Arsy dan Delon terdapat tepat satu pelari. (3) Bonita finis lebih dulu daripada Cakra. (4) Elvan tidak finis paling awal maupun paling akhir, dan Elvan finis lebih dulu daripada Delon. (5) Fiona tidak finis paling awal dan tidak finis berurutan dengan Bonita. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Fiona finis paling akhir.",
+        "B": "Delon finis di urutan ke-5.",
+        "C": "Arsy finis di urutan ke-3.",
+        "D": "Cakra finis lebih dulu daripada Delon.",
+        "E": "Elvan finis tepat setelah Bonita. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 17 · Pola 6: Pasti benar/salah, jika, banyak susunan · Sulit Maksud soal Cari pernyataan yang benar di semua urutan yang mungkin. Diketahui • [Arsy Cakra]\n• |Arsy − Delon| = 2\n• Bonita < Cakra • Elvan ≠ 1, 6; Elvan < Delon • Fiona ≠ 1; Fiona tidak bersebelahan dengan Bonita Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Siapa finis pertama? Bukan Elvan, Fiona, atau Cakra. Delon juga tidak, karena Elvan harus sebelum Delon. Kalau Arsy pertama, Cakra 2 dan Delon 3, sehingga Elvan tidak punya tempat sebelum Delon. Jadi Bonita pertama.\n2. Siapa finis kedua? Fiona tidak boleh (bersebelahan dengan Bonita). Kalau Arsy kedua, Cakra 3, Delon 4, dan Elvan tidak punya tempat sebelum Delon. Delon juga tidak bisa kedua. Jadi Elvan kedua.\nUrutan | 1 | 2 | 3 | 4 | 5 | 6\n| Bonita | Elvan | | | |\n| Bonita | Elvan | | | |\n| Bonita | Elvan | | | |\n3. Ada tiga urutan yang mungkin, dan di semuanya Elvan tepat setelah Bonita. Pernyataan lain hanya berlaku di sebagian urutan. Jalan pintas: Untuk soal pasti benar, tentukan dulu posisi paling depan. Posisi awal yang terkunci sering langsung menjadi jawabannya. Penalaran Analitis · Paket 1 Urutan ✓ Jawaban: E. Elvan finis tepat setelah Bonita.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh penonton, yaitu Gilang, Hasna, Indah, Jodi, Kenzo, Laila, dan Miko, berdiri di tribun stadion pada anak tangga yang berbeda. Anak tangga diberi nomor 1 sampai 7 dari bawah ke atas. Diketahui: (1) Laila berdiri di anak tangga nomor 4. (2) Hasna berdiri lebih rendah daripada Jodi, dan Jodi lebih rendah daripada Laila. (3) Di antara Kenzo dan Miko terdapat tepat dua penonton. (4) Indah berdiri lebih tinggi daripada Kenzo. (5) Gilang tidak berdiri di anak tangga paling atas. Jika Kenzo berdiri di anak tangga nomor 6, siapa yang berdiri di anak tangga nomor 3?",
+      "pilihan": {
+        "A": "Jodi",
+        "B": "Miko",
+        "C": "Gilang",
+        "D": "Hasna",
+        "E": "Indah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Pola 1: Urutan dengan posisi pasti · Sulit Maksud soal Pakai syarat tambahan (Kenzo di 6), susun penonton, lalu lihat anak tangga 3. Diketahui • Laila = 4 • Hasna < Jodi < 4\n• |Kenzo − Miko| = 3\n• Indah > Kenzo • Gilang ≠ 7 • syarat: Kenzo = 6 Ditanya: penonton di anak tangga 3. Penyelesaian\n1. Kenzo di 6. Indah lebih tinggi daripada Kenzo, jadi Indah di 7. Miko berselisih 3 dengan Kenzo: Miko di 3 (karena 9 tidak ada).\n2. Hasna dan Jodi di bawah Laila, tinggal anak tangga 1 dan 2: Hasna 1, Jodi 2. Gilang mengisi anak tangga 5.\nAnak tangga | 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | | Miko | | | |\nJalan pintas: Perhatikan arah nomor: di sini nomor 1 di bawah. “Lebih tinggi” berarti nomornya lebih besar. ✓ Jawaban: B. Miko Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima orang, yaitu Nara, Omar, Pita, Rendi, dan Sela, mengantre di sebuah loket. Urutan ke-1 adalah yang paling depan. Diketahui: (1) Nara mengantre tepat di belakang Omar. (2) Pita mengantre di depan Rendi. (3) Sela tidak mengantre bersebelahan dengan Pita. Banyak susunan antrean yang mungkin adalah ...",
+      "pilihan": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Paket 1 Urutan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 19 · Pola 6: Pasti benar/salah, jika, banyak susunan · Sulit Maksud soal Hitung semua urutan antrean yang memenuhi ketiga ketentuan. Diketahui • [Omar Nara] • Pita < Rendi • Sela tidak bersebelahan dengan Pita Ditanya: banyak susunan. Penyelesaian\n1. Blok [Omar Nara] bisa di posisi (1, 2), (2, 3), (3, 4), atau (4, 5). Tiga posisi sisanya diisi Pita, Rendi, Sela dengan Pita di depan Rendi dan Sela tidak menempel Pita.\n2. Hitung setiap letak blok.\nBlok Omar– Nara | Posisi sisa | Susunan yang sah | Banyak\n| | | 1\n| | | 3\n| | | 1\n| | | 1\n| | | 6\n3. Total = 1 + 3 + 1 + 1 = 6 susunan. Jalan pintas: Kalau blok membelah antrean (seperti di posisi 2–3), orang di kedua sisinya tidak lagi bersebelahan. Itu sebabnya letak itu memberi paling banyak susunan. ✓ Jawaban: C. 6 Penalaran Analitis · Paket 1 Urutan",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-1-URUTAN-DAN-JADWAL-20-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh peserta, yaitu Umi, Vero, Wildan, Xavi, Yogi, Zahra, dan Ayla, mengantre untuk verifikasi berkas. Urutan ke-1 adalah yang paling depan. Diketahui: (1) Xavi mengantre tepat di belakang Vero. (2) Wildan mengantre di depan Vero. (3) Umi mengantre di depan Zahra, dan di antara keduanya terdapat tepat tiga orang. (4) Ayla tidak berada di urutan paling depan maupun paling belakang. (5) Yogi berada dua urutan di depan Ayla. Pernyataan berikut yang pasti salah adalah ...",
+      "pilihan": {
+        "A": "Umi berada di urutan paling depan.",
+        "B": "Xavi berada di urutan paling belakang.",
+        "C": "Zahra tepat di belakang Xavi.",
+        "D": "Wildan berada di urutan ke-2.",
+        "E": "Ayla berada di urutan ke-4. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 20 · Pola 6: Pasti benar/salah, jika, banyak susunan · Sulit Maksud soal Cari pernyataan yang tidak terjadi di susunan mana pun. Diketahui • [Vero Xavi] • Wildan < Vero • Zahra − Umi = 4 • Ayla ≠ 1, 7 • Ayla − Yogi = 2 Ditanya: pernyataan yang pasti salah. Penyelesaian\n1. Umi–Zahra berselisih 4: (1, 5), (2, 6), atau (3, 7). Yogi–Ayla berselisih 2 dengan Ayla bukan ujung. Blok [Vero Xavi] butuh dua posisi berurutan, dan Wildan di depan Vero.\n2. Coba semua kombinasi. Hanya dua susunan yang memenuhi semua ketentuan.\nSusunan | 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | Yogi | Wildan | Ayla | | |\n| | Yogi | Umi | Ayla | | |\n3. Di kedua susunan, urutan ke-2 diisi Yogi. Jadi Wildan tidak pernah di urutan ke-2. Jalan pintas: Untuk soal pasti salah, cari posisi yang selalu diisi orang yang sama di semua susunan. Pernyataan yang menaruh orang lain di posisi itu pasti salah. ✓ Jawaban: D. Wildan berada di urutan ke-2. Penalaran Analitis · Paket 1 Urutan Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

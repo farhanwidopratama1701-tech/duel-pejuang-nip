@@ -41,6 +41,11 @@ function normalizeStem(text) {
     .replace(/\s+/g, ' ');
 }
 
+function normalizeQuestionIdentity(question) {
+  const stem = normalizeStem(question?.pertanyaan);
+  return question?.imageSrc ? `${stem} image:${question.imageSrc}` : stem;
+}
+
 function isPlayable(q) {
   if (q.kategori === 'TKP') {
     return Boolean(q.tkpScores || q.jawaban);
@@ -110,7 +115,7 @@ function main() {
     if (!q.pertanyaan || typeof q.pertanyaan !== 'string' || !q.pertanyaan.trim()) {
       errors.push(`[${idLabel}] Pertanyaan kosong.`);
     } else {
-      const stem = normalizeStem(q.pertanyaan);
+      const stem = normalizeQuestionIdentity(q);
       const firstId = seenStems.get(stem);
       if (firstId) {
         duplicateStems.push({ id: idLabel, duplicateOf: firstId });
@@ -132,6 +137,12 @@ function main() {
 
     if (typeof q.pembahasan !== 'string' || !q.pembahasan.trim()) {
       warnings.push(`[${idLabel}] Pembahasan masih kosong.`);
+    }
+    if (q.imageSrc) {
+      const imagePath = path.resolve(process.cwd(), 'public', String(q.imageSrc).replace(/^\/+/, ''));
+      if (!fs.existsSync(imagePath)) {
+        errors.push(`[${idLabel}] imageSrc tidak ditemukan: ${q.imageSrc}.`);
+      }
     }
 
     if (q.kategori === 'TKP') {
@@ -164,7 +175,7 @@ function main() {
     }
 
     if (/figural/i.test(String(q.subkategori || ''))) {
-      figuralQuestions.push({ id: idLabel, subkategori: q.subkategori });
+      figuralQuestions.push({ id: idLabel, subkategori: q.subkategori, imageSrc: q.imageSrc });
     }
   }
 
@@ -210,7 +221,7 @@ function main() {
     figuralDiagramIds = new Set(Array.from(matches, (m) => m[1]));
   }
   const missingDiagrams = figuralQuestions.filter(
-    (f) => /figural\s+(serial|analogi)/i.test(f.subkategori) && !figuralDiagramIds.has(f.id)
+    (f) => /figural\s+(serial|analogi)/i.test(f.subkategori) && !f.imageSrc && !figuralDiagramIds.has(f.id)
   );
   if (missingDiagrams.length > 0) {
     errors.push(
@@ -244,7 +255,7 @@ function main() {
           seenIds.add(q.id);
         }
 
-        const st = normalizeStem(q.pertanyaan);
+        const st = normalizeQuestionIdentity(q);
         if (!st) {
           errors.push(`[${idLabel}] Pertanyaan extra kosong.`);
         } else if (seenStems.has(st)) {
@@ -342,7 +353,7 @@ function main() {
           globalShardIds.add(q.id);
         }
 
-        const st = normalizeStem(q.pertanyaan);
+        const st = normalizeQuestionIdentity(q);
         if (!st) {
           errors.push(`[shard:${label}] Pertanyaan kosong.`);
         } else if (globalShardStems.has(st)) {

@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-kecukupan-data-3-20-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah kotak hanya berisi spidol hitam dan spidol merah. Berapakah jumlah seluruh spidol dalam kotak tersebut? (1) Jumlah spidol hitam adalah 9. (2) Jumlah spidol merah adalah 6.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 1 · Pola 1 · Jumlah dan selisih · Mudah Maksud soal Isi kotak cuma dua warna. Untuk tahu jumlah semuanya, kita perlu tahu banyak masing- masing warna. Diketahui Isi kotak: hanya spidol hitam dan spidol merah. Ditanya Jumlah seluruh spidol = hitam + merah. Penyelesaian\n1. Uji pernyataan (1) saja Hitam = 9, tetapi banyak spidol merah tidak diketahui. Merah 1 → total 10; merah 5 → total 14 → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Merah = 6, tetapi banyak spidol hitam tidak diketahui. Hitam 2 → total 8; hitam 10 → total 16 → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Dua warna yang ada sudah diketahui semua, jadi totalnya pasti satu angka. Hitungan lengkap: Total = 9 + 6 = 15 spidol → Digabung: CUKUP ✓ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n✓ Jawaban: C. Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup. Ingat: Jumlah keseluruhan butuh semua bagiannya. Satu bagian saja belum cukup. Kecukupan Data · 20 Soal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Dimas ingin membeli sepasang sepatu seharga Rp250.000,00. Apakah uang yang dimiliki Dimas cukup untuk membeli sepatu tersebut? (1) Dimas memiliki uang lebih dari Rp260.000,00. (2) Dimas memiliki uang kurang dari Rp300.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 2 · Pola 2 · Batas (lebih dari / kurang dari) · Mudah Maksud soal Ini soal \"apakah\". Kita tidak perlu tahu jumlah uang Dimas persis, cukup tahu apakah uangnya pasti mencapai Rp250.000,00 atau pasti tidak. Diketahui Harga sepatu = Rp250.000,00. Ditanya Apakah uang Dimas ≥ Rp250.000,00? (jawaban harus pasti \"ya\" atau pasti \"tidak\") Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Uang Dimas di atas Rp260.000,00, padahal Rp260.000,00 saja sudah lebih dari harga sepatu. Jawabannya pasti \"ya\". Hitungan lengkap: Uang > 260.000 > 250.000 → uang pasti cukup → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja \"Kurang dari Rp300.000,00\" bisa di atas atau di bawah harga sepatu.\nUang Dimas | Kurang dari 300.000? | Cukup beli sepatu?\nRp200.000,00 | ✓ | Tidak\nRp280.000,00 | ✓ | Ya\n→ Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (1) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\n✓ Jawaban: A. Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup. Ingat: Pada soal \"apakah\", cukup berarti jawabannya pasti. Batas yang sudah melewati harga langsung menjawab. Kecukupan Data · 20 Soal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sari ingin membeli sebuah tas seharga Rp180.000,00. Apakah uang yang dimiliki Sari cukup untuk membeli tas tersebut? (1) Sari memiliki uang lebih dari Rp120.000,00. (2) Sari memiliki uang kurang dari Rp150.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 3 · Pola 2 · Batas (lebih dari / kurang dari) · Mudah Maksud soal Soal \"apakah\" lagi. Kita cek apakah uang Sari pasti cukup atau pasti tidak cukup untuk tas Rp180.000,00. Diketahui Harga tas = Rp180.000,00. Ditanya Apakah uang Sari ≥ Rp180.000,00? Penyelesaian\n1. Uji pernyataan (1) saja \"Lebih dari Rp120.000,00\" bisa masih di bawah harga tas, bisa juga di atasnya.\nUang Sari | Lebih dari 120.000? | Cukup beli tas?\nRp130.000,00 | ✓ | Tidak\nRp200.000,00 | ✓ | Ya\n→ Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Cek cepat: Uang Sari di bawah Rp150.000,00, padahal Rp150.000,00 saja belum sampai Rp180.000,00. Jawabannya pasti \"tidak\". Hitungan lengkap: Uang < 150.000 < 180.000 → uang pasti tidak cukup → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (2) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n✓ Jawaban: B. Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup. Ingat: Jawaban pasti \"tidak\" juga termasuk cukup. Yang tidak cukup adalah kalau jawabannya masih bisa \"ya\" atau \"tidak\". Kecukupan Data · 20 Soal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah kantong berisi kelereng merah, kelereng biru, dan kelereng hijau. Berapakah jumlah seluruh kelereng dalam kantong tersebut? (1) Jumlah kelereng merah adalah 8. (2) Jumlah kelereng biru adalah 11.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 4 · Pola 1 · Jumlah dan selisih · Mudah Maksud soal Isi kantong ada tiga warna. Total baru bisa dihitung kalau ketiga warnanya diketahui. Diketahui Isi kantong: kelereng merah, biru, dan hijau. Ditanya Jumlah seluruh kelereng = merah + biru + hijau. Penyelesaian\n1. Uji pernyataan (1) saja Hanya merah yang diketahui. Biru dan hijau belum. → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Hanya biru yang diketahui. Merah dan hijau belum. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Merah dan biru sudah diketahui, tetapi hijau tidak disebut sama sekali. Total belum pasti. Hitungan lengkap: Merah + biru = 8 + 11 = 19\nKelereng hijau | Total kelereng\n3 | 19 + 3 = 22\n10 | 19 + 10 = 29\n→ Digabung: TETAP TIDAK CUKUP ✗ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tidak cukup ✗ | E\n✓ Jawaban: E. Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. Ingat: Baca dulu isi wadahnya ada berapa jenis. Bandingkan dengan soal nomor 1 yang isinya hanya dua warna. Kecukupan Data · 20 Soal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah nilai 2a + 3b? (1) 4a + 6b = 30 (2) a − b = 2",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 5 · Pola 3 · Persamaan dan bilangan bulat · Mudah Maksud soal Yang ditanya bukan a dan b masing-masing, tetapi gabungan 2a + 3b. Kalau ada persamaan yang bentuknya kelipatan 2a + 3b, kita tidak perlu mencari a dan b. Diketahui Tidak ada data lain selain dua pernyataan. Ditanya Nilai 2a + 3b. Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Perhatikan: 4a + 6b = 2 × (2a + 3b). Bentuk yang ditanya ada di dalamnya. Cukup. Hitungan lengkap: 4a + 6b = 30 2 × (2a + 3b) = 30 2a + 3b = = 15 30 2 → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Satu persamaan dengan dua huruf, dan bentuknya beda dengan 2a + 3b.\na | b | Cek a − b = 2 | 2a + 3b\n3 | 1 | ✓ | 6 + 3 = 9\n5 | 3 | ✓ | 10 + 9 = 19\n→ Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (1) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nKecukupan Data · 20 Soal ✓ Jawaban: A. Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup. Ingat: Sebelum mencari a dan b satu per satu, cek dulu apakah persamaan yang ada kelipatan dari bentuk yang ditanya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapa liter air yang keluar dari sebuah keran selama keran itu dipakai untuk mengisi kolam ikan? (1) Debit keran tetap 6 liter per menit dan keran dibuka selama 35 menit. (2) Isi tandon berkurang dari 750 liter menjadi 540 liter selama pengisian; satu-satunya aliran keluar adalah melalui keran tersebut dan tidak ada air yang masuk ke tandon.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 6 · Pola 4 · Laju tetap · Mudah Maksud soal Kita perlu satu angka: berapa liter air yang keluar dari keran. Diketahui Keran dipakai untuk mengisi kolam ikan. Ditanya Volume air yang keluar dari keran (liter). Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Debit (liter per menit) dan lama (menit) sudah ada. Volume = debit × waktu, satuannya langsung liter. Cukup. Hitungan lengkap: Volume = 6 liter/menit × 35 menit = 210 liter → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Cek cepat: Air tandon hanya keluar lewat keran ini dan tidak ada yang masuk. Jadi air yang keluar dari keran = berkurangnya isi tandon. Cukup. Hitungan lengkap: Air keluar = 750 − 540 = 210 liter → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena masing-masing pernyataan sudah cukup sendiri. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nKecukupan Data · 20 Soal ✓ Jawaban: D. Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup. Ingat: Satu nilai bisa didapat dari dua jalan berbeda. Kalau kedua jalan sama-sama memberi angka pasti, jawabannya D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah mesin cetak mencatat hasil kerjanya pada dua lama waktu seperti tabel berikut.\nLama Mencetak | Jumlah Lembar\n2 jam | 180 lembar\n5 jam | x lembar\nBerapakah nilai x pada tabel? (1) Mesin cetak tersebut dijalankan oleh 4 orang operator. (2) Selama periode pada tabel, laju mesin selalu tetap dan mesin tidak pernah berhenti.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 7 · Pola 4 · Laju tetap · Sedang Maksud soal Kalau mesin bekerja dengan laju yang sama terus, hasil 5 jam bisa dihitung dari hasil 2 jam. Syaratnya: lajunya harus dijamin tetap. Diketahui 2 jam → 180 lembar. 5 jam → x lembar. Ditanya Nilai x. Penyelesaian\n1. Uji pernyataan (1) saja Banyak operator tidak memberi tahu apakah laju mesin tetap. Bisa saja mesin sempat berhenti atau melambat, jadi x bisa berapa saja. → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Cek cepat: Laju tetap dan tidak berhenti → lembar dan jam senilai. Satu pasangan data (2 jam ↔ 180 lembar) sudah cukup. Cukup. Hitungan lengkap: Per jam = = 90 lembar 180 2 x = 5 × 90 = 450 lembar → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (2) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nKecukupan Data · 20 Soal ✓ Jawaban: B. Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup. Ingat: Perbandingan senilai hanya boleh dipakai kalau lajunya dijamin tetap. Data jumlah orang/operator biasanya pengecoh.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah perusahaan bus menjual tiket kelas Eksekutif dan Bisnis. Rincian harga dan jumlah tiket terjual pada hari keberangkatan ditunjukkan pada tabel berikut.\nKelas | Harga Tiket per Orang | Jumlah Terjual\nEksekutif | Rp180.000,00 | a\nBisnis | Rp120.000,00 | b\nBerapakah total pendapatan dari penjualan tiket pada hari keberangkatan tersebut? (1) Jumlah seluruh tiket yang terjual adalah 150 tiket. (2) Perbandingan jumlah tiket Eksekutif dan Bisnis yang terjual adalah 2 : 3.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 8 · Pola 5 · Tabel harga × jumlah · Sedang Maksud soal Pendapatan = 180.000 × a + 120.000 × b. Karena harga kedua kelas berbeda, kita harus tahu a dan b masing-masing. Diketahui Eksekutif: Rp180.000,00 per tiket, terjual a. Bisnis: Rp120.000,00 per tiket, terjual b. Ditanya Pendapatan = 180.000a + 120.000b. Penyelesaian\n1. Uji pernyataan (1) saja a + b = 150, tetapi pembagiannya tidak diketahui. Karena harga berbeda, pembagian yang berbeda memberi pendapatan berbeda.\na | b | Pendapatan\n50 | 100 | 9.000.000 + 12.000.000 = 21.000.000\n100 | 50 | 18.000.000 + 6.000.000 = 24.000.000\n→ Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Hanya perbandingan, tidak ada jumlah nyata. a = 2, b = 3 atau a = 20, b = 30 sama- sama cocok, tetapi pendapatannya jauh berbeda. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Total diketahui dan perbandingan diketahui → a dan b pasti bisa dihitung. Cukup. Hitungan lengkap: Jumlah bagian = 2 + 3 = 5 Kecukupan Data · 20 Soal a = × 150 = 60 tiket; b = × 150 = 90 tiket 2 5 3 5 Pendapatan = 60 × 180.000 + 90 × 120.000 = 10.800.000 + 10.800.000 = Rp21.600.000,00 → Digabung: CUKUP ✓ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n✓ Jawaban: C. Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup. Ingat: Kalau harga tiap jenis berbeda, total barang saja belum cukup. Perlu pembagiannya juga.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berikut data penjualan sebuah kantin dalam sehari.\nMenu | Harga per Porsi | Terjual\nSoto | Rp15.000,00 | 40 porsi\nNasi goreng | x | y porsi\nBerapakah pendapatan kantin dari nasi goreng hari itu? (1) Nasi goreng terjual 12 porsi lebih sedikit daripada soto. (2) Pendapatan dari soto lebih besar daripada pendapatan dari nasi goreng.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Pola 5 · Tabel harga × jumlah · Sedang Maksud soal Pendapatan nasi goreng = harga (x) × porsi terjual (y). Kita butuh dua-duanya. Diketahui Soto: Rp15.000,00 per porsi, terjual 40 porsi. Nasi goreng: x rupiah per porsi, terjual y porsi. Ditanya Pendapatan nasi goreng = x × y. Penyelesaian\n1. Uji pernyataan (1) saja y = 40 − 12 = 28 porsi. Tetapi harga nasi goreng (x) tidak diketahui. → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Pendapatan soto = 15.000 × 40 = 600.000. Pernyataan ini hanya batas: pendapatan nasi goreng < 600.000. Tidak memberi satu angka. → Pernyataan (2) saja: TIDAK CUKUP ✗ Kecukupan Data · 20 Soal\n3. Gabungkan (1) dan (2) Cek cepat: Porsi nasi goreng pasti 28, tetapi harganya hanya dibatasi \"pendapatan < 600.000\". Masih banyak kemungkinan. Hitungan lengkap: 28 × x < 600.000\nHarga nasi goreng (x) | Pendapatan = 28 × x | < 600.000?\nRp12.000,00 | 336.000 | ✓\nRp18.000,00 | 504.000 | ✓\n→ Digabung: TETAP TIDAK CUKUP ✗ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tidak cukup ✗ | E\n✓ Jawaban: E. Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. Ingat: Pernyataan \"lebih besar/lebih kecil\" hanya memberi batas, bukan angka pasti.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Mula-mula uang Bayu lebih banyak daripada uang adiknya, Tika. Berapakah selisih uang Bayu dan uang Tika mula-mula? (1) Setelah Bayu memberikan Rp150.000,00 kepada Tika, uang Bayu menjadi Rp200.000,00 lebih banyak daripada uang Tika. (2) Mula-mula, uang Bayu sama dengan uang Tika ditambah Rp500.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 10 · Pola 1 · Jumlah dan selisih · Sedang Maksud soal Yang ditanya selisih, bukan uang masing-masing. Jadi kita tidak perlu tahu uang Bayu atau Tika satu per satu. Diketahui Mula-mula uang Bayu > uang Tika. Ditanya Selisih mula-mula = uang Bayu − uang Tika. Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Saat Bayu memberi uang, uang Bayu turun 150.000 dan uang Tika naik 150.000. Jadi selisihnya berkurang 2 × 150.000. Selisih akhir sudah diketahui, maka selisih awal pasti bisa dihitung. Cukup. Hitungan lengkap: Selisih awal − 2 × 150.000 = 200.000 Selisih awal = 200.000 + 300.000 = Rp500.000,00 Kecukupan Data · 20 Soal Contoh cek: Bayu 700.000, Tika 200.000 (selisih 500.000). Setelah memberi: Bayu 550.000, Tika 350.000, selisih 200.000 ✓ → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Cek cepat: Langsung tertulis: Bayu = Tika + 500.000. Selisihnya pasti 500.000. Cukup. Hitungan lengkap: Selisih = Rp500.000,00 → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena masing-masing pernyataan sudah cukup sendiri. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\n✓ Jawaban: D. Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup. Ingat: Memberi uang mengubah selisih dua kali jumlah yang diberikan, karena satu orang berkurang dan satu orang bertambah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah mesin pengisi botol mencatat hasil kerjanya seperti tabel berikut.\nLama Operasi | Jumlah Botol Terisi\n4 jam | 360 botol\n7 jam | x botol\nBerapakah nilai x pada tabel? (1) Selama periode pada tabel, laju mesin selalu tetap dan mesin tidak pernah berhenti. (2) Mesin tersebut dijalankan oleh 3 orang operator dalam satu giliran kerja.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 11 · Pola 4 · Laju tetap · Sedang Maksud soal Pola sama dengan soal nomor 7, tetapi letak pernyataannya ditukar. Kita cari pernyataan yang menjamin laju mesin tetap. Diketahui 4 jam → 360 botol. 7 jam → x botol. Ditanya Nilai x. Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Laju tetap → botol dan jam senilai. Data 4 jam ↔ 360 botol cukup untuk mencari hasil 7 jam. Cukup. Kecukupan Data · 20 Soal Hitungan lengkap: Per jam = = 90 botol 360 4 x = 7 × 90 = 630 botol → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Jumlah operator tidak menjamin laju mesin tetap. Mesin bisa saja sempat berhenti, jadi x tidak pasti. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (1) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\n✓ Jawaban: A. Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup. Ingat: Data yang menjamin \"laju tetap\" adalah kunci soal tabel waktu-hasil.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah nilai 4p − q? (1) p + 3q = 11 (2) 8p − 2q = 18",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 12 · Pola 3 · Persamaan dan bilangan bulat · Sedang Maksud soal Yang ditanya gabungan 4p − q. Cari persamaan yang merupakan kelipatan 4p − q. Diketahui Tidak ada data lain selain dua pernyataan. Ditanya Nilai 4p − q. Penyelesaian\n1. Uji pernyataan (1) saja Bentuk p + 3q tidak bisa diubah menjadi 4p − q. Satu persamaan, dua huruf → banyak kemungkinan.\np | q | Cek p + 3q = 11 | 4p − q\n2 | 3 | ✓ | 8 − 3 = 5\n5 | 2 | ✓ | 20 − 2 = 18\nKecukupan Data · 20 Soal → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Cek cepat: 8p − 2q = 2 × (4p − q). Bentuk yang ditanya ada di dalamnya. Cukup. Hitungan lengkap: 8p − 2q = 18 2 × (4p − q) = 18 4p − q = = 9 18 2 → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (2) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n✓ Jawaban: B. Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup. Ingat: Cek kelipatan dulu: bagi semua koefisien dengan angka yang sama, lalu bandingkan dengan bentuk yang ditanya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah toko menjual dua jenis paket alat tulis dengan rincian sebagai berikut.\nJenis Paket | Harga per Paket | Jumlah Terjual\nPaket X | Rp4.000,00 | a\nPaket Y | Rp6.000,00 | b\nBerapakah total pendapatan toko dari penjualan kedua jenis paket tersebut? (1) Jumlah seluruh paket yang terjual adalah 15 paket. (2) Total pendapatan toko dari kedua paket lebih dari Rp70.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 13 · Pola 5 · Tabel harga × jumlah · Sedang Maksud soal Pendapatan = 4.000a + 6.000b. Harga berbeda, jadi kita butuh a dan b masing-masing. Diketahui Paket X: Rp4.000,00, terjual a. Paket Y: Rp6.000,00, terjual b. Ditanya Pendapatan = 4.000a + 6.000b. Penyelesaian\n1. Uji pernyataan (1) saja a + b = 15, tetapi pembagiannya tidak diketahui.\na | b | Pendapatan\n10 | 5 | 40.000 + 30.000 = 70.000\nKecukupan Data · 20 Soal 5 10 20.000 + 60.000 = 80.000 → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja \"Lebih dari Rp70.000,00\" hanya batas. Pendapatannya bisa 72.000, 80.000, dan seterusnya. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Total paket 15 dan pendapatan di atas 70.000 masih menyisakan beberapa pembagian. Belum satu angka. Hitungan lengkap:\na | b | Pendapatan | > 70.000?\n9 | 6 | 36.000 + 36.000 = 72.000 | ✓\n5 | 10 | 20.000 + 60.000 = 80.000 | ✓\n→ Digabung: TETAP TIDAK CUKUP ✗ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tidak cukup ✗ | E\n✓ Jawaban: E. Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. Ingat: Bandingkan dengan soal nomor 8: di sana pernyataan kedua berupa perbandingan pasti, di sini hanya batas.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah proyek pengecatan dapat dikerjakan oleh dua tim dengan informasi sebagai berikut.\nTim | Jumlah Pekerja | Waktu Penyelesaian\nTim Merah | 9 orang | 16 hari\nTim Biru | n orang | h hari\nApakah Tim Biru dapat menyelesaikan pekerjaannya dalam waktu paling lama 12 hari? (1) Setiap pekerja di kedua tim memiliki kecepatan kerja yang sama, dan Tim Biru terdiri atas 12 orang. (2) Beban pekerjaan Tim Biru sama dengan beban pekerjaan Tim Merah.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 14 · Pola 6 · Orang × hari · Sedang Maksud soal Rumus orang × hari hanya boleh dipakai kalau kecepatan kerja sama dan pekerjaannya sama besar. Diketahui Tim Merah: 9 orang, 16 hari. Tim Biru: n orang, h hari. Kecukupan Data · 20 Soal Ditanya Apakah h ≤ 12? (\"paling lama 12 hari\" artinya 12 hari masih boleh) Penyelesaian\n1. Uji pernyataan (1) saja Kecepatan sama dan jumlah orang diketahui, tetapi beban pekerjaan Tim Biru belum tentu sama dengan Tim Merah. Kalau pekerjaannya lebih besar, waktunya bisa lebih dari 12 hari. → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Beban sama, tetapi jumlah pekerja dan kecepatan kerja Tim Biru tidak diketahui. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Dua syarat terpenuhi: kecepatan sama dan pekerjaan sama. Rumus orang × hari boleh dipakai. Cukup. Hitungan lengkap: Beban kerja = 9 orang × 16 hari = 144 orang-hari Waktu Tim Biru = = 12 hari 144 12 12 hari ≤ 12 hari → jawabannya pasti ya → Digabung: CUKUP ✓ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n✓ Jawaban: C. Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup. Ingat: \"Paling lama 12 hari\" berarti 12 hari termasuk. Jangan terkecoh menganggap harus kurang dari 12.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapa liter bensin yang dipakai sepeda motor Pak Udin untuk perjalanan dari rumah ke pasar? (1) Sepeda motor Pak Udin menempuh 30 km untuk setiap 1 liter bensin, dan jarak rumah ke pasar 18 km. (2) Sebelum berangkat, bensin di tangki 4,2 liter; setiba di pasar bensin tinggal 3,6 liter, dan Pak Udin tidak mengisi bensin selama perjalanan.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 15 · Pola 4 · Laju tetap · Sedang Maksud soal Kita perlu satu angka: berapa liter bensin yang terpakai dari rumah sampai pasar. Kecukupan Data · 20 Soal Diketahui Perjalanan: rumah → pasar. Ditanya Bensin yang terpakai (liter). Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Ada jarak (km) dan ada \"km per liter\". Bensin = jarak dibagi km per liter. Cukup. Hitungan lengkap: Bensin = = = = 0,6 liter 18 𝑘𝑚 30 𝑘𝑚 𝑝𝑒𝑟 𝑙𝑖𝑡𝑒𝑟 18 30 3 5 → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Cek cepat: Tidak ada bensin yang masuk, jadi bensin terpakai = isi awal − isi akhir. Cukup. Hitungan lengkap: Bensin = 4,2 − 3,6 = 0,6 liter → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena masing-masing pernyataan sudah cukup sendiri. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\n✓ Jawaban: D. Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup. Ingat: Satuan hasil ikut satuan data: km dibagi (km per liter) hasilnya liter.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapa kaleng cat yang diperlukan untuk mengecat satu lapis seluruh pagar sekolah? (1) Luas pagar yang akan dicat 150 m², dan 1 kaleng cat dapat menutup 10 m² untuk satu lapis. (2) Luas pagar yang akan dicat 150 m², dan pengecatan dikerjakan oleh 3 orang selama 5 jam.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 16 · Pola 4 · Laju tetap · Sedang Maksud soal Banyak cat ditentukan oleh luas pagar dan daya tutup satu kaleng, bukan oleh siapa atau berapa lama yang mengecat. Kecukupan Data · 20 Soal Diketahui Pengecatan: satu lapis, seluruh pagar. Ditanya Banyak kaleng cat. Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Luas dan daya tutup per kaleng diketahui. Kaleng = luas dibagi daya tutup. Cukup. Hitungan lengkap: Kaleng = = 15 kaleng 150 𝑚² 10 𝑚² 𝑝𝑒𝑟 𝑘𝑎𝑙𝑒𝑛𝑔 → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Luas diketahui, tetapi daya tutup satu kaleng tidak ada. Data 3 orang dan 5 jam tidak berhubungan dengan banyak cat. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (1) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\n✓ Jawaban: A. Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup. Ingat: Data tenaga kerja dan waktu adalah pengecoh pada soal kebutuhan bahan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Jika m adalah bilangan bulat positif, berapakah nilai m? (1) m + 3n = 40 (2) m adalah bilangan ganjil kelipatan 9 yang lebih besar dari 20 dan lebih kecil dari 40.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 17 · Pola 3 · Persamaan dan bilangan bulat · Sedang Maksud soal Kita butuh satu nilai m yang pasti. Diketahui m bilangan bulat positif. Ditanya Nilai m. Kecukupan Data · 20 Soal Penyelesaian\n1. Uji pernyataan (1) saja Nilai n tidak diketahui, jadi m bisa banyak.\nn | m = 40 − 3n\n10 | 40 − 30 = 10\n5 | 40 − 15 = 25\n→ Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Cek cepat: Daftar semua kelipatan 9 di antara 20 dan 40, lalu saring yang ganjil. Kalau tersisa satu, cukup. Hitungan lengkap: Kelipatan 9 di antara 20 dan 40: 27 dan 36 Yang ganjil: 27 saja (36 genap) m = 27 → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena pernyataan (2) saja sudah cukup. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\n✓ Jawaban: B. Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup. Ingat: Untuk syarat berlapis, daftar dulu semua kemungkinan, lalu saring satu per satu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Panitia konser amal menjual dua kelas tiket dengan rincian sebagai berikut.\nKelas | Harga Tiket | Jumlah Terjual\nVIP | Rp400.000,00 | p\nReguler | Rp150.000,00 | q\nBerapakah total pendapatan panitia dari penjualan tiket? (1) Perbandingan jumlah tiket VIP dan Reguler yang terjual adalah 1 : 4. (2) Jumlah tiket Reguler yang terjual lebih banyak daripada tiket VIP.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 18 · Pola 5 · Tabel harga × jumlah · Sedang Maksud soal Pendapatan berupa rupiah (nominal). Kita butuh jumlah tiket yang nyata, bukan hanya perbandingan. Diketahui VIP: Rp400.000,00, terjual p. Reguler: Rp150.000,00, terjual q. Kecukupan Data · 20 Soal Ditanya Pendapatan = 400.000p + 150.000q. Penyelesaian\n1. Uji pernyataan (1) saja Hanya perbandingan, tidak ada jumlah nyata.\np | q | Pendapatan\n10 | 40 | 4.000.000 + 6.000.000 = 10.000.000\n20 | 80 | 8.000.000 + 12.000.000 = 20.000.000\n→ Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Hanya urutan (q > p). Tidak ada angka sama sekali. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Pernyataan (2) sebenarnya sudah tersirat di pernyataan (1) (1 : 4 berarti Reguler lebih banyak). Digabung pun tetap tidak ada jumlah nyata. Hitungan lengkap: Contoh p = 10, q = 40 dan p = 20, q = 80 tetap memenuhi kedua pernyataan dengan pendapatan berbeda. → Digabung: TETAP TIDAK CUKUP ✗ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tidak cukup ✗ | E\n✓ Jawaban: E. Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. Ingat: Yang ditanya nominal (rupiah), tetapi data hanya perbandingan dan urutan → pasti tidak cukup.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapa liter cat yang diperlukan untuk mengecat satu lapis seluruh dinding sebuah ruang kelas? (1) Luas dinding yang akan dicat 96 m², dan 1 liter cat dapat menutup 12 m² untuk satu lapis. (2) Bulan lalu, dinding ruang kelas yang sama dicat satu lapis dengan cat yang sama dan menghabiskan 8 liter.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Kecukupan Data · 20 Soal"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 19 · Pola 4 · Laju tetap · Sedang Maksud soal Kita perlu satu angka: kebutuhan cat (liter) untuk satu lapis dinding kelas. Kecukupan Data · 20 Soal Diketahui Pengecatan: satu lapis, seluruh dinding kelas. Ditanya Kebutuhan cat (liter). Penyelesaian\n1. Uji pernyataan (1) saja Cek cepat: Luas dan daya tutup per liter diketahui. Cukup. Hitungan lengkap: Cat = = 8 liter 96 𝑚² 12 𝑚² 𝑝𝑒𝑟 𝑙𝑖𝑡𝑒𝑟 → Pernyataan (1) saja: CUKUP ✓\n2. Uji pernyataan (2) saja Cek cepat: Dinding sama, cat sama, satu lapis juga. Kebutuhannya pasti sama dengan bulan lalu. Cukup. Hitungan lengkap: Cat = 8 liter → Pernyataan (2) saja: CUKUP ✓\n3. Gabungkan (1) dan (2) Tidak perlu digabung, karena masing-masing pernyataan sudah cukup sendiri. Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\n✓ Jawaban: D. Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup. Ingat: Bandingkan dengan soal nomor 16: di sana pernyataan kedua tidak menyebut daya tutup cat, di sini pengalaman sebelumnya langsung memberi jawaban.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-3-20-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah ambulans melaju dari puskesmas ke rumah sakit tanpa berhenti. Berapakah kecepatan rata-rata ambulans untuk seluruh perjalanan? (1) Ambulans menempuh separuh pertama dari total jarak dengan kecepatan tetap 30 km/jam. (2) Ambulans menempuh separuh sisa jarak dengan kecepatan tetap 60 km/jam.",
+      "pilihan": {
+        "A": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup.",
+        "B": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup.",
+        "C": "Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup.",
+        "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+        "E": "Kedua pernyataan tidak cukup, meskipun digunakan bersama-sama. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 20 · Pola 7 · Kecepatan rata-rata · Sulit Maksud soal Kecepatan rata-rata = jarak total dibagi waktu total. Kita butuh kecepatan di kedua separuh perjalanan. Kecukupan Data · 20 Soal Diketahui Perjalanan tanpa berhenti, dibagi dua bagian yang jaraknya sama. Ditanya Kecepatan rata-rata = . 𝑗𝑎𝑟𝑎𝑘 𝑡𝑜𝑡𝑎𝑙 𝑤𝑎𝑘𝑡𝑢 𝑡𝑜𝑡𝑎𝑙 Penyelesaian\n1. Uji pernyataan (1) saja Kecepatan separuh kedua tidak diketahui. Kalau separuh kedua juga 30 km/jam, rata- ratanya 30; kalau lebih cepat, rata-ratanya naik. → Pernyataan (1) saja: TIDAK CUKUP ✗\n2. Uji pernyataan (2) saja Kecepatan separuh pertama tidak diketahui. → Pernyataan (2) saja: TIDAK CUKUP ✗\n3. Gabungkan (1) dan (2) Cek cepat: Kedua kecepatan diketahui dan jaraknya sama besar. Jarak totalnya boleh dimisalkan berapa saja karena hasil akhirnya selalu sama. Cukup. Hitungan lengkap: Misalkan jarak total 120 km → tiap separuh 60 km Waktu separuh pertama = = 2 jam 60 30 Waktu separuh kedua = = 1 jam 60 60 Kecepatan rata-rata = = = 40 km/jam 120 𝑘𝑚 2 𝑗𝑎𝑚 + 1 𝑗𝑎𝑚 120 3 Mengapa boleh memisalkan 120 km? Coba 60 km: waktu = 1 + = 1,5 jam, rata-rata 1 2 = = 40 km/jam. Hasilnya tetap 40. 60 1,5 → Digabung: CUKUP ✓ Kesimpulan\n(1) saja | (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\n✓ Jawaban: C. Kedua pernyataan BERSAMA-SAMA cukup, tetapi masing-masing pernyataan SAJA tidak cukup. Ingat: Kecepatan rata-rata bukan = 45. Hitung lewat jarak total dan waktu total. 30 + 60 2 Kecukupan Data · 20 Soal Penutup Grup belajar WhatsApp: link ada di file PDF pada folder Google Drive paket ini. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #3 (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37,
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

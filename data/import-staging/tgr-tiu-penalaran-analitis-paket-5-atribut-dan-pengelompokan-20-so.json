@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-analitis-paket-5-atribut-dan-pengelompokan-20-so",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat pegawai baru, yaitu Arum, Bima, Citra, dan Doni, ditempatkan di empat bagian yang berbeda, yaitu Humas, Keuangan, Umum, dan Kepegawaian. Diketahui: (1) Arum ditempatkan di bagian Keuangan. (2) Bima tidak ditempatkan di bagian Humas maupun Umum. (3) Doni tidak ditempatkan di bagian Humas. Bima ditempatkan di bagian ...",
+      "pilihan": {
+        "A": "Kepegawaian",
+        "B": "Humas",
+        "C": "Keuangan",
+        "D": "Umum",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 1 · Pola 1: Pasangan satu atribut · Mudah Maksud soal Pasangkan setiap pegawai dengan satu bagian, lalu lihat bagian Bima. Diketahui • Arum = Keuangan • Bima ≠ Humas, Umum • Doni ≠ Humas Ditanya: bagian tempat Bima. Penyelesaian\n1. Arum = Keuangan. Jadi Keuangan tidak mungkin milik orang lain.\n2. Bima bukan Humas, bukan Umum, dan Keuangan sudah milik Arum. Sisa untuk Bima hanya Kepegawaian.\n3. Untuk melengkapi tabel: Doni bukan Humas, jadi Doni di Umum, dan Citra di Humas.\nNama | Humas | Keuangan | Umum | Kepegawaian\n| | ✓ | |\nBima ✗ ✗ ✗ ✓ Citra ✓ ✗ ✗ ✗ Doni ✗ ✗ ✓ ✗ Jalan pintas: Hitung pilihan Bima: dari empat bagian, dua dilarang dan satu sudah terisi. Tinggal satu. ✓ Jawaban: A. Kepegawaian Penalaran Analitis · Paket 5 Atribut",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima peserta pelatihan dasar, yaitu Eka, Fikri, Gina, Hadi, dan Indah, berasal dari lima provinsi yang berbeda, yaitu Aceh, Jambi, Bali, Maluku, dan Papua. Diketahui: (1) Fikri berasal dari Bali. (2) Eka tidak berasal dari Aceh maupun Papua. (3) Gina berasal dari Jambi atau Maluku. (4) Hadi tidak berasal dari Aceh. (5) Indah tidak berasal dari Jambi maupun Maluku. Peserta yang berasal dari Papua adalah ...",
+      "pilihan": {
+        "A": "Eka",
+        "B": "Fikri",
+        "C": "Gina",
+        "D": "Indah",
+        "E": "Hadi © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 1: Pasangan satu atribut · Mudah Maksud soal Cari siapa yang mendapat Papua. Diketahui • Fikri = Bali • Eka ≠ Aceh, Papua • Gina = Jambi atau Maluku • Hadi ≠ Aceh • Indah ≠ Jambi, Maluku Ditanya: peserta dari Papua. Penyelesaian\n1. Fikri = Bali. Eka bukan Aceh, bukan Papua, dan Bali sudah terisi, jadi Eka hanya bisa Jambi atau Maluku.\n2. Gina juga Jambi atau Maluku. Jadi Jambi dan Maluku pasti dibagi untuk Eka dan Gina. Siapa dapat yang mana belum pasti, tetapi tidak dibutuhkan.\n3. Sisa Aceh dan Papua untuk Hadi dan Indah. Hadi bukan Aceh, jadi Hadi dari Papua dan Indah dari Aceh.\nNama | Aceh | Jambi | Bali | Maluku | Papua\n| | ? | ✗ | ? |\n| | | ✓ | |\n| | ? | ✗ | ? |\n| | | | | ✓\nIndah ✓ ✗ ✗ ✗ ✗ Jalan pintas: Dua orang yang sama-sama hanya bisa Jambi atau Maluku pasti menghabiskan dua provinsi itu. Tanda ? di tabel berarti salah satu dari dua kemungkinan. Penalaran Analitis · Paket 5 Atribut ✓ Jawaban: E. Hadi",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tiga guru, yaitu Bu Lina, Pak Joko, dan Bu Rini, masing-masing mengajar satu mata pelajaran yang berbeda (Matematika, IPA, dan Bahasa Indonesia) di satu kelas yang berbeda (kelas VII, VIII, dan IX). Diketahui: (1) Bu Lina mengajar Matematika. (2) Guru IPA mengajar di kelas IX. (3) Pak Joko mengajar di kelas VIII. (4) Bu Rini tidak mengajar di kelas VII. Pak Joko mengajar ...",
+      "pilihan": {
+        "A": "Matematika di kelas VII",
+        "B": "IPA di kelas VIII",
+        "C": "Bahasa Indonesia di kelas VIII",
+        "D": "IPA di kelas IX",
+        "E": "Bahasa Indonesia di kelas IX"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 3 · Pola 2: Dua atribut sekaligus · Mudah Maksud soal Tentukan mata pelajaran dan kelas setiap guru, lalu lihat Pak Joko. Diketahui • Lina = Matematika • guru IPA → kelas IX • Joko = kelas VIII • Rini ≠ kelas VII Ditanya: mata pelajaran dan kelas Pak Joko. Penyelesaian\n1. Pak Joko di kelas VIII. Bu Rini bukan kelas VII, dan kelas VIII sudah milik Pak Joko, jadi Bu Rini di kelas IX. Sisa kelas VII untuk Bu Lina.\n2. Guru IPA mengajar di kelas IX, dan kelas IX milik Bu Rini. Jadi Bu Rini mengajar IPA. Bu Lina Matematika, maka Pak Joko mengajar Bahasa Indonesia.\nGuru | Kelas | Mata pelajaran\n| VII |\n| | Bahasa Indonesia\n| IX | IPA\nJalan pintas: Petunjuk penghubung (guru IPA di kelas IX) baru terpakai setelah tahu siapa yang di kelas IX. Isi kelas dulu, baru mata pelajaran. ✓ Jawaban: C. Bahasa Indonesia di kelas VIII Penalaran Analitis · Paket 5 Atribut",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam peserta lomba cerdas cermat, yaitu Adi, Beni, Cika, Dewi, Eko, dan Fani, dibagi menjadi Tim Merah dan Tim Biru. Setiap tim terdiri atas tiga orang. Diketahui: (1) Adi masuk Tim Merah. (2) Adi dan Beni tidak satu tim. (3) Cika satu tim dengan Adi. (4) Eko satu tim dengan Beni. (5) Dewi tidak satu tim dengan Cika. Anggota Tim Biru adalah ...",
+      "pilihan": {
+        "A": "Beni, Eko, dan Fani",
+        "B": "Cika, Dewi, dan Eko",
+        "C": "Adi, Beni, dan Eko",
+        "D": "Beni, Dewi, dan Eko",
+        "E": "Beni, Dewi, dan Fani © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 4 · Pola 3: Pembagian kelompok · Mudah Maksud soal Bagi enam orang ke dua tim berisi tiga orang, lalu sebutkan anggota Tim Biru. Diketahui • Merah = 3 orang, Biru = 3 orang • Adi = Merah • Adi dan Beni beda tim • Cika satu tim dengan Adi • Eko satu tim dengan Beni • Dewi beda tim dengan Cika Ditanya: anggota Tim Biru. Penyelesaian\n1. Adi di Tim Merah, dan Cika ikut Adi. Beni beda tim dengan Adi, jadi Beni di Tim Biru, dan Eko ikut Beni.\n2. Dewi beda tim dengan Cika (Merah), jadi Dewi di Tim Biru. Tim Biru sudah penuh: Beni, Eko, Dewi. Sisa Fani masuk Tim Merah. Tim (kapasitas) Anggota Sisa tempat Merah (3) Adi, Cika, ~Fani 0 Biru (3) Beni, Eko, Dewi 0 Jalan pintas: Setiap kali satu orang ditempatkan, ikutkan pasangannya. Orang terakhir tinggal mengisi tempat yang tersisa. ✓ Jawaban: D. Beni, Dewi, dan Eko Penalaran Analitis · Paket 5 Atribut",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat siswa, yaitu Gita, Hana, Ilham, dan Joni, masing-masing mengikuti tepat dua dari tiga kegiatan, yaitu futsal, paduan suara, dan pramuka. Diketahui: (1) Gita dan Hana mengikuti futsal. (2) Ilham tidak mengikuti futsal. (3) Joni tidak mengikuti paduan suara. (4) Tepat tiga siswa mengikuti pramuka. Banyak siswa yang mengikuti paduan suara adalah ...",
+      "pilihan": {
+        "A": "1 orang",
+        "B": "2 orang",
+        "C": "3 orang",
+        "D": "4 orang",
+        "E": "Tidak dapat ditentukan"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 5 · Pola 6: Satu orang, beberapa atribut · Mudah Maksud soal Hitung berapa siswa yang ikut paduan suara. Ingat, setiap siswa ikut tepat dua kegiatan, berarti setiap siswa tidak ikut tepat satu kegiatan. Diketahui • Setiap siswa ikut 2 dari 3 kegiatan • Gita, Hana ikut futsal • Ilham tidak futsal • Joni tidak paduan suara • Pramuka = 3 orang Ditanya: banyak siswa yang ikut paduan suara. Penyelesaian\n1. Ilham tidak ikut futsal, jadi dua kegiatannya paduan suara dan pramuka. Joni tidak ikut paduan suara, jadi Joni ikut futsal dan pramuka.\n2. Pramuka harus tepat 3 orang. Ilham dan Joni sudah 2, jadi tepat satu dari Gita dan Hana ikut pramuka. Yang satu lagi ikut paduan suara (kegiatan keduanya selain futsal).\nSiswa | Futsal | Paduan suara | Pramuka\n| | salah satu | salah satu\n| | salah satu | salah satu\nIlham ✗ ✓ ✓ Joni ✓ ✗ ✓ Jumlah 3 2 3\n3. Siapa di antara Gita dan Hana yang ikut paduan suara memang belum pasti, tetapi jumlahnya pasti: Ilham ditambah satu orang = 2 orang. Penalaran Analitis · Paket 5 Atribut Jalan pintas: Jangan buru-buru memilih “tidak dapat ditentukan”. Orangnya bisa belum pasti, tetapi jumlahnya sudah pasti. ✓ Jawaban: B. 2 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai, yaitu Kiki, Lusi, Miko, Nina, dan Oki, masing-masing membawa satu jenis makanan yang berbeda untuk acara syukuran kantor, yaitu nasi kuning, lemper, risol, pisang goreng, dan kue lapis. Diketahui: (1) Kiki membawa lemper atau risol. (2) Lusi membawa nasi kuning. (3) Miko tidak membawa risol maupun kue lapis. (4) Nina tidak membawa kue lapis. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Kiki membawa risol.",
+        "B": "Miko membawa pisang goreng.",
+        "C": "Oki membawa kue lapis.",
+        "D": "Nina membawa lemper.",
+        "E": "Nina membawa pisang goreng. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Paket 5 Atribut Tingkat Sedang · Nomor 7–15"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 6 · Pola 5: Pasti benar, mungkin, pasti salah · Mudah Maksud soal Cari pernyataan yang benar pada semua susunan yang mungkin. Diketahui • Kiki = lemper atau risol • Lusi = nasi kuning • Miko ≠ risol, kue lapis • Nina ≠ kue lapis Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Lihat kolom kue lapis. Bukan Kiki (lemper/risol), bukan Lusi (nasi kuning), bukan Miko, bukan Nina. Jadi kue lapis pasti dibawa Oki.\n2. Sisa lemper, risol, dan pisang goreng untuk Kiki, Miko, dan Nina. Ternyata ada 3 susunan yang mungkin.\nSusunan | Kiki | Miko | Nina | Oki\n| | | | kue lapis\n| | | | kue lapis\n| | | | kue lapis\n3. Pernyataan tentang Kiki, Miko, dan Nina hanya benar di sebagian susunan, jadi hanya mungkin benar. Yang benar di semua susunan hanya Oki membawa kue lapis. Jalan pintas: Untuk soal pasti benar, cari dulu kolom atau baris yang hanya bisa diisi satu orang. Hasil seperti itu pasti benar di semua susunan. Penalaran Analitis · Paket 5 Atribut ✓ Jawaban: C. Oki membawa kue lapis.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima penyuluh pertanian, yaitu Andi, Bayu, Cindy, Dika, dan Erna, bertugas di lima kecamatan yang berbeda, yaitu Cibeber, Cilaku, Karangtengah, Sukaluyu, dan Warungkondang. Diketahui: (1) Andi tidak bertugas di Cibeber, Cilaku, maupun Sukaluyu. (2) Bayu bertugas di Sukaluyu atau Warungkondang. (3) Cindy bertugas di Cibeber atau Sukaluyu. (4) Dika tidak bertugas di Karangtengah, Warungkondang, maupun Cilaku. (5) Erna bertugas di Cilaku atau Karangtengah. Erna bertugas di Kecamatan ...",
+      "pilihan": {
+        "A": "Cilaku",
+        "B": "Cibeber",
+        "C": "Karangtengah",
+        "D": "Sukaluyu",
+        "E": "Warungkondang"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 7 · Pola 1: Pasangan satu atribut · Sedang Maksud soal Pasangkan penyuluh dengan kecamatan, lalu lihat kecamatan Erna. Diketahui • Andi = Karangtengah atau Warungkondang • Bayu = Sukaluyu atau Warungkondang • Cindy = Cibeber atau Sukaluyu • Dika = Cibeber atau Sukaluyu • Erna = Cilaku atau Karangtengah Ditanya: kecamatan Erna. Penyelesaian\n1. Ubah semua petunjuk menjadi daftar pilihan setiap orang. Petunjuk “tidak di tiga kecamatan” berarti tinggal dua pilihan.\n2. Cindy dan Dika sama-sama hanya bisa Cibeber atau Sukaluyu. Jadi dua kecamatan itu pasti habis untuk mereka berdua.\n3. Akibatnya Bayu tidak bisa Sukaluyu, jadi Bayu di Warungkondang. Andi tidak bisa Warungkondang lagi, jadi Andi di Karangtengah. Erna tidak bisa Karangtengah, jadi Erna di Cilaku.\nNama | Pilihan awal | Hasil\n| | Cibeber / Sukaluyu\n| | Cibeber / Sukaluyu\nBayu Sukaluyu / Warungkondang Warungkondang Andi Karangtengah / Warungkondang Karangtengah Erna Cilaku / Karangtengah Cilaku Penalaran Analitis · Paket 5 Atribut Jalan pintas: Cari dua orang yang pilihannya persis sama (dua pilihan yang sama). Dua kecamatan itu langsung tertutup untuk orang lain, lalu jawabannya mengalir berantai. ✓ Jawaban: A. Cilaku",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat pelamar PPPK, yaitu Fajar, Gilang, Hesti, dan Ira, melamar formasi yang berbeda (guru, perawat, penyuluh, dan pranata komputer) dan berasal dari kabupaten yang berbeda (Garut, Kudus, Sleman, dan Bantul). Diketahui: (1) Pelamar formasi perawat berasal dari Kudus. (2) Fajar melamar formasi guru. (3) Hesti tidak berasal dari Kudus maupun Garut. (4) Gilang berasal dari Sleman. Pelamar formasi perawat adalah ...",
+      "pilihan": {
+        "A": "Hesti dari Kudus",
+        "B": "Ira dari Garut",
+        "C": "Gilang dari Kudus",
+        "D": "Fajar dari Kudus",
+        "E": "Ira dari Kudus © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 8 · Pola 2: Dua atribut sekaligus · Sedang Maksud soal Cari siapa pelamar perawat. Petunjuk (1) memberi tahu asalnya, jadi cukup cari siapa yang berasal dari Kudus. Diketahui • perawat ↔ Kudus • Fajar = guru • Hesti ≠ Kudus, Garut • Gilang = Sleman Ditanya: pelamar perawat dan asalnya. Penyelesaian\n1. Hesti bukan Kudus, bukan Garut, dan Sleman milik Gilang. Jadi Hesti dari Bantul.\n2. Sisa Garut dan Kudus untuk Fajar dan Ira. Pelamar dari Kudus adalah perawat, padahal Fajar guru. Jadi Fajar bukan dari Kudus. Fajar dari Garut, Ira dari Kudus.\n3. Ira dari Kudus, maka Ira pelamar perawat. Nama Kabupaten Formasi Gilang Sleman belum pasti Hesti\nBantul |\nGarut |\nKudus | perawat\nFajar Ira Jalan pintas: Petunjuk penghubung dipakai dua arah: Fajar guru, berarti Fajar bukan perawat, berarti Fajar bukan dari Kudus. Penalaran Analitis · Paket 5 Atribut ✓ Jawaban: E. Ira dari Kudus",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh peserta Latsar, yaitu Hani, Ika, Jaka, Kadek, Lia, Mega, dan Nisa, dibagi menjadi tiga kelompok diskusi. Kelompok 1 beranggotakan 3 orang, sedangkan Kelompok 2 dan Kelompok 3 masing-masing 2 orang. Diketahui: (1) Hani dan Ika berada dalam satu kelompok. (2) Jaka berada di Kelompok 2. (3) Kadek tidak satu kelompok dengan Jaka. (4) Lia tidak berada di Kelompok 1. (5) Mega dan Nisa tidak satu kelompok. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Kadek berada di Kelompok 1.",
+        "B": "Lia satu kelompok dengan Jaka.",
+        "C": "Mega berada di Kelompok 3.",
+        "D": "Hani berada di Kelompok 1.",
+        "E": "Nisa satu kelompok dengan Kadek."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 9 · Pola 3: Pembagian kelompok · Sedang Maksud soal Cari pernyataan yang benar di semua pembagian kelompok yang mungkin. Diketahui • Kel. 1 = 3 orang, Kel. 2 = 2 orang, Kel. 3 = 2 orang • Hani dan Ika satu kelompok • Jaka = Kel. 2 • Kadek beda kelompok dengan Jaka • Lia ≠ Kel. 1 • Mega dan Nisa beda kelompok Ditanya: pernyataan yang benar di semua pembagian. Penyelesaian\n1. Hani dan Ika butuh dua tempat dalam satu kelompok. Kelompok 2 tinggal satu tempat (sudah ada Jaka), jadi mereka di Kelompok 1 atau Kelompok 3.\n2. Coba Hani dan Ika di Kelompok 3. Kelompok 3 langsung penuh. Lia bukan Kelompok 1, jadi Lia ke Kelompok 2 bersama Jaka, dan Kelompok 2 penuh. Sisa Kadek, Mega, dan Nisa masuk Kelompok 1. Padahal Mega dan Nisa tidak boleh satu kelompok. Kemungkinan ini gugur.\nCoba | Kel. 1 (3) | Kel. 2 (2) | Kel. 3 (2) | Hasil\n| Kadek, Mega, Nisa | Jaka, Lia Hani, Ika | | gugur\n3. Jadi Hani dan Ika pasti di Kelompok 1. Pilihan lain hanya benar di sebagian pembagian. Contohnya, Kadek bisa di Kelompok 1 atau Kelompok 3, dan Lia bisa di Kelompok 2 atau Kelompok 3. Jalan pintas: Untuk pasangan yang harus bersama, cek kelompok mana yang masih punya dua tempat kosong. Kalau ada dua kemungkinan, coba salah satunya sampai ketemu pelanggaran. Penalaran Analitis · Paket 5 Atribut ✓ Jawaban: D. Hani berada di Kelompok 1.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima relawan bencana, yaitu Kamal, Laras, Mira, Nando, dan Opik, dibagi ke dua pos. Pos Kesehatan diisi 3 orang dan Pos Logistik diisi 2 orang. Diketahui: (1) Kamal dan Laras tidak bertugas di pos yang sama. (2) Jika Mira bertugas di Pos Kesehatan, maka Nando bertugas di Pos Logistik. (3) Opik bertugas di Pos Kesehatan. Jika Nando bertugas di Pos Kesehatan, pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Mira bertugas di Pos Logistik.",
+        "B": "Kamal bertugas di Pos Kesehatan.",
+        "C": "Laras bertugas di Pos Logistik.",
+        "D": "Opik satu pos dengan Mira.",
+        "E": "Kamal satu pos dengan Nando. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 10 · Pola 4: Ketentuan bersyarat · Sedang Maksud soal Ada syarat tambahan: Nando di Pos Kesehatan. Dengan syarat itu, cari pernyataan yang pasti benar. Diketahui • Kesehatan = 3 orang, Logistik = 2 orang • Kamal dan Laras beda pos • jika Mira di Kesehatan, maka Nando di Logistik • Opik = Kesehatan • syarat tambahan: Nando = Kesehatan Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Petunjuk (2): jika Mira di Kesehatan, Nando di Logistik. Sekarang Nando justru di Kesehatan. Dibalik: Mira pasti tidak di Kesehatan, jadi Mira di Logistik (Pola 4).\n2. Kesehatan sudah berisi Opik dan Nando, tersisa 1 tempat. Logistik berisi Mira, tersisa 1 tempat. Kamal dan Laras harus berpisah, jadi satu ke Kesehatan dan satu ke Logistik. Siapa ke mana belum pasti. Pos (kapasitas) Anggota Keterangan Kesehatan (3) Opik, Nando, ~Kamal/Laras satu tempat untuk Kamal atau Laras Logistik (2) Mira, ~Kamal/Laras Mira pasti di sini\n3. Pernyataan tentang Kamal dan Laras hanya mungkin, karena keduanya masih bisa bertukar pos. Opik satu pos dengan Mira pasti salah. Yang pasti benar: Mira di Pos Logistik. Jalan pintas: Kalau bagian “maka” tidak terjadi, bagian “jika” juga tidak terjadi. Ini cara tercepat membaca syarat tambahan. Penalaran Analitis · Paket 5 Atribut ✓ Jawaban: A. Mira bertugas di Pos Logistik.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat pegawai, yaitu Oscar, Putri, Qori, dan Reza, mengikuti diklat di kota yang berbeda (Bogor, Bekasi, Depok, dan Tangerang) dan berangkat dengan kendaraan yang berbeda (KRL, bus, motor, dan mobil). Diketahui: (1) Pegawai yang mengikuti diklat di Bogor berangkat naik KRL. (2) Oscar tidak naik KRL. (3) Putri mengikuti diklat di Depok. (4) Qori berangkat naik motor. (5) Reza tidak mengikuti diklat di Tangerang. Pernyataan berikut yang pasti salah adalah ...",
+      "pilihan": {
+        "A": "Oscar mengikuti diklat di Tangerang.",
+        "B": "Putri berangkat naik bus.",
+        "C": "Qori mengikuti diklat di Bogor.",
+        "D": "Oscar berangkat naik mobil.",
+        "E": "Qori mengikuti diklat di Bekasi."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 11 · Pola 5: Pasti benar, mungkin, pasti salah · Sedang Maksud soal Cari pernyataan yang tidak mungkin terjadi pada susunan mana pun. Diketahui • Bogor ↔ KRL • Oscar ≠ KRL • Putri = Depok • Qori = motor • Reza ≠ Tangerang Ditanya: pernyataan yang salah di semua susunan. Penyelesaian\n1. Siapa yang ke Bogor? Orang itu pasti naik KRL. Oscar tidak naik KRL, Qori naik motor, dan Putri ke Depok. Jadi Reza ke Bogor dan naik KRL.\n2. Sisa Bekasi dan Tangerang untuk Oscar dan Qori (dua kemungkinan). Sisa bus dan mobil untuk Oscar dan Putri (dua kemungkinan).\nNama | Kota | Kendaraan\n| Bogor | KRL\n| | bus / mobil\n| Bekasi / Tangerang | bus / mobil\n| Bekasi / Tangerang |\n3. Pernyataan lain masih bisa terjadi. Qori ke Bogor tidak mungkin, karena Bogor sudah pasti milik Reza (dan Qori naik motor, bukan KRL). Jalan pintas: Petunjuk “pegawai di Bogor naik KRL” bisa dipakai untuk mencoret: siapa pun yang tidak naik KRL pasti bukan ke Bogor. Penalaran Analitis · Paket 5 Atribut ✓ Jawaban: C. Qori mengikuti diklat di Bogor.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai baru, yaitu Hasna, Irfan, Jovan, Kezia, dan Lutfi, berasal dari kota yang berbeda (Medan, Bandung, Makassar, Surabaya, dan Palembang) dan menduduki jabatan yang berbeda (Analis, Arsiparis, Auditor, Pranata Komputer, dan Penyuluh). Diketahui: (1) Hasna tidak berasal dari Medan, Makassar, maupun Palembang. (2) Pegawai dari Bandung adalah Jovan atau Kezia. (3) Irfan menjabat sebagai Auditor. (4) Pegawai dari Surabaya bukan Analis. (5) Pegawai dari Medan menjabat sebagai Penyuluh. (6) Kezia bukan Arsiparis dan bukan Analis. (7) Arsiparis berasal dari Palembang. Jabatan pegawai yang berasal dari Bandung adalah ...",
+      "pilihan": {
+        "A": "Penyuluh",
+        "B": "Analis",
+        "C": "Pranata Komputer",
+        "D": "Auditor",
+        "E": "Arsiparis © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 12 · Pola 2: Dua atribut sekaligus · Sedang Maksud soal Tentukan kota dan jabatan setiap pegawai, lalu lihat jabatan pegawai dari Bandung. Diketahui • Hasna ≠ Medan, Makassar, Palembang • Bandung = Jovan atau Kezia • Irfan = Auditor • Surabaya ≠ Analis • Medan ↔ Penyuluh • Kezia ≠ Arsiparis, Analis • Arsiparis ↔ Palembang Ditanya: jabatan pegawai dari Bandung. Penyelesaian\n1. Mulai dari Hasna, karena pilihannya paling sedikit: tinggal Bandung atau Surabaya. Bandung milik Jovan atau Kezia, jadi Hasna dari Surabaya.\n2. Jabatan Hasna: bukan Analis (orang Surabaya bukan Analis), bukan Penyuluh (milik orang Medan), bukan Arsiparis (milik orang Palembang), bukan Auditor (milik Irfan). Jadi Hasna Pranata Komputer.\n3. Kezia bukan Arsiparis, bukan Analis, dan Auditor serta Pranata Komputer sudah terisi. Jadi Kezia Penyuluh, berarti Kezia dari Medan. Akibatnya Bandung milik Jovan. Penalaran Analitis · Paket 5 Atribut\n4. Sisa Makassar dan Palembang untuk Irfan dan Lutfi. Orang Palembang adalah Arsiparis, padahal Irfan Auditor. Jadi Irfan dari Makassar, Lutfi dari Palembang (Arsiparis). Jabatan yang tersisa untuk Jovan adalah Analis. Nama Kota Jabatan Hasna Surabaya Pranata Komputer Kezia Medan Penyuluh Jovan Bandung Analis Irfan Makassar Auditor Lutfi Palembang Arsiparis Jalan pintas: Cari orang dengan pilihan paling sedikit (Hasna), lalu ikuti rantai kota → jabatan → kota. Soal dua atribut hampir selalu terbuka dari satu orang. ✓ Jawaban: B. Analis",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima pegawai, yaitu Sari, Tono, Umi, Vina, dan Wawan, masing-masing mendapat satu laptop dinas dengan warna yang berbeda, yaitu hitam, putih, abu-abu, biru, dan merah. Diketahui: (1) Sari tidak mendapat laptop hitam maupun putih. (2) Tono mendapat laptop biru atau merah. (3) Umi mendapat laptop hitam atau abu-abu. (4) Vina tidak mendapat laptop merah. Jika Wawan mendapat laptop hitam, pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Sari mendapat laptop biru.",
+        "B": "Tono mendapat laptop merah.",
+        "C": "Umi mendapat laptop hitam.",
+        "D": "Vina mendapat laptop biru.",
+        "E": "Vina mendapat laptop putih."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 13 · Pola 4: Ketentuan bersyarat · Sedang Maksud soal Tambahkan syarat Wawan = hitam, lalu cari pernyataan yang benar di semua susunan. Diketahui • Sari ≠ hitam, putih • Tono = biru atau merah • Umi = hitam atau abu-abu • Vina ≠ merah • syarat tambahan: Wawan = hitam Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Wawan hitam, jadi Umi tidak bisa hitam. Umi mendapat abu-abu. Penalaran Analitis · Paket 5 Atribut\n2. Sari bukan hitam, bukan putih, dan abu-abu milik Umi. Sari tinggal biru atau merah. Tono juga biru atau merah. Jadi biru dan merah habis untuk Sari dan Tono.\n3. Sisa putih untuk Vina. Siapa di antara Sari dan Tono yang mendapat biru belum pasti. Nama Warna Status Wawan hitam syarat Umi abu-abu pasti Sari\nbiru / merah |\nbiru / merah |\nputih | pasti\nTono Vina Jalan pintas: Setelah syarat tambahan, cari dua orang yang berbagi dua warna yang sama (Sari dan Tono). Orang di luar pasangan itu biasanya langsung pasti. ✓ Jawaban: E. Vina mendapat laptop putih.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam siswa, yaitu Asri, Bela, Cahya, Dani, Elsa, dan Fajar, akan dipasangkan menjadi tiga pasangan untuk lomba debat. Diketahui: (1) Asri tidak berpasangan dengan Bela. (2) Cahya berpasangan dengan Dani atau Elsa. (3) Fajar tidak berpasangan dengan Dani. Pasangan berikut yang tidak mungkin terbentuk adalah ...",
+      "pilihan": {
+        "A": "Asri dan Dani",
+        "B": "Bela dan Fajar",
+        "C": "Asri dan Fajar",
+        "D": "Dani dan Elsa",
+        "E": "Bela dan Elsa © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 14 · Pola 3: Pembagian kelompok · Sedang Maksud soal Cari pasangan yang tidak muncul di pembagian mana pun. Diketahui • 3 pasangan dari 6 siswa • Asri ≠ pasangan Bela • pasangan Cahya = Dani atau Elsa • Fajar ≠ pasangan Dani Ditanya: pasangan yang tidak mungkin. Penyelesaian\n1. Petunjuk (2) mengunci salah satu dari Dani atau Elsa untuk Cahya. Akibatnya Dani dan Elsa tidak mungkin berpasangan, karena salah satunya pasti sudah dipakai Cahya. Penalaran Analitis · Paket 5 Atribut\n2. Cek pilihan lain dengan menulis semua pembagian yang mungkin. Pembagian Pasangan 1 Pasangan 2 Pasangan 3 1 Cahya–Elsa Asri–Dani Bela–Fajar 2 Cahya–Elsa Asri–Fajar Bela–Dani 3 Cahya–Dani Asri–Elsa Bela–Fajar 4 Cahya–Dani Asri–Fajar Bela–Elsa\n3. Pasangan lain pada pilihan jawaban muncul di tabel. Pasangan Dani–Elsa tidak pernah muncul. Jalan pintas: Kalau seseorang harus berpasangan dengan X atau Y, maka X dan Y tidak mungkin berpasangan satu sama lain. ✓ Jawaban: D. Dani dan Elsa",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima operator, yaitu Gani, Hilda, Ivan, Jessi, dan Kurnia, masing-masing menguasai satu atau dua aplikasi dari tiga aplikasi, yaitu Excel, Canva, dan SPSS. Diketahui: (1) Setiap operator yang menguasai SPSS juga menguasai Excel. (2) Gani dan Hilda hanya menguasai Canva. (3) Ivan menguasai dua aplikasi, salah satunya Canva. (4) Jessi tidak menguasai Canva. (5) Tepat tiga operator menguasai Excel. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Jessi menguasai SPSS.",
+        "B": "Kurnia menguasai Excel.",
+        "C": "Tepat dua operator menguasai Canva.",
+        "D": "Kurnia menguasai Canva.",
+        "E": "Ivan menguasai SPSS. Tingkat Sulit · Nomor 16–20"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 15 · Pola 6: Satu orang, beberapa atribut · Sedang Maksud soal Isi tabel ya/tidak untuk setiap operator, lalu cari pernyataan yang benar di semua kemungkinan. Diketahui • Setiap orang 1 atau 2 aplikasi • SPSS → pasti Excel • Gani, Hilda = Canva saja • Ivan = 2 aplikasi, termasuk Canva • Jessi tidak Canva • Excel = tepat 3 orang Ditanya: pernyataan yang pasti benar. Penalaran Analitis · Paket 5 Atribut Penyelesaian\n1. Ivan: dua aplikasi, salah satunya Canva. Aplikasi keduanya bukan SPSS, karena SPSS harus bersama Excel (jadi butuh tiga aplikasi). Jadi Ivan menguasai Canva dan Excel.\n2. Jessi tidak menguasai Canva, jadi Jessi menguasai Excel (sendiri atau bersama SPSS). Kalau Jessi hanya SPSS, ia melanggar petunjuk (1).\n3. Excel harus tepat 3 orang. Gani dan Hilda tidak, Ivan dan Jessi ya. Orang ketiga pasti Kurnia. Operator Excel Canva SPSS Gani ✗ ✓ ✗ Hilda ✗ ✓ ✗ Ivan ✓ ✓ ✗ Jessi\n| | bisa ya/tidak\n✓ | bisa ya/tidak | bisa ya/tidak\n3 | |\nKurnia Jumlah\n4. Kurnia menguasai Excel di semua kemungkinan. Canva paling sedikit 3 orang, jadi “tepat dua operator menguasai Canva” salah. Jessi menguasai SPSS dan Kurnia menguasai Canva masih mungkin, sedangkan Ivan pasti tidak menguasai SPSS. Jalan pintas: Untuk petunjuk jumlah (“tepat tiga orang”), hitung dulu yang sudah pasti ya dan pasti tidak. Sisanya langsung terlihat. ✓ Jawaban: B. Kurnia menguasai Excel. Penalaran Analitis · Paket 5 Atribut",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          32,
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima peserta Latsar, yaitu Aldo, Bunga, Ciko, Dinar, dan Elang, berasal dari lima instansi yang berbeda (BPS, BPN, BKN, Bappenas, dan BMKG) dan mengambil topik aktualisasi yang berbeda (pelayanan, arsip, digitalisasi, kepegawaian, dan keuangan). Diketahui: (1) Peserta dari BPS mengambil topik digitalisasi. (2) Aldo berasal dari BKN atau BMKG. (3) Bunga mengambil topik arsip. (4) Peserta dari BPN tidak mengambil topik pelayanan maupun keuangan. (5) Ciko tidak berasal dari BPS maupun BPN. (6) Dinar berasal dari Bappenas. (7) Elang tidak mengambil topik kepegawaian. (8) Peserta dari BMKG mengambil topik keuangan. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Elang mengambil topik digitalisasi.",
+        "B": "Aldo berasal dari BKN.",
+        "C": "Ciko mengambil topik keuangan.",
+        "D": "Dinar mengambil topik pelayanan.",
+        "E": "Aldo mengambil topik kepegawaian. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 16 · Pola 2: Dua atribut sekaligus · Sulit Maksud soal Petunjuknya tidak cukup untuk satu susunan. Cari bagian yang sudah pasti, lalu cocokkan dengan pilihan. Diketahui • BPS ↔ digitalisasi • Aldo = BKN atau BMKG • Bunga = arsip • BPN ≠ pelayanan, keuangan • Ciko ≠ BPS, BPN • Dinar = Bappenas • Elang ≠ kepegawaian • BMKG ↔ keuangan Ditanya: pernyataan yang benar di semua susunan. Penyelesaian\n1. Siapa dari BPS? Bukan Aldo (BKN/BMKG), bukan Ciko, bukan Dinar (Bappenas). Bunga juga bukan, karena peserta BPS mengambil digitalisasi sedangkan Bunga mengambil arsip. Jadi Elang dari BPS dan mengambil digitalisasi.\n2. Instansi Bunga: bukan BMKG (karena peserta BMKG mengambil keuangan). Ciko hanya bisa BKN atau BMKG, Aldo juga BKN atau BMKG. Jadi BKN dan BMKG habis untuk Aldo dan Ciko, dan Bunga dari BPN. Penalaran Analitis · Paket 5 Atribut\n3. Yang dari BMKG (Aldo atau Ciko) mengambil keuangan. Topik pelayanan dan kepegawaian tersisa untuk Dinar dan yang dari BKN, tanpa petunjuk lain. Jadi ada 4 susunan.\nNama | Instansi | Topik\n| BPS | digitalisasi\n| BPN |\n| | pelayanan / kepegawaian\n| BKN / BMKG | keuangan jika BMKG\n| BKN / BMKG | keuangan jika BMKG\n4. Pernyataan tentang Aldo, Ciko, dan Dinar bergantung pada susunan, jadi hanya mungkin. Yang pasti benar: Elang mengambil digitalisasi. Jalan pintas: Petunjuk penghubung (BPS ↔ digitalisasi, BMKG ↔ keuangan) paling ampuh untuk mencoret. Orang yang topiknya sudah diketahui langsung tidak bisa masuk instansi yang terhubung dengan topik lain. ✓ Jawaban: A. Elang mengambil topik digitalisasi. Penalaran Analitis · Paket 5 Atribut",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          34,
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima penerjemah, yaitu Aulia, Bastian, Cahyani, Dodit, dan Erika, masing-masing menguasai tepat satu bahasa Asia (Jepang, Korea, Mandarin, atau Arab) dan tepat satu bahasa Eropa (Inggris, Prancis, atau Jerman). Diketahui: (1) Hanya satu orang yang menguasai bahasa Mandarin. (2) Aulia dan Dodit menguasai bahasa Prancis, tetapi tidak menguasai bahasa Mandarin. (3) Bahasa Korea hanya dikuasai oleh penerjemah yang juga menguasai bahasa Prancis. (4) Cahyani tidak menguasai bahasa Jepang maupun Arab. (5) Bastian dan Erika menguasai bahasa Asia yang sama. (6) Erika menguasai bahasa Jerman. Penerjemah yang menguasai bahasa Mandarin adalah ...",
+      "pilihan": {
+        "A": "Erika",
+        "B": "Aulia",
+        "C": "Cahyani",
+        "D": "Dodit",
+        "E": "Bastian"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 17 · Pola 6: Satu orang, beberapa atribut · Sulit Maksud soal Cari satu-satunya penerjemah yang menguasai Mandarin. Diketahui • Mandarin = tepat 1 orang • Aulia, Dodit: Prancis, bukan Mandarin • Korea → pasti Prancis • Cahyani ≠ Jepang, Arab • Bastian dan Erika: bahasa Asia sama • Erika = Jerman Ditanya: penguasa bahasa Mandarin. Penyelesaian\n1. Mandarin hanya dikuasai satu orang. Bastian dan Erika menguasai bahasa Asia yang sama, jadi bahasa mereka pasti bukan Mandarin. Kalau Mandarin, berarti ada dua orang.\n2. Aulia dan Dodit juga bukan Mandarin (disebut langsung). Kandidat yang tersisa hanya Cahyani. Nama Mandarin? Alasan Aulia ✗ disebut langsung Dodit ✗ disebut langsung Bastian ✗ bahasanya sama dengan Erika Erika ✗ bahasanya sama dengan Bastian Cahyani ✓ satu-satunya sisa\n3. Cek: Cahyani bukan Jepang dan bukan Arab, jadi bahasanya Korea atau Mandarin. Karena harus ada tepat satu orang yang menguasai Mandarin dan hanya Cahyani yang mungkin, Cahyani menguasai Mandarin. Penalaran Analitis · Paket 5 Atribut Jalan pintas: Kata “hanya satu orang” adalah kuncinya. Orang yang berbagi bahasa dengan orang lain otomatis gugur. Petunjuk tentang Korea dan bahasa Eropa tidak perlu dipakai. ✓ Jawaban: C. Cahyani",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh atlet bulu tangkis, yaitu Arya, Bagus, Cakra, Dewa, Eko, Fadli, dan Gilang, dibagi menjadi dua tim. Tim A terdiri atas 4 orang dan Tim B terdiri atas 3 orang. Diketahui: (1) Arya dan Bagus berada dalam satu tim. (2) Cakra dan Dewa tidak berada dalam satu tim. (3) Jika Eko masuk Tim A, maka Fadli masuk Tim B. Banyak cara pembagian tim yang mungkin adalah ...",
+      "pilihan": {
+        "A": "4 cara",
+        "B": "6 cara",
+        "C": "8 cara",
+        "D": "9 cara",
+        "E": "12 cara © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Paket 5 Atribut"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Pola 3: Pembagian kelompok · Sulit Maksud soal Hitung semua cara membagi tujuh atlet ke Tim A (4 orang) dan Tim B (3 orang) tanpa melanggar ketentuan. Diketahui • Tim A = 4 orang, Tim B = 3 orang • Arya dan Bagus satu tim • Cakra dan Dewa beda tim • jika Eko di A, maka Fadli di B Ditanya: banyak cara pembagian. Penyelesaian\n1. Cakra dan Dewa pasti terpisah, jadi setiap tim mendapat satu dari mereka. Arya– Bagus satu blok berisi dua orang.\n2. Coba blok Arya–Bagus di Tim B. Tim B penuh: Arya, Bagus, dan satu dari Cakra/ Dewa. Tim A berisi satu dari Cakra/Dewa ditambah Eko, Fadli, dan Gilang. Eko dan Fadli sama-sama di Tim A, melanggar petunjuk (3). Jadi blok Arya–Bagus pasti di Tim A.\nCoba | Tim A (4) | Tim B (3) | Hasil\n| Cakra/Dewa, Eko, Fadli, Gilang | Arya, Bagus, Cakra/ Dewa | gugur\nPenalaran Analitis · Paket 5 Atribut\n3. Tim A: Arya, Bagus, satu dari Cakra/Dewa (2 pilihan), dan satu dari Eko, Fadli, Gilang (3 pilihan). Kalau yang dipilih Eko, Fadli ada di Tim B, jadi petunjuk (3) aman. Semua pilihan sah. Kursi di Tim A Pilihan Banyak Arya, Bagus pasti 1 satu dari Cakra/Dewa Cakra atau Dewa 2 satu dari sisa Eko, Fadli, atau Gilang 3 Total 2 × 3 6\n4. Banyak cara pembagian = 2 × 3 = 6. Jalan pintas: Tentukan dulu letak blok dan pasangan yang harus terpisah, baru hitung pilihan kursi yang tersisa lalu kalikan. ✓ Jawaban: B. 6 cara",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Dari tujuh pegawai, yaitu Hamid, Ina, Jefri, Kania, Lukman, Maya, dan Nanda, akan dipilih empat orang untuk menjadi tim pengadaan barang. Diketahui: (1) Hamid dan Ina tidak boleh terpilih bersama. (2) Jika Jefri terpilih, maka Kania juga terpilih. (3) Lukman dan Maya tidak boleh terpilih bersama. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Nanda terpilih.",
+        "B": "Jefri terpilih.",
+        "C": "Hamid dan Lukman terpilih.",
+        "D": "Ina tidak terpilih.",
+        "E": "Kania terpilih."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 19 · Pola 4: Ketentuan bersyarat · Sulit Maksud soal Cari pernyataan yang benar pada setiap tim empat orang yang memenuhi ketentuan. Diketahui • Pilih 4 dari 7 orang • Hamid dan Ina tidak bersama • jika Jefri, maka Kania • Lukman dan Maya tidak bersama Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Coba bayangkan Kania tidak terpilih. Menurut petunjuk (2) dibalik (kontraposisi), Jefri juga tidak terpilih. Calon yang tersisa: Hamid, Ina, Lukman, Maya, Nanda. Penalaran Analitis · Paket 5 Atribut\n2. Dari pasangan Hamid–Ina paling banyak terpilih 1 orang. Dari pasangan Lukman– Maya juga paling banyak 1 orang. Ditambah Nanda, paling banyak hanya 3 orang, padahal tim butuh 4. Jadi Kania tidak mungkin ditinggalkan. Kelompok calon Paling banyak terpilih Hamid / Ina 1 Lukman / Maya 1 Nanda 1 Total tanpa Kania dan Jefri 3 (kurang dari 4)\n3. Kania pasti terpilih. Pilihan lain bisa benar atau salah. Contohnya tim Kania, Jefri, Hamid, Lukman memenuhi ketentuan, padahal di tim itu Nanda tidak terpilih dan Ina tidak terpilih. Tim Kania, Ina, Maya, Nanda juga sah, padahal Jefri tidak terpilih dan Ina terpilih. Jalan pintas: Untuk soal memilih anggota, hitung kursi maksimal dari pasangan yang saling melarang. Kalau kursinya tidak cukup tanpa seseorang, orang itu pasti terpilih. ✓ Jawaban: E. Kania terpilih. Penalaran Analitis · Paket 5 Atribut",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38,
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-5-ATRIBUT-DAN-PENGELOMPOKAN-20-SO-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima mahasiswa magang, yaitu Rafi, Sinta, Tegar, Ulya, dan Vino, ditempatkan di lima dinas yang berbeda, yaitu Dinkes, Dishub, Disdik, Dinsos, dan Disnaker. Mereka juga dibagi ke sesi pagi (3 orang) dan sesi siang (2 orang). Diketahui: (1) Mahasiswa yang magang di Dinkes masuk sesi pagi. (2) Rafi dan Sinta masuk sesi yang berbeda. (3) Tegar magang di Dishub atau Dinsos. (4) Ulya masuk sesi siang dan tidak magang di Disdik. (5) Mahasiswa yang magang di Disnaker masuk sesi yang sama dengan Vino. (6) Sinta magang di Disdik. Pernyataan berikut yang mungkin benar adalah ...",
+      "pilihan": {
+        "A": "Sinta masuk sesi pagi.",
+        "B": "Tegar magang di Dinkes.",
+        "C": "Ulya magang di Dinkes.",
+        "D": "Ulya magang di Dishub.",
+        "E": "Rafi masuk sesi siang. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 20 · Pola 5: Pasti benar, mungkin, pasti salah · Sulit Maksud soal Cari satu-satunya pernyataan yang bisa terjadi. Empat pilihan lain pasti salah. Diketahui • Pagi = 3 orang, siang = 2 orang • Dinkes → pagi • Rafi dan Sinta beda sesi • Tegar = Dishub atau Dinsos • Ulya = siang, Ulya ≠ Disdik • Disnaker sesinya sama dengan Vino • Sinta = Disdik Ditanya: pernyataan yang mungkin benar. Penyelesaian\n1. Sesi siang hanya 2 orang. Ulya sudah siang. Rafi dan Sinta beda sesi, jadi salah satunya siang. Siang penuh, sehingga Tegar dan Vino pasti pagi.\n2. Dinas Ulya: bukan Disdik (milik Sinta), bukan Dinkes (Dinkes harus pagi), bukan Disnaker (sesinya harus sama dengan Vino, yaitu pagi). Jadi Ulya di Dishub atau Dinsos. Tegar juga Dishub atau Dinsos, jadi dua dinas itu habis untuk Tegar dan Ulya.\n3. Rafi tinggal Dinkes atau Disnaker. Keduanya harus pagi, jadi Rafi pagi dan Sinta siang.\nNama | Dinas | Sesi\n| | siang\n| Dishub / Dinsos |\n| Dishub / Dinsos | pagi\n| Dinkes / Disnaker | pagi\n| Dinkes / Disnaker | pagi\nPenalaran Analitis · Paket 5 Atribut\n4. Cek pilihan: Sinta pagi salah, Tegar di Dinkes salah, Ulya di Dinkes salah, Rafi siang salah. Ulya di Dishub bisa terjadi. Jalan pintas: Hitung kapasitas sesi lebih dulu. Sesi siang yang hanya 2 orang langsung mengunci siapa saja yang pagi. ✓ Jawaban: D. Ulya magang di Dishub. Penalaran Analitis · Paket 5 Atribut Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40,
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

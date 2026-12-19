@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-perbandingan-kuantitatif-paket-3-senilai-berbalik-dan-kece",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 25,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-001",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah mesin pencetak brosur mencetak 240 lembar dalam 6 menit dengan kecepatan tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak lembar dalam 4 menit | 150 lembar",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋= 2𝑌",
+        "D": "16𝑋= 15𝑌",
+        "E": "𝑋−𝑌= 10"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 1 · Pola 5 · Mudah Maksud soal: Kalau menit bertambah, lembar ikut bertambah, dan sebaliknya (senilai). Diketahui: • 6 menit →240 lembar Penyelesaian:\n1) Susun sejajar: menit dengan menit, lembar den- gan lembar. 6 menit → 240 lembar 4 menit → 𝑋\n2) Senilai: hasil untuk 1 menit dikali 4. Tulis dalam satu pecahan, lalu coret. 𝑋= 40 \b\b 240 × 4 \u00016 1 (dibagi 6) = 40 × 4 = 160\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 160 𝑌= 150 Cek opsi: A. 𝑋< 𝑌 160 > 150 ✗ B. 𝑋= 𝑌 160 > 150 ✗ C. 𝑋= 2𝑌 𝑋= 160, 2𝑌= 300 ✗ D. 16𝑋= 15𝑌 16𝑋= 2.560, 15𝑌= 2.250 ✗ E. 𝑋−𝑌= 10 𝑋−𝑌= 10 ✓ ✓Jawaban: E. 𝑋−𝑌= 10 Ingat: Senilai: sama-sama naik atau sama-sama tu- run.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-002",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Seorang penjahit memasang 84 kancing dalam 7 jam dengan kecepatan tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak kancing dalam 5 jam | 60 kancing",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "𝑋< 𝑌",
+        "C": "2𝑋= 𝑌",
+        "D": "3𝑋= 𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 5 · Mudah Maksud soal: Kalau jam bertambah, kancing ikut bertambah, dan sebaliknya (senilai). Diketahui: • 7 jam →84 kancing Penyelesaian:\n1) Susun sejajar: jam dengan jam, kancing dengan kancing. 7 jam → 84 kancing 5 jam → 𝑋\n2) Senilai: hasil untuk 1 jam dikali 5. Tulis dalam satu pecahan, lalu coret. 𝑋= 12 \u001a\u001a 84 × 5 \u00017 1 (dibagi 7) = 12 × 5 = 60\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 60 𝑌= 60 Cek opsi: A. 𝑋> 𝑌 60 = 60 ✗ B. 𝑋< 𝑌 60 = 60 ✗ C. 2𝑋= 𝑌 2𝑋= 120, 𝑌= 60 ✗ D. 3𝑋= 𝑌 3𝑋= 180, 𝑌= 60 ✗ E. 𝑋= 𝑌 60 = 60 ✓ ✓Jawaban: E. 𝑋= 𝑌 Ingat: Senilai: sama-sama naik atau sama-sama tu- run. Perbandingan Kuantitatif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-003",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah bus dengan kecepatan tetap 60 km/- jam menempuh perjalanan dalam 4 jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLama perjalanan jika kecepatannya 80 km/jam (jam) | 3 jam",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋−𝑌= 2",
+        "D": "𝑋= 2𝑌",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 3 · Pola 5 · Mudah Maksud soal: Kalau km/jam berubah, jam berubah ke arah sebaliknya (berbalik nilai). Diketahui: • 60 km/jam →4 jam Penyelesaian:\n1) Berbalik nilai: km/jam makin banyak, jam makin sedikit. Hasil kalinya selalu sama. 60 × 4 = 80 × 𝑋\n2) Pindahkan 80 ke bawah, lalu coret satu pasang demi satu pasang. 𝑋= 6\u00010 × 4 8\u00010 (coret satu nol) = 6 × 1 \u00014 \u00018 2 (dibagi 4) = 3/6 \u0001 \u00012 1 (dibagi 2) = 3\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 3 𝑌= 3 Cek opsi: A. 𝑋< 𝑌 3 = 3 ✗ B. 𝑋= 𝑌 3 = 3 ✓ C. 𝑋−𝑌= 2 𝑋−𝑌= 0 ✗ D. 𝑋= 2𝑌 𝑋= 3, 2𝑌= 6 ✗ E. 𝑋> 𝑌 3 = 3 ✗ ✓Jawaban: B. 𝑋= 𝑌 Ingat: Berbalik nilai: kalikan lurus, hasil kalinya tetap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-004",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Andi dapat mengecat sebuah ruangan sendirian dalam 6 jam, sedangkan Budi dalam 3 jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu yang diperlukan jika mereka bekerja bersama (jam) | 2 jam",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋< 𝑌",
+        "D": "3𝑋= 2𝑌",
+        "E": "2𝑋= 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 4 Perbandingan Kuantitatif · Paket 3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 4 · Pola 5 · Mudah Maksud soal: Kalau bekerja bersama, waktunya lebih cepat dari yang tercepat. Diketahui: • Andi: 6 jam • Budi: 3 jam Penyelesaian:\n1) Bayangkan pekerjaannya ada 6 bagian (keli- patan 6 dan 3).\n2) Per jam, Andi menyelesaikan ⁶ 6 = 1 bagian dan Budi ⁶ 3 = 2 bagian. bersama = 1 + 2 = 3 bagian per jam\n3) Waktu bersama. 𝑋= 6/3 = 2 jam\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 2 𝑌= 2 Cek opsi: A. 𝑋= 𝑌 2 = 2 ✓ B. 𝑋> 𝑌 2 = 2 ✗ C. 𝑋< 𝑌 2 = 2 ✗ D. 3𝑋= 2𝑌 3𝑋= 6, 2𝑌= 4 ✗ E. 2𝑋= 𝑌 2𝑋= 4, 𝑌= 2 ✗ ✓Jawaban: A. 𝑋= 𝑌 Ingat: Kerja bersama: hitung bagian per jam, lalu jum- lahkan. Bukan rata-rata waktu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-005",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Rina mengendarai mobil sejauh 150 km den- gan kecepatan tetap 60 km/jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu tempuh Rina | 2 jam 45 menit",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑋= 2𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "𝑌−𝑋= 15 menit",
+        "E": "10𝑋= 11𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 5 · Pola 6 · Mudah Maksud soal: Cari lama perjalanan, lalu samakan satuannya ke menit. Diketahui: • Jarak 150 km • Kecepatan 60 km/jam Penyelesaian:\n1) Waktu = jarak per kecepatan. Supaya langsung dalam menit, kalikan dengan 60. 𝑋= 150/60 × 60 menit\n2) Coret satu pasang demi satu pasang. 𝑋= 15\u00010 × 60 6\u00010 (coret satu nol) = 15 × 10 \u001a\u001a 60 \u00016 1 (dibagi 6) = 15 × 10 = 150\n3) Ubah Y ke menit: 2 × 60 + 45 = 165 menit.\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 150 𝑌= 165 Perbandingan Kuantitatif · Paket 3 Cek opsi: A. 𝑋= 𝑌 150 < 165 ✗ B. 𝑋= 2𝑌 𝑋= 150, 2𝑌= 330 ✗ C. 𝑋> 𝑌 150 < 165 ✗ D. 𝑌−𝑋= 15 menit 𝑌−𝑋= 15 menit ✓ E. 10𝑋= 11𝑌 10𝑋= 1.500, 11𝑌= 1.815 ✗ ✓Jawaban: D. 𝑌−𝑋= 15 menit Ingat: Waktu = jarak per kecepatan. 1 jam = 60 menit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-006",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah keran mengisi bak dengan 450 liter air dalam 9 menit dengan debit tetap. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nBanyak air (liter) dalam 4 menit | 210 liter",
+      "pilihan": {
+        "A": "2𝑋= 3𝑌",
+        "B": "20𝑋= 21𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "21𝑋= 20𝑌",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 6 · Pola 5 · Sedang Maksud soal: Kalau menit bertambah, liter ikut bertambah, dan sebaliknya (senilai). Diketahui: • 9 menit →450 liter Penyelesaian:\n1) Susun sejajar: menit dengan menit, liter dengan liter. 9 menit → 450 liter 4 menit → 𝑋\n2) Senilai: hasil untuk 1 menit dikali 4. Tulis dalam satu pecahan, lalu coret. 𝑋= 50 \b\b 450 × 4 \u00019 1 (dibagi 9) = 50 × 4 = 200\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 200 𝑌= 210 Cek opsi: A. 2𝑋= 3𝑌 2𝑋= 400, 3𝑌= 630 ✗ B. 20𝑋= 21𝑌 20𝑋= 4.000, 21𝑌= 4.410 ✗ C. 𝑋= 𝑌 200 < 210 ✗ D. 21𝑋= 20𝑌 21𝑋= 4.200, 20𝑌= 4.200 ✓ E. 𝑋> 𝑌 200 < 210 ✗ ✓Jawaban: D. 21𝑋= 20𝑌 Ingat: Senilai: sama-sama naik atau sama-sama tu- run.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-007",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Petugas loket melayani 72 pemohon dalam 8 jam dengan kecepatan tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pemohon dalam 3 jam | 30 pemohon",
+      "pilihan": {
+        "A": "𝑋−𝑌= 5",
+        "B": "𝑌−𝑋= 5",
+        "C": "𝑌−𝑋= 3",
+        "D": "𝑋> 𝑌",
+        "E": "9𝑋= 10𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 7 · Pola 5 · Sedang Maksud soal: Kalau jam bertambah, pemohon ikut bertambah, dan sebaliknya (senilai). Diketahui: • 8 jam →72 pemohon Penyelesaian:\n1) Susun sejajar: jam dengan jam, pemohon den- gan pemohon. 8 jam → 72 pemohon 3 jam → 𝑋\n2) Senilai: hasil untuk 1 jam dikali 3. Tulis dalam satu pecahan, lalu coret. 𝑋= 9 \u001a\u001a 72 × 3 \u00018 1 (dibagi 8) = 9 × 3 = 27\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 27 𝑌= 30 Cek opsi: A. 𝑋−𝑌= 5 𝑋−𝑌= −3 ✗ B. 𝑌−𝑋= 5 𝑌−𝑋= 3 ✗ C. 𝑌−𝑋= 3 𝑌−𝑋= 3 ✓ D. 𝑋> 𝑌 27 < 30 ✗ E. 9𝑋= 10𝑌 9𝑋= 243, 10𝑌= 300 ✗ ✓Jawaban: C. 𝑌−𝑋= 3 Ingat: Senilai: sama-sama naik atau sama-sama tu- run. Perbandingan Kuantitatif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-008",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Mobil dinas menghabiskan 15 liter bensin un- tuk perjalanan 3 4 jam. Kecepatan dan pe- makaian bensin tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLama perjalanan dengan 35 liter bensin | 1 jam 40 menit",
+      "pilihan": {
+        "A": "21𝑋= 20𝑌",
+        "B": "𝑋−𝑌= 5 menit",
+        "C": "𝑋< 𝑌",
+        "D": "2𝑋= 𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 8 · Pola 5 · Sedang Maksud soal: Bensin makin banyak, perjalanan makin lama. Samakan satuan ke menit. Diketahui: • 15 liter →³ 4 jam Penyelesaian:\n1) Ubah jam ke menit (1 jam = 60 menit). 3 4 × 60 = 45 menit\n2) Bensin makin banyak, perjalanan makin lama (senilai). Susun sejajar. 15 liter → 45 menit 35 liter → 𝑋\n3) Tulis dalam satu pecahan, lalu coret satu pasang demi satu pasang. 𝑋= 35 × 3 \u001a\u001a 45 \u001a\u001a 15 1 (dibagi 15) = 35 × 3 = 105\n4) Ubah Y ke menit: 1 × 60 + 40 = 100 menit.\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 105 𝑌= 100 Cek opsi: A. 21𝑋= 20𝑌 21𝑋= 2.205, 20𝑌= 2.000 ✗ B. 𝑋−𝑌= 5 menit 𝑋−𝑌= 5 menit ✓ C. 𝑋< 𝑌 105 > 100 ✗ D. 2𝑋= 𝑌 2𝑋= 210, 𝑌= 100 ✗ E. 𝑋= 𝑌 105 > 100 ✗ ✓Jawaban: B. 𝑋−𝑌= 5 menit Ingat: Sebelum membandingkan, satuan X dan Y harus sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-009",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah truk menghabiskan 12 liter bensin untuk perjalanan ² 3 jam. Kecepatan dan pe- makaian bensin tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLama perjalanan dengan 30 liter bensin | 1 jam 45 menit",
+      "pilihan": {
+        "A": "2𝑋= 𝑌",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "20𝑋= 21𝑌",
+        "E": "𝑌−𝑋= 5 menit © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Perbandingan Kuantitatif · Paket 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Pola 5 · Sedang Maksud soal: Bensin makin banyak, perjalanan makin lama. Samakan satuan ke menit. Diketahui: • 12 liter →² 3 jam Penyelesaian:\n1) Ubah jam ke menit (1 jam = 60 menit). 2 3 × 60 = 40 menit\n2) Bensin makin banyak, perjalanan makin lama (senilai). Susun sejajar. 12 liter → 40 menit 30 liter → 𝑋\n3) Tulis dalam satu pecahan, lalu coret satu pasang demi satu pasang. 𝑋= 5 \u001a\u001a 30 × 40 \u001a\u001a 12 2 (dibagi 6) = 5 × 20 \u001a\u001a 40 \u00012 1 (dibagi 2) = 5 × 20 = 100\n4) Ubah Y ke menit: 1 × 60 + 45 = 105 menit.\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 100 𝑌= 105 Cek opsi: A. 2𝑋= 𝑌 2𝑋= 200, 𝑌= 105 ✗ B. 𝑋> 𝑌 100 < 105 ✗ C. 𝑋= 𝑌 100 < 105 ✗ D. 20𝑋= 21𝑌 20𝑋= 2.000, 21𝑌= 2.205 ✗ E. 𝑌−𝑋= 5 menit 𝑌−𝑋= 5 menit ✓ ✓Jawaban: E. 𝑌−𝑋= 5 menit Ingat: Sebelum membandingkan, satuan X dan Y harus sama. Perbandingan Kuantitatif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-010",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Persediaan makanan di sebuah panti cukup untuk 36 orang selama 15 hari. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLama persediaan habis jika penghuninya 27 orang (hari) | 18 hari",
+      "pilihan": {
+        "A": "10𝑋= 9𝑌",
+        "B": "𝑋−𝑌= 2",
+        "C": "3𝑋= 2𝑌",
+        "D": "𝑋< 𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 10 · Pola 5 · Sedang Maksud soal: Kalau orang berubah, hari berubah ke arah sebaliknya (berbalik nilai). Diketahui: • 36 orang →15 hari Penyelesaian:\n1) Berbalik nilai: orang makin banyak, hari makin sedikit. Hasil kalinya selalu sama. 36 × 15 = 27 × 𝑋\n2) Pindahkan 27 ke bawah, lalu coret satu pasang demi satu pasang. 𝑋= 4 \u001a\u001a 36 × 15 \u001a\u001a 27 3 (dibagi 9) = 4 × 5 \u001a\u001a 15 \u00013 1 (dibagi 3) = 4 × 5 = 20\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 20 𝑌= 18 Cek opsi: A. 10𝑋= 9𝑌 10𝑋= 200, 9𝑌= 162 ✗ B. 𝑋−𝑌= 2 𝑋−𝑌= 2 ✓ C. 3𝑋= 2𝑌 3𝑋= 60, 2𝑌= 36 ✗ D. 𝑋< 𝑌 20 > 18 ✗ E. 𝑋= 𝑌 20 > 18 ✗ ✓Jawaban: B. 𝑋−𝑌= 2 Ingat: Berbalik nilai: kalikan lurus, hasil kalinya tetap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-011",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dana santunan dibagikan merata kepada 30 anak sehingga setiap anak menerima Rp120.000. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nUang tiap anak jika penerimanya 40 anak | Rp100.000",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "3𝑋= 2𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "9𝑋= 10𝑌",
+        "E": "𝑌−𝑋= 10.000"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 11 · Pola 5 · Sedang Maksud soal: Kalau anak berubah, rupiah berubah ke arah sebaliknya (berbalik nilai). Diketahui: • 30 anak →120.000 rupiah Penyelesaian:\n1) Berbalik nilai: anak makin banyak, rupiah makin sedikit. Hasil kalinya selalu sama. 30 × 120.000 = 40 × 𝑋\n2) Pindahkan 40 ke bawah, lalu coret satu pasang demi satu pasang. 𝑋= 3\u00010 × 120.000 4\u00010 (coret satu nol) = 3 × 30.000 \u0018\u0018\u0018\u0018 120.000 \u00014 1 (dibagi 4) = 3 × 30.000 = 90.000\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 90.000 𝑌= 100.000 Cek opsi: A. 𝑋> 𝑌 90.000 < 100.000 ✗ B. 3𝑋= 2𝑌 3𝑋= 270.000, 2𝑌= 200.000 ✗ C. 𝑋= 𝑌 90.000 < 100.000 ✗ D. 9𝑋= 10𝑌 9𝑋= 810.000, 10𝑌= 1.000.000 ✗ E. 𝑌−𝑋= 10.000 𝑌−𝑋= 10.000 ✓ ✓Jawaban: E. 𝑌−𝑋= 10.000 Ingat: Berbalik nilai: kalikan lurus, hasil kalinya tetap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-012",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Suatu pekerjaan dapat diselesaikan oleh 15 orang dalam 12 hari. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja yang diperlukan agar selesai dalam 9 hari | Banyak pekerja tambahan yang diperlukan agar selesai dalam 9 hari",
+      "pilihan": {
+        "A": "4𝑋= 𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋= 4𝑌",
+        "D": "𝑌−𝑋= 15",
+        "E": "2𝑋= 3𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 12 · Pola 5 · Sedang Maksud soal: Hari dipercepat, pekerja harus di- tambah. Bedakan jumlah pekerja SELURUHNYA dengan TAMBAHANNYA. Diketahui: • 15 orang →12 hari Penyelesaian:\n1) Hitung beban kerja dalam “orang-hari”. 15 × 12 = 180 orang-hari\n2) Agar selesai 9 hari, bagi dengan 9. 180 9 = 20 orang\n3) Tambahannya: kurangi dengan pekerja awal. 20 −15 = 5 orang\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 20 𝑌= 5 Perbandingan Kuantitatif · Paket 3 Cek opsi: A. 4𝑋= 𝑌 4𝑋= 80, 𝑌= 5 ✗ B. 𝑋= 𝑌 20 > 5 ✗ C. 𝑋= 4𝑌 𝑋= 20, 4𝑌= 20 ✓ D. 𝑌−𝑋= 15 𝑌−𝑋= −15 ✗ E. 2𝑋= 3𝑌 2𝑋= 40, 3𝑌= 15 ✗ ✓Jawaban: C. 𝑋= 4𝑌 Ingat: Lingkari kata “tambahan”. Tambahan = jumlah baru −jumlah awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-013",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Pembangunan pagar sekolah dapat disele- saikan oleh 20 orang dalam 18 hari. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja tambahan agar selesai dalam 15 hari | 5 orang",
+      "pilihan": {
+        "A": "2𝑋= 3𝑌",
+        "B": "𝑋< 𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "4𝑋= 5𝑌",
+        "E": "𝑋= 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Perbandingan Kuantitatif · Paket 3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 13 · Pola 5 · Sedang Maksud soal: Hari dipercepat, pekerja harus di- tambah. Bedakan jumlah pekerja SELURUHNYA dengan TAMBAHANNYA. Diketahui: • 20 orang →18 hari Penyelesaian:\n1) Hitung beban kerja dalam “orang-hari”. 20 × 18 = 360 orang-hari\n2) Agar selesai 15 hari, bagi dengan 15. 360 15 = 24 orang\n3) Tambahannya: kurangi dengan pekerja awal. 24 −20 = 4 orang\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 4 𝑌= 5 Cek opsi: A. 2𝑋= 3𝑌 2𝑋= 8, 3𝑌= 15 ✗ B. 𝑋< 𝑌 4 < 5 ✓ C. 𝑋> 𝑌 4 < 5 ✗ D. 4𝑋= 5𝑌 4𝑋= 16, 5𝑌= 25 ✗ E. 𝑋= 𝑌 4 < 5 ✗ ✓Jawaban: B. 𝑋< 𝑌 Ingat: Lingkari kata “tambahan”. Tambahan = jumlah baru −jumlah awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-014",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Pengecatan gedung kantor dapat disele- saikan oleh 16 orang dalam 21 hari. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja yang diperlukan agar selesai dalam 14 hari | Banyak pekerja tambahan yang diperlukan agar selesai dalam 14 hari",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "3𝑋= 𝑌",
+        "C": "𝑋= 3𝑌",
+        "D": "𝑌−𝑋= 10",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 14 · Pola 5 · Sedang Maksud soal: Hari dipercepat, pekerja harus di- tambah. Bedakan jumlah pekerja SELURUHNYA dengan TAMBAHANNYA. Diketahui: • 16 orang →21 hari Penyelesaian:\n1) Hitung beban kerja dalam “orang-hari”. 16 × 21 = 336 orang-hari\n2) Agar selesai 14 hari, bagi dengan 14. 336 14 = 24 orang\n3) Tambahannya: kurangi dengan pekerja awal. 24 −16 = 8 orang\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 24 𝑌= 8 Cek opsi: A. 𝑋< 𝑌 24 > 8 ✗ B. 3𝑋= 𝑌 3𝑋= 72, 𝑌= 8 ✗ C. 𝑋= 3𝑌 𝑋= 24, 3𝑌= 24 ✓ D. 𝑌−𝑋= 10 𝑌−𝑋= −16 ✗ E. 𝑋= 𝑌 24 > 8 ✗ ✓Jawaban: C. 𝑋= 3𝑌 Ingat: Lingkari kata “tambahan”. Tambahan = jumlah baru −jumlah awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-015",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebanyak 6 mesin jahit menghasilkan 120 potong baju dalam 4 hari. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak potong baju yang dihasilkan 10 mesin jahit dalam 6 hari | 280 potong baju",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "15𝑋= 14𝑌",
+        "C": "3𝑋= 2𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "14𝑋= 15𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 15 · Pola 5 · Sedang Maksud soal: Jumlah mesin dan jumlah hari sama- sama berubah. Keduanya senilai dengan hasil. Diketahui: • 6 mesin jahit, 4 hari →120 potong baju Penyelesaian:\n1) Mesin makin banyak dan hari makin lama, hasil ikut bertambah (keduanya senilai). Hitung hasil 1 mesin per hari dalam satu pecahan. hasil = 120/6 × 4 × 10 × 6 Perbandingan Kuantitatif · Paket 3\n2) Coret satu pasang demi satu pasang. 𝑋= 20 \b\b 120 × 10 × 6 \u00016 1 × 4 (dibagi 6) = 5 \u001a\u001a 20 × 10 × 6 \u00014 1 (dibagi 4) = 5 × 10 × 6 = 300\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 300 𝑌= 280 Cek opsi: A. 𝑋< 𝑌 300 > 280 ✗ B. 15𝑋= 14𝑌 15𝑋= 4.500, 14𝑌= 3.920 ✗ C. 3𝑋= 2𝑌 3𝑋= 900, 2𝑌= 560 ✗ D. 𝑋= 𝑌 300 > 280 ✗ E. 14𝑋= 15𝑌 14𝑋= 4.200, 15𝑌= 4.200 ✓ ✓Jawaban: E. 14𝑋= 15𝑌 Ingat: Senilai ganda: hasil dibagi mesin dan hari awal, lalu dikali mesin dan hari baru.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-016",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebanyak 4 mesin cetak menghasilkan 200 rim kertas dalam 5 hari. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak rim kertas yang dihasilkan 6 mesin cetak dalam 3 hari | 160 rim kertas",
+      "pilihan": {
+        "A": "8𝑋= 9𝑌",
+        "B": "9𝑋= 8𝑌",
+        "C": "𝑌−𝑋= 40",
+        "D": "3𝑋= 2𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 16 · Pola 5 · Sedang Maksud soal: Jumlah mesin dan jumlah hari sama- sama berubah. Keduanya senilai dengan hasil. Diketahui: • 4 mesin cetak, 5 hari →200 rim kertas Penyelesaian:\n1) Mesin makin banyak dan hari makin lama, hasil ikut bertambah (keduanya senilai). Hitung hasil 1 mesin per hari dalam satu pecahan. hasil = 200/4 × 5 × 6 × 3\n2) Coret satu pasang demi satu pasang. 𝑋= 40 \b\b 200 × 6 × 3 4 × \u00015 1 (dibagi 5) = 10 \u001a\u001a 40 × 6 × 3 \u00014 1 (dibagi 4) = 10 × 6 × 3 = 180\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 180 𝑌= 160 Cek opsi: A. 8𝑋= 9𝑌 8𝑋= 1.440, 9𝑌= 1.440 ✓ B. 9𝑋= 8𝑌 9𝑋= 1.620, 8𝑌= 1.280 ✗ C. 𝑌−𝑋= 40 𝑌−𝑋= −20 ✗ D. 3𝑋= 2𝑌 3𝑋= 540, 2𝑌= 320 ✗ E. 𝑋= 𝑌 180 > 160 ✗ ✓Jawaban: A. 8𝑋= 9𝑌 Ingat: Senilai ganda: hasil dibagi mesin dan hari awal, lalu dikali mesin dan hari baru.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-017",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Rina dapat mengetik sebuah laporan sendirian dalam 12 jam, sedangkan Sari dalam 6 jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu yang diperlukan jika mereka bekerja bersama (jam) | 5 jam",
+      "pilihan": {
+        "A": "𝑋−𝑌= 2",
+        "B": "4𝑋= 5𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "𝑋< 𝑌",
+        "E": "𝑋> 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Perbandingan Kuantitatif · Paket 3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 17 · Pola 5 · Sedang Maksud soal: Kalau bekerja bersama, waktunya lebih cepat dari yang tercepat. Diketahui: • Rina: 12 jam • Sari: 6 jam Penyelesaian:\n1) Bayangkan pekerjaannya ada 12 bagian (keli- patan 12 dan 6).\n2) Per jam, Rina menyelesaikan ¹² 12 = 1 bagian dan Sari ¹² 6 = 2 bagian. bersama = 1 + 2 = 3 bagian per jam\n3) Waktu bersama. 𝑋= 12/3 = 4 jam\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 4 𝑌= 5 Cek opsi: A. 𝑋−𝑌= 2 𝑋−𝑌= −1 ✗ B. 4𝑋= 5𝑌 4𝑋= 16, 5𝑌= 25 ✗ C. 𝑋= 𝑌 4 < 5 ✗ D. 𝑋< 𝑌 4 < 5 ✓ E. 𝑋> 𝑌 4 < 5 ✗ ✓Jawaban: D. 𝑋< 𝑌 Ingat: Kerja bersama: hitung bagian per jam, lalu jum- lahkan. Bukan rata-rata waktu. Perbandingan Kuantitatif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-018",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Pak Budi mengendarai sepeda motor sejauh 48 km dengan kecepatan tetap 36 km/jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu tempuh Pak Budi | 1 jam 25 menit",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑌−𝑋= 5 menit",
+        "C": "3𝑋= 2𝑌",
+        "D": "16𝑋= 17𝑌",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Pola 6 · Sedang Maksud soal: Cari lama perjalanan, lalu samakan satuannya ke menit. Diketahui: • Jarak 48 km • Kecepatan 36 km/jam Penyelesaian:\n1) Waktu = jarak per kecepatan. Supaya langsung dalam menit, kalikan dengan 60. 𝑋= 48/36 × 60 menit\n2) Coret satu pasang demi satu pasang. 𝑋= 4 \u001a\u001a 48 × 60 \u001a\u001a 36 3 (dibagi 12) = 4 × 20 \u001a\u001a 60 \u00013 1 (dibagi 3) = 4 × 20 = 80\n3) Ubah Y ke menit: 1 × 60 + 25 = 85 menit.\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 80 𝑌= 85 Cek opsi: A. 𝑋= 𝑌 80 < 85 ✗ B. 𝑌−𝑋= 5 menit 𝑌−𝑋= 5 menit ✓ C. 3𝑋= 2𝑌 3𝑋= 240, 2𝑌= 170 ✗ D. 16𝑋= 17𝑌 16𝑋= 1.280, 17𝑌= 1.445 ✗ E. 𝑋> 𝑌 80 < 85 ✗ ✓Jawaban: B. 𝑌−𝑋= 5 menit Ingat: Waktu = jarak per kecepatan. 1 jam = 60 menit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-019",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Jarak kota A ke kota B adalah 180 km. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu tempuh (menit) dengan kecepatan 45 km/jam | Waktu tempuh (menit) dengan kecepatan 60 km/jam",
+      "pilihan": {
+        "A": "𝑌−𝑋= 50 menit",
+        "B": "𝑋< 𝑌",
+        "C": "3𝑋= 4𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "4𝑋= 3𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 19 · Pola 6 · Sedang Maksud soal: Jaraknya sama, kecepatannya beda. Yang lebih cepat, waktunya lebih singkat. Penyelesaian:\n1) Waktu = jarak per kecepatan. Kalikan 60 supaya dalam menit. 𝑋= 180 × 4 \u001a\u001a 60 \u001a\u001a 45 3 (dibagi 15) = 60 \b\b 180 × 4 \u00013 1 (dibagi 3) = 60 × 4 = 240\n2) Hitung Y. 𝑌= 18\u00010 × 60 6\u00010 (coret satu nol) = 3 \u001a\u001a 18 × 60 \u00016 1 (dibagi 6) = 3 × 60 = 180\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 240 𝑌= 180 Cek opsi: A. 𝑌−𝑋= 50 menit 𝑌−𝑋= −60 menit ✗ B. 𝑋< 𝑌 240 > 180 ✗ C. 3𝑋= 4𝑌 3𝑋= 720, 4𝑌= 720 ✓ D. 𝑋= 𝑌 240 > 180 ✗ E. 4𝑋= 3𝑌 4𝑋= 960, 3𝑌= 540 ✗ ✓Jawaban: C. 3𝑋= 4𝑌 Ingat: Kecepatan dan waktu berbalik nilai: kecepatan naik, waktu turun. Perbandingan Kuantitatif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-020",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Jarak kota A ke kota B adalah 120 km. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu tempuh (menit) dengan kecepatan 40 km/jam | Waktu tempuh (menit) dengan kecepatan 50 km/jam",
+      "pilihan": {
+        "A": "4𝑋= 5𝑌",
+        "B": "𝑋−𝑌= 20 menit",
+        "C": "𝑋< 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "5𝑋= 4𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 20 · Pola 6 · Sedang Maksud soal: Jaraknya sama, kecepatannya beda. Yang lebih cepat, waktunya lebih singkat. Penyelesaian:\n1) Waktu = jarak per kecepatan. Kalikan 60 supaya dalam menit. 𝑋= 12\u00010 × 60 4\u00010 (coret satu nol) = 3 \u001a\u001a 12 × 60 \u00014 1 (dibagi 4) = 3 × 60 = 180\n2) Hitung Y. 𝑌= 12\u00010 × 60 5\u00010 (coret satu nol) = 12 × 12 \u001a\u001a 60 \u00015 1 (dibagi 5) = 12 × 12 = 144\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 180 𝑌= 144 Cek opsi: A. 4𝑋= 5𝑌 4𝑋= 720, 5𝑌= 720 ✓ B. 𝑋−𝑌= 20 menit 𝑋−𝑌= 36 menit ✗ C. 𝑋< 𝑌 180 > 144 ✗ D. 𝑋= 𝑌 180 > 144 ✗ E. 5𝑋= 4𝑌 5𝑋= 900, 4𝑌= 576 ✗ ✓Jawaban: A. 4𝑋= 5𝑌 Ingat: Kecepatan dan waktu berbalik nilai: kecepatan naik, waktu turun.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-021",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Pak Hadi menempuh jarak 45 km dalam waktu 36 menit dengan kecepatan tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nKecepatan Pak Hadi (km/jam) | 80 km/jam",
+      "pilihan": {
+        "A": "𝑋−𝑌= 5",
+        "B": "𝑋= 𝑌",
+        "C": "15𝑋= 16𝑌",
+        "D": "𝑌−𝑋= 5",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 21 · Pola 6 · Sedang Maksud soal: Cari kecepatan dalam km/jam. Wak- tunya masih dalam menit. Diketahui: • Jarak 45 km • Waktu 36 menit Penyelesaian:\n1) Kecepatan = jarak per waktu. Waktunya 36 menit, jadi kalikan 60 supaya hasilnya per jam. 𝑋= 45/36 × 60\n2) Coret satu pasang demi satu pasang. 𝑋= 45 × 5 \u001a\u001a 60 \u001a\u001a 36 3 (dibagi 12) = 15 \u001a\u001a 45 × 5 \u00013 1 (dibagi 3) = 15 × 5 = 75\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 75 𝑌= 80 Cek opsi: A. 𝑋−𝑌= 5 𝑋−𝑌= −5 ✗ B. 𝑋= 𝑌 75 < 80 ✗ C. 15𝑋= 16𝑌 15𝑋= 1.125, 16𝑌= 1.280 ✗ D. 𝑌−𝑋= 5 𝑌−𝑋= 5 ✓ E. 𝑋> 𝑌 75 < 80 ✗ ✓Jawaban: D. 𝑌−𝑋= 5 Ingat: km/jam artinya jarak dalam 60 menit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-022",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek direncanakan selesai dalam 36 hari oleh 20 pekerja. Setelah berjalan 12 hari, proyek terhenti selama 4 hari. Proyek harus tetap selesai tepat waktu. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja tambahan yang diperlukan | 1 dari jumlah 5 pekerja awal",
+      "pilihan": {
+        "A": "𝑋−𝑌= 1",
+        "B": "2𝑋= 𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "𝑋> 𝑌",
+        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Perbandingan Kuantitatif · Paket 3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 22 · Pola 5 · Sulit Maksud soal: Hari terhenti mengurangi WAKTU, bukan pekerjaan. Hitung sisa pekerjaan dan sisa waktu. Diketahui: • Rencana 36 hari, 20 pekerja • Jalan 12 hari, terhenti 4 hari Penyelesaian:\n1) Gambar garis waktunya. kerja 12 stop sisa 20 hari 0 12 16 36\n2) Sisa pekerjaan sesuai rencana: 36−12 = 24 hari untuk 20 orang. 24 × 20 = 480 orang-hari\n3) Waktu yang benar-benar tersisa hanya 36−12− 4 = 20 hari. 480 20 = 24 pekerja\n4) Tambahan pekerja. 𝑋= 24 −20 = 4 Perbandingan Kuantitatif · Paket 3\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 4 𝑌= 4 Cek opsi: A. 𝑋−𝑌= 1 𝑋−𝑌= 0 ✗ B. 2𝑋= 𝑌 2𝑋= 8, 𝑌= 4 ✗ C. 𝑋= 𝑌 4 = 4 ✓ D. 𝑋> 𝑌 4 = 4 ✗ E. 𝑋< 𝑌 4 = 4 ✗ ✓Jawaban: C. 𝑋= 𝑌 Ingat: Pekerjaan yang tersisa dihitung dengan jumlah pekerja awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-023",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek direncanakan selesai dalam 28 hari oleh 15 pekerja. Setelah berjalan 8 hari, proyek terhenti selama 5 hari. Proyek harus tetap selesai tepat waktu. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja tambahan yang diperlukan | 6 orang",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "5𝑋= 6𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "3𝑋= 𝑌",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 23 · Pola 5 · Sulit Maksud soal: Hari terhenti mengurangi WAKTU, bukan pekerjaan. Hitung sisa pekerjaan dan sisa waktu. Diketahui: • Rencana 28 hari, 15 pekerja • Jalan 8 hari, terhenti 5 hari Penyelesaian:\n1) Gambar garis waktunya. kerja 8 stop sisa 15 hari 0 8 13 28\n2) Sisa pekerjaan sesuai rencana: 28 −8 = 20 hari untuk 15 orang. 20 × 15 = 300 orang-hari\n3) Waktu yang benar-benar tersisa hanya 28 −8 − 5 = 15 hari. 300 15 = 20 pekerja\n4) Tambahan pekerja. 𝑋= 20 −15 = 5\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 5 𝑌= 6 Cek opsi: A. 𝑋< 𝑌 5 < 6 ✓ B. 5𝑋= 6𝑌 5𝑋= 25, 6𝑌= 36 ✗ C. 𝑋= 𝑌 5 < 6 ✗ D. 3𝑋= 𝑌 3𝑋= 15, 𝑌= 6 ✗ E. 𝑋> 𝑌 5 < 6 ✗ ✓Jawaban: A. 𝑋< 𝑌 Ingat: Pekerjaan yang tersisa dihitung dengan jumlah pekerja awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-024",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah pekerjaan direncanakan selesai dalam 20 hari oleh 12 pekerja. Setelah 5 hari bekerja, 3 pekerja berhenti. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLama keterlambatan penyelesaian pekerjaan (hari) | 4 hari",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "3𝑋= 2𝑌",
+        "C": "5𝑋= 4𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋< 𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 24 · Pola 5 · Sulit Maksud soal: Pekerja berkurang di tengah jalan, jadi sisa pekerjaan selesai lebih lama. Diketahui: • Rencana 20 hari, 12 pekerja • Setelah 5 hari, 3 pekerja berhenti Penyelesaian:\n1) Sisa pekerjaan setelah 5 hari, dihitung dengan rencana awal. (20 −5) × 12 = 15 × 12 = 180 orang-hari\n2) Sekarang pekerjanya tinggal 12 −3 = 9 orang. 180 9 = 20 hari\n3) Total waktu dan keterlambatannya. 5 + 20 = 25 hari 𝑋= 25 −20 = 5\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 5 𝑌= 4 Cek opsi: A. 𝑋> 𝑌 5 > 4 ✓ B. 3𝑋= 2𝑌 3𝑋= 15, 2𝑌= 8 ✗ C. 5𝑋= 4𝑌 5𝑋= 25, 4𝑌= 16 ✗ D. 𝑋= 𝑌 5 > 4 ✗ E. 𝑋< 𝑌 5 > 4 ✗ ✓Jawaban: A. 𝑋> 𝑌 Ingat: Keterlambatan = total waktu sebenarnya − waktu rencana. Perbandingan Kuantitatif · Paket 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-3-SENILAI-BERBALIK-DAN-KECE-025",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Rudi bersepeda dari kota A ke kota B se- jauh 48 km dengan kecepatan 12 km/jam, lalu pulang lewat jalan yang sama dengan kecepatan 8 km/jam. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Kecepatan rata-rata seluruh per- jalanan\nY | Rata-rata hitung kecepatan pergi dan kecepatan pulang\nZ | 10 km/jam",
+      "pilihan": {
+        "A": "𝑌+ 𝑍= 2𝑋",
+        "B": "𝑋< 𝑌< 𝑍",
+        "C": "𝑋+ 𝑌= 𝑍",
+        "D": "𝑋< 𝑌= 𝑍",
+        "E": "𝑍< 𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 25 · Pola 6 · Sulit Maksud soal: Kecepatan rata-rata perjalanan berbeda dengan rata-rata biasa dua kecepatan. Hi- tung keduanya. Diketahui: • Pergi 48 km, 12 km/jam • Pulang 48 km, 8 km/jam Penyelesaian:\n1) Waktu pergi dan pulang (waktu = jarak per ke- cepatan). pergi = 48/12 = 4 jam pulang = 48/8 = 6 jam\n2) Kecepatan rata-rata = total jarak per total waktu. 𝑋= (48 + 48)/(4 + 6) = 96/10 = 9,6\n3) Rata-rata hitung = dijumlah lalu dibagi 2. 𝑌= (12 + 8)/2 = 10\n4) Z = 10. Urutkan, lalu cek opsi. Cek opsi: A. 𝑌+ 𝑍= 2𝑋 𝑌+ 𝑍= 20, 2𝑋= 19,2 ✗ B. 𝑋< 𝑌< 𝑍 9,6 < 10 = 10 ✗ C. 𝑋+ 𝑌= 𝑍 𝑋+ 𝑌= 19,6, 𝑍= 10 ✗ D. 𝑋< 𝑌= 𝑍 9,6 < 10 = 10 ✓ E. 𝑍< 𝑋< 𝑌 10 > 9,6 < 10 ✗ ✓Jawaban: D. 𝑋< 𝑌= 𝑍 Ingat: Kecepatan rata-rata = total jarak per total waktu.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 25,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

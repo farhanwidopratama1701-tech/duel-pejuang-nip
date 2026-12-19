@@ -37,6 +37,11 @@ export function normalizeStem(text) {
     .replace(/\s+/g, ' ');
 }
 
+export function normalizeQuestionIdentity(question) {
+  const stem = normalizeStem(question?.pertanyaan);
+  return question?.imageSrc ? `${stem} image:${question.imageSrc}` : stem;
+}
+
 export function createRng(seedStr) {
   let h = 2166136261 >>> 0;
   for (let i = 0; i < seedStr.length; i++) {
@@ -94,7 +99,7 @@ export function createPackCollector(moduleSlug, seeds, globalSeenIds, globalSeen
   const items = [];
   for (const q of seeds) {
     if (!isPlayable(q)) continue;
-    const stem = normalizeStem(q.pertanyaan);
+    const stem = normalizeQuestionIdentity(q);
     if (!q.id || globalSeenIds.has(q.id)) continue;
     if (!stem || globalSeenStems.has(stem)) continue;
     globalSeenIds.add(q.id);
@@ -121,7 +126,7 @@ export function createPackCollector(moduleSlug, seeds, globalSeenIds, globalSeen
     },
     tryAdd(q) {
       if (!q || items.length >= TARGET_PER_MODULE) return false;
-      const stem = normalizeStem(q.pertanyaan);
+      const stem = normalizeQuestionIdentity(q);
       if (!stem || globalSeenStems.has(stem) || globalSeenIds.has(q.id)) return false;
       if (typeof q.pembahasan !== 'string' || q.pembahasan.trim().length < 150) return false;
 

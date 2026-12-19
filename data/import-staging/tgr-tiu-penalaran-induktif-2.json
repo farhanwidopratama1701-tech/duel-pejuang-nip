@@ -1,0 +1,1282 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-induktif-2",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 40,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemilih berusia muda merupakan kelompok pemilih terbesar dalam beberapa pemilu terakhir. Namun, besarnya jumlah tersebut belum tentu diikuti tingkat kehadiran yang tinggi di tempat pemungutan suara. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Seluruh pemilih muda selalu hadir di tempat pemungutan suara pada setiap pemilu yang digelar.",
+        "B": "Pemilih muda merupakan kelompok pemilih yang jumlahnya paling kecil.",
+        "C": "Pemilih muda lebih tertarik pada kandidat yang aktif di media sosial.",
+        "D": "Pemilih muda berjumlah besar, tetapi tingkat kehadiran mereka belum tentu tinggi.",
+        "E": "Pemilih muda selalu menjadi penentu pemenang di setiap pemilu di Indonesia."
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Pemilih muda jumlahnya terbesar, TETAPI kehadirannya belum tentu tinggi. Cek opsi ✗ A. “selalu hadir” → kata mutlak, padahal teks bilang kehadirannya belum tentu tinggi. ✗ B. “paling kecil” → berlawanan, teks menyebut kelompok terbesar. ✗ C. “aktif di media sosial” → tidak dibahas di teks. ✓ D. “Pemilih muda berjumlah besar, tetapi tingkat…” → memuat gagasan dan batasannya. ✗ E. “penentu pemenang” → melebihi teks, siapa penentu kemenangan tidak dibahas. Pengecoh terkuat: E terdengar logis karena jumlah pemilih muda terbesar. Tapi teks sama sekali tidak membahas siapa yang menentukan kemenangan. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Program makan bergizi di sekolah dapat membantu memenuhi kebutuhan gizi siswa. Akan tetapi, manfaatnya sangat bergantung pada kualitas bahan makanan dan kebersihan dapur penyedia. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Anggaran program makan bergizi sebaiknya dialihkan untuk beasiswa siswa berprestasi.",
+        "B": "Kebersihan dapur penyedia tidak memengaruhi manfaat program makan bergizi.",
+        "C": "Program makan bergizi bermanfaat bila kualitas bahan dan kebersihan dapur terjaga.",
+        "D": "Program makan bergizi membuat siswa menjadi lebih rajin datang ke sekolah setiap hari.",
+        "E": "Program makan bergizi pasti menghapus masalah gizi pada semua siswa. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Makan bergizi membantu gizi siswa, TETAPI bergantung pada kualitas bahan dan kebersihan dapur. Cek opsi ✗ A. “sebaiknya dialihkan” → saran ini tidak ada di teks. ✗ B. “tidak memengaruhi” → berlawanan, teks menjadikan kebersihan dapur sebagai syarat. ✓ C. “Program makan bergizi bermanfaat bila kualitas…” → memuat manfaat dan syaratnya. ✗ D. “lebih rajin datang” → tidak dibahas di teks. ✗ E. “pasti menghapus” → kata mutlak, teks hanya bilang \"membantu\". Pengecoh terkuat: D sering kita dengar sebagai manfaat program ini. Tapi teks tidak membahas kehadiran siswa, jadi tidak bisa dipilih. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemblokiran situs judi online telah dilakukan secara besar-besaran. Meskipun demikian, situs baru terus bermunculan dengan alamat yang berbeda sehingga pemblokiran perlu diiringi dengan edukasi kepada masyarakat. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Pemain judi online sebagian besar berasal dari kalangan pelajar dan mahasiswa.",
+        "B": "Edukasi kepada masyarakat merupakan satu-satunya cara untuk memberantas judi online.",
+        "C": "Pemblokiran saja sudah cukup untuk menghentikan judi online.",
+        "D": "Semua situs judi online kini sudah tidak dapat diakses oleh masyarakat.",
+        "E": "Pemblokiran situs judi online perlu didukung edukasi karena situs baru terus muncul."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Pemblokiran sudah masif, TETAPI situs baru terus muncul, jadi perlu ditambah edukasi. Cek opsi ✗ A. “kalangan pelajar” → tidak dibahas di teks. ✗ B. “satu-satunya cara” → kata mutlak, teks tetap menyebut pemblokiran. ✗ C. “sudah cukup” → berlawanan, teks bilang pemblokiran perlu diiringi edukasi. ✗ D. “semua situs” → kata mutlak, teks bilang situs baru terus bermunculan. ✓ E. “Pemblokiran situs judi online perlu didukung…” → memuat masalah dan solusinya. Pengecoh terkuat: B dekat dengan ujung teks yang menyebut edukasi. Tapi teks bilang pemblokiran \"diiringi\" edukasi, artinya pemblokiran tetap perlu. Kata \"satu-satunya\" membuatnya gugur. ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Masyarakat adat di sejumlah daerah memiliki aturan yang melarang penebangan pohon di hutan keramat. Aturan tersebut terbukti membantu menjaga kelestarian hutan. Namun, aturan adat mulai melemah ketika generasi muda banyak merantau dan tidak lagi mempelajarinya. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Aturan adat membantu menjaga hutan, tetapi kekuatannya bergantung pada pewarisan ke generasi muda.",
+        "B": "Merantaunya generasi muda justru membuat aturan adat semakin kuat.",
+        "C": "Generasi muda yang merantau umumnya bekerja di kota-kota besar di sektor industri.",
+        "D": "Aturan adat tentang hutan sebaiknya dijadikan undang- undang yang berlaku secara nasional di Indonesia.",
+        "E": "Hutan di semua wilayah adat pasti tetap lestari tanpa bantuan pihak mana pun. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Aturan adat menjaga hutan, TETAPI melemah bila generasi muda tidak lagi mempelajarinya. Cek opsi ✓ A. “Aturan adat membantu menjaga hutan, tetapi…” → memuat gagasan dan batasannya. ✗ B. “semakin kuat” → berlawanan dengan kalimat ketiga. ✗ C. “sektor industri” → tidak dibahas di teks. ✗ D. “dijadikan undang-undang” → saran ini tidak ada di teks. ✗ E. “pasti tetap lestari” → kata mutlak, teks justru bilang aturan adat mulai melemah. Pengecoh terkuat: E terdengar seperti memuji aturan adat. Tapi kata \"pasti\" dan \"semua wilayah\" melebihi teks, apalagi teks menyebut aturan itu mulai melemah. ✓ Jawaban: A Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Forum kerukunan umat beragama di tingkat kabupaten menjadi tempat dialog ketika muncul perbedaan pendapat antarwarga yang berbeda agama. Forum ini dinilai efektif meredam ketegangan, terutama bila dialog dilakukan sejak awal sebelum masalah membesar. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Forum kerukunan baru berguna setelah konflik antarwarga benar- benar terjadi.",
+        "B": "Forum kerukunan efektif meredam ketegangan, terlebih bila dialog dimulai sejak awal.",
+        "C": "Dialog sejak awal tidak berpengaruh pada keberhasilan forum kerukunan.",
+        "D": "Anggota forum kerukunan berasal dari semua agama dengan jumlah yang sama banyak.",
+        "E": "Forum kerukunan menjamin tidak akan ada lagi perbedaan pendapat di antara warga yang berbeda agama."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Forum kerukunan efektif meredam ketegangan, TERUTAMA bila dialog dilakukan sejak awal. Cek opsi ✗ A. “baru berguna setelah konflik” → berlawanan, teks justru menekankan dialog sebelum masalah membesar. ✓ B. “Forum kerukunan efektif meredam ketegangan, terlebih…” → memuat gagasan dan batasannya. ✗ C. “tidak berpengaruh” → berlawanan, teks bilang forum paling efektif bila dialog sejak awal. ✗ D. “jumlah yang sama banyak” → tidak dibahas di teks. ✗ E. “menjamin tidak akan ada” → kata mutlak, teks hanya menyebut \"meredam ketegangan\". Pengecoh terkuat: E terdengar seperti tujuan forum kerukunan. Tapi teks hanya bilang \"meredam ketegangan\", bukan \"menjamin tidak ada perbedaan pendapat\". ✓ Jawaban: B Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Banjir produk impor murah membuat sejumlah pabrik tekstil dalam negeri mengurangi produksi. Kondisi ini berdampak pada pengurangan tenaga kerja, terutama di daerah yang perekonomiannya bergantung pada industri tekstil. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Impor murah menekan industri tekstil, terutama di daerah yang bergantung padanya.",
+        "B": "Seluruh pabrik tekstil di Indonesia telah berhenti beroperasi akibat produk impor.",
+        "C": "Pemerintah sebaiknya melarang semua produk impor masuk ke pasar dalam negeri.",
+        "D": "Pekerja tekstil yang terkena pengurangan umumnya beralih menjadi pengemudi ojek daring.",
+        "E": "Produk impor murah membuat pabrik tekstil dalam negeri menambah jumlah produksi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Impor murah menekan pabrik tekstil, dan dampaknya TERUTAMA terasa di daerah yang bergantung pada tekstil. Cek opsi ✓ A. “Impor murah menekan industri tekstil, terutama…” → memuat dampak dan daerah yang paling terkena. ✗ B. “seluruh pabrik” → kata mutlak, teks hanya menyebut \"sejumlah pabrik\". ✗ C. “sebaiknya melarang” → saran ini tidak ada di teks. ✗ D. “pengemudi ojek daring” → tidak dibahas di teks. ✗ E. “menambah jumlah produksi” → berlawanan, teks bilang produksi dikurangi. Pengecoh terkuat: Batasan di soal ini tidak diawali \"namun\", tetapi kata \"terutama\". C terasa wajar sebagai solusi, tapi teks tidak memberi saran apa pun. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Indonesia sedang memasuki masa bonus demografi, yaitu ketika jumlah penduduk usia produktif jauh lebih besar daripada usia nonproduktif. Bonus ini dapat mendorong pertumbuhan ekonomi apabila penduduk usia produktif memperoleh pendidikan dan lapangan kerja yang memadai. Tanpa itu, bonus demografi justru dapat menambah angka pengangguran. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Tingkat pendidikan penduduk tidak berkaitan dengan manfaat bonus demografi.",
+        "B": "Bonus demografi pasti membuat Indonesia menjadi negara maju dalam waktu singkat.",
+        "C": "Bonus demografi selalu menurunkan angka pengangguran di setiap daerah di Indonesia.",
+        "D": "Bonus demografi menguntungkan ekonomi bila disertai pendidikan dan lapangan kerja.",
+        "E": "Bonus demografi terjadi karena berhasilnya program keluarga berencana."
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: Bonus demografi bisa mendorong ekonomi APABILA ada pendidikan dan lapangan kerja. Tanpa itu, pengangguran bisa bertambah. Cek opsi ✗ A. “tidak berkaitan” → berlawanan, pendidikan justru syaratnya. ✗ B. “pasti membuat” → kata mutlak, teks memberi syarat. ✗ C. “selalu menurunkan” → berlawanan, teks bilang bisa menambah pengangguran. ✓ D. “Bonus demografi menguntungkan ekonomi bila disertai…” → memuat gagasan dan syaratnya. ✗ E. “keluarga berencana” → penyebab bonus demografi tidak dibahas. Pengecoh terkuat: E mungkin benar menurut pelajaran sekolah. Tapi teks tidak membahas penyebab bonus demografi. Ingat, nilai opsi hanya dari isi teks. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Aparatur sipil negara wajib bersikap netral dalam pemilihan umum. Kewajiban ini tidak menghapus hak pilih ASN, tetapi membatasi mereka untuk tidak menunjukkan dukungan kepada kandidat di depan publik, termasuk di media sosial. Pilih pernyataan yang PALING TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "ASN boleh menunjukkan dukungan kepada kandidat asalkan hanya dilakukan melalui akun media sosial pribadi.",
+        "B": "ASN tetap punya hak pilih, tetapi tidak boleh menunjukkan dukungan secara terbuka.",
+        "C": "Semua pegawai swasta juga diwajibkan bersikap netral dalam setiap pemilu.",
+        "D": "ASN yang melanggar netralitas akan diberhentikan secara tidak hormat.",
+        "E": "ASN kehilangan hak pilihnya karena diwajibkan bersikap netral dalam pemilu. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Induktif · Paket 2 Bagian 2 · Tidak Tepat (soal 9–16)"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu opsi yang sesuai dengan seluruh isi teks: memuat gagasan dan batasannya. Inti teks: ASN wajib netral: hak pilih TETAP ada, TETAPI tidak boleh menunjukkan dukungan di depan publik. Cek opsi ✗ A. “asalkan hanya … media sosial” → berlawanan, media sosial justru termasuk yang dibatasi. ✓ B. “ASN tetap punya hak pilih, tetapi…” → memuat hak dan batasannya. ✗ C. “pegawai swasta” → tidak dibahas, teks hanya tentang ASN. ✗ D. “diberhentikan” → sanksi tidak dibahas di teks. ✗ E. “kehilangan hak pilih” → berlawanan, teks bilang hak pilih tidak dihapus. Pengecoh terkuat: E adalah salah paham yang sering muncul. Teks justru menegaskan bahwa kewajiban netral \"tidak menghapus hak pilih\". ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Stunting adalah kondisi gagal tumbuh pada anak akibat kekurangan gizi dalam waktu lama. Masa paling penting untuk mencegahnya adalah seribu hari pertama kehidupan, sejak masa kehamilan hingga anak berusia dua tahun. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Pencegahan stunting paling efektif dilakukan ketika anak sudah memasuki usia sekolah.",
+        "B": "Seribu hari pertama kehidupan berlangsung hingga anak berusia dua tahun.",
+        "C": "Masa kehamilan termasuk masa penting pencegahan stunting.",
+        "D": "Stunting berkaitan dengan kekurangan gizi dalam waktu lama.",
+        "E": "Stunting merupakan kondisi gagal tumbuh pada anak."
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Stunting = gagal tumbuh karena kurang gizi lama. Pencegahan terpenting di 1.000 hari pertama (hamil sampai usia 2 tahun). Cek opsi ✓ A. “usia sekolah” → berlawanan, teks menyebut 1.000 hari pertama. ✗ B. “Seribu hari pertama kehidupan berlangsung hingga…” → sesuai kalimat kedua. ✗ C. “Masa kehamilan termasuk masa penting pencegahan…” → sesuai kalimat kedua. ✗ D. “Stunting berkaitan dengan kekurangan gizi dalam…” → sesuai kalimat pertama. ✗ E. “Stunting merupakan kondisi gagal tumbuh pada…” → sesuai kalimat pertama. Pengecoh terkuat: Di soal TIDAK TEPAT, empat opsi biasanya hanya menulis ulang kalimat teks. Cari satu yang isinya bertabrakan dengan teks. ✓ Jawaban: A Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kenaikan tarif pajak pertambahan nilai berpotensi menambah penerimaan negara. Di sisi lain, kenaikan tersebut dapat menaikkan harga barang sehingga daya beli masyarakat berpenghasilan rendah perlu dijaga melalui kebijakan pendamping. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Kebijakan pendamping diperlukan untuk menjaga daya beli.",
+        "B": "Kenaikan tarif pajak dapat menambah penerimaan negara.",
+        "C": "Daya beli masyarakat berpenghasilan rendah perlu diperhatikan saat pajak naik.",
+        "D": "Kenaikan tarif pajak tidak berdampak pada harga barang yang dibeli masyarakat.",
+        "E": "Kenaikan harga barang dapat terjadi akibat kenaikan tarif pajak. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Kenaikan pajak menambah penerimaan negara, TETAPI bisa menaikkan harga barang, jadi perlu kebijakan pendamping. Cek opsi ✗ A. “Kebijakan pendamping diperlukan untuk menjaga daya…” → sesuai kalimat kedua. ✗ B. “Kenaikan tarif pajak dapat menambah penerimaan…” → sesuai kalimat pertama. ✗ C. “Daya beli masyarakat berpenghasilan rendah perlu…” → sesuai kalimat kedua. ✓ D. “tidak berdampak pada harga” → berlawanan, teks bilang harga barang bisa naik. ✗ E. “Kenaikan harga barang dapat terjadi akibat…” → sesuai kalimat kedua. Pengecoh terkuat: E dan D membahas hal yang sama, tapi arahnya berbeda. Yang satu sesuai teks, yang lain berlawanan. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pengangkatan guru honorer menjadi pegawai pemerintah dengan perjanjian kerja memberi kepastian penghasilan bagi para guru. Namun, sebagian daerah masih kesulitan menyediakan anggaran gaji sehingga jumlah formasi yang dibuka tidak sebanyak kebutuhan. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Kemampuan anggaran daerah memengaruhi jumlah formasi yang dibuka.",
+        "B": "Formasi yang dibuka di sebagian daerah lebih sedikit daripada kebutuhan.",
+        "C": "Semua daerah sudah membuka formasi sesuai jumlah guru yang dibutuhkan.",
+        "D": "Pengangkatan guru honorer memberi kepastian penghasilan.",
+        "E": "Sebagian daerah menghadapi kendala anggaran gaji."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Pengangkatan memberi kepastian penghasilan, TETAPI sebagian daerah kekurangan anggaran sehingga formasi kurang. Cek opsi ✗ A. “Kemampuan anggaran daerah memengaruhi jumlah formasi…” → sesuai kalimat kedua. ✗ B. “Formasi yang dibuka di sebagian daerah…” → sesuai kalimat kedua. ✓ C. “semua daerah sudah” → berlawanan, teks bilang formasi di sebagian daerah tidak sebanyak kebutuhan. ✗ D. “Pengangkatan guru honorer memberi kepastian penghasilan” → sesuai kalimat pertama. ✗ E. “Sebagian daerah menghadapi kendala anggaran gaji” → sesuai kalimat kedua. Pengecoh terkuat: Kata \"semua\" pada C adalah tanda bahaya. Teks hanya menyebut \"sebagian daerah\" yang kesulitan, dan itu sudah cukup untuk membantah \"semua daerah sudah\". ✓ Jawaban: C Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Di sebuah kampung, warga dari berbagai agama terbiasa saling membantu menjaga keamanan saat perayaan hari besar keagamaan. Kebiasaan ini sudah berlangsung puluhan tahun dan diwariskan melalui kegiatan ronda bersama. Tokoh masyarakat menilai kebiasaan tersebut memperkuat rasa saling percaya antarwarga. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Warga saling membantu menjaga keamanan saat hari besar keagamaan.",
+        "B": "Kebiasaan saling membantu itu baru dimulai dalam beberapa tahun terakhir.",
+        "C": "Warga kampung itu menganut agama yang beragam.",
+        "D": "Menurut tokoh masyarakat, kebiasaan itu memperkuat rasa saling percaya.",
+        "E": "Kegiatan ronda bersama menjadi sarana pewarisan kebiasaan tersebut. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Warga beda agama saling menjaga keamanan saat hari raya, sudah puluhan tahun, diwariskan lewat ronda, memperkuat rasa percaya. Cek opsi ✗ A. “Warga saling membantu menjaga keamanan saat…” → sesuai kalimat pertama. ✓ B. “baru dimulai” → berlawanan, teks bilang sudah puluhan tahun. ✗ C. “Warga kampung itu menganut agama yang…” → sesuai kalimat pertama. ✗ D. “Menurut tokoh masyarakat, kebiasaan itu memperkuat…” → sesuai kalimat ketiga. ✗ E. “Kegiatan ronda bersama menjadi sarana pewarisan…” → sesuai kalimat kedua. Pengecoh terkuat: Opsi yang salah sering hanya mengubah satu keterangan kecil, di sini keterangan waktu: \"puluhan tahun\" menjadi \"beberapa tahun terakhir\". ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Kebijakan hilirisasi mewajibkan bijih nikel diolah di dalam negeri sebelum diekspor. Kebijakan ini meningkatkan nilai ekspor dan membuka lapangan kerja di daerah tambang. Namun, pembangunan pabrik pengolahan juga menimbulkan tantangan lingkungan yang perlu diawasi. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Nilai ekspor meningkat setelah kebijakan hilirisasi diterapkan.",
+        "B": "Bijih nikel wajib diolah di dalam negeri sebelum diekspor.",
+        "C": "Pengawasan lingkungan diperlukan dalam pembangunan pabrik pengolahan.",
+        "D": "Pembangunan pabrik pengolahan nikel tidak menimbulkan tantangan lingkungan.",
+        "E": "Hilirisasi membuka lapangan kerja di daerah tambang."
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Hilirisasi menaikkan ekspor dan membuka kerja, TETAPI menimbulkan tantangan lingkungan. Cek opsi ✗ A. “Nilai ekspor meningkat setelah kebijakan hilirisasi…” → sesuai kalimat kedua. ✗ B. “Bijih nikel wajib diolah di dalam…” → sesuai kalimat pertama. ✗ C. “Pengawasan lingkungan diperlukan dalam pembangunan pabrik…” → sesuai kalimat ketiga. ✓ D. “tidak menimbulkan tantangan” → berlawanan dengan kalimat ketiga. ✗ E. “Hilirisasi membuka lapangan kerja di daerah…” → sesuai kalimat kedua. Pengecoh terkuat: D membuang batasan setelah kata \"namun\". Opsi yang menghapus batasan teks hampir selalu menjadi jawaban di soal TIDAK TEPAT. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Menjelang pemilu, informasi palsu tentang tata cara pencoblosan sering beredar di grup percakapan. Penyelenggara pemilu menyediakan kanal resmi untuk mengecek kebenaran informasi. Sayangnya, kanal tersebut lebih banyak diakses warga perkotaan dibandingkan warga perdesaan. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Pemanfaatan kanal resmi belum merata antara kota dan desa.",
+        "B": "Penyelenggara pemilu menyediakan sarana untuk mengecek kebenaran informasi.",
+        "C": "Informasi palsu tentang tata cara pencoblosan beredar menjelang pemilu.",
+        "D": "Grup percakapan menjadi salah satu tempat beredarnya informasi palsu.",
+        "E": "Warga perdesaan lebih sering mengakses kanal resmi daripada warga perkotaan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Hoaks pencoblosan beredar di grup percakapan, ada kanal resmi untuk cek fakta, TETAPI lebih banyak diakses warga kota. Cek opsi ✗ A. “Pemanfaatan kanal resmi belum merata antara…” → kesimpulan langsung dari kalimat ketiga. ✗ B. “Penyelenggara pemilu menyediakan sarana untuk mengecek…” → sesuai kalimat kedua. ✗ C. “Informasi palsu tentang tata cara pencoblosan…” → sesuai kalimat pertama. ✗ D. “Grup percakapan menjadi salah satu tempat…” → sesuai kalimat pertama. ✓ E. “warga perdesaan lebih sering” → berlawanan, teks bilang warga kota yang lebih banyak mengakses. Pengecoh terkuat: A tidak tertulis persis di teks sehingga terasa meragukan. Tapi \"lebih banyak diakses warga kota\" sama artinya dengan \"belum merata\". ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Perantau dari berbagai suku yang menetap di sebuah kota sering membentuk paguyuban daerah asal. Paguyuban membantu anggota baru beradaptasi, misalnya dalam mencari tempat tinggal dan pekerjaan. Meskipun demikian, para anggotanya tetap berbaur dengan warga setempat dalam kegiatan kampung. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Paguyuban membantu anggota baru mencari tempat tinggal.",
+        "B": "Keberadaan paguyuban membuat anggotanya menutup diri dari warga setempat.",
+        "C": "Paguyuban berperan dalam proses adaptasi perantau baru.",
+        "D": "Perantau yang menetap di kota itu berasal dari berbagai suku.",
+        "E": "Anggota paguyuban ikut serta dalam kegiatan kampung."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Perantau membentuk paguyuban yang membantu adaptasi, TETAPI anggotanya tetap berbaur dengan warga setempat. Cek opsi ✗ A. “Paguyuban membantu anggota baru mencari tempat…” → sesuai kalimat kedua. ✓ B. “menutup diri” → berlawanan dengan kalimat ketiga. ✗ C. “Paguyuban berperan dalam proses adaptasi perantau…” → sesuai kalimat kedua. ✗ D. “Perantau yang menetap di kota itu…” → sesuai kalimat pertama. ✗ E. “Anggota paguyuban ikut serta dalam kegiatan…” → sesuai kalimat ketiga. Pengecoh terkuat: B bisa terasa masuk akal kalau kamu punya anggapan sendiri tentang paguyuban. Tapi teks menyatakan sebaliknya: anggotanya \"tetap berbaur\". ✓ Jawaban: B Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dalam lima tahun, jumlah wisatawan ke sebuah pulau naik dari 200 ribu menjadi 500 ribu orang per tahun. Pada periode yang sama, volume sampah di pulau itu naik hampir tiga kali lipat, sedangkan kapasitas tempat pengolahan sampah tidak bertambah. Pilih pernyataan yang TIDAK TEPAT berdasarkan informasi tersebut!",
+      "pilihan": {
+        "A": "Beban tempat pengolahan sampah di pulau itu semakin berat.",
+        "B": "Kapasitas pengolahan sampah tidak mengikuti kenaikan volume sampah.",
+        "C": "Kenaikan volume sampah lebih besar daripada kenaikan jumlah wisatawan.",
+        "D": "Kapasitas pengolahan sampah di pulau itu meningkat seiring bertambahnya wisatawan.",
+        "E": "Jumlah wisatawan ke pulau itu naik lebih dari dua kali lipat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Induktif · Paket 2 Bagian 3 · Paling Mungkin Benar (soal 17–22)"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari satu opsi yang bertentangan dengan teks. Empat opsi lainnya hanya menulis ulang isi teks. Isi teks: Wisatawan naik 2,5 kali, sampah naik hampir 3 kali, kapasitas pengolahan sampah tetap. Cek opsi ✗ A. “Beban tempat pengolahan sampah di pulau…” → sampah naik, kapasitas tetap, jadi sesuai. ✗ B. “Kapasitas pengolahan sampah tidak mengikuti kenaikan…” → sesuai kalimat kedua. ✗ C. “Kenaikan volume sampah lebih besar daripada…” → hampir 3 kali lebih besar dari 2,5 kali, jadi sesuai. ✓ D. “kapasitas ... meningkat” → berlawanan, teks bilang kapasitasnya tidak bertambah. ✗ E. “Jumlah wisatawan ke pulau itu naik…” → 500 ribu ÷ 200 ribu = 2,5 kali, jadi sesuai. Pengecoh terkuat: E dan C butuh hitungan kecil sehingga mudah dicurigai. Hitung dulu: 500 ÷ 200 = 2,5 kali, dan sampah naik hampir 3 kali. Keduanya sesuai teks. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sejak layanan kereta cepat beroperasi, jumlah penumpang bus antarkota pada rute yang sama turun sekitar 30%. Perusahaan bus mulai mengalihkan sebagian armadanya ke rute lain yang tidak dilalui kereta cepat. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Perusahaan bus antarkota itu akan menutup seluruh usahanya dalam waktu dekat.",
+        "B": "Semua penumpang bus pada rute itu beralih menggunakan kereta cepat.",
+        "C": "Jumlah penumpang bus pada rute itu meningkat setelah kereta cepat beroperasi.",
+        "D": "Harga tiket kereta cepat lebih murah daripada harga tiket bus antarkota.",
+        "E": "Sebagian penumpang bus pada rute itu beralih menggunakan kereta cepat."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari opsi yang tidak tertulis di teks, tetapi paling didukung oleh teks. Inti teks: Kereta cepat beroperasi → penumpang bus rute itu turun 30% → bus pindah ke rute lain. Cek opsi ✗ A. “menutup seluruh usahanya” → tidak dapat dipastikan, teks hanya menyebut pengalihan sebagian armada. ✗ B. “semua penumpang” → terlalu pasti, yang turun hanya sekitar 30%. ✗ C. “meningkat” → berlawanan dengan data. ✗ D. “lebih murah” → tidak dapat dipastikan, harga tidak dibahas. ✓ E. “Sebagian penumpang bus pada rute itu…” → paling didukung: penumpang bus turun tepat setelah kereta cepat beroperasi. Pengecoh terkuat: \"Paling mungkin benar\" artinya tidak tertulis di teks, tetapi paling didukung teks. D memang mungkin saja benar, tapi teks tidak memberi petunjuk sedikit pun soal harga. ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pemerintah mendorong setiap desa membentuk koperasi yang mengelola usaha bersama warga. Di desa yang koperasinya dikelola pengurus terlatih, omzet koperasi tumbuh stabil. Di desa yang pengurusnya belum pernah mendapat pelatihan, banyak koperasi berhenti beroperasi setelah satu tahun. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Warga desa lebih percaya menyimpan uang di koperasi daripada di bank.",
+        "B": "Koperasi yang pengurusnya terlatih pasti tidak pernah mengalami kerugian.",
+        "C": "Pelatihan pengurus berpeluang memengaruhi keberhasilan koperasi desa.",
+        "D": "Pelatihan pengurus tidak berkaitan dengan keberlangsungan koperasi.",
+        "E": "Sebagian besar koperasi desa bergerak di bidang simpan pinjam. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari opsi yang tidak tertulis di teks, tetapi paling didukung oleh teks. Inti teks: Pengurus terlatih → koperasi tumbuh stabil. Pengurus tidak terlatih → banyak koperasi berhenti. Cek opsi ✗ A. “lebih percaya” → tidak dapat dipastikan, tidak dibahas. ✗ B. “pasti tidak pernah” → terlalu pasti, teks hanya menyebut omzet tumbuh stabil. ✓ C. “Pelatihan pengurus berpeluang memengaruhi keberhasilan koperasi…” → paling didukung oleh perbandingan dua kelompok desa. ✗ D. “tidak berkaitan” → berlawanan dengan pola dalam teks. ✗ E. “simpan pinjam” → tidak dapat dipastikan, bidang usaha tidak dibahas. Pengecoh terkuat: B searah dengan teks, tapi kata \"pasti\" dan \"tidak pernah\" terlalu yakin. Jawaban \"paling mungkin benar\" biasanya memakai kata seperti \"berpeluang\" atau \"cenderung\". ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah survei di tiga kota menemukan bahwa warga yang rutin mengikuti kegiatan lintas agama, seperti kerja bakti dan bakti sosial bersama, lebih jarang memiliki prasangka terhadap pemeluk agama lain. Pola yang sama ditemukan pada responden dari berbagai kelompok usia dan tingkat pendidikan. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Tingkat pendidikan merupakan penyebab utama munculnya prasangka antarumat beragama.",
+        "B": "Interaksi dalam kegiatan bersama berpeluang mengurangi prasangka antarumat beragama.",
+        "C": "Warga yang rutin ikut kegiatan lintas agama memiliki prasangka yang lebih tinggi.",
+        "D": "Kerja bakti lebih efektif daripada bakti sosial dalam mengurangi prasangka.",
+        "E": "Kegiatan lintas agama pasti menghapus semua prasangka di tengah masyarakat."
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari opsi yang tidak tertulis di teks, tetapi paling didukung oleh teks. Inti teks: Rutin ikut kegiatan lintas agama → lebih jarang berprasangka. Pola ini sama di semua usia dan tingkat pendidikan. Cek opsi ✗ A. “penyebab utama” → berlawanan, polanya justru sama di semua tingkat pendidikan. ✓ B. “Interaksi dalam kegiatan bersama berpeluang mengurangi…” → paling didukung, polanya konsisten di semua kelompok. ✗ C. “lebih tinggi” → berlawanan dengan hasil survei. ✗ D. “kerja bakti lebih efektif” → tidak dapat dipastikan, keduanya tidak dibandingkan. ✗ E. “pasti menghapus semua” → terlalu pasti, teks hanya bilang \"lebih jarang\". Pengecoh terkuat: A terasa masuk akal dari pengalaman sehari-hari. Tapi teks bilang polanya sama di semua tingkat pendidikan. Artinya, pendidikan justru bukan pembedanya. ✓ Jawaban: B Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Data sebuah provinsi menunjukkan bahwa kabupaten dengan akses internet luas memiliki lebih banyak UMKM yang berjualan daring. Kabupaten yang baru mendapat jaringan internet dalam dua tahun terakhir juga mencatat kenaikan jumlah UMKM daring setelah jaringan tersedia. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "UMKM yang berjualan daring memperoleh keuntungan lebih besar daripada yang tidak.",
+        "B": "Kabupaten yang baru mendapat internet mengalami penurunan jumlah UMKM daring.",
+        "C": "Ketersediaan internet berpeluang mendorong UMKM untuk mulai berjualan daring.",
+        "D": "Semua UMKM di kabupaten dengan internet luas sudah berjualan secara daring.",
+        "E": "Sebagian besar UMKM daring di provinsi itu menjual produk makanan dan minuman. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari opsi yang tidak tertulis di teks, tetapi paling didukung oleh teks. Inti teks: Internet luas → banyak UMKM daring. Kabupaten yang baru dapat internet → UMKM daring naik setelahnya. Cek opsi ✗ A. “keuntungan lebih besar” → tidak dapat dipastikan, keuntungan tidak dibahas. ✗ B. “penurunan” → berlawanan dengan data. ✓ C. “Ketersediaan internet berpeluang mendorong UMKM untuk…” → paling didukung, ada bukti \"sebelum dan sesudah\" internet tersedia. ✗ D. “semua UMKM” → terlalu pasti, data hanya menyebut \"lebih banyak\". ✗ E. “makanan dan minuman” → tidak dapat dipastikan, jenis produk tidak dibahas. Pengecoh terkuat: A adalah anggapan yang sangat umum. Tapi data hanya membahas jumlah UMKM daring, bukan keuntungannya. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-021",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pada pemilihan kepala daerah di sebuah kabupaten, partisipasi pemilih di kecamatan dekat pusat kota mencapai 80%. Di kecamatan terpencil yang sebagian TPS-nya harus ditempuh dengan perahu, partisipasi hanya 55%. Kedua kelompok kecamatan memiliki jumlah penduduk dan tingkat pendidikan yang hampir sama. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Partisipasi kecamatan terpencil akan naik jika jumlah penduduknya bertambah.",
+        "B": "Warga kecamatan terpencil pasti tidak peduli terhadap pemilihan kepala daerah.",
+        "C": "Perbedaan tingkat pendidikan menjadi penyebab utama perbedaan partisipasi.",
+        "D": "Calon kepala daerah lebih sering berkampanye di kecamatan dekat pusat kota.",
+        "E": "Sulitnya akses menuju TPS berpeluang menurunkan partisipasi pemilih."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari opsi yang tidak tertulis di teks, tetapi paling didukung oleh teks. Inti teks: Kecamatan dekat kota 80%, kecamatan terpencil (TPS jauh, naik perahu) 55%. Penduduk dan pendidikan hampir sama. Cek opsi ✗ A. “jumlah penduduknya bertambah” → tidak dapat dipastikan, tidak ada data soal ini. ✗ B. “pasti tidak peduli” → terlalu pasti, dan tidak ada data tentang kepedulian. ✗ C. “tingkat pendidikan” → berlawanan, pendidikan kedua kelompok hampir sama. ✗ D. “lebih sering berkampanye” → tidak dapat dipastikan, kampanye tidak dibahas. ✓ E. “Sulitnya akses menuju TPS berpeluang menurunkan…” → paling didukung, satu- satunya pembeda yang disebut adalah akses TPS. Pengecoh terkuat: Kalimat terakhir teks sengaja menyamakan penduduk dan pendidikan. Itu tanda bahwa pembedanya ada di hal lain, yaitu akses ke TPS. C langsung gugur karena kalimat itu. ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-022",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah pembelian elpiji bersubsidi wajib menunjukkan KTP, penjualan elpiji bersubsidi di sebuah kecamatan turun 15%. Pada periode yang sama, penjualan elpiji nonsubsidi di kecamatan itu naik. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN benar adalah ...",
+      "pilihan": {
+        "A": "Semua rumah tangga di kecamatan itu kini sudah beralih memakai elpiji nonsubsidi.",
+        "B": "Sebagian besar warga kecamatan itu belum memiliki KTP elektronik.",
+        "C": "Sebagian pembeli elpiji bersubsidi beralih membeli elpiji nonsubsidi.",
+        "D": "Penjualan elpiji nonsubsidi turun setelah aturan KTP diberlakukan.",
+        "E": "Kebutuhan memasak warga kecamatan itu turun sekitar 15%. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Penalaran Induktif · Paket 2 Bagian 4 · Paling Mungkin Salah (soal 23–27)"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari opsi yang tidak tertulis di teks, tetapi paling didukung oleh teks. Inti teks: Aturan KTP → elpiji subsidi turun 15%, elpiji nonsubsidi naik pada waktu yang sama. Cek opsi ✗ A. “semua rumah tangga” → terlalu pasti, penjualan subsidi hanya turun 15%. ✗ B. “belum memiliki KTP” → tidak dapat dipastikan, kepemilikan KTP tidak dibahas. ✓ C. “Sebagian pembeli elpiji bersubsidi beralih membeli…” → paling didukung, yang satu turun dan yang lain naik pada waktu yang sama. ✗ D. “turun” → berlawanan dengan data. ✗ E. “kebutuhan memasak turun” → tidak dapat dipastikan, dan kurang cocok karena elpiji nonsubsidi justru naik. Pengecoh terkuat: E memakai angka 15% yang sama sehingga terasa nyambung. Tapi opsi itu tidak menjelaskan kenapa elpiji nonsubsidi justru naik. ✓ Jawaban: C Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-023",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Setelah jalan tol baru dibuka, waktu tempuh antara dua kota turun dari 6 jam menjadi 3 jam. Pengusaha rumah makan di sepanjang jalan nasional lama melaporkan jumlah pembeli mereka berkurang. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN salah adalah ...",
+      "pilihan": {
+        "A": "Jumlah kendaraan yang melintasi jalan nasional lama bertambah setelah tol dibuka.",
+        "B": "Harga makanan di rest area jalan tol lebih mahal daripada di jalan lama.",
+        "C": "Sebagian pemilik rumah makan berencana membuka cabang di rest area jalan tol.",
+        "D": "Sebagian pengendara beralih dari jalan nasional lama ke jalan tol baru.",
+        "E": "Perjalanan antara kedua kota menjadi lebih cepat setelah tol dibuka."
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari opsi yang arahnya paling berlawanan dengan teks. Opsi yang tidak dibahas belum tentu salah. Inti teks: Tol baru → perjalanan lebih cepat → pembeli rumah makan di jalan lama berkurang (kemungkinan kendaraan pindah ke tol). Cek opsi ✓ A. “kendaraan ... bertambah” → paling berlawanan dengan arah teks. ✗ B. “harga makanan” → tidak dibahas, jadi belum tentu salah. ✗ C. “membuka cabang” → tidak dibahas, jadi belum tentu salah. ✗ D. “Sebagian pengendara beralih dari jalan nasional…” → didukung teks, jadi mungkin benar. ✗ E. “Perjalanan antara kedua kota menjadi lebih…” → tertulis di teks, jadi benar. Pengecoh terkuat: B dan C terasa \"salah\" karena tidak ada di teks. Tapi tidak dibahas artinya tidak dapat dipastikan, belum tentu salah. \"Paling mungkin salah\" adalah opsi yang arahnya berlawanan dengan teks. ✓ Jawaban: A Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-024",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Di sebuah daerah, harga cabai naik dua kali lipat pada musim hujan karena banyak tanaman cabai rusak. Pedagang makanan di pasar mengurangi porsi sambal, dan sebagian beralih menggunakan cabai kering. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN salah adalah ...",
+      "pilihan": {
+        "A": "Hujan berpengaruh terhadap hasil panen cabai di daerah itu.",
+        "B": "Pemerintah daerah akan mengadakan operasi pasar cabai bulan depan.",
+        "C": "Pasokan cabai segar di daerah itu meningkat selama musim hujan.",
+        "D": "Harga bawang merah di daerah itu juga naik pada musim hujan.",
+        "E": "Permintaan cabai kering di daerah itu kemungkinan meningkat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari opsi yang arahnya paling berlawanan dengan teks. Opsi yang tidak dibahas belum tentu salah. Inti teks: Musim hujan → tanaman cabai rusak → harga cabai naik → pedagang mengurangi sambal dan beralih ke cabai kering. Cek opsi ✗ A. “Hujan berpengaruh terhadap hasil panen cabai…” → didukung teks, tanaman rusak saat musim hujan. ✗ B. “operasi pasar” → tidak dibahas, jadi belum tentu salah. ✓ C. “pasokan ... meningkat” → paling berlawanan, tanaman rusak berarti pasokan turun. ✗ D. “bawang merah” → tidak dibahas, jadi belum tentu salah. ✗ E. “Permintaan cabai kering di daerah itu…” → didukung teks, sebagian pedagang beralih ke cabai kering. Pengecoh terkuat: D terasa salah karena teks tidak menyebut bawang merah. Ingat lagi: tidak dibahas belum tentu salah. Yang paling mungkin salah adalah C, karena bertabrakan dengan \"tanaman cabai rusak\". ✓ Jawaban: C Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-025",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah perguruan tinggi negeri menaikkan uang kuliah tunggal untuk mahasiswa baru. Setelah itu, jumlah mahasiswa baru yang mengajukan keringanan biaya meningkat tajam, dan sebagian calon mahasiswa memilih mengundurkan diri. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN salah adalah ...",
+      "pilihan": {
+        "A": "Sebagian calon mahasiswa merasa keberatan dengan biaya kuliah yang baru.",
+        "B": "Calon mahasiswa yang mundur kemudian mendaftar di perguruan tinggi lain.",
+        "C": "Perguruan tinggi swasta di kota itu menurunkan biaya kuliahnya.",
+        "D": "Kenaikan uang kuliah tidak memengaruhi keputusan calon mahasiswa untuk mendaftar ulang.",
+        "E": "Besarnya biaya kuliah berpengaruh pada jumlah permohonan keringanan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari opsi yang arahnya paling berlawanan dengan teks. Opsi yang tidak dibahas belum tentu salah. Inti teks: Uang kuliah naik → permohonan keringanan naik tajam → sebagian calon mahasiswa mundur. Cek opsi ✗ A. “Sebagian calon mahasiswa merasa keberatan dengan…” → didukung teks, jadi mungkin benar. ✗ B. “mendaftar di perguruan tinggi lain” → tidak dibahas, jadi belum tentu salah. ✗ C. “perguruan tinggi swasta” → tidak dibahas, jadi belum tentu salah. ✓ D. “tidak memengaruhi” → paling berlawanan, ada calon mahasiswa yang mundur. ✗ E. “Besarnya biaya kuliah berpengaruh pada jumlah…” → didukung teks, jadi mungkin benar. Pengecoh terkuat: B dan C tidak ada di teks, tapi bukan berarti salah. D paling mungkin salah karena bertabrakan dengan fakta bahwa sebagian calon mahasiswa mundur. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-026",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Desa A dan Desa B sama-sama dilanda kekeringan. Desa A memiliki embung penampung air hujan, sedangkan Desa B tidak. Selama kemarau, petani Desa A tetap bisa menanam sayuran, sementara sebagian besar lahan di Desa B dibiarkan kosong. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN salah adalah ...",
+      "pilihan": {
+        "A": "Embung tidak berperan dalam ketersediaan air bagi petani Desa A.",
+        "B": "Hasil sayuran Desa A selama kemarau lebih banyak daripada Desa B.",
+        "C": "Ketersediaan air memengaruhi kegiatan bertani saat kemarau.",
+        "D": "Desa B berencana membangun embung pada tahun depan.",
+        "E": "Petani Desa A menanam padi pada musim hujan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari opsi yang arahnya paling berlawanan dengan teks. Opsi yang tidak dibahas belum tentu salah. Inti teks: Dua desa sama-sama kering. Hanya Desa A yang punya embung, dan hanya Desa A yang tetap bisa bertani. Cek opsi ✓ A. “tidak berperan” → paling berlawanan, embung satu-satunya pembeda kedua desa. ✗ B. “Hasil sayuran Desa A selama kemarau…” → didukung teks, lahan Desa B kebanyakan kosong. ✗ C. “Ketersediaan air memengaruhi kegiatan bertani saat…” → didukung teks, jadi mungkin benar. ✗ D. “berencana membangun” → tidak dibahas, jadi belum tentu salah. ✗ E. “menanam padi” → tidak dibahas, jadi belum tentu salah. Pengecoh terkuat: B tidak tertulis persis, jadi ada yang mengira itu salah. Padahal teks mendukungnya: Desa A tetap menanam, Desa B lahannya kosong. ✓ Jawaban: A Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-027",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Survei terhadap pengguna media sosial menemukan bahwa makin sering seseorang membagikan berita tanpa membaca isinya sampai habis, makin besar kemungkinan ia ikut menyebarkan hoaks. Kebiasaan membagikan tanpa membaca ini ditemukan pada semua kelompok usia. Berdasarkan informasi tersebut, pernyataan yang PALING MUNGKIN salah adalah ...",
+      "pilihan": {
+        "A": "Hoaks paling banyak menyebar melalui aplikasi pesan singkat.",
+        "B": "Orang lanjut usia juga ada yang membagikan berita tanpa membacanya.",
+        "C": "Sebagian besar hoaks yang beredar berisi isu politik.",
+        "D": "Membaca berita sampai habis dapat mengurangi risiko ikut menyebarkan hoaks.",
+        "E": "Kebiasaan membagikan berita tanpa membaca hanya dilakukan oleh remaja. Bagian 5 · Pasti Salah dan Kualitas Simpulan (soal 28–34)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari opsi yang arahnya paling berlawanan dengan teks. Opsi yang tidak dibahas belum tentu salah. Inti teks: Membagikan tanpa membaca → lebih mungkin ikut menyebar hoaks. Kebiasaan ini ada di SEMUA kelompok usia. Cek opsi ✗ A. “aplikasi pesan singkat” → tidak dibahas, jadi belum tentu salah. ✗ B. “Orang lanjut usia juga ada yang…” → didukung teks, kebiasaan ini ada di semua usia. ✗ C. “isu politik” → tidak dibahas, jadi belum tentu salah. ✗ D. “Membaca berita sampai habis dapat mengurangi…” → didukung teks, jadi mungkin benar. ✓ E. “hanya ... remaja” → paling berlawanan, teks bilang semua kelompok usia. Pengecoh terkuat: E memakai kata \"hanya\" yang bertabrakan langsung dengan \"semua kelompok usia\". Opsi yang tidak dibahas (A dan C) bukan jawaban. ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-028",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah kantor imigrasi menetapkan aturan: loket pengambilan paspor hanya dibuka apabila ada petugas verifikasi yang hadir. Pada hari Kamis, loket pengambilan paspor dibuka sepanjang hari. Petugas verifikasi di kantor itu hanya dua orang, yaitu Budi dan Sari. Berdasarkan informasi tersebut, pernyataan yang PASTI SALAH adalah ...",
+      "pilihan": {
+        "A": "Pada hari Kamis, tidak ada satu pun petugas verifikasi yang hadir.",
+        "B": "Pada hari Kamis, Sari tidak hadir di kantor.",
+        "C": "Pada hari Jumat, loket pengambilan paspor tutup.",
+        "D": "Pada hari Kamis, Budi dan Sari sama-sama hadir.",
+        "E": "Pada hari Kamis, Budi hadir di kantor. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Cari opsi yang bertentangan langsung dengan aturan atau fakta di teks. Aturan: Loket buka → pasti ada petugas verifikasi yang hadir (Budi, Sari, atau keduanya). Cek opsi ✓ A. “tidak ada satu pun” → bertentangan langsung dengan aturan, karena loket buka berarti ada petugas yang hadir. ✗ B. “Pada hari Kamis, Sari tidak hadir…” → bisa benar asalkan Budi yang hadir. ✗ C. “Pada hari Jumat, loket pengambilan paspor…” → hari Jumat tidak dibahas, jadi belum tentu salah. ✗ D. “Pada hari Kamis, Budi dan Sari…” → bisa benar, aturan tidak melarang keduanya hadir. ✗ E. “Pada hari Kamis, Budi hadir di…” → bisa benar, bisa juga Sari yang hadir. Pengecoh terkuat: D dan B terasa salah karena tidak tertulis. Tapi \"pasti salah\" berarti bertentangan dengan teks, bukan sekadar tidak tertulis. ✓ Jawaban: A Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-029",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Pada lomba lari antardesa, setiap peserta yang finis dalam waktu kurang dari 30 menit mendapat medali. Rudi tidak mendapat medali. Dewi finis dalam waktu 27 menit. Berdasarkan informasi tersebut, pernyataan yang PASTI SALAH adalah ...",
+      "pilihan": {
+        "A": "Rudi tidak menyelesaikan lomba.",
+        "B": "Dewi mendapat medali.",
+        "C": "Rudi finis dalam waktu lebih dari 30 menit.",
+        "D": "Dewi finis lebih cepat daripada Rudi.",
+        "E": "Rudi finis dalam waktu kurang dari 30 menit."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari opsi yang bertentangan langsung dengan aturan atau fakta di teks. Aturan: Finis < 30 menit → dapat medali. Rudi tidak dapat medali → Rudi pasti tidak finis di bawah 30 menit. Cek opsi ✗ A. “Rudi tidak menyelesaikan lomba” → bisa benar, teks tidak menutup kemungkinan ini. ✗ B. “Dewi mendapat medali” → pasti benar, karena 27 menit kurang dari 30 menit. ✗ C. “Rudi finis dalam waktu lebih dari…” → bisa benar, bisa juga Rudi tidak menyelesaikan lomba. ✗ D. “Dewi finis lebih cepat daripada Rudi” → bisa benar, dan tidak bertentangan dengan teks. ✓ E. “kurang dari 30 menit” → bertentangan, karena kalau benar Rudi pasti mendapat medali. Pengecoh terkuat: B mungkin dipilih karena terburu-buru. Itu justru pasti BENAR. Baca ulang perintahnya: yang dicari PASTI SALAH. ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-030",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dalam tiga tahun terakhir, setiap kali harga minyak goreng naik, penjualan gorengan di kantin sebuah kantor turun. Bulan depan, harga minyak goreng diperkirakan naik. Simpulan: Penjualan gorengan di kantin itu bulan depan akan turun. Berdasarkan informasi tersebut, simpulan di atas ...",
+      "pilihan": {
+        "A": "Pasti benar",
+        "B": "Mungkin benar",
+        "C": "Tidak dapat dipastikan karena informasinya tidak cukup",
+        "D": "Mungkin salah",
+        "E": "Pasti salah"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Tentukan posisi simpulan di tangga kepastian. Informasi: Ada pola yang selalu terjadi (minyak naik → gorengan turun), dan bulan depan minyak diperkirakan naik. Cek opsi ✗ A. Pasti benar → tidak dijamin, pola tiga tahun bisa saja berubah. ✓ B. Mungkin benar → searah dengan pola tiga tahun, tapi tidak dijamin. ✗ C. Tidak dapat dipastikan karena informasinya tidak cukup → informasinya cukup, ada pola yang jelas. ✗ D. Mungkin salah → tidak ada petunjuk yang berlawanan. ✗ E. Pasti salah → tidak ada yang membantah simpulan. Pengecoh terkuat: Pilihan \"pasti benar\" menggoda karena polanya selalu terjadi. Tapi pola masa lalu tidak menjamin masa depan, apalagi kenaikan harganya pun masih \"diperkirakan\". ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-031",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Sebuah kelurahan meluncurkan aplikasi pengaduan warga. Dalam sebulan pertama, aplikasi itu menerima 300 pengaduan. Simpulan: Pelayanan di kelurahan itu memburuk setelah aplikasi diluncurkan. Berdasarkan informasi tersebut, simpulan di atas ...",
+      "pilihan": {
+        "A": "Pasti benar",
+        "B": "Mungkin benar",
+        "C": "Tidak dapat dipastikan karena informasinya tidak cukup",
+        "D": "Mungkin salah",
+        "E": "Pasti salah"
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Tentukan posisi simpulan di tangga kepastian. Informasi: Hanya ada satu angka (300 pengaduan) tanpa pembanding. Cek opsi ✗ A. Pasti benar → tidak ada informasi yang menjamin. ✗ B. Mungkin benar → tidak ada informasi yang mendukung. ✓ C. Tidak dapat dipastikan karena informasinya tidak cukup → tidak ada data pembanding sebelum aplikasi ada, jadi tidak bisa dinilai. ✗ D. Mungkin salah → tidak ada informasi yang membantah. ✗ E. Pasti salah → tidak ada informasi yang membantah. Pengecoh terkuat: Angka 300 terasa banyak sehingga orang memilih \"mungkin benar\". Padahal tanpa data sebelum aplikasi, kita tidak tahu apakah pengaduan naik atau justru selama ini tidak tersalurkan. ✓ Jawaban: C Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-032",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Semua peserta pelatihan bahasa isyarat di sebuah puskesmas adalah petugas loket. Rina adalah salah satu peserta pelatihan tersebut. Simpulan: Rina bukan petugas loket. Berdasarkan informasi tersebut, simpulan di atas ...",
+      "pilihan": {
+        "A": "Pasti benar",
+        "B": "Mungkin benar",
+        "C": "Tidak dapat dipastikan karena informasinya tidak cukup",
+        "D": "Mungkin salah",
+        "E": "Pasti salah © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Tentukan posisi simpulan di tangga kepastian. Informasi: Semua peserta = petugas loket. Rina = peserta. Maka Rina pasti petugas loket. Cek opsi ✗ A. Pasti benar → bertentangan dengan teks. ✗ B. Mungkin benar → bertentangan dengan teks. ✗ C. Tidak dapat dipastikan karena informasinya tidak cukup → informasinya cukup untuk menilai. ✗ D. Mungkin salah → lebih dari mungkin, simpulan ini dibantah langsung. ✓ E. Pasti salah → semua peserta adalah petugas loket, Rina peserta, jadi Rina pasti petugas loket. Pengecoh terkuat: Ini ujung tangga kepastian. Kalau teks memakai kata \"semua\", simpulannya bisa pasti benar atau pasti salah, bukan sekadar \"mungkin\". ✓ Jawaban: E Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          21,
+          22
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-033",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Di sebuah kabupaten, 9 dari 10 desa yang memiliki BUMDes aktif mencatat kenaikan pendapatan asli desa. Desa Sindang memiliki BUMDes yang aktif. Simpulan: Pendapatan asli Desa Sindang tidak naik. Berdasarkan informasi tersebut, simpulan di atas ...",
+      "pilihan": {
+        "A": "Pasti benar",
+        "B": "Mungkin benar",
+        "C": "Tidak dapat dipastikan karena informasinya tidak cukup",
+        "D": "Mungkin salah",
+        "E": "Pasti salah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Tentukan posisi simpulan di tangga kepastian. Informasi: Sebagian besar desa ber-BUMDes aktif pendapatannya naik (9 dari 10). Desa Sindang ber-BUMDes aktif. Cek opsi ✗ A. Pasti benar → tidak dijamin, 9 dari 10 desa justru naik. ✗ B. Mungkin benar → arahnya berlawanan dengan pola mayoritas. ✗ C. Tidak dapat dipastikan karena informasinya tidak cukup → informasinya cukup untuk menilai arah. ✓ D. Mungkin salah → berlawanan dengan pola 9 dari 10 desa, tapi tidak dijamin salah karena masih ada 1 desa yang tidak naik. ✗ E. Pasti salah → tidak bisa pasti, Desa Sindang bisa jadi 1 desa yang tidak naik. Pengecoh terkuat: Banyak yang memilih \"pasti salah\". Padahal masih ada 1 dari 10 desa yang tidak naik, dan Desa Sindang bisa jadi desa itu. Jadi simpulan ini hanya \"mungkin salah\". ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-034",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Seluruh sekolah di Kecamatan Pesisir menerapkan pembelajaran bahasa daerah setiap hari Jumat. SD Karang Indah berada di Kecamatan Pesisir. Simpulan: SD Karang Indah menerapkan pembelajaran bahasa daerah setiap hari Jumat. Berdasarkan informasi tersebut, simpulan di atas ...",
+      "pilihan": {
+        "A": "Pasti benar",
+        "B": "Mungkin benar",
+        "C": "Tidak dapat dipastikan karena informasinya tidak cukup",
+        "D": "Mungkin salah",
+        "E": "Pasti salah Bagian 6 · Tabel dan Hitungan Batas (soal 35–40)"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Tentukan posisi simpulan di tangga kepastian. Informasi: Seluruh sekolah di Kecamatan Pesisir = belajar bahasa daerah tiap Jumat. SD Karang Indah = di Kecamatan Pesisir. Cek opsi ✓ A. Pasti benar → seluruh sekolah di kecamatan itu menerapkan, SD Karang Indah ada di kecamatan itu, jadi pasti benar. ✗ B. Mungkin benar → lebih dari mungkin, simpulan ini dijamin teks. ✗ C. Tidak dapat dipastikan karena informasinya tidak cukup → informasinya cukup. ✗ D. Mungkin salah → tidak ada yang membantah. ✗ E. Pasti salah → tidak ada yang membantah. Pengecoh terkuat: \"Mungkin benar\" sering dipilih karena orang terbiasa ragu di soal induktif. Tapi kata \"seluruh\" membuat simpulan ini dijamin benar. ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-035",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Tabel berikut menunjukkan tingkat partisipasi pemilih berdasarkan kelompok usia di sebuah provinsi.\nKelompok usia | Pemilu 2019 | Pemilu 2024\n17–29 tahun | 70% | 76%\n30–49 tahun | 82% | 80%\n50 tahun ke atas | 85% | 83%\nBerdasarkan tabel tersebut, pernyataan yang PALING TEPAT adalah ...",
+      "pilihan": {
+        "A": "Partisipasi semua kelompok usia meningkat pada Pemilu 2024.",
+        "B": "Partisipasi kelompok 17–29 tahun naik, sedangkan dua kelompok lainnya turun.",
+        "C": "Partisipasi kelompok 50 tahun ke atas selalu menjadi yang terendah.",
+        "D": "Pada pemilu berikutnya, partisipasi kelompok 17–29 tahun pasti di atas 80%.",
+        "E": "Pemilih muda lebih banyak memilih kandidat yang berusia muda. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Cari pernyataan yang sesuai dengan angka di tabel. Cek setiap opsi dengan angkanya. Isi tabel: 17–29: naik (70 → 76). 30–49: turun (82 → 80). 50+: turun (85 → 83). Cek opsi ✗ A. “semua ... meningkat” → berlawanan, dua kelompok justru turun. ✓ B. “Partisipasi kelompok 17–29 tahun naik, sedangkan…” → sesuai angka di tabel. ✗ C. “terendah” → berlawanan, kelompok ini justru tertinggi. ✗ D. “pasti di atas 80%” → terlalu pasti, tabel tidak bisa menjamin masa depan. ✗ E. “kandidat muda” → tidak ada di tabel. Pengecoh terkuat: D searah dengan tren kelompok muda. Tapi kata \"pasti\" dan angka 80% tidak bisa dijamin oleh dua data saja. ✓ Jawaban: B Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          22,
+          23
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-036",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Tabel berikut menunjukkan harga rata- rata beras medium di sebuah kota. Panen raya di daerah itu berlangsung pada bulan Maret dan April.\nBulan | Harga (Rp/kg)\nJanuari | 12.800\nFebruari | 13.400\nMaret | 14.100\nApril | 13.200\nMei | 12.900\nBerdasarkan tabel tersebut, pernyataan yang PALING TEPAT adalah ...",
+      "pilihan": {
+        "A": "Harga beras terus naik dari bulan Januari sampai bulan Mei.",
+        "B": "Harga beras pada bulan Mei merupakan harga terendah selama lima bulan.",
+        "C": "Kenaikan harga pada bulan Februari disebabkan oleh banjir di sentra produksi.",
+        "D": "Panen raya selalu membuat harga beras turun di bawah Rp12.000 per kg.",
+        "E": "Harga beras turun pada April dan Mei setelah mencapai puncaknya pada Maret."
+      },
+      "jawaban": "E",
+      "pembahasan": "Maksud soal Cari pernyataan yang sesuai dengan angka di tabel. Cek setiap opsi dengan angkanya. Isi tabel: Harga naik sampai Maret (puncak 14.100), lalu turun pada April dan Mei. Cek opsi ✗ A. “terus naik” → berlawanan, harga turun pada April dan Mei. ✗ B. “terendah” → berlawanan, Januari (12.800) lebih rendah dari Mei (12.900). ✗ C. “banjir” → penyebab kenaikan tidak ada di tabel. ✗ D. “selalu ... di bawah Rp12.000” → kata mutlak, dan harga tidak pernah di bawah 12.000. ✓ E. “Harga beras turun pada April dan…” → sesuai angka di tabel. Pengecoh terkuat: B perlu dicek angka per angka. Mei (12.900) memang rendah, tapi Januari (12.800) lebih rendah lagi. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-037",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Tabel berikut menunjukkan jumlah aduan layanan publik yang diterima sebuah pemerintah kota melalui tiga kanal.\nKanal | Tahun 2023 | Tahun 2024\nTelepon | 1.200 | 800\nAplikasi | 900 | 2.100\nDatang langsung | 1.500 | 1.400\nBerdasarkan tabel tersebut, pernyataan yang PALING TEPAT adalah ...",
+      "pilihan": {
+        "A": "Kanal datang langsung sebaiknya ditutup karena aduannya terus menurun.",
+        "B": "Total aduan pada tahun 2024 lebih sedikit daripada tahun 2023.",
+        "C": "Warga merasa lebih puas terhadap layanan pemerintah kota pada tahun 2024.",
+        "D": "Aplikasi menjadi kanal dengan jumlah aduan terbanyak pada tahun 2024.",
+        "E": "Jumlah aduan yang masuk melalui telepon naik pada tahun 2024. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "D",
+      "pembahasan": "Maksud soal Cari pernyataan yang sesuai dengan angka di tabel. Cek setiap opsi dengan angkanya. Isi tabel: Telepon turun, aplikasi naik tajam, datang langsung sedikit turun. Total 2023 = 3.600, total 2024 = 4.300. Cek opsi ✗ A. “sebaiknya ditutup” → saran ini tidak ada di tabel. ✗ B. “lebih sedikit” → berlawanan, 4.300 lebih banyak dari 3.600. ✗ C. “lebih puas” → kepuasan warga tidak ada di tabel. ✓ D. “Aplikasi menjadi kanal dengan jumlah aduan…” → 2.100 adalah angka terbesar di tahun 2024. ✗ E. “naik” → berlawanan, aduan telepon turun dari 1.200 ke 800. Pengecoh terkuat: B perlu dihitung. Dua dari tiga kanal memang turun, tapi kenaikan aplikasi jauh lebih besar sehingga totalnya justru naik. ✓ Jawaban: D Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          23,
+          24
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-038",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Tabel berikut menunjukkan jumlah wisatawan dan pendapatan sektor wisata di sebuah kabupaten.\nTahun | Wisatawan (ribu orang) | Pendapata n (miliar Rp)\n2022 | 120 | 30\n2023 | 180 | 36\n2024 | 240 | 40\nBerdasarkan tabel tersebut, pernyataan yang PALING TEPAT adalah ...",
+      "pilihan": {
+        "A": "Kenaikan pendapatan sebanding dengan kenaikan jumlah wisatawan.",
+        "B": "Pendapatan sektor wisata turun setiap tahun.",
+        "C": "Pendapatan per wisatawan cenderung menurun meskipun jumlah wisatawan naik.",
+        "D": "Wisatawan mancanegara paling banyak berkunjung pada tahun 2024.",
+        "E": "Pada tahun 2025, jumlah wisatawan yang datang ke kabupaten itu pasti mencapai 300 ribu orang."
+      },
+      "jawaban": "C",
+      "pembahasan": "Maksud soal Cari pernyataan yang sesuai dengan angka di tabel. Cek setiap opsi dengan angkanya. Isi tabel: Wisatawan naik 2 kali (120 → 240), pendapatan hanya naik dari 30 ke 40. Pendapatan per wisatawan turun. Cek opsi ✗ A. “sebanding” → berlawanan, wisatawan naik 2 kali, pendapatan hanya sekitar 1,3 kali. ✗ B. “turun” → berlawanan, pendapatan naik dari 30 ke 40. ✓ C. “Pendapatan per wisatawan cenderung menurun meskipun…” → 30÷120 = 0,25 → 36÷180 = 0,20 → 40÷240 ≈ 0,17. ✗ D. “mancanegara” → asal wisatawan tidak ada di tabel. ✗ E. “pasti mencapai” → terlalu pasti. Pengecoh terkuat: A terasa benar karena dua angka sama-sama naik. Tapi \"sebanding\" berarti naiknya sama besar. Bandingkan: wisatawan dua kali lipat, pendapatan tidak. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-039",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Dalam pemilihan ketua karang taruna, 120 anggota memberikan suara. Setiap anggota memilih tepat satu dari tiga calon: Andi, Bela, atau Cici, dan tidak ada suara tidak sah. Andi menang dengan 50 suara, lebih banyak daripada setiap calon lainnya. Berdasarkan informasi tersebut, pernyataan yang TIDAK MUNGKIN BENAR adalah ...",
+      "pilihan": {
+        "A": "Bela memperoleh 40 suara.",
+        "B": "Cici memperoleh 15 suara.",
+        "C": "Bela dan Cici memperoleh suara yang sama banyak.",
+        "D": "Selisih suara Bela dan Cici adalah 10.",
+        "E": "Cici memperoleh 21 suara. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Penalaran Induktif · Paket 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Maksud soal Hitung batas yang masih mungkin, lalu cari opsi yang melanggarnya. Hitungan batas: Bela + Cici = 120 − 50 = 70 suara, dan masing-masing paling banyak 49 suara. Jadi masing-masing paling sedikit 70 − 49 = 21 suara. Cek opsi ✗ A. “Bela memperoleh 40 suara” → mungkin, Cici 30 suara. ✓ B. “15 suara” → tidak mungkin, karena Bela jadi 55 suara dan mengalahkan Andi. ✗ C. “Bela dan Cici memperoleh suara yang…” → mungkin, masing-masing 35 suara. ✗ D. “Selisih suara Bela dan Cici adalah…” → mungkin, misalnya 40 dan 30. ✗ E. “Cici memperoleh 21 suara” → mungkin, Bela 49 suara dan Andi tetap menang. Pengecoh terkuat: E terlihat terlalu kecil sehingga dicurigai. Hitung dulu: 21 adalah batas paling sedikit yang masih mungkin. ✓ Jawaban: B Penalaran Induktif · Paket 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          24,
+          25
+        ],
+        "explanationPages": [
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-INDUKTIF-2-040",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Induktif",
+      "pertanyaan": "Lima kelurahan, yaitu P, Q, R, S, dan T, mengikuti lomba kebersihan tingkat kecamatan. Kelurahan Q mendapat nilai lebih tinggi daripada R, tetapi lebih rendah daripada P. Kelurahan S mendapat nilai tertinggi. Tidak ada dua kelurahan yang nilainya sama. Berdasarkan informasi tersebut, pernyataan yang TIDAK MUNGKIN BENAR adalah ...",
+      "pilihan": {
+        "A": "Kelurahan Q berada di peringkat kedua.",
+        "B": "Kelurahan T berada di peringkat terakhir.",
+        "C": "Kelurahan R berada di peringkat terakhir.",
+        "D": "Kelurahan P berada di peringkat kedua.",
+        "E": "Kelurahan T berada di peringkat kedua. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25"
+      },
+      "jawaban": "A",
+      "pembahasan": "Maksud soal Hitung batas yang masih mungkin, lalu cari opsi yang melanggarnya. Hitungan batas: Urutan pasti: S paling atas. P di atas Q, Q di atas R. T bisa di mana saja di bawah S. Cek opsi ✓ A. “Q … peringkat kedua” → tidak mungkin, karena S dan P pasti di atas Q, jadi Q paling tinggi peringkat ketiga. ✗ B. “Kelurahan T berada di peringkat terakhir” → mungkin: S, P, Q, R, T. ✗ C. “Kelurahan R berada di peringkat terakhir” → mungkin: S, P, Q, T, R. ✗ D. “Kelurahan P berada di peringkat kedua” → mungkin: S, P, Q, R, T. ✗ E. “Kelurahan T berada di peringkat kedua” → mungkin: S, T, P, Q, R. Pengecoh terkuat: E terasa janggal karena T tidak disebut di syarat. Justru karena tidak disebut, T bebas berada di mana saja di bawah S. ✓ Jawaban: A Penalaran Induktif · Paket 2 Penutup Grup belajar WhatsApp: link ada di folder Google Drive pembelian Catatan versi & ralat: v1.0 – rilis awal",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Induktif #2 (40 Soal).pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          56,
+          57
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 40,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

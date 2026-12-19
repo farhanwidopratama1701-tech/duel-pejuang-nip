@@ -1,0 +1,1605 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-silogisme-3-50-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Silogisme #3 (50 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika vaksin tiba di puskesmas, petugas menyusun jadwal imunisasi. P2:Petugas tidak menyusun jadwal imunisasi atau kader posyandu menyebarkan undangan. P3:Vaksin sudah tiba di puskesmas. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Petugas tidak menyusun jadwal imunisasi.",
+        "B": "Kader posyandu tidak menyebarkan undangan.",
+        "C": "Vaksin belum tiba di puskesmas.",
+        "D": "Kader posyandu menyebarkan undangan.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 1 · Pola 8 (\"Atau\" yang menyamar) · Mudah Maksud soal Ada kalimat \"atau\" yang menyamar. Ubah ke jika–maka, lalu maju dari fakta. Diketahui (misalkan) p = vaksin tiba · q = jadwal imunisasi disusun · r = kader menyebarkan undangan P1: p → q P2: ~q ∨ r P3: p Penyelesaian P1 p → q P2 (ubah) q → r Jadi p → r\n1. Ubah P2: ~q ∨ r = q → r.\n2. Rantai: p → q → r. Fakta p: maju ke q, lalu r.\n3. Kesimpulan: kader posyandu menyebarkan undangan. Bentuk: p → q, ~q ∨ r (= q → r), p ∴ r Cek opsi ✗ A. Petugas tidak menyusun jadwal imunisasi. Bertentangan dengan P1 dan P3. ✗ B. Kader posyandu tidak menyebarkan undangan. Bertentangan dengan kesimpulan. ✗ C. Vaksin belum tiba di puskesmas. Bertentangan dengan P3. ✓ D. Kader posyandu menyebarkan undangan. Sesuai: maju dari p sampai r. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua pegawai bagian protokol menguasai tata upacara. P2:Semua yang menguasai tata upacara dilibatkan dalam peringatan HUT RI. P3:Sari adalah pegawai bagian protokol. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sari tidak menguasai tata upacara.",
+        "B": "Sari tidak dilibatkan dalam peringatan HUT RI.",
+        "C": "Sari mungkin dilibatkan dalam peringatan HUT RI.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Sari dilibatkan dalam peringatan HUT RI. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Silogisme 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 10 (Kelompok dan tokoh) · Mudah Maksud soal Dua premis \"semua\" dan satu premis tentang tokoh. Baca kalimat \"semua\" sebagai jika– maka. Diketahui (misalkan) p = pegawai bagian protokol · q = menguasai tata upacara · r = dilibatkan HUT RI P1: p → q P2: q → r P3: p (Sari) Penyelesaian P3 Sari → p P1 p → q P2 q → r Jadi Sari → r\n1. P1: jika pegawai protokol, menguasai tata upacara (p → q).\n2. P2: jika menguasai tata upacara, dilibatkan (q → r).\n3. Sari = p, maju: q, lalu r.\n4. Kesimpulan: Sari dilibatkan dalam peringatan HUT RI. Bentuk: p → q, q → r, p ∴ r Cek opsi ✗ A. Sari tidak menguasai tata upacara. Bertentangan dengan P1 dan P3. ✗ B. Sari tidak dilibatkan dalam peringatan HUT RI. Bertentangan dengan kesimpulan. ✗ C. Sari mungkin dilibatkan dalam peringatan HUT RI. Kurang tepat; Sari pasti dilibatkan, bukan hanya mungkin. ✗ D. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ E. Sari dilibatkan dalam peringatan HUT RI. Sesuai: maju dari p sampai r. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika berkas usulan kenaikan pangkat lengkap, berkas diverifikasi bagian kepegawaian. P2:Jika berkas diverifikasi bagian kepegawaian, berkas dikirim ke BKN. P3:Jika berkas dikirim ke BKN, SK kenaikan pangkat diterbitkan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jika berkas usulan kenaikan pangkat lengkap, SK kenaikan pangkat diterbitkan.",
+        "B": "Jika SK kenaikan pangkat diterbitkan, berkas usulan pasti lengkap.",
+        "C": "Jika berkas usulan tidak lengkap, SK kenaikan pangkat tidak diterbitkan.",
+        "D": "SK kenaikan pangkat diterbitkan.",
+        "E": "Jika berkas diverifikasi, SK kenaikan pangkat tidak diterbitkan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 3 · Pola 1 (Rantai jika–maka) · Mudah Maksud soal Tiga kalimat jika–maka yang saling menyambung. Tidak ada fakta, jadi kesimpulannya juga berbentuk jika–maka. Diketahui (misalkan) p = berkas lengkap · q = diverifikasi bagian kepegawaian · r = dikirim ke BKN · s = SK diterbitkan P1: p → q P2: q → r P3: r → s Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Rantai: p → q, q → r, r → s\n2. Coret huruf penyambung q dan r. Sisa huruf pertama dan terakhir: p → s.\n3. Kesimpulan: jika berkas usulan lengkap, SK kenaikan pangkat diterbitkan. Bentuk: p → q, q → r, r → s ∴ p → s Cek opsi ✓ A. Jika berkas usulan kenaikan pangkat lengkap, SK kenaikan pangkat diterbitkan. Sesuai rantai: p → s. ✗ B. Jika SK kenaikan pangkat diterbitkan, berkas usulan pasti lengkap. S → p adalah konvers (dibalik), tidak sah. Pengecoh terkuat karena kata-katanya sama. ✗ C. Jika berkas usulan tidak lengkap, SK kenaikan pangkat tidak diterbitkan. ~p → ~s adalah invers, tidak sah. ✗ D. SK kenaikan pangkat diterbitkan. Tidak ada fakta bahwa berkas lengkap, jadi tidak bisa maju sampai s. ✗ E. Jika berkas diverifikasi, SK kenaikan pangkat tidak diterbitkan. Bertentangan dengan rantai q → r → s. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika harga cabai naik tajam, dinas perdagangan menggelar operasi pasar. P2:Jika dinas perdagangan menggelar operasi pasar, stok cabai di gudang pangan daerah dikeluarkan. P3:Stok cabai di gudang pangan daerah tidak dikeluarkan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Harga cabai tidak naik tajam.",
+        "B": "Harga cabai naik tajam.",
+        "C": "Dinas perdagangan menggelar operasi pasar.",
+        "D": "Harga cabai naik tajam, tetapi operasi pasar tidak digelar.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Silogisme 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 4 · Pola 3 (Rantai + fakta negatif (modus tollens)) · Mudah Maksud soal Faktanya berbunyi \"tidak\" dan sama dengan ujung rantai. Telusuri mundur. Diketahui (misalkan) p = harga cabai naik tajam · q = operasi pasar · r = stok dikeluarkan P1: p → q P2: q → r P3: ~r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Fakta ~r: ujung tidak terjadi, mundur ke ~q, lalu ~p (modus tollens).\n3. Kesimpulan: harga cabai tidak naik tajam. Bentuk: p → q, q → r, ~r ∴ ~q, lalu ~p Cek opsi ✓ A. Harga cabai tidak naik tajam. Sesuai: mundur dari ~r sampai ~p. ✗ B. Harga cabai naik tajam. Bertentangan dengan hasil ~p. ✗ C. Dinas perdagangan menggelar operasi pasar. Bertentangan dengan hasil ~q. ✗ D. Harga cabai naik tajam, tetapi operasi pasar tidak digelar. Bertentangan dengan P1. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika koleksi buku baru datang, petugas perpustakaan melakukan katalogisasi. P2:Jika petugas perpustakaan melakukan katalogisasi, data buku masuk ke katalog daring. P3:Jika data buku masuk ke katalog daring, pemustaka dapat memesan buku dari rumah. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jika pemustaka dapat memesan buku dari rumah, koleksi buku baru pasti datang.",
+        "B": "Jika koleksi buku baru datang, pemustaka dapat memesan buku dari rumah.",
+        "C": "Jika koleksi buku baru tidak datang, pemustaka tidak dapat memesan buku dari rumah.",
+        "D": "Petugas melakukan katalogisasi, tetapi pemustaka tidak dapat memesan buku dari rumah.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 5 · Pola 1 (Rantai jika–maka) · Mudah Maksud soal Tiga kalimat jika–maka yang saling menyambung tanpa fakta. Kesimpulannya juga berbentuk jika–maka. Diketahui (misalkan) p = buku baru datang · q = katalogisasi · r = masuk katalog daring · s = dapat memesan dari rumah P1: p → q P2: q → r P3: r → s Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Rantai: p → q, q → r, r → s.\n2. Coret huruf penyambung q dan r. Sisa: p → s.\n3. Kesimpulan: jika koleksi buku baru datang, pemustaka dapat memesan buku dari rumah. Bentuk: p → q, q → r, r → s ∴ p → s Cek opsi ✗ A. Jika pemustaka dapat memesan buku dari rumah, koleksi buku baru pasti datang. Konvers (s → p), tidak sah. Pengecoh terkuat karena kata-katanya sama. ✓ B. Jika koleksi buku baru datang, pemustaka dapat memesan buku dari rumah. Sesuai rantai: p → s. ✗ C. Jika koleksi buku baru tidak datang, pemustaka tidak dapat memesan buku dari rumah. Invers (~p → ~s), tidak sah. ✗ D. Petugas melakukan katalogisasi, tetapi pemustaka tidak dapat memesan buku dari rumah. Bertentangan dengan rantai q → r → s. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika alarm asap di gedung arsip berbunyi, petugas jaga memeriksa ruangan. P2:Jika petugas jaga memeriksa ruangan, laporan kejadian dibuat. P3:Alarm asap di gedung arsip berbunyi pagi ini. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Petugas jaga tidak memeriksa ruangan.",
+        "B": "Laporan kejadian tidak dibuat.",
+        "C": "Alarm berbunyi karena terjadi kebakaran.",
+        "D": "Laporan kejadian dibuat.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 6 · Pola 2 (Rantai + fakta (modus ponens)) · Mudah Maksud soal Rantai jika–maka dengan fakta yang sama dengan pangkal rantai. Maju sampai ujung. Diketahui (misalkan) p = alarm asap berbunyi · q = petugas memeriksa ruangan · r = laporan kejadian dibuat P1: p → q P2: q → r P3: p Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Fakta p terjadi, maju: q, lalu r (modus ponens).\n3. Kesimpulan: laporan kejadian dibuat. Bentuk: p → q, q → r, p ∴ r Cek opsi ✗ A. Petugas jaga tidak memeriksa ruangan. Bertentangan dengan P1 dan P3. ✗ B. Laporan kejadian tidak dibuat. Bertentangan dengan kesimpulan. ✗ C. Alarm berbunyi karena terjadi kebakaran. Informasi baru, tidak dibahas premis. ✓ D. Laporan kejadian dibuat. Sesuai: maju dari p sampai r. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika jadwal ujian diumumkan, peserta mencetak kartu ujian. P2:Peserta tidak mencetak kartu ujian atau peserta memeriksa lokasi ujian. P3:Jadwal ujian sudah diumumkan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Peserta tidak mencetak kartu ujian.",
+        "B": "Peserta tidak memeriksa lokasi ujian.",
+        "C": "Jadwal ujian belum diumumkan.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Peserta memeriksa lokasi ujian. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Silogisme 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 7 · Pola 8 (\"Atau\" yang menyamar) · Mudah Maksud soal Ada kalimat \"atau\" yang menyamar. Ubah ke jika–maka, lalu maju dari fakta. Diketahui (misalkan) p = jadwal diumumkan · q = peserta mencetak kartu · r = peserta memeriksa lokasi P1: p → q P2: ~q ∨ r P3: p Penyelesaian P1 p → q P2 (ubah) q → r Jadi p → r\n1. Ubah P2: ~q ∨ r = q → r.\n2. Rantai: p → q → r. Fakta p: maju ke q, lalu r.\n3. Kesimpulan: peserta memeriksa lokasi ujian. Bentuk: p → q, ~q ∨ r (= q → r), p ∴ r Cek opsi ✗ A. Peserta tidak mencetak kartu ujian. Bertentangan dengan P1 dan P3. ✗ B. Peserta tidak memeriksa lokasi ujian. Bertentangan dengan kesimpulan. ✗ C. Jadwal ujian belum diumumkan. Bertentangan dengan P3. ✗ D. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. ✓ E. Peserta memeriksa lokasi ujian. Sesuai: maju dari p sampai r. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika hujan turun deras, jalan menuju kantor kecamatan tergenang. P2:Jika jalan menuju kantor kecamatan tergenang, apel pagi dipindah ke aula. P3:Pagi ini hujan turun deras. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Pagi ini jalan menuju kantor kecamatan tidak tergenang.",
+        "B": "Apel pagi ini dipindah ke aula.",
+        "C": "Apel pagi ini tetap dilaksanakan di halaman.",
+        "D": "Pagi ini hujan turun deras, tetapi jalan menuju kantor kecamatan tidak tergenang.",
+        "E": "Pagi ini jalan tergenang, tetapi apel tidak dipindah ke aula."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 8 · Pola 2 (Rantai + fakta (modus ponens)) · Mudah Maksud soal Ada rantai jika–maka dan satu fakta. Ikuti rantainya mulai dari fakta itu. Diketahui (misalkan) p = hujan turun deras · q = jalan menuju kantor kecamatan tergenang · r = apel pagi dipindah ke aula P1: p → q P2: q → r P3: p Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Gabungkan P1 dan P2, coret yang sama (q): p → q, q → r ⇒ p → r\n2. P3 bilang p terjadi. Karena p → r, maka r pasti terjadi (modus ponens).\n3. Kesimpulan: r = apel pagi ini dipindah ke aula. Bentuk: p → q, q → r, p ∴ r Cek opsi ✗ A. Pagi ini jalan menuju kantor kecamatan tidak tergenang. ~q, padahal dari p → q dan p, q justru terjadi. ✓ B. Apel pagi ini dipindah ke aula. Sesuai hasil rantai: r. ✗ C. Apel pagi ini tetap dilaksanakan di halaman. ~r, kebalikan dari kesimpulan. ✗ D. Pagi ini hujan turun deras, tetapi jalan menuju kantor kecamatan tidak tergenang. P ∧ ~q melanggar P1: kalau p terjadi, q pasti terjadi. ✗ E. Pagi ini jalan tergenang, tetapi apel tidak dipindah ke aula. Q terjadi, tetapi P2 (q → r) memastikan r juga terjadi. Pengecoh terkuat bagi yang berhenti di P1 dan lupa P2. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua bus sekolah gratis berangkat dari terminal kota. P2:Jika sebuah bus berangkat dari terminal kota, bus itu melewati alun-alun. P3:Bus nomor 7 adalah bus sekolah gratis. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Bus nomor 7 tidak melewati alun- alun.",
+        "B": "Bus nomor 7 melewati alun-alun.",
+        "C": "Bus nomor 7 tidak berangkat dari terminal kota.",
+        "D": "Bus nomor 7 mungkin melewati alun-alun.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Silogisme 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 9 · Pola 10 (Kelompok dan tokoh) · Mudah Maksud soal Campuran kalimat \"semua\" dan jika–maka, ditambah satu premis tentang benda tertentu. Diketahui (misalkan) p = bus sekolah gratis · q = berangkat dari terminal kota · r = melewati alun-alun P1: p → q P2: q → r P3: p (bus nomor 7) Penyelesaian P3 Bus nomor 7 → p P1 p → q P2 q → r Jadi Bus nomor 7 → r\n1. P1 dibaca: jika bus sekolah gratis, berangkat dari terminal kota (p → q).\n2. Bus nomor 7 = p, maju: q, lalu r.\n3. Kesimpulan: bus nomor 7 melewati alun-alun. Bentuk: p → q, q → r, p ∴ r Cek opsi ✗ A. Bus nomor 7 tidak melewati alun-alun. Bertentangan dengan kesimpulan. ✓ B. Bus nomor 7 melewati alun-alun. Sesuai: maju dari p sampai r. ✗ C. Bus nomor 7 tidak berangkat dari terminal kota. Bertentangan dengan P1 dan P3. ✗ D. Bus nomor 7 mungkin melewati alun-alun. Kurang tepat; bus nomor 7 pasti melewati alun-alun. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Pelatihan juru ukur diadakan di balai diklat atau di kantor pertanahan. P2:Jika pelatihan diadakan di kantor pertanahan, peserta membawa alat ukur sendiri. P3:Pelatihan juru ukur tidak diadakan di balai diklat. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Pelatihan juru ukur diadakan di balai diklat.",
+        "B": "Pelatihan juru ukur tidak diadakan di kantor pertanahan.",
+        "C": "Peserta membawa alat ukur sendiri.",
+        "D": "Peserta tidak membawa alat ukur sendiri.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 10 · Pola 4 (Atau + jika–maka (disjungtif)) · Mudah Maksud soal Ada pilihan \"atau\" dan satu pilihannya gugur. Pilihan lain pasti terjadi, lalu lanjutkan ke premis jika–maka. Diketahui (misalkan) p = di balai diklat · q = di kantor pertanahan · r = membawa alat ukur P1: p ∨ q P2: q → r P3: ~p Penyelesaian\n1. P1 + P3: p ∨ q, ~p ⇒ q (silogisme disjungtif).\n2. P2 + q: q → r ⇒ r (modus ponens).\n3. Kesimpulan: peserta membawa alat ukur sendiri. Bentuk: p ∨ q, ~p ∴ q; q → r, q ∴ r Cek opsi ✗ A. Pelatihan juru ukur diadakan di balai diklat. Bertentangan dengan P3. ✗ B. Pelatihan juru ukur tidak diadakan di kantor pertanahan. Bertentangan dengan hasil q. ✓ C. Peserta membawa alat ukur sendiri. Sesuai: ~p, lalu q, lalu r. ✗ D. Peserta tidak membawa alat ukur sendiri. Bertentangan dengan kesimpulan. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika berkas pelamar lengkap, pelamar lolos seleksi administrasi. P2:Jika pelamar lolos seleksi administrasi, pelamar mendapat nomor ujian. P3:Rina tidak mendapat nomor ujian. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Rina lolos seleksi administrasi.",
+        "B": "Berkas Rina lengkap, tetapi Rina tidak lolos seleksi administrasi.",
+        "C": "Rina mendapat nomor ujian susulan.",
+        "D": "Berkas Rina tidak lengkap.",
+        "E": "Berkas Rina lengkap dan Rina lolos seleksi administrasi."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 11 · Pola 3 (Rantai + fakta negatif (modus tollens)) · Sedang Maksud soal Rantai jika–maka, tetapi faktanya negatif (ujungnya tidak terjadi). Telusuri mundur. Diketahui (misalkan) p = berkas lengkap · q = lolos seleksi administrasi · r = mendapat nomor ujian P1: p → q P2: q → r P3: ~r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Gabungkan P1 dan P2, coret q: p → q, q → r ⇒ p → r\n2. P3: ~r (Rina tidak mendapat nomor ujian).\n3. p → r dan ~r ⇒ ~p (modus tollens): kalau ujungnya tidak terjadi, pangkalnya juga tidak.\n4. Kesimpulan: ~p = berkas Rina tidak lengkap. Bentuk: p → q, q → r, ~r ∴ ~q, lalu ~p Cek opsi ✗ A. Rina lolos seleksi administrasi. Q, padahal ~r membuat q tidak mungkin terjadi. ✗ B. Berkas Rina lengkap, tetapi Rina tidak lolos seleksi administrasi. P tidak terjadi, jadi \"berkas Rina lengkap\" sudah salah. ✗ C. Rina mendapat nomor ujian susulan. \"nomor ujian susulan\" tidak dibahas di premis mana pun. ✓ D. Berkas Rina tidak lengkap. Sesuai modus tollens: ~p. ✗ E. Berkas Rina lengkap dan Rina lolos seleksi administrasi. P dan q sama-sama tidak terjadi. Pengecoh terkuat bagi yang lupa membalik arah saat faktanya negatif. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Peserta ujian membawa KTP atau kartu keluarga. P2:Peserta ujian tidak membawa KTP. P3:Jika ruang ujian ber-AC, peserta boleh memakai jaket. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Peserta ujian membawa kartu keluarga.",
+        "B": "Peserta ujian tidak membawa kartu keluarga.",
+        "C": "Peserta ujian boleh memakai jaket.",
+        "D": "Ruang ujian ber-AC.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Silogisme 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 12 · Pola 9 (Ada premis pengecoh) · Sedang Maksud soal P1 dan P2 saling terhubung. P3 membahas hal lain dan tidak punya fakta pendukung. Diketahui (misalkan) p = membawa KTP · q = membawa kartu keluarga · r = ruang ber-AC · s = boleh memakai jaket P1: p ∨ q P2: ~p P3: r → s (premis pengecoh) Penyelesaian\n1. P1 + P2: p ∨ q, ~p ⇒ q (silogisme disjungtif).\n2. P3 tidak tersambung dan tidak ada fakta r, jadi diabaikan.\n3. Kesimpulan: peserta ujian membawa kartu keluarga. Bentuk: p ∨ q, ~p ∴ q (premis 3 pengecoh) Cek opsi ✓ A. Peserta ujian membawa kartu keluarga. Sesuai silogisme disjungtif. ✗ B. Peserta ujian tidak membawa kartu keluarga. Bertentangan dengan kesimpulan. ✗ C. Peserta ujian boleh memakai jaket. Memakai premis pengecoh; ruang ber-AC tidak diketahui. ✗ D. Ruang ujian ber-AC. Informasi tidak dijamin premis. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua anggota tim penyusun anggaran menguasai aplikasi akuntansi. P2:Sebagian pegawai baru adalah anggota tim penyusun anggaran. P3:Tidak ada satpam yang bertugas pada shift malam di gedung utama. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Semua pegawai baru menguasai aplikasi akuntansi.",
+        "B": "Tidak ada pegawai baru yang bertugas pada shift malam.",
+        "C": "Sebagian pegawai baru menguasai aplikasi akuntansi.",
+        "D": "Semua yang menguasai aplikasi akuntansi adalah anggota tim penyusun anggaran.",
+        "E": "Sebagian satpam adalah anggota tim penyusun anggaran."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 13 · Pola 9 (Ada premis pengecoh) · Sedang Maksud soal Dua premis kelompok yang tersambung dan satu premis pengecoh tentang satpam. Diketahui (misalkan) p = tim penyusun anggaran · q = menguasai aplikasi akuntansi · r = pegawai baru P1: Semua p adalah q P2: Sebagian r adalah p P3: tidak tersambung (premis pengecoh) Penyelesaian P2 Sebagian r → p P1 p → q Jadi Sebagian r → q\n1. Kata tengah P1 dan P2: tim penyusun anggaran.\n2. Sebagian r adalah p, semua p adalah q ⇒ sebagian r adalah q.\n3. P3 tidak punya kelompok yang sama, diabaikan.\n4. Kesimpulan: sebagian pegawai baru menguasai aplikasi akuntansi. Bentuk: Sebagian r p, Semua p q ∴ Sebagian r q (premis 3 pengecoh) Cek opsi ✗ A. Semua pegawai baru menguasai aplikasi akuntansi. Terlalu luas. ✗ B. Tidak ada pegawai baru yang bertugas pada shift malam. Memakai premis pengecoh dengan cara salah. ✓ C. Sebagian pegawai baru menguasai aplikasi akuntansi. Sesuai: P1 + P2. ✗ D. Semua yang menguasai aplikasi akuntansi adalah anggota tim penyusun anggaran. Membalik P1. ✗ E. Sebagian satpam adalah anggota tim penyusun anggaran. Informasi baru dari premis pengecoh. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika anggaran rehabilitasi sekolah cair, kontraktor mulai bekerja. P2:Kontraktor tidak mulai bekerja atau siswa dipindahkan ke ruang kelas sementara. P3:Siswa tidak dipindahkan ke ruang kelas sementara. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Anggaran rehabilitasi sekolah cair.",
+        "B": "Anggaran rehabilitasi sekolah tidak cair.",
+        "C": "Kontraktor mulai bekerja.",
+        "D": "Siswa dipindahkan ke ruang kelas sementara.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Silogisme 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 14 · Pola 8 (\"Atau\" yang menyamar) · Sedang Maksud soal Premis 2 adalah kalimat \"atau\" yang menyamar. Ubah ke jika–maka, lalu telusuri mundur. Diketahui (misalkan) p = anggaran cair · q = kontraktor mulai bekerja · r = siswa dipindahkan P1: p → q P2: ~q ∨ r P3: ~r Penyelesaian P1 p → q P2 (ubah) q → r Jadi p → r\n1. Ubah P2: ~q ∨ r = q → r.\n2. Rantai: p → q → r. Fakta ~r: mundur ke ~q, lalu ~p.\n3. Kesimpulan: anggaran rehabilitasi sekolah tidak cair. Bentuk: p → q, ~q ∨ r (= q → r), ~r ∴ ~p Cek opsi ✗ A. Anggaran rehabilitasi sekolah cair. Bertentangan dengan hasil ~p. ✓ B. Anggaran rehabilitasi sekolah tidak cair. Sesuai: mundur dari ~r sampai ~p. ✗ C. Kontraktor mulai bekerja. Bertentangan dengan hasil ~q. ✗ D. Siswa dipindahkan ke ruang kelas sementara. Bertentangan dengan P3. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. Pengecoh bagi yang tidak mengubah premis \"atau\". ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua pengemudi ambulans desa telah lulus pelatihan pertolongan pertama. P2:Tidak ada lulusan pelatihan pertolongan pertama yang menolak tugas jaga malam. P3:Pak Udin adalah pengemudi ambulans desa. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Pak Udin menolak tugas jaga malam.",
+        "B": "Pak Udin belum lulus pelatihan pertolongan pertama.",
+        "C": "Pak Udin mungkin menolak tugas jaga malam.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Pak Udin tidak menolak tugas jaga malam."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 15 · Pola 10 (Kelompok dan tokoh) · Sedang Maksud soal Kalimat \"semua\" dan \"tidak ada\" dibaca sebagai jika–maka. Tokohnya dimasukkan ke rantai. Diketahui (misalkan) p = pengemudi ambulans desa · q = lulus pelatihan P3K · r = menolak jaga malam P1: p → q P2: q → ~r P3: p (Pak Udin) Penyelesaian P3 Pak Udin → p P1 p → q P2 q → ~r Jadi Pak Udin → ~r\n1. P1: jika pengemudi ambulans, lulus pelatihan (p → q).\n2. P2: jika lulus pelatihan, tidak menolak jaga malam (q → ~r).\n3. Pak Udin = p, maju: q, lalu ~r.\n4. Kesimpulan: Pak Udin tidak menolak tugas jaga malam. Bentuk: p → q, q → ~r, p ∴ ~r Cek opsi ✗ A. Pak Udin menolak tugas jaga malam. Bertentangan dengan kesimpulan. ✗ B. Pak Udin belum lulus pelatihan pertolongan pertama. Bertentangan dengan P1 dan P3. ✗ C. Pak Udin mungkin menolak tugas jaga malam. Kemungkinan ini sudah tertutup. Pengecoh terkuat. ✗ D. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ E. Pak Udin tidak menolak tugas jaga malam. Sesuai: maju dari p sampai ~r. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika pasien rujukan datang, dokter jaga dipanggil. P2:Jika perawat triase tidak siaga, dokter jaga tidak dipanggil. P3:Jika perawat triase siaga, ruang tindakan disiapkan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jika ruang tindakan disiapkan, pasien rujukan datang.",
+        "B": "Jika pasien rujukan tidak datang, ruang tindakan tidak disiapkan.",
+        "C": "Jika perawat triase siaga, pasien rujukan datang.",
+        "D": "Jika dokter jaga dipanggil, ruang tindakan tidak disiapkan.",
+        "E": "Jika pasien rujukan datang, ruang tindakan disiapkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Silogisme 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 16 · Pola 5 (Kontraposisi dulu) · Sedang Maksud soal P2 berbentuk negatif sehingga rantai belum tersambung. Ubah P2 dengan kontraposisi dulu. Diketahui (misalkan) p = pasien rujukan datang · q = dokter jaga dipanggil · r = perawat triase siaga · s = ruang tindakan disiapkan P1: p → q P2: ~r → ~q P3: r → s Penyelesaian P1 p → q P2 (kontra) q → r P3 r → s Jadi p → s\n1. Kontraposisi P2: ~r → ~q sama dengan q → r.\n2. Rantai: p → q → r → s. Coret q dan r: p → s.\n3. Kesimpulan: jika pasien rujukan datang, ruang tindakan disiapkan. Bentuk: p → q, ~r → ~q (= q → r), r → s ∴ p → s Cek opsi ✗ A. Jika ruang tindakan disiapkan, pasien rujukan datang. Konvers dari hasil rantai, tidak sah. ✗ B. Jika pasien rujukan tidak datang, ruang tindakan tidak disiapkan. Invers dari hasil rantai, tidak sah. ✗ C. Jika perawat triase siaga, pasien rujukan datang. Arah rantai dibalik. ✗ D. Jika dokter jaga dipanggil, ruang tindakan tidak disiapkan. Bertentangan dengan rantai q → r → s. ✓ E. Jika pasien rujukan datang, ruang tindakan disiapkan. Sesuai: p → q → r → s. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika rapat paripurna ditunda, pengesahan peraturan daerah mundur. P2:Jika pengesahan peraturan daerah mundur, anggaran program baru tidak dapat dicairkan. P3:Jika anggaran program baru tidak dapat dicairkan, pelatihan UMKM dibatalkan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jika rapat paripurna tidak ditunda, pelatihan UMKM tidak dibatalkan.",
+        "B": "Jika pelatihan UMKM dibatalkan, rapat paripurna ditunda.",
+        "C": "Jika rapat paripurna ditunda, pelatihan UMKM dibatalkan.",
+        "D": "Rapat paripurna ditunda, tetapi pelatihan UMKM tetap berjalan.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 17 · Pola 1 (Rantai jika–maka) · Sedang Maksud soal Rantai jika–maka dengan satu bagian negatif (~r). Huruf penyambungnya tetap dicoret, termasuk tanda \"tidak\". Diketahui (misalkan) p = rapat paripurna ditunda · q = pengesahan perda mundur · r = anggaran dapat dicairkan · s = pelatihan UMKM dibatalkan P1: p → q P2: q → ~r P3: ~r → s Penyelesaian P1 p → q P2 q → ~r P3 ~r → s Jadi p → s\n1. Rantai: p → q, q → ~r, ~r → s.\n2. Coret q dan ~r. Sisa: p → s.\n3. Kesimpulan: jika rapat paripurna ditunda, pelatihan UMKM dibatalkan. Bentuk: p → q, q → ~r, ~r → s ∴ p → s Cek opsi ✗ A. Jika rapat paripurna tidak ditunda, pelatihan UMKM tidak dibatalkan. Invers, tidak sah. ✗ B. Jika pelatihan UMKM dibatalkan, rapat paripurna ditunda. Konvers, tidak sah. ✓ C. Jika rapat paripurna ditunda, pelatihan UMKM dibatalkan. Sesuai rantai: p → s. ✗ D. Rapat paripurna ditunda, tetapi pelatihan UMKM tetap berjalan. Bertentangan dengan rantai. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Rapat evaluasi dipimpin kepala dinas atau sekretaris dinas. P2:Jika rapat dipimpin sekretaris dinas, notulen ditandatangani sekretaris dinas. P3:Notulen tidak ditandatangani sekretaris dinas. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Rapat evaluasi dipimpin sekretaris dinas.",
+        "B": "Rapat evaluasi dipimpin kepala dinas.",
+        "C": "Rapat evaluasi tidak dipimpin kepala dinas maupun sekretaris dinas.",
+        "D": "Notulen ditandatangani sekretaris dinas.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Silogisme 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Pola 4 (Atau + jika–maka (disjungtif)) · Sedang Maksud soal Gabungan modus tollens dan pilihan \"atau\". Gugurkan satu pilihan, yang lain pasti terjadi. Diketahui (misalkan) p = dipimpin kepala dinas · q = dipimpin sekretaris dinas · r = notulen ditandatangani sekretaris P1: p ∨ q P2: q → r P3: ~r Penyelesaian\n1. P2 + P3: q → r, ~r ⇒ ~q (modus tollens).\n2. P1 + ~q: p ∨ q, ~q ⇒ p (silogisme disjungtif).\n3. Kesimpulan: rapat evaluasi dipimpin kepala dinas. Bentuk: q → r, ~r ∴ ~q; p ∨ q, ~q ∴ p Cek opsi ✗ A. Rapat evaluasi dipimpin sekretaris dinas. Bertentangan dengan hasil ~q. ✓ B. Rapat evaluasi dipimpin kepala dinas. Sesuai: ~q, lalu p. ✗ C. Rapat evaluasi tidak dipimpin kepala dinas maupun sekretaris dinas. Bertentangan dengan P1. ✗ D. Notulen ditandatangani sekretaris dinas. Bertentangan dengan P3. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. Pengecoh bagi yang tidak memakai P1. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Rapat koordinasi diadakan di aula atau secara daring. P2:Jika rapat diadakan secara daring, notulen dikirim lewat surel. P3:Rapat koordinasi tidak diadakan di aula. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Notulen rapat dikirim lewat surel.",
+        "B": "Rapat diadakan di aula dan notulen dikirim lewat surel.",
+        "C": "Notulen rapat tidak dikirim lewat surel.",
+        "D": "Rapat koordinasi tidak diadakan secara daring.",
+        "E": "Jika notulen dikirim lewat surel, rapat diadakan di aula."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Pola 4 (Atau + jika–maka (disjungtif)) · Sedang Maksud soal Ada pilihan \"atau\". Kalau satu pilihan gugur, yang lain pasti terjadi, lalu lanjutkan ke jika– maka. Diketahui (misalkan) p = rapat di aula · q = rapat secara daring · r = notulen dikirim lewat surel P1: p ∨ q P2: q → r P3: ~p Penyelesaian\n1. P1 dan P3: p ∨ q, ~p ⇒ q (silogisme disjungtif). Rapat pasti daring.\n2. q dan P2 (q → r) ⇒ r (modus ponens).\n3. Kesimpulan: r = notulen dikirim lewat surel. Bentuk: p ∨ q, ~p ∴ q; q → r, q ∴ r Cek opsi ✓ A. Notulen rapat dikirim lewat surel. Sesuai: ~p ⇒ q ⇒ r. ✗ B. Rapat diadakan di aula dan notulen dikirim lewat surel. P sudah gugur (P3: tidak di aula). ✗ C. Notulen rapat tidak dikirim lewat surel. ~r, kebalikan dari kesimpulan. ✗ D. Rapat koordinasi tidak diadakan secara daring. ~q, padahal q pasti terjadi setelah p gugur. Pengecoh terkuat bagi yang salah membaca \"atau\". ✗ E. Jika notulen dikirim lewat surel, rapat diadakan di aula. R terjadi tetapi p tidak, jadi pernyataan ini salah. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika sidang skripsi dijadwalkan pagi, ruang sidang dibuka pukul 07.00. P2:Ruang sidang tidak dibuka pukul 07.00. P3:Semua dosen penguji memakai toga saat wisuda. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sidang skripsi tidak dijadwalkan pagi.",
+        "B": "Sidang skripsi dijadwalkan pagi.",
+        "C": "Ada dosen penguji yang tidak memakai toga saat wisuda.",
+        "D": "Ruang sidang dibuka pukul 08.00.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 20 · Pola 9 (Ada premis pengecoh) · Sedang Maksud soal Hanya P1 dan P2 yang saling terhubung. P3 membahas hal lain dan diabaikan. Diketahui (misalkan) p = sidang dijadwalkan pagi · q = ruang dibuka 07.00 · r = dosen penguji memakai toga P1: p → q P2: ~q P3: tidak tersambung (premis pengecoh) Penyelesaian\n1. P1 + P2: p → q, ~q ⇒ ~p (modus tollens).\n2. P3 tidak punya kata yang sama dengan P1 atau P2, jadi premis pengecoh.\n3. Kesimpulan: sidang skripsi tidak dijadwalkan pagi. Bentuk: p → q, ~q ∴ ~p (premis 3 pengecoh) Cek opsi ✓ A. Sidang skripsi tidak dijadwalkan pagi. Sesuai modus tollens. ✗ B. Sidang skripsi dijadwalkan pagi. Bertentangan dengan hasil ~p. ✗ C. Ada dosen penguji yang tidak memakai toga saat wisuda. Bertentangan dengan P3 (premis pengecoh). ✗ D. Ruang sidang dibuka pukul 08.00. Informasi baru. Pengecoh bagi yang menebak jam lain. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua pegawai bagian keuangan mengikuti pelatihan aplikasi anggaran. P2:Tidak ada peserta pelatihan aplikasi anggaran yang mengambil cuti pada bulan Desember. P3:Yuni adalah pegawai bagian keuangan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Yuni mengambil cuti pada bulan Desember.",
+        "B": "Yuni mungkin mengambil cuti pada bulan Desember.",
+        "C": "Yuni tidak mengikuti pelatihan aplikasi anggaran.",
+        "D": "Yuni tidak mengambil cuti pada bulan Desember.",
+        "E": "Semua yang tidak cuti pada bulan Desember adalah pegawai keuangan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Silogisme 2"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 21 · Pola 10 (Kelompok dan tokoh) · Sedang Maksud soal Dua premis kelompok dan satu premis tentang tokoh. Baca kalimat \"semua\" dan \"tidak ada\" sebagai jika–maka. Diketahui (misalkan) p = pegawai bagian keuangan · q = ikut pelatihan aplikasi anggaran · r = cuti bulan Desember P1: p → q P2: q → ~r P3: p (Yuni) Penyelesaian P3 Yuni → p P1 p → q P2 q → ~r Jadi Yuni → ~r\n1. P1: jika pegawai keuangan, ikut pelatihan (p → q).\n2. P2: jika ikut pelatihan, tidak cuti Desember (q → ~r).\n3. Yuni pegawai keuangan (p), maju: q, lalu ~r.\n4. Kesimpulan: Yuni tidak mengambil cuti pada bulan Desember. Bentuk: p → q, q → ~r, p ∴ ~r Cek opsi ✗ A. Yuni mengambil cuti pada bulan Desember. Bertentangan dengan rantai. ✗ B. Yuni mungkin mengambil cuti pada bulan Desember. Kemungkinan ini sudah tertutup oleh premis. ✗ C. Yuni tidak mengikuti pelatihan aplikasi anggaran. Bertentangan dengan P1 dan P3. ✓ D. Yuni tidak mengambil cuti pada bulan Desember. Sesuai: maju sepanjang rantai. ✗ E. Semua yang tidak cuti pada bulan Desember adalah pegawai keuangan. Informasi baru dan membalik arah. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika kegiatan bakti sosial disetujui camat, panitia menyewa tenda. P2:Panitia tidak menyewa tenda. P3:Semua relawan bakti sosial tahun lalu mendapat piagam. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Kegiatan bakti sosial disetujui camat.",
+        "B": "Ada relawan tahun lalu yang tidak mendapat piagam.",
+        "C": "Kegiatan bakti sosial tidak disetujui camat.",
+        "D": "Panitia meminjam tenda dari kelurahan.",
+        "E": "Semua penerima piagam adalah relawan tahun lalu."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 22 · Pola 9 (Ada premis pengecoh) · Sedang Maksud soal Hanya dua premis yang saling terhubung. Premis 3 membahas hal lain dan tidak dipakai. Diketahui (misalkan) p = bakti sosial disetujui camat · q = panitia menyewa tenda · r = relawan tahun lalu dapat piagam P1: p → q P2: ~q P3: r (tidak terhubung) Penyelesaian\n1. P1 dan P2: p → q, ~q ⇒ ~p (modus tollens).\n2. P3 tidak punya huruf yang sama dengan P1 atau P2, jadi premis pengecoh.\n3. Kesimpulan: kegiatan bakti sosial tidak disetujui camat. Bentuk: p → q, ~q ∴ ~p (premis 3 pengecoh) Cek opsi ✗ A. Kegiatan bakti sosial disetujui camat. Bertentangan dengan modus tollens (~p). ✗ B. Ada relawan tahun lalu yang tidak mendapat piagam. Bertentangan dengan premis 3 (premis pengecoh). ✓ C. Kegiatan bakti sosial tidak disetujui camat. Sesuai modus tollens. ✗ D. Panitia meminjam tenda dari kelurahan. Informasi baru. ✗ E. Semua penerima piagam adalah relawan tahun lalu. Membalik premis 3. Pengecoh terkuat karena memakai premis pengecoh. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua petugas loket memakai tanda pengenal. P2:Semua pemakai tanda pengenal tercatat di sistem keamanan. P3:Tidak ada orang yang tercatat di sistem keamanan yang boleh masuk ruang arsip tanpa pendamping. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian petugas loket boleh masuk ruang arsip tanpa pendamping.",
+        "B": "Semua yang tercatat di sistem keamanan adalah petugas loket.",
+        "C": "Semua yang boleh masuk ruang arsip tanpa pendamping memakai tanda pengenal.",
+        "D": "Tidak ada petugas loket yang boleh masuk ruang arsip tanpa pendamping.",
+        "E": "Sebagian petugas loket tidak tercatat di sistem keamanan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Silogisme 2"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 23 · Pola 6 (Semua & sebagian) · Sedang Maksud soal Tiga premis kelompok. Dua kalimat \"semua\" disambung dulu, lalu digabung dengan kalimat \"tidak ada\". Diketahui (misalkan) p = petugas loket · q = pemakai tanda pengenal · r = tercatat di sistem · s = boleh masuk arsip tanpa pendamping P1: Semua p adalah q P2: Semua q adalah r P3: Tidak ada r yang s Penyelesaian P1 p → q P2 q → r P3 r → ~s Jadi p → ~s\n1. P1 + P2: semua p adalah r.\n2. Sambung P3 (tidak ada r yang s): tidak ada p yang s.\n3. Kesimpulan: tidak ada petugas loket yang boleh masuk ruang arsip tanpa pendamping. Bentuk: Semua p q, Semua q r, Tidak ada r s ∴ Tidak ada p s Cek opsi ✗ A. Sebagian petugas loket boleh masuk ruang arsip tanpa pendamping. Bertentangan dengan kesimpulan. ✗ B. Semua yang tercatat di sistem keamanan adalah petugas loket. Membalik arah (konvers). ✗ C. Semua yang boleh masuk ruang arsip tanpa pendamping memakai tanda pengenal. Bertentangan; mereka justru tidak tercatat. ✓ D. Tidak ada petugas loket yang boleh masuk ruang arsip tanpa pendamping. Sesuai: semua + semua + tidak ada → tidak ada. ✗ E. Sebagian petugas loket tidak tercatat di sistem keamanan. Bertentangan dengan P1 dan P2. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika laporan keuangan diaudit, laporan diunggah ke laman resmi. P2:Jika admin laman tidak bertugas, laporan tidak diunggah ke laman resmi. P3:Admin laman tidak bertugas hari ini. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Laporan keuangan diaudit.",
+        "B": "Laporan diunggah ke laman resmi.",
+        "C": "Admin laman bertugas hari ini.",
+        "D": "Laporan keuangan tidak diaudit.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 24 · Pola 5 (Kontraposisi dulu) · Sedang Maksud soal Premis 2 berbentuk negatif dan faktanya cocok dengan pangkal premis 2. Maju lewat premis 2, lalu mundur lewat premis 1. Diketahui (misalkan) p = laporan diaudit · q = laporan diunggah · r = admin bertugas P1: p → q P2: ~r → ~q P3: ~r Penyelesaian P1 p → q P2 (kontra) q → r Jadi p → r\n1. P2 + P3: ~r → ~q, ~r ⇒ ~q (modus ponens).\n2. P1 + ~q: p → q, ~q ⇒ ~p (modus tollens).\n3. Kesimpulan: laporan keuangan tidak diaudit. Bentuk: ~r → ~q, ~r ∴ ~q; p → q, ~q ∴ ~p Cek opsi ✗ A. Laporan keuangan diaudit. Bertentangan dengan hasil ~p. ✗ B. Laporan diunggah ke laman resmi. Bertentangan dengan P2 dan P3. ✗ C. Admin laman bertugas hari ini. Bertentangan dengan P3. ✓ D. Laporan keuangan tidak diaudit. Sesuai: ~r, ~q, lalu ~p. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Peserta boleh mengikuti SKB hanya jika lolos ambang batas SKD. P2:Jika peserta lolos ambang batas SKD, namanya diumumkan di laman resmi. P3:Nama Dika tidak diumumkan di laman resmi. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Dika boleh mengikuti SKB.",
+        "B": "Dika tidak boleh mengikuti SKB.",
+        "C": "Dika lolos ambang batas SKD.",
+        "D": "Dika mungkin boleh mengikuti SKB.",
+        "E": "Dika lolos ambang batas SKD, tetapi tidak boleh mengikuti SKB."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 25 · Pola 3 (Rantai + fakta negatif (modus tollens)) · Sedang Maksud soal Premis 1 memakai \"hanya jika\". Ubah ke jika–maka dengan syarat di ujung, lalu telusuri mundur. Diketahui (misalkan) p = boleh ikut SKB · q = lolos ambang batas SKD · r = nama diumumkan P1: p → q P2: q → r P3: ~r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. P1: \"p hanya jika q\" = p → q (syarat di ujung).\n2. Rantai: p → q → r. Fakta ~r: mundur ke ~q, lalu ~p.\n3. Kesimpulan: Dika tidak boleh mengikuti SKB. Bentuk: p → q (hanya jika), q → r, ~r ∴ ~q, lalu ~p Cek opsi ✗ A. Dika boleh mengikuti SKB. Bertentangan dengan hasil ~p. ✓ B. Dika tidak boleh mengikuti SKB. Sesuai: mundur dari ~r sampai ~p. ✗ C. Dika lolos ambang batas SKD. Bertentangan dengan hasil ~q. ✗ D. Dika mungkin boleh mengikuti SKB. Kemungkinan ini sudah tertutup karena ~p pasti. Pengecoh terkuat. ✗ E. Dika lolos ambang batas SKD, tetapi tidak boleh mengikuti SKB. Dika justru tidak lolos ambang batas (~q). Pengecoh bagi yang membaca \"hanya jika\" terbalik. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua peserta latsar wajib mengikuti apel pagi. P2:Sebagian pegawai baru adalah peserta latsar. P3:Semua yang wajib mengikuti apel pagi hadir sebelum pukul 07.30. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Semua pegawai baru hadir sebelum pukul 07.30.",
+        "B": "Sebagian pegawai baru tidak wajib mengikuti apel pagi.",
+        "C": "Semua yang hadir sebelum pukul 07.30 adalah peserta latsar.",
+        "D": "Tidak ada pegawai baru yang hadir sebelum pukul 07.30.",
+        "E": "Sebagian pegawai baru hadir sebelum pukul 07.30. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Silogisme 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 26 · Pola 6 (Semua & sebagian) · Sedang Maksud soal Campuran \"semua\" dan \"sebagian\". Mulai dari kalimat \"sebagian\", lalu sambungkan dengan kalimat \"semua\". Diketahui (misalkan) p = peserta latsar · q = wajib apel pagi · r = pegawai baru · s = hadir sebelum 07.30 P1: Semua p adalah q P2: Sebagian r adalah p P3: Semua q adalah s Penyelesaian P2 Sebagian r → p P1 p → q P3 q → s Jadi Sebagian r → s\n1. Mulai dari P2: sebagian r adalah p.\n2. Sambung P1 (semua p adalah q): sebagian r adalah q.\n3. Sambung P3 (semua q adalah s): sebagian r adalah s.\n4. Kesimpulan: sebagian pegawai baru hadir sebelum pukul 07.30. Kata \"sebagian\" ikut terbawa sampai akhir. Bentuk: Sebagian r p, Semua p q, Semua q s ∴ Sebagian r s Cek opsi ✗ A. Semua pegawai baru hadir sebelum pukul 07.30. \"semua\" terlalu luas; yang dijamin hanya sebagian. Pengecoh terkuat karena \"sebagian\" mudah berubah jadi \"semua\". ✗ B. Sebagian pegawai baru tidak wajib mengikuti apel pagi. Pegawai baru yang bukan peserta latsar tidak dibahas, jadi tidak bisa dipastikan. ✗ C. Semua yang hadir sebelum pukul 07.30 adalah peserta latsar. Kalimat P1/P3 dibalik (konvers), tidak sah. ✗ D. Tidak ada pegawai baru yang hadir sebelum pukul 07.30. Bertentangan dengan kesimpulan. ✓ E. Sebagian pegawai baru hadir sebelum pukul 07.30. Sesuai: sebagian r adalah s. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua peserta lomba cerdas cermat adalah siswa kelas X. P2:Tidak ada siswa kelas X yang mengikuti ujian praktik minggu ini. P3:Dimas mengikuti ujian praktik minggu ini. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Dimas adalah peserta lomba cerdas cermat.",
+        "B": "Dimas bukan peserta lomba cerdas cermat.",
+        "C": "Dimas adalah siswa kelas X.",
+        "D": "Dimas mungkin peserta lomba cerdas cermat.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 27 · Pola 10 (Kelompok dan tokoh) · Sedang Maksud soal Kalimat \"tidak ada\" dibaca sebagai jika–maka negatif. Fakta tentang Dimas dicocokkan dengan kontraposisinya. Diketahui (misalkan) p = peserta lomba cerdas cermat · q = siswa kelas X · r = ikut ujian praktik P1: p → q P2: q → ~r (kontraposisi: r → ~q) P3: r (Dimas) Penyelesaian P3 Dimas → r P2 (kontra) r → ~q P1 (kontra) ~q → ~p Jadi Dimas → ~p\n1. P2: tidak ada q yang r, sama dengan r → ~q.\n2. Dimas = r, maka ~q. Dari P1 (p → q) dan ~q, maka ~p.\n3. Kesimpulan: Dimas bukan peserta lomba cerdas cermat. Bentuk: p → q, q → ~r, r ∴ ~q, lalu ~p Cek opsi ✗ A. Dimas adalah peserta lomba cerdas cermat. Bertentangan dengan hasil ~p. ✓ B. Dimas bukan peserta lomba cerdas cermat. Sesuai: r, lalu ~q, lalu ~p. ✗ C. Dimas adalah siswa kelas X. Bertentangan dengan P2 dan P3. ✗ D. Dimas mungkin peserta lomba cerdas cermat. Kemungkinan ini sudah tertutup karena ~p pasti. Pengecoh terkuat. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Dana hibah disalurkan melalui transfer bank atau melalui kantor pos. P2:Jika dana hibah disalurkan melalui kantor pos, penerima wajib membawa KTP asli. P3:Penerima tidak wajib membawa KTP asli. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Dana hibah disalurkan melalui kantor pos.",
+        "B": "Dana hibah tidak disalurkan melalui transfer bank.",
+        "C": "Penerima wajib membawa KTP asli.",
+        "D": "Dana hibah tidak disalurkan melalui transfer bank maupun kantor pos.",
+        "E": "Dana hibah disalurkan melalui transfer bank. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Silogisme 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 28 · Pola 4 (Atau + jika–maka (disjungtif)) · Sedang Maksud soal Gabungan modus tollens dan pilihan \"atau\". Gugurkan satu pilihan, pilihan lain pasti terjadi. Diketahui (misalkan) p = melalui transfer bank · q = melalui kantor pos · r = wajib membawa KTP asli P1: p ∨ q P2: q → r P3: ~r Penyelesaian\n1. P2 + P3: q → r, ~r ⇒ ~q (modus tollens).\n2. P1 + ~q: p ∨ q, ~q ⇒ p (silogisme disjungtif).\n3. Kesimpulan: dana hibah disalurkan melalui transfer bank. Bentuk: q → r, ~r ∴ ~q; p ∨ q, ~q ∴ p Cek opsi ✗ A. Dana hibah disalurkan melalui kantor pos. Bertentangan dengan hasil ~q. ✗ B. Dana hibah tidak disalurkan melalui transfer bank. Bertentangan dengan kesimpulan. ✗ C. Penerima wajib membawa KTP asli. Bertentangan dengan P3. ✗ D. Dana hibah tidak disalurkan melalui transfer bank maupun kantor pos. Bertentangan dengan P1. ✓ E. Dana hibah disalurkan melalui transfer bank. Sesuai: ~q, lalu p. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          56,
+          57
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Seorang pegawai mendapat izin belajar hanya jika ia telah bekerja minimal dua tahun. P2:Jika seorang pegawai telah bekerja minimal dua tahun, namanya terdaftar di sistem kepegawaian. P3:Nama Fajar tidak terdaftar di sistem kepegawaian. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Fajar mendapat izin belajar.",
+        "B": "Fajar telah bekerja minimal dua tahun.",
+        "C": "Fajar tidak mendapat izin belajar.",
+        "D": "Fajar mungkin mendapat izin belajar.",
+        "E": "Fajar telah bekerja minimal dua tahun, tetapi tidak mendapat izin belajar."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 29 · Pola 3 (Rantai + fakta negatif (modus tollens)) · Sedang Maksud soal P1 memakai \"hanya jika\". Ubah ke jika–maka dengan syarat di ujung, lalu telusuri mundur. Diketahui (misalkan) p = mendapat izin belajar · q = bekerja minimal dua tahun · r = terdaftar di sistem P1: p → q (hanya jika) P2: q → r P3: ~r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. P1: \"p hanya jika q\" = p → q.\n2. Rantai: p → q → r. Fakta ~r: mundur ke ~q, lalu ~p.\n3. Kesimpulan: Fajar tidak mendapat izin belajar. Bentuk: p → q (hanya jika), q → r, ~r ∴ ~p Cek opsi ✗ A. Fajar mendapat izin belajar. Bertentangan dengan hasil ~p. ✗ B. Fajar telah bekerja minimal dua tahun. Bertentangan dengan hasil ~q. ✓ C. Fajar tidak mendapat izin belajar. Sesuai: mundur dari ~r sampai ~p. ✗ D. Fajar mungkin mendapat izin belajar. Kemungkinan ini sudah tertutup karena ~p pasti. ✗ E. Fajar telah bekerja minimal dua tahun, tetapi tidak mendapat izin belajar. Bagian pertama bertentangan dengan hasil ~q. Pengecoh bagi yang membaca \"hanya jika\" terbalik. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          57,
+          58
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua penerima KIP Kuliah wajib menjaga IPK minimal 3,00. P2:Semua mahasiswa yang wajib menjaga IPK minimal 3,00 mengikuti bimbingan akademik. P3:Semua peserta bimbingan akademik memiliki dosen wali. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Semua mahasiswa yang memiliki dosen wali adalah penerima KIP Kuliah.",
+        "B": "Semua penerima KIP Kuliah memiliki dosen wali.",
+        "C": "Tidak ada penerima KIP Kuliah yang memiliki dosen wali.",
+        "D": "Sebagian peserta bimbingan akademik bukan penerima KIP Kuliah.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Silogisme 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 30 · Pola 6 (Semua & sebagian) · Sedang Maksud soal Tiga kalimat \"semua\" yang bersambung. Sambung seperti rantai jika–maka. Diketahui (misalkan) p = penerima KIP Kuliah · q = wajib IPK ≥ 3,00 · r = ikut bimbingan akademik · s = punya dosen wali P1: Semua p adalah q P2: Semua q adalah r P3: Semua r adalah s Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Rantai: p → q → r → s.\n2. Coret q dan r. Sisa: semua p adalah s.\n3. Kesimpulan: semua penerima KIP Kuliah memiliki dosen wali. Bentuk: Semua p q, Semua q r, Semua r s ∴ Semua p s Cek opsi ✗ A. Semua mahasiswa yang memiliki dosen wali adalah penerima KIP Kuliah. Arah rantai dibalik. Pengecoh terkuat. ✓ B. Semua penerima KIP Kuliah memiliki dosen wali. Sesuai: semua + semua + semua → semua. ✗ C. Tidak ada penerima KIP Kuliah yang memiliki dosen wali. Bertentangan dengan kesimpulan. ✗ D. Sebagian peserta bimbingan akademik bukan penerima KIP Kuliah. Belum tentu; bisa saja semua peserta bimbingan adalah penerima KIP. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua anggota tim audit internal adalah pegawai inspektorat. P2:Tidak ada pegawai inspektorat yang menjadi bendahara kegiatan. P3:Sebagian peserta rapat anggaran adalah anggota tim audit internal. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian peserta rapat anggaran adalah bendahara kegiatan.",
+        "B": "Tidak ada peserta rapat anggaran yang menjadi bendahara kegiatan.",
+        "C": "Semua peserta rapat anggaran adalah pegawai inspektorat.",
+        "D": "Sebagian peserta rapat anggaran bukan bendahara kegiatan.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 31 · Pola 6 (Semua & sebagian) · Sedang Maksud soal Mulai dari premis \"sebagian\", lalu sambung dengan premis \"semua\" dan \"tidak ada\". Diketahui (misalkan) p = tim audit internal · q = pegawai inspektorat · r = bendahara kegiatan · s = peserta rapat anggaran P1: Semua p adalah q P2: Tidak ada q yang r P3: Sebagian s adalah p Penyelesaian P3 Sebagian s → p P1 p → q P2 q → ~r Jadi Sebagian s → ~r\n1. P1 + P2: semua p adalah q dan tidak ada q yang r, jadi tidak ada p yang r.\n2. Sambung P3: sebagian s adalah p, dan p pasti bukan r.\n3. Kesimpulan: sebagian peserta rapat anggaran bukan bendahara kegiatan. Bentuk: Semua p q, Tidak ada q r, Sebagian s p ∴ Sebagian s bukan r Cek opsi ✗ A. Sebagian peserta rapat anggaran adalah bendahara kegiatan. Belum tentu; peserta rapat yang bukan tim audit tidak dibahas. ✗ B. Tidak ada peserta rapat anggaran yang menjadi bendahara kegiatan. Terlalu luas; yang dijamin hanya peserta rapat yang termasuk tim audit. Pengecoh terkuat. ✗ C. Semua peserta rapat anggaran adalah pegawai inspektorat. Terlalu luas; hanya sebagian peserta rapat yang anggota tim audit. ✓ D. Sebagian peserta rapat anggaran bukan bendahara kegiatan. Sesuai: sebagian + semua + tidak ada → sebagian … bukan. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          59,
+          60
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika jaringan kantor diperbaiki, layanan daring dihentikan sementara. P2:Jika layanan daring dihentikan sementara, pengumuman dipasang di laman resmi. P3:Pengumuman dipasang di laman resmi. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jaringan kantor pasti diperbaiki.",
+        "B": "Jaringan kantor tidak diperbaiki.",
+        "C": "Jaringan kantor mungkin diperbaiki.",
+        "D": "Layanan daring pasti dihentikan sementara.",
+        "E": "Pengumuman tidak dipasang di laman resmi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Silogisme 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 32 · Pola 7 (Belum dapat dipastikan) · Sedang Maksud soal Rantainya jelas, tetapi faktanya justru ujung rantai. Hati-hati, dari ujung tidak bisa bergerak mundur. Diketahui (misalkan) p = jaringan diperbaiki · q = layanan dihentikan · r = pengumuman dipasang P1: p → q P2: q → r P3: r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Fakta r = ujung terjadi. Ini keadaan konvers: p dan q tidak dapat dipastikan.\n3. Pernyataan yang pasti benar: p mungkin terjadi. Bentuk: p → q, q → r, r ∴ p belum pasti (mungkin) Cek opsi ✗ A. Jaringan kantor pasti diperbaiki. Konvers: dari ujung tidak bisa mundur ke pangkal. Pengecoh terkuat. ✗ B. Jaringan kantor tidak diperbaiki. Tidak dijamin premis. ✓ C. Jaringan kantor mungkin diperbaiki. Sesuai: tidak bertentangan dan tidak dipastikan. ✗ D. Layanan daring pasti dihentikan sementara. Masih konvers; pengumuman bisa dipasang karena alasan lain. ✗ E. Pengumuman tidak dipasang di laman resmi. Bertentangan dengan P3. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          60,
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika debit sungai melebihi batas siaga, pintu air dibuka. P2:Jika pintu air dibuka, warga bantaran sungai diminta mengungsi. P3:Debit sungai tidak melebihi batas siaga. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Warga bantaran sungai tidak diminta mengungsi.",
+        "B": "Pintu air tidak dibuka.",
+        "C": "Pintu air dibuka.",
+        "D": "Warga bantaran sungai diminta mengungsi.",
+        "E": "Belum dapat dipastikan apakah pintu air dibuka."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 33 · Pola 7 (Belum dapat dipastikan) · Sedang Maksud soal Faktanya kebalikan pangkal rantai. Ini keadaan invers, jadi tidak ada yang bisa dipastikan. Diketahui (misalkan) p = debit melebihi batas siaga · q = pintu air dibuka · r = warga diminta mengungsi P1: p → q P2: q → r P3: ~p Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Fakta ~p: pangkal tidak terjadi. Ini invers, jadi q dan r belum pasti.\n3. Pernyataan yang pasti benar: belum dapat dipastikan apakah pintu air dibuka. Bentuk: p → q, q → r, ~p ∴ q dan r belum pasti Cek opsi ✗ A. Warga bantaran sungai tidak diminta mengungsi. Invers: pangkal tidak terjadi tidak berarti ujung tidak terjadi. Pengecoh terkuat. ✗ B. Pintu air tidak dibuka. Invers; pintu air bisa dibuka karena alasan lain. ✗ C. Pintu air dibuka. Tidak dijamin premis. ✗ D. Warga bantaran sungai diminta mengungsi. Tidak dijamin premis. ✓ E. Belum dapat dipastikan apakah pintu air dibuka. Sesuai: dari ~p tidak ada yang bisa dipastikan. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          61,
+          62
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika laporan kinerja terlambat, tunjangan kinerja dipotong. P2:Jika pegawai tidak mendapat teguran, tunjangan kinerjanya tidak dipotong. P3:Jika pegawai mendapat teguran, namanya masuk daftar evaluasi. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jika nama pegawai masuk daftar evaluasi, laporan kinerjanya terlambat.",
+        "B": "Jika laporan kinerja tidak terlambat, nama pegawai tidak masuk daftar evaluasi.",
+        "C": "Jika laporan kinerja terlambat, nama pegawai masuk daftar evaluasi.",
+        "D": "Jika pegawai tidak mendapat teguran, laporan kinerjanya terlambat.",
+        "E": "Laporan kinerja terlambat dan nama pegawai tidak masuk daftar evaluasi. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Silogisme 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 34 · Pola 5 (Kontraposisi dulu) · Sedang Maksud soal Rantainya belum nyambung karena P2 berbentuk negatif. Ubah P2 dengan kontraposisi dulu, baru dirantai. Diketahui (misalkan) p = laporan kinerja terlambat · q = tunjangan kinerja dipotong · r = mendapat teguran · s = masuk daftar evaluasi P1: p → q P2: ~r → ~q P3: r → s Penyelesaian P1 p → q P2 (kontra) q → r P3 r → s Jadi p → s\n1. Kontraposisi P2: ~r → ~q = q → r (tukar posisi, hilangkan kedua \"~\").\n2. Rantai: p → q, q → r, r → s ⇒ p → s\n3. Kesimpulan: jika laporan kinerja terlambat, nama pegawai masuk daftar evaluasi. Bentuk: p → q, ~r → ~q (= q → r), r → s ∴ p → s Cek opsi ✗ A. Jika nama pegawai masuk daftar evaluasi, laporan kinerjanya terlambat. S → p adalah konvers (dibalik), tidak sah. ✗ B. Jika laporan kinerja tidak terlambat, nama pegawai tidak masuk daftar evaluasi. ~p → ~s adalah invers (sama-sama diberi \"tidak\"), tidak sah. Pengecoh terkuat karena terdengar logis. ✓ C. Jika laporan kinerja terlambat, nama pegawai masuk daftar evaluasi. Sesuai: p → s. ✗ D. Jika pegawai tidak mendapat teguran, laporan kinerjanya terlambat. Tidak ada premis yang menghubungkan ~r ke p. ✗ E. Laporan kinerja terlambat dan nama pegawai tidak masuk daftar evaluasi. Bertentangan dengan p → s. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          62,
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika gudang logistik penuh, pengiriman barang ditunda. P2:Jika jadwal truk tidak diubah, pengiriman barang tidak ditunda. P3:Jadwal truk tidak diubah. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Gudang logistik penuh.",
+        "B": "Pengiriman barang ditunda.",
+        "C": "Gudang logistik penuh, tetapi pengiriman barang tidak ditunda.",
+        "D": "Gudang logistik tidak penuh.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 35 · Pola 5 (Kontraposisi dulu) · Sedang Maksud soal Fakta cocok dengan pangkal P2. Maju lewat P2, lalu mundur lewat P1. Diketahui (misalkan) p = gudang penuh · q = pengiriman ditunda · r = jadwal truk diubah P1: p → q P2: ~r → ~q P3: ~r Penyelesaian P1 p → q P2 (kontra) q → r Jadi p → r\n1. P2 + P3: ~r → ~q, ~r ⇒ ~q (modus ponens).\n2. P1 + ~q: p → q, ~q ⇒ ~p (modus tollens).\n3. Kesimpulan: gudang logistik tidak penuh. Bentuk: ~r → ~q, ~r ∴ ~q; p → q, ~q ∴ ~p Cek opsi ✗ A. Gudang logistik penuh. Bertentangan dengan hasil ~p. ✗ B. Pengiriman barang ditunda. Bertentangan dengan P2 dan P3. ✗ C. Gudang logistik penuh, tetapi pengiriman barang tidak ditunda. Bertentangan dengan P1. ✓ D. Gudang logistik tidak penuh. Sesuai: ~r, ~q, lalu ~p. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          63,
+          64
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua CPNS yang lulus pelatihan dasar mendapat sertifikat. P2:Jika seorang CPNS mendapat sertifikat, ia diangkat menjadi PNS. P3:Dodi belum diangkat menjadi PNS. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Dodi bukan CPNS yang lulus pelatihan dasar.",
+        "B": "Dodi mendapat sertifikat.",
+        "C": "Dodi mungkin mendapat sertifikat.",
+        "D": "Dodi lulus pelatihan dasar, tetapi belum mendapat sertifikat.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 36 · Pola 10 (Kelompok dan tokoh) · Sedang Maksud soal Campuran kalimat kelompok dan jika–maka. Ubah kalimat \"semua\" menjadi jika–maka, lalu telusuri mundur. Diketahui (misalkan) p = lulus pelatihan dasar · q = mendapat sertifikat · r = diangkat menjadi PNS P1: p → q P2: q → r P3: ~r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. P1 dibaca: jika lulus pelatihan dasar, mendapat sertifikat (p → q).\n2. Rantai: p → q → r.\n3. Fakta ~r: mundur ke ~q, lalu ~p.\n4. Kesimpulan: Dodi bukan CPNS yang lulus pelatihan dasar. Bentuk: p → q, q → r, ~r ∴ ~q, lalu ~p Cek opsi ✓ A. Dodi bukan CPNS yang lulus pelatihan dasar. Sesuai: mundur dari ~r sampai ~p. ✗ B. Dodi mendapat sertifikat. Bertentangan dengan ~q. ✗ C. Dodi mungkin mendapat sertifikat. Kemungkinan ini sudah tertutup (~q pasti). Pengecoh terkuat bagi yang memakai kata \"mungkin\" di setiap soal. ✗ D. Dodi lulus pelatihan dasar, tetapi belum mendapat sertifikat. Bertentangan dengan P1. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          64,
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika sistem informasi kepegawaian diperbarui, data pegawai diunggah ulang. P2:Data pegawai tidak diunggah ulang atau tim IT melakukan validasi. P3:Tim IT tidak melakukan validasi. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sistem informasi kepegawaian diperbarui.",
+        "B": "Data pegawai diunggah ulang.",
+        "C": "Tim IT melakukan validasi pada minggu berikutnya.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Sistem informasi kepegawaian tidak diperbarui. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Silogisme 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 37 · Pola 8 (\"Atau\" yang menyamar) · Sedang Maksud soal Premis 2 adalah kalimat \"atau\" yang menyamar. Ubah dulu ke jika–maka, lalu telusuri mundur dari fakta. Diketahui (misalkan) p = sistem diperbarui · q = data diunggah ulang · r = tim IT validasi P1: p → q P2: ~q ∨ r P3: ~r Penyelesaian P1 p → q P2 (ubah) q → r Jadi p → r\n1. Ubah premis 2: ~q ∨ r = q → r (bagian yang ada \"tidak\" jadi pangkal, \"tidak\"-nya dibuang).\n2. Rantai: p → q, q → r\n3. Fakta ~r: ujung tidak terjadi, mundur: ~q, lalu ~p.\n4. Kesimpulan: sistem informasi kepegawaian tidak diperbarui. Bentuk: p → q, ~q ∨ r (= q → r), ~r ∴ ~q, lalu ~p Cek opsi ✗ A. Sistem informasi kepegawaian diperbarui. Bertentangan dengan hasil ~p. ✗ B. Data pegawai diunggah ulang. Bertentangan dengan hasil ~q. ✗ C. Tim IT melakukan validasi pada minggu berikutnya. Informasi baru, tidak dibahas di premis. ✗ D. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti (~p). Pengecoh terkuat bagi yang tidak mengubah premis \"atau\". ✓ E. Sistem informasi kepegawaian tidak diperbarui. Sesuai: mundur dari ~r sampai ~p. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          21,
+          22
+        ],
+        "explanationPages": [
+          65,
+          66
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Sebagian guru di SMP Negeri 3 adalah pembina pramuka. P2:Semua pembina pramuka memiliki sertifikat kursus mahir dasar. P3:Semua pemilik sertifikat kursus mahir dasar boleh mendampingi perkemahan. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Semua guru di SMP Negeri 3 boleh mendampingi perkemahan.",
+        "B": "Sebagian guru di SMP Negeri 3 boleh mendampingi perkemahan.",
+        "C": "Semua yang boleh mendampingi perkemahan adalah pembina pramuka.",
+        "D": "Sebagian guru di SMP Negeri 3 tidak memiliki sertifikat kursus mahir dasar.",
+        "E": "Tidak ada guru di SMP Negeri 3 yang boleh mendampingi perkemahan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 38 · Pola 6 (Semua & sebagian) · Sedang Maksud soal Tiga premis kelompok yang bersambung. Mulai dari premis \"sebagian\". Diketahui (misalkan) p = guru SMP Negeri 3 · q = pembina pramuka · r = punya sertifikat KMD · s = boleh mendampingi perkemahan P1: Sebagian p adalah q P2: Semua q adalah r P3: Semua r adalah s Penyelesaian P1 Sebagian p → q P2 q → r P3 r → s Jadi Sebagian p → s\n1. Mulai dari P1: sebagian p adalah q.\n2. Sambung P2 dan P3: sebagian p adalah r, lalu sebagian p adalah s.\n3. Kesimpulan: sebagian guru di SMP Negeri 3 boleh mendampingi perkemahan. Bentuk: Sebagian p q, Semua q r, Semua r s ∴ Sebagian p s Cek opsi ✗ A. Semua guru di SMP Negeri 3 boleh mendampingi perkemahan. Terlalu luas; yang dijamin hanya sebagian guru. ✓ B. Sebagian guru di SMP Negeri 3 boleh mendampingi perkemahan. Sesuai: \"sebagian\" terbawa sampai akhir. ✗ C. Semua yang boleh mendampingi perkemahan adalah pembina pramuka. Arah rantai dibalik. ✗ D. Sebagian guru di SMP Negeri 3 tidak memiliki sertifikat kursus mahir dasar. Belum tentu; bisa saja semua guru memiliki sertifikat itu. ✗ E. Tidak ada guru di SMP Negeri 3 yang boleh mendampingi perkemahan. Bertentangan dengan kesimpulan. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          66,
+          67
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Sebagian peserta seleksi PPPK adalah lulusan keperawatan. P2:Semua lulusan keperawatan memiliki surat tanda registrasi. P3:Semua pemilik surat tanda registrasi boleh bertugas di puskesmas. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Semua peserta seleksi PPPK boleh bertugas di puskesmas.",
+        "B": "Sebagian peserta seleksi PPPK boleh bertugas di puskesmas.",
+        "C": "Semua yang boleh bertugas di puskesmas adalah lulusan keperawatan.",
+        "D": "Sebagian peserta seleksi PPPK tidak memiliki surat tanda registrasi.",
+        "E": "Tidak ada peserta seleksi PPPK yang boleh bertugas di puskesmas. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Silogisme 2"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 39 · Pola 6 (Semua & sebagian) · Sedang Maksud soal Tiga premis kelompok yang bersambung. Mulai dari premis \"sebagian\", lalu sambung dengan premis \"semua\". Diketahui (misalkan) p = peserta seleksi PPPK · q = lulusan keperawatan · r = punya surat tanda registrasi · s = boleh bertugas di puskesmas P1: Sebagian p adalah q P2: Semua q adalah r P3: Semua r adalah s Penyelesaian P1 Sebagian p → q P2 q → r P3 r → s Jadi Sebagian p → s\n1. Mulai dari P1: sebagian p adalah q.\n2. Sambung P2: sebagian p adalah r.\n3. Sambung P3: sebagian p adalah s.\n4. Kesimpulan: sebagian peserta seleksi PPPK boleh bertugas di puskesmas. Bentuk: Sebagian p q, Semua q r, Semua r s ∴ Sebagian p s Cek opsi ✗ A. Semua peserta seleksi PPPK boleh bertugas di puskesmas. Terlalu luas; yang dijamin hanya sebagian. ✓ B. Sebagian peserta seleksi PPPK boleh bertugas di puskesmas. Sesuai: \"sebagian\" terbawa sampai akhir. ✗ C. Semua yang boleh bertugas di puskesmas adalah lulusan keperawatan. Membalik rantai (konvers). ✗ D. Sebagian peserta seleksi PPPK tidak memiliki surat tanda registrasi. Belum pasti; \"sebagian\" tidak berarti \"tidak semua\". ✗ E. Tidak ada peserta seleksi PPPK yang boleh bertugas di puskesmas. Bertentangan dengan kesimpulan. ✓ Jawaban: B Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          22,
+          23
+        ],
+        "explanationPages": [
+          67,
+          68
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika curah hujan di hulu tinggi, waduk terisi penuh. P2:Jika waduk terisi penuh, pembangkit listrik tenaga air beroperasi penuh. P3:Jika pembangkit beroperasi penuh, pasokan listrik daerah aman. P4:Pasokan listrik daerah tidak aman. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Curah hujan di hulu tidak tinggi.",
+        "B": "Waduk terisi penuh.",
+        "C": "Curah hujan di hulu tinggi, tetapi waduk tidak terisi penuh.",
+        "D": "Pembangkit listrik tenaga air beroperasi penuh.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 40 · Pola 3 (Rantai + fakta negatif (modus tollens)) · Sedang Maksud soal Rantai panjang dengan fakta negatif di ujung. Telusuri mundur satu per satu. Diketahui (misalkan) p = curah hujan tinggi · q = waduk penuh · r = pembangkit beroperasi penuh · s = pasokan listrik aman P1: p → q P2: q → r P3: r → s P4: ~s Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Rantai: p → q → r → s.\n2. Fakta ~s: mundur ke ~r, ~q, lalu ~p.\n3. Kesimpulan: curah hujan di hulu tidak tinggi. Bentuk: p → q, q → r, r → s, ~s ∴ ~p Cek opsi ✓ A. Curah hujan di hulu tidak tinggi. Sesuai: mundur dari ~s sampai ~p. ✗ B. Waduk terisi penuh. Bertentangan dengan hasil ~q. ✗ C. Curah hujan di hulu tinggi, tetapi waduk tidak terisi penuh. Bertentangan dengan P1. ✗ D. Pembangkit listrik tenaga air beroperasi penuh. Bertentangan dengan hasil ~r. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          68,
+          69
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-041",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika ada pemadaman listrik terjadwal, PLN mengirim pemberitahuan. P2:Jika PLN mengirim pemberitahuan, pengurus RT menempel pengumuman. P3:Pengurus RT menempel pengumuman. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Pemadaman listrik terjadwal mungkin terjadi.",
+        "B": "Pemadaman listrik terjadwal pasti terjadi.",
+        "C": "Pemadaman listrik terjadwal tidak terjadi.",
+        "D": "PLN pasti mengirim pemberitahuan.",
+        "E": "Pengurus RT tidak menempel pengumuman. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Silogisme 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 41 · Pola 7 (Belum dapat dipastikan) · Sedang Maksud soal Faktanya justru ujung rantai. Dari ujung tidak bisa bergerak mundur. Diketahui (misalkan) p = pemadaman terjadwal · q = PLN mengirim pemberitahuan · r = RT menempel pengumuman P1: p → q P2: q → r P3: r Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Rantai: p → q → r.\n2. Fakta r = ujung terjadi. Ini keadaan konvers: p dan q tidak dapat dipastikan.\n3. Pernyataan yang pasti benar: pemadaman terjadwal mungkin terjadi. Bentuk: p → q, q → r, r ∴ p belum pasti (mungkin) Cek opsi ✓ A. Pemadaman listrik terjadwal mungkin terjadi. Sesuai: tidak bertentangan dan tidak dapat dipastikan. ✗ B. Pemadaman listrik terjadwal pasti terjadi. Konvers: dari ujung tidak bisa mundur ke pangkal. Pengecoh terkuat. ✗ C. Pemadaman listrik terjadwal tidak terjadi. Tidak dijamin premis. ✗ D. PLN pasti mengirim pemberitahuan. Masih konvers; pengumuman bisa ditempel karena alasan lain. ✗ E. Pengurus RT tidak menempel pengumuman. Bertentangan dengan P3. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          23,
+          24
+        ],
+        "explanationPages": [
+          69,
+          70
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-042",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua atlet pelatda mengikuti tes kebugaran. P2:Sebagian atlet pelatda berasal dari luar kota. P3:Semua juri lomba senam memakai seragam merah. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian juri lomba senam mengikuti tes kebugaran.",
+        "B": "Semua orang yang berasal dari luar kota mengikuti tes kebugaran.",
+        "C": "Sebagian orang yang berasal dari luar kota mengikuti tes kebugaran.",
+        "D": "Sebagian atlet pelatda tidak mengikuti tes kebugaran.",
+        "E": "Tidak ada atlet pelatda yang memakai seragam merah."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 42 · Pola 9 (Ada premis pengecoh) · Sedang Maksud soal Dua premis kelompok yang tersambung lewat kata \"atlet pelatda\", dan satu premis pengecoh tentang juri. Diketahui (misalkan) p = atlet pelatda · q = ikut tes kebugaran · r = berasal dari luar kota P1: Semua p adalah q P2: Sebagian p adalah r P3: tidak tersambung (premis pengecoh) Penyelesaian P2 (dibalik) Sebagian r → p P1 p → q Jadi Sebagian r → q\n1. P2: sebagian p adalah r, artinya ada atlet dari luar kota.\n2. Atlet itu pasti ikut tes kebugaran (P1). Jadi sebagian r adalah q.\n3. P3 tidak tersambung, diabaikan.\n4. Kesimpulan: sebagian orang dari luar kota mengikuti tes kebugaran. Bentuk: Semua p q, Sebagian p r ∴ Sebagian r q (premis 3 pengecoh) Cek opsi ✗ A. Sebagian juri lomba senam mengikuti tes kebugaran. Memakai premis pengecoh; juri tidak terhubung dengan atlet. ✗ B. Semua orang yang berasal dari luar kota mengikuti tes kebugaran. Terlalu luas; yang dibahas hanya atlet dari luar kota. ✓ C. Sebagian orang yang berasal dari luar kota mengikuti tes kebugaran. Sesuai: P1 + P2. ✗ D. Sebagian atlet pelatda tidak mengikuti tes kebugaran. Bertentangan dengan P1. ✗ E. Tidak ada atlet pelatda yang memakai seragam merah. Memakai premis pengecoh; tidak dijamin. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          70,
+          71
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-043",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika anggaran perjalanan dinas ditambah, rapat dilaksanakan di luar kota. P2:Rapat tidak dilaksanakan di luar kota. P3:Anggaran perjalanan dinas ditambah atau rapat diganti menjadi rapat daring. P4:Jika rapat diganti menjadi rapat daring, tautan rapat dikirim sehari sebelumnya. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Tautan rapat dikirim sehari sebelumnya.",
+        "B": "Anggaran perjalanan dinas ditambah.",
+        "C": "Rapat tidak diganti menjadi rapat daring.",
+        "D": "Rapat dilaksanakan di luar kota.",
+        "E": "Tautan rapat tidak dikirim. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Silogisme 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 43 · Pola 4 (Atau + jika–maka (disjungtif)) · Sulit Maksud soal Empat premis dengan tiga aturan berurutan. Kerjakan satu langkah, lalu pakai hasilnya untuk langkah berikutnya. Diketahui (misalkan) p = anggaran ditambah · q = rapat di luar kota · r = rapat daring · s = tautan dikirim P1: p → q P2: ~q P3: p ∨ r P4: r → s Penyelesaian\n1. P1 + P2: ~p (modus tollens).\n2. P3 + ~p: r (silogisme disjungtif).\n3. P4 + r: s (modus ponens).\n4. Kesimpulan: tautan rapat dikirim sehari sebelumnya. Bentuk: p → q, ~q ∴ ~p; p ∨ r, ~p ∴ r; r → s, r ∴ s Cek opsi ✓ A. Tautan rapat dikirim sehari sebelumnya. Sesuai: tollens, disjungtif, lalu ponens. ✗ B. Anggaran perjalanan dinas ditambah. Bertentangan dengan hasil ~p. ✗ C. Rapat tidak diganti menjadi rapat daring. Bertentangan dengan hasil r. ✗ D. Rapat dilaksanakan di luar kota. Bertentangan dengan P2. ✗ E. Tautan rapat tidak dikirim. Bertentangan dengan kesimpulan. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          24,
+          25
+        ],
+        "explanationPages": [
+          71,
+          72
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-044",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Jika jembatan desa rusak, akses ke pasar ditutup. P2:Akses ke pasar tidak ditutup. P3:Jembatan desa rusak atau jalan desa sedang diaspal. P4:Jika jalan desa sedang diaspal, angkutan desa memutar lewat jalan provinsi. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Jembatan desa rusak.",
+        "B": "Jalan desa tidak sedang diaspal.",
+        "C": "Angkutan desa tidak memutar lewat jalan provinsi.",
+        "D": "Angkutan desa memutar lewat jalan provinsi.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 44 · Pola 4 (Atau + jika–maka (disjungtif)) · Sulit Maksud soal Empat premis dengan tiga aturan berurutan. Hasil satu langkah dipakai untuk langkah berikutnya. Diketahui (misalkan) p = jembatan rusak · q = akses pasar ditutup · r = jalan diaspal · s = angkutan memutar P1: p → q P2: ~q P3: p ∨ r P4: r → s Penyelesaian\n1. P1 + P2: ~p (modus tollens).\n2. P3 + ~p: r (silogisme disjungtif).\n3. P4 + r: s (modus ponens).\n4. Kesimpulan: angkutan desa memutar lewat jalan provinsi. Bentuk: p → q, ~q ∴ ~p; p ∨ r, ~p ∴ r; r → s, r ∴ s Cek opsi ✗ A. Jembatan desa rusak. Bertentangan dengan hasil ~p. ✗ B. Jalan desa tidak sedang diaspal. Bertentangan dengan hasil r. ✗ C. Angkutan desa tidak memutar lewat jalan provinsi. Bertentangan dengan kesimpulan. ✓ D. Angkutan desa memutar lewat jalan provinsi. Sesuai: tollens, disjungtif, lalu ponens. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. Pengecoh bagi yang berhenti di langkah pertama. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          72,
+          73
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-045",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Sebagian pemandu wisata menguasai bahasa Jepang. P2:Sebagian orang yang menguasai bahasa Jepang pernah tinggal di Osaka. P3:Semua orang yang pernah tinggal di Osaka memiliki paspor. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian pemandu wisata memiliki paspor.",
+        "B": "Semua orang yang menguasai bahasa Jepang memiliki paspor.",
+        "C": "Sebagian pemandu wisata pernah tinggal di Osaka.",
+        "D": "Sebagian orang yang menguasai bahasa Jepang memiliki paspor.",
+        "E": "Tidak ada pemandu wisata yang memiliki paspor. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25 Silogisme 2"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 45 · Pola 7 (Belum dapat dipastikan) · Sulit Maksud soal Ada dua premis \"sebagian\" berturut-turut. Rantai terputus di situ, jadi kesimpulan hanya dari bagian yang tersambung. Diketahui (misalkan) p = pemandu wisata · q = menguasai bahasa Jepang · r = pernah tinggal di Osaka · s = memiliki paspor P1: Sebagian p adalah q P2: Sebagian q adalah r P3: Semua r adalah s Penyelesaian P2 Sebagian q → r P3 r → s Jadi Sebagian q → s\n1. P1 + P2: dua premis \"sebagian\" tidak bisa disambung. Pemandu wisata belum tentu termasuk yang pernah tinggal di Osaka.\n2. P2 + P3: sebagian q adalah r, semua r adalah s ⇒ sebagian q adalah s.\n3. Kesimpulan: sebagian orang yang menguasai bahasa Jepang memiliki paspor. Bentuk: Sebagian q r, Semua r s ∴ Sebagian q s; (P1 tidak tersambung) Cek opsi ✗ A. Sebagian pemandu wisata memiliki paspor. Rantai terputus di P2 (dua premis \"sebagian\"). Pengecoh terkuat. ✗ B. Semua orang yang menguasai bahasa Jepang memiliki paspor. Terlalu luas; yang pasti hanya sebagian. ✗ C. Sebagian pemandu wisata pernah tinggal di Osaka. Dua premis \"sebagian\" tidak menghasilkan kesimpulan. ✓ D. Sebagian orang yang menguasai bahasa Jepang memiliki paspor. Sesuai: P2 + P3. ✗ E. Tidak ada pemandu wisata yang memiliki paspor. Tidak dijamin premis. ✓ Jawaban: D Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          25,
+          26
+        ],
+        "explanationPages": [
+          73,
+          74
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-046",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Sebagian relawan pemilu adalah mahasiswa. P2:Semua mahasiswa memiliki kartu tanda mahasiswa. P3:Sebagian pemilik kartu tanda mahasiswa bekerja paruh waktu. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian relawan pemilu bekerja paruh waktu.",
+        "B": "Tidak ada relawan pemilu yang bekerja paruh waktu.",
+        "C": "Semua relawan pemilu memiliki kartu tanda mahasiswa.",
+        "D": "Semua pekerja paruh waktu adalah mahasiswa.",
+        "E": "Sebagian relawan pemilu memiliki kartu tanda mahasiswa."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 46 · Pola 7 (Belum dapat dipastikan) · Sulit Maksud soal Tiga premis kelompok, tetapi rantainya terputus di premis ketiga karena penyambungnya hanya memakai kata \"sebagian\". Diketahui (misalkan) p = relawan pemilu · q = mahasiswa · r = pemilik kartu mahasiswa · s = bekerja paruh waktu P1: Sebagian p adalah q P2: Semua q adalah r P3: Sebagian r adalah s Penyelesaian P1 Sebagian p → q P2 q → r Jadi Sebagian p → r\n1. P1 + P2: sebagian p adalah r (pasti).\n2. P3: sebagian r adalah s. Bagian r yang s belum tentu bagian r yang p. Rantai terputus.\n3. Kesimpulan yang pasti: sebagian relawan pemilu memiliki kartu tanda mahasiswa. Bentuk: Sebagian p q, Semua q r ∴ Sebagian p r; (Sebagian r s tidak menyambung) Cek opsi ✗ A. Sebagian relawan pemilu bekerja paruh waktu. Rantai terputus di P3 (hanya \"sebagian\"). Pengecoh terkuat. ✗ B. Tidak ada relawan pemilu yang bekerja paruh waktu. Tidak dijamin premis. ✗ C. Semua relawan pemilu memiliki kartu tanda mahasiswa. Terlalu luas; hanya sebagian relawan yang mahasiswa. ✗ D. Semua pekerja paruh waktu adalah mahasiswa. Tidak dijamin premis. ✓ E. Sebagian relawan pemilu memiliki kartu tanda mahasiswa. Sesuai: P1 + P2. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          74,
+          75
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-047",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua penyuluh KB adalah lulusan kesehatan masyarakat. P2:Sebagian lulusan kesehatan masyarakat bekerja di puskesmas. P3:Semua pegawai yang bekerja di puskesmas mengikuti apel Senin. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian penyuluh KB mengikuti apel Senin.",
+        "B": "Semua penyuluh KB bekerja di puskesmas.",
+        "C": "Sebagian lulusan kesehatan masyarakat mengikuti apel Senin.",
+        "D": "Tidak ada penyuluh KB yang mengikuti apel Senin.",
+        "E": "Semua yang mengikuti apel Senin adalah lulusan kesehatan masyarakat. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 26 Silogisme 2"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 47 · Pola 7 (Belum dapat dipastikan) · Sulit Maksud soal Rantai terputus karena penyambung p ke r hanya memakai \"sebagian\". Ambil kesimpulan dari bagian yang masih tersambung. Diketahui (misalkan) p = penyuluh KB · q = lulusan kesmas · r = bekerja di puskesmas · s = ikut apel Senin P1: Semua p adalah q P2: Sebagian q adalah r P3: Semua r adalah s Penyelesaian P2 Sebagian q → r P3 r → s Jadi Sebagian q → s\n1. P1 + P2: lulusan kesmas yang bekerja di puskesmas belum tentu penyuluh KB. Rantai p ke r terputus.\n2. P2 + P3: sebagian q adalah r, semua r adalah s ⇒ sebagian q adalah s.\n3. Kesimpulan: sebagian lulusan kesehatan masyarakat mengikuti apel Senin. Bentuk: Sebagian q r, Semua r s ∴ Sebagian q s; (p tidak tersambung) Cek opsi ✗ A. Sebagian penyuluh KB mengikuti apel Senin. Rantai terputus di P2 (hanya \"sebagian\"). Pengecoh terkuat. ✗ B. Semua penyuluh KB bekerja di puskesmas. Tidak dijamin premis. ✓ C. Sebagian lulusan kesehatan masyarakat mengikuti apel Senin. Sesuai: P2 + P3. ✗ D. Tidak ada penyuluh KB yang mengikuti apel Senin. Tidak dijamin premis. ✗ E. Semua yang mengikuti apel Senin adalah lulusan kesehatan masyarakat. Arah rantai dibalik. ✓ Jawaban: C Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          26,
+          27
+        ],
+        "explanationPages": [
+          75,
+          76
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-048",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Semua relawan bank sampah adalah warga RW 05. P2:Tidak ada warga RW 05 yang mendapat kupon belanja gratis. P3:Sebagian peserta pelatihan daur ulang mendapat kupon belanja gratis. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Sebagian peserta pelatihan daur ulang bukan relawan bank sampah.",
+        "B": "Tidak ada peserta pelatihan daur ulang yang menjadi relawan bank sampah.",
+        "C": "Sebagian relawan bank sampah mendapat kupon belanja gratis.",
+        "D": "Semua peserta pelatihan daur ulang adalah warga RW 05.",
+        "E": "Tidak dapat disimpulkan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 48 · Pola 6 (Semua & sebagian) · Sulit Maksud soal Premis \"sebagian\" ada di akhir. Gunakan kontraposisi supaya rantai bisa bergerak dari kelompok s. Diketahui (misalkan) p = relawan bank sampah · q = warga RW 05 · r = dapat kupon gratis · s = peserta pelatihan daur ulang P1: Semua p adalah q P2: Tidak ada q yang r P3: Sebagian s adalah r Penyelesaian P3 Sebagian s → r P2 (kontra) r → ~q P1 (kontra) ~q → ~p Jadi Sebagian s → ~p\n1. P1 + P2: tidak ada p yang r. Kontraposisinya: yang r pasti bukan p.\n2. P3: sebagian s adalah r, dan yang r pasti bukan p.\n3. Kesimpulan: sebagian peserta pelatihan daur ulang bukan relawan bank sampah. Bentuk: Semua p q, Tidak ada q r, Sebagian s r ∴ Sebagian s bukan p Cek opsi ✓ A. Sebagian peserta pelatihan daur ulang bukan relawan bank sampah. Sesuai: peserta yang mendapat kupon pasti bukan warga RW 05, jadi bukan relawan. ✗ B. Tidak ada peserta pelatihan daur ulang yang menjadi relawan bank sampah. Terlalu luas; peserta yang tidak mendapat kupon tidak dibahas. Pengecoh terkuat. ✗ C. Sebagian relawan bank sampah mendapat kupon belanja gratis. Bertentangan dengan P1 dan P2. ✗ D. Semua peserta pelatihan daur ulang adalah warga RW 05. Bertentangan dengan P2 dan P3. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan yang pasti. ✓ Jawaban: A Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          27
+        ],
+        "explanationPages": [
+          76,
+          77
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-049",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Kepala sekolah tidak hadir atau rapat komite dimulai tepat waktu. P2:Jika rapat komite dimulai tepat waktu, laporan keuangan dibacakan lebih dulu. P3:Laporan keuangan tidak dibacakan lebih dulu. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Kepala sekolah hadir.",
+        "B": "Rapat komite dimulai tepat waktu.",
+        "C": "Laporan keuangan dibacakan lebih dulu.",
+        "D": "Tidak dapat disimpulkan.",
+        "E": "Kepala sekolah tidak hadir."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 49 · Pola 8 (\"Atau\" yang menyamar) · Sulit Maksud soal Premis \"atau\" yang menyamar ada di awal. Ubah ke jika–maka, lalu telusuri mundur dari fakta. Diketahui (misalkan) p = kepala sekolah hadir · q = rapat tepat waktu · r = laporan dibacakan lebih dulu P1: ~p ∨ q P2: q → r P3: ~r Penyelesaian P1 (ubah) p → q P2 q → r Jadi p → r\n1. Ubah P1: ~p ∨ q = p → q.\n2. Rantai: p → q → r. Fakta ~r: mundur ke ~q, lalu ~p.\n3. Kesimpulan: kepala sekolah tidak hadir. Bentuk: ~p ∨ q (= p → q), q → r, ~r ∴ ~p Cek opsi ✗ A. Kepala sekolah hadir. Bertentangan dengan hasil ~p. ✗ B. Rapat komite dimulai tepat waktu. Bertentangan dengan hasil ~q. ✗ C. Laporan keuangan dibacakan lebih dulu. Bertentangan dengan P3. ✗ D. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. Pengecoh bagi yang tidak mengubah premis \"atau\". ✓ E. Kepala sekolah tidak hadir. Sesuai: ~r, ~q, lalu ~p. ✓ Jawaban: E Silogisme 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          27
+        ],
+        "explanationPages": [
+          77,
+          78
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-3-50-SOAL-050",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Perhatikan premis berikut. P1:Laporan pertanggungjawaban diterima hanya jika kuitansinya lengkap. P2:Jika kuitansi tidak diverifikasi, kuitansi dianggap tidak lengkap. P3:Laporan pertanggungjawaban Dinas Sosial diterima. Kesimpulan yang tepat adalah ....",
+      "pilihan": {
+        "A": "Kuitansi Dinas Sosial tidak diverifikasi.",
+        "B": "Kuitansi Dinas Sosial tidak lengkap.",
+        "C": "Kuitansi Dinas Sosial diverifikasi.",
+        "D": "Laporan Dinas Sosial mungkin ditolak.",
+        "E": "Tidak dapat disimpulkan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 27"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 50 · Pola 5 (Kontraposisi dulu) · Sulit Maksud soal P1 memakai \"hanya jika\" dan P2 berbentuk negatif. Ubah keduanya supaya rantai tersambung. Diketahui (misalkan) p = laporan diterima · q = kuitansi lengkap · r = kuitansi diverifikasi P1: p → q (hanya jika) P2: ~r → ~q P3: p Penyelesaian P1 p → q P2 (kontra) q → r Jadi p → r\n1. P1: \"p hanya jika q\" = p → q.\n2. Kontraposisi P2: ~r → ~q sama dengan q → r.\n3. Rantai: p → q → r. Fakta p: maju ke q, lalu r.\n4. Kesimpulan: kuitansi Dinas Sosial diverifikasi. Bentuk: p → q, ~r → ~q (= q → r), p ∴ r Cek opsi ✗ A. Kuitansi Dinas Sosial tidak diverifikasi. Bertentangan dengan kesimpulan. ✗ B. Kuitansi Dinas Sosial tidak lengkap. Bertentangan dengan P1 dan P3. ✓ C. Kuitansi Dinas Sosial diverifikasi. Sesuai: p, q, lalu r. ✗ D. Laporan Dinas Sosial mungkin ditolak. Bertentangan dengan P3. ✗ E. Tidak dapat disimpulkan. Salah karena ada kesimpulan pasti. Pengecoh bagi yang tidak memakai kontraposisi. ✓ Jawaban: C Silogisme 2 Penutup 2–3 hari supaya polanya benar-benar menempel. Grup belajar WhatsApp: link ada di folder Google Drive paket ini. Catatan versi: v1.0 – rilis awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #3 (50 Soal).pdf",
+        "questionPages": [
+          27
+        ],
+        "explanationPages": [
+          78,
+          79
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

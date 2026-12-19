@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-pola-bilangan-matriks-4-50-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n7 | 28 | 21 | 56\n9 | 24 | 18 | 51\n? | 17 | 28 | 63",
+      "pilihan": {
+        "A": "18",
+        "B": "20",
+        "C": "23",
+        "D": "24",
+        "E": "28"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 1 · Pola 1 · Mudah\n7 | 28 | 21 | 56\n9 | 24 | 18 | 51\n? | 17 | 28 | 63\n1. Lihat baris 1 (7, 28, 21, 56). Angka terbesar 56 ada di ujung kanan → coba jumlahkan angka lainnya. 2. 7 + 28 + 21 = 56 ✓ Pola: Kolom 1 + Kolom 2 + Kolom 3 = Kolom 4 3. Cek baris 2: 9 + 24 + 18 = 51 ✓ 4. Jawab baris 3 (? di posisi hitungan → balik operasinya): ? + 17 + 28 = 63 ? = 63 − 45 = 18 ✓ Jawaban: A (18)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n51 | 12 | 3\n? | 3 | 7\n71 | 5 | 11",
+      "pilihan": {
+        "A": "21",
+        "B": "31",
+        "C": "32",
+        "D": "37",
+        "E": "40"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 2 · Pola 5 · Sulit\n51 | 12 | 3\n? | 3 | 7\n71 | 5 | 11\n1. Lihat baris 1 (51, 12, 3). Coba kali: 12 × 3 = 36, kurang 15 — dan 15 = 12 + 3. 2. Baris 3 (71, 5, 11): 5 × 11 = 55, kurang 16 — dan 16 = 5 + 11 ✓ → hasil kali ditambah jumlah kedua angka. Pola: Kolom 2 × Kolom 3 + (Kolom 2 + Kolom\n3) = Kolom 1 3. Cek baris 3: 5 × 11 + (5 + 11) = 55 + 16 = 71 ✓ 4. Jawab baris 2 (? ada di posisi hasil → langsung hitung): 3 × 7 + (3 + 7) = 21 + 10 = 31 ✓ Jawaban: B (31)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n13 | 18 | 23\n? | 33 | 28\n43 | 48 | 53\n68 | 63 | 58",
+      "pilihan": {
+        "A": "28",
+        "B": "29",
+        "C": "33",
+        "D": "38",
+        "E": "43"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 3 · Pola 8 · Sedang\n13 | 18 | 23\n? | 33 | 28\n43 | 48 | 53\n68 | 63 | 58\n1. Baris 1 dari kiri ke kanan: 13, 18, 23 → naik +5 terus. 2. Baris 2 tidak melanjutkan dari kiri. Kalau dibaca dari kanan ke kiri: 28, 33, ? → ternyata menyambung dari 23 (ujung kanan baris 1). 3. Jadi semua angka membentuk satu deret panjang: 13, 18, 23, 28, 33, ?, 43, 48, 53, 58, 63, 68. Pola: Pola ular (baris ganjil dibaca ke kanan, baris genap ke kiri): naik +5 terus 4. Jawab: ? adalah angka ke-6 pada urutan baca. Di urutan baca: U1 = 13 dan U2 = 18 → b = 18 − 13 = 5 U6 = U5 + (6 − 5) × 5 = 33 + 5 = 38 ✓ Jawaban: D (38)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n10 | 20 | 4\n5 | ? | 144\n7 | 70 | 100",
+      "pilihan": {
+        "A": "41",
+        "B": "60",
+        "C": "65",
+        "D": "66",
+        "E": "720"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 4 · Pola 4 · Sedang\n10 | 20 | 4\n5 | ? | 144\n7 | 70 | 100\n1. Angka di kolom 3 (4, 144, 100) semuanya bilangan kuadrat → curiga diakarkan. 2. Lihat baris 1 (10, 20, 4): √4 = 2, lalu 2 × 10 = 20 ✓ Pola: √Kolom 3 × Kolom 1 = Kolom 2 3. Cek baris 3: √100 × 7 = 10 × 7 = 70 ✓ 4. Jawab baris 2 (? ada di posisi hasil → langsung hitung): √144 × 5 = 12 × 5 = 60 ✓ Jawaban: B (60) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n3 | 52 | 7\n? | 29 | 5\n10 | 131 | 11",
+      "pilihan": {
+        "A": "1",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "16"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 5 · Pola 4 · Sedang\n3 | 52 | 7\n? | 29 | 5\n10 | 131 | 11\n1. Lihat baris 1 (3, 52, 7). Angka 52 jauh lebih besar → coba kali: 3 × 7 = 21, terlalu kecil ✗. 2. Kuadratkan angka lain di baris ini: 7² = 49, dekat dengan 52 → coba pangkat. 3. 52 − 49 = 3, dan 3 itu kolom 1 ✓ Pola: Kolom 3² + Kolom 1 = Kolom 2 4. Cek baris 3: 11² + 10 = 121 + 10 = 131 ✓ 5. Jawab baris 2 (? ada di posisi hitungan → balik operasinya): 5² + ? = 29 25 + ? = 29 ? = 29 − 25 = 4 ✓ Jawaban: B (4)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n12 | 120 | 10\n7 | 77 | 11\n? | 112 | 8",
+      "pilihan": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "14",
+        "E": "104"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 6 · Pola 2 · Mudah\n12 | 120 | 10\n7 | 77 | 11\n? | 112 | 8\n1. Lihat baris 1 (12, 120, 10). Angka terbesar 120 ada di tengah, jauh lebih besar dari 12 dan 10 → coba kali. 2. 12 × 10 = 120 ✓ Pola: Kolom 1 × Kolom 3 = Kolom 2 3. Cek baris 2: 7 × 11 = 77 ✓ 4. Jawab baris 3 (? ada di posisi hitungan → balik operasinya): ? × 8 = 112 ? = 112/8 = 14 ✓ Jawaban: D (14)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n9 | 10 | 12 | 15\n? | 30 | 24 | 19\n45 | 54 | 64 | 75",
+      "pilihan": {
+        "A": "37",
+        "B": "38",
+        "C": "45",
+        "D": "48",
+        "E": "49 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Pola Bilangan (Matriks) #4"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 7 · Pola 8 · Sulit\n9 | 10 | 12 | 15\n? | 30 | 24 | 19\n45 | 54 | 64 | 75\n1. Baris 1 dari kiri ke kanan: 9, 10, 12, 15 → selisihnya 1, 2, 3, naik 1 terus. 2. Baris 2 tidak melanjutkan dari kiri. Kalau dibaca dari kanan ke kiri: 19, 24, 30, ? → ternyata menyambung dari 15 (ujung kanan baris 1). 3. Jadi semua angka membentuk satu deret panjang: 9, 10, 12, 15, 19, 24, 30, ?, 45, 54, 64, 75. Pola: Pola ular (baris ganjil dibaca ke kanan, baris genap ke kiri): selisihnya naik 1 terus 4. Jawab: ? adalah angka ke-8 pada urutan baca. Selisih sebelum ? adalah 30 − 24 = 6, berarti selisih berikutnya 6 + 1 = 7. ? = 30 + 7 = 37 Cek: 37 + 8 = 45 ✓ ✓ Jawaban: A (37) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n12 | 96 | 20\n10 | 60 | 16\n11 | 143 | ?\n5 | 20 | 9",
+      "pilihan": {
+        "A": "13",
+        "B": "19",
+        "C": "24",
+        "D": "31",
+        "E": "143"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 8 · Pola 6 · Sedang\n12 | 96 | 20\n10 | 60 | 16\n11 | 143 | ?\n5 | 20 | 9\n1. Lihat baris 1 (12, 96, 20). Angka 96 habis dibagi 12: 96 12 ⁼ ⁸, kurang ¹² dari ²⁰ — dan ¹² itu kolom 1. 2. Baris 2 (10, 60, 16): 60 10 = 6, kurang 10 — juga sama dengan kolom 1 ✓ → hasil bagi ditambah angka pembaginya. Pola: Kolom2 Kolom1 ⁺ Kolom ¹ ⁼ Kolom ³ 3. Cek di baris yang lengkap: Baris 2: 60 10 + 10 = 6 + 10 = 16 ✓ Baris 4: 20 5 ⁺ ⁵ ⁼ ⁴ ⁺ ⁵ ⁼ ⁹ ✓ 4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 143 11 ⁺ ¹¹ ⁼ ¹³ ⁺ ¹¹ ⁼ ²⁴ ✓ Jawaban: C (24)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n2 | 4 | 6\n10 | 16 | 26\n? | 68 | 110",
+      "pilihan": {
+        "A": "32",
+        "B": "39",
+        "C": "40",
+        "D": "42",
+        "E": "43"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 9 · Pola 8 · Sedang\n2 | 4 | 6\n10 | 16 | 26\n? | 68 | 110\n1. Baris 1 dari kiri ke kanan: 2, 4, 6 → 2 + 4 = 6, 4 + 6 = … → pola Fibonacci. 2. Angka pertama baris 2 (10) melanjutkan angka terakhir baris 1 (6) → deretnya menular dari baris ke baris. 3. Jadi semua angka membentuk satu deret panjang: 2, 4, 6, 10, 16, 26, ?, 68, 110. Pola: Pola menular (tiap baris dibaca ke kanan, lalu lanjut ke awal baris berikutnya): tiap angka = jumlah dua angka sebelumnya 4. Jawab: ? adalah angka ke-7 pada urutan baca. ? = 16 + 26 = 42 ✓ Jawaban: D (42)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n13 | 10 | 107\n12 | 13 | ?\n14 | 9 | 103",
+      "pilihan": {
+        "A": "92",
+        "B": "96",
+        "C": "111",
+        "D": "119",
+        "E": "131"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 10 · Pola 5 · Sulit\n13 | 10 | 107\n12 | 13 | ?\n14 | 9 | 103\n1. Lihat baris 1 (13, 10, 107). Coba kali: 13 × 10 = 130, kelebihan 23 — dan 23 = 13 + 10. 2. Baris 3 (14, 9, 103): 14 × 9 = 126, kelebihan 23 — dan 23 = 14 + 9 ✓ → hasil kali dikurangi jumlah kedua angka. Pola: Kolom 1 × Kolom 2 − (Kolom 1 + Kolom\n2) = Kolom 3 3. Cek baris 3: 14 × 9 − (14 + 9) = 126 − 23 = 103 ✓ 4. Jawab baris 2 (? ada di posisi hasil → langsung hitung): 12 × 13 − (12 + 13) = 156 − 25 = 131 ✓ Jawaban: E (131) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n117 | 137 | ?\n4 | 7 | 6\n11 | 12 | 7",
+      "pilihan": {
+        "A": "31",
+        "B": "41",
+        "C": "42",
+        "D": "43",
+        "E": "53"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 11 · Pola 4 · Sedang\n117 | 137 | ?\n4 | 7 | 6\n11 | 12 | 7\n1. Lihat kolom 1 (117, 4, 11). Angka 117 jauh lebih besar → coba kali: 4 × 11 = 44, terlalu kecil ✗. 2. Kuadratkan angka lain di kolom ini: 11² = 121, dekat dengan 117 → coba pangkat. 3. 121 − 117 = 4, dan 4 itu baris 2 ✓ Pola: Baris 3² − Baris 2 = Baris 1 4. Cek kolom 2: 12² − 7 = 144 − 7 = 137 ✓ 5. Jawab kolom 3 (? ada di posisi hasil → langsung hitung): 7² − 6 = 49 − 6 = 43 ✓ Jawaban: D (43)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n1 | 2 | 3\n13 | 8 | 5\n21 | ? | 55",
+      "pilihan": {
+        "A": "34",
+        "B": "35",
+        "C": "37",
+        "D": "40",
+        "E": "41"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 12 · Pola 8 · Sedang\n1 | 2 | 3\n13 | 8 | 5\n21 | ? | 55\n1. Baris 1 dari kiri ke kanan: 1, 2, 3 → 1 + 2 = 3, 2 + 3 = … → pola Fibonacci. 2. Baris 2 tidak melanjutkan dari kiri. Kalau dibaca dari kanan ke kiri: 5, 8, 13 → ternyata menyambung dari 3 (ujung kanan baris 1). 3. Jadi semua angka membentuk satu deret panjang: 1, 2, 3, 5, 8, 13, 21, ?, 55. Pola: Pola ular (baris ganjil dibaca ke kanan, baris genap ke kiri): tiap angka = jumlah dua angka sebelumnya 4. Jawab: ? adalah angka ke-8 pada urutan baca. ? = 13 + 21 = 34 ✓ Jawaban: A (34)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n16 | ? | 15\n21 | 35 | 7\n19 | 47 | 14\n5 | 41 | 18",
+      "pilihan": {
+        "A": "31",
+        "B": "38",
+        "C": "46",
+        "D": "51",
+        "E": "61"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 13 · Pola 5 · Mudah\n16 | ? | 15\n21 | 35 | 7\n19 | 47 | 14\n5 | 41 | 18\n1. Lihat baris 2 (21, 35, 7). Coba tambah: 21 + 7 = 28, kurang 7 dari 35. 2. Kurangnya 7, sama dengan angka di kolom 3 → kolom itu dihitung dua kali: 21 + 2 × 7 = 35 ✓ Pola: Kolom 1 + 2 × Kolom 3 = Kolom 2 3. Cek di baris yang lengkap: Baris 3: 19 + 2 × 14 = 19 + 28 = 47 ✓ Baris 4: 5 + 2 × 18 = 5 + 36 = 41 ✓ 4. Jawab baris 1 (? ada di posisi hasil → langsung hitung): 16 + 2 × 15 = 16 + 30 = 46 ✓ Jawaban: C (46) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n5 | 10 | ?\n18 | 26 | 9\n4 | 36 | 13\n3 | 24 | 26",
+      "pilihan": {
+        "A": "38",
+        "B": "43",
+        "C": "44",
+        "D": "47",
+        "E": "48"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 14 · Pola 9 · Sedang\n5 | 10 | ?\n18 | 26 | 9\n4 | 36 | 13\n3 | 24 | 26\n1. Coba cari pola tambah/kali di satu baris: tidak ada angka yang jelas jadi \"hasil\" dari angka lainnya. 2. Coba jumlahkan satu baris penuh: baris 2 → 18 + 26 + 9 = 53. 3. Baris 3 → 4 + 36 + 13 = 53 juga → jumlah tiap baris sama, yaitu 53 ✓ Pola: Jumlah tiap baris = 53 4. Cek baris 4: 3 + 24 + 26 = 53 ✓ 5. Jawab baris 1: 5 + 10 + ? = 53 15 + ? = 53 ? = 53 − 15 = 38 ✓ Jawaban: A (38)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n2 | ? | 6\n7 | 57 | 8\n9 | 160 | 13",
+      "pilihan": {
+        "A": "12",
+        "B": "30",
+        "C": "34",
+        "D": "43",
+        "E": "44 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Pola Bilangan (Matriks) #4"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 15 · Pola 4 · Sedang\n2 | ? | 6\n7 | 57 | 8\n9 | 160 | 13\n1. Lihat baris 2 (7, 57, 8). Angka 57 jauh lebih besar → coba kali: 7 × 8 = 56, terlalu kecil ✗. 2. Kuadratkan angka lain di baris ini: 8² = 64, dekat dengan 57 → coba pangkat. 3. 64 − 57 = 7, dan 7 itu kolom 1 ✓ Pola: Kolom 3² − Kolom 1 = Kolom 2 4. Cek baris 3: 13² − 9 = 169 − 9 = 160 ✓ 5. Jawab baris 1 (? ada di posisi hasil → langsung hitung): 6² − 2 = 36 − 2 = 34 ✓ Jawaban: C (34)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n65 | 8 | 5 | 5\n45 | 11 | 4 | 3\n64 | 8 | ? | 4",
+      "pilihan": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 16 · Pola 5 · Sedang\n65 | 8 | 5 | 5\n45 | 11 | 4 | 3\n64 | 8 | ? | 4\n1. Lihat baris 1 (65, 8, 5, 5). Angka 65 di ujung kiri paling besar. Coba kali 8 × 5 = 40, tidak cocok ✗. 2. 65 habis dibagi 5 (kolom 4): 65 5 = 13, dan 13 = 8 + 5 ✓ Pola: (Kolom 2 + Kolom 3) × Kolom 4 = Kolom 1 3. Cek baris 2: (11 + 4) × 3 = 15 × 3 = 45 ✓ 4. Jawab baris 3 (? di posisi hitungan → balik operasinya): (8 + ?) × 4 = 64 (8 + ?) = 64/4 = 16 ? = 16 − 8 = 8 ✓ Jawaban: E (8) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n325 | 19 | 6\n391 | ? | 3\n180 | 14 | 4",
+      "pilihan": {
+        "A": "13",
+        "B": "16",
+        "C": "19",
+        "D": "20",
+        "E": "21"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 17 · Pola 4 · Sulit\n325 | 19 | 6\n391 | ? | 3\n180 | 14 | 4\n1. Lihat baris 1 (325, 19, 6). Angka 325 jauh lebih besar → coba kali: 19 × 6 = 114, terlalu kecil ✗. 2. Kuadratkan angka lain di baris ini: 19² = 361, dekat dengan 325 → coba pangkat. 3. 361 − 325 = 36, dan 36 = 6² (kolom 3 dikuadratkan) ✓ Pola: Kolom 2² − Kolom 3² = Kolom 1 4. Cek baris 3: 14² − 4² = 196 − 16 = 180 ✓ 5. Jawab baris 2 (? ada di posisi hitungan → balik operasinya): ?² − 3² = 391 ?² − 9 = 391 ?² = 391 + 9 = 400 ? = 20 (karena 20 × 20 = 400) ✓ Jawaban: D (20)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n115 | 5 | 10\n721 | 9 | 8\n? | 6 | 7",
+      "pilihan": {
+        "A": "209",
+        "B": "220",
+        "C": "223",
+        "D": "224",
+        "E": "231"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 18 · Pola 4 · Sedang\n115 | 5 | 10\n721 | 9 | 8\n? | 6 | 7\n1. Lihat baris 1 (115, 5, 10). Coba kali: 5 × 10 = 50, tidak cocok ✗. Coba pangkat: 5² = 25, 5³ = 125 dekat 115. 2. 125 − 115 = 10, dan 10 itu kolom 3 ✓ Pola: Kolom 2³ − Kolom 3 = Kolom 1 3. Cek baris 2: 9³ − 8 = 729 − 8 = 721 ✓ 4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 6³ − 7 = 216 − 7 = 209 ✓ Jawaban: A (209)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong! Jumlah angka pada setiap baris, kolom, dan diagonal adalah sama.\n34 | 13 | ?\n19 | 25 | 31\n22 | 37 | 16",
+      "pilihan": {
+        "A": "28",
+        "B": "31",
+        "C": "32",
+        "D": "34",
+        "E": "37"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Pola 9 · Sedang\n34 | 13 | ?\n19 | 25 | 31\n22 | 37 | 16\n1. Soal sudah memberi petunjuk: jumlah angka di setiap baris, kolom, dan diagonal sama. 2. Cari jumlah tetapnya dari baris yang lengkap: baris 2 → 19 + 25 + 31 = 75. Pola: Jumlah setiap baris, kolom, dan diagonal = 75 3. Cek baris 3: 22 + 37 + 16 = 75 ✓ 4. Jawab baris 1: 34 + 13 + ? = 75 47 + ? = 75 ? = 75 − 47 = 28 Cek kolom 3: 28 + 31 + 16 = 75 ✓ ✓ Jawaban: A (28)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n62 | ? | 2\n24 | 16 | 4\n6 | 30 | 27",
+      "pilihan": {
+        "A": "31",
+        "B": "33",
+        "C": "34",
+        "D": "38",
+        "E": "39"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 20 · Pola 5 · Sedang\n62 | ? | 2\n24 | 16 | 4\n6 | 30 | 27\n1. Lihat baris 2 (24, 16, 4). Coba tambah 16 + 4 = 20, tidak cocok ✗. Coba selisih: 16 − 4 = 12. 2. 24 = 12 × 2 → selisihnya dikali 2 ✓ Pola: (Kolom 2 − Kolom 3) × 2 = Kolom 1 3. Cek baris 3: (30 − 27) × 2 = 3 × 2 = 6 ✓ 4. Jawab baris 1 (? ada di posisi hitungan → balik operasinya): (? − 2) × 2 = 62 ? − 2 = 62/2 ⁼ ³¹ ? = 31 + 2 = 33 ✓ Jawaban: B (33) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n2 | 4 | ?\n8 | 3 | 512\n3 | 5 | 243",
+      "pilihan": {
+        "A": "8",
+        "B": "11",
+        "C": "13",
+        "D": "15",
+        "E": "16"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 21 · Pola 4 · Sulit\n2 | 4 | ?\n8 | 3 | 512\n3 | 5 | 243\n1. Lihat baris 2 (8, 3, 512). Angka 512 jauh lebih besar dari 8 × 3 = 24 → coba pangkat: 512 = 8 × 8 × 8 (8 pangkat 3). 2. Pangkatnya 3, sama dengan angka di kolom 2 → kolom 1 dipangkatkan kolom 2 ✓ Pola: Kolom 1 pangkat Kolom 2 = Kolom 3 3. Cek baris 3: 3 pangkat 5 = 3 × 3 × 3 × 3 × 3 = 243 ✓ 4. Jawab baris 1 (? ada di posisi hasil → langsung hitung): 2 pangkat 4 = 2 × 2 × 2 × 2 = 16 ✓ Jawaban: E (16)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n82 | 46 | ?\n98 | 41 | 55\n43 | 28 | 13",
+      "pilihan": {
+        "A": "25",
+        "B": "27",
+        "C": "33",
+        "D": "34",
+        "E": "38"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 22 · Pola 3 · Sedang\n82 | 46 | ?\n98 | 41 | 55\n43 | 28 | 13\n1. Lihat baris 2 (98, 41, 55). Angka terbesar 98 ada di kiri → coba tambah: 41 + 55 = 96, kurang 2 dari 98. 2. Lihat baris 3 (43, 28, 13): 28 + 13 = 41, kurang 2 juga dari 43. 3. Kurangnya sama-sama 2 → ada konstanta +2 ✓ Pola: Kolom 2 + Kolom 3 + 2 = Kolom 1 4. Cek di baris yang lengkap: Baris 2: 41 + 55 + 2 = 96 + 2 = 98 ✓ Baris 3: 28 + 13 + 2 = 41 + 2 = 43 ✓ 5. Jawab baris 1 (? ada di posisi hitungan → balik operasinya): 46 + ? + 2 = 82 46 + ? = 82 − 2 = 80 ? = 80 − 46 = 34 ✓ Jawaban: D (34)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n5 | 19 | 53\n4 | 4 | ?\n11 | 19 | 71",
+      "pilihan": {
+        "A": "8",
+        "B": "14",
+        "C": "20",
+        "D": "22",
+        "E": "23 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Pola Bilangan (Matriks) #4"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 23 · Pola 7 · Sulit\n5 | 19 | 53\n4 | 4 | ?\n11 | 19 | 71\n1. Baris 1 dan baris 3 punya kolom 2 yang sama (19) → bandingkan dua baris itu. 2. Kolom 1 naik dari 5 ke 11 (naik 6), kolom 3 naik dari 53 ke 71 (naik 18). Naiknya 3 kali lipat → kolom 1 dikali 3. 3. Baris 1: 53 − 3 × 5 = 53 − 15 = 38, dan 38 = 2 × 19 → kolom 2 dikali 2 ✓ Pola: 2 × Kolom 2 + 3 × Kolom 1 = Kolom 3 4. Cek di baris yang lengkap: Baris 1: 2 × 19 + 3 × 5 = 38 + 15 = 53 ✓ Baris 3: 2 × 19 + 3 × 11 = 38 + 33 = 71 ✓ 5. Jawab baris 2 (? ada di posisi hasil → langsung hitung): 2 × 4 + 3 × 4 = 8 + 12 = 20 ✓ Jawaban: C (20)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n144 | 169 | 196 | 225\n256 | 289 | 324 | 361\n400 | ? | 484 | 529",
+      "pilihan": {
+        "A": "42",
+        "B": "301",
+        "C": "321",
+        "D": "380",
+        "E": "441"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 24 · Pola 8 · Sedang\n144 | 169 | 196 | 225\n256 | 289 | 324 | 361\n400 | ? | 484 | 529\n1. Angka-angkanya bilangan kuadrat: 144 = 12², 169 = 13², 196 = 14². 2. Lanjut ke baris berikutnya: 256 = 16², dan seterusnya → bilangan kuadrat berurutan, dibaca kiri ke kanan baris demi baris (menular). Pola: Deret menular: bilangan kuadrat berurutan 3. Cek kotak ? ada di antara 400 = 20² dan 484 = 22² ✓ 4. Jawab angka ke-10 pada urutan baca: ? = 21² = 21 × 21 = 441 ✓ Jawaban: E (441) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n96 | 6 | 4\n200 | 8 | 5\n? | 2 | 8",
+      "pilihan": {
+        "A": "16",
+        "B": "128",
+        "C": "129",
+        "D": "155",
+        "E": "256"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 25 · Pola 4 · Sulit\n96 | 6 | 4\n200 | 8 | 5\n? | 2 | 8\n1. Lihat baris 1 (96, 6, 4). Angka 96 jauh lebih besar → coba kali: 6 × 4 = 24, terlalu kecil ✗. 2. 96 = 6 × 16, dan 16 = 4² → kolom 3 dikuadratkan dulu ✓ Pola: Kolom 2 × Kolom 3² = Kolom 1 3. Cek baris 2: 8 × 5² = 8 × 25 = 200 ✓ 4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 2 × 8² = 2 × 64 = 128 ✓ Jawaban: B (128)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n? | 5 | 13\n6 | 3 | 5\n150 | 10 | 25",
+      "pilihan": {
+        "A": "32",
+        "B": "35",
+        "C": "40",
+        "D": "43",
+        "E": "45"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 26 · Pola 6 · Sedang\n? | 5 | 13\n6 | 3 | 5\n150 | 10 | 25\n1. Lihat baris 2 (6, 3, 5). Angka 6 habis dibagi 3: 6 3 ⁼ ², kurang ³ dari ⁵ — dan ³ itu kolom ². 2. Baris 3 (150, 10, 25): 150 10 = 15, kurang 10 — juga sama dengan kolom 2 ✓ → hasil bagi ditambah angka pembaginya. Pola: Kolom1 Kolom2 ⁺ Kolom ² ⁼ Kolom ³ 3. Cek baris 3: 150 10 ⁺ ¹⁰ ⁼ ¹⁵ ⁺ ¹⁰ ⁼ ²⁵ ✓ 4. Jawab baris 1 (? ada di posisi hitungan → balik operasinya): ? 5 ⁺ ⁵ ⁼ ¹³ ? 5 ⁼ ¹³ − ⁵ ⁼ ⁸ ? = 8 × 5 = 40 ✓ Jawaban: C (40) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n12 | 9 | 5\n5 | 9 | ?\n60 | 81 | 65",
+      "pilihan": {
+        "A": "9",
+        "B": "12",
+        "C": "13",
+        "D": "14",
+        "E": "60"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 27 · Pola 2 · Mudah\n12 | 9 | 5\n5 | 9 | ?\n60 | 81 | 65\n1. Lihat kolom 1 (12, 5, 60). Angka terbesar 60 ada di bawah, jauh lebih besar dari 12 dan 5 → coba kali. 2. 12 × 5 = 60 ✓ Pola: Baris 1 × Baris 2 = Baris 3 3. Cek kolom 2: 9 × 9 = 81 ✓ 4. Jawab kolom 3 (? ada di posisi hitungan → balik operasinya): 5 × ? = 65 ? = 65/5 = 13 ✓ Jawaban: C (13)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n21 | 26 | 35\n19 | 29 | 13\n? | 19 | 26",
+      "pilihan": {
+        "A": "30",
+        "B": "34",
+        "C": "39",
+        "D": "42",
+        "E": "43"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 28 · Pola 9 · Sedang\n21 | 26 | 35\n19 | 29 | 13\n? | 19 | 26\n1. Coba cari pola tambah/kali di satu kolom: tidak ada angka yang jelas jadi \"hasil\" dari angka lainnya. 2. Coba jumlahkan satu kolom penuh: kolom 2 → 26 + 29 + 19 = 74. 3. Kolom 3 → 35 + 13 + 26 = 74 juga → jumlah tiap kolom sama, yaitu 74 ✓ Pola: Jumlah tiap kolom = 74 4. Jawab kolom 1: 21 + 19 + ? = 74 40 + ? = 74 ? = 74 − 40 = 34 ✓ Jawaban: B (34)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n4 | 80 | 8\n3 | 58 | 7\n2 | ? | 9",
+      "pilihan": {
+        "A": "18",
+        "B": "59",
+        "C": "70",
+        "D": "81",
+        "E": "85"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 29 · Pola 4 · Sedang\n4 | 80 | 8\n3 | 58 | 7\n2 | ? | 9\n1. Lihat baris 1 (4, 80, 8). Angka 80 jauh lebih besar → coba kali: 4 × 8 = 32, terlalu kecil ✗. 2. Kuadratkan angka lain di baris ini: 8² = 64, dekat dengan 80 → coba pangkat. 3. 80 − 64 = 16, dan 16 = 4² (kolom 1 dikuadratkan) ✓ Pola: Kolom 3² + Kolom 1² = Kolom 2 4. Cek baris 2: 7² + 3² = 49 + 9 = 58 ✓ 5. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 9² + 2² = 81 + 4 = 85 ✓ Jawaban: E (85)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n51 | ? | 25\n13 | 15 | 10\n25 | 26 | 5",
+      "pilihan": {
+        "A": "56",
+        "B": "71",
+        "C": "72",
+        "D": "73",
+        "E": "75"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 30 · Pola 5 · Sedang\n51 | ? | 25\n13 | 15 | 10\n25 | 26 | 5\n1. Lihat kolom 1 (51, 13, 25). Coba tambah: 25 + 13 = 38, kurang 13 dari 51. 2. Kurangnya 13, sama dengan angka di baris 2 → baris itu dihitung dua kali: 25 + 2 × 13 = 51 ✓ Pola: Baris 3 + 2 × Baris 2 = Baris 1 3. Cek kolom 3: 5 + 2 × 10 = 5 + 20 = 25 ✓ 4. Jawab kolom 2 (? ada di posisi hasil → langsung hitung): 26 + 2 × 15 = 26 + 30 = 56 ✓ Jawaban: A (56) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n? | 130 | 72\n7 | 10 | 12\n4 | 13 | 6",
+      "pilihan": {
+        "A": "11",
+        "B": "21",
+        "C": "28",
+        "D": "29",
+        "E": "35 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Pola Bilangan (Matriks) #4"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 31 · Pola 2 · Mudah\n? | 130 | 72\n7 | 10 | 12\n4 | 13 | 6\n1. Lihat kolom 2 (130, 10, 13). Angka terbesar 130 ada di atas, jauh lebih besar dari 10 dan 13 → coba kali. 2. 10 × 13 = 130 ✓ Pola: Baris 2 × Baris 3 = Baris 1 3. Cek kolom 3: 12 × 6 = 72 ✓ 4. Jawab kolom 1 (? ada di posisi hasil → langsung hitung): 7 × 4 = 28 ✓ Jawaban: C (28)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n40 | 5 | 16\n90 | 15 | 12\n? | 8 | 15",
+      "pilihan": {
+        "A": "23",
+        "B": "60",
+        "C": "69",
+        "D": "70",
+        "E": "120"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 32 · Pola 6 · Sedang\n40 | 5 | 16\n90 | 15 | 12\n? | 8 | 15\n1. Lihat baris 1 (40, 5, 16). Coba kali: 5 × 16 = 80, tepat 2 kali 40. 2. Baris 2 (90, 15, 12): 15 × 12 = 180, tepat 2 kali 90 juga → hasil kalinya dibagi 2 ✓ Pola: Kolom2× Kolom3 2 = Kolom 1 3. Cek baris 2: 15×12 2 = 180/2 = 90 ✓ 4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 8×15 2 = 120/2 ⁼ ⁶⁰ ✓ Jawaban: B (60)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n54 | 13 | 41\n? | 46 | 51\n43 | 29 | 14",
+      "pilihan": {
+        "A": "87",
+        "B": "97",
+        "C": "106",
+        "D": "107",
+        "E": "129"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 33 · Pola 1 · Mudah\n54 | 13 | 41\n? | 46 | 51\n43 | 29 | 14\n1. Lihat baris 1 (54, 13, 41). Angka terbesar 54 ada di kiri, tidak terlalu jauh dari 41 → coba tambah. 2. 13 + 41 = 54 ✓ Pola: Kolom 2 + Kolom 3 = Kolom 1 3. Cek baris 3: 29 + 14 = 43 ✓ 4. Jawab baris 2 (? ada di posisi hasil → langsung hitung): 46 + 51 = 97 ✓ Jawaban: B (97)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n11 | 286 | 15\n10 | 190 | 9\n7 | ? | 4",
+      "pilihan": {
+        "A": "77",
+        "B": "83",
+        "C": "85",
+        "D": "86",
+        "E": "91"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 34 · Pola 5 · Sedang\n11 | 286 | 15\n10 | 190 | 9\n7 | ? | 4\n1. Lihat baris 1 (11, 286, 15). Coba kali 11 × 15 = 165, kurang dari 286 ✗. 2. 286 = 11 × 26, dan 26 itu 11 + 15 → jumlahkan dulu, lalu kali kolom 1 ✓ Pola: (Kolom 1 + Kolom 3) × Kolom 1 = Kolom 2 3. Cek baris 2: (10 + 9) × 10 = 19 × 10 = 190 ✓ 4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): (7 + 4) × 7 = 11 × 7 = 77 ✓ Jawaban: A (77) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n1 | 3 | 7\n15 | ? | 63\n127 | 255 | 511",
+      "pilihan": {
+        "A": "22",
+        "B": "24",
+        "C": "27",
+        "D": "30",
+        "E": "31"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 35 · Pola 8 · Sulit\n1 | 3 | 7\n15 | ? | 63\n127 | 255 | 511\n1. Angkanya naik kira-kira dua kali lipat: 1 → 3, 3 → 7. 2. Coba ×2: 1 × 2 = 2, kurang 1 dari 3; 3 × 2 = 6, kurang 1 dari 7 → dikali 2 lalu + 1. 3. Berlanjut ke baris berikutnya (menular): 7 × 2 + 1 = 15 ✓ Pola: Deret menular: angka berikutnya = angka sebelumnya × 2 + 1 4. Cek 7 × 2 + 1 = 15 ✓ 5. Jawab angka ke-5 pada urutan baca: ? = 15 × 2 + 1 = 30 + 1 = 31 ✓ Jawaban: E (31)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n41 | 35 | 38\n13 | 79 | 46\n57 | ? | 64",
+      "pilihan": {
+        "A": "7",
+        "B": "50",
+        "C": "53",
+        "D": "71",
+        "E": "85"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 36 · Pola 6 · Sedang\n41 | 35 | 38\n13 | 79 | 46\n57 | ? | 64\n1. Lihat baris 1 (41, 35, 38). Angka 38 ada di antara 41 dan 35 → coba rata-rata. 2. 41+35 2 = 76/2 ⁼ ³⁸ ✓ Pola: Kolom1+Kolom2 2 = Kolom 3 3. Cek baris 2: 13+79 2 = 92/2 = 46 ✓ 4. Jawab baris 3 (? ada di posisi hitungan → balik operasinya): 57+? 2 = 64 ? + 57 = 64 × 2 = 128 ? = 128 − 57 = 71 ✓ Jawaban: D (71)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n111 | 12 | 9\n94 | 7 | 13\n63 | 6 | ?",
+      "pilihan": {
+        "A": "8",
+        "B": "10",
+        "C": "11",
+        "D": "12",
+        "E": "13"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 37 · Pola 3 · Sedang\n111 | 12 | 9\n94 | 7 | 13\n63 | 6 | ?\n1. Lihat baris 1 (111, 12, 9). Angka 111 jauh lebih besar → coba kali: 12 × 9 = 108, kurang 3 dari 111. 2. Lihat baris 2 (94, 7, 13): 7 × 13 = 91, kurang 3 juga dari 94. 3. Kurangnya sama-sama 3 → ada konstanta +3 ✓ Pola: Kolom 2 × Kolom 3 + 3 = Kolom 1 4. Cek di baris yang lengkap: Baris 1: 12 × 9 + 3 = 108 + 3 = 111 ✓ Baris 2: 7 × 13 + 3 = 91 + 3 = 94 ✓ 5. Jawab baris 3 (? ada di posisi hitungan → balik operasinya): 6 × ? + 3 = 63 6 × ? = 63 − 3 = 60 ? = 60/6 = 10 ✓ Jawaban: B (10) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n2 | 3 | 5\n? | 12 | 17\n23 | 30 | 38",
+      "pilihan": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 38 · Pola 8 · Sedang\n2 | 3 | 5\n? | 12 | 17\n23 | 30 | 38\n1. Baris 1 dari kiri ke kanan: 2, 3, 5 → selisihnya 1, 2, naik 1 terus. 2. Angka pertama baris 2 (?) melanjutkan angka terakhir baris 1 (5) → deretnya menular dari baris ke baris. 3. Jadi semua angka membentuk satu deret panjang: 2, 3, 5, ?, 12, 17, 23, 30, 38. Pola: Pola menular (tiap baris dibaca ke kanan, lalu lanjut ke awal baris berikutnya): selisihnya naik 1 terus 4. Jawab: ? adalah angka ke-4 pada urutan baca. Selisih sebelum ? adalah 5 − 3 = 2, berarti selisih berikutnya 2 + 1 = 3. ? = 5 + 3 = 8 Cek: 8 + 4 = 12 ✓ ✓ Jawaban: D (8)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n6 | 3 | 9\n11 | 9 | 29\n3 | 6 | ?",
+      "pilihan": {
+        "A": "9",
+        "B": "14",
+        "C": "17",
+        "D": "18",
+        "E": "21 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Pola Bilangan (Matriks) #4"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 39 · Pola 5 · Sulit\n6 | 3 | 9\n11 | 9 | 29\n3 | 6 | ?\n1. Baris 1 (6, 3, 9): 6 + 3 = 9 → kelihatannya tambah biasa. 2. Baris 2 (11, 9, 29): 11 + 9 = 20, kurang 9 — angka kolom 2 → di baris 2, kolom 2 dihitung dua kali: 11 + 2 × 9 = 29. 3. Di baris 1 kolom 2 dikali 1, di baris 2 dikali 2 → pengalinya sama dengan nomor baris. Pola: Kolom 1 + Kolom 2 × nomor baris = Kolom 3 4. Cek di baris yang lengkap: Baris 1: 6 + 3 × 1 = 9 ✓ Baris 2: 11 + 9 × 2 = 29 ✓ 5. Jawab baris 3 (? di posisi hasil → langsung hitung): 3 + 6 × 3 = 3 + 18 = 21 ✓ Jawaban: E (21)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong! Jumlah angka pada setiap baris, kolom, dan diagonal adalah sama.\n6 | ? | 18\n27 | 15 | 3\n12 | 9 | 24",
+      "pilihan": {
+        "A": "15",
+        "B": "16",
+        "C": "17",
+        "D": "18",
+        "E": "21"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 40 · Pola 9 · Sedang\n6 | ? | 18\n27 | 15 | 3\n12 | 9 | 24\n1. Soal sudah memberi petunjuk: jumlah angka di setiap baris, kolom, dan diagonal sama. 2. Cari jumlah tetapnya dari baris yang lengkap: baris 2 → 27 + 15 + 3 = 45. Pola: Jumlah setiap baris, kolom, dan diagonal = 45 3. Cek baris 3: 12 + 9 + 24 = 45 ✓ 4. Jawab baris 1: 6 + ? + 18 = 45 24 + ? = 45 ? = 45 − 24 = 21 Cek kolom 2: 21 + 15 + 9 = 45 ✓ ✓ Jawaban: E (21) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-041",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n9 | 54 | 5\n6 | 72 | ?\n7 | 49 | 6\n12 | 96 | 7\n4 | 40 | 9",
+      "pilihan": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "14",
+        "E": "15"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 41 · Pola 5 · Sedang\n9 | 54 | 5\n6 | 72 | ?\n7 | 49 | 6\n12 | 96 | 7\n4 | 40 | 9\n1. Lihat baris 1 (9, 54, 5). Angka 54 jauh lebih besar → coba kali: 9 × 5 = 45, kurang ✗. 2. Tapi 54 = 9 × 6, dan 6 itu 5 + 1 ✓ Pola: Kolom 1 × (Kolom 3 + 1) = Kolom 2 3. Cek di baris yang lengkap: Baris 3: 7 × (6 + 1) = 7 × 7 = 49 ✓ Baris 4: 12 × (7 + 1) = 12 × 8 = 96 ✓ 4. Jawab baris 2 (? ada di posisi hitungan → balik operasinya): 6 × (? + 1) = 72 ? + 1 = 72/6 = 12 ? = 12 − 1 = 11 ✓ Jawaban: A (11)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-042",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n1 | 8 | 27\n64 | 125 | 216\n343 | ? | 729",
+      "pilihan": {
+        "A": "24",
+        "B": "465",
+        "C": "478",
+        "D": "512",
+        "E": "513"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 42 · Pola 8 · Mudah\n1 | 8 | 27\n64 | 125 | 216\n343 | ? | 729\n1. Angka-angkanya bilangan kubik: 1 = 1³, 8 = 2³, 27 = 3³. 2. Lanjut ke baris berikutnya: 64 = 4³, dan seterusnya → bilangan kubik berurutan, dibaca kiri ke kanan baris demi baris (menular). Pola: Deret menular: bilangan kubik berurutan 3. Cek kotak ? ada di antara 343 = 7³ dan 729 = 9³ ✓ 4. Jawab angka ke-8 pada urutan baca: ? = 8³ = 8 × 8 × 8 = 512 ✓ Jawaban: D (512)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-043",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n25 | 75 | 300\n50 | ? | 200\n75 | 60 | 80",
+      "pilihan": {
+        "A": "67",
+        "B": "94",
+        "C": "100",
+        "D": "105",
+        "E": "1000"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 43 · Pola 6 · Sulit\n25 | 75 | 300\n50 | ? | 200\n75 | 60 | 80\n1. Lihat baris 1 (25, 75, 300). Angka 75 jauh lebih kecil dari 300 → coba bagi atau persen. Ternyata 75 itu 25% dari 300. 2. Baris 3 (75, 60, 80): 75% dari 80 → 75×80 100 = 6000/100 ⁼ ⁶⁰ ✓ → kolom ¹ adalah persennya. Pola: Kolom 1% × Kolom 3 = Kolom 2 3. Cek baris 3: 75×80 100 = 6000/100 ⁼ ⁶⁰ ✓ 4. Jawab baris 2 (? ada di posisi hasil → langsung hitung): 50×200 100 = 10000/100 ⁼ ¹⁰⁰ ✓ Jawaban: C (100) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-044",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n28 | 31 | 34\n37 | 40 | 43\n46 | ? | 52",
+      "pilihan": {
+        "A": "49",
+        "B": "52",
+        "C": "56",
+        "D": "58",
+        "E": "60"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 44 · Pola 8 · Sedang\n28 | 31 | 34\n37 | 40 | 43\n46 | ? | 52\n1. Baris 1 dari kiri ke kanan: 28, 31, 34 → naik +3 terus. 2. Angka pertama baris 2 (37) melanjutkan angka terakhir baris 1 (34) → deretnya menular dari baris ke baris. 3. Jadi semua angka membentuk satu deret panjang: 28, 31, 34, 37, 40, 43, 46, ?, 52. Pola: Pola menular (tiap baris dibaca ke kanan, lalu lanjut ke awal baris berikutnya): naik +3 terus 4. Jawab: ? adalah angka ke-8 pada urutan baca. Di urutan baca: U1 = 28 dan U2 = 31 → b = 31 − 28 = 3 U8 = U7 + (8 − 7) × 3 = 46 + 3 = 49 ✓ Jawaban: A (49)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-045",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n9 | 731 | 2\n4 | 75 | 11\n7 | ? | 10",
+      "pilihan": {
+        "A": "59",
+        "B": "266",
+        "C": "275",
+        "D": "278",
+        "E": "353"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 45 · Pola 4 · Sedang\n9 | 731 | 2\n4 | 75 | 11\n7 | ? | 10\n1. Lihat baris 1 (9, 731, 2). Angka 731 sangat jauh lebih besar → coba pangkat. 9² = 81 terlalu kecil, 9³ = 729 dekat 731. 2. 731 − 729 = 2, dan 2 itu kolom 3 ✓ Pola: Kolom 1³ + Kolom 3 = Kolom 2 3. Cek baris 2: 4³ + 11 = 64 + 11 = 75 ✓ 4. Jawab baris 3 (? ada di posisi hasil → langsung hitung): 7³ + 10 = 343 + 10 = 353 ✓ Jawaban: E (353)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-046",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n67 | 145 | ?\n13 | 11 | 4\n5 | 13 | 4",
+      "pilihan": {
+        "A": "16",
+        "B": "18",
+        "C": "19",
+        "D": "23",
+        "E": "24 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Pola Bilangan (Matriks) #4"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 46 · Pola 3 · Sedang\n67 | 145 | ?\n13 | 11 | 4\n5 | 13 | 4\n1. Lihat kolom 1 (67, 13, 5). Angka 67 jauh lebih besar → coba kali: 13 × 5 = 65, kurang 2 dari 67. 2. Lihat kolom 2 (145, 11, 13): 11 × 13 = 143, kurang 2 juga dari 145. 3. Kurangnya sama-sama 2 → ada konstanta +2 ✓ Pola: Baris 2 × Baris 3 + 2 = Baris 1 4. Cek di baris yang lengkap: Kolom 1: 13 × 5 + 2 = 65 + 2 = 67 ✓ Kolom 2: 11 × 13 + 2 = 143 + 2 = 145 ✓ 5. Jawab kolom 3 (? ada di posisi hasil → langsung hitung): 4 × 4 + 2 = 16 + 2 = 18 ✓ Jawaban: B (18)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-047",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n11 | 105 | 4\n14 | 171 | 5\n18 | 315 | ?",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 47 · Pola 4 · Sulit\n11 | 105 | 4\n14 | 171 | 5\n18 | 315 | ?\n1. Lihat baris 1 (11, 105, 4). Angka 105 jauh lebih besar → coba kali: 11 × 4 = 44, terlalu kecil ✗. 2. Kuadratkan angka lain di baris ini: 11² = 121, dekat dengan 105 → coba pangkat. 3. 121 − 105 = 16, dan 16 = 4² (kolom 3 dikuadratkan) ✓ Pola: Kolom 1² − Kolom 3² = Kolom 2 4. Cek baris 2: 14² − 5² = 196 − 25 = 171 ✓ 5. Jawab baris 3 (? ada di posisi hitungan → balik operasinya): 18² − ?² = 315 324 − ?² = 315 ?² = 324 − 315 = 9 ? = 3 (karena 3 × 3 = 9) ✓ Jawaban: A (3) Pola Bilangan (Matriks) #4",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-048",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n14 | 13 | 81\n11 | 24 | ?\n30 | 22 | 156",
+      "pilihan": {
+        "A": "35",
+        "B": "82",
+        "C": "95",
+        "D": "97",
+        "E": "105"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 48 · Pola 5 · Sedang\n14 | 13 | 81\n11 | 24 | ?\n30 | 22 | 156\n1. Lihat baris 1 (14, 13, 81). Coba kali 14 × 13 = 182, kebesaran ✗. Coba tambah 14 + 13 = 27, kekecilan. 2. Tapi 81 = 3 × 27 → jumlahkan dulu, lalu kali 3 ✓ Pola: (Kolom 1 + Kolom 2) × 3 = Kolom 3 3. Cek baris 3: (30 + 22) × 3 = 52 × 3 = 156 ✓ 4. Jawab baris 2 (? ada di posisi hasil → langsung hitung): (11 + 24) × 3 = 35 × 3 = 105 ✓ Jawaban: E (105)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-049",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n? | 4 | 7\n91 | 3 | 8\n297 | 6 | 9",
+      "pilihan": {
+        "A": "65",
+        "B": "71",
+        "C": "113",
+        "D": "139",
+        "E": "141"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 49 · Pola 4 · Sulit\n? | 4 | 7\n91 | 3 | 8\n297 | 6 | 9\n1. Lihat baris 2 (91, 3, 8). Coba kali: 3 × 8 = 24, terlalu kecil → coba pangkat: 3³ = 27, sisanya 91 − 27 = 64 = 8² ✓ 2. Baris 3 (297, 6, 9): 6³ + 9² = 216 + 81 = 297 ✓ Pola: Kolom 2³ + Kolom 3² = Kolom 1 3. Cek baris 3: 6³ + 9² = 216 + 81 = 297 ✓ 4. Jawab baris 1 (? ada di posisi hasil → langsung hitung): 4³ + 7² = 64 + 49 = 113 ✓ Jawaban: C (113)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-MATRIKS-4-50-SOAL-050",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Matriks",
+      "pertanyaan": "Lengkapi kotak yang kosong!\n7 | 4 | 14 | ?\n4 | 11 | 5 | 39\n7 | 8 | 3 | 53",
+      "pilihan": {
+        "A": "10",
+        "B": "11",
+        "C": "14",
+        "D": "16",
+        "E": "24 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 50 · Pola 5 · Sedang\n7 | 4 | 14 | ?\n4 | 11 | 5 | 39\n7 | 8 | 3 | 53\n1. Lihat baris 2 (4, 11, 5, 39). Angka 39 di ujung kanan jauh lebih besar → coba kali dua angka yang berdampingan: 4 × 11 = 44, kelebihan 5 dari 39. 2. 5 itu angka di kolom 3 → Kolom 1 × Kolom 2 − Kolom 3 = Kolom 4 ✓ Pola: Kolom 1 × Kolom 2 − Kolom 3 = Kolom 4 3. Cek baris 3: 7 × 8 − 3 = 56 − 3 = 53 ✓ 4. Jawab baris 1 (? di posisi hasil → langsung hitung): 7 × 4 − 14 = 28 − 14 = 14 ✓ Jawaban: C (14) Pola Bilangan (Matriks) #4 Penutup Grup belajar WhatsApp: link ada di folder paket ini. Paket lain: Pola Bilangan (Matriks) #1, #2, #3, dan Matriks Beragam. Catatan versi & ralat: v1.0 – rilis pertama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -10,7 +10,8 @@ from datetime import date
 from pathlib import Path
 
 NUMBERED_LINE = re.compile(r"^\s*(\d{1,3})[.)](?!\d)\s*(.*)$")
-OPTION_LINE = re.compile(r"^\s*([A-Ea-e])\s*[.)]\s*(.*)$")
+OPTION_LINE = re.compile(r"^\s*([A-Ea-e])(?:\s*[.)]\s*|\s*\|\s*)(.*)$")
+OPTION_MARKER = re.compile(r"(?<!\S)([A-Ea-e])(?:\s*[.)]\s*|\s*\|\s*)")
 ANSWER_LINE = re.compile(r"^\s*\d{1,3}\.\s*Jawaban(?:\s+Tepat)?\s*:\s*([A-E])\b", re.I)
 SUPERSCRIPT_FLAG = 1
 SUPERSCRIPT_TRANSLATION = str.maketrans("0123456789+-=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾")
@@ -54,6 +55,10 @@ OPTIONS = ("A", "B", "C", "D", "E")
 
 
 def clean_line(line):
+    # PDF text extracted from Google Docs often contains zero-width markers
+    # between a question number and its punctuation. Normalize them before
+    # matching question and option lines.
+    line = re.sub(r"[\u200b\u200c\u200d\ufeff\u2060]", "", line)
     return re.sub(r"\s+", " ", line).strip()
 
 
@@ -62,6 +67,39 @@ def extract_page_text(page):
     for block in page.get_text("dict")["blocks"]:
         for line in block.get("lines", []):
             lines.append(line["spans"])
+
+    # Keep source tables as accessible pipe-delimited rows. RichMathText renders
+    # these rows as real responsive HTML tables in Learn and Tryout.
+    table_rows_by_line = {}
+    skipped_lines = set()
+    try:
+        for table in page.find_tables().tables:
+            rows = table.extract()
+            if len(rows) < 2 or max((len(row) for row in rows), default=0) < 2:
+                continue
+            x0, y0, x1, y1 = table.bbox
+            overlapping = []
+            for line_index, spans in enumerate(lines):
+                if not spans:
+                    continue
+                line_x0 = min(span["bbox"][0] for span in spans)
+                line_y0 = min(span["bbox"][1] for span in spans)
+                line_x1 = max(span["bbox"][2] for span in spans)
+                line_y1 = max(span["bbox"][3] for span in spans)
+                if line_x0 < x1 and line_x1 > x0 and line_y0 < y1 and line_y1 > y0:
+                    overlapping.append(line_index)
+            if not overlapping:
+                continue
+            first_line = min(overlapping)
+            table_rows_by_line[first_line] = [
+                " | ".join(clean_line(str(cell or "")) for cell in row)
+                for row in rows
+            ]
+            skipped_lines.update(overlapping)
+    except (AttributeError, RuntimeError, ValueError):
+        # Some scanned/older PDFs have no detectable table structure; retain
+        # their original text and never drop it during fallback.
+        pass
 
     skipped_spans = set()
     fraction_spans = {}
@@ -131,6 +169,10 @@ def extract_page_text(page):
 
     rendered_lines = []
     for line_index, spans in enumerate(lines):
+        if line_index in skipped_lines:
+            if line_index in table_rows_by_line:
+                rendered_lines.extend(table_rows_by_line[line_index])
+            continue
         fragments = []
         baseline_size = max((span["size"] for span in spans), default=0)
         for span_index, span in enumerate(spans):
@@ -158,6 +200,28 @@ def normalized_text(lines):
         else:
             parts.append(line)
     return re.sub(r"\s+", " ", " ".join(parts)).strip()
+
+
+def normalized_layout_text(lines):
+    """Keep table row boundaries while joining ordinary wrapped PDF text."""
+    parts = []
+    for raw in lines:
+        line = clean_line(raw)
+        if not line:
+            continue
+        if "|" in line and len(line.split("|")) >= 2:
+            if parts and not parts[-1].startswith("|"):
+                parts.append("\n")
+            parts.append(line)
+            parts.append("\n")
+        else:
+            if re.match(r"^\d{1,2}[.)]\s+", line):
+                parts.append("\n")
+            if parts and parts[-1] != "\n":
+                parts.append(" ")
+            parts.append(line)
+    result = re.sub(r" *\n *", "\n", "".join(parts))
+    return re.sub(r"\n{2,}", "\n", result).strip()
 
 
 def is_section_heading(line):
@@ -234,13 +298,31 @@ def parse_question(block):
     active_option = None
 
     for line in lines[1:]:
-        match = OPTION_LINE.match(line)
-        if match:
-            key = match.group(1).upper()
-            if key in pilihan:
-                raise ValueError(f"Opsi {key} berulang pada soal {block['number']}.")
-            active_option = key
-            pilihan[key] = [match.group(2)]
+        # Rows with several pipe-separated cells belong to a data table, even
+        # when the first cell happens to be A–E. They are not answer choices.
+        markers = [] if line.count("|") >= 2 else list(OPTION_MARKER.finditer(line))
+        starts_option = bool(markers and not line[:markers[0].start()].strip())
+        if starts_option and markers[0].group(1).upper() in pilihan:
+            # A wrapped option can end with a single-letter place name such as
+            # "D." on its own line. Treat repeated labels as continuation text.
+            starts_option = False
+        if starts_option:
+            ordered_markers = [markers[0]]
+            last_option_index = OPTIONS.index(markers[0].group(1).upper())
+            for candidate in markers[1:]:
+                candidate_index = OPTIONS.index(candidate.group(1).upper())
+                # Avoid mistaking prose like "Desa A." for another option label
+                # inside an option that began earlier on this same line.
+                if candidate_index > last_option_index and candidate.group(1).upper() not in pilihan:
+                    ordered_markers.append(candidate)
+                    last_option_index = candidate_index
+            for marker_index, match in enumerate(ordered_markers):
+                key = match.group(1).upper()
+                if key in pilihan:
+                    raise ValueError(f"Opsi {key} berulang pada soal {block['number']}.")
+                active_option = key
+                next_start = ordered_markers[marker_index + 1].start() if marker_index + 1 < len(ordered_markers) else len(line)
+                pilihan[key] = [line[match.end():next_start].strip()]
         elif active_option:
             pilihan[active_option].append(line)
         else:
@@ -250,17 +332,17 @@ def parse_question(block):
     if missing:
         raise ValueError(f"Soal {block['number']} kehilangan opsi: {', '.join(missing)}.")
 
-    stem = normalized_text(stem_lines)
-    choices = {key: normalized_text(pilihan[key]) for key in OPTIONS}
+    stem = normalized_layout_text(stem_lines)
+    choices = {key: normalized_layout_text(pilihan[key]) for key in OPTIONS}
     if not stem or any(not value for value in choices.values()):
         raise ValueError(f"Pertanyaan atau opsi kosong pada soal {block['number']}.")
     return stem, choices
 
 
 def parse_explanation(block, choices=None):
-    text = normalized_text(block["lines"])
+    text = normalized_layout_text(block["lines"])
     match = re.search(
-        r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*([A-E])(?:[.:\s])",
+        r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*\(?\s*([A-E])\s*\)?(?=[.:\s)]|$)",
         text,
         re.I,
     )
@@ -292,7 +374,7 @@ def parse_explanation(block, choices=None):
                 answer = matches[0]
 
     match2 = re.search(
-        r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*([A-E])\b",
+        r"\b(?:Jawaban|Jawban)(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*\(?\s*([A-E])\s*\)?(?=[.:\s)]|$)",
         text,
         re.I,
     )
@@ -467,6 +549,120 @@ def parse_excluded_question(value):
     return number, reason.strip()
 
 
+def extract_question_images(source_path, question_blocks, output_dir, url_prefix):
+    """Render each figure question as a clean crop with its diagram and choices."""
+    import pymupdf
+
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    assets = {}
+    with pymupdf.open(source_path) as document:
+        question_numbers = {block["number"] for block in question_blocks}
+        for block in question_blocks:
+            number = block["number"]
+            found = None
+            for page_number in block["pages"]:
+                page = document[page_number - 1]
+                markers = []
+                for text_block in page.get_text("dict")["blocks"]:
+                    text_lines = text_block.get("lines", [])
+                    for line_index, line in enumerate(text_lines):
+                        line_text = clean_line("".join(span["text"] for span in line["spans"]))
+                        match = NUMBERED_LINE.match(line_text)
+                        bbox = line["bbox"]
+                        if not match and re.fullmatch(r"\d{1,3}", line_text) and line_index + 1 < len(text_lines):
+                            punctuation_line = text_lines[line_index + 1]
+                            punctuation = clean_line("".join(span["text"] for span in punctuation_line["spans"]))
+                            if punctuation == ".":
+                                match = re.match(r"(\d{1,3})", line_text)
+                                bbox = (
+                                    min(bbox[0], punctuation_line["bbox"][0]), min(bbox[1], punctuation_line["bbox"][1]),
+                                    max(bbox[2], punctuation_line["bbox"][2]), max(bbox[3], punctuation_line["bbox"][3]),
+                                )
+                        if not match and re.fullmatch(r"\d{1,3}", line_text):
+                            match = re.match(r"(\d{1,3})", line_text)
+                        if match and int(match.group(1)) in question_numbers:
+                            markers.append({
+                                "number": int(match.group(1)),
+                                "bbox": bbox,
+                                "x": (bbox[0] + bbox[2]) / 2,
+                                "y": bbox[1],
+                            })
+                found = next((item for item in markers if item["number"] == number), None)
+                if found:
+                    break
+            if not found:
+                raise ValueError(f"Gambar soal figural {number} tidak ditemukan pada halaman sumber.")
+
+            page = document[page_number - 1]
+            page_markers = [
+                item for item in markers
+                if item["number"] in question_numbers
+            ]
+            xs = [item["x"] for item in page_markers]
+            two_columns = bool(xs and max(xs) - min(xs) > page.rect.width * 0.35)
+            if two_columns:
+                mid = (min(xs) + max(xs)) / 2
+                if found["x"] < mid:
+                    x0, x1 = 32, page.rect.width / 2 - 12
+                else:
+                    x0, x1 = page.rect.width / 2 + 12, page.rect.width - 32
+                same_column = [item for item in page_markers if (item["x"] < mid) == (found["x"] < mid)]
+            else:
+                x0, x1 = 32, page.rect.width - 32
+                same_column = page_markers
+            lower_markers = [item for item in same_column if item["y"] > found["y"] + 5]
+            next_marker = min(lower_markers, key=lambda item: item["y"], default=None)
+            y0 = max(24, found["bbox"][1] - 10)
+            y1 = (next_marker["y"] - 10) if next_marker else (page.rect.height - 42)
+            if y1 <= y0 + 30:
+                y1 = min(page.rect.height - 30, y0 + 240)
+            clip = pymupdf.Rect(x0, y0, x1, y1)
+            pixmap = page.get_pixmap(matrix=pymupdf.Matrix(1.5, 1.5), clip=clip, alpha=False)
+            filename = f"q{number:03d}.png"
+            pixmap.save(output_dir / filename)
+            assets[number] = {
+                "imageSrc": f"{url_prefix.rstrip('/')}/{filename}",
+                "imageAlt": f"Diagram dan pilihan gambar soal figural {number}",
+            }
+    return assets
+
+
+def figural_worksheet_blocks(source_path, start_index, end_index, expected_count):
+    """Create ordered metadata blocks for older multi-column image worksheets."""
+    import pymupdf
+
+    found = {}
+    with pymupdf.open(source_path) as document:
+        for page_index in range(start_index, end_index):
+            page = document[page_index]
+            for text_block in page.get_text("dict")["blocks"]:
+                text_lines = text_block.get("lines", [])
+                for line_index, line in enumerate(text_lines):
+                    line_text = clean_line("".join(span["text"] for span in line["spans"]))
+                    match = NUMBERED_LINE.match(line_text)
+                    if not match and re.fullmatch(r"\d{1,3}", line_text) and line_index + 1 < len(text_lines):
+                        punctuation = clean_line("".join(
+                            span["text"] for span in text_lines[line_index + 1].get("spans", [])
+                        ))
+                        if punctuation == ".":
+                            match = re.match(r"(\d{1,3})", line_text)
+                    if not match and re.fullmatch(r"\d{1,3}", line_text):
+                        match = re.match(r"(\d{1,3})", line_text)
+                    if match:
+                        number = int(match.group(1))
+                        if 1 <= number <= expected_count:
+                            found.setdefault(number, page_index + 1)
+    wanted = list(range(1, expected_count + 1))
+    missing = [number for number in wanted if number not in found]
+    if missing:
+        raise ValueError(f"Nomor soal figural tidak ditemukan di tata letak gambar: {missing}.")
+    return [
+        {"number": number, "pages": [found[number]], "lines": [f"{number}. Pilih gambar yang tepat untuk melengkapi pola."]}
+        for number in wanted
+    ]
+
+
 def build_items(
     questions,
     explanations,
@@ -480,6 +676,8 @@ def build_items(
     excluded_questions=None,
     held_reason=None,
     explanation_pages=None,
+    answer_key_map=None,
+    image_assets=None,
 ):
     excluded_questions = dict(excluded_questions or {})
     if held_reason:
@@ -525,6 +723,15 @@ def build_items(
         if explanation_block is None:
             raise ValueError(f"Pembahasan soal {number} tidak ditemukan di PDF.")
 
+        clean_explanation_block = dict(explanation_block)
+        explanation_lines = list(explanation_block["lines"])
+        if explanation_lines and re.match(
+            r"^(?:Nomor|Soal)\s+\d{1,3}(?:\s*[·•].*)?$",
+            clean_line(explanation_lines[0]), re.I
+        ):
+            explanation_lines = explanation_lines[1:]
+        clean_explanation_block["lines"] = explanation_lines
+
         if category == "TKP":
             try:
                 stem, choices = parse_question(question_block)
@@ -536,11 +743,52 @@ def build_items(
                 continue
             answer = None
             explanation = re.sub(
-                r"^\d{1,3}\.\s*", "", normalized_text(explanation_block["lines"]), count=1
+                r"^(?:Nomor|Soal)\s+\d{1,3}[^\n]*\n?", "", normalized_layout_text(explanation_block["lines"]), count=1, flags=re.I
             )
         else:
-            stem, choices = parse_question(question_block)
-            answer, explanation = parse_explanation(explanation_block, choices)
+            is_figural = category == "TIU" and "figural" in subcategory.casefold()
+            if is_figural:
+                # Figure answer choices are embedded in the PDF artwork. Text extraction
+                # can mistake footer/header glyphs for A–E option labels, so keep the
+                # instruction as the prompt and render the complete original question.
+                stem_lines = []
+                for line_index, raw_line in enumerate(question_block["lines"]):
+                    line = clean_line(raw_line)
+                    if line_index == 0 and NUMBERED_LINE.match(line):
+                        line = NUMBERED_LINE.match(line).group(2).strip()
+                    if (
+                        not line
+                        or "sahatu academy" in line.casefold()
+                        or "dilarang disebarluaskan" in line.casefold()
+                        or re.match(r"^Halaman\s+\d+\b", line, re.I)
+                        or re.match(r"^Figural\s+.+#\d+\s*$", line, re.I)
+                    ):
+                        continue
+                    stem_lines.append(line)
+                stem = normalized_layout_text(stem_lines) or "Pilih gambar yang tepat untuk melengkapi pola."
+                choices = {key: f"Gambar {key}" for key in OPTIONS}
+            else:
+                stem, choices = parse_question(question_block)
+            try:
+                answer, explanation = parse_explanation(clean_explanation_block, choices)
+            except ValueError:
+                answer = (answer_key_map or {}).get(number)
+                if answer is None:
+                    raise
+                explanation = normalized_layout_text(clean_explanation_block["lines"])
+            explanation = re.sub(
+                r"^(?:Nomor|Soal)\s+\d{1,3}(?:\s*[·•][^\n]*)?\s*(?:\n|$)", "", explanation, count=1, flags=re.I
+            )
+            explanation = re.sub(
+                r"(?:©\s*SAHATU Academy|Khusus pembeli,?\s*dilarang disebarluaskan|"
+                r"KUMPULAN LATIHAN SOAL|SKD CPNS DAN SEKOLAH KEDINASAN|"
+                r"Halaman\s+\d+|Figural\s+[^\n]+#\d+)",
+                "", explanation, flags=re.I
+            ).strip()
+            explanation = re.sub(
+                r"^Jawaban(?:nya)?(?:\s+Tepat)?\s*[:\-]?\s*\(?[A-E]\)?[.:]?\s*",
+                "", explanation, count=1, flags=re.I
+            ).strip()
             tkp_scores = None
         items.append({
             "id": f"{id_prefix}-{number:03d}",
@@ -551,6 +799,7 @@ def build_items(
             "jawaban": answer,
             "pembahasan": explanation,
             "tkpScores": tkp_scores,
+            **(image_assets or {}).get(number, {}),
             "source": {
                 "pdf": source_pdf,
                 "questionPages": question_block["pages"],
@@ -619,6 +868,8 @@ def extract_batch(
     model_id,
     excluded_questions=None,
     held_reason=None,
+    image_output_dir=None,
+    image_url_prefix="",
 ):
     try:
         import pymupdf
@@ -639,13 +890,127 @@ def extract_batch(
     if heading_index is None:
         raise ValueError("Bagian PEMBAHASAN tidak ditemukan.")
 
-    questions = numbered_blocks(pages[:heading_index], expected_count)
+    question_start_index = 0
+    question_candidate_found = False
+    # Prefer a page with a numbered question 1 and a nearby complete A-E option
+    # set. This avoids picking numbered study notes or a prose mention of "Soal".
+    for page_index, (_, text) in enumerate(pages[:heading_index]):
+        lines = text.splitlines()
+        for line_index, raw_line in enumerate(lines):
+            match = NUMBERED_LINE.match(clean_line(raw_line))
+            if not match or int(match.group(1)) != 1:
+                continue
+            candidate = "\n".join(lines[line_index:line_index + 160])
+            option_letters = {m.group(1).upper() for m in OPTION_MARKER.finditer(candidate)}
+            if set(OPTIONS).issubset(option_letters):
+                question_start_index = page_index
+                question_candidate_found = True
+                break
+        if question_candidate_found:
+            break
+    if not question_candidate_found:
+        for page_index, (_, text) in enumerate(pages[:heading_index]):
+            if any(clean_line(line).casefold() == "soal" for line in text.splitlines()):
+                question_start_index = page_index
+                break
+
+    answer_key_index = next((
+        page_index
+        for page_index, (_, text) in enumerate(pages[question_start_index:heading_index], question_start_index)
+        if any(clean_line(line).casefold() == "kunci jawaban" for line in text.splitlines())
+    ), None)
+    answer_key_map = {}
+    if answer_key_index is not None:
+        for _, text in pages[answer_key_index:heading_index]:
+            for line in text.splitlines():
+                cells = [clean_line(cell) for cell in line.split("|")]
+                if len(cells) > 1:
+                    for index in range(0, len(cells) - 1, 2):
+                        answer_cell = re.fullmatch(r"\(?\s*([A-E])\s*\)?", cells[index + 1], re.I)
+                        if cells[index].isdigit() and answer_cell:
+                            answer_key_map[int(cells[index])] = answer_cell.group(1).upper()
+                else:
+                    pair = re.match(r"^\s*(\d{1,3})\s+\(?([A-E])\)?\s*$", clean_line(line), re.I)
+                    if pair:
+                        answer_key_map[int(pair.group(1))] = pair.group(2).upper()
+    is_figural_worksheet = category == "TIU" and "figural" in subcategory.casefold() and source_path.name.casefold().endswith((".pdf")) and ("20 soal" in source_path.name.casefold() or "matriks" in source_path.name.casefold())
+    if is_figural_worksheet:
+        question_end_index = answer_key_index if answer_key_index is not None else heading_index
+        questions = figural_worksheet_blocks(source_path, question_start_index, question_end_index, expected_count)
+    elif answer_key_index is not None:
+        questions = numbered_blocks(pages[question_start_index:answer_key_index], expected_count)
+    else:
+        questions = numbered_blocks(pages[question_start_index:heading_index], expected_count)
+
     if held_reason:
         explanations = None
         explanation_pages = [page_number for page_number, _ in pages[heading_index:]]
-    else:
-        explanations = numbered_blocks(pages[heading_index:], expected_count)
+    elif answer_key_index is not None and any(
+        re.match(r"^(?:Nomor|Soal)\s+\d{1,3}(?:\s*[·•]|\s+[–—-]|\s*$)", clean_line(line), re.I)
+        for _, text in pages[heading_index:]
+        for line in text.splitlines()
+    ):
+        explanations = []
+        current = None
+        for page_number, text in pages[heading_index:]:
+            for raw_line in text.splitlines():
+                line = clean_line(raw_line)
+                if (
+                    not line
+                    or is_header(line)
+                    or "sahatu academy" in line.casefold()
+                    or "dilarang disebarluaskan" in line.casefold()
+                    or re.match(r"^Halaman\s+\d+\b", line, re.I)
+                ):
+                    continue
+                heading = re.match(r"^(?:Nomor|Soal)\s+(\d{1,3})(?:\s*[·•]|\s+[–—-]|\s*$)", line, re.I)
+                if heading:
+                    if current is not None:
+                        explanations.append(current)
+                    current = {"number": int(heading.group(1)), "pages": [page_number], "lines": [line]}
+                elif current is not None:
+                    current["lines"].append(line)
+                    if current["pages"][-1] != page_number:
+                        current["pages"].append(page_number)
+        if current is not None:
+            explanations.append(current)
+        explanations = [block for block in explanations if 1 <= block["number"] <= expected_count]
+        actual = [block["number"] for block in explanations]
+        wanted = list(range(1, expected_count + 1))
+        if actual != wanted:
+            raise ValueError(f"Nomor pembahasan tidak berurutan: ditemukan {actual}, diharapkan {wanted}.")
         explanation_pages = None
+    else:
+        explanation_source = pages[heading_index:]
+        answer_marker = re.compile(r"^\s*\d{1,3}[.)]\s*Jawaban(?:\s+Tepat)?\s*[:\-]", re.I)
+        for page_offset, (page_number, text) in enumerate(explanation_source):
+            lines = text.splitlines()
+            marker_index = next((
+                i for i, line in enumerate(lines)
+                if answer_marker.match(clean_line(line))
+                or (
+                    NUMBERED_LINE.match(clean_line(line))
+                    and not NUMBERED_LINE.match(clean_line(line)).group(2).strip()
+                    and i + 1 < len(lines)
+                    and re.match(r"^Jawaban(?:\s+Tepat)?\s*[:\-]", clean_line(lines[i + 1]), re.I)
+                )
+            ), None)
+            if marker_index is not None:
+                explanation_source = [
+                    (page_number, "\n".join(lines[marker_index:])),
+                    *explanation_source[page_offset + 1:],
+                ]
+                break
+        explanations = numbered_blocks(explanation_source, expected_count)
+        explanation_pages = None
+    image_assets = {}
+    if image_output_dir:
+        image_assets = extract_question_images(
+            source_path,
+            questions,
+            image_output_dir,
+            image_url_prefix,
+        )
     return build_items(
         questions,
         explanations,
@@ -659,6 +1024,8 @@ def extract_batch(
         excluded_questions,
         held_reason,
         explanation_pages,
+        answer_key_map,
+        image_assets,
     )
 
 
@@ -676,6 +1043,9 @@ def main():
     parser.add_argument("--collection-id", required=True)
     parser.add_argument("--collection-name", required=True)
     parser.add_argument("--model-id", choices=("model-baru", "model-lama"), required=True)
+    parser.add_argument("--publisher", default="Tegar Indera Hidayat")
+    parser.add_argument("--image-output-dir", type=Path)
+    parser.add_argument("--image-url-prefix", default="")
     parser.add_argument(
         "--exclude-question",
         action="append",
@@ -714,6 +1084,8 @@ def main():
             args.model_id,
             excluded_questions,
             args.hold_all.strip() if args.hold_all else None,
+            args.image_output_dir.resolve() if args.image_output_dir else None,
+            args.image_url_prefix,
         )
         duplicate_candidates = find_duplicate_candidates(
             items,
@@ -732,9 +1104,9 @@ def main():
         "reviewStatus": "pending-human-review",
         "source": {
             "pdf": args.source_pdf,
-            "publisher": "Yudi Pilato",
+            "publisher": args.publisher,
             "licenseStatus": "user-asserted-not-independently-verified",
-            "licenseNote": "Pengguna menyatakan izin penggunaan dan publikasi ulang gratis.",
+            "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant.",
             "collectionId": args.collection_id,
             "collectionName": args.collection_name,
             "modelId": args.model_id,

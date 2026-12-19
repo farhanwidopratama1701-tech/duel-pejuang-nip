@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-perbandingan-kuantitatif-paket-5-simulasi-campuran-25-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 25,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n48 + 17 −29 | −13 −8 + 57",
+      "pilihan": {
+        "A": "𝑌−𝑋= 3",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋−𝑌= 4",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋< 𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 1 · Pola 1 · Mudah Maksud soal: Hitung isi kotak X dan Y, lalu band- ingkan hasilnya. Penyelesaian:\n1) Hitung X dari kiri ke kanan. 𝑋= 48 + 17 −29 = 65 −29 = 36\n2) Pada Y, dua bilangan negatif di depan digabung: angkanya dijumlah, tandanya tetap minus. −13 −8 = −21\n3) Tambahkan angka terakhir. 𝑌= −21 + 57 = 36\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 36 𝑌= 36 Cek opsi: A. 𝑌−𝑋= 3 𝑌−𝑋= 0 ✗ B. 𝑋> 𝑌 36 = 36 ✗ C. 𝑋−𝑌= 4 𝑋−𝑌= 0 ✗ D. 𝑋= 𝑌 36 = 36 ✓ E. 𝑋< 𝑌 36 = 36 ✗ ✓Jawaban: D. 𝑋= 𝑌 Ingat: Minus bertemu minus: angkanya dijumlah, tan- danya tetap minus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n75% dari 96 | 5 dari 90 6",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑋> 𝑌",
+        "C": "24𝑋= 25𝑌",
+        "D": "𝑌−𝑋= 3",
+        "E": "2𝑋= 𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 2 · Pola 1 · Mudah Maksud soal: Kata “dari” artinya dikali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Ubah 75% menjadi pecahan: 75% = 3/4 . Kata “dari” artinya dikali. 𝑋= 3 × 24 \u001a\u001a 96 \u00014 1 (dibagi 4) = 3 × 24 = 72\n2) Hitung Y dengan cara yang sama: coret dulu, baru kalikan. 𝑌= 5 × 15 \u001a\u001a 90 \u00016 1 (dibagi 6) = 5 × 15 = 75\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 72 𝑌= 75 Cek opsi: A. 𝑋= 𝑌 72 < 75 ✗ B. 𝑋> 𝑌 72 < 75 ✗ C. 24𝑋= 25𝑌 24𝑋= 1.728, 25𝑌= 1.875 ✗ D. 𝑌−𝑋= 3 𝑌−𝑋= 3 ✓ E. 2𝑋= 𝑌 2𝑋= 144, 𝑌= 75 ✗ ✓Jawaban: D. 𝑌−𝑋= 3 Ingat: Ubah persen ke pecahan istimewa supaya bisa dicoret.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui 𝑎= −3, 𝑏= 2. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n4𝑎−5𝑏+ 30 | −6𝑎+ 3𝑏",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "3𝑋= 𝑌",
+        "C": "𝑌−𝑋= 32",
+        "D": "𝑋= 3𝑌",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 3 · Pola 2 · Mudah Maksud soal: Ganti setiap huruf dengan angkanya, hitung X dan Y, lalu bandingkan. Diketahui: • 𝑎= −3, 𝑏= 2 Penyelesaian:\n1) Ganti huruf dengan angka. Angka negatif ditulis dalam kurung. 𝑋= 4 × (−3) −5 × 2 + 30\n2) Kerjakan perkaliannya. Ingat: minus kali minus menjadi plus, plus kali minus menjadi minus. 𝑋= −12 −10 + 30 = 8\n3) Lakukan hal yang sama pada Y. 𝑌= −6 × (−3) + 3 × 2 𝑌= 18 + 6 = 24\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 8 𝑌= 24 Perbandingan Kuantitatif · Paket 5 Cek opsi: A. 𝑋= 𝑌 8 < 24 ✗ B. 3𝑋= 𝑌 3𝑋= 24, 𝑌= 24 ✓ C. 𝑌−𝑋= 32 𝑌−𝑋= 16 ✗ D. 𝑋= 3𝑌 𝑋= 8, 3𝑌= 72 ✗ E. 𝑋> 𝑌 8 < 24 ✗ ✓Jawaban: B. 3𝑋= 𝑌 Ingat: Angka negatif selalu ditulis dalam kurung saat dimasukkan, supaya tandanya tidak salah.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga 1 kemeja lebih mahal daripada harga 1 celana. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga 6 kemeja dan 1 celana | Harga 4 kemeja dan 3 celana",
+      "pilihan": {
+        "A": "𝑋= 2𝑌",
+        "B": "𝑋< 𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "Hubungan X dan Y tidak dapat diten- tukan",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 4 · Pola 3 · Mudah Maksud soal: Harga tidak disebut, tetapi bagian yang sama bisa dibuang. Bandingkan sisanya saja. Diketahui: • Harga 1 kemeja > harga 1 celana Penyelesaian:\n1) Misalkan harga 1 kemeja = 𝑘dan harga 1 celana = 𝑐. Tulis X dan Y dengan huruf. 𝑋= 6𝑘+ 1𝑐 𝑌= 4𝑘+ 3𝑐\n2) X dan Y sama-sama punya 4𝑘dan 1𝑐. Coret bagian yang sama itu.\n3) Sisa X: 2𝑘. Sisa Y: 2𝑐. Bandingkan sisanya.\n4) Jumlah barang sisanya sama, tetapi X berisi ke- meja yang lebih mahal. X > Y Cek opsi: A. 𝑋= 2𝑌 salah saat kemeja = 5.000, celana = 2.000 ✗ B. 𝑋< 𝑌 salah saat kemeja = 5.000, celana = 2.000 ✗ C. 𝑋> 𝑌 benar untuk semua nilai ✓ D. Tidak dapat ditentukan hubungannya selalu sama ✗ E. 𝑋= 𝑌 salah saat kemeja = 5.000, celana = 2.000 ✗ ✓Jawaban: C. 𝑋> 𝑌 Ingat: Harga yang tidak diketahui belum tentu mem- buat jawabannya “tidak dapat ditentukan”. Coret dulu bagian yang sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n28% dari 50 | 50% dari 30",
+      "pilihan": {
+        "A": "15𝑋= 14𝑌",
+        "B": "3𝑋= 2𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "14𝑋= 15𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 5 · Pola 3 · Sedang Maksud soal: Cari bagian yang sama di X dan Y sebelum menghitung. Penyelesaian:\n1) Tukar tempat angka di X: 28% dari 50 sama den- gan 50% dari 28. 𝑋= 50% dari 28 𝑌= 50% dari 30\n2) Sekarang X dan Y sama-sama “50% dari”. Ting- gal bandingkan 28 dan 30.\n3) Hitung nilainya untuk cek opsi. 𝑋= 14/28 \u001a\u001a \u00012 1 (dibagi 2) = 14\n4) Hitung juga Y. 𝑌= 15/30 \u001a\u001a \u00012 1 (dibagi 2) = 15 Cek opsi: A. 15𝑋= 14𝑌 15𝑋= 210, 14𝑌= 210 ✓ B. 3𝑋= 2𝑌 3𝑋= 42, 2𝑌= 30 ✗ C. 𝑋> 𝑌 14 < 15 ✗ D. 𝑋= 𝑌 14 < 15 ✗ E. 14𝑋= 15𝑌 14𝑋= 196, 15𝑌= 225 ✗ ✓Jawaban: A. 15𝑋= 14𝑌 Ingat: Tukar tempat angka persen supaya bagian yang sama terlihat. Perbandingan Kuantitatif · Paket 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n40% dari 25% dari 540 | 30% dari 20% dari 900",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "𝑌−𝑋= 10",
+        "C": "𝑋> 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "2𝑋= 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Perbandingan Kuantitatif · Paket 5"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 6 · Pola 1 · Sedang Maksud soal: Persen dari persen berarti dikali dua kali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Ubah semua persen ke pecahan. 40% = ²/⁵ dan 25% = 1/4 . Kata “dari” artinya dikali, lalu coret satu pasang demi satu pasang. 𝑋= 2 × 108 \b\b 540 \u00015 1 × 4 (dibagi 5) = 2 × 27 \b\b 108 \u00014 1 (dibagi 4) = 2 × 27 = 54\n2) Lakukan hal yang sama pada Y: 30% = 3/10 dan 20% = ¹/⁵ . 𝑌= 3 × 90\u00010 1\u00010 × 5 (coret satu nol) = 3 × 18 \u001a\u001a 90 \u00015 1 (dibagi 5) = 3 × 18 = 54\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 54 𝑌= 54 Cek opsi: A. 𝑋< 𝑌 54 = 54 ✗ B. 𝑌−𝑋= 10 𝑌−𝑋= 0 ✗ C. 𝑋> 𝑌 54 = 54 ✗ D. 𝑋= 𝑌 54 = 54 ✓ E. 2𝑋= 𝑌 2𝑋= 108, 𝑌= 54 ✗ ✓Jawaban: D. 𝑋= 𝑌 Ingat: Persen berantai: semua persen dikali. Jangan dijumlahkan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui 𝑥+ 𝑦= 30 dan 𝑥 3𝑦= 3. Hubungan yang tepat antara X dan Y adalah …\nX | Y\n𝑥 | 𝑦",
+      "pilihan": {
+        "A": "𝑌−𝑋= 44",
+        "B": "𝑌−𝑋= 20",
+        "C": "𝑋= 3𝑌",
+        "D": "9𝑋= 𝑌",
+        "E": "𝑋= 9𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 7 · Pola 2 · Sedang Maksud soal: Ada dua persamaan, jadi nilai x dan y pasti bisa dicari. Jangan buru-buru memilih “tidak dapat ditentukan”. Diketahui: • 𝑥+ 𝑦= 30 • 𝑥 3𝑦= 3 Penyelesaian:\n1) Ubah persamaan kedua: kalikan kedua ruas dengan 3𝑦. 𝑥 3𝑦= 3 ⇒𝑥= 3 × 3𝑦= 9𝑦\n2) Masukkan 𝑥= 9𝑦ke persamaan pertama. 9𝑦+ 𝑦= 30 ⇒10𝑦= 30 ⇒𝑦= 30/10 = 3\n3) Cari x. 𝑥= 9 × 3 = 27 Cek opsi: A. 𝑌−𝑋= 44 𝑌−𝑋= −24 ✗ B. 𝑌−𝑋= 20 𝑌−𝑋= −24 ✗ C. 𝑋= 3𝑌 𝑋= 27, 3𝑌= 9 ✗ D. 9𝑋= 𝑌 9𝑋= 243, 𝑌= 3 ✗ E. 𝑋= 9𝑌 𝑋= 27, 9𝑌= 27 ✓ ✓Jawaban: E. 𝑋= 9𝑌 Ingat: Dua persamaan dengan dua huruf: ubah satu menjadi “x = ...” lalu masukkan ke yang lain.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui 𝑥+ 𝑦= 25 dan 𝑥−𝑦= 7. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\n2𝑥 | 3𝑦",
+      "pilihan": {
+        "A": "32𝑋= 27𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋< 𝑌",
+        "D": "𝑋−𝑌= 5",
+        "E": "𝑋= 3𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 8 · Pola 2 · Sedang Maksud soal: Cari nilai x dan y dari dua per- samaan, lalu isi kotak X dan Y. Diketahui: • 𝑥+ 𝑦= 25 • 𝑥−𝑦= 7 Penyelesaian:\n1) Jumlahkan kedua persamaan. Huruf y hilang karena +𝑦dan −𝑦saling menghapus. (𝑥+𝑦)+(𝑥−𝑦) = 25+7 ⇒2𝑥= 32 ⇒𝑥= 16\n2) Masukkan x ke persamaan pertama. 16 + 𝑦= 25 ⇒𝑦= 25 −16 = 9\n3) Hitung isi kotak X dan Y. 𝑋= 2 × 16 = 32 𝑌= 3 × 9 = 27 Perbandingan Kuantitatif · Paket 5 Cek opsi: A. 32𝑋= 27𝑌 32𝑋= 1.024, 27𝑌= 729 ✗ B. 𝑋= 𝑌 32 > 27 ✗ C. 𝑋< 𝑌 32 > 27 ✗ D. 𝑋−𝑌= 5 𝑋−𝑌= 5 ✓ E. 𝑋= 3𝑌 𝑋= 32, 3𝑌= 81 ✗ ✓Jawaban: D. 𝑋−𝑌= 5 Ingat: Kalau ada +y dan −y, jumlahkan kedua per- samaan supaya y hilang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga 3 apel lebih mahal daripada harga 5 jeruk. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga 1 apel | Harga 1 jeruk",
+      "pilihan": {
+        "A": "Hubungan X dan Y tidak dapat diten- tukan",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "𝑋= 2𝑌",
+        "E": "𝑋< 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 9 · Pola 4 · Sedang Maksud soal: Harga pasti tidak disebut. Uji beber- apa harga yang memenuhi syarat. Penyelesaian:\n1) Tulis syaratnya: 3 apel > 5 jeruk.\n2) Jumlah apelnya lebih SEDIKIT (3) tetapi har- ganya tetap lebih mahal daripada 5 jeruk. Jadi 1 apel pasti lebih mahal daripada 1 jeruk. X > Y\n3) Cek: kalau apel = jeruk/mahal = 1.000, maka 3 apel = 3.000 tidak lebih dari 5 jeruk = 5.000. Jadi apel memang harus lebih mahal. Cek opsi: A. Tidak dapat ditentukan hubungannya selalu sama ✗ B. 𝑋> 𝑌 benar untuk semua nilai ✓ C. 𝑋= 𝑌 salah saat apel = 5.000, jeruk = 3.000 ✗ D. 𝑋= 2𝑌 salah saat apel = 5.000, jeruk = 3.000 ✗ E. 𝑋< 𝑌 salah saat apel = 5.000, jeruk = 3.000 ✗ ✓Jawaban: B. 𝑋> 𝑌 Ingat: Barang yang lebih sedikit tetapi lebih mahal, harga satuannya pasti lebih mahal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah mesin pengemas menyelesaikan 96 kotak dalam 8 menit dengan kecepatan tetap. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak kotak dalam 5 menit | 64 kotak",
+      "pilihan": {
+        "A": "𝑌−𝑋= 4",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋= 3𝑌",
+        "D": "𝑋> 𝑌",
+        "E": "15𝑋= 16𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 10 · Pola 5 · Sedang Maksud soal: Kalau menit bertambah, kotak ikut bertambah, dan sebaliknya (senilai). Diketahui: • 8 menit →96 kotak Penyelesaian:\n1) Susun sejajar: menit dengan menit, kotak den- gan kotak. 8 menit → 96 kotak 5 menit → 𝑋\n2) Senilai: hasil untuk 1 menit dikali 5. Tulis dalam satu pecahan, lalu coret. 𝑋= 12 \u001a\u001a 96 × 5 \u00018 1 (dibagi 8) = 12 × 5 = 60\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 60 𝑌= 64 Cek opsi: A. 𝑌−𝑋= 4 𝑌−𝑋= 4 ✓ B. 𝑋= 𝑌 60 < 64 ✗ C. 𝑋= 3𝑌 𝑋= 60, 3𝑌= 192 ✗ D. 𝑋> 𝑌 60 < 64 ✗ E. 15𝑋= 16𝑌 15𝑋= 900, 16𝑌= 1.024 ✗ ✓Jawaban: A. 𝑌−𝑋= 4 Ingat: Senilai: sama-sama naik atau sama-sama tu- run.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Persediaan air bersih di posko cukup untuk 25 keluarga selama 24 hari. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLama persediaan habis jika ditanggung 40 keluarga (hari) | 16 hari",
+      "pilihan": {
+        "A": "𝑌−𝑋= 1",
+        "B": "𝑋= 𝑌",
+        "C": "3𝑋= 𝑌",
+        "D": "15𝑋= 16𝑌",
+        "E": "𝑋> 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Perbandingan Kuantitatif · Paket 5"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 11 · Pola 5 · Sedang Maksud soal: Kalau keluarga berubah, hari berubah ke arah sebaliknya (berbalik nilai). Diketahui: • 25 keluarga →24 hari Penyelesaian:\n1) Berbalik nilai: keluarga makin banyak, hari makin sedikit. Hasil kalinya selalu sama. 25 × 24 = 40 × 𝑋 Perbandingan Kuantitatif · Paket 5\n2) Pindahkan 40 ke bawah, lalu coret satu pasang demi satu pasang. 𝑋= 25 × 3 \u001a\u001a 24 \u001a\u001a 40 5 (dibagi 8) = 5 \u001a\u001a 25 × 3 \u00015 1 (dibagi 5) = 5 × 3 = 15\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 15 𝑌= 16 Cek opsi: A. 𝑌−𝑋= 1 𝑌−𝑋= 1 ✓ B. 𝑋= 𝑌 15 < 16 ✗ C. 3𝑋= 𝑌 3𝑋= 45, 𝑌= 16 ✗ D. 15𝑋= 16𝑌 15𝑋= 225, 16𝑌= 256 ✗ E. 𝑋> 𝑌 15 < 16 ✗ ✓Jawaban: A. 𝑌−𝑋= 1 Ingat: Berbalik nilai: kalikan lurus, hasil kalinya tetap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Perbaikan jalan desa dapat diselesaikan oleh 24 orang dalam 10 hari. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja yang diperlukan agar selesai dalam 8 hari | Banyak pekerja tambahan yang diperlukan agar selesai dalam 8 hari",
+      "pilihan": {
+        "A": "5𝑋= 𝑌",
+        "B": "𝑋= 5𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "𝑋< 𝑌",
+        "E": "3𝑋= 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 12 · Pola 5 · Sedang Maksud soal: Hari dipercepat, pekerja harus di- tambah. Bedakan jumlah pekerja SELURUHNYA dengan TAMBAHANNYA. Diketahui: • 24 orang →10 hari Penyelesaian:\n1) Hitung beban kerja dalam “orang-hari”. 24 × 10 = 240 orang-hari\n2) Agar selesai 8 hari, bagi dengan 8. 240 8 = 30 orang\n3) Tambahannya: kurangi dengan pekerja awal. 30 −24 = 6 orang\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 30 𝑌= 6 Cek opsi: A. 5𝑋= 𝑌 5𝑋= 150, 𝑌= 6 ✗ B. 𝑋= 5𝑌 𝑋= 30, 5𝑌= 30 ✓ C. 𝑋= 𝑌 30 > 6 ✗ D. 𝑋< 𝑌 30 > 6 ✗ E. 3𝑋= 𝑌 3𝑋= 90, 𝑌= 6 ✗ ✓Jawaban: B. 𝑋= 5𝑌 Ingat: Lingkari kata “tambahan”. Tambahan = jumlah baru −jumlah awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Dodi dapat membersihkan halaman kantor sendirian dalam 10 jam, sedangkan Eko dalam 15 jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu yang diperlukan jika mereka bekerja bersama (jam) | 5 jam",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "𝑋−𝑌= 2",
+        "C": "𝑋> 𝑌",
+        "D": "6𝑋= 5𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 13 · Pola 5 · Sedang Maksud soal: Kalau bekerja bersama, waktunya lebih cepat dari yang tercepat. Diketahui: • Dodi: 10 jam • Eko: 15 jam Penyelesaian:\n1) Bayangkan pekerjaannya ada 30 bagian (keli- patan 10 dan 15).\n2) Per jam, Dodi menyelesaikan ³⁰ 10 = 3 bagian dan Eko ³⁰ 15 = 2 bagian. bersama = 3 + 2 = 5 bagian per jam\n3) Waktu bersama. 𝑋= 30/5 = 6 jam\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 6 𝑌= 5 Cek opsi: A. 𝑋< 𝑌 6 > 5 ✗ B. 𝑋−𝑌= 2 𝑋−𝑌= 1 ✗ C. 𝑋> 𝑌 6 > 5 ✓ D. 6𝑋= 5𝑌 6𝑋= 36, 5𝑌= 25 ✗ E. 𝑋= 𝑌 6 > 5 ✗ ✓Jawaban: C. 𝑋> 𝑌 Ingat: Kerja bersama: hitung bagian per jam, lalu jum- lahkan. Bukan rata-rata waktu. Perbandingan Kuantitatif · Paket 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sinta mengendarai mobil sejauh 126 km den- gan kecepatan tetap 72 km/jam. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nWaktu tempuh Sinta | 1 jam 50 menit",
+      "pilihan": {
+        "A": "𝑌−𝑋= 5 menit",
+        "B": "21𝑋= 22𝑌",
+        "C": "𝑋= 2𝑌",
+        "D": "𝑋> 𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 14 · Pola 6 · Sedang Maksud soal: Cari lama perjalanan, lalu samakan satuannya ke menit. Diketahui: • Jarak 126 km • Kecepatan 72 km/jam Penyelesaian:\n1) Waktu = jarak per kecepatan. Supaya langsung dalam menit, kalikan dengan 60. 𝑋= 126/72 × 60 menit\n2) Coret satu pasang demi satu pasang. 𝑋= 126 × 5 \u001a\u001a 60 \u001a\u001a 72 6 (dibagi 12) = 21 \b\b 126 × 5 \u00016 1 (dibagi 6) = 21 × 5 = 105\n3) Ubah Y ke menit: 1 × 60 + 50 = 110 menit.\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 105 𝑌= 110 Cek opsi: A. 𝑌−𝑋= 5 menit 𝑌−𝑋= 5 menit ✓ B. 21𝑋= 22𝑌 21𝑋= 2.205, 22𝑌= 2.420 ✗ C. 𝑋= 2𝑌 𝑋= 105, 2𝑌= 220 ✗ D. 𝑋> 𝑌 105 < 110 ✗ E. 𝑋= 𝑌 105 < 110 ✗ ✓Jawaban: A. 𝑌−𝑋= 5 menit Ingat: Waktu = jarak per kecepatan. 1 jam = 60 menit.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga sebuah blender Rp400.000. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nHarga blender setelah diskon 30% | Harga blender setelah diskon 15% dilanjutkan diskon 15%",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "𝑌−𝑋= 14.000",
+        "D": "𝑋−𝑌= 9.000",
+        "E": "𝑌−𝑋= 9.000"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 15 · Pola 7 · Sedang Maksud soal: Diskon 15% lalu 15% TIDAK sama dengan diskon 30%. Hitung keduanya. Diketahui: • Harga awal Rp400.000 Penyelesaian:\n1) X: diskon 30%, yang dibayar 70%. 𝑋= 70 × 400.0/1\u001a\u001a 00 \u001a\u001a 00 (coret 2 nol) = 70 × 4.000 = 280.000\n2) Y tahap 1: diskon 15%, yang dibayar 85%. tahap 1 = 85 × 400.0/1\u001a\u001a 00 \u001a\u001a 00 (coret 2 nol) = 85 × 4.000 = 340.000\n3) Y tahap 2: diskon 15% dari harga BARU 340.000, yang dibayar 85%. 𝑌= 85 × 340.0/1\u001a\u001a 00 \u001a\u001a 00 (coret 2 nol) = 85 × 3.400 = 289.000\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 280.000 𝑌= 289.000 Cek opsi: A. 𝑋> 𝑌 280.000 < 289.000 ✗ B. 𝑋= 𝑌 280.000 < 289.000 ✗ C. 𝑌−𝑋= 14.000 𝑌−𝑋= 9.000 ✗ D. 𝑋−𝑌= 9.000 𝑋−𝑌= −9.000 ✗ E. 𝑌−𝑋= 9.000 𝑌−𝑋= 9.000 ✓ ✓Jawaban: E. 𝑌−𝑋= 9.000 Ingat: Diskon kedua dihitung dari harga yang sudah turun, bukan dari harga awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah kompor dijual seharga Rp312.000 dengan keuntungan 30% dari harga beli. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga beli | Besar keuntungan",
+      "pilihan": {
+        "A": "3𝑋= 𝑌",
+        "B": "3𝑋= 10𝑌",
+        "C": "10𝑋= 3𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Perbandingan Kuantitatif · Paket 5"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 16 · Pola 7 · Sedang Maksud soal: Harga jual sudah termasuk untung. Cari harga beli (100%) dulu. Diketahui: • Harga jual Rp312.000 • Untung 30% dari harga beli Penyelesaian:\n1) Harga beli dianggap 100%. Untung 30%, jadi harga jual = 130%. 130% →312.000\n2) Cari 1%: bagi 312.000 dengan 130. Pecah per nilai tempat supaya mudah. 312.000 = 260.000 + 52.000 (ingat: 130 × 2 = 260, 130 × 4 = 520) 260.000 130 = 2.000 52.000 130 = 400 2.000 + 400 = 2.400 Perbandingan Kuantitatif · Paket 5\n3) Kalikan untuk 100% dan untuk keuntungannya. 𝑋= 100 × 2.400 = 240.000 𝑌= 30 × 2.400 = 72.000\n4) Masukkan nilai X dan Y ke setiap opsi. Cek opsi: A. 3𝑋= 𝑌 3𝑋= 720.000, 𝑌= 72.000 ✗ B. 3𝑋= 10𝑌 3𝑋= 720.000, 10𝑌= 720.000 ✓ C. 10𝑋= 3𝑌 10𝑋= 2.400.000, 3𝑌= 216.000 ✗ D. 𝑋= 𝑌 240.000 > 72.000 ✗ E. 𝑋< 𝑌 240.000 > 72.000 ✗ ✓Jawaban: B. 3𝑋= 10𝑌 Ingat: Untung u%: harga jual = (100 + u)% dari harga beli. Jangan menghitung u% dari harga jual.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Bu Rina menabung Rp3.600.000 di koperasi dengan bunga tunggal 5% per tahun. Hubun- gan yang tepat antara X dan Y adalah …\nX | Y\nBesar bunga setelah 8 bulan | Rp100.000",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "6𝑋= 5𝑌",
+        "C": "𝑋−𝑌= 40.000",
+        "D": "𝑋−𝑌= 20.000",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 17 · Pola 7 · Sedang Maksud soal: Bunga per tahun harus disesuaikan dengan lama menabung dalam bulan. Diketahui: • Modal Rp3.600.000 • Bunga 5% per tahun • Lama 8 bulan Penyelesaian:\n1) Bunga tunggal = modal × persen per tahun × lama dalam tahun. 8 bulan = 8/12 tahun. 𝑋= 3.600.000 × 5 100 × 8 12\n2) Tulis dalam satu pecahan, lalu coret satu pasang demi satu pasang. 𝑋= 3.600.0\u001a\u001a 00 × 5 × 8 1\u001a\u001a 00 × 12 (coret 2 nol) = 3.000 \u0018\u0018\u0018 \u0018 36.000 × 5 × 8 \u001a\u001a 12 1 (dibagi 12) = 3.000 × 5 × 8 = 120.000\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 120.000 𝑌= 100.000 Cek opsi: A. 𝑋< 𝑌 120.000 > 100.000 ✗ B. 6𝑋= 5𝑌 6𝑋= 720.000, 5𝑌= 500.000 ✗ C. 𝑋−𝑌= 40.000 𝑋−𝑌= 20.000 ✗ D. 𝑋−𝑌= 20.000 𝑋−𝑌= 20.000 ✓ E. 𝑋= 𝑌 120.000 > 100.000 ✗ ✓Jawaban: D. 𝑋−𝑌= 20.000 Ingat: Lama dalam bulan dibagi 12 supaya menjadi tahun.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Uang Lina, Maya, dan Nanda berbanding 2 ∶5 ∶3 dengan jumlah Rp500.000. Ke- mudian Maya memberikan Rp70.000 kepada Nanda. Hubungan yang tepat antara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Uang Lina sekarang\nY | Uang Maya sekarang\nZ | Uang Nanda sekarang",
+      "pilihan": {
+        "A": "𝑌< 𝑋< 𝑍",
+        "B": "𝑋+ 𝑌= 𝑍+ 60.000",
+        "C": "𝑋+ 𝑍= 2𝑌",
+        "D": "𝑍< 𝑌< 𝑋",
+        "E": "𝑋+ 𝑌= 𝑍+ 110.000"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Pola 8 · Sedang Maksud soal: Bagi uang sesuai perbandingan, lalu catat perpindahannya. Diketahui: • Perbandingan 2 ∶5 ∶3, total Rp500.000 • Maya memberi Rp70.000 kepada Nanda Penyelesaian:\n1) Jumlah bagian: 2+5+3 = 10. Cari nilai 1 bagian. 1 bagian = 500.000/10 = 50.000\n2) Uang awal masing-masing. Lina 100.000 Maya 250.000 Nanda 150.000\n3) Maya memberi 70.000 kepada Nanda. Yang lain tidak berubah. 𝑋= 100.000 𝑌= 180.000 𝑍= 220.000\n4) Cek total: tetap 500.000 ✓. Lanjut cek opsi. Cek opsi: A. 𝑌< 𝑋< 𝑍 180.000 > 100.000 < 220.000 ✗ B. 𝑋+ 𝑌= 𝑍+ 60.000 𝑋+ 𝑌= 280.000, 𝑍+ 60.000 = 280.000 ✓ C. 𝑋+ 𝑍= 2𝑌 𝑋+ 𝑍= 320.000, 2𝑌= 360.000 ✗ D. 𝑍< 𝑌< 𝑋 220.000 > 180.000 > 100.000 ✗ E. 𝑋+ 𝑌= 𝑍+ 110.000 𝑋+ 𝑌= 280.000, 𝑍+ 110.000 = 330.000 ✗ ✓Jawaban: B. 𝑋+ 𝑌= 𝑍+ 60.000 Ingat: Kalau uang berpindah tangan, jumlah totalnya tetap. Pakai untuk cek. Perbandingan Kuantitatif · Paket 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah lahan berbentuk persegi panjang memiliki keliling 70 m. Panjangnya 5 m lebih dari lebarnya. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nLuas lahan (m²) | 320 m²",
+      "pilihan": {
+        "A": "𝑋−𝑌= 20",
+        "B": "𝑋= 2𝑌",
+        "C": "𝑌−𝑋= 20",
+        "D": "𝑋−𝑌= 40",
+        "E": "15𝑋= 16𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 19 · Pola 8 · Sedang Maksud soal: Cari panjang dan lebar dari keliling, lalu hitung luasnya. Diketahui: • Keliling 70 m • Panjang = lebar + 5 Penyelesaian:\n1) Keliling = 2 × (panjang + lebar). Cari panjang + lebar. 𝑝+ 𝑙= 70/2 = 35\n2) Panjang lebih 5 dari lebar. Kurangi dulu selisih- nya, lalu bagi dua. 𝑙= (35 −5)/2 = 15 𝑝= 15 + 5 = 20\n3) Luas = panjang × lebar. 𝑋= 20 × 15 = 300\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 300 𝑌= 320 Cek opsi: A. 𝑋−𝑌= 20 𝑋−𝑌= −20 ✗ B. 𝑋= 2𝑌 𝑋= 300, 2𝑌= 640 ✗ C. 𝑌−𝑋= 20 𝑌−𝑋= 20 ✓ D. 𝑋−𝑌= 40 𝑋−𝑌= −20 ✗ E. 15𝑋= 16𝑌 15𝑋= 4.500, 16𝑌= 5.120 ✗ ✓Jawaban: C. 𝑌−𝑋= 20 Ingat: Dua bilangan dengan jumlah dan selisih ter- tentu: kurangi selisihnya, bagi dua, dapat yang kecil.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X, Y, dan Z berikut.\nX | Y | Z\n3 dari 85 5 | 40% dari 130 | 0,5 × 102",
+      "pilihan": {
+        "A": "𝑌< 𝑍< 𝑋",
+        "B": "𝑌+ 𝑍= 2𝑋",
+        "C": "𝑋< 𝑍< 𝑌",
+        "D": "𝑋+ 𝑍= 2𝑌",
+        "E": "𝑋= 𝑍< 𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 20 · Pola 1 · Sedang Maksud soal: Hitung X, Y, dan Z satu per satu, lalu urutkan. Penyelesaian:\n1) X: coret 85 dan 5. 𝑋= 3 × 17 \u001a\u001a 85 \u00015 1 (dibagi 5) = 3 × 17 = 51\n2) Y: 40% = ²/⁵ , lalu coret 130 dan 5. 𝑌= 2 × 26 \b\b 130 \u00015 1 (dibagi 5) = 2 × 26 = 52\n3) Z: 0,5 = ¹/² , lalu coret 102 dan 2. 𝑍= 51/102 \b\b \u00012 1 (dibagi 2) = 51\n4) Urutkan dari yang terkecil, lalu cek opsi. 𝑋= 51 𝑌= 52 𝑍= 51 Cek opsi: A. 𝑌< 𝑍< 𝑋 52 > 51 = 51 ✗ B. 𝑌+ 𝑍= 2𝑋 𝑌+ 𝑍= 103, 2𝑋= 102 ✗ C. 𝑋< 𝑍< 𝑌 51 = 51 < 52 ✗ D. 𝑋+ 𝑍= 2𝑌 𝑋+ 𝑍= 102, 2𝑌= 104 ✗ E. 𝑋= 𝑍< 𝑌 51 = 51 < 52 ✓ ✓Jawaban: E. 𝑋= 𝑍< 𝑌 Ingat: Tulis ketiga hasil berjajar sebelum mengu- rutkan supaya tidak tertukar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Jika 𝑝adalah sembarang bilangan real, hubungan yang tepat antara X dan Y adalah …\nX | Y\n4𝑝2 + 3 | 2𝑝2 + 21",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑋< 𝑌",
+        "C": "𝑋−𝑌= 18",
+        "D": "𝑋> 𝑌",
+        "E": "Hubungan X dan Y tidak dapat diten- tukan"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 21 · Pola 4 · Sulit Maksud soal: p boleh bilangan apa saja. Coba be- berapa nilai p dan lihat apakah hubungannya tetap. Penyelesaian:\n1) Nilai p belum pasti, jadi coba beberapa angka. Mulai dari 𝑝= 0. 𝑋= 3 𝑌= 21 𝑋< 𝑌\n2) Coba 𝑝= 4. 𝑋= 4(16) + 3 = 67 𝑌= 2(16) + 21 = 53 𝑋> 𝑌\n3) Hubungannya berubah, jadi tidak bisa di- pastikan. tidak dapat ditentukan\n4) Cara cepat: 𝑋−𝑌= 2𝑝² −18. Hasilnya bisa negatif, nol, atau positif tergantung p. Perbandingan Kuantitatif · Paket 5 Cek opsi: A. 𝑋= 𝑌 salah saat 𝑝= 0 ✗ B. 𝑋< 𝑌 salah saat 𝑝= 4, benar saat 𝑝= 0 ✗ C. 𝑋−𝑌= 18 salah saat 𝑝= 0 ✗ D. 𝑋> 𝑌 salah saat 𝑝= 0, benar saat 𝑝= 4 ✗ E. Tidak dapat ditentukan hubungannya berubah-ubah ✓ ✓Jawaban: E. Hubungan X dan Y tidak dapat ditentukan Ingat: Untuk bilangan real, selalu coba p = 0 dan angka yang agak besar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Sebuah proyek direncanakan selesai dalam 25 hari oleh 12 pekerja. Setelah berjalan 5 hari, proyek terhenti selama 4 hari. Proyek harus tetap selesai tepat waktu. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nBanyak pekerja tambahan yang diperlukan | 3 orang",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "3𝑋= 𝑌",
+        "E": "3𝑋= 2𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Perbandingan Kuantitatif · Paket 5"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 22 · Pola 5 · Sulit Maksud soal: Hari terhenti mengurangi WAKTU, bukan pekerjaan. Hitung sisa pekerjaan dan sisa waktu. Diketahui: • Rencana 25 hari, 12 pekerja • Jalan 5 hari, terhenti 4 hari Penyelesaian:\n1) Gambar garis waktunya. kerja 5 stop sisa 16 hari 0 5 9 25\n2) Sisa pekerjaan sesuai rencana: 25 −5 = 20 hari untuk 12 orang. 20 × 12 = 240 orang-hari\n3) Waktu yang benar-benar tersisa hanya 25 −5 − 4 = 16 hari. 240 16 = 15 pekerja\n4) Tambahan pekerja. 𝑋= 15 −12 = 3\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 3 𝑌= 3 Cek opsi: A. 𝑋< 𝑌 3 = 3 ✗ B. 𝑋> 𝑌 3 = 3 ✗ C. 𝑋= 𝑌 3 = 3 ✓ D. 3𝑋= 𝑌 3𝑋= 9, 𝑌= 3 ✗ E. 3𝑋= 2𝑌 3𝑋= 9, 2𝑌= 6 ✗ ✓Jawaban: C. 𝑋= 𝑌 Ingat: Pekerjaan yang tersisa dihitung dengan jumlah pekerja awal.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Nia bersepeda dari kota A ke kota B sejauh 36 km dengan kecepatan 12 km/jam, lalu pulang lewat jalan yang sama dengan ke- cepatan 6 km/jam. Hubungan yang tepat an- tara X, Y, dan Z adalah …\nDATA | KETERANGAN\nX | Kecepatan rata-rata seluruh per- jalanan\nY | Rata-rata hitung kecepatan pergi dan kecepatan pulang\nZ | 9 km/jam",
+      "pilihan": {
+        "A": "𝑋< 𝑌= 𝑍",
+        "B": "𝑌< 𝑋< 𝑍",
+        "C": "𝑍< 𝑋< 𝑌",
+        "D": "𝑋+ 𝑌= 𝑍+ 13",
+        "E": "𝑋+ 𝑍= 2𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 23 · Pola 6 · Sulit Maksud soal: Kecepatan rata-rata perjalanan berbeda dengan rata-rata biasa dua kecepatan. Hi- tung keduanya. Diketahui: • Pergi 36 km, 12 km/jam • Pulang 36 km, 6 km/jam Penyelesaian:\n1) Waktu pergi dan pulang (waktu = jarak per ke- cepatan). pergi = 36/12 = 3 jam pulang = 36/6 = 6 jam\n2) Kecepatan rata-rata = total jarak per total waktu. 𝑋= (36 + 36)/(3 + 6) = 72/9 = 8\n3) Rata-rata hitung = dijumlah lalu dibagi 2. 𝑌= (12 + 6)/2 = 9\n4) Z = 9. Urutkan, lalu cek opsi. Cek opsi: A. 𝑋< 𝑌= 𝑍 8 < 9 = 9 ✓ B. 𝑌< 𝑋< 𝑍 9 > 8 < 9 ✗ C. 𝑍< 𝑋< 𝑌 9 > 8 < 9 ✗ D. 𝑋+ 𝑌= 𝑍+ 13 𝑋+ 𝑌= 17, 𝑍+ 13 = 22 ✗ E. 𝑋+ 𝑍= 2𝑌 𝑋+ 𝑍= 17, 2𝑌= 18 ✗ ✓Jawaban: A. 𝑋< 𝑌= 𝑍 Ingat: Kecepatan rata-rata = total jarak per total waktu. Perbandingan Kuantitatif · Paket 5",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Umur ayah sekarang 4 kali umur anaknya. 9 tahun yang lalu, umur ayah 7 kali umur anaknya. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nUmur anak 9 tahun lagi | 30 tahun",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋−𝑌= 2",
+        "D": "9𝑋= 10𝑌",
+        "E": "𝑋< 𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 24 · Pola 8 · Sulit Maksud soal: Cari umur anak dengan memisalkannya sebagai a, lalu cek dengan keterangan soal. Diketahui: • Ayah = 4 × anak (sekarang) • 9 tahun lalu: ayah = 7 × anak Penyelesaian:\n1) Misalkan umur anak sekarang = 𝑎. Umur ayah = 4𝑎.\n2) 9 tahun lalu: anak 𝑎−9, ayah 4𝑎−9. Saat itu ayah 7 kali anak. 4𝑎−9 = 7(𝑎−9) = 7𝑎−63\n3) Pindahkan 4𝑎ke kanan (menjadi −4𝑎) dan 63 ke kiri (menjadi +63). 63 −9 = 7𝑎−4𝑎⇒54 = 3𝑎⇒𝑎= 18\n4) Umur ayah dan isi kotak X. ayah = 4 × 18 = 72 𝑋= 18 + 9 = 27\n5) Cek: 9 tahun lalu anak 9, ayah 63. 63 = 7 × 9 ✓ Cek opsi: A. 𝑋= 𝑌 27 < 30 ✗ B. 𝑋> 𝑌 27 < 30 ✗ C. 𝑋−𝑌= 2 𝑋−𝑌= −3 ✗ D. 9𝑋= 10𝑌 9𝑋= 243, 10𝑌= 300 ✗ E. 𝑋< 𝑌 27 < 30 ✓ ✓Jawaban: E. 𝑋< 𝑌 Ingat: Selisih umur dua orang selalu tetap. Pakai un- tuk cek jawaban.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-5-SIMULASI-CAMPURAN-25-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Kelas A terdiri atas 15 siswa dengan rata-rata nilai 84. Kelas B terdiri atas 35 siswa dengan rata-rata nilai 74. Hubungan yang tepat an- tara X dan Y adalah …\nX | Y\nRata-rata nilai gabungan kedua kelas | Rata-rata dari 84 dan 74",
+      "pilihan": {
+        "A": "𝑋−𝑌= 4",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋< 𝑌",
+        "D": "𝑋> 𝑌",
+        "E": "3𝑋= 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 25 · Pola 8 · Sulit Maksud soal: Rata-rata gabungan harus memper- hitungkan banyak siswa tiap kelas. Diketahui: • Kelas A: 15 siswa, rata-rata 84 • Kelas B: 35 siswa, rata-rata 74 Penyelesaian:\n1) Ubah setiap rata-rata menjadi jumlah nilai (rata- rata × banyak siswa). 𝐴∶15 × 84 = 1260 𝐵∶35 × 74 = 2590\n2) Rata-rata gabungan = total nilai per total siswa. 𝑋= (1260 + 2590)/(15 + 35) = 3850/50 = 77\n3) Rata-rata biasa dua angka. 𝑌= (84 + 74)/2 = 79\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 77 𝑌= 79 Cek opsi: A. 𝑋−𝑌= 4 𝑋−𝑌= −2 ✗ B. 𝑋= 𝑌 77 < 79 ✗ C. 𝑋< 𝑌 77 < 79 ✓ D. 𝑋> 𝑌 77 < 79 ✗ E. 3𝑋= 𝑌 3𝑋= 231, 𝑌= 79 ✗ ✓Jawaban: C. 𝑋< 𝑌 Ingat: Kelas yang siswanya lebih banyak lebih berpengaruh pada rata-rata gabungan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 25,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

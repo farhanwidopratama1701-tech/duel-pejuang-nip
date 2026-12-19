@@ -1,0 +1,1272 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-optimasi-biaya-1-40-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 40,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah dinas akan mengangkut peserta jalan sehat ke lokasi acara. Tersedia tiga jenis kendaraan sewaan sebagai berikut.\nJenis Kendaraan | Kapasitas | Tarif Sewa\nElf | 15 orang | Rp900.000\nBus sedang | 30 orang | Rp1.500.000\nBus besar | 50 orang | Rp2.300.000\nKetentuan: • Jumlah peserta 130 orang dan semuanya harus mendapat tempat duduk. • Kursi kosong diperbolehkan. • Dinas memilih susunan kendaraan dengan total tarif paling rendah. Susunan kendaraan yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "1 bus sedang dan 2 bus besar",
+        "B": "3 bus besar",
+        "C": "1 elf dan 2 bus besar",
+        "D": "3 bus sedang dan 1 bus besar",
+        "E": "2 elf dan 2 bus besar"
+      },
+      "jawaban": "A",
+      "pembahasan": "1 bus sedang dan 2 bus besar Maksud soal. Kita mencari susunan kendaraan yang dapat memuat minimal 130 orang dengan biaya paling rendah. Kata kunci. “Semuanya harus mendapat tempat duduk” berarti total kursi tidak boleh kurang dari 130. “Kursi kosong diperbolehkan” berarti total kursi boleh lebih dari 130. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 130 orang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia rapat koordinasi akan menyewa ruang pertemuan di sebuah hotel. Tersedia tiga jenis ruang sebagai berikut.\nJenis Ruang | Kapasitas | Biaya Sewa\nRuang Melati | 20 kursi | Rp600.000\nRuang Anggrek | 35 kursi | Rp1.000.000\nRuang Cendana | 60 kursi | Rp1.550.000\nKetentuan: • Jumlah peserta tepat 115 orang. • Pihak hotel mensyaratkan setiap kursi pada ruang yang disewa terisi, sehingga total kapasitas harus tepat 115 kursi. • Panitia memilih susunan ruang dengan biaya sewa paling rendah. Susunan ruang yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "2 ruang Cendana",
+        "B": "4 ruang Melati dan 1 ruang Anggrek",
+        "C": "2 ruang Anggrek dan 1 ruang Cendana",
+        "D": "1 ruang Melati, 1 ruang Anggrek, dan 1 ruang Cendana",
+        "E": "1 ruang Melati dan 2 ruang Cendana"
+      },
+      "jawaban": "D",
+      "pembahasan": "2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: C gugur (lihat tabel).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Kantor kelurahan akan membeli kuota internet untuk satu bulan. Tersedia tiga pilihan paket kuota sebagai berikut.\nJenis Paket | Kuota | Harga\nPaket 15 GB | 15 GB | Rp75.000\nPaket 30 GB | 30 GB | Rp130.000\nPaket 50 GB | 50 GB | Rp220.000\nKetentuan: • Total kuota minimal 100 GB. • Total kuota harus kurang dari 120 GB karena batas perangkat. • Boleh membeli lebih dari satu paket dari setiap jenis. • Kantor memilih susunan paket dengan harga paling rendah. Susunan paket yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "2 paket 50 GB",
+        "B": "3 paket 30 GB",
+        "C": "4 paket 30 GB",
+        "D": "1 paket 15 GB dan 3 paket 30 GB",
+        "E": "2 paket 30 GB dan 1 paket 50 GB"
+      },
+      "jawaban": "A",
+      "pembahasan": "3) Hitung biaya pilihan yang lolos: A = 1.500.000 + 2 × 2.300.000 = Rp6.100.000; B = 3 × 2.300.000 = Rp6.900.000; D = 3 × 1.500.000 + 2.300.000 = Rp6.800.000; E = 2 × 900.000 + 2 × 2.300.000 = Rp6.400.000.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Dinas sosial akan mendistribusikan 520 paket sembako ke beberapa desa dalam satu kali pengiriman. Tersedia tiga jenis armada sebagai berikut.\nJenis Armada | Muatan | Biaya Sewa\nPikap | 60 paket | Rp380.000\nTruk engkel | 150 paket | Rp700.000\nTruk besar | 250 paket | Rp950.000\nKetentuan: • Pikap tersedia sebanyak yang dibutuhkan, truk engkel hanya tersedia 2 unit, dan truk besar hanya tersedia 1 unit. • Semua paket harus terangkut, muatan armada boleh berlebih. • Dinas memilih susunan armada dengan biaya sewa paling rendah. Susunan armada yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "1 pikap dan 2 truk besar",
+        "B": "2 pikap, 1 truk engkel, dan 1 truk besar",
+        "C": "9 pikap",
+        "D": "2 truk engkel dan 1 truk besar",
+        "E": "4 truk engkel"
+      },
+      "jawaban": "A",
+      "pembahasan": "4) Biaya terendah dari pilihan yang lolos adalah A, yaitu Rp6.100.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 30 + 2×50 = 130 | ✓ | Rp6.100.000\nB | 3×50 = 150 | ✓ | Rp6.900.000\nC | 15 + 2×50 = 115 | ✗ kapasitas kurang (115 < 130) | Rp5.500.000\nD | 3×30 + 50 = 140 | ✓ | Rp6.800.000\nE | 2×15 + 2×50 = 130 | ✓ | Rp6.400.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: C (Rp5.500.000) → A (Rp6.100.000) → E (Rp6.400.000) → D (Rp6.800.000) → B (Rp6.900.000). Cek syarat mulai dari yang termurah: C ✗ kapasitas kurang (115 < 130). A ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per orang: elf = = Rp60.000; bus sedang = = 900.000/15 1.500.000 30 Rp50.000; bus besar = = Rp46.000. Susunan A pas tanpa sisa kapasitas, jadi tidak 2.300.000 50 ada uang yang terbuang. Bedah jebakan. • Pilihan C (Rp5.500.000) lebih murah daripada jawaban, tetapi kapasitas kurang (115 < 130). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B hanya memakai bus besar yang paling murah per orang, tetapi totalnya Rp6.900.000 karena ada 20 kursi kosong yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp700.000 dan E selisih Rp300.000. Kesimpulan. Susunan paling hemat adalah 1 bus sedang dan 2 bus besar dengan biaya Rp6.100.000. Jawaban: A.\n2. Jawaban: D. 1 ruang Melati, 1 ruang Anggrek, dan 1 ruang Cendana Maksud soal. Kita mencari susunan ruang yang kapasitasnya pas 115 kursi, lalu memilih yang biayanya paling rendah. Kata kunci. “Setiap kursi harus terisi” dan “tepat 115” berarti kapasitas lebih dari 115 juga dilarang. Jadi syaratnya sama dengan 115, bukan minimal 115. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas = 115 kursi (tidak boleh lebih, tidak boleh kurang).\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A, C, dan E gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 4 × 600.000 + 1.000.000 = Rp3.400.000; D = 600.000 + 1.000.000 + 1.550.000 = Rp3.150.000.\n4) Biaya terendah dari pilihan yang lolos adalah D, yaitu Rp3.150.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 2×60 = 120 | ✗ kapasitas tidak tepat 115 | Rp3.100.000\nB | 4×20 + 35 = 115 | ✓ | Rp3.400.000\nC | 2×35 + 60 = 130 | ✗ kapasitas tidak tepat 115 | Rp3.550.000\nD | 20 + 35 + 60 = 115 | ✓ | Rp3.150.000\nE | 20 + 2×60 = 140 | ✗ kapasitas tidak tepat 115 | Rp3.700.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp3.100.000) → D (Rp3.150.000) → B (Rp3.400.000) → C (Rp3.550.000) → E (Rp3.700.000). Cek syarat mulai dari yang termurah: A ✗ kapasitas tidak tepat 115. D ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp3.100.000) lebih murah daripada jawaban, tetapi kapasitas tidak tepat 115. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B lolos syarat, tetapi lebih mahal: B selisih Rp250.000. Kesimpulan. Susunan paling hemat adalah 1 ruang Melati, 1 ruang Anggrek, dan 1 ruang Cendana dengan biaya Rp3.150.000. Jawaban: D.\n3. Jawaban: A. 2 paket 50 GB Maksud soal. Kita mencari susunan paket kuota yang kapasitasnya berada di antara 100 dan di bawah 120 GB, lalu memilih yang biayanya paling rendah. Kata kunci. Ada dua batas: “minimal 100 GB” (100 boleh) dan “kurang dari 120 GB” (120 sendiri tidak boleh). Jadi syaratnya 100 ≤ total < 120. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: 100 ≤ total kapasitas < 120 GB.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: B dan C gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = 2 × 220.000 = Rp440.000; D = 75.000 + 3 × 130.000 = Rp465.000; E = 2 × 130.000 + 220.000 = Rp480.000.\n4) Biaya terendah dari pilihan yang lolos adalah A, yaitu Rp440.000.\nPiliha n | Kapasitas | Cek syarat | Biaya\nA | 2×50 = 100 | ✓ | Rp440.0 00\nB | 3×30 = 90 | ✗ kapasitas kurang dari 100 | Rp390.0 00\nC | 4×30 = 120 | ✗ kapasitas 120, padahal harus kurang dari 120 | Rp520.0 00\nD | 15 + 3×30 = 105 | ✓ | Rp465.0 00\nE | 2×30 + 50 = 110 | ✓ | Rp480.0 00\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp390.000) → A (Rp440.000) → D (Rp465.000) → E (Rp480.000) → C (Rp520.000). Cek syarat mulai dari yang termurah: B ✗ kapasitas kurang dari 100. A ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan B (Rp390.000) lebih murah daripada jawaban, tetapi kapasitas kurang dari 100. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp25.000 dan E selisih Rp40.000. Kesimpulan. Susunan paling hemat adalah 2 paket 50 GB dengan biaya Rp440.000. Jawaban: A.\n4. Jawaban: D. 2 truk engkel dan 1 truk besar Maksud soal. Kita mencari susunan armada yang dapat memuat minimal 520 paket dengan biaya paling rendah. Kata kunci. “Hanya tersedia 2 unit” dan “hanya 1 unit” adalah batas jumlah, bukan batas muatan. “Boleh berlebih” berarti total muatan cukup minimal 520 paket. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 520 paket; truk engkel maksimal 2 unit dan truk besar maksimal 1 unit.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A dan E gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 2 × 380.000 + 700.000 + 950.000 = Rp2.410.000; C = 9 × 380.000 = Rp3.420.000; D = 2 × 700.000 + 950.000 = Rp2.350.000.\n4) Biaya terendah dari pilihan yang lolos adalah D, yaitu Rp2.350.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 60 + 2×250 = 560 | ✗ truk besar hanya 1 unit | Rp2.280.000\nB | 2×60 + 150 + 250 = 520 | ✓ | Rp2.410.000\nC | 9×60 = 540 | ✓ | Rp3.420.000\nD | 2×150 + 250 = 550 | ✓ | Rp2.350.000\nE | 4×150 = 600 | ✗ truk engkel hanya 2 unit | Rp2.800.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp2.280.000) → D (Rp2.350.000) → B (Rp2.410.000) → E (Rp2.800.000) → C (Rp3.420.000). Cek syarat mulai dari yang termurah: A ✗ truk besar hanya 1 unit. D ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp2.280.000) lebih murah daripada jawaban, tetapi truk besar hanya 1 unit. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan E melanggar batas stok: truk engkel hanya 2 unit. • Pilihan B dan C lolos syarat, tetapi lebih mahal: B selisih Rp60.000 dan C selisih Rp1.070.000. Kesimpulan. Susunan paling hemat adalah 2 truk engkel dan 1 truk besar dengan biaya Rp2.350.000. Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          22,
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah badan akan memberangkatkan 85 pegawai untuk kunjungan kerja. Tersedia tiga jenis kendaraan sebagai berikut.\nJenis Kendaraan | Kapasitas | Tarif Sewa\nMinibus | 15 orang | Rp450.000\nBus sedang | 35 orang | Rp1.300.000\nBus besar | 45 orang | Rp1.800.000\nKetentuan: • Semua pegawai harus mendapat tempat duduk. • Tarif sewa belum termasuk biaya sopir dan BBM sebesar Rp250.000 untuk setiap kendaraan. • Badan memilih susunan kendaraan dengan total pengeluaran paling rendah. Susunan kendaraan yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "6 minibus",
+        "B": "2 bus besar",
+        "C": "3 minibus dan 1 bus besar",
+        "D": "1 minibus dan 2 bus sedang",
+        "E": "1 bus sedang dan 1 bus besar"
+      },
+      "jawaban": "D",
+      "pembahasan": "1 minibus dan 2 bus sedang Maksud soal. Kita mencari susunan kendaraan yang dapat memuat minimal 85 orang dengan biaya paling rendah. Ingat, setiap kendaraan yang dipakai menambah biaya Rp250.000. Kata kunci. “Belum termasuk” dan “untuk setiap kendaraan” berarti tiap kendaraan yang dipakai menambah Rp250.000. Makin banyak kendaraan, makin besar tambahannya. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 85 orang.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: E gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = (6 × 450.000) + 6 × 250.000 = Rp4.200.000; B = (2 × 1.800.000) + 2 × 250.000 = Rp4.100.000; C = (3 × 450.000 + 1.800.000) + 4 × 250.000 = Rp4.150.000; D = (450.000 + 2 × 1.300.000) + 3 × 250.000 = Rp3.800.000.\n4) Biaya terendah dari pilihan yang lolos adalah D, yaitu Rp3.800.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 6×15 = 90 | ✓ | Rp4.200.000\nB | 2×45 = 90 | ✓ | Rp4.100.000\nC | 3×15 + 45 = 90 | ✓ | Rp4.150.000\nD | 15 + 2×35 = 85 | ✓ | Rp3.800.000\nE | 35 + 45 = 80 | ✗ kapasitas kurang (80 < 85) | Rp3.600.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: E (Rp3.600.000) → D (Rp3.800.000) → B (Rp4.100.000) → C (Rp4.150.000) → A (Rp4.200.000). Cek syarat mulai dari yang termurah: E ✗ kapasitas kurang (80 < 85). D ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan E (Rp3.600.000) lebih murah daripada jawaban, tetapi kapasitas kurang (80 < 85). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan A, B, dan C lolos syarat, tetapi lebih mahal: A selisih Rp400.000, B selisih Rp300.000, dan C selisih Rp350.000. • Kalau biaya sopir dan BBM lupa dihitung, pilihan 6 minibus tampak paling murah (Rp2.700.000). Setelah ditambah 6 × Rp250.000, totalnya naik menjadi Rp4.200.000. Kesimpulan. Susunan paling hemat adalah 1 minibus dan 2 bus sedang dengan biaya Rp3.800.000. Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia pelantikan pejabat akan menyewa kursi tambahan dari sebuah persewaan. Tersedia tiga paket sewa kursi sebagai berikut.\nJenis Paket | Isi | Harga Sewa\nPaket Kecil | 25 kursi | Rp200.000\nPaket Sedang | 40 kursi | Rp310.000\nPaket Besar | 100 kursi | Rp700.000\nKetentuan: • Kursi yang dibutuhkan minimal 230 buah. • Boleh menyewa lebih dari satu paket dari setiap jenis. • Panitia memilih susunan paket dengan biaya sewa paling rendah. Susunan paket yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "3 paket Besar",
+        "B": "1 paket Kecil dan 2 paket Besar",
+        "C": "1 paket Sedang dan 2 paket Besar",
+        "D": "6 paket Sedang",
+        "E": "2 paket Kecil dan 2 paket Besar"
+      },
+      "jawaban": "C",
+      "pembahasan": "1 paket Sedang dan 2 paket Besar Maksud soal. Kita mencari susunan paket kursi yang dapat memuat minimal 230 kursi dengan biaya paling rendah. Kata kunci. “Minimal 230 buah” berarti total kursi boleh 230 atau lebih, tetapi tidak boleh kurang dari 230. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 230 kursi.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: B gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = 3 × 700.000 = Rp2.100.000; C = 310.000 + 2 × 700.000 = Rp1.710.000; D = 6 × 310.000 = Rp1.860.000; E = 2 × 200.000 + 2 × 700.000 = Rp1.800.000.\n4) Biaya terendah dari pilihan yang lolos adalah C, yaitu Rp1.710.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 3×100 = 300 | ✓ | Rp2.100.000\nB | 25 + 2×100 = 225 | ✗ kapasitas kurang (225 < 230) | Rp1.600.000\nC | 40 + 2×100 = 240 | ✓ | Rp1.710.000\nD | 6×40 = 240 | ✓ | Rp1.860.000\nE | 2×25 + 2×100 = 250 | ✓ | Rp1.800.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp1.600.000) → C (Rp1.710.000) → E (Rp1.800.000) → D (Rp1.860.000) → A (Rp2.100.000). Cek syarat mulai dari yang termurah: B ✗ kapasitas kurang (225 < 230). C ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per kursi: paket Kecil = = Rp8.000; paket Sedang = = 200.000/25 310.000 40 Rp7.750; paket Besar = = Rp7.000. Susunan C hanya menyisakan 10 kursi kosong, 700.000 100 jadi hampir tidak ada uang yang terbuang untuk kapasitas yang tidak terpakai. Bedah jebakan. • Pilihan B (Rp1.600.000) lebih murah daripada jawaban, tetapi kapasitas kurang (225 < 230). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan A hanya memakai paket Besar yang paling murah per kursi, tetapi totalnya Rp2.100.000 karena ada 70 kursi kosong yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp150.000 dan E selisih Rp90.000. Kesimpulan. Susunan paling hemat adalah 1 paket Sedang dan 2 paket Besar dengan biaya Rp1.710.000. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia seleksi akan memesan nasi kotak untuk peserta dan pengawas. Sebuah katering menawarkan tiga paket berikut.\nJenis Paket | Isi | Harga per Paket\nPaket A | 10 kotak | Rp230.000\nPaket B | 25 kotak | Rp550.000\nPaket C | 40 kotak | Rp840.000\nKetentuan: • Panitia membutuhkan minimal 115 nasi kotak. • Boleh memesan lebih dari satu paket dari setiap jenis. • Panitia memilih susunan paket dengan harga paling rendah. Susunan paket yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "1 paket A, 1 paket B, dan 2 paket C",
+        "B": "3 paket C",
+        "C": "1 paket B dan 2 paket C",
+        "D": "3 paket B dan 1 paket C",
+        "E": "5 paket B"
+      },
+      "jawaban": "A",
+      "pembahasan": "1 paket A, 1 paket B, dan 2 paket C Maksud soal. Kita mencari susunan paket yang dapat memuat minimal 115 kotak dengan biaya paling rendah. Kata kunci. “Minimal 115” berarti total nasi kotak boleh 115 atau lebih, tetapi tidak boleh kurang. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 115 kotak.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: C gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = 230.000 + 550.000 + 2 × 840.000 = Rp2.460.000; B = 3 × 840.000 = Rp2.520.000; D = 3 × 550.000 + 840.000 = Rp2.490.000; E = 5 × 550.000 = Rp2.750.000.\n4) Biaya terendah dari pilihan yang lolos adalah A, yaitu Rp2.460.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 10 + 25 + 2×40 = 115 | ✓ | Rp2.460.000\nB | 3×40 = 120 | ✓ | Rp2.520.000\nC | 25 + 2×40 = 105 | ✗ kapasitas kurang (105 < 115) | Rp2.230.000\nD | 3×25 + 40 = 115 | ✓ | Rp2.490.000\nE | 5×25 = 125 | ✓ | Rp2.750.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: C (Rp2.230.000) → A (Rp2.460.000) → D (Rp2.490.000) → B (Rp2.520.000) → E (Rp2.750.000). Cek syarat mulai dari yang termurah: C ✗ kapasitas kurang (105 < 115). A ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per kotak: paket A = = Rp23.000; paket B = = 230.000/10 550.000 25 Rp22.000; paket C = = Rp21.000. Susunan A pas tanpa sisa kapasitas, jadi tidak ada 840.000 40 uang yang terbuang. Bedah jebakan. • Pilihan C (Rp2.230.000) lebih murah daripada jawaban, tetapi kapasitas kurang (105 < 115). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B hanya memakai paket C yang paling murah per kotak, tetapi totalnya Rp2.520.000 karena ada kelebihan 5 kotak yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp30.000 dan E selisih Rp290.000. Kesimpulan. Susunan paling hemat adalah 1 paket A, 1 paket B, dan 2 paket C dengan biaya Rp2.460.000. Jawaban: A.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia pameran pembangunan daerah akan menyewa genset. Tersedia tiga jenis genset sebagai berikut.\nJenis Genset | Daya | Biaya Sewa\nGenset kecil | 5 kVA | Rp400.000\nGenset sedang | 10 kVA | Rp700.000\nGenset besar | 20 kVA | Rp1.300.000\nKetentuan: • Total daya minimal 35 kVA. • Total daya harus kurang dari 45 kVA karena batas panel listrik. • Boleh menyewa lebih dari satu genset dari setiap jenis. • Panitia memilih susunan dengan biaya sewa paling rendah. Susunan genset yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "2 genset 20 kVA",
+        "B": "1 genset 10 kVA dan 1 genset 20 kVA",
+        "C": "1 genset 5 kVA dan 3 genset 10 kVA",
+        "D": "1 genset 5 kVA dan 2 genset 20 kVA",
+        "E": "1 genset 5 kVA, 1 genset 10 kVA, dan 1 genset 20 kVA"
+      },
+      "jawaban": "E",
+      "pembahasan": "1 genset 5 kVA, 1 genset 10 kVA, dan 1 genset 20 kVA Maksud soal. Kita mencari susunan genset yang kapasitasnya berada di antara 35 dan di bawah 45 kVA, lalu memilih yang biayanya paling rendah. Kata kunci. Ada dua batas: “minimal 35 kVA” (35 boleh) dan “kurang dari 45 kVA” (45 tidak boleh). Jadi syaratnya 35 ≤ total < 45. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: 35 ≤ total kapasitas < 45 kVA.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: B dan D gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = 2 × 1.300.000 = Rp2.600.000; C = 400.000 + 3 × 700.000 = Rp2.500.000; E = 400.000 + 700.000 + 1.300.000 = Rp2.400.000.\n4) Biaya terendah dari pilihan yang lolos adalah E, yaitu Rp2.400.000.\nPiliha n | Kapasitas | Cek syarat | Biaya\nA | 2×20 = 40 | ✓ | Rp2.600.0 00\nB | 10 + 20 = 30 | ✗ kapasitas kurang dari 35 | Rp2.000.0 00\nC | 5 + 3×10 = 35 | ✓ | Rp2.500.0 00\nD | 5 + 2×20 = 45 | ✗ kapasitas 45, padahal harus kurang dari 45 | Rp3.000.0 00\nE | 5 + 10 + 20 = 35 | ✓ | Rp2.400.0 00\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp2.000.000) → E (Rp2.400.000) → C (Rp2.500.000) → A (Rp2.600.000) → D (Rp3.000.000). Cek syarat mulai dari yang termurah: B ✗ kapasitas kurang dari 35. E ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya: genset besar paling murah per kVA (Rp65.000), tetapi 2 genset besar memberi 40 kVA, kelebihan 5 kVA yang ikut dibayar. Susunan 20 + 10 + 5 pas di 35 kVA tanpa kelebihan, sehingga lebih murah Rp200.000. Bedah jebakan. • Pilihan B (Rp2.000.000) lebih murah daripada jawaban, tetapi kapasitas kurang dari 35. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan A hanya memakai genset 20 kVA yang paling murah per kVA, tetapi totalnya Rp2.600.000 karena ada kelebihan 5 kVA yang ikut dibayar. • Pilihan C lolos syarat, tetapi lebih mahal: C selisih Rp100.000. Kesimpulan. Susunan paling hemat adalah 1 genset 5 kVA, 1 genset 10 kVA, dan 1 genset 20 kVA dengan biaya Rp2.400.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia ujian akan menyewa ruang untuk 210 peserta. Tersedia tiga jenis ruang sebagai berikut.\nJenis Ruang | Kapasitas | Biaya Sewa\nRuang A | 30 kursi | Rp750.000\nRuang B | 50 kursi | Rp1.150.000\nRuang C | 80 kursi | Rp1.900.000\nKetentuan: • Semua peserta harus mendapat kursi, kursi kosong diperbolehkan. • Setiap ruang yang dipakai membutuhkan satu pengawas dengan honor Rp200.000. • Panitia memilih susunan ruang dengan total pengeluaran paling rendah. Susunan ruang yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "7 ruang A",
+        "B": "1 ruang A dan 2 ruang C",
+        "C": "3 ruang B dan 1 ruang C",
+        "D": "3 ruang C",
+        "E": "1 ruang B dan 2 ruang C"
+      },
+      "jawaban": "E",
+      "pembahasan": "1 ruang B dan 2 ruang C Maksud soal. Kita mencari susunan ruang yang dapat memuat minimal 210 kursi dengan biaya paling rendah. Ingat, setiap ruang yang dipakai menambah biaya Rp200.000. Kata kunci. “Setiap ruang membutuhkan satu pengawas” berarti biaya per ruang = sewa + Rp200.000. Makin banyak ruang, makin besar honor pengawas. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 210 kursi.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: B gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = (7 × 750.000) + 7 × 200.000 = Rp6.650.000; C = (3 × 1.150.000 + 1.900.000) + 4 × 200.000 = Rp6.150.000; D = (3 × 1.900.000) + 3 × 200.000 = Rp6.300.000; E = (1.150.000 + 2 × 1.900.000) + 3 × 200.000 = Rp5.550.000.\n4) Biaya terendah dari pilihan yang lolos adalah E, yaitu Rp5.550.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 7×30 = 210 | ✓ | Rp6.650.000\nB | 30 + 2×80 = 190 | ✗ kapasitas kurang (190 < 210) | Rp5.150.000\nC | 3×50 + 80 = 230 | ✓ | Rp6.150.000\nD | 3×80 = 240 | ✓ | Rp6.300.000\nE | 50 + 2×80 = 210 | ✓ | Rp5.550.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp5.150.000) → E (Rp5.550.000) → C (Rp6.150.000) → D (Rp6.300.000) → A (Rp6.650.000). Cek syarat mulai dari yang termurah: B ✗ kapasitas kurang (190 < 210). E ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan B (Rp5.150.000) lebih murah daripada jawaban, tetapi kapasitas kurang (190 < 210). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan D hanya memakai ruang C yang paling murah per kursi, tetapi totalnya Rp6.300.000 karena ada 30 kursi kosong yang ikut dibayar. • Pilihan A dan C lolos syarat, tetapi lebih mahal: A selisih Rp1.100.000 dan C selisih Rp600.000. Kesimpulan. Susunan paling hemat adalah 1 ruang B dan 2 ruang C dengan biaya Rp5.550.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia jalan sehat Hari Pahlawan membutuhkan minimal 150 botol air mineral. Toko grosir menjual air mineral dalam tiga ukuran dus berikut.\nUkuran Dus | Isi | Harga\nDus kecil | 12 botol | Rp26.000\nDus sedang | 24 botol | Rp50.000\nDus besar | 48 botol | Rp96.000\nKetentuan: • Air mineral yang dibeli minimal 150 botol; kelebihan botol diperbolehkan. • Setiap ukuran dus boleh dibeli lebih dari satu. • Panitia memilih susunan dus dengan harga paling rendah. Susunan dus yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "3 dus besar",
+        "B": "1 dus kecil dan 3 dus besar",
+        "C": "4 dus besar",
+        "D": "1 dus kecil, 2 dus sedang, dan 2 dus besar",
+        "E": "3 dus kecil, 1 dus sedang, dan 2 dus besar"
+      },
+      "jawaban": "B",
+      "pembahasan": "1 dus kecil dan 3 dus besar Maksud soal. Kita mencari susunan dus yang dapat memuat minimal 150 botol dengan biaya paling rendah. Kata kunci. “Minimal 150 botol” berarti total isi ≥ 150. “Kelebihan diperbolehkan” berarti 156 atau 168 botol pun sah. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total isi ≥ 150 botol.\n2) Hitung isi tiap pilihan, lalu coret yang tidak memenuhi syarat: A gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 26.000 + 3 × 96.000 = Rp314.000; C = 4 × 96.000 = Rp384.000; D = 26.000 + 2 × 50.000 + 2 × 96.000 = Rp318.000; E = 3 × 26.000 + 50.000 + 2 × 96.000 = Rp320.000.\n4) Biaya terendah dari pilihan yang lolos adalah B, yaitu Rp314.000.\nPilihan | Isi | Cek syarat | Biaya\nA | 3×48 = 144 | ✗ isi kurang (144 < 150) | Rp288.000\nB | 12 + 3×48 = 156 | ✓ | Rp314.000\nC | 4×48 = 192 | ✓ | Rp384.000\nD | 12 + 2×24 + 2×48 = 156 | ✓ | Rp318.000\nE | 3×12 + 24 + 2×48 = 156 | ✓ | Rp320.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp288.000) → B (Rp314.000) → D (Rp318.000) → E (Rp320.000) → C (Rp384.000). Cek syarat mulai dari yang termurah: A ✗ isi kurang (144 < 150). B ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp288.000) lebih murah daripada jawaban, tetapi isi kurang (144 < 150). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan C hanya memakai dus besar yang paling murah per botol, tetapi totalnya Rp384.000 karena ada kelebihan 42 botol yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp4.000 dan E selisih Rp6.000. Kesimpulan. Susunan paling hemat adalah 1 dus kecil dan 3 dus besar dengan biaya Rp314.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia studi tiru akan menyewa kamar guest house untuk tepat 26 peserta. Tersedia tiga tipe kamar sebagai berikut.\nTipe Kamar | Kapasitas | Tarif per Malam\nKamar tipe 2 | 2 orang | Rp310.000\nKamar tipe 3 | 3 orang | Rp420.000\nKamar tipe 4 | 4 orang | Rp540.000\nKetentuan: • Jumlah peserta tepat 26 orang. • Setiap tempat tidur pada kamar yang disewa harus terisi. • Panitia memilih susunan kamar dengan tarif paling rendah. Susunan kamar yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "3 kamar tipe 3 dan 4 kamar tipe 4",
+        "B": "1 kamar tipe 2 dan 6 kamar tipe 4",
+        "C": "2 kamar tipe 3 dan 5 kamar tipe 4",
+        "D": "6 kamar tipe 3 dan 2 kamar tipe 4",
+        "E": "1 kamar tipe 2, 4 kamar tipe 3, dan 3 kamar tipe 4"
+      },
+      "jawaban": "C",
+      "pembahasan": "2 kamar tipe 3 dan 5 kamar tipe 4 Maksud soal. Kita mencari susunan kamar yang kapasitasnya pas 26 orang, lalu memilih yang biayanya paling rendah. Kata kunci. “Setiap tempat tidur harus terisi” berarti total kapasitas harus tepat 26, tidak boleh lebih. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas = 26 orang (tidak boleh lebih, tidak boleh kurang).\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 310.000 + 6 × 540.000 = Rp3.550.000; C = 2 × 420.000 + 5 × 540.000 = Rp3.540.000; D = 6 × 420.000 + 2 × 540.000 = Rp3.600.000; E = 310.000 + 4 × 420.000 + 3 × 540.000 = Rp3.610.000.\n4) Biaya terendah dari pilihan yang lolos adalah C, yaitu Rp3.540.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 3×3 + 4×4 = 25 | ✗ kapasitas tidak tepat 26 | Rp3.420.000\nB | 2 + 6×4 = 26 | ✓ | Rp3.550.000\nC | 2×3 + 5×4 = 26 | ✓ | Rp3.540.000\nD | 6×3 + 2×4 = 26 | ✓ | Rp3.600.000\nE | 2 + 4×3 + 3×4 = 26 | ✓ | Rp3.610.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp3.420.000) → C (Rp3.540.000) → B (Rp3.550.000) → D (Rp3.600.000) → E (Rp3.610.000). Cek syarat mulai dari yang termurah: A ✗ kapasitas tidak tepat 26. C ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per orang: kamar tipe 2 = = Rp155.000; kamar tipe 3 = 310.000 2 420.000 3 = Rp140.000; kamar tipe 4 = = Rp135.000. 540.000 4 Bedah jebakan. • Pilihan A (Rp3.420.000) lebih murah daripada jawaban, tetapi kapasitas tidak tepat 26. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B, D, dan E lolos syarat, tetapi lebih mahal: B selisih Rp10.000, D selisih Rp60.000, dan E selisih Rp70.000. Kesimpulan. Susunan paling hemat adalah 2 kamar tipe 3 dan 5 kamar tipe 4 dengan biaya Rp3.540.000. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia kemah bakti pramuka akan menyewa tenda untuk peserta. Tersedia tiga jenis tenda sebagai berikut.\nJenis Tenda | Kapasitas | Harga Sewa\nTenda kecil | 4 orang | Rp120.000\nTenda sedang | 6 orang | Rp165.000\nTenda besar | 10 orang | Rp260.000\nKetentuan: • Total kapasitas minimal 66 orang. • Total kapasitas harus kurang dari 75 orang karena lahan terbatas. • Boleh menyewa lebih dari satu tenda dari setiap jenis. • Panitia memilih susunan dengan biaya paling rendah. Susunan tenda yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "1 tenda kecil dan 6 tenda besar",
+        "B": "1 tenda kecil, 2 tenda sedang, dan 5 tenda besar",
+        "C": "6 tenda sedang dan 3 tenda besar",
+        "D": "1 tenda sedang dan 6 tenda besar",
+        "E": "2 tenda kecil, 3 tenda sedang, dan 4 tenda besar"
+      },
+      "jawaban": "D",
+      "pembahasan": "1 tenda sedang dan 6 tenda besar Maksud soal. Kita mencari susunan tenda yang kapasitasnya berada di antara 66 dan di bawah 75 orang, lalu memilih yang biayanya paling rendah. Kata kunci. Dua batas sekaligus: “minimal 66” (66 boleh) dan “kurang dari 75” (75 tidak boleh). Jadi 66 ≤ total < 75. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: 66 ≤ total kapasitas < 75 orang.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 120.000 + 2 × 165.000 + 5 × 260.000 = Rp1.750.000; C = 6 × 165.000 + 3 × 260.000 = Rp1.770.000; D = 165.000 + 6 × 260.000 = Rp1.725.000; E = 2 × 120.000 + 3 × 165.000 + 4 × 260.000 = Rp1.775.000.\n4) Biaya terendah dari pilihan yang lolos adalah D, yaitu Rp1.725.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 4 + 6×10 = 64 | ✗ kapasitas kurang dari 66 | Rp1.680.000\nB | 4 + 2×6 + 5×10 = 66 | ✓ | Rp1.750.000\nC | 6×6 + 3×10 = 66 | ✓ | Rp1.770.000\nD | 6 + 6×10 = 66 | ✓ | Rp1.725.000\nE | 2×4 + 3×6 + 4×10 = 66 | ✓ | Rp1.775.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp1.680.000) → D (Rp1.725.000) → B (Rp1.750.000) → C (Rp1.770.000) → E (Rp1.775.000). Cek syarat mulai dari yang termurah: A ✗ kapasitas kurang dari 66. D ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per orang: tenda kecil = = Rp30.000; tenda sedang = 120.000 4 165.000 6 = Rp27.500; tenda besar = = Rp26.000. 260.000 10 Bedah jebakan. • Pilihan A (Rp1.680.000) lebih murah daripada jawaban, tetapi kapasitas kurang dari 66. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B, C, dan E lolos syarat, tetapi lebih mahal: B selisih Rp25.000, C selisih Rp45.000, dan E selisih Rp50.000. Kesimpulan. Susunan paling hemat adalah 1 tenda sedang dan 6 tenda besar dengan biaya Rp1.725.000. Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Bagian umum sebuah kementerian harus mengirim 1.000 kursi lipat ke lokasi upacara dalam satu kali angkut. Tersedia tiga jenis kendaraan sebagai berikut.\nKendaraan | Muatan | Biaya Sewa | Unit Tersedia\nPikap | 120 kursi | Rp400.000 | tidak terbatas\nTruk engkel | 300 kursi | Rp850.000 | 2 unit\nTruk besar | 500 kursi | Rp1.300.000 | 1 unit\nKetentuan: • Truk engkel hanya tersedia 2 unit dan truk besar hanya 1 unit; pikap tersedia sesuai kebutuhan. • Semua kursi harus terangkut, muatan boleh berlebih. • Bagian umum memilih susunan dengan biaya sewa paling rendah. Susunan kendaraan yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "4 pikap dan 1 truk besar",
+        "B": "2 truk besar",
+        "C": "2 truk engkel dan 1 truk besar",
+        "D": "6 pikap dan 1 truk engkel",
+        "E": "2 pikap, 1 truk engkel, dan 1 truk besar"
+      },
+      "jawaban": "E",
+      "pembahasan": "2 pikap, 1 truk engkel, dan 1 truk besar Maksud soal. Kita mencari susunan kendaraan yang dapat memuat minimal 1.000 kursi dengan biaya paling rendah. Kata kunci. “Hanya tersedia” adalah batas jumlah unit. “Muatan boleh berlebih” berarti total muatan cukup ≥ 1.000 kursi. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total muatan ≥ 1.000 kursi; truk engkel maksimal 2 unit dan truk besar maksimal 1 unit.\n2) Hitung muatan tiap pilihan, lalu coret yang tidak memenuhi syarat: A dan B gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: C = 2 × 850.000 + 1.300.000 = Rp3.000.000; D = 6 × 400.000 + 850.000 = Rp3.250.000; E = 2 × 400.000 + 850.000 + 1.300.000 = Rp2.950.000.\n4) Biaya terendah dari pilihan yang lolos adalah E, yaitu Rp2.950.000.\nPiliha n | Muatan | Cek syarat | Biaya\nA | 4×120 + 500 = 980 | ✗ muatan kurang (980 < 1.000) | Rp2.900.00 0\nB | 2×500 = 1.000 | ✗ truk besar hanya 1 unit | Rp2.600.00 0\nC | 2×300 + 500 = 1.100 | ✓ | Rp3.000.00 0\nD | 6×120 + 300 = 1.020 | ✓ | Rp3.250.00 0\nE | 2×120 + 300 + 500 = 1.040 | ✓ | Rp2.950.00 0\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp2.600.000) → A (Rp2.900.000) → E (Rp2.950.000) → C (Rp3.000.000) → D (Rp3.250.000). Cek syarat mulai dari yang termurah: B ✗ truk besar hanya 1 unit. A ✗ muatan kurang (980 < 1.000). E ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp2.900.000) lebih murah daripada jawaban, tetapi muatan kurang (980 < 1.000). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B (Rp2.600.000) lebih murah daripada jawaban, tetapi truk besar hanya 1 unit. Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan C dan D lolos syarat, tetapi lebih mahal: C selisih Rp50.000 dan D selisih Rp300.000. Kesimpulan. Susunan paling hemat adalah 2 pikap, 1 truk engkel, dan 1 truk besar dengan biaya Rp2.950.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Bagian rumah tangga akan mengecat ulang gedung kantor dan membutuhkan minimal 47 liter cat. Cat dijual dalam tiga ukuran kemasan berikut.\nKemasan | Isi | Harga\nKaleng | 1 liter | Rp45.000\nGalon | 5 liter | Rp200.000\nPail | 20 liter | Rp760.000\nKetentuan: • Cat yang dibeli minimal 47 liter dan boleh lebih. • Setiap kemasan boleh dibeli lebih dari satu. Susunan kemasan cat yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "2 kaleng 1 L, 1 galon 5 L, dan 2 pail 20 L",
+        "B": "1 kaleng 1 L, 1 galon 5 L, dan 2 pail 20 L",
+        "C": "3 pail 20 L",
+        "D": "7 kaleng 1 L dan 2 pail 20 L",
+        "E": "2 kaleng 1 L, 5 galon 5 L, dan 1 pail 20 L"
+      },
+      "jawaban": "A",
+      "pembahasan": "2 kaleng 1 L, 1 galon 5 L, dan 2 pail 20 L Maksud soal. Kita mencari susunan kemasan yang dapat memuat minimal 47 liter dengan biaya paling rendah. Kata kunci. “Minimal 47 liter” berarti total isi ≥ 47 liter; sisa cat diperbolehkan tetapi tetap dibayar. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total isi ≥ 47 liter.\n2) Hitung isi tiap pilihan, lalu coret yang tidak memenuhi syarat: B gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: A = 2 × 45.000 + 200.000 + 2 × 760.000 = Rp1.810.000; C = 3 × 760.000 = Rp2.280.000; D = 7 × 45.000 + 2 × 760.000 = Rp1.835.000; E = 2 × 45.000 + 5 × 200.000 + 760.000 = Rp1.850.000.\n4) Biaya terendah dari pilihan yang lolos adalah A, yaitu Rp1.810.000.\nPilihan | Isi | Cek syarat | Biaya\nA | 2×1 + 5 + 2×20 = 47 | ✓ | Rp1.810.000\nB | 1 + 5 + 2×20 = 46 | ✗ isi kurang (46 < 47) | Rp1.765.000\nC | 3×20 = 60 | ✓ | Rp2.280.000\nD | 7×1 + 2×20 = 47 | ✓ | Rp1.835.000\nE | 2×1 + 5×5 + 20 = 47 | ✓ | Rp1.850.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: B (Rp1.765.000) → A (Rp1.810.000) → D (Rp1.835.000) → E (Rp1.850.000) → C (Rp2.280.000). Cek syarat mulai dari yang termurah: B ✗ isi kurang (46 < 47). A ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya, harga per liter: kaleng 1 L = = Rp45.000; galon 5 L = = 45.000/1 200.000 5 Rp40.000; pail 20 L = = Rp38.000. Susunan A pas tanpa sisa kapasitas, jadi tidak ada 760.000 20 uang yang terbuang. Bedah jebakan. • Pilihan B (Rp1.765.000) lebih murah daripada jawaban, tetapi isi kurang (46 < 47). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan C hanya memakai pail 20 L yang paling murah per liter, tetapi totalnya Rp2.280.000 karena ada kelebihan 13 liter yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp25.000 dan E selisih Rp40.000. Kesimpulan. Susunan paling hemat adalah 2 kaleng 1 L, 1 galon 5 L, dan 2 pail 20 L dengan biaya Rp1.810.000. Jawaban: A.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Dinas pariwisata mengadakan susur sungai untuk 75 peserta sekaligus. Tersedia tiga jenis perahu sebagai berikut.\nJenis Perahu | Kapasitas | Tarif Sewa\nPerahu kecil | 8 orang | Rp250.000\nPerahu sedang | 15 orang | Rp420.000\nPerahu besar | 25 orang | Rp650.000\nKetentuan: • Setiap perahu wajib didampingi satu pemandu dengan honor Rp100.000. • Semua peserta harus mendapat tempat. • Dinas memilih susunan dengan total pengeluaran paling rendah. Susunan perahu yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "2 perahu kecil dan 2 perahu besar",
+        "B": "3 perahu besar",
+        "C": "2 perahu sedang dan 2 perahu besar",
+        "D": "5 perahu sedang",
+        "E": "1 perahu kecil dan 3 perahu besar"
+      },
+      "jawaban": "B",
+      "pembahasan": "3 perahu besar Maksud soal. Kita mencari susunan perahu yang dapat memuat minimal 75 orang dengan biaya paling rendah. Ingat, setiap perahu yang dipakai menambah biaya Rp100.000. Kata kunci. “Setiap perahu wajib didampingi pemandu” berarti biaya per perahu = sewa + Rp100.000. Makin banyak perahu, makin besar honor pemandu. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total kapasitas ≥ 75 orang.\n2) Hitung kapasitas tiap pilihan, lalu coret yang tidak memenuhi syarat: A gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = (3 × 650.000) + 3 × 100.000 = Rp2.250.000; C = (2 × 420.000 + 2 × 650.000) + 4 × 100.000 = Rp2.540.000; D = (5 × 420.000) + 5 × 100.000 = Rp2.600.000; E = (250.000 + 3 × 650.000) + 4 × 100.000 = Rp2.600.000.\n4) Biaya terendah dari pilihan yang lolos adalah B, yaitu Rp2.250.000.\nPilihan | Kapasitas | Cek syarat | Biaya\nA | 2×8 + 2×25 = 66 | ✗ kapasitas kurang (66 < 75) | Rp2.200.000\nB | 3×25 = 75 | ✓ | Rp2.250.000\nC | 2×15 + 2×25 = 80 | ✓ | Rp2.540.000\nPilihan | Kapasitas | Cek syarat | Biaya\nD | 5×15 = 75 | ✓ | Rp2.600.000\nE | 8 + 3×25 = 83 | ✓ | Rp2.600.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp2.200.000) → B (Rp2.250.000) → C (Rp2.540.000) → D (Rp2.600.000) → E (Rp2.600.000). Cek syarat mulai dari yang termurah: A ✗ kapasitas kurang (66 < 75). B ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Bedah jebakan. • Pilihan A (Rp2.200.000) lebih murah daripada jawaban, tetapi kapasitas kurang (66 < 75). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan C, D, dan E lolos syarat, tetapi lebih mahal: C selisih Rp290.000, D selisih Rp350.000, dan E selisih Rp350.000. Kesimpulan. Susunan paling hemat adalah 3 perahu besar dengan biaya Rp2.250.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Bagian umum sebuah kantor memiliki anggaran Rp300.000 untuk membeli map dokumen. Sebuah toko menjual map dalam tiga pilihan paket sebagai berikut.\nJenis Paket | Isi | Harga per Paket\nPaket A | 6 map | Rp27.000\nPaket B | 10 map | Rp42.000\nPaket C | 16 map | Rp64.000\nKetentuan: • Pembelian harus dalam bentuk paket utuh. • Total harga tidak boleh melebihi anggaran. • Bagian umum ingin memperoleh map sebanyak mungkin. Susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "1 paket B dan 4 paket C",
+        "B": "5 paket C",
+        "C": "7 paket B",
+        "D": "1 paket A dan 4 paket C",
+        "E": "4 paket A dan 3 paket C"
+      },
+      "jawaban": "A",
+      "pembahasan": "1 paket B dan 4 paket C Maksud soal. Dengan uang paling banyak Rp300.000, kita harus membeli paket utuh sehingga jumlah map yang didapat paling banyak. Kata kunci. “Tidak boleh melebihi anggaran” berarti total harga ≤ Rp300.000 (pas Rp300.000 boleh). “Sebanyak mungkin” berarti yang dibandingkan adalah jumlah map, bukan harganya. Langkah lengkap.\n1) Syarat hitung: total harga ≤ Rp300.000. Tujuannya: jumlah map sebanyak mungkin.\n2) Hitung jumlah barang dan total harga tiap pilihan (lihat tabel).\n3) Coret pilihan yang melanggar syarat: B.\n4) Dari pilihan yang lolos, jumlah terbanyak adalah A dengan 74 map.\nPilihan | Jumlah map | Total harga | Cek syarat\nA | 10 + 4×16 = 74 | Rp298.000 | ✓\nB | 5×16 = 80 | Rp320.000 | ✗ melebihi anggaran\nC | 7×10 = 70 | Rp294.000 | ✓\nD | 6 + 4×16 = 70 | Rp283.000 | ✓\nE | 4×6 + 3×16 = 72 | Rp300.000 | ✓\nCara cepat (nalar). Urutkan pilihan dari jumlah map terbanyak: B (80) → A (74) → E (72) → C (70) → D (70). Cek syarat dari yang terbanyak: B ✗ melebihi anggaran. A ✓ → berhenti. Logika di baliknya, harga per map: paket A = = Rp4.500; paket B = = Rp4.200; 27.000 6 42.000 10 paket C = = Rp4.000. Paket C paling murah per map, jadi semakin banyak paket C yang 64.000 16 dibeli, semakin banyak map yang didapat dari uang yang sama, selama sisa anggaran tidak terbuang. Bedah jebakan. • Pilihan B memberi 80 map (lebih banyak), tetapi melebihi anggaran (Rp320.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan C, D, dan E sesuai anggaran, tetapi hasilnya lebih sedikit: C hanya 70 map, D hanya 70 map, dan E hanya 72 map. Kesimpulan. Susunan yang tepat adalah 1 paket B dan 4 paket C (74 map, Rp298.000). Jawaban: A.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia peringatan hari jadi kota memiliki anggaran Rp900.000 untuk membeli kaos. Toko menjual kaos dalam tiga pilihan paket berikut.\nJenis Paket | Isi | Harga per Paket\nPaket A | 3 kaos | Rp126.000\nPaket B | 5 kaos | Rp205.000\nPaket C | 8 kaos | Rp320.000\nKetentuan: • Pembelian harus dalam bentuk paket utuh. • Total harga tidak boleh melebihi anggaran. • Panitia ingin memperoleh kaos sebanyak mungkin. Susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "2 paket A dan 2 paket C",
+        "B": "3 paket B dan 1 paket C",
+        "C": "1 paket B dan 2 paket C",
+        "D": "1 paket A dan 4 paket B",
+        "E": "7 paket A"
+      },
+      "jawaban": "A",
+      "pembahasan": "2 paket A dan 2 paket C Maksud soal. Dengan uang paling banyak Rp900.000, kita harus membeli paket utuh sehingga jumlah kaos paling banyak. Kata kunci. “Tidak boleh melebihi anggaran” berarti total ≤ Rp900.000. Yang dikejar adalah jumlah kaos. Langkah lengkap.\n1) Syarat hitung: total harga ≤ Rp900.000. Tujuannya: jumlah kaos sebanyak mungkin.\n2) Hitung jumlah barang dan total harga tiap pilihan (lihat tabel).\n3) Coret pilihan yang melanggar syarat: B dan D.\n4) Dari pilihan yang lolos, jumlah terbanyak adalah A dengan 22 kaos.\nPilihan | Jumlah kaos | Total harga | Cek syarat\nA | 2×3 + 2×8 = 22 | Rp892.000 | ✓\nB | 3×5 + 8 = 23 | Rp935.000 | ✗ melebihi anggaran\nC | 5 + 2×8 = 21 | Rp845.000 | ✓\nD | 3 + 4×5 = 23 | Rp946.000 | ✗ melebihi anggaran\nE | 7×3 = 21 | Rp882.000 | ✓\nCara cepat (nalar). Urutkan pilihan dari jumlah kaos terbanyak: B (23) → D (23) → A (22) → C (21) → E (21). Cek syarat dari yang terbanyak: B ✗ melebihi anggaran. D ✗ melebihi anggaran. A ✓ → berhenti. Logika di baliknya, harga per kaos: paket A = = Rp42.000; paket B = = 126.000/3 205.000 5 Rp41.000; paket C = = Rp40.000. Paket C paling murah per kaos, jadi semakin banyak 320.000 8 paket C yang dibeli, semakin banyak kaos yang didapat dari uang yang sama, selama sisa anggaran tidak terbuang. Bedah jebakan. • Pilihan B memberi 23 kaos (lebih banyak), tetapi melebihi anggaran (Rp935.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan D memberi 23 kaos (lebih banyak), tetapi melebihi anggaran (Rp946.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan C dan E sesuai anggaran, tetapi hasilnya lebih sedikit: C hanya 21 kaos dan E hanya 21 kaos. • Cara “isi paket termurah per kaos sebanyak mungkin” (2 paket C) lalu sisa Rp260.000 dibelikan 1 paket B hanya menghasilkan 21 kaos. Sisa yang sama lebih baik dibelikan 2 paket A (Rp252.000) untuk 6 kaos, sehingga total 22 kaos. Kesimpulan. Susunan yang tepat adalah 2 paket A dan 2 paket C (22 kaos, Rp892.000). Jawaban: A.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Dinas lingkungan hidup memiliki anggaran Rp600.000 untuk membeli bibit pohon. Harga per bibit adalah sebagai berikut.\nJenis Bibit | Harga per Bibit\nMangga | Rp35.000\nJambu | Rp25.000\nSengon | Rp15.000\nKetentuan: • Setiap jenis bibit harus dibeli minimal 3 batang. • Total biaya tidak boleh melebihi anggaran. • Dinas ingin memperoleh bibit sebanyak mungkin. Susunan bibit yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "3 bibit mangga, 3 bibit jambu, dan 28 bibit sengon",
+        "B": "40 bibit sengon",
+        "C": "35 bibit sengon",
+        "D": "3 bibit mangga, 3 bibit jambu, dan 27 bibit sengon",
+        "E": "3 bibit mangga, 4 bibit jambu, dan 26 bibit sengon"
+      },
+      "jawaban": "A",
+      "pembahasan": "3 bibit mangga, 3 bibit jambu, dan 28 bibit sengon Maksud soal. Kita mencari susunan bibit dengan jumlah terbanyak, dengan syarat setiap jenis dibeli minimal 3 batang. Kata kunci. “Minimal 3 batang setiap jenis” wajib dipenuhi dulu. Sisa uang baru dipakai bebas, sebaiknya untuk bibit termurah. Langkah lengkap.\n1) Syarat hitung: total harga ≤ Rp600.000 dan setiap jenis minimal 3. Tujuannya: jumlah bibit sebanyak mungkin.\n2) Hitung jumlah barang dan total harga tiap pilihan (lihat tabel).\n3) Coret pilihan yang melanggar syarat: B dan C.\n4) Dari pilihan yang lolos, jumlah terbanyak adalah A dengan 34 bibit.\nPilihan | Jumlah bibit | Total harga | Cek syarat\nA | 3×1 + 3×1 + 28×1 = 34 | Rp600.000 | ✓\nB | 40×1 = 40 | Rp600.000 | ✗ bibit mangga kurang dari 3\nC | 35×1 = 35 | Rp525.000 | ✗ bibit mangga kurang dari 3\nD | 3×1 + 3×1 + 27×1 = 33 | Rp585.000 | ✓\nE | 3×1 + 4×1 + 26×1 = 33 | Rp595.000 | ✓\nCara cepat (nalar). Urutkan pilihan dari jumlah bibit terbanyak: B (40) → C (35) → A (34) → D (33) → E (33). Cek syarat dari yang terbanyak: B ✗ bibit mangga kurang dari 3. C ✗ bibit mangga kurang dari 3. A ✓ → berhenti. Logika di baliknya, harga per bibit: bibit mangga = = Rp35.000; bibit jambu = = 35.000/1 25.000 1 Rp25.000; bibit sengon = = Rp15.000. Bibit sengon paling murah per bibit, jadi semakin 15.000 1 banyak bibit sengon yang dibeli, semakin banyak bibit yang didapat dari uang yang sama, selama sisa anggaran tidak terbuang. Bayar kewajiban dulu: 3 × (35.000 + 25.000 + 15.000) = 225.000. Sisa 375.000 dihabiskan untuk sengon: = 25 bibit. Jadi 3 mangga, 3 jambu, 28 sengon = 34 bibit. 375.000 15.000 Bedah jebakan. • Pilihan B memberi 40 bibit (lebih banyak), tetapi bibit mangga kurang dari 3 (Rp600.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan C memberi 35 bibit (lebih banyak), tetapi bibit mangga kurang dari 3 (Rp525.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan D dan E sesuai anggaran, tetapi hasilnya lebih sedikit: D hanya 33 bibit dan E hanya 33 bibit. Kesimpulan. Susunan yang tepat adalah 3 bibit mangga, 3 bibit jambu, dan 28 bibit sengon (34 bibit, Rp600.000). Jawaban: A.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia rapat koordinasi memiliki anggaran Rp500.000 untuk membeli kue. Toko kue menjual tiga pilihan paket berikut.\nJenis Paket | Isi | Harga per Paket\nPaket A | 6 kue | Rp45.000\nPaket B | 10 kue | Rp70.000\nPaket C | 24 kue | Rp156.000\nKetentuan: • Pembelian harus berupa paket utuh. • Total biaya tidak boleh melebihi anggaran. • Panitia ingin memperoleh kue sebanyak mungkin. Susunan paket yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "1 paket A dan 3 paket C",
+        "B": "3 paket C",
+        "C": "1 paket A, 2 paket B, dan 2 paket C",
+        "D": "4 paket A dan 2 paket C",
+        "E": "2 paket A, 1 paket B, dan 2 paket C"
+      },
+      "jawaban": "C",
+      "pembahasan": "1 paket A, 2 paket B, dan 2 paket C Maksud soal. Dengan uang paling banyak Rp500.000, kita membeli paket utuh agar jumlah kue paling banyak. Kata kunci. “Tidak boleh melebihi anggaran” berarti total ≤ Rp500.000. Yang dibandingkan adalah jumlah kue. Langkah lengkap.\n1) Syarat hitung: total harga ≤ Rp500.000. Tujuannya: jumlah kue sebanyak mungkin.\n2) Hitung jumlah barang dan total harga tiap pilihan (lihat tabel).\n3) Coret pilihan yang melanggar syarat: A.\n4) Dari pilihan yang lolos, jumlah terbanyak adalah C dengan 74 kue.\nPilihan | Jumlah kue | Total harga | Cek syarat\nA | 6 + 3×24 = 78 | Rp513.000 | ✗ melebihi anggaran\nB | 3×24 = 72 | Rp468.000 | ✓\nPilihan | Jumlah kue | Total harga | Cek syarat\nC | 6 + 2×10 + 2×24 = 74 | Rp497.000 | ✓\nD | 4×6 + 2×24 = 72 | Rp492.000 | ✓\nE | 2×6 + 10 + 2×24 = 70 | Rp472.000 | ✓\nCara cepat (nalar). Urutkan pilihan dari jumlah kue terbanyak: A (78) → C (74) → B (72) → D (72) → E (70). Cek syarat dari yang terbanyak: A ✗ melebihi anggaran. C ✓ → berhenti. Logika di baliknya, harga per kue: paket A = = Rp7.500; paket B = = Rp7.000; 45.000 6 70.000 10 paket C = = Rp6.500. Paket C paling murah per kue, jadi semakin banyak paket C yang 156.000 24 dibeli, semakin banyak kue yang didapat dari uang yang sama, selama sisa anggaran tidak terbuang. Bedah jebakan. • Pilihan A memberi 78 kue (lebih banyak), tetapi melebihi anggaran (Rp513.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan B, D, dan E sesuai anggaran, tetapi hasilnya lebih sedikit: B hanya 72 kue, D hanya 72 kue, dan E hanya 70 kue. Kesimpulan. Susunan yang tepat adalah 1 paket A, 2 paket B, dan 2 paket C (74 kue, Rp497.000). Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia lomba kebersihan antarkantor memiliki anggaran Rp730.000 untuk membeli hadiah. Pilihan hadiah dan ketentuannya sebagai berikut.\nHadiah | Harga per Buah | Jumlah Minimal | Jumlah Maksimal\nBuku | Rp35.000 | 2 | 8\nSet pulpen | Rp20.000 | 3 | 10\nTumbler | Rp60.000 | 2 | tidak dibatasi\nKetentuan: • Set pulpen minimal 3 buah; buku dan tumbler minimal 2 buah. • Jumlah tiap hadiah tidak boleh melebihi jumlah maksimalnya. • Total biaya tidak boleh melebihi anggaran dan panitia ingin hadiah sebanyak mungkin. Susunan hadiah yang harus dibeli adalah ....",
+      "pilihan": {
+        "A": "9 buku, 11 set pulpen, dan 3 tumbler",
+        "B": "8 buku, 10 set pulpen, dan 3 tumbler",
+        "C": "7 buku, 10 set pulpen, dan 4 tumbler",
+        "D": "8 buku, 9 set pulpen, dan 4 tumbler",
+        "E": "8 buku, 10 set pulpen, dan 4 tumbler"
+      },
+      "jawaban": "E",
+      "pembahasan": "8 buku, 10 set pulpen, dan 4 tumbler Maksud soal. Kita mencari susunan hadiah dengan jumlah terbanyak, dengan memperhatikan batas minimal, batas maksimal, dan anggaran. Kata kunci. Ada batas bawah, batas atas, dan anggaran. Agar jumlah terbanyak, uang dihabiskan untuk hadiah termurah sampai batas atasnya, lalu pindah ke yang termurah berikutnya. Langkah lengkap.\n1) Syarat hitung: total harga ≤ Rp730.000 dan setiap jenis minimal 2; buku maksimal 8 dan set pulpen maksimal 10. Tujuannya: jumlah hadiah sebanyak mungkin.\n2) Hitung jumlah barang dan total harga tiap pilihan (lihat tabel).\n3) Coret pilihan yang melanggar syarat: A.\n4) Dari pilihan yang lolos, jumlah terbanyak adalah E dengan 22 hadiah.\nPilihan | Jumlah hadiah | Total harga | Cek syarat\nA | 9×1 + 11×1 + 3×1 = 23 | Rp715.000 | ✗ buku lebih dari 8\nB | 8×1 + 10×1 + 3×1 = 21 | Rp660.000 | ✓\nC | 7×1 + 10×1 + 4×1 = 21 | Rp685.000 | ✓\nD | 8×1 + 9×1 + 4×1 = 21 | Rp700.000 | ✓\nE | 8×1 + 10×1 + 4×1 = 22 | Rp720.000 | ✓\nCara cepat (nalar). Urutkan pilihan dari jumlah hadiah terbanyak: A (23) → E (22) → B (21) → C (21) → D (21). Cek syarat dari yang terbanyak: A ✗ buku lebih dari 8. E ✓ → berhenti. Logika di baliknya, harga per hadiah: buku = = Rp35.000; set pulpen = = 35.000/1 20.000 1 Rp20.000; tumbler = = Rp60.000. Set pulpen paling murah per hadiah, jadi semakin 60.000 1 banyak set pulpen yang dibeli, semakin banyak hadiah yang didapat dari uang yang sama, selama sisa anggaran tidak terbuang. Isi dari yang termurah: set pulpen penuh 10 (Rp200.000), buku penuh 8 (Rp280.000), sisanya untuk tumbler: 730.000 − 480.000 = 250.000 → 4 tumbler (Rp240.000). Total 22 hadiah. Bedah jebakan. • Pilihan A memberi 23 hadiah (lebih banyak), tetapi buku lebih dari 8 (Rp715.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan B, C, dan D sesuai anggaran, tetapi hasilnya lebih sedikit: B hanya 21 hadiah, C hanya 21 hadiah, dan D hanya 21 hadiah. Kesimpulan. Susunan yang tepat adalah 8 buku, 10 set pulpen, dan 4 tumbler (22 hadiah, Rp720.000). Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Panitia ziarah makam pahlawan memiliki anggaran Rp10.000.000 untuk menyewa kendaraan. Tersedia tiga jenis kendaraan sebagai berikut.\nKendaraan | Kapasitas | Tarif Sewa\nBus besar | 50 kursi | Rp2.600.000\nBus sedang | 30 kursi | Rp1.700.000\nElf | 14 kursi | Rp950.000\nKetentuan: • Total tarif sewa tidak boleh melebihi anggaran. • Panitia ingin mengangkut peserta sebanyak mungkin. Susunan kendaraan yang memberikan kursi terbanyak adalah ....",
+      "pilihan": {
+        "A": "2 bus besar dan 3 bus sedang",
+        "B": "3 bus besar dan 2 elf",
+        "C": "2 bus besar, 2 bus sedang, dan 1 elf",
+        "D": "3 bus besar dan 1 bus sedang",
+        "E": "2 bus besar, 1 bus sedang, dan 3 elf"
+      },
+      "jawaban": "D",
+      "pembahasan": "3 bus besar dan 1 bus sedang Maksud soal. Anggaran tetap, dan kita mencari susunan kendaraan dengan jumlah kursi terbanyak. Kata kunci. “Tidak boleh melebihi anggaran” berarti total tarif ≤ Rp10.000.000. Yang dikejar adalah jumlah kursi. Langkah lengkap.\n1) Syarat hitung: total harga ≤ Rp10.000.000. Tujuannya: jumlah kursi sebanyak mungkin.\n2) Hitung jumlah barang dan total harga tiap pilihan (lihat tabel).\n3) Coret pilihan yang melanggar syarat: A.\n4) Dari pilihan yang lolos, jumlah terbanyak adalah D dengan 180 kursi.\nPilihan | Jumlah kursi | Total harga | Cek syarat\nA | 2×50 + 3×30 = 190 | Rp10.300.000 | ✗ melebihi anggaran\nB | 3×50 + 2×14 = 178 | Rp9.700.000 | ✓\nC | 2×50 + 2×30 + 14 = 174 | Rp9.550.000 | ✓\nD | 3×50 + 30 = 180 | Rp9.500.000 | ✓\nE | 2×50 + 30 + 3×14 = 172 | Rp9.750.000 | ✓\nCara cepat (nalar). Urutkan pilihan dari jumlah kursi terbanyak: A (190) → D (180) → B (178) → C (174) → E (172). Cek syarat dari yang terbanyak: A ✗ melebihi anggaran. D ✓ → berhenti. Bedah jebakan. • Pilihan A memberi 190 kursi (lebih banyak), tetapi melebihi anggaran (Rp10.300.000). Jebakan bagi yang hanya melihat jumlah terbanyak. • Pilihan B, C, dan E sesuai anggaran, tetapi hasilnya lebih sedikit: B hanya 178 kursi, C hanya 174 kursi, dan E hanya 172 kursi. Kesimpulan. Susunan yang tepat adalah 3 bus besar dan 1 bus sedang (180 kursi, Rp9.500.000). Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan membeli 1 printer dan 1 scanner. Tiga toko menjual kedua barang dengan harga dan ongkos kirim berikut.\nToko | Printer | Scanne r | Ongkos Kirim per Pesanan\nToko P | Rp120.0 00 | Rp85.0 00 | Rp15.000\nToko Q | Rp135.0 00 | Rp62.0 00 | Rp15.000\nToko R | Rp128.0 00 | Rp75.0 00 | Rp20.000 (gratis jika belanja minimal Rp200.000)\nKetentuan: • Pegawai boleh membeli kedua barang di satu toko atau memisahnya ke dua toko berbeda. • Setiap toko yang dipakai mengenakan satu kali ongkos kirim untuk pesanan dari toko itu. • Pegawai memilih total pembayaran paling rendah. Cara pembelian yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "Kedua barang di Toko P",
+        "B": "Kedua barang di Toko Q",
+        "C": "Kedua barang di Toko R",
+        "D": "Printer di Toko P dan scanner di Toko Q",
+        "E": "Printer di Toko R dan scanner di Toko Q"
+      },
+      "jawaban": "C",
+      "pembahasan": "Kedua barang di Toko R Maksud soal. Kita menghitung total biaya lima cara belanja, termasuk cara memisah pesanan ke dua toko. Kata kunci. “Setiap toko yang dipakai mengenakan satu kali ongkos kirim” berarti belanja di dua toko membuat ongkir dibayar dua kali. Toko R gratis ongkir jika belanja ≥ Rp200.000. Langkah lengkap.\n1) Kedua barang di Toko P: 120.000 + 85.000 + 15.000 = Rp220.000.\n2) Kedua barang di Toko Q: 135.000 + 62.000 + 15.000 = Rp212.000.\n3) Kedua barang di Toko R: 128.000 + 75.000 = 203.000 ≥ 200.000, gratis ongkir → Rp203.000.\n4) Printer di P, scanner di Q: (120.000 + 15.000) + (62.000 + 15.000) = Rp212.000.\n5) Printer di R, scanner di Q: (128.000 + 20.000) + (62.000 + 15.000) = Rp225.000. Printer saja Rp128.000 < Rp200.000, jadi ongkir R tetap dibayar.\n6) Total terendah adalah kedua barang di Toko R, Rp203.000.\nCara belanja | Total\nSemua di P | Rp220.000\nSemua di Q | Rp212.000\nSemua di R | Rp203.000 ✓\nPrinter P + scanner Q | Rp212.000\nPrinter R + scanner Q | Rp225.000\nCara cepat (nalar). Memisah toko berarti ongkir dobel (minimal Rp30.000). Harga barang termurah (printer P + scanner Q) Rp182.000 + 30.000 = Rp212.000. Sementara Toko R bisa gratis ongkir karena belanjanya pas di atas Rp200.000, jadi cukup Rp203.000. Gratis ongkir mengalahkan harga barang yang lebih murah. Bedah jebakan. • Pilihan “printer di P, scanner di Q” memakai harga barang termurah masing-masing, tetapi ongkirnya dibayar dua kali. • Pilihan “printer di R, scanner di Q” lupa bahwa syarat gratis ongkir R dihitung dari belanja di R saja (Rp128.000), sehingga ongkirnya tetap dibayar. Kesimpulan. Cara paling hemat adalah membeli kedua barang di Toko R dengan total Rp203.000. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah sekolah akan membeli 1 proyektor dan 1 layar proyektor. Tiga toko menjual kedua barang dengan ketentuan berikut.\nToko | Proyektor | Layar | Ongkos Kirim per Pesanan\nToko A | Rp4.500.0 00 | Rp650.0 00 | Rp75.000 (gratis jika belanja minimal Rp5.000.000)\nToko B | Rp4.350.0 00 | Rp720.0 00 | Rp60.000\nToko C | Rp4.600.0 00 | Rp580.0 00 | Rp50.000 (gratis jika belanja minimal Rp5.100.000)\nKetentuan: • Barang boleh dibeli di toko yang berbeda. • Setiap toko yang dipakai mengenakan satu kali ongkos kirim, kecuali syarat gratis ongkirnya terpenuhi oleh belanja di toko itu. Cara pembelian yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "Semua barang di Toko A",
+        "B": "Semua barang di Toko B",
+        "C": "Semua barang di Toko C",
+        "D": "Proyektor di Toko B; layar di Toko C",
+        "E": "Layar di Toko A; proyektor di Toko B"
+      },
+      "jawaban": "D",
+      "pembahasan": "Proyektor di Toko B; layar di Toko C Maksud soal. Kita membandingkan total biaya beberapa cara belanja, termasuk memecah pesanan ke dua toko. Kata kunci. Syarat gratis ongkir dihitung dari belanja di toko itu saja. Memecah pesanan berarti membayar ongkir di setiap toko yang dipakai. Langkah lengkap.\n1) A. Toko A: 4.500.000 + 650.000 = 5.150.000 (≥ Rp5.000.000, gratis ongkir). Total = Rp5.150.000.\n2) B. Toko B: 4.350.000 + 720.000 = 5.070.000 (ongkir dibayar 60.000). Total = Rp5.130.000.\n3) C. Toko C: 4.600.000 + 580.000 = 5.180.000 (≥ Rp5.100.000, gratis ongkir). Total = Rp5.180.000.\n4) D. Toko B: 4.350.000 (ongkir dibayar 60.000); Toko C: 580.000 (< Rp5.100.000, ongkir dibayar 50.000). Total = Rp5.040.000.\n5) E. Toko A: 650.000 (< Rp5.000.000, ongkir dibayar 75.000); Toko B: 4.350.000 (ongkir dibayar 60.000). Total = Rp5.135.000.\n6) Total terendah adalah pilihan D (Rp5.040.000).\n7) Cara belanja lain yang tidak ada di pilihan juga sudah dicek dan hasilnya lebih mahal.\nPilihan | Cara belanja | Total\nA | Semua barang di Toko A | Rp5.150.000\nB | Semua barang di Toko B | Rp5.130.000\nPilihan | Cara belanja | Total\nC | Semua barang di Toko C | Rp5.180.000\nD | Proyektor di Toko B; layar di Toko C | Rp5.040.000 ✓\nE | Layar di Toko A; proyektor di Toko B | Rp5.135.000\nCara cepat (nalar). Tulis harga termurah tiap barang: proyektor di B (4.350.000), layar di C (580.000). Jumlahnya 4.930.000 + dua ongkir 110.000 = 5.040.000. Bandingkan dengan pilihan satu toko: A 5.150.000 (gratis ongkir), B 5.130.000, C 5.180.000. Memecah toko tetap paling murah. Bedah jebakan. • Belanja di satu toko memang hanya sekali ongkir (bahkan bisa gratis), tetapi harga barangnya tidak semuanya murah: A Rp5.150.000, B Rp5.130.000, dan C Rp5.180.000. • Pecahan lain (E) menambah ongkir atau menggagalkan syarat gratis ongkir. Kesimpulan. Cara paling hemat: proyektor di Toko B; layar di Toko C, total Rp5.040.000. Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor akan membeli 1 kursi kerja, 1 meja kerja, dan 1 lemari arsip. Dua toko furnitur memberikan harga berikut.\nTok o | Kursi | Meja | Lemari | Ongkos Kirim per Pesanan\nTok o X | Rp850. 000 | Rp1.200. 000 | Rp2.100. 000 | Rp150.000 (gratis jika belanja minimal Rp3.500.000)\nTok o Y | Rp800. 000 | Rp1.300. 000 | Rp1.950. 000 | Rp120.000 (gratis jika belanja minimal Rp3.000.000)\nKetentuan: • Barang boleh dibeli di toko yang berbeda. • Setiap toko yang dipakai mengenakan satu kali ongkos kirim, kecuali syarat gratis ongkirnya terpenuhi oleh belanja di toko itu. Cara pembelian yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "Meja di Toko X; kursi dan lemari di Toko Y",
+        "B": "Semua barang di Toko Y",
+        "C": "Semua barang di Toko X",
+        "D": "Kursi di Toko X; meja dan lemari di Toko Y",
+        "E": "Kursi dan meja di Toko X; lemari di Toko Y"
+      },
+      "jawaban": "B",
+      "pembahasan": "Semua barang di Toko Y Maksud soal. Kita mencari cara belanja tiga barang yang totalnya paling rendah, dengan memperhatikan syarat gratis ongkir. Kata kunci. Gratis ongkir Toko Y berlaku jika belanja di Y ≥ Rp3.000.000. Memindahkan satu barang ke toko lain bisa membuat syarat itu gagal. Langkah lengkap.\n1) A. Toko X: 1.200.000 (< Rp3.500.000, ongkir dibayar 150.000); Toko Y: 800.000 + 1.950.000 = 2.750.000 (< Rp3.000.000, ongkir dibayar 120.000). Total = Rp4.220.000.\n2) B. Toko Y: 800.000 + 1.300.000 + 1.950.000 = 4.050.000 (≥ Rp3.000.000, gratis ongkir). Total = Rp4.050.000.\n3) C. Toko X: 850.000 + 1.200.000 + 2.100.000 = 4.150.000 (≥ Rp3.500.000, gratis ongkir). Total = Rp4.150.000.\n4) D. Toko X: 850.000 (< Rp3.500.000, ongkir dibayar 150.000); Toko Y: 1.300.000 + 1.950.000 = 3.250.000 (≥ Rp3.000.000, gratis ongkir). Total = Rp4.250.000.\n5) E. Toko X: 850.000 + 1.200.000 = 2.050.000 (< Rp3.500.000, ongkir dibayar 150.000); Toko Y: 1.950.000 (< Rp3.000.000, ongkir dibayar 120.000). Total = Rp4.270.000.\n6) Total terendah adalah pilihan B (Rp4.050.000).\n7) Cara belanja lain yang tidak ada di pilihan juga sudah dicek dan hasilnya lebih mahal.\nPilihan | Cara belanja | Total\nA | Meja di Toko X; kursi dan lemari di Toko Y | Rp4.220.000\nB | Semua barang di Toko Y | Rp4.050.000 ✓\nC | Semua barang di Toko X | Rp4.150.000\nD | Kursi di Toko X; meja dan lemari di Toko Y | Rp4.250.000\nE | Kursi dan meja di Toko X; lemari di Toko Y | Rp4.270.000\nCara cepat (nalar). Harga termurah per barang: kursi Y, meja X, lemari Y. Tetapi jika meja dibeli di X, belanja di Y tinggal 2.750.000 (< 3.000.000) sehingga Y kena ongkir, dan X juga kena ongkir. Semua di Y: 4.050.000 ≥ 3.000.000, gratis ongkir. Hemat Rp100.000 pada meja tidak sebanding dengan dua ongkir (Rp270.000). Bedah jebakan. • Pilihan A membeli setiap barang di toko termurahnya, tetapi ongkirnya dibayar lebih dari sekali sehingga total Rp4.220.000. • Belanja di satu toko memang hanya sekali ongkir (bahkan bisa gratis), tetapi harga barangnya tidak semuanya murah: C Rp4.150.000. • Pecahan lain (D dan E) menambah ongkir atau menggagalkan syarat gratis ongkir. Kesimpulan. Cara paling hemat: semua barang di Toko Y, total Rp4.050.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah UMKM binaan harus membuat 400 masker kain dalam satu hari menggunakan tiga mesin jahit. Biaya persiapan hanya dibayar untuk mesin yang dipakai, dan setiap mesin memiliki kapasitas maksimum per hari.\nMesin | Biaya Persiapan | Biaya per Masker | Kapasitas Maksimum\nMesin A | Rp150.000 | Rp900 | 250 masker\nMesin B | Rp50.000 | Rp1.300 | 300 masker\nMesin C | Rp100.000 | Rp1.100 | 200 masker\nKetentuan: • Pesanan boleh dibagi ke beberapa mesin. • UMKM memilih pembagian dengan total biaya paling rendah. Pembagian produksi yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "Mesin A 250 masker dan Mesin B 150 masker",
+        "B": "Mesin B 200 masker dan Mesin C 200 masker",
+        "C": "Mesin A 100 masker dan Mesin B 300 masker",
+        "D": "Mesin A 250 masker dan Mesin C 150 masker",
+        "E": "Mesin A 400 masker"
+      },
+      "jawaban": "A",
+      "pembahasan": "Mesin A 250 masker dan Mesin B 150 masker Maksud soal. Kita memilih mesin mana yang dipakai dan berapa unit untuk tiap mesin agar biaya 400 masker paling rendah. Kata kunci. “Kapasitas maksimum” membatasi unit tiap mesin. “Biaya persiapan hanya dibayar untuk mesin yang dipakai” berarti menambah mesin menambah biaya tetap. Langkah lengkap.\n1) Syarat: total masker = 400; setiap mesin tidak boleh melebihi kapasitasnya.\n2) Biaya tiap pilihan = biaya persiapan mesin yang dipakai + (unit × biaya per unit).\n3) Coret dulu pilihan yang melanggar kapasitas: E.\n4) A. 150.000 + 50.000 + 250 × 900 + 150 × 1.300 = Rp620.000.\n5) B. 50.000 + 100.000 + 200 × 1.300 + 200 × 1.100 = Rp630.000.\n6) C. 150.000 + 50.000 + 100 × 900 + 300 × 1.300 = Rp680.000.\n7) D. 150.000 + 100.000 + 250 × 900 + 150 × 1.100 = Rp640.000.\n8) Biaya terendah: pilihan A, Rp620.000.\nPilih an | Pembagian | Cek kapasitas | Biaya\nA | Mesin A 250 masker dan Mesin B 150 masker | ✓ | Rp620.00 0 ✓\nB | Mesin B 200 masker dan Mesin C 200 masker | ✓ | Rp630.00 0\nC | Mesin A 100 masker dan Mesin B 300 masker | ✓ | Rp680.00 0\nD | Mesin A 250 masker dan Mesin C 150 masker | ✓ | Rp640.00 0\nE | Mesin A 400 masker | ✗ Mesin A melebihi kapasitas | Rp510.00 0\nCara cepat (nalar). Isi dulu mesin dengan biaya per unit termurah (A, Rp900) sampai penuh 250, sisa 150 ke mesin berikutnya. Bandingkan B (persiapan 50.000 + 150 × 1.300 = 245.000) dan C (100.000 + 150 × 1.100 = 265.000). B lebih murah. Bedah jebakan. • Pilihan C memakai gabungan mesin yang benar, tetapi unit lebih banyak diberikan ke mesin yang lebih mahal per unit. • Pilihan E memakai mesin dengan biaya per unit termurah saja (Rp510.000), padahal kapasitasnya tidak cukup. Kesimpulan. Pembagian paling hemat adalah Mesin A 250 masker dan Mesin B 150 masker dengan biaya Rp620.000. Jawaban: A.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan melakukan perjalanan dinas dari Jakarta ke Semarang. Tarif langsung antarkota yang tersedia adalah sebagai berikut (rute yang tidak tercantum tidak tersedia).\nRute | Tarif\nJakarta – Semarang | Rp420.000\nJakarta – Cirebon | Rp150.000\nCirebon – Semarang | Rp210.000\nJakarta – Bandung | Rp110.000\nRute | Tarif\nBandung – Semarang | Rp300.000\nBandung – Cirebon | Rp90.000\nKetentuan: • Setiap kali transit di kota perantara, pegawai mengeluarkan biaya transit Rp30.000. • Pegawai tidak boleh melewati kota yang sama dua kali. Rute perjalanan yang paling hemat dari Jakarta ke Semarang (termasuk biaya transit) adalah ....",
+      "pilihan": {
+        "A": "Jakarta – Semarang",
+        "B": "Jakarta – Cirebon – Semarang",
+        "C": "Jakarta – Bandung – Semarang",
+        "D": "Jakarta – Bandung – Cirebon – Semarang",
+        "E": "Jakarta – Cirebon – Bandung – Semarang"
+      },
+      "jawaban": "B",
+      "pembahasan": "Jakarta – Cirebon – Semarang Maksud soal. Kita mencari rute termurah dari Jakarta ke Semarang, dengan menambahkan biaya transit setiap singgah di kota perantara. Kata kunci. “Setiap kali transit” berarti biaya Rp30.000 dikali jumlah kota perantara. Rute langsung tidak kena biaya transit. Langkah lengkap.\n1) Untuk setiap pilihan: total = jumlah tarif ruas + Rp30.000 × banyak kota transit.\n2) A. 420.000 = Rp420.000.\n3) B. 150.000 + 210.000 + 1 × 30.000 = Rp390.000.\n4) C. 110.000 + 300.000 + 1 × 30.000 = Rp440.000.\n5) D. 110.000 + 90.000 + 210.000 + 2 × 30.000 = Rp470.000.\n6) E. 150.000 + 90.000 + 300.000 + 2 × 30.000 = Rp600.000.\n7) Total terendah: pilihan B (Rp390.000).\nPilihan | Tarif | Transit | Total\nA | Rp420.000 | 0 | Rp420.000\nB | Rp360.000 | 1 | Rp390.000 ✓\nC | Rp410.000 | 1 | Rp440.000\nD | Rp410.000 | 2 | Rp470.000\nE | Rp540.000 | 2 | Rp600.000\nCara cepat (nalar). Rute langsung Rp420.000 jadi batas atas. Rute satu transit harus bertarif di bawah Rp390.000 agar menang; Jakarta – Cirebon – Semarang bertarif Rp360.000 sehingga totalnya Rp390.000. Rute dua transit kena Rp60.000, jadi tarifnya harus di bawah Rp330.000, dan tidak ada yang semurah itu. Bedah jebakan. • Pilihan A (rute langsung) bebas biaya transit, tetapi tarifnya Rp420.000. Kesimpulan. Rute paling hemat adalah Jakarta – Cirebon – Semarang dengan biaya Rp390.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan berangkat dinas dari Semarang ke Surabaya. Tarif langsung antarkota yang tersedia adalah sebagai berikut (rute yang tidak tercantum tidak tersedia).\nRute | Tarif\nSemarang – Surabaya | Rp380.000\nSemarang – Solo | Rp90.000\nSolo – Madiun | Rp110.000\nMadiun – Surabaya | Rp150.000\nSemarang – Rembang | Rp120.000\nRembang – Tuban | Rp70.000\nTuban – Surabaya | Rp110.000\nSolo – Surabaya | Rp260.000\nTuban – Madiun | Rp130.000\nKetentuan: • Setiap kali transit di kota perantara, pegawai mengeluarkan biaya transit Rp25.000. • Pegawai tidak boleh melewati kota yang sama dua kali. Rute perjalanan yang paling hemat (termasuk biaya transit) adalah ....",
+      "pilihan": {
+        "A": "Semarang – Surabaya",
+        "B": "Semarang – Solo – Surabaya",
+        "C": "Semarang – Solo – Madiun – Surabaya",
+        "D": "Semarang – Rembang – Tuban – Surabaya",
+        "E": "Semarang – Solo – Madiun – Tuban – Surabaya"
+      },
+      "jawaban": "D",
+      "pembahasan": "Semarang – Rembang – Tuban – Surabaya Maksud soal. Kita mencari rute dengan total biaya terendah, yaitu jumlah tarif ditambah biaya transit di setiap kota perantara. Kata kunci. “Setiap kali transit” berarti biaya Rp25.000 dikali banyak kota perantara. Rute langsung tidak kena biaya transit. Langkah lengkap.\n1) Untuk setiap pilihan: total = jumlah tarif ruas + Rp25.000 × banyak kota transit.\n2) A. 380.000 = Rp380.000.\n3) B. 90.000 + 260.000 + 1 × 25.000 = Rp375.000.\n4) C. 90.000 + 110.000 + 150.000 + 2 × 25.000 = Rp400.000.\n5) D. 120.000 + 70.000 + 110.000 + 2 × 25.000 = Rp350.000.\n6) E. 90.000 + 110.000 + 130.000 + 110.000 + 3 × 25.000 = Rp515.000.\n7) Total terendah: pilihan D (Rp350.000).\nPilihan | Tarif | Transit | Total\nA | Rp380.000 | 0 | Rp380.000\nB | Rp350.000 | 1 | Rp375.000\nPilihan | Tarif | Transit | Total\nC | Rp350.000 | 2 | Rp400.000\nD | Rp300.000 | 2 | Rp350.000 ✓\nE | Rp440.000 | 3 | Rp515.000\nCara cepat (nalar). Rute langsung Rp380.000 menjadi batas atas. Rute dua transit harus bertarif di bawah Rp330.000 agar menang: Semarang – Rembang – Tuban – Surabaya bertarif Rp300.000, jadi totalnya Rp350.000 dan lebih murah dari rute langsung. Bedah jebakan. • Pilihan A (rute langsung) bebas biaya transit, tetapi tarifnya Rp380.000. Kesimpulan. Rute paling hemat adalah Semarang – Rembang – Tuban – Surabaya dengan biaya Rp350.000. Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor akan menyewa mobil operasional selama 10 hari berturut-turut. Persewaan menawarkan pilihan berikut.\nPilihan Sewa | Lama Sewa | Tarif\nHarian | 1 hari | Rp450.000\nPaket 3 hari | 3 hari | Rp1.200.000\nPilihan Sewa | Lama Sewa | Tarif\nPaket mingguan | 7 hari | Rp2.700.000\nKetentuan: • Pilihan sewa boleh digabung. • Total lama sewa minimal 10 hari. Gabungan sewa yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "3 paket 3 hari",
+        "B": "2 paket mingguan",
+        "C": "1 paket 3 hari dan 1 paket mingguan",
+        "D": "1 hari sewa harian dan 3 paket 3 hari",
+        "E": "3 hari sewa harian dan 1 paket mingguan"
+      },
+      "jawaban": "C",
+      "pembahasan": "1 paket 3 hari dan 1 paket mingguan Maksud soal. Kita mencari gabungan pilihan sewa yang menutup minimal 10 hari dengan biaya paling rendah. Kata kunci. “Boleh digabung” dan “minimal 10 hari” berarti paket boleh dicampur dan total hari boleh lebih dari 10 jika lebih murah. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total lama sewa ≥ 10 hari.\n2) Hitung lama sewa tiap pilihan, lalu coret yang tidak memenuhi syarat: A gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 2 × 2.700.000 = Rp5.400.000; C = 1.200.000 + 2.700.000 = Rp3.900.000; D = 450.000 + 3 × 1.200.000 = Rp4.050.000; E = 3 × 450.000 + 2.700.000 = Rp4.050.000.\n4) Biaya terendah dari pilihan yang lolos adalah C, yaitu Rp3.900.000.\nPilihan | Lama sewa | Cek syarat | Biaya\nA | 3×3 = 9 | ✗ lama sewa kurang (9 < 10) | Rp3.600.000\nB | 2×7 = 14 | ✓ | Rp5.400.000\nC | 3 + 7 = 10 | ✓ | Rp3.900.000\nD | 1 + 3×3 = 10 | ✓ | Rp4.050.000\nE | 3×1 + 7 = 10 | ✓ | Rp4.050.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp3.600.000) → C (Rp3.900.000) → D (Rp4.050.000) → E (Rp4.050.000) → B (Rp5.400.000). Cek syarat mulai dari yang termurah: A ✗ lama sewa kurang (9 < 10). C ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya: paket mingguan paling murah per hari ( ≈ Rp385.700). Sisa 3 hari 2.700.000 7 pas ditutup paket 3 hari (Rp1.200.000), lebih murah daripada 3 hari harian (Rp1.350.000). Bedah jebakan. • Pilihan A (Rp3.600.000) lebih murah daripada jawaban, tetapi lama sewa kurang (9 < 10). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B hanya memakai paket mingguan yang paling murah per hari, tetapi totalnya Rp5.400.000 karena ada kelebihan 4 hari yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp150.000 dan E selisih Rp150.000. Kesimpulan. Susunan paling hemat adalah 1 paket 3 hari dan 1 paket mingguan dengan biaya Rp3.900.000. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah dinas akan menyewa ruang rapat untuk kegiatan yang berlangsung 13 jam dalam satu hari. Pengelola gedung menawarkan pilihan sewa berikut.\nPilihan Sewa | Durasi | Tarif\nPer jam | 1 jam | Rp180.000\nPaket 4 jam | 4 jam | Rp600.000\nPaket 8 jam | 8 jam | Rp1.100.000\nKetentuan: • Pilihan sewa boleh digabung. • Total durasi sewa minimal 13 jam. Gabungan sewa yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "1 paket 4 jam dan 1 paket 8 jam",
+        "B": "2 paket 8 jam",
+        "C": "1 jam eceran, 1 paket 4 jam, dan 1 paket 8 jam",
+        "D": "1 jam eceran dan 3 paket 4 jam",
+        "E": "5 jam eceran dan 1 paket 8 jam"
+      },
+      "jawaban": "C",
+      "pembahasan": "1 jam eceran, 1 paket 4 jam, dan 1 paket 8 jam Maksud soal. Kita mencari gabungan pilihan sewa yang menutup minimal 13 jam dengan biaya paling rendah. Kata kunci. “Boleh digabung” dan “minimal 13 jam” berarti paket boleh dicampur dan total jam boleh lebih dari 13 jika lebih murah. Langkah lengkap.\n1) Ubah kata kunci menjadi syarat hitung: total durasi ≥ 13 jam.\n2) Hitung durasi tiap pilihan, lalu coret yang tidak memenuhi syarat: A gugur (lihat tabel).\n3) Hitung biaya pilihan yang lolos: B = 2 × 1.100.000 = Rp2.200.000; C = 180.000 + 600.000 + 1.100.000 = Rp1.880.000; D = 180.000 + 3 × 600.000 = Rp1.980.000; E = 5 × 180.000 + 1.100.000 = Rp2.000.000.\n4) Biaya terendah dari pilihan yang lolos adalah C, yaitu Rp1.880.000.\nPilihan | Durasi | Cek syarat | Biaya\nA | 4 + 8 = 12 | ✗ durasi kurang (12 < 13) | Rp1.700.000\nB | 2×8 = 16 | ✓ | Rp2.200.000\nC | 1 + 4 + 8 = 13 | ✓ | Rp1.880.000\nD | 1 + 3×4 = 13 | ✓ | Rp1.980.000\nE | 5×1 + 8 = 13 | ✓ | Rp2.000.000\nCara cepat (nalar). Hitung biayanya dulu, lalu urutkan dari yang termurah: A (Rp1.700.000) → C (Rp1.880.000) → D (Rp1.980.000) → E (Rp2.000.000) → B (Rp2.200.000). Cek syarat mulai dari yang termurah: A ✗ durasi kurang (12 < 13). C ✓ → berhenti. Pilihan sesudahnya pasti lebih mahal, jadi tidak perlu dicek lagi. Logika di baliknya: paket 8 jam paling murah per jam ( = Rp137.500). Sisa 5 jam: paket 1.100.000 8 4 jam + 1 jam eceran (Rp780.000) lebih murah daripada 5 jam eceran (Rp900.000) atau paket 8 jam kedua (Rp1.100.000). Bedah jebakan. • Pilihan A (Rp1.700.000) lebih murah daripada jawaban, tetapi durasi kurang (12 < 13). Ini jebakan bagi yang langsung memilih biaya terkecil tanpa cek syarat. • Pilihan B hanya memakai paket 8 jam yang paling murah per jam, tetapi totalnya Rp2.200.000 karena ada kelebihan 3 jam yang ikut dibayar. • Pilihan D dan E lolos syarat, tetapi lebih mahal: D selisih Rp100.000 dan E selisih Rp120.000. Kesimpulan. Susunan paling hemat adalah 1 jam eceran, 1 paket 4 jam, dan 1 paket 8 jam dengan biaya Rp1.880.000. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan membeli 6 buku seharga Rp120.000 per buku di toko daring. Toko memberi voucher Rp70.000 untuk setiap transaksi dengan belanja minimal Rp350.000. Setiap transaksi hanya boleh memakai 1 voucher dan dikenai ongkos kirim Rp15.000. Ketentuan: • Pembelian boleh dipecah menjadi beberapa transaksi. • Pegawai ingin total pembayaran paling rendah. Cara pembelian yang paling hemat adalah ....",
+      "pilihan": {
+        "A": "1 transaksi berisi 6 buku",
+        "B": "2 transaksi: 4 buku dan 2 buku",
+        "C": "3 transaksi, masing-masing 2 buku",
+        "D": "6 transaksi, masing-masing 1 buku",
+        "E": "2 transaksi, masing-masing 3 buku"
+      },
+      "jawaban": "E",
+      "pembahasan": "2 transaksi, masing-masing 3 buku Maksud soal. Kita membandingkan cara memecah pembelian 6 buku agar voucher terpakai sebanyak mungkin, dengan tetap menghitung ongkir tiap transaksi. Kata kunci. “Untuk setiap transaksi” berarti voucher bisa dipakai di beberapa transaksi asalkan tiap transaksi ≥ Rp350.000. Setiap transaksi menambah ongkir Rp15.000. Langkah lengkap.\n1) Cek berapa buku agar satu transaksi dapat voucher: 3 buku = Rp360.000 ≥ Rp350.000 ✓; 2 buku = Rp240.000 ✗.\n2) E. (360.000 − 70.000 + 15.000) × 2 = Rp610.000.\n3) A. 720.000 − 70.000 + 15.000 = Rp665.000.\n4) B. (480.000 − 70.000 + 15.000) + (240.000 + 15.000) = Rp680.000.\n5) C. Tidak ada transaksi yang mencapai Rp350.000: 720.000 + 3 × 15.000 = Rp765.000.\n6) D. 720.000 + 6 × 15.000 = Rp810.000.\n7) Termurah: pilihan E, Rp610.000.\nPilihan | Voucher terpakai | Total\nA | 1 | Rp665.000\nB | 1 | Rp680.000\nC | 0 | Rp765.000\nD | 0 | Rp810.000\nE | 2 | Rp610.000 ✓\nCara cepat (nalar). Satu voucher tambahan menghemat Rp70.000, sedangkan satu transaksi tambahan hanya menambah ongkir Rp15.000. Jadi buat sebanyak mungkin transaksi yang masing-masing pas memenuhi syarat (3 buku). Bedah jebakan. • Pilihan A paling praktis, tetapi hanya memakai 1 voucher. • Pilihan B memecah transaksi, tetapi transaksi 2 buku tidak memenuhi syarat voucher. Kesimpulan. Cara paling hemat adalah 2 transaksi masing-masing 3 buku, total Rp610.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor akan membeli satu unit printer yang sama. Lima toko menawarkan harga dan potongan berikut.\nToko | Harga Awal | Potongan\nToko A | Rp2.400.000 | 15%\nToko B | Rp2.200.000 | 5%\nToko C | Rp2.500.000 | 20%\nToko D | Rp2.300.000 | Rp250.000\nToko E | Rp2.600.000 | 25%\nToko yang menawarkan harga akhir paling murah adalah ....",
+      "pilihan": {
+        "A": "Toko A",
+        "B": "Toko B",
+        "C": "Toko C",
+        "D": "Toko D",
+        "E": "Toko E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Toko E Maksud soal. Kita membandingkan harga yang benar-benar dibayar di lima toko, lalu memilih yang paling murah. Kata kunci. Potongan ada dua bentuk: persen (dihitung dari harga awal) dan rupiah (langsung dikurangkan). Keduanya harus diubah dulu ke rupiah. Langkah lengkap.\n1) Toko A: diskon 15% × Rp2.400.000 = Rp360.000. Harga akhir = 2.400.000 − 360.000 = Rp2.040.000.\n2) Toko B: diskon 5% × Rp2.200.000 = Rp110.000. Harga akhir = 2.200.000 − 110.000 = Rp2.090.000.\n3) Toko C: diskon 20% × Rp2.500.000 = Rp500.000. Harga akhir = 2.500.000 − 500.000 = Rp2.000.000.\n4) Toko D: potongan Rp250.000. Harga akhir = 2.300.000 − 250.000 = Rp2.050.000.\n5) Toko E: diskon 25% × Rp2.600.000 = Rp650.000. Harga akhir = 2.600.000 − 650.000 = Rp1.950.000.\n6) Bandingkan semua total: yang paling rendah adalah Toko E (Rp1.950.000).\nPilihan | Harga akhir | Keterangan\nToko A | Rp2.040.000 |\nToko B | Rp2.090.000 |\nToko C | Rp2.000.000 |\nToko D | Rp2.050.000 |\nPilihan | Harga akhir | Keterangan\nToko E | Rp1.950.000 | termurah ✓\nCara cepat (nalar). Diskon d% berarti yang dibayar (100 − d)% dari harga awal. A = 85% × 2,4 juta = 2,04 juta; B = 95% × 2,2 juta = 2,09 juta; C = 80% × 2,5 juta = 2,0 juta; D = 2,3 juta − 0,25 juta = 2,05 juta; E = 75% × 2,6 juta = 1,95 juta. Cukup hitung dalam satuan juta, tidak perlu menulis semua nol. Bedah jebakan. • Toko B punya harga awal paling murah, tetapi diskonnya kecil sehingga harga akhirnya justru termahal kedua. • Toko E punya harga awal paling mahal sehingga sering langsung dicoret, padahal diskon 25% membuatnya paling murah. Kesimpulan. Toko E memberikan harga akhir paling rendah, yaitu Rp1.950.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kursi kerja seharga Rp800.000 ditawarkan dengan lima skema promo. Pada skema bertingkat, diskon kedua dihitung dari harga setelah diskon pertama.\nPromo | Skema Diskon\nPromo A | diskon 40%\nPromo B | diskon 30%, kemudian tambahan 25%\nPromo C | diskon 35%, kemudian tambahan 15%\nPromo D | diskon 20%, kemudian tambahan 30%\nPromo E | diskon 48%\nPromo yang menghasilkan harga akhir paling murah adalah ....",
+      "pilihan": {
+        "A": "Promo A",
+        "B": "Promo B",
+        "C": "Promo C",
+        "D": "Promo D",
+        "E": "Promo E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Promo E Maksud soal. Kita membandingkan harga akhir dari lima promo. Sebagian promo memakai satu diskon, sebagian memakai dua diskon bertingkat. Kata kunci. “Diskon kedua dihitung dari harga setelah diskon pertama” berarti diskon bertingkat tidak boleh dijumlahkan. Diskon 30% lalu 25% tidak sama dengan diskon 55%. Langkah lengkap.\n1) Promo A: diskon 40% × Rp800.000 = Rp320.000 → Rp480.000. Harga akhir = Rp480.000.\n2) Promo B: diskon 30% × Rp800.000 = Rp240.000 → Rp560.000; diskon 25% × Rp560.000 = Rp140.000 → Rp420.000. Harga akhir = Rp420.000.\n3) Promo C: diskon 35% × Rp800.000 = Rp280.000 → Rp520.000; diskon 15% × Rp520.000 = Rp78.000 → Rp442.000. Harga akhir = Rp442.000.\n4) Promo D: diskon 20% × Rp800.000 = Rp160.000 → Rp640.000; diskon 30% × Rp640.000 = Rp192.000 → Rp448.000. Harga akhir = Rp448.000.\n5) Promo E: diskon 48% × Rp800.000 = Rp384.000 → Rp416.000. Harga akhir = Rp416.000.\n6) Bandingkan semua total: yang paling rendah adalah Promo E (Rp416.000).\nPilihan | Harga akhir | Keterangan\nPromo A | Rp480.000 |\nPromo B | Rp420.000 |\nPromo C | Rp442.000 |\nPromo D | Rp448.000 |\nPromo E | Rp416.000 | termurah ✓\nCara cepat (nalar). Ubah setiap diskon menjadi “sisa yang dibayar”, lalu kalikan. A: 60%. B: 70% × 75% = 52,5%. C: 65% × 85% = 55,25%. D: 80% × 70% = 56%. E: 52%. Sisa terkecil adalah E (52%), jadi E paling murah tanpa perlu menghitung rupiah. Bedah jebakan. • Promo B menggoda karena 30% + 25% = 55% tampak lebih besar dari 48%. Padahal diskon bertingkat hanya setara 47,5% (sisa 52,5%), sedikit kalah dari Promo E. Kesimpulan. Promo E memberikan harga akhir paling rendah, yaitu Rp416.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sepasang sepatu dinas yang sama dijual di lima toko. Setiap toko memberi diskon dengan batas potongan maksimum sebagai berikut.\nToko | Harga Awal | Diskon | Potongan Maksimum\nToko A | Rp600.000 | 50% | Rp200.000\nToko B | Rp520.000 | 30% | Rp150.000\nToko C | Rp480.000 | 20% | tanpa batas\nToko D | Rp650.000 | 45% | Rp260.000\nToko E | Rp500.000 | 25% | Rp120.000\nToko yang menawarkan harga akhir paling murah adalah ....",
+      "pilihan": {
+        "A": "Toko A",
+        "B": "Toko B",
+        "C": "Toko C",
+        "D": "Toko D",
+        "E": "Toko E"
+      },
+      "jawaban": "B",
+      "pembahasan": "Toko B Maksud soal. Kita mencari harga akhir termurah, dengan memperhatikan bahwa potongan tidak boleh melebihi batas maksimum tiap toko. Kata kunci. “Potongan maksimum” berarti potongan yang dipakai adalah yang lebih kecil antara hasil diskon dan batasnya. Langkah lengkap.\n1) Toko A: diskon 50% × Rp600.000 = Rp300.000, tetapi dibatasi maksimal Rp200.000. Harga akhir = 600.000 − 200.000 = Rp400.000.\n2) Toko B: diskon 30% × Rp520.000 = Rp156.000, tetapi dibatasi maksimal Rp150.000. Harga akhir = 520.000 − 150.000 = Rp370.000.\n3) Toko C: diskon 20% × Rp480.000 = Rp96.000. Harga akhir = 480.000 − 96.000 = Rp384.000.\n4) Toko D: diskon 45% × Rp650.000 = Rp292.500, tetapi dibatasi maksimal Rp260.000. Harga akhir = 650.000 − 260.000 = Rp390.000.\n5) Toko E: diskon 25% × Rp500.000 = Rp125.000, tetapi dibatasi maksimal Rp120.000. Harga akhir = 500.000 − 120.000 = Rp380.000.\n6) Bandingkan semua total: yang paling rendah adalah Toko B (Rp370.000).\nPilihan | Harga akhir | Keterangan\nToko A | Rp400.000 |\nToko B | Rp370.000 | termurah ✓\nToko C | Rp384.000 |\nToko D | Rp390.000 |\nToko E | Rp380.000 |\nCara cepat (nalar). Untuk toko yang diskonnya kena batas, harga akhir = harga awal − batas. A: 600 − 200 = 400 ribu. B: 520 − 150 = 370 ribu. D: 650 − 260 = 390 ribu. E: 500 − 120 = 380 ribu. C tanpa batas: 80% × 480 = 384 ribu. Termurah B. Bedah jebakan. • Toko A punya diskon terbesar (50%), tetapi potongannya mentok di Rp200.000, sehingga harga akhirnya Rp400.000. • Toko C tanpa batas potongan sering dianggap paling untung, padahal diskonnya hanya 20%. Kesimpulan. Toko B memberikan harga akhir paling rendah, yaitu Rp370.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Koperasi pegawai akan membeli minyak goreng untuk dijual kembali. Tersedia lima ukuran kemasan dengan harga berikut.\nKemasan | Isi | Harga\nKemasan A | 1 liter | Rp18.000\nKemasan B | 2 liter | Rp35.000\nKemasan C | 5 liter | Rp84.000\nKemasan D | 3 liter | Rp49.500\nKemasan E | 1,5 liter | Rp25.800\nKemasan yang paling hemat berdasarkan harga per liter adalah ....",
+      "pilihan": {
+        "A": "Kemasan A",
+        "B": "Kemasan B",
+        "C": "Kemasan C",
+        "D": "Kemasan D",
+        "E": "Kemasan E"
+      },
+      "jawaban": "D",
+      "pembahasan": "Kemasan D Maksud soal. Isi kemasan berbeda-beda, jadi harga totalnya tidak bisa langsung dibandingkan. Kita harus membandingkan harga untuk 1 liter. Kata kunci. “Berdasarkan harga per liter” berarti setiap harga dibagi isinya. Langkah lengkap.\n1) Kemasan A: harga per liter = = Rp18.000. Harga per liter = Rp18.000. 18.000 1\n2) Kemasan B: harga per liter = = Rp17.500. Harga per liter = Rp17.500. 35.000 2\n3) Kemasan C: harga per liter = = Rp16.800. Harga per liter = Rp16.800. 84.000 5\n4) Kemasan D: harga per liter = = Rp16.500. Harga per liter = Rp16.500. 49.500 3\n5) Kemasan E: harga per liter = = Rp17.200. Harga per liter = Rp17.200. 25.800 1,5\n6) Bandingkan semua total: yang paling rendah adalah Kemasan D (Rp16.500).\nPilihan | Harga per liter | Keterangan\nKemasan A | Rp18.000 |\nKemasan B | Rp17.500 |\nKemasan C | Rp16.800 |\nKemasan D | Rp16.500 | termurah ✓\nKemasan E | Rp17.200 |\nCara cepat (nalar). Bandingkan kemasan besar dulu karena biasanya paling murah per liter, lalu cek pesaing terdekat. C: = 16.800. D: = 16.500. D lebih murah Rp300 per 84.000 5 49.500 3 liter. A, B, dan E berada di atas Rp17.000, jadi D yang paling hemat. Bedah jebakan. • Kemasan C (5 liter) sering dipilih karena isinya paling besar, padahal per liternya Rp16.800, masih lebih mahal dari kemasan D. • Kemasan A punya harga total termurah (Rp18.000), tetapi justru paling mahal per liter. Kesimpulan. Kemasan D memberikan harga per liter paling rendah, yaitu Rp16.500. Jawaban: D.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Seorang pegawai akan membeli 3 kipas angin yang sama untuk ruang kerjanya. Lima toko daring memberikan ketentuan berikut.\nToko | Harga per Buah | Ongkos Kirim Normal | Syarat Gratis Ongkir\nToko A | Rp95.000 | Rp25.000 | belanja minimal Rp300.000\nToko B | Rp99.000 | Rp30.000 | belanja minimal Rp280.000\nToko C | Rp92.000 | Rp20.000 | tidak ada\nToko D | Rp101.000 | Rp15.000 | belanja minimal Rp300.000\nToko E | Rp97.000 | Rp22.000 | belanja minimal Rp290.000\nKetentuan: • Syarat gratis ongkir terpenuhi jika total harga barang sama dengan atau lebih dari batas minimum. • Pegawai membeli ketiga kipas di satu toko yang sama. Toko yang harus dipilih pegawai tersebut agar total biaya paling rendah adalah ....",
+      "pilihan": {
+        "A": "Toko A",
+        "B": "Toko B",
+        "C": "Toko C",
+        "D": "Toko D",
+        "E": "Toko E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Toko E Maksud soal. Kita menghitung total biaya 3 kipas di tiap toko sambil memeriksa apakah belanjanya memenuhi syarat gratis ongkir. Kata kunci. “Sama dengan atau lebih dari” berarti syaratnya total belanja ≥ batas minimum. Kalau kurang sedikit saja, ongkir tetap dibayar. Langkah lengkap.\n1) Toko A: harga 3 × Rp95.000 = Rp285.000; ongkir Rp25.000 tetap dibayar (Rp285.000 < Rp300.000). Total = 285.000 + 25.000 = Rp310.000.\n2) Toko B: harga 3 × Rp99.000 = Rp297.000; gratis ongkir (Rp297.000 ≥ Rp280.000). Total = Rp297.000.\n3) Toko C: harga 3 × Rp92.000 = Rp276.000; ongkir Rp20.000. Total = 276.000 + 20.000 = Rp296.000.\n4) Toko D: harga 3 × Rp101.000 = Rp303.000; gratis ongkir (Rp303.000 ≥ Rp300.000). Total = Rp303.000.\n5) Toko E: harga 3 × Rp97.000 = Rp291.000; gratis ongkir (Rp291.000 ≥ Rp290.000). Total = Rp291.000.\n6) Bandingkan semua total: yang paling rendah adalah Toko E (Rp291.000).\nPilihan | Total | Keterangan\nToko A | Rp310.000 |\nToko B | Rp297.000 |\nToko C | Rp296.000 |\nToko D | Rp303.000 |\nToko E | Rp291.000 | termurah ✓\nCara cepat (nalar). Hitung harga 3 kipas lalu cek batasnya: A 285 < 300 (bayar ongkir) → 310. B 297 ≥ 280 → 297. C tidak ada promo → 276 + 20 = 296. D 303 ≥ 300 → 303. E 291 ≥ 290 → 291. Termurah E. Bedah jebakan. • Toko A gagal gratis ongkir karena belanjanya Rp285.000, kurang Rp15.000 dari batas. Inilah yang membuatnya tidak termurah. • Toko C punya harga per buah termurah tetapi tidak punya promo ongkir, sehingga kalah tipis (Rp296.000) dari Toko E. Kesimpulan. Toko E memberikan total paling rendah, yaitu Rp291.000. Jawaban: E.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor akan membeli satu unit AC dan memakainya selama 36 bulan. Berikut data lima tipe AC.\nTipe AC | Harga Beli | Biaya Listrik per Bulan\nAC A | Rp4.200.000 | Rp180.000\nAC B | Rp3.600.000 | Rp210.000\nAC C | Rp5.000.000 | Rp150.000\nAC D | Rp3.200.000 | Rp240.000\nAC E | Rp4.600.000 | Rp165.000\nKetentuan: • Biaya selain harga beli dan listrik diabaikan. • Kantor memilih AC dengan total pengeluaran selama 36 bulan paling rendah. AC yang harus dipilih kantor tersebut adalah ....",
+      "pilihan": {
+        "A": "AC A",
+        "B": "AC B",
+        "C": "AC C",
+        "D": "AC D",
+        "E": "AC E"
+      },
+      "jawaban": "C",
+      "pembahasan": "AC C Maksud soal. Kita menghitung total pengeluaran 36 bulan, yaitu harga beli ditambah biaya listrik selama 36 bulan. Kata kunci. “Selama 36 bulan” berarti biaya listrik per bulan dikali 36, lalu ditambah harga beli. Langkah lengkap.\n1) AC A: harga beli Rp4.200.000; listrik 36 × Rp180.000 = Rp6.480.000. Total 36 bulan = 4.200.000 + 6.480.000 = Rp10.680.000.\n2) AC B: harga beli Rp3.600.000; listrik 36 × Rp210.000 = Rp7.560.000. Total 36 bulan = 3.600.000 + 7.560.000 = Rp11.160.000.\n3) AC C: harga beli Rp5.000.000; listrik 36 × Rp150.000 = Rp5.400.000. Total 36 bulan = 5.000.000 + 5.400.000 = Rp10.400.000.\n4) AC D: harga beli Rp3.200.000; listrik 36 × Rp240.000 = Rp8.640.000. Total 36 bulan = 3.200.000 + 8.640.000 = Rp11.840.000.\n5) AC E: harga beli Rp4.600.000; listrik 36 × Rp165.000 = Rp5.940.000. Total 36 bulan = 4.600.000 + 5.940.000 = Rp10.540.000.\n6) Bandingkan semua total: yang paling rendah adalah AC C (Rp10.400.000).\nPilihan | Total 36 bulan | Keterangan\nAC A | Rp10.680.000 |\nAC B | Rp11.160.000 |\nAC C | Rp10.400.000 | termurah ✓\nAC D | Rp11.840.000 |\nAC E | Rp10.540.000 |\nCara cepat (nalar). Bandingkan dua AC berdekatan dengan selisih. C vs E: C lebih mahal Rp400.000 saat beli, tetapi hemat listrik Rp15.000 × 36 = Rp540.000. Jadi C lebih untung Rp140.000. C vs A: beli lebih mahal 800.000, hemat listrik 30.000 × 36 = 1.080.000 → C untung 280.000. B dan D boros listrik jauh lebih besar, jadi C paling hemat. Bedah jebakan. • AC D paling murah saat dibeli, tetapi biaya listriknya paling besar sehingga totalnya paling mahal (Rp11.840.000). • AC C paling mahal saat dibeli sehingga sering dicoret duluan, padahal hemat listriknya menutupi selisih harga. Kesimpulan. AC C memberikan total 36 bulan paling rendah, yaitu Rp10.400.000. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor sering membutuhkan proyektor untuk kegiatan. Kantor dapat menyewa proyektor seharga Rp150.000 per hari pemakaian, atau membeli proyektor seharga Rp4.800.000 dengan biaya perawatan Rp30.000 untuk setiap hari pemakaian. Jumlah hari pemakaian paling sedikit agar membeli proyektor lebih hemat daripada menyewa adalah ....",
+      "pilihan": {
+        "A": "32 hari",
+        "B": "40 hari",
+        "C": "41 hari",
+        "D": "45 hari",
+        "E": "50 hari"
+      },
+      "jawaban": "C",
+      "pembahasan": "41 hari Maksud soal. Kita mencari jumlah hari pemakaian minimum yang membuat total biaya membeli lebih kecil daripada total biaya menyewa. Kata kunci. “Lebih hemat” berarti biaya beli harus lebih kecil (<), bukan sama dengan. “Setiap hari pemakaian” berarti biaya perawatan dikali jumlah hari. Langkah lengkap.\n1) Misalkan jumlah hari pemakaian = n.\n2) Biaya sewa = 150.000 × n. Biaya beli = 4.800.000 + 30.000 × n.\n3) Setiap hari, membeli menghemat 150.000 − 30.000 = Rp120.000 dibanding menyewa.\n4) Penghematan itu harus menutup harga beli: = 40 hari. Pada hari ke-40 biayanya 4.800.000 120.000 sama persis.\n5) Agar membeli lebih hemat, pemakaian harus lebih dari 40 hari, jadi paling sedikit 41 hari.\nHari | Sewa | Beli | Keterangan\n40 | Rp6.000.000 | Rp6.000.000 | sama\n41 | Rp6.150.000 | Rp6.030.000 | beli lebih hemat ✓\nCara cepat (nalar). Pikirkan “cicilan hemat” Rp120.000 per hari untuk menutup Rp4.800.000. 120.000 × 40 = 4.800.000, jadi impas di hari ke-40 dan baru untung mulai hari ke-41. Bedah jebakan. • 32 hari muncul jika harga beli dibagi tarif sewa ( = 32) tanpa memperhitungkan 4.800.000 150.000 biaya perawatan. • 40 hari adalah titik impas (biaya sama), belum “lebih hemat”. Kesimpulan. Pemakaian paling sedikit adalah 41 hari. Jawaban: C.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah toko furnitur menawarkan lima skema pembelian untuk satu set meja rapat seharga Rp3.000.000. Setiap skema memberi diskon dan biaya pengiriman yang berbeda.\nSkema | Diskon | Biaya Pengiriman\nSkema A | 10% | Rp50.000\nSkema | Diskon | Biaya Pengiriman\nSkema B | 15% | Rp100.000\nSkema C | 20% | Rp175.000\nSkema D | 25% | Rp260.000\nSkema E | 18% | Rp120.000\nKetentuan: • Pembeli memiliki voucher Rp150.000 yang hanya dapat dipakai jika harga setelah diskon sedikitnya Rp2.500.000. • Urutan hitung: harga awal dikurangi diskon, dikurangi voucher (jika berlaku), lalu ditambah biaya pengiriman. Skema yang menghasilkan total pembayaran paling rendah adalah ....",
+      "pilihan": {
+        "A": "Skema A",
+        "B": "Skema B",
+        "C": "Skema C",
+        "D": "Skema D",
+        "E": "Skema E"
+      },
+      "jawaban": "B",
+      "pembahasan": "Skema B Maksud soal. Kita menghitung total bayar tiap skema, dengan memeriksa dulu apakah voucher boleh dipakai. Kata kunci. “Sedikitnya Rp2.500.000” berarti voucher hanya berlaku jika harga setelah diskon ≥ Rp2.500.000. Diskon yang terlalu besar justru bisa membuat voucher hangus. Langkah lengkap.\n1) Skema A: diskon 10% × Rp3.000.000 = Rp300.000; voucher Rp150.000 berlaku (Rp2.700.000 ≥ Rp2.500.000); pengiriman Rp50.000. Total = 3.000.000 − 300.000 − 150.000 + 50.000 = Rp2.600.000.\n2) Skema B: diskon 15% × Rp3.000.000 = Rp450.000; voucher Rp150.000 berlaku (Rp2.550.000 ≥ Rp2.500.000); pengiriman Rp100.000. Total = 3.000.000 − 450.000 − 150.000 + 100.000 = Rp2.500.000.\n3) Skema C: diskon 20% × Rp3.000.000 = Rp600.000; voucher tidak berlaku (Rp2.400.000 < Rp2.500.000); pengiriman Rp175.000. Total = 3.000.000 − 600.000 + 175.000 = Rp2.575.000.\n4) Skema D: diskon 25% × Rp3.000.000 = Rp750.000; voucher tidak berlaku (Rp2.250.000 < Rp2.500.000); pengiriman Rp260.000. Total = 3.000.000 − 750.000 + 260.000 = Rp2.510.000.\n5) Skema E: diskon 18% × Rp3.000.000 = Rp540.000; voucher tidak berlaku (Rp2.460.000 < Rp2.500.000); pengiriman Rp120.000. Total = 3.000.000 − 540.000 + 120.000 = Rp2.580.000.\n6) Bandingkan semua total: yang paling rendah adalah Skema B (Rp2.500.000).\nPilihan | Total | Keterangan\nSkema A | Rp2.600.000 |\nSkema B | Rp2.500.000 | termurah ✓\nSkema C | Rp2.575.000 |\nSkema D | Rp2.510.000 |\nSkema E | Rp2.580.000 |\nCara cepat (nalar). Cari dulu siapa yang masih dapat voucher: potongan diskon tidak boleh lebih dari 3.000.000 − 2.500.000 = Rp500.000. Diskon 15% = 450.000 (aman), diskon 18% = 540.000 (lewat). Jadi hanya A dan B yang dapat voucher; C, D, E tidak. Lalu hitung: A = 2.700 − 150 + 50 = 2.600 ribu; B = 2.550 − 150 + 100 = 2.500 ribu; C = 2.400 + 175 = 2.575 ribu; D = 2.250 + 260 = 2.510 ribu; E = 2.460 + 120 = 2.580 ribu. Termurah B. Bedah jebakan. • Skema D punya diskon terbesar (25%), tetapi harga setelah diskon Rp2.250.000 membuat voucher tidak berlaku dan biaya kirimnya paling mahal. Totalnya kalah tipis Rp10.000 dari B. Kesimpulan. Skema B memberikan total paling rendah, yaitu Rp2.500.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah toko elektronik menawarkan lima metode pembayaran untuk sebuah laptop seharga Rp8.000.000. Setiap metode memberi diskon, cashback (uang yang dikembalikan setelah transaksi), dan biaya administrasi yang berbeda.\nMetode | Diskon | Cashback | Biaya Administrasi\nMetode A | 10% | tidak ada | Gratis\nMetode B | 5% | 7% dari harga awal | Rp25.000\nMetode C | 8% | Rp200.000 | Rp15.000\nMetode D | tidak ada | 12% dari harga awal | Rp50.000\nMetode E | 12% | tidak ada | Rp150.000\nKetentuan: • Diskon dihitung dari harga awal. • Pengeluaran bersih = harga awal − diskon − cashback + biaya administrasi. Metode dengan pengeluaran bersih paling rendah adalah ....",
+      "pilihan": {
+        "A": "Metode A",
+        "B": "Metode B",
+        "C": "Metode C",
+        "D": "Metode D",
+        "E": "Metode E"
+      },
+      "jawaban": "B",
+      "pembahasan": "Metode B Maksud soal. Kita menghitung uang yang benar-benar keluar dari kantong pembeli, setelah cashback diterima kembali. Kata kunci. “Cashback” mengurangi pengeluaran bersih, sama seperti diskon. “7% dari harga awal” dihitung dari Rp8.000.000. Langkah lengkap.\n1) Metode A: diskon 10% × Rp8.000.000 = Rp800.000. Pengeluaran bersih = 8.000.000 − 800.000 = Rp7.200.000.\n2) Metode B: diskon 5% × Rp8.000.000 = Rp400.000; cashback 7% × Rp8.000.000 = Rp560.000; admin Rp25.000. Pengeluaran bersih = 8.000.000 − 400.000 − 560.000 + 25.000 = Rp7.065.000.\n3) Metode C: diskon 8% × Rp8.000.000 = Rp640.000; cashback Rp200.000; admin Rp15.000. Pengeluaran bersih = 8.000.000 − 640.000 − 200.000 + 15.000 = Rp7.175.000.\n4) Metode D: cashback 12% × Rp8.000.000 = Rp960.000; admin Rp50.000. Pengeluaran bersih = 8.000.000 − 960.000 + 50.000 = Rp7.090.000.\n5) Metode E: diskon 12% × Rp8.000.000 = Rp960.000; admin Rp150.000. Pengeluaran bersih = 8.000.000 − 960.000 + 150.000 = Rp7.190.000.\n6) Bandingkan semua total: yang paling rendah adalah Metode B (Rp7.065.000).\nPilihan | Pengeluaran bersih | Keterangan\nMetode A | Rp7.200.000 |\nMetode B | Rp7.065.000 | termurah ✓\nMetode C | Rp7.175.000 |\nMetode D | Rp7.090.000 |\nMetode E | Rp7.190.000 |\nCara cepat (nalar). Gabungkan diskon dan cashback persen menjadi satu potongan dari harga awal. B: 5% + 7% = 12% → potong 960.000, dikurangi admin 25.000 → potongan bersih 935.000. D: 12% → 960.000 − 50.000 = 910.000. E: 12% → 960.000 − 150.000 = 810.000. A: 10% → 800.000. C: 640.000 + 200.000 − 15.000 = 825.000. Potongan bersih terbesar B, jadi B paling murah. Bedah jebakan. • Metode E punya diskon langsung terbesar (12%), tetapi biaya administrasinya Rp150.000 memakan sebagian besar keuntungannya. • Metode B, D, dan E sama-sama memberi “12%”. Penentunya adalah biaya administrasi, dan B yang paling kecil. Kesimpulan. Metode B memberikan pengeluaran bersih paling rendah, yaitu Rp7.065.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-OPTIMASI-BIAYA-1-40-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Optimasi Biaya",
+      "pertanyaan": "Sebuah kantor cabang akan berlangganan internet seluler. Lima paket menawarkan biaya tetap per bulan dan tarif per GB sebagai berikut.\nPaket | Biaya Tetap per Bulan | Tarif per GB\nPaket A | Rp0 | Rp12.000\nPaket B | Rp100.000 | Rp6.000\nPaket C | Rp250.000 | Rp3.000\nPaket | Biaya Tetap per Bulan | Tarif per GB\nPaket D | Rp150.000 | Rp5.000\nPaket E | Rp50.000 | Rp8.000\nKetentuan: • Pemakaian kantor cabang tersebut 45 GB per bulan. • Biaya bulanan = biaya tetap + (tarif per GB × pemakaian). Paket yang menghasilkan biaya bulanan paling rendah adalah ....",
+      "pilihan": {
+        "A": "Paket A",
+        "B": "Paket B",
+        "C": "Paket C",
+        "D": "Paket D",
+        "E": "Paket E"
+      },
+      "jawaban": "B",
+      "pembahasan": "Paket B Maksud soal. Kita menghitung biaya satu bulan untuk pemakaian 45 GB di setiap paket, lalu memilih yang paling murah. Kata kunci. “Biaya tetap” dibayar berapa pun pemakaiannya, sedangkan “tarif per GB” dikali 45. Langkah lengkap.\n1) Paket A: biaya tetap Rp0; pemakaian 45 × Rp12.000 = Rp540.000. Biaya bulanan = Rp540.000.\n2) Paket B: biaya tetap Rp100.000; pemakaian 45 × Rp6.000 = Rp270.000. Biaya bulanan = 100.000 + 270.000 = Rp370.000.\n3) Paket C: biaya tetap Rp250.000; pemakaian 45 × Rp3.000 = Rp135.000. Biaya bulanan = 250.000 + 135.000 = Rp385.000.\n4) Paket D: biaya tetap Rp150.000; pemakaian 45 × Rp5.000 = Rp225.000. Biaya bulanan = 150.000 + 225.000 = Rp375.000.\n5) Paket E: biaya tetap Rp50.000; pemakaian 45 × Rp8.000 = Rp360.000. Biaya bulanan = 50.000 + 360.000 = Rp410.000.\n6) Bandingkan semua total: yang paling rendah adalah Paket B (Rp370.000).\nPilihan | Biaya bulanan | Keterangan\nPaket A | Rp540.000 |\nPaket B | Rp370.000 | termurah ✓\nPaket C | Rp385.000 |\nPaket D | Rp375.000 |\nPaket E | Rp410.000 |\nCara cepat (nalar). Bandingkan B dan D yang paling berdekatan: D lebih mahal Rp50.000 di biaya tetap, tetapi hemat Rp1.000 per GB. Untuk 45 GB, D hanya hemat Rp45.000, belum menutup Rp50.000. Jadi B lebih murah dari D. Dengan cara yang sama, C (hemat 3.000 × 45 = 135.000 vs B, tapi biaya tetap lebih mahal 150.000) juga kalah dari B. Bedah jebakan. • Paket C punya tarif per GB termurah, tetapi biaya tetapnya terlalu besar untuk pemakaian 45 GB. • Paket A tanpa biaya tetap tampak ringan, padahal tarif Rp12.000 per GB membuatnya paling mahal (Rp540.000). Kesimpulan. Paket B memberikan biaya bulanan paling rendah, yaitu Rp370.000. Jawaban: B.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Optimasi Biaya #1 (40 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 40,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

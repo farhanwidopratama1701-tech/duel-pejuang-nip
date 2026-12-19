@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-kesetaraan-bilangan-1-25-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 25,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 9,
+    "itemsWithDuplicateCandidates": 9
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004": [
+      {
+        "id": "SRC-YUDI-TIU-HITUNG-CEPAT-012",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah"
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-007": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-008": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-010": [
+      {
+        "id": "SRC-YUDI-TIU-HITUNG-CEPAT-012",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah"
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-007",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-008",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-018": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-019": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-018",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-020": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-018",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-019",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ...."
+      }
+    ],
+    "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-022": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama!"
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari perkalian 360 × 150 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "300 × 190",
+        "B": "450 × 130",
+        "C": "240 × 225",
+        "D": "400 × 140",
+        "E": "500 × 100"
+      },
+      "jawaban": "C",
+      "pembahasan": "240 × 225 Hitung nilai soal dulu. Hilangkan nolnya: 36 × 15 = 540, lalu kembalikan 2 nol (satu dari 360, satu dari 150), sehingga 360 × 150 = 54.000. Setelah itu cari pilihan yang hasilnya juga 54.000. Nilai yang dicari: 360 × 150 = 54.000. A. 300 × 190 = 57.000 → tidak sama B. 450 × 130 = 58.500 → tidak sama C. 240 × 225 = 54.000 → sama (BENAR) D. 400 × 140 = 56.000 → tidak sama E. 500 × 100 = 50.000 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari perkalian 480 × 150 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "320 × 240",
+        "B": "360 × 180",
+        "C": "400 × 200",
+        "D": "450 × 160",
+        "E": "500 × 150"
+      },
+      "jawaban": "D",
+      "pembahasan": "450 × 160 Pembahasan: Hilangkan nol: 48 × 15 = 720, lalu kembalikan 2 nol sehingga hasilnya 72.000. Cari pilihan yang hasilnya 72.000. Nilai yang dicari: 480 × 150 = 72.000. A. 320 × 240 = 76.800 → tidak sama B. 360 × 180 = 64.800 → tidak sama C. 400 × 200 = 80.000 → tidak sama D. 450 × 160 = 72.000 → sama (BENAR) E. 500 × 150 = 75.000 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama!",
+      "pilihan": {
+        "A": "240 × 350 = 300 × 270",
+        "B": "180 × 450 = 270 × 300",
+        "C": "320 × 250 = 400 × 210",
+        "D": "360 × 220 = 330 × 250",
+        "E": "450 × 160 = 360 × 210"
+      },
+      "jawaban": "B",
+      "pembahasan": "180 × 450 = 270 × 300 Pembahasan: Hitung kedua sisi pada setiap pilihan. Pasangan yang benar adalah pasangan yang kedua sisinya bernilai sama. A. 240 × 350 = 84.000 dan 300 × 270 = 81.000 → tidak sama B. 180 × 450 = 81.000 dan 270 × 300 = 81.000 → sama (BENAR) C. 320 × 250 = 80.000 dan 400 × 210 = 84.000 → tidak sama D. 360 × 220 = 79.200 dan 330 × 250 = 82.500 → tidak sama E. 450 × 160 = 72.000 dan 360 × 210 = 75.600 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah ....",
+      "pilihan": {
+        "A": "375 × 160 = 300 × 190",
+        "B": "280 × 250 = 350 × 190",
+        "C": "320 × 275 = 400 × 210",
+        "D": "360 × 240 = 450 × 180",
+        "E": "360 × 175 = 420 × 150"
+      },
+      "jawaban": "E",
+      "pembahasan": "360 × 175 = 420 × 150 Pembahasan: Hitung kedua sisi pada setiap pilihan, lalu pilih pasangan yang hasilnya sama. A. 375 × 160 = 60.000 dan 300 × 190 = 57.000 → tidak sama B. 280 × 250 = 70.000 dan 350 × 190 = 66.500 → tidak sama C. 320 × 275 = 88.000 dan 400 × 210 = 84.000 → tidak sama D. 360 × 240 = 86.400 dan 450 × 180 = 81.000 → tidak sama E. 360 × 175 = 63.000 dan 420 × 150 = 63.000 → sama (BENAR) Tips Hitung Cepat: Bandingkan perbandingan angka-angkanya. 360 : 420 = 6 : 7 dan 150 : 175 = 6 : 7. Ketika perbandingan angka kiri dengan angka kanan saling berkebalikan seperti ini, hasil kalinya sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7,
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari pembagian 7.800 ÷ 26 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "10.500 ÷ 35",
+        "B": "8.400 ÷ 24",
+        "C": "9.000 ÷ 36",
+        "D": "6.400 ÷ 16",
+        "E": "7.200 ÷ 18"
+      },
+      "jawaban": "A",
+      "pembahasan": "10.500 ÷ 35 Hilangkan dua nol: 78 ÷ 26 = 3, lalu kembalikan 2 nol sehingga hasilnya 300. Cari pilihan lain yang hasil baginya 300. Nilai yang dicari: 7.800 ÷ 26 = 300. A. 10.500 ÷ 35 = 300 → sama (BENAR) B. 8.400 ÷ 24 = 350 → tidak sama C. 9.000 ÷ 36 = 250 → tidak sama D. 6.400 ÷ 16 = 400 → tidak sama E. 7.200 ÷ 18 = 400 → tidak sama Tips Hitung Cepat: Untuk pilihan yang angkanya besar, coba hilangkan nol dulu. 10.500 ÷ 35 menjadi 105 ÷ 35 = 3, lalu kembalikan 2 nol menjadi 300.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari pembagian 11.200 ÷ 28 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "9.000 ÷ 18",
+        "B": "10.800 ÷ 27",
+        "C": "12.600 ÷ 36",
+        "D": "8.400 ÷ 24",
+        "E": "14.000 ÷ 25 KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "B",
+      "pembahasan": "10.800 ÷ 27 Pembahasan: Hilangkan dua nol: 112 ÷ 28 = 4, sehingga hasilnya 400. Cari pilihan yang hasil baginya 400. Nilai yang dicari: 11.200 ÷ 28 = 400. A. 9.000 ÷ 18 = 500 → tidak sama B. 10.800 ÷ 27 = 400 → sama (BENAR) C. 12.600 ÷ 36 = 350 → tidak sama D. 8.400 ÷ 24 = 350 → tidak sama E. 14.000 ÷ 25 = 560 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          1,
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ....",
+      "pilihan": {
+        "A": "7.200 ÷ 16 = 9.000 ÷ 18",
+        "B": "6.300 ÷ 14 = 9.600 ÷ 24",
+        "C": "9.900 ÷ 33 = 8.800 ÷ 22",
+        "D": "8.400 ÷ 24 = 9.100 ÷ 26",
+        "E": "12.000 ÷ 25 = 10.800 ÷ 24"
+      },
+      "jawaban": "D",
+      "pembahasan": "8.400 ÷ 24 = 9.100 ÷ 26 Pembahasan: Hitung hasil bagi di kedua sisi pada setiap pilihan. Pasangan benar jika kedua hasil bagi sama. A. 7.200 ÷ 16 = 450 dan 9.000 ÷ 18 = 500 → tidak sama B. 6.300 ÷ 14 = 450 dan 9.600 ÷ 24 = 400 → tidak sama C. 9.900 ÷ 33 = 300 dan 8.800 ÷ 22 = 400 → tidak sama D. 8.400 ÷ 24 = 350 dan 9.100 ÷ 26 = 350 → sama (BENAR) E. 12.000 ÷ 25 = 480 dan 10.800 ÷ 24 = 450 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi pembagian berikut yang menghasilkan nilai identik adalah ....",
+      "pilihan": {
+        "A": "6.400 ÷ 20 = 8.000 ÷ 25",
+        "B": "7.200 ÷ 24 = 9.600 ÷ 30",
+        "C": "8.100 ÷ 18 = 9.600 ÷ 20",
+        "D": "5.400 ÷ 12 = 7.500 ÷ 15",
+        "E": "10.500 ÷ 25 = 8.400 ÷ 21"
+      },
+      "jawaban": "A",
+      "pembahasan": "6.400 ÷ 20 = 8.000 ÷ 25 Pembahasan: Hitung hasil bagi di kedua sisi pada setiap pilihan, lalu cari yang sama. A. 6.400 ÷ 20 = 320 dan 8.000 ÷ 25 = 320 → sama (BENAR) B. 7.200 ÷ 24 = 300 dan 9.600 ÷ 30 = 320 → tidak sama C. 8.100 ÷ 18 = 450 dan 9.600 ÷ 20 = 480 → tidak sama D. 5.400 ÷ 12 = 450 dan 7.500 ÷ 15 = 500 → tidak sama E. 10.500 ÷ 25 = 420 dan 8.400 ÷ 21 = 400 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari perkalian 500 × 2.400 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "600 × 2.200",
+        "B": "750 × 1.800",
+        "C": "900 × 1.300",
+        "D": "400 × 3.200",
+        "E": "800 × 1.500"
+      },
+      "jawaban": "E",
+      "pembahasan": "800 × 1.500 Hilangkan nol dulu: 5 × 24 = 120. Ada 4 nol yang dikembalikan (2 dari 500 dan 2 dari 2.400), sehingga hasilnya 1.200.000. Cari pilihan lain yang bernilai 1.200.000. Nilai yang dicari: 500 × 2.400 = 1.200.000.   A. 600 × 2.200 = 1.320.000 → tidak sama B. 750 × 1.800 = 1.350.000 → tidak sama C. 900 × 1.300 = 1.170.000 → tidak sama D. 400 × 3.200 = 1.280.000 → tidak sama E. 800 × 1.500 = 1.200.000 → sama (BENAR)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8,
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi perkalian berikut yang menghasilkan nilai identik adalah ....",
+      "pilihan": {
+        "A": "600 × 1.250 = 750 × 1.100",
+        "B": "450 × 1.600 = 800 × 950",
+        "C": "640 × 1.250 = 800 × 1.000",
+        "D": "900 × 1.100 = 1.200 × 850",
+        "E": "350 × 2.400 = 700 × 1.250"
+      },
+      "jawaban": "C",
+      "pembahasan": "640 × 1.250 = 800 × 1.000 Pembahasan: Hitung kedua sisi pada setiap pilihan, lalu pilih pasangan yang bernilai sama. A. 600 × 1.250 = 750.000 dan 750 × 1.100 = 825.000 → tidak sama B. 450 × 1.600 = 720.000 dan 800 × 950 = 760.000 → tidak sama C. 640 × 1.250 = 800.000 dan 800 × 1.000 = 800.000 → sama (BENAR) D. 900 × 1.100 = 990.000 dan 1.200 × 850 = 1.020.000 → tidak sama E. 350 × 2.400 = 840.000 dan 700 × 1.250 = 875.000 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Seorang perajin mengemas 360 kotak, dan setiap kotak berisi 25 pensil. Banyak pensil seluruhnya sama dengan banyak pensil pada ....",
+      "pilihan": {
+        "A": "300 kotak yang masing-masing berisi 30 pensil",
+        "B": "400 kotak yang masing-masing berisi 24 pensil",
+        "C": "250 kotak yang masing-masing berisi 32 pensil",
+        "D": "450 kotak yang masing-masing berisi 18 pensil",
+        "E": "350 kotak yang masing-masing berisi 27 pensil"
+      },
+      "jawaban": "A",
+      "pembahasan": "300 kotak yang masing-masing berisi 30 pensil Pembahasan: Diketahui 360 kotak dengan 25 pensil tiap kotak. Total pensil dihitung dengan perkalian: 360 × 25 = 9.000. Kemudian hitung total pensil pada setiap pilihan dan cari yang hasilnya 9.000. Nilai yang dicari: 360 × 25 = 9.000. A. 300 × 30 = 9.000 → sama (BENAR) B. 400 × 24 = 9.600 → tidak sama C. 250 × 32 = 8.000 → tidak sama D. 450 × 18 = 8.100 → tidak sama E. 350 × 27 = 9.450 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Dua toko buku mencatat jumlah buku yang mereka simpan dalam bentuk perkalian. Pasangan perhitungan yang menunjukkan jumlah buku yang sama adalah ....",
+      "pilihan": {
+        "A": "250 × 180 = 300 × 160",
+        "B": "320 × 150 = 400 × 125",
+        "C": "360 × 125 = 450 × 100",
+        "D": "280 × 200 = 350 × 150",
+        "E": "420 × 120 = 500 × 110 KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "C",
+      "pembahasan": "360 × 125 = 450 × 100 Pembahasan: Jumlah buku di masing-masing toko dihitung dengan perkalian. Hitung kedua sisi tiap pilihan dan cari yang hasilnya sama. A. 250 × 180 = 45.000 dan 300 × 160 = 48.000 → tidak sama B. 320 × 150 = 48.000 dan 400 × 125 = 50.000 → tidak sama C. 360 × 125 = 45.000 dan 450 × 100 = 45.000 → sama (BENAR) D. 280 × 200 = 56.000 dan 350 × 150 = 52.500 → tidak sama E. 420 × 120 = 50.400 dan 500 × 110 = 55.000 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          2,
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Sebanyak 7.200 butir telur dibagi rata ke dalam 24 keranjang. Banyak telur dalam setiap keranjang sama dengan hasil dari ....",
+      "pilihan": {
+        "A": "8.400 ÷ 24",
+        "B": "9.600 ÷ 40",
+        "C": "5.400 ÷ 15",
+        "D": "10.000 ÷ 40",
+        "E": "9.000 ÷ 30"
+      },
+      "jawaban": "E",
+      "pembahasan": "9.000 ÷ 30 Pembahasan: Telur tiap keranjang dihitung dengan pembagian: 7.200 ÷ 24 = 300. Setelah itu cari pilihan yang hasil baginya juga 300. Nilai yang dicari: 7.200 ÷ 24 = 300. A. 8.400 ÷ 24 = 350 → tidak sama B. 9.600 ÷ 40 = 240 → tidak sama C. 5.400 ÷ 15 = 360 → tidak sama D. 10.000 ÷ 40 = 250 → tidak sama E. 9.000 ÷ 30 = 300 → sama (BENAR)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari perkalian 320 × 450 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "400 × 380",
+        "B": "600 × 240",
+        "C": "500 × 300",
+        "D": "360 × 420",
+        "E": "480 × 280"
+      },
+      "jawaban": "B",
+      "pembahasan": "600 × 240 Hilangkan nol: 32 × 45 = 1.440, lalu kembalikan 2 nol sehingga hasilnya 144.000. Cari pilihan yang bernilai 144.000. Nilai yang dicari: 320 × 450 = 144.000. A. 400 × 380 = 152.000 → tidak sama B. 600 × 240 = 144.000 → sama (BENAR) C. 500 × 300 = 150.000 → tidak sama D. 360 × 420 = 151.200 → tidak sama E. 480 × 280 = 134.400 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari pembagian 8.400 ÷ 12 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "9.600 ÷ 16",
+        "B": "10.500 ÷ 14",
+        "C": "12.600 ÷ 21",
+        "D": "14.000 ÷ 20",
+        "E": "11.200 ÷ 14"
+      },
+      "jawaban": "D",
+      "pembahasan": "14.000 ÷ 20 Pembahasan: 84 ÷ 12 = 7, sehingga 8.400 ÷ 12 = 700. Cari pilihan yang hasil baginya 700. Nilai yang dicari: 8.400 ÷ 12 = 700. A. 9.600 ÷ 16 = 600 → tidak sama B. 10.500 ÷ 14 = 750 → tidak sama C. 12.600 ÷ 21 = 600 → tidak sama D. 14.000 ÷ 20 = 700 → sama (BENAR) E. 11.200 ÷ 14 = 800 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pilihan": {
+        "A": "38 + 27 = 90 − 24",
+        "B": "18 × 4 > 100 − 29",
+        "C": "108 ÷ 9 < 5 + 6",
+        "D": "83 − 36 = 6 × 8",
+        "E": "56 + 19 < 100 − 26"
+      },
+      "jawaban": "B",
+      "pembahasan": "18 × 4 > 100 − 29 Pembahasan: Hitung kedua sisi pada setiap pilihan dan periksa tanda yang dipakai. A. 38 + 27 = 65 dan 90 − 24 = 66 → 65 = 66 → salah B. 18 × 4 = 72 dan 100 − 29 = 71 → 72 > 71 → benar C. 108 ÷ 9 = 12 dan 5 + 6 = 11 → 12 < 11 → salah D. 83 − 36 = 47 dan 6 × 8 = 48 → 47 = 48 → salah E. 56 + 19 = 75 dan 100 − 26 = 74 → 75 < 74 → salah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pilihan": {
+        "A": "29 × 3 < 100 − 14",
+        "B": "91 − 47 > 7 × 7",
+        "C": "156 ÷ 12 = 6 + 8",
+        "D": "64 + 28 < 110 − 19",
+        "E": "17 × 5 = 100 − 15"
+      },
+      "jawaban": "E",
+      "pembahasan": "17 × 5 = 100 − 15 Pembahasan: Hitung kedua sisi pada setiap pilihan dan periksa tanda yang dipakai. A. 29 × 3 = 87 dan 100 − 14 = 86 → 87 < 86 → salah B. 91 − 47 = 44 dan 7 × 7 = 49 → 44 > 49 → salah C. 156 ÷ 12 = 13 dan 6 + 8 = 14 → 13 = 14 → salah D. 64 + 28 = 92 dan 110 − 19 = 91 → 92 < 91 → salah E. 17 × 5 = 85 dan 100 − 15 = 85 → 85 = 85 → benar Tips Hitung Cepat: 17 × 5 bisa dihitung dengan 17 × 10 ÷ 2 = 170 ÷ 2 = 85.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pilihan": {
+        "A": "15 × 4 − 12 > 100 − 53",
+        "B": "144 ÷ 12 + 9 < 4 × 5",
+        "C": "38 + 42 ÷ 6 = 9 × 6",
+        "D": "(72 − 18) ÷ 6 > 12 − 2",
+        "E": "13 × 5 + 7 < 120 − 49 KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "A",
+      "pembahasan": "15 × 4 − 12 > 100 − 53 Pembahasan: Ingat urutan operasi: kerjakan tanda kurung dulu, lalu kali dan bagi, baru tambah dan kurang. A. 15 × 4 − 12 = 48 dan 100 − 53 = 47 → 48 > 47 → benar B. 144 ÷ 12 + 9 = 21 dan 4 × 5 = 20 → 21 < 20 → salah C. 38 + 42 ÷ 6 = 45 dan 9 × 6 = 54 → 45 = 54 → salah   D. (72 − 18) ÷ 6 = 9 dan 12 − 2 = 10 → 9 > 10 → salah E. 13 × 5 + 7 = 72 dan 120 − 49 = 71 → 72 < 71 → salah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pilihan": {
+        "A": "200 − 14 × 9 < 70",
+        "B": "(96 + 24) ÷ 8 = 16",
+        "C": "18 × 5 − 17 > 144 ÷ 2",
+        "D": "84 ÷ 7 + 31 < 42",
+        "E": "90 − 54 ÷ 9 < 83"
+      },
+      "jawaban": "C",
+      "pembahasan": "18 × 5 − 17 > 144 ÷ 2 Pembahasan: Kerjakan sesuai urutan operasi. Kali dan bagi didahulukan dari tambah dan kurang, kecuali ada tanda kurung. A. 200 − 14 × 9 = 74, sedangkan sisi lainnya 70 → 74 < 70 → salah B. (96 + 24) ÷ 8 = 15, sedangkan sisi lainnya 16 → 15 = 16 → salah C. 18 × 5 − 17 = 73 dan 144 ÷ 2 = 72 → 73 > 72 → benar D. 84 ÷ 7 + 31 = 43, sedangkan sisi lainnya 42 → 43 < 42 → salah E. 90 − 54 ÷ 9 = 84, sedangkan sisi lainnya 83 → 84 < 83 → salah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi berikut yang memiliki hubungan yang benar adalah ....",
+      "pilihan": {
+        "A": "59 + 24 > 120 − 36",
+        "B": "132 ÷ 11 = 7 + 6",
+        "C": "23 × 4 < 100 − 9",
+        "D": "98 − 33 > 8 × 8",
+        "E": "41 + 26 = 8 × 9"
+      },
+      "jawaban": "D",
+      "pembahasan": "98 − 33 > 8 × 8 Pembahasan: Hitung kedua sisi pada setiap pilihan dan periksa tanda yang dipakai. A. 59 + 24 = 83 dan 120 − 36 = 84 → 83 > 84 → salah B. 132 ÷ 11 = 12 dan 7 + 6 = 13 → 12 = 13 → salah C. 23 × 4 = 92 dan 100 − 9 = 91 → 92 < 91 → salah D. 98 − 33 = 65 dan 8 × 8 = 64 → 65 > 64 → benar E. 41 + 26 = 67 dan 8 × 9 = 72 → 67 = 72 → salah",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari perkalian 480 × 175 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "350 × 250",
+        "B": "420 × 190",
+        "C": "500 × 160",
+        "D": "400 × 220",
+        "E": "600 × 140"
+      },
+      "jawaban": "E",
+      "pembahasan": "600 × 140 Pembahasan: Hilangkan nol: 48 × 175 = 8.400 (48 × 100 = 4.800 ditambah 48 × 75 = 3.600), lalu tambahkan 1 nol sehingga hasilnya 84.000. Cari pilihan yang bernilai 84.000. Nilai yang dicari: 480 × 175 = 84.000. A. 350 × 250 = 87.500 → tidak sama B. 420 × 190 = 79.800 → tidak sama C. 500 × 160 = 80.000 → tidak sama D. 400 × 220 = 88.000 → tidak sama E. 600 × 140 = 84.000 → sama (BENAR)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Tentukan pasangan perkalian berikut yang memiliki hasil yang sama!",
+      "pilihan": {
+        "A": "375 × 240 = 450 × 210",
+        "B": "480 × 175 = 600 × 150",
+        "C": "540 × 250 = 450 × 300",
+        "D": "640 × 225 = 800 × 190",
+        "E": "720 × 125 = 600 × 160"
+      },
+      "jawaban": "C",
+      "pembahasan": "540 × 250 = 450 × 300 Pembahasan: Hitung kedua sisi pada setiap pilihan dan cari pasangan yang hasilnya sama. A. 375 × 240 = 90.000 dan 450 × 210 = 94.500 → tidak sama B. 480 × 175 = 84.000 dan 600 × 150 = 90.000 → tidak sama C. 540 × 250 = 135.000 dan 450 × 300 = 135.000 → sama (BENAR) D. 640 × 225 = 144.000 dan 800 × 190 = 152.000 → tidak sama E. 720 × 125 = 90.000 dan 600 × 160 = 96.000 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Hasil dari pembagian 12.600 ÷ 36 bernilai sama dengan ....",
+      "pilihan": {
+        "A": "9.800 ÷ 28",
+        "B": "10.800 ÷ 24",
+        "C": "8.400 ÷ 21",
+        "D": "14.400 ÷ 36",
+        "E": "7.500 ÷ 25"
+      },
+      "jawaban": "A",
+      "pembahasan": "9.800 ÷ 28 Hilangkan dua nol: 126 ÷ 36 = 3,5, sehingga 12.600 ÷ 36 = 350. Cari pilihan yang hasil baginya 350.   Nilai yang dicari: 12.600 ÷ 36 = 350. A. 9.800 ÷ 28 = 350 → sama (BENAR) B. 10.800 ÷ 24 = 450 → tidak sama C. 8.400 ÷ 21 = 400 → tidak sama D. 14.400 ÷ 36 = 400 → tidak sama E. 7.500 ÷ 25 = 300 → tidak sama .",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Pasangan operasi pembagian yang menghasilkan nilai sama adalah ....",
+      "pilihan": {
+        "A": "7.200 ÷ 24 = 8.800 ÷ 22",
+        "B": "9.900 ÷ 18 = 8.400 ÷ 15",
+        "C": "10.400 ÷ 26 = 9.600 ÷ 32",
+        "D": "11.700 ÷ 26 = 13.500 ÷ 30",
+        "E": "6.300 ÷ 14 = 7.800 ÷ 15 KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "D",
+      "pembahasan": "11.700 ÷ 26 = 13.500 ÷ 30 Pembahasan: Hitung hasil bagi di kedua sisi pada setiap pilihan dan cari yang sama. A. 7.200 ÷ 24 = 300 dan 8.800 ÷ 22 = 400 → tidak sama B. 9.900 ÷ 18 = 550 dan 8.400 ÷ 15 = 560 → tidak sama C. 10.400 ÷ 26 = 400 dan 9.600 ÷ 32 = 300 → tidak sama D. 11.700 ÷ 26 = 450 dan 13.500 ÷ 30 = 450 → sama (BENAR) E. 6.300 ÷ 14 = 450 dan 7.800 ÷ 15 = 520 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Kesetaraan Bilangan",
+      "pertanyaan": "Sebuah pabrik mengemas 720 karton biskuit, dan setiap karton berisi 1.250 biskuit. Banyak biskuit seluruhnya sama dengan banyak biskuit pada ....",
+      "pilihan": {
+        "A": "600 karton yang masing-masing berisi 1.600 biskuit",
+        "B": "1.125 karton yang masing-masing berisi 800 biskuit",
+        "C": "750 karton yang masing-masing berisi 1.250 biskuit",
+        "D": "800 karton yang masing-masing berisi 1.150 biskuit",
+        "E": "960 karton yang masing-masing berisi 900 biskuit"
+      },
+      "jawaban": "B",
+      "pembahasan": "1.125 karton yang masing-masing berisi 800 biskuit Pembahasan: Total biskuit dihitung dengan perkalian: 720 × 1.250. Karena 1.250 = 10.000 ÷ 8, maka 720 × 1.250 = 90 × 10.000 = 900.000. Cari pilihan yang total biskuitnya 900.000. Nilai yang dicari: 720 × 1.250 = 900.000. A. 600 × 1.600 = 960.000 → tidak sama B. 1.125 × 800 = 900.000 → sama (BENAR) C. 750 × 1.250 = 937.500 → tidak sama D. 800 × 1.150 = 920.000 → tidak sama E. 960 × 900 = 864.000 → tidak sama",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kesetaraan Bilangan #1 (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 17,
+    "heldQuestions": 8,
+    "heldItems": [
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-004",
+        "reason": "Stem identik dengan SRC-YUDI-TIU-HITUNG-CEPAT-012; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-008",
+        "reason": "Stem identik dengan TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-007; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-010",
+        "reason": "Stem identik dengan SRC-YUDI-TIU-HITUNG-CEPAT-012; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-017",
+        "reason": "Stem identik dengan TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-018",
+        "reason": "Stem identik dengan TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-019",
+        "reason": "Stem identik dengan TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-020",
+        "reason": "Stem identik dengan TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-016; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      },
+      {
+        "id": "TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-022",
+        "reason": "Stem identik dengan TGR-TIU-KESETARAAN-BILANGAN-1-25-SOAL-003; bank mensyaratkan teks pertanyaan unik. Item tetap di staging untuk revisi editorial."
+      }
+    ],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

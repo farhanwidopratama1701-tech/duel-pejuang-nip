@@ -1,0 +1,797 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-perbandingan-kuantitatif-paket-1-hitung-langsung-dan-coret",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 25,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-001",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n17 + 26 −21 | −9 −7 + 40",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "11𝑋= 12𝑌",
+        "C": "3𝑋= 𝑌",
+        "D": "𝑌−𝑋= 3",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 1 · Pola 1 · Mudah Maksud soal: Hitung isi kotak X dan Y, lalu band- ingkan hasilnya. Penyelesaian:\n1) Hitung X dari kiri ke kanan. 𝑋= 17 + 26 −21 = 43 −21 = 22\n2) Pada Y, dua bilangan negatif di depan digabung: angkanya dijumlah, tandanya tetap minus. −9 −7 = −16\n3) Tambahkan angka terakhir. 𝑌= −16 + 40 = 24\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 22 𝑌= 24 Cek opsi: A. 𝑋< 𝑌 22 < 24 ✓ B. 11𝑋= 12𝑌 11𝑋= 242, 12𝑌= 288 ✗ C. 3𝑋= 𝑌 3𝑋= 66, 𝑌= 24 ✗ D. 𝑌−𝑋= 3 𝑌−𝑋= 2 ✗ E. 𝑋> 𝑌 22 < 24 ✗ ✓Jawaban: A. 𝑋< 𝑌 Ingat: Minus bertemu minus: angkanya dijumlah, tan- danya tetap minus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-002",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n35 + 18 −27 | −14 −6 + 46",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "𝑋−𝑌= 3",
+        "C": "𝑋< 𝑌",
+        "D": "3𝑋= 2𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 1 · Mudah Maksud soal: Hitung isi kotak X dan Y, lalu band- ingkan hasilnya. Penyelesaian:\n1) Hitung X dari kiri ke kanan. 𝑋= 35 + 18 −27 = 53 −27 = 26\n2) Pada Y, dua bilangan negatif di depan digabung: angkanya dijumlah, tandanya tetap minus. −14 −6 = −20\n3) Tambahkan angka terakhir. 𝑌= −20 + 46 = 26\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 26 𝑌= 26 Cek opsi: A. 𝑋> 𝑌 26 = 26 ✗ B. 𝑋−𝑌= 3 𝑋−𝑌= 0 ✗ C. 𝑋< 𝑌 26 = 26 ✗ D. 3𝑋= 2𝑌 3𝑋= 78, 2𝑌= 52 ✗ E. 𝑋= 𝑌 26 = 26 ✓ ✓Jawaban: E. 𝑋= 𝑌 Ingat: Minus bertemu minus: angkanya dijumlah, tan- danya tetap minus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-003",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n25% dari 168 | 2 dari 154 7",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑌−𝑋= 2",
+        "C": "𝑌−𝑋= 3",
+        "D": "21𝑋= 22𝑌",
+        "E": "𝑋= 2𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 3 · Pola 1 · Mudah Maksud soal: Kata “dari” artinya dikali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Ubah 25% menjadi pecahan: 25% = 1/4 . Kata “dari” artinya dikali. 𝑋= 42/168 \b\b \u00014 1 (dibagi 4) = 42\n2) Hitung Y dengan cara yang sama: coret dulu, baru kalikan. 𝑌= 2 × 22 \b\b 154 \u00017 1 (dibagi 7) = 2 × 22 = 44\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 42 𝑌= 44 Perbandingan Kuantitatif · Paket 1 Cek opsi: A. 𝑋= 𝑌 42 < 44 ✗ B. 𝑌−𝑋= 2 𝑌−𝑋= 2 ✓ C. 𝑌−𝑋= 3 𝑌−𝑋= 2 ✗ D. 21𝑋= 22𝑌 21𝑋= 882, 22𝑌= 968 ✗ E. 𝑋= 2𝑌 𝑋= 42, 2𝑌= 88 ✗ ✓Jawaban: B. 𝑌−𝑋= 2 Ingat: Ubah persen ke pecahan istimewa supaya bisa dicoret.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-004",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n20% dari 345 | 3 dari 192 8",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "𝑋< 𝑌",
+        "D": "𝑌−𝑋= 2",
+        "E": "23𝑋= 24𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 4 · Pola 1 · Mudah Maksud soal: Kata “dari” artinya dikali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Ubah 20% menjadi pecahan: 20% = 1/5 . Kata “dari” artinya dikali. 𝑋= 69/345 \b\b \u00015 1 (dibagi 5) = 69\n2) Hitung Y dengan cara yang sama: coret dulu, baru kalikan. 𝑌= 3 × 24 \b\b 192 \u00018 1 (dibagi 8) = 3 × 24 = 72\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 69 𝑌= 72 Cek opsi: A. 𝑋> 𝑌 69 < 72 ✗ B. 𝑋= 𝑌 69 < 72 ✗ C. 𝑋< 𝑌 69 < 72 ✓ D. 𝑌−𝑋= 2 𝑌−𝑋= 3 ✗ E. 23𝑋= 24𝑌 23𝑋= 1.587, 24𝑌= 1.728 ✗ ✓Jawaban: C. 𝑋< 𝑌 Ingat: Ubah persen ke pecahan istimewa supaya bisa dicoret.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-005",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n48% dari 25 | 25% dari 48",
+      "pilihan": {
+        "A": "𝑋= 2𝑌",
+        "B": "𝑋< 𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋−𝑌= 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 5 · Pola 3 · Mudah Maksud soal: Cari bagian yang sama di X dan Y sebelum menghitung. Penyelesaian:\n1) Tulis persen sebagai “per 100”. Angka 48 dan 25 di X dan Y hanya bertukar tempat. 𝑋= 48/100 × 25 𝑌= 25/100 × 48\n2) Pada perkalian, urutan boleh ditukar, jadi hasil- nya pasti sama. Cek dengan menghitung Y. 𝑌= 12/48 \u001a\u001a \u00014 1 (dibagi 4) = 12 Cek opsi: A. 𝑋= 2𝑌 𝑋= 12, 2𝑌= 24 ✗ B. 𝑋< 𝑌 12 = 12 ✗ C. 𝑋> 𝑌 12 = 12 ✗ D. 𝑋= 𝑌 12 = 12 ✓ E. 𝑋−𝑌= 1 𝑋−𝑌= 0 ✗ ✓Jawaban: D. 𝑋= 𝑌 Ingat: a% dari b selalu sama dengan b% dari a.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-006",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Harga 1 kemeja lebih mahal daripada harga 1 kaus. Hubungan yang tepat antara X dan Y adalah …\nX | Y\nHarga 5 kemeja dan 2 kaus | Harga 2 kemeja dan 5 kaus",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "𝑋= 2𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "Hubungan X dan Y tidak dapat diten- tukan",
+        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 4 Perbandingan Kuantitatif · Paket 1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 6 · Pola 3 · Mudah Maksud soal: Harga tidak disebut, tetapi bagian yang sama bisa dibuang. Bandingkan sisanya saja. Diketahui: • Harga 1 kemeja > harga 1 kaus Penyelesaian:\n1) Misalkan harga 1 kemeja = 𝑘dan harga 1 kaus = 𝑘. Tulis X dan Y dengan huruf. 𝑋= 5𝑘+ 2𝑘 𝑌= 2𝑘+ 5𝑘\n2) X dan Y sama-sama punya 2𝑘dan 2𝑘. Coret bagian yang sama itu.\n3) Sisa X: 3𝑘. Sisa Y: 3𝑘. Bandingkan sisanya.\n4) Jumlah barang sisanya sama, tetapi X berisi ke- meja yang lebih mahal. X > Y Perbandingan Kuantitatif · Paket 1 Cek opsi: A. 𝑋> 𝑌 benar untuk semua nilai ✓ B. 𝑋= 2𝑌 salah saat kemeja = 5.000, kaus = 2.000 ✗ C. 𝑋= 𝑌 salah saat kemeja = 5.000, kaus = 2.000 ✗ D. Tidak dapat ditentukan hubungannya selalu sama ✗ E. 𝑋< 𝑌 salah saat kemeja = 5.000, kaus = 2.000 ✗ ✓Jawaban: A. 𝑋> 𝑌 Ingat: Harga yang tidak diketahui belum tentu mem- buat jawabannya “tidak dapat ditentukan”. Coret dulu bagian yang sama.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-007",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n32% dari 75 | 75% dari 40",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "𝑋−𝑌= 11",
+        "C": "5𝑋= 4𝑌",
+        "D": "4𝑋= 5𝑌",
+        "E": "𝑋−𝑌= 6"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 7 · Pola 3 · Sedang Maksud soal: Cari bagian yang sama di X dan Y sebelum menghitung. Penyelesaian:\n1) Tukar tempat angka di X: 32% dari 75 sama den- gan 75% dari 32. 𝑋= 75% dari 32 𝑌= 75% dari 40\n2) Sekarang X dan Y sama-sama “75% dari”. Ting- gal bandingkan 32 dan 40.\n3) Hitung nilainya untuk cek opsi. 𝑋= 3 × 8 \u001a\u001a 32 \u00014 1 (dibagi 4) = 3 × 8 = 24\n4) Hitung juga Y. 𝑌= 3 × 10 \u001a\u001a 40 \u00014 1 (dibagi 4) = 3 × 10 = 30 Cek opsi: A. 𝑋> 𝑌 24 < 30 ✗ B. 𝑋−𝑌= 11 𝑋−𝑌= −6 ✗ C. 5𝑋= 4𝑌 5𝑋= 120, 4𝑌= 120 ✓ D. 4𝑋= 5𝑌 4𝑋= 96, 5𝑌= 150 ✗ E. 𝑋−𝑌= 6 𝑋−𝑌= −6 ✗ ✓Jawaban: C. 5𝑋= 4𝑌 Ingat: Tukar tempat angka persen supaya bagian yang sama terlihat.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-008",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n99 × 47 | 100 × 47 −40",
+      "pilihan": {
+        "A": "𝑋> 𝑌",
+        "B": "2𝑋= 3𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "𝑌−𝑋= 7",
+        "E": "𝑋−𝑌= 5"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 8 · Pola 3 · Sedang Maksud soal: Ubah angka di X menjadi angka bu- lat supaya bagian yang sama terlihat. Penyelesaian:\n1) Tulis 99 sebagai 100 −1. 𝑋= (100 −1) × 47 = 100 × 47 −47\n2) X dan Y sama-sama punya 100 × 47. Coret. 𝑋= (((( ( 100 × 47 −47 𝑌= (((( ( 100 × 47 −40\n3) X dikurangi 47, Y dikurangi 40. Yang dikurangi lebih sedikit, hasilnya lebih besar.\n4) Hitung nilainya untuk cek opsi. 𝑋= 4.700 −47 =4/4.653 𝑌= 4.700 −40 =.660 Cek opsi: A. 𝑋> 𝑌 4.653 < 4.660 ✗ B. 2𝑋= 3𝑌 2𝑋= 9.306, 3𝑌= 13.980 ✗ C. 𝑋= 𝑌 4.653 < 4.660 ✗ D. 𝑌−𝑋= 7 𝑌−𝑋= 7 ✓ E. 𝑋−𝑌= 5 𝑋−𝑌= −7 ✗ ✓Jawaban: D. 𝑌−𝑋= 7 Ingat: Angka seperti 199 atau 99 lebih mudah ditulis sebagai 200 −1 atau 100 −1. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-009",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n0,4 × 85 + 3 × 28 4 | 75% × 52",
+      "pilihan": {
+        "A": "𝑌−𝑋= 26",
+        "B": "2𝑋= 𝑌",
+        "C": "𝑋< 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋−𝑌= 16"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Pola 1 · Sedang Maksud soal: Kerjakan perkalian lebih dulu, baru penjumlahan. Lalu bandingkan X dan Y. Penyelesaian:\n1) Kerjakan perkalian desimal dulu. Hitung tanpa koma: 4 × 85 = 340, lalu geser koma 1 kali ke kiri. 0,4 × 85 = 34\n2) Kerjakan perkalian pecahannya. 3 4 × 28 = 3 × 7 \u001a\u001a 28 \u00014 1 (dibagi 4) = 3 × 7 = 21\n3) Jumlahkan kedua hasil. 𝑋= 34 + 21 = 55\n4) Y: ubah 75% menjadi ³ 4, lalu coret. 𝑌= 3 × 13 \u001a\u001a 52 \u00014 1 (dibagi 4) = 3 × 13 = 39\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 55 𝑌= 39 Cek opsi: A. 𝑌−𝑋= 26 𝑌−𝑋= −16 ✗ B. 2𝑋= 𝑌 2𝑋= 110, 𝑌= 39 ✗ C. 𝑋< 𝑌 55 > 39 ✗ D. 𝑋= 𝑌 55 > 39 ✗ E. 𝑋−𝑌= 16 𝑋−𝑌= 16 ✓ ✓Jawaban: E. 𝑋−𝑌= 16 Ingat: Kali dan bagi selalu dikerjakan sebelum tam- bah dan kurang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-010",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n1,5 × 36 + 2 × 27 3 | 120% × 45",
+      "pilihan": {
+        "A": "𝑋−𝑌= 28",
+        "B": "3𝑋= 4𝑌",
+        "C": "𝑌−𝑋= 28",
+        "D": "𝑋= 𝑌",
+        "E": "4𝑋= 3𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 10 · Pola 1 · Sedang Maksud soal: Kerjakan perkalian lebih dulu, baru penjumlahan. Lalu bandingkan X dan Y. Penyelesaian:\n1) Kerjakan perkalian desimal dulu. Hitung tanpa koma: 15 × 36 = 540, lalu geser koma 1 kali ke kiri. 1,5 × 36 = 54\n2) Kerjakan perkalian pecahannya. 2 3 × 27 = 2 × 9 \u001a\u001a 27 \u00013 1 (dibagi 3) = 2 × 9 = 18\n3) Jumlahkan kedua hasil. 𝑋= 54 + 18 = 72\n4) Y: ubah 120% menjadi ⁶ 5, lalu coret. 𝑌= 6 × 9 \u001a\u001a 45 \u00015 1 (dibagi 5) = 6 × 9 = 54\n5) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 72 𝑌= 54 Cek opsi: A. 𝑋−𝑌= 28 𝑋−𝑌= 18 ✗ B. 3𝑋= 4𝑌 3𝑋= 216, 4𝑌= 216 ✓ C. 𝑌−𝑋= 28 𝑌−𝑋= −18 ✗ D. 𝑋= 𝑌 72 > 54 ✗ E. 4𝑋= 3𝑌 4𝑋= 288, 3𝑌= 162 ✗ ✓Jawaban: B. 3𝑋= 4𝑌 Ingat: Kali dan bagi selalu dikerjakan sebelum tam- bah dan kurang. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-011",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n20% dari 30% dari 800 | 10% dari 60% dari 900",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "8𝑋= 9𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "9𝑋= 8𝑌",
+        "E": "2𝑋= 3𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 11 · Pola 1 · Sedang Maksud soal: Persen dari persen berarti dikali dua kali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Ubah semua persen ke pecahan. 20% = ¹/⁵ dan 30% = 3/10 . Kata “dari” artinya dikali, lalu coret satu pasang demi satu pasang. 𝑋= 3 × 80/5 × 1\u00010 \u00010 (coret satu nol) = 3 × 16 \u001a\u001a 80 \u00015 1 (dibagi 5) = 3 × 16 = 48\n2) Lakukan hal yang sama pada Y: 10% = 1/10 dan 60% = ³/⁵ . 𝑌= 3 × 90\u00010 1\u00010 × 5 (coret satu nol) = 3 × 18 \u001a\u001a 90 \u00015 1 (dibagi 5) = 3 × 18 = 54\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 48 𝑌= 54 Cek opsi: A. 𝑋= 𝑌 48 < 54 ✗ B. 8𝑋= 9𝑌 8𝑋= 384, 9𝑌= 486 ✗ C. 𝑋> 𝑌 48 < 54 ✗ D. 9𝑋= 8𝑌 9𝑋= 432, 8𝑌= 432 ✓ E. 2𝑋= 3𝑌 2𝑋= 96, 3𝑌= 162 ✗ ✓Jawaban: D. 9𝑋= 8𝑌 Ingat: Persen berantai: semua persen dikali. Jangan dijumlahkan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-012",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n25% dari 40% dari 360 | 15% dari 50% dari 480",
+      "pilihan": {
+        "A": "𝑌−𝑋= 4",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋−𝑌= 1",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Perbandingan Kuantitatif · Paket 1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 12 · Pola 1 · Sedang Maksud soal: Persen dari persen berarti dikali dua kali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Ubah semua persen ke pecahan. 25% = ¹/⁴ dan 40% = 2/5 . Kata “dari” artinya dikali, lalu coret satu pasang demi satu pasang. 𝑋= 2 × 72 \b\b 360 4 × \u00015 1 (dibagi 5) = 2 × 18 \u001a\u001a 72 \u00014 1 (dibagi 4) = 2 × 18 = 36\n2) Lakukan hal yang sama pada Y: 15% = 3/20 dan 50% = ¹/² . 𝑌= 3 × 48\u00010 2\u00010 × 2 (coret satu nol) = 3 × 24 \u001a\u001a 48 \u00012 1 × 2 (dibagi 2) = 3 × 12 \u001a\u001a 24 \u00012 1 (dibagi 2) = 3 × 12 = 36\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 36 𝑌= 36 Cek opsi: A. 𝑌−𝑋= 4 𝑌−𝑋= 0 ✗ B. 𝑋> 𝑌 36 = 36 ✗ C. 𝑋−𝑌= 1 𝑋−𝑌= 0 ✗ D. 𝑋= 𝑌 36 = 36 ✓ E. 𝑋< 𝑌 36 = 36 ✗ ✓Jawaban: D. 𝑋= 𝑌 Ingat: Persen berantai: semua persen dikali. Jangan dijumlahkan. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-013",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n3 dari 2 dari 600 4 5 | 35% dari 520",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "2𝑋= 3𝑌",
+        "C": "𝑋> 𝑌",
+        "D": "𝑌−𝑋= 3",
+        "E": "𝑌−𝑋= 2"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 13 · Pola 1 · Sedang Maksud soal: Pecahan dari pecahan berarti dikali berurutan. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Kata “dari” artinya dikali. Tulis semua peca- han berjajar, lalu coret satu pasang demi satu pasang. 𝑋= 3 × 2 × 120 \b\b 600 4 × \u00015 1 (dibagi 5) = 3 × 2 × 30 \b\b 120 \u00014 1 (dibagi 4) = 3 × 2 × 30 = 180\n2) Y: ubah 35% menjadi 7 20. 𝑌= 7 × 52/2\u00010 \u00010 (coret satu nol) = 7 × 26 \u001a\u001a 52 \u00012 1 (dibagi 2) = 7 × 26 = 182\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 180 𝑌= 182 Cek opsi: A. 𝑋= 𝑌 180 < 182 ✗ B. 2𝑋= 3𝑌 2𝑋= 360, 3𝑌= 546 ✗ C. 𝑋> 𝑌 180 < 182 ✗ D. 𝑌−𝑋= 3 𝑌−𝑋= 2 ✗ E. 𝑌−𝑋= 2 𝑌−𝑋= 2 ✓ ✓Jawaban: E. 𝑌−𝑋= 2 Ingat: Pecahan berantai dikalikan semua. Coret dulu supaya angkanya kecil.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-014",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n5 dari 3 dari 720 6 10 | 18% dari 1.200",
+      "pilihan": {
+        "A": "5𝑋= 6𝑌",
+        "B": "𝑋= 𝑌",
+        "C": "6𝑋= 5𝑌",
+        "D": "𝑌−𝑋= 56",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 14 · Pola 1 · Sedang Maksud soal: Pecahan dari pecahan berarti dikali berurutan. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Kata “dari” artinya dikali. Tulis semua peca- han berjajar, lalu coret satu pasang demi satu pasang. 𝑋= 5 × 3 × 72/6 × 1\u00010 \u00010 (coret satu nol) = 5 × 3 × 12 \u001a\u001a 72 \u00016 1 (dibagi 6) = 5 × 3 × 12 = 180\n2) Y: ubah 18% menjadi 9 50. 𝑌= 9 × 1.20/5\u00010 \u00010 (coret satu nol) = 9 × 24 \b\b 120 \u00015 1 (dibagi 5) = 9 × 24 = 216\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 180 𝑌= 216 Cek opsi: A. 5𝑋= 6𝑌 5𝑋= 900, 6𝑌= 1.296 ✗ B. 𝑋= 𝑌 180 < 216 ✗ C. 6𝑋= 5𝑌 6𝑋= 1.080, 5𝑌= 1.080 ✓ D. 𝑌−𝑋= 56 𝑌−𝑋= 36 ✗ E. 𝑋> 𝑌 180 < 216 ✗ ✓Jawaban: C. 6𝑋= 5𝑌 Ingat: Pecahan berantai dikalikan semua. Coret dulu supaya angkanya kecil. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-015",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n84 ∶ 3 4 | 75 × 8 5",
+      "pilihan": {
+        "A": "𝑌−𝑋= 8",
+        "B": "𝑌−𝑋= 13",
+        "C": "𝑋> 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "14𝑋= 15𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 15 · Pola 1 · Sedang Maksud soal: Bagi dengan pecahan diubah men- jadi kali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Membagi dengan pecahan sama dengan men- gali dengan kebalikannya: ∶³ 4 menjadi × ⁴ 3. 𝑋= 28 \u001a\u001a 84 × 4 \u00013 1 (dibagi 3) = 28 × 4 = 112\n2) Hitung Y. 𝑌= 15 \u001a\u001a 75 × 8 \u00015 1 (dibagi 5) = 15 × 8 = 120\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 112 𝑌= 120 Cek opsi: A. 𝑌−𝑋= 8 𝑌−𝑋= 8 ✓ B. 𝑌−𝑋= 13 𝑌−𝑋= 8 ✗ C. 𝑋> 𝑌 112 < 120 ✗ D. 𝑋= 𝑌 112 < 120 ✗ E. 14𝑋= 15𝑌 14𝑋= 1.568, 15𝑌= 1.800 ✗ ✓Jawaban: A. 𝑌−𝑋= 8 Ingat: Dibagi pecahan = dikali kebalikannya (atas dan bawah ditukar).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-016",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n96 ∶ 4 7 | 63 × 8 3",
+      "pilihan": {
+        "A": "𝑋< 𝑌",
+        "B": "2𝑋= 𝑌",
+        "C": "𝑋−𝑌= 20",
+        "D": "2𝑋= 3𝑌",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 16 · Pola 1 · Sedang Maksud soal: Bagi dengan pecahan diubah men- jadi kali. Hitung X dan Y, lalu bandingkan. Penyelesaian:\n1) Membagi dengan pecahan sama dengan men- gali dengan kebalikannya: ∶⁴ 7 menjadi × ⁷ 4. 𝑋= 24 \u001a\u001a 96 × 7 \u00014 1 (dibagi 4) = 24 × 7 = 168\n2) Hitung Y. 𝑌= 21 \u001a\u001a 63 × 8 \u00013 1 (dibagi 3) = 21 × 8 = 168\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 168 𝑌= 168 Cek opsi: A. 𝑋< 𝑌 168 = 168 ✗ B. 2𝑋= 𝑌 2𝑋= 336, 𝑌= 168 ✗ C. 𝑋−𝑌= 20 𝑋−𝑌= 0 ✗ D. 2𝑋= 3𝑌 2𝑋= 336, 3𝑌= 504 ✗ E. 𝑋= 𝑌 168 = 168 ✓ ✓Jawaban: E. 𝑋= 𝑌 Ingat: Dibagi pecahan = dikali kebalikannya (atas dan bawah ditukar).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-017",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n272 | 262 + 50",
+      "pilihan": {
+        "A": "𝑌−𝑋= 2",
+        "B": "𝑋< 𝑌",
+        "C": "𝑋−𝑌= 2",
+        "D": "𝑋−𝑌= 3",
+        "E": "𝑋= 𝑌"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 17 · Pola 1 · Sedang Maksud soal: Pangkat dua artinya angka itu dikali dirinya sendiri. Hitung lalu bandingkan. Penyelesaian:\n1) Hitung 27². Pecah 27 menjadi puluhan dan sat- uan supaya mudah dikali. 27 × 27 = 27 × 20 + 27 × 7 = 540 + 189 = 729\n2) Hitung 26² dengan cara yang sama. 26 × 26 = 26 × 20 + 26 × 6 = 520 + 156 = 676\n3) Tambahkan angka di Y. 𝑌= 676 + 50 = 726\n4) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 729 𝑌= 726 Cek opsi: A. 𝑌−𝑋= 2 𝑌−𝑋= −3 ✗ B. 𝑋< 𝑌 729 > 726 ✗ C. 𝑋−𝑌= 2 𝑋−𝑌= 3 ✗ D. 𝑋−𝑌= 3 𝑋−𝑌= 3 ✓ E. 𝑋= 𝑌 729 > 726 ✗ ✓Jawaban: D. 𝑋−𝑌= 3 Ingat: Perkalian dua angka bisa dipecah: 26 × 26 = 26 × 20 + 26 × 6. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-018",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X, Y, dan Z berikut.\nX | Y | Z\n15% dari 240 | 5 × 63 9 | 3 × 52 4",
+      "pilihan": {
+        "A": "𝑋+ 𝑌= 𝑍",
+        "B": "𝑍< 𝑌< 𝑋",
+        "C": "𝑌< 𝑋< 𝑍",
+        "D": "𝑍< 𝑋< 𝑌",
+        "E": "𝑋+ 𝑌= 𝑍+ 52 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Perbandingan Kuantitatif · Paket 1"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 18 · Pola 1 · Sedang Maksud soal: Hitung X, Y, dan Z satu per satu, lalu urutkan. Penyelesaian:\n1) X: ubah 15% menjadi 3 20, lalu coret. 𝑋= 3 × 24/2\u00010 \u00010 (coret satu nol) = 3 × 12 \u001a\u001a 24 \u00012 1 (dibagi 2) = 3 × 12 = 36\n2) Y: coret 63 dan 9. 𝑌= 5 × 7 \u001a\u001a 63 \u00019 1 (dibagi 9) = 5 × 7 = 35\n3) Z: coret 52 dan 4. 𝑍= 3 × 13 \u001a\u001a 52 \u00014 1 (dibagi 4) = 3 × 13 = 39\n4) Urutkan dari yang terkecil, lalu cek opsi. 𝑋= 36 𝑌= 35 𝑍= 39 Cek opsi: A. 𝑋+ 𝑌= 𝑍 𝑋+ 𝑌= 71, 𝑍= 39 ✗ B. 𝑍< 𝑌< 𝑋 39 > 35 < 36 ✗ C. 𝑌< 𝑋< 𝑍 35 < 36 < 39 ✓ D. 𝑍< 𝑋< 𝑌 39 > 36 > 35 ✗ E. 𝑋+ 𝑌= 𝑍+ 52 𝑋+ 𝑌= 71, 𝑍+ 52 = 91 ✗ ✓Jawaban: C. 𝑌< 𝑋< 𝑍 Ingat: Tulis ketiga hasil berjajar sebelum mengu- rutkan supaya tidak tertukar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-019",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X, Y, dan Z berikut.\nX | Y | Z\n0,25 × 148 | 60% dari 65 | 2 × 57 3",
+      "pilihan": {
+        "A": "𝑋+ 𝑍= 2𝑌",
+        "B": "𝑋< 𝑍< 𝑌",
+        "C": "𝑋+ 𝑌= 𝑍+ 58",
+        "D": "𝑋< 𝑌< 𝑍",
+        "E": "𝑌< 𝑋< 𝑍"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 19 · Pola 1 · Sedang Maksud soal: Hitung X, Y, dan Z satu per satu, lalu urutkan. Penyelesaian:\n1) X: 0,25 = ¹/⁴ , lalu coret 148 dan 4. 𝑋= 37/148 \b\b \u00014 1 (dibagi 4) = 37\n2) Y: 60% = ³/⁵ , lalu coret 65 dan 5. 𝑌= 3 × 13 \u001a\u001a 65 \u00015 1 (dibagi 5) = 3 × 13 = 39\n3) Z: coret 57 dan 3. 𝑍= 2 × 19 \u001a\u001a 57 \u00013 1 (dibagi 3) = 2 × 19 = 38\n4) Urutkan dari yang terkecil, lalu cek opsi. 𝑋= 37 𝑌= 39 𝑍= 38 Cek opsi: A. 𝑋+ 𝑍= 2𝑌 𝑋+ 𝑍= 75, 2𝑌= 78 ✗ B. 𝑋< 𝑍< 𝑌 37 < 38 < 39 ✓ C. 𝑋+ 𝑌= 𝑍+ 58 𝑋+ 𝑌= 76, 𝑍+ 58 = 96 ✗ D. 𝑋< 𝑌< 𝑍 37 < 39 > 38 ✗ E. 𝑌< 𝑋< 𝑍 39 > 37 < 38 ✗ ✓Jawaban: B. 𝑋< 𝑍< 𝑌 Ingat: Tulis ketiga hasil berjajar sebelum mengu- rutkan supaya tidak tertukar. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-020",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n37 × 43 | 402",
+      "pilihan": {
+        "A": "𝑌−𝑋= 9",
+        "B": "𝑋> 𝑌",
+        "C": "𝑋= 𝑌",
+        "D": "𝑋−𝑌= 18",
+        "E": "2𝑋= 𝑌"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 20 · Pola 3 · Sedang Maksud soal: Hitung kedua perkalian, lalu band- ingkan. Penyelesaian:\n1) Pecah 43 menjadi 40 + 3 supaya mudah dikali. 𝑋= 37 × 43 = 37 × 40 + 37 × 3 = 1.480 + 111 = 1.591\n2) Hitung Y. 𝑌= 40 × 40 = 1.600\n3) Tulis hasilnya berdampingan, lalu cek setiap opsi di tabel bawah. 𝑋= 1.591 𝑌= 1.600 Cek opsi: A. 𝑌−𝑋= 9 𝑌−𝑋= 9 ✓ B. 𝑋> 𝑌 1.591 < 1.600 ✗ C. 𝑋= 𝑌 1.591 < 1.600 ✗ D. 𝑋−𝑌= 18 𝑋−𝑌= −9 ✗ E. 2𝑋= 𝑌 2𝑋= 3.182, 𝑌= 1.600 ✗ ✓Jawaban: A. 𝑌−𝑋= 9 Ingat: Dua angka yang berjarak sama dari 40 hasil kalinya selalu sedikit lebih kecil dari 40².",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-021",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n36 15 7 × × 25 48 9 | 7 20 36 × × 9 48 45",
+      "pilihan": {
+        "A": "2𝑋= 3𝑌",
+        "B": "20𝑋= 27𝑌",
+        "C": "27𝑋= 20𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋< 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 21 · Pola 3 · Sedang Maksud soal: Tidak perlu mengalikan semuanya. Buang angka yang sama di X dan Y. Penyelesaian:\n1) Semua operasinya perkalian, jadi angka yang ada di KEDUA kotak boleh dicoret: 36 di atas, 7 di atas, 48 di bawah, 9 di bawah. 𝑋= \u001a\u001a 36 25 × 15 \u001a\u001a 48 × \u00017 \u00019 𝑌= \u00017 \u00019 × 20 \u001a\u001a 48 × \u001a\u001a 36 45\n2) Hitung sisanya. 𝑋→3 5 𝑌→4 9\n3) Supaya tidak ada pecahan, kalikan kedua sisa dengan 45. 𝑋→3 5 × 45 = 27 𝑌→4 9 × 45 = 20\n4) Bagian yang dicoret sama untuk X dan Y, jadi perbandingan X dan Y sama dengan perbandin- gan sisa ini. Cek opsi memakai angka sisa. Cek opsi: A. 2𝑋= 3𝑌 2𝑋= 54, 3𝑌= 60 ✗ B. 20𝑋= 27𝑌 20𝑋= 540, 27𝑌= 540 ✓ C. 27𝑋= 20𝑌 27𝑋= 729, 20𝑌= 400 ✗ D. 𝑋= 𝑌 27 > 20 ✗ E. 𝑋< 𝑌 27 > 20 ✗ ✓Jawaban: B. 20𝑋= 27𝑌 Ingat: Angka yang sama di kedua kotak boleh dicoret hanya jika operasinya perkalian.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-022",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Diketahui 𝑥> 𝑦. Hubungan yang tepat an- tara X dan Y adalah …\nX | Y\n5𝑥+ 8𝑦 | 8𝑥+ 5𝑦",
+      "pilihan": {
+        "A": "𝑋= 𝑌",
+        "B": "𝑋= 2𝑌",
+        "C": "𝑋< 𝑌",
+        "D": "𝑋> 𝑌",
+        "E": "Hubungan X dan Y tidak dapat diten- tukan"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 22 · Pola 3 · Sedang Maksud soal: Nilai x dan y tidak diketahui, tetapi bagian yang sama bisa dibuang. Penyelesaian:\n1) X dan Y sama-sama punya 5𝑥dan 5𝑦. Coret bagian yang sama. 𝑋= 5𝑥+ 8𝑦 𝑌= 8𝑥+ 5𝑦\n2) Sisanya: 𝑋→3𝑦 𝑌→3𝑥\n3) Karena 𝑥> 𝑦, maka 3𝑥> 3𝑦. X < Y\n4) Cek dengan angka negatif juga: 𝑥= −1, 𝑦= −2 (tetap 𝑥> 𝑦). 𝑋= −21 𝑌= −18 Cek opsi: A. 𝑋= 𝑌 salah saat 𝑥= 3, 𝑦= 1 ✗ B. 𝑋= 2𝑌 salah saat 𝑥= 3, 𝑦= 1 ✗ C. 𝑋< 𝑌 benar untuk semua nilai ✓ D. 𝑋> 𝑌 salah saat 𝑥= 3, 𝑦= 1 ✗ E. Tidak dapat ditentukan hubungannya selalu sama ✗ ✓Jawaban: C. 𝑋< 𝑌 Ingat: Buang suku yang sama dulu. Baru pikirkan syaratnya. Perbandingan Kuantitatif · Paket 1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-023",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n1 1 15 − + 21 22 | 1 1 15 − + 25 26",
+      "pilihan": {
+        "A": "Hubungan X dan Y tidak dapat diten- tukan",
+        "B": "𝑋< 𝑌",
+        "C": "𝑋= 2𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋> 𝑌"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 23 · Pola 3 · Sulit Maksud soal: Angka 15 sama di X dan Y. Band- ingkan berapa banyak 15 itu berkurang. Penyelesaian:\n1) Angka 15 ada di X dan Y. Yang dibandingkan hanya bagian pecahannya. 2) 1 21 lebih besar dari 1 22, jadi X sama dengan 15 dikurangi sedikit. 𝑋= 15 −( 1 21 −1\n22) = 15 − 1 21 × 22\n3) Lakukan hal yang sama pada Y. 𝑌= 15 − 1 25 × 26\n4) Penyebut makin besar, pecahannya makin kecil. Yang potongannya kecil, sisanya lebih banyak. X < Y Cek opsi: A. Tidak dapat ditentukan nilainya sudah pasti ✗ B. 𝑋< 𝑌 potongan X lebih besar, jadi X lebih kecil ✓ C. 𝑋= 2𝑌 X dan Y sama-sama hampir 15 ✗ D. 𝑋= 𝑌 potongannya tidak sama ✗ E. 𝑋> 𝑌 potongan X lebih besar, jadi X lebih kecil ✗ ✓Jawaban: B. 𝑋< 𝑌 Ingat: 1 kue dibagi 40 orang potongannya lebih kecil daripada dibagi 30 orang.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-024",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n45 18 5 × × 32 27 9 | 5 24 45 × × 9 32 40",
+      "pilihan": {
+        "A": "9𝑋= 10𝑌",
+        "B": "2𝑋= 𝑌",
+        "C": "10𝑋= 9𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋< 𝑌 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Perbandingan Kuantitatif · Paket 1"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 24 · Pola 3 · Sulit Maksud soal: Tidak perlu mengalikan semuanya. Buang angka yang sama di X dan Y. Penyelesaian:\n1) Semua operasinya perkalian, jadi angka yang ada di KEDUA kotak boleh dicoret: 45 di atas, 5 di atas, 32 di bawah, 9 di bawah. 𝑋= \u001a\u001a 45 \u001a\u001a 32 × 18 27 × \u00015 \u00019 𝑌= \u00015 \u00019 × 24 \u001a\u001a 32 × \u001a\u001a 45 40\n2) Hitung sisanya. 𝑋→2 3 𝑌→3 5\n3) Supaya tidak ada pecahan, kalikan kedua sisa dengan 15. 𝑋→2 3 × 15 = 10 𝑌→3 5 × 15 = 9\n4) Bagian yang dicoret sama untuk X dan Y, jadi perbandingan X dan Y sama dengan perbandin- gan sisa ini. Cek opsi memakai angka sisa. Cek opsi: A. 9𝑋= 10𝑌 9𝑋= 90, 10𝑌= 90 ✓ B. 2𝑋= 𝑌 2𝑋= 20, 𝑌= 9 ✗ C. 10𝑋= 9𝑌 10𝑋= 100, 9𝑌= 81 ✗ D. 𝑋= 𝑌 10 > 9 ✗ E. 𝑋< 𝑌 10 > 9 ✗ ✓Jawaban: A. 9𝑋= 10𝑌 Ingat: Angka yang sama di kedua kotak boleh dicoret hanya jika operasinya perkalian.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PERBANDINGAN-KUANTITATIF-PAKET-1-HITUNG-LANGSUNG-DAN-CORET-025",
+      "kategori": "TIU",
+      "subkategori": "Perbandingan Kuantitatif",
+      "pertanyaan": "Tentukan hubungan yang tepat antara X dan Y berikut.\nX | Y\n999 × 38 | 1000 × 38 −45",
+      "pilihan": {
+        "A": "𝑋= 3𝑌",
+        "B": "𝑌−𝑋= 5",
+        "C": "2𝑋= 𝑌",
+        "D": "𝑋= 𝑌",
+        "E": "𝑋−𝑌= 7 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 25 · Pola 3 · Sulit Maksud soal: Ubah angka di X menjadi angka bu- lat supaya bagian yang sama terlihat. Penyelesaian:\n1) Tulis 999 sebagai 1000 −1. 𝑋= (1000 −1) × 38 = 1000 × 38 −38\n2) X dan Y sama-sama punya 1000 × 38. Coret. 𝑋=(/((((( 1000 × 38 −38 𝑌=(((( 1000 × 38 −45\n3) X dikurangi 38, Y dikurangi 45. Yang dikurangi lebih sedikit, hasilnya lebih besar.\n4) Hitung nilainya untuk cek opsi. 𝑋= 38.000 −38 =37/37.962 𝑌= 38.000 −45 =.955 Cek opsi: A. 𝑋= 3𝑌 𝑋= 37.962, 3𝑌= 113.865 ✗ B. 𝑌−𝑋= 5 𝑌−𝑋= −7 ✗ C. 2𝑋= 𝑌 2𝑋= 75.924, 𝑌= 37.955 ✗ D. 𝑋= 𝑌 37.962 > 37.955 ✗ E. 𝑋−𝑌= 7 𝑋−𝑌= 7 ✓ ✓Jawaban: E. 𝑋−𝑌= 7 Ingat: Angka seperti 199 atau 99 lebih mudah ditulis sebagai 200 −1 atau 100 −1.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 25,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

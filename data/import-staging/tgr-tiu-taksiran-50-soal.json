@@ -1,0 +1,1543 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-taksiran-50-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Taksiran (50 soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 1,
+    "itemsWithDuplicateCandidates": 1
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-TAKSIRAN-50-SOAL-016": [
+      {
+        "id": "TGR-TIU-TAKSIRAN-50-SOAL-004",
+        "matchSource": "same-batch",
+        "similarity": 0.818,
+        "pertanyaan": "Nilai yang paling mendekati hasil dari 398 × ⁴⁶ 15 adalah ...."
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 399 × ⁵⁴ 40 adalah ....",
+      "pilihan": {
+        "A": "550",
+        "B": "600",
+        "C": "650",
+        "D": "700",
+        "E": "750"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Bulatkan setiap bilangan ke bilangan terdekat yang ramah (kelipatan 10, 50, atau 100).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 9 11 × 359",
+      "pilihan": {
+        "A": "150",
+        "B": "200",
+        "C": "250",
+        "D": "300",
+        "E": "350"
+      },
+      "jawaban": "D",
+      "pembahasan": "2. Sederhanakan pecahan b/c, lalu coret dengan a.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 607 × 20 41 adalah ....",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "B",
+      "pembahasan": "3. Kalikan hasilnya, lalu pilih opsi terdekat. Cek arah pembulatan: jika pembilang dibulatkan naik, hasil taksiran sedikit lebih besar.\n1. Nilai yang paling mendekati hasil dari 399 × ⁵⁴ 40 adalah .... A. 550 B. 600 C. 650 D. 700 E. 750\n2. Nilai yang paling mendekati hasil dari adalah .... 9 11 × 359 A. 150 B. 200 C. 250 D. 300 E. 350\n3. Nilai yang paling mendekati hasil dari 607 × 20 41 adalah .... A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 398 × ⁴⁶ 15 adalah ....",
+      "pilihan": {
+        "A": "800",
+        "B": "900",
+        "C": "1.000",
+        "D": "1.100",
+        "E": "1.200"
+      },
+      "jawaban": "E",
+      "pembahasan": "4. Nilai yang paling mendekati hasil dari 398 × ⁴⁶ 15 adalah .... A. 800 B. 900 C. 1.000 D. 1.100 E. 1.200",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 50 39 × 242",
+      "pilihan": {
+        "A": "200",
+        "B": "250",
+        "C": "300",
+        "D": "350",
+        "E": "400"
+      },
+      "jawaban": "C",
+      "pembahasan": "5. Nilai yang paling mendekati hasil dari adalah .... 50 39 × 242 A. 200 B. 250 C. 300 D. 350 E. 400",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 98 × 31 21 adalah ....",
+      "pilihan": {
+        "A": "100",
+        "B": "150",
+        "C": "200",
+        "D": "250",
+        "E": "300"
+      },
+      "jawaban": "B",
+      "pembahasan": "6. Nilai yang paling mendekati hasil dari 98 × 31 21 adalah .... A. 100 B. 150 C. 200 D. 250 E. 300",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 158 × ²⁵ 40 adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "B",
+      "pembahasan": "7. Nilai yang paling mendekati hasil dari 158 × ²⁵ 40 adalah .... A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 70 40 × 201",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "C",
+      "pembahasan": "8. Nilai yang paling mendekati hasil dari adalah .... 70 40 × 201 A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 399 × 30 20 adalah ....",
+      "pilihan": {
+        "A": "600",
+        "B": "650",
+        "C": "700",
+        "D": "750",
+        "E": "800"
+      },
+      "jawaban": "A",
+      "pembahasan": "9. Nilai yang paling mendekati hasil dari 399 × 30 20 adalah .... A. 600 B. 650 C. 700 D. 750 E. 800",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 301 × ²⁶ 25 adalah ....",
+      "pilihan": {
+        "A": "150",
+        "B": "200",
+        "C": "250",
+        "D": "300",
+        "E": "350"
+      },
+      "jawaban": "D",
+      "pembahasan": "10.Nilai yang paling mendekati hasil dari 301 × ²⁶ 25 adalah .... A. 150 B. 200 C. 250 D. 300 E. 350",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 60 39 × 298",
+      "pilihan": {
+        "A": "350",
+        "B": "400",
+        "C": "450",
+        "D": "500",
+        "E": "550"
+      },
+      "jawaban": "C",
+      "pembahasan": "11. Nilai yang paling mendekati hasil dari adalah .... 60 39 × 298 A. 350 B. 400 C. 450 D. 500 E. 550",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 299 × 44 30 adalah ....",
+      "pilihan": {
+        "A": "450",
+        "B": "500",
+        "C": "550",
+        "D": "600",
+        "E": "650"
+      },
+      "jawaban": "A",
+      "pembahasan": "12.Nilai yang paling mendekati hasil dari 299 × 44 30 adalah .... A. 450 B. 500 C. 550 D. 600 E. 650",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 148 × ²⁰ 19 adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "C",
+      "pembahasan": "13.Nilai yang paling mendekati hasil dari 148 × ²⁰ 19 adalah .... A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 30 40 × 791",
+      "pilihan": {
+        "A": "550",
+        "B": "600",
+        "C": "650",
+        "D": "700",
+        "E": "750"
+      },
+      "jawaban": "B",
+      "pembahasan": "14.Nilai yang paling mendekati hasil dari adalah .... 30 40 × 791 A. 550 B. 600 C. 650 D. 700 E. 750",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 492 × 15 30 adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "E",
+      "pembahasan": "15.Nilai yang paling mendekati hasil dari 492 × 15 30 adalah .... A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 200 × ⁴⁶ 15 adalah ....",
+      "pilihan": {
+        "A": "450",
+        "B": "500",
+        "C": "550",
+        "D": "600",
+        "E": "650"
+      },
+      "jawaban": "D",
+      "pembahasan": "16.Nilai yang paling mendekati hasil dari 200 × ⁴⁶ 15 adalah .... A. 450 B. 500 C. 550 D. 600 E. 650",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 49 19 × 515",
+      "pilihan": {
+        "A": "1.200",
+        "B": "1.300",
+        "C": "1.400",
+        "D": "1.500",
+        "E": "1.600"
+      },
+      "jawaban": "B",
+      "pembahasan": "17.Nilai yang paling mendekati hasil dari adalah .... 49 19 × 515 A. 1.200 B. 1.300 C. 1.400 D. 1.500 E. 1.600",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari ²⁴⁸ × ⁵⁹ 51 adalah ....",
+      "pilihan": {
+        "A": "100",
+        "B": "150",
+        "C": "200",
+        "D": "250",
+        "E": "300"
+      },
+      "jawaban": "E",
+      "pembahasan": "18.Nilai yang paling mendekati hasil dari ²⁴⁸ × ⁵⁹ 51 adalah .... A. 100 B. 150 C. 200 D. 250 E. 300",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 295 × ⁵⁰ 24",
+      "pilihan": {
+        "A": "500",
+        "B": "550",
+        "C": "600",
+        "D": "650",
+        "E": "700"
+      },
+      "jawaban": "C",
+      "pembahasan": "19.Nilai yang paling mendekati hasil dari adalah .... 295 × ⁵⁰ 24 A. 500 B. 550 C. 600 D. 650 E. 700",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 46 31 × 800",
+      "pilihan": {
+        "A": "1.200",
+        "B": "1.300",
+        "C": "1.400",
+        "D": "1.500",
+        "E": "1.600"
+      },
+      "jawaban": "A",
+      "pembahasan": "20.Nilai yang paling mendekati hasil dari adalah .... 46 31 × 800 A. 1.200 B. 1.300 C. 1.400 D. 1.500 E. 1.600",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 325 × 14 11 adalah ....",
+      "pilihan": {
+        "A": "200",
+        "B": "250",
+        "C": "300",
+        "D": "350",
+        "E": "400"
+      },
+      "jawaban": "E",
+      "pembahasan": "21.Nilai yang paling mendekati hasil dari 325 × 14 11 adalah .... A. 200 B. 250 C. 300 D. 350 E. 400",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 354 × ²³ 34 adalah ....",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "C",
+      "pembahasan": "22.Nilai yang paling mendekati hasil dari 354 × ²³ 34 adalah .... A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 27 11 × 202",
+      "pilihan": {
+        "A": "500",
+        "B": "550",
+        "C": "600",
+        "D": "650",
+        "E": "700"
+      },
+      "jawaban": "A",
+      "pembahasan": "23.Nilai yang paling mendekati hasil dari adalah .... 27 11 × 202 A. 500 B. 550 C. 600 D. 650 E. 700",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 161 × 30 12 adalah ....",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "D",
+      "pembahasan": "24.Nilai yang paling mendekati hasil dari 161 × 30 12 adalah .... A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 254 × ⁵⁸ 50 adalah ....",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "B",
+      "pembahasan": "25.Nilai yang paling mendekati hasil dari 254 × ⁵⁸ 50 adalah .... A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 52 31 × 121",
+      "pilihan": {
+        "A": "200",
+        "B": "250",
+        "C": "300",
+        "D": "350",
+        "E": "400"
+      },
+      "jawaban": "A",
+      "pembahasan": "26.Nilai yang paling mendekati hasil dari adalah .... 52 31 × 121 A. 200 B. 250 C. 300 D. 350 E. 400",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari ¹²² × ²⁵ 16 adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "D",
+      "pembahasan": "27.Nilai yang paling mendekati hasil dari ¹²² × ²⁵ 16 adalah .... A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 149 × ⁷⁸ 40 adalah ....",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "B",
+      "pembahasan": "28.Nilai yang paling mendekati hasil dari 149 × ⁷⁸ 40 adalah .... A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 28 50 × 246",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "C",
+      "pembahasan": "29.Nilai yang paling mendekati hasil dari adalah .... 28 50 × 246 A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 201 × 36 20 adalah ....",
+      "pilihan": {
+        "A": "250",
+        "B": "300",
+        "C": "350",
+        "D": "400",
+        "E": "450"
+      },
+      "jawaban": "C",
+      "pembahasan": "30.Nilai yang paling mendekati hasil dari 201 × 36 20 adalah .... A. 250 B. 300 C. 350 D. 400 E. 450",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 98 × ⁷⁶ 49 adalah ....",
+      "pilihan": {
+        "A": "100",
+        "B": "150",
+        "C": "200",
+        "D": "250",
+        "E": "300"
+      },
+      "jawaban": "B",
+      "pembahasan": "31.Nilai yang paling mendekati hasil dari 98 × ⁷⁶ 49 adalah .... A. 100 B. 150 C. 200 D. 250 E. 300",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari ⁷⁹ 40 × 99 adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "D",
+      "pembahasan": "32.Nilai yang paling mendekati hasil dari ⁷⁹ 40 × 99 adalah .... A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 300 × 41 15 adalah ....",
+      "pilihan": {
+        "A": "600",
+        "B": "700",
+        "C": "800",
+        "D": "900",
+        "E": "1.000"
+      },
+      "jawaban": "C",
+      "pembahasan": "33.Nilai yang paling mendekati hasil dari 300 × 41 15 adalah .... A. 600 B. 700 C. 800 D. 900 E. 1.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 350 × ²⁴ 25 adalah ....",
+      "pilihan": {
+        "A": "350",
+        "B": "400",
+        "C": "450",
+        "D": "500",
+        "E": "550"
+      },
+      "jawaban": "A",
+      "pembahasan": "34.Nilai yang paling mendekati hasil dari 350 × ²⁴ 25 adalah .... A. 350 B. 400 C. 450 D. 500 E. 550",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 62 30 × 591",
+      "pilihan": {
+        "A": "900",
+        "B": "1.000",
+        "C": "1.100",
+        "D": "1.200",
+        "E": "1.300"
+      },
+      "jawaban": "D",
+      "pembahasan": "35.Nilai yang paling mendekati hasil dari adalah .... 62 30 × 591 A. 900 B. 1.000 C. 1.100 D. 1.200 E. 1.300",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari ¹⁹⁹ × ²¹ 40 adalah ....",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "B",
+      "pembahasan": "36.Nilai yang paling mendekati hasil dari ¹⁹⁹ × ²¹ 40 adalah .... A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 889 × ²⁰ 39 adalah ....",
+      "pilihan": {
+        "A": "450",
+        "B": "500",
+        "C": "550",
+        "D": "600",
+        "E": "650"
+      },
+      "jawaban": "A",
+      "pembahasan": "37.Nilai yang paling mendekati hasil dari 889 × ²⁰ 39 adalah .... A. 450 B. 500 C. 550 D. 600 E. 650",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 42 40 × 140",
+      "pilihan": {
+        "A": "50",
+        "B": "100",
+        "C": "150",
+        "D": "200",
+        "E": "250"
+      },
+      "jawaban": "C",
+      "pembahasan": "38.Nilai yang paling mendekati hasil dari adalah .... 42 40 × 140 A. 50 B. 100 C. 150 D. 200 E. 250",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 239 × 77 41 adalah ....",
+      "pilihan": {
+        "A": "400",
+        "B": "450",
+        "C": "500",
+        "D": "550",
+        "E": "600"
+      },
+      "jawaban": "B",
+      "pembahasan": "39.Nilai yang paling mendekati hasil dari 239 × 77 41 adalah .... A. 400 B. 450 C. 500 D. 550 E. 600",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 298 × ⁷² 30 adalah ....",
+      "pilihan": {
+        "A": "500",
+        "B": "550",
+        "C": "600",
+        "D": "650",
+        "E": "700"
+      },
+      "jawaban": "E",
+      "pembahasan": "40.Nilai yang paling mendekati hasil dari 298 × ⁷² 30 adalah .... A. 500 B. 550 C. 600 D. 650 E. 700",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-041",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 379 × ⁷⁹ 30 adalah ....",
+      "pilihan": {
+        "A": "700",
+        "B": "800",
+        "C": "900",
+        "D": "1.000",
+        "E": "1.100"
+      },
+      "jawaban": "D",
+      "pembahasan": "41.Nilai yang paling mendekati hasil dari 379 × ⁷⁹ 30 adalah .... A. 700 B. 800 C. 900 D. 1.000 E. 1.100",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-042",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... ³⁶ 46 × 874",
+      "pilihan": {
+        "A": "650",
+        "B": "700",
+        "C": "750",
+        "D": "800",
+        "E": "850"
+      },
+      "jawaban": "B",
+      "pembahasan": "42.Nilai yang paling mendekati hasil dari adalah .... ³⁶ 46 × 874 A. 650 B. 700 C. 750 D. 800 E. 850",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-043",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 499 × 28 41 adalah ....",
+      "pilihan": {
+        "A": "150",
+        "B": "200",
+        "C": "250",
+        "D": "300",
+        "E": "350"
+      },
+      "jawaban": "E",
+      "pembahasan": "43.Nilai yang paling mendekati hasil dari 499 × 28 41 adalah .... A. 150 B. 200 C. 250 D. 300 E. 350",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-044",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 553 × ⁴⁶ 45 adalah ....",
+      "pilihan": {
+        "A": "450",
+        "B": "500",
+        "C": "550",
+        "D": "600",
+        "E": "650"
+      },
+      "jawaban": "C",
+      "pembahasan": "44.Nilai yang paling mendekati hasil dari 553 × ⁴⁶ 45 adalah .... A. 450 B. 500 C. 550 D. 600 E. 650",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-045",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 43 44 × 303",
+      "pilihan": {
+        "A": "300",
+        "B": "350",
+        "C": "400",
+        "D": "450",
+        "E": "500"
+      },
+      "jawaban": "A",
+      "pembahasan": "45.Nilai yang paling mendekati hasil dari adalah .... 43 44 × 303 A. 300 B. 350 C. 400 D. 450 E. 500",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-046",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 223 × 57 36 adalah ....",
+      "pilihan": {
+        "A": "150",
+        "B": "200",
+        "C": "250",
+        "D": "300",
+        "E": "350"
+      },
+      "jawaban": "E",
+      "pembahasan": "46.Nilai yang paling mendekati hasil dari 223 × 57 36 adalah .... A. 150 B. 200 C. 250 D. 300 E. 350",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-047",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 376 × ⁴⁸ 30 adalah ....",
+      "pilihan": {
+        "A": "500",
+        "B": "550",
+        "C": "600",
+        "D": "650",
+        "E": "700"
+      },
+      "jawaban": "C",
+      "pembahasan": "47.Nilai yang paling mendekati hasil dari 376 × ⁴⁸ 30 adalah .... A. 500 B. 550 C. 600 D. 650 E. 700",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-048",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari adalah .... 80 35 × 137",
+      "pilihan": {
+        "A": "300",
+        "B": "350",
+        "C": "400",
+        "D": "450",
+        "E": "500"
+      },
+      "jawaban": "A",
+      "pembahasan": "48.Nilai yang paling mendekati hasil dari adalah .... 80 35 × 137 A. 300 B. 350 C. 400 D. 450 E. 500",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-049",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 505 × 61 45 adalah ....",
+      "pilihan": {
+        "A": "550",
+        "B": "600",
+        "C": "650",
+        "D": "700",
+        "E": "750"
+      },
+      "jawaban": "D",
+      "pembahasan": "49.Nilai yang paling mendekati hasil dari 505 × 61 45 adalah .... A. 550 B. 600 C. 650 D. 700 E. 750",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-TAKSIRAN-50-SOAL-050",
+      "kategori": "TIU",
+      "subkategori": "Taksiran",
+      "pertanyaan": "Nilai yang paling mendekati hasil dari 799 × ²⁵ 44 adalah ....",
+      "pilihan": {
+        "A": "400",
+        "B": "450",
+        "C": "500",
+        "D": "550",
+        "E": "600"
+      },
+      "jawaban": "B",
+      "pembahasan": "50.Nilai yang paling mendekati hasil dari 799 × ²⁵ 44 adalah .... A. 400 B. 450 C. 500 D. 550 E. 600",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Taksiran (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

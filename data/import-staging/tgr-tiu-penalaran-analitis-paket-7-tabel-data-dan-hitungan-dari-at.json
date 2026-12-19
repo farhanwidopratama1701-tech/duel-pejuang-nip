@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-analitis-paket-7-tabel-data-dan-hitungan-dari-at",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Seorang peserta dinyatakan memenuhi nilai ambang batas SKD jika nilai TWK paling rendah 65, nilai TIU paling rendah 80, dan nilai TKP paling rendah 166. Perhatikan hasil tryout enam peserta berikut. Peserta TWK TIU TKP Annisa 70 85 170 Bima 65 95 160 Cahya 80 75 180 Dharma 65 80 166 Elvira 60 100 190 Fikri 85 90 165 Banyaknya peserta yang memenuhi semua nilai ambang batas adalah ...",
+      "pilihan": {
+        "A": "1 orang",
+        "B": "2 orang",
+        "C": "3 orang",
+        "D": "4 orang",
+        "E": "5 orang © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 1 · Pola 1: Ambang batas dan seleksi · Mudah Maksud soal Hitung peserta yang ketiga nilainya mencapai batas minimal. Diketahui • TWK ≥ 65, TIU ≥ 80, TKP ≥ 166 • “paling rendah” berarti nilai sama dengan batas masih lolos Ditanya: banyak peserta yang lolos. Penyelesaian\n1. Cek setiap peserta. Begitu satu nilai di bawah batas, peserta itu gugur.\nPeserta | Cek | Hasil\n| | lolos\n| TKP 160 < 166 | gugur\n| TIU 75 < 80 | gugur\n| | lolos\n| TWK 60 < 65 | gugur\n| TKP 165 < 166 | gugur\n2. Yang lolos: Annisa dan Dharma, yaitu 2 orang. Jalan pintas: Cek dulu komponen yang batasnya paling sering dilanggar (di sini TKP). Peserta yang gugur tidak perlu dicek lagi. ✓ Jawaban: B. 2 orang Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tabel berikut menunjukkan jumlah pendaftar seleksi di lima kabupaten pada tahun lalu dan tahun ini. Kabupaten Tahun lalu Tahun ini Sukamaju 400 480 Mekarsari 250 320 Tanjungsari 600 720 Wanareja 150 195 Karangsari 500 610 Kabupaten dengan persentase kenaikan jumlah pendaftar tertinggi adalah ...",
+      "pilihan": {
+        "A": "Tanjungsari",
+        "B": "Mekarsari",
+        "C": "Karangsari",
+        "D": "Sukamaju",
+        "E": "Wanareja © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 2: Persentase dan kenaikan · Mudah Maksud soal Bandingkan kenaikan relatif (persen), bukan kenaikan jumlahnya. Diketahui • persentase kenaikan = selisih per nilai awal × 100% Ditanya: kabupaten dengan persentase kenaikan tertinggi. Penyelesaian\n1. Hitung selisih, lalu bagi dengan jumlah tahun lalu. Kabupaten Selisih per tahun lalu Persen Sukamaju 80 per 400 20% Mekarsari 70 per 250 28% Tanjungsari 120 per 600 20% Wanareja 45 per 150 30% Karangsari 110 per 500 22%\n2. Kenaikan jumlah terbesar ada di Tanjungsari (120), tetapi persentase tertinggi ada di Wanareja (30%). Jalan pintas: Persentase dihitung dari nilai awal. Kenaikan kecil dari nilai awal kecil bisa menjadi persentase terbesar. ✓ Jawaban: E. Wanareja Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tabel berikut menunjukkan banyaknya berkas yang diverifikasi lima pegawai dan lama waktu kerja masing-masing. Pegawai Berkas Waktu (jam) Hadi 84 12 Intan 90 15 Joni 64 8 Kirana 99 11 Lukas 120 16 Pegawai yang paling cepat, yaitu yang paling banyak memverifikasi berkas per jam, adalah ...",
+      "pilihan": {
+        "A": "Kirana",
+        "B": "Lukas",
+        "C": "Joni",
+        "D": "Hadi",
+        "E": "Intan © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 3 · Pola 4: Perbandingan dan per satuan · Mudah Maksud soal Bandingkan banyak berkas per jam setiap pegawai. Diketahui • kecepatan = berkas per jam Ditanya: pegawai dengan berkas per jam terbanyak. Penyelesaian\n1. Bagi banyak berkas dengan jam kerja. Pegawai Berkas per jam Hasil Hadi 84 per 12 7 Intan 90 per 15 6 Joni 64 per 8 8 Kirana 99 per 11 9 Lukas 120 per 16 7,5 Jalan pintas: Jumlah berkas terbanyak (Lukas) belum tentu tercepat. Yang dibandingkan hasil baginya. ✓ Jawaban: A. Kirana Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tabel berikut menunjukkan banyaknya peserta dan rata-rata nilai TIU tiga kelas pada sebuah bimbel. Kelas Banyak peserta Rata-rata nilai A 20 72 B 30 80 C 10 84 Rata-rata nilai TIU seluruh peserta dari ketiga kelas adalah ...",
+      "pilihan": {
+        "A": "77",
+        "B": "78",
+        "C": "78,67",
+        "D": "79",
+        "E": "80"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 4 · Pola 3: Rata-rata · Mudah Maksud soal Cari rata-rata gabungan. Jangan merata-rata ketiga angka rata-rata begitu saja, karena banyak pesertanya berbeda. Diketahui • jumlah nilai kelas = banyak peserta × rata-rata Ditanya: rata-rata gabungan. Penyelesaian\n1. Ubah setiap rata-rata menjadi jumlah nilai. Kelas Banyak × rata-rata Jumlah A 20 × 72 1.440 B 30 × 80 2.400 C 10 × 84 840 Total 60 peserta 4.680\n2. Rata-rata gabungan = 4.680 per 60 = 78. Jalan pintas: (72 + 80 + 84) per 3 = 78,67 adalah jebakan. Rata-rata gabungan harus memperhitungkan banyak peserta tiap kelas. ✓ Jawaban: B. 78 Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Bu Wati mendapat giliran piket kebersihan setiap 3 hari sekali, termasuk pada hari Sabtu dan Minggu. Jarak antara dua piket berturut-turut selalu 3 hari, misalnya Senin lalu Kamis. Piket pertamanya jatuh pada hari Senin. Piket ke-10 Bu Wati jatuh pada hari ...",
+      "pilihan": {
+        "A": "Minggu",
+        "B": "Senin",
+        "C": "Rabu",
+        "D": "Kamis",
+        "E": "Sabtu © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 5 · Pola 6: Hitungan dari aturan · Mudah Maksud soal Cari hari piket ke-10 tanpa menulis semua tanggal. Diketahui • piket setiap 3 hari • piket ke-1 = Senin • satu minggu = 7 hari Ditanya: hari piket ke-10. Penyelesaian\n1. Dari piket ke-1 sampai piket ke-10 ada 9 kali lompatan, masing-masing 3 hari. Jadi piket ke-10 jatuh 9 × 3 = 27 hari setelah Senin.\n2. Setiap 7 hari kembali ke hari yang sama. 27 = 3 × 7 + 6, jadi cukup maju 6 hari dari Senin. Maju 6 hari dari Senin sama dengan mundur 1 hari, yaitu Minggu. Jalan pintas: Banyak lompatan = urutan piket − 1. Kalikan dengan jarak, lalu ambil sisa bagi 7. ✓ Jawaban: A. Minggu",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Dalam sebuah turnamen futsal antarinstansi, tim yang menang mendapat 3 poin, tim yang seri mendapat 1 poin, dan tim yang kalah tidak mendapat poin. Hasil empat tim setelah empat laga adalah sebagai berikut. Tim Menang Seri Kalah Garuda 3 1 0 Rajawali 2 2 0 Elang 3 0 1 Merpati 2 1 1 Tim dengan poin tertinggi adalah ...",
+      "pilihan": {
+        "A": "Rajawali",
+        "B": "Elang",
+        "C": "Merpati",
+        "D": "Elang dan Garuda",
+        "E": "Garuda © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Paket 7 Data Tingkat Sedang · Nomor 7–15"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 6 · Pola 5: Skor berbobot dan poin · Mudah Maksud soal Hitung poin setiap tim, lalu cari yang tertinggi. Diketahui • menang = 3, seri = 1, kalah = 0 Ditanya: tim dengan poin tertinggi. Penalaran Analitis · Paket 7 Data Penyelesaian\n1. Poin = 3 × menang + 1 × seri.\nTim | Hitungan | Poin\n| | 10\nRajawali 2 × 3 + 2 8 Elang 3 × 3 + 0 9 Merpati 2 × 3 + 1 7\n2. Garuda dan Elang sama-sama menang 3 kali, tetapi Garuda punya 1 seri tambahan. Garuda tertinggi dengan 10 poin. Jalan pintas: Banyak kemenangan sama, maka yang menentukan adalah jumlah seri. ✓ Jawaban: E. Garuda",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Rata-rata nilai TIU lima peserta pada tabel berikut adalah 86. Nilai Fani belum tercatat. Peserta Nilai TIU Andra 80 Bella 92 Cakra 76 Desi 88 Fani ? Selisih nilai tertinggi dan nilai terendah dari kelima peserta adalah ...",
+      "pilihan": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "18",
+        "E": "20 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 7 · Pola 3: Rata-rata · Sedang Maksud soal Cari dulu nilai Fani, baru tentukan nilai tertinggi dan terendah. Diketahui • rata-rata 5 peserta = 86 • nilai Fani belum diketahui Ditanya: selisih nilai tertinggi dan terendah. Penyelesaian\n1. Jumlah seharusnya = 5 × 86 = 430. Jumlah empat nilai yang diketahui = 80 + 92 + 76 + 88 = 336. Nilai Fani = 430 − 336 = 94.\n2. Nilai tertinggi sekarang Fani (94), bukan Bella (92). Nilai terendah Cakra (76). Selisih = 94 − 76 = 18. Jalan pintas: Nilai yang hilang bisa menjadi nilai tertinggi baru. Jangan langsung memakai 92 − 76 = 16. Penalaran Analitis · Paket 7 Data ✓ Jawaban: D. 18",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tabel berikut menunjukkan jumlah pendaftar seleksi di enam kecamatan pada tahun lalu dan tahun ini. Kecamatan Tahun lalu Tahun ini Cibening 200 240 Sukadana 150 195 Margahayu 320 400 Pasirjaya 250 320 Tegalwaru 400 460 Rawabuntu 120 168 Banyak kecamatan yang jumlah pendaftarnya naik lebih dari 25% adalah ...",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 8 · Pola 2: Persentase dan kenaikan · Sedang Maksud soal Hitung kecamatan yang kenaikannya lebih dari seperempat jumlah tahun lalu. Diketahui • naik lebih dari 25% berarti selisih lebih dari 1/4 jumlah tahun lalu • tepat 25% tidak dihitung Ditanya: banyak kecamatan. Penyelesaian\n1. Batasnya 25% = 1/4. Cukup bandingkan selisih dengan seperempat jumlah tahun lalu. Kecamatan Selisih 1/4 tahun lalu Lebih? Cibening 40 50 tidak Sukadana 45 37,5 ya Margahayu 80 80 tepat 25%, tidak Pasirjaya 70 62,5 ya Tegalwaru 60 100 tidak Rawabuntu 48 30 ya\n2. Yang naik lebih dari 25%: Sukadana, Pasirjaya, Rawabuntu, yaitu 3 kecamatan. Jalan pintas: Ubah persen menjadi pecahan sederhana (25% = 1/4) agar tidak perlu membagi. Perhatikan kata “lebih dari”: nilai yang tepat sama tidak dihitung. ✓ Jawaban: C. 3 Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Skor akhir seleksi dihitung dengan bobot 40% nilai TIU dan 60% nilai wawancara. Perhatikan nilai lima peserta berikut. Peserta TIU Wawancara Gita 90 70 Hafiz 70 85 Ika 80 78 Jodi 95 65 Kiki 75 82 Peserta dengan skor akhir tertinggi adalah ...",
+      "pilihan": {
+        "A": "Gita",
+        "B": "Hafiz",
+        "C": "Jodi",
+        "D": "Ika",
+        "E": "Kiki © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Pola 5: Skor berbobot dan poin · Sedang Maksud soal Hitung skor berbobot setiap peserta, lalu cari yang tertinggi. Diketahui • skor = 0,4 × TIU + 0,6 × wawancara Ditanya: peserta dengan skor tertinggi. Penyelesaian\n1. Hitung skor setiap peserta. Peserta 0,4 × TIU + 0,6 × wawancara Skor Gita 36 + 42 78 Hafiz 28 + 51 79 Ika 32 + 46,8 78,8 Jodi 38 + 39 77 Kiki 30 + 49,2 79,2 Jalan pintas: Bobot wawancara lebih besar, jadi nilai wawancara lebih menentukan. Nilai TIU tertinggi (Jodi) justru menghasilkan skor terendah. ✓ Jawaban: E. Kiki Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tabel berikut menunjukkan jumlah formasi dan jumlah pelamar suatu instansi selama lima tahun berturut-turut. Tahun Formasi Pelamar Tahun ke-1 30 960 Tahun ke-2 40 1.200 Tahun ke-3 50 1.400 Tahun ke-4 60 1.560 Tahun ke-5 80 2.240 Tahun dengan persaingan paling longgar, yaitu jumlah pelamar per formasi paling sedikit, adalah ...",
+      "pilihan": {
+        "A": "Tahun ke-1",
+        "B": "Tahun ke-2",
+        "C": "Tahun ke-3",
+        "D": "Tahun ke-4",
+        "E": "Tahun ke-5"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 10 · Pola 4: Perbandingan dan per satuan · Sedang Maksud soal Bandingkan banyak pelamar per satu formasi setiap tahun. Diketahui • persaingan = pelamar per formasi • paling longgar = hasil bagi paling kecil Ditanya: tahun dengan pelamar per formasi paling sedikit. Penyelesaian\n1. Bagi pelamar dengan formasi. Tahun Pelamar per formasi Hasil ke-1 960 per 30 32 ke-2 1.200 per 40 30 ke-3 1.400 per 50 28 ke-4 1.560 per 60 26 ke-5 2.240 per 80 28 Jalan pintas: Pelamar terbanyak (tahun ke-5) belum tentu paling ketat. Yang menentukan adalah perbandingannya dengan formasi. ✓ Jawaban: D. Tahun ke-4 Penalaran Analitis · Paket 7 Data",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Sebuah toko buku memberi diskon 20% untuk paket buku latihan CPNS seharga Rp250.000. Pada akhir pekan, toko itu memberi diskon tambahan 10% dari harga setelah diskon pertama. Harga yang harus dibayar pembeli pada akhir pekan adalah ...",
+      "pilihan": {
+        "A": "Rp175.000",
+        "B": "Rp180.000",
+        "C": "Rp182.500",
+        "D": "Rp187.500",
+        "E": "Rp200.000 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 11 · Pola 2: Persentase dan kenaikan · Sedang Maksud soal Hitung harga setelah dua diskon yang diberikan berturut-turut. Diketahui • harga awal Rp250.000 • diskon 20%, lalu diskon 10% dari harga baru Ditanya: harga akhir. Penyelesaian\n1. Setelah diskon 20%, yang dibayar 80% harga: 0,8 × 250.000 = 200.000.\n2. Diskon tambahan 10% dihitung dari 200.000, jadi yang dibayar 90% × 200.000 = 180.000. Jalan pintas: Diskon 20% lalu 10% tidak sama dengan diskon 30%. Diskon 30% langsung menghasilkan Rp175.000, dan itu jebakan. ✓ Jawaban: B. Rp180.000",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Kantor Desa A, Kantor Desa B, Kantor Desa C, dan Kantor Desa D terletak berurutan di sepanjang satu jalan lurus. Jarak dari Kantor Desa A ke Kantor Desa C adalah 12 km, jarak dari Kantor Desa B ke Kantor Desa D adalah 10 km, dan jarak dari Kantor Desa A ke Kantor Desa D adalah 18 km. Jarak dari Kantor Desa B ke Kantor Desa C adalah ...",
+      "pilihan": {
+        "A": "2 km",
+        "B": "4 km",
+        "C": "6 km",
+        "D": "8 km",
+        "E": "10 km"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 12 · Pola 6: Hitungan dari aturan · Sedang Maksud soal Cari panjang bagian B–C yang ada di tengah garis. Diketahui • urutan A – B – C – D • A–C = 12, B–D = 10, A–D = 18 Ditanya: jarak B–C. Penyelesaian\n1. Gambar garis A – B – C – D. Ruas A–C dan ruas B–D sama-sama memuat bagian B– C. Penalaran Analitis · Paket 7 Data\n2. Kalau A–C dan B–D dijumlahkan, hasilnya seluruh garis A–D ditambah B–C sekali lagi. Jadi B–C = (A–C + B–D) − A–D = 12 + 10 − 18 = 4 km. Ruas Panjang Isi A–C 12 A–B + B–C B–D 10 B–C + C–D Jumlah 22 A–D + B–C B–C 22 − 18 4 km Jalan pintas: Bagian yang tumpang tindih dihitung dua kali saat dua ruas dijumlahkan. Kurangi dengan panjang total. ✓ Jawaban: B. 4 km",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Perbandingan banyak pegawai pria dan wanita di sebuah kantor kecamatan adalah 5 :\n3. Jumlah seluruh pegawai 64 orang. Kemudian 8 pegawai pria dimutasi ke kantor lain. Perbandingan banyak pegawai pria dan wanita setelah mutasi adalah ...",
+      "pilihan": {
+        "A": "1 : 1",
+        "B": "5 : 4",
+        "C": "4 : 3",
+        "D": "3 : 2",
+        "E": "5 : 3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 13 · Pola 4: Perbandingan dan per satuan · Sedang Maksud soal Hitung banyak pria dan wanita, kurangi pria yang dimutasi, lalu sederhanakan perbandingannya. Diketahui • pria : wanita = 5 : 3 • total 64 orang • 8 pria dimutasi Ditanya: perbandingan baru. Penyelesaian\n1. Total bagian = 5 + 3 = 8. Satu bagian = 64 per 8 = 8 orang. Pria = 5 × 8 = 40, wanita = 3 × 8 = 24.\n2. Setelah mutasi, pria = 40 − 8 = 32. Perbandingan 32 : 24, dibagi 8 menjadi 4 : 3. Jalan pintas: Hitung dulu nilai satu bagian. Setelah itu semua perubahan bisa dihitung dengan angka asli. Penalaran Analitis · Paket 7 Data ✓ Jawaban: C. 4 : 3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Nilai akhir seleksi dihitung dari 40% nilai CAT dan 60% nilai wawancara. Peserta dinyatakan lulus jika nilai akhirnya paling rendah 80. Rina memperoleh nilai CAT 74. Nilai wawancara paling rendah yang harus diperoleh Rina agar lulus adalah ...",
+      "pilihan": {
+        "A": "80",
+        "B": "82",
+        "C": "84",
+        "D": "86",
+        "E": "88 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 14 · Pola 5: Skor berbobot dan poin · Sedang Maksud soal Cari nilai wawancara terkecil yang membuat nilai akhir mencapai 80. Diketahui • nilai akhir = 0,4 × CAT + 0,6 × wawancara • batas lulus 80 • CAT = 74 Ditanya: nilai wawancara minimal. Penyelesaian\n1. Sumbangan CAT = 0,4 × 74 = 29,6. Kekurangan sampai 80 = 80 − 29,6 = 50,4.\n2. Kekurangan itu harus ditutup oleh 60% nilai wawancara: nilai wawancara = 50,4 per 0,6 = 84. Jalan pintas: Cek cepat dari pilihan: 0,4 × 74 + 0,6 × 84 = 29,6 + 50,4 = 80. Tepat di batas, jadi lulus. ✓ Jawaban: C. 84",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Perpustakaan daerah menetapkan denda keterlambatan pengembalian buku sebesar Rp500 per hari untuk 7 hari pertama keterlambatan, dan Rp1.000 per hari untuk setiap hari keterlambatan berikutnya. Dodi terlambat mengembalikan buku selama 12 hari. Besar denda yang harus dibayar Dodi adalah ...",
+      "pilihan": {
+        "A": "Rp3.500",
+        "B": "Rp5.000",
+        "C": "Rp6.000",
+        "D": "Rp7.500",
+        "E": "Rp8.500 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Penalaran Analitis · Paket 7 Data Tingkat Sulit · Nomor 16–20"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 15 · Pola 6: Hitungan dari aturan · Sedang Maksud soal Hitung denda per bagian: 7 hari pertama dan sisanya. Diketahui • hari 1–7: Rp500 per hari • hari ke-8 dan seterusnya: Rp1.000 per hari • terlambat 12 hari Ditanya: total denda. Penalaran Analitis · Paket 7 Data Penyelesaian\n1. Bagi 12 hari menjadi 7 hari pertama dan 5 hari berikutnya. Bagian Hitungan Denda 7 hari pertama 7 × 500 3.500 5 hari berikutnya 5 × 1.000 5.000 Total 8.500 Jalan pintas: Tarif bertingkat dihitung per bagian, bukan memakai satu tarif untuk semua hari. Pilihan Rp7.500 muncul kalau bagian kedua dihitung 12 − 8 = 4 hari, padahal dari hari ke-8 sampai ke-12 ada 5 hari. ✓ Jawaban: E. Rp8.500",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Peserta dinyatakan lolos nilai ambang batas jika nilai TWK paling rendah 65, TIU paling rendah 80, dan TKP paling rendah 166. Peserta yang lolos diperingkat berdasarkan nilai total. Jika total sama, peringkat ditentukan berturut-turut oleh nilai TKP, lalu TIU, lalu TWK yang lebih tinggi. Perhatikan hasil tes tujuh peserta berikut. Peserta TWK TIU TKP Arya 70 95 170 Bunga 80 100 155 Citra 65 90 185 Dimas 75 85 180 Eka 90 80 170 Fadli 60 110 190 Gita 85 90 165 Peserta yang menempati peringkat ke-2 di antara peserta yang lolos adalah ...",
+      "pilihan": {
+        "A": "Dimas",
+        "B": "Citra",
+        "C": "Eka",
+        "D": "Arya",
+        "E": "Fadli © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 16 · Pola 1: Ambang batas dan seleksi · Sulit Maksud soal Saring dulu yang lolos ambang batas, lalu urutkan menurut total dan aturan seri. Diketahui • TWK ≥ 65, TIU ≥ 80, TKP ≥ 166 • urutan: total, lalu TKP, lalu TIU, lalu TWK Ditanya: peringkat ke-2. Penyelesaian\n1. Saring: Bunga gugur (TKP 155), Fadli gugur (TWK 60), Gita gugur (TKP 165). Yang lolos: Arya, Citra, Dimas, Eka. Penalaran Analitis · Paket 7 Data\n2. Hitung total, lalu pakai TKP untuk total yang sama. Peserta Total TKP Peringkat Citra 340 185 1 Dimas 340 180 2 Eka 340 170 3 Arya 335 170 4\n3. Citra, Dimas, dan Eka sama-sama 340. TKP tertinggi Citra, lalu Dimas. Jadi Dimas di peringkat ke-2. Jalan pintas: Jangan menghitung total peserta yang gugur. Saring dulu, baru hitung. ✓ Jawaban: A. Dimas",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Rata-rata nilai TIU gabungan seluruh peserta dari tiga kelas pada tabel berikut adalah\n76. Banyak peserta kelas B belum tercatat. Kelas Banyak peserta Rata-rata nilai A 20 75 B ? 80 C 10 66 Banyak peserta kelas B adalah ...",
+      "pilihan": {
+        "A": "20 orang",
+        "B": "24 orang",
+        "C": "25 orang",
+        "D": "30 orang",
+        "E": "35 orang"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 17 · Pola 3: Rata-rata · Sulit Maksud soal Cari banyak peserta kelas B agar rata-rata gabungan tepat 76. Diketahui • A: 20 orang, rata-rata 75 • B: b orang, rata-rata 80 • C: 10 orang, rata-rata 66 • rata-rata gabungan 76 Ditanya: nilai b. Penyelesaian\n1. Cara selisih terhadap rata-rata gabungan: setiap peserta A kurang 1 dari 76, setiap peserta C kurang 10, setiap peserta B lebih 4. Penalaran Analitis · Paket 7 Data\n2. Total kekurangan: 20 × 1 + 10 × 10 = 120. Kelebihan kelas B harus menutup kekurangan itu: 4 × b = 120, jadi b = 30. Kelas Selisih dari 76 Total selisih A 75 − 76 = −1 20 × (−1) = −20 C 66 − 76 = −10 10 × (−10) = −100 B 80 − 76 = +4 4 × b Seimbang 4b = 120 b = 30 Jalan pintas: Rata-rata gabungan adalah titik seimbang. Jumlah selisih di atas rata-rata harus sama dengan jumlah selisih di bawahnya. ✓ Jawaban: D. 30 orang",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Empat tim, yaitu Garuda, Rajawali, Elang, dan Merpati, mengikuti kompetisi setengah putaran: setiap tim bertanding tepat satu kali melawan setiap tim lain. Tim yang menang mendapat 3 poin, tim yang seri mendapat 1 poin, dan tim yang kalah tidak mendapat poin. Di akhir kompetisi, Garuda mengumpulkan 7 poin, Rajawali 5 poin, dan Elang 4 poin. Dalam seluruh kompetisi terdapat tepat 2 laga yang berakhir seri. Banyak poin yang dikumpulkan Merpati adalah ...",
+      "pilihan": {
+        "A": "0 poin",
+        "B": "1 poin",
+        "C": "2 poin",
+        "D": "3 poin",
+        "E": "4 poin © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Penalaran Analitis · Paket 7 Data"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 18 · Pola 5: Skor berbobot dan poin · Sulit Maksud soal Hitung total poin seluruh kompetisi, lalu kurangi poin tiga tim lainnya. Diketahui • 4 tim, setiap pasangan bertanding sekali • menang 3, seri 1, kalah 0 • 2 laga seri • Garuda 7, Rajawali 5, Elang 4 Ditanya: poin Merpati. Penyelesaian\n1. Banyak laga = 4 × 3 per 2 = 6 laga.\n2. Laga yang ada pemenangnya membagikan total 3 poin. Laga seri membagikan total 2 poin (1 + 1). Ada 2 laga seri dan 4 laga lainnya. Total poin = 4 × 3 + 2 × 2 = 16. Penalaran Analitis · Paket 7 Data\n3. Poin Merpati = 16 − (7 + 5 + 4) = 0. Cek: Merpati kalah dari ketiga tim, Garuda 2 menang 1 seri, Rajawali 1 menang 2 seri, Elang 1 menang 1 seri. Hasil ini memang bisa terjadi. Jenis laga Banyak Total poin ada pemenang 4 4 × 3 = 12 seri 2 2 × 2 = 4 Semua laga 6 16 Jalan pintas: Total poin satu liga hanya bergantung pada banyak laga seri: total = 3 × banyak laga − banyak laga seri. ✓ Jawaban: A. 0 poin",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Pemilihan ketua koperasi pegawai diikuti empat calon, yaitu Anwar, Bambang, Citra, dan Dedi, dengan 150 suara sah. Calon dengan suara terbanyak menjadi ketua. Setelah 120 suara dihitung, perolehan sementara adalah Anwar 40 suara, Bambang 35 suara, Citra 30 suara, dan Dedi 15 suara. Paling sedikit berapa suara lagi dari sisa suara yang harus diperoleh Anwar agar ia pasti menjadi ketua?",
+      "pilihan": {
+        "A": "11 suara",
+        "B": "12 suara",
+        "C": "13 suara",
+        "D": "15 suara",
+        "E": "16 suara"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 19 · Pola 6: Hitungan dari aturan · Sulit Maksud soal Cari tambahan suara terkecil untuk Anwar yang membuatnya menang dalam keadaan terburuk. Diketahui • sisa suara = 150 − 120 = 30 • pesaing terdekat Bambang (35) • menang = suara terbanyak (tidak boleh seri) Ditanya: tambahan suara minimal untuk Anwar. Penyelesaian\n1. Keadaan terburuk bagi Anwar: semua sisa suara yang tidak ia dapat jatuh ke pesaing terkuat, yaitu Bambang. Kalau Anwar mendapat x suara, Bambang paling banyak mendapat 30 − x. Penalaran Analitis · Paket 7 Data\n2. Anwar pasti menang jika 40 + x > 35 + (30 − x), atau 2x > 25, jadi x > 12,5. Bilangan bulat terkecil: x = 13.\nTambahan Anwar | Anwar | Bambang (terburuk) | Hasil\n| | | kalah\n| | | menang\n3. Citra (30) dan Dedi (15) juga lebih aman diperiksa: dengan Anwar 53, keduanya paling banyak 30 + 17 = 47 dan 15 + 17 = 32. Jadi 13 suara sudah cukup. Jalan pintas: “pasti menang” selalu dihitung dengan keadaan terburuk: semua sisa suara lawan diberikan ke pesaing terdekat. ✓ Jawaban: C. 13 suara",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-7-TABEL-DATA-DAN-HITUNGAN-DARI-AT-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Rata-rata nilai ujian 10 peserta pelatihan adalah 70. Kemudian dua peserta susulan ikut ujian, sehingga rata-rata nilai seluruh peserta menjadi 72. Selisih nilai kedua peserta susulan itu adalah 6. Nilai tertinggi di antara kedua peserta susulan adalah ...",
+      "pilihan": {
+        "A": "79",
+        "B": "82",
+        "C": "84",
+        "D": "85",
+        "E": "88 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 20 · Pola 3: Rata-rata · Sulit Maksud soal Cari jumlah nilai dua peserta susulan, lalu pisahkan menjadi dua nilai dengan selisih 6. Diketahui • 10 peserta, rata-rata 70 • 12 peserta, rata-rata 72 • selisih nilai dua peserta susulan = 6 Ditanya: nilai tertinggi peserta susulan. Penyelesaian\n1. Jumlah awal = 10 × 70 = 700. Jumlah akhir = 12 × 72 = 864. Jumlah dua nilai susulan = 864 − 700 = 164.\n2. Dua bilangan berjumlah 164 dan berselisih 6: nilai tertinggi = (164 + 6) per 2 = 85, nilai lainnya 79. Jalan pintas: Jumlah dan selisih dua bilangan: bilangan besar = (jumlah + selisih) per 2. Pilihan 79 adalah nilai yang lebih rendah, jadi itu jebakan. ✓ Jawaban: D. 85 Penalaran Analitis · Paket 7 Data Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

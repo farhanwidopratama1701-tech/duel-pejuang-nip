@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 1,
+  "batch": "figural-matriks",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Figural Penalaran Matriks.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 12,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 11,
+    "itemsWithDuplicateCandidates": 11
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-FIG-MATRIKS-002": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-003": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-004": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-005": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-006": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-007": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-008": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-009": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-010": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-011": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-MATRIKS-012": [
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-MATRIKS-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-001",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "Hitung titik pada setiap baris (mendatar) dan setiap kolom (menurun): tiap baris dan tiap kolom selalu berisi lima titik hitam dan empat titik putih. Kotak yang kosong harus dilengkapi supaya jumlah ini terpenuhi pada baris dan kolomnya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q001.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 1",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          4
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-002",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Hitung bintang pada setiap baris dan setiap kolom: tiap baris dan tiap kolom selalu berisi tiga bintang hitam dan empat bintang putih. Pilih gambar yang membuat jumlah tersebut terpenuhi pada baris dan kolom kotak yang kosong.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q002.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 2",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          4
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-003",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Bacalah setiap baris (kiri ke kanan) dan setiap kolom (atas ke bawah). Garis-garis pada dua kotak pertama dibawa (digabungkan) ke kotak ketiga. Pengecualiannya: jika pada dua kotak pertama ada garis yang berada di posisi yang sama, kedua garis itu saling menghilangkan sehingga tidak muncul pada kotak ketiga.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q003.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 3",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          4
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-004",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "Bacalah setiap baris (kiri ke kanan) dan setiap kolom (atas ke bawah). Dari dua kotak pertama, hanya garis yang dimiliki bersama (berada di posisi yang sama pada kedua kotak) yang dibawa ke kotak ketiga. Garis yang hanya ada pada salah satu kotak tidak ikut dibawa.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q004.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 4",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          4
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-005",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "Hitung jenis garis pada setiap baris dan setiap kolom: tiap baris dan tiap kolom selalu berisi enam garis utuh (garis tegas) dan enam garis putus-putus. Pilih gambar yang membuat jumlah ini terpenuhi pada kotak yang kosong.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q005.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 5",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          4
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-006",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pada setiap baris dan setiap kolom terdapat tiga simbol, masing-masing satu kali. Dalam tiap baris/kolom, satu simbol berwarna hitam dan satu simbol dalam posisi terbalik (terjungkir). Pilih gambar yang melengkapi aturan ini pada kotak yang kosong.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q006.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 6",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          4,
+          5
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-007",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Aturan 1: Dari kiri ke kanan, jumlah persegi yang menyentuh lingkaran bertambah satu pada setiap langkah, dan penambahannya mengikuti arah putaran jarum jam. Pola ini berlanjut pada baris berikutnya. Aturan 2: Ketika lingkaran sudah disentuh empat persegi, persegi-persegi itu mulai bergeser menjauh menuju sudut-sudut kotak dengan urutan yang sama seperti sebelumnya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q007.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 7",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-008",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "Aturan 1: Dari kiri ke kanan, anak panah berputar 45° searah jarum jam dan berpindah satu tempat searah jarum jam pada setiap langkah. Pola ini berlanjut pada baris berikutnya. Aturan 2: Dari kiri ke kanan, belah ketupat bergerak secara mendatar, warnanya berganti-ganti (hitam, putih), dan menempati posisi kiri, tengah, lalu kanan. Pola ini berlanjut pada baris berikutnya. Aturan 3: Dari kiri ke kanan, pada setiap baris belah ketupat berada hanya di posisi tengah, hanya di posisi bawah, lalu hanya di posisi atas. Pola ini berlanjut pada baris berikutnya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q008.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 8",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-009",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "Aturan 1: Dari atas ke bawah, bentuk \"L\" berputar 90° searah jarum jam. Pola ini berlanjut pada kolom berikutnya. Aturan 2: Dari kiri ke kanan, segi banyak (poligon) berputar 30° searah jarum jam. Pola ini berlanjut pada baris berikutnya. Aturan 3: Dari kiri ke kanan, arsiran pada bentuk \"L\" berganti-ganti (kosong dan hitam). Pola ini berlanjut pada kolom berikutnya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q009.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 9",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-010",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Aturan 1: Dari kiri ke kanan, anak panah berputar 45° searah jarum jam. Pola ini berlanjut pada baris berikutnya. Aturan 2: Dari kiri ke kanan, garis-garis yang memotong anak panah (kecil, sedang, dan besar) bertukar tempat: garis yang berada paling bawah pindah ke posisi paling atas pada setiap langkah, sementara yang lain bergeser satu posisi ke bawah. Pola ini berlanjut pada baris berikutnya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q010.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 10",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-011",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "Aturan 1: Pada setiap baris, dari kiri ke kanan, bintang bergerak sepanjang garis mendatar. Aturan 2: Pada setiap baris, dari kiri ke kanan, persegi bergerak sepanjang garis tegak. Aturan   3: Arsiran bintang dan persegi berganti-ganti (hitam dan putih) pada setiap baris. Aturan 4: Jumlah langkah perpindahan mendatar/tegak bertambah satu pada setiap baris berikutnya. Catatan: Pada baris terakhir bentuknya tampak sama, karena jika sebuah bentuk berpindah tiga langkah, ia akan kembali ke posisi semula.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q011.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 11",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          5,
+          6
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-MATRIKS-012",
+      "kategori": "TIU",
+      "subkategori": "Figural Penalaran Matriks",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "Aturan 1: Dari kiri ke kanan, anak panah menunjuk bergantian ke atas dan ke kanan, dan bergeser satu langkah searah jarum jam pada setiap giliran. Pola ini berlanjut pada baris berikutnya. Aturan 2: Dari kiri ke kanan, persegi diarsir secara bergantian (kosong dan hitam) dan bergeser satu langkah secara diagonal pada setiap giliran (pertama ke arah atas, kemudian ke arah bawah). Pola ini berlanjut pada baris berikutnya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-matriks/q012.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 12",
+      "source": {
+        "pdf": "Figural Penalaran Matriks.pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          6
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 12,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

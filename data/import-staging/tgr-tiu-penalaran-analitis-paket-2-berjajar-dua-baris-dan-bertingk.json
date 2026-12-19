@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-penalaran-analitis-paket-2-berjajar-dua-baris-dan-bertingk",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima orang, yaitu Ani, Bagas, Cici, Doni, dan Eko, duduk berjajar pada lima kursi bernomor 1 sampai 5. Diketahui: (1) Cici duduk di kursi nomor 3. (2) Ani dan Bagas duduk bersebelahan, dengan nomor kursi Bagas lebih besar. (3) Doni duduk di salah satu kursi paling ujung. (4) Nomor kursi Eko lebih kecil daripada nomor kursi Ani maupun Bagas. Siapa yang duduk di kursi nomor 2?",
+      "pilihan": {
+        "A": "Doni",
+        "B": "Ani",
+        "C": "Bagas",
+        "D": "Eko",
+        "E": "Cici © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 1 · Pola 1: Berjajar dengan posisi pasti · Mudah Maksud soal Susun kelima orang di kursi 1–5, lalu lihat kursi 2. Diketahui • Cici = 3 • [Ani Bagas] • Doni = 1 atau 5 • Eko < Ani, Eko < Bagas Ditanya: orang di kursi 2. Penyelesaian\n1. Cici di kursi 3. Blok [Ani Bagas] butuh dua kursi berurutan: (1, 2) atau (4, 5). Eko harus di sebelah kiri blok itu, jadi blok tidak mungkin di (1, 2). Blok di kursi 4 dan 5.\n2. Sisa kursi 1 dan 2. Doni di ujung, jadi Doni di kursi 1 dan Eko di kursi 2.\n| 1 | 2 | 3 | 4 | 5\n| | Eko | Cici | Ani | Bagas\nJalan pintas: Blok yang harus berada di sebelah kanan orang lain tidak mungkin ditaruh di ujung kiri. ✓ Jawaban: D. Eko Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Faris, Gina, Heru, Indah, Jaka, dan Kartika, duduk berjajar pada enam kursi bernomor 1 sampai 6. Diketahui: (1) Gina duduk di kursi nomor 1. (2) Heru duduk tepat di antara Faris dan Kartika. (3) Nomor kursi Faris lebih kecil daripada nomor kursi Kartika. (4) Jaka duduk di kursi yang nomornya tepat satu lebih besar daripada kursi Indah. (5) Nomor kursi Indah lebih besar daripada nomor kursi Kartika. Siapa yang duduk di kursi nomor 5?",
+      "pilihan": {
+        "A": "Kartika",
+        "B": "Jaka",
+        "C": "Heru",
+        "D": "Faris",
+        "E": "Indah"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Pola 1: Berjajar dengan posisi pasti · Mudah Maksud soal Susun keenam orang, lalu lihat kursi 5. Diketahui • Gina = 1 • [Faris Heru Kartika] • [Indah Jaka] • Kartika < Indah Ditanya: orang di kursi 5. Penyelesaian\n1. Ada dua blok: [Faris Heru Kartika] (3 kursi) dan [Indah Jaka] (2 kursi). Blok Indah– Jaka harus di kanan Kartika.\n2. Kursi 2–6 pas untuk 3 + 2 kursi. Jadi blok Faris–Heru–Kartika di kursi 2–4, lalu Indah di 5 dan Jaka di 6.\n| 1 | 2 | 3 | 4 | 5 | 6\n| | | | | Indah |\nJalan pintas: Kalau panjang semua blok pas dengan kursi yang tersisa, urutannya langsung terkunci oleh petunjuk “lebih kecil”. ✓ Jawaban: E. Indah Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh orang, yaitu Lia, Mamat, Nur, Oji, Puspa, Rudi, dan Sari, duduk berjajar pada tujuh kursi bernomor 1 sampai 7. Diketahui: (1) Nur duduk di kursi nomor 4. (2) Puspa duduk di kursi dengan nomor terbesar. (3) Lia duduk tepat di antara Sari dan Oji, dengan nomor kursi Sari lebih kecil daripada Oji. (4) Rudi duduk di kursi yang nomornya tepat satu lebih besar daripada kursi Mamat. (5) Nomor kursi Mamat lebih besar daripada nomor kursi Nur. Berapa banyak orang yang duduk di antara Oji dan Rudi?",
+      "pilihan": {
+        "A": "0 orang",
+        "B": "1 orang",
+        "C": "2 orang",
+        "D": "3 orang",
+        "E": "4 orang © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 3 · Pola 2: Blok dan jarak · Mudah Maksud soal Susun ketujuh orang, lalu hitung orang yang duduk di antara Oji dan Rudi. Diketahui • Nur = 4 • Puspa = 7 • [Sari Lia Oji] • [Mamat Rudi] • Mamat > Nur Ditanya: banyak orang di antara Oji dan Rudi. Penyelesaian\n1. Mamat di kanan Nur, dan blok [Mamat Rudi] butuh dua kursi. Kursi di kanan Nur yang masih kosong hanya 5 dan 6. Jadi Mamat 5, Rudi 6.\n2. Blok [Sari Lia Oji] mengisi kursi 1–3. Oji di kursi 3 dan Rudi di kursi 6. Di antara mereka duduk Nur dan Mamat.\n| 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | | Oji | Nur | Mamat | Rudi |\nJalan pintas: “di antara” tidak menghitung kedua orang itu sendiri. Selisih kursi 6 − 3 = 3, jadi orang di antaranya 3 − 1 = 2. ✓ Jawaban: C. 2 orang Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Tegar, Umar, Vera, Wawan, Xena, dan Yuli, duduk berjajar pada enam kursi bernomor 1 sampai 6. Diketahui: (1) Vera duduk di kursi nomor 6. (2) Di antara Umar dan Tegar terdapat tepat dua orang, dengan nomor kursi Umar lebih kecil. (3) Xena duduk di kursi yang nomornya tepat satu lebih besar daripada kursi Yuli. (4) Nomor kursi Wawan lebih kecil daripada nomor kursi Umar. Siapa yang duduk di kursi nomor 3?",
+      "pilihan": {
+        "A": "Xena",
+        "B": "Yuli",
+        "C": "Umar",
+        "D": "Wawan",
+        "E": "Tegar"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 4 · Pola 2: Blok dan jarak · Mudah Maksud soal Susun keenam orang, lalu lihat kursi 3. Diketahui • Vera = 6 • Tegar − Umar = 3 • [Yuli Xena] • Wawan < Umar Ditanya: orang di kursi 3. Penyelesaian\n1. Di antara Umar dan Tegar ada dua orang, jadi selisih kursinya 3. Pasangan yang mungkin: (1, 4), (2, 5), atau (3, 6). Kursi 6 milik Vera, dan Umar tidak bisa di kursi 1 karena Wawan harus di kirinya. Jadi Umar 2, Tegar 5, Wawan 1.\n2. Sisa kursi 3 dan 4 untuk blok [Yuli Xena]. Yuli di kursi 3, Xena di kursi 4.\n| 1 | 2 | 3 | 4 | 5 | 6\n| | Umar | Yuli | Xena | Tegar |\nJalan pintas: “ada tepat dua orang di antara” = selisih 3. Daftar semua pasangan kursi dengan selisih 3, lalu coret yang bentrok. ✓ Jawaban: B. Yuli Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Anton, Berlin, Caca, Dedi, Eva, dan Feri, duduk pada dua baris kursi yang saling berhadapan, yaitu baris A dan baris B. Setiap baris terdiri atas tiga kursi bernomor 1 sampai 3, dan kursi bernomor sama pada kedua baris saling berhadapan. Diketahui: (1) Anton duduk di baris A kursi nomor 2. (2) Caca duduk berhadapan dengan Anton. (3) Dedi duduk bersebelahan dengan Caca di kursi nomor 1. (4) Feri duduk berhadapan dengan Dedi. (5) Eva tidak duduk satu baris dengan Feri. Siapa yang duduk berhadapan dengan Berlin?",
+      "pilihan": {
+        "A": "Eva",
+        "B": "Caca",
+        "C": "Dedi",
+        "D": "Anton",
+        "E": "Feri © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 5 · Pola 5: Dua baris berhadapan · Mudah Maksud soal Isi dua baris kursi, lalu lihat orang di seberang Berlin. Diketahui • Anton = A2 • Caca ↔ Anton → B2 • Dedi = B1 • Feri ↔ Dedi → A1 • Eva tidak sebaris dengan Feri Ditanya: orang yang berhadapan dengan Berlin. Penyelesaian\n1. Anton di A2, Caca di seberangnya (B2). Dedi di sebelah Caca di kursi 1, jadi B1. Feri di seberang Dedi, jadi A1.\n2. Sisa A3 dan B3. Eva tidak sebaris dengan Feri (baris A), jadi Eva di B3 dan Berlin di A3. Berlin berhadapan dengan Eva.\n| 1 | 2 | 3\n| | | Berlin\n| | | Eva\nJalan pintas: Pada dua baris, “berhadapan” cukup dicari di nomor kursi yang sama pada baris sebelah. ✓ Jawaban: A. Eva Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Gugun, Hilmi, Inka, Jono, Kania, dan Lutfi, duduk pada dua baris kursi yang saling berhadapan, yaitu baris A dan baris B. Setiap baris terdiri atas tiga kursi bernomor 1 sampai 3, dan kursi bernomor sama pada kedua baris saling berhadapan. Diketahui: (1) Kania duduk di baris A kursi nomor 3. (2) Hilmi duduk tepat di antara Kania dan Jono pada baris yang sama. (3) Inka duduk berhadapan dengan Jono. (4) Lutfi tidak duduk berhadapan dengan Kania. Siapa yang duduk berhadapan dengan Hilmi?",
+      "pilihan": {
+        "A": "Inka",
+        "B": "Gugun",
+        "C": "Jono",
+        "D": "Kania",
+        "E": "Lutfi Tingkat Sedang · Nomor 7–15"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 6 · Pola 5: Dua baris berhadapan · Mudah Maksud soal Isi dua baris kursi, lalu lihat orang di seberang Hilmi. Diketahui • Kania = A3 • [Jono Hilmi Kania] di baris A • Inka ↔ Jono • Lutfi tidak ↔ Kania Ditanya: orang yang berhadapan dengan Hilmi. Penyelesaian\n1. Baris A penuh: Jono A1, Hilmi A2, Kania A3. Inka di seberang Jono, yaitu B1.\n2. Sisa B2 dan B3 untuk Gugun dan Lutfi. Lutfi tidak boleh di seberang Kania (B3), jadi Lutfi di B2 dan Gugun di B3. Lutfi berhadapan dengan Hilmi.\n| 1 | 2 | 3\n| | Hilmi |\n| | Lutfi |\nJalan pintas: “tepat di antara” pada satu baris tiga kursi langsung mengisi seluruh baris itu. ✓ Jawaban: E. Lutfi Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Agung, Bunga, Feri, Lusi, Tomi, dan Yani, duduk berjajar pada enam kursi bernomor 1 sampai 6. Diketahui: (1) Agung duduk di kursi nomor 3. (2) Tomi duduk di salah satu kursi paling ujung. (3) Bunga dan Yani duduk bersebelahan. (4) Nomor kursi Feri dua lebih besar daripada nomor kursi Lusi. Pernyataan berikut yang pasti salah adalah ...",
+      "pilihan": {
+        "A": "Bunga duduk di kursi nomor 4.",
+        "B": "Yani duduk di kursi nomor 6.",
+        "C": "Lusi duduk bersebelahan dengan Tomi.",
+        "D": "Feri duduk bersebelahan dengan Bunga.",
+        "E": "Agung duduk bersebelahan dengan Feri. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 7 · Pola 3: Syarat tambahan, pasti salah, banyak susunan · Sedang Maksud soal Cari pernyataan yang tidak terjadi di susunan mana pun. Diketahui • Agung = 3 • Tomi = 1 atau 6 • [Bunga Yani] (urutan bebas) • Feri = Lusi + 2 Ditanya: pernyataan yang pasti salah. Penyelesaian\n1. Lusi dan Feri berselisih 2 kursi. Agung di 3, jadi pasangan (Lusi, Feri) yang mungkin: (2, 4) saja, karena (1, 3) dan (3, 5) bentrok dengan Agung, dan (4, 6) membuat kursi kosong untuk blok Bunga–Yani tidak berurutan.\n2. Lusi 2, Feri 4. Sisa kursi 1, 5, 6. Blok Bunga–Yani butuh dua kursi berurutan: 5 dan 6. Tomi di kursi 1. Bunga dan Yani bisa bertukar.\n| 1 | 2 | 3 | 4 | 5 | 6\n| | | | | Bunga | Yani\n| | | | | Yani | Bunga\n3. Kursi 4 selalu milik Feri, jadi Bunga tidak pernah di kursi 4. Jalan pintas: Pasangan dengan selisih tetap (Feri = Lusi + 2) biasanya hanya punya satu atau dua letak. Daftar letaknya dulu. ✓ Jawaban: A. Bunga duduk di kursi nomor 4. Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh orang, yaitu Cahyo, Dina, Galang, Indri, Kurnia, Novi, dan Restu, duduk berjajar pada tujuh kursi bernomor 1 sampai 7. Diketahui: (1) Novi duduk di kursi nomor 4. (2) Galang duduk tepat di antara Indri dan Restu, dengan nomor kursi Restu lebih kecil daripada Indri. (3) Cahyo duduk di salah satu kursi paling ujung. (4) Nomor kursi Dina lebih kecil daripada nomor kursi Novi. (5) Kurnia tidak duduk di kursi paling ujung. Jika Dina tidak duduk bersebelahan dengan Cahyo, siapa yang duduk di kursi nomor 2?",
+      "pilihan": {
+        "A": "Dina",
+        "B": "Restu",
+        "C": "Cahyo",
+        "D": "Kurnia",
+        "E": "Galang"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 8 · Pola 3: Syarat tambahan, pasti salah, banyak susunan · Sedang Maksud soal Pakai syarat tambahan, susun ketujuh orang, lalu lihat kursi 2. Diketahui • Novi = 4 • [Restu Galang Indri] • Cahyo = 1 atau 7 • Dina < 4 • Kurnia bukan ujung • syarat: Dina tidak di sebelah Cahyo Ditanya: orang di kursi 2. Penyelesaian\n1. Blok [Restu Galang Indri] butuh tiga kursi berurutan. Di kiri Novi hanya ada kursi 1–3, tetapi Dina juga harus di kiri Novi. Jadi blok ada di kursi 5–7, dan Cahyo di kursi 1.\n2. Sisa kursi 2 dan 3 untuk Dina dan Kurnia. Dina tidak boleh di sebelah Cahyo (kursi 1), jadi Dina di kursi 3 dan Kurnia di kursi 2.\n| 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | Kurnia | Dina | | | |\nJalan pintas: Tempatkan blok terpanjang lebih dulu. Blok tiga kursi biasanya hanya punya satu tempat. ✓ Jawaban: D. Kurnia Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tiga pria, yaitu Arif, Bayu, dan Doni, serta tiga wanita, yaitu Elin, Fitri, dan Hana, duduk berjajar pada enam kursi bernomor 1 sampai 6. Pria dan wanita duduk berselang-seling. Diketahui: (1) Elin duduk di kursi nomor 1. (2) Bayu duduk di kursi yang nomornya tepat satu lebih besar daripada kursi Hana. (3) Arif tidak duduk bersebelahan dengan Elin. (4) Nomor kursi Fitri lebih kecil daripada nomor kursi Arif. (5) Fitri tidak duduk bersebelahan dengan Doni. Siapa yang duduk di kursi nomor 4?",
+      "pilihan": {
+        "A": "Arif",
+        "B": "Doni",
+        "C": "Bayu",
+        "D": "Hana",
+        "E": "Fitri © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 9 · Pola 4: Kursi kosong dan berselang-seling · Sedang Maksud soal Tentukan kursi pria dan wanita dulu, lalu susun semua orang dan lihat kursi 4. Diketahui • Berselang-seling • Elin = 1 • [Hana Bayu] • Arif tidak di sebelah Elin • Fitri < Arif • Fitri tidak di sebelah Doni Ditanya: orang di kursi 4. Penyelesaian\n1. Elin wanita di kursi 1, jadi wanita di kursi ganjil (1, 3, 5) dan pria di kursi genap (2, 4, 6). Arif tidak di sebelah Elin, jadi Arif bukan kursi 2. Arif di 4 atau 6.\n2. Hana–Bayu: Hana di kursi ganjil, Bayu tepat sesudahnya. Kemungkinan (3, 4) atau (5, 6). Coba (5, 6): Arif di 4, Doni di 2, Fitri di 3, padahal Fitri bersebelahan dengan Doni. Gugur.\n3. Jadi Hana 3, Bayu 4. Arif di 6, Doni di 2, Fitri di 5 (Fitri < Arif dan tidak di sebelah Doni). Kursi 4 milik Bayu.\n| 1 | 2 | 3 | 4 | 5 | 6\n| | | Hana | Bayu | |\nJalan pintas: Pada berselang-seling, tandai dulu kursi ganjil dan genap. Setelah itu setiap orang hanya punya tiga pilihan kursi. ✓ Jawaban: C. Bayu Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Hesti, Ikhsan, Jamal, Lina, Mira, dan Reno, duduk berjajar pada enam kursi bernomor 1 sampai 6. Diketahui: (1) Di antara Hesti dan Reno terdapat tepat tiga orang, dengan nomor kursi Hesti lebih kecil. (2) Mira duduk di kursi yang nomornya tepat satu lebih besar daripada kursi Jamal. (3) Nomor kursi Lina lebih kecil daripada Ikhsan, dan nomor kursi Ikhsan lebih kecil daripada Jamal. Siapa saja yang duduk di kedua kursi paling ujung?",
+      "pilihan": {
+        "A": "Hesti dan Reno",
+        "B": "Lina dan Reno",
+        "C": "Lina dan Mira",
+        "D": "Hesti dan Mira",
+        "E": "Ikhsan dan Reno"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 10 · Pola 2: Blok dan jarak · Sedang Maksud soal Susun keenam orang, lalu lihat kursi 1 dan kursi 6. Diketahui • Reno − Hesti = 4 • [Jamal Mira] • Lina < Ikhsan < Jamal Ditanya: orang di kursi 1 dan 6. Penyelesaian\n1. Selisih Hesti–Reno = 3 + 1 = 4. Pasangan yang mungkin: (1, 5) atau (2, 6).\n2. Coba (1, 5): sisa kursi 2, 3, 4, 6. Blok [Jamal Mira] butuh dua kursi berurutan: (2, 3) atau (3, 4). Tetapi Lina dan Ikhsan harus di kiri Jamal, padahal kursi 1 sudah milik Hesti. Gugur.\n3. Jadi Hesti 2, Reno 6. Sisa kursi 1, 3, 4, 5. Lina < Ikhsan < Jamal, dengan Mira tepat sesudah Jamal: Lina 1, Ikhsan 3, Jamal 4, Mira 5. Kursi ujung diisi Lina dan Reno.\n| 1 | 2 | 3 | 4 | 5 | 6\n| Lina | Hesti | Ikhsan Jamal Mira | | | Reno\nJalan pintas: Untuk jarak tetap, daftar semua pasangan kursi lalu coba satu per satu. Pasangan yang membuat rantai “lebih kecil” tidak muat langsung gugur. ✓ Jawaban: B. Lina dan Reno Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Aldo, Bening, Candra, Dewa, Elok, Fadil, Gendis, dan Heru, duduk pada dua baris kursi yang saling berhadapan, yaitu baris A dan baris B. Setiap baris terdiri atas empat kursi bernomor 1 sampai 4, dan kursi bernomor sama pada kedua baris saling berhadapan. Diketahui: (1) Aldo duduk di baris A kursi nomor 1. (2) Bening duduk berhadapan dengan Aldo. (3) Candra duduk bersebelahan dengan Bening. (4) Dewa duduk berhadapan dengan Candra. (5) Gendis duduk bersebelahan dengan Dewa, dengan nomor kursi Gendis lebih besar. (6) Elok duduk di baris B kursi nomor 4. (7) Heru tidak duduk berhadapan dengan Elok. Siapa yang duduk berhadapan dengan Heru?",
+      "pilihan": {
+        "A": "Fadil",
+        "B": "Dewa",
+        "C": "Elok",
+        "D": "Candra",
+        "E": "Gendis © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 11 · Pola 5: Dua baris berhadapan · Sedang Maksud soal Isi dua baris empat kursi, lalu lihat orang di seberang Heru. Diketahui • Aldo = A1, Bening = B1 • Candra di sebelah Bening → B2 • Dewa ↔ Candra → A2 • Gendis = A3 • Elok = B4 • Heru tidak ↔ Elok Ditanya: orang yang berhadapan dengan Heru. Penyelesaian\n1. Aldo A1, Bening B1. Candra di sebelah Bening, jadi B2. Dewa di seberang Candra, jadi A2. Gendis di sebelah kanan Dewa, jadi A3. Elok di B4.\n2. Sisa A4 dan B3 untuk Fadil dan Heru. Heru tidak boleh di seberang Elok (A4), jadi Heru di B3 dan Fadil di A4. Heru berhadapan dengan Gendis.\n| 1 | 2 | 3 | 4\n| | | Gendis |\n| | | Heru |\nJalan pintas: Isi berantai: setiap kali satu kursi terisi, cek kursi di seberangnya. ✓ Jawaban: E. Gendis Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Indah, Jefri, Kemal, Lusi, Mila, dan Nanda, duduk pada dua baris kursi yang saling berhadapan, yaitu baris A dan baris B. Setiap baris terdiri atas tiga kursi bernomor 1 sampai 3, dan kursi bernomor sama pada kedua baris saling berhadapan. Diketahui: (1) Indah duduk di baris A kursi nomor 2. (2) Kemal duduk berhadapan dengan Indah. (3) Lusi duduk di kursi nomor 1. (4) Jefri dan Lusi duduk pada baris yang sama. (5) Mila tidak duduk sebaris dengan Indah. Jika Mila duduk berhadapan dengan Lusi, siapa yang duduk berhadapan dengan Jefri?",
+      "pilihan": {
+        "A": "Mila",
+        "B": "Kemal",
+        "C": "Lusi",
+        "D": "Nanda",
+        "E": "Indah"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 12 · Pola 5: Dua baris berhadapan · Sedang Maksud soal Pakai syarat tambahan, isi kedua baris, lalu lihat orang di seberang Jefri. Diketahui • Indah = A2, Kemal = B2 • Lusi di kursi 1 • Jefri sebaris dengan Lusi • Mila di baris B • syarat: Mila ↔ Lusi Ditanya: orang yang berhadapan dengan Jefri. Penyelesaian\n1. Mila di baris B dan berhadapan dengan Lusi (kursi 1). Jadi Mila B1 dan Lusi A1. Jefri sebaris dengan Lusi, jadi Jefri A3.\n2. Sisa kursi B3 untuk Nanda. Nanda berhadapan dengan Jefri.\n| 1 | 2 | 3\n| | | Jefri\n| | | Nanda\nJalan pintas: Syarat tambahan sering langsung menentukan baris seseorang. Pakai dulu, baru isi sisanya. ✓ Jawaban: D. Nanda Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam orang, yaitu Hilda, Ivan, Jasmin, Krisna, Lala, dan Mumu, duduk pada tujuh kursi berjajar bernomor 1 sampai 7, sehingga ada satu kursi kosong. Diketahui: (1) Mumu duduk di kursi nomor 7. (2) Kursi kosong tidak berada di ujung. (3) Jasmin duduk tepat di sebelah kanan kursi kosong (nomor kursinya satu lebih besar). (4) Hilda dan Ivan duduk bersebelahan. (5) Lala duduk di kursi yang nomornya tepat satu lebih besar daripada Hilda. (6) Nomor kursi Krisna lebih kecil daripada nomor kursi Hilda. (7) Lala tidak duduk bersebelahan dengan kursi kosong. Kursi yang kosong adalah kursi nomor ...",
+      "pilihan": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 13 · Pola 4: Kursi kosong dan berselang-seling · Sedang Maksud soal Anggap kursi kosong sebagai orang ketujuh, lalu cari letaknya. Diketahui • Mumu = 7 • kosong bukan ujung • [kosong Jasmin] • Hilda–Ivan bersebelahan • [Hilda Lala] • Krisna < Hilda • Lala tidak di sebelah kosong Ditanya: nomor kursi kosong. Penyelesaian\n1. Hilda punya Lala tepat di kanannya, jadi Ivan harus di kiri Hilda: blok [Ivan Hilda Lala]. Ada juga blok [kosong Jasmin]. Krisna di kiri Hilda.\n2. Kursi 1–6 diisi blok tiga kursi, blok dua kursi, dan Krisna. Kosong bukan kursi 1, dan Lala tidak boleh menempel pada kursi kosong. Satu-satunya susunan: Krisna 1, kosong 2, Jasmin 3, Ivan 4, Hilda 5, Lala 6.\n| 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | kosong | Jasmin | | | |\nJalan pintas: Kursi kosong diperlakukan seperti orang. Blok [kosong Jasmin] diperlakukan sama dengan blok lain. ✓ Jawaban: A. 2 Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Enam bagian kantor, yaitu Humas, Keuangan, Umum, Perencanaan, Kepegawaian, dan Hukum, menempati gedung tiga lantai. Setiap lantai memiliki dua ruangan, yaitu sayap barat dan sayap timur, dan setiap ruangan ditempati satu bagian. Diketahui: (1) Ruang Humas berada tepat di atas ruang Keuangan. (2) Ruang Umum berada di lantai 1. (3) Ruang Perencanaan dan ruang Kepegawaian berada di lantai yang sama. (4) Ruang Hukum berada di sayap timur. Ruang yang berada tepat di bawah ruang Hukum adalah ruang ...",
+      "pilihan": {
+        "A": "Keuangan",
+        "B": "Humas",
+        "C": "Umum",
+        "D": "Perencanaan",
+        "E": "Kepegawaian"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 14 · Pola 6: Bertingkat, dua lajur, dua deret · Sedang Maksud soal Tempatkan keenam bagian di tabel lantai × sayap, lalu lihat ruang di bawah Hukum. Diketahui • 3 lantai × 2 sayap • Humas tepat di atas Keuangan • Umum = lantai 1 • Perencanaan dan Kepegawaian satu lantai • Hukum = sayap timur Ditanya: ruang tepat di bawah Hukum. Penyelesaian\n1. Perencanaan dan Kepegawaian butuh satu lantai penuh. Lantai 1 sudah ada Umum, jadi mereka di lantai 2 atau 3.\n2. Humas–Keuangan menempati dua lantai berurutan di sayap yang sama. Kalau Keuangan di lantai 2 dan Humas di lantai 3, tidak ada lantai yang masih kosong penuh untuk Perencanaan–Kepegawaian. Jadi Keuangan di lantai 1, Humas di lantai 2, dan Perencanaan–Kepegawaian di lantai 3.\n3. Lantai 1: Keuangan dan Umum. Lantai 2: Humas dan Hukum. Hukum di sayap timur, jadi Humas dan Keuangan di sayap barat, dan Umum di sayap timur lantai 1, tepat di bawah Hukum.\nLantai | Sayap barat | Sayap timur\n| Perencanaan / Kepegawaian | Perencanaan / Kepegawaian\n| | Hukum\n| | Umum\nJalan pintas: Cari dulu bagian yang butuh satu lantai penuh (Perencanaan– Kepegawaian). Lantai untuk mereka biasanya hanya tersisa satu. Penalaran Analitis · Paket 2 Berjajar ✓ Jawaban: C. Umum",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Lima orang, yaitu Rafi, Sinta, Tomi, Umi, dan Vera, duduk berjajar pada lima kursi bernomor 1 sampai 5. Diketahui: (1) Rafi duduk di kursi nomor 1. (2) Sinta dan Tomi duduk bersebelahan. (3) Umi tidak duduk bersebelahan dengan Rafi. Banyak susunan duduk yang mungkin adalah ...",
+      "pilihan": {
+        "A": "6 susunan",
+        "B": "8 susunan",
+        "C": "10 susunan",
+        "D": "12 susunan",
+        "E": "16 susunan © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Penalaran Analitis · Paket 2 Berjajar Tingkat Sulit · Nomor 16–20"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 15 · Pola 3: Syarat tambahan, pasti salah, banyak susunan · Sedang Maksud soal Hitung semua cara duduk yang memenuhi ketiga ketentuan. Diketahui • Rafi = 1 • [Sinta Tomi] (bisa dibalik) • Umi ≠ 2 Ditanya: banyak susunan. Penyelesaian\n1. Blok Sinta–Tomi bisa di kursi (2, 3), (3, 4), atau (4, 5), dan setiap letak bisa dibalik (Sinta–Tomi atau Tomi–Sinta), jadi dikali 2.\n2. Hitung sisa kursi untuk Umi dan Vera di setiap letak blok. Umi tidak boleh di kursi 2.\nLetak blok | Sisa kursi | Umi dan Vera | Banyak\n| | | 2 × 2 = 4\n| | | 1 × 2 = 2\n| | | 1 × 2 = 2\n| | | 8\n3. Total = 4 + 2 + 2 = 8 susunan. Jalan pintas: Untuk banyak susunan, kelompokkan menurut letak blok. Jangan lupa blok dua orang bisa dibalik (dikali 2). ✓ Jawaban: B. 8 susunan Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan mobil, yaitu Arka, Bayu, Ciko, Dimas, Erlan, Fadil, Gibran, dan Hanif, berbaris di garis start dalam dua lajur (lajur kiri dan lajur kanan) dan empat baris (baris 1 paling depan). Setiap posisi diisi tepat satu mobil. Diketahui: (1) Arka berada di lajur kiri, tepat di depan Dimas. (2) Bayu berada tepat di samping Arka. (3) Ciko berada tepat di depan Fadil. (4) Gibran berada di lajur yang sama dengan Ciko, dua baris di belakang Ciko. (5) Erlan berada tepat di samping Fadil. (6) Erlan berada tepat di depan Hanif. Pernyataan berikut yang benar adalah ...",
+      "pilihan": {
+        "A": "Dimas berada tepat di samping Erlan.",
+        "B": "Gibran berada tepat di depan Hanif.",
+        "C": "Fadil berada di baris paling belakang.",
+        "D": "Bayu berada tepat di depan Ciko.",
+        "E": "Arka berada tepat di samping Ciko."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 16 · Pola 6: Bertingkat, dua lajur, dua deret · Sulit Maksud soal Susun delapan mobil di tabel 4 baris × 2 lajur, lalu cek pilihan. Diketahui • Arka lajur kiri, Dimas tepat di belakang Arka • Bayu di samping Arka • Ciko–Fadil–Gibran satu lajur: Ciko, Fadil di belakangnya, Gibran 2 baris di belakang Ciko • Erlan di samping Fadil, Hanif tepat di belakang Erlan Ditanya: pernyataan yang benar. Penyelesaian\n1. Lajur Ciko berisi tiga mobil berurutan: Ciko, Fadil, Gibran. Lajur Erlan juga punya Erlan lalu Hanif tepat di belakangnya, dengan Erlan sejajar Fadil.\n2. Arka di lajur kiri dengan Dimas di belakangnya, dan Bayu di samping Arka. Kalau Ciko di lajur kiri, lajur kiri harus memuat Arka, Dimas, Ciko, Fadil, Gibran (5 mobil), tidak muat. Jadi Ciko, Fadil, Gibran di lajur kanan, dan Erlan, Hanif di lajur kiri.\n3. Lajur kiri: Arka, Dimas, Erlan, Hanif (baris 1–4). Erlan di baris 3, jadi Fadil di baris 3 lajur kanan, Ciko di baris 2, Gibran di baris 4, dan Bayu di baris 1 lajur kanan, tepat di depan Ciko.\nBaris | Lajur kiri | Lajur kanan\n| | Bayu\n| | Ciko\n3 Erlan Fadil 4 Hanif Gibran Jalan pintas: Hitung isi setiap lajur. Lajur hanya muat empat mobil, sehingga rangkaian panjang langsung menentukan lajurnya. Penalaran Analitis · Paket 2 Berjajar ✓ Jawaban: D. Bayu berada tepat di depan Ciko.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Tujuh orang, yaitu Anjas, Bunga, Cici, Dafa, Eros, Febi, dan Gani, duduk berjajar pada tujuh kursi bernomor 1 sampai 7. Diketahui: (1) Anjas duduk di salah satu kursi paling ujung. (2) Di antara Cici dan Eros terdapat tepat dua orang. (3) Bunga duduk di kursi yang nomornya tepat satu lebih besar daripada kursi Febi. (4) Febi tidak duduk di kursi nomor 1. (5) Nomor kursi Dafa lebih kecil daripada nomor kursi Cici. (6) Gani tidak duduk bersebelahan dengan Dafa. Jika Anjas duduk di kursi nomor 1 dan Cici tidak duduk bersebelahan dengan Febi, siapa yang duduk di kursi nomor 3?",
+      "pilihan": {
+        "A": "Cici",
+        "B": "Febi",
+        "C": "Eros",
+        "D": "Dafa",
+        "E": "Gani © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 17 · Pola 3: Syarat tambahan, pasti salah, banyak susunan · Sulit Maksud soal Pakai kedua syarat tambahan, susun ketujuh orang, lalu lihat kursi 3. Diketahui • Anjas = 1 (syarat)\n• |Cici − Eros| = 3\n• [Febi Bunga] • Dafa < Cici • Gani tidak di sebelah Dafa • Cici tidak di sebelah Febi (syarat) Ditanya: orang di kursi 3. Penyelesaian\n1. Anjas di kursi 1. Sisa kursi 2–7 untuk enam orang. Dafa harus di kiri Cici, jadi Cici bukan kursi 2. Pasangan Cici–Eros berselisih 3: (2, 5), (3, 6), (4, 7) dalam urutan mana pun.\n2. Coba setiap kemungkinan dan cek blok [Febi Bunga], Gani yang tidak boleh menempel Dafa, serta Cici yang tidak boleh menempel Febi. Hanya satu susunan yang lolos.\n| 1 | 2 | 3 | 4 | 5 | 6 | 7\n| | | Eros | Febi Bunga | | Cici |\n3. Dafa 2, Eros 3, Febi 4, Bunga 5, Cici 6, Gani 7. Kursi 3 milik Eros. Jalan pintas: Pada soal dengan banyak syarat, mulai dari pasangan berjarak tetap (Cici– Eros), lalu uji blok yang lain di setiap kemungkinannya. ✓ Jawaban: C. Eros Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan pegawai, yaitu Andra, Bilal, Celia, Dion, Esti, Farel, Gina, dan Haikal, masing- masing memakai satu loker. Loker tersusun dua tingkat (atas dan bawah), dan setiap tingkat terdiri atas empat kolom bernomor 1 sampai 4 dari kiri ke kanan. Diketahui: (1) Loker Andra tepat di atas loker Esti. (2) Loker Celia tepat di atas loker Gina. (3) Loker Esti dan Gina bersebelahan, dengan nomor kolom Esti lebih kecil. (4) Loker Farel bersebelahan dengan loker Andra, dengan nomor kolom Farel lebih kecil. (5) Loker Bilal berada di tingkat bawah kolom 4. (6) Loker Dion berada di tingkat atas. Siapa pemilik loker yang berada tepat di bawah loker Farel?",
+      "pilihan": {
+        "A": "Esti",
+        "B": "Gina",
+        "C": "Bilal",
+        "D": "Dion",
+        "E": "Haikal"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 18 · Pola 6: Bertingkat, dua lajur, dua deret · Sulit Maksud soal Isi tabel loker 2 tingkat × 4 kolom, lalu lihat loker di bawah Farel. Diketahui • Andra di atas Esti • Celia di atas Gina • [Esti Gina] di tingkat bawah • [Farel Andra] di tingkat atas • Bilal = bawah 4 • Dion = atas Ditanya: pemilik loker di bawah Farel. Penyelesaian\n1. Esti dan Gina bersebelahan di tingkat bawah, dengan Andra dan Celia tepat di atas mereka. Jadi tingkat atas punya blok [Andra Celia], dan Farel tepat di kiri Andra: blok atas [Farel Andra Celia].\n2. Kolom 4 tingkat bawah milik Bilal, jadi Gina paling jauh di kolom 3, Esti di kolom 2, Andra di atas 2, Celia di atas 3, Farel di atas 1. Dion mengisi atas 4. Haikal mengisi bawah 1, tepat di bawah Farel.\nTingkat | 1 | 2 | 3 | 4\n| Farel | | |\n| Haikal | | |\nJalan pintas: Gabungkan blok atas dan blok bawah yang saling menempel. Blok gabungan yang panjang biasanya hanya punya satu tempat. ✓ Jawaban: E. Haikal Penalaran Analitis · Paket 2 Berjajar",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan toko, yaitu toko kain, tas, roti, emas, beras, pulsa, buku, dan sepatu, berada di dua deret yang saling berhadapan dipisahkan jalan. Deret utara menghadap ke selatan dan deret selatan menghadap ke utara. Setiap deret berisi empat toko, dan toko yang sejajar di kedua deret saling berhadapan. Kiri dan kanan dilihat dari pemilik toko yang berdiri di depan tokonya dan menghadap ke jalan. Diketahui: (1) Toko kain berhadapan dengan toko roti. (2) Toko kain berada tepat di sebelah kanan toko tas. (3) Toko emas berada di deret selatan dan bersebelahan dengan toko roti. (4) Toko beras berada di deret utara, di salah satu ujung deret. (5) Toko pulsa berhadapan dengan toko beras. (6) Toko pulsa berada tepat di sebelah kiri toko buku. (7) Toko kain tidak berada di ujung barat. Toko yang berada tepat di sebelah kiri toko sepatu adalah ...",
+      "pilihan": {
+        "A": "Toko kain",
+        "B": "Toko beras",
+        "C": "Toko tas",
+        "D": "Toko buku",
+        "E": "Toko pulsa © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Penalaran Analitis · Paket 2 Berjajar"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Pola 6: Bertingkat, dua lajur, dua deret · Sulit Maksud soal Susun toko di dua deret, lalu lihat toko di kiri toko sepatu menurut arah pemiliknya. Diketahui • Deret utara menghadap selatan: kanan = barat, kiri = timur • Deret selatan menghadap utara: kanan = timur, kiri = barat • kain ↔ roti; kain = kanan tas • emas di selatan, di sebelah roti • beras di ujung deret utara; pulsa ↔ beras; pulsa = kiri buku • kain bukan ujung barat Ditanya: toko di kiri toko sepatu. Penyelesaian\n1. Tentukan dulu arah. Pemilik di deret utara menghadap ke selatan, jadi kanannya barat. Pemilik di deret selatan menghadap ke utara, jadi kanannya timur. Kolom diberi nomor 1 (barat) sampai 4 (timur).\n2. Emas dan roti di deret selatan, jadi kain (berhadapan dengan roti) di deret utara. Kain di kanan tas; di deret utara kanan = barat, jadi tas tepat di timur kain. Pulsa berhadapan dengan beras, jadi pulsa di deret selatan. Pulsa di kiri buku berarti buku di kanan pulsa; di deret selatan kanan = timur, jadi buku tepat di timur pulsa.\n3. Beras di ujung utara. Kalau beras di kolom 4, pulsa di selatan kolom 4 dan buku tidak punya tempat di timurnya. Jadi beras kolom 1, pulsa selatan 1, buku selatan 2. Roti dan emas di selatan 3–4; kain bukan ujung barat dan tas di timur kain, jadi kain kolom 3, tas kolom 4, roti selatan 3, emas selatan 4. Sepatu mengisi utara kolom 2.\n4. Pemilik toko sepatu di deret utara, kirinya ke timur, yaitu toko kain.\nDeret | 1 (barat) | 2 | 3 | 4 (timur)\n| | sepatu | kain |\nSelatan pulsa buku roti emas Penalaran Analitis · Paket 2 Berjajar Jalan pintas: Tetapkan arah kiri–kanan setiap deret sebelum membaca petunjuk. Dua deret yang berhadapan punya arah kanan yang berlawanan. ✓ Jawaban: A. Toko kain",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-PENALARAN-ANALITIS-PAKET-2-BERJAJAR-DUA-BARIS-DAN-BERTINGK-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Analitis",
+      "pertanyaan": "Delapan orang, yaitu Rania, Sakti, Tiara, Umar, Vania, Wira, Yudha, dan Zaskia, duduk pada dua baris kursi yang saling berhadapan, yaitu baris A dan baris B. Setiap baris terdiri atas empat kursi bernomor 1 sampai 4, dan kursi bernomor sama pada kedua baris saling berhadapan. Diketahui: (1) Rania duduk di baris A, tepat di antara Tiara dan Umar. (2) Rania duduk berhadapan dengan Wira. (3) Vania duduk berhadapan dengan Umar. (4) Yudha duduk bersebelahan dengan Wira. (5) Sakti duduk di baris B pada salah satu kursi paling ujung. (6) Zaskia tidak duduk bersebelahan dengan Vania. Pernyataan berikut yang pasti benar adalah ...",
+      "pilihan": {
+        "A": "Yudha duduk bersebelahan dengan Sakti.",
+        "B": "Zaskia duduk berhadapan dengan Sakti.",
+        "C": "Tiara duduk di kursi nomor 1.",
+        "D": "Wira duduk di kursi nomor 2.",
+        "E": "Rania duduk berhadapan dengan Yudha. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 20 · Pola 5: Dua baris berhadapan · Sulit Maksud soal Petunjuk tidak cukup untuk satu susunan. Tulis semua susunan, lalu cari pernyataan yang benar di semuanya. Diketahui • [Tiara Rania Umar] atau [Umar Rania Tiara] di baris A • Wira ↔ Rania • Vania ↔ Umar • Yudha di sebelah Wira • Sakti = B1 atau B4 • Zaskia tidak di sebelah Vania Ditanya: pernyataan yang pasti benar. Penyelesaian\n1. Blok tiga kursi Tiara–Rania–Umar di baris A menempati kursi 1–3 atau 2–4, dan Tiara– Umar bisa bertukar. Wira di seberang Rania, Vania di seberang Umar, dan Yudha di sebelah Wira, jadi ketiganya di baris B, tepat di bawah blok.\n2. Baris A tinggal satu kursi ujung. Orang yang belum punya tempat hanya Sakti dan Zaskia, dan Sakti harus di baris B. Jadi ujung baris A milik Zaskia, dan Sakti mengisi ujung baris B yang tersisa, tepat di seberangnya. Penalaran Analitis · Paket 2 Berjajar\n3. Tulis semua susunan yang memenuhi ketentuan. Susunan Baris A (1–4) Baris B (1–4) 1 Tiara Rania Umar Zaskia Yudha Wira Vania Sakti 2 Umar Rania Tiara Zaskia Vania Wira Yudha Sakti 3 Zaskia Tiara Rania Umar Sakti Yudha Wira Vania 4 Zaskia Umar Rania Tiara Sakti Vania Wira Yudha\n4. Di keempat susunan, Zaskia dan Sakti selalu berhadapan. Pernyataan lain hanya benar di sebagian susunan, dan Rania tidak pernah berhadapan dengan Yudha. Jalan pintas: Kursi ujung yang tersisa di satu baris sering berpasangan dengan kursi ujung di baris seberangnya. Cek siapa saja yang bisa mengisinya. ✓ Jawaban: B. Zaskia duduk berhadapan dengan Sakti. Penalaran Analitis · Paket 2 Berjajar Penutup Grup belajar WhatsApp: tautan ada di file PDF grup belajar dalam folder Google Drive paket ini. Paket lain: Paket Penalaran Analitis per pola dirilis bertahap sebagai update gratis untuk pembeli paket. Catatan versi & ralat: v1.0 – rilis awal (Desember 2026).",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37,
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

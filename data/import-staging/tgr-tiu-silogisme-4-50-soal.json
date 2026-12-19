@@ -1,0 +1,1604 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-silogisme-4-50-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Silogisme #4 (50 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Setiap pegawai yang mengikuti diklat dasar memperoleh sertifikat pelatihan. Semua pegawai yang memperoleh sertifikat pelatihan tercatat dalam sistem kepegawaian daerah. Sebagian pegawai yang tercatat dalam sistem kepegawaian daerah bertugas di kecamatan. Faktanya, Wulan mengikuti diklat dasar. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Wulan bertugas di kecamatan.",
+        "B": "Wulan tercatat dalam sistem kepegawaian daerah.",
+        "C": "Semua pegawai yang tercatat dalam sistem kepegawaian daerah mengikuti diklat dasar.",
+        "D": "Wulan tidak bertugas di kecamatan.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 1 · Bagian A Diketahui (misalkan) p = ikut diklat dasar · q = dapat sertifikat pelatihan · r = tercatat di sistem kepegawaian · s = bertugas di kecamatan P1: p → q P2: q → r P3: sebagian r → s Fakta: Wulan → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Wulan → p P1 p → q P2 q → r Jadi Wulan → r\n1. Mulai dari fakta, lalu sambung panah: Wulan → p, p → q, q → r.\n2. Coret p dan q. Sisa: Wulan → r.\n3. P3 tidak dipakai karena \"sebagian\" tidak berlaku untuk satu orang tertentu.\n4. Jadi, Wulan tercatat dalam sistem kepegawaian daerah. Cek opsi ✗ A. Wulan bertugas di kecamatan. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ B. Wulan tercatat dalam sistem kepegawaian daerah. Sesuai hasil penyelesaian. ✗ C. Semua pegawai yang tercatat dalam sistem kepegawaian daerah mengikuti diklat dasar. Arah panah dibalik (r → p). Yang diketahui hanya p → r. ✗ D. Wulan tidak bertugas di kecamatan. Belum pasti. Tidak ada premis yang melarang Wulan bertugas di kecamatan. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua peserta yang hadir sebelum pukul 07.00 mendapat nomor antrean awal. Tidak ada peserta bernomor antrean awal yang dipanggil setelah pukul 10.00. Sebagian peserta yang dipanggil setelah pukul 10.00 membawa pendamping. Faktanya, Pak Darto hadir sebelum pukul 07.00. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Darto dipanggil setelah pukul 10.00.",
+        "B": "Pak Darto membawa pendamping.",
+        "C": "Semua peserta bernomor antrean awal hadir sebelum pukul 07.00.",
+        "D": "Pak Darto tidak membawa pendamping.",
+        "E": "Pak Darto tidak dipanggil setelah pukul 10.00. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Silogisme Paragraf"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 2 · Bagian A Diketahui (misalkan) p = hadir sebelum 07.00 · q = dapat nomor antrean awal · r = dipanggil setelah 10.00 · s = membawa pendamping P1: p → q P2: \"Tidak ada q yang r\" = q → ~r P3: sebagian r → s Fakta: Pak Darto → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Pak Darto → p P1 p → q P2 q → ~r Jadi Pak Darto → ~r\n1. Pak Darto → p, p → q, q → ~r.\n2. Coret p dan q. Sisa: Pak Darto → ~r.\n3. P3 membahas r, sedangkan Pak Darto ~r. Jadi P3 tidak terpakai.\n4. Jadi, Pak Darto tidak dipanggil setelah pukul 10.00. Cek opsi ✗ A. Pak Darto dipanggil setelah pukul 10.00. Bertentangan dengan hasil penyelesaian (Pak Darto → ~r). ✗ B. Pak Darto membawa pendamping. Belum pasti. P3 hanya membahas peserta yang dipanggil setelah pukul 10.00, sedangkan Pak Darto tidak termasuk kelompok itu. ✗ C. Semua peserta bernomor antrean awal hadir sebelum pukul 07.00. Arah P1 dibalik (q → p), tidak sah. ✗ D. Pak Darto tidak membawa pendamping. Belum pasti. Tidak ada premis tentang pendamping bagi peserta yang dipanggil sebelum pukul 10.00. ✓ E. Pak Darto tidak dipanggil setelah pukul 10.00. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Sebagian guru yang menerima tunjangan profesi mengajar di sekolah swasta. Setiap guru yang lulus PPG memiliki sertifikat pendidik. Semua guru yang memiliki sertifikat pendidik menerima tunjangan profesi. Faktanya, Bu Ratna lulus PPG. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Semua guru yang menerima tunjangan profesi lulus PPG.",
+        "B": "Bu Ratna tidak memiliki sertifikat pendidik.",
+        "C": "Bu Ratna menerima tunjangan profesi.",
+        "D": "Bu Ratna mengajar di sekolah swasta.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 3 · Bagian A Diketahui (misalkan) p = lulus PPG · q = punya sertifikat pendidik · r = terima tunjangan profesi · s = mengajar di sekolah swasta P1: sebagian r → s P2: p → q P3: q → r Fakta: Bu Ratna → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Bu Ratna → p P2 p → q P3 q → r Jadi Bu Ratna → r\n1. Urutan premis diacak. Mulailah dari fakta, bukan dari premis pertama.\n2. Bu Ratna → p, p → q, q → r. Coret p dan q.\n3. Sisa: Bu Ratna → r. P1 (\"sebagian\") tidak dipakai untuk satu orang.\n4. Jadi, Bu Ratna menerima tunjangan profesi. Cek opsi ✗ A. Semua guru yang menerima tunjangan profesi lulus PPG. Arah dibalik (r → p), tidak sah. ✗ B. Bu Ratna tidak memiliki sertifikat pendidik. Bertentangan dengan P2: lulus PPG pasti memiliki sertifikat pendidik. ✓ C. Bu Ratna menerima tunjangan profesi. Sesuai hasil penyelesaian. ✗ D. Bu Ratna mengajar di sekolah swasta. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua atlet pelatda cabang renang menjalani tes doping. Tidak ada atlet yang menjalani tes doping yang mengonsumsi suplemen tanpa persetujuan dokter tim. Sebagian atlet pelatda cabang renang berasal dari klub swasta. Faktanya, Nadia adalah atlet pelatda cabang renang. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Nadia tidak menjalani tes doping.",
+        "B": "Semua atlet yang tidak mengonsumsi suplemen tanpa persetujuan dokter tim adalah atlet pelatda cabang renang.",
+        "C": "Nadia berasal dari klub swasta.",
+        "D": "Nadia tidak mengonsumsi suplemen tanpa persetujuan dokter tim.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 4 · Bagian A Diketahui (misalkan) p = atlet pelatda renang · q = jalani tes doping · r = konsumsi suplemen tanpa persetujuan dokter · s = dari klub swasta P1: p → q P2: \"Tidak ada q yang r\" = q → ~r P3: sebagian p → s Fakta: Nadia → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Nadia → p P1 p → q P2 q → ~r Jadi Nadia → ~r\n1. Nadia → p, p → q, q → ~r. Coret p dan q.\n2. Sisa: Nadia → ~r. P3 \"sebagian\" tidak dipakai.\n3. Jadi, Nadia tidak mengonsumsi suplemen tanpa persetujuan dokter tim. Cek opsi ✗ A. Nadia tidak menjalani tes doping. Bertentangan dengan P1. ✗ B. Semua atlet yang tidak mengonsumsi suplemen tanpa persetujuan dokter tim adalah atlet pelatda cabang renang. Arah dibalik, tidak sah. Atlet cabang lain juga bisa tidak mengonsumsi suplemen itu. ✗ C. Nadia berasal dari klub swasta. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ D. Nadia tidak mengonsumsi suplemen tanpa persetujuan dokter tim. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua pelaku UMKM binaan dinas koperasi memiliki NIB. Semua pelaku usaha yang memiliki NIB terdaftar di sistem OSS. Semua pelaku usaha yang terdaftar di sistem OSS diundang ke pameran produk daerah. Faktanya, Bu Ijah adalah pelaku UMKM binaan dinas koperasi. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Bu Ijah diundang ke pameran produk daerah.",
+        "B": "Semua pelaku usaha yang diundang ke pameran produk daerah adalah UMKM binaan dinas koperasi.",
+        "C": "Sebagian pelaku usaha yang terdaftar di sistem OSS tidak memiliki NIB.",
+        "D": "Bu Ijah tidak terdaftar di sistem OSS.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 5 · Bagian A Diketahui (misalkan) p = UMKM binaan dinas koperasi · q = punya NIB · r = terdaftar di OSS · s = diundang ke pameran P1: p → q P2: q → r P3: r → s Fakta: Bu Ijah → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Bu Ijah → p P1 p → q P2 q → r P3 r → s Jadi Bu Ijah → s\n1. Bu Ijah → p, p → q, q → r, r → s.\n2. Coret p, q, dan r. Sisa: Bu Ijah → s.\n3. Jadi, Bu Ijah diundang ke pameran produk daerah. Cek opsi ✓ A. Bu Ijah diundang ke pameran produk daerah. Sesuai hasil penyelesaian. ✗ B. Semua pelaku usaha yang diundang ke pameran produk daerah adalah UMKM binaan dinas koperasi. Arah dibalik (s → p), tidak sah. ✗ C. Sebagian pelaku usaha yang terdaftar di sistem OSS tidak memiliki NIB. Belum pasti. Premis tidak menyebut adanya pelaku usaha terdaftar OSS yang tanpa NIB. ✗ D. Bu Ijah tidak terdaftar di sistem OSS. Bertentangan dengan rantai Bu Ijah → p → q → r. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua peserta pelatihan barista memperoleh modul praktik. Sebagian peserta yang memperoleh modul praktik bukan warga kecamatan setempat. Semua peserta yang memperoleh modul praktik mengikuti ujian akhir pelatihan. Faktanya, Laras adalah peserta pelatihan barista. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Semua peserta ujian akhir pelatihan adalah peserta pelatihan barista.",
+        "B": "Laras mengikuti ujian akhir pelatihan.",
+        "C": "Laras bukan warga kecamatan setempat.",
+        "D": "Laras adalah warga kecamatan setempat.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Silogisme Paragraf"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 6 · Bagian A Diketahui (misalkan) p = peserta pelatihan barista · q = dapat modul praktik · r = warga kecamatan setempat · s = ikut ujian akhir P1: p → q P2: sebagian q → ~r P3: q → s Fakta: Laras → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Laras → p P1 p → q P3 q → s Jadi Laras → s\n1. Laras → p, p → q, q → s. Coret p dan q.\n2. Sisa: Laras → s. P2 \"sebagian\" tidak berlaku untuk satu orang.\n3. Jadi, Laras mengikuti ujian akhir pelatihan. Cek opsi ✗ A. Semua peserta ujian akhir pelatihan adalah peserta pelatihan barista. Arah dibalik (s → p), tidak sah. ✓ B. Laras mengikuti ujian akhir pelatihan. Sesuai hasil penyelesaian. ✗ C. Laras bukan warga kecamatan setempat. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ D. Laras adalah warga kecamatan setempat. Belum pasti. Tidak ada premis yang memastikan asal Laras. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua kendaraan dinas yang lolos uji emisi mendapat stiker hijau. Setiap kendaraan dinas yang mendapat stiker hijau ditempatkan di area parkir utama. Sebagian kendaraan dinas yang ditempatkan di area parkir utama berusia lebih dari sepuluh tahun. Faktanya, mobil dinas Bagian Umum tidak ditempatkan di area parkir utama. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Mobil dinas Bagian Umum tidak lolos uji emisi.",
+        "B": "Mobil dinas Bagian Umum berusia lebih dari sepuluh tahun.",
+        "C": "Mobil dinas Bagian Umum mendapat stiker hijau.",
+        "D": "Semua kendaraan dinas yang tidak lolos uji emisi tidak ditempatkan di area parkir utama.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 7 · Bagian A Diketahui (misalkan) p = lolos uji emisi · q = dapat stiker hijau · r = di area parkir utama · s = usia > 10 tahun P1: p → q P2: q → r P3: sebagian r → s Fakta: mobil Bagian Umum → ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Mobil Bagian Umum → ~r P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi Mobil Bagian Umum → ~p\n1. Sambung P1 dan P2: p → q, q → r. Coret q, jadi p → r.\n2. Fakta ~r (ujung panah tidak terjadi). Modus tollens: p → r, ~r ⇒ ~p.\n3. Jadi, mobil dinas Bagian Umum tidak lolos uji emisi. Cek opsi ✓ A. Mobil dinas Bagian Umum tidak lolos uji emisi. Sesuai hasil penyelesaian. ✗ B. Mobil dinas Bagian Umum berusia lebih dari sepuluh tahun. Belum pasti. P3 hanya membahas sebagian kendaraan di area parkir utama, dan mobil ini tidak termasuk. ✗ C. Mobil dinas Bagian Umum mendapat stiker hijau. Bertentangan. Kalau mendapat stiker hijau, mobil itu pasti ditempatkan di area parkir utama (P2). ✗ D. Semua kendaraan dinas yang tidak lolos uji emisi tidak ditempatkan di area parkir utama. Invers (~p → ~r), tidak sah. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua mahasiswa penerima beasiswa prestasi tinggal di asrama kampus. Tidak ada mahasiswa yang tinggal di asrama kampus yang bekerja paruh waktu di luar kota. Sebagian mahasiswa yang bekerja paruh waktu di luar kota aktif di organisasi daerah. Faktanya, Gilang bekerja paruh waktu di luar kota. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Gilang tinggal di asrama kampus.",
+        "B": "Gilang aktif di organisasi daerah.",
+        "C": "Gilang bukan penerima beasiswa prestasi.",
+        "D": "Semua mahasiswa yang tidak tinggal di asrama kampus bekerja paruh waktu di luar kota.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Silogisme Paragraf"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 8 · Bagian A Diketahui (misalkan) p = penerima beasiswa prestasi · q = tinggal di asrama · r = kerja paruh waktu di luar kota · s = aktif di organisasi daerah P1: p → q, kontraposisinya ~q → ~p P2: \"Tidak ada q yang r\" = q → ~r, kontraposisinya r → ~q P3: sebagian r → s Fakta: Gilang → r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Gilang → r P2 (kontra) r → ~q P1 (kontra) ~q → ~p Jadi Gilang → ~p\n1. Mulai dari fakta: Gilang → r.\n2. Sambung dengan kontraposisi P2 dan P1: Gilang → r, r → ~q, ~q → ~p.\n3. Coret r dan ~q. Sisa: Gilang → ~p.\n4. Jadi, Gilang bukan penerima beasiswa prestasi. Cek opsi ✗ A. Gilang tinggal di asrama kampus. Bertentangan dengan P2. Penghuni asrama tidak ada yang bekerja paruh waktu di luar kota. ✗ B. Gilang aktif di organisasi daerah. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ C. Gilang bukan penerima beasiswa prestasi. Sesuai hasil penyelesaian. ✗ D. Semua mahasiswa yang tidak tinggal di asrama kampus bekerja paruh waktu di luar kota. Tidak ada premis yang menyatakan ini. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua desa penerima dana insentif fiskal memiliki BUMDes yang aktif. Sebagian desa yang memiliki BUMDes aktif menjadi desa wisata. Sebagian desa wisata memiliki homestay bersertifikat. Faktanya, Desa Sukamaju memiliki BUMDes yang aktif. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Desa Sukamaju bukan desa wisata.",
+        "B": "Desa Sukamaju memiliki homestay bersertifikat.",
+        "C": "Desa Sukamaju menerima dana insentif fiskal.",
+        "D": "Desa Sukamaju menjadi desa wisata.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Bagian A Diketahui (misalkan) p = penerima insentif fiskal · q = punya BUMDes aktif · r = desa wisata · s = punya homestay bersertifikat P1: p → q P2: sebagian q → r P3: sebagian r → s Fakta: Desa Sukamaju → q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta Desa Sukamaju → q. Huruf q ada di ujung panah P1, jadi tidak bisa mundur ke p.\n2. Dari q, jalan yang tersisa hanya P2, dan P2 berbentuk \"sebagian\" sehingga tidak berlaku untuk satu desa.\n3. Rantai berhenti di q. Tidak ada keterangan lain yang pasti tentang Desa Sukamaju.\n4. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Desa Sukamaju bukan desa wisata. Belum pasti. P2 \"sebagian\" tidak menolak kemungkinan Desa Sukamaju menjadi desa wisata. ✗ B. Desa Sukamaju memiliki homestay bersertifikat. Belum pasti. Desa Sukamaju belum tentu desa wisata, dan P3 pun hanya \"sebagian\". ✗ C. Desa Sukamaju menerima dana insentif fiskal. Belum pasti. P1 hanya p → q. Memiliki BUMDes aktif (q) tidak menjamin menerima insentif (p). ✗ D. Desa Sukamaju menjadi desa wisata. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua petugas pemadam kebakaran di kota itu mengikuti latihan fisik mingguan. Semua peserta latihan fisik mingguan menjalani pemeriksaan kesehatan bulanan. Sebagian petugas pemadam kebakaran di kota itu bertugas pada malam hari. Faktanya, Yogi menjalani pemeriksaan kesehatan bulanan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Yogi bertugas pada malam hari.",
+        "B": "Yogi adalah petugas pemadam kebakaran.",
+        "C": "Yogi mengikuti latihan fisik mingguan.",
+        "D": "Sebagian orang yang bertugas pada malam hari menjalani pemeriksaan kesehatan bulanan.",
+        "E": "Semua orang yang menjalani pemeriksaan kesehatan bulanan adalah petugas pemadam kebakaran. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 10 · Bagian A Diketahui (misalkan) p = petugas pemadam kebakaran · q = ikut latihan fisik mingguan · r = jalani pemeriksaan kesehatan bulanan · s = bertugas malam hari P1: p → q P2: q → r P3: sebagian p → s (boleh dibaca: sebagian s → p) Fakta: Yogi → r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P3 (dibalik) Sebagian s → p P1 p → q P2 q → r Jadi Sebagian s → r\n1. Fakta Yogi → r. Huruf r ada di ujung panah, jadi fakta tentang Yogi tidak menghasilkan apa-apa.\n2. Gabungkan premis. P1 dan P2: p → q, q → r. Coret q, jadi p → r.\n3. Jadikan premis \"sebagian\" sebagai awal rantai: sebagian s → p, p → r. Coret p.\n4. Sisa: sebagian s → r. Jadi, sebagian orang yang bertugas pada malam hari menjalani pemeriksaan kesehatan bulanan. Cek opsi ✗ A. Yogi bertugas pada malam hari. Belum pasti. Tidak ada premis yang mengaitkan Yogi dengan tugas malam. ✗ B. Yogi adalah petugas pemadam kebakaran. Belum pasti. Yogi ada di ujung panah (r), dan panah tidak bisa dibalik dari r ke p. ✗ C. Yogi mengikuti latihan fisik mingguan. Belum pasti, alasannya sama: dari r tidak bisa mundur ke q. ✓ D. Sebagian orang yang bertugas pada malam hari menjalani pemeriksaan kesehatan bulanan. Sesuai hasil penyelesaian. ✗ E. Semua orang yang menjalani pemeriksaan kesehatan bulanan adalah petugas pemadam kebakaran. Arah dibalik (r → p), tidak sah. ✓ Jawaban: D Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua penerbangan yang berangkat dari Terminal 3 menggunakan pesawat berbadan lebar. Tidak ada penerbangan berbiaya rendah yang menggunakan pesawat berbadan lebar. Sebagian penerbangan yang menggunakan pesawat berbadan lebar menuju luar negeri. Faktanya, penerbangan nomor 208 berangkat dari Terminal 3. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Penerbangan nomor 208 menuju luar negeri.",
+        "B": "Semua penerbangan yang menggunakan pesawat berbadan lebar berangkat dari Terminal 3.",
+        "C": "Penerbangan nomor 208 bukan penerbangan berbiaya rendah.",
+        "D": "Semua penerbangan yang bukan berbiaya rendah menggunakan pesawat berbadan lebar.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 11 · Bagian A Diketahui (misalkan) p = berangkat dari Terminal 3 · q = pakai pesawat berbadan lebar · r = berbiaya rendah · s = menuju luar negeri P1: p → q P2: \"Tidak ada r yang q\" = r → ~q, sama dengan q → ~r P3: sebagian q → s Fakta: penerbangan 208 → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Penerbangan 208 → p P1 p → q P2 q → ~r Jadi Penerbangan 208 → ~r\n1. Kalimat \"tidak ada r yang q\" boleh dibaca dua arah: r → ~q atau q → ~r. Pakai q → ~r supaya bisa disambung.\n2. Penerbangan 208 → p, p → q, q → ~r. Coret p dan q.\n3. Sisa: penerbangan 208 → ~r.\n4. Jadi, penerbangan nomor 208 bukan penerbangan berbiaya rendah. Cek opsi ✗ A. Penerbangan nomor 208 menuju luar negeri. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ B. Semua penerbangan yang menggunakan pesawat berbadan lebar berangkat dari Terminal 3. Arah P1 dibalik (q → p), tidak sah. ✓ C. Penerbangan nomor 208 bukan penerbangan berbiaya rendah. Sesuai hasil penyelesaian. ✗ D. Semua penerbangan yang bukan berbiaya rendah menggunakan pesawat berbadan lebar. Tidak sah. P2 hanya r → ~q, tidak bisa diubah menjadi ~r → q (invers). ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua peserta yang lulus tes kesehatan mengikuti tes kebugaran. Sebagian peserta tes kebugaran mendapat kaus seragam. Semua panitia seleksi juga mendapat kaus seragam. Faktanya, Andika tidak lulus tes kesehatan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Andika bukan panitia seleksi.",
+        "B": "Andika adalah panitia seleksi.",
+        "C": "Andika tidak mengikuti tes kebugaran.",
+        "D": "Andika tidak mendapat kaus seragam.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Silogisme Paragraf"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 12 · Bagian A Diketahui (misalkan) p = lulus tes kesehatan · q = ikut tes kebugaran · r = dapat kaus seragam · s = panitia seleksi P1: p → q P2: sebagian q → r P3: s → r Fakta: Andika → ~p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta Andika → ~p, artinya pangkal panah P1 tidak terjadi.\n2. Dari p → q dan ~p tidak boleh disimpulkan ~q (invers). Panah hanya berjalan maju dari p yang terjadi.\n3. Huruf ~p tidak muncul di premis lain, jadi rantai tidak bisa dimulai.\n4. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Andika bukan panitia seleksi. Belum pasti, alasannya sama. ✗ B. Andika adalah panitia seleksi. Belum pasti. Tidak ada premis yang menghubungkan Andika dengan panitia. ✗ C. Andika tidak mengikuti tes kebugaran. Belum pasti. Ini invers (~p → ~q), tidak sah. Premis tidak mengatur peserta yang tidak lulus tes kesehatan. ✗ D. Andika tidak mendapat kaus seragam. Belum pasti. Tidak ada premis yang melarang Andika mendapat kaus seragam. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Hanya pegawai yang telah menyelesaikan masa orientasi yang mendapat akun e-kinerja. Semua pegawai yang mendapat akun e- kinerja menyusun SKP secara daring. Sebagian pegawai yang menyusun SKP secara daring bekerja di bagian keuangan. Faktanya, Fikri belum menyelesaikan masa orientasi. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Semua pegawai yang telah menyelesaikan masa orientasi mendapat akun e-kinerja.",
+        "B": "Fikri tidak mendapat akun e- kinerja.",
+        "C": "Fikri tidak menyusun SKP secara daring.",
+        "D": "Fikri bekerja di bagian keuangan.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 13 · Bagian A Diketahui (misalkan) p = dapat akun e-kinerja · q = selesai masa orientasi · r = menyusun SKP daring · s = di bagian keuangan P1: \"Hanya q yang p\" = p → q P2: p → r P3: sebagian r → s Fakta: Fikri → ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Fikri → ~q P1 (kontra) ~q → ~p Jadi Fikri → ~p\n1. Kata \"hanya\" menunjuk syarat. \"Hanya q yang p\" berarti setiap p pasti q: p → q.\n2. Fakta ~q. Modus tollens pada P1: p → q, ~q ⇒ ~p.\n3. P2 tidak bisa dipakai, karena pangkalnya (p) tidak terjadi.\n4. Jadi, Fikri tidak mendapat akun e-kinerja. Cek opsi ✗ A. Semua pegawai yang telah menyelesaikan masa orientasi mendapat akun e-kinerja. Salah membaca kata \"hanya\". P1 berarti p → q, bukan q → p. ✓ B. Fikri tidak mendapat akun e-kinerja. Sesuai hasil penyelesaian. ✗ C. Fikri tidak menyusun SKP secara daring. Belum pasti. Dari ~p tidak bisa disimpulkan ~r (invers). Premis tidak melarang pegawai tanpa akun menyusun SKP secara daring. ✗ D. Fikri bekerja di bagian keuangan. Belum pasti. Tidak ada premis yang memastikannya. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua relawan posko banjir mendapat pembekalan keselamatan. Sebagian mahasiswa mendapat pembekalan keselamatan. Sebagian penerima pembekalan keselamatan aktif di organisasi pencinta alam. Faktanya, Bayu adalah mahasiswa. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Bayu mendapat pembekalan keselamatan.",
+        "B": "Semua mahasiswa mendapat pembekalan keselamatan.",
+        "C": "Bayu aktif di organisasi pencinta alam.",
+        "D": "Bayu adalah relawan posko banjir.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Silogisme Paragraf"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 14 · Bagian A Diketahui (misalkan) p = relawan posko banjir · q = dapat pembekalan keselamatan · r = mahasiswa · s = aktif di organisasi pencinta alam P1: p → q P2: sebagian r → q P3: sebagian q → s Fakta: Bayu → r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta Bayu → r. Dari r hanya ada P2, dan P2 berbentuk \"sebagian\".\n2. \"Sebagian\" tidak berlaku untuk satu orang, jadi Bayu belum tentu q, apalagi s.\n3. P1 juga tidak bisa dipakai, karena Bayu tidak diketahui sebagai p.\n4. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Bayu mendapat pembekalan keselamatan. Belum pasti. P2 hanya \"sebagian\" mahasiswa. ✗ B. Semua mahasiswa mendapat pembekalan keselamatan. Melebihkan \"sebagian\" menjadi \"semua\". ✗ C. Bayu aktif di organisasi pencinta alam. Belum pasti. Bayu belum tentu penerima pembekalan, dan P3 pun hanya \"sebagian\". ✗ D. Bayu adalah relawan posko banjir. Belum pasti. Mahasiswa tidak dihubungkan dengan relawan oleh premis mana pun. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Sebagian karyawan pabrik tekstil itu tinggal di mes perusahaan. Semua penghuni mes perusahaan mendapat jatah makan malam. Tidak ada penerima jatah makan malam yang menerima uang makan tunai. Faktanya, Sinta adalah karyawan pabrik tekstil itu. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Sinta tidak menerima uang makan tunai.",
+        "B": "Sebagian karyawan pabrik tekstil itu tidak menerima uang makan tunai.",
+        "C": "Sinta menerima uang makan tunai.",
+        "D": "Semua karyawan pabrik tekstil itu mendapat jatah makan malam.",
+        "E": "Sinta tinggal di mes perusahaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 15 · Bagian A Diketahui (misalkan) p = karyawan pabrik tekstil · q = tinggal di mes · r = dapat jatah makan malam · s = terima uang makan tunai P1: sebagian p → q P2: q → r P3: \"Tidak ada r yang s\" = r → ~s Fakta: Sinta → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 Sebagian p → q P2 q → r P3 r → ~s Jadi Sebagian p → ~s\n1. Fakta Sinta → p. Dari p hanya ada P1 yang \"sebagian\", jadi tentang Sinta tidak ada yang pasti.\n2. Gabungkan premis, mulai dari P1: sebagian p → q, q → r, r → ~s.\n3. Coret q dan r. Sisa: sebagian p → ~s.\n4. Jadi, sebagian karyawan pabrik tekstil itu tidak menerima uang makan tunai. Cek opsi ✗ A. Sinta tidak menerima uang makan tunai. Belum pasti, karena Sinta belum tentu tinggal di mes. ✓ B. Sebagian karyawan pabrik tekstil itu tidak menerima uang makan tunai. Sesuai hasil penyelesaian. ✗ C. Sinta menerima uang makan tunai. Belum pasti. Sinta bisa saja tinggal di mes sehingga tidak menerima uang tunai. ✗ D. Semua karyawan pabrik tekstil itu mendapat jatah makan malam. Melebihkan. Yang pasti hanya sebagian karyawan (yang tinggal di mes). ✗ E. Sinta tinggal di mes perusahaan. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada nelayan pemegang kartu KUSUKA yang menggunakan alat tangkap cantrang. Semua nelayan penerima bantuan mesin kapal adalah pemegang kartu KUSUKA. Sebagian nelayan yang menggunakan alat tangkap cantrang berlayar lebih dari 12 mil. Faktanya, Pak Udin menggunakan alat tangkap cantrang. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Udin bukan nelayan penerima bantuan mesin kapal.",
+        "B": "Pak Udin adalah pemegang kartu KUSUKA.",
+        "C": "Semua nelayan yang tidak menggunakan alat tangkap cantrang adalah penerima bantuan mesin kapal.",
+        "D": "Pak Udin berlayar lebih dari 12 mil.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Silogisme Paragraf"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 16 · Bagian A Diketahui (misalkan) p = penerima bantuan mesin kapal · q = pemegang kartu KUSUKA · r = pakai cantrang · s = berlayar > 12 mil P1: \"Tidak ada q yang r\" = q → ~r, kontraposisinya r → ~q P2: p → q, kontraposisinya ~q → ~p P3: sebagian r → s Fakta: Pak Udin → r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Pak Udin → r P1 (kontra) r → ~q P2 (kontra) ~q → ~p Jadi Pak Udin → ~p\n1. Pak Udin → r, r → ~q, ~q → ~p.\n2. Coret r dan ~q. Sisa: Pak Udin → ~p.\n3. Jadi, Pak Udin bukan nelayan penerima bantuan mesin kapal. Cek opsi ✓ A. Pak Udin bukan nelayan penerima bantuan mesin kapal. Sesuai hasil penyelesaian. ✗ B. Pak Udin adalah pemegang kartu KUSUKA. Bertentangan dengan P1. ✗ C. Semua nelayan yang tidak menggunakan alat tangkap cantrang adalah penerima bantuan mesin kapal. Tidak ada premis yang menyatakan ini. ✗ D. Pak Udin berlayar lebih dari 12 mil. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua apoteker di Puskesmas Mekarsari memiliki STR aktif. Tidak ada pemilik STR aktif yang berpraktik tanpa izin. Sebagian apoteker di Puskesmas Mekarsari bekerja paruh waktu. Faktanya, Dewi bekerja paruh waktu di Puskesmas Mekarsari. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Dewi tidak berpraktik tanpa izin.",
+        "B": "Semua pemilik STR aktif adalah apoteker.",
+        "C": "Tidak ada apoteker di Puskesmas Mekarsari yang berpraktik tanpa izin.",
+        "D": "Dewi memiliki STR aktif.",
+        "E": "Dewi adalah apoteker."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 17 · Bagian A Diketahui (misalkan) p = apoteker Puskesmas Mekarsari · q = punya STR aktif · r = praktik tanpa izin · s = kerja paruh waktu P1: p → q P2: \"Tidak ada q yang r\" = q → ~r P3: sebagian p → s Fakta: Dewi → s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → ~r Jadi p → ~r\n1. Fakta Dewi → s. Huruf s hanya muncul di P3 yang \"sebagian\", jadi tentang Dewi tidak ada yang pasti.\n2. Gabungkan P1 dan P2: p → q, q → ~r. Coret q.\n3. Sisa: p → ~r. Jadi, tidak ada apoteker di Puskesmas Mekarsari yang berpraktik tanpa izin. Cek opsi ✗ A. Dewi tidak berpraktik tanpa izin. Belum pasti, karena Dewi belum tentu pemilik STR aktif. ✗ B. Semua pemilik STR aktif adalah apoteker. Arah P1 dibalik (q → p), tidak sah. ✓ C. Tidak ada apoteker di Puskesmas Mekarsari yang berpraktik tanpa izin. Sesuai hasil penyelesaian. ✗ D. Dewi memiliki STR aktif. Belum pasti, karena Dewi belum tentu apoteker. ✗ E. Dewi adalah apoteker. Belum pasti. P3 hanya menyatakan sebagian apoteker bekerja paruh waktu; pekerja paruh waktu belum tentu apoteker. ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua siswa kelas unggulan mengikuti olimpiade sains. Semua peserta olimpiade sains mendapat pembinaan setiap Sabtu. Tidak ada siswa yang mendapat pembinaan setiap Sabtu yang mengikuti ekstrakurikuler futsal. Faktanya, Raffi mengikuti ekstrakurikuler futsal. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Raffi mengikuti olimpiade sains.",
+        "B": "Semua siswa yang tidak mengikuti ekstrakurikuler futsal mendapat pembinaan setiap Sabtu.",
+        "C": "Sebagian siswa kelas unggulan mengikuti ekstrakurikuler futsal.",
+        "D": "Raffi bukan siswa kelas unggulan.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 18 · Bagian A Diketahui (misalkan) p = siswa kelas unggulan · q = ikut olimpiade sains · r = dapat pembinaan Sabtu · s = ikut ekskul futsal P1: p → q P2: q → r P3: \"Tidak ada r yang s\" = r → ~s, kontraposisinya s → ~r Fakta: Raffi → s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Raffi → s P3 (kontra) s → ~r P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi Raffi → ~p\n1. Pakai kontraposisi supaya rantai bisa dimulai dari s: s → ~r, ~r → ~q, ~q → ~p.\n2. Raffi → s, s → ~r, ~r → ~q, ~q → ~p.\n3. Coret s, ~r, dan ~q. Sisa: Raffi → ~p.\n4. Jadi, Raffi bukan siswa kelas unggulan. Cek opsi ✗ A. Raffi mengikuti olimpiade sains. Bertentangan. Peserta olimpiade pasti mendapat pembinaan Sabtu, sedangkan peserta pembinaan tidak ada yang ikut futsal. ✗ B. Semua siswa yang tidak mengikuti ekstrakurikuler futsal mendapat pembinaan setiap Sabtu. Tidak ada premis yang menyatakan ini. ✗ C. Sebagian siswa kelas unggulan mengikuti ekstrakurikuler futsal. Bertentangan. Rantai p → q → r → ~s berarti tidak ada siswa kelas unggulan yang ikut futsal. ✓ D. Raffi bukan siswa kelas unggulan. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tidak ada pendaftar seleksi PPPK yang tidak mengunggah pas foto. Semua pendaftar yang mengunggah pas foto menerima nomor registrasi. Sebagian pendaftar yang menerima nomor registrasi melamar formasi guru. Faktanya, Hendra tidak menerima nomor registrasi. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Hendra bukan pendaftar seleksi PPPK.",
+        "B": "Hendra mengunggah pas foto.",
+        "C": "Hendra tidak melamar formasi guru.",
+        "D": "Semua pendaftar yang menerima nomor registrasi melamar formasi guru.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Bagian A Diketahui (misalkan) p = pendaftar seleksi PPPK · q = unggah pas foto · r = terima nomor registrasi · s = melamar formasi guru P1: \"Tidak ada p yang tidak q\" = p → q (dua kata \"tidak\" saling menghapus) P2: q → r P3: sebagian r → s Fakta: Hendra → ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Hendra → ~r P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi Hendra → ~p\n1. Gabungkan P1 dan P2: p → q, q → r. Coret q, jadi p → r.\n2. Fakta ~r. Modus tollens: p → r, ~r ⇒ ~p.\n3. Jadi, Hendra bukan pendaftar seleksi PPPK. Cek opsi ✓ A. Hendra bukan pendaftar seleksi PPPK. Sesuai hasil penyelesaian. ✗ B. Hendra mengunggah pas foto. Bertentangan. Pengunggah pas foto pasti menerima nomor registrasi (P2), padahal Hendra tidak. ✗ C. Hendra tidak melamar formasi guru. Belum pasti. P3 hanya membahas pendaftar yang menerima nomor registrasi; tentang Hendra tidak ada keterangan. ✗ D. Semua pendaftar yang menerima nomor registrasi melamar formasi guru. Melebihkan \"sebagian\" menjadi \"semua\". ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua pegawai yang bertugas di loket pelayanan mengenakan rompi identitas. Semua petugas keamanan juga mengenakan rompi identitas. Sebagian pegawai yang mengenakan rompi identitas adalah pegawai baru. Faktanya, Mira mengenakan rompi identitas. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Mira bertugas di loket pelayanan.",
+        "B": "Mira adalah petugas keamanan.",
+        "C": "Mira bertugas di loket pelayanan atau menjadi petugas keamanan.",
+        "D": "Mira adalah pegawai baru.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Silogisme Paragraf Bagian B Paragraf Bersyarat (Jika–Maka)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 20 · Bagian A Diketahui (misalkan) p = bertugas di loket · q = pakai rompi identitas · r = petugas keamanan · s = pegawai baru P1: p → q P2: r → q P3: sebagian q → s Fakta: Mira → q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta Mira → q. Huruf q adalah ujung panah di P1 dan P2, jadi tidak bisa mundur ke p atau r.\n2. Dari q ke depan hanya ada P3 yang \"sebagian\", jadi Mira juga belum tentu s.\n3. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Mira bertugas di loket pelayanan. Belum pasti. q ada di ujung P1; panah tidak bisa dibalik. ✗ B. Mira adalah petugas keamanan. Belum pasti. q juga ujung P2; alasannya sama. ✗ C. Mira bertugas di loket pelayanan atau menjadi petugas keamanan. Belum pasti. Orang lain di luar loket dan keamanan pun bisa saja mengenakan rompi identitas. ✗ D. Mira adalah pegawai baru. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf Bagian B. Paragraf Bersyarat (Jika–Maka)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Kantor kecamatan menyiapkan rencana layanan akhir pekan. Jika jumlah pemohon KTP elektronik pada hari Jumat melebihi 100 orang, kecamatan membuka layanan pada hari Sabtu. Apabila layanan dibuka pada hari Sabtu, petugas mendapat jadwal piket tambahan. Jika layanan dibuka pada hari Minggu, petugas keamanan ditambah. Pada hari Jumat itu, jumlah pemohon KTP elektronik melebihi 100 orang. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Layanan dibuka pada hari Minggu.",
+        "B": "Petugas keamanan tidak ditambah.",
+        "C": "Petugas keamanan ditambah.",
+        "D": "Petugas mendapat jadwal piket tambahan.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 21 · Bagian B Diketahui (misalkan) p = pemohon Jumat > 100 orang · q = layanan buka Sabtu · r = piket tambahan · s = layanan buka Minggu · t = keamanan ditambah Kalimat pertama hanya konteks, tidak dipakai. P1: p → q P2: q → r P3: s → t (tidak tersambung, pengecoh) Fakta: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Fakta p (pangkal P1) terjadi. Sambung: p → q, q → r.\n2. Coret p dan q. Sisa: r.\n3. P3 tidak tersambung dengan rantai, jadi diabaikan.\n4. Jadi, petugas mendapat jadwal piket tambahan. Cek opsi ✗ A. Layanan dibuka pada hari Minggu. Belum pasti. Premis tentang hari Minggu tidak tersambung dengan fakta. ✗ B. Petugas keamanan tidak ditambah. Belum pasti. Tidak ada keterangan apa pun tentang hari Minggu. ✗ C. Petugas keamanan ditambah. Belum pasti. Ini butuh s (layanan buka hari Minggu), dan s tidak diketahui. ✓ D. Petugas mendapat jadwal piket tambahan. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Setiap kali curah hujan di hulu sungai melebihi 100 mm per hari, pintu air bendungan dibuka sebagian. Apabila pintu air bendungan dibuka sebagian, warga di bantaran sungai menerima peringatan dini. Setiap kali warga di bantaran sungai menerima peringatan dini, posko siaga di kelurahan diaktifkan. Kemarin, curah hujan di hulu sungai melebihi 100 mm. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pintu air bendungan tetap tertutup.",
+        "B": "Warga di bantaran sungai dievakuasi.",
+        "C": "Warga di bantaran sungai tidak menerima peringatan dini.",
+        "D": "Posko siaga di kelurahan diaktifkan.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 22 · Bagian B Diketahui (misalkan) p = hujan di hulu > 100 mm · q = pintu air dibuka sebagian · r = warga terima peringatan dini · s = posko siaga aktif P1: p → q P2: q → r P3: r → s Fakta: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. \"Setiap kali\" sama dengan \"jika\".\n2. Sambung: p → q, q → r, r → s, dan fakta p terjadi.\n3. Coret p, q, dan r. Sisa: s.\n4. Jadi, posko siaga di kelurahan diaktifkan. Cek opsi ✗ A. Pintu air bendungan tetap tertutup. Bertentangan dengan P1: pintu air pasti dibuka sebagian. ✗ B. Warga di bantaran sungai dievakuasi. Informasi baru. Premis hanya menyebut peringatan dini, bukan evakuasi. ✗ C. Warga di bantaran sungai tidak menerima peringatan dini. Bertentangan dengan rantai p → q → r. ✓ D. Posko siaga di kelurahan diaktifkan. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Di kantor dinas itu, pengajuan cuti tahunan yang masuk paling lambat tiga hari sebelumnya akan disetujui kepala bidang. Bila pengajuan cuti disetujui kepala bidang, pegawai menerima surat izin cuti melalui aplikasi. Pegawai yang menerima surat izin cuti melalui aplikasi menyerahkan tugasnya kepada rekan satu tim. Pengajuan cuti tahunan Pak Herman masuk paling lambat tiga hari sebelumnya. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Herman mengambil cuti lebih dari lima hari.",
+        "B": "Pak Herman menyerahkan tugasnya kepada rekan satu tim.",
+        "C": "Pengajuan cuti Pak Herman tidak disetujui kepala bidang.",
+        "D": "Pak Herman tidak menerima surat izin cuti melalui aplikasi.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 23 · Bagian B Diketahui (misalkan) p = cuti masuk ≥ 3 hari sebelumnya · q = disetujui kepala bidang · r = terima surat izin cuti · s = serahkan tugas ke rekan P1: \"pengajuan yang p akan q\" = p → q P2: q → r P3: r → s Fakta: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Kalimat \"yang ... akan ...\" adalah bentuk jika–maka yang tersembunyi: p → q.\n2. Sambung: p → q, q → r, r → s, dengan p terjadi.\n3. Coret p, q, dan r. Sisa: s.\n4. Jadi, Pak Herman menyerahkan tugasnya kepada rekan satu tim. Cek opsi ✗ A. Pak Herman mengambil cuti lebih dari lima hari. Informasi baru yang tidak ada di paragraf. ✓ B. Pak Herman menyerahkan tugasnya kepada rekan satu tim. Sesuai hasil penyelesaian. ✗ C. Pengajuan cuti Pak Herman tidak disetujui kepala bidang. Bertentangan dengan P1: fakta p membuat q pasti terjadi. ✗ D. Pak Herman tidak menerima surat izin cuti melalui aplikasi. Bertentangan dengan rantai p → q → r. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Bila bangunan sebuah sekolah dinyatakan rusak berat, kegiatan belajar dipindahkan ke ruang darurat. Kegiatan belajar di ruang darurat dilaksanakan dalam dua sif. Jika kegiatan belajar dilaksanakan dalam dua sif, jam pulang siswa sif pertama dimajukan. Hasil penilaian menyatakan bangunan SD Negeri Sukasari rusak berat. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Jam pulang siswa sif pertama di SD Negeri Sukasari dimajukan.",
+        "B": "Kegiatan belajar di SD Negeri Sukasari tidak dipindahkan ke ruang darurat.",
+        "C": "Kegiatan belajar di SD Negeri Sukasari tidak dilaksanakan dalam dua sif.",
+        "D": "SD Negeri Sukasari mendapat bantuan rehabilitasi.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Silogisme Paragraf"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 24 · Bagian B Diketahui (misalkan) p = bangunan rusak berat · q = belajar di ruang darurat · r = belajar dua sif · s = jam pulang sif pertama dimajukan P1: p → q P2: \"Kegiatan belajar di ruang darurat dilaksanakan dalam dua sif\" = q → r P3: r → s Fakta: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. P2 tidak memakai kata \"jika\", tetapi tetap berarti q → r.\n2. p → q, q → r, r → s. Coret p, q, dan r.\n3. Sisa: s.\n4. Jadi, jam pulang siswa sif pertama di SD Negeri Sukasari dimajukan. Cek opsi ✓ A. Jam pulang siswa sif pertama di SD Negeri Sukasari dimajukan. Sesuai hasil penyelesaian. ✗ B. Kegiatan belajar di SD Negeri Sukasari tidak dipindahkan ke ruang darurat. Bertentangan dengan P1. ✗ C. Kegiatan belajar di SD Negeri Sukasari tidak dilaksanakan dalam dua sif. Bertentangan. Rantai p → q → r memastikan dua sif. ✗ D. SD Negeri Sukasari mendapat bantuan rehabilitasi. Informasi baru yang tidak ada di paragraf. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika stok vaksin di gudang farmasi tersedia, puskesmas menggelar imunisasi pada hari Senin. Jika imunisasi digelar pada hari Senin, kader posyandu diminta hadir sejak pagi. Apabila kader posyandu diminta hadir sejak pagi, bidan desa menyiapkan daftar balita. Ternyata, bidan desa tidak menyiapkan daftar balita. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Imunisasi tetap digelar pada hari Senin.",
+        "B": "Kader posyandu diminta hadir sejak pagi.",
+        "C": "Stok vaksin di gudang farmasi tidak tersedia.",
+        "D": "Puskesmas menggelar imunisasi pada hari Selasa.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 25 · Bagian B Diketahui (misalkan) p = stok vaksin tersedia · q = imunisasi hari Senin · r = kader hadir sejak pagi · s = bidan siapkan daftar balita P1: p → q P2: q → r P3: r → s Fakta: ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Sambung: p → q, q → r, r → s. Coret q dan r, jadi p → s.\n2. Fakta ~s (ujung tidak terjadi). Modus tollens: p → s, ~s ⇒ ~p.\n3. Jadi, stok vaksin di gudang farmasi tidak tersedia. Cek opsi ✗ A. Imunisasi tetap digelar pada hari Senin. Bertentangan. Kalau q terjadi, rantai q → r → s membuat s terjadi. ✗ B. Kader posyandu diminta hadir sejak pagi. Bertentangan dengan modus tollens pada P3. ✓ C. Stok vaksin di gudang farmasi tidak tersedia. Sesuai hasil penyelesaian. ✗ D. Puskesmas menggelar imunisasi pada hari Selasa. Informasi baru. Paragraf tidak menyebut hari Selasa. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          56,
+          57
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Panitia lomba cerdas cermat menyusun aturan babak final. Sebuah tim masuk babak final hanya jika tim itu menjawab benar minimal delapan soal. Jika sebuah tim masuk babak final, tim itu mendapat piagam finalis. Tim yang mendapat piagam finalis diundang ke acara penutupan. Faktanya, Tim Cendekia tidak menjawab benar minimal delapan soal. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Tim Cendekia tidak masuk babak final.",
+        "B": "Tim Cendekia tidak mendapat piagam finalis.",
+        "C": "Tim Cendekia tidak diundang ke acara penutupan.",
+        "D": "Tim Cendekia diundang ke acara penutupan.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Silogisme Paragraf"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 26 · Bagian B Diketahui (misalkan) p = masuk babak final · q = benar ≥ 8 soal · r = dapat piagam finalis · s = diundang ke penutupan Kalimat pertama hanya konteks. P1: \"p hanya jika q\" = p → q P2: p → r P3: r → s Fakta: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. \"Hanya jika\" menunjuk syarat wajib. Masuk final (p) hanya jika minimal 8 benar (q): p → q.\n2. Fakta ~q. Modus tollens: p → q, ~q ⇒ ~p.\n3. P2 dan P3 tidak bisa dijalankan karena pangkalnya (p) tidak terjadi.\n4. Jadi, Tim Cendekia tidak masuk babak final. Cek opsi ✓ A. Tim Cendekia tidak masuk babak final. Sesuai hasil penyelesaian. ✗ B. Tim Cendekia tidak mendapat piagam finalis. Belum pasti. Dari ~p tidak bisa disimpulkan ~r (invers). ✗ C. Tim Cendekia tidak diundang ke acara penutupan. Belum pasti, juga invers. ✗ D. Tim Cendekia diundang ke acara penutupan. Belum pasti. P3 membutuhkan r, sedangkan r tidak diketahui. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          57,
+          58
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika jalan desa rusak, warga melapor ke kantor desa. Jika lampu jalan padam, warga juga melapor ke kantor desa. Apabila laporan masuk pada malam hari, perangkat desa yang piket menindaklanjutinya keesokan paginya. Pagi ini, warga melapor ke kantor desa. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Perangkat desa yang piket menindaklanjuti laporan keesokan paginya.",
+        "B": "Jalan desa rusak.",
+        "C": "Jalan desa rusak atau lampu jalan padam.",
+        "D": "Lampu jalan padam.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 27 · Bagian B Diketahui (misalkan) p = jalan desa rusak · q = warga melapor · r = lampu jalan padam · s = laporan masuk malam · t = ditindaklanjuti esok pagi P1: p → q P2: r → q P3: s → t Fakta: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta q adalah ujung panah P1 dan P2. Ujung yang terjadi tidak memastikan pangkalnya (konvers, tidak sah).\n2. P3 tidak tersambung dengan q.\n3. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Perangkat desa yang piket menindaklanjuti laporan keesokan paginya. Belum pasti. P3 hanya berlaku untuk laporan malam hari (s), sedangkan s tidak diketahui. ✗ B. Jalan desa rusak. Belum pasti. q adalah ujung P1; ujung yang terjadi tidak memastikan pangkalnya. ✗ C. Jalan desa rusak atau lampu jalan padam. Belum pasti. Warga bisa melapor karena hal lain yang tidak disebut di premis. ✗ D. Lampu jalan padam. Belum pasti. q juga ujung P2; alasannya sama. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika gudang pangan kabupaten menerima kiriman beras tambahan, stok beras daerah aman hingga akhir tahun. Stok beras daerah aman hingga akhir tahun hanya jika gudang pangan memiliki ruang penyimpanan tambahan. Jika gudang pangan memiliki ruang penyimpanan tambahan, biaya sewa gudang naik. Ternyata, gudang pangan kabupaten tidak memiliki ruang penyimpanan tambahan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Biaya sewa gudang tidak naik.",
+        "B": "Gudang pangan kabupaten tidak menerima kiriman beras tambahan.",
+        "C": "Biaya sewa gudang naik.",
+        "D": "Stok beras daerah aman hingga akhir tahun.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Silogisme Paragraf"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 28 · Bagian B Diketahui (misalkan) p = terima kiriman beras tambahan · q = stok aman sampai akhir tahun · r = punya ruang penyimpanan tambahan · s = biaya sewa naik P1: p → q P2: \"q hanya jika r\" = q → r P3: r → s Fakta: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r Jadi p → r\n1. Fakta ~r. Cari panah yang ujungnya r, yaitu P2 (q → r). Modus tollens: ~q.\n2. Lanjut ke P1 (p → q) dengan ~q. Modus tollens lagi: ~p.\n3. Rantainya: ~r → ~q → ~p. Coret ~q.\n4. P3 (r → s) tidak dipakai, karena pangkalnya r tidak terjadi.\n5. Jadi, gudang pangan kabupaten tidak menerima kiriman beras tambahan. Cek opsi ✗ A. Biaya sewa gudang tidak naik. Belum pasti. Dari r → s dan ~r tidak bisa disimpulkan ~s (invers). ✓ B. Gudang pangan kabupaten tidak menerima kiriman beras tambahan. Sesuai hasil penyelesaian. ✗ C. Biaya sewa gudang naik. Belum pasti. P3 tidak bisa dijalankan karena pangkalnya (r) tidak terjadi. ✗ D. Stok beras daerah aman hingga akhir tahun. Bertentangan. Kalau q terjadi, r juga harus terjadi (P2), padahal ~r. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          59,
+          60
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Mesin fotokopi di ruang tata usaha dilengkapi sensor suhu. Ketika suhu mesin melewati batas aman, mesin otomatis masuk mode jeda. Selama berada dalam mode jeda, mesin tidak menerima perintah cetak baru. Lampu indikator berwarna oranye menyala setiap kali mesin berada dalam mode jeda. Siang tadi, suhu mesin fotokopi itu melewati batas aman. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Mesin fotokopi rusak dan perlu diperbaiki.",
+        "B": "Mesin tetap menerima perintah cetak baru.",
+        "C": "Lampu indikator berwarna oranye menyala.",
+        "D": "Mesin fotokopi tidak masuk mode jeda.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 29 · Bagian B Diketahui (misalkan) p = suhu melewati batas aman · q = mode jeda · r = menerima perintah cetak baru · s = lampu oranye menyala Kalimat pertama hanya konteks. P1: \"Ketika p, ... q\" = p → q P2: \"Selama q, tidak r\" = q → ~r P3: \"s setiap kali q\" = q → s Fakta: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P3 q → s Jadi p → s\n1. Ubah kata \"ketika\", \"selama\", dan \"setiap kali\" menjadi panah. Hati-hati, di P3 syaratnya (q) ada di belakang kalimat.\n2. Dari fakta p: p → q, q → s. Coret p dan q. Sisa: s.\n3. Dari q juga diperoleh ~r, jadi pernyataan bahwa mesin tetap menerima perintah cetak justru salah.\n4. Jadi, lampu indikator berwarna oranye menyala. Cek opsi ✗ A. Mesin fotokopi rusak dan perlu diperbaiki. Informasi baru yang tidak ada di paragraf. ✗ B. Mesin tetap menerima perintah cetak baru. Bertentangan dengan P2: dalam mode jeda, mesin tidak menerima perintah cetak baru. ✓ C. Lampu indikator berwarna oranye menyala. Sesuai hasil penyelesaian. ✗ D. Mesin fotokopi tidak masuk mode jeda. Bertentangan dengan P1: suhu melewati batas aman membuat mesin masuk mode jeda. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          60,
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Aplikasi presensi pegawai memakai pelacak lokasi. Presensi pegawai tercatat hadir apabila lokasinya berada dalam radius kantor. Pegawai yang presensinya tercatat hadir memperoleh poin kedisiplinan pada hari itu. Poin kedisiplinan yang diperoleh pegawai ditampilkan pada dasbor kinerja. Hari ini, dasbor kinerja Pak Yusuf tidak menampilkan poin kedisiplinan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Yusuf memperoleh poin kedisiplinan hari ini.",
+        "B": "Presensi Pak Yusuf hari ini tercatat hadir.",
+        "C": "Pak Yusuf tidak masuk kerja hari ini.",
+        "D": "Lokasi presensi Pak Yusuf hari ini tidak berada dalam radius kantor.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 30 · Bagian B Diketahui (misalkan) p = lokasi dalam radius kantor · q = presensi tercatat hadir · r = dapat poin kedisiplinan · s = poin tampil di dasbor Kalimat pertama hanya konteks. P1: \"q apabila p\" = p → q P2: q → r P3: r → s Fakta: ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Perhatikan \"q apabila p\": syaratnya ada di belakang, tetapi tetap ditulis p → q.\n2. Rantai: p → q, q → r, r → s. Coret q dan r, jadi p → s.\n3. Fakta ~s. Modus tollens: ~p.\n4. Jadi, lokasi presensi Pak Yusuf hari ini tidak berada dalam radius kantor. Cek opsi ✗ A. Pak Yusuf memperoleh poin kedisiplinan hari ini. Bertentangan. Kalau r terjadi, poin pasti tampil di dasbor (P3). ✗ B. Presensi Pak Yusuf hari ini tercatat hadir. Bertentangan. Kalau tercatat hadir, poin pasti muncul di dasbor (q → r → s). ✗ C. Pak Yusuf tidak masuk kerja hari ini. Informasi baru. Paragraf hanya membahas lokasi presensi, bukan kehadiran fisik. ✓ D. Lokasi presensi Pak Yusuf hari ini tidak berada dalam radius kantor. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          61,
+          62
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika toko daring Lestari Batik mencapai 500 transaksi dalam sebulan, toko itu mendapat label Penjual Unggulan. Jika rating toko itu di atas 4,8, toko itu juga mendapat label Penjual Unggulan. Apabila toko itu mengikuti program diskon nasional, produknya ditampilkan di halaman depan aplikasi. Bulan ini, toko daring Lestari Batik tidak mencapai 500 transaksi. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Toko Lestari Batik mendapat label Penjual Unggulan karena ratingnya di atas 4,8.",
+        "B": "Produk toko Lestari Batik tidak ditampilkan di halaman depan aplikasi.",
+        "C": "Rating toko Lestari Batik di atas 4,8.",
+        "D": "Toko Lestari Batik tidak mendapat label Penjual Unggulan.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 31 · Bagian B Diketahui (misalkan) p = 500 transaksi sebulan · q = label Penjual Unggulan · r = rating > 4,8 · s = ikut diskon nasional · t = tampil di halaman depan P1: p → q P2: r → q P3: s → t Fakta: ~p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta ~p: pangkal P1 tidak terjadi.\n2. Dari p → q dan ~p tidak boleh disimpulkan ~q (invers). Apalagi P2 menunjukkan jalan lain untuk mendapat q.\n3. ~p tidak tersambung ke premis lain.\n4. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Toko Lestari Batik mendapat label Penjual Unggulan karena ratingnya di atas 4,8. Belum pasti. Rating dan label sama-sama tidak diketahui. ✗ B. Produk toko Lestari Batik tidak ditampilkan di halaman depan aplikasi. Belum pasti. P3 tidak berhubungan dengan jumlah transaksi. ✗ C. Rating toko Lestari Batik di atas 4,8. Belum pasti. Tidak ada premis yang memastikan rating toko. ✗ D. Toko Lestari Batik tidak mendapat label Penjual Unggulan. Belum pasti. Ini invers (~p → ~q), tidak sah. Label masih bisa diperoleh lewat rating (P2). ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          62
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika pelatihan pemasaran digital dibuka untuk umum, dinas mengumumkannya di media sosial. Setiap pengumuman di media sosial dinas diikuti pembukaan formulir pendaftaran daring. Apabila formulir pendaftaran daring dibuka, admin dinas menyiapkan grup koordinasi peserta. Ternyata, pelatihan pemasaran digital itu tidak diumumkan di media sosial dinas. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Admin dinas tidak menyiapkan grup koordinasi peserta.",
+        "B": "Formulir pendaftaran daring tidak dibuka.",
+        "C": "Pelatihan pemasaran digital itu tidak dibuka untuk umum.",
+        "D": "Formulir pendaftaran daring dibuka.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Silogisme Paragraf"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 32 · Bagian B Diketahui (misalkan) p = pelatihan dibuka untuk umum · q = diumumkan di medsos · r = formulir daring dibuka · s = grup koordinasi disiapkan P1: p → q P2: q → r P3: r → s Fakta: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta ~q ada di tengah rantai. Cek ke kiri dan ke kanan.\n2. Ke kiri (P1: p → q): ujungnya tidak terjadi. Modus tollens ⇒ ~p. Sah.\n3. Ke kanan (P2: q → r): pangkalnya tidak terjadi. Tidak ada yang bisa disimpulkan tentang r dan s. Silogisme Paragraf\n4. Jadi, pelatihan pemasaran digital itu tidak dibuka untuk umum. Cek opsi ✗ A. Admin dinas tidak menyiapkan grup koordinasi peserta. Belum pasti, juga invers. ✗ B. Formulir pendaftaran daring tidak dibuka. Belum pasti. Dari q → r dan ~q tidak bisa disimpulkan ~r (invers). ✓ C. Pelatihan pemasaran digital itu tidak dibuka untuk umum. Sesuai hasil penyelesaian. ✗ D. Formulir pendaftaran daring dibuka. Belum pasti. Tidak ada premis yang memastikannya. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          21,
+          22
+        ],
+        "explanationPages": [
+          62,
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika jalan provinsi diperbaiki, waktu tempuh ke ibu kota kabupaten menjadi lebih singkat. Apabila waktu tempuh ke ibu kota kabupaten menjadi lebih singkat, jumlah wisatawan ke Desa Wisata Lembah Hijau bertambah. Jika jumlah wisatawan ke desa itu bertambah, pendapatan warung milik warga desa meningkat. Faktanya, waktu tempuh ke ibu kota kabupaten kini menjadi lebih singkat. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pendapatan warung milik warga desa meningkat.",
+        "B": "Jumlah wisatawan ke Desa Wisata Lembah Hijau tidak bertambah.",
+        "C": "Jalan provinsi telah diperbaiki.",
+        "D": "Jalan provinsi belum diperbaiki.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 33 · Bagian B Diketahui (misalkan) p = jalan provinsi diperbaiki · q = waktu tempuh lebih singkat · r = wisatawan bertambah · s = pendapatan warung naik P1: p → q P2: q → r P3: r → s Fakta: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P2 q → r P3 r → s Jadi q → s\n1. Fakta q ada di tengah rantai. Cek ke kanan dan ke kiri.\n2. Ke kanan: q → r, r → s. Coret q dan r, sisa s (modus ponens). Sah.\n3. Ke kiri: q adalah ujung P1, jadi p tidak bisa dipastikan.\n4. Jadi, pendapatan warung milik warga desa meningkat. Cek opsi ✓ A. Pendapatan warung milik warga desa meningkat. Sesuai hasil penyelesaian. ✗ B. Jumlah wisatawan ke Desa Wisata Lembah Hijau tidak bertambah. Bertentangan dengan P2. ✗ C. Jalan provinsi telah diperbaiki. Belum pasti. q adalah ujung P1; ujung yang terjadi tidak memastikan pangkalnya (konvers). ✗ D. Jalan provinsi belum diperbaiki. Belum pasti. Tidak ada premis yang menolak perbaikan jalan. Silogisme Paragraf ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          63,
+          64
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Dalam sistem antrean daring sebuah kantor imigrasi, jika kuota harian sudah penuh, pendaftaran baru dialihkan ke hari berikutnya. Apabila pendaftaran dialihkan ke hari berikutnya, sistem mengirim notifikasi melalui surel. Jika sistem mengirim notifikasi melalui surel, pendaftar diminta mengonfirmasi ulang jadwalnya. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Jika pendaftar diminta mengonfirmasi ulang jadwalnya, kuota harian sudah penuh.",
+        "B": "Jika kuota harian sudah penuh, pendaftar diminta mengonfirmasi ulang jadwalnya.",
+        "C": "Kuota harian sudah penuh, tetapi pendaftar tidak diminta mengonfirmasi ulang jadwalnya.",
+        "D": "Jika kuota harian belum penuh, sistem tidak mengirim notifikasi melalui surel.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Silogisme Paragraf"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 34 · Bagian B Diketahui (misalkan) p = kuota harian penuh · q = dialihkan ke hari berikutnya · r = notifikasi surel dikirim · s = diminta konfirmasi ulang P1: p → q P2: q → r P3: r → s Tidak ada fakta, jadi kesimpulannya berupa kalimat jika–maka. Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s\n1. Sambung ketiga panah: p → q, q → r, r → s.\n2. Coret q dan r. Sisa: p → s.\n3. Baca kembali: jika kuota harian sudah penuh, pendaftar diminta mengonfirmasi ulang jadwalnya. Cek opsi ✗ A. Jika pendaftar diminta mengonfirmasi ulang jadwalnya, kuota harian sudah penuh. Konvers, arah dibalik. ✓ B. Jika kuota harian sudah penuh, pendaftar diminta mengonfirmasi ulang jadwalnya. Sesuai hasil penyelesaian. ✗ C. Kuota harian sudah penuh, tetapi pendaftar tidak diminta mengonfirmasi ulang jadwalnya. Bertentangan dengan p → s. ✗ D. Jika kuota harian belum penuh, sistem tidak mengirim notifikasi melalui surel. Invers, tidak sah. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          22,
+          23
+        ],
+        "explanationPages": [
+          64,
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika jaringan listrik di gedung arsip padam, genset cadangan menyala. Jika ada pemeliharaan panel listrik, genset cadangan juga menyala. Apabila genset cadangan menyala lebih dari tiga jam, petugas teknik mengisi ulang bahan bakarnya. Pagi ini, genset cadangan di gedung arsip menyala. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Jaringan listrik padam atau ada pemeliharaan panel listrik.",
+        "B": "Ada pemeliharaan panel listrik.",
+        "C": "Petugas teknik mengisi ulang bahan bakar genset.",
+        "D": "Jaringan listrik di gedung arsip padam.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 35 · Bagian B Diketahui (misalkan) p = listrik padam · q = genset menyala · r = pemeliharaan panel · s = genset menyala > 3 jam · t = isi ulang bahan bakar P1: p → q P2: r → q P3: s → t Fakta: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta q adalah ujung panah P1 dan P2, jadi p dan r tidak bisa dipastikan.\n2. P3 membutuhkan s (menyala lebih dari tiga jam), padahal yang diketahui hanya q (menyala).\n3. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Jaringan listrik padam atau ada pemeliharaan panel listrik. Belum pasti. Genset bisa saja dinyalakan karena alasan lain, misalnya uji rutin. ✗ B. Ada pemeliharaan panel listrik. Belum pasti, alasannya sama (ujung P2). ✗ C. Petugas teknik mengisi ulang bahan bakar genset. Belum pasti. Tidak diketahui apakah genset menyala lebih dari tiga jam (s). ✗ D. Jaringan listrik di gedung arsip padam. Belum pasti. q adalah ujung P1; ujung yang terjadi tidak memastikan pangkalnya. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika sebuah perpustakaan desa menerima hibah buku, perpustakaan itu menambah rak koleksi. Perpustakaan desa yang menambah rak koleksi memperpanjang jam layanannya. Jika sebuah perpustakaan desa memperpanjang jam layanannya, perpustakaan itu merekrut relawan baru. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Jika sebuah perpustakaan desa tidak menerima hibah buku, perpustakaan itu tidak merekrut relawan baru.",
+        "B": "Jika sebuah perpustakaan desa merekrut relawan baru, perpustakaan itu menerima hibah buku.",
+        "C": "Sebuah perpustakaan desa menerima hibah buku, tetapi tidak memperpanjang jam layanannya.",
+        "D": "Jika sebuah perpustakaan desa tidak merekrut relawan baru, perpustakaan itu tidak menerima hibah buku.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 36 · Bagian B Diketahui (misalkan) p = terima hibah buku · q = tambah rak koleksi · r = perpanjang jam layanan · s = rekrut relawan baru P1: p → q P2: q → r P3: r → s Tidak ada fakta. Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P1 p → q P2 q → r P3 r → s Jadi p → s Silogisme Paragraf\n1. Sambung: p → q, q → r, r → s. Coret q dan r, jadi p → s.\n2. Bentuk p → s tidak ada di pilihan. Cari bentuk yang setara, yaitu kontraposisi: ~s → ~p.\n3. Baca: jika tidak merekrut relawan baru, perpustakaan itu tidak menerima hibah buku. Cek opsi ✗ A. Jika sebuah perpustakaan desa tidak menerima hibah buku, perpustakaan itu tidak merekrut relawan baru. Invers, tidak sah. ✗ B. Jika sebuah perpustakaan desa merekrut relawan baru, perpustakaan itu menerima hibah buku. Konvers, tidak sah. ✗ C. Sebuah perpustakaan desa menerima hibah buku, tetapi tidak memperpanjang jam layanannya. Bertentangan dengan p → q → r. ✓ D. Jika sebuah perpustakaan desa tidak merekrut relawan baru, perpustakaan itu tidak menerima hibah buku. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          23,
+          24
+        ],
+        "explanationPages": [
+          65,
+          66
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Sebuah koperasi simpan pinjam mencairkan pinjaman anggota hanya jika anggota tersebut tidak memiliki tunggakan. Jika pinjaman seorang anggota dicairkan, anggota itu menerima kartu angsuran. Anggota yang menerima kartu angsuran diundang ke rapat anggota tahunan. Bulan ini, pinjaman Bu Marni dicairkan oleh koperasi. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Bu Marni tidak memiliki tunggakan.",
+        "B": "Bu Marni memiliki tunggakan.",
+        "C": "Bu Marni tidak diundang ke rapat anggota tahunan.",
+        "D": "Bu Marni tidak menerima kartu angsuran.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 37 · Bagian B Diketahui (misalkan) p = pinjaman dicairkan · q = punya tunggakan · r = terima kartu angsuran · s = diundang rapat tahunan P1: \"p hanya jika ~q\" = p → ~q P2: p → r P3: r → s Fakta: p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. \"Hanya jika\" menunjuk syarat: pinjaman yang cair (p) pasti memenuhi syarat tidak punya tunggakan (~q). Jadi p → ~q.\n2. Fakta p (pangkal P1) terjadi. Modus ponens: ~q.\n3. Dari p juga diperoleh r dan s, jadi pernyataan yang menyangkal r atau s justru salah.\n4. Jadi, Bu Marni tidak memiliki tunggakan. Cek opsi ✓ A. Bu Marni tidak memiliki tunggakan. Sesuai hasil penyelesaian. ✗ B. Bu Marni memiliki tunggakan. Bertentangan dengan P1. Silogisme Paragraf ✗ C. Bu Marni tidak diundang ke rapat anggota tahunan. Bertentangan dengan rantai p → r → s. ✗ D. Bu Marni tidak menerima kartu angsuran. Bertentangan dengan P2: pinjaman cair membuat anggota menerima kartu angsuran. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          66,
+          67
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Sebuah usulan kegiatan dimasukkan ke dalam rencana kerja dan anggaran (RKA) hanya jika usulan itu tercantum dalam rencana kerja tahunan. Usulan yang dimasukkan ke dalam RKA dibahas dalam rapat anggaran. Usulan yang diajukan langsung oleh kepala dinas juga dibahas dalam rapat anggaran. Ternyata, usulan pengadaan laptop untuk bidang perencanaan tercantum dalam rencana kerja tahunan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Usulan pengadaan laptop dibahas dalam rapat anggaran.",
+        "B": "Usulan pengadaan laptop diajukan langsung oleh kepala dinas.",
+        "C": "Usulan pengadaan laptop tidak dibahas dalam rapat anggaran.",
+        "D": "Usulan pengadaan laptop dimasukkan ke dalam RKA.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Silogisme Paragraf Bagian C Paragraf Campuran (Atau, Kategori, dan Syarat)"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 38 · Bagian B Diketahui (misalkan) p = masuk RKA · q = tercantum di rencana kerja tahunan · r = dibahas di rapat anggaran · s = diajukan langsung kepala dinas P1: \"p hanya jika q\" = p → q P2: p → r P3: s → r Fakta: q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Ubah \"hanya jika\" dengan benar: p → q. Syaratnya (q) ada di ujung panah.\n2. Fakta q adalah ujung panah P1. Ujung yang terjadi tidak memastikan pangkalnya (p).\n3. Karena p dan s tidak diketahui, P2 dan P3 tidak bisa dijalankan.\n4. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Usulan pengadaan laptop dibahas dalam rapat anggaran. Belum pasti, karena belum pasti masuk RKA atau diajukan kepala dinas. ✗ B. Usulan pengadaan laptop diajukan langsung oleh kepala dinas. Belum pasti. Tidak ada keterangan tentang siapa yang mengajukan. ✗ C. Usulan pengadaan laptop tidak dibahas dalam rapat anggaran. Belum pasti. Tidak ada premis yang menolaknya. ✗ D. Usulan pengadaan laptop dimasukkan ke dalam RKA. Belum pasti. Salah membaca \"hanya jika\": p hanya jika q berarti p → q, bukan q → p. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E Silogisme Paragraf Bagian C. Paragraf Campuran (Atau, Kategori, dan Syarat)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          24,
+          25
+        ],
+        "explanationPages": [
+          67,
+          68
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua pegawai Bagian Perencanaan terlibat dalam penyusunan Renstra. Jika seorang pegawai terlibat dalam penyusunan Renstra, ia mengikuti rapat evaluasi akhir tahun. Sebagian pegawai yang mengikuti rapat evaluasi akhir tahun mendapat tugas tambahan. Faktanya, Rina adalah pegawai Bagian Perencanaan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Semua peserta rapat evaluasi akhir tahun adalah pegawai Bagian Perencanaan.",
+        "B": "Rina tidak mendapat tugas tambahan.",
+        "C": "Rina mengikuti rapat evaluasi akhir tahun.",
+        "D": "Rina mendapat tugas tambahan.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 39 · Bagian C Diketahui (misalkan) p = pegawai Bagian Perencanaan · q = ikut menyusun Renstra · r = ikut rapat evaluasi · s = dapat tugas tambahan P1: p → q P2: \"Jika seorang pegawai q, ia r\" = q → r (sama dengan \"semua q adalah r\") P3: sebagian r → s Fakta: Rina → p Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Rina → p P1 p → q P2 q → r Jadi Rina → r\n1. Kalimat \"semua\" dan \"jika\" ditulis dengan panah yang sama.\n2. Rina → p, p → q, q → r. Coret p dan q.\n3. Sisa: Rina → r.\n4. Jadi, Rina mengikuti rapat evaluasi akhir tahun. Cek opsi ✗ A. Semua peserta rapat evaluasi akhir tahun adalah pegawai Bagian Perencanaan. Arah dibalik (r → p), tidak sah. ✗ B. Rina tidak mendapat tugas tambahan. Belum pasti. Tidak ada premis yang melarang Rina mendapat tugas tambahan. ✓ C. Rina mengikuti rapat evaluasi akhir tahun. Sesuai hasil penyelesaian. ✗ D. Rina mendapat tugas tambahan. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          68,
+          69
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Menjelang SKD, panitia daerah menyiapkan dua lokasi ujian. Ujian dilaksanakan di Gedung A atau di Gedung B. Jika ujian dilaksanakan di Gedung A, peserta dari Kecamatan Utara mendapat sesi pagi. Setiap kali peserta dari Kecamatan Utara mendapat sesi pagi, bus jemputan berangkat pukul 05.30. Ternyata, Gedung B sedang direnovasi sehingga tidak dipakai untuk ujian. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Ujian dilaksanakan di Gedung A dan Gedung B.",
+        "B": "Bus jemputan berangkat pukul 05.30.",
+        "C": "Peserta dari kecamatan lain berangkat dengan kendaraan pribadi.",
+        "D": "Peserta dari Kecamatan Utara tidak mendapat sesi pagi.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25 Silogisme Paragraf"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 40 · Bagian C Diketahui (misalkan) p = ujian di Gedung A · q = ujian di Gedung B · r = Kecamatan Utara sesi pagi · s = bus berangkat 05.30 Kalimat pertama hanya konteks. P1: p ∨ q P2: p → r P3: r → s Fakta: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian P2 p → r P3 r → s Jadi p → s\n1. Mulai dari \"atau\": p ∨ q, dan q tidak terjadi. Coret q, sisa p (silogisme disjungtif).\n2. Lanjut rantai: p → r, r → s. Coret p dan r.\n3. Sisa: s.\n4. Jadi, bus jemputan berangkat pukul 05.30. Cek opsi ✗ A. Ujian dilaksanakan di Gedung A dan Gedung B. Bertentangan dengan fakta: Gedung B tidak dipakai. ✓ B. Bus jemputan berangkat pukul 05.30. Sesuai hasil penyelesaian. ✗ C. Peserta dari kecamatan lain berangkat dengan kendaraan pribadi. Informasi baru yang tidak ada di paragraf. ✗ D. Peserta dari Kecamatan Utara tidak mendapat sesi pagi. Bertentangan. Ujian pasti di Gedung A, jadi sesi pagi pasti diberikan (P2). ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          25,
+          26
+        ],
+        "explanationPages": [
+          69,
+          70
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-041",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Rapat koordinasi bulan ini diadakan secara tatap muka atau secara daring. Jika rapat diadakan secara tatap muka, bagian umum memesan konsumsi untuk peserta. Apabila rapat diadakan secara daring, admin membagikan tautan rapat sehari sebelumnya. Ternyata, bagian umum tidak memesan konsumsi untuk peserta. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Rapat diadakan secara tatap muka sekaligus daring.",
+        "B": "Rapat dipimpin langsung oleh kepala dinas.",
+        "C": "Admin tidak membagikan tautan rapat sehari sebelumnya.",
+        "D": "Admin membagikan tautan rapat sehari sebelumnya.",
+        "E": "Rapat diadakan secara tatap muka."
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 41 · Bagian C Diketahui (misalkan) p = rapat tatap muka · q = rapat daring · r = konsumsi dipesan · s = tautan dibagikan H-1 P1: p ∨ q P2: p → r P3: q → s Fakta: ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Mulai dari fakta ~r. Modus tollens pada P2: p → r, ~r ⇒ ~p.\n2. Masuk ke \"atau\": p ∨ q, dan p tidak terjadi. Coret p, sisa q.\n3. Lanjut P3: q → s. Coret q, sisa s.\n4. Jadi, admin membagikan tautan rapat sehari sebelumnya. Cek opsi ✗ A. Rapat diadakan secara tatap muka sekaligus daring. Bertentangan. Tatap muka sudah gugur (~p). ✗ B. Rapat dipimpin langsung oleh kepala dinas. Informasi baru yang tidak ada di paragraf. ✗ C. Admin tidak membagikan tautan rapat sehari sebelumnya. Bertentangan dengan hasil penyelesaian (~p → q → s). ✓ D. Admin membagikan tautan rapat sehari sebelumnya. Sesuai hasil penyelesaian. ✗ E. Rapat diadakan secara tatap muka. Bertentangan. Kalau tatap muka, konsumsi pasti dipesan (P2). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          70
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-042",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika seorang pengemudi ojek daring lolos pelatihan keselamatan, ia mendapat helm berlogo resmi. Semua pengemudi yang mendapat helm berlogo resmi terdaftar sebagai mitra prioritas. Sebagian pengemudi ojek daring yang bukan mitra prioritas bekerja pada malam hari. Faktanya, Pak Joko bukan mitra prioritas. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Joko mendapat helm berlogo resmi.",
+        "B": "Semua pengemudi yang tidak lolos pelatihan keselamatan bukan mitra prioritas.",
+        "C": "Pak Joko bekerja pada malam hari.",
+        "D": "Pak Joko tidak lolos pelatihan keselamatan.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 26 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 42 · Bagian C Diketahui (misalkan) p = lolos pelatihan keselamatan · q = dapat helm berlogo resmi · r = mitra prioritas · s = kerja malam hari P1: p → q P2: q → r P3: sebagian ~r → s Fakta: Pak Joko → ~r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Pak Joko → ~r P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi Pak Joko → ~p Silogisme Paragraf\n1. Sambung P1 dan P2: p → q, q → r. Coret q, jadi p → r.\n2. Fakta ~r. Modus tollens: p → r, ~r ⇒ ~p.\n3. P3 \"sebagian\" tidak berlaku untuk satu orang.\n4. Jadi, Pak Joko tidak lolos pelatihan keselamatan. Cek opsi ✗ A. Pak Joko mendapat helm berlogo resmi. Bertentangan dengan P2: pemilik helm resmi pasti mitra prioritas. ✗ B. Semua pengemudi yang tidak lolos pelatihan keselamatan bukan mitra prioritas. Invers (~p → ~r), tidak sah. ✗ C. Pak Joko bekerja pada malam hari. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✓ D. Pak Joko tidak lolos pelatihan keselamatan. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          26,
+          27
+        ],
+        "explanationPages": [
+          70,
+          71
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-043",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika sebuah mobil travel melayani rute antarprovinsi, mobil itu memiliki izin trayek dari kementerian. Semua mobil travel yang memiliki izin trayek dari kementerian dipasangi alat pelacak GPS. Tidak ada mobil travel yang dipasangi alat pelacak GPS yang beroperasi tanpa asuransi penumpang. Faktanya, mobil travel milik Pak Karim beroperasi tanpa asuransi penumpang. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Mobil travel milik Pak Karim melayani rute dalam kota.",
+        "B": "Mobil travel milik Pak Karim tidak melayani rute antarprovinsi.",
+        "C": "Mobil travel milik Pak Karim memiliki izin trayek dari kementerian.",
+        "D": "Semua mobil travel yang tidak melayani rute antarprovinsi beroperasi tanpa asuransi penumpang.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 43 · Bagian C Diketahui (misalkan) p = rute antarprovinsi · q = punya izin trayek · r = dipasangi GPS · s = beroperasi tanpa asuransi P1: p → q P2: q → r P3: \"Tidak ada r yang s\" = r → ~s, kontraposisinya s → ~r Fakta: mobil Pak Karim → s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Mobil Pak Karim → s P3 (kontra) s → ~r P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi Mobil Pak Karim → ~p\n1. Pakai kontraposisi supaya bisa mulai dari s: s → ~r, ~r → ~q, ~q → ~p.\n2. Mobil Pak Karim → s, s → ~r, ~r → ~q, ~q → ~p.\n3. Coret s, ~r, dan ~q. Sisa: mobil Pak Karim → ~p. Silogisme Paragraf\n4. Jadi, mobil travel milik Pak Karim tidak melayani rute antarprovinsi. Cek opsi ✗ A. Mobil travel milik Pak Karim melayani rute dalam kota. Informasi baru. \"Tidak melayani rute antarprovinsi\" belum tentu berarti melayani rute dalam kota. ✓ B. Mobil travel milik Pak Karim tidak melayani rute antarprovinsi. Sesuai hasil penyelesaian. ✗ C. Mobil travel milik Pak Karim memiliki izin trayek dari kementerian. Bertentangan. Mobil berizin trayek pasti dipasangi GPS, dan mobil ber-GPS tidak ada yang tanpa asuransi. ✗ D. Semua mobil travel yang tidak melayani rute antarprovinsi beroperasi tanpa asuransi penumpang. Tidak ada premis yang menyatakan ini. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          27
+        ],
+        "explanationPages": [
+          71,
+          72
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-044",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Semua ruang kelas di gedung baru dilengkapi proyektor. Jika sebuah ruang kelas dilengkapi proyektor, ruang itu dipakai untuk kelas presentasi. Ruang kelas yang dipakai untuk kelas presentasi dibersihkan setiap sore. Faktanya, Ruang 3B tidak dibersihkan setiap sore. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Ruang 3B dilengkapi proyektor.",
+        "B": "Semua ruang kelas yang dibersihkan setiap sore berada di gedung baru.",
+        "C": "Ruang 3B bukan ruang kelas di gedung baru.",
+        "D": "Ruang 3B berada di gedung lama.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 27 Silogisme Paragraf"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 44 · Bagian C Diketahui (misalkan) p = ruang kelas gedung baru · q = ada proyektor · r = dipakai kelas presentasi · s = dibersihkan setiap sore P1: p → q P2: q → r P3: r → s Fakta: Ruang 3B → ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian Fakta Ruang 3B → ~s P3 (kontra) ~s → ~r P2 (kontra) ~r → ~q P1 (kontra) ~q → ~p Jadi Ruang 3B → ~p\n1. Sambung: p → q, q → r, r → s. Coret q dan r, jadi p → s.\n2. Fakta ~s. Modus tollens: ~p.\n3. Hati-hati dengan pilihan yang mengganti \"bukan di gedung baru\" dengan kata lain; kata baru seperti itu tidak ada di premis.\n4. Jadi, Ruang 3B bukan ruang kelas di gedung baru. Cek opsi ✗ A. Ruang 3B dilengkapi proyektor. Bertentangan. Ruang berproyektor pasti dipakai presentasi lalu dibersihkan setiap sore. Silogisme Paragraf ✗ B. Semua ruang kelas yang dibersihkan setiap sore berada di gedung baru. Arah dibalik (s → p), tidak sah. ✓ C. Ruang 3B bukan ruang kelas di gedung baru. Sesuai hasil penyelesaian. ✗ D. Ruang 3B berada di gedung lama. Informasi baru. \"Bukan di gedung baru\" belum tentu berarti \"di gedung lama\"; paragraf tidak menyebut gedung lama. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          27,
+          28
+        ],
+        "explanationPages": [
+          72,
+          73
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-045",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Setiap peserta pelatihan kepemimpinan memilih topik proyek perubahan di bidang pelayanan atau di bidang tata kelola. Peserta yang memilih topik di bidang pelayanan melakukan survei kepuasan masyarakat. Peserta yang memilih topik di bidang tata kelola menyusun SOP baru. Faktanya, Pak Gunawan, salah satu peserta pelatihan kepemimpinan, tidak menyusun SOP baru. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Gunawan melakukan survei kepuasan masyarakat.",
+        "B": "Pak Gunawan memilih topik di bidang tata kelola.",
+        "C": "Semua peserta yang melakukan survei kepuasan masyarakat memilih topik di bidang pelayanan.",
+        "D": "Pak Gunawan tidak melakukan survei kepuasan masyarakat.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 45 · Bagian C Diketahui (misalkan) p = peserta pelatihan kepemimpinan · q = topik pelayanan · r = topik tata kelola · s = survei kepuasan · t = susun SOP baru P1: p → (q ∨ r) P2: q → s P3: r → t Fakta: Pak Gunawan → p dan Pak Gunawan → ~t Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Pak Gunawan peserta (p), jadi ia memilih q ∨ r.\n2. Fakta ~t. Modus tollens pada P3: r → t, ~t ⇒ ~r.\n3. Kembali ke \"atau\": q ∨ r, r gugur. Sisa q.\n4. Lanjut P2: q → s. Sisa s.\n5. Jadi, Pak Gunawan melakukan survei kepuasan masyarakat. Cek opsi ✓ A. Pak Gunawan melakukan survei kepuasan masyarakat. Sesuai hasil penyelesaian. ✗ B. Pak Gunawan memilih topik di bidang tata kelola. Bertentangan. Kalau memilih tata kelola, ia pasti menyusun SOP baru (P3). ✗ C. Semua peserta yang melakukan survei kepuasan masyarakat memilih topik di bidang pelayanan. Arah P2 dibalik (s → q), tidak sah. ✗ D. Pak Gunawan tidak melakukan survei kepuasan masyarakat. Bertentangan dengan hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          28
+        ],
+        "explanationPages": [
+          73,
+          74
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-046",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Setiap peserta program beasiswa bahasa mengikuti kelas bahasa Inggris atau kelas bahasa Jepang. Peserta kelas bahasa Jepang mengikuti ujian sertifikasi bahasa Jepang di akhir program. Sebagian peserta kelas bahasa Inggris dibimbing mentor dari luar negeri. Faktanya, Tari, peserta program beasiswa bahasa, mengikuti kelas bahasa Inggris. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Tari tidak mengikuti ujian sertifikasi bahasa Jepang.",
+        "B": "Tari mengikuti ujian sertifikasi bahasa Jepang.",
+        "C": "Tari dibimbing mentor dari luar negeri.",
+        "D": "Tari tidak mengikuti kelas bahasa Jepang.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 28 Silogisme Paragraf"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 46 · Bagian C Diketahui (misalkan) p = peserta beasiswa bahasa · q = kelas bahasa Inggris · r = kelas bahasa Jepang · s = ujian sertifikasi Jepang · t = dibimbing mentor luar negeri P1: p → (q ∨ r) P2: r → s P3: sebagian q → t Fakta: Tari → p dan Tari → q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Fakta Tari → q. Pada \"q ∨ r\", diketahuinya q terjadi tidak membuat r gugur, karena \"atau\" boleh keduanya.\n2. Jadi r tidak diketahui, dan P2 tidak bisa dijalankan.\n3. Dari q hanya ada P3 yang \"sebagian\", jadi t juga tidak pasti.\n4. Jadi, tidak dapat ditarik kesimpulan. Cek opsi ✗ A. Tari tidak mengikuti ujian sertifikasi bahasa Jepang. Belum pasti. Kalau Tari juga ikut kelas bahasa Jepang, ia mengikuti ujian itu. ✗ B. Tari mengikuti ujian sertifikasi bahasa Jepang. Belum pasti, karena Tari belum tentu mengikuti kelas bahasa Jepang. ✗ C. Tari dibimbing mentor dari luar negeri. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ D. Tari tidak mengikuti kelas bahasa Jepang. Belum pasti. \"Atau\" berarti salah satu atau keduanya, jadi Tari bisa saja mengikuti dua kelas sekaligus. ✓ E. Tidak dapat ditarik kesimpulan. Sesuai hasil penyelesaian. ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          28,
+          29
+        ],
+        "explanationPages": [
+          74
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-047",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika sebuah UMKM lolos kurasi, produknya dipajang di galeri dinas dan diikutkan dalam pameran nasional. Produk yang diikutkan dalam pameran nasional dibuatkan katalog digital. UMKM yang produknya dibuatkan katalog digital mendapat pelatihan fotografi produk. Faktanya, produk UMKM Rasa Nusantara tidak dipajang di galeri dinas. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Produk UMKM Rasa Nusantara tidak diikutkan dalam pameran nasional.",
+        "B": "UMKM Rasa Nusantara tidak lolos kurasi.",
+        "C": "UMKM Rasa Nusantara tidak mendapat pelatihan fotografi produk.",
+        "D": "UMKM Rasa Nusantara lolos kurasi, tetapi produknya tidak dibuatkan katalog digital.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 47 · Bagian C Diketahui (misalkan) p = lolos kurasi · q = dipajang di galeri dinas · r = ikut pameran nasional · s = dibuatkan katalog digital · t = pelatihan fotografi P1: p → (q ∧ r) P2: r → s P3: s → t Fakta: ~q Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. P1 berarti: kalau p terjadi, q dan r dua-duanya terjadi. Silogisme Paragraf\n2. Fakta ~q. Karena q tidak terjadi, \"q dan r\" pasti tidak terjadi. Modus tollens: ~p.\n3. P2 dan P3 tidak bisa dijalankan, karena r tidak diketahui.\n4. Jadi, UMKM Rasa Nusantara tidak lolos kurasi. Cek opsi ✗ A. Produk UMKM Rasa Nusantara tidak diikutkan dalam pameran nasional. Belum pasti. Yang diketahui gagal hanya q; dari ~p tidak bisa disimpulkan ~r. ✓ B. UMKM Rasa Nusantara tidak lolos kurasi. Sesuai hasil penyelesaian. ✗ C. UMKM Rasa Nusantara tidak mendapat pelatihan fotografi produk. Belum pasti. r tidak diketahui, jadi rantai r → s → t tidak bisa dijalankan. ✗ D. UMKM Rasa Nusantara lolos kurasi, tetapi produknya tidak dibuatkan katalog digital. Bertentangan. Lolos kurasi berarti produk ikut pameran (r), lalu pasti dibuatkan katalog (s). ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          29
+        ],
+        "explanationPages": [
+          74,
+          75
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-048",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Setiap Sabtu pagi, Pak Bima berolahraga di taman kota atau berenang di kolam renang umum. Jika berolahraga di taman kota, Pak Bima pulang sebelum pukul 09.00. Jika berenang di kolam renang umum, Pak Bima juga pulang sebelum pukul 09.00. Sabtu pagi ini, Pak Bima keluar rumah untuk berolahraga seperti biasa. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Pak Bima berolahraga di taman kota dan berenang di kolam renang umum.",
+        "B": "Pak Bima tidak berenang di kolam renang umum.",
+        "C": "Pak Bima berolahraga di taman kota.",
+        "D": "Pak Bima pulang sebelum pukul 09.00.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 29 Silogisme Paragraf"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 48 · Bagian C Diketahui (misalkan) p = olahraga di taman kota · q = berenang di kolam umum · r = pulang sebelum 09.00 P1: p ∨ q P2: p → r P3: q → r Kalimat terakhir hanya menegaskan bahwa P1 berlaku pada Sabtu ini. Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Ada dua kemungkinan: p atau q.\n2. Kemungkinan 1, p terjadi: p → r, jadi r.\n3. Kemungkinan 2, q terjadi: q → r, jadi r juga.\n4. Apa pun pilihannya, hasilnya sama: r.\n5. Jadi, Pak Bima pulang sebelum pukul 09.00. Cek opsi ✗ A. Pak Bima berolahraga di taman kota dan berenang di kolam renang umum. Belum pasti. \"Atau\" tidak berarti keduanya pasti dilakukan. ✗ B. Pak Bima tidak berenang di kolam renang umum. Belum pasti. Tidak ada keterangan yang menolak q. ✗ C. Pak Bima berolahraga di taman kota. Belum pasti. Bisa saja ia berenang. Silogisme Paragraf ✓ D. Pak Bima pulang sebelum pukul 09.00. Sesuai hasil penyelesaian. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          29,
+          30
+        ],
+        "explanationPages": [
+          75,
+          76
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-049",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Jika jalur kereta tertutup longsor, perjalanan kereta dialihkan lewat jalur selatan. Jika ada perbaikan jembatan, perjalanan kereta juga dialihkan lewat jalur selatan. Setiap kali perjalanan kereta dialihkan lewat jalur selatan, waktu tempuhnya bertambah satu jam. Hari ini, waktu tempuh perjalanan kereta tidak bertambah satu jam. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Jalur kereta tidak tertutup longsor dan tidak ada perbaikan jembatan.",
+        "B": "Ada perbaikan jembatan.",
+        "C": "Perjalanan kereta hari ini dialihkan lewat jalur selatan.",
+        "D": "Jalur kereta tertutup longsor, tetapi tidak ada perbaikan jembatan.",
+        "E": "Tidak dapat ditarik kesimpulan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 49 · Bagian C Diketahui (misalkan) p = jalur tertutup longsor · q = dialihkan lewat jalur selatan · r = ada perbaikan jembatan · s = waktu tempuh +1 jam P1: p → q P2: r → q P3: q → s Fakta: ~s Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. P1 dan P3: p → q, q → s, jadi p → s.\n2. P2 dan P3: r → q, q → s, jadi r → s.\n3. Fakta ~s. Modus tollens pada keduanya: ~p dan ~r.\n4. Jadi, jalur kereta tidak tertutup longsor dan tidak ada perbaikan jembatan. Cek opsi ✓ A. Jalur kereta tidak tertutup longsor dan tidak ada perbaikan jembatan. Sesuai hasil penyelesaian. ✗ B. Ada perbaikan jembatan. Bertentangan. Perbaikan jembatan (r) pasti membuat waktu tempuh bertambah (r → q → s). ✗ C. Perjalanan kereta hari ini dialihkan lewat jalur selatan. Bertentangan. Kalau dialihkan, waktu tempuh pasti bertambah satu jam (P3). ✗ D. Jalur kereta tertutup longsor, tetapi tidak ada perbaikan jembatan. Bertentangan. Longsor (p) pasti membuat waktu tempuh bertambah (p → q → s). ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: A Silogisme Paragraf",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          30
+        ],
+        "explanationPages": [
+          76,
+          77
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-SILOGISME-4-50-SOAL-050",
+      "kategori": "TIU",
+      "subkategori": "Silogisme",
+      "pertanyaan": "Tim SAR daerah membuka pendaftaran anggota baru. Semua anggota tim SAR daerah memiliki sertifikat selam. Sebagian anggota tim SAR daerah adalah relawan bencana. Pak Lukas adalah anggota tim SAR daerah, dan sehari-hari ia bekerja sebagai nelayan. Kesimpulan yang pasti benar adalah ....",
+      "pilihan": {
+        "A": "Semua nelayan memiliki sertifikat selam.",
+        "B": "Tidak ada nelayan yang memiliki sertifikat selam.",
+        "C": "Sebagian nelayan memiliki sertifikat selam.",
+        "D": "Pak Lukas adalah relawan bencana.",
+        "E": "Tidak dapat ditarik kesimpulan. © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 30"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 50 · Bagian C Diketahui (misalkan) p = anggota tim SAR daerah · q = punya sertifikat selam · r = nelayan · s = relawan bencana Kalimat pertama hanya konteks. P1: p → q P2: sebagian p → s Fakta: Pak Lukas → p dan Pak Lukas → r Ditanyakan: kesimpulan yang pasti benar. Penyelesaian\n1. Pak Lukas → p, p → q. Coret p, jadi Pak Lukas → q.\n2. Pak Lukas juga r. Jadi ada minimal satu orang yang r sekaligus q.\n3. \"Minimal satu\" sama dengan \"sebagian\". Kesimpulan: sebagian r → q.\n4. Jadi, sebagian nelayan memiliki sertifikat selam. Cek opsi ✗ A. Semua nelayan memiliki sertifikat selam. Melebihkan. Yang pasti hanya satu nelayan, yaitu Pak Lukas. ✗ B. Tidak ada nelayan yang memiliki sertifikat selam. Bertentangan. Pak Lukas adalah nelayan yang memiliki sertifikat selam. ✓ C. Sebagian nelayan memiliki sertifikat selam. Sesuai hasil penyelesaian. ✗ D. Pak Lukas adalah relawan bencana. Belum pasti. Premis \"sebagian\" tidak berlaku untuk satu orang/benda tertentu. ✗ E. Tidak dapat ditarik kesimpulan. Salah, karena ada kesimpulan yang pasti benar (lihat jawaban). ✓ Jawaban: C Silogisme Paragraf Penutup 2–3 hari supaya polanya benar-benar menempel. Grup belajar WhatsApp: link ada di folder Google Drive paket ini. pembahasan.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Silogisme #4 (50 Soal).pdf",
+        "questionPages": [
+          30
+        ],
+        "explanationPages": [
+          77,
+          78
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

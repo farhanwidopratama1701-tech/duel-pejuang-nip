@@ -1,0 +1,1598 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-pola-bilangan-suku-ke-n-3",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-001",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 32\n8 | 67\n10 | 81\n12 | 95\n17 | P\nNilai P yang tepat adalah ....",
+      "pilihan": {
+        "A": "102",
+        "B": "116",
+        "C": "119",
+        "D": "123",
+        "E": "130"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 1 · Suku ke-n di akhir tabel · Mudah Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-17 (P). Ditanyakan: P = nilai suku ke-17. Langkah awal · Cari beda 𝑏 = ⁽⁶⁷ − ³²⁾/⁽⁸ − ³⁾ = ³⁵/⁵ = 7 Jadi setiap maju 1 nomor, nilainya naik 7. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (3 sampai 12), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 7 = 21. Pola Bilangan (Suku ke-n) #3\n2. 21 harus ditambah berapa supaya jadi 32? 32 − 21 = 11. Rumusnya Un = 7n + 11.\n3. Cek ke suku ke-8: 8 × 7 + 11 = 67 ✓\n4. Masukkan n = 17: P = 17 × 7 + 11. 17 × 7 bisa dipecah: 10 × 7 + 7 × 7 = 70 + 49 = 119. 𝑃 = 119 + 11 = 130 Cek dengan Cara 2: dari suku ke-12 (95) maju 5 nomor: 95 + 5 × 7 = 130 ✓ ✗ Kenapa pilihan lain salah? 102 = 95 + 7. Itu baru suku ke-13, karena hanya maju 1 nomor. Dari suku ke-12 ke suku ke-17 ada 5 langkah. 119 = 17 × 7 saja. Angka tambahan 11 lupa ditambahkan. ✓ Jawaban: E (130)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-002",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n5 | 28\n10 | 48\n13 | 60\n17 | 76\n21 | W\nNilai W yang tepat adalah ....",
+      "pilihan": {
+        "A": "80",
+        "B": "84",
+        "C": "88",
+        "D": "92",
+        "E": "96"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 2 · Suku ke-n di akhir tabel · Mudah Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-21 (W). Ditanyakan: W = nilai suku ke-21. Langkah awal · Cari beda 𝑏 = ⁽⁴⁸ − ²⁸⁾/⁽¹⁰ − ⁵⁾ = ²⁰/⁵ = 4 Jadi setiap maju 1 nomor, nilainya naik 4. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (5 sampai 17), perkaliannya ringan. Pola Bilangan (Suku ke-n) #3 Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 4 = 20.\n2. 20 harus ditambah berapa supaya jadi 28? 28 − 20 = 8. Rumusnya Un = 4n + 8.\n3. Cek ke suku ke-10: 10 × 4 + 8 = 48 ✓\n4. Masukkan n = 21: W = 21 × 4 + 8. 21 × 4 bisa dipecah: 20 × 4 + 1 × 4 = 80 + 4 = 84. 𝑊 = 84 + 8 = 92 Cek dengan Cara 2: dari suku ke-17 (76) maju 4 nomor: 76 + 4 × 4 = 92 ✓ ✗ Kenapa pilihan lain salah? 80 = 76 + 4. Itu baru suku ke-18, karena hanya maju 1 nomor. Dari suku ke-17 ke suku ke-21 ada 4 langkah. 84 = 21 × 4 saja. Angka tambahan 8 lupa ditambahkan. ✓ Jawaban: D (92)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-003",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n5 | 38\n9 | 66\n13 | 94\n16 | 115\n21 | Y\nNilai Y yang tepat adalah ....",
+      "pilihan": {
+        "A": "122",
+        "B": "147",
+        "C": "150",
+        "D": "157",
+        "E": "164"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 3 · Suku ke-n di akhir tabel · Mudah Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-21 (Y). Ditanyakan: Y = nilai suku ke-21. Langkah awal · Cari beda 𝑏 = ⁽⁶⁶ − ³⁸⁾/⁽⁹ − ⁵⁾ = ²⁸/⁴ = 7 Jadi setiap maju 1 nomor, nilainya naik 7. Pola Bilangan (Suku ke-n) #3 Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (5 sampai 16), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 7 = 35.\n2. 35 harus ditambah berapa supaya jadi 38? 38 − 35 = 3. Rumusnya Un = 7n + 3.\n3. Cek ke suku ke-9: 9 × 7 + 3 = 66 ✓\n4. Masukkan n = 21: Y = 21 × 7 + 3. 21 × 7 bisa dipecah: 20 × 7 + 1 × 7 = 140 + 7 = 147. 𝑌 = 147 + 3 = 150 Cek dengan Cara 2: dari suku ke-16 (115) maju 5 nomor: 115 + 5 × 7 = 150 ✓ ✗ Kenapa pilihan lain salah? 122 = 115 + 7. Itu baru suku ke-17, karena hanya maju 1 nomor. Dari suku ke-16 ke suku ke-21 ada 5 langkah. 147 = 21 × 7 saja. Angka tambahan 3 lupa ditambahkan. ✓ Jawaban: C (150)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-004",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 16\n6 | 36\n9 | 51\n14 | Q\n17 | 91\nNilai Q yang tepat adalah ....",
+      "pilihan": {
+        "A": "56",
+        "B": "66",
+        "C": "71",
+        "D": "76",
+        "E": "81 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 4 · Suku di tengah tabel · Mudah Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-14 (Q). Ditanyakan: Q = nilai suku ke-14. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽³⁶ − ¹⁶⁾/⁽⁶ − ²⁾ = ²⁰/⁴ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (2 sampai 17), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 5 = 10.\n2. 10 harus ditambah berapa supaya jadi 16? 16 − 10 = 6. Rumusnya Un = 5n + 6.\n3. Cek ke suku ke-6: 6 × 5 + 6 = 36 ✓\n4. Masukkan n = 14: Q = 14 × 5 + 6. 14 × 5 bisa dipecah: 10 × 5 + 4 × 5 = 50 + 20 = 70. 𝑄 = 70 + 6 = 76 Cek dengan Cara 2: dari suku ke-17 (91) mundur 3 nomor: 91 − 3 × 5 = 76 ✓ ✗ Kenapa pilihan lain salah? 81 jaraknya dihitung 2, padahal 17 − 14 = 3. 71 jaraknya dihitung 4, padahal 17 − 14 = 3. ✓ Jawaban: D (76) Pola Bilangan (Suku ke-n) #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          21,
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-005",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 1\n6 | 41\n10 | Y\n15 | 113\n18 | 137\nNilai Y yang tepat adalah ....",
+      "pilihan": {
+        "A": "49",
+        "B": "73",
+        "C": "81",
+        "D": "89",
+        "E": "97"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 5 · Suku di tengah tabel · Mudah Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-10 (Y). Ditanyakan: Y = nilai suku ke-10. Langkah awal · Cari beda 𝑏 = ⁽⁴¹ − ¹⁾/⁽⁶ − ¹⁾ = ⁴⁰/⁵ = 8 Jadi setiap maju 1 nomor, nilainya naik 8. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (1 sampai 18), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-1: 1 × 8 = 8.\n2. 8 harus dikurangi berapa supaya jadi 1? 8 − 1 = 7, jadi angka tambahannya −7. Rumusnya Un = 8n − 7.\n3. Cek ke suku ke-6: 6 × 8 − 7 = 41 ✓\n4. Masukkan n = 10: Y = 10 × 8 − 7. 𝑌 = 80 − 7 = 73 Cek dengan Cara 2: dari suku ke-6 (41) maju 4 nomor: 41 + 4 × 8 = 73 ✓ ✗ Kenapa pilihan lain salah? 49 = 41 + 8. Itu baru suku ke-7, karena hanya maju 1 nomor. Dari suku ke-6 ke suku ke-10 ada 4 langkah. Pola Bilangan (Suku ke-n) #3 81 jaraknya dihitung 5, padahal 10 − 6 = 4. ✓ Jawaban: B (73)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-006",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 3\n2 | 8\n3 | 15\n4 | 24\n5 | M\nNilai M yang tepat adalah ....",
+      "pilihan": {
+        "A": "20",
+        "B": "25",
+        "C": "29",
+        "D": "30",
+        "E": "35"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 6 · Jebakan: bukan barisan aritmatika · Sedang Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: M = nilai suku ke-5. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 1 𝑘𝑒 2: 𝑏 = ⁽⁸ − ³⁾/⁽² − ¹⁾ = 5 𝑠𝑢𝑘𝑢 2 𝑘𝑒 3: 𝑏 = ⁽¹⁵ − ⁸⁾/⁽³ − ²⁾ = 7 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Langkah 2 · Bagi nilai dengan nomor sukunya Hasil baginya selalu nomor suku ditambah 2. Jadi nilai = n × (n + 2). 𝑀 = 5 × 7 = 35 Cek dengan cara lain Selisih nilainya 5, 7, 9 (naik 2 terus). Berikutnya 11, jadi M = 24 + 11 = 35 ✓ ✗ Kenapa pilihan lain salah? 29 hasil kalau beda 5 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 25 = 5 × 5. Itu pola kuadrat, tidak cocok dengan tabel (contoh: 1 × 1 = 1, bukan 3). ✓ Jawaban: E (35)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-007",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 20\n6 | 35\n9 | 50\n14 | K\n17 | 90\nNilai K yang tepat adalah ....",
+      "pilihan": {
+        "A": "55",
+        "B": "70",
+        "C": "75",
+        "D": "80",
+        "E": "85"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 7 · Suku di tengah tabel · Mudah Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-14 (K). Ditanyakan: K = nilai suku ke-14. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽³⁵ − ²⁰⁾/⁽⁶ − ³⁾ = ¹⁵/³ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (3 sampai 17), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-3: 3 × 5 = 15.\n2. 15 harus ditambah berapa supaya jadi 20? 20 − 15 = 5. Rumusnya Un = 5n + 5.\n3. Cek ke suku ke-6: 6 × 5 + 5 = 35 ✓\n4. Masukkan n = 14: K = 14 × 5 + 5. 14 × 5 bisa dipecah: 10 × 5 + 4 × 5 = 50 + 20 = 70. 𝐾 = 70 + 5 = 75 Cek dengan Cara 2: dari suku ke-17 (90) mundur 3 nomor: 90 − 3 × 5 = 75 ✓ ✗ Kenapa pilihan lain salah? 85 = 90 − 5. Itu baru suku ke-16, karena hanya mundur 1 nomor. Dari suku ke-17 ke suku ke-14 ada 3 langkah. 70 = 14 × 5 saja. Angka tambahan 5 lupa ditambahkan. ✓ Jawaban: C (75) Pola Bilangan (Suku ke-n) #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24,
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-008",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 30\n10 | 66\n14 | 90\n20 | 126\n25 | 156\nNilai suku ke-63 adalah ....",
+      "pilihan": {
+        "A": "360",
+        "B": "366",
+        "C": "372",
+        "D": "378",
+        "E": "384 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 8 · Suku jauh di luar tabel · Sedang Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-63. Ditanyakan: nilai suku ke-63. Langkah awal · Cari beda 𝑏 = ⁽⁶⁶ − ³⁰⁾/⁽¹⁰ − ⁴⁾ = ³⁶/⁶ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (4 sampai 25), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-4: 4 × 6 = 24.\n2. 24 harus ditambah berapa supaya jadi 30? 30 − 24 = 6. Rumusnya Un = 6n + 6.\n3. Cek ke suku ke-10: 10 × 6 + 6 = 66 ✓\n4. Masukkan n = 63: U63 = 63 × 6 + 6. 63 × 6 bisa dipecah: 60 × 6 + 3 × 6 = 360 + 18 = 378. 𝑈63 = 378 + 6 = 384 Pola Bilangan (Suku ke-n) #3 Cek dengan Cara 2: dari suku ke-25 (156) maju 38 nomor: 156 + 38 × 6 = 384 ✓ ✗ Kenapa pilihan lain salah? 378 = 63 × 6 saja. Angka tambahan 6 lupa ditambahkan. 360 itu nilai suku ke-59, bukan suku ke-63. ✓ Jawaban: E (384)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-009",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n5 | 20\n9 | 40\n15 | 70\n19 | 90\n23 | 110\nNilai suku ke-57 adalah ....",
+      "pilihan": {
+        "A": "265",
+        "B": "270",
+        "C": "275",
+        "D": "280",
+        "E": "285"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 9 · Suku jauh di luar tabel · Sedang Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-57. Ditanyakan: nilai suku ke-57. Langkah awal · Cari beda 𝑏 = ⁽⁴⁰ − ²⁰⁾/⁽⁹ − ⁵⁾ = ²⁰/⁴ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (5 sampai 23), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-5: 5 × 5 = 25. Pola Bilangan (Suku ke-n) #3\n2. 25 harus dikurangi berapa supaya jadi 20? 25 − 20 = 5, jadi angka tambahannya −5. Rumusnya Un = 5n − 5.\n3. Cek ke suku ke-9: 9 × 5 − 5 = 40 ✓\n4. Masukkan n = 57: U57 = 57 × 5 − 5. 57 × 5 bisa dipecah: 50 × 5 + 7 × 5 = 250 + 35 = 285. 𝑈57 = 285 − 5 = 280 Cek dengan Cara 2: dari suku ke-23 (110) maju 34 nomor: 110 + 34 × 5 = 280 ✓ ✗ Kenapa pilihan lain salah? 285 = 57 × 5 saja. Angka tambahan −5 lupa dikurangkan. 275 jaraknya dihitung 33, padahal 57 − 23 = 34. ✓ Jawaban: D (280)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-010",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 18\n7 | 33\n13 | 63\n17 | 83\n23 | 113\nNilai suku ke-58 adalah ....",
+      "pilihan": {
+        "A": "283",
+        "B": "288",
+        "C": "290",
+        "D": "293",
+        "E": "298"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 10 · Suku jauh di luar tabel · Sedang Maksud soal: tabelnya naik dengan aturan tetap. Kita cari nilai di suku ke-58. Ditanyakan: nilai suku ke-58. Langkah awal · Cari beda 𝑏 = ⁽³³ − ¹⁸⁾/⁽⁷ − ⁴⁾ = ¹⁵/³ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (4 sampai 23), perkaliannya ringan. Pola Bilangan (Suku ke-n) #3 Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-4: 4 × 5 = 20.\n2. 20 harus dikurangi berapa supaya jadi 18? 20 − 18 = 2, jadi angka tambahannya −2. Rumusnya Un = 5n − 2.\n3. Cek ke suku ke-7: 7 × 5 − 2 = 33 ✓\n4. Masukkan n = 58: U58 = 58 × 5 − 2. 58 × 5 bisa dipecah: 50 × 5 + 8 × 5 = 250 + 40 = 290. 𝑈58 = 290 − 2 = 288 Cek dengan Cara 2: dari suku ke-23 (113) maju 35 nomor: 113 + 35 × 5 = 288 ✓ ✗ Kenapa pilihan lain salah? 290 = 58 × 5 saja. Angka tambahan −2 lupa dikurangkan. 283 jaraknya dihitung 34, padahal 58 − 23 = 35. ✓ Jawaban: B (288)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-011",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n56 | 171\n60 | 183\n64 | 195\n68 | 207\n72 | 219\nNilai suku ke-9 adalah ....",
+      "pilihan": {
+        "A": "30",
+        "B": "33",
+        "C": "36",
+        "D": "39",
+        "E": "42"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 11 · Tabel nomor besar, ditanya suku kecil · Sedang Maksud soal: nomor di tabel sudah besar (56 sampai 72), tapi yang ditanya suku ke-9, jauh di atasnya. Jadi kita mundur. Ditanyakan: nilai suku ke-9. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽¹⁸³ − ¹⁷¹⁾/⁽⁶⁰ − ⁵⁶⁾ = ¹²/⁴ = 3 Jadi setiap maju 1 nomor, nilainya naik 3. Cara yang dipilih Cara 2 karena yang dicari ada di atas tabel, jadi lompat mundur dari baris paling atas. Cara 2 · Lompat dari suku terdekat Un = Uk + (n − k) × b\n1. Baris terdekat dengan suku ke-9 adalah suku ke-56 (nilai 171).\n2. Jaraknya: 47 nomor (mundur).\n3. Mundur 47 nomor, nilainya turun 47 × 3. 47 × 3 bisa dipecah: 40 × 3 + 7 × 3 = 120 + 21 = 141.\n4. Kurangkan dari 171: 𝑈9 = 171 − 141 = 30 Cek dengan Cara 1: rumusnya Un = 3n + 3, jadi U9 = 9 × 3 + 3 = 27 + 3 = 30 ✓ ✗ Kenapa pilihan lain salah? 33 jaraknya dihitung 46, padahal 56 − 9 = 47. 36 itu nilai suku ke-11, bukan suku ke-9. Pola Bilangan (Suku ke-n) #3 ✓ Jawaban: A (30)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          29,
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-012",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 5\n3 | 21\n5 | 45\n7 | 77\n9 | R\nNilai R yang tepat adalah ....",
+      "pilihan": {
+        "A": "90",
+        "B": "93",
+        "C": "99",
+        "D": "108",
+        "E": "117 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 12 · Jebakan: bukan barisan aritmatika · Sedang Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: R = nilai suku ke-9. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 1 𝑘𝑒 3: 𝑏 = ⁽²¹ − ⁵⁾/⁽³ − ¹⁾ = 8 𝑠𝑢𝑘𝑢 3 𝑘𝑒 5: 𝑏 = ⁽⁴⁵ − ²¹⁾/⁽⁵ − ³⁾ = 12 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Langkah 2 · Bagi nilai dengan nomor sukunya Hasil baginya selalu nomor suku ditambah 4. Jadi nilai = n × (n + 4). 𝑅 = 9 × 13 = 117 13 × 9 bisa dipecah: 10 × 9 + 3 × 9 = 90 + 27 = 117. Cek dengan cara lain Selisih nilainya 16, 24, 32 (naik 8 terus). Berikutnya 40, jadi R = 77 + 40 = 117 ✓ ✗ Kenapa pilihan lain salah? 93 hasil kalau beda 8 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 90 90 = 9 × 10, padahal pengalinya harus 9 + 4 = 13. ✓ Jawaban: E (117)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-013",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n46 | 246\n48 | 256\n50 | 266\n52 | 276\n54 | 286\nNilai suku ke-8 adalah ....",
+      "pilihan": {
+        "A": "56",
+        "B": "61",
+        "C": "66",
+        "D": "71",
+        "E": "76"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 13 · Tabel nomor besar, ditanya suku kecil · Sedang Maksud soal: nomor di tabel sudah besar (46 sampai 54), tapi yang ditanya suku ke-8, jauh di atasnya. Jadi kita mundur. Ditanyakan: nilai suku ke-8. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽²⁵⁶ − ²⁴⁶⁾/⁽⁴⁸ − ⁴⁶⁾ = ¹⁰/² = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih Cara 2 karena yang dicari ada di atas tabel, jadi lompat mundur dari baris paling atas. Cara 2 · Lompat dari suku terdekat Un = Uk + (n − k) × b\n1. Baris terdekat dengan suku ke-8 adalah suku ke-46 (nilai 246).\n2. Jaraknya: 38 nomor (mundur).\n3. Mundur 38 nomor, nilainya turun 38 × 5. 38 × 5 bisa dipecah: 30 × 5 + 8 × 5 = 150 + 40 = 190.\n4. Kurangkan dari 246: 𝑈8 = 246 − 190 = 56 Cek dengan Cara 1: rumusnya Un = 5n + 16, jadi U8 = 8 × 5 + 16 = 40 + 16 = 56 ✓ ✗ Kenapa pilihan lain salah? 61 jaraknya dihitung 37, padahal 46 − 8 = 38. 66 itu nilai suku ke-10, bukan suku ke-8. Pola Bilangan (Suku ke-n) #3 ✓ Jawaban: A (56)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-014",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n10 | 56\n11 | 50\n12 | 44\n13 | 38\nJika aturannya tetap, nilai suku ke-25 adalah ....",
+      "pilihan": {
+        "A": "−52",
+        "B": "−46",
+        "C": "−40",
+        "D": "−34",
+        "E": "34"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 14 · Barisan turun · Sedang Maksud soal: nilainya makin kecil dengan aturan tetap. Kita cari nilai suku ke-25; hasilnya bisa sampai negatif. Ditanyakan: nilai suku ke-25. Langkah awal · Cari beda 𝑏 = ⁽⁵⁰ − ⁵⁶⁾/⁽¹¹ − ¹⁰⁾ = ⁽−⁶⁾/¹ = −6 Nilainya makin kecil, jadi bedanya negatif (b = −6): setiap maju 1 nomor, nilainya turun 6. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (10 sampai 13), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-10: 10 × (−6) = −60.\n2. −60 harus ditambah berapa supaya jadi 56? 56 − (−60) = 116. Rumusnya Un = −6n + 116.\n3. Cek ke suku ke-11: 11 × (−6) + 116 = 50 ✓\n4. Masukkan n = 25: U25 = 25 × (−6) + 116. 25 × 6 bisa dipecah: 20 × 6 + 5 × 6 = 120 + 30 = 150. 𝑈25 = −150 + 116 = −34 Pola Bilangan (Suku ke-n) #3 Cek dengan Cara 2: dari suku ke-13 (38) maju 12 nomor: 38 − 12 × 6 = −34 ✓ ✗ Kenapa pilihan lain salah? 34 tandanya terbalik. Hasil yang benar negatif. −40 jaraknya dihitung 13, padahal 25 − 13 = 12. ✓ Jawaban: D (−34)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-015",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n11 | 107\n12 | 99\n13 | 91\n14 | 83\nJika aturannya tetap, nilai suku ke-28 adalah ....",
+      "pilihan": {
+        "A": "−45",
+        "B": "−37",
+        "C": "−29",
+        "D": "−21",
+        "E": "29"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 15 · Barisan turun · Sedang Maksud soal: nilainya makin kecil dengan aturan tetap. Kita cari nilai suku ke-28; hasilnya bisa sampai negatif. Ditanyakan: nilai suku ke-28. Langkah awal · Cari beda 𝑏 = ⁽⁹⁹ − ¹⁰⁷⁾/⁽¹² − ¹¹⁾ = ⁽−⁸⁾/¹ = −8 Nilainya makin kecil, jadi bedanya negatif (b = −8): setiap maju 1 nomor, nilainya turun 8. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (11 sampai 14), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-11: 11 × (−8) = −88.\n2. −88 harus ditambah berapa supaya jadi 107? 107 − (−88) = 195. Rumusnya Un = −8n + 195. Pola Bilangan (Suku ke-n) #3\n3. Cek ke suku ke-12: 12 × (−8) + 195 = 99 ✓\n4. Masukkan n = 28: U28 = 28 × (−8) + 195. 28 × 8 bisa dipecah: 20 × 8 + 8 × 8 = 160 + 64 = 224. 𝑈28 = −224 + 195 = −29 Cek dengan Cara 2: dari suku ke-14 (83) maju 14 nomor: 83 − 14 × 8 = −29 ✓ ✗ Kenapa pilihan lain salah? 29 tandanya terbalik. Hasil yang benar negatif. −21 jaraknya dihitung 13, padahal 28 − 14 = 14. ✓ Jawaban: C (−29)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-016",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n9 | 29\n10 | 25\n11 | 21\n12 | 17\nJika aturannya tetap, nilai suku ke-25 adalah ....",
+      "pilihan": {
+        "A": "−39",
+        "B": "−35",
+        "C": "−31",
+        "D": "−27",
+        "E": "35"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 16 · Barisan turun · Sedang Maksud soal: nilainya makin kecil dengan aturan tetap. Kita cari nilai suku ke-25; hasilnya bisa sampai negatif. Ditanyakan: nilai suku ke-25. Langkah awal · Cari beda 𝑏 = ⁽²⁵ − ²⁹⁾/⁽¹⁰ − ⁹⁾ = ⁽−⁴⁾/¹ = −4 Nilainya makin kecil, jadi bedanya negatif (b = −4): setiap maju 1 nomor, nilainya turun 4. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (9 sampai 12), perkaliannya ringan. Pola Bilangan (Suku ke-n) #3 Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-9: 9 × (−4) = −36.\n2. −36 harus ditambah berapa supaya jadi 29? 29 − (−36) = 65. Rumusnya Un = −4n + 65.\n3. Cek ke suku ke-10: 10 × (−4) + 65 = 25 ✓\n4. Masukkan n = 25: U25 = 25 × (−4) + 65. 25 × 4 bisa dipecah: 20 × 4 + 5 × 4 = 80 + 20 = 100. 𝑈25 = −100 + 65 = −35 Cek dengan Cara 2: dari suku ke-12 (17) maju 13 nomor: 17 − 13 × 4 = −35 ✓ ✗ Kenapa pilihan lain salah? 35 tandanya terbalik. Hasil yang benar negatif. −31 jaraknya dihitung 12, padahal 25 − 12 = 13. ✓ Jawaban: B (−35)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-017",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 14\n7 | 44\n11 | 68\n14 | 86\nNilai 224 merupakan suku ke- ....",
+      "pilihan": {
+        "A": "23",
+        "B": "34",
+        "C": "35",
+        "D": "36",
+        "E": "37"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 17 · Cari nomor suku dari nilai · Sedang Maksud soal: kebalikan dari biasanya: nilainya sudah diketahui (224), kita cari ada di suku ke berapa. Ditanyakan: nomor suku yang nilainya 224. Langkah awal · Cari beda 𝑏 = ⁽⁴⁴ − ¹⁴⁾/⁽⁷ − ²⁾ = ³⁰/⁵ = 6 Pola Bilangan (Suku ke-n) #3 Jadi setiap maju 1 nomor, nilainya naik 6. Cara yang dipilih hitung banyak loncatan dari baris terdekat, karena tidak perlu mencari rumus. Hitung loncatan dari suku terdekat Selisih nilai dibagi beda = banyaknya loncatan nomor.\n1. Mulai dari suku ke-14 (nilai 86). Dari 86 ke 224 naik 138.\n2. Setiap loncat 1 nomor naik 6. Banyak loncatan: 𝑏𝑎𝑛𝑦𝑎𝑘 𝑙𝑜𝑛𝑐𝑎𝑡𝑎𝑛 = ¹³⁸/⁶ = 23\n3. Nomor sukunya = 14 + 23 = 37. Cek dengan rumus: Un = 6n + 2, jadi 6 × 37 + 2 = 224 ✓ ✗ Kenapa pilihan lain salah? 23 itu baru banyak loncatannya dari suku ke-14. Nomor sukunya 14 + 23 = 37. 36 loncatannya dihitung kurang 1. ✓ Jawaban: E (37)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-018",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 12\n4 | 20\n8 | 72\n12 | 156\n15 | T\nNilai T yang tepat adalah ....",
+      "pilihan": {
+        "A": "240",
+        "B": "255",
+        "C": "272",
+        "D": "285",
+        "E": "300 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 18 · Jebakan: bukan barisan aritmatika · Sedang Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: T = nilai suku ke-15. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 3 𝑘𝑒 4: 𝑏 = ⁽²⁰ − ¹²⁾/⁽⁴ − ³⁾ = 8 𝑠𝑢𝑘𝑢 4 𝑘𝑒 8: 𝑏 = ⁽⁷² − ²⁰⁾/⁽⁸ − ⁴⁾ = 13 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Pola Bilangan (Suku ke-n) #3 Langkah 2 · Bagi nilai dengan nomor sukunya Hasil baginya selalu nomor suku ditambah 1. Jadi nilai = n × (n + 1). 𝑇 = 15 × 16 = 240 16 × 15 bisa dipecah: 10 × 15 + 6 × 15 = 150 + 90 = 240. ✗ Kenapa pilihan lain salah? 255 255 = 15 × 17, padahal pengalinya harus 15 + 1 = 16. 272 272 tidak habis dibagi 15, padahal nilai suku ke-15 harus 15 × 16. ✓ Jawaban: A (240)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-019",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 31\n9 | 71\n14 | 111\n18 | 143\nNilai 215 merupakan suku ke- ....",
+      "pilihan": {
+        "A": "9",
+        "B": "26",
+        "C": "27",
+        "D": "28",
+        "E": "29"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 19 · Cari nomor suku dari nilai · Sedang Maksud soal: kebalikan dari biasanya: nilainya sudah diketahui (215), kita cari ada di suku ke berapa. Ditanyakan: nomor suku yang nilainya 215. Langkah awal · Cari beda 𝑏 = ⁽⁷¹ − ³¹⁾/⁽⁹ − ⁴⁾ = ⁴⁰/⁵ = 8 Jadi setiap maju 1 nomor, nilainya naik 8. Cara yang dipilih hitung banyak loncatan dari baris terdekat, karena tidak perlu mencari rumus. Pola Bilangan (Suku ke-n) #3 Hitung loncatan dari suku terdekat Selisih nilai dibagi beda = banyaknya loncatan nomor.\n1. Mulai dari suku ke-18 (nilai 143). Dari 143 ke 215 naik 72.\n2. Setiap loncat 1 nomor naik 8. Banyak loncatan: 𝑏𝑎𝑛𝑦𝑎𝑘 𝑙𝑜𝑛𝑐𝑎𝑡𝑎𝑛 = ⁷²/⁸ = 9\n3. Nomor sukunya = 18 + 9 = 27. Cek dengan rumus: Un = 8n − 1, jadi 8 × 27 − 1 = 215 ✓ ✗ Kenapa pilihan lain salah? 9 itu baru banyak loncatannya dari suku ke-18. Nomor sukunya 18 + 9 = 27. 26 loncatannya dihitung kurang 1. ✓ Jawaban: C (27)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-020",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 22\n8 | 42\n11 | 54\n16 | 74\nNilai 166 merupakan suku ke- ....",
+      "pilihan": {
+        "A": "23",
+        "B": "39",
+        "C": "40",
+        "D": "41",
+        "E": "42"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 20 · Cari nomor suku dari nilai · Sedang Maksud soal: kebalikan dari biasanya: nilainya sudah diketahui (166), kita cari ada di suku ke berapa. Ditanyakan: nomor suku yang nilainya 166. Langkah awal · Cari beda 𝑏 = ⁽⁴² − ²²⁾/⁽⁸ − ³⁾ = ²⁰/⁵ = 4 Jadi setiap maju 1 nomor, nilainya naik 4. Pola Bilangan (Suku ke-n) #3 Cara yang dipilih hitung banyak loncatan dari baris terdekat, karena tidak perlu mencari rumus. Hitung loncatan dari suku terdekat Selisih nilai dibagi beda = banyaknya loncatan nomor.\n1. Mulai dari suku ke-16 (nilai 74). Dari 74 ke 166 naik 92.\n2. Setiap loncat 1 nomor naik 4. Banyak loncatan: 𝑏𝑎𝑛𝑦𝑎𝑘 𝑙𝑜𝑛𝑐𝑎𝑡𝑎𝑛 = ⁹²/⁴ = 23\n3. Nomor sukunya = 16 + 23 = 39. Cek dengan rumus: Un = 4n + 10, jadi 4 × 39 + 10 = 166 ✓ ✗ Kenapa pilihan lain salah? 23 itu baru banyak loncatannya dari suku ke-16. Nomor sukunya 16 + 23 = 39. 40 loncatannya dihitung lebih 1. ✓ Jawaban: B (39)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-021",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 29\n6 | 44\n10 | 64\n15 | 89\n21 | 119\nBeda barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "4,5",
+        "D": "5",
+        "E": "15"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 21 · Cari beda · Mudah Maksud soal: kita cari naiknya nilai setiap maju 1 nomor. Ditanyakan: beda (b). Langkah 1 · Bagi selisih nilai dengan selisih nomor 𝑏 = ⁽⁴⁴ − ²⁹⁾/⁽⁶ − ³⁾ = ¹⁵/³ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Pola Bilangan (Suku ke-n) #3 Langkah 2 · Cek dengan pasangan baris lain 𝑏 = ⁽¹¹⁹ − ⁸⁹⁾/⁽²¹ − ¹⁵⁾ = ³⁰/⁶ = 5 ✓ Selisih nilai antarbaris memang berbeda (15, 20, 25, 30), karena jarak nomornya juga berbeda (3, 4, 5, 6). Beda selalu dihitung untuk 1 nomor. ✗ Kenapa pilihan lain salah? 15 itu selisih nilai dua baris pertama, belum dibagi jarak nomornya (3). 3 itu jarak nomornya, bukan beda. ✓ Jawaban: D (5)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-022",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 21\n6 | 36\n10 | 56\n15 | 81\n21 | 111\nBeda barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4,5",
+        "C": "5",
+        "D": "5,5",
+        "E": "15"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 22 · Cari beda · Mudah Maksud soal: kita cari naiknya nilai setiap maju 1 nomor. Ditanyakan: beda (b). Langkah 1 · Bagi selisih nilai dengan selisih nomor 𝑏 = ⁽³⁶ − ²¹⁾/⁽⁶ − ³⁾ = ¹⁵/³ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Langkah 2 · Cek dengan pasangan baris lain 𝑏 = ⁽¹¹¹ − ⁸¹⁾/⁽²¹ − ¹⁵⁾ = ³⁰/⁶ = 5 ✓ Selisih nilai antarbaris memang berbeda (15, 20, 25, 30), karena jarak nomornya juga berbeda (3, 4, 5, 6). Beda selalu dihitung untuk 1 nomor. ✗ Kenapa pilihan lain salah? 15 itu selisih nilai dua baris pertama, belum dibagi jarak nomornya (3). 3 itu jarak nomornya, bukan beda. ✓ Jawaban: C (5)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-023",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 26\n10 | 62\n14 | 86\n20 | 122\nSuku pertama (U1) barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "8",
+        "B": "14",
+        "C": "20",
+        "D": "26",
+        "E": "32 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 23 · Cari suku pertama (U1) · Mudah Maksud soal: tabel tidak dimulai dari suku ke-1. Kita mundur ke suku ke-1. Ditanyakan: U1. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽⁶² − ²⁶⁾/⁽¹⁰ − ⁴⁾ = ³⁶/⁶ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Cara yang dipilih Cara 2 (lompat mundur) dari suku ke-4, baris paling atas. Cara 2 · Lompat mundur ke suku ke-1 Un = Uk + (n − k) × b\n1. Dari suku ke-4 ke suku ke-1 jaraknya 4 − 1 = 3 nomor (bukan 4).\n2. Mundur 3 nomor, nilainya turun 3 × 6 = 18. 𝑈1 = 26 − 18 = 8 Cek dengan Cara 1: 4 × 6 = 24, ditambah 2 jadi 26. Rumusnya Un = 6n + 2, jadi U1 = 6 + 2 = 8 ✓ ✗ Kenapa pilihan lain salah? 14 itu suku ke-2. 20 baru mundur 1 nomor (suku ke-3). ✓ Jawaban: A (8)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-024",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 20\n7 | 56\n8 | 72\n13 | 182\n17 | X\nNilai X yang tepat adalah ....",
+      "pilihan": {
+        "A": "230",
+        "B": "272",
+        "C": "289",
+        "D": "306",
+        "E": "342"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 24 · Jebakan: bukan barisan aritmatika · Sedang Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Pola Bilangan (Suku ke-n) #3 Ditanyakan: X = nilai suku ke-17. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 4 𝑘𝑒 7: 𝑏 = ⁽⁵⁶ − ²⁰⁾/⁽⁷ − ⁴⁾ = 12 𝑠𝑢𝑘𝑢 7 𝑘𝑒 8: 𝑏 = ⁽⁷² − ⁵⁶⁾/⁽⁸ − ⁷⁾ = 16 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Langkah 2 · Bagi nilai dengan nomor sukunya Hasil baginya selalu nomor suku ditambah 1. Jadi nilai = n × (n + 1). 𝑋 = 17 × 18 = 306 18 × 17 bisa dipecah: 10 × 17 + 8 × 17 = 170 + 136 = 306. ✗ Kenapa pilihan lain salah? 230 hasil kalau beda 12 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 289 = 17 × 17. Itu pola kuadrat, tidak cocok dengan tabel (contoh: 4 × 4 = 16, bukan 20). ✓ Jawaban: D (306)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-025",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n6 | 62\n9 | 83\n15 | 125\n19 | 153\nSuku pertama (U1) barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "20",
+        "C": "27",
+        "D": "34",
+        "E": "55"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 25 · Cari suku pertama (U1) · Mudah Maksud soal: tabel tidak dimulai dari suku ke-1. Kita mundur ke suku ke-1. Ditanyakan: U1. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽⁸³ − ⁶²⁾/⁽⁹ − ⁶⁾ = ²¹/³ = 7 Jadi setiap maju 1 nomor, nilainya naik 7. Cara yang dipilih Cara 2 (lompat mundur) dari suku ke-6, baris paling atas. Cara 2 · Lompat mundur ke suku ke-1 Un = Uk + (n − k) × b\n1. Dari suku ke-6 ke suku ke-1 jaraknya 6 − 1 = 5 nomor (bukan 6).\n2. Mundur 5 nomor, nilainya turun 5 × 7 = 35. 𝑈1 = 62 − 35 = 27 Cek dengan Cara 1: 6 × 7 = 42, ditambah 20 jadi 62. Rumusnya Un = 7n + 20, jadi U1 = 7 + 20 = 27 ✓ ✗ Kenapa pilihan lain salah? 20 mundur 6 kali, sampai suku ke-0. Padahal ke suku ke-1 cukup mundur 5 kali. 34 itu suku ke-2. ✓ Jawaban: C (27)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-026",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 32\n7 | 50\n10 | 68\n15 | 98\nRumus suku ke-n barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "6n + 8",
+        "B": "7n + 4",
+        "C": "5n + 12",
+        "D": "6n + 12",
+        "E": "6n + 4"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 26 · Cari rumus Un · Mudah Maksud soal: kita cari rumus yang cocok untuk semua baris tabel. Pola Bilangan (Suku ke-n) #3 Ditanyakan: rumus Un. Langkah awal · Cari beda 𝑏 = ⁽⁵⁰ − ³²⁾/⁽⁷ − ⁴⁾ = ¹⁸/³ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Beda = angka di depan n, jadi rumusnya pasti Un = 6n ± angka tambahan. Cara 1 · Rumus Un = bn + c Cari angka tambahannya, lalu cek ke semua baris.\n1. Suku ke-4: 4 × 6 = 24.\n2. 24 harus ditambah berapa supaya jadi 32? 32 − 24 = 8. Rumusnya Un = 6n + 8.\n3. Cek ke suku ke-15: 15 × 6 + 8 = 98 ✓ ✗ Kenapa pilihan lain salah? 7n + 4 untuk suku ke-7 hasilnya 53, padahal di tabel 50. 5n + 12 untuk suku ke-7 hasilnya 47, padahal di tabel 50. ✓ Jawaban: A (6n + 8)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-027",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 6\n8 | 26\n14 | 50\n20 | 74\nRumus suku ke-n barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "5n − 9",
+        "B": "4n − 6",
+        "C": "3n − 3",
+        "D": "4n − 2",
+        "E": "4n − 10 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 27 · Cari rumus Un · Mudah Maksud soal: kita cari rumus yang cocok untuk semua baris tabel. Ditanyakan: rumus Un. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽²⁶ − ⁶⁾/⁽⁸ − ³⁾ = ²⁰/⁵ = 4 Jadi setiap maju 1 nomor, nilainya naik 4. Beda = angka di depan n, jadi rumusnya pasti Un = 4n ± angka tambahan. Cara 1 · Rumus Un = bn + c Cari angka tambahannya, lalu cek ke semua baris.\n1. Suku ke-3: 3 × 4 = 12.\n2. 12 harus dikurangi berapa supaya jadi 6? 12 − 6 = 6, jadi angka tambahannya −6. Rumusnya Un = 4n − 6.\n3. Cek ke suku ke-20: 20 × 4 − 6 = 74 ✓ ✗ Kenapa pilihan lain salah? 5n − 9 untuk suku ke-8 hasilnya 31, padahal di tabel 26. 3n − 3 untuk suku ke-8 hasilnya 21, padahal di tabel 26. ✓ Jawaban: B (4n − 6)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-028",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 7\n2 | 12\n3 | ?\n4 | 22\n5 | 27\n6 | ?\n7 | 37\nSelisih nilai suku ke-6 dan suku ke-3 adalah ....",
+      "pilihan": {
+        "A": "15",
+        "B": "20",
+        "C": "25",
+        "D": "30",
+        "E": "32"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 28 · Selisih dua nilai di dalam tabel · Mudah Maksud soal: kita cari beda nilai suku ke-6 dan suku ke-3. Nilai masing-masing sukunya tidak perlu dicari. Ditanyakan: selisih nilai suku ke-6 dan suku ke-3. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽¹² − ⁷⁾/⁽² − ¹⁾ = ⁵/¹ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih selisih = jarak nomor × beda. Cara cepat · Selisih = jarak nomor × beda Setiap 1 nomor nilainya berubah 5.\n1. Jarak suku ke-3 dan suku ke-6: 6 − 3 = 3 nomor.\n2. Kalikan dengan besar bedanya: 𝑠𝑒𝑙𝑖𝑠𝑖ℎ = 3 × 5 = 15 Cek dengan rumus: Un = 5n + 2, jadi U3 = 17 dan U6 = 32. Selisihnya 32 − 17 = 15 ✓ ✗ Kenapa pilihan lain salah? 20 jaraknya dihitung 4, padahal 6 − 3 = 3. 32 itu nilai suku ke-6, bukan selisihnya. ✓ Jawaban: A (15) Pola Bilangan (Suku ke-n) #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          46,
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-029",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 17\n2 | 25\n3 | 33\n4 | ?\n5 | 49\n6 | ?\n7 | 65\nSelisih nilai suku ke-6 dan suku ke-4 adalah ....",
+      "pilihan": {
+        "A": "8",
+        "B": "16",
+        "C": "24",
+        "D": "32",
+        "E": "57"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 29 · Selisih dua nilai di dalam tabel · Mudah Maksud soal: kita cari beda nilai suku ke-6 dan suku ke-4. Nilai masing-masing sukunya tidak perlu dicari. Ditanyakan: selisih nilai suku ke-6 dan suku ke-4. Langkah awal · Cari beda 𝑏 = ⁽²⁵ − ¹⁷⁾/⁽² − ¹⁾ = ⁸/¹ = 8 Jadi setiap maju 1 nomor, nilainya naik 8. Cara yang dipilih selisih = jarak nomor × beda. Cara cepat · Selisih = jarak nomor × beda Setiap 1 nomor nilainya berubah 8.\n1. Jarak suku ke-4 dan suku ke-6: 6 − 4 = 2 nomor.\n2. Kalikan dengan besar bedanya: 𝑠𝑒𝑙𝑖𝑠𝑖ℎ = 2 × 8 = 16 Cek dengan rumus: Un = 8n + 9, jadi U4 = 41 dan U6 = 57. Selisihnya 57 − 41 = 16 ✓ ✗ Kenapa pilihan lain salah? 8 jaraknya dihitung 1, padahal 6 − 4 = 2. Pola Bilangan (Suku ke-n) #3 24 jaraknya dihitung 3, padahal 6 − 4 = 2. ✓ Jawaban: B (16)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-030",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n8 | 65\n4 | 17\n2 | 5\n10 | W\n6 | 37\nNilai W yang tepat adalah ....",
+      "pilihan": {
+        "A": "77",
+        "B": "82",
+        "C": "95",
+        "D": "99",
+        "E": "101"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 30 · Jebakan: bukan barisan aritmatika · Sedang Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: W = nilai suku ke-10. Nomor sukunya diacak. Urutkan dulu: 2 → 5, 4 → 17, 6 → 37, 8 → 65. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 2 𝑘𝑒 4: 𝑏 = ⁽¹⁷ − ⁵⁾/⁽⁴ − ²⁾ = 6 𝑠𝑢𝑘𝑢 4 𝑘𝑒 6: 𝑏 = ⁽³⁷ − ¹⁷⁾/⁽⁶ − ⁴⁾ = 10 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Langkah 2 · Kenali angkanya Nilainya bilangan kuadrat yang ditambah 1. 𝑊 = 10 × 10 + 1 = 101 Cek dengan cara lain Selisih nilainya 12, 20, 28 (naik 8 terus). Berikutnya 36, jadi W = 65 + 36 = 101 ✓ ✗ Kenapa pilihan lain salah? 77 hasil kalau beda 6 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 82 82 − 10 × 10 = −18, padahal angka tambahannya harus 1. ✓ Jawaban: E (101)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-031",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n62 | 185\n65 | 194\n68 | 203\n71 | 212\nSelisih nilai suku ke-6 dan suku ke-15 adalah ....",
+      "pilihan": {
+        "A": "9",
+        "B": "24",
+        "C": "27",
+        "D": "30",
+        "E": "33"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 31 · Selisih dua nilai di luar tabel · Sedang Maksud soal: kita cari beda nilai suku ke-15 dan suku ke-6. Nilai masing-masing sukunya tidak perlu dicari. Ditanyakan: selisih nilai suku ke-15 dan suku ke-6. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽¹⁹⁴ − ¹⁸⁵⁾/⁽⁶⁵ − ⁶²⁾ = ⁹/³ = 3 Jadi setiap maju 1 nomor, nilainya naik 3. Cara yang dipilih selisih = jarak nomor × beda. Cara cepat · Selisih = jarak nomor × beda Setiap 1 nomor nilainya berubah 3.\n1. Jarak suku ke-6 dan suku ke-15: 15 − 6 = 9 nomor.\n2. Kalikan dengan besar bedanya: 𝑠𝑒𝑙𝑖𝑠𝑖ℎ = 9 × 3 = 27 Cek dengan rumus: Un = 3n − 1, jadi U6 = 17 dan U15 = 44. Selisihnya 44 − 17 = 27 ✓ ✗ Kenapa pilihan lain salah? 9 itu baru jarak nomornya, belum dikali beda. 24 jaraknya dihitung 8, padahal 15 − 6 = 9. ✓ Jawaban: C (27) Pola Bilangan (Suku ke-n) #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          49,
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-032",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n62 | 173\n65 | 182\n68 | 191\n71 | 200\nSelisih nilai suku ke-9 dan suku ke-18 adalah ....",
+      "pilihan": {
+        "A": "9",
+        "B": "21",
+        "C": "24",
+        "D": "27",
+        "E": "30 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 32 · Selisih dua nilai di luar tabel · Sedang Maksud soal: kita cari beda nilai suku ke-18 dan suku ke-9. Nilai masing-masing sukunya tidak perlu dicari. Ditanyakan: selisih nilai suku ke-18 dan suku ke-9. Langkah awal · Cari beda 𝑏 = ⁽¹⁸² − ¹⁷³⁾/⁽⁶⁵ − ⁶²⁾ = ⁹/³ = 3 Jadi setiap maju 1 nomor, nilainya naik 3. Cara yang dipilih selisih = jarak nomor × beda. Cara cepat · Selisih = jarak nomor × beda Setiap 1 nomor nilainya berubah 3.\n1. Jarak suku ke-9 dan suku ke-18: 18 − 9 = 9 nomor.\n2. Kalikan dengan besar bedanya: 𝑠𝑒𝑙𝑖𝑠𝑖ℎ = 9 × 3 = 27 Cek dengan rumus: Un = 3n − 13, jadi U9 = 14 dan U18 = 41. Selisihnya 41 − 14 = 27 ✓ Pola Bilangan (Suku ke-n) #3 ✗ Kenapa pilihan lain salah? 9 itu baru jarak nomornya, belum dikali beda. 24 jaraknya dihitung 8, padahal 18 − 9 = 9. ✓ Jawaban: D (27)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-033",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n61 | 306\n64 | 321\n67 | 336\n70 | 351\nSelisih nilai suku ke-4 dan suku ke-10 adalah ....",
+      "pilihan": {
+        "A": "30",
+        "B": "35",
+        "C": "40",
+        "D": "45",
+        "E": "50"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 33 · Selisih dua nilai di luar tabel · Sedang Maksud soal: kita cari beda nilai suku ke-10 dan suku ke-4. Nilai masing-masing sukunya tidak perlu dicari. Ditanyakan: selisih nilai suku ke-10 dan suku ke-4. Langkah awal · Cari beda 𝑏 = ⁽³²¹ − ³⁰⁶⁾/⁽⁶⁴ − ⁶¹⁾ = ¹⁵/³ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih selisih = jarak nomor × beda. Pola Bilangan (Suku ke-n) #3 Cara cepat · Selisih = jarak nomor × beda Setiap 1 nomor nilainya berubah 5.\n1. Jarak suku ke-4 dan suku ke-10: 10 − 4 = 6 nomor.\n2. Kalikan dengan besar bedanya: 𝑠𝑒𝑙𝑖𝑠𝑖ℎ = 6 × 5 = 30 Cek dengan rumus: Un = 5n + 1, jadi U4 = 21 dan U10 = 51. Selisihnya 51 − 21 = 30 ✓ ✗ Kenapa pilihan lain salah? 35 jaraknya dihitung 7, padahal 10 − 4 = 6. 40 selisih 40 berarti jaraknya 8 nomor, padahal jaraknya 6. ✓ Jawaban: A (30)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-034",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 14\nn | 44\n10 | 62\n15 | 92\nm | 104\n22 | 134\nNilai m − n adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "10"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 34 · Selisih dua nomor suku (m − n) · Sedang Maksud soal: nomor suku untuk dua nilai disembunyikan (m dan n). Yang ditanya hanya jaraknya, jadi m dan n tidak perlu dicari satu per satu. Ditanyakan: m − n. Langkah awal · Cari beda 𝑏 = ⁽⁹² − ⁶²⁾/⁽¹⁵ − ¹⁰⁾ = ³⁰/⁵ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Pola Bilangan (Suku ke-n) #3 Cara yang dipilih jarak nomor = selisih nilai per beda. Cara cepat · Jarak nomor = selisih nilai per beda Kebalikan dari rumus selisih dua nilai.\n1. Selisih nilai suku ke-m dan suku ke-n: 104 − 44 = 60.\n2. Setiap 1 nomor nilainya naik 6, jadi jarak nomornya: 𝑚 − 𝑛 = ⁶⁰/⁶ = 10 Cek dengan rumus: Un = 6n + 2. Nilai 44 ada di suku ke-7 dan nilai 104 di suku ke-17, jadi m − n = 17 − 7 = 10 ✓ ✗ Kenapa pilihan lain salah? 7 itu nilai n, bukan m − n. 6 jarak 6 nomor berarti selisih nilainya 6 × 6 = 36, padahal 104 − 44 = 60. ✓ Jawaban: E (10)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-035",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 11\nn | 21\n6 | 31\n9 | 46\nm | 56\n15 | 76\nNilai m − n adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "11",
+        "E": "35"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 35 · Selisih dua nomor suku (m − n) · Sedang Maksud soal: nomor suku untuk dua nilai disembunyikan (m dan n). Yang ditanya hanya jaraknya, jadi m dan n tidak perlu dicari satu per satu. Ditanyakan: m − n. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽⁴⁶ − ³¹⁾/⁽⁹ − ⁶⁾ = ¹⁵/³ = 5 Jadi setiap maju 1 nomor, nilainya naik 5. Cara yang dipilih jarak nomor = selisih nilai per beda. Cara cepat · Jarak nomor = selisih nilai per beda Kebalikan dari rumus selisih dua nilai.\n1. Selisih nilai suku ke-m dan suku ke-n: 56 − 21 = 35.\n2. Setiap 1 nomor nilainya naik 5, jadi jarak nomornya: 𝑚 − 𝑛 = ³⁵/⁵ = 7 Cek dengan rumus: Un = 5n + 1. Nilai 21 ada di suku ke-4 dan nilai 56 di suku ke-11, jadi m − n = 11 − 4 = 7 ✓ ✗ Kenapa pilihan lain salah? 35 itu selisih nilainya, belum dibagi beda 5. 11 itu nilai m, bukan m − n. ✓ Jawaban: B (7) Pola Bilangan (Suku ke-n) #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          54,
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-036",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n6 | 35\n8 | 63\n4 | 15\n10 | K\n2 | 3\nNilai K yang tepat adalah ....",
+      "pilihan": {
+        "A": "75",
+        "B": "80",
+        "C": "99",
+        "D": "109",
+        "E": "120 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 13 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 36 · Jebakan: bukan barisan aritmatika · Sedang Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: K = nilai suku ke-10. Nomor sukunya diacak. Urutkan dulu: 2 → 3, 4 → 15, 6 → 35, 8 → 63. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 2 𝑘𝑒 4: 𝑏 = ⁽¹⁵ − ³⁾/⁽⁴ − ²⁾ = 6 𝑠𝑢𝑘𝑢 4 𝑘𝑒 6: 𝑏 = ⁽³⁵ − ¹⁵⁾/⁽⁶ − ⁴⁾ = 10 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Langkah 2 · Kenali angkanya Nilainya bilangan kuadrat yang dikurangi 1. 𝐾 = 10 × 10 − 1 = 99 Cek dengan cara lain Selisih nilainya 12, 20, 28 (naik 8 terus). Berikutnya 36, jadi K = 63 + 36 = 99 ✓ ✗ Kenapa pilihan lain salah? 75 hasil kalau beda 6 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 80 80 − 10 × 10 = −20, padahal angka tambahannya harus −1. ✓ Jawaban: C (99)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-037",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 9\n5 | 27\n9 | 3A\n13 | 75\n18 | 105\nNilai A yang tepat adalah ....",
+      "pilihan": {
+        "A": "17",
+        "B": "18",
+        "C": "19",
+        "D": "20",
+        "E": "51"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 37 · Nilai ditulis sebagai bentuk aljabar · Sedang Maksud soal: nilai suku ke-9 ditulis 3A. Kita cari dulu nilai suku ke-9, baru A. Ditanyakan: nilai A. Pola Bilangan (Suku ke-n) #3 Langkah awal · Cari beda 𝑏 = ⁽²⁷ − ⁹⁾/⁽⁵ − ²⁾ = ¹⁸/³ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (2 sampai 18), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 6 = 12.\n2. 12 harus dikurangi berapa supaya jadi 9? 12 − 9 = 3, jadi angka tambahannya −3. Rumusnya Un = 6n − 3.\n3. Cek ke suku ke-5: 5 × 6 − 3 = 27 ✓\n4. Masukkan n = 9: U9 = 9 × 6 − 3. 𝑈9 = 54 − 3 = 51 Cek dengan Cara 2: dari suku ke-13 (75) mundur 4 nomor: 75 − 4 × 6 = 51 ✓ Langkah terakhir · Cari A 3𝐴 = 51 → 𝐴 = ⁵¹/³ = 17 ✗ Kenapa pilihan lain salah? 51 itu nilai 3A, belum dibagi 3. 18 kalau A = 18, nilai 3A = 3 × 18 = 54, padahal nilai suku ke-9 = 51. ✓ Jawaban: A (17) Pola Bilangan (Suku ke-n) #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          56,
+          57,
+          58
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-038",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 12\n5 | 36\n8 | 2A\n11 | 84\n15 | 116\nNilai A yang tepat adalah ....",
+      "pilihan": {
+        "A": "29",
+        "B": "30",
+        "C": "31",
+        "D": "32",
+        "E": "60"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 38 · Nilai ditulis sebagai bentuk aljabar · Sedang Maksud soal: nilai suku ke-8 ditulis 2A. Kita cari dulu nilai suku ke-8, baru A. Ditanyakan: nilai A. Langkah awal · Cari beda 𝑏 = ⁽³⁶ − ¹²⁾/⁽⁵ − ²⁾ = ²⁴/³ = 8 Jadi setiap maju 1 nomor, nilainya naik 8. Cara yang dipilih Cara 1 karena nomor di tabel masih kecil (2 sampai 15), perkaliannya ringan. Cara 1 · Rumus Un = bn + c Kalikan nomor dengan beda, cari angka tambahannya, cek, lalu masukkan n.\n1. Kalikan nomor suku dengan beda. Pakai suku ke-2: 2 × 8 = 16.\n2. 16 harus dikurangi berapa supaya jadi 12? 16 − 12 = 4, jadi angka tambahannya −4. Rumusnya Un = 8n − 4.\n3. Cek ke suku ke-5: 5 × 8 − 4 = 36 ✓\n4. Masukkan n = 8: U8 = 8 × 8 − 4. 𝑈8 = 64 − 4 = 60 Cek dengan Cara 2: dari suku ke-11 (84) mundur 3 nomor: 84 − 3 × 8 = 60 ✓ Langkah terakhir · Cari A 2𝐴 = 60 → 𝐴 = ⁶⁰/² = 30 Pola Bilangan (Suku ke-n) #3 ✗ Kenapa pilihan lain salah? 60 itu nilai 2A, belum dibagi 2. 29 kalau A = 29, nilai 2A = 2 × 29 = 58, padahal nilai suku ke-8 = 60. ✓ Jawaban: B (30)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-039",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n5 | 13\n10 | 23\n16 | 35\n2P − 1 | 53\n29 | 61\nNilai P yang tepat adalah ....",
+      "pilihan": {
+        "A": "9",
+        "B": "10",
+        "C": "12",
+        "D": "13",
+        "E": "25"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 39 · Nomor suku ditulis sebagai bentuk aljabar · Sulit Maksud soal: nilai 53 ada di suku ke-(2P − 1). Kita cari dulu nomor sukunya, baru P. Ditanyakan: nilai P. Langkah awal · Cari beda 𝑏 = ⁽²³ − ¹³⁾/⁽¹⁰ − ⁵⁾ = ¹⁰/⁵ = 2 Jadi setiap maju 1 nomor, nilainya naik 2. Cara yang dipilih hitung banyak loncatan dari baris terdekat, karena tidak perlu mencari rumus. Hitung loncatan dari suku terdekat Selisih nilai dibagi beda = banyaknya loncatan nomor.\n1. Mulai dari suku ke-16 (nilai 35). Dari 35 ke 53 naik 18.\n2. Setiap loncat 1 nomor naik 2. Banyak loncatan: 𝑏𝑎𝑛𝑦𝑎𝑘 𝑙𝑜𝑛𝑐𝑎𝑡𝑎𝑛 = ¹⁸/² = 9\n3. Nomor sukunya = 16 + 9 = 25. Pola Bilangan (Suku ke-n) #3 Langkah terakhir · Cari P 2𝑃 − 1 = 25 2𝑃 = 25 + 1 = 26 𝑃 = ²⁶/² = 13 Cek dengan rumus: Un = 2n + 3, jadi 2 × 25 + 3 = 53 ✓ ✗ Kenapa pilihan lain salah? 9 itu baru banyak loncatannya dari suku ke-16. Nomor sukunya 16 + 9 = 25. 25 itu nomor sukunya (2P − 1), belum diubah menjadi P. ✓ Jawaban: D (13)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          59,
+          60
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-040",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n5 | 22\n8 | 34\n13 | 54\n2P − 1 | 62\n21 | 86\nNilai P yang tepat adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "7",
+        "E": "8 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 40 · Nomor suku ditulis sebagai bentuk aljabar · Sulit Maksud soal: nilai 62 ada di suku ke-(2P − 1). Kita cari dulu nomor sukunya, baru P. Ditanyakan: nilai P. Langkah awal · Cari beda 𝑏 = ⁽³⁴ − ²²⁾/⁽⁸ − ⁵⁾ = ¹²/³ = 4 Jadi setiap maju 1 nomor, nilainya naik 4. Cara yang dipilih hitung banyak loncatan dari baris terdekat, karena tidak perlu mencari rumus. Pola Bilangan (Suku ke-n) #3 Hitung loncatan dari suku terdekat Selisih nilai dibagi beda = banyaknya loncatan nomor.\n1. Mulai dari suku ke-13 (nilai 54). Dari 54 ke 62 naik 8.\n2. Setiap loncat 1 nomor naik 4. Banyak loncatan: 𝑏𝑎𝑛𝑦𝑎𝑘 𝑙𝑜𝑛𝑐𝑎𝑡𝑎𝑛 = ⁸/⁴ = 2\n3. Nomor sukunya = 13 + 2 = 15. Langkah terakhir · Cari P 2𝑃 − 1 = 15 2𝑃 = 15 + 1 = 16 𝑃 = ¹⁶/² = 8 Cek dengan rumus: Un = 4n + 2, jadi 4 × 15 + 2 = 62 ✓ ✗ Kenapa pilihan lain salah? 3 kalau P = 3, nomornya 2 × 3 − 1 = 5, dan nilai suku ke-5 = 22, bukan 62. 4 kalau P = 4, nomornya 2 × 4 − 1 = 7, dan nilai suku ke-7 = 30, bukan 62. ✓ Jawaban: E (8)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          60,
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-041",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 33\n8 | 57\n12 | 81\n16 | 105\nJumlah 16 suku pertama (S16) barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "880",
+        "B": "896",
+        "C": "912",
+        "D": "944",
+        "E": "960"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 41 · Jumlah n suku pertama · Sedang Maksud soal: kita menjumlahkan semua nilai dari suku ke-1 sampai suku ke-16. Ditanyakan: S16 = U1 + U2 + … + U16. Untuk menjumlah, kita butuh nilai suku pertama dan nilai suku terakhir. Pola Bilangan (Suku ke-n) #3 Langkah 1 · Cari beda 𝑏 = ⁽⁵⁷ − ³³⁾/⁽⁸ − ⁴⁾ = ²⁴/⁴ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Langkah 2 · Cari suku pertama dan suku terakhir\n1. Dari suku ke-4 mundur 3 nomor: U1 = 33 − 3 × 6 = 33 − 18 = 15.\n2. Cek dengan Cara 1: 4 × 6 = 24, ditambah 9 jadi 33. Rumusnya Un = 6n + 9, jadi U1 = 6 + 9 = 15 ✓\n3. Suku terakhir U16 = 105 sudah ada di tabel. Langkah 3 · Jumlahkan dengan cara berpasangan Pasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua dari belakang, dan seterusnya. Setiap pasangan jumlahnya sama: Ada 16 suku, berarti 16 per 2 = 8 pasang. Ini yang ditulis sebagai rumus: 𝑆 = ¹⁶/² × (15 + 105) = 8 × 120 = 960 Pola Bilangan (Suku ke-n) #3 ✗ Kenapa pilihan lain salah? 912 suku pertama dianggap 9 (mundur terlalu jauh, sampai suku ke-0). Suku pertama yang benar 15. 880 = 8 × 110. Berarti satu pasang dianggap berjumlah 110, padahal 15 + 105 = 120. ✓ Jawaban: E (960)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          61,
+          62,
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-042",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 7\n5 | 14\n7 | 24\n10 | 37\n14 | P\nNilai P yang tepat adalah ....",
+      "pilihan": {
+        "A": "53",
+        "B": "56",
+        "C": "59",
+        "D": "62",
+        "E": "65"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 42 · Jebakan: bukan barisan aritmatika · Sulit Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: P = nilai suku ke-14. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 4 𝑘𝑒 5: 𝑏 = ⁽¹⁴ − ⁷⁾/⁽⁵ − ⁴⁾ = 7 𝑠𝑢𝑘𝑢 5 𝑘𝑒 7: 𝑏 = ⁽²⁴ − ¹⁴⁾/⁽⁷ − ⁵⁾ = 5 ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Langkah 2 · Lihat selisih antarbaris Jarak nomornya naik 1 (1, 2, 3, 4). Selisih nilainya naik 3 terus (7, 10, 13), jadi selisih berikutnya 13 + 3 = 16. 𝑃 = 37 + 16 = 53 ✗ Kenapa pilihan lain salah? 65 hasil kalau beda 7 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 56 berarti selisih terakhirnya 19, padahal menurut pola selisih harus 16. ✓ Jawaban: A (53)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-043",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 14\n6 | 38\n10 | 62\n14 | 86\nJumlah 14 suku pertama (S14) barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "602",
+        "B": "616",
+        "C": "644",
+        "D": "658",
+        "E": "1316"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 43 · Jumlah n suku pertama · Sedang Maksud soal: kita menjumlahkan semua nilai dari suku ke-1 sampai suku ke-14. Ditanyakan: S14 = U1 + U2 + … + U14. Pola Bilangan (Suku ke-n) #3 Untuk menjumlah, kita butuh nilai suku pertama dan nilai suku terakhir. Langkah 1 · Cari beda 𝑏 = ⁽³⁸ − ¹⁴⁾/⁽⁶ − ²⁾ = ²⁴/⁴ = 6 Jadi setiap maju 1 nomor, nilainya naik 6. Langkah 2 · Cari suku pertama dan suku terakhir\n1. Dari suku ke-2 mundur 1 nomor: U1 = 14 − 1 × 6 = 14 − 6 = 8.\n2. Cek dengan Cara 1: 2 × 6 = 12, ditambah 2 jadi 14. Rumusnya Un = 6n + 2, jadi U1 = 6 + 2 = 8 ✓\n3. Suku terakhir U14 = 86 sudah ada di tabel. Langkah 3 · Jumlahkan dengan cara berpasangan Pasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua dari belakang, dan seterusnya. Setiap pasangan jumlahnya sama: Ada 14 suku, berarti 14 per 2 = 7 pasang. Ini yang ditulis sebagai rumus: Pola Bilangan (Suku ke-n) #3 𝑆 = ¹⁴/² × (8 + 86) = 7 × 94 = 658 94 × 7 bisa dipecah: 90 × 7 + 4 × 7 = 630 + 28 = 658. ✗ Kenapa pilihan lain salah? 1316 lupa dibagi 2 (setiap suku terhitung dua kali). 616 suku pertama dianggap 2 (mundur terlalu jauh, sampai suku ke-0). Suku pertama yang benar 8. ✓ Jawaban: D (658)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          63,
+          64,
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-044",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 32\n6 | 46\n8 | 60\n10 | 74\nJumlah 10 suku pertama (S10) barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "390",
+        "B": "415",
+        "C": "425",
+        "D": "495",
+        "E": "850"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 44 · Jumlah n suku pertama · Sedang Maksud soal: kita menjumlahkan semua nilai dari suku ke-1 sampai suku ke-10. Ditanyakan: S10 = U1 + U2 + … + U10. Untuk menjumlah, kita butuh nilai suku pertama dan nilai suku terakhir. Langkah 1 · Cari beda 𝑏 = ⁽⁴⁶ − ³²⁾/⁽⁶ − ⁴⁾ = ¹⁴/² = 7 Jadi setiap maju 1 nomor, nilainya naik 7. Langkah 2 · Cari suku pertama dan suku terakhir\n1. Dari suku ke-4 mundur 3 nomor: U1 = 32 − 3 × 7 = 32 − 21 = 11.\n2. Cek dengan Cara 1: 4 × 7 = 28, ditambah 4 jadi 32. Rumusnya Un = 7n + 4, jadi U1 = 7 + 4 = 11 ✓\n3. Suku terakhir U10 = 74 sudah ada di tabel. Pola Bilangan (Suku ke-n) #3 Langkah 3 · Jumlahkan dengan cara berpasangan Pasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua dari belakang, dan seterusnya. Setiap pasangan jumlahnya sama: Ada 10 suku, berarti 10 per 2 = 5 pasang. Ini yang ditulis sebagai rumus: 𝑆 = ¹⁰/² × (11 + 74) = 5 × 85 = 425 85 × 5 bisa dipecah: 80 × 5 + 5 × 5 = 400 + 25 = 425. ✗ Kenapa pilihan lain salah? 850 lupa dibagi 2 (setiap suku terhitung dua kali). 495 suku pertama dianggap 25 (baru mundur 1 nomor dari suku ke-4). ✓ Jawaban: C (425)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          65,
+          66
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-045",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 19\n8 | 35\n12 | 51\n15 | 63\nJumlah suku ke-5 sampai suku ke-12 barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "273",
+        "B": "296",
+        "C": "348",
+        "D": "351",
+        "E": "592"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 45 · Jumlah suku ke-p sampai ke-q · Sulit Maksud soal: kita menjumlahkan nilai mulai suku ke-5 sampai suku ke-12 saja (bukan dari suku ke-1). Ditanyakan: U5 + U6 + … + U12. Langkah 1 · Cari beda 𝑏 = ⁽³⁵ − ¹⁹⁾/⁽⁸ − ⁴⁾ = ¹⁶/⁴ = 4 Jadi setiap maju 1 nomor, nilainya naik 4. Langkah 2 · Cari suku awal, suku akhir, dan banyak suku\n1. Rumusnya: 4 × 4 = 16, ditambah 3 jadi 19. Jadi Un = 4n + 3.\n2. U5 = 5 × 4 + 3 = 23 dan U12 = 12 × 4 + 3 = 51.\n3. Banyak suku: 12 − 5 + 1 = 8 suku. Ditambah 1 karena suku ke-5 ikut dihitung. Pola Bilangan (Suku ke-n) #3 Langkah 3 · Jumlahkan dengan cara berpasangan Pasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua dari belakang, dan seterusnya. Setiap pasangan jumlahnya sama: Ada 8 suku, berarti 8 per 2 = 4 pasang. Ini yang ditulis sebagai rumus: 𝑆 = ⁸/² × (23 + 51) = 4 × 74 = 296 74 × 4 bisa dipecah: 70 × 4 + 4 × 4 = 280 + 16 = 296. ✗ Kenapa pilihan lain salah? 592 lupa dibagi 2 (setiap suku terhitung dua kali). 273 dihitung S12 − S5, sehingga suku ke-5 ikut terbuang. ✓ Jawaban: B (296)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          66,
+          67
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-046",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 15\n7 | 30\n10 | 39\n14 | 51\nJumlah suku ke-7 sampai suku ke-16 barisan tersebut adalah ....",
+      "pilihan": {
+        "A": "378",
+        "B": "405",
+        "C": "435",
+        "D": "552",
+        "E": "870 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Pola Bilangan (Suku ke-n) #3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 46 · Jumlah suku ke-p sampai ke-q · Sulit Maksud soal: kita menjumlahkan nilai mulai suku ke-7 sampai suku ke-16 saja (bukan dari suku ke-1). Ditanyakan: U7 + U8 + … + U16. Langkah 1 · Cari beda 𝑏 = ⁽³⁰ − ¹⁵⁾/⁽⁷ − ²⁾ = ¹⁵/⁵ = 3 Jadi setiap maju 1 nomor, nilainya naik 3. Langkah 2 · Cari suku awal, suku akhir, dan banyak suku\n1. Rumusnya: 2 × 3 = 6, ditambah 9 jadi 15. Jadi Un = 3n + 9.\n2. U7 = 7 × 3 + 9 = 30 dan U16 = 16 × 3 + 9 = 57.\n3. Banyak suku: 16 − 7 + 1 = 10 suku. Ditambah 1 karena suku ke-7 ikut dihitung. Pola Bilangan (Suku ke-n) #3 Langkah 3 · Jumlahkan dengan cara berpasangan Pasangkan suku pertama dengan suku terakhir, suku kedua dengan suku kedua dari belakang, dan seterusnya. Setiap pasangan jumlahnya sama: Ada 10 suku, berarti 10 per 2 = 5 pasang. Ini yang ditulis sebagai rumus: 𝑆 = ¹⁰/² × (30 + 57) = 5 × 87 = 435 87 × 5 bisa dipecah: 80 × 5 + 7 × 5 = 400 + 35 = 435. ✗ Kenapa pilihan lain salah? 870 lupa dibagi 2 (setiap suku terhitung dua kali). 405 dihitung S16 − S7, sehingga suku ke-7 ikut terbuang. ✓ Jawaban: C (435)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          67,
+          68
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-047",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 26\n8 | 61\n13 | 96\n17 | 124\nJumlah nilai suku ke-5 dan suku ke-21 adalah ....",
+      "pilihan": {
+        "A": "182",
+        "B": "185",
+        "C": "187",
+        "D": "192",
+        "E": "199"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 47 · Jumlah dua nilai (Um + Un) · Sedang Maksud soal: kita cari nilai suku ke-5 dan suku ke-21, lalu dijumlahkan. Ditanyakan: U5 + U21. Langkah awal · Cari beda 𝑏 = ⁽⁶¹ − ²⁶⁾/⁽⁸ − ³⁾ = ³⁵/⁵ = 7 Jadi setiap maju 1 nomor, nilainya naik 7. Cara yang dipilih Cara 1 karena kita butuh rumus untuk dua suku sekaligus. Pola Bilangan (Suku ke-n) #3 Cara 1 · Rumus Un = bn + c Cari rumusnya sekali, lalu pakai untuk kedua suku.\n1. 3 × 7 = 21, ditambah 5 jadi 26. Rumusnya Un = 7n + 5.\n2. U5 = 5 × 7 + 5 = 40.\n3. U21 = 21 × 7 + 5 = 152. 21 × 7 bisa dipecah: 20 × 7 + 1 × 7 = 140 + 7 = 147.\n4. Jumlahkan: 40 + 152 = 192 Cek dengan trik cepat Dua suku dijumlah, berarti angka tambahan 5 ikut dua kali: 7 × (5 + 21) + 2 × 5 = 182 + 10 = 192 ✓ ✗ Kenapa pilihan lain salah? 182 angka tambahan 5 lupa ditambahkan sama sekali. 187 angka tambahan 5 baru ditambahkan sekali, padahal ada dua suku. ✓ Jawaban: D (192)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          68,
+          69
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-048",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 21\n6 | 42\n10 | 69\n15 | 102\n21 | X\nNilai X yang tepat adalah ....",
+      "pilihan": {
+        "A": "135",
+        "B": "141",
+        "C": "144",
+        "D": "147",
+        "E": "153"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 48 · Jebakan: bukan barisan aritmatika · Sulit Maksud soal: tabelnya kelihatan seperti barisan biasa, tapi kita harus cek dulu apakah bedanya benar-benar tetap. Ditanyakan: X = nilai suku ke-21. Langkah awal · Cek beda dari dua pasang baris 𝑠𝑢𝑘𝑢 3 𝑘𝑒 6: 𝑏 = ⁽⁴² − ²¹⁾/⁽⁶ − ³⁾ = 7 𝑠𝑢𝑘𝑢 6 𝑘𝑒 10: 𝑏 = ⁽⁶⁹ − ⁴²⁾/⁽¹⁰ − ⁶⁾ (𝑡𝑖𝑑𝑎𝑘 𝑏𝑢𝑙𝑎𝑡) ✗ Bedanya tidak sama, jadi ini bukan barisan aritmatika. Rumus Un = bn + c tidak bisa dipakai. Kita cari pola sendiri (lihat bagian 6 di Materi Singkat). Pola Bilangan (Suku ke-n) #3 Langkah 2 · Lihat selisih antarbaris Jarak nomornya naik 1 (3, 4, 5, 6). Selisih nilainya naik 6 terus (21, 27, 33), jadi selisih berikutnya 33 + 6 = 39. 𝑋 = 102 + 39 = 141 ✗ Kenapa pilihan lain salah? 144 hasil kalau beda 7 dari dua baris pertama dipaksa dipakai terus. Padahal bedanya berubah. 135 berarti selisih terakhirnya 33, padahal menurut pola selisih harus 39. ✓ Jawaban: B (141)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          69,
+          70
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-049",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 27\n8 | 62\n13 | 97\n16 | 118\nJumlah nilai suku ke-6 dan suku ke-23 adalah ....",
+      "pilihan": {
+        "A": "197",
+        "B": "203",
+        "C": "208",
+        "D": "209",
+        "E": "215"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 49 · Jumlah dua nilai (Um + Un) · Sedang Maksud soal: kita cari nilai suku ke-6 dan suku ke-23, lalu dijumlahkan. Ditanyakan: U6 + U23. Langkah awal · Cari beda 𝑏 = ⁽⁶² − ²⁷⁾/⁽⁸ − ³⁾ = ³⁵/⁵ = 7 Jadi setiap maju 1 nomor, nilainya naik 7. Cara yang dipilih Cara 1 karena kita butuh rumus untuk dua suku sekaligus. Pola Bilangan (Suku ke-n) #3 Cara 1 · Rumus Un = bn + c Cari rumusnya sekali, lalu pakai untuk kedua suku.\n1. 3 × 7 = 21, ditambah 6 jadi 27. Rumusnya Un = 7n + 6.\n2. U6 = 6 × 7 + 6 = 48.\n3. U23 = 23 × 7 + 6 = 167. 23 × 7 bisa dipecah: 20 × 7 + 3 × 7 = 140 + 21 = 161.\n4. Jumlahkan: 48 + 167 = 215 Cek dengan trik cepat Dua suku dijumlah, berarti angka tambahan 6 ikut dua kali: 7 × (6 + 23) + 2 × 6 = 203 + 12 = 215 ✓ ✗ Kenapa pilihan lain salah? 203 angka tambahan 6 lupa ditambahkan sama sekali. 209 angka tambahan 6 baru ditambahkan sekali, padahal ada dua suku. ✓ Jawaban: E (215)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          70,
+          71
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-POLA-BILANGAN-SUKU-KE-N-3-050",
+      "kategori": "TIU",
+      "subkategori": "Pola Bilangan Suku ke-n",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 19\n6 | 51\n10 | 83\n14 | 115\nJumlah nilai suku ke-11 dan suku ke-28 adalah ....",
+      "pilihan": {
+        "A": "318",
+        "B": "326",
+        "C": "327",
+        "D": "330",
+        "E": "334 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 50 · Jumlah dua nilai (Um + Un) · Sedang Maksud soal: kita cari nilai suku ke-11 dan suku ke-28, lalu dijumlahkan. Ditanyakan: U11 + U28. Langkah awal · Cari beda 𝑏 = ⁽⁵¹ − ¹⁹⁾/⁽⁶ − ²⁾ = ³²/⁴ = 8 Jadi setiap maju 1 nomor, nilainya naik 8. Pola Bilangan (Suku ke-n) #3 Cara yang dipilih Cara 1 karena kita butuh rumus untuk dua suku sekaligus. Cara 1 · Rumus Un = bn + c Cari rumusnya sekali, lalu pakai untuk kedua suku.\n1. 2 × 8 = 16, ditambah 3 jadi 19. Rumusnya Un = 8n + 3.\n2. U11 = 11 × 8 + 3 = 91.\n3. U28 = 28 × 8 + 3 = 227. 28 × 8 bisa dipecah: 20 × 8 + 8 × 8 = 160 + 64 = 224.\n4. Jumlahkan: 91 + 227 = 318 Cek dengan trik cepat Dua suku dijumlah, berarti angka tambahan 3 ikut dua kali: 8 × (11 + 28) + 2 × 3 = 312 + 6 = 318 ✓ ✗ Kenapa pilihan lain salah? 326 326 − 318 = 8 = 1 × 8. Itu terjadi kalau nomor sukunya meleset 1 nomor. 334 334 − 318 = 16 = 2 × 8. Itu terjadi kalau nomor sukunya meleset 2 nomor. ✓ Jawaban: A (318)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Pola Bilangan (Suku ke-n) #3.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          71,
+          72
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

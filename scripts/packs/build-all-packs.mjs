@@ -21,6 +21,7 @@ import {
   createRng,
   ensureDirs,
   normalizeStem,
+  normalizeQuestionIdentity,
 } from './pack-helpers.mjs';
 import {
   fillPsikotesPack,
@@ -114,7 +115,7 @@ function main() {
   for (const list of [skdBank, extraBank]) {
     for (const q of list) {
       if (q?.id) globalSeenIds.add(q.id);
-      const st = normalizeStem(q?.pertanyaan);
+      const st = normalizeQuestionIdentity(q);
       if (st) globalSeenStems.add(st);
     }
   }
@@ -139,7 +140,7 @@ function main() {
       ...collector,
       tryAdd(q) {
         if (!q || collector.count() >= TARGET_PER_MODULE) return false;
-        const st = normalizeStem(q.pertanyaan);
+        const st = normalizeQuestionIdentity(q);
         if (guardSeenIds.has(q.id) || guardSeenStems.has(st)) return false;
         const added = collector.tryAdd(q);
         if (added) {

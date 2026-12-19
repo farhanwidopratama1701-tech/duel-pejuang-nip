@@ -1,0 +1,1550 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-deret-tabel-01",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 3,
+    "itemsWithDuplicateCandidates": 3
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-DERET-TABEL-01-023": [
+      {
+        "id": "TGR-TIU-DERET-TABEL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 0.786,
+        "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III\n5 | 4 | 25\n8 | 3 | 32\n3 | 9 | 30\n6 | 7 | X\nNilai X pada tabel tersebut adalah ..."
+      }
+    ],
+    "TGR-TIU-DERET-TABEL-01-046": [
+      {
+        "id": "TGR-TIU-DERET-TABEL-01-028",
+        "matchSource": "same-batch",
+        "similarity": 0.786,
+        "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B | Kolom C | Kolom D\n12 | 3 | 5 | 20\n18 | 6 | 7 | 21\n14 | 7 | 9 | 18\n20 | 4 | 6 | T\nNilai T yang tepat adalah ..."
+      },
+      {
+        "id": "TGR-TIU-DERET-TABEL-01-042",
+        "matchSource": "same-batch",
+        "similarity": 0.833,
+        "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3\n7 | 3 | 18\n5 | 6 | 24\n9 | 4 | Z\nNilai Z yang tepat adalah ..."
+      }
+    ],
+    "TGR-TIU-DERET-TABEL-01-050": [
+      {
+        "id": "TGR-TIU-DERET-TABEL-01-042",
+        "matchSource": "same-batch",
+        "similarity": 0.909,
+        "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3\n7 | 3 | 18\n5 | 6 | 24\n9 | 4 | Z\nNilai Z yang tepat adalah ..."
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-001",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III\n5 | 4 | 25\n8 | 3 | 32\n3 | 9 | 30\n6 | 7 | X\nNilai X pada tabel tersebut adalah ...",
+      "pilihan": {
+        "A": "42",
+        "B": "44",
+        "C": "46",
+        "D": "48",
+        "E": "49"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 1 · Matriks 3 kolom · Mudah Maksud soal: cari X di baris 4. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Kolom III sedikit lebih besar dari Kolom I × Kolom II: 5 × 4 = 20, ternyata 25. Lebihnya 5, sama dengan Kolom I.\n2. Cek baris 2: 8 × 3 + 8 = 32 ✓ dan baris 3: 3 × 9 + 3 = 30 ✓\n3. Polanya: Kolom III = Kolom I × Kolom II + Kolom I. Baris 4: X = 6 × 7 + 6 = 42 + 6 = 48. ✗ Pengecoh 42 = 6 × 7 saja, lupa ditambah Kolom I. 49 = 6 × 7 + 7, yang ditambahkan Kolom II, bukan Kolom I. ✓ Jawaban: D (48)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-002",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 23\n7 | 47\n12 | 77\n18 | 113\n25 | 155\n40 | P\nNilai P yang tepat adalah ...",
+      "pilihan": {
+        "A": "239",
+        "B": "245",
+        "C": "247",
+        "D": "249",
+        "E": "251"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 2 · Aritmatika, cari nilai suku jauh · Mudah Maksud soal: cari nilai suku ke-40 (P).\n1. Cari beda dari dua baris: 𝑏 = ⁽⁴⁷ − ²³⁾/⁽⁷ − ³⁾ = ²⁴/⁴ = 6 Deret Tabel (Campuran) #1 Cek pasangan lain: (77 − 47) per (12 − 7) = 30 per 5 = 6 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan suku ke-40 adalah suku ke-25 (nilai 155). Selisih urutannya 40 − 25 = 15.\n3. P = 155 + (15 × 6) = 155 + 90 = 245. ✗ Pengecoh 239 Selisih urutan dihitung 14, padahal 15. 251 Selisih urutan dihitung 16, padahal 15. ✓ Jawaban: B (245)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-003",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 4\n2 | 7\n3 | 12\n4 | 19\n5 | 28\n9 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "64",
+        "B": "75",
+        "C": "78",
+        "D": "81",
+        "E": "84"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 3 · Bukan aritmatika (kuadrat) · Mudah Maksud soal: cari nilai suku ke-9. Cek dulu apakah tabelnya aritmatika.\n1. Selisih nilainya 3, 5, 7, 9, naik terus. Jadi bukan aritmatika.\n2. Nilainya selalu lebih 3 dari bilangan kuadrat: 4 = 1 × 1 + 3, 7 = 2 × 2 + 3, 12 = 3 × 3 + 3. Polanya: Nilai = n × n + 3.\n3. Suku ke-9: 9 × 9 + 3 = 81 + 3 = 84. ✗ Pengecoh 64 = tabel dipaksa aritmatika (28 + 4 × 9). 81 = 9 × 9 saja, lupa ditambah 3. ✓ Jawaban: E (84) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-004",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y | Z\n9 | 4 | 25\n8 | 5 | ?\n10 | 3 | 49\nNilai ? yang tepat adalah ...",
+      "pilihan": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "13",
+        "E": "39"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 4 · Matriks 3 kolom, baris tengah · Mudah Maksud soal: cari ? di baris 2. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. 25 dan 49 adalah bilangan kuadrat (5 × 5 dan 7 × 7). Angka 5 dan 7 didapat dari X − Y: 9 − 4 = 5, 10 − 3 = 7 ✓\n2. Polanya: Z = (X − Y) × (X − Y).\n3. Baris 2: 8 − 5 = 3, jadi ? = 3 × 3 = 9. ✗ Pengecoh 13 = 8 + 5, hanya dijumlah. 39 = 8 × 8 − 5 × 5, dikuadratkan dulu baru dikurangkan. ✓ Jawaban: A (9)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-005",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n4 | 30\n7 | M\n11 | 65\n16 | 90\nNilai M yang tepat adalah ...",
+      "pilihan": {
+        "A": "40",
+        "B": "43",
+        "C": "45",
+        "D": "47",
+        "E": "50 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 4 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 5 · Aritmatika, nilai di tengah tabel · Mudah Maksud soal: nilai yang hilang ada di tengah tabel, yaitu X = 7.\n1. Cari beda dari dua baris: 𝑏 = ⁽⁹⁰ − ⁶⁵⁾/⁽¹⁶ − ¹¹⁾ = ²⁵/⁵ = 5 Cek pasangan lain: (65 − 30) per (11 − 4) = 35 per 7 = 5 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan X = 7 adalah X = 4 (nilai 30). Selisih X-nya 7 − 4 = 3.\n3. M = 30 + (3 × 5) = 30 + 15 = 45. ✗ Pengecoh 40 Selisih X dihitung 2, padahal 3. 50 Selisih X dihitung 4, padahal 3. ✓ Jawaban: C (45) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-006",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B | Kolom C\n2 | 5 | 29\n4 | 3 | 25\n1 | 6 | 37\n6 | 2 | Y\nNilai Y pada tabel tersebut adalah ...",
+      "pilihan": {
+        "A": "32",
+        "B": "36",
+        "C": "38",
+        "D": "40",
+        "E": "64"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 6 · Matriks 3 kolom · Mudah Maksud soal: cari Y di baris 4. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Angka 29 dan 25 tidak bisa didapat dari A × B atau A + B. Coba kuadratnya: 2 × 2 = 4 dan 5 × 5 = 25, jumlahnya 29 ✓\n2. Cek baris 2: 16 + 9 = 25 ✓ dan baris 3: 1 + 36 = 37 ✓\n3. Polanya: C = A × A + B × B. Baris 4: Y = 6 × 6 + 2 × 2 = 36 + 4 = 40. ✗ Pengecoh 32 = 6 × 6 − 2 × 2, kuadratnya dikurangkan, padahal dijumlah. 64 = (6 + 2) × (6 + 2), dijumlah dulu baru dikuadratkan. ✓ Jawaban: D (40)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-007",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nInput | Output\n16 | 12\n25 | 15\n49 | 21\n81 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "9",
+        "B": "23",
+        "C": "25",
+        "D": "27",
+        "E": "243"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 7 · Bukan aritmatika (input bilangan kuadrat) · Mudah Maksud soal: cari Output untuk Input = 81. Cek dulu apakah tabelnya aritmatika.\n1. Inputnya 16, 25, 49: semuanya bilangan kuadrat (4 × 4, 5 × 5, 7 × 7). Ini tanda yang dipakai akarnya.\n2. Output = akar input × 3: 4 × 3 = 12, 5 × 3 = 15, 7 × 3 = 21 ✓\n3. Input 81 = 9 × 9, jadi output = 9 × 3 = 27. ✗ Pengecoh 9 = akar 81 saja, lupa dikali 3. 243 = 81 × 3, input langsung dikali tanpa diakar. ✓ Jawaban: D (27) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-008",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 7\n6 | 27\n9 | 42\n15 | 72\nSelisih antara suku ke-40 dan suku ke-31 adalah ...",
+      "pilihan": {
+        "A": "40",
+        "B": "45",
+        "C": "47",
+        "D": "49",
+        "E": "50"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 8 · Aritmatika, selisih dua suku · Mudah Maksud soal: cari selisih nilai suku ke-40 dan suku ke-31, tanpa harus mencari nilai keduanya.\n1. Cari beda dari dua baris: 𝑏 = ⁽²⁷ − ⁷⁾/⁽⁶ − ²⁾ = ²⁰/⁴ = 5 Cek pasangan lain: (42 − 27) per (9 − 6) = 15 per 3 = 5 ✓. Bedanya tetap, jadi aritmatika.\n2. Selisih dua suku cukup dihitung dari selisih urutan × beda. Nilai masing-masing tidak perlu dicari.\n3. Selisih = (40 − 31) × 5 = 9 × 5 = 45. ✗ Pengecoh 40 Selisih urutan dihitung 8, padahal 40 − 31 = 9. 50 Selisih urutan dihitung 10, padahal 9. ✓ Jawaban: B (45)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-009",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III | Kolom IV\n12 | 7 | 9 | 28\n15 | 4 | 11 | 30\n14 | 8 | 5 | S\nNilai S pada tabel tersebut adalah ...",
+      "pilihan": {
+        "A": "17",
+        "B": "21",
+        "C": "23",
+        "D": "25",
+        "E": "27"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 9 · Matriks 4 kolom · Mudah Maksud soal: cari S di baris 3. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Kolom IV paling besar dan angkanya tidak jauh dari jumlah tiga kolom lainnya. Coba jumlahkan: 12 + 7 + 9 = 28 ✓\n2. Cek baris 2: 15 + 4 + 11 = 30 ✓. Polanya: Kolom IV = Kolom I + Kolom II + Kolom III.\n3. Baris 3: S = 14 + 8 + 5 = 27. ✗ Pengecoh 17 = 14 + 8 − 5, Kolom III dikurangkan. ✓ Jawaban: E (27) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-010",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nU | V\n4 | 13\n9 | 33\nK | 57\n20 | 77\nNilai K yang tepat adalah ...",
+      "pilihan": {
+        "A": "15",
+        "B": "17",
+        "C": "19",
+        "D": "21",
+        "E": "25"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 10 · Aritmatika, cari urutan · Sedang Maksud soal: yang dicari U-nya (K), V-nya sudah diketahui (57).\n1. Cari beda dari dua baris: 𝑏 = ⁽³³ − ¹³⁾/⁽⁹ − ⁴⁾ = ²⁰/⁵ = 4 Cek pasangan lain: (77 − 33) per (20 − 9) = 44 per 11 = 4 ✓. Bedanya tetap, jadi aritmatika.\n2. Nilai 57 paling dekat dengan 77 (U = 20). Selisih nilainya 57 − 77 = −20. Negatif, jadi urutannya mundur.\n3. Bagi selisih nilai dengan beda, lalu tambahkan ke 20: 𝐾 = 20 + −²⁰ 4 = 20 − 5 = 15 ✗ Pengecoh 25 Arah lompatnya terbalik. ✓ Jawaban: A (15)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-011",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n3 | 7\n5 | 23\n6 | 34\n8 | 62\n11 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "104",
+        "B": "119",
+        "C": "121",
+        "D": "122",
+        "E": "125 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 5 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 11 · Bukan aritmatika (dekat kuadrat) · Sedang Maksud soal: cari Y untuk X = 11. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama, jadi bukan aritmatika.\n2. Nilainya dekat bilangan kuadrat: 7 dekat 9 (3 × 3), 23 dekat 25 (5 × 5). Selisihnya selalu 2. Polanya: Y = X × X − 2.\n3. X = 11: 11 × 11 − 2 = 121 − 2 = 119. Deret Tabel (Campuran) #1 ✗ Pengecoh 104 = tabel dipaksa aritmatika (62 + 3 × 14). 121 = 11 × 11 saja, lupa dikurangi 2. ✓ Jawaban: B (119)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-012",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3\n6 | 5 | 31\n4 | 7 | 9\n7 | 9 | P\nNilai P yang tepat adalah ...",
+      "pilihan": {
+        "A": "40",
+        "B": "42",
+        "C": "44",
+        "D": "49",
+        "E": "58"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 12 · Matriks 3 kolom · Mudah Maksud soal: cari P di baris 3. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Kolom 3 dekat dengan Kolom 1 dikuadratkan: 6 × 6 = 36, ternyata 31. Kurangnya 5, sama dengan Kolom 2.\n2. Cek baris 2: 4 × 4 = 16, dikurangi 7 = 9 ✓\n3. Polanya: Kolom 3 = Kolom 1 × Kolom 1 − Kolom 2. Baris 3: P = 7 × 7 − 9 = 49 − 9 = 40. ✗ Pengecoh 58 = 49 + 9, Kolom 2 ditambahkan, padahal dikurangi. 49 = 7 × 7 saja, lupa dikurangi Kolom 2. ✓ Jawaban: A (40)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-013",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nP | Q\n2 | 11\n5 | 29\n10 | ?\n12 | 71\n17 | 101\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "53",
+        "B": "57",
+        "C": "59",
+        "D": "61",
+        "E": "65"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 13 · Aritmatika, nilai di tengah tabel · Mudah Maksud soal: nilai yang hilang ada di tengah tabel, yaitu P = 10.\n1. Cari beda dari dua baris: 𝑏 = ⁽²⁹ − ¹¹⁾/⁽⁵ − ²⁾ = ¹⁸/³ = 6 Cek pasangan lain: (71 − 29) per (12 − 5) = 42 per 7 = 6 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan P = 10 adalah P = 12 (nilai 71). Selisih P-nya 10 − 12 = −2 (mundur). Deret Tabel (Campuran) #1\n3. ? = 71 − (2 × 6) = 71 − 12 = 59. ✗ Pengecoh 65 Selisih P dihitung 1, padahal 2. 53 Selisih P dihitung 3, padahal 2. ✓ Jawaban: C (59)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-014",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III\n5 | 6 | 26\n7 | 3 | 17\n8 | Q | 36\nNilai Q yang tepat adalah ...",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 14 · Matriks 3 kolom, cari Kolom II · Sedang Maksud soal: cari Q di baris 3. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Baris 1: 5 × 6 = 30, Kolom III 26. Kurangnya 4. Baris 2: 7 × 3 = 21, Kolom III 17, kurangnya juga 4 ✓\n2. Polanya: Kolom III = Kolom I × Kolom II − 4.\n3. Baris 3: 8 × Q − 4 = 36. Pindahkan −4 menjadi +4: 8 × Q = 40, jadi Q = 40 per 8 = 5. ✗ Pengecoh 4 = 32 per 8, −4 dipindah menjadi −4 lagi (36 − 4), padahal menjadi +4. ✓ Jawaban: E (5)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-015",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B\n2 | 8\n3 | 15\n5 | 35\n7 | 63\n9 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "90",
+        "B": "91",
+        "C": "96",
+        "D": "99",
+        "E": "102"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 15 · Bukan aritmatika, n × (n + 2) · Sedang Maksud soal: cari Kolom B untuk Kolom A = 9. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama, jadi bukan aritmatika.\n2. Bagi Kolom B dengan Kolom A: 8 per 2 = 4, 15 per 3 = 5, 35 per 5 = 7. Hasilnya selalu Kolom A + 2. Polanya: B = A × (A + 2).\n3. A = 9: 9 × 11 = 99. Deret Tabel (Campuran) #1 ✗ Pengecoh 91 = tabel dipaksa aritmatika (63 + 2 × 14). 90 = 9 × 10, dianggap ditambah 1, padahal ditambah 2. ✓ Jawaban: D (99)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-016",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n2 | 9\n5 | 21\n9 | 37\n14 | 57\n30 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "117",
+        "B": "119",
+        "C": "121",
+        "D": "123",
+        "E": "125 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 6 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 16 · Aritmatika, cari nilai jauh · Mudah Maksud soal: cari nilai X = 30 (?).\n1. Cari beda dari dua baris: 𝑏 = ⁽²¹ − ⁹⁾/⁽⁵ − ²⁾ = ¹²/³ = 4 Cek pasangan lain: (37 − 21) per (9 − 5) = 16 per 4 = 4 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan X = 30 adalah X = 14 (nilai 57). Selisih X-nya 30 − 14 = 16.\n3. ? = 57 + (16 × 4) = 57 + 64 = 121. ✗ Pengecoh 117 Selisih X dihitung 15, padahal 16. 125 Selisih X dihitung 17, padahal 16. ✓ Jawaban: C (121) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-017",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan kedua tabel berikut! Tabel 1\nKolom I | Kolom II\n3 | 6\n5 | 20\nTabel 2\nKolom I | Kolom II\n4 | 12\nV | 42\nBerdasarkan pola pada kedua tabel, nilai V adalah ...",
+      "pilihan": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 17 · Dua tabel, pola sama · Sedang Maksud soal: kedua tabel memakai pola yang sama. Cari polanya dari baris yang lengkap, lalu cari V.\n1. Kolom II naik jauh lebih cepat dari Kolom I, jadi kemungkinan ada kuadrat. 3 × 3 = 9, ternyata 6: kurangnya 3, sama dengan Kolom I.\n2. Cek: 5 × 5 − 5 = 20 ✓ dan 4 × 4 − 4 = 12 ✓. Polanya: Kolom II = Kolom I × Kolom I − Kolom I.\n3. V × V − V = 42. Coba dari pilihan: 7 × 7 − 7 = 49 − 7 = 42 ✓. Jadi V = 7. ✗ Pengecoh 6 Karena 6 × 6 − 6 = 30, kurang dari 42. 8 Karena 8 × 8 − 8 = 56, terlalu besar. ✓ Jawaban: C (7)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-018",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n9 | 5\n36 | 8\n64 | 10\n100 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "10",
+        "B": "12",
+        "C": "13",
+        "D": "14",
+        "E": "102"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 18 · Bukan aritmatika (input bilangan kuadrat) · Mudah Maksud soal: cari Y untuk X = 100. Cek dulu apakah tabelnya aritmatika.\n1. X-nya 9, 36, 64: semuanya bilangan kuadrat (3 × 3, 6 × 6, 8 × 8). Ini tanda yang dipakai akarnya.\n2. Y = akar X + 2: 3 + 2 = 5, 6 + 2 = 8, 8 + 2 = 10 ✓\n3. X = 100 = 10 × 10, jadi Y = 10 + 2 = 12. Deret Tabel (Campuran) #1 ✗ Pengecoh 10 = akar 100 saja, lupa ditambah 2. 102 = 100 + 2, X tidak diakar dulu. ✓ Jawaban: B (12)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-019",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 48\n5 | 39\n9 | 27\n14 | 12\n20 | R\nNilai R yang tepat adalah ...",
+      "pilihan": {
+        "A": "−9",
+        "B": "−8",
+        "C": "−7",
+        "D": "−6",
+        "E": "−3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 19 · Aritmatika turun · Sedang Maksud soal: cari nilai suku ke-20 (R).\n1. Cari beda dari dua baris: Nilainya makin kecil, jadi bedanya negatif. 𝑏 = ⁽³⁹ − ⁴⁸⁾/⁽⁵ − ²⁾ = ⁽−⁹⁾/³ = −3 Cek pasangan lain: (27 − 39) per (9 − 5) = −12 per 4 = −3 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan suku ke-20 adalah suku ke-14 (nilai 12). Selisih urutannya 20 − 14 = 6.\n3. R = 12 − (6 × 3) = 12 − 18 = −6. ✗ Pengecoh −3 Selisih urutan dihitung 5, padahal 6. −9 Selisih urutan dihitung 7, padahal 6. ✓ Jawaban: D (−6)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-020",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B | Kolom C | Kolom D\n6 | 4 | 5 | 19\n7 | Q | 9 | 26\n3 | 8 | 2 | 22\nNilai Q yang tepat adalah ...",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 20 · Matriks 4 kolom, cari Kolom B · Sedang Maksud soal: cari Q di baris 2. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Pola dicari dari baris yang lengkap (baris 1 dan 3). Baris 1: 6 × 4 = 24, sedangkan D = 19. Kurangnya 5, sama dengan Kolom C.\n2. Cek baris 3: 3 × 8 = 24, dikurangi 2 = 22 ✓. Polanya: D = A × B − C. Deret Tabel (Campuran) #1\n3. Baris 2: 7 × Q − 9 = 26. Pindahkan −9 menjadi +9: 7 × Q = 35, jadi Q = 35 per 7 = 5. ✓ Jawaban: E (5)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-021",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n5 | 26\n9 | 46\n14 | 71\n18 | 91\nNilai 116 merupakan suku ke- ...",
+      "pilihan": {
+        "A": "13",
+        "B": "19",
+        "C": "21",
+        "D": "23",
+        "E": "25 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 7 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 21 · Aritmatika, cari urutan · Mudah Maksud soal: nilai 116 tidak ada di tabel. Kita cari dia suku keberapa.\n1. Cari beda dari dua baris: 𝑏 = ⁽⁴⁶ − ²⁶⁾/⁽⁹ − ⁵⁾ = ²⁰/⁴ = 5 Cek pasangan lain: (71 − 46) per (14 − 9) = 25 per 5 = 5 ✓. Bedanya tetap, jadi aritmatika.\n2. Nilai 116 paling dekat dengan 91 (suku ke-18). Selisih nilainya 116 − 91 = 25.\n3. Bagi selisih nilai dengan beda, lalu tambahkan ke 18: 𝑛 = 18 + ²⁵ 5 = 18 + 5 = 23 ✗ Pengecoh 13 Arah lompatnya terbalik. ✓ Jawaban: D (23)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-022",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n1 | 3\n2 | 10\n3 | 29\n4 | 66\n6 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "38",
+        "B": "213",
+        "C": "216",
+        "D": "218",
+        "E": "223"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 22 · Bukan aritmatika (dekat kubik) · Sedang Maksud soal: cari nilai suku ke-6. Cek dulu apakah tabelnya aritmatika.\n1. Selisih nilainya 7, 19, 37, naik terus. Jadi bukan aritmatika. Deret Tabel (Campuran) #1\n2. Nilainya selalu lebih 2 dari bilangan kubik: 3 = 1 + 2, 10 = 8 + 2, 29 = 27 + 2, 66 = 64 + 2. Polanya: Nilai = n × n × n + 2.\n3. Suku ke-6: 6 × 6 × 6 = 216, ditambah 2 = 218. ✗ Pengecoh 216 = 6 × 6 × 6 saja, lupa ditambah 2. 38 = 6 × 6 + 2, dikuadratkan, padahal dikubikkan. ✓ Jawaban: D (218)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-023",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III\n2 | 3 | 25\n1 | 5 | 36\n3 | 4 | X\nNilai X pada tabel tersebut adalah ...",
+      "pilihan": {
+        "A": "12",
+        "B": "25",
+        "C": "45",
+        "D": "47",
+        "E": "49"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 23 · Matriks 3 kolom · Mudah Maksud soal: cari X di baris 3. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. 25 dan 36 adalah bilangan kuadrat (5 × 5 dan 6 × 6). Angka 5 dan 6 didapat dari Kolom I + Kolom II: 2 + 3 = 5, 1 + 5 = 6 ✓\n2. Polanya: Kolom III = (Kolom I + Kolom II) × (Kolom I + Kolom II).\n3. Baris 3: 3 + 4 = 7, jadi X = 7 × 7 = 49. ✗ Pengecoh 25 = 3 × 3 + 4 × 4, dikuadratkan satu per satu, bukan jumlahnya. 12 = 3 × 4 saja. ✓ Jawaban: E (49) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-024",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nInput | Output\n1 | 4\n4 | 16\n7 | 28\n11 | 44\nSelisih output untuk input 50 dan input 36 adalah ...",
+      "pilihan": {
+        "A": "50",
+        "B": "52",
+        "C": "54",
+        "D": "56",
+        "E": "60"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 24 · Aritmatika, selisih dua nilai · Sedang Maksud soal: cari selisih output saat input 50 dan input 36, tanpa harus mencari nilai keduanya.\n1. Cari beda dari dua baris: 𝑏 = ⁽¹⁶ − ⁴⁾/⁽⁴ − ¹⁾ = ¹²/³ = 4 Cek pasangan lain: (28 − 16) per (7 − 4) = 12 per 3 = 4 ✓. Bedanya tetap, jadi aritmatika.\n2. Selisih dua suku cukup dihitung dari selisih Input × beda. Nilai masing-masing tidak perlu dicari.\n3. Selisih = (50 − 36) × 4 = 14 × 4 = 56. ✗ Pengecoh 52 Selisih Input dihitung 13, padahal 50 − 36 = 14. 60 Selisih Input dihitung 15, padahal 14. ✓ Jawaban: D (56)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-025",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B | Kolom C\n5 | 4 | 13\n6 | K | 20\n3 | 8 | 19\nNilai K yang tepat adalah ...",
+      "pilihan": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "14"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 25 · Matriks 3 kolom, cari Kolom II · Mudah Maksud soal: cari K di baris 2. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Baris 1: 5 + 4 = 9, masih kurang 4 dari 13. Kurangnya sama dengan B, jadi B dihitung dua kali: 5 + 2 × 4 = 13 ✓\n2. Cek baris 3: 3 + 2 × 8 = 19 ✓. Polanya: C = A + 2 × B.\n3. Baris 2: 6 + 2 × K = 20, jadi 2 × K = 14 dan K = 7. ✗ Pengecoh 14 = 20 − 6, belum dibagi 2. ✓ Jawaban: A (7) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-026",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nP | Q\n2 | 9\n4 | 21\n7 | 54\n10 | S\nNilai S yang tepat adalah ...",
+      "pilihan": {
+        "A": "87",
+        "B": "99",
+        "C": "100",
+        "D": "102",
+        "E": "105"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 26 · Bukan aritmatika (dekat kuadrat) · Mudah Maksud soal: cari Q untuk P = 10. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama, jadi bukan aritmatika.\n2. Q selalu lebih 5 dari kuadrat P: 9 = 2 × 2 + 5, 21 = 4 × 4 + 5, 54 = 7 × 7 + 5. Polanya: Q = P × P + 5.\n3. P = 10: 10 × 10 + 5 = 100 + 5 = 105. ✗ Pengecoh 87 = tabel dipaksa aritmatika (54 + 3 × 11). 100 = 10 × 10 saja, lupa ditambah 5. ✓ Jawaban: E (105)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-027",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n35 | 184\n40 | 209\n46 | 239\n51 | 264\nNilai suku ke-8 adalah ...",
+      "pilihan": {
+        "A": "44",
+        "B": "49",
+        "C": "51",
+        "D": "53",
+        "E": "54 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 8 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 27 · Aritmatika, ditanya suku di atas tabel · Sedang Maksud soal: nomor di tabel sudah besar (35 sampai 51), tapi yang ditanya suku ke-8, jauh di atasnya. Jadi kita mundur.\n1. Cari beda dari dua baris: 𝑏 = ⁽²⁰⁹ − ¹⁸⁴⁾/⁽⁴⁰ − ³⁵⁾ = ²⁵/⁵ = 5 Cek pasangan lain: (239 − 209) per (46 − 40) = 30 per 6 = 5 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan suku ke-8 adalah suku ke-35 (nilai 184). Selisih urutannya 8 − 35 = −27 (mundur).\n3. Suku ke-8 = 184 − (27 × 5) = 184 − 135 = 49. Deret Tabel (Campuran) #1 ✗ Pengecoh 54 Selisih urutan dihitung 26, padahal 27. 44 Selisih urutan dihitung 28, padahal 27. ✓ Jawaban: B (49)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-028",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B | Kolom C | Kolom D\n12 | 3 | 5 | 20\n18 | 6 | 7 | 21\n14 | 7 | 9 | 18\n20 | 4 | 6 | T\nNilai T yang tepat adalah ...",
+      "pilihan": {
+        "A": "24",
+        "B": "30",
+        "C": "32",
+        "D": "34",
+        "E": "120"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 28 · Matriks 4 kolom · Sedang Maksud soal: cari T di baris 4. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. A selalu habis dibagi B (12 per 3 = 4, 18 per 6 = 3). Hasil bagi itu dikali C: 4 × 5 = 20 ✓\n2. Cek baris 2: 18 per 6 × 7 = 21 ✓ dan baris 3: 14 per 7 × 9 = 18 ✓. Polanya: D = A per B × C.\n3. Baris 4: 20 per 4 = 5, lalu T = 5 × 6 = 30. ✗ Pengecoh 24 = 20 + 4, hanya dijumlah. 120 = 20 × 6, Kolom B tidak dipakai. ✓ Jawaban: B (30)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-029",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 12\n4 | 20\n6 | 42\n8 | 72\n10 | F\nNilai F yang tepat adalah ...",
+      "pilihan": {
+        "A": "100",
+        "B": "102",
+        "C": "104",
+        "D": "107",
+        "E": "110"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 29 · Bukan aritmatika, n × (n + 1) · Sedang Maksud soal: cari nilai suku ke-10. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama, jadi bukan aritmatika.\n2. Bagi nilai dengan nomor sukunya: 12 per 3 = 4, 20 per 4 = 5, 42 per 6 = 7. Hasilnya selalu nomor + 1. Polanya: Nilai = n × (n + 1).\n3. Suku ke-10: 10 × 11 = 110. Deret Tabel (Campuran) #1 ✗ Pengecoh 102 = tabel dipaksa aritmatika (72 + 2 × 15). 100 = 10 × 10, lupa ditambah 1 pada pengalinya. ✓ Jawaban: E (110)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-030",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 8\n8 | J\n12 | 44\n17 | 64\n21 | 80\nNilai J yang tepat adalah ...",
+      "pilihan": {
+        "A": "24",
+        "B": "28",
+        "C": "30",
+        "D": "32",
+        "E": "34"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 30 · Aritmatika, nilai di tengah tabel · Mudah Maksud soal: nilai yang hilang ada di tengah tabel, yaitu suku ke-8.\n1. Cari beda dari dua baris: 𝑏 = ⁽⁸⁰ − ⁶⁴⁾/⁽²¹ − ¹⁷⁾ = ¹⁶/⁴ = 4 Cek pasangan lain: (44 − 8) per (12 − 3) = 36 per 9 = 4 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan suku ke-8 adalah suku ke-12 (nilai 44). Selisih urutannya 8 − 12 = −4 (mundur).\n3. J = 44 − (4 × 4) = 44 − 16 = 28. ✗ Pengecoh 32 Selisih urutan dihitung 3, padahal 4. 24 Selisih urutan dihitung 5, padahal 4. ✓ Jawaban: B (28)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-031",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nP | Q | R\n9 | 4 | 20\n7 | 2 | 10\n8 | 3 | ?\nNilai ? yang tepat adalah ...",
+      "pilihan": {
+        "A": "11",
+        "B": "13",
+        "C": "15",
+        "D": "17",
+        "E": "24"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 31 · Matriks 3 kolom · Sedang Maksud soal: cari ? di baris 3. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. R tidak cocok dengan P × Q (9 × 4 = 36, terlalu besar). Coba selisihnya: 9 − 4 = 5, dan 20 = 5 × 4, yaitu 5 × Q.\n2. Cek baris 2: 7 − 2 = 5, lalu 5 × 2 = 10 ✓ Deret Tabel (Campuran) #1\n3. Polanya: R = (P − Q) × Q. Baris 3: ? = (8 − 3) × 3 = 5 × 3 = 15. ✗ Pengecoh 24 = 8 × 3, langsung dikalikan tanpa mencari pola. 11 = 8 + 3, hanya dijumlah. ✓ Jawaban: C (15)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-032",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nInput | Output\n2 | 7\n3 | 11\n5 | 35\n7 | 131\n8 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "67",
+        "B": "249",
+        "C": "254",
+        "D": "256",
+        "E": "259"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 32 · Bukan aritmatika (dekat pangkat 2) · Sedang Maksud soal: cari Output untuk Input = 8. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama, jadi bukan aritmatika. Selisihnya dengan kuadrat juga tidak tetap (11 − 9 = 2, 35 − 25 = 10), jadi bukan kuadrat.\n2. Cocokkan dengan pangkat 2 (lihat tabel di materi): 4 + 3 = 7, 8 + 3 = 11, 32 + 3 = 35, 128 + 3 = 131. Polanya: Output = 2 pangkat Input + 3.\n3. Input 8: 2 pangkat 8 = 256, ditambah 3 = 259. ✗ Pengecoh 256 = 2 pangkat 8 saja, lupa ditambah 3. 67 = 8 × 8 + 3, dianggap kuadrat. ✓ Jawaban: E (259) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-033",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B\n3 | 17\n8 | 52\n12 | 80\nZ | 129\nNilai Z yang tepat adalah ...",
+      "pilihan": {
+        "A": "5",
+        "B": "19",
+        "C": "21",
+        "D": "23",
+        "E": "25 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 9 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 33 · Aritmatika, cari urutan · Sedang Maksud soal: yang dicari Kolom A-nya (Z), Kolom B-nya sudah diketahui (129).\n1. Cari beda dari dua baris: 𝑏 = ⁽⁵² − ¹⁷⁾/⁽⁸ − ³⁾ = ³⁵/⁵ = 7 Cek pasangan lain: (80 − 52) per (12 − 8) = 28 per 4 = 7 ✓. Bedanya tetap, jadi aritmatika.\n2. Nilai 129 paling dekat dengan 80 (Kolom A = 12). Selisih nilainya 129 − 80 = 49.\n3. Bagi selisih nilai dengan beda, lalu tambahkan ke 12: 𝑍 = 12 + ⁴⁹ 7 = 12 + 7 = 19 ✗ Pengecoh 5 Arah lompatnya terbalik. ✓ Jawaban: B (19)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-034",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III | Kolom IV\n6 | 4 | 3 | 8\n9 | 4 | 6 | 6\n10 | 3 | 5 | 6\n8 | 6 | 4 | U\nNilai U pada tabel tersebut adalah ...",
+      "pilihan": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "15",
+        "E": "48"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 34 · Matriks 4 kolom · Mudah Maksud soal: cari U di baris 4. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Kolom IV kecil, jadi kemungkinan ada pembagian. Baris 1: 6 × 4 = 24, lalu 24 per 3 (Kolom III) = 8 ✓\n2. Cek baris 2: 36 per 6 = 6 ✓ dan baris 3: 30 per 5 = 6 ✓. Polanya: Kolom IV = Kolom I × Kolom II per Kolom III.\n3. Baris 4: 8 × 6 = 48, lalu U = 48 per 4 = 12. ✗ Pengecoh 48 = 8 × 6, lupa dibagi Kolom III. ✓ Jawaban: A (12) Deret Tabel (Campuran) #1",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-035",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n4 | 10\n6 | 21\n8 | 36\n12 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "78",
+        "B": "81",
+        "C": "84",
+        "D": "87",
+        "E": "156"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 35 · Bukan aritmatika, n × (n + 1) per 2 · Sedang Maksud soal: cari nilai suku ke-12. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama (11 per 2, lalu 15 per 2), jadi bukan aritmatika.\n2. Kalikan dua kali nilainya: 20 = 4 × 5, 42 = 6 × 7, 72 = 8 × 9. Jadi nilainya n × (n + 1) per 2.\n3. Suku ke-12: 12 × 13 = 156, lalu 156 per 2 = 78. ✗ Pengecoh 156 = 12 × 13, lupa dibagi 2. ✓ Jawaban: A (78)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-036",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n3 | 90\n7 | 70\n12 | 45\n18 | 15\nSelisih antara suku ke-41 dan suku ke-25 adalah ...",
+      "pilihan": {
+        "A": "75",
+        "B": "78",
+        "C": "80",
+        "D": "82",
+        "E": "85"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 36 · Aritmatika turun, selisih dua suku · Sedang Maksud soal: cari selisih nilai suku ke-41 dan suku ke-25, tanpa harus mencari nilai keduanya.\n1. Cari beda dari dua baris: Nilainya makin kecil, jadi bedanya negatif. 𝑏 = ⁽⁷⁰ − ⁹⁰⁾/⁽⁷ − ³⁾ = ⁽−²⁰⁾/⁴ = −5 Cek pasangan lain: (45 − 70) per (12 − 7) = −25 per 5 = −5 ✓. Bedanya tetap, jadi aritmatika.\n2. Selisih dua suku cukup dihitung dari selisih urutan × beda. Nilai masing-masing tidak perlu dicari.\n3. Selisih = (41 − 25) × 5 = 16 × 5 = 80. Deret Tabel (Campuran) #1 ✗ Pengecoh 75 Selisih urutan dihitung 15, padahal 41 − 25 = 16. 85 Selisih urutan dihitung 17, padahal 16. ✓ Jawaban: C (80)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-037",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3\nA | 5 | 41\n4 | 7 | 23\n5 | 3 | 28\nNilai A yang tepat adalah ...",
+      "pilihan": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "36"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 37 · Matriks 3 kolom, cari Kolom I · Sedang Maksud soal: cari A di baris 1. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Pola dicari dari baris 2 dan 3. Baris 2: 4 × 4 = 16, ditambah 7 (Kolom 2) = 23 ✓. Baris 3: 5 × 5 = 25, ditambah 3 = 28 ✓\n2. Polanya: Kolom 3 = Kolom 1 × Kolom 1 + Kolom 2.\n3. Baris 1: A × A + 5 = 41, jadi A × A = 36. Bilangan yang dikali dirinya sendiri jadi 36 adalah 6. ✗ Pengecoh 36 = A × A, belum dicari bilangan asalnya. 7 Karena 7 × 7 = 49, terlalu besar. ✓ Jawaban: A (6)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-038",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nInput | Output\n3 | 4\n6 | 31\nI | 59\n9 | 76\nNilai I yang tepat adalah ...",
+      "pilihan": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "64"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 38 · Bukan aritmatika, cari input · Sedang Maksud soal: yang dicari Input-nya (I), Output-nya sudah diketahui (59). Cek dulu apakah tabelnya aritmatika.\n1. Beda dari baris yang lengkap tidak sama (27 per 3 = 9, lalu 45 per 3 = 15), jadi bukan aritmatika.\n2. Output selalu kurang 5 dari kuadrat input: 4 = 3 × 3 − 5, 31 = 6 × 6 − 5, 76 = 9 × 9 − 5. Polanya: Output = Input × Input − 5. Deret Tabel (Campuran) #1\n3. I × I − 5 = 59, jadi I × I = 64. Bilangan yang dikali dirinya sendiri jadi 64 adalah 8. ✗ Pengecoh 64 = I × I, belum dicari bilangan asalnya. ✓ Jawaban: C (8)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-039",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan kedua tabel berikut! Tabel 1\nX | Y\n2 | 5\n6 | 37\nTabel 2\nX | Y\n3 | 10\n9 | W\nBerdasarkan pola pada kedua tabel, nilai W adalah ...",
+      "pilihan": {
+        "A": "19",
+        "B": "76",
+        "C": "79",
+        "D": "81",
+        "E": "82 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 10 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 39 · Dua tabel, pola sama · Mudah Maksud soal: kedua tabel memakai pola yang sama. Cari polanya dari baris yang lengkap, lalu cari W.\n1. Y selalu lebih 1 dari bilangan kuadrat: 5 = 2 × 2 + 1, 37 = 6 × 6 + 1.\n2. Cek tabel kedua: 3 × 3 + 1 = 10 ✓. Polanya: Y = X × X + 1.\n3. W = 9 × 9 + 1 = 81 + 1 = 82. ✗ Pengecoh 81 = 9 × 9 saja, lupa ditambah 1. 19 = 9 + 10, dianggap naik seperti tabel kedua. ✓ Jawaban: E (82)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-040",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nInput | Output\n4 | 10\n9 | 25\n13 | 37\n20 | 58\n45 | H\nNilai H yang tepat adalah ...",
+      "pilihan": {
+        "A": "129",
+        "B": "130",
+        "C": "131",
+        "D": "133",
+        "E": "136"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 40 · Aritmatika, cari nilai jauh · Sedang Maksud soal: cari nilai Input = 45 (H).\n1. Cari beda dari dua baris: 𝑏 = ⁽²⁵ − ¹⁰⁾/⁽⁹ − ⁴⁾ = ¹⁵/⁵ = 3 Deret Tabel (Campuran) #1 Cek pasangan lain: (37 − 25) per (13 − 9) = 12 per 4 = 3 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan Input = 45 adalah Input = 20 (nilai 58). Selisih inputnya 45 − 20 = 25.\n3. H = 58 + (25 × 3) = 58 + 75 = 133. ✗ Pengecoh 130 Selisih Input dihitung 24, padahal 25. 136 Selisih Input dihitung 26, padahal 25. ✓ Jawaban: D (133)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-041",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n2 | 5\n3 | 24\n4 | 61\n5 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "22",
+        "B": "119",
+        "C": "122",
+        "D": "125",
+        "E": "128"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 41 · Bukan aritmatika (dekat kubik) · Sedang Maksud soal: cari Y untuk X = 5. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama (19, lalu 37), jadi bukan aritmatika.\n2. Y selalu kurang 3 dari bilangan kubik: 5 = 8 − 3, 24 = 27 − 3, 61 = 64 − 3. Polanya: Y = X × X × X − 3.\n3. X = 5: 5 × 5 × 5 = 125, dikurangi 3 = 122. ✗ Pengecoh 125 = 5 × 5 × 5 saja, lupa dikurangi 3. 22 = 5 × 5 − 3, dikuadratkan, padahal dikubikkan. ✓ Jawaban: C (122)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-042",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3\n7 | 3 | 18\n5 | 6 | 24\n9 | 4 | Z\nNilai Z yang tepat adalah ...",
+      "pilihan": {
+        "A": "27",
+        "B": "30",
+        "C": "32",
+        "D": "34",
+        "E": "36"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 42 · Matriks 3 kolom · Sedang Maksud soal: cari Z di baris 3. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Kolom 3 sedikit lebih kecil dari Kolom 1 × Kolom 2: 7 × 3 = 21, ternyata 18. Kurangnya 3, sama dengan Kolom 2. Deret Tabel (Campuran) #1\n2. Cek baris 2: 5 × 6 = 30, dikurangi 6 = 24 ✓\n3. Polanya: Kolom 3 = Kolom 1 × Kolom 2 − Kolom 2. Baris 3: Z = 9 × 4 − 4 = 36 − 4 = 32. ✗ Pengecoh 27 = 36 − 9, yang dikurangkan Kolom 1, bukan Kolom 2. 36 = 9 × 4 saja, lupa dikurangi. ✓ Jawaban: C (32)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-043",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n4 | 61\n7 | 40\n10 | 19\n15 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "−23",
+        "B": "−16",
+        "C": "−14",
+        "D": "−12",
+        "E": "−9"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 43 · Aritmatika turun · Sedang Maksud soal: cari nilai X = 15 (?).\n1. Cari beda dari dua baris: Nilainya makin kecil, jadi bedanya negatif. 𝑏 = ⁽⁴⁰ − ⁶¹⁾/⁽⁷ − ⁴⁾ = ⁽−²¹⁾/³ = −7 Cek pasangan lain: (19 − 40) per (10 − 7) = −21 per 3 = −7 ✓. Bedanya tetap, jadi aritmatika.\n2. Baris terdekat dengan X = 15 adalah X = 10 (nilai 19). Selisih X-nya 15 − 10 = 5.\n3. ? = 19 − (5 × 7) = 19 − 35 = −16. ✗ Pengecoh −9 Selisih X dihitung 4, padahal 5. −23 Selisih X dihitung 6, padahal 5. ✓ Jawaban: B (−16)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-044",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom I | Kolom II | Kolom III\n4 | 6 | 28\nN | 3 | 36\n7 | 2 | 21\nNilai N yang tepat adalah ...",
+      "pilihan": {
+        "A": "6",
+        "B": "7",
+        "C": "8",
+        "D": "9",
+        "E": "12"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 44 · Matriks 3 kolom, cari Kolom I · Sedang Maksud soal: cari N di baris 2. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Baris 1: 4 × 6 = 24, ternyata 28 (lebih 4 = Kolom I). Artinya Kolom I dikali (Kolom II + 1): 4 × 7 = 28 ✓ Deret Tabel (Campuran) #1\n2. Cek baris 3: 7 × (2 + 1) = 21 ✓. Polanya: Kolom III = Kolom I × (Kolom II + 1).\n3. Baris 2: N × (3 + 1) = 36, jadi N × 4 = 36 dan N = 9. ✗ Pengecoh 12 = 36 per 3, lupa Kolom II ditambah 1. ✓ Jawaban: D (9)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-045",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nX | Y\n2 | 10\n4 | 28\n5 | 40\n8 | G\nNilai G yang tepat adalah ...",
+      "pilihan": {
+        "A": "76",
+        "B": "80",
+        "C": "82",
+        "D": "85",
+        "E": "88 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 11 Deret Tabel (Campuran) #1"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 45 · Bukan aritmatika, n × (n + 3) · Sedang Maksud soal: cari Y untuk X = 8. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama (18 per 2 = 9, lalu 12 per 1 = 12), jadi bukan aritmatika.\n2. Bagi Y dengan X: 10 per 2 = 5, 28 per 4 = 7, 40 per 5 = 8. Hasilnya selalu X + 3. Polanya: Y = X × (X + 3).\n3. X = 8: 8 × 11 = 88. ✗ Pengecoh 76 = tabel dipaksa aritmatika (40 + 3 × 12). 80 = 8 × 10, dianggap ditambah 2. ✓ Jawaban: E (88)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-046",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3 | Kolom 4\n2 | 3 | 4 | 20\n5 | 1 | 3 | 18\n6 | 2 | 3 | 24\n4 | M | 2 | 14\nNilai M yang tepat adalah ...",
+      "pilihan": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5",
+        "E": "10"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 46 · Matriks 4 kolom, cari Kolom II · Sedang Maksud soal: cari M di baris 4. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Baris 1: 2 + 3 = 5, dan 5 × 4 (Kolom 3) = 20 ✓. Baris 2: (5 + 1) × 3 = 18 ✓. Baris 3: (6 + 2) × 3 = 24 ✓\n2. Polanya: Kolom 4 = (Kolom 1 + Kolom 2) × Kolom 3. Deret Tabel (Campuran) #1\n3. Baris 4: (4 + M) × 2 = 14. Bagi 2 dulu: 4 + M = 7, jadi M = 3. ✗ Pengecoh 10 = 14 − 4, lupa membagi 2 dulu. 5 = 14 per 2 − 2, yang dikurangkan Kolom 3, bukan Kolom 1. ✓ Jawaban: C (3)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-047",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nSuku ke- | Nilai\n2 | 6\n3 | 24\n4 | 60\n6 | ?\nBerdasarkan pola pada tabel, nilai ? adalah ...",
+      "pilihan": {
+        "A": "210",
+        "B": "214",
+        "C": "215",
+        "D": "216",
+        "E": "220"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 47 · Bukan aritmatika, n × n × n − n · Sedang Maksud soal: cari nilai suku ke-6. Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama (18, lalu 36), jadi bukan aritmatika.\n2. Nilainya sedikit di bawah bilangan kubik: 6 = 8 − 2, 24 = 27 − 3, 60 = 64 − 4. Yang dikurangkan sama dengan nomor sukunya. Polanya: Nilai = n × n × n − n.\n3. Suku ke-6: 216 − 6 = 210. ✗ Pengecoh 216 = 6 × 6 × 6 saja, lupa dikurangi 6. 214 = 216 − 2, angka pengurangnya dianggap tetap 2. ✓ Jawaban: A (210)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-048",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom 1 | Kolom 2 | Kolom 3\n6 | 4 | 20\n8 | R | 55\n7 | 2 | 45\nNilai R yang tepat adalah ...",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "9"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 48 · Matriks 3 kolom, cari Kolom II · Sedang Maksud soal: cari R di baris 2. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. Baris 1: 6 × 6 = 36, ternyata 20. Kurangnya 16 = 4 × 4. Jadi yang dikurangkan Kolom 2 dikuadratkan.\n2. Cek baris 3: 7 × 7 − 2 × 2 = 49 − 4 = 45 ✓. Polanya: Kolom 3 = Kolom 1 × Kolom 1 − Kolom 2 × Kolom 2. Deret Tabel (Campuran) #1\n3. Baris 2: 8 × 8 − R × R = 55, jadi R × R = 64 − 55 = 9 dan R = 3. ✗ Pengecoh 9 = R × R, belum dicari bilangan asalnya. ✓ Jawaban: A (3)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-049",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nU | V\n5 | 15\n9 | 45\n11 | 66\nT | 120\nNilai T yang tepat adalah ...",
+      "pilihan": {
+        "A": "13",
+        "B": "15",
+        "C": "16",
+        "D": "17",
+        "E": "19"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 49 · Bukan aritmatika, cari urutan · Sedang Maksud soal: yang dicari U-nya (T), V-nya sudah diketahui (120). Cek dulu apakah tabelnya aritmatika.\n1. Beda dua pasang baris tidak sama, jadi bukan aritmatika.\n2. Dua kali V selalu hasil kali dua bilangan berurutan: 30 = 5 × 6, 90 = 9 × 10, 132 = 11 × 12. Polanya: V = U × (U + 1) per 2.\n3. T × (T + 1) per 2 = 120, jadi T × (T + 1) = 240. Dua bilangan berurutan yang hasil kalinya 240 adalah 15 × 16, jadi T = 15. ✗ Pengecoh 16 Adalah T + 1, bukan T. ✓ Jawaban: B (15)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-DERET-TABEL-01-050",
+      "kategori": "TIU",
+      "subkategori": "Penalaran Numerik - Deret Tabel",
+      "pertanyaan": "Perhatikan tabel berikut!\nKolom A | Kolom B | Kolom C\n4 | 5 | 23\n6 | 2 | 18\n3 | 6 | 24\n7 | 4 | W\nNilai W yang tepat adalah ...",
+      "pilihan": {
+        "A": "26",
+        "B": "28",
+        "C": "29",
+        "D": "30",
+        "E": "32 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 12"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 50 · Matriks 3 kolom · Sedang Maksud soal: cari W di baris 4. Polanya berlaku per baris, jadi dicari dulu dari baris yang lengkap.\n1. A × B tidak cocok (4 × 5 = 20, baris 2: 6 × 2 = 12 malah jauh dari 18). Coba kalikan tiap kolom dengan angka kecil: 2 × 4 = 8 dan 3 × 5 = 15, jumlahnya 23 ✓\n2. Cek baris 2: 12 + 6 = 18 ✓ dan baris 3: 6 + 18 = 24 ✓ Deret Tabel (Campuran) #1\n3. Polanya: C = 2 × A + 3 × B. Baris 4: W = 2 × 7 + 3 × 4 = 14 + 12 = 26. ✗ Pengecoh 29 = 3 × 7 + 2 × 4, pengalinya tertukar. 28 = 7 × 4 saja. ✓ Jawaban: A (26)",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru"
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

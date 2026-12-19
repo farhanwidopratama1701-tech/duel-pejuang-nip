@@ -1,0 +1,1584 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-kecukupan-data-1-50-soal",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Kecukupan Data #1 (50 soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 0,
+    "itemsWithDuplicateCandidates": 0
+  },
+  "duplicateCandidates": {},
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-001",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x dan y bilangan real. Berapakah nilai 3x − 2y? (1) 6x − 4y = 18 (2) 3x + 2y = 15",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (bentuk persamaan) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai bentuk 3x − 2y. Yang dibutuhkan: x dan y masing-masing, atau langsung nilai 3x − 2y. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) 6x − 4y adalah 2 kali dari 3x − 2y. Karena 6x − 4y sudah pasti 18, maka 3x − 2y pasti setengahnya. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 6x − 4y = 2 × (3x − 2y) = 18 3x − 2y = = 9 18 2   → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Tanda di tengahnya berbeda (+ bukan −), jadi tidak bisa diubah menjadi 3x − 2y. Contoh: x = 5, y = 0 → 3x − 2y = 15; x = 1, y = 6 → 3 − 12 = −9. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nAwas jebakan Jangan langsung menggabungkan (1) dan (2) untuk mencari x dan y, lalu memilih C. Periksa dulu apakah salah satu pernyataan sudah cukup sendiri.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-002",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Seorang pedagang menjual sebuah kompor dan mengalami kerugian. Berapa persen kerugian pedagang tersebut? (1) Besar kerugian pedagang Rp40.000,00. (2) Harga jual kompor sama dengan 80% dari harga belinya.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Aritmetika sosial (rugi) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: persen rugi = × 100%. 𝑟𝑢𝑔𝑖 ℎ𝑎𝑟𝑔𝑎 𝑏𝑒𝑙𝑖 Yang ditanya persen, jadi perbandingan rugi terhadap harga beli sudah cukup, tidak perlu nilai rupiah. Langkah 2: Uji pernyataan (1) saja Rugi dalam rupiah diketahui, tetapi harga beli tidak. Contoh: harga beli Rp200.000,00 → × 100% 40.000 200.000 = 20%; harga beli Rp400.000,00 → 10%. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga jual 80% dari harga beli artinya pedagang kehilangan 20% dari harga beli. Yang ditanya persen, datanya juga persen. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Persen rugi = 100% − 80% = 20% → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nCara cepat Persen ditanya + data persen → biasanya cukup. Nominal (rupiah) saja tanpa pembanding → tidak cukup untuk mencari persen.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-003",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Perbandingan banyak kelereng Ali dan Budi adalah 3 : 5. Berapakah banyak kelereng Budi? (1) Jumlah kelereng Ali dan Budi adalah 64 butir. (2) Selisih kelereng Ali dan Budi adalah 16 butir.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Perbandingan • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: banyak kelereng Budi. Tulis Ali = 3k dan Budi = 5k. Yang dibutuhkan: satu nilai nyata untuk menemukan k. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah adalah nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3k + 5k = 64 → 8k = 64 → k = 8 Budi = 5 × 8 = 40 butir → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Selisih juga nilai nyata → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 5k − 3k = 16 → 2k = 16 → k = 8 Budi = 5 × 8 = 40 butir → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Pada soal perbandingan, satu nilai nyata apa pun (jumlah, selisih, atau salah satu bagian) sudah cukup untuk menemukan semua bagian.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-004",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui suatu barisan aritmetika. Berapakah suku ke-8 barisan tersebut? (1) Suku ke-3 barisan tersebut adalah 11. (2) Suku ke-5 barisan tersebut adalah 17 dan suku ke-7 adalah 23.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Barisan aritmetika • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: U8. Rumus: Un = Uk + (n − k) × b. Yang dibutuhkan: satu suku yang diketahui dan beda (b).   Langkah 2: Uji pernyataan (1) saja Hanya U3. Beda tidak diketahui. Contoh: b = 3 → U8 = 11 + 5 × 3 = 26; b = 2 → U8 = 11 + 5 × 2 = 21. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Dua suku diketahui → beda pasti → U8 pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): U7 = U5 + (7 − 5) × b → 23 = 17 + 2b → b = 3 U8 = U7 + (8 − 7) × b = 23 + 3 = 26 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nCara cepat Pada barisan aritmetika, dua suku mana pun sudah cukup untuk menentukan semua suku lainnya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          3,
+          4
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-005",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah keliling sebuah persegi? (1) Luas persegi tersebut 64 cm². (2) Panjang diagonal persegi tersebut 8√2 cm.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Geometri (persegi) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: keliling = 4 × sisi. Yang dibutuhkan: panjang sisi. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Luas persegi = sisi × sisi. Panjang sisi selalu positif, jadi dari luas hanya ada satu sisi. Cukup. Hitungan lengkapnya (agar paham asal angkanya): s × s = 64 → s = 8 cm Keliling = 4 × 8 = 32 cm → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Diagonal persegi = sisi × √2. Diagonal pasti → sisi pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): s × √2 = 8√2 → s = 8 cm → keliling = 32 cm → Pernyataan (2) saja CUKUP ✓   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nAwas jebakan Pada x² = 64 bilangan real, x bisa −8. Tetapi panjang sisi tidak mungkin negatif, jadi sisi pasti 8.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-006",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Rani berangkat ke kantor dengan sepeda motor. Apakah Rani tiba di kantor sebelum pukul 08.00? (1) Rani berangkat pukul 07.10 dan jarak rumah ke kantor 20 km. (2) Kecepatan rata-rata sepeda motor Rani lebih dari 20 km/jam.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (jam tiba) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah tiba sebelum 08.00? Cukup jika pasti Ya atau pasti Tidak. Dari 07.10 sampai 08.00 ada 50 menit. Jadi pertanyaannya sama dengan: apakah perjalanan kurang dari 50 menit? Langkah 2: Uji pernyataan (1) saja Jarak dan jam berangkat diketahui, tetapi kecepatan tidak. Kecepatan 60 km/jam → 20 menit (Ya); 20 km/jam → 60 menit (Tidak). → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya batas kecepatan. Jarak dan jam berangkat tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kecepatan lebih dari 20 km/jam berarti waktu tempuh kurang dari 60 menit. Padahal batas yang ditanya 50 menit. Waktu 55 menit (Tidak) dan 30 menit (Ya) sama-sama mungkin. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nKecepatan | Waktu = 20 jam 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 | Tiba pukul | Sebelum 08.00?\n24 km/jam | 20 jam = 50 menit 24 | 08.00 | Tidak\n40 km/jam | 20 jam = 30 menit 40 | 07.40 | Ya\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Batas \"lebih dari 20 km/jam\" hanya menjamin tiba sebelum 08.10, bukan sebelum 08.00.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-007",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah harga sebuah laptop sebelum dikenai pajak? (1) Pajak yang dikenakan 11% dari harga sebelum pajak. (2) Harga laptop setelah dikenai pajak Rp6.660.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aritmetika sosial (pajak) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: harga sebelum pajak. Rumus: harga setelah pajak = (100% + pajak) × harga sebelum pajak. Langkah 2: Uji pernyataan (1) saja Hanya persen pajak. Tidak ada nilai rupiah sama sekali, sehingga harga bisa berapa saja. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Harga setelah pajak diketahui, tetapi persen pajaknya tidak. Contoh: pajak 11% → Rp6.000.000,00; pajak 20% → Rp5.550.000,00. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Harga setelah pajak (rupiah) dan persen pajak diketahui → harga sebelum pajak pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 111% × harga = 6.660.000 Harga = × 100 = 60.000 × 100 = Rp6.000.000,00 6.660.000 111 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Jangan menghitung 11% dari 6.660.000 lalu menguranginya (hasilnya 5.927.400, salah). Pajak 11% dihitung dari harga sebelum pajak.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-008",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Seorang pedagang menjual sebuah tas. Berapakah harga jual tas tersebut? (1) Harga beli tas Rp150.000,00 dan pedagang memperoleh keuntungan 20% dari harga beli. (2) Harga beli tas Rp150.000,00 dan keuntungan pedagang Rp30.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (untung) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: harga jual. Rumus: harga jual = harga beli + untung. Yang dibutuhkan: harga beli dan besar untung (dalam rupiah atau persen).   Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Harga beli diketahui, persen untung diketahui → untung dalam rupiah pasti → harga jual pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Untung = 20% × 150.000 = × 150.000 = 30.000 20 100 Harga jual = 150.000 + 30.000 = Rp180.000,00 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Harga beli dan untung (rupiah) langsung diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Harga jual = 150.000 + 30.000 = Rp180.000,00 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          4
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-009",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui a dan b bilangan bulat. Apakah a × b bilangan genap? (1) a + b bilangan ganjil. (2) a bilangan genap.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Bilangan (ganjil dan genap) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah a × b genap? Cukup jika pasti Ya atau pasti Tidak. Aturan: hasil kali genap jika minimal satu bilangannya genap. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah dua bilangan ganjil hanya jika satu genap dan satu ganjil. Ada satu yang genap → hasil kalinya pasti genap. Cukup (jawaban: Ya). Hitungan lengkapnya (agar paham asal angkanya):\na | b | a + b | a × b\n2 | 3 | 5 (ganjil) | 6 (genap)\n7 | 4 | 11 (ganjil) | 28 (genap)\n→ Pernyataan (1) saja CUKUP ✓   Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) a genap → a × b pasti genap, berapa pun b. Cukup (jawaban: Ya). Hitungan lengkapnya (agar paham asal angkanya): Contoh: 4 × 3 = 12, 4 × 5 = 20, 6 × 7 = 42. Semuanya genap. → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          4,
+          5
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-010",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x adalah bilangan bulat. Apakah x bilangan ganjil? (1) x² + x adalah bilangan genap. (2) 3x + 1 adalah bilangan genap.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Bilangan (ganjil dan genap) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah x ganjil? Cukup jika jawabannya pasti Ya atau pasti Tidak. Aturan dasar: ganjil × ganjil = ganjil; genap × apa pun = genap; ganjil + 1 = genap. Langkah 2: Uji pernyataan (1) saja x² + x = x × (x + 1), yaitu perkalian dua bilangan berurutan. Salah satunya pasti genap, jadi hasilnya selalu genap untuk x berapa pun.\nx | x² + x | Genap? | x ganjil?\n2 | 4 + 2 = 6 | ✓ | Tidak\n3 | 9 + 3 = 12 | ✓ | Ya\nPernyataan ini selalu benar, sehingga tidak memberi petunjuk apa pun tentang x. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Agar 3x + 1 genap, 3x harus ganjil (karena ganjil + 1 = genap). 3x ganjil hanya jika x ganjil. Jawabannya pasti \"Ya\". Cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | 3x + 1 | Genap?\n4 (genap) | 13 | ✗\n5 (ganjil) | 16 | ✓\n7 (ganjil) | 22 | ✓\nHanya x ganjil yang membuat 3x + 1 genap. → Pernyataan (2) saja CUKUP ✓   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Pernyataan (1) terlihat seperti informasi penting, padahal selalu benar untuk semua bilangan bulat. Pernyataan yang selalu benar tidak pernah membantu menjawab.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-011",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Pak Joko mengendarai mobil dari rumah ke kantor cabang. Berapakah jarak yang ditempuh Pak Joko? (1) Kecepatan rata-rata mobil Pak Joko 50 km/jam. (2) Pak Joko berangkat pukul 07.00 dan sempat beristirahat 30 menit di perjalanan.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: jarak = kecepatan × waktu tempuh. Yang dibutuhkan: kecepatan dan lama perjalanan. Langkah 2: Uji pernyataan (1) saja Hanya kecepatan. Lama perjalanan tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya jam berangkat dan lama istirahat. Jam tiba tidak diketahui, jadi lama perjalanan juga tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kecepatan diketahui, tetapi jam tiba tidak pernah disebut. Lama perjalanan tidak bisa dihitung. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nJam tiba | Lama mengemudi | Jarak\n09.30 | 2,5 jam − 0,5 jam = 2 jam | 100 km\n10.30 | 3,5 jam − 0,5 jam = 3 jam | 150 km\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Informasi istirahat 30 menit membuat soal terasa lengkap, padahal jam tiba tidak ada.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-012",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui p adalah bilangan prima. Apakah p bilangan ganjil? (1) p kurang dari 10. (2) p + 3 juga bilangan prima.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Bilangan (prima) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: apakah p ganjil? Cukup jika pasti Ya atau pasti Tidak. Fakta penting: 2 adalah satu-satunya bilangan prima yang genap. Semua prima lainnya ganjil. Langkah 2: Uji pernyataan (1) saja Prima kurang dari 10: 2, 3, 5, 7. Jika p = 2 → Tidak; jika p = 3 → Ya. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jika p ganjil, maka p + 3 = ganjil + ganjil = genap dan lebih dari 2, sehingga bukan prima. Jadi p tidak mungkin ganjil → p pasti 2. Jawabannya pasti \"Tidak\". Cukup. Hitungan lengkapnya (agar paham asal angkanya):\np | p + 3 | Prima?\n2 | 5 | ✓\n3 | 6 | ✗\n5 | 8 | ✗\n7 | 10 | ✗\n11 | 14 | ✗\nHanya p = 2 yang memenuhi, dan 2 bukan bilangan ganjil. → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Jawaban pernyataan (2) adalah \"Tidak, p bukan ganjil\". Itu tetap jawaban pasti, jadi pernyataan (2) cukup.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          5
+        ],
+        "explanationPages": [
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-013",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Bus A berangkat dari terminal pukul 06.00 dengan kecepatan tetap 60 km/jam. Bus B berangkat dari terminal yang sama pukul 07.00 melalui jalur yang sama dengan kecepatan tetap, lalu menyusul bus A. Pukul berapa bus B menyusul bus A? (1) Kecepatan bus B adalah 80 km/jam. (2) Bus B menyusul bus A di titik yang berjarak 240 km dari terminal.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (menyusul) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: jam saat B menyusul A. Data bus A sudah lengkap di soal: berangkat 06.00, kecepatan 60 km/jam. Kunci: saat menyusul, keduanya berada di titik yang sama pada jam yang sama.   Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Kecepatan kedua bus dan jam berangkat keduanya diketahui → jarak awal dan selisih kecepatan pasti → waktu menyusul pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Pukul 07.00, bus A sudah menempuh 60 × 1 = 60 km (jarak awal). Waktu menyusul = = = = 3 jam 𝑗𝑎𝑟𝑎𝑘 𝑎𝑤𝑎𝑙 𝑠𝑒𝑙𝑖𝑠𝑖ℎ 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 60 80 − 60 60 20 07.00 + 3 jam = 10.00 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Titik menyusul (240 km) diketahui. Cukup lihat bus A yang datanya lengkap: kapan bus A sampai di 240 km? Cukup, kecepatan bus B tidak diperlukan. Hitungan lengkapnya (agar paham asal angkanya): Waktu bus A sampai 240 km = = 4 jam setelah 06.00 = 10.00 240 60 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Pada soal menyusul, jika titik menyusulnya sudah diketahui, hitung saja dari orang/kendaraan yang datanya lengkap.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          5,
+          6
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-014",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui data: 7, 9, x, 12, 15 (belum tentu urut). Berapakah median data tersebut? (1) x lebih besar daripada 12. (2) x adalah bilangan genap yang lebih besar daripada 10.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Statistik (median) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: median = data ke-3 setelah 5 data diurutkan. Kunci: kita tidak perlu tahu x persis, cukup tahu posisi x setelah diurutkan.   Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jika x > 12, maka x berada di posisi ke-4 atau ke-5. Data ke-3 pasti 12. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | Data terurut | Median\n13 | 7, 9, 12, 13, 15 | 12\n20 | 7, 9, 12, 15, 20 | 12\n→ Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan genap lebih dari 10: 12, 14, 16, ... Semuanya ≥ 12, sehingga data ke-3 tetap 12. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | Data terurut | Median\n12 | 7, 9, 12, 12, 15 | 12\n16 | 7, 9, 12, 15, 16 | 12\n→ Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nAwas jebakan Pada pernyataan (2), x = 12 juga mungkin. Data menjadi 7, 9, 12, 12, 15 dan mediannya tetap 12.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-015",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Pak Darto dan Pak Eko mengecat pagar dengan kecepatan kerja masing-masing tetap. Berapa hari yang dibutuhkan Pak Darto untuk mengecat pagar itu sendirian? (1) Jika bekerja bersama-sama, Pak Darto dan Pak Eko menyelesaikan pengecatan dalam 4 hari. (2) Pak Eko sendirian dapat menyelesaikan pengecatan dalam 12 hari.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Kecepatan kerja • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: waktu Pak Darto sendirian. Rumus: = + . 1 𝑤𝑎𝑘𝑡𝑢 𝑏𝑒𝑟𝑠𝑎𝑚𝑎 1 𝑤𝑎𝑘𝑡𝑢 𝐷𝑎𝑟𝑡𝑜 1 𝑤𝑎𝑘𝑡𝑢 𝐸𝑘𝑜 Yang dibutuhkan: waktu bersama dan waktu Pak Eko. Langkah 2: Uji pernyataan (1) saja Hanya waktu bersama yang diketahui. Pembagian kerjanya bisa macam-macam:  \nJika Eko sendiri | Darto per hari | Darto sendiri\n12 hari | 1 − 1 = 2 = 1 4 12 12 6 | 6 hari\n8 hari | 1 − 1 = 1 4 8 8 | 8 hari\n→ Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya waktu Pak Eko. Tidak ada informasi tentang Pak Darto sama sekali. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Kerja bersama per hari diketahui dan kerja Pak Eko per hari diketahui → kerja Pak Darto = selisihnya, pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Bagian Pak Darto per hari = − = − = = 1 4 1 12 3 12 1 12 2 12 1 6 Setiap hari Pak Darto menyelesaikan bagian, jadi ia butuh 6 hari. 1 6 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nCara cepat Cara tanpa pecahan: misalkan pagar = 12 bagian (KPK dari 4 dan 12). Bersama: 12 : 4 = 3 bagian/hari. Eko: 12 : 12 = 1 bagian/hari. Darto: 3 − 1 = 2 bagian/hari → 12 : 2 = 6 hari.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          27,
+          28
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-016",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Perbandingan banyak siswa laki-laki dan perempuan di sebuah kelas adalah 2 : 3. Berapakah banyak siswa perempuan di kelas tersebut? (1) Banyak seluruh siswa di kelas tersebut lebih dari 35 orang. (2) Jika 8 siswa laki-laki pindahan masuk ke kelas itu, banyak siswa laki-laki dan perempuan menjadi sama.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Perbandingan • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: banyak siswa perempuan. Tulis laki-laki = 2k dan perempuan = 3k. Yang dibutuhkan: nilai k yang pasti. Langkah 2: Uji pernyataan (1) saja 5k > 35 → k > 7. Contoh: k = 8 → perempuan 24; k = 10 → perempuan 30. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) \"Laki-laki + 8 = perempuan\" adalah persamaan dengan satu variabel (k) → k pasti. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): 2k + 8 = 3k → k = 8 Perempuan = 3 × 8 = 24 orang Cek: laki-laki 16 + 8 = 24 = perempuan ✓ → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nCara cepat Selisih bagian perbandingan (3 − 2 = 1 bagian) sama dengan 8 orang. Jadi 1 bagian = 8 dan perempuan = 3 × 8 = 24.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          6
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-017",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x bilangan real. Berapakah nilai x? (1) x² − 5x + 6 = 0 (2) x > 2,5",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aljabar (persamaan kuadrat) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: nilai x (satu angka pasti). Langkah 2: Uji pernyataan (1) saja Faktorkan: cari dua bilangan yang dikalikan 6 dan dijumlahkan 5, yaitu 2 dan 3. x² − 5x + 6 = (x − 2)(x − 3) = 0 → x = 2 atau x = 3 Ada dua kemungkinan. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya batas. x bisa 3, 4, 10, dan seterusnya. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dari (1) hanya ada dua calon: 2 dan 3. Syarat x > 2,5 mencoret 2, tersisa satu. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\nCalon x | x > 2,5?\n2 | ✗\n3 | ✓\nJadi x = 3. → Kedua pernyataan digabung CUKUP ✓   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          6,
+          7
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-018",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Perbandingan uang Ani dan uang Beni adalah 2 : 3. Berapakah besar uang Ani? (1) Uang Beni Rp30.000,00 lebih banyak daripada uang Ani. (2) Jumlah uang Ani dan Beni lebih dari Rp100.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Perbandingan • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: uang Ani. Tulis Ani = 2k dan Beni = 3k. Yang dibutuhkan: satu nilai nyata yang pasti. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Selisih adalah nilai nyata yang pasti → k pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3k − 2k = 30.000 → k = 30.000 Ani = 2 × 30.000 = Rp60.000,00 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja 5k > 100.000 hanya batas. Contoh: k = 30.000 → Ani Rp60.000,00; k = 40.000 → Ani Rp80.000,00. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-019",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah volume sebuah kubus? (1) Volume kubus tersebut lebih dari 100 cm³. (2) Jumlah panjang seluruh rusuk kubus tersebut 60 cm.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Geometri (kubus) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: volume = s × s × s. Yang dibutuhkan: panjang rusuk (s). Kubus punya 12 rusuk yang sama panjang. Langkah 2: Uji pernyataan (1) saja Hanya batas. Contoh: s = 5 → 125 cm³; s = 6 → 216 cm³. Keduanya lebih dari 100. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah 12 rusuk diketahui → satu rusuk pasti → volume pasti. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): 12 × s = 60 → s = 5 cm Volume = 5 × 5 × 5 = 125 cm³ → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-020",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Seorang pedagang membeli 100 kg jeruk. Sebagian jeruk terjual dan sisanya busuk sehingga dibuang. Apakah pedagang tersebut memperoleh keuntungan? (1) Harga beli jeruk Rp12.000,00 per kg. Sebanyak 80 kg jeruk terjual dengan harga Rp15.000,00 per kg. (2) Jeruk yang busuk dan dibuang sebanyak 20 kg.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aritmetika sosial (untung dan rugi) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: apakah untung? Untung terjadi jika total penjualan lebih besar daripada total modal. Yang dibutuhkan: total modal (100 kg × harga beli) dan total penjualan (kg terjual × harga jual). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Harga beli, banyak jeruk terjual, dan harga jual diketahui → total modal dan total penjualan pasti → bisa dibandingkan. Cukup, apa pun hasilnya. Hitungan lengkapnya (agar paham asal angkanya): Modal = 100 × 12.000 = 1.200.000 Penjualan = 80 × 15.000 = 1.200.000 Penjualan = modal, artinya pedagang impas (tidak untung dan tidak rugi). Jawabannya pasti \"Tidak\". → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Hanya banyak jeruk busuk. Harga beli dan harga jual tidak diketahui. Contoh: jual Rp20.000,00/kg dengan beli Rp12.000,00/kg → untung; jual Rp13.000,00/kg → rugi. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nAwas jebakan Impas bukan untung. Karena pertanyaannya \"Apakah untung?\", jawabannya pasti \"Tidak\", sehingga pernyataan (1) tetap cukup.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          7
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-021",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui data: 6, 7, 7, 8, x. Berapakah modus data tersebut? (1) x lebih besar daripada 7. (2) x adalah bilangan ganjil yang terletak di antara 6 dan 8.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Statistik (modus) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: modus = nilai yang paling sering muncul. Saat ini 7 muncul dua kali. Nilai x bisa mengubah modus jika x menyamai nilai lain. Langkah 2: Uji pernyataan (1) saja x > 6. Contoh: x = 8 → data 6, 7, 7, 8, 8 → modusnya 7 dan 8 (dua modus); x = 9 → modusnya 7 saja. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan ganjil di antara 6 dan 8 hanya 7. Jadi x pasti 7 → modus pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Data: 6, 7, 7, 7, 8 → modus = 7 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nAwas jebakan Jika x = 8, angka 7 dan 8 sama-sama muncul dua kali, sehingga modusnya ada dua. Itulah sebabnya pernyataan (1) tidak cukup.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          7,
+          8
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-022",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Jumlah umur kakak dan adik sekarang adalah 30 tahun. Berapakah umur adik sekarang? (1) Enam tahun yang lalu, umur kakak 2 kali umur adik. (2) Kakak 6 tahun lebih tua daripada adik.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Umur • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: umur adik sekarang (a). Umur kakak = 30 − a. Yang dibutuhkan: satu persamaan lagi yang memuat a. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Pernyataan ini memberi persamaan dengan satu variabel (a) → a pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\n| 6 tahun lalu | Sekarang\nAdik | a − 6 | a\nKakak | 24 − a | 30 − a\n  24 − a = 2 × (a − 6) 24 − a = 2a − 12 → 36 = 3a → a = 12 tahun Cek: sekarang 12 dan 18; enam tahun lalu 6 dan 12 (12 = 2 × 6) ✓ → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah 30 dan selisih 6 → umur adik pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Adik = = = 12 tahun 30 − 6 2 24 2 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Jumlah dan selisih dua bilangan diketahui → bilangan kecil = , bilangan besar = (𝑗𝑢𝑚𝑙𝑎ℎ − 𝑠𝑒𝑙𝑖𝑠𝑖ℎ)/2 . 𝑗𝑢𝑚𝑙𝑎ℎ + 𝑠𝑒𝑙𝑖𝑠𝑖ℎ 2",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-023",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah toko memberikan diskon untuk sepasang sepatu. Apakah harga sepatu setelah diskon kurang dari Rp300.000,00? (1) Harga sepatu sebelum diskon Rp360.000,00. (2) Diskon yang diberikan 15%.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aritmetika sosial (diskon) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah harga setelah diskon < Rp300.000,00? (cukup jika pasti Ya atau pasti Tidak) Rumus: harga setelah diskon = (100% − diskon) × harga awal. Langkah 2: Uji pernyataan (1) saja Besar diskon tidak diketahui. Dua contoh:\nDiskon | Harga setelah diskon | < 300.000?\n10% | Rp324.000,00 | Tidak\n20% | Rp288.000,00 | Ya\n→ Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Harga awal tidak diketahui. Contoh: Rp300.000,00 → setelah diskon Rp255.000,00 (Ya); Rp400.000,00 → Rp340.000,00 (Tidak). → Pernyataan (2) saja TIDAK CUKUP ✗   Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Harga awal dan persen diskon diketahui → harga setelah diskon pasti satu angka → pasti bisa dibandingkan dengan 300.000. Cukup, apa pun hasilnya. Hitungan lengkapnya (agar paham asal angkanya): Diskon = 15% × 360.000 = 54.000 Harga setelah diskon = 360.000 − 54.000 = 306.000 Rp306.000,00 tidak kurang dari Rp300.000,00. Jawabannya pasti \"Tidak\". → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Jawaban \"Tidak\" tetap jawaban pasti. Jangan memilih E hanya karena hasilnya bukan \"Ya\".",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-024",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah bus melaju dari kota K ke kota L tanpa berhenti. Berapa lama waktu perjalanan bus tersebut? (1) Bus berangkat dari kota K pukul 08.15 dan tiba di kota L pukul 11.45. (2) Jarak kota K ke kota L adalah 210 km dan kecepatan rata-rata bus 60 km/jam.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: lama perjalanan. Bisa dicari dari jam berangkat dan jam tiba, atau dari waktu = . 𝑗𝑎𝑟𝑎𝑘 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Jam berangkat dan jam tiba diketahui → selisihnya pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 11.45 − 08.15 = 3 jam 30 menit → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jarak dan kecepatan rata-rata diketahui → waktu pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Waktu = = 3,5 jam = 3 jam 30 menit 210 60 → Pernyataan (2) saja CUKUP ✓ Kesimpulan Pernyataan (1) saja Pernyataan (2) saja Digabung Jawaban   Cukup ✓ Cukup ✓ Tidak perlu D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-025",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sejumlah siswa mengikuti ujian praktik. Berapakah banyak siswa yang lulus ujian tersebut? (1) Sebanyak 80% siswa lulus ujian. (2) Banyak siswa yang tidak lulus adalah 12 orang.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Persentase • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: banyak siswa lulus (nominal, dalam orang). Yang dibutuhkan: jumlah seluruh siswa dan persen lulus, atau data lain yang setara. Langkah 2: Uji pernyataan (1) saja Hanya persen. Jika siswa 50 orang → lulus 40; jika 100 orang → lulus 80. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya banyak yang tidak lulus. Jumlah seluruh siswa tidak diketahui. Contoh: total 40 → lulus 28; total 60 → lulus 48. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Persen tidak lulus (20%) dan banyaknya (12 orang) diketahui → jumlah siswa pasti → banyak yang lulus pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Tidak lulus = 100% − 80% = 20% → 20% = 12 orang 10% = 6 orang → 80% = 8 × 6 = 48 orang → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-026",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Rina menabung di bank dengan bunga tunggal. Berapa persen suku bunga per tahun yang diberikan bank tersebut? (1) Tabungan awal Rina Rp2.000.000,00. (2) Setelah beberapa bulan, saldo tabungan Rina menjadi Rp2.060.000,00.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (bunga tunggal) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: persen bunga per tahun. Rumus: bunga = modal × persen bunga × . 𝑙𝑎𝑚𝑎 (𝑏𝑢𝑙𝑎𝑛) 12 Yang dibutuhkan: modal, besar bunga, dan lama menabung. Langkah 2: Uji pernyataan (1) saja Hanya modal. Besar bunga dan lama menabung tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗   Langkah 3: Uji pernyataan (2) saja Saldo akhir diketahui, tetapi modal dan lama menabung tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Modal dan bunga (Rp60.000,00) sudah diketahui, tetapi lama menabung (\"beberapa bulan\") tidak pernah disebut. Persen bunga bergantung pada lama menabung. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya): Bunga = 2.060.000 − 2.000.000 = 60.000\nLama menabung | Bunga per tahun | Persen bunga\n6 bulan | 60.000 × 2 = 120.000 | 120.000 × 100% = 6% 2.000.000\n12 bulan | 60.000 | 60.000 × 100% = 3% 2.000.000\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Kata \"beberapa bulan\" sengaja dibuat samar. Selalu periksa: apakah semua komponen rumus (modal, bunga, waktu) benar-benar ada?",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-027",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x bilangan bulat. Apakah x habis dibagi 4? (1) x habis dibagi 8. (2) x habis dibagi 2.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan (keterbagian) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: apakah x habis dibagi 4? Cukup jika pasti Ya atau pasti Tidak. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) 8 = 4 × 2. Bilangan yang habis dibagi 8 pasti habis dibagi 4. Jawabannya pasti \"Ya\". Cukup. Hitungan lengkapnya (agar paham asal angkanya): Contoh: 8, 16, 24, 40 → semuanya habis dibagi 4. → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Bilangan genap belum tentu habis dibagi 4. Contoh: x = 8 → Ya; x = 6 → Tidak. → Pernyataan (2) saja TIDAK CUKUP ✗   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-028",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Terdapat tiga karung beras, yaitu karung A, B, dan C. Berapakah rata-rata berat ketiga karung tersebut? (1) Berat karung A adalah 50 kg. (2) Berat ketiga karung jika ditimbang bersama-sama adalah 150 kg.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Rata-rata • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: rata-rata = . 𝑏𝑒𝑟𝑎𝑡 𝑡𝑜𝑡𝑎𝑙 3 Yang dibutuhkan: berat total ketiga karung. Langkah 2: Uji pernyataan (1) saja Hanya berat karung A. Berat B dan C tidak diketahui. Contoh: A, B, C = 50, 50, 50 → rata-rata 50; 50, 40, 45 → rata-rata 45. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Berat total langsung diberikan. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = 50 kg 150 3 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-029",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui n adalah bilangan bulat positif. Berapakah sisa pembagian n oleh 4? (1) Jika n dibagi 8, sisanya 5. (2) Jika n dibagi 2, sisanya 1.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan (sisa pembagian) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: sisa n dibagi 4 (satu angka pasti: 0, 1, 2, atau 3). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Kelipatan 8 pasti juga kelipatan 4. Jadi n = (kelipatan 8) + 5 = (kelipatan 4) + 4 + 1. Sisanya pasti 1. Cukup. Hitungan lengkapnya (agar paham asal angkanya): n (sisa 5 jika dibagi 8) n dibagi 4 Sisa  \n5 | 5 = 4 + 1 | 1\n13 | 13 = 12 + 1 | 1\n21 | 21 = 20 + 1 | 1\n→ Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Sisa 1 jika dibagi 2 artinya n ganjil. Contoh: n = 5 → sisa dibagi 4 adalah 1; n = 7 → sisanya 3. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nCara cepat Sisa pembagian oleh bilangan besar bisa langsung diturunkan ke pembagi yang merupakan faktornya: sisa 5 (dibagi 8) → dibagi 4 menjadi 5 − 4 = 1.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-030",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x dan y bilangan real. Berapakah nilai x + y? (1) x = 2y (2) 3x = 6y",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (persamaan setara) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai x + y. Yang dibutuhkan: nilai x dan y, atau langsung nilai x + y. Biasanya perlu dua persamaan yang berbeda. Langkah 2: Uji pernyataan (1) saja Satu persamaan dua variabel. Contoh: y = 1, x = 2 → x + y = 3; y = 4, x = 8 → x + y = 12. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja 3x = 6y. Contoh: y = 1, x = 2 → x + y = 3; y = 4, x = 8 → x + y = 12. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Bagi kedua ruas 3x = 6y dengan 3: x = 2y. Ternyata sama persis dengan pernyataan (1). Dua pernyataan yang sama = hanya satu persamaan. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya): Contoh di Langkah 2 dan 3 (x + y = 3 atau 12) memenuhi keduanya sekaligus. → Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan Pernyataan (1) saja Pernyataan (2) saja Digabung Jawaban   Tidak cukup ✗ Tidak cukup ✗ Tetap tidak cukup ✗ E Awas jebakan Dua pernyataan yang terlihat berbeda belum tentu memberi informasi berbeda. Selalu sederhanakan dulu: 3x = 6y sama dengan x = 2y.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-031",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x dan y bilangan real. Berapakah nilai x? (1) 2x + 3y = 12 (2) 4x + 6y = 24",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (persamaan setara) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: nilai x. Yang dibutuhkan: dua persamaan yang benar-benar berbeda agar x dan y bisa ditemukan. Langkah 2: Uji pernyataan (1) saja Satu persamaan dua variabel. Contoh: x = 6, y = 0 atau x = 3, y = 2. Nilai x berbeda. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Satu persamaan dua variabel. Contoh yang sama: x = 6, y = 0 atau x = 3, y = 2. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) 4x + 6y = 24 adalah 2 kali dari 2x + 3y = 12. Persamaannya sama, jadi tetap hanya ada satu persamaan untuk dua variabel. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | y | 2x + 3y | 4x + 6y\n6 | 0 | 12 ✓ | 24 ✓\n3 | 2 | 12 ✓ | 24 ✓\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Dua persamaan belum tentu cukup untuk dua variabel. Jika yang satu hanya kelipatan yang lain, informasinya sama saja.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-032",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Apakah luas sebuah persegi panjang lebih dari 50 cm²? (1) Keliling persegi panjang tersebut 30 cm. (2) Lebar persegi panjang tersebut 7 cm.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Geometri (persegi panjang) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: apakah p × l > 50? Cukup jika pasti Ya atau pasti Tidak. Langkah 2: Uji pernyataan (1) saja p + l = 15. Contoh: 14 × 1 = 14 (Tidak); 8 × 7 = 56 (Ya). → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya lebar. Contoh: panjang 10 → 70 (Ya); panjang 7 → 49 (Tidak). → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Dari keliling, p + l = 15. Lebar 7 → panjang pasti 8 → luas pasti satu angka. Cukup. Hitungan lengkapnya (agar paham asal angkanya): p = 15 − 7 = 8 cm → luas = 8 × 7 = 56 cm² 56 > 50, jawabannya pasti \"Ya\". → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-033",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x dan y bilangan real. Apakah x > y? (1) x − y > −2 (2) x² > y²",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Pertidaksamaan • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: apakah x lebih besar daripada y? Cukup jika jawabannya pasti Ya atau pasti Tidak. Strategi: cari dua contoh yang memenuhi pernyataan, satu menghasilkan \"Ya\" dan satu \"Tidak\". Jangan lupa mencoba bilangan negatif. Langkah 2: Uji pernyataan (1) saja x − y > −2 berarti selisihnya bisa positif atau negatif kecil. Contoh: x = 3, y = 1 (selisih 2) → Ya; x = 1, y = 2 (selisih −1) → Tidak. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja x² > y² hanya berarti x \"lebih jauh dari nol\" daripada y. Contoh: x = 3, y = 1 → Ya; x = −3, y = 1 → 9 > 1 tetapi x < y → Tidak. → Pernyataan (2) saja TIDAK CUKUP ✗   Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Coba cari satu contoh \"Ya\" dan satu contoh \"Tidak\" yang memenuhi kedua pernyataan. Jika ketemu, berarti tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nx | y | x − y > −2? | x² > y²? | x > y?\n3 | 1 | 2 ✓ | 9 > 1 ✓ | Ya\n−3 | −2 | −1 ✓ | 9 > 4 ✓ | Tidak\nKedua contoh memenuhi (1) dan (2), tetapi jawabannya berbeda. → Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Jika hanya mencoba bilangan positif, x² > y² seolah-olah berarti x > y, sehingga banyak yang memilih B atau C. Selalu coba bilangan negatif pada soal bilangan real.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-034",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah nilai a? (1) 3a − 7 = 20 (2) a² = 81",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (persamaan) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai a (satu angka pasti). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Persamaan linear satu variabel (a pangkat 1) selalu menghasilkan tepat satu nilai. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 3a − 7 = 20 3a = 27 a = = 9 27 3 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja a² = 81 berarti a dikalikan dirinya sendiri hasilnya 81. Ada dua bilangan yang memenuhi: 9 × 9 = 81 dan (−9) × (−9) = 81 a bisa 9 atau −9. → Pernyataan (2) saja TIDAK CUKUP ✗   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nAwas jebakan Banyak peserta langsung menganggap a² = 81 berarti a = 9. Ingat, bilangan negatif yang dikuadratkan juga menghasilkan bilangan positif.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-035",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sinta mengikuti empat kali ulangan Matematika. Berapakah rata-rata nilai keempat ulangan tersebut? (1) Nilai tertinggi Sinta 90 dan nilai terendahnya 70. (2) Jumlah nilai keempat ulangan Sinta adalah 320.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Rata-rata • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: rata-rata = = . 𝑗𝑢𝑚𝑙𝑎ℎ 𝑛𝑖𝑙𝑎𝑖 𝑏𝑎𝑛𝑦𝑎𝑘 𝑢𝑙𝑎𝑛𝑔𝑎𝑛 𝑗𝑢𝑚𝑙𝑎ℎ 𝑛𝑖𝑙𝑎𝑖 4 Yang dibutuhkan: jumlah keempat nilai. Langkah 2: Uji pernyataan (1) saja Hanya nilai tertinggi dan terendah yang diketahui, dua nilai lainnya belum. Dua contoh:\nEmpat nilai | Jumlah | Rata-rata\n90, 70, 70, 70 | 300 | 75\n90, 90, 90, 70 | 340 | 85\n→ Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Jumlah nilai langsung diberikan dan banyak ulangan sudah pasti 4. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata = = 80 320 4 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-036",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Rata-rata nilai siswa kelas A adalah 70, sedangkan rata-rata nilai siswa kelas B adalah 80. Berapakah rata-rata nilai gabungan seluruh siswa kedua kelas? (1) Banyak siswa kelas A adalah 30 orang. (2) Banyak siswa kelas A 1,5 kali banyak siswa kelas B.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "B",
+      "pembahasan": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup. Topik: Rata-rata gabungan • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: rata-rata gabungan = . 70 × (𝑏𝑎𝑛𝑦𝑎𝑘 𝐴) + 80 × (𝑏𝑎𝑛𝑦𝑎𝑘 𝐵) 𝑏𝑎𝑛𝑦𝑎𝑘 𝐴 + 𝑏𝑎𝑛𝑦𝑎𝑘 𝐵 Kunci: yang menentukan hasilnya adalah perbandingan banyak siswa A dan B, bukan jumlah persisnya. Langkah 2: Uji pernyataan (1) saja Banyak siswa B tidak diketahui. Contoh: B = 30 → = 75; B = 10 → = 72,5. 2.100 + 2.400 60 2.100 + 800 40 → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) A = 1,5 × B artinya A : B = 3 : 2. Perbandingan sudah pasti → rata-rata gabungan pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Misalkan A = 3 orang dan B = 2 orang (perbandingannya sama): Rata-rata gabungan = = = = 74 70 × 3 + 80 × 2 3 + 2 210 + 160 5 370 5 Coba A = 30 dan B = 20: = = 74. Hasilnya sama. 2.100 + 1.600 50 3.700 50 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Cukup ✓ | Tidak perlu | B\nCara cepat Rata-rata gabungan selalu berada di antara dua rata-rata dan lebih dekat ke kelompok yang lebih banyak. A : B = 3 : 2 → jarak 70 ke 80 dibagi 2 : 3 → 70 + 4 = 74. Awas jebakan Pernyataan (1) memberi angka nyata sehingga terasa lebih \"kuat\", padahal yang dibutuhkan adalah perbandingan banyak siswa.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-037",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah banyak buku yang dimiliki Tono? (1) Tono memiliki 25 buku lebih banyak daripada Sari. (2) Jumlah buku Sari dan Rudi adalah 70 buku.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aljabar (soal cerita) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: banyak buku Tono. Dari (1): Tono = Sari + 25. Jadi yang dibutuhkan: banyak buku Sari.   Langkah 2: Uji pernyataan (1) saja Banyak buku Sari tidak diketahui. Sari 10 → Tono 35; Sari 20 → Tono 45. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Tidak menyebut Tono sama sekali. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Sari + Rudi = 70, tetapi pembagian antara Sari dan Rudi tidak diketahui. Buku Sari belum pasti, jadi buku Tono juga belum pasti. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nSari | Rudi | Tono = Sari + 25\n30 | 40 | 55\n40 | 30 | 65\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-038",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Andi bersepeda dari rumah ke taman, lalu kembali ke rumah melalui jalan yang sama. Berapakah kecepatan rata-rata Andi untuk seluruh perjalanan pergi-pulang? (1) Saat berangkat, Andi bersepeda dengan kecepatan tetap 12 km/jam. (2) Saat pulang, Andi bersepeda dengan kecepatan tetap 6 km/jam.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Jarak, kecepatan, waktu (kecepatan rata-rata) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: kecepatan rata-rata = . 𝑗𝑎𝑟𝑎𝑘 𝑡𝑜𝑡𝑎𝑙 𝑤𝑎𝑘𝑡𝑢 𝑡𝑜𝑡𝑎𝑙 Jarak rumah–taman tidak diketahui. Apakah tetap bisa? Kita cek. Langkah 2: Uji pernyataan (1) saja Hanya kecepatan berangkat. Jika pulangnya 12 km/jam, rata-ratanya 12; jika pulangnya 4 km/jam, rata-ratanya 6. Berbeda. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya kecepatan pulang. Sama seperti di atas, kecepatan berangkat bisa berapa saja. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Jarak pergi = jarak pulang. Jarak berapa pun yang kita pilih, perbandingan waktunya selalu sama (pulang 2 kali lebih lama karena kecepatannya setengah). Jadi hasilnya pasti satu angka. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): Misalkan jaraknya 12 km (dipilih agar mudah dibagi 12 dan 6):\n| Jarak | Kecepatan | Waktu\nBerangkat | 12 km | 12 km/jam | 12 = 1 jam 12\nPulang | 12 km | 6 km/jam | 12 = 2 jam 6\nTotal | 24 km | | 3 jam\nKecepatan rata-rata = = 8 km/jam 24 3 Coba jarak lain, misalnya 6 km: waktu 0,5 jam + 1 jam = 1,5 jam, jarak total 12 km → = 8 km/jam. 12 1,5 Hasilnya tetap sama. → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nCara cepat Rumus cepat untuk jarak pergi = jarak pulang: kecepatan rata-rata = = = 8 2 × 𝑣₁ × 𝑣₂ 𝑣₁ + 𝑣₂ 2 × 12 × 6 18 km/jam. Awas jebakan Kecepatan rata-rata bukan = 9 km/jam. Andi lebih lama berada di perjalanan pulang yang 12 + 6 2 lambat, sehingga rata-ratanya lebih dekat ke 6.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-039",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah bak mandi dapat diisi penuh oleh sebuah keran dalam 6 jam. Ternyata dasar bak itu bocor sehingga air terbuang dengan debit tetap. Jika bak kosong diisi menggunakan keran tersebut dalam keadaan bocor, berapa jam bak akan penuh? (1) Volume bak 1.200 liter dan debit kebocoran 100 liter per jam. (2) Jika bak penuh dan keran ditutup, kebocoran akan mengosongkan bak dalam 12 jam.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Kecepatan kerja (debit) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: waktu sampai penuh jika keran mengisi sambil bocor. Kunci: yang mengisi bak = debit keran − debit bocor. Waktu = . 𝑣𝑜𝑙𝑢𝑚𝑒 𝑏𝑎𝑘 𝑑𝑒𝑏𝑖𝑡 𝑘𝑒𝑟𝑎𝑛 − 𝑑𝑒𝑏𝑖𝑡 𝑏𝑜𝑐𝑜𝑟   Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Volume diketahui → debit keran pasti (volume dibagi 6 jam). Debit bocor diketahui → selisihnya pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Debit keran = = 200 liter/jam 1.200 6 Debit bersih = 200 − 100 = 100 liter/jam Waktu = = 12 jam 1.200 100 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Keran mengisi bak per jam, kebocoran membuang bak per jam. Selisihnya pasti, meskipun 1 6 1 12 volume bak tidak diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Bagian bak yang terisi per jam = − = − = 1 6 1 12 2 12 1 12 1 12 Setiap jam terisi bak, jadi bak penuh dalam 12 jam. 1 12 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D\nCara cepat Soal debit bisa dikerjakan dengan liter (jika volume ada) atau dengan \"bagian bak\" (jika volume tidak ada). Keduanya sama benarnya.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-040",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah nilai m? (1) 4m + 8 = 0 (2) m adalah bilangan negatif.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Aljabar (persamaan) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: nilai m (satu angka pasti). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Persamaan linear satu variabel → satu nilai. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 4m = −8 → m = −2   → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Hanya tanda. m bisa −1, −2, −10, dan seterusnya. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-041",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Segitiga ABC siku-siku di B. Berapakah luas segitiga ABC? (1) Panjang AB = 6 cm. (2) Panjang AC = 10 cm.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Geometri (segitiga siku-siku) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: luas = × AB × BC (kedua sisi siku-siku). 1 2 Yang dibutuhkan: AB dan BC. AC adalah sisi miring (di depan sudut siku-siku), jadi bisa dipakai lewat Pythagoras. Langkah 2: Uji pernyataan (1) saja Hanya AB yang diketahui. BC bisa berapa saja, misalnya 4 cm (luas 12 cm²) atau 8 cm (luas 24 cm²). → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya sisi miring yang diketahui. Banyak segitiga siku-siku dengan sisi miring 10 cm:\nAB | BC = √(100 − AB²) | Luas\n6 cm | 8 cm | 24 cm²\n5 cm | √75 ≈ 8,66 cm | ≈ 21,65 cm²\n→ Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) AB dan AC diketahui → BC pasti lewat Pythagoras → luas pasti. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): BC² = AC² − AB² = 100 − 36 = 64 → BC = 8 cm Luas = × 6 × 8 = 24 cm² 1 2 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nCara cepat Hafalkan tripel Pythagoras yang sering muncul: 3-4-5, 6-8-10, 5-12-13, 8-15-17. Dengan 6 dan 10, langsung terlihat sisi lainnya 8.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-042",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Rata-rata enam bilangan adalah 10. Satu bilangan kemudian dihapus. Berapakah rata-rata lima bilangan yang tersisa? (1) Bilangan yang dihapus adalah 15. (2) Bilangan terbesar di antara keenam bilangan itu adalah 15.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Rata-rata • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: rata-rata 5 bilangan sisa = . 𝑗𝑢𝑚𝑙𝑎ℎ 6 𝑏𝑖𝑙𝑎𝑛𝑔𝑎𝑛 − 𝑏𝑖𝑙𝑎𝑛𝑔𝑎𝑛 𝑦𝑎𝑛𝑔 𝑑𝑖ℎ𝑎𝑝𝑢𝑠 5 Jumlah 6 bilangan = 10 × 6 = 60. Yang dibutuhkan: nilai bilangan yang dihapus. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Bilangan yang dihapus diketahui → jumlah sisa pasti → rata-rata pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Rata-rata sisa = = = 9 60 − 15 5 45 5 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Hanya bilangan terbesar. Yang dihapus bisa bilangan lain. Contoh: yang dihapus 15 → rata-rata 9; yang dihapus 5 → = 11. 55 5 → Pernyataan (2) saja TIDAK CUKUP ✗   Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A\nAwas jebakan Pernyataan (2) tidak menyebut bahwa bilangan terbesar itulah yang dihapus.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-043",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Berapakah luas sebuah lingkaran? (gunakan π = ) 22 7 (1) Keliling lingkaran tersebut 44 cm. (2) Diameter lingkaran tersebut 14 cm.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "D",
+      "pembahasan": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan. Topik: Geometri (lingkaran) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: luas = π × r². Yang dibutuhkan: jari-jari (r). Keliling maupun diameter sama-sama bisa memberi r. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Keliling = 2 × π × r. Dengan keliling diketahui, r pasti satu nilai. Cukup. Hitungan lengkapnya (agar paham asal angkanya): 2 × × r = 44 → × r = 44 → r = 7 cm 22 7 44 7 Luas = × 7 × 7 = 154 cm² 22 7 → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja Cek cepat (tanpa menghitung sampai akhir) Diameter = 2 × r, jadi r langsung diketahui. Cukup. Hitungan lengkapnya (agar paham asal angkanya): r = = 7 cm → Luas = × 7 × 7 = 154 cm² 14 2 22 7 → Pernyataan (2) saja CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Cukup ✓ | Tidak perlu | D",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-044",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui n adalah bilangan bulat positif. Berapakah nilai n? (1) n adalah faktor dari 24. (2) n adalah kelipatan 8.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Bilangan (faktor dan kelipatan) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: nilai n (satu angka pasti). Strategi: daftar semua kemungkinan dari tiap pernyataan, lalu cari irisannya.   Langkah 2: Uji pernyataan (1) saja Faktor 24: 1, 2, 3, 4, 6, 8, 12, 24. Ada 8 kemungkinan. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Kelipatan 8: 8, 16, 24, 32, ... Tak terhingga banyaknya. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan\nSyarat | Bilangan yang memenuhi\nFaktor 24 | 1, 2, 3, 4, 6, 8, 12, 24\nKelipatan 8 | 8, 16, 24, 32, ...\nKeduanya | 8 dan 24\nMasih ada dua kemungkinan, yaitu 8 dan 24. → Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Banyak yang hanya melihat 8 (karena 8 adalah faktor sekaligus kelipatan 8) lalu memilih C. Ingat, 24 juga faktor dari 24 dan kelipatan 8.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-045",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah toko memberikan diskon bertingkat untuk sebuah kemeja. Berapakah harga kemeja yang harus dibayar setelah diskon? (1) Harga kemeja sebelum diskon Rp200.000,00. (2) Diskon yang diberikan 20% + 10%.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Aritmetika sosial (diskon bertingkat) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: harga bayar. Diskon 20% + 10% artinya: dipotong 20% dulu, lalu sisanya dipotong lagi 10%. Langkah 2: Uji pernyataan (1) saja Hanya harga awal. Besar diskon tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Hanya persen diskon. Harga awal tidak diketahui (yang ditanya nominal rupiah). → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Harga awal dan aturan diskon diketahui → harga bayar pasti. Cukup.   Hitungan lengkapnya (agar paham asal angkanya): Diskon pertama: 20% × 200.000 = 40.000 → 200.000 − 40.000 = 160.000 Diskon kedua: 10% × 160.000 = 16.000 → 160.000 − 16.000 = Rp144.000,00 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Diskon 20% + 10% bukan diskon 30%. Jika dihitung 30%, hasilnya Rp140.000,00 (salah). Total potongan sebenarnya hanya 28%.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-046",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Dimas berangkat dari kota P menuju kota Q, sedangkan Eka berangkat dari kota Q menuju kota P pada waktu yang sama melalui jalan yang sama. Keduanya berkendara dengan kecepatan tetap. Berapakah jarak kota P ke kota Q? (1) Dimas dan Eka berpapasan 2 jam setelah berangkat. (2) Kecepatan Dimas 40 km/jam dan Dimas lebih cepat daripada Eka.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. KUMPULAN LATIHAN SOAL SKD CPNS DAN SEKOLAH KEDINASAN"
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Jarak, kecepatan, waktu (berpapasan) • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: jarak P–Q. Saat berpapasan, jarak Dimas + jarak Eka = jarak P–Q. Jadi jarak P–Q = (kecepatan Dimas + kecepatan Eka) × waktu. Yang dibutuhkan: waktu berpapasan, kecepatan Dimas, dan kecepatan Eka. Langkah 2: Uji pernyataan (1) saja Hanya waktu. Kecepatan keduanya tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Kecepatan Eka hanya diketahui \"lebih lambat dari 40 km/jam\". Waktu berpapasan juga tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Waktu dan kecepatan Dimas diketahui, tetapi kecepatan Eka hanya berupa batas (kurang dari 40), bukan angka pasti. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nKecepatan Eka | Jarak P–Q = (40 + kecepatan Eka) × 2\n30 km/jam | 70 × 2 = 140 km\n  35 km/jam 75 × 2 = 150 km → Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E\nAwas jebakan Kalimat \"Dimas lebih cepat daripada Eka\" terlihat seperti informasi tambahan, padahal tidak memberi angka pasti.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-047",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah kereta api melaju dengan kecepatan tetap. Berapakah panjang kereta api tersebut? (1) Kereta api membutuhkan waktu 10 detik untuk melewati sebuah tiang listrik. (2) Kereta api membutuhkan waktu 35 detik untuk melewati sebuah terowongan sepanjang 500 meter (dari ujung depan masuk sampai ujung belakang keluar).",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "C",
+      "pembahasan": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup. Topik: Jarak, kecepatan, waktu (benda panjang) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: panjang kereta (L). Kunci: saat melewati tiang, jarak yang ditempuh = L. Saat melewati terowongan, jarak = 500 + L (kereta harus keluar seluruhnya). Langkah 2: Uji pernyataan (1) saja Kecepatan tidak diketahui. Contoh: 20 m/detik → L = 200 m; 15 m/detik → L = 150 m. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Ada dua yang tidak diketahui (L dan kecepatan). Contoh: L = 200 m dengan kecepatan = 20 700 35 m/detik, atau L = 60 m dengan kecepatan = 16 m/detik. Keduanya memenuhi. 560 35 → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan   Cek cepat (tanpa menghitung sampai akhir) Selisih jaraknya adalah panjang terowongan (500 m), dan selisih waktunya 35 − 10 = 25 detik. Dari sini kecepatan pasti → L pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya): Kecepatan = = = 20 m/detik 500 35 − 10 500 25 L = 20 × 10 = 200 meter Cek: 500 + 200 = 700 m dalam 35 detik → = 20 m/detik ✓ 700 35 → Kedua pernyataan digabung CUKUP ✓ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Cukup ✓ | C\nAwas jebakan Saat melewati terowongan, jaraknya bukan 500 m saja. Kereta baru dianggap selesai melewati jika ujung belakangnya sudah keluar.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-048",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Diketahui x dan y bilangan bulat positif. Berapakah nilai x + y? (1) x² − y² = 13 (2) x − y = 1",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Bilangan bulat (faktorisasi) • Tingkat: Sulit Langkah 1: Pahami pertanyaannya Ditanya: nilai x + y. Syarat penting: x dan y bulat positif, sehingga x + y dan x − y juga bilangan bulat positif. Bentuk penting: x² − y² = (x − y) × (x + y). Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) 13 adalah bilangan prima, sehingga hanya bisa ditulis sebagai 1 × 13. Faktor yang lebih kecil pasti x − y, yang lebih besar pasti x + y. Jadi x + y = 13. Cukup. Hitungan lengkapnya (agar paham asal angkanya): x² − y² = (x − y) × (x + y) = 13 = 1 × 13 x − y = 1 dan x + y = 13 → x = 7, y = 6 Cek: 7² − 6² = 49 − 36 = 13 ✓ → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja x − y = 1 hanya selisih. Contoh: x = 3, y = 2 → x + y = 5; x = 10, y = 9 → x + y = 19. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan Pernyataan (1) saja Pernyataan (2) saja Digabung Jawaban   Cukup ✓ Tidak cukup ✗ Tidak perlu A Cara cepat Jika muncul x² − y², langsung ubah menjadi (x − y)(x + y). Dengan syarat bilangan bulat, tinggal mendaftar pasangan faktor.",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-049",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Sebuah karung berisi gula. Berapakah berat bersih (neto) gula tersebut? (1) Berat karung beserta isinya (bruto) adalah 50 kg. (2) Berat karung kosong tidak lebih dari 1 kg.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "E",
+      "pembahasan": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan. Topik: Aritmetika sosial (bruto, tara, neto) • Tingkat: Mudah Langkah 1: Pahami pertanyaannya Ditanya: neto. Rumus: neto = bruto − tara (tara = berat karung kosong). Yang dibutuhkan: bruto dan tara yang pasti. Langkah 2: Uji pernyataan (1) saja Hanya bruto. Tara tidak diketahui. → Pernyataan (1) saja TIDAK CUKUP ✗ Langkah 3: Uji pernyataan (2) saja Tara hanya berupa batas (paling berat 1 kg). Bruto tidak diketahui. → Pernyataan (2) saja TIDAK CUKUP ✗ Langkah 4: Gabungkan kedua pernyataan Cek cepat (tanpa menghitung sampai akhir) Bruto pasti, tetapi tara hanya \"tidak lebih dari 1 kg\" (bisa 0,5 kg, 0,8 kg, 1 kg, ...). Neto belum pasti. Tidak cukup. Hitungan lengkapnya (agar paham asal angkanya):\nTara | Neto = 50 − tara\n1 kg | 49 kg\n0,5 kg | 49,5 kg\n→ Kedua pernyataan digabung tetap TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nTidak cukup ✗ | Tidak cukup ✗ | Tetap tidak cukup ✗ | E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-KECUKUPAN-DATA-1-50-SOAL-050",
+      "kategori": "TIU",
+      "subkategori": "Kecukupan Data",
+      "pertanyaan": "Umur ayah sekarang 3 kali umur Rudi. Berapakah umur Rudi sekarang? (1) Sepuluh tahun lagi, umur ayah menjadi 2 kali umur Rudi. (2) Umur ayah sekarang lebih dari 25 tahun.",
+      "pilihan": {
+        "A": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup.",
+        "B": "Pernyataan (2) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (1) saja tidak cukup.",
+        "C": "Dua pernyataan bersama-sama cukup untuk menjawab pertanyaan, tetapi satu pernyataan saja tidak cukup.",
+        "D": "Pernyataan (1) saja cukup dan pernyataan (2) saja cukup untuk menjawab pertanyaan.",
+        "E": "Pernyataan (1) dan (2) tidak cukup untuk menjawab pertanyaan."
+      },
+      "jawaban": "A",
+      "pembahasan": "Pernyataan (1) saja cukup untuk menjawab pertanyaan, tetapi pernyataan (2) saja tidak cukup. Topik: Umur • Tingkat: Sedang Langkah 1: Pahami pertanyaannya Ditanya: umur Rudi sekarang. Misalkan umur Rudi = r, umur ayah = 3r. Yang dibutuhkan: satu persamaan lagi yang berisi angka pasti. Langkah 2: Uji pernyataan (1) saja Cek cepat (tanpa menghitung sampai akhir) Pernyataan ini memberi persamaan dengan satu variabel (r) → r pasti. Cukup. Hitungan lengkapnya (agar paham asal angkanya):\n| Sekarang | 10 tahun lagi\nRudi | r | r + 10\nAyah | 3r | 3r + 10\n3r + 10 = 2 × (r + 10) 3r + 10 = 2r + 20 → r = 10 tahun Cek: sekarang 10 dan 30; sepuluh tahun lagi 20 dan 40 (40 = 2 × 20) ✓ → Pernyataan (1) saja CUKUP ✓ Langkah 3: Uji pernyataan (2) saja 3r > 25 → r > 8,3. Rudi bisa 9, 10, 11 tahun, dan seterusnya. → Pernyataan (2) saja TIDAK CUKUP ✗ Kesimpulan\nPernyataan (1) saja | Pernyataan (2) saja | Digabung | Jawaban\nCukup ✓ | Tidak cukup ✗ | Tidak perlu | A",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Kecukupan Data #1 (50 soal).pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -262,6 +262,8 @@ export function sanitizeQuestionForExam(q: Question): TryoutQuestion {
     jawaban: null,
     pembahasan: '',
     tkpScores: null,
+    ...(q.imageSrc ? { imageSrc: q.imageSrc } : {}),
+    ...(q.imageAlt ? { imageAlt: q.imageAlt } : {}),
     ...(q.examTrack ? { examTrack: q.examTrack } : {}),
     ...(q.moduleSlug ? { moduleSlug: q.moduleSlug } : {}),
     ...(q.scoreScale ? { scoreScale: q.scoreScale } : {}),

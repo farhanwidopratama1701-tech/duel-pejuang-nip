@@ -1,0 +1,1872 @@
+{
+  "schemaVersion": 1,
+  "batch": "figural-serial-01",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Figural Serial #1 (20 Soal).pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 19,
+    "itemsWithDuplicateCandidates": 19
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-FIG-SERIAL-01-002": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-003": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-004": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-005": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-006": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-007": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-008": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-009": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-010": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-011": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-012": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-013": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-014": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-015": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-016": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-017": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-018": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-019": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-018",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ],
+    "TGR-TIU-FIG-SERIAL-01-020": [
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-003",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-018",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      },
+      {
+        "id": "TGR-TIU-FIG-SERIAL-01-019",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola."
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-001",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Fokus ke 4 kotak kecil di pojok. Perhatikan sisi mana yang berwarna hitam.\n2. Kotak kiri-atas: hitam di kanan → bawah → (kiri) → atas → kanan. Bagian hitam berputar 90° searah jarum jam (↻).\n3. Kotak kiri-bawah dan kanan-bawah juga berputar 90° searah jarum jam.\n4. Hanya kotak kanan-atas yang berbeda: berputar 90° berlawanan jarum jam (↺). Hitamnya: kiri → bawah → (kanan) → atas → kiri.\n5. Jadi gambar 3: kiri-atas hitam di kiri, kanan-atas hitam di kanan, kiri-bawah hitam di atas, kanan-bawah hitam di bawah. Yang cocok hanya (e). Tips cepat: Gambar 5 sama persis dengan gambar 1, berarti polanya berulang tiap 4 langkah. Ini bisa dipakai untuk mengecek.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q001.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 1",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          5,
+          6
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-002",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Ada 6 tempat simbol: kiri luar, kiri-atas, kanan-atas, kanan luar, kanan-bawah, kiri-bawah. Bayangkan seperti jalur melingkar.\n2. Ikuti satu simbol saja, misalnya bintang ★: kanan-bawah (1) → kanan luar (2) → kanan-atas (3) → kiri-atas (4) → kiri luar (5). Ia pindah 1 tempat berlawanan jarum jam (↺) setiap langkah.\n3. Semua simbol bergerak dengan cara yang sama. Maka di gambar 2: ○ di kiri luar, II di kiri-bawah, × di kanan-atas, ★ di kanan luar.\n4. Yang cocok adalah (b). Tips cepat: Cukup lacak 1–2 simbol. Kalau polanya cocok untuk 2 simbol, biasanya simbol lain juga ikut.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q002.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 2",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          6,
+          7
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-003",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Gambar terdiri dari 3 unsur: garis atas, garis tengah (yang berbelok), dan siku di bawah.\n2. Gambar 1 → 2: hanya garis tengah yang diputar 180° (dibalik).\n3. Gambar 2 → 3: giliran garis atas dan siku bawah yang diputar 180°, garis tengah tetap.\n4. Polanya berselang-seling. Gambar 3 → 4: garis tengah lagi yang diputar 180°. Atas dan bawah tetap seperti gambar 3.\n5. Cek: gambar 4 → 5 atas dan bawah diputar, hasilnya sama dengan gambar 5. Jawabannya (a). Tips cepat: Kalau ada beberapa unsur, bandingkan satu per satu: mana yang berubah, mana yang diam.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q003.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 3",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          7,
+          8
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-004",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Hitung jumlah sisi bangun luar: 3 (segitiga), ?, 5 (segilima), 6 (segienam), 7 (segitujuh).\n2. Hitung juga bagian (ruang) di dalamnya: 3, ?, 5, 6, 7. Jumlahnya selalu sama dengan jumlah sisi.\n3. Jadi gambar 2 harus bangun 4 sisi yang terbagi menjadi 4 bagian.\n4. Opsi (e): persegi dengan tanda tambah, 4 sisi dan 4 bagian. Opsi (a) dan (c) memang 4 sisi, tetapi bagiannya lebih dari 4. Tips cepat: Kalau bentuknya tidak mirip satu sama lain, coba hitung: sisi, garis, sudut, atau bagian.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q004.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 4",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          8,
+          9
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-005",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Bandingkan gambar 1 dan 2 (satu pasang): bentuk utama dicerminkan (menghadap sebaliknya), arsiran lingkaran berputar 90° berlawanan jarum jam (kiri → bawah), dan panah dibalik.\n2. Aturan yang sama berlaku untuk pasangan gambar 3 → 4. Gambar 5 memulai bentuk baru (segitiga).\n3. Jadi gambar 3 adalah ‘kebalikan’ gambar 4: trapesium dicerminkan (sisi miringnya di kiri), arsiran di bawah (diputar ↺ 90° menjadi kanan), dan panah ke kiri.\n4. Yang cocok adalah (c). Tips cepat: Kalau gambar 1, 3, dan 5 bentuknya berbeda-beda, curigai pola berpasangan (1→2, 3→4).",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q005.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 5",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          9,
+          10
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-006",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Ada 3 cabang: segitiga-panah, garis-ganda (=), dan lingkaran. Lacak masing-masing.\n2. Garis-ganda: berputar 45° searah jarum jam setiap langkah (tetap).\n3. Segitiga-panah: berputar searah jarum jam 90°, 135°, 180°, 225° (bertambah 45° tiap langkah).\n4. Lingkaran: berputar searah jarum jam 45°, 90°, 135°, 180° (bertambah 45° tiap langkah).\n5. Dari gambar 3, segitiga diputar 180° → ke kiri, garis-ganda diputar 45° → ke bawah, lingkaran diputar 135° → ke atas. Jawabannya (c). Tips cepat: Ukur besar putaran dengan ‘jam’: tiap 45° = setengah dari sudut siku. Arah lurus ke arah berlawanan = 180°.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q006.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 6",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          10,
+          11
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-007",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "D",
+      "pembahasan": "1. Huruf T di tengah tidak pernah berubah.\n2. Kiri-atas: berputar 90° searah jarum jam setiap langkah.\n3. Kanan-atas: berbalik 180° setiap 2 gambar (gambar 1–2 sama, 3–4 sama, 5 berubah lagi).\n4. Kanan-bawah: berputar 90° searah jarum jam setiap 3 gambar. Kiri-bawah: berputar 90° setiap 4 gambar.\n5. Gambar 3: kiri-atas ⊣, kanan-atas ⊢, kiri-bawah ⊣, kanan-bawah ⊢. Yang cocok (d). Tips cepat: Soal seperti ini ‘pojoknya punya jadwal sendiri-sendiri’. Catat di coretan: kapan tiap pojok berubah.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q007.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 7",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          11,
+          12
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-008",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Seluruh kipas berputar searah jarum jam dengan sudut yang makin besar: 45°, 90°, 135°, 180°.\n2. Setiap langkah ada 1 kelopak baru di ujung searah jarum jam (jumlah kelopak 2, 3, 4, 5, 6).\n3. Kelopak hitam pindah ujung bergantian: di ujung ↻, lalu ujung ↺, lalu ujung ↻, dst. Di gambar 4 hitamnya di ujung ↺.\n4. Gambar 4: 5 kelopak menghadap kiri, atas-kiri, atas, atas-kanan, kanan, dengan kelopak hitam di kiri. Yang cocok (b). Tips cepat: Hitung jumlah kelopak dulu (harus 5) untuk mencoret opsi yang salah lebih cepat.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q008.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 8",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          1
+        ],
+        "explanationPages": [
+          12,
+          13
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-009",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Hitung busur di gambar 2–5: 3, 5, 5, 7. Bertambah 2 setiap dua langkah.\n2. Gambar 2 → 3: bertambah 2 busur. Gambar 3 → 4: jumlah tetap, tetapi seluruh gambar berputar 90° berlawanan jarum jam. Gambar 4 → 5: bertambah 2 busur lagi.\n3. Polanya berselang-seling: putar ↺ 90° → tambah 2 busur → putar → tambah.\n4. Jadi gambar 1 → 2 adalah putaran ↺ 90°. Gambar 1 = gambar 2 diputar balik 90° searah jarum jam: 2 busur di atas dan 1 busur di kiri-atas (total 3). Jawabannya (b). Tips cepat: Kalau yang ditanya gambar pertama, kerjakan polanya ‘mundur’.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q009.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 9",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          13,
+          14
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-010",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Ada 3 bangun bersarang: luar, tengah, dalam.\n2. Gambar 1 → 2: bangun luar dan tengah bertukar tempat, lalu masing-masing dibalik (atas jadi bawah). Bangun dalam tetap.\n3. Gambar 2 → 3: bangun tengah dan dalam bertukar tempat, lalu dibalik. Bangun luar tetap.\n4. Polanya berselang-seling. Gambar 3 → 4: luar ⇄ tengah lagi. Luar: segilima rumah tegak, tengah: segitiga terbalik ▽, dalam: trapesium tetap.\n5. Yang cocok (e). Opsi (a) salah karena bangun luarnya segilima beraturan, bukan bentuk rumah. Tips cepat: Tulis di coretan isi tiap lapisan (luar/tengah/dalam) per gambar, perubahannya jadi jelas.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q010.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 10",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          14,
+          15
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-011",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Ada 3 garis miring, masing-masing punya simbol: setengah lingkaran (atas), sisir (tengah), bendera (bawah).\n2. Setiap langkah hanya 1 simbol yang dibalik ke sisi lain garisnya.\n3. Urutannya: gambar 3 → 4 bendera (bawah) dibalik, gambar 4 → 5 sisir (tengah) dibalik. Gambar 2 → 3 setengah lingkaran (atas) dibalik.\n4. Jadi gambar 1 → 2 sisir (tengah) yang dibalik. Urutan lengkapnya: tengah → atas → bawah → tengah.\n5. Gambar 2: setengah lingkaran dan bendera sama seperti gambar 1, sisir sudah dibalik. Jawabannya (a). Tips cepat: Bandingkan gambar yang diketahui berurutan (3–4–5) dulu untuk menemukan urutannya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q011.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 11",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          15,
+          16
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-012",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Semua simbol di sekitar batang pindah 1 posisi searah jarum jam: atas → kanan → bawah → kiri → atas.\n2. Simbol yang melewati ujung kiri-bawah batang (dari bawah ke kiri) diganti simbol baru. Contoh: S di bawah (gambar 3) diganti △ di kiri (gambar 4).\n3. Kotak hitam pada batang: bawah → tengah → atas → kembali ke bawah → tengah.\n4. Gambar 2: = (dari kiri) pindah ke atas, S ke kanan, O ke bawah, ↑ diganti simbol baru C di kiri. Kotak hitam di tengah. Yang cocok (c). Tips cepat: Pastikan simbol di gambar 3 bisa didapat dari jawabanmu. Cek: = pindah ke kanan, S ke bawah, O diganti □.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q012.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 12",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          16,
+          17
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-013",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Selain segienam, ada garis tambahan di LUAR dan di DALAM. Lacak keduanya terpisah.\n2. Garis luar: pindah 1 sisi berlawanan jarum jam setiap langkah (kiri-atas → kiri-bawah → bawah → kanan-bawah → …).\n3. Garis dalam: pindah 1 sisi searah jarum jam setiap langkah.\n4. Jumlah garis luar dan dalam: 1, 2, 2, 3, 3 (bertambah 1 setiap dua langkah). Jadi gambar 3 punya 2 garis luar dan 2 garis dalam.\n5. Gambar 3: garis luar di bawah + kanan-bawah, garis dalam di kanan-bawah + bawah. Yang cocok (c). Tips cepat: Lacak garis luar dan garis dalam secara terpisah. Kalau dilacak bersamaan, biasanya jadi tertukar.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q013.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 13",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          17,
+          18
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-014",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Seluruh gambar berputar 90° searah jarum jam setiap langkah.\n2. Setiap langkah bertambah 1 unsur (titik atau panah), bergantian di ujung ↺ dan ujung ↻. Gambar 2→3 di ujung ↺, gambar 3→4 di ujung ↻, gambar 4→5 di ujung ↺.\n3. Berarti gambar 1→2: putar 90° ↻ lalu tambah 1 unsur di ujung ↻. Di gambar 2, unsur di ujung ↻ adalah titik kanan-atas (unsur baru).\n4. Buang titik itu lalu putar balik 90° berlawanan jarum jam: tersisa panah ke kiri dan titik di kiri-bawah. Jawabannya (b). Tips cepat: Gambar 1 harus punya 2 unsur saja (gambar 2 punya 3).",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q014.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 14",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          18,
+          19
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-015",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "D",
+      "pembahasan": "1. Simbol-simbol membentuk rantai di tepi kotak. Beri nomor sesuai urutan baca searah jarum jam (lihat angka di ilustrasi).\n2. Setiap langkah, simbol no. 2 lompat 1 sisi kotak (2 posisi) berlawanan jarum jam.\n3. Di belakangnya (ke arah berlawanan jarum jam) menyusul no. 3, 4, dst., lalu no. 1, lalu ditambah 1 simbol baru.\n4. Gambar 1: X(1), =(2), △(3). Simbol = pindah ke kiri-atas, lalu menyusul △ (kiri-tengah), X (kiri-bawah), dan simbol baru O (bawah-tengah).\n5. Cek ke gambar 3: di gambar 2 urutannya O(1), X(2), △(3), =(4); X lompat ke kanan-bawah, lalu menyusul △, =, O, dan simbol baru □. Cocok. Jawabannya (d). Tips cepat: Pola ini rumit, jadi tandai urutan dengan angka kecil di coretan, jangan hanya mengandalkan ingatan.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q015.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 15",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-016",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Ketiga segitiga berputar 90° searah jarum jam setiap langkah. Barisnya juga pindah: atas → tengah → bawah → atas → tengah. Jadi gambar 1 di atas.\n2. Lihat arsiran tiap segitiga dari ALAS ke UJUNG (karena segitiganya berputar, jangan pakai istilah atas/bawah layar).\n3. Segitiga tengah: ujung → tengah → alas → ujung → tengah (berputar terus). Gambar 1 = ujung.\n4. Segitiga kiri: alas → tengah → ujung → tengah → alas (maju-mundur). Gambar 1 = alas. Segitiga kanan berubah tiap 2 langkah: ujung, ujung, tengah, tengah, alas. Gambar 1 = ujung.\n5. Gambar 1: △ arsiran alas, ◁ arsiran ujung, ▽ arsiran ujung. Yang cocok (b). Tips cepat: Arah segitiga di semua opsi sudah benar, jadi yang menentukan hanya letak arsiran.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q016.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 16",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          2
+        ],
+        "explanationPages": [
+          20,
+          21
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-017",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Ada 6 garis: berujung panah (▲) atau pin (●).\n2. Gambar 1 → 2: panah paling kiri berubah jadi pin. Gambar 2 → 3: pin paling kanan berubah jadi panah.\n3. Polanya bergantian: panah → pin (dari kiri), pin → panah (dari kanan).\n4. Gambar 3 → 4: panah ke-2 dari kiri berubah jadi pin → urutan: pin, pin, panah, pin, pin, panah. Jawabannya (b).\n5. Cek: gambar 4 → 5 pin ke-2 dari kanan jadi panah. Cocok dengan gambar 5. Tips cepat: Tulis urutannya dengan huruf, misalnya A = panah dan P = pin: AAAPPP → PAAPPP → PAAPPA → PPAPPA → PPAPAA.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q017.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 17",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-018",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Trapesium berputar 90° berlawanan jarum jam setiap langkah. Sisi panjangnya: kanan (2) → atas (3) → kiri (4) → bawah (5).\n2. Trapesium juga bergeser ½ sisi kotak searah jarum jam, tapi hanya di langkah 2→3 dan 4→5. Jadi gambar 1 → 2 tidak bergeser, trapesium tetap di pojok kanan-atas.\n3. Lingkaran: arsirannya ½ dan ¼ bergantian, jadi gambar 1 berarsir ½. Arsiran ½ berputar: (kiri) → atas → kanan. Gambar 1 = setengah kiri.\n4. Gambar 1: trapesium di pojok kanan-atas dengan sisi panjang di bawah, lingkaran setengah kiri hitam. Jawabannya (a). Tips cepat: Pisahkan dua benda yang bergerak (trapesium & lingkaran), selesaikan satu per satu.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q018.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 18",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-019",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Ada segienam luar dan dalam. Di setiap gambar ada sisi yang hilang (celah).\n2. Urutan celah: gambar 1 di segienam luar, gambar 2 di segienam dalam, gambar 3 di keduanya. Berulang → gambar 4 celah hanya di segienam LUAR.\n3. Letak celah pindah 1 sisi berlawanan jarum jam: kiri-atas → kiri-bawah → bawah → (kanan-bawah) → kanan-atas.\n4. Setiap gambar juga memakai simbol baru (●, ×, C, …, ★). Tidak ada simbol yang muncul dua kali.\n5. Gambar 4: celah di sisi kanan-bawah segienam luar, segienam dalam utuh, simbol baru. Opsi (b) memakai ● yang sudah ada di gambar 1, jadi jawabannya (c). Tips cepat: Kalau dua opsi sama-sama cocok bentuknya, cari pembeda kecil seperti simbol yang berulang.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q019.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 19",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          23,
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-SERIAL-01-020",
+      "kategori": "TIU",
+      "subkategori": "Figural Serial",
+      "pertanyaan": "Pilih gambar yang tepat untuk melengkapi pola.",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Setiap langkah bertambah 1 pin (1, 2, 3, 4, 5).\n2. Beri nomor pin sesuai urutan munculnya. Pin bernomor ganjil (1, 3, 5) berputar 90° berlawanan jarum jam, pin bernomor genap (2, 4) berputar 90° searah jarum jam.\n3. Arah tangkai pin 1: atas, kiri, bawah, (kanan), atas. Pin 2: kanan, bawah, (kiri), atas. Pin 3: bawah, (kanan), atas.\n4. Gambar 4: pin 1 tangkai ke kanan, pin 2 tangkai ke kiri, pin 3 tangkai ke kanan, pin 4 (baru) tangkai ke kiri. Yang cocok (b). Tips cepat: Pakai arah tangkai pin sebagai patokan putaran, bukan posisi lingkarannya.",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-serial-01/q020.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 20",
+      "source": {
+        "pdf": "Figural Serial #1 (20 Soal).pdf",
+        "questionPages": [
+          3
+        ],
+        "explanationPages": [
+          24
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

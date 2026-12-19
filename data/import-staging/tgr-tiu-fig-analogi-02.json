@@ -1,0 +1,1776 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-fig-analogi-02",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Figural Analogi #2 - SAHATU.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 20,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 18,
+    "itemsWithDuplicateCandidates": 18
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-FIG-ANALOGI-02-002": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-004": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-005": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-006": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-007": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-008": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-009": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-010": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-011": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-012": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-013": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-014": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-015": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-016": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-017": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-018": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-019": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-018",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ],
+    "TGR-TIU-FIG-ANALOGI-02-020": [
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-005",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-007",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-009",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-012",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-016",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-018",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      },
+      {
+        "id": "TGR-TIU-FIG-ANALOGI-02-019",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?)."
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-001",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "D",
+      "pembahasan": "1. Lacak tiap ikon: panah kiri atas → kiri bawah; bunga kanan atas → kiri atas; bulan sabit kanan bawah → kanan atas; hati kiri bawah → kanan bawah.\n2. Semua pindah satu pojok berlawanan arah jarum jam. Ikon tetap tegak. Warna hitam ikut bendanya.\n3. Gambar 3: lingkaran → kiri bawah; awan → kiri atas; bintang empat → kanan atas; segitiga → kanan bawah.\n4. Awan tetap hitam di tempat barunya. Coretan: 1 pojok ↺, hitam ikut  Cek opsi ✗ A. Pindah ke arah sebaliknya. ✗ B. Pindah ke pojok seberang. ✗ C. Warna hitam tertinggal. ✓ D. Benar: pindah 1 pojok berlawanan arah jarum jam. ✗ E. Ikon ikut berputar. Perlu diingat: Kalau seluruh gambar diputar, ikon ikut rebah. Di gambar 2 ikon tetap tegak, jadi yang terjadi hanya pindah tempat. ✓ Jawaban: D",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q001.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 1",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          8
+        ],
+        "explanationPages": [
+          19,
+          20
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-002",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Kotak hitam di gambar 1 ada di kanan. Di gambar 2 pindah ke kiri, dan bangun petak ikut berubah arah.\n2. Artinya seluruh gambar diputar ½ putaran.\n3. Bulatan hitam di gambar 3 ada di kanan. Setelah putar ½ putaran, tanda itu pindah ke kiri, dan bangun petak ikut berubah arah. Coretan: putar ½ putaran Cek opsi ✗ A. Dicerminkan kiri–kanan. ✗ B. Dicerminkan atas–bawah. ✓ C. Benar: diputar ½ putaran. ✗ D. Diputar ¼ ke kanan. ✗ E. Sama dengan gambar 3. Perlu diingat: Putar ½ putaran dan cermin sering tertukar. Pada cermin kiri–kanan, yang di atas tetap di atas. Pada putar ½, yang di atas pindah ke bawah dan yang di kiri pindah ke kanan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q002.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 2",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          8,
+          9
+        ],
+        "explanationPages": [
+          20,
+          21,
+          22
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-003",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Kali ini yang ditanya gambar (3). Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Gambar 1: luar lingkaran, tengah persegi, dalam segi enam.\n2. Gambar 2: luar segi enam, tengah lingkaran, dalam persegi. Aturannya: dalam jadi luar, luar jadi tengah, tengah jadi paling dalam (hitam).\n3. Yang ditanya gambar 3, jadi kerjakan mundur dari gambar 4 (luar segi lima, tengah segi enam, dalam lingkaran).\n4. Kembalikan tiap lapisan ke asalnya: luar segi enam, tengah lingkaran, dalam segi lima.\n5. Cek maju: terapkan aturan pada jawaban. Hasilnya harus sama dengan gambar 4. Coretan: maju: dalam jadi luar, luar jadi tengah, tengah jadi paling dalam  Cek opsi ✗ A. Aturan dikerjakan maju dari gambar 4. ✗ B. Sama dengan gambar 4. ✗ C. Tengah–dalam tertukar. ✗ D. Bagian dalam tidak hitam. ✓ E. Benar: luar segi enam, tengah lingkaran, dalam segi lima. Perlu diingat: Jebakan soal yang menanyakan gambar 3: aturan dikerjakan maju. Selalu cek jawaban dengan menerapkan aturan secara maju. ✓ Jawaban: E",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q003.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 3",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          9
+        ],
+        "explanationPages": [
+          22,
+          23
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-004",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Bangun besar ①: tetesan, tidak berubah.\n2. Bangun kecil ②: bintang empat dilipatgandakan (×2), dari 1 menjadi 2, dan warnanya berubah jadi putih.\n3. Gambar 3: rumah dan 2 bintang. Terapkan: bangun kecil berubah warna (hitam → putih).\n4. Bintang dilipatgandakan (×2): dari 2 menjadi 4.\nCoretan: aturan 1: bangun kecil berubah warna (hitam → putih) | aturan 2: kecil x2\nCek opsi ✗ A. Bangun kecil tidak jadi putih. ✗ B. Jumlah bangun kecil tidak berubah. ✓ C. Benar: warna dan jumlah sesuai. ✗ D. Bangun besar ikut berubah warna. ✗ E. Bintang berganti jadi bintang empat. Perlu diingat: Cara tercepat: cek satu aturan dulu lalu coret opsi yang melanggar, baru cek aturan kedua. ✓ Jawaban: C",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q004.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 4",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          9,
+          10
+        ],
+        "explanationPages": [
+          23,
+          24,
+          25
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-005",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Lingkaran dibelah tegak menjadi dua, lalu kedua belahan bertukar tempat (kiri ↔ kanan). Sisi lurus bekas potongan sekarang ada di luar.\n2. Titik hitam ikut belahannya, jadi ikut pindah ke sisi seberang.\n3. Trapesium dibelah tegak, belahannya bertukar tempat.\n4. Titik hitam ikut pindah bersama belahannya. Coretan: belah tegak, kiri ↔ kanan, titik ikut  Cek opsi ✓ A. Benar: dibelah tegak, kiri ↔ kanan, titik ikut. ✗ B. Titik tidak ikut belahannya. ✗ C. Sama dengan gambar 3. ✗ D. Dibelah mendatar. ✗ E. Tidak dibelah, hanya dicermin. Perlu diingat: Kenapa bukan cermin? Cermin tidak membuat bangun terpisah. Di gambar 2 bangun jelas terbelah menjadi dua. ✓ Jawaban: A",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q005.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 5",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          10
+        ],
+        "explanationPages": [
+          25,
+          26
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-006",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "D",
+      "pembahasan": "1. Segitiga hitam di gambar 1 ada di kiri. Di gambar 2 pindah ke atas, dan tetesan ikut berubah arah.\n2. Artinya seluruh gambar diputar ⅛ putaran (45°) ke kanan.\n3. Segitiga hitam di gambar 3 ada di atas. Setelah putar ⅛ ke kanan, tanda itu pindah ke tengah, dan bangun petak ikut berubah arah. Coretan: putar ⅛ ke kanan ↻ Cek opsi ✗ A. Diputar ⅛ ke kiri. ✗ B. Diputar ¼ ke kanan. ✗ C. Dicerminkan kiri–kanan. ✓ D. Benar: diputar ⅛ ke kanan. ✗ E. Sama dengan gambar 3. ✓ Jawaban: D",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q006.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 6",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          10,
+          11
+        ],
+        "explanationPages": [
+          26,
+          27
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-007",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Bentuk abstrak ①: bulatan hitamnya pindah dari atas ke kiri atas. Bentuk diputar ¼ ke kiri ↺.\n2. Garis ②: ujungnya pindah dari kanan bawah ke kanan bawah. Garis diputar ¼ ke kanan ↻.\n3. Bentuk abstrak gambar 3 diputar ¼ ke kiri ↺: bulatan hitam pindah dari kiri ke kiri.\n4. Garis diputar ¼ ke kanan ↻: ujung garis ② pindah dari kanan ke kanan bawah.\nCoretan: bentuk ¼ ke kiri ↺ | garis ¼ ke kanan ↻\n Cek opsi ✗ A. Garis ikut arah bentuk. ✓ B. Benar: bentuk ¼ ke kiri ↺, garis ¼ ke kanan ↻. ✗ C. Bentuk ikut arah garis. ✗ D. Arah putar keduanya salah. ✗ E. Bentuk tidak diputar. Perlu diingat: Tips: tutup satu objek dengan jari, kerjakan objek lainnya, lalu gantian. Dua objek yang berputar beda arah paling sering bikin salah kalau dikerjakan sekaligus. ✓ Jawaban: B",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q007.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 7",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          11
+        ],
+        "explanationPages": [
+          27,
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-008",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Gambar 1: luar lingkaran, tengah persegi, dalam segi lima. \n2. Gambar 2: luar persegi, tengah segi lima, dalam lingkaran. Aturannya: tengah jadi luar, dalam jadi tengah, luar jadi paling dalam (hitam).\n3. Gambar 3: luar segi lima, tengah lingkaran, dalam belah ketupat.\n4. Terapkan aturan: luar lingkaran, tengah belah ketupat, dalam segi lima, bagian dalam hitam. Coretan: maju: tengah jadi luar, dalam jadi tengah, luar jadi paling dalam Cek opsi ✗ A. Lapisan digeser ke arah sebaliknya. ✗ B. Sama dengan gambar 3. ✗ C. Hanya tengah–dalam yang bertukar. ✗ D. Bagian dalam tidak hitam. ✓ E. Benar: luar lingkaran, tengah belah ketupat, dalam segi lima. Perlu diingat: Sebut lapisannya berurutan (luar, tengah, dalam) supaya tidak tertukar. ✓ Jawaban: E",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q008.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 8",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          11,
+          12
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-009",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Tanda kecil pindah dari kanan atas ke kiri atas: bentuk diputar ¼ ke kiri ↺.\n2. Warna dibalik: bentuk yang putih jadi hitam, tanda yang hitam jadi putih.\n3. Putar gambar 3 ¼ ke kiri ↺: tanda pindah dari kiri bawah ke kanan bawah.\n4. Lalu balik warnanya. Coretan: putar ¼ ke kiri ↺ + warna dibalik  Cek opsi ✗ A. Warna tidak dibalik. ✓ B. Benar: putar ¼ ke kiri ↺ + warna dibalik. ✗ C. Tidak diputar. ✗ D. Arah putar salah. ✗ E. Dicerminkan, bukan diputar. Perlu diingat: Opsi yang hanya memenuhi satu aturan adalah jebakan. Cek arah dulu, coret, lalu cek warna. ✓ Jawaban: B",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q009.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 9",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          12
+        ],
+        "explanationPages": [
+          30,
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-010",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Gambar 1: tetesan besar di kiri, persegi kecil di kanan. \n2. Gambar 2: tetesan jadi kecil, persegi jadi besar. Posisi dan warna tidak berubah.\n3. Gambar 3: segi enam besar di kiri, segitiga kecil di kanan.\n4. Tukar ukurannya: segi enam jadi kecil, segitiga jadi besar, warna dan posisi tetap. Coretan: besar ↔ kecil, warna & posisi tetap Cek opsi ✓ A. Benar: ukuran bertukar, warna & posisi tetap. ✗ B. Warnanya ikut bertukar. ✗ C. Posisinya ikut bertukar. ✗ D. Keduanya jadi besar. ✗ E. Sama dengan gambar 3. ✓ Jawaban: A",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q010.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 10",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          12,
+          13
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-011",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Bangun besar ①: rumah, warnanya berubah.\n2. Bangun kecil ②: petir bertambah satu, dari 2 menjadi 3.\n3. Gambar 3: awan dan 1 bintang empat. Terapkan: bangun besar berubah warna (hitam → putih).\n4. Bintang empat bertambah satu: dari 1 menjadi 2.\nCoretan: aturan 1: bangun besar berubah warna (hitam → putih) | aturan 2: kecil +1\nCek opsi  ✗ A. Bangun besar tidak berubah warna. ✗ B. Jumlah bangun kecil tidak berubah. ✗ C. Tidak ada yang berubah. ✗ D. Bintang empat berganti jadi petir. ✓ E. Benar: warna dan jumlah sesuai. Perlu diingat: Cara tercepat: cek satu aturan dulu lalu coret opsi yang melanggar, baru cek aturan kedua. ✓ Jawaban: E",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q011.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 11",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          13
+        ],
+        "explanationPages": [
+          33,
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-012",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Bentuk besar diputar ¼ ke kanan: bulatan pindah dari tengah ke bawah.\n2. Warna bentuk besar dibalik: putih jadi hitam, bulatannya jadi putih.\n3. Bangun kecil bertambah satu: dari 1 menjadi 2. \n4. Putar bentuk besar gambar 3 ¼ ke kanan, balik warnanya, lalu tambah satu lingkaran (dari 1 menjadi 2).\nCoretan: ↻¼ | warna dibalik | kecil +1\nCek opsi ✗ A. Warna tidak dibalik. ✓ B. Benar: diputar ¼ ke kanan, warna dibalik, bangun kecil +1. ✗ C. Arah putar salah. ✗ D. Bangun kecil tidak bertambah. ✗ E. Hanya bangun kecil yang berubah. Perlu diingat: Soal dengan tiga aturan paling cepat dikerjakan dengan mencoret: cek aturan pertama, coret opsi yang melanggar, lanjut aturan berikutnya. ✓ Jawaban: B",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q012.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 12",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          13,
+          14
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-013",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Ikon hitam (panah) di gambar 1 ada di urutan ke-4. Di gambar 2 ada di urutan ke-2.\n2. Semua ikon bergeser 2 langkah ke kanan. Ikon yang keluar di ujung kanan masuk lagi dari kiri.\n3. Gambar 3: geser semua ikon 2 langkah ke kanan. Bintang empat hitam pindah dari urutan ke-1 ke urutan ke-3. Coretan: geser 2 → (ujung kanan masuk kiri) Cek opsi  ✗ A. Hanya bergeser 1 langkah. ✗ B. Bergeser 3 langkah. ✓ C. Benar: geser 2 ke kanan. ✗ D. Urutan dibalik. ✗ E. Ikon ikut berputar. ✓ Jawaban: C",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q013.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 13",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          36,
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-014",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "D",
+      "pembahasan": "1. Segitiga hitam di gambar 1 ada di kiri bawah. Di gambar 2 pindah ke kanan bawah, dan tetesan ikut berubah arah.\n2. Artinya seluruh gambar dicerminkan kiri–kanan (seperti berkaca).\n3. Atas dan bawah tidak berubah, hanya kiri dan kanan yang bertukar. \n4. Segitiga hitam di gambar 3 ada di kanan atas. Setelah cermin kiri–kanan, tanda itu pindah ke kiri atas, dan bentuk abstrak ikut berubah arah. Coretan: cermin kiri–kanan Cek opsi ✗ A. Dicerminkan atas–bawah. ✗ B. Diputar ½ putaran. ✗ C. Diputar ¼ ke kanan. ✓ D. Benar: dicerminkan kiri–kanan. ✗ E. Sama dengan gambar 3. Perlu diingat: Putar ½ putaran dan cermin sering tertukar. Pada cermin kiri–kanan, yang di atas tetap di atas. Pada putar ½, yang di atas pindah ke bawah dan yang di kiri pindah ke kanan. ✓ Jawaban: D",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q014.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 14",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-015",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "C",
+      "pembahasan": "1. Kotak hitam di gambar 1 ada di kanan bawah. Di gambar 2 pindah ke kiri bawah, dan bentuk abstrak ikut berubah arah.\n2. Artinya seluruh gambar diputar ¼ putaran ke kanan (searah jarum jam).\n3. Segitiga hitam di gambar 3 ada di kanan atas. Setelah putar ¼ ke kanan, tanda itu pindah ke kanan bawah, dan bangun petak ikut berubah arah. Coretan: putar ¼ ke kanan ↻  Cek opsi ✗ A. Diputar ¼ ke kiri. ✗ B. Diputar ½ putaran. ✓ C. Benar: diputar ¼ ke kanan. ✗ D. Dicerminkan kiri–kanan. ✗ E. Sama dengan gambar 3. Perlu diingat: Tentukan arah putar dari satu tanda saja. Bayangkan jarum jam: kalau tanda bergerak searah jarum jam, putarannya ke kanan. ✓ Jawaban: C",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q015.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 15",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          39,
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-016",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "E",
+      "pembahasan": "1. Gambar 1: segitiga (3 sisi) berisi 4 titik. \n2. Gambar 2: persegi (4 sisi) berisi 5 titik. Jadi sisi +1 dan titik +1.\n3. Gambar 3: persegi (4 sisi) berisi 3 titik.\n4. Sisi +1 menjadi 5 (segi lima), titik +1 menjadi 4. Coretan: sisi +1, titik +1 → 5 sisi, 4 titik Cek opsi ✗ A. Titik berubah ke arah sebaliknya. ✗ B. Sisi berubah +2. ✗ C. Jumlah sisi tidak berubah. ✗ D. Jumlah titik tidak berubah. ✓ E. Benar: sisi +1, titik +1. ✓ Jawaban: E",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q016.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 16",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-017",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "D",
+      "pembahasan": "1. Juring hitam bergeser 3 langkah searah jarum jam (satu langkah = satu potongan).\n2. Penanda di luar pindah dari bawah ke atas (ke sisi seberang).\n3. Geser kedua juring hitam gambar 3 sebanyak 3 langkah searah jarum jam.\n4. Penanda pindah dari kanan ke kiri.\nCoretan: juring +3 ↻ | penanda ke sisi seberang\nCek opsi ✗ A. Arsiran bergeser ke arah sebaliknya.  ✗ B. Arsiran bergeser 4 langkah. ✗ C. Penanda tidak pindah. ✓ D. Benar: arsiran +3 ↻, penanda ke sisi seberang. ✗ E. Penanda pindah ke tempat yang salah. Perlu diingat: Kenapa bukan seluruh gambar diputar? Kalau diputar, juring dan penanda akan bergeser dengan sudut yang sama. Di sini geserannya berbeda, jadi masing-masing punya aturan sendiri. ✓ Jawaban: D",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q017.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 17",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          42,
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-018",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Gambar 1: segitiga (luar) berisi 2 bintang hitam.\n2. Gambar 2: bintang menjadi bangun luar, segitiga menjadi isi. Jumlah isi tetap 2 dan tetap hitam. \n3. Gambar 3: segi lima (luar) berisi 3 lingkaran hitam.\n4. Setelah bertukar: lingkaran menjadi bangun luar, berisi 3 segi lima hitam. Coretan: luar ↔ isi, jumlah tetap Cek opsi ✓ A. Benar: luar ↔ isi, jumlah tetap. ✗ B. Isinya jadi 2 (meniru gambar 1). ✗ C. Isinya tidak ditukar. ✗ D. Bingkai luar tidak ditukar. ✗ E. Isinya berubah jadi putih. ✓ Jawaban: A",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q018.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 18",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-019",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "B",
+      "pembahasan": "1. Juring hitam bergeser 2 langkah searah jarum jam (satu langkah = satu potongan).\n2. Penanda di luar pindah dari atas ke bawah (ke sisi seberang).\n3. Geser kedua juring hitam gambar 3 sebanyak 2 langkah searah jarum jam.\n4. Penanda pindah dari bawah ke atas.\nCoretan: juring +2 ↻ | penanda ke sisi seberang\nCek opsi ✗ A. Arsiran bergeser ke arah sebaliknya. ✓ B. Benar: arsiran +2 ↻, penanda ke sisi seberang. ✗ C. Arsiran bergeser 3 langkah.  ✗ D. Penanda tidak pindah. ✗ E. Penanda pindah ke tempat yang salah. Perlu diingat: Kenapa bukan seluruh gambar diputar? Kalau diputar, juring dan penanda akan bergeser dengan sudut yang sama. Di sini geserannya berbeda, jadi masing-masing punya aturan sendiri. ✓ Jawaban: B",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q019.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 19",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          45,
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-FIG-ANALOGI-02-020",
+      "kategori": "TIU",
+      "subkategori": "Figural Analogi",
+      "pertanyaan": "Pilih gambar yang tepat untuk menggantikan tanda tanya (?).",
+      "pilihan": {
+        "A": "Gambar A",
+        "B": "Gambar B",
+        "C": "Gambar C",
+        "D": "Gambar D",
+        "E": "Gambar E"
+      },
+      "jawaban": "A",
+      "pembahasan": "1. Segitiga hitam di gambar 1 ada di kiri. Di gambar 2 pindah ke kiri, dan panah ikut berubah arah.\n2. Artinya seluruh gambar dicerminkan atas–bawah (seperti bayangan di air).\n3. Kiri dan kanan tidak berubah, hanya atas dan bawah yang bertukar. \n4. Bulatan hitam di gambar 3 ada di kanan atas. Setelah cermin atas–bawah, tanda itu pindah ke kanan bawah, dan bentuk abstrak ikut berubah arah. Coretan: cermin atas–bawah Cek opsi ✓ A. Benar: dicerminkan atas–bawah. ✗ B. Dicerminkan kiri–kanan. ✗ C. Diputar ½ putaran. ✗ D. Diputar ¼ ke kiri. ✗ E. Sama dengan gambar 3. Perlu diingat: Putar ½ putaran dan cermin sering tertukar. Pada cermin kiri–kanan, yang di atas tetap di atas. Pada putar ½, yang di atas pindah ke bawah dan yang di kiri pindah ke kanan. ✓ Jawaban: A  Penutup Grup belajar WhatsApp: link ada di folder Google Drive produk Paket lain: lynk.id/satuharisatu Catatan versi & ralat: v1.0 – rilis awal",
+      "tkpScores": null,
+      "imageSrc": "/images/questions/tegar-tiu/figural-analogi-02/q020.png",
+      "imageAlt": "Diagram dan pilihan gambar soal figural 20",
+      "source": {
+        "pdf": "Figural Analogi #2 - SAHATU.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          47,
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 20,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}

@@ -1,0 +1,2217 @@
+{
+  "schemaVersion": 1,
+  "batch": "tgr-tiu-hitung-cepat-operasi-pecahan-3-50-soal-sahatu-v1-1",
+  "generatedOn": "2026-12-19",
+  "publicationStatus": "imported-to-local-bank",
+  "reviewStatus": "pending-human-review",
+  "source": {
+    "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+    "publisher": "Tegar Indera Hidayat",
+    "licenseStatus": "user-asserted-not-independently-verified",
+    "licenseNote": "Source provided by user as a purchased Tegar Indera Hidayat / Sahatu TIU package; redistribution terms not independently verified.",
+    "collectionId": "sahatu-tiu",
+    "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+    "modelId": "model-baru"
+  },
+  "counts": {
+    "questions": 50,
+    "excludedQuestions": 0,
+    "duplicateCandidates": 32,
+    "itemsWithDuplicateCandidates": 32
+  },
+  "duplicateCandidates": {
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002": [
+      {
+        "id": "JAL-P1-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
+      },
+      {
+        "id": "JAL-P2-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
+      },
+      {
+        "id": "JAL-P7-TIU-23",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-004": [
+      {
+        "id": "JAL-P1-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
+      },
+      {
+        "id": "JAL-P2-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
+      },
+      {
+        "id": "JAL-P7-TIU-23",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2,4 : 0,8 − adalah ... 3 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-005": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-001",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,75 + × 0,4 adalah ... 1 ¹ 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-006": [
+      {
+        "id": "JAL-P1-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
+      },
+      {
+        "id": "JAL-P2-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
+      },
+      {
+        "id": "JAL-P7-TIU-23",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2,4 : 0,8 − adalah ... 3 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari ( + ) × adalah ... 1 2 1 3 3 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-008": [
+      {
+        "id": "JAL-P1-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
+      },
+      {
+        "id": "JAL-P2-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
+      },
+      {
+        "id": "JAL-P7-TIU-23",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2,4 : 0,8 − adalah ... 3 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari ( + ) × adalah ... 1 2 1 3 3 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × + 1,5 adalah ... 2 ¹ 3 3 7"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-010",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × + 40% adalah ... 1 ¹ 4 4 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-015": [
+      {
+        "id": "JAL-P1-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
+      },
+      {
+        "id": "JAL-P2-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
+      },
+      {
+        "id": "JAL-P7-TIU-23",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2,4 : 0,8 − adalah ... 3 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari ( + ) × adalah ... 1 2 1 3 3 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × + 1,5 adalah ... 2 ¹ 3 3 7"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 4,5 : 1,5 + × 0,6 adalah ... 1 ¹ 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-018": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-011",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × 0,6 + 35% : adalah ... 2 ¹ 2 1 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-020": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-019",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 80% × − 0,9 : adalah ... 1 ⁷ 8 1 ¹ 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-021": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-005",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 75% − + 0,15 adalah ... 1 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-025": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-026": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-010",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × + 40% adalah ... 1 ¹ 4 4 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-011",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × 0,6 + 35% : adalah ... 2 ¹ 2 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-018",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 35% + × 0,6 − : 5 adalah ... 1 ¹ 2 3 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-027": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari (3,6 − ) : 60% + adalah ... 3 5 1 ¹ 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-028": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-010",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × + 40% adalah ... 1 ¹ 4 4 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-029": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-023",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari : + (1,5 × 30%) adalah ... 4 ¹ 2 2 ¹ 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-030": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-025",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari : + (0,8 × 25%) adalah ... 2 ² 5 1 ¹ 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-033": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-001",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,75 + × 0,4 adalah ... 1 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-025",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari : + (0,8 × 25%) adalah ... 2 ² 5 1 ¹ 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-030",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × 0,25 + 1,8 : adalah ... 3 ¹ 5 3 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-034": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-024",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,48 : + × 20% adalah ... 4 5 1 ¹ 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-035": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-001",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 0,75 + × 0,4 adalah ... 1 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-005",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 75% − + 0,15 adalah ... 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-033",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,25 + : (75% − ) adalah ... 2 ¹ 4 1 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-036": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-001",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,75 + × 0,4 adalah ... 1 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-017",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 125% × − 0,6 : adalah ... 1 ³ 5 3 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-035",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 5,6 : − 75% × adalah ... 1 ² 5 4 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-037": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-032",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari (175% − ) × (0,8 + ) adalah ... 3 4 1 ¹ 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-038": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-007",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × + adalah ... 3 5 5 6 1 10"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-023",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari : + (1,5 × 30%) adalah ... 4 ¹ 2 2 ¹ 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-029",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 2,7 : + ( × 30%) adalah ... 3 5 1 ¹ 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-039": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-024",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,48 : + × 20% adalah ... 4 5 1 ¹ 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-034",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2,4 : + ( × 20%) adalah ... 2 3 1 ³ 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-040": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-014",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari (3,6 − ) : 60% + adalah ... 3 5 1 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-027",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari (60% − ) : 0,7 + adalah ... 1 4 2 ¹ 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-041": [
+      {
+        "id": "JAL-P1-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 3/4 + 2/5 adalah..."
+      },
+      {
+        "id": "JAL-P2-TIU-21",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 7/8 - 1/3 adalah..."
+      },
+      {
+        "id": "JAL-P7-TIU-23",
+        "matchSource": "bank",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2/5 + 3/4 - 1/2 adalah..."
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 2,4 : 0,8 − adalah ... 3 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-004",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari ( + ) × adalah ... 1 2 1 3 3 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-006",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × + 1,5 adalah ... 2 ¹ 3 3 7"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-008",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 4,5 : 1,5 + × 0,6 adalah ... 1 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-015",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 6,3 : 1,5 − ( × ) adalah ... 2 3 3 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-042": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-007",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × + adalah ... 3 5 5 6 1 10"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-043": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-025",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari : + (0,8 × 25%) adalah ... 2 ² 5 1 ¹ 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-030",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × 0,25 + 1,8 : adalah ... 3 ¹ 5 3 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-033",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,25 + : (75% − ) adalah ... 2 ¹ 4 1 2"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-046": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × + 40% adalah ... 1 ¹ 4 4 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-026",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari (40% + 0,35) : − adalah ... 1 4 1 ³ 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-028",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,95 − + × 40% adalah ... 1 5 2 ¹ 4"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-047": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-010",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari × + 40% adalah ... 1 ¹ 4 4 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-026",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari (40% + 0,35) : − adalah ... 1 4 1 ³ 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-028",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 0,95 − + × 40% adalah ... 1 5 2 ¹ 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-046",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari ( − 1,5) : 40% adalah ... 4 ¹ 6"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-048": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-017",
+        "matchSource": "same-batch",
+        "similarity": 1.0,
+        "pertanyaan": "Hasil dari 125% × − 0,6 : adalah ... 1 ³ 5 3 4"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-036",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari ( + 0,6) × 125% − 0,75 adalah ... 2 5"
+      }
+    ],
+    "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-050": [
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-014",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari (3,6 − ) : 60% + adalah ... 3 5 1 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-025",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari : + (0,8 × 25%) adalah ... 2 ² 5 1 ¹ 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-027",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari (60% − ) : 0,7 + adalah ... 1 4 2 ¹ 2"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-030",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari × 0,25 + 1,8 : adalah ... 3 ¹ 5 3 5"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-040",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari 6,4 : − 60% × adalah ... 1 ³ 5 5 6"
+      },
+      {
+        "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-043",
+        "matchSource": "same-batch",
+        "similarity": 0.8,
+        "pertanyaan": "Hasil dari (0,6 + ) : (1,6 − 25%) adalah ... 1 ¹ 2"
+      }
+    ]
+  },
+  "excludedItems": [],
+  "items": [
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-001",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 0,75 + × 0,4 adalah ... 1 ¹ 2",
+      "pilihan": {
+        "A": "1,60",
+        "B": "1,10",
+        "C": "0,15",
+        "D": "1,35",
+        "E": "0,90"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 1 · Pola 1 · Mudah Soal: Hasil dari 0,75 + × 0,4 adalah ... 1 ¹ 2 Tips dan Trik! Satu blok perkalian. Ubah 1½ = ³⁄₂ dan 0,4 = ⅖, coret, lalu tambahkan dengan 0,75 dalam bentuk desimal. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,35. ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          28,
+          29
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-002",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 2,4 : 0,8 − adalah ... 3 4",
+      "pilihan": {
+        "A": "2,00",
+        "B": "3,75",
+        "C": "2,50",
+        "D": "2,25",
+        "E": "1,17"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 2 · Pola 1 · Mudah Soal: Hasil dari 2,4 : 0,8 − adalah ... 3 4 Tips dan Trik! Bagi dulu baru kurang. Membagi dengan 0,8 sama dengan mengalikan dengan kebalikan ⅘, yaitu ⁵⁄₄. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 2,25. ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          29,
+          30
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-003",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 40% × 125 − 36 : 4 adalah ...",
+      "pilihan": {
+        "A": "41",
+        "B": "59",
+        "C": "45",
+        "D": "37",
+        "E": "491"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 3 · Pola 2 · Mudah Soal: Hasil dari 40% × 125 − 36 : 4 adalah ... Tips dan Trik! Dua blok: kali dan bagi. 40% = ⅖, jadi tinggal coret 125 dengan 5. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 41. ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          14
+        ],
+        "explanationPages": [
+          30,
+          31
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-004",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari ( + ) × adalah ... 1 2 1 3 3 5",
+      "pilihan": {
+        "A": "0,75",
+        "B": "0,50",
+        "C": "0,25",
+        "D": "1,00",
+        "E": "0,10 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 14 Operasi Pecahan #3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 4 · Pola 3 · Mudah Soal: Hasil dari ( + ) × adalah ... 1 2 1 3 3 5 Tips dan Trik! Kurung dulu: samakan penyebut ½ dan ⅓ (KPK 6). Hasil kurung lalu dikali ⅗. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 0,50. ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          14,
+          15
+        ],
+        "explanationPages": [
+          31,
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-005",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 75% − + 0,15 adalah ... 1 4",
+      "pilihan": {
+        "A": "0,35",
+        "B": "0,40",
+        "C": "0,65",
+        "D": "7,40",
+        "E": "0,90"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 5 · Pola 2 · Mudah Soal: Hasil dari 75% − + 0,15 adalah ... 1 4 Tips dan Trik! Hanya tambah dan kurang. Ubah 75% dan ¼ ke desimal, lalu hitung dari kiri. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 0,65. ✓ Jawaban: C",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          32
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-006",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × + 1,5 adalah ... 2 ¹ 3 3 7",
+      "pilihan": {
+        "A": "2,75",
+        "B": "2,00",
+        "C": "3,00",
+        "D": "2,25",
+        "E": "2,50"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 6 · Pola 1 · Mudah Soal: Hasil dari × + 1,5 adalah ... 2 ¹ 3 3 7 Tips dan Trik! Ubah 2⅓ ke pecahan biasa (⁷⁄₃). Angka 7 dan 3 saling mencoret sehingga blok bernilai 1. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 2,50. ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          32,
+          33
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-007",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × + adalah ... 3 5 5 6 1 10",
+      "pilihan": {
+        "A": "0,60",
+        "B": "0,40",
+        "C": "0,35",
+        "D": "0,85",
+        "E": "1,10"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 7 · Pola 1 · Mudah Soal: Hasil dari × + adalah ... 3 5 5 6 1 10 Tips dan Trik! Kali dulu, coret 5 dengan 5 dan 3 dengan 6. Hasil blok lalu ditambah \u0000. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 0,60. ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          33,
+          34
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-008",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 4,5 : 1,5 + × 0,6 adalah ... 1 ¹ 2",
+      "pilihan": {
+        "A": "7,65",
+        "B": "3,90",
+        "C": "2,70",
+        "D": "4,15",
+        "E": "2,10"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 8 · Pola 1 · Mudah Soal: Hasil dari 4,5 : 1,5 + × 0,6 adalah ... 1 ¹ 2 Tips dan Trik! Dua blok. Ubah semua ke pecahan: 4,5 = ⁹⁄₂, 1,5 = ³⁄₂, 1½ = ³⁄₂, dan 0,6 = ⅗, lalu coret di tiap blok. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 3,90. ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          15
+        ],
+        "explanationPages": [
+          34,
+          35
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-009",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (8 − ) × adalah ... 2 ¹ 2 2 11",
+      "pilihan": {
+        "A": "0,75",
+        "B": "0,50",
+        "C": "1,00",
+        "D": "1,25",
+        "E": "1,50 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 15 Operasi Pecahan #3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 9 · Pola 3 · Mudah Soal: Hasil dari (8 − ) × adalah ... 2 ¹ 2 2 11 Tips dan Trik! Kerjakan isi kurung dulu: 8 − 2½. Hasilnya (¹¹⁄₂) mudah dicoret dengan ²⁄₁₁. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,00. ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          15,
+          16
+        ],
+        "explanationPages": [
+          35,
+          36
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-010",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × + 40% adalah ... 1 ¹ 4 4 5",
+      "pilihan": {
+        "A": "5,00",
+        "B": "1,65",
+        "C": "1,15",
+        "D": "0,60",
+        "E": "1,40"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 10 · Pola 2 · Mudah Soal: Hasil dari × + 40% adalah ... 1 ¹ 4 4 5 Tips dan Trik! 1¼ = ⁵⁄₄ saling mencoret dengan ⅘, jadi blok bernilai 1. Sisanya tinggal tambah 40% = 0,4. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,40. ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          36,
+          37
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-011",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × 0,6 + 35% : adalah ... 2 ¹ 2 1 4",
+      "pilihan": {
+        "A": "15,5",
+        "B": "740%",
+        "C": "1 10",
+        "D": "2 ⁹ 10",
+        "E": "3 ³ 20"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 11 · Pola 4 · Sedang Soal: Hasil dari × 0,6 + 35% : adalah ... 2 ¹ 2 1 4 Tips dan Trik! Hitung seperti biasa, lalu ubah hasilnya ke bentuk yang ada di pilihan jawaban (pecahan, desimal, atau persen). Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 15,5 = 15,5 ✗ B. 740% = 7,4 ✗ C. = 0,1 1 10 ✓ D. = 2,9 sama dengan hasil 2 ⁹ 10 ✗ E. = 3,15 3 ³ 20 Kesimpulan: Jadi, hasilnya 2,9, yang di pilihan jawaban ditulis . 2 ⁹ 10 ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          37,
+          38
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-012",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4",
+      "pilihan": {
+        "A": "1,95",
+        "B": "2,20",
+        "C": "3,00",
+        "D": "0,45",
+        "E": "1,70"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 12 · Pola 1 · Sedang Soal: Hasil dari 1,40 × 0,25 + : adalah ... 2 5 1 4 Tips dan Trik! Dua blok. Ubah 1,40 = ⁷⁄₅ dan 0,25 = ¼. Dibagi ¼ sama dengan dikali 4. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,95. ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          16
+        ],
+        "explanationPages": [
+          38,
+          39
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-013",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5",
+      "pilihan": {
+        "A": "2 ¹ 2",
+        "B": "1 8",
+        "C": "17 20",
+        "D": "1 ¹ 2",
+        "E": "1 ³ 8 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 16 Operasi Pecahan #3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 13 · Pola 2 · Sedang Soal: Hasil dari × 0,6 + 25% : adalah ... 1 ¹ 4 2 5 Tips dan Trik! Ubah 1¼ = ⁵⁄₄, 0,6 = ⅗, dan 25% = ¼. Pecahan sesudah : dibalik, lalu coret. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ³ 8 ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          16,
+          17
+        ],
+        "explanationPages": [
+          39,
+          40
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-014",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (3,6 − ) : 60% + adalah ... 3 5 1 ¹ 2",
+      "pilihan": {
+        "A": "3,5",
+        "B": "6 ³ 4",
+        "C": "6 ¹ 2",
+        "D": "200%",
+        "E": "33 10"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 14 · Pola 4 · Sedang Soal: Hasil dari (3,6 − ) : 60% + adalah ... 3 5 1 ¹ 2 Tips dan Trik! Isi kurung dalam desimal: 3,6 − 0,6 = 3. Di akhir, cocokkan hasil dengan pilihan yang bentuknya berbeda-beda. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 3,5 = 3,5 ✗ B. = 6,75 6 ³ 4 ✓ C. = 6,5 sama dengan hasil 6 ¹ 2 ✗ D. 200% = 2 ✗ E. = 3,3 33 10 Kesimpulan: Jadi, hasilnya 6,5, yang di pilihan jawaban ditulis . 6 ¹ 2 ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          40,
+          41
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-015",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 6,3 : 1,5 − ( × ) adalah ... 2 3 3 4",
+      "pilihan": {
+        "A": "8,95",
+        "B": "3,45",
+        "C": "3,70",
+        "D": "3,95",
+        "E": "4,70"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 15 · Pola 3 · Sedang Soal: Hasil dari 6,3 : 1,5 − ( × ) adalah ... 2 3 3 4 Tips dan Trik! Ubah 6,3 = ⁶³⁄₁₀ dan 1,5 = ³⁄₂ supaya bisa dicoret. Isi kurung berupa perkalian, dikerjakan bersamaan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 3,70. ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          41,
+          42
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-016",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (3,2 − ) : 70% + adalah ... 2 5 1 ¹ 3",
+      "pilihan": {
+        "A": "5",
+        "B": "5 ¹ 3",
+        "C": "1 ¹¹ 15",
+        "D": "2 ² 3",
+        "E": "5 ² 3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 16 · Pola 3 · Sedang Soal: Hasil dari (3,2 − ) : 70% + adalah ... 2 5 1 ¹ 3 Tips dan Trik! Isi kurung dulu: 3,2 − 0,4 = 2,8. Hasilnya dibagi 70% (= ⁷⁄₁₀). Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 5 ¹ 3 ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          17
+        ],
+        "explanationPages": [
+          42,
+          43
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-017",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 125% × − 0,6 : adalah ... 1 ³ 5 3 4",
+      "pilihan": {
+        "A": "280%",
+        "B": "1 ¹¹ 20",
+        "C": "1,2",
+        "D": "28 15",
+        "E": "19 ¹ 5 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 17 Operasi Pecahan #3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 17 · Pola 4 · Sedang Soal: Hasil dari 125% × − 0,6 : adalah ... 1 ³ 5 3 4 Tips dan Trik! 125% = ⁵⁄₄ dan 1⅗ = ⁸⁄₅ saling mencoret. Pilihan jawaban ditulis dalam bentuk berbeda, jadi samakan dulu bentuknya. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 280% = 2,8 ✗ B. = 1,55 1 ¹¹ 20 ✓ C. 1,2 = 1,2 sama dengan hasil ✗ D. ≈ 1,87 28 15 ✗ E. = 19,2 19 ¹ 5 Kesimpulan: Jadi, hasilnya 1,2, yang di pilihan jawaban ditulis 1,2. ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          17,
+          18
+        ],
+        "explanationPages": [
+          43,
+          44
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-018",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 35% + × 0,6 − : 5 adalah ... 1 ¹ 2 3 4",
+      "pilihan": {
+        "A": "0,85",
+        "B": "1,35",
+        "C": "4,25",
+        "D": "1,10",
+        "E": "1,40"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 18 · Pola 2 · Sedang Soal: Hasil dari 35% + × 0,6 − : 5 adalah ... 1 ¹ 2 3 4 Tips dan Trik! Dua blok di tengah dan di belakang. 35% = 0,35 dibiarkan karena hanya ditambah, hasil akhir dalam desimal. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,10. ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          44,
+          45
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-019",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 80% × − 0,9 : adalah ... 1 ⁷ 8 1 ¹ 5",
+      "pilihan": {
+        "A": "3 4",
+        "B": "2 ¹ 4",
+        "C": "1",
+        "D": "14 ¹ 4",
+        "E": "1 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 19 · Pola 2 · Sedang Soal: Hasil dari 80% × − 0,9 : adalah ... 1 ⁷ 8 1 ¹ 5 Tips dan Trik! 80% = ⅘ dan 1⅞ = ¹⁵⁄₈. Blok kedua: 0,9 = ⁹⁄₁₀ dan 1⅕ = ⁶⁄₅. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 4 ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          45,
+          46
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-020",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari ( + 0,5) × 80% : adalah ... 1 4 1 5",
+      "pilihan": {
+        "A": "3000%",
+        "B": "3 ¹ 4",
+        "C": "11 4",
+        "D": "3 25",
+        "E": "3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 20 · Pola 4 · Sedang Soal: Hasil dari ( + 0,5) × 80% : adalah ... 1 4 1 5 Tips dan Trik! Kurung dulu: ¼ + 0,5 = 0,75. Dibagi ⅕ sama dengan dikali 5. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 3000% = 30 ✗ B. = 3,25 3 ¹ 4 ✗ C. = 2,75 11 4 ✗ D. = 0,12 3 25 ✓ E. 3 = 3 sama dengan hasil Kesimpulan: Jadi, hasilnya 3, yang di pilihan jawaban ditulis 3. ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          18
+        ],
+        "explanationPages": [
+          46,
+          47
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-021",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari : 0,5 + 15% × adalah ... 2 ³ 4 2 3",
+      "pilihan": {
+        "A": "6,50",
+        "B": "5,35",
+        "C": "5,60",
+        "D": "5,40",
+        "E": "5,85 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 18 Operasi Pecahan #3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 21 · Pola 2 · Sedang Soal: Hasil dari : 0,5 + 15% × adalah ... 2 ³ 4 2 3 Tips dan Trik! Membagi 0,5 (= ½) sama dengan mengalikan 2. Di blok kedua, 15% = ³⁄₂₀ lalu coret dengan ⅔. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 5,60. ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          18,
+          19
+        ],
+        "explanationPages": [
+          47,
+          48
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-022",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari ( + 0,5) × 36% : adalah ... 1 3 1 5",
+      "pilihan": {
+        "A": "1 ¹ 2",
+        "B": "1 2",
+        "C": "1",
+        "D": "2",
+        "E": "2 ¹ 2"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 22 · Pola 3 · Sedang Soal: Hasil dari ( + 0,5) × 36% : adalah ... 1 3 1 5 Tips dan Trik! Kurung dulu (KPK 6). Lalu × dan : dari kiri; dibagi ⅕ sama dengan dikali 5. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹ 2 ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          48,
+          49
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-023",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari : + (1,5 × 30%) adalah ... 4 ¹ 2 2 ¹ 4",
+      "pilihan": {
+        "A": "2,7",
+        "B": "1 ¹¹ 20",
+        "C": "49 20",
+        "D": "2 ¹ 5",
+        "E": "650%"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 23 · Pola 4 · Sedang Soal: Hasil dari : + (1,5 × 30%) adalah ... 4 ¹ 2 2 ¹ 4 Tips dan Trik! 4½ : 2¼ = ⁹⁄₂ × ⁴⁄₉. Isi kurung: 1,5 = ³⁄₂ dan 30% = ³⁄₁₀. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 2,7 = 2,7 ✗ B. = 1,55 1 ¹¹ 20 ✓ C. = 2,45 sama dengan hasil 49 20 ✗ D. = 2,2 2 ¹ 5 ✗ E. 650% = 6,5 Kesimpulan: Jadi, hasilnya 2,45, yang di pilihan jawaban ditulis . 49 20 ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          49,
+          50
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-024",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 0,48 : + × 20% adalah ... 4 5 1 ¹ 4",
+      "pilihan": {
+        "A": "1,10",
+        "B": "0,85",
+        "C": "0,35",
+        "D": "0,37",
+        "E": "3,10"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 24 · Pola 2 · Sedang Soal: Hasil dari 0,48 : + × 20% adalah ... 4 5 1 ¹ 4 Tips dan Trik! 0,48 = ¹²⁄₂₅ dan 20% = ⅕. Pecahan sesudah tanda : dibalik, lalu coret di tiap blok. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 0,85. ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          19
+        ],
+        "explanationPages": [
+          50,
+          51
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-025",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari : + (0,8 × 25%) adalah ... 2 ² 5 1 ¹ 5",
+      "pilihan": {
+        "A": "2",
+        "B": "2 ³ 5",
+        "C": "2 ¹ 5",
+        "D": "1 ⁴ 5",
+        "E": "2 ² 5 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 19 Operasi Pecahan #3"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 25 · Pola 3 · Sedang Soal: Hasil dari : + (0,8 × 25%) adalah ... 2 ² 5 1 ¹ 5 Tips dan Trik! Ubah bilangan campuran ke pecahan biasa: ¹²⁄₅ dan ⁶⁄₅. Isi kurung: 0,8 = ⅘ dan 25% = ¼. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ¹ 5 ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          19,
+          20
+        ],
+        "explanationPages": [
+          51,
+          52
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-026",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (40% + 0,35) : − adalah ... 1 4 1 ³ 5",
+      "pilihan": {
+        "A": "4 ³ 5",
+        "B": "1 ³ 20",
+        "C": "79 5",
+        "D": "1,4",
+        "E": "165%"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 26 · Pola 4 · Sedang Soal: Hasil dari (40% + 0,35) : − adalah ... 1 4 1 ³ 5 Tips dan Trik! Isi kurung dalam desimal: 0,4 + 0,35 = 0,75. Dibagi ¼ berarti dikali 4. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. = 4,6 4 ³ 5 ✗ B. = 1,15 1 ³ 20 ✗ C. = 15,8 79 5 ✓ D. 1,4 = 1,4 sama dengan hasil ✗ E. 165% = 1,65 Kesimpulan: Jadi, hasilnya 1,4, yang di pilihan jawaban ditulis 1,4. ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          52,
+          53
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-027",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (60% − ) : 0,7 + adalah ... 1 4 2 ¹ 2",
+      "pilihan": {
+        "A": "2,75",
+        "B": "2,50",
+        "C": "3,25",
+        "D": "3,50",
+        "E": "3,00"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 27 · Pola 3 · Sedang Soal: Hasil dari (60% − ) : 0,7 + adalah ... 1 4 2 ¹ 2 Tips dan Trik! Isi kurung dikerjakan paling awal: 60% − ¼ = 0,6 − 0,25. Hasilnya dibagi 0,7. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 3,00. ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          53,
+          54
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-028",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 0,95 − + × 40% adalah ... 1 5 2 ¹ 4",
+      "pilihan": {
+        "A": "1 ¹ 5",
+        "B": "1 ¹³ 20",
+        "C": "1 ⁷ 10",
+        "D": "1 ³ 5",
+        "E": "9 ³ 4"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 28 · Pola 2 · Sedang Soal: Hasil dari 0,95 − + × 40% adalah ... 1 5 2 ¹ 4 Tips dan Trik! Blok 2¼ × 40% dikerjakan dulu. Setelah itu semua bagian disamakan penyebutnya. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹³ 20 ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          20
+        ],
+        "explanationPages": [
+          54,
+          55
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-029",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 2,7 : + ( × 30%) adalah ... 3 5 1 ¹ 2",
+      "pilihan": {
+        "A": "4,95",
+        "B": "900%",
+        "C": "4 ¹ 20",
+        "D": "2 7 100",
+        "E": "26 5 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 20 Operasi Pecahan #3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 29 · Pola 4 · Sedang Soal: Hasil dari 2,7 : + ( × 30%) adalah ... 3 5 1 ¹ 2 Tips dan Trik! 2,7 = ²⁷⁄₁₀ dikali kebalikan ⅗. Isi kurung: 1½ × 30% = ³⁄₂ × ³⁄₁₀. Penyelesaian Cek pilihan (ubah ke desimal) ✓ A. 4,95 = 4,95 sama dengan hasil ✗ B. 900% = 9 ✗ C. = 4,05 4 ¹ 20 ✗ D. = 2,07 2 7 100 ✗ E. = 5,2 26 5 Kesimpulan: Jadi, hasilnya 4,95, yang di pilihan jawaban ditulis 4,95. ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          20,
+          21
+        ],
+        "explanationPages": [
+          55,
+          56
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-030",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × 0,25 + 1,8 : adalah ... 3 ¹ 5 3 5",
+      "pilihan": {
+        "A": "4,05",
+        "B": "3,80",
+        "C": "1,88",
+        "D": "3,55",
+        "E": "4,30"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 30 · Pola 1 · Sedang Soal: Hasil dari × 0,25 + 1,8 : adalah ... 3 ¹ 5 3 5 Tips dan Trik! 3⅕ = ¹⁶⁄₅ dan 0,25 = ¼ bisa dicoret. Di blok kedua, 1,8 = ⁹⁄₅ lalu dikali kebalikan ⅗. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 3,80. ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          56,
+          57
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-031",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (45% + 0,3) : − adalah ... 3 8 1 ¹ 6",
+      "pilihan": {
+        "A": "3 ¹ 6",
+        "B": "1 ¹ 6",
+        "C": "1",
+        "D": "5 6",
+        "E": "2 3"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 31 · Pola 3 · Sedang Soal: Hasil dari (45% + 0,3) : − adalah ... 3 8 1 ¹ 6 Tips dan Trik! Isi kurung dalam desimal: 0,45 + 0,3 = 0,75 = ¾. Lalu dikali kebalikan ⅜. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 5 6 ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          57,
+          58
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-032",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (175% − ) × (0,8 + ) adalah ... 3 4 1 ¹ 5",
+      "pilihan": {
+        "A": "3350%",
+        "B": "2 ¹ 4",
+        "C": "1 ³ 4",
+        "D": "200%",
+        "E": "2,5"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 32 · Pola 4 · Sedang Soal: Hasil dari (175% − ) × (0,8 + ) adalah ... 3 4 1 ¹ 5 Tips dan Trik! Dua kurung dulu dalam desimal: 175% − ¾ = 1,75 − 0,75 = 1 dan 0,8 + 1⅕ = 0,8 + 1,2 = 2. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 3350% = 33,5 ✗ B. = 2,25 2 ¹ 4 ✗ C. = 1,75 1 ³ 4 ✓ D. 200% = 2 sama dengan hasil ✗ E. 2,5 = 2,5 Kesimpulan: Jadi, hasilnya 2, yang di pilihan jawaban ditulis 200%. ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          21
+        ],
+        "explanationPages": [
+          58,
+          59
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-033",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 1,25 + : (75% − ) adalah ... 2 ¹ 4 1 2",
+      "pilihan": {
+        "A": "10,25",
+        "B": "10,00",
+        "C": "3,05",
+        "D": "14,00",
+        "E": "10,50 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 21 Operasi Pecahan #3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 33 · Pola 3 · Sedang Soal: Hasil dari 1,25 + : (75% − ) adalah ... 2 ¹ 4 1 2 Tips dan Trik! Kurung dulu: 75% − ½ = ¼. Membagi dengan ¼ sama dengan mengalikan 4. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 10,25. ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          21,
+          22
+        ],
+        "explanationPages": [
+          59,
+          60
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-034",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 2,4 : + ( × 20%) adalah ... 2 3 1 ³ 4",
+      "pilihan": {
+        "A": "4",
+        "B": "3 ¹ 4",
+        "C": "1 ¹⁹ 20",
+        "D": "3 ¹⁹ 20",
+        "E": "7 ¹ 10"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 34 · Pola 3 · Sedang Soal: Hasil dari 2,4 : + ( × 20%) adalah ... 2 3 1 ³ 4 Tips dan Trik! 2,4 = ¹²⁄₅ dikali kebalikan ⅔. Isi kurung berupa perkalian: 1¾ = ⁷⁄₄ dan 20% = ⅕. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 ¹⁹ 20 ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          60,
+          61
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-035",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 5,6 : − 75% × adalah ... 1 ² 5 4 5",
+      "pilihan": {
+        "A": "3 ² 5",
+        "B": "2 ³ 5",
+        "C": "460%",
+        "D": "181 25",
+        "E": "3,65"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 35 · Pola 4 · Sedang Soal: Hasil dari 5,6 : − 75% × adalah ... 1 ² 5 4 5 Tips dan Trik! 5,6 = ²⁸⁄₅ dan 1⅖ = ⁷⁄₅. Blok kedua: 75% = ¾. Penyelesaian Cek pilihan (ubah ke desimal) ✓ A. = 3,4 sama dengan hasil 3 ² 5 ✗ B. = 2,6 2 ³ 5 ✗ C. 460% = 4,6 ✗ D. = 7,24 181 25 ✗ E. 3,65 = 3,65 Kesimpulan: Jadi, hasilnya 3,4, yang di pilihan jawaban ditulis . 3 ² 5 ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          61,
+          62
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-036",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari ( + 0,6) × 125% − 0,75 adalah ... 2 5",
+      "pilihan": {
+        "A": "0,25",
+        "B": "2,00",
+        "C": "0,50",
+        "D": "11,75",
+        "E": "0,75"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 36 · Pola 3 · Sedang Soal: Hasil dari ( + 0,6) × 125% − 0,75 adalah ... 2 5 Tips dan Trik! Isi kurung 0,4 + 0,6 pas 1, jadi blok tinggal 1 × 125%. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 0,50. ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          22
+        ],
+        "explanationPages": [
+          62,
+          63
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-037",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (175% − ) × (0,4 + ) adalah ... 2 3 1 ² 5",
+      "pilihan": {
+        "A": "1 ¹⁹ 20",
+        "B": "1 ⁹ 10",
+        "C": "1 ¹⁷ 20",
+        "D": "2 ¹ 20",
+        "E": "2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 22 Operasi Pecahan #3"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 37 · Pola 3 · Sedang Soal: Hasil dari (175% − ) × (0,4 + ) adalah ... 2 3 1 ² 5 Tips dan Trik! Dua kurung dulu. 175% = ⁷⁄₄; kurung kedua 0,4 + 1,4 = 1,8. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ¹⁹ 20 ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          22,
+          23
+        ],
+        "explanationPages": [
+          63,
+          64
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-038",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × 1,6 + 30% − adalah ... 3 4 1 ¹ 10",
+      "pilihan": {
+        "A": "0,15",
+        "B": "3 ¹ 10",
+        "C": "260%",
+        "D": "2 5",
+        "E": "13 20"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 38 · Pola 4 · Sedang Soal: Hasil dari × 1,6 + 30% − adalah ... 3 4 1 ¹ 10 Tips dan Trik! Blok ¾ × 1,6 dikerjakan dulu (1,6 = ⁸⁄₅). Lalu samakan penyebut, dan cocokkan bentuk hasilnya dengan pilihan jawaban. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. 0,15 = 0,15 ✗ B. = 3,1 3 ¹ 10 ✗ C. 260% = 2,6 ✓ D. = 0,4 sama dengan hasil 2 5 ✗ E. = 0,65 13 20 Kesimpulan: Jadi, hasilnya 0,4, yang di pilihan jawaban ditulis . 2 5 ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          64,
+          65
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-039",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari : 0,9 − 20% × adalah ... 4 ¹ 2 2 ¹ 2",
+      "pilihan": {
+        "A": "4,75",
+        "B": "12,00",
+        "C": "3,55",
+        "D": "4,50",
+        "E": "5,50"
+      },
+      "jawaban": "D",
+      "pembahasan": "Nomor 39 · Pola 2 · Sedang Soal: Hasil dari : 0,9 − 20% × adalah ... 4 ¹ 2 2 ¹ 2 Tips dan Trik! 4½ = ⁹⁄₂ dan 0,9 = ⁹⁄₁₀, angka 9 saling mencoret. Blok kedua: 20% = ⅕ dan 2½ = ⁵⁄₂. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 4,50. ✓ Jawaban: D Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          65,
+          66
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-040",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 6,4 : − 60% × adalah ... 1 ³ 5 5 6",
+      "pilihan": {
+        "A": "2 ⁵ 6",
+        "B": "3 ¹ 2",
+        "C": "3",
+        "D": "4 ¹ 2",
+        "E": "4"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 40 · Pola 2 · Sedang Soal: Hasil dari 6,4 : − 60% × adalah ... 1 ³ 5 5 6 Tips dan Trik! 6,4 = ³²⁄₅ dan 1⅗ = ⁸⁄₅, angka 5 saling mencoret. Blok kedua: 60% = ⅗. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 3 ¹ 2 ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          23
+        ],
+        "explanationPages": [
+          66,
+          67
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-041",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (0,6 − ) : 7% − adalah ... 1 4 2 ¹ 2",
+      "pilihan": {
+        "A": "2 ¹ 4",
+        "B": "300%",
+        "C": "7,5",
+        "D": "2 ³ 4",
+        "E": "5 2 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 23 Operasi Pecahan #3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 41 · Pola 4 · Sedang Soal: Hasil dari (0,6 − ) : 7% − adalah ... 1 4 2 ¹ 2 Tips dan Trik! Isi kurung: 0,6 − 0,25 = 0,35. Membagi dengan 7% (= ⁷⁄₁₀₀) berarti dikali ¹⁰⁰⁄₇. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. = 2,25 2 ¹ 4 ✗ B. 300% = 3 ✗ C. 7,5 = 7,5 ✗ D. = 2,75 2 ³ 4 ✓ E. = 2,5 sama dengan hasil 5 2 Kesimpulan: Jadi, hasilnya 2,5, yang di pilihan jawaban ditulis . 5 2 ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          23,
+          24
+        ],
+        "explanationPages": [
+          67,
+          68
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-042",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 0,6 × ( − 50%) : adalah ... 1 ² 3 7 10",
+      "pilihan": {
+        "A": "0,49",
+        "B": "1,00",
+        "C": "1,25",
+        "D": "1,50",
+        "E": "0,75"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 42 · Pola 3 · Sedang Soal: Hasil dari 0,6 × ( − 50%) : adalah ... 1 ² 3 7 10 Tips dan Trik! Kurung di tengah blok dikerjakan dulu (KPK 6). Setelah itu × dan : dikerjakan dari kiri. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,00. ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          68,
+          69
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-043",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (0,6 + ) : (1,6 − 25%) adalah ... 1 ¹ 2",
+      "pilihan": {
+        "A": "1 ¹ 3",
+        "B": "1 ² 3",
+        "C": "1 ⁴ 9",
+        "D": "1 ⁷ 9",
+        "E": "1 ⁵ 9"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 43 · Pola 3 · Sedang Soal: Hasil dari (0,6 + ) : (1,6 − 25%) adalah ... 1 ¹ 2 Tips dan Trik! Kerjakan dua kurung dulu, lalu bagi hasil kurung pertama dengan hasil kurung kedua. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 1 ⁵ 9 ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          69,
+          70
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-044",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari × 3,2 + (120% : ) adalah ... 1 4 1 ¹ 2",
+      "pilihan": {
+        "A": "13 5",
+        "B": "1 ¹⁷ 20",
+        "C": "1,6",
+        "D": "135%",
+        "E": "8 ⁴ 5"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 44 · Pola 4 · Sedang Soal: Hasil dari × 3,2 + (120% : ) adalah ... 1 4 1 ¹ 2 Tips dan Trik! Dua blok perkalian/pembagian. 3,2 = ¹⁶⁄₅ dan 120% = ⁶⁄₅. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. = 2,6 13 5 ✗ B. = 1,85 1 ¹⁷ 20 ✓ C. 1,6 = 1,6 sama dengan hasil ✗ D. 135% = 1,35 ✗ E. = 8,8 8 ⁴ 5 Kesimpulan: Jadi, hasilnya 1,6, yang di pilihan jawaban ditulis 1,6. ✓ Jawaban: C Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          24
+        ],
+        "explanationPages": [
+          70,
+          71
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-045",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari − 0,6 : 12% − ( × ) adalah ... 7 ³ 4 2 5 1 2",
+      "pilihan": {
+        "A": "2,80",
+        "B": "2,55",
+        "C": "2,30",
+        "D": "2,95",
+        "E": "7,05 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 24 Operasi Pecahan #3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 45 · Pola 3 · Sedang Soal: Hasil dari − 0,6 : 12% − ( × ) adalah ... 7 ³ 4 2 5 1 2 Tips dan Trik! Ubah 0,6 = ⅗ dan 12% = ³⁄₂₅, lalu yang sesudah : dibalik. Isi kurung berupa perkalian, dikerjakan bersamaan dengan blok lain. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 2,55. ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          24,
+          25
+        ],
+        "explanationPages": [
+          71,
+          72
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-046",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari ( − 1,5) : 40% adalah ... 4 ¹ 6",
+      "pilihan": {
+        "A": "1 ¹ 15",
+        "B": "14 ¹ 6",
+        "C": "7",
+        "D": "2 3",
+        "E": "6 ² 3"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 46 · Pola 3 · Sedang Soal: Hasil dari ( − 1,5) : 40% adalah ... 4 ¹ 6 Tips dan Trik! Isi kurung: samakan penyebut 4⅙ dan 1½ (KPK 6). Dibagi 40% = ⅖ berarti dikali ⁵⁄₂. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 6 ² 3 ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          72,
+          73
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-047",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (2,8 : 0,7) − × 40% adalah ... 1 ³ 4",
+      "pilihan": {
+        "A": "3 ¹¹ 20",
+        "B": "4,7",
+        "C": "90%",
+        "D": "1 ¹³ 50",
+        "E": "33 10"
+      },
+      "jawaban": "E",
+      "pembahasan": "Nomor 47 · Pola 4 · Sedang Soal: Hasil dari (2,8 : 0,7) − × 40% adalah ... 1 ³ 4 Tips dan Trik! Isi kurung berupa pembagian, dikerjakan bersama blok kedua. Ubah 2,8 = ¹⁴⁄₅, 0,7 = ⁷⁄₁₀, 1¾ = ⁷⁄₄, dan 40% = ⅖. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. = 3,55 3 ¹¹ 20 ✗ B. 4,7 = 4,7 ✗ C. 90% = 0,9 ✗ D. = 1,26 1 ¹³ 50 ✓ E. = 3,3 sama dengan hasil 33 10 Kesimpulan: Jadi, hasilnya 3,3, yang di pilihan jawaban ditulis . 33 10 ✓ Jawaban: E Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          73,
+          74
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-048",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari (1,3 − ) × ( − 125%) adalah ... 1 2 3 ¹ 4",
+      "pilihan": {
+        "A": "1,60",
+        "B": "3,60",
+        "C": "1,35",
+        "D": "2,10",
+        "E": "1,85"
+      },
+      "jawaban": "A",
+      "pembahasan": "Nomor 48 · Pola 3 · Sedang Soal: Hasil dari (1,3 − ) × ( − 125%) adalah ... 1 2 3 ¹ 4 Tips dan Trik! Dua kurung dikerjakan dulu dalam desimal: 1,3 − 0,5 dan 3,25 − 1,25. Hasilnya tinggal dikalikan. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah 1,60. ✓ Jawaban: A Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          25
+        ],
+        "explanationPages": [
+          74,
+          75
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-049",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari 1,8 : 0,6 × + 140% adalah ... 1 4",
+      "pilihan": {
+        "A": "2 ¹ 4",
+        "B": "2 ³ 20",
+        "C": "14 ³ 4",
+        "D": "2 ¹ 10",
+        "E": "2 ¹ 5 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 25 Operasi Pecahan #3"
+      },
+      "jawaban": "B",
+      "pembahasan": "Nomor 49 · Pola 2 · Sedang Soal: Hasil dari 1,8 : 0,6 × + 140% adalah ... 1 4 Tips dan Trik! Satu blok berisi : lalu ×, dikerjakan dari kiri. Ubah 1,8 = ⁹⁄₅ dan 0,6 = ⅗; hanya bilangan sesudah : yang dibalik. Penyelesaian Kesimpulan: Jadi, hasil dari operasi hitung tersebut adalah . 2 ³ 20 ✓ Jawaban: B Operasi Pecahan #3",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          25,
+          26
+        ],
+        "explanationPages": [
+          75,
+          76
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "TGR-TIU-HITUNG-CEPAT-OPERASI-PECAHAN-3-50-SOAL-SAHATU-V1-1-050",
+      "kategori": "TIU",
+      "subkategori": "Operasi Pecahan",
+      "pertanyaan": "Hasil dari : (60% + 0,4) + 0,25 adalah ... 1 ² 3",
+      "pilihan": {
+        "A": "2 ¹ 12",
+        "B": "1 ⁵ 6",
+        "C": "2",
+        "D": "17 12",
+        "E": "1 ¹¹ 12 © SAHATU Academy · Khusus pembeli, dilarang disebarluaskan Halaman 26"
+      },
+      "jawaban": "C",
+      "pembahasan": "Nomor 50 · Pola 4 · Sedang Soal: Hasil dari : (60% + 0,4) + 0,25 adalah ... 1 ² 3 Tips dan Trik! Isi kurung 60% + 0,4 = 1. Jadi 1⅔ : 1 tetap 1⅔, tinggal ditambah 0,25. Penyelesaian Cek pilihan (ubah ke desimal) ✗ A. ≈ 2,08 2 ¹ 12 ✗ B. ≈ 1,83 1 ⁵ 6 ✗ C. 2 = 2 ✗ D. ≈ 1,42 17 12 ✓ E. ≈ 1,92 sama dengan hasil 1 ¹¹ 12 Kesimpulan: Jadi, hasilnya 1¹¹⁄₁₂ (≈ 1,92), yang di pilihan jawaban ditulis . 1 ¹¹ 12 ✓ Jawaban: E",
+      "tkpScores": null,
+      "source": {
+        "pdf": "Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+        "questionPages": [
+          26
+        ],
+        "explanationPages": [
+          76
+        ],
+        "collectionId": "sahatu-tiu",
+        "collectionName": "Paket TIU Sahatu / Tegar Indera Hidayat",
+        "modelId": "model-baru",
+        "licenseNote": "User states Tegar Indera Hidayat granted redistribution permission via direct message after purchase; permission was not independently verified by the assistant."
+      },
+      "reviewStatus": "pending"
+    }
+  ],
+  "promotion": {
+    "promotedOn": "2026-12-19",
+    "bank": "data/questions.json",
+    "importedQuestions": 50,
+    "heldQuestions": 0,
+    "heldItems": [],
+    "note": "Diimpor ke bank lokal tanpa deployment. Review manusia dan publikasi produksi tetap pending."
+  }
+}
