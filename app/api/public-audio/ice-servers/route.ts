@@ -36,6 +36,9 @@ export async function GET(request: Request) {
   if (!appName || !apiKey) {
     return json({ configured: false, error: 'Relay audio gratis belum dikonfigurasi.' }, 503);
   }
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(appName)) {
+    return json({ error: 'METERED_APP_NAME harus berupa nama app saja, tanpa https:// atau .metered.live.' }, 500);
+  }
 
   try {
     const response = await fetch(
@@ -47,14 +50,31 @@ export async function GET(request: Request) {
       },
     );
 
-    if (!response.ok) return json({ error: 'Layanan relay audio sedang gagal membuat kredensial.' }, 502);
+    if (!response.ok) {
+      if (response.status === 401 || response.status === 403) {
+        return json({ error: 'API key Metered tidak valid atau tidak memiliki akses TURN.' }, 502);
+      }
+      if (response.status === 404) {
+        return json({ error: 'Nama app Metered tidak ditemukan. Periksa METERED_APP_NAME di Vercel.' }, 502);
+      }
+      if (response.status === 429) {
+        return json({ error: 'Batas pemakaian atau permintaan Metered tercapai.' }, 502);
+      }
+      return json({ error: `Metered gagal membuat kredensial (HTTP ${response.status}).` }, 502);
+    }
     const iceServers = (await response.json()) as RTCIceServer[];
     if (!Array.isArray(iceServers) || iceServers.length === 0) {
       return json({ error: 'Layanan relay audio memberi konfigurasi yang tidak valid.' }, 502);
     }
 
     return json({ configured: true, iceServers });
-  } catch {
-    return json({ error: 'Layanan relay audio tidak dapat dijangkau.' }, 502);
+  } catch (err) {
+    const cause = err instanceof Error && 'cause' in err ? err.cause : null;
+    const code = cause && typeof cause === 'object' && 'code' in cause && typeof cause.code === 'string'
+      ? cause.code
+      : err instanceof Error && err.name === 'TimeoutError'
+        ? 'TIMEOUT'
+        : 'NETWORK_ERROR';
+    return json({ error: `Server tidak dapat menghubungi Metered (${code}).` }, 502);
   }
 }
