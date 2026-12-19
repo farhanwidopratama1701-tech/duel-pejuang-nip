@@ -40,7 +40,7 @@ import {
 import type { ExamTrack, Formasi, Kategori, Question, StudyCatalogManifest } from '@/lib/types';
 import { loadSesiFromLocal } from '@/lib/tryoutLogic';
 import { isSkdTryoutMode, type TryoutSesiRingkas } from '@/lib/tryoutTypes';
-import { loadStudyStreak, recordDailyPractice, type StudyStreakState } from '@/lib/dailyMissions';
+import { loadStudyStreak, type StudyStreakState } from '@/lib/dailyMissions';
 import {
   formatSubkategori,
   getQuestionBadgeLabel,
@@ -74,7 +74,6 @@ import {
   loadTopicMastery,
   loadWrongHistoryIds,
   parseExplanationSections,
-  recordStudyOutcomes,
   toggleBookmarkedQuestionId,
 } from '@/lib/studyReview';
 import QuestionReviewExplorer from './QuestionReviewExplorer';
@@ -221,6 +220,7 @@ function StudyPracticeRunner({
 
   const current = sessionQuestions[idx];
   const chosen = chosenMap[idx] ?? null;
+  const selectedAnswer = chosen;
 
   const entries: ReviewEntry[] = useMemo(
     () =>
@@ -318,12 +318,9 @@ function StudyPracticeRunner({
   const subLabel = formatSubkategori(current.subkategori) || current.kategori;
 
   const handlePick = (opt: string) => {
-    if (chosen) return;
     const ev = evaluateReviewEntry({ uid: current.id, number: idx + 1, question: current, chosen: opt });
-    playSound(ev.status === 'perfect' ? 'correct' : 'wrong');
     setChosenMap((prev) => ({ ...prev, [idx]: opt }));
-    recordStudyOutcomes([{ question: current, isPerfect: ev.status === 'perfect' }]);
-    recordDailyPractice({ count: 1, correctCount: ev.status === 'perfect' ? 1 : 0 });
+    playSound(ev.status === 'perfect' ? 'correct' : 'wrong');
   };
 
   return (
@@ -405,7 +402,7 @@ function StudyPracticeRunner({
 
         <div className="flex flex-col gap-2">
           {OPTION_KEYS.filter((k) => Boolean(current.pilihan[k])).map((k) => {
-            const isPicked = chosen === k;
+            const isPicked = selectedAnswer === k;
             const isBest = evalResult ? k === evalResult.bestKey : false;
             const tkpScore = hasWeightedOptionScores(current) ? (current.tkpScores?.[k] ?? 0) : null;
 
@@ -416,17 +413,16 @@ function StudyPracticeRunner({
                 cls = 'border-amber-400 bg-amber-500/15 text-amber-900';
               else if (isPicked) cls = 'border-rose-400 bg-rose-500/15 text-rose-900';
               else cls = 'border-line bg-surface-2/70 text-ink-2';
+            } else if (isPicked) {
+              cls = 'border-primary bg-primary-soft text-on-primary-soft';
             }
 
             return (
               <button
                 key={k}
                 type="button"
-                disabled={Boolean(chosen)}
                 onClick={() => handlePick(k)}
-                className={`w-full text-left flex items-start gap-2.5 px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition-colors ${
-                  chosen ? 'cursor-default' : 'cursor-pointer'
-                } ${cls}`}
+                className={`w-full text-left flex items-start gap-2.5 px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition-colors cursor-pointer ${cls}`}
               >
                 <span className="font-display font-black w-5 flex-shrink-0">{k}.</span>
                 <span className="flex-1 leading-relaxed">

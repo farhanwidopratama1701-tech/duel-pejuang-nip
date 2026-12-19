@@ -60,6 +60,7 @@ export default function StudyBankBrowser({
   const [query, setQuery] = useState('');
   const [page, setPage] = useState(1);
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({});
+  const [selectedAnswers, setSelectedAnswers] = useState<Record<string, string>>({});
   const sectionTopRef = useRef<HTMLDivElement>(null);
 
   const availableTopics = useMemo(() => {
@@ -311,10 +312,11 @@ export default function StudyBankBrowser({
             const isOpen = Boolean(expandedIds[q.id]);
             const isBookmarked = bookmarkedIds.includes(q.id);
             const subLabel = formatSubkategori(q.subkategori) || q.kategori;
-            const ev = isOpen
-              ? evaluateReviewEntry({ uid: q.id, number: globalNo, question: q, chosen: null })
+            const selectedAnswer = selectedAnswers[q.id] ?? null;
+            const ev = isOpen && selectedAnswer
+              ? evaluateReviewEntry({ uid: q.id, number: globalNo, question: q, chosen: selectedAnswer })
               : null;
-            const sections = isOpen ? parseExplanationSections(q.pembahasan) : [];
+            const sections = ev ? parseExplanationSections(q.pembahasan) : [];
 
             return (
               <div
@@ -371,7 +373,7 @@ export default function StudyBankBrowser({
                   </button>
                 </div>
 
-                {isOpen && ev && (
+                {isOpen && (
                   <div className="px-3.5 pb-3.5 pt-3 border-t border-line bg-surface flex flex-col gap-3">
                     {q.imageSrc && (
                       <div className="overflow-hidden rounded-xl border border-line bg-surface-2/40">
@@ -388,16 +390,28 @@ export default function StudyBankBrowser({
                     <FiguralDiagram questionId={q.id} theme="light" />
                     <div className="flex flex-col gap-1.5">
                       {OPTION_KEYS.filter((k) => Boolean(q.pilihan[k])).map((k) => {
-                        const isBest = k === ev.bestKey;
+                        const isBest = Boolean(ev && k === ev.bestKey);
+                        const isSelected = k === selectedAnswer;
                         const isWeighted = hasWeightedOptionScores(q);
                         const tkpVal = isWeighted ? (q.tkpScores?.[k] ?? 0) : null;
                         return (
-                          <div
+                          <button
                             key={k}
-                            className={`flex items-start gap-2 px-3 py-2 rounded-xl border text-xs ${
-                              isBest
+                            type="button"
+                            onClick={() => {
+                              const result = evaluateReviewEntry({ uid: q.id, number: globalNo, question: q, chosen: k });
+                              setSelectedAnswers((prev) => ({ ...prev, [q.id]: k }));
+                              playSound(result.status === 'perfect' ? 'correct' : 'wrong');
+                            }}
+                            aria-pressed={isSelected}
+                            className={`w-full text-left flex items-start gap-2 px-3 py-2 rounded-xl border text-xs cursor-pointer transition-colors ${
+                              ev && isBest
                                 ? 'border-success/40 bg-success-soft text-on-success-soft font-semibold'
-                                : 'border-line bg-background text-ink'
+                                : ev && isSelected
+                                  ? 'border-rose-400/50 bg-rose-500/10 text-rose-800'
+                                  : isSelected
+                                    ? 'border-primary/50 bg-primary-soft text-on-primary-soft'
+                                    : 'border-line bg-background text-ink hover:border-primary/40'
                             }`}
                           >
                             <span className="font-bold w-4 flex-shrink-0">{k}.</span>
@@ -408,37 +422,45 @@ export default function StudyBankBrowser({
                                 renderMathInline(q.pilihan[k], `opt-${q.id}-${k}`)
                               )}
                             </span>
-                            {tkpVal !== null && (
+                            {ev && tkpVal !== null && (
                               <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-surface text-ink flex-shrink-0">
                                 {tkpVal} poin
                               </span>
                             )}
-                            {isBest && (
+                            {ev && isBest && (
                               <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-success text-on-success flex-shrink-0">
                                 {isWeighted ? 'Terbaik' : 'Kunci'}
                               </span>
                             )}
-                          </div>
+                          </button>
                         );
                       })}
                     </div>
 
-                    <div className="rounded-[14px] border border-primary/20 bg-primary-soft/40 p-3 flex flex-col gap-2">
-                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-on-primary-soft">
-                        <Lightbulb className="w-3.5 h-3.5 text-warning" />
-                        Pembahasan ({ev.bestKey ? (hasWeightedOptionScores(q) ? `Terbaik: ${ev.bestKey}` : `Kunci: ${ev.bestKey}`) : '-'})
-                      </span>
-                      {sections.map((sec, sIdx) => (
-                        <div key={sIdx} className="min-w-0 rounded-xl bg-surface border border-line px-3.5 py-3 sm:px-4">
-                          <p className="text-xs font-bold text-primary mb-1">
-                            {sec.title}
-                          </p>
-                          <div className="min-w-0 max-w-full text-sm text-ink leading-7 break-words [overflow-wrap:anywhere]">
-                            <RichMathText text={sec.body} />
+                    {!selectedAnswer && (
+                      <p className="rounded-xl border border-primary/15 bg-primary-soft/30 px-3 py-2 text-xs font-medium text-ink-2">
+                        Pilih jawabanmu untuk melihat kunci dan pembahasan. Kamu masih bisa mengganti pilihan setelahnya.
+                      </p>
+                    )}
+
+                    {ev && (
+                      <div className="rounded-[14px] border border-primary/20 bg-primary-soft/40 p-3 flex flex-col gap-2">
+                        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-on-primary-soft">
+                          <Lightbulb className="w-3.5 h-3.5 text-warning" />
+                          Pembahasan ({ev.bestKey ? (hasWeightedOptionScores(q) ? `Terbaik: ${ev.bestKey}` : `Kunci: ${ev.bestKey}`) : '-'})
+                        </span>
+                        {sections.map((sec, sIdx) => (
+                          <div key={sIdx} className="min-w-0 rounded-xl bg-surface border border-line px-3.5 py-3 sm:px-4">
+                            <p className="text-xs font-bold text-primary mb-1">
+                              {sec.title}
+                            </p>
+                            <div className="min-w-0 max-w-full text-sm text-ink leading-7 break-words [overflow-wrap:anywhere]">
+                              <RichMathText text={sec.body} />
+                            </div>
                           </div>
-                        </div>
-                      ))}
-                    </div>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 )}
               </div>
