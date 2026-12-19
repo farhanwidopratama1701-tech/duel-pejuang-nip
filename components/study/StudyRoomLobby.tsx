@@ -71,6 +71,7 @@ type Participant = {
   isHost?: boolean;
   isCoHost?: boolean;
   isReady?: boolean;
+  team?: 'A' | 'B' | null;
   answerState?: 'waiting' | 'answered';
 };
 
@@ -83,14 +84,19 @@ type ChatMessage = {
 };
 
 type LobbyTab = 'rooms' | 'friends';
-type TopicFilter = 'ALL' | Kategori;
+type TopicFilter = 'ALL' | 'YUDI' | Kategori;
 
 const TOPIC_OPTIONS: { id: TopicFilter; label: string }[] = [
   { id: 'ALL', label: 'Semua SKD' },
+  { id: 'YUDI', label: 'CPNS by Yudi' },
   { id: 'TWK', label: 'TWK' },
   { id: 'TIU', label: 'TIU' },
   { id: 'TKP', label: 'TKP' },
 ];
+
+function isYudiQuestion(q: Question): boolean {
+  return q.id.toUpperCase().includes('YUDI') || Boolean((q as { sourceCollection?: string }).sourceCollection === 'cpns-by-yudi');
+}
 
 function extractAccountIdFromEmail(email?: string | null): string | null {
   if (!email) return null;
@@ -132,6 +138,8 @@ export default function StudyRoomLobby({
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
   const [chat, setChat] = useState<ChatMessage[]>([]);
   const [chatDraft, setChatDraft] = useState('');
+  const [myReady, setMyReady] = useState(true);
+  const [lobbySection, setLobbySection] = useState<'belajar' | 'arena'>('belajar');
 
   // Voice & Speaker state (supports listening WITHOUT turning on mic!)
   const [micEnabled, setMicEnabled] = useState(false);
@@ -180,6 +188,10 @@ export default function StudyRoomLobby({
   const playableQuestions = useMemo(() => {
     const base = questions.filter(isPlayableQuestion);
     if (topicFilter === 'ALL') return base;
+    if (topicFilter === 'YUDI') {
+      const yudi = base.filter(isYudiQuestion);
+      return yudi.length > 0 ? yudi : base;
+    }
     const filtered = base.filter((q) => q.kategori === topicFilter);
     return filtered.length > 0 ? filtered : base;
   }, [questions, topicFilter]);
@@ -190,6 +202,7 @@ export default function StudyRoomLobby({
     const base = questions.filter(isPlayableQuestion);
     return {
       ALL: base.length,
+      YUDI: base.filter(isYudiQuestion).length,
       TWK: base.filter((q) => q.kategori === 'TWK').length,
       TIU: base.filter((q) => q.kategori === 'TIU').length,
       TKP: base.filter((q) => q.kategori === 'TKP').length,
@@ -582,12 +595,51 @@ export default function StudyRoomLobby({
           participants: Participant[];
           currentIndex: number;
           revealed: boolean;
+          topicFilter?: TopicFilter;
         };
         hostIdRef.current = state.hostId;
+        const amHost = state.hostId === uid;
+        setIsHost(amHost);
+        setIsCoHost(amHost);
         participantsRef.current = state.participants;
         setParticipants(state.participants);
         setCurrentIndex(state.currentIndex ?? 0);
         setRevealed(Boolean(state.revealed));
+        if (state.topicFilter) setTopicFilter(state.topicFilter);
+      })
+      .on('broadcast', { event: 'ready_toggle' }, ({ payload }) => {
+        const { userId, isReady } = payload as { userId: string; isReady: boolean };
+        setParticipants((prev) =>
+          prev.map((p) => (p.userId === userId ? { ...p, isReady } : p))
+        );
+      })
+      .on('broadcast', { event: 'transfer_host' }, ({ payload }) => {
+        const { newHostId } = payload as { newHostId: string };
+        hostIdRef.current = newHostId;
+        const amHost = newHostId === uid;
+        setIsHost(amHost);
+        setIsCoHost(amHost);
+        setParticipants((prev) =>
+          prev.map((p) => ({
+            ...p,
+            isHost: p.userId === newHostId,
+            isReady: p.userId === newHostId ? true : p.isReady,
+          }))
+        );
+      })
+      .on('broadcast', { event: 'topic_change' }, ({ payload }) => {
+        const { topic } = payload as { topic: TopicFilter };
+        setTopicFilter(topic);
+        setCurrentIndex(0);
+        setSelectedOption(null);
+        setRevealed(false);
+        setAnswerState({});
+      })
+      .on('broadcast', { event: 'arena_team' }, ({ payload }) => {
+        const { userId, team } = payload as { userId: string; team: 'A' | 'B' | null };
+        setParticipants((prev) =>
+          prev.map((p) => (p.userId === userId ? { ...p, team } : p))
+        );
       })
       .on('broadcast', { event: 'participant_join' }, ({ payload }) => {
         const participant = payload as Participant;
@@ -602,6 +654,7 @@ export default function StudyRoomLobby({
               participants: next,
               currentIndex,
               revealed,
+              topicFilter,
             });
           }
           return next;
@@ -862,11 +915,12 @@ export default function StudyRoomLobby({
       const me: Participant = {
         userId: uid,
         nickname,
-        isReady: true,
+        isReady: false,
       };
       setRoomCode(code);
       setIsHost(false);
       setIsCoHost(false);
+      setMyReady(false);
       setError('');
       setMode('waiting');
       joinPartyAsMember(code, nickname || 'Pejuang', uid);
@@ -896,11 +950,67 @@ export default function StudyRoomLobby({
     return () => window.clearTimeout(timer);
   }, [initialJoinCode, handleJoin, onInitialJoinCodeConsumed]);
 
+  const toggleMyReady = () => {
+    const next = !myReady;
+    setMyReady(next);
+    const uid = userIdRef.current;
+    setParticipants((prev) =>
+      prev.map((p) => (p.userId === uid ? { ...p, isReady: next } : p))
+    );
+    send('ready_toggle', { userId: uid, isReady: next });
+  };
+
+  const handleTransferHost = (newHostId: string) => {
+    if (!isHost || newHostId === userIdRef.current) return;
+    hostIdRef.current = newHostId;
+    setIsHost(false);
+    setIsCoHost(false);
+    setParticipants((prev) =>
+      prev.map((p) => ({
+        ...p,
+        isHost: p.userId === newHostId,
+        isReady: p.userId === newHostId ? true : p.isReady,
+      }))
+    );
+    send('transfer_host', { newHostId });
+  };
+
+  const handleChangeTopicInLobby = (nextTopic: TopicFilter) => {
+    if (!canControlRoom) return;
+    setTopicFilter(nextTopic);
+    setCurrentIndex(0);
+    setSelectedOption(null);
+    setRevealed(false);
+    setAnswerState({});
+    send('topic_change', { topic: nextTopic });
+  };
+
+  const handleAssignTeam = (userId: string, team: 'A' | 'B' | null) => {
+    if (!canControlRoom) return;
+    if (team) {
+      const currentCount = participants.filter((p) => p.team === team && p.userId !== userId).length;
+      if (currentCount >= 3) {
+        setError(`Tim ${team} sudah penuh (maksimal 3 pemain untuk 3v3).`);
+        return;
+      }
+    }
+    setError('');
+    setParticipants((prev) =>
+      prev.map((p) => (p.userId === userId ? { ...p, team } : p))
+    );
+    send('arena_team', { userId, team });
+  };
+
   const handleAnswer = (option: string) => {
     if (!currentQuestion || revealed) return;
     setSelectedOption(option);
+    const uid = userIdRef.current;
+    setAnswerState((prev) => ({ ...prev, [uid]: option }));
+    setParticipants((prev) =>
+      prev.map((p) => (p.userId === uid ? { ...p, answerState: 'answered' } : p))
+    );
     send('study_answer', {
-      userId: userIdRef.current,
+      userId: uid,
       nickname,
       option,
       index: currentIndex,
@@ -1565,11 +1675,11 @@ export default function StudyRoomLobby({
         </div>
 
         <div className="flex items-center gap-1.5 flex-wrap">
-          {/* Speaker Mute/Unmute (works even WITHOUT mic!) */}
+          {/* Speaker Mute/Unmute (khusus room ini, bisa dengar tanpa mic!) */}
           <button
             type="button"
             onClick={() => setSpeakerMuted((v) => !v)}
-            title={speakerMuted ? 'Nyalakan suara pembicara' : 'Bisukan suara pembicara'}
+            title="Audio khusus room/lobby ini (bisa dengar tanpa menyalakan mic)"
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
               speakerMuted
                 ? 'bg-danger-soft text-on-danger-soft'
@@ -1577,13 +1687,14 @@ export default function StudyRoomLobby({
             }`}
           >
             {speakerMuted ? <VolumeX className="h-3.5 w-3.5" /> : <Volume2 className="h-3.5 w-3.5" />}
-            <span className="hidden sm:inline">{speakerMuted ? 'Speaker Off' : 'Speaker On'}</span>
+            <span className="hidden sm:inline">{speakerMuted ? 'Speaker Off' : 'Speaker Room'}</span>
           </button>
 
           {/* Mic Toggle */}
           <button
             type="button"
             onClick={() => void toggleMicrophone()}
+            title="Mic khusus room/lobby ini — terdengar oleh sesama peserta room"
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
               micEnabled
                 ? 'bg-success text-on-success'
@@ -1594,10 +1705,11 @@ export default function StudyRoomLobby({
             <span className="hidden sm:inline">{micEnabled ? 'Mic Aktif' : 'Buka Mic'}</span>
           </button>
 
-          {/* Screen Share Toggle */}
+          {/* In-app Tab Share Toggle */}
           <button
             type="button"
             onClick={() => void toggleScreenShare()}
+            title="Bagikan tampilan tab aplikasi ini saja (tidak perlu seluruh layar desktop)"
             className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
               isSharingScreen
                 ? 'bg-primary text-on-primary'
@@ -1609,7 +1721,7 @@ export default function StudyRoomLobby({
             ) : (
               <MonitorUp className="h-3.5 w-3.5" />
             )}
-            <span className="hidden sm:inline">{isSharingScreen ? 'Stop Layar' : 'Bagikan Layar'}</span>
+            <span className="hidden sm:inline">{isSharingScreen ? 'Stop Tampilan' : 'Bagikan App'}</span>
           </button>
 
           {canControlRoom && isHost && (
@@ -1671,10 +1783,10 @@ export default function StudyRoomLobby({
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-success">
-                  Lobby Peserta
+                  Lobby Peserta · {participants.filter((p) => p.isReady || p.isHost).length}/{participants.length} Siap
                 </p>
                 <p className="text-xs text-ink-2 mt-0.5">
-                  Bagikan kode ruang agar teman bisa bergabung kapan saja.
+                  Mic &amp; speaker hanya aktif di dalam room ini. Bagikan kode agar teman bergabung.
                 </p>
               </div>
               <button
@@ -1697,55 +1809,205 @@ export default function StudyRoomLobby({
               />
             )}
 
-            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+            {/* Participant Grid with Ready status + Transfer Host */}
+            <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {participants.map((p) => {
                 const isSpeaking = activeSpeakers.includes(p.userId);
+                const ready = Boolean(p.isReady || p.isHost);
                 return (
                   <div
                     key={p.userId}
-                    className={`flex min-w-0 items-center gap-2.5 rounded-[16px] border p-2.5 ${
+                    className={`flex min-w-0 items-center justify-between gap-2 rounded-[16px] border p-2.5 ${
                       isSpeaking
                         ? 'border-success bg-success-soft/40'
-                        : 'border-line bg-background'
+                        : ready
+                          ? 'border-primary/30 bg-background'
+                          : 'border-line bg-background'
                     }`}
                   >
-                    <PlayerAvatar nickname={p.nickname} size="sm" />
-                    <div className="min-w-0 flex-1">
-                      <p className="truncate text-xs font-semibold text-ink">{p.nickname}</p>
-                      <p className="flex items-center gap-1 text-[10px] font-semibold text-ink-2">
-                        {p.isHost && (
-                          <span className="inline-flex items-center gap-0.5 text-warning">
-                            <Crown className="h-3 w-3" /> Host
-                          </span>
-                        )}
-                        {isSpeaking && (
-                          <span className="inline-flex items-center gap-0.5 text-success">
-                            <Mic className="h-3 w-3" /> Bicara
-                          </span>
-                        )}
-                      </p>
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <PlayerAvatar nickname={p.nickname} size="sm" />
+                      <div className="min-w-0">
+                        <p className="truncate text-xs font-semibold text-ink">{p.nickname}</p>
+                        <div className="flex items-center gap-1.5 flex-wrap mt-0.5">
+                          {p.isHost ? (
+                            <span className="inline-flex items-center gap-0.5 text-[10px] font-semibold text-warning">
+                              <Crown className="h-3 w-3" /> Host
+                            </span>
+                          ) : (
+                            <span
+                              className={`px-1.5 py-0.5 rounded-full text-[10px] font-semibold ${
+                                ready
+                                  ? 'bg-success-soft text-on-success-soft'
+                                  : 'bg-surface-2 text-ink-2'
+                              }`}
+                            >
+                              {ready ? 'Siap' : 'Belum Siap'}
+                            </span>
+                          )}
+                          {p.team && (
+                            <span
+                              className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold ${
+                                p.team === 'A'
+                                  ? 'bg-primary-soft text-on-primary-soft'
+                                  : 'bg-warning-soft text-on-warning-soft'
+                              }`}
+                            >
+                              Tim {p.team}
+                            </span>
+                          )}
+                          {isSpeaking && (
+                            <span className="inline-flex items-center gap-0.5 text-[10px] font-semibold text-success">
+                              <Mic className="h-3 w-3" /> Bicara
+                            </span>
+                          )}
+                        </div>
+                      </div>
                     </div>
+
+                    {isHost && !p.isHost && (
+                      <button
+                        type="button"
+                        onClick={() => handleTransferHost(p.userId)}
+                        title={`Jadikan ${p.nickname} sebagai Host`}
+                        className="shrink-0 px-2.5 py-1 rounded-full border border-line bg-surface hover:bg-warning-soft text-[10px] font-semibold text-ink transition-colors cursor-pointer"
+                      >
+                        Jadikan Host
+                      </button>
+                    )}
                   </div>
                 );
               })}
             </div>
 
-            {canControlRoom && (
+            {/* Member Ready / Not Ready Toggle */}
+            {!isHost && (
               <button
                 type="button"
-                onClick={() => {
-                  setMode('exam');
-                  send('study_started', { currentIndex: 0 });
-                }}
-                className="min-h-[48px] rounded-full bg-primary hover:bg-inverse font-semibold text-sm text-on-primary transition-colors cursor-pointer"
+                onClick={toggleMyReady}
+                className={`min-h-[46px] rounded-full font-semibold text-sm transition-colors cursor-pointer ${
+                  myReady
+                    ? 'bg-surface-2 border border-line text-ink hover:bg-warning-soft'
+                    : 'bg-success text-on-success hover:opacity-90'
+                }`}
               >
-                Mulai Diskusi
+                {myReady ? 'Batal Siap (Tunggu)' : 'Saya Siap! (Ready)'}
               </button>
+            )}
+
+            {/* Host Controls: Choose Belajar (Yudi / TWK / TIU / TKP) OR Arena 3v3 Squad */}
+            {canControlRoom && (
+              <div className="rounded-[20px] border border-line bg-background p-4 flex flex-col gap-3">
+                <div className="flex items-center justify-between gap-2 flex-wrap">
+                  <span className="text-xs font-bold text-ink">Pilih Aktivitas Room (Host)</span>
+                  <div className="inline-flex gap-1 p-1 rounded-full bg-surface-2 border border-line">
+                    <button
+                      type="button"
+                      onClick={() => setLobbySection('belajar')}
+                      className={`px-3 py-1 rounded-full text-xs font-semibold cursor-pointer transition-colors ${
+                        lobbySection === 'belajar'
+                          ? 'bg-primary text-on-primary'
+                          : 'text-ink-2 hover:text-ink'
+                      }`}
+                    >
+                      Belajar / Diskusi
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setLobbySection('arena')}
+                      className={`px-3 py-1 rounded-full text-xs font-semibold cursor-pointer transition-colors ${
+                        lobbySection === 'arena'
+                          ? 'bg-primary text-on-primary'
+                          : 'text-ink-2 hover:text-ink'
+                      }`}
+                    >
+                      Pilih Tim 3v3
+                    </button>
+                  </div>
+                </div>
+
+                {lobbySection === 'belajar' ? (
+                  <>
+                    <div className="flex flex-wrap gap-1.5">
+                      {TOPIC_OPTIONS.map((opt) => {
+                        const active = topicFilter === opt.id;
+                        return (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            onClick={() => handleChangeTopicInLobby(opt.id)}
+                            className={`px-3 py-1.5 rounded-full border text-xs font-semibold cursor-pointer transition-colors ${
+                              active
+                                ? 'bg-primary text-on-primary border-primary'
+                                : 'bg-surface border-line text-ink-2 hover:bg-surface-2 hover:text-ink'
+                            }`}
+                          >
+                            {opt.label} ({topicCounts[opt.id].toLocaleString('id-ID')})
+                          </button>
+                        );
+                      })}
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setMode('exam');
+                        send('study_started', { currentIndex: 0 });
+                      }}
+                      className="min-h-[46px] rounded-full bg-primary hover:bg-inverse font-semibold text-sm text-on-primary transition-colors cursor-pointer"
+                    >
+                      Mulai Diskusi · {TOPIC_OPTIONS.find((t) => t.id === topicFilter)?.label}
+                    </button>
+                  </>
+                ) : (
+                  <div className="flex flex-col gap-2.5">
+                    <p className="text-[11px] text-ink-2">
+                      Pilih maksimal 3 pemain untuk <strong>Tim A</strong> dan 3 pemain untuk <strong>Tim B</strong> dari {participants.length} peserta di room ini.
+                    </p>
+                    <div className="flex flex-col gap-1.5 max-h-48 overflow-y-auto">
+                      {participants.map((p) => (
+                        <div
+                          key={`team-${p.userId}`}
+                          className="flex items-center justify-between gap-2 rounded-xl border border-line bg-surface px-3 py-2"
+                        >
+                          <span className="text-xs font-semibold text-ink truncate">{p.nickname}</span>
+                          <div className="flex items-center gap-1 shrink-0">
+                            <button
+                              type="button"
+                              onClick={() => handleAssignTeam(p.userId, p.team === 'A' ? null : 'A')}
+                              className={`px-2.5 py-1 rounded-full text-[11px] font-semibold cursor-pointer ${
+                                p.team === 'A'
+                                  ? 'bg-primary text-on-primary'
+                                  : 'bg-surface-2 text-ink-2 hover:text-ink'
+                              }`}
+                            >
+                              Tim A
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => handleAssignTeam(p.userId, p.team === 'B' ? null : 'B')}
+                              className={`px-2.5 py-1 rounded-full text-[11px] font-semibold cursor-pointer ${
+                                p.team === 'B'
+                                  ? 'bg-warning text-white'
+                                  : 'bg-surface-2 text-ink-2 hover:text-ink'
+                              }`}
+                            >
+                              Tim B
+                            </button>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                    <p className="text-[11px] font-semibold text-ink-2 tabular-nums">
+                      Tim A: {participants.filter((p) => p.team === 'A').length}/3 · Tim B: {participants.filter((p) => p.team === 'B').length}/3
+                    </p>
+                  </div>
+                )}
+              </div>
             )}
           </div>
         ) : currentQuestion ? (
           <div className="flex flex-col gap-4 rounded-[24px] border border-line bg-surface p-4 sm:p-6">
-            <div className="flex items-center justify-between gap-2 text-xs font-semibold">
+            <div className="flex items-center justify-between gap-2 text-xs font-semibold flex-wrap">
               <span className="px-2.5 py-1 rounded-full bg-primary-soft text-on-primary-soft">
                 {currentQuestion.kategori} · {currentQuestion.subkategori}
               </span>
@@ -1766,28 +2028,83 @@ export default function StudyRoomLobby({
                 if (!text) return null;
                 const chosen = selectedOption === key;
                 const correct = revealed && currentQuestion.jawaban === key;
+                const pickers = revealed
+                  ? Object.entries(answerState)
+                      .filter(([, opt]) => opt === key)
+                      .map(([uid]) => participants.find((p) => p.userId === uid)?.nickname || 'Pejuang')
+                  : [];
                 return (
                   <button
                     key={key}
                     type="button"
                     disabled={Boolean(selectedOption) || revealed}
                     onClick={() => handleAnswer(key)}
-                    className={`min-h-[48px] rounded-[16px] border px-4 py-2.5 text-left text-xs sm:text-sm transition-colors cursor-pointer disabled:cursor-default flex items-start gap-2.5 ${
+                    className={`min-h-[48px] rounded-[16px] border px-4 py-2.5 text-left text-xs sm:text-sm transition-colors cursor-pointer disabled:cursor-default flex flex-col gap-1.5 ${
                       correct
                         ? 'border-success bg-success-soft text-on-success-soft font-semibold'
-                        : chosen
-                          ? 'border-2 border-primary bg-primary-soft/60 text-on-primary-soft font-semibold'
-                          : 'border-line bg-background hover:bg-surface-2 text-ink font-medium'
+                        : chosen && revealed && !correct
+                          ? 'border-danger bg-danger-soft text-on-danger-soft font-semibold'
+                          : chosen
+                            ? 'border-2 border-primary bg-primary-soft/60 text-on-primary-soft font-semibold'
+                            : 'border-line bg-background hover:bg-surface-2 text-ink font-medium'
                     }`}
                   >
-                    <span className="font-bold flex-shrink-0">{key}.</span>
-                    <span className="flex-1 leading-relaxed">
-                      {renderMathInline(text, `sr-opt-${currentQuestion.id}-${key}`)}
-                    </span>
+                    <div className="flex items-start gap-2.5">
+                      <span className="font-bold flex-shrink-0">{key}.</span>
+                      <span className="flex-1 leading-relaxed">
+                        {renderMathInline(text, `sr-opt-${currentQuestion.id}-${key}`)}
+                      </span>
+                    </div>
+                    {revealed && pickers.length > 0 && (
+                      <div className="flex flex-wrap gap-1 pl-6">
+                        {pickers.map((name, i) => (
+                          <span
+                            key={`${key}-${name}-${i}`}
+                            className={`px-2 py-0.5 rounded-full text-[10px] font-semibold ${
+                              correct
+                                ? 'bg-success text-on-success'
+                                : 'bg-danger text-on-danger'
+                            }`}
+                          >
+                            {name}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </button>
                 );
               })}
             </div>
+
+            {revealed && (
+              <div className="rounded-[18px] border border-line bg-background p-4 flex flex-col gap-3">
+                <p className="text-xs font-bold text-ink">Rekap Jawaban Peserta</p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <div className="rounded-xl bg-success-soft/70 border border-success/25 p-3">
+                    <p className="text-[11px] font-bold text-on-success-soft mb-1">
+                      Benar ({participants.filter((p) => answerState[p.userId] === currentQuestion.jawaban).length})
+                    </p>
+                    <p className="text-xs text-on-success-soft">
+                      {participants
+                        .filter((p) => answerState[p.userId] === currentQuestion.jawaban)
+                        .map((p) => p.nickname)
+                        .join(', ') || 'Belum ada'}
+                    </p>
+                  </div>
+                  <div className="rounded-xl bg-danger-soft/70 border border-danger/25 p-3">
+                    <p className="text-[11px] font-bold text-on-danger-soft mb-1">
+                      Salah ({participants.filter((p) => answerState[p.userId] && answerState[p.userId] !== currentQuestion.jawaban).length})
+                    </p>
+                    <p className="text-xs text-on-danger-soft">
+                      {participants
+                        .filter((p) => answerState[p.userId] && answerState[p.userId] !== currentQuestion.jawaban)
+                        .map((p) => `${p.nickname} (${answerState[p.userId]})`)
+                        .join(', ') || 'Tidak ada'}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            )}
 
             {revealed && currentQuestion.pembahasan && (
               <div className="rounded-[16px] border border-success/30 bg-success-soft/60 p-4 text-xs sm:text-sm leading-relaxed text-on-success-soft">
