@@ -126,15 +126,19 @@ export default function RoomInvitePicker({
     }
   };
 
+  const friendlyHostError = /auth session missing/i.test(hostError)
+    ? 'Masuk akun ID + PIN di menu Profil untuk mengundang teman langsung.'
+    : hostError;
+
   return (
-    <section className="rounded-xl border border-sky-400/25 bg-sky-500/5 p-3">
-      <div className="flex items-center justify-between gap-2">
+    <section className="rounded-[18px] border border-primary/25 bg-primary-soft/45 p-3.5 sm:p-4">
+      <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">
-          <p className="flex items-center gap-1.5 text-xs font-black text-sky-100">
-            <Users className="h-3.5 w-3.5" />
+          <p className="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-on-primary-soft">
+            <Users className="h-4 w-4 text-primary shrink-0" />
             Undang teman langsung
           </p>
-          <p className="mt-0.5 text-[10px] leading-snug text-slate-400">
+          <p className="mt-0.5 text-[11px] leading-snug text-ink-2">
             Teman menerima undangan di dalam aplikasi.
           </p>
         </div>
@@ -142,7 +146,7 @@ export default function RoomInvitePicker({
           type="button"
           onClick={() => void handleOpen()}
           disabled={!hostReady || isRoomFull}
-          className="inline-flex min-h-9 flex-shrink-0 items-center gap-1.5 rounded-lg border border-sky-400/35 bg-sky-500/15 px-2.5 text-[11px] font-black text-sky-100 hover:bg-sky-500/25 disabled:cursor-not-allowed disabled:opacity-50"
+          className="inline-flex min-h-[38px] flex-shrink-0 items-center gap-1.5 rounded-full bg-primary hover:bg-inverse px-3.5 text-xs font-semibold text-on-primary transition-colors cursor-pointer disabled:cursor-not-allowed disabled:bg-surface-2 disabled:text-ink-2"
         >
           {hostReady ? (
             <UserPlus className="h-3.5 w-3.5" />
@@ -151,36 +155,36 @@ export default function RoomInvitePicker({
           ) : (
             <Loader2 className="h-3.5 w-3.5 animate-spin" />
           )}
-          {isRoomFull ? 'Room penuh' : hostReady ? (isOpen ? 'Tutup' : 'Pilih teman') : hostError ? 'Belum siap' : 'Menyiapkan…'}
+          {isRoomFull ? 'Room penuh' : hostReady ? (isOpen ? 'Tutup' : 'Pilih teman') : hostError ? 'Perlu Login' : 'Menyiapkan…'}
         </button>
       </div>
 
-      {hostError && (
-        <p role="alert" className="mt-2 text-[10px] font-bold leading-snug text-amber-200">
-          {hostError}
+      {friendlyHostError && (
+        <p role="alert" className="mt-2.5 rounded-xl bg-warning-soft border border-warning/30 px-3 py-2 text-[11px] font-semibold leading-snug text-on-warning-soft">
+          {friendlyHostError}
         </p>
       )}
 
       {isOpen && (
-        <div className="mt-3 border-t border-slate-700/80 pt-2">
+        <div className="mt-3 border-t border-line pt-3">
           {loadingFriends ? (
-            <p className="flex items-center gap-2 py-2 text-[11px] text-slate-400">
-              <Loader2 className="h-3.5 w-3.5 animate-spin" /> Memuat daftar teman…
+            <p className="flex items-center gap-2 py-2 text-xs text-ink-2">
+              <Loader2 className="h-3.5 w-3.5 animate-spin text-primary" /> Memuat daftar teman…
             </p>
           ) : friends.length === 0 && friendsLoaded ? (
-            <p className="py-2 text-[11px] text-slate-400">
-              Belum ada teman. Tambahkan teman dari menu profil terlebih dahulu.
+            <p className="py-2 text-xs text-ink-2">
+              Belum ada teman. Tambahkan teman dari tab Daftar Teman terlebih dahulu.
             </p>
           ) : (
-            <ul className="flex max-h-36 flex-col gap-1.5 overflow-y-auto">
+            <ul className="flex max-h-40 flex-col gap-2 overflow-y-auto">
               {friends.map((friend) => (
-                <li key={friend.userId} className="flex items-center justify-between gap-2 rounded-lg bg-[#0b1120] px-2.5 py-2">
-                  <span className="min-w-0 truncate text-xs font-bold text-white">{friend.nickname}</span>
+                <li key={friend.userId} className="flex items-center justify-between gap-2 rounded-xl border border-line bg-surface px-3 py-2">
+                  <span className="min-w-0 truncate text-xs font-semibold text-ink">{friend.nickname}</span>
                   <button
                     type="button"
                     onClick={() => void handleInvite(friend)}
                     disabled={Boolean(busyFriendId) || !hostReady}
-                    className="min-h-8 flex-shrink-0 rounded-lg bg-sky-500/20 px-2.5 text-[10px] font-black text-sky-100 hover:bg-sky-500/30 disabled:opacity-50"
+                    className="min-h-[32px] flex-shrink-0 rounded-full bg-primary-soft hover:bg-primary hover:text-on-primary px-3 text-[11px] font-semibold text-on-primary-soft transition-colors cursor-pointer disabled:opacity-50"
                   >
                     {busyFriendId === friend.userId ? 'Mengirim…' : 'Undang'}
                   </button>
@@ -191,8 +195,8 @@ export default function RoomInvitePicker({
         </div>
       )}
 
-      {error && <p role="alert" className="mt-2 text-[10px] font-bold text-rose-300">{error}</p>}
-      {message && <p role="status" className="mt-2 text-[10px] font-bold text-emerald-300">{message}</p>}
+      {error && <p role="alert" className="mt-2 rounded-xl bg-danger-soft px-3 py-2 text-[11px] font-semibold text-on-danger-soft">{error}</p>}
+      {message && <p role="status" className="mt-2 rounded-xl bg-success-soft px-3 py-2 text-[11px] font-semibold text-on-success-soft">{message}</p>}
     </section>
   );
 }
