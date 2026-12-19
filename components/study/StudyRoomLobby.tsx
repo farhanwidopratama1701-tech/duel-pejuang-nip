@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
+import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowLeft,
   Check,
@@ -139,6 +139,9 @@ export default function StudyRoomLobby({
   const [answerState, setAnswerState] = useState<Record<string, string>>({});
   const [chat, setChat] = useState<ChatMessage[]>([]);
   const [chatDraft, setChatDraft] = useState('');
+  const [floatingEmotes, setFloatingEmotes] = useState<
+    { id: string; nickname: string; emote: string; offsetX: number }[]
+  >([]);
   const [myReady, setMyReady] = useState(true);
   const [lobbySection, setLobbySection] = useState<'belajar' | 'arena'>('belajar');
 
@@ -248,7 +251,10 @@ export default function StudyRoomLobby({
 
   useEffect(() => {
     participantsRef.current = participants;
-  }, [participants]);
+    if (isHost && publisherRef.current && participants.length > 0) {
+      publisherRef.current.update({ playerCount: participants.length });
+    }
+  }, [participants, isHost]);
 
   useEffect(() => {
     speakerMutedRef.current = speakerMuted;
@@ -640,6 +646,27 @@ export default function StudyRoomLobby({
     }
   };
 
+  const triggerEmote = useCallback((senderName: string, emote: string) => {
+    const id = `emote-${++chatIdRef.current}-${Math.random().toString(36).slice(2, 6)}`;
+    const offsetX = Math.floor(Math.random() * 90) - 45;
+    setChat((prev) =>
+      [
+        ...prev,
+        {
+          id,
+          userId: 'emote',
+          nickname: senderName || 'Pejuang',
+          text: emote,
+          at: Date.now(),
+        },
+      ].slice(-100)
+    );
+    setFloatingEmotes((prev) => [...prev.slice(-12), { id, nickname: senderName || 'Pejuang', emote, offsetX }]);
+    window.setTimeout(() => {
+      setFloatingEmotes((prev) => prev.filter((item) => item.id !== id));
+    }, 2200);
+  }, []);
+
   const attachRoomEvents = (channel: RealtimeChannel, uid: string) => {
     channel
       .on('broadcast', { event: 'room_state' }, ({ payload }) => {
@@ -828,18 +855,10 @@ export default function StudyRoomLobby({
         setChat((prev) => [...prev, payload as ChatMessage].slice(-100));
       })
       .on('broadcast', { event: 'emote' }, ({ payload }) => {
-        setChat((prev) =>
-          [
-            ...prev,
-            {
-              id: `emote-${++chatIdRef.current}`,
-              userId: 'emote',
-              nickname: (payload as { nickname: string }).nickname,
-              text: (payload as { emote: string }).emote,
-              at: 0,
-            },
-          ].slice(-100)
-        );
+        const data = payload as { nickname?: string; emote?: string };
+        if (data?.emote) {
+          triggerEmote(data.nickname || 'Pejuang', data.emote);
+        }
       })
       // --- Voice WebRTC Signaling (listeners WITHOUT mic still receive offers & hear speakers!) ---
       .on('broadcast', { event: 'voice_join' }, ({ payload }) => {
@@ -1224,7 +1243,8 @@ export default function StudyRoomLobby({
   };
 
   const sendEmote = (emote: string) => {
-    send('emote', { nickname, emote });
+    triggerEmote(nickname || 'Pejuang', emote);
+    send('emote', { nickname: nickname || 'Pejuang', emote });
   };
 
   const copyCode = () => {
@@ -1805,7 +1825,28 @@ export default function StudyRoomLobby({
     participants.length > 0 && participants.every((p) => p.answerState === 'answered');
 
   return (
-    <div className="flex min-h-[calc(100dvh-6.5rem)] flex-col gap-4 md:min-h-0">
+    <div className="relative flex min-h-[calc(100dvh-6.5rem)] flex-col gap-4 md:min-h-0">
+      {/* Floating Emote Reactions Overlay (visible to sender AND all room participants) */}
+      <div
+        aria-live="polite"
+        className="pointer-events-none fixed bottom-24 right-6 z-50 flex flex-col items-end"
+      >
+        <AnimatePresence>
+          {floatingEmotes.map((item) => (
+            <motion.div
+              key={item.id}
+              initial={{ opacity: 0, y: 20, x: item.offsetX, scale: 0.6 }}
+              animate={{ opacity: 1, y: -120, x: item.offsetX, scale: 1.15 }}
+              exit={{ opacity: 0, y: -170, scale: 0.85 }}
+              transition={{ duration: 1.8, ease: 'easeOut' }}
+              className="absolute bottom-0 right-0 flex items-center gap-1.5 rounded-full border border-line bg-surface/95 px-3 py-1.5 shadow-lg whitespace-nowrap"
+            >
+              <span className="text-xl leading-none">{item.emote}</span>
+              <span className="text-[11px] font-bold text-ink">{item.nickname}</span>
+            </motion.div>
+          ))}
+        </AnimatePresence>
+      </div>
       {/* Room Header + Zoom-like Media Toolbar */}
       <div className="flex flex-wrap min-h-[60px] items-center justify-between gap-3 rounded-[20px] border border-line bg-surface px-4 py-2.5">
         <div className="flex items-center gap-3 min-w-0">
