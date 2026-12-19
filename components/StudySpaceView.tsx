@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import {
   AlertTriangle,
   ArrowLeft,
@@ -373,6 +374,19 @@ function StudyPracticeRunner({
         <div className="text-sm sm:text-base font-semibold text-ink leading-relaxed">
           <RichMathText text={current.pertanyaan} />
         </div>
+        {current.imageSrc && (
+          <div className="overflow-hidden rounded-xl border border-line bg-surface-2/40">
+            <Image
+              src={current.imageSrc}
+              alt={current.imageAlt || `Gambar soal ${current.id}`}
+              width={960}
+              height={432}
+              sizes="(max-width: 768px) 100vw, 960px"
+              className="block h-auto max-h-[480px] w-full object-contain"
+              priority
+            />
+          </div>
+        )}
         <FiguralDiagram questionId={current.id} theme="light" />
 
         <div className="flex flex-col gap-2">
@@ -461,7 +475,22 @@ function StudyPracticeRunner({
             ))}
           </div>
 
-          <div className="flex gap-2 mt-1">
+          <div className="flex flex-wrap gap-2 mt-1">
+            <button
+              type="button"
+              onClick={() => {
+                playSound('click');
+                setChosenMap((prev) => {
+                  const next = { ...prev };
+                  delete next[idx];
+                  return next;
+                });
+              }}
+              className="w-full sm:w-auto px-3.5 py-3 rounded-xl bg-surface-2 hover:bg-primary-soft border border-line text-ink font-display font-bold text-xs sm:text-sm flex items-center justify-center gap-1 cursor-pointer flex-shrink-0"
+            >
+              <RotateCcw className="w-4 h-4" />
+              Batalkan Jawaban
+            </button>
             {idx > 0 && (
               <button
                 type="button"
