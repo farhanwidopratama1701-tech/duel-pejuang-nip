@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useReducer, useCallback, useRef, useEffect, useState, useMemo } from 'react';
 import React from 'react';
@@ -44,6 +44,7 @@ import {
   isSkdTryoutMode,
   type TryoutFocusCluster,
   type TryoutMode,
+  type TryoutSourcePool,
   type TryoutParticipant,
   type TryoutQuestion,
   type TryoutResult,
@@ -51,6 +52,7 @@ import {
 } from '@/lib/tryoutTypes';
 import {
   selectQuestionsLocal,
+  getWrongOrUnansweredQuestions,
   clearTryoutAutosave,
   reconstructTryoutResultFromSesi,
   type TryoutAutosave,
@@ -141,6 +143,7 @@ export default function Home() {
   const startingBotRef = useRef(false);
   const startingTryoutRef = useRef(false);
   const activeAkbarEditionRef = useRef<string | null>(null);
+  const activeTryoutSourcePoolRef = useRef<TryoutSourcePool>('all');
   const quickMatchLockRef = useRef(false);
   const [opponentEvent, setOpponentEvent] = useState<OpponentBattleEvent | null>(null);
   const [isCreatingRoom, setIsCreatingRoom] = useState(false);
@@ -1659,7 +1662,12 @@ export default function Home() {
 
   // ── Tryout handlers ──
   const handleStartTryout = useCallback(
-    async (modeArg?: TryoutMode, focusCluster: TryoutFocusCluster = 'all', akbarEdition?: string) => {
+    async (
+      modeArg?: TryoutMode,
+      focusCluster: TryoutFocusCluster = 'all',
+      akbarEdition?: string,
+      sourcePool: TryoutSourcePool = 'all'
+    ) => {
       if (startingTryoutRef.current) return;
       startingTryoutRef.current = true;
       setIsStartingTryout(true);
@@ -1667,6 +1675,8 @@ export default function Home() {
       clearTryoutAutosave();
       setActiveTryoutAutosave(null);
       activeAkbarEditionRef.current = akbarEdition ?? null;
+      const effectiveSourcePool: TryoutSourcePool = akbarEdition ? 'all' : sourcePool;
+      activeTryoutSourcePoolRef.current = effectiveSourcePool;
 
       const targetMode: TryoutMode = akbarEdition
         ? 'full'
@@ -1675,15 +1685,24 @@ export default function Home() {
       try {
         const userId = getOrCreateUserId();
 
-        // Ambil soal dari server API sesuai kisi-kisi BKN, fokus subtopik, atau seed edisi Akbar mingguan
-        let selected = await startTryoutExamFromServer(userId, targetMode, focusCluster, akbarEdition);
+        // Ambil dari server API hanya untuk mode SKD umum / Akbar; mode Yudi & Campuran langsung pakai bank lokal
+        let selected: TryoutQuestion[] | null = null;
+        if (effectiveSourcePool === 'all') {
+          selected = await startTryoutExamFromServer(userId, targetMode, focusCluster, akbarEdition);
+        }
         if (!selected || selected.length === 0) {
           const packBank = await loadQuestionsForTryoutMode(akbarEdition ? 'full' : targetMode);
           const bank = packBank.length > 0 ? packBank : await ensureQuestionBank();
           if (bank.length > 0) {
             selected = akbarEdition
               ? selectAkbarExamQuestions(toTryoutQuestions(bank), akbarEdition)
-              : selectQuestionsLocal(toTryoutQuestions(bank), userId, targetMode, focusCluster);
+              : selectQuestionsLocal(
+                  toTryoutQuestions(bank),
+                  userId,
+                  targetMode,
+                  focusCluster,
+                  effectiveSourcePool
+                );
           }
         }
         if (!selected || selected.length === 0) {
@@ -1699,6 +1718,72 @@ export default function Home() {
       }
     },
     [ensureQuestionBank, gameState.tryoutMode, gameState.tryoutResult?.mode]
+  );
+
+  const handleRetryHistory = useCallback(
+    async (sesi: TryoutSesiRingkas, onlyWrong: boolean) => {
+      if (!sesi.questionIds || sesi.questionIds.length === 0) {
+        showProfileNotice('Daftar soal riwayat ini tidak tersedia untuk dikerjakan ulang.', 'info');
+        return;
+      }
+      const currentProfile = profileRef.current ?? gameState.profile;
+      const targeted = await loadQuestionsForIds(sesi.questionIds, sesi.mode);
+      const bank = targeted.length > 0 ? targeted : await ensureQuestionBank();
+      if (bank.length === 0) {
+        showProfileNotice('Gagal memuat bank soal untuk mengulang tryout.', 'info');
+        return;
+      }
+      const tryoutBank = toTryoutQuestions(bank);
+      let nextQuestions: TryoutQuestion[] = [];
+      if (onlyWrong) {
+        const rebuilt = reconstructTryoutResultFromSesi(
+          sesi,
+          tryoutBank,
+          currentProfile.nickname || 'Pejuang',
+          currentProfile.selectedFormasi
+        );
+        if (!rebuilt) {
+          showProfileNotice('Detail jawaban sesi ini belum tersedia.', 'info');
+          return;
+        }
+        nextQuestions = getWrongOrUnansweredQuestions(rebuilt);
+        if (nextQuestions.length === 0) {
+          showProfileNotice('Keren! Tidak ada soal salah atau kosong pada sesi ini.', 'success');
+          return;
+        }
+      } else {
+        const byId = new Map(tryoutBank.map((q) => [q.id, q]));
+        nextQuestions = sesi.questionIds
+          .map((id) => byId.get(id))
+          .filter((q): q is TryoutQuestion => Boolean(q));
+      }
+      if (nextQuestions.length === 0) {
+        showProfileNotice('Soal untuk sesi ini sudah tidak tersedia.', 'info');
+        return;
+      }
+      clearTryoutAutosave();
+      setActiveTryoutAutosave(null);
+      activeAkbarEditionRef.current = null;
+      activeTryoutSourcePoolRef.current = sesi.sourcePool ?? 'all';
+      dispatch({ type: 'START_TRYOUT', questions: nextQuestions, mode: sesi.mode ?? 'full' });
+    },
+    [ensureQuestionBank, gameState.profile, showProfileNotice]
+  );
+
+  const handleRetryFromResult = useCallback(
+    (result: TryoutResult, onlyWrong: boolean) => {
+      const nextQuestions = onlyWrong ? getWrongOrUnansweredQuestions(result) : result.questions;
+      if (nextQuestions.length === 0) {
+        showProfileNotice('Keren! Tidak ada soal salah atau kosong pada sesi ini.', 'success');
+        return;
+      }
+      clearTryoutAutosave();
+      setActiveTryoutAutosave(null);
+      activeAkbarEditionRef.current = null;
+      activeTryoutSourcePoolRef.current = result.sourcePool ?? 'all';
+      dispatch({ type: 'START_TRYOUT', questions: nextQuestions, mode: result.mode ?? 'full' });
+    },
+    [showProfileNotice]
   );
 
   const handleResumeTryout = useCallback((autosave: TryoutAutosave) => {
@@ -1734,17 +1819,25 @@ export default function Home() {
 
   const handleTryoutFinish = useCallback(async (result: TryoutResult) => {
     const activeFormasi = profileRef.current?.selectedFormasi ?? result.formasi ?? 'umum';
-    const finalized = await saveSesiToDB(result, activeFormasi); // skor otoritatif & pembahasan dihidrasi dari server
+    const resultWithSource: TryoutResult = {
+      ...result,
+      sourcePool: activeTryoutSourcePoolRef.current,
+    };
+    const finalized = await saveSesiToDB(resultWithSource, activeFormasi); // skor otoritatif & pembahasan dihidrasi dari server
+    const finalizedWithSource: TryoutResult = {
+      ...finalized,
+      sourcePool: activeTryoutSourcePoolRef.current,
+    };
     if (activeAkbarEditionRef.current) {
-      recordAkbarParticipation(activeAkbarEditionRef.current, finalized);
+      recordAkbarParticipation(activeAkbarEditionRef.current, finalizedWithSource);
       activeAkbarEditionRef.current = null;
     }
     recordDailyTryout({
-      correctCount: finalized.totalBenar,
-      totalAnswered: finalized.totalBenar + finalized.totalSalah,
+      correctCount: finalizedWithSource.totalBenar,
+      totalAnswered: finalizedWithSource.totalBenar + finalizedWithSource.totalSalah,
     });
-    recordReviewEntriesToHistory(buildTryoutReviewEntries(finalized));
-    dispatch({ type: 'TRYOUT_FINISH', result: finalized });
+    recordReviewEntriesToHistory(buildTryoutReviewEntries(finalizedWithSource));
+    dispatch({ type: 'TRYOUT_FINISH', result: finalizedWithSource });
   }, []);
 
   const handleStartRoomExam = useCallback((
@@ -1956,10 +2049,13 @@ export default function Home() {
         <PageTransition key="tryout-menu">
           <TryoutMenuView
             profile={profile}
-            onStartSolo={(mode, focusCluster) => handleStartTryout(mode, focusCluster)}
+            onStartSolo={(mode, focusCluster, sourcePool) =>
+              handleStartTryout(mode, focusCluster, undefined, sourcePool)
+            }
             onStartAkbar={(editionKey) => handleStartTryout('full', 'all', editionKey)}
             onResumeSolo={handleResumeTryout}
             onOpenHistoryReview={handleOpenHistoryReview}
+            onRetryHistory={handleRetryHistory}
             onStartRoom={() => dispatch({ type: 'GOTO', view: 'tryout-room' })}
             onBack={() => dispatch({ type: 'GOTO', view: 'menu' })}
             isStartingSolo={isStartingTryout}
@@ -2060,7 +2156,16 @@ export default function Home() {
         <PageTransition key="tryout-result">
           <TryoutResultView
             result={tryoutResult}
-            onUlang={() => handleStartTryout(tryoutResult.mode ?? tryoutMode)}
+            onUlang={() =>
+              handleStartTryout(
+                tryoutResult.mode ?? tryoutMode,
+                'all',
+                undefined,
+                tryoutResult.sourcePool ?? 'all'
+              )
+            }
+            onRetryWrong={() => handleRetryFromResult(tryoutResult, true)}
+            onRetrySameSet={() => handleRetryFromResult(tryoutResult, false)}
             onPembahasan={() => dispatch({ type: 'GOTO', view: 'tryout-review' })}
             onBackToMenu={() => dispatch({ type: 'GOTO', view: 'tryout-menu' })}
             onPracticeWeakTopic={async (pilarOrSlug) => {

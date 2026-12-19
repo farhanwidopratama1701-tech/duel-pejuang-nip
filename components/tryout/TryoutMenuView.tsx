@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2, Loader2, AlertCircle, FileSearch, Calendar, Trophy } from 'lucide-react';
+import { ArrowLeft, Play, Users, Clock, BookOpen, TrendingUp, RotateCcw, Trash2, Loader2, AlertCircle, FileSearch, Calendar, Trophy, Target, Layers } from 'lucide-react';
 import {
   getTryoutAkbarSchedule,
   loadAkbarRecordForEdition,
@@ -15,6 +15,8 @@ import {
   TryoutMode,
   TryoutTrackCategory,
   TryoutFocusCluster,
+  TryoutSourcePool,
+  TRYOUT_SOURCE_INFO,
   TRYOUT_FOCUS_BY_MODE,
   TRYOUT_MODE_INFO,
   TRYOUT_TRACK_GROUPS,
@@ -35,10 +37,11 @@ import { playSound } from '@/lib/soundEffects';
 
 interface TryoutMenuViewProps {
   profile: PlayerProfile;
-  onStartSolo: (mode: TryoutMode, focusCluster?: TryoutFocusCluster) => void;
+  onStartSolo: (mode: TryoutMode, focusCluster?: TryoutFocusCluster, sourcePool?: TryoutSourcePool) => void;
   onStartAkbar?: (editionKey: string) => void;
   onResumeSolo?: (autosave: TryoutAutosave) => void;
   onOpenHistoryReview?: (sesi: TryoutSesiRingkas) => Promise<void> | void;
+  onRetryHistory?: (sesi: TryoutSesiRingkas, onlyWrong: boolean) => Promise<void> | void;
   onStartRoom: () => void;
   onBack: () => void;
   isStartingSolo?: boolean;
@@ -307,6 +310,7 @@ export default function TryoutMenuView({
   onStartAkbar,
   onResumeSolo,
   onOpenHistoryReview,
+  onRetryHistory,
   onStartRoom,
   onBack,
   isStartingSolo = false,
@@ -316,9 +320,11 @@ export default function TryoutMenuView({
   const [selectedTrack, setSelectedTrack] = useState<TryoutTrackCategory>('skd-cpns');
   const [selectedMode, setSelectedMode] = useState<TryoutMode>('full');
   const [selectedFocus, setSelectedFocus] = useState<TryoutFocusCluster>('all');
+  const [selectedSource, setSelectedSource] = useState<TryoutSourcePool>('all');
   const [riwayat, setRiwayat] = useState<TryoutSesiRingkas[]>([]);
   const [autosave, setAutosave] = useState<TryoutAutosave | null>(null);
   const [openingHistoryIdx, setOpeningHistoryIdx] = useState<number | null>(null);
+  const [retryingHistoryKey, setRetryingHistoryKey] = useState<string | null>(null);
   const [akbarInfo, setAkbarInfo] = useState<TryoutAkbarScheduleInfo | null>(null);
   const [akbarRecord, setAkbarRecord] = useState<TryoutAkbarRecord | null>(null);
 
@@ -520,6 +526,55 @@ export default function TryoutMenuView({
             </div>
             <p className="text-[11px] text-ink-2 mt-2.5 leading-relaxed">{activeModeCfg.description}</p>
 
+            {/* Sumber Soal SKD: Model Lama vs CPNS by Yudi vs Campuran */}
+            {isSkdSelected && (
+              <div className="mt-3 pt-3 border-t border-line">
+                <div className="flex items-center justify-between gap-2 mb-2">
+                  <p className="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-wider text-ink-2">
+                    <Layers className="w-3.5 h-3.5 text-primary" />
+                    Sumber Soal Tryout
+                  </p>
+                  <span className="text-[10px] font-bold text-primary bg-primary-soft px-2 py-0.5 rounded-full">
+                    Tetap {activeModeCfg.composition.TOTAL} soal
+                  </span>
+                </div>
+                <div className="grid grid-cols-3 gap-1.5">
+                  {(['all', 'yudi', 'mixed'] as TryoutSourcePool[]).map((srcKey) => {
+                    const info = TRYOUT_SOURCE_INFO[srcKey];
+                    const isSrcActive = selectedSource === srcKey;
+                    return (
+                      <button
+                        key={srcKey}
+                        type="button"
+                        aria-pressed={isSrcActive}
+                        onClick={() => {
+                          playSound('click');
+                          onClearStartError?.();
+                          setSelectedSource(srcKey);
+                        }}
+                        className={`min-h-[40px] rounded-xl border px-2.5 py-2 text-center transition-all cursor-pointer ${
+                          isSrcActive
+                            ? srcKey === 'yudi'
+                              ? 'border-warning bg-warning-soft text-on-warning-soft shadow-sm'
+                              : srcKey === 'mixed'
+                                ? 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
+                                : 'border-primary bg-primary-soft text-on-primary-soft shadow-sm'
+                            : 'border-line bg-surface-2 text-ink-2 hover:bg-primary-soft/60'
+                        }`}
+                      >
+                        <p className="font-display font-extrabold text-[11px] leading-tight truncate">
+                          {info.shortLabel}
+                        </p>
+                      </button>
+                    );
+                  })}
+                </div>
+                <p className="text-[10px] text-ink-2 mt-1.5 leading-snug">
+                  {TRYOUT_SOURCE_INFO[selectedSource].hint}
+                </p>
+              </div>
+            )}
+
             {focusOptions.length > 0 ? (
               <div className="mt-3 pt-3 border-t border-line">
                 <p className="text-[10px] font-extrabold uppercase tracking-wider text-amber-800 mb-2">
@@ -634,7 +689,7 @@ export default function TryoutMenuView({
                   type="button"
                   onClick={() => {
                     onClearStartError?.();
-                    onStartSolo(selectedMode, activeFocusOption?.id ?? 'all');
+                    onStartSolo(selectedMode, activeFocusOption?.id ?? 'all', isSkdSelected ? selectedSource : 'all');
                   }}
                   className="px-2.5 py-1 rounded-lg bg-red-500/25 hover:bg-red-500/40 text-red-100 font-display font-black text-[11px] flex-shrink-0 cursor-pointer"
                 >
@@ -649,7 +704,7 @@ export default function TryoutMenuView({
               onClick={() => {
                 if (isStartingSolo) return;
                 playSound('click');
-                onStartSolo(selectedMode, activeFocusOption?.id ?? 'all');
+                onStartSolo(selectedMode, activeFocusOption?.id ?? 'all', isSkdSelected ? selectedSource : 'all');
               }}
               whileTap={!isStartingSolo ? { y: 4 } : undefined}
               className="flex w-full cursor-pointer items-center gap-3.5 rounded-2xl bg-sky-500 hover:bg-sky-400 border-b-[5px] border-sky-700 active:border-b-0 px-4 sm:px-5 py-3.5 sm:py-4 text-left text-white disabled:opacity-65 disabled:cursor-not-allowed"
@@ -789,66 +844,138 @@ export default function TryoutMenuView({
           </div>
 
           <div className="flex flex-col gap-2">
-            {riwayat.slice(0, 6).map((sesi, i) => {
+            {riwayat.slice(0, 8).map((sesi, i) => {
               const modeTag = sesi.mode ? TRYOUT_MODE_INFO[sesi.mode].shortLabel : 'Tryout';
+              const srcTag =
+                sesi.sourcePool && sesi.sourcePool !== 'all'
+                  ? TRYOUT_SOURCE_INFO[sesi.sourcePool].shortLabel
+                  : null;
               const canReplay = Boolean(
-                onOpenHistoryReview && Array.isArray(sesi.questionIds) && sesi.questionIds.length > 0
+                Array.isArray(sesi.questionIds) && sesi.questionIds.length > 0
               );
               const isOpening = openingHistoryIdx === i;
+              const isRetryingAll = retryingHistoryKey === `all-${i}`;
+              const isRetryingWrong = retryingHistoryKey === `wrong-${i}`;
+              const isBusy = openingHistoryIdx !== null || retryingHistoryKey !== null;
               return (
                 <div
                   key={sesi.id ?? `${sesi.tanggal}-${i}`}
-                  className="flex flex-wrap items-center justify-between gap-2 py-2 border-b border-line last:border-0"
+                  className="flex flex-col gap-2 py-2.5 border-b border-line last:border-0"
                 >
-                  <div>
-                    <div className="flex items-center gap-1.5">
-                      <p className="text-xs text-ink font-bold">
-                        {new Date(sesi.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <p className="text-xs text-ink font-bold">
+                          {new Date(sesi.tanggal).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' })}
+                        </p>
+                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-surface-2 text-ink-2">
+                          {modeTag}
+                        </span>
+                        {srcTag && (
+                          <span
+                            className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded ${
+                              sesi.sourcePool === 'yudi'
+                                ? 'bg-warning-soft text-on-warning-soft'
+                                : 'bg-primary-soft text-on-primary-soft'
+                            }`}
+                          >
+                            {srcTag}
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-[11px] text-ink-2 mt-0.5">
+                        {!sesi.mode || isSkdTryoutMode(sesi.mode)
+                          ? `TWK ${sesi.skorTWK} · TIU ${sesi.skorTIU} · TKP ${sesi.skorTKP}`
+                          : `Skor ${sesi.skorTotal}/${sesi.totalMaxSkor ?? TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL * 5} · ${TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL} soal`}
                       </p>
-                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-surface-2 text-ink-2">
-                        {modeTag}
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="font-display font-black text-ink tabular-nums">{sesi.skorTotal}</span>
+                      <span
+                        className={`text-[10px] font-black px-2 py-0.5 rounded-md ${
+                          sesi.lulusSemua
+                            ? 'bg-success-soft text-on-success-soft'
+                            : 'bg-danger-soft text-danger'
+                        }`}
+                      >
+                        {sesi.lulusSemua ? 'LULUS' : 'BELUM'}
                       </span>
                     </div>
-                    <p className="text-[11px] text-ink-2 mt-0.5">
-                      {!sesi.mode || isSkdTryoutMode(sesi.mode)
-                        ? `TWK ${sesi.skorTWK} · TIU ${sesi.skorTIU} · TKP ${sesi.skorTKP}`
-                        : `Skor ${sesi.skorTotal}/${sesi.totalMaxSkor ?? TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL * 5} · ${TRYOUT_MODE_INFO[sesi.mode].composition.TOTAL} soal`}
-                    </p>
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="font-display font-black text-ink tabular-nums">{sesi.skorTotal}</span>
-                    <span
-                      className={`text-[10px] font-black px-2 py-0.5 rounded-md ${
-                        sesi.lulusSemua ? 'bg-emerald-500/20 text-emerald-300' : 'bg-rose-500/20 text-rose-300'
-                      }`}
-                    >
-                      {sesi.lulusSemua ? 'LULUS' : 'BELUM'}
-                    </span>
-                    {canReplay && (
-                      <button
-                        type="button"
-                        disabled={isOpening || openingHistoryIdx !== null}
-                        onClick={async () => {
-                          if (!onOpenHistoryReview) return;
-                          playSound('click');
-                          setOpeningHistoryIdx(i);
-                          try {
-                            await onOpenHistoryReview(sesi);
-                          } finally {
-                            setOpeningHistoryIdx(null);
-                          }
-                        }}
-                        className="inline-flex items-center gap-1 min-h-[36px] px-2.5 py-1.5 rounded-lg bg-primary-soft hover:bg-primary/20 border border-primary/30 text-on-primary-soft text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
-                      >
-                        {isOpening ? (
-                          <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                        ) : (
-                          <FileSearch className="w-3.5 h-3.5" />
-                        )}
-                        Bedah Soal
-                      </button>
-                    )}
-                  </div>
+                  {canReplay && (
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {onOpenHistoryReview && (
+                        <button
+                          type="button"
+                          disabled={isBusy}
+                          onClick={async () => {
+                            if (!onOpenHistoryReview) return;
+                            playSound('click');
+                            setOpeningHistoryIdx(i);
+                            try {
+                              await onOpenHistoryReview(sesi);
+                            } finally {
+                              setOpeningHistoryIdx(null);
+                            }
+                          }}
+                          className="inline-flex items-center gap-1 min-h-[32px] px-2.5 py-1 rounded-lg bg-primary-soft hover:bg-primary/20 border border-primary/25 text-on-primary-soft text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
+                        >
+                          {isOpening ? (
+                            <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                          ) : (
+                            <FileSearch className="w-3.5 h-3.5" />
+                          )}
+                          Bedah Soal
+                        </button>
+                      )}
+                      {onRetryHistory && (
+                        <>
+                          <button
+                            type="button"
+                            disabled={isBusy}
+                            onClick={async () => {
+                              playSound('click');
+                              setRetryingHistoryKey(`wrong-${i}`);
+                              try {
+                                await onRetryHistory(sesi, true);
+                              } finally {
+                                setRetryingHistoryKey(null);
+                              }
+                            }}
+                            className="inline-flex items-center gap-1 min-h-[32px] px-2.5 py-1 rounded-lg bg-warning-soft hover:bg-warning/20 border border-warning/30 text-on-warning-soft text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
+                          >
+                            {isRetryingWrong ? (
+                              <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                            ) : (
+                              <Target className="w-3.5 h-3.5" />
+                            )}
+                            Ulangi Salah
+                          </button>
+                          <button
+                            type="button"
+                            disabled={isBusy}
+                            onClick={async () => {
+                              playSound('click');
+                              setRetryingHistoryKey(`all-${i}`);
+                              try {
+                                await onRetryHistory(sesi, false);
+                              } finally {
+                                setRetryingHistoryKey(null);
+                              }
+                            }}
+                            className="inline-flex items-center gap-1 min-h-[32px] px-2.5 py-1 rounded-lg bg-surface-2 hover:bg-primary-soft border border-line text-ink-2 text-[11px] font-display font-extrabold cursor-pointer disabled:opacity-50"
+                          >
+                            {isRetryingAll ? (
+                              <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                            ) : (
+                              <RotateCcw className="w-3.5 h-3.5" />
+                            )}
+                            Ulangi Semua
+                          </button>
+                        </>
+                      )}
+                    </div>
+                  )}
                 </div>
               );
             })}

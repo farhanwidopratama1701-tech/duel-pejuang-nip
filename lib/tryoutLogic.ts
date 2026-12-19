@@ -3,6 +3,7 @@ import {
   TryoutResult,
   TryoutMode,
   TryoutFocusCluster,
+  TryoutSourcePool,
   TryoutSectionScore,
   TRYOUT_FOCUS_BY_MODE,
   AnswerSlot,
@@ -721,13 +722,34 @@ export function inferPackSlugsFromQuestionIds(
   return Array.from(slugs);
 }
 
+export function isYudiTryoutQuestion(
+  q: Pick<TryoutQuestion, 'id' | 'sourceCollection'>
+): boolean {
+  return q.id.toUpperCase().includes('YUDI') || q.sourceCollection === 'cpns-by-yudi';
+}
+
+/** Return questions that were wrong (0 score on TWK/TIU) or unanswered in a completed tryout. */
+export function getWrongOrUnansweredQuestions(result: TryoutResult): TryoutQuestion[] {
+  const answerByIndex = new Map<number, string | null>();
+  for (const slot of result.answers) {
+    answerByIndex.set(slot.questionIndex, slot.answer ?? null);
+  }
+  return result.questions.filter((q, idx) => {
+    const chosen = answerByIndex.get(idx) ?? null;
+    if (!chosen) return true;
+    if (hasWeightedOptionScores(q)) return false;
+    return hitungSkorSoal(q, chosen) === 0;
+  });
+}
+
 // ── Seleksi soal sesuai mode dari pool ──────────────────
 // Fase 1: Gunakan soal lokal, tracking via localStorage
 export function selectQuestionsLocal(
   allQuestions: TryoutQuestion[],
   userId: string,  // userId unik per device, bukan nickname
   mode: TryoutMode = 'full',
-  focusCluster: TryoutFocusCluster = 'all'
+  focusCluster: TryoutFocusCluster = 'all',
+  sourcePool: TryoutSourcePool = 'all'
 ): TryoutQuestion[] {
   const historyKey = `dpn_q_history_${userId}`;
   let history: string[] = [];
@@ -755,17 +777,55 @@ export function selectQuestionsLocal(
     const skdPool = playable.filter(
       (q) => !q.moduleSlug || q.moduleSlug === 'twk' || q.moduleSlug === 'tiu' || q.moduleSlug === 'tkp'
     );
+    const yudiPool = skdPool.filter(isYudiTryoutQuestion);
+    const legacyPool = skdPool.filter((q) => !isYudiTryoutQuestion(q));
 
-    const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
-      const res = selectStratifiedPilarQuestions(skdPool, kat, count, {
+    const pickFromPool = (pool: TryoutQuestion[], kat: Kategori, count: number): TryoutQuestion[] => {
+      if (count <= 0 || pool.length === 0) return [];
+      const res = selectStratifiedPilarQuestions(pool, kat, count, {
         usedIds: historySet,
         focusCluster,
       });
       if (res.usedReset) {
-        const pilarIds = new Set(skdPool.filter((q) => q.kategori === kat).map((q) => q.id));
+        const pilarIds = new Set(pool.filter((q) => q.kategori === kat).map((q) => q.id));
         historySet = new Set([...historySet].filter((id) => !pilarIds.has(id)));
       }
       return res.picked;
+    };
+
+    const pickPilar = (kat: Kategori, count: number): TryoutQuestion[] => {
+      if (count <= 0) return [];
+      if (sourcePool === 'yudi' && yudiPool.length > 0) {
+        const picked = pickFromPool(yudiPool, kat, count);
+        if (picked.length < count) {
+          const pickedIds = new Set(picked.map((q) => q.id));
+          const extra = pickFromPool(
+            skdPool.filter((q) => !pickedIds.has(q.id)),
+            kat,
+            count - picked.length
+          );
+          return [...picked, ...extra];
+        }
+        return picked;
+      }
+      if (sourcePool === 'mixed' && yudiPool.length > 0 && legacyPool.length > 0) {
+        const yudiTarget = Math.ceil(count / 2);
+        const legacyTarget = count - yudiTarget;
+        const pickedYudi = pickFromPool(yudiPool, kat, yudiTarget);
+        const pickedLegacy = pickFromPool(legacyPool, kat, legacyTarget);
+        const combined = shuffleArray([...pickedYudi, ...pickedLegacy]);
+        if (combined.length < count) {
+          const pickedIds = new Set(combined.map((q) => q.id));
+          const extra = pickFromPool(
+            skdPool.filter((q) => !pickedIds.has(q.id)),
+            kat,
+            count - combined.length
+          );
+          return [...combined, ...extra];
+        }
+        return combined;
+      }
+      return pickFromPool(skdPool, kat, count);
     };
 
     const selectedTWK = pickPilar('TWK', composition.TWK);
@@ -818,6 +878,7 @@ export function saveSesiToLocal(result: TryoutResult): void {
       skorTKP: result.skorTKP,
       lulusSemua: result.lulusSemua,
       mode: result.mode,
+      sourcePool: result.sourcePool,
       formasi: result.formasi,
       durasiDetik: result.durasiDetik,
       totalMaxSkor,
@@ -886,6 +947,7 @@ export function reconstructTryoutResultFromSesi(
   return {
     ...rebuilt,
     tanggal: sesi.tanggal,
+    sourcePool: sesi.sourcePool,
   };
 }
 
@@ -931,6 +993,7 @@ export interface TryoutAutosave {
   timeLeftSeconds: number;
   savedAt: string;
   mode?: TryoutMode;
+  sourcePool?: TryoutSourcePool;
   formasi?: Formasi;
   durationSeconds?: number;
 }

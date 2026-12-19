@@ -9,6 +9,7 @@ import {
   TryoutResult,
   TryoutSectionScore,
   TRYOUT_MODE_INFO,
+  TRYOUT_SOURCE_INFO,
   FORMASI_PASSING_RULES,
   isSkdTryoutMode,
 } from '@/lib/tryoutTypes';
@@ -19,6 +20,8 @@ import { buildTryoutReviewEntries, computeTopicBreakdown } from '@/lib/studyRevi
 interface TryoutResultViewProps {
   result: TryoutResult;
   onUlang: () => void;
+  onRetryWrong?: () => void;
+  onRetrySameSet?: () => void;
   onPembahasan: () => void;
   onBackToMenu: () => void;
   onPracticeWeakTopic?: (pilarOrModule: string, topicLabel: string) => void;
@@ -132,6 +135,8 @@ function PilarBar({ label, skor, max, passing, lulus, color, delay, noThresholdN
 export default function TryoutResultView({
   result,
   onUlang,
+  onRetryWrong,
+  onRetrySameSet,
   onPembahasan,
   onBackToMenu,
   onPracticeWeakTopic,
@@ -230,6 +235,11 @@ export default function TryoutResultView({
           <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/35 text-amber-200">
             {isSkdMode ? formasiInfo.label : (result.passingRuleLabel ?? modeInfo.shortLabel)}
           </span>
+          {result.sourcePool && result.sourcePool !== 'all' && (
+            <span className="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/35 text-emerald-200">
+              {TRYOUT_SOURCE_INFO[result.sourcePool].shortLabel}
+            </span>
+          )}
         </div>
         <motion.h1
           initial={{ opacity: 0, y: -10 }}
@@ -404,6 +414,40 @@ export default function TryoutResultView({
           >
             <BookOpen className="w-5 h-5" /> Bedah Soal &amp; Pembahasan
           </motion.button>
+          {(onRetryWrong || onRetrySameSet) && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              {onRetryWrong && result.totalSalah + result.totalKosong > 0 && (
+                <motion.button
+                  type="button"
+                  onClick={onRetryWrong}
+                  disabled={isStartingSolo}
+                  initial={{ opacity: 0, y: 12 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.8 }}
+                  className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 bg-warning hover:bg-warning/90 text-slate-950 font-display font-black text-sm rounded-2xl border-b-4 border-amber-600 active:border-b-0 transition-all disabled:opacity-60 cursor-pointer"
+                  whileTap={{ y: 3 }}
+                >
+                  <Target className="w-4 h-4 flex-shrink-0" />
+                  <span>Ulangi Salah ({result.totalSalah + result.totalKosong})</span>
+                </motion.button>
+              )}
+              {onRetrySameSet && (
+                <motion.button
+                  type="button"
+                  onClick={onRetrySameSet}
+                  disabled={isStartingSolo}
+                  initial={{ opacity: 0, y: 12 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.82 }}
+                  className="flex items-center justify-center gap-2 w-full min-h-[44px] py-3 px-4 bg-surface hover:bg-surface-2 text-ink font-display font-black text-sm rounded-2xl border border-line transition-all disabled:opacity-60 cursor-pointer"
+                  whileTap={{ y: 2 }}
+                >
+                  <RotateCcw className="w-4 h-4 flex-shrink-0" />
+                  <span>Ulangi Paket Ini</span>
+                </motion.button>
+              )}
+            </div>
+          )}
           <motion.button
             type="button"
             onClick={onUlang}

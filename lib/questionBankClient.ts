@@ -69,6 +69,9 @@ export function toTryoutQuestions(list: readonly Question[]): TryoutQuestion[] {
       ...(q.examTrack ? { examTrack: q.examTrack } : {}),
       ...(q.moduleSlug ? { moduleSlug: q.moduleSlug } : {}),
       ...(q.scoreScale ? { scoreScale: q.scoreScale } : {}),
+      ...((q as { sourceCollection?: string }).sourceCollection
+        ? { sourceCollection: (q as { sourceCollection?: string }).sourceCollection }
+        : {}),
     }));
 }
 

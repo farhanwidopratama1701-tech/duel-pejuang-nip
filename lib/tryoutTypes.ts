@@ -35,7 +35,29 @@ export type TryoutFocusCluster =
   | 'tkp_pelayanan'
   | 'tkp_profesional'
   | 'tkp_sosbud';
+export type TryoutSourcePool = 'all' | 'yudi' | 'mixed';
 export type AnswerStatus = 'unanswered' | 'answered' | 'flagged';
+
+export const TRYOUT_SOURCE_INFO: Record<
+  TryoutSourcePool,
+  { label: string; shortLabel: string; hint: string }
+> = {
+  all: {
+    label: 'Semua SKD (Model Lama)',
+    shortLabel: 'Model Lama',
+    hint: 'Pool lengkap 15.000 soal SKD standar CAT BKN.',
+  },
+  yudi: {
+    label: 'CPNS by Yudi',
+    shortLabel: 'Yudi',
+    hint: '100% soal CPNS by Yudi (110 soal) — otomatis berganti & tidak berulang tiap sesi.',
+  },
+  mixed: {
+    label: 'Campuran (Lama + Yudi)',
+    shortLabel: 'Campuran',
+    hint: 'Gabungan 50% soal CPNS by Yudi + 50% soal Model Lama dalam 1 paket 110 soal.',
+  },
+};
 
 export interface TryoutQuestion {
   id: string;
@@ -51,6 +73,7 @@ export interface TryoutQuestion {
   examTrack?: ExamTrack;
   moduleSlug?: string;
   scoreScale?: '5-4-3-2-1' | '1-4';
+  sourceCollection?: string;
 }
 
 export interface TryoutSectionScore {
@@ -98,6 +121,7 @@ export interface TryoutResult {
   lulusTKP: boolean;
   lulusSemua: boolean;
   mode?: TryoutMode;
+  sourcePool?: TryoutSourcePool;
   formasi?: Formasi;
   passingGradeTWK?: number | null;
   passingGradeTIU?: number | null;
@@ -144,6 +168,7 @@ export interface TryoutSesiRingkas {
   skorTKP: number;
   lulusSemua: boolean;
   mode?: TryoutMode;
+  sourcePool?: TryoutSourcePool;
   formasi?: Formasi;
   durasiDetik?: number;
   totalMaxSkor?: number;

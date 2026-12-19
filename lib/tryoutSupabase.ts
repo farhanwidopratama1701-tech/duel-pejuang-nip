@@ -309,7 +309,10 @@ export async function saveSesiToDB(
         reviewKeys?: Record<string, TryoutServerReviewKey>;
       };
       if (json?.ok && (json.score || json.reviewKeys)) {
-        const hydrated = hydrateTryoutResultWithKeys(result, json.reviewKeys, json.score, effectiveFormasi);
+        const hydrated: TryoutResult = {
+          ...hydrateTryoutResultWithKeys(result, json.reviewKeys, json.score, effectiveFormasi),
+          ...(result.sourcePool ? { sourcePool: result.sourcePool } : {}),
+        };
         saveSesiToLocal(hydrated);
         return hydrated;
       }
@@ -336,7 +339,10 @@ export async function saveSesiToDB(
           tkpScores: q.tkpScores,
         };
       }
-      const hydrated = hydrateTryoutResultWithKeys(result, map, undefined, effectiveFormasi);
+      const hydrated: TryoutResult = {
+        ...hydrateTryoutResultWithKeys(result, map, undefined, effectiveFormasi),
+        ...(result.sourcePool ? { sourcePool: result.sourcePool } : {}),
+      };
       saveSesiToLocal(hydrated);
       return hydrated;
     } catch {
