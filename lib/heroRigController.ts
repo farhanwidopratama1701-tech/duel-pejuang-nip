@@ -11,6 +11,7 @@ import type {
 } from 'three';
 import type { HeroRole } from './heroModels';
 import { HERO_ROLE_COLORS } from './heroModels';
+import { applyHeroCostume } from './heroCostumeAppearance';
 
 export type RigPose =
   | 'idle'
@@ -372,6 +373,7 @@ export async function setupHeroRig(
     tintHex?: number;
     tintStrength?: number;
     baseIdleClip?: AnimationClip;
+    enhanceAppearance?: boolean;
   }
 ): Promise<TripoRigHandles> {
   const bones: Partial<Record<string, Bone>> = {};
@@ -414,6 +416,9 @@ export async function setupHeroRig(
     }
   });
 
+  if (options?.enhanceAppearance !== false) {
+    applyHeroCostume(model, bones, role, THREE);
+  }
   const equipmentRoots: Group[] = [];
   const animatedProps: Object3D[] = [];
   let weaponTipMarker: Object3D | null = null;

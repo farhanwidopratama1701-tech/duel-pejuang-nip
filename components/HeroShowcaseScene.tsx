@@ -40,6 +40,8 @@ interface HeroShowcaseSceneProps {
   className?: string;
   compact?: boolean;
   mode?: 'showcase' | 'cutscene';
+  enhanceAppearance?: boolean;
+  idleOnly?: boolean;
 }
 
 const ROLE_TO_FORMASI: Record<HeroRole, Formasi> = {
@@ -69,11 +71,15 @@ function HeroShowcaseCanvas({
   className = '',
   compact = false,
   mode = 'showcase',
+  enhanceAppearance = true,
+  idleOnly = false,
 }: {
   role: HeroRole;
   className?: string;
   compact?: boolean;
   mode?: 'showcase' | 'cutscene';
+  enhanceAppearance?: boolean;
+  idleOnly?: boolean;
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
   const meta = HERO_ROLE_META[role];
@@ -265,7 +271,7 @@ function HeroShowcaseCanvas({
         const baseIdleClip = idleName
           ? gltf.animations.find((c) => c.name === idleName)
           : undefined;
-        rigHandles = await setupHeroRig(visual, role, THREE, { facingSign: 1, baseIdleClip });
+        rigHandles = await setupHeroRig(visual, role, THREE, { facingSign: 1, baseIdleClip, enhanceAppearance });
         if (cancelled) {
           disposeHeroRig(rigHandles);
           rigHandles = null;
@@ -303,7 +309,7 @@ function HeroShowcaseCanvas({
           configureTripoActionPlayback(idleAction, idleName ?? 'idle', 'idle', role);
         }
 
-        if (burstAction && burstAction !== idleAction && !reducedMotion) {
+        if (burstAction && burstAction !== idleAction && !reducedMotion && !idleOnly) {
           const playGesture = () => {
             if (cancelled || !idleAction || !burstAction) return;
             currentRigPose = mode === 'cutscene' ? 'ultimate' : 'attack';
@@ -501,7 +507,7 @@ function HeroShowcaseCanvas({
         renderer.domElement.remove();
       }
     };
-  }, [role, compact, mode]);
+  }, [role, compact, mode, enhanceAppearance, idleOnly]);
 
   return (
     <div className={`relative overflow-hidden ${className}`}>
@@ -528,6 +534,8 @@ export default function HeroShowcaseScene({
   className = '',
   compact = false,
   mode = 'showcase',
+  enhanceAppearance = true,
+  idleOnly = false,
 }: HeroShowcaseSceneProps) {
   const lite3d = useLite3dMode();
   const role: HeroRole = FORMASI_TO_ROLE[formasi];
@@ -545,7 +553,7 @@ export default function HeroShowcaseScene({
 
   return (
     <WebGLErrorBoundary fallback={fallbackNode}>
-      <HeroShowcaseCanvas key={`${role}-${mode}`} role={role} className={className} compact={compact} mode={mode} />
+      <HeroShowcaseCanvas key={`${role}-${mode}`} role={role} className={className} compact={compact} mode={mode} enhanceAppearance={enhanceAppearance} idleOnly={idleOnly} />
     </WebGLErrorBoundary>
   );
 }
