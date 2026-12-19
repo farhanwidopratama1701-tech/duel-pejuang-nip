@@ -486,13 +486,23 @@ export default function StudyRoomLobby({
     setMicLoading(true);
     setError('');
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        audio: {
-          echoCancellation: true,
-          noiseSuppression: true,
-          autoGainControl: true,
-        },
-      });
+      let stream: MediaStream;
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({
+          audio: {
+            echoCancellation: true,
+            noiseSuppression: true,
+            autoGainControl: true,
+          },
+        });
+      } catch (constraintErr) {
+        const name = constraintErr instanceof Error ? constraintErr.name : '';
+        if (name === 'OverconstrainedError' || name === 'TypeError') {
+          stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        } else {
+          throw constraintErr;
+        }
+      }
       localStreamRef.current = stream;
       setMicEnabled(true);
       setActiveSpeakers((prev) => (prev.includes(userIdRef.current) ? prev : [...prev, userIdRef.current]));
@@ -508,8 +518,17 @@ export default function StudyRoomLobby({
         }
         ensureVoicePeer(p.userId, true);
       });
-    } catch {
-      setError('Akses microphone ditolak atau perangkat microphone tidak tersedia.');
+    } catch (err) {
+      const name = err instanceof Error ? err.name : '';
+      if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
+        setError('Izin microphone diblokir browser. Klik ikon pengaturan situs di sebelah kiri URL lalu izinkan Microphone, kemudian coba lagi.');
+      } else if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+        setError('Perangkat microphone tidak ditemukan di perangkat ini.');
+      } else if (name === 'NotReadableError' || name === 'TrackStartError') {
+        setError('Microphone sedang digunakan aplikasi lain (mis. Zoom/Meet/Discord). Tutup lalu coba lagi.');
+      } else {
+        setError(`Gagal membuka microphone${err instanceof Error ? `: ${err.message}` : '.'}`);
+      }
     } finally {
       setMicLoading(false);
     }
@@ -1879,6 +1898,24 @@ export default function StudyRoomLobby({
           )}
         </div>
       </div>
+
+      {/* Room-level Error Alert (previously only shown in lobby picker!) */}
+      {error && (
+        <div
+          role="alert"
+          className="rounded-[16px] border border-danger/30 bg-danger-soft px-4 py-3 text-xs sm:text-sm font-semibold text-on-danger-soft flex items-start justify-between gap-3"
+        >
+          <span>{error}</span>
+          <button
+            type="button"
+            onClick={() => setError('')}
+            aria-label="Tutup pesan error"
+            className="shrink-0 p-0.5 rounded-full hover:bg-danger/15 cursor-pointer"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+      )}
 
       {/* Shared View Stage — NO hall-of-mirrors self-preview for Host! */}
       {isSharingScreen ? (
