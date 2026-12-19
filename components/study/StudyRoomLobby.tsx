@@ -2401,21 +2401,42 @@ export default function StudyRoomLobby({
                         );
                       })}
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSubtopicFilter(null);
-                        setCurrentIndex(0);
-                        setSelectedOption(null);
-                        setRevealed(false);
-                        setAnswerState({});
-                        setMode('exam');
-                        send('study_started', { currentIndex: 0 });
-                      }}
-                      className="min-h-[46px] rounded-full bg-primary hover:bg-inverse font-semibold text-sm text-on-primary transition-colors cursor-pointer"
-                    >
-                      Mulai Diskusi · {TOPIC_OPTIONS.find((t) => t.id === topicFilter)?.label}
-                    </button>
+                    {(() => {
+                      const notReadyPeers = participants.filter((p) => !p.isHost && !p.isReady);
+                      const allReady = notReadyPeers.length === 0;
+                      return (
+                        <div className="flex flex-col gap-1.5">
+                          <button
+                            type="button"
+                            disabled={!allReady}
+                            onClick={() => {
+                              if (!allReady) return;
+                              setSubtopicFilter(null);
+                              setCurrentIndex(0);
+                              setSelectedOption(null);
+                              setRevealed(false);
+                              setAnswerState({});
+                              setMode('exam');
+                              send('study_started', { currentIndex: 0 });
+                            }}
+                            className={`min-h-[46px] rounded-full font-semibold text-sm transition-colors ${
+                              allReady
+                                ? 'bg-primary hover:bg-inverse text-on-primary cursor-pointer'
+                                : 'bg-surface-2 text-ink-2 border border-line cursor-not-allowed'
+                            }`}
+                          >
+                            {allReady
+                              ? `Mulai Diskusi · ${TOPIC_OPTIONS.find((t) => t.id === topicFilter)?.label}`
+                              : `Menunggu ${notReadyPeers.length} peserta siap...`}
+                          </button>
+                          {!allReady && (
+                            <p className="text-[11px] font-medium text-warning text-center">
+                              Belum siap: {notReadyPeers.map((p) => p.nickname).join(', ')}
+                            </p>
+                          )}
+                        </div>
+                      );
+                    })()}
                   </>
                 ) : (
                   <div className="flex flex-col gap-2.5">
