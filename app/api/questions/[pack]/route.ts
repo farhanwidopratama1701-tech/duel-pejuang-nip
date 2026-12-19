@@ -5,17 +5,18 @@ import type { QuestionPackSlug } from '@/lib/types';
 const VALID_SHARDS = new Set<string>(['twk', 'tiu', 'tkp']);
 
 export async function GET(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ pack: string }> }
 ) {
   await connection();
   const { pack } = await context.params;
   const manifest = getQuestionBankManifest();
+  const requestedVersion = new URL(request.url).searchParams.get('v');
 
   if (pack === 'meta') {
     return NextResponse.json(manifest, {
       headers: {
-        'Cache-Control': 'no-store, max-age=0, must-revalidate',
+        'Cache-Control': 'public, max-age=0, s-maxage=60, stale-while-revalidate=300',
       },
     });
   }
@@ -38,7 +39,9 @@ export async function GET(
     },
     {
       headers: {
-        'Cache-Control': 'no-store, max-age=0, must-revalidate',
+        'Cache-Control': requestedVersion === manifest.version
+          ? 'public, max-age=31536000, s-maxage=31536000, immutable'
+          : 'no-store, max-age=0, must-revalidate',
       },
     }
   );

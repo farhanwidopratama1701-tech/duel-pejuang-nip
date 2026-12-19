@@ -151,7 +151,6 @@ async function fetchManifestWithTimeout(timeoutMs = 3_000): Promise<QuestionBank
   try {
     const res = await fetch('/api/questions/meta', {
       method: 'GET',
-      cache: 'no-store',
       signal: controller.signal,
     });
     if (!res.ok) return null;
@@ -166,13 +165,31 @@ async function fetchManifestWithTimeout(timeoutMs = 3_000): Promise<QuestionBank
 
 export async function loadQuestionPack(
   pack: QuestionPackSlug,
-  signal?: AbortSignal
+  signal?: AbortSignal,
+  version?: string | null
 ): Promise<{ questions: Question[]; version?: string }> {
-  const res = await fetch(`/api/questions/${pack}`, {
-    method: 'GET',
-    cache: 'no-store',
-    signal,
-  });
+  let res: Response;
+  if (version) {
+    try {
+      res = await fetch(`/data/packs/${pack}.json?v=${encodeURIComponent(version)}`, {
+        method: 'GET',
+        signal,
+      });
+      if (res.ok) {
+        const questions = (await res.json()) as Question[];
+        if (Array.isArray(questions)) {
+          return { questions: questions.filter(isPlayableQuestion), version };
+        }
+      }
+    } catch {
+      // The API route below remains available through the service worker's offline cache.
+    }
+  }
+
+  res = await fetch(
+    `/api/questions/${pack}${version ? `?v=${encodeURIComponent(version)}` : ''}`,
+    { method: 'GET', ...(version ? {} : { cache: 'no-store' as RequestCache }), signal }
+  );
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} saat memuat pack ${pack}`);
   }
@@ -230,7 +247,7 @@ export async function loadQuestionBank(): Promise<Question[]> {
 
       try {
         const shardResults = await Promise.all(
-          PACK_LIST.map((pack) => loadQuestionPack(pack, controller.signal))
+          PACK_LIST.map((pack) => loadQuestionPack(pack, controller.signal, manifest?.version))
         );
         playable = shardResults.flatMap((r) => r.questions);
         const firstVer = shardResults.find((r) => r.version)?.version;
@@ -303,11 +320,14 @@ export async function loadExtraTrackQuestions(): Promise<Question[]> {
         }
       }
 
-      const res = await fetch('/api/questions/tracks', {
+      const res = await fetch(
+        `/api/questions/tracks${manifest?.version ? `?v=${encodeURIComponent(manifest.version)}` : ''}`,
+        {
         method: 'GET',
-        cache: 'no-store',
+        ...(manifest?.version ? {} : { cache: 'no-store' as RequestCache }),
         signal: controller.signal,
-      });
+        }
+      );
       if (!res.ok) {
         if (idbRecord?.questions?.length) {
           cachedExtraTracks = idbRecord.questions.filter(isPlayableQuestion);

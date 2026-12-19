@@ -44,6 +44,23 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Question shards use a content version in the URL, so a hit remains valid after deploys.
+  if (url.pathname.startsWith('/data/packs/') && url.searchParams.has('v')) {
+    event.respondWith(
+      caches.match(request).then((cached) => {
+        if (cached) return cached;
+        return fetch(request).then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.put(request, copy)));
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
+
   // Selalu cek versi online dahulu agar perubahan deployment tidak tertahan cache lokal.
   // Cache lama tetap menjadi fallback jika jaringan benar-benar offline.
   if (
