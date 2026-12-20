@@ -41,7 +41,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'Pancasila & Sejarah Perumusan',
     tagline: 'BPUPKI, Piagam Jakarta, pengesahan PPKI, kedudukan & butir sila 1–5',
     readMinutes: 4,
-    subcategories: ['pancasila', 'Pilar Negara'],
+    subcategories: ['pancasila', 'Pilar Negara', 'TWK Campuran'],
     sections: [
       {
         heading: 'Linimasa Perumusan Pancasila (Wajib Hafal)',
@@ -82,7 +82,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'UUD 1945 & Tata Negara',
     tagline: '4× Amandemen, pasal langganan SKD, serta tugas lembaga tinggi negara',
     readMinutes: 5,
-    subcategories: ['uud1945', 'tata_negara', 'Pilar Negara'],
+    subcategories: ['uud1945', 'UUD 1945', 'tata_negara', 'Pilar Negara', 'Hubungan Internasional', 'TWK Campuran'],
     sections: [
       {
         heading: 'Pasal-Pasal Paling Sering Keluar di SKD',
@@ -118,7 +118,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'Nasionalisme, Bela Negara, NKRI & Bhinneka',
     tagline: 'Sishankamrata, wawasan nusantara, otonomi daerah, dan moderasi keberagaman',
     readMinutes: 4,
-    subcategories: ['Nasionalisme', 'nasionalisme', 'Bela Negara', 'belanegara', 'nkri', 'bhinneka', 'bhineka'],
+    subcategories: ['Nasionalisme', 'nasionalisme', 'Bela Negara', 'belanegara', 'nkri', 'bhinneka', 'bhineka', 'Ketahanan Nasional', 'TWK Campuran'],
     sections: [
       {
         heading: 'Nasionalisme vs Patriotisme vs Chauvinisme',
@@ -156,7 +156,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'Sejarah Kebangsaan & Pergerakan',
     tagline: 'Budi Utomo 1908, Sumpah Pemuda 1928, Rengasdengklok, hingga Proklamasi',
     readMinutes: 3,
-    subcategories: ['Sejarah Kebangsaan', 'sejarah'],
+    subcategories: ['Sejarah Kebangsaan', 'sejarah', 'TWK Campuran'],
     sections: [
       {
         heading: 'Tonggak Utama Pergerakan Nasional',
@@ -197,7 +197,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'Integritas ASN & Bahasa Indonesia Baku',
     tagline: 'Gratifikasi, 9 nilai antikorupsi, kata baku KBBI, dan trik ide pokok',
     readMinutes: 4,
-    subcategories: ['Integritas', 'integritas', 'Bahasa Indonesia', 'bahasa'],
+    subcategories: ['Integritas', 'integritas', 'Bahasa Indonesia', 'bahasa', 'TWK Campuran'],
     sections: [
       {
         heading: 'Integritas & Antikorupsi ASN',
@@ -1138,7 +1138,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'TKP Jejaring Kerja, Profesionalisme & TIK',
     tagline: 'Kolaborasi lintas unit, orientasi mutu, adaptasi digital, & etika data',
     readMinutes: 3,
-    subcategories: ['jejaring_kerja', 'profesionalisme', 'teknologi_informasi'],
+    subcategories: ['jejaring_kerja', 'profesionalisme', 'teknologi_informasi', 'Adaptasi TIK', 'Campuran'],
     sections: [
       {
         heading: 'Ciri Pilihan Skor Tertinggi',
@@ -1171,7 +1171,7 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     title: 'TKP Integritas, Kepemimpinan & Anti-Radikalisme',
     tagline: 'Berani menolak kecurangan, kepemimpinan solutif, & cek fakta lawan intoleransi',
     readMinutes: 3,
-    subcategories: ['integritas', 'kepemimpinan', 'anti_radikalisme'],
+    subcategories: ['integritas', 'kepemimpinan', 'anti_radikalisme', 'Campuran'],
     sections: [
       {
         heading: 'Ciri Pilihan Skor Tertinggi',
