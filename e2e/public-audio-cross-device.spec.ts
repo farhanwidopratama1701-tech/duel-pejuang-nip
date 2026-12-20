@@ -1,0 +1,53 @@
+import { chromium, expect, test } from '@playwright/test';
+
+test('public audio negotiates between desktop and mobile browsers', async () => {
+  test.setTimeout(90_000);
+  const browser = await chromium.launch({
+    args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'],
+  });
+  const hostContext = await browser.newContext({
+    viewport: { width: 1365, height: 768 },
+    permissions: ['microphone'],
+  });
+  const listenerContext = await browser.newContext({
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+    hasTouch: true,
+    permissions: ['microphone'],
+  });
+  const host = await hostContext.newPage();
+  const listener = await listenerContext.newPage();
+
+  const seedProfile = async (page: typeof host, nickname: string) => {
+    await page.addInitScript((name) => {
+      window.localStorage.setItem('dpn_profile', JSON.stringify({ nickname: name, rankPoints: 150, winStreak: 0, selectedFormasi: 'umum' }));
+    }, nickname);
+    await page.goto('/');
+  };
+
+  try {
+    await Promise.all([seedProfile(host, 'AudioHostUji'), seedProfile(listener, 'AudioHPUji')]);
+    const hostOnline = host.getByRole('button', { name: /Lihat \d+ pengguna online/ });
+    const listenerOnline = listener.getByRole('button', { name: /Lihat \d+ pengguna online/ });
+    await expect(hostOnline).toBeVisible();
+    await expect(listenerOnline).toBeVisible();
+    await hostOnline.click();
+    await listenerOnline.click();
+
+    await listener.getByRole('button', { name: 'Sound Public', exact: true }).first().click();
+    await host.getByRole('button', { name: 'Mic Public', exact: true }).first().click();
+
+    await expect(listener.locator('p').filter({ hasText: 'AudioHostUji' }).last()).toBeVisible({ timeout: 20_000 });
+    if (process.env.PLAYWRIGHT_BASE_URL) {
+      await expect.poll(() => listener.locator('audio[data-dpn-public-audio]').count(), { timeout: 40_000 }).toBe(1);
+      await expect.poll(() => listener.locator('audio[data-dpn-public-audio]').evaluate((audio) => {
+        const stream = (audio as HTMLAudioElement).srcObject as MediaStream | null;
+        return stream?.getAudioTracks().some((track) => track.readyState === 'live') ?? false;
+      }), { timeout: 10_000 }).toBe(true);
+    }
+  } finally {
+    await hostContext.close();
+    await listenerContext.close();
+    await browser.close();
+  }
+});

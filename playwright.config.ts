@@ -1,7 +1,8 @@
 import { defineConfig } from '@playwright/test';
 
 const PORT = 3100;
-const BASE_URL = `http://127.0.0.1:${PORT}`;
+const BASE_URL = process.env.PLAYWRIGHT_BASE_URL || `http://127.0.0.1:${PORT}`;
+const useLocalServer = !process.env.PLAYWRIGHT_BASE_URL;
 
 export default defineConfig({
   testDir: './e2e',
@@ -36,10 +37,12 @@ export default defineConfig({
       },
     },
   ],
-  webServer: {
-    command: `node ./node_modules/next/dist/bin/next start -p ${PORT}`,
-    url: BASE_URL,
-    reuseExistingServer: false,
-    timeout: 60_000,
-  },
+  webServer: useLocalServer
+    ? {
+        command: `node ./node_modules/next/dist/bin/next start -p ${PORT}`,
+        url: BASE_URL,
+        reuseExistingServer: false,
+        timeout: 60_000,
+      }
+    : undefined,
 });

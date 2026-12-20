@@ -44,6 +44,7 @@ const pendingIceCandidates = new Map<string, RTCIceCandidateInit[]>();
 const audioEls = new Map<string, HTMLAudioElement>();
 const sharedAudioTracks = new Set<MediaStreamTrack>();
 const remoteSpeakerIds = new Set<string>();
+const announcedUsers = new Map<string, OnlineUser>();
 const stateListeners = new Set<StateListener>();
 
 const state: PublicAudioState = {
@@ -90,6 +91,26 @@ function trackMyPresence() {
     .catch(() => {});
 }
 
+function announceRemoteUser(update: Partial<OnlineUser> & Pick<OnlineUser, 'userId'>) {
+  const existing = announcedUsers.get(update.userId) ?? state.onlineUsers.find((user) => user.userId === update.userId);
+  const announced: OnlineUser = {
+    userId: update.userId,
+    nickname: update.nickname?.trim() || existing?.nickname || 'Pejuang',
+    micOn: update.micOn ?? existing?.micOn ?? false,
+    speakerOn: update.speakerOn ?? existing?.speakerOn ?? false,
+    playingTitle: update.playingTitle ?? existing?.playingTitle,
+  };
+  announcedUsers.set(announced.userId, announced);
+  const byId = new Map(state.onlineUsers.map((user) => [user.userId, user]));
+  byId.set(announced.userId, announced);
+  state.onlineUsers = Array.from(byId.values());
+  notifyState();
+}
+
+function requestPublicRoster(targetId?: string) {
+  sendSignal('pub_presence_request', { userId: getPeerId(), targetId });
+}
+
 export function getMyPublicPeerId(): string {
   return getPeerId();
 }
@@ -110,6 +131,16 @@ function syncOnlineUsersFromPresence() {
         playingTitle: typeof m.playingTitle === 'string' && m.playingTitle ? m.playingTitle : undefined,
       });
     });
+  });
+  announcedUsers.forEach((announced, userId) => {
+    const presenceUser = byId.get(userId);
+    byId.set(userId, presenceUser
+      ? {
+          ...presenceUser,
+          ...announced,
+          playingTitle: presenceUser.playingTitle ?? announced.playingTitle,
+        }
+      : announced);
   });
   state.onlineUsers = Array.from(byId.values()).sort((a, b) => {
     if (a.userId === getPeerId()) return -1;
@@ -281,6 +312,7 @@ function ensureChannel() {
   ch.on('presence', { event: 'sync' }, syncOnlineUsersFromPresence)
     .on('presence', { event: 'join' }, () => {
       syncOnlineUsersFromPresence();
+      requestPublicRoster();
       // Presence is the fallback for a speaker announcement sent while a
       // mobile browser was still joining the Realtime channel.
       if (state.speakerOn) {
@@ -292,19 +324,50 @@ function ensureChannel() {
         });
       }
     })
-    .on('presence', { event: 'leave' }, syncOnlineUsersFromPresence)
+    .on('presence', { event: 'leave' }, ({ leftPresences }) => {
+      (leftPresences as Array<Partial<OnlineUser>>).forEach((presence) => {
+        if (presence.userId) announcedUsers.delete(presence.userId);
+      });
+      syncOnlineUsersFromPresence();
+    })
     .on('broadcast', { event: 'pub_listener_join' }, ({ payload }) => {
       const p = payload as { userId?: string };
       if (p?.userId && p.userId !== uid) {
+        announceRemoteUser({ userId: p.userId, speakerOn: true });
         if ((state.micOn && cleanMic?.stream) || sharedAudioStream) {
           void sendOfferTo(p.userId);
         }
       }
     })
-    .on('broadcast', { event: 'pub_speaker_join' }, ({ payload }) => {
+    .on('broadcast', { event: 'pub_listener_leave' }, ({ payload }) => {
       const p = payload as { userId?: string };
+      if (p?.userId && p.userId !== uid) announceRemoteUser({ userId: p.userId, speakerOn: false });
+    })
+    .on('broadcast', { event: 'pub_presence_request' }, ({ payload }) => {
+      const request = payload as { userId?: string; targetId?: string };
+      if (!request?.userId || request.userId === uid || (request.targetId && request.targetId !== uid)) return;
+      sendSignal('pub_presence_reply', {
+        targetId: request.userId,
+        userId: uid,
+        nickname: myNickname,
+        micOn: state.micOn,
+        speakerOn: state.speakerOn,
+        playingTitle: myPlayingTitle || undefined,
+      });
+    })
+    .on('broadcast', { event: 'pub_presence_reply' }, ({ payload }) => {
+      const reply = payload as Partial<OnlineUser> & { targetId?: string };
+      if (reply?.targetId === uid && reply.userId && reply.userId !== uid) {
+        announceRemoteUser(reply as Partial<OnlineUser> & Pick<OnlineUser, 'userId'>);
+      }
+    })
+    .on('broadcast', { event: 'pub_speaker_join' }, ({ payload }) => {
+      const p = payload as { userId?: string; nickname?: string };
       if (p?.userId && p.userId !== uid && state.speakerOn) {
+        announceRemoteUser({ userId: p.userId, nickname: p.nickname, micOn: true });
         sendSignal('pub_listener_join', { userId: uid, nickname: myNickname });
+      } else if (p?.userId && p.userId !== uid) {
+        announceRemoteUser({ userId: p.userId, nickname: p.nickname, micOn: true });
       }
     })
     .on('broadcast', { event: 'pub_offer' }, async ({ payload }) => {
@@ -358,12 +421,16 @@ function ensureChannel() {
     })
     .on('broadcast', { event: 'pub_speaker_leave' }, ({ payload }) => {
       const p = payload as { userId?: string };
-      if (p?.userId) cleanupPeer(p.userId);
+      if (p?.userId) {
+        announceRemoteUser({ userId: p.userId, micOn: false });
+        cleanupPeer(p.userId);
+      }
     })
     .subscribe((status) => {
       if (status === 'SUBSCRIBED') {
         subscribed = true;
         trackMyPresence();
+        requestPublicRoster();
         if (state.micOn || sharedAudioStream) {
           sendSignal('pub_speaker_join', { userId: uid, nickname: myNickname });
         } else if (state.speakerOn) {
@@ -413,6 +480,7 @@ export function togglePublicSpeaker(nickname?: string): void {
 
   if (state.speakerOn) {
     state.speakerOn = false;
+    sendSignal('pub_listener_leave', { userId: getPeerId() });
     audioEls.forEach((el) => {
       el.muted = true;
     });
