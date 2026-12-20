@@ -1137,6 +1137,26 @@ export default function StudySpaceView({
             </div>
           )}
 
+          {mod.sourcePdfReferences && mod.sourcePdfReferences.length > 0 && (
+            <details className="rounded-2xl border border-sky-300/50 bg-sky-50 p-4">
+              <summary className="cursor-pointer font-display text-sm font-black text-sky-900">
+                Rujukan PDF yang dicocokkan ({mod.sourcePdfReferences.length})
+              </summary>
+              <p className="mt-1 text-xs leading-relaxed text-sky-800">
+                Halaman soal dan pembahasan dicatat dari metadata sumber bank. Gunakan nomor halaman ini untuk memeriksa asal contoh dan rumus.
+              </p>
+              <ul className="mt-3 flex flex-col gap-2">
+                {mod.sourcePdfReferences.map((source) => (
+                  <li key={source.title} className="rounded-xl border border-sky-200 bg-white px-3 py-2 text-xs leading-relaxed text-sky-950">
+                    <p className="font-bold">{source.title}</p>
+                    <p className="mt-0.5">Soal PDF hlm. {source.questionPages} · Pembahasan PDF hlm. {source.explanationPages}</p>
+                    <p className="mt-0.5 text-sky-800">Topik: {source.topics.join(', ')}</p>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
+
           {/* Trap Warning */}
           <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 p-3.5 flex items-start gap-2.5">
             <AlertTriangle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />

@@ -11,6 +11,13 @@ export interface StudySourceMaterial {
   href: string;
 }
 
+export interface StudyPdfReference {
+  title: string;
+  questionPages: string;
+  explanationPages: string;
+  topics: string[];
+}
+
 export interface StudyMaterialModule {
   id: string;
   kategori: Kategori;
@@ -23,6 +30,7 @@ export interface StudyMaterialModule {
   sections: StudyMaterialSection[];
   trapWarning: string;
   sourceMaterials?: StudySourceMaterial[];
+  sourcePdfReferences?: StudyPdfReference[];
 }
 
 export const STUDY_MATERIALS: StudyMaterialModule[] = [
@@ -178,6 +186,10 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
     ],
     trapWarning:
       'Jangan tertukar pencipta lagu: Indonesia Raya (W.R. Supratman) vs Halo-Halo Bandung/Rayuan Pulau Kelapa (Ismail Marzuki) vs Syukur (H. Mutahar).',
+    sourceMaterials: [
+      { title: 'Materi Nasionalisme', href: '/materials/sahatu-twk/nasionalisme.pdf' },
+      { title: 'Materi Lengkap 4 Konsensus Kebangsaan', href: '/materials/sahatu-twk/4-konsensus-kebangsaan.pdf' },
+    ],
   },
   {
     id: 'twk-integritas-bahasa',
@@ -312,24 +324,265 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         ],
       },
       {
-        heading: '10. Peluang, pencacahan, dan pemilihan',
-        points: [
-          'Peluang kejadian = banyak hasil yang diinginkan ÷ banyak seluruh hasil yang sama mungkin; nilainya antara 0 dan 1.',
-          'Peluang komplemen: P(tidak A)=1−P(A). Untuk kejadian saling lepas, P(A atau B)=P(A)+P(B).',
-          'Permutasi memperhatikan urutan: P(n,r)=n!/(n−r)!. Kombinasi tidak memperhatikan urutan: C(n,r)=n!/[r!(n−r)!].',
-          'Contoh memilih 2 orang dari 5 untuk satu tim: C(5,2)=5×4÷2=10 cara. Jika posisi ketua dan sekretaris berbeda, gunakan P(5,2)=20 cara.',
-        ],
-      },
-      {
-        heading: '11. Taksiran dan cara mengecek jawaban',
+        heading: '10. Taksiran dan cara mengecek jawaban',
         points: [
           'Bulatkan angka ke nilai yang mudah dihitung untuk memperkirakan rentang jawaban, lalu hitung tepat hanya jika opsi berdekatan.',
           'Coret faktor yang sama sebelum perkalian/pembagian pecahan dan gunakan sifat distributif untuk memecah angka dekat puluhan/ratusan.',
-          'Cek kewajaran satuan dan besarnya hasil. Jarak tidak mungkin lebih pendek dari kecepatan dikali waktu yang diberikan; peluang tidak boleh negatif atau lebih dari 1.',
+          'Cek kewajaran satuan dan besarnya hasil. Jarak tidak mungkin lebih pendek dari kecepatan dikali waktu yang diberikan; persentase perubahan dibandingkan dengan nilai awal.',
           'Tuliskan yang ditanya, data, rumus, substitusi, dan satuan. Langkah ini mencegah tertukar antara nilai akhir, selisih, jumlah, dan persentase.',
         ],
       },
     ],
+    sourcePdfReferences: [
+      {
+            "title": "Sahatu/Tegar · Deret Tabel (Campuran) #1 (50 Soal) · SAHATU.pdf",
+            "questionPages": "4-12",
+            "explanationPages": "14-41",
+            "topics": [
+                  "Penalaran Numerik - Deret Tabel"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Hitung Cepat - Operasi Pecahan #1 (30 Soal) - SAHATU v1.0.pdf",
+            "questionPages": "11-18",
+            "explanationPages": "20-49",
+            "topics": [
+                  "Operasi Pecahan"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Hitung Cepat - Operasi Pecahan #2 (50 Soal) - SAHATU v1.0.pdf",
+            "questionPages": "11-23",
+            "explanationPages": "25-70",
+            "topics": [
+                  "Operasi Pecahan"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Hitung Cepat - Operasi Pecahan #3 (50 Soal) - SAHATU v1.1.pdf",
+            "questionPages": "14-26",
+            "explanationPages": "28-76",
+            "topics": [
+                  "Operasi Pecahan"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Kesetaraan Bilangan #1 (25 Soal).pdf",
+            "questionPages": "1-5",
+            "explanationPages": "7-12",
+            "topics": [
+                  "Kesetaraan Bilangan"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Kesetaraan Bilangan #2 (50 Soal).pdf",
+            "questionPages": "2-7",
+            "explanationPages": "9-44",
+            "topics": [
+                  "Kesetaraan Bilangan"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Kesetaraan Bilangan #3 (25 Soal).pdf",
+            "questionPages": "5-8",
+            "explanationPages": "11, 13-15, 17-19",
+            "topics": [
+                  "Kesetaraan Bilangan"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Optimasi Biaya #1 (40 Soal).pdf",
+            "questionPages": "1-19",
+            "explanationPages": "21-52",
+            "topics": [
+                  "Optimasi Biaya"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Optimasi Biaya #2 (40 Soal).pdf",
+            "questionPages": "1-19",
+            "explanationPages": "21-51",
+            "topics": [
+                  "Optimasi Biaya"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Perbandingan Kuantitatif - Paket 1 Hitung Langsung dan Coret (25 Soal).pdf",
+            "questionPages": "4-8",
+            "explanationPages": "10-19",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Perbandingan Kuantitatif - Paket 2 Substitusi dan Uji Angka (25 Soal).pdf",
+            "questionPages": "4-8",
+            "explanationPages": "10-18",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Perbandingan Kuantitatif - Paket 3 Senilai Berbalik dan Kecepatan (25 Soal).pdf",
+            "questionPages": "4-9",
+            "explanationPages": "11-21",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Perbandingan Kuantitatif - Paket 4 Uang Rasio dan Bangun (25 Soal)).pdf",
+            "questionPages": "4-8",
+            "explanationPages": "10-20",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Perbandingan Kuantitatif - Paket 5 Simulasi Campuran (25 Soal).pdf",
+            "questionPages": "5-9",
+            "explanationPages": "11-20",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Matriks) #1 (30 Soal).pdf",
+            "questionPages": "7-10",
+            "explanationPages": "12-20",
+            "topics": [
+                  "Pola Bilangan Matriks"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Matriks) #2 (50 Soal).pdf",
+            "questionPages": "6-12",
+            "explanationPages": "14-30",
+            "topics": [
+                  "Pola Bilangan Matriks"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Matriks) #3 (50 Soal).pdf",
+            "questionPages": "6-12",
+            "explanationPages": "14-28",
+            "topics": [
+                  "Pola Bilangan Matriks"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Matriks) #4 (50 Soal).pdf",
+            "questionPages": "7-13",
+            "explanationPages": "15-30",
+            "topics": [
+                  "Pola Bilangan Matriks"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Suku ke-n) #1 .pdf",
+            "questionPages": "6-12",
+            "explanationPages": "14-50",
+            "topics": [
+                  "Pola Bilangan Suku ke-n"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Suku ke-n) #2.pdf",
+            "questionPages": "6-12",
+            "explanationPages": "14-49",
+            "topics": [
+                  "Pola Bilangan Suku ke-n"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Pola Bilangan (Suku ke-n) #3.pdf",
+            "questionPages": "6-16",
+            "explanationPages": "18-72",
+            "topics": [
+                  "Pola Bilangan Suku ke-n"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 1 - HITUNG CEPAT.pdf",
+            "questionPages": "1-5",
+            "explanationPages": "6-11",
+            "topics": [
+                  "Hitung Cepat"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 2 - PERBANDINGAN KUANTITATIF BARU.pdf",
+            "questionPages": "1-6",
+            "explanationPages": "7-10",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 3 - POLA BILANGAN.pdf",
+            "questionPages": "1-14",
+            "explanationPages": "15-26",
+            "topics": [
+                  "Pola Bilangan"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 7 - OPTIMASI BIAYA.pdf",
+            "questionPages": "1-40",
+            "explanationPages": "41-54",
+            "topics": [
+                  "Optimasi Biaya"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 3 - Perbandingan Kuantitatif Cerita.pdf",
+            "questionPages": "1-12",
+            "explanationPages": "13-25",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 4 - Hubungan Kuantitas  X dan Y.pdf",
+            "questionPages": "1-9",
+            "explanationPages": "10-18",
+            "topics": [
+                  "Perbandingan Kuantitatif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Taksiran (50 soal).pdf",
+            "questionPages": "1-5",
+            "explanationPages": "7-12",
+            "topics": [
+                  "Taksiran"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Taksiran - Paket 1 (Bulat dan Pecahan) (50 Soal).pdf",
+            "questionPages": "13-14, 19-20, 23-26",
+            "explanationPages": "28-30, 32-34, 50, 52-53, 62-63, 65-66, 68-69",
+            "topics": [
+                  "Taksiran"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Taksiran - Paket 2 (Desimal, Persen, dan Akar) (50 Soal).pdf",
+            "questionPages": "14, 16, 19-25",
+            "explanationPages": "30-31, 37-38, 47-48, 52-54, 59-60, 62-63, 67",
+            "topics": [
+                  "Taksiran"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Taksiran - Paket 3 (Campuran ala SKD) (50 Soal).pdf",
+            "questionPages": "18-19, 21-22, 24-26, 28",
+            "explanationPages": "34-40, 46-48, 57-58, 61-62, 64-65, 69-70",
+            "topics": [
+                  "Taksiran"
+            ]
+      }
+],
     trapWarning:
       'Jangan langsung menghafal rumus tanpa mengenali besaran yang diketahui dan ditanya. Tulis satuan, pilih rumus yang cocok, lalu cek hasil dengan substitusi atau taksiran.',
   },
@@ -399,6 +652,280 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         ],
       },
     ],
+    sourcePdfReferences: [
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #1 - SAHATU.pdf",
+            "questionPages": "8-17",
+            "explanationPages": "19-49",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #2 - SAHATU.pdf",
+            "questionPages": "8-17",
+            "explanationPages": "19-49",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #3 - SAHATU.pdf",
+            "questionPages": "8-17",
+            "explanationPages": "19-50",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #4 - SAHATU.pdf",
+            "questionPages": "8-17",
+            "explanationPages": "19-59",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #5 (20 Soal) - SAHATU v1.0.pdf",
+            "questionPages": "9-16",
+            "explanationPages": "18-51",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #6 (20 Soal)  - SAHATU v1.0.pdf",
+            "questionPages": "9-16",
+            "explanationPages": "18-51",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Analogi #7 (20 Soal).pdf",
+            "questionPages": "1-3",
+            "explanationPages": "7-46",
+            "topics": [
+                  "Figural Analogi"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Penalaran Matriks.pdf",
+            "questionPages": "1-2",
+            "explanationPages": "4-6",
+            "topics": [
+                  "Figural Penalaran Matriks"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Serial #1 (20 Soal).pdf",
+            "questionPages": "1-3",
+            "explanationPages": "5-24",
+            "topics": [
+                  "Figural Serial"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Figural Serial #2 (20 Soal).pdf",
+            "questionPages": "1-5",
+            "explanationPages": "8-27",
+            "topics": [
+                  "Figural Serial"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Kecukupan Data #1 (50 soal).pdf",
+            "questionPages": "3-14",
+            "explanationPages": "16-55",
+            "topics": [
+                  "Kecukupan Data"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Kecukupan Data #2 (50 soal).pdf",
+            "questionPages": "3-15",
+            "explanationPages": "17-53",
+            "topics": [
+                  "Kecukupan Data"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Kecukupan Data #3 (20 Soal).pdf",
+            "questionPages": "7-16",
+            "explanationPages": "18-39",
+            "topics": [
+                  "Kecukupan Data"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 1 Urutan dan Jadwal (20 Soal).pdf",
+            "questionPages": "6-16",
+            "explanationPages": "18-38",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 2 Berjajar, Dua Baris, dan Bertingkat (20 Soal).pdf",
+            "questionPages": "6-16",
+            "explanationPages": "18-39",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 3 Meja Bundar dan Meja Persegi (20 Soal).pdf",
+            "questionPages": "7-16",
+            "explanationPages": "18-38",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 4 Rute dan Jalur (20 Soal).pdf",
+            "questionPages": "7-17",
+            "explanationPages": "19-48",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 5 Atribut dan Pengelompokan (20 Soal).pdf",
+            "questionPages": "7-16",
+            "explanationPages": "18-42",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 6 Memenuhi Seluruh Ketentuan (25 Soal).pdf",
+            "questionPages": "8-21",
+            "explanationPages": "23-59",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Analitis - Paket 7 Tabel, Data, dan Hitungan dari Aturan (20 Soal).pdf",
+            "questionPages": "6-19",
+            "explanationPages": "21-38",
+            "topics": [
+                  "Penalaran Analitis"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Induktif #1 (40 Soal).pdf",
+            "questionPages": "8-28",
+            "explanationPages": "30-69",
+            "topics": [
+                  "Penalaran Induktif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Induktif #2 (40 Soal).pdf",
+            "questionPages": "7-25",
+            "explanationPages": "27-57",
+            "topics": [
+                  "Penalaran Induktif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Induktif #3 (40 Soal).pdf",
+            "questionPages": "7-26",
+            "explanationPages": "28-65",
+            "topics": [
+                  "Penalaran Induktif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Penalaran Induktif #4 (50 Soal).pdf",
+            "questionPages": "5-29",
+            "explanationPages": "31-81",
+            "topics": [
+                  "Penalaran Induktif"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Silogisme #1 (43 Soal).pdf",
+            "questionPages": "5-22",
+            "explanationPages": "24-56",
+            "topics": [
+                  "Silogisme"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Silogisme #2 (53 Soal).pdf",
+            "questionPages": "5-25",
+            "explanationPages": "27-65",
+            "topics": [
+                  "Silogisme"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Silogisme #3 (50 Soal).pdf",
+            "questionPages": "6-27",
+            "explanationPages": "29-79",
+            "topics": [
+                  "Silogisme"
+            ]
+      },
+      {
+            "title": "Sahatu/Tegar · Silogisme #4 (50 Soal).pdf",
+            "questionPages": "6-30",
+            "explanationPages": "32-78",
+            "topics": [
+                  "Silogisme"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 4 - KECUKUPAN DATA.pdf",
+            "questionPages": "1-13",
+            "explanationPages": "14-27",
+            "topics": [
+                  "Kecukupan Data"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 5 - SILOGISME.pdf",
+            "questionPages": "1-10",
+            "explanationPages": "11-27",
+            "topics": [
+                  "Silogisme"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 6 - FIGURAL.pdf",
+            "questionPages": "1-7",
+            "explanationPages": "8-17",
+            "topics": [
+                  "Figural"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 8 - Analitis dan Soal Cerita .pdf",
+            "questionPages": "1-11",
+            "explanationPages": "12-22",
+            "topics": [
+                  "Analitis dan Soal Cerita"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 9 - PENALARAN INDUKTIF.pdf",
+            "questionPages": "1-25",
+            "explanationPages": "26-50",
+            "topics": [
+                  "Penalaran Induktif"
+            ]
+      },
+      {
+            "title": "CPNS by Yudi · 5 - ANALOGI KATA.pdf",
+            "questionPages": "1-8",
+            "explanationPages": "9-21",
+            "topics": [
+                  "Analogi"
+            ]
+      }
+],
     trapWarning:
       'Kata “pasti” membutuhkan bukti dari seluruh syarat. Jika masih ada dua kemungkinan yang memenuhi premis, kesimpulan tunggal belum dapat dipastikan.',
   },

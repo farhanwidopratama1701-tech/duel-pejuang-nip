@@ -7,6 +7,8 @@ Status audit konten: pemeriksaan sumber dan pencocokan visual seluruh gambar fig
 - Bank berisi 9.181 soal: 4.162 memiliki metadata sumber PDF dan 5.019 belum memiliki metadata sumber.
 - Pemeriksaan metadata memetakan 4.162 soal ke 145 PDF soal berbeda. Tidak ada tautan PDF hilang atau nama PDF ambigu.
 - Pemindaian folder paket sumber lokal menemukan 167 file PDF (soal dan materi).
+- Modul pra-belajar hitungan TIU mencantumkan rujukan halaman soal/pembahasan dari 31 PDF untuk 1.113 butir numerik bersumber. Panduan penalaran non-hitungan TIU mencantumkan 34 PDF untuk 1.185 butir bersumber. Judul file, kategori, dan rentang halaman ditampilkan dalam modul agar ringkasan bisa dibandingkan dengan sumbernya.
+- Modul sejarah TWK dan TKP menautkan PDF materi Sahatu yang menjadi bahan pembanding. Butir yang tidak memiliki metadata sumber tetap diberi penanda belum terverifikasi.
 - Butir tanpa sumber sekarang diberi label **Sumber PDF belum diverifikasi** pada Belajar, review Tryout, dan pembahasan ruang.
 - Redaksi aktif yang telah diedit tetap dipertahankan. Contoh `yudi-tiu-silogisme-024`: opsi B aktif memuat dua syarat dari premis; redaksi PDF asli dan pembahasan PDF disimpan sebagai catatan sumber yang bisa dibuka.
 
