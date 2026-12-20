@@ -22,6 +22,7 @@ type OpenRoomsChannel = ReturnType<NonNullable<typeof supabase>['channel']>;
 let sharedChannel: OpenRoomsChannel | null = null;
 let sharedChannelSubscribed = false;
 let sharedChannelRefCount = 0;
+let sharedChannelReconnecting = false;
 const syncListeners = new Set<() => void>();
 const subscribeListeners = new Set<() => void>();
 
@@ -32,10 +33,12 @@ function handleOpenRoomsChannelStatus(
   if (channel !== sharedChannel) return;
   if (status === 'SUBSCRIBED') {
     sharedChannelSubscribed = true;
+    sharedChannelReconnecting = false;
     subscribeListeners.forEach((fn) => fn());
     syncListeners.forEach((fn) => fn());
   } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
     sharedChannelSubscribed = false;
+    if (status !== 'CLOSED') sharedChannelReconnecting = false;
   }
 }
 
@@ -69,6 +72,7 @@ function releaseOpenRoomsChannel(): void {
     const ch = sharedChannel;
     sharedChannel = null;
     sharedChannelSubscribed = false;
+    sharedChannelReconnecting = false;
     ch.unsubscribe();
   }
 }
@@ -149,14 +153,24 @@ export function subscribeOpenRooms(
   }
 
   const pruneTimer = setInterval(emitRooms, 10_000);
+  let wasHidden = false;
   const recoverOnResume = () => {
-    if (document.visibilityState !== 'visible') return;
+    if (document.visibilityState !== 'visible') {
+      wasHidden = true;
+      return;
+    }
     const channel = sharedChannel;
-    if (channel && sharedChannelRefCount > 0 && !sharedChannelSubscribed) {
-      const channelState = channel.state;
-      if (channelState !== 'joined' && channelState !== 'joining') {
+    if (channel && sharedChannelRefCount > 0 && (wasHidden || !sharedChannelSubscribed) && !sharedChannelReconnecting) {
+      wasHidden = false;
+      sharedChannelReconnecting = true;
+      sharedChannelSubscribed = false;
+      void channel.unsubscribe().finally(() => {
+        if (channel !== sharedChannel || sharedChannelRefCount === 0) {
+          sharedChannelReconnecting = false;
+          return;
+        }
         channel.subscribe((status) => handleOpenRoomsChannelStatus(channel, status));
-      }
+      });
     }
     emitRooms();
   };
