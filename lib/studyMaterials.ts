@@ -159,6 +159,22 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
           '17 Agustus 1945: Proklamasi dibacakan di Jl. Pegangsaan Timur No. 56 Jakarta; naskah diketik Sayuti Melik.',
         ],
       },
+      {
+        heading: 'Organisasi dan perubahan strategi perjuangan',
+        points: [
+          'Budi Utomo (1908) sering dijadikan penanda Kebangkitan Nasional. Sarekat Islam berkembang sebagai organisasi massa, sedangkan Indische Partij menyuarakan gagasan Hindia untuk penduduknya.',
+          'Perjuangan bergerak dari perlawanan lokal menuju organisasi modern, pers, pendidikan, dan perkumpulan pemuda. Soal biasanya menguji tujuan dan corak gerakannya, bukan hanya nama tokoh.',
+          'Sumpah Pemuda menegaskan satu tanah air, satu bangsa, dan bahasa persatuan Bahasa Indonesia. Bahasa persatuan tidak berarti menghapus bahasa daerah.',
+        ],
+      },
+      {
+        heading: 'Menjelang kemerdekaan dan awal bernegara',
+        points: [
+          'BPUPKI membahas dasar negara dan rancangan konstitusi. Panitia Sembilan menyusun Piagam Jakarta; PPKI kemudian mengesahkan UUD 1945 pada 18 Agustus 1945.',
+          'Peristiwa Rengasdengklok terjadi sebelum proklamasi dan berkaitan dengan desakan agar kemerdekaan segera dinyatakan. Proklamasi menjadi pernyataan kemerdekaan; pengesahan konstitusi dilakukan sesudahnya.',
+          'Saat mengurutkan peristiwa, pisahkan tanggal perumusan gagasan, pembacaan proklamasi, dan keputusan PPKI. Ketiganya berbeda tahap dan fungsi.',
+        ],
+      },
     ],
     trapWarning:
       'Jangan tertukar pencipta lagu: Indonesia Raya (W.R. Supratman) vs Halo-Halo Bandung/Rayuan Pulau Kelapa (Ismail Marzuki) vs Syukur (H. Mutahar).',
@@ -197,6 +213,195 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
   },
 
   // ── TIU ────────────────────────────────────────────────────────────────
+  {
+    id: 'tiu-rumus-dasar',
+    kategori: 'TIU',
+    title: 'Mulai di Sini: Rumus Hitungan TIU dari Dasar',
+    tagline: 'Ringkasan rumus, cara memilih rumus, dan contoh singkat sebelum mengerjakan bank soal hitungan',
+    readMinutes: 14,
+    subcategories: [
+      'Berhitung', 'Perbandingan Kuantitatif', 'Deret Angka', 'Pola Bilangan Matriks',
+      'Operasi Pecahan', 'Soal Cerita', 'Optimasi Biaya', 'Pola Bilangan Suku ke-n',
+      'Pola Bilangan', 'Kesetaraan Bilangan', 'Taksiran', 'Hitung Cepat',
+      'Penalaran Numerik - Deret Tabel',
+    ],
+    sections: [
+      {
+        heading: '1. Urutan operasi dan sifat hitung',
+        points: [
+          'Urutan pengerjaan: kurung terlebih dahulu, lalu pangkat/akar, kemudian kali/bagi dari kiri ke kanan, terakhir tambah/kurang dari kiri ke kanan. Contoh: 18 − 2 × 5 = 18 − 10 = 8.',
+          'Sifat distributif: a(b + c) = ab + ac. Pakai untuk memecah hitungan: 24 × 17 = 24 × (10 + 7) = 408.',
+          'Selisih kuadrat: a² − b² = (a − b)(a + b). Contoh: 51² − 49² = (51 − 49)(51 + 49) = 2 × 100 = 200.',
+          'Pangkat: aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ. Untuk basis sama, jumlahkan pangkat saat dikali dan kurangi saat dibagi.',
+        ],
+      },
+      {
+        heading: '2. Pecahan dan bilangan campuran',
+        points: [
+          'Tambah/kurang: samakan penyebut dengan KPK, lalu jumlahkan atau kurangi pembilang. Contoh: 1/3 + 1/4 = 4/12 + 3/12 = 7/12.',
+          'Kali: pembilang × pembilang dan penyebut × penyebut; sederhanakan silang lebih dulu bila bisa. Contoh: 3/8 × 4/9 = 12/72 = 1/6.',
+          'Bagi: kalikan pecahan pertama dengan kebalikan pecahan kedua. Contoh: 2/3 ÷ 5/6 = 2/3 × 6/5 = 4/5.',
+          'Bilangan campuran: ubah a b/c menjadi (a×c+b)/c sebelum operasi. Contoh: 2 1/3 = 7/3. Saat mengubah kembali 17/5, hasilnya 3 2/5.',
+        ],
+      },
+      {
+        heading: '3. Persentase, diskon, pajak, dan perubahan nilai',
+        points: [
+          'Persentase = bagian ÷ total × 100%. Nilai p% dari N = p/100 × N. Contoh: 15% dari 240 = 0,15 × 240 = 36.',
+          'Nilai setelah naik p% = nilai awal × (1+p/100); setelah turun p% = nilai awal × (1−p/100). Harga Rp200.000 setelah diskon 20% menjadi Rp160.000.',
+          'Diskon bertingkat dikalikan faktor sisanya, bukan dijumlahkan. Diskon 20% lalu 10%: 0,8 × 0,9 = 0,72, jadi diskon efektif 28%.',
+          'Jika harga akhir dan diskon diketahui: harga awal = harga akhir ÷ (1−diskon). Contoh harga Rp80.000 setelah diskon 20% berarti harga awal Rp100.000.',
+          'Perubahan persen dihitung terhadap nilai awal: (nilai baru−nilai awal) ÷ nilai awal × 100%. Persentase naik 20% lalu turun 20% tidak kembali ke nilai awal.',
+        ],
+      },
+      {
+        heading: '4. Rasio, proporsi, skala, dan perbandingan P–Q',
+        points: [
+          'Rasio a:b berarti a/b. Jika 3:5 berjumlah 64 bagian, satu bagian = 64÷8 = 8, sehingga nilainya 24 dan 40.',
+          'Perbandingan senilai: jika satu besaran dikali k, besaran lain juga dikali k. Gunakan a₁/b₁ = a₂/b₂ untuk nilai yang searah.',
+          'Perbandingan berbalik nilai: hasil kali tetap, x₁y₁ = x₂y₂. Contoh 4 pekerja selesai 15 hari; 6 pekerja memerlukan 4×15÷6 = 10 hari, jika laju kerja sama.',
+          'Skala = jarak pada peta ÷ jarak sebenarnya dalam satuan sama. Skala 1:100.000 berarti 1 cm pada peta = 100.000 cm = 1 km sebenarnya.',
+          'Untuk P dan Q, hitung atau sederhanakan selisih P−Q. Jika variabel belum diketahui, uji beberapa nilai yang memenuhi syarat; jangan simpulkan hubungan yang tidak dipastikan syarat.',
+        ],
+      },
+      {
+        heading: '5. Aljabar, persamaan, dan operasi simbol',
+        points: [
+          'Persamaan tetap seimbang jika kedua ruas diberi operasi yang sama. Contoh 3x+5=20 → 3x=15 → x=5. Substitusikan kembali untuk mengecek.',
+          'Jika ax+b=c, maka x=(c−b)/a (a tidak sama dengan 0). Pindah ruas berarti melakukan operasi kebalikan pada kedua ruas.',
+          'Sederhanakan suku sejenis saja: 3x+2x−4 = 5x−4. Jangan gabungkan suku dengan variabel/pangkat berbeda.',
+          'Operasi khusus yang didefinisikan soal harus dihitung sesuai definisi, bukan aturan simbol sehari-hari. Contoh jika a★b=2a+b, maka 3★4=2(3)+4=10.',
+        ],
+      },
+      {
+        heading: '6. Deret angka dan pola bilangan',
+        points: [
+          'Deret aritmetika: beda d tetap; Uₙ = a+(n−1)d dan Sₙ = n/2 × (a+Uₙ). Contoh 4, 7, 10: d=3, U₆=4+5×3=19.',
+          'Deret geometri: rasio r tetap; Uₙ = a×rⁿ⁻¹. Contoh 3, 6, 12, ... memiliki r=2 sehingga suku ke-5 = 48.',
+          'Jika beda tidak tetap, cek beda tingkat dua, pola kali/tambah, pola selang-seling, jumlah dua suku sebelumnya, kuadrat/kubik, dan bilangan prima.',
+          'Deret huruf dapat diubah ke angka A=1 sampai Z=26. Setelah pola angka ditemukan, kembalikan ke huruf; perhatikan jika urutan berputar setelah Z.',
+          'Pada tabel/matriks angka, cari aturan per baris dan kolom secara terpisah. Uji aturan pada semua sel yang diketahui sebelum mengisi tanda tanya.',
+        ],
+      },
+      {
+        heading: '7. Kecepatan, jarak, waktu, dan pekerjaan bersama',
+        points: [
+          'Jarak = kecepatan × waktu; kecepatan = jarak ÷ waktu; waktu = jarak ÷ kecepatan. Pastikan satuannya sama sebelum menghitung.',
+          'Konversi waktu: 30 menit = 0,5 jam; 15 menit = 0,25 jam. Konversi km/jam ke m/detik dengan ÷3,6; m/detik ke km/jam dengan ×3,6.',
+          'Berpapasan atau bergerak berlawanan arah: kecepatan relatif dijumlahkan. Menyusul searah: kecepatan relatif adalah selisih kecepatannya.',
+          'Laju kerja = bagian pekerjaan per satuan waktu. Jika A selesai dalam a hari, lajunya 1/a pekerjaan per hari. Bersama: 1/T = 1/a + 1/b.',
+          'Contoh: A perlu 6 hari dan B perlu 3 hari. Laju bersama = 1/6+1/3=1/2 pekerjaan per hari, jadi waktu bersama 2 hari.',
+        ],
+      },
+      {
+        heading: '8. Rata-rata, data, dan nilai gabungan',
+        points: [
+          'Rata-rata = jumlah seluruh nilai ÷ banyak data. Maka jumlah nilai = rata-rata × banyak data.',
+          'Rata-rata gabungan = (n₁×r₁+n₂×r₂) ÷ (n₁+n₂). Jangan merata-ratakan dua rata-rata tanpa memperhitungkan jumlah anggota tiap kelompok.',
+          'Median adalah nilai tengah setelah data diurutkan; modus adalah nilai yang paling sering muncul; jangkauan = nilai terbesar−terkecil.',
+          'Jika satu nilai baru masuk, jumlah baru = jumlah lama + nilai baru, lalu bagi dengan jumlah data baru. Kerjakan lewat jumlah total agar lebih aman.',
+        ],
+      },
+      {
+        heading: '9. Geometri dasar yang sering dipakai',
+        points: [
+          'Persegi: luas s², keliling 4s. Persegi panjang: luas p×l, keliling 2(p+l). Segitiga: luas 1/2×alas×tinggi.',
+          'Lingkaran: keliling 2πr, luas πr². Gunakan π≈22/7 bila jari-jari/diameter kelipatan 7; gunakan 3,14 untuk pendekatan lain.',
+          'Pythagoras pada segitiga siku-siku: sisi miring² = sisi siku-siku pertama² + sisi siku-siku kedua². Triple umum: 3-4-5 dan 5-12-13.',
+          'Kubus: volume s³, luas permukaan 6s². Balok: volume p×l×t, luas permukaan 2(pl+pt+lt). Periksa apakah soal meminta luas atau volume.',
+        ],
+      },
+      {
+        heading: '10. Peluang, pencacahan, dan pemilihan',
+        points: [
+          'Peluang kejadian = banyak hasil yang diinginkan ÷ banyak seluruh hasil yang sama mungkin; nilainya antara 0 dan 1.',
+          'Peluang komplemen: P(tidak A)=1−P(A). Untuk kejadian saling lepas, P(A atau B)=P(A)+P(B).',
+          'Permutasi memperhatikan urutan: P(n,r)=n!/(n−r)!. Kombinasi tidak memperhatikan urutan: C(n,r)=n!/[r!(n−r)!].',
+          'Contoh memilih 2 orang dari 5 untuk satu tim: C(5,2)=5×4÷2=10 cara. Jika posisi ketua dan sekretaris berbeda, gunakan P(5,2)=20 cara.',
+        ],
+      },
+      {
+        heading: '11. Taksiran dan cara mengecek jawaban',
+        points: [
+          'Bulatkan angka ke nilai yang mudah dihitung untuk memperkirakan rentang jawaban, lalu hitung tepat hanya jika opsi berdekatan.',
+          'Coret faktor yang sama sebelum perkalian/pembagian pecahan dan gunakan sifat distributif untuk memecah angka dekat puluhan/ratusan.',
+          'Cek kewajaran satuan dan besarnya hasil. Jarak tidak mungkin lebih pendek dari kecepatan dikali waktu yang diberikan; peluang tidak boleh negatif atau lebih dari 1.',
+          'Tuliskan yang ditanya, data, rumus, substitusi, dan satuan. Langkah ini mencegah tertukar antara nilai akhir, selisih, jumlah, dan persentase.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Jangan langsung menghafal rumus tanpa mengenali besaran yang diketahui dan ditanya. Tulis satuan, pilih rumus yang cocok, lalu cek hasil dengan substitusi atau taksiran.',
+  },
+  {
+    id: 'tiu-peta-penalaran',
+    kategori: 'TIU',
+    title: 'Panduan Penalaran TIU: Verbal, Logika, Data & Figural',
+    tagline: 'Materi pengantar untuk tipe soal TIU yang tidak mengandalkan hitungan',
+    readMinutes: 10,
+    subcategories: [
+      'Silogisme', 'Penalaran Induktif', 'Analogi', 'Figural Analogi', 'Figural Serial',
+      'Penalaran Analitis', 'Analitis', 'Analitis dan Soal Cerita', 'Sinonim', 'Antonim',
+      'Figural', 'Figural Penalaran Matriks', 'Figural Ketidaksamaan', 'Kecukupan Data',
+    ],
+    sections: [
+      {
+        heading: 'Sinonim, antonim, dan analogi kata',
+        points: [
+          'Sinonim menanyakan makna yang paling dekat sesuai konteks, bukan sekadar kata yang tampak mirip. Ganti kata target dengan opsi di dalam kalimat untuk menguji kecocokan.',
+          'Antonim harus berlawanan pada makna yang sama. Perhatikan imbuhan seperti tidak-, anti-, dis-, dan in- karena dapat membalik arti.',
+          'Analogi dicari dengan kalimat hubungan yang spesifik, lalu diuji pada pasangan opsi. Contoh “termometer mengukur suhu” harus dipasangkan dengan alat yang mengukur besaran lain, bukan benda yang sekadar berkaitan.',
+          'Jaga arah hubungan: bahan menjadi produk berbeda dari produk berasal dari bahan; alat digunakan oleh pengguna berbeda dari pengguna memakai alat.',
+        ],
+      },
+      {
+        heading: 'Silogisme dan kesimpulan dari premis',
+        points: [
+          'Anggap informasi dalam premis sebagai batas dunia soal. Jangan menambah pengetahuan umum atau dugaan sendiri.',
+          '“Semua A adalah B” berarti A berada di dalam kelompok B. “Tidak ada A yang B” berarti kedua kelompok tidak beririsan. “Sebagian A adalah B” hanya menjamin ada anggota yang beririsan.',
+          'Dari “Jika P maka Q” dan “P”, boleh simpulkan Q. Dari “Jika P maka Q” dan “tidak Q”, boleh simpulkan “tidak P”.',
+          'Jangan membalik implikasi: mengetahui Q benar tidak membuktikan P benar. Jangan juga menganggap P salah berarti Q pasti salah.',
+        ],
+      },
+      {
+        heading: 'Penalaran induktif dan pola',
+        points: [
+          'Induktif bergerak dari beberapa contoh menuju pola yang paling didukung data. Cari ciri yang berulang dan uji pada semua contoh, bukan satu contoh saja.',
+          'Untuk pola visual, periksa satu unsur tiap kali: jumlah, bentuk, posisi, arah putar, warna/arsiran, ukuran, dan perubahan antarposisi.',
+          'Pada pola matriks, periksa aturan mendatar dan menurun. Jika satu aturan tidak menjelaskan semua sel, gabungkan perubahan dua unsur secara terpisah.',
+          'Pisahkan pola selang-seling dengan membaca suku ganjil dan genap atau posisi bergantian; jangan memaksakan satu pola bila dua pola sederhana lebih cocok.',
+        ],
+      },
+      {
+        heading: 'Penalaran analitis: urutan, jadwal, dan posisi',
+        points: [
+          'Ubah syarat menjadi catatan pendek: sebelum/sesudah, tepat di samping, bukan di ujung, atau berada di antara. Bedakan “di kanan” dari “tepat di sebelah kanan”.',
+          'Buat slot posisi atau tabel kandidat. Isi dahulu syarat yang paling pasti, kemudian eliminasi pilihan yang bertentangan.',
+          'Jika ada beberapa kemungkinan, buat cabang skenario yang berbeda dan bawa konsekuensinya sampai ada pilihan yang gugur.',
+          'Jawaban yang benar harus memenuhi semua syarat sekaligus. Satu syarat yang dilanggar cukup untuk menghapus sebuah opsi.',
+        ],
+      },
+      {
+        heading: 'Kecukupan data',
+        points: [
+          'Tentukan dulu informasi apa yang harus diketahui untuk menjawab pertanyaan. Uji setiap pernyataan secara terpisah sebelum menggabungkannya.',
+          'Data cukup jika menghasilkan satu jawaban pasti. Jika dua nilai masih mungkin, pernyataan itu belum cukup walaupun memberi petunjuk.',
+          'Jangan menggabungkan pernyataan terlalu awal: bisa jadi masing-masing tidak cukup, tetapi keduanya bersama-sama cukup.',
+          'Uji kasus batas atau nilai berbeda yang sama-sama memenuhi informasi untuk mencari apakah jawabannya benar-benar tunggal.',
+        ],
+      },
+      {
+        heading: 'Cara latihan dan pengelolaan waktu',
+        points: [
+          'Baca instruksi dan jenis tugas lebih dulu, tandai kata seperti “pasti”, “mungkin”, “kecuali”, dan “tidak dapat disimpulkan”.',
+          'Lewati sementara soal yang memerlukan banyak cabang. Kerjakan soal dengan aturan yang sudah jelas, lalu kembali setelah soal lain selesai.',
+          'Saat membahas jawaban, tulis syarat yang mendukung pilihan benar dan alasan tiap pengecoh gugur. Ini membangun strategi, bukan hafalan kunci.',
+        ],
+      },
+    ],
+    trapWarning:
+      'Kata “pasti” membutuhkan bukti dari seluruh syarat. Jika masih ada dua kemungkinan yang memenuhi premis, kesimpulan tunggal belum dapat dipastikan.',
+  },
   {
     id: 'tiu-verbal',
     kategori: 'TIU',
@@ -379,6 +584,14 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
         ],
       },
       {
+        heading: 'Langkah menangani kebutuhan warga',
+        points: [
+          'Dengarkan kebutuhan sampai jelas, cek syarat dan kewenangan, lalu jelaskan langkah berikutnya dengan bahasa yang mudah dipahami.',
+          'Jika layanan terhambat, berikan alternatif yang sah, perkiraan waktu, dan kanal tindak lanjut. Jangan sekadar menyuruh warga kembali tanpa informasi.',
+          'Jaga kerahasiaan data warga dan perlakukan setiap orang secara adil; bantuan tambahan untuk aksesibilitas tetap mengikuti aturan layanan.',
+        ],
+      },
+      {
         heading: 'Pola Jawaban Skor 5 (Sosial Budaya)',
         points: [
           'Bersikap inklusif, menghormati adat/bahasa/keyakinan yang berbeda, dan proaktif membantu rekan/warga beradaptasi (mis. mencarikan rekan yang paham bahasa daerah).',
@@ -408,6 +621,14 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
           'Teknologi Informasi: cepat beradaptasi memakai aplikasi/sistem digital baru untuk efisiensi, tetap menyiapkan alternatif manual saat sistem error, serta menjaga kerahasiaan data & akun.',
         ],
       },
+      {
+        heading: 'Kolaborasi dan profesionalisme dalam situasi sulit',
+        points: [
+          'Ketika target tim terancam, komunikasikan hambatan sedini mungkin, sepakati pembagian tugas, dan pantau hasil bersama. Hindari mengambil alih atau menyalahkan rekan tanpa klarifikasi.',
+          'Jika menerima kritik, cek fakta dan dampaknya, akui bagian yang perlu diperbaiki, lalu tindak lanjuti. Pertahankan batas profesional saat berbeda pendapat.',
+          'Saat sistem digital bermasalah, lindungi data, catat pekerjaan yang tertunda, laporkan lewat kanal dukungan, dan gunakan prosedur alternatif resmi bila tersedia.',
+        ],
+      },
     ],
     trapWarning:
       'Opsi yang terlihat baik tapi "jalan sendiri tanpa koordinasi atasan/tim" umumnya turun ke skor 3–4 dibanding opsi yang berkoordinasi.',
@@ -431,6 +652,14 @@ export const STUDY_MATERIALS: StudyMaterialModule[] = [
           'Integritas: tidak menutupi kesalahan teman, menolak gratifikasi/keuntungan pribadi dari kesalahan hitung, dan melaporkan sesuai mekanisme resmi.',
           'Kepemimpinan: hadir menjadi teladan, memetakan masalah bersama tim, mengambil keputusan adil & berani menanggung risiko kebijakan.',
           'Anti-Radikalisme: verifikasi informasi/isu sebelum bereaksi, menolak ajakan intoleransi/ujaran kebencian secara tegas namun bijak, serta menjaga persatuan NKRI.',
+        ],
+      },
+      {
+        heading: 'Integritas dan pelaporan masalah',
+        points: [
+          'Jika menemukan kesalahan kerja, amankan fakta dan dampaknya, sampaikan kepada pihak yang berwenang, bantu memperbaiki akibatnya, lalu catat tindak lanjut sesuai prosedur.',
+          'Tolak permintaan manipulasi atau keuntungan pribadi dengan jelas dan santun. Jika tekanan berlanjut, gunakan jalur pelaporan yang tersedia dan jaga bukti secara bertanggung jawab.',
+          'Jangan menyebarkan tuduhan atau data pribadi ke ruang publik sebelum verifikasi. Pisahkan fakta yang diketahui dari dugaan dan minta klarifikasi melalui jalur resmi.',
         ],
       },
     ],

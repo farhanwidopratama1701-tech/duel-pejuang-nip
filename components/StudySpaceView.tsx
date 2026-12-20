@@ -1880,7 +1880,11 @@ export default function StudySpaceView({
           (m) => !m.moduleSlug && (pilarFilter === 'ALL' || m.kategori === pilarFilter)
         )
       : activeScope.sourceCollectionId
-        ? []
+        ? STUDY_MATERIALS.filter(
+            (m) => !m.moduleSlug && (activeScope.pilar !== 'ALL'
+              ? m.kategori === activeScope.pilar
+              : pilarFilter === 'ALL' || m.kategori === pilarFilter)
+          )
         : activeScope.moduleSlug
           ? STUDY_MATERIALS.filter((m) => m.moduleSlug === activeScope.moduleSlug)
           : STUDY_MATERIALS.filter(
