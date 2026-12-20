@@ -235,7 +235,8 @@ function getOrCreatePeerConnection(remoteId: string): RTCPeerConnection {
     if (!el) {
       el = document.createElement('audio');
       el.autoplay = true;
-      el.volume = 0.82;
+      el.setAttribute('playsinline', 'true');
+      el.volume = 0.85;
       el.setAttribute('data-dpn-public-audio', remoteId);
       document.body.appendChild(el);
       audioEls.set(remoteId, el);
@@ -300,12 +301,22 @@ async function sendOfferTo(remoteId: string) {
       return;
     }
     const senders = pc.getSenders();
-    cleanMic?.stream.getTracks().forEach((track) => {
-      if (!senders.some((sender) => sender.track?.id === track.id)) pc.addTrack(track, cleanMic!.stream);
-    });
-    sharedAudioStream?.getAudioTracks().forEach((track) => {
-      if (!senders.some((sender) => sender.track?.id === track.id)) pc.addTrack(track, sharedAudioStream!);
-    });
+    const attachTrack = (track: MediaStreamTrack, stream: MediaStream) => {
+      if (senders.some((sender) => sender.track?.id === track.id)) return;
+      const existingAudioTransceiver = pc
+        .getTransceivers()
+        .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
+      if (existingAudioTransceiver) {
+        existingAudioTransceiver.direction = 'sendrecv';
+        void existingAudioTransceiver.sender.replaceTrack(track).catch(() => {
+          pc.addTrack(track, stream);
+        });
+      } else {
+        pc.addTrack(track, stream);
+      }
+    };
+    cleanMic?.stream.getTracks().forEach((track) => attachTrack(track, cleanMic!.stream));
+    sharedAudioStream?.getAudioTracks().forEach((track) => attachTrack(track, sharedAudioStream!));
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
     sendSignal('pub_offer', {
@@ -400,20 +411,39 @@ function ensureChannel() {
     .on('broadcast', { event: 'pub_offer' }, async ({ payload }) => {
       const p = payload as { targetId?: string; fromId?: string; sdp?: RTCSessionDescriptionInit };
       if (p?.targetId !== uid || !p.fromId || !p.sdp) return;
+      const answerWithFreshPc = async () => {
+        cleanupPeer(p.fromId!);
+        const fresh = getOrCreatePeerConnection(p.fromId!);
+        await applyRelayConfiguration(fresh);
+        await fresh.setRemoteDescription(new RTCSessionDescription(p.sdp!));
+        await flushPendingIceCandidates(p.fromId!, fresh);
+        const answer = await fresh.createAnswer();
+        await fresh.setLocalDescription(answer);
+        sendSignal('pub_answer', { targetId: p.fromId, fromId: uid, sdp: answer });
+      };
       try {
         const pc = getOrCreatePeerConnection(p.fromId);
+        if (
+          pc.connectionState === 'failed' ||
+          pc.connectionState === 'closed' ||
+          pc.connectionState === 'disconnected' ||
+          pc.signalingState !== 'stable'
+        ) {
+          await answerWithFreshPc();
+          return;
+        }
         await applyRelayConfiguration(pc);
         await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
         await flushPendingIceCandidates(p.fromId, pc);
         const answer = await pc.createAnswer();
         await pc.setLocalDescription(answer);
-        sendSignal('pub_answer', {
-          targetId: p.fromId,
-          fromId: uid,
-          sdp: answer,
-        });
+        sendSignal('pub_answer', { targetId: p.fromId, fromId: uid, sdp: answer });
       } catch {
-        // ignore
+        try {
+          await answerWithFreshPc();
+        } catch {
+          // ignore
+        }
       }
     })
     .on('broadcast', { event: 'pub_answer' }, async ({ payload }) => {

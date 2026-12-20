@@ -566,12 +566,22 @@ export default function StudyRoomLobby({
     if (existing) {
       if (initiator) {
         const senders = existing.getSenders();
-        localStreamRef.current?.getTracks().forEach((track) => {
-          if (!senders.some((sender) => sender.track?.id === track.id)) existing.addTrack(track, localStreamRef.current!);
-        });
-        roomAudioStreamRef.current?.getAudioTracks().forEach((track) => {
-          if (!senders.some((sender) => sender.track?.id === track.id)) existing.addTrack(track, roomAudioStreamRef.current!);
-        });
+        const attachTrack = (track: MediaStreamTrack, stream: MediaStream) => {
+          if (senders.some((sender) => sender.track?.id === track.id)) return;
+          const existingTransceiver = existing
+            .getTransceivers()
+            .find((t) => t.receiver.track?.kind === 'audio' && (!t.sender.track || t.sender.track.readyState === 'ended'));
+          if (existingTransceiver) {
+            existingTransceiver.direction = 'sendrecv';
+            void existingTransceiver.sender.replaceTrack(track).catch(() => {
+              existing.addTrack(track, stream);
+            });
+          } else {
+            existing.addTrack(track, stream);
+          }
+        };
+        localStreamRef.current?.getTracks().forEach((track) => attachTrack(track, localStreamRef.current!));
+        roomAudioStreamRef.current?.getAudioTracks().forEach((track) => attachTrack(track, roomAudioStreamRef.current!));
         if (existing.signalingState === 'stable') {
           void configureVoiceRelay(existing).then(() => existing.createOffer()).then((offer) => existing.setLocalDescription(offer).then(() => {
             send('voice_offer', { targetUserId: peerUserId, fromUserId: userIdRef.current, offer });
@@ -599,7 +609,8 @@ export default function StudyRoomLobby({
       if (!audio) {
         audio = document.createElement('audio');
         audio.autoplay = true;
-        audio.volume = 0.82;
+        audio.setAttribute('playsinline', 'true');
+        audio.volume = 0.85;
         document.body.appendChild(audio);
         audioElementsRef.current.set(peerUserId, audio);
       }
@@ -796,13 +807,12 @@ export default function StudyRoomLobby({
       setActiveSpeakers((prev) => (prev.includes(userIdRef.current) ? prev : [...prev, userIdRef.current]));
       send('voice_join', { userId: userIdRef.current, nickname });
 
-      // Broadcast offer to all existing participants (including receive-only listeners!)
+      // Upgrade existing healthy peer connections to sendrecv (only replace dead PCs)
       participantsRef.current.forEach((p) => {
         if (p.userId === userIdRef.current) return;
         const old = peerConnectionsRef.current.get(p.userId);
-        if (old) {
-          old.close();
-          peerConnectionsRef.current.delete(p.userId);
+        if (old && (old.connectionState === 'failed' || old.connectionState === 'closed' || old.connectionState === 'disconnected')) {
+          closeVoicePeer(p.userId);
         }
         ensureVoicePeer(p.userId, true);
       });
@@ -1248,20 +1258,36 @@ export default function StudyRoomLobby({
           offer: RTCSessionDescriptionInit;
         };
         if (offer.targetUserId !== uid) return;
+        const answerOnFreshPc = async () => {
+          closeVoicePeer(offer.fromUserId);
+          const fresh = ensureVoicePeer(offer.fromUserId, false);
+          if (!fresh) return;
+          await configureVoiceRelay(fresh);
+          await fresh.setRemoteDescription(offer.offer);
+          await flushVoiceIce(offer.fromUserId, fresh);
+          const answer = await fresh.createAnswer();
+          await fresh.setLocalDescription(answer);
+          send('voice_answer', { targetUserId: offer.fromUserId, fromUserId: uid, answer });
+        };
         const pc = ensureVoicePeer(offer.fromUserId, false);
         if (!pc) return;
+        if (
+          pc.connectionState === 'failed' ||
+          pc.connectionState === 'closed' ||
+          pc.connectionState === 'disconnected' ||
+          pc.signalingState !== 'stable'
+        ) {
+          void answerOnFreshPc().catch(() => undefined);
+          return;
+        }
         void configureVoiceRelay(pc).then(() => pc.setRemoteDescription(offer.offer)).then(async () => {
           await flushVoiceIce(offer.fromUserId, pc);
-          void pc.createAnswer().then((answer) => {
-            void pc.setLocalDescription(answer).then(() => {
-              send('voice_answer', {
-                targetUserId: offer.fromUserId,
-                fromUserId: uid,
-                answer,
-              });
-            });
-          });
-        }).catch(() => undefined);
+          const answer = await pc.createAnswer();
+          await pc.setLocalDescription(answer);
+          send('voice_answer', { targetUserId: offer.fromUserId, fromUserId: uid, answer });
+        }).catch(() => {
+          void answerOnFreshPc().catch(() => undefined);
+        });
       })
       .on('broadcast', { event: 'voice_answer' }, ({ payload }) => {
         const answer = payload as {

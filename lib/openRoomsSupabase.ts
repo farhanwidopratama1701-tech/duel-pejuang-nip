@@ -19,12 +19,18 @@ const STALE_ROOM_MS = 45_000;
 
 type OpenRoomsChannel = ReturnType<NonNullable<typeof supabase>['channel']>;
 
+interface InternalRoomEntry extends OpenRoomListing {
+  receivedAt: number;
+}
+
 let sharedChannel: OpenRoomsChannel | null = null;
 let sharedChannelSubscribed = false;
 let sharedChannelRefCount = 0;
 let sharedChannelReconnecting = false;
 const syncListeners = new Set<() => void>();
 const subscribeListeners = new Set<() => void>();
+const broadcastRooms = new Map<string, InternalRoomEntry>();
+const roomAnnouncers = new Set<() => void>();
 
 function handleOpenRoomsChannelStatus(
   channel: OpenRoomsChannel,
@@ -35,6 +41,7 @@ function handleOpenRoomsChannelStatus(
     sharedChannelSubscribed = true;
     sharedChannelReconnecting = false;
     subscribeListeners.forEach((fn) => fn());
+    channel.send({ type: 'broadcast', event: 'open_rooms_request', payload: {} }).catch(() => {});
     syncListeners.forEach((fn) => fn());
   } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT' || status === 'CLOSED') {
     sharedChannelSubscribed = false;
@@ -47,7 +54,10 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
   sharedChannelRefCount += 1;
   if (!sharedChannel) {
     const ch = supabase.channel(OPEN_ROOMS_CHANNEL, {
-      config: { presence: { key: `client-${Math.random().toString(36).slice(2, 10)}` } },
+      config: {
+        broadcast: { self: false },
+        presence: { key: `client-${Math.random().toString(36).slice(2, 10)}` },
+      },
     });
     const notify = () => {
       syncListeners.forEach((fn) => fn());
@@ -55,10 +65,47 @@ function acquireOpenRoomsChannel(): OpenRoomsChannel | null {
     ch.on('presence', { event: 'sync' }, notify)
       .on('presence', { event: 'join' }, notify)
       .on('presence', { event: 'leave' }, notify)
+      .on('broadcast', { event: 'open_rooms_request' }, () => {
+        roomAnnouncers.forEach((fn) => fn());
+      })
+      .on('broadcast', { event: 'open_rooms_announce' }, ({ payload }) => {
+        if (!payload || typeof payload !== 'object') return;
+        const item = payload as Partial<OpenRoomListing>;
+        if (
+          (item.kind !== 'arena' && item.kind !== 'tryout' && item.kind !== 'boss-raid' && item.kind !== 'study') ||
+          typeof item.roomCode !== 'string' ||
+          !item.roomCode ||
+          typeof item.hostUserId !== 'string' ||
+          typeof item.playerCount !== 'number' ||
+          typeof item.maxPlayers !== 'number'
+        ) {
+          return;
+        }
+        const key = `${item.kind}:${item.roomCode}`;
+        broadcastRooms.set(key, {
+          kind: item.kind,
+          roomCode: item.roomCode,
+          hostUserId: item.hostUserId,
+          hostName: typeof item.hostName === 'string' && item.hostName.trim() ? item.hostName : 'Host',
+          battleMode: item.battleMode,
+          playerCount: item.playerCount,
+          maxPlayers: item.maxPlayers,
+          updatedAt: Date.now(),
+          receivedAt: Date.now(),
+        });
+        notify();
+      })
+      .on('broadcast', { event: 'open_rooms_closed' }, ({ payload }) => {
+        const p = payload as { kind?: OpenRoomKind; roomCode?: string };
+        if (p?.kind && p?.roomCode) {
+          broadcastRooms.delete(`${p.kind}:${p.roomCode}`);
+          notify();
+        }
+      })
       .subscribe((status) => handleOpenRoomsChannelStatus(ch, status));
     sharedChannel = ch;
   } else if (sharedChannelSubscribed) {
-    // Emit immediately to newly attached listener
+    sharedChannel.send({ type: 'broadcast', event: 'open_rooms_request', payload: {} }).catch(() => {});
     window.setTimeout(() => {
       syncListeners.forEach((fn) => fn());
     }, 0);
@@ -107,10 +154,9 @@ function extractValidRooms(
         continue;
       }
       if (kindFilter !== 'all' && item.kind !== kindFilter) continue;
-      const updatedAt = typeof item.updatedAt === 'number' ? item.updatedAt : now;
-      if (now - updatedAt > STALE_ROOM_MS) continue;
       if (item.playerCount >= item.maxPlayers) continue;
 
+      const updatedAt = typeof item.updatedAt === 'number' ? item.updatedAt : now;
       const dedupKey = `${item.kind}:${item.roomCode}`;
       const existing = byKey.get(dedupKey);
       if (!existing || updatedAt > existing.updatedAt) {
@@ -127,6 +173,28 @@ function extractValidRooms(
       }
     }
   }
+
+  broadcastRooms.forEach((entry, dedupKey) => {
+    if (now - entry.receivedAt > STALE_ROOM_MS) {
+      broadcastRooms.delete(dedupKey);
+      return;
+    }
+    if (kindFilter !== 'all' && entry.kind !== kindFilter) return;
+    if (entry.playerCount >= entry.maxPlayers) {
+      byKey.delete(dedupKey);
+      return;
+    }
+    byKey.set(dedupKey, {
+      kind: entry.kind,
+      roomCode: entry.roomCode,
+      hostUserId: entry.hostUserId,
+      hostName: entry.hostName,
+      battleMode: entry.battleMode,
+      playerCount: entry.playerCount,
+      maxPlayers: entry.maxPlayers,
+      updatedAt: entry.receivedAt,
+    });
+  });
 
   return Array.from(byKey.values()).sort((a, b) => b.updatedAt - a.updatedAt);
 }
@@ -202,8 +270,14 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
   const trackCurrent = () => {
     if (stopped || !sharedChannelSubscribed) return;
     current = { ...current, updatedAt: Date.now() };
+    const key = `${current.kind}:${current.roomCode}`;
+    broadcastRooms.set(key, { ...current, receivedAt: Date.now() });
     ch.track(current).catch(() => {});
+    ch.send({ type: 'broadcast', event: 'open_rooms_announce', payload: current }).catch(() => {});
+    syncListeners.forEach((fn) => fn());
   };
+
+  roomAnnouncers.add(trackCurrent);
 
   const onSubscribed = () => {
     trackCurrent();
@@ -214,7 +288,7 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
     trackCurrent();
   }
 
-  const heartbeat = setInterval(trackCurrent, 12_000);
+  const heartbeat = setInterval(trackCurrent, 10_000);
 
   return {
     update: (patch) => {
@@ -225,8 +299,17 @@ export function startOpenRoomPublisher(initialListing: Omit<OpenRoomListing, 'up
       if (stopped) return;
       stopped = true;
       clearInterval(heartbeat);
+      roomAnnouncers.delete(trackCurrent);
       subscribeListeners.delete(onSubscribed);
+      const key = `${current.kind}:${current.roomCode}`;
+      broadcastRooms.delete(key);
+      ch.send({
+        type: 'broadcast',
+        event: 'open_rooms_closed',
+        payload: { kind: current.kind, roomCode: current.roomCode },
+      }).catch(() => {});
       ch.untrack().catch(() => {});
+      syncListeners.forEach((fn) => fn());
       releaseOpenRoomsChannel();
     },
   };
