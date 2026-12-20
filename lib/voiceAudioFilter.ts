@@ -12,7 +12,7 @@ export interface CleanMicResult {
  * - Dynamics compressor to tame sudden volume spikes
  * - Smooth RMS noise gate so silence after speaking stays quiet instead of humming
  */
-export function createCleanMicStream(rawStream: MediaStream): CleanMicResult {
+export async function createCleanMicStream(rawStream: MediaStream): Promise<CleanMicResult> {
   const noop = () => {
     rawStream.getTracks().forEach((t) => t.stop());
   };
@@ -29,35 +29,45 @@ export function createCleanMicStream(rawStream: MediaStream): CleanMicResult {
     return { stream: rawStream, cleanup: noop };
   }
 
+  let ctx: AudioContext | null = null;
   try {
-    const ctx = new AudioCtx();
-    const source = ctx.createMediaStreamSource(rawStream);
+    const audioContext = new AudioCtx();
+    ctx = audioContext;
+    try {
+      if (audioContext.state !== 'running') await audioContext.resume();
+    } catch {
+      // Some mobile browsers reject Web Audio resume after the mic permission
+      // prompt. The browser-cancelled AEC stream is safer than sending silence.
+      await audioContext.close().catch(() => {});
+      return { stream: rawStream, cleanup: noop };
+    }
+    const source = audioContext.createMediaStreamSource(rawStream);
 
-    const highpass = ctx.createBiquadFilter();
+    const highpass = audioContext.createBiquadFilter();
     highpass.type = 'highpass';
     highpass.frequency.value = 120;
     highpass.Q.value = 0.7;
 
-    const lowpass = ctx.createBiquadFilter();
+    const lowpass = audioContext.createBiquadFilter();
     lowpass.type = 'lowpass';
     lowpass.frequency.value = 6500;
     lowpass.Q.value = 0.7;
 
-    const compressor = ctx.createDynamicsCompressor();
+    const compressor = audioContext.createDynamicsCompressor();
     compressor.threshold.value = -24;
     compressor.knee.value = 18;
     compressor.ratio.value = 4;
     compressor.attack.value = 0.005;
     compressor.release.value = 0.12;
 
-    const analyser = ctx.createAnalyser();
+    const analyser = audioContext.createAnalyser();
     analyser.fftSize = 512;
     const pcm = new Float32Array(analyser.fftSize);
 
-    const gateGain = ctx.createGain();
+    const gateGain = audioContext.createGain();
     gateGain.gain.value = 0.0;
 
-    const destination = ctx.createMediaStreamDestination();
+    const destination = audioContext.createMediaStreamDestination();
 
     source.connect(highpass);
     highpass.connect(lowpass);
@@ -67,8 +77,10 @@ export function createCleanMicStream(rawStream: MediaStream): CleanMicResult {
     gateGain.connect(destination);
 
     // Simple smooth noise gate tuned for speech
-    const OPEN_THRESHOLD = 0.018;
-    const HOLD_MS = 280;
+    // Mobile microphones commonly deliver quieter normalized samples than
+    // desktop mics. Keep the gate below normal quiet speech levels.
+    const OPEN_THRESHOLD = 0.006;
+    const HOLD_MS = 420;
     let lastActiveAt = 0;
 
     const timer = window.setInterval(() => {
@@ -82,9 +94,9 @@ export function createCleanMicStream(rawStream: MediaStream): CleanMicResult {
 
       if (rms >= OPEN_THRESHOLD) {
         lastActiveAt = now;
-        gateGain.gain.setTargetAtTime(0.95, ctx.currentTime, 0.02);
+        gateGain.gain.setTargetAtTime(0.95, audioContext.currentTime, 0.02);
       } else if (now - lastActiveAt > HOLD_MS) {
-        gateGain.gain.setTargetAtTime(0.0, ctx.currentTime, 0.06);
+        gateGain.gain.setTargetAtTime(0.0, audioContext.currentTime, 0.06);
       }
     }, 45);
 
@@ -102,11 +114,12 @@ export function createCleanMicStream(rawStream: MediaStream): CleanMicResult {
         } catch {
           // ignore
         }
-        void ctx.close().catch(() => {});
+        void audioContext.close().catch(() => {});
         rawStream.getTracks().forEach((t) => t.stop());
       },
     };
   } catch {
+    if (ctx && ctx.state !== 'closed') void ctx.close().catch(() => {});
     return { stream: rawStream, cleanup: noop };
   }
 }

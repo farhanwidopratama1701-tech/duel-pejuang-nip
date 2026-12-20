@@ -572,7 +572,7 @@ export async function togglePublicMic(nickname?: string): Promise<void> {
       }
     }
     micTrack.contentHint = 'speech';
-    cleanMic = createCleanMicStream(rawStream);
+    cleanMic = await createCleanMicStream(rawStream);
     state.micOn = true;
     trackMyPresence();
     sendSignal('pub_speaker_join', { userId: getPeerId(), nickname: myNickname });

@@ -34,16 +34,25 @@ test('public audio negotiates between desktop and mobile browsers', async () => 
     await hostOnline.click();
     await listenerOnline.click();
 
-    await listener.getByRole('button', { name: 'Sound Public', exact: true }).first().click();
-    await host.getByRole('button', { name: 'Mic Public', exact: true }).first().click();
+    await Promise.all([
+      host.getByRole('button', { name: 'Sound Public', exact: true }).first().click(),
+      listener.getByRole('button', { name: 'Sound Public', exact: true }).first().click(),
+    ]);
+    await Promise.all([
+      host.getByRole('button', { name: 'Mic Public', exact: true }).first().click(),
+      listener.getByRole('button', { name: 'Mic Public', exact: true }).first().click(),
+    ]);
 
     await expect(listener.locator('p').filter({ hasText: 'AudioHostUji' }).last()).toBeVisible({ timeout: 20_000 });
     if (process.env.PLAYWRIGHT_BASE_URL) {
-      await expect.poll(() => listener.locator('audio[data-dpn-public-audio]').count(), { timeout: 40_000 }).toBe(1);
-      await expect.poll(() => listener.locator('audio[data-dpn-public-audio]').evaluate((audio) => {
-        const stream = (audio as HTMLAudioElement).srcObject as MediaStream | null;
-        return stream?.getAudioTracks().some((track) => track.readyState === 'live') ?? false;
-      }), { timeout: 10_000 }).toBe(true);
+      const hasLiveRemoteAudio = (page: typeof host) => page.locator('audio[data-dpn-public-audio]').evaluateAll((audios) =>
+        audios.some((audio) => {
+          const stream = (audio as HTMLAudioElement).srcObject as MediaStream | null;
+          return stream?.getAudioTracks().some((track) => track.readyState === 'live') ?? false;
+        })
+      );
+      await expect.poll(() => hasLiveRemoteAudio(listener), { timeout: 40_000 }).toBe(true);
+      await expect.poll(() => hasLiveRemoteAudio(host), { timeout: 40_000 }).toBe(true);
     }
   } finally {
     await hostContext.close();

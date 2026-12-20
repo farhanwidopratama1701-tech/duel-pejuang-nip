@@ -789,7 +789,7 @@ export default function StudyRoomLobby({
         }
       }
       cleanMicRef.current?.cleanup();
-      const filtered = createCleanMicStream(stream);
+      const filtered = await createCleanMicStream(stream);
       cleanMicRef.current = filtered;
       localStreamRef.current = filtered.stream;
       setMicEnabled(true);
